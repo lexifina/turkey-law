@@ -1,0 +1,14 @@
+7. Daire 1992/5159 E. , 1994/6129 K.
+
+"İçtihat Metni"Daire : YEDİNCİ DAİRE
+Karar Yılı : 1994
+Karar No : 6129
+Esas Yılı : 1992
+Esas No : 5159
+Karar Tarihi : 08/12/994
+ARAÇLAR VE PETROL ARAMALARINDA İSTİSNA GEMİNİN ONARIM VE BAKIMINDA KULLANILMAK ÜZERE İTHAL EDİLEN MALZEMENİN KATMA DEĞER VERGİSİNDEN İSTİSNA OLDUĞU HK.<
+
+Haydarpaşa Giriş Gümrük Müdürlüğünde tescil edilen giriş beyannamesi muhteviyatı gemi makina parçalarına ilişkin olup, ihtirazi kayıtla ödenen katma değer vergisinin; 3065 sayılı Katma Değer Vergisi Kanununun, 3297 sayılı yasa ile değişik 13.maddesinin (a) fıkrası ile 16.maddesinin 1/a bendi hükümlerinin incelenmesinden, mükelleflerin işletmelerin de kullanacakları deniz, hava ve demir yolu araçlarının teslimleri ile bunların tadil, onarım ve bakımı şeklinde ortaya çıkan teslim ve hizmetlerin ithalinin katma değer vergisinden müstesna olduğunun anlaşıldığı, burada, herne kadar, araçların tadil, bakım ve onarımında kullanılacak mal ve hizmetlerin de istisna hükümlerinden istifade edeceği açıkca belirtilmemişse de, bu şekilde ithal edilen mal ve hizmetlerin bu madde kapsamı dışında değerlendirilerek istisna hükümlerinden istifade ettirilmemesi sonucuna ulaşılmasının, yasanın amacına ters düşece
+ği, zira tadil, bakım ve onarımın ancak yedek parça temini ile mümkün olacağı, bu durumun gerçekleşmemesi halinde daha önce ithal edilmiş bulunan araçlarla asıl amaca ulaşılmasının mümkün olmadığı, yasada sayılan tadil, onarım, bakım ile bu işlemlerde kullanılacak olan malzeme ve hizmet ithalinin birlikte değerlendirilmesi gerektiği, bu bakımdan
+yükümlü kurum tarafından deniz taşıma araçlarının tadili ve onarımında kullanılacak malzemelerin ithal edilmesinde de istisna hükümlerinin uygulanması gerekeceğinden yükümlü kurumdan katma değer vergisi tahsil edilmesinde isabet görülmediği gerekçesiyle ret ve iadesi yolundaki ....Vergi Mahkemesinin ... gün ve ... sayılı kararının, 3065 sayılı Kanunun 13/a maddesinde tanınan istisnaların mükelleflerin işletmelerinde kullanacakları deniz, hava ve demiryolu taşıma araçları, yüzer tesis ve araçların teslimi ile yine mükelleflerce işletmelerinde kullanılan bu araçların tadili, onarımı ve bakımı şeklinde ortaya çıkan hizmetleri kapsadığı bu durumda araçların teslimi ile tadili, onarımı ve bakıı şeklinde ortaya çıkan hizmetler katma değer vergisinden istisna edilmiş olup, söz konusu araçların üretiminde araca monte edilecek yedek parça ve malzeme ile tadil, onarım ve bakım işlerinde kullanılacak malzemelerin alımında vergi aranmayacağına dair kanunda bir hüküm bulunmadığından, katma değer vergisi tahsil edilmesinde isabetsizlik bulunmadığı ileri sürülerek bozulması istenilmektedir.
+Temyiz dilekçesinde ileri sürülen iddilar, mahkeme kararının bozulmasını sağlayacak durumda bulunmadığından, temyiz isteminin reddine, kararın onanmasına karar verildi.
