@@ -1,0 +1,17 @@
+6. Daire 1994/1108 E. , 1994/3671 K.
+
+"İçtihat Metni"Daire : ALTINCI DAİRE
+Karar Yılı : 1994
+Karar No : 3671
+Esas Yılı : 1994
+Esas No : 1108
+Karar Tarihi : 19/10/994
+3194 SAYILI YASANIN 17.MADDESİ UYARINCA BEDELSİZ GERİ VERME SÖZ KONUSU OLAMAYACAĞINDAN, MAHKEMECE BİLİRKİŞİ RAPORU DOĞRULTUSUNDA PARSELASYONA TERKTEN SONRAKİ PARSELİN DEĞİL, TERKTEN ÖNCEKİ PARSELİN ESAS ALINMASI VE DAVACIYA YAPILAŞMAYA UYGUN PARSEL OLUŞTURULMASI GEREKTİĞİ GEREKÇESİYLE PARSELASYON İŞLEMİNİN İPTALİNE KARAR VERİLMESİNDE İSABET BULUNMADIĞI HK.<
+
+....İdare Mahkemesinin kararının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
+Dava, taşınmaza ilişkin ıslah imar planı ile bu plan uyarınca yapılan uygulamanın iptali istemiyle açılmış, İdare Mahkemesince; yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen rapor ile dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden; 1975 onay tarihli imar planı uyarınca yola terkedilen 32 m2'lik kısmın ıslah imar planıyla yol olmaktan çıkarılması ve terkin bedelsiz olması nedeniyle, parselasyona terkten sonraki 116 m2 alanlı parselin değil terkten önceki 148 m2 alanlı eski parselin esas alınması gerektiği, bu miktardan 19 m2 düzenleme ortaklık payı alındıktan sonra kalan 129 m2'lik parselin tek başına yapılaşmaya uygun olduğunun anlaşıldığı gerekçesiyle dava konusu ıslah imar planının ve bu plan uyarınca yapılan uygulamanın iptaline karar verilmiş, bu karar davalı idare ve müdahil tarafından temyiz edilmiştir.
+Islah imar planları imar ve gecekondu mevzuatına aykırı yapılara çözüm getirmek amacıyla konuta ve buna ilişkin donatı alanlarına yönelik olarak yapılan planlardır.
+Bilirkişi raporunda 1975 onay tarihli imar planının uyuşmazlık konusu ıslah imar planıyla değiştirilmesinin fiziki koşullar gözönüne alındığında yeterli inceleme yapılmadan uygun olduğu belirtildiği halde, mahkemece davanın ıslah imar planına yönelik bölümü hakkında bu husus gözönünde bulundurulmadan iptal kararı verildiği anlaşılmaktadır.
+Öte yandan, özel mülkiyete konu olan taşınmazlardan sahiplerinin rızası ile umumi hizmetlere bedelsiz olarak terkedilen ancak daha sonra yürürlüğe giren imar planıyla tahsis amacı değişen yerlerin bedelsiz olarak eski maliklerine geri verilmesi yolunda yasal bir düzenleme bulunmamaktadır. Aksine 3194 sayılı Yasanın 17. maddesi ile belirli koşulların varlığı halinde imar planına uygunluğun sağlanması amacıyla bu tür taşınmazların bedeli karşılığı özel mülkiyete geçirilmesine belediye ve valilikler yetkili kılınarak bedelsiz geri vermenin söz konusu olmayacağı öngörülmektedir.
+Bu durumda, davanın ıslah imar planına yönelik bölümü hakkında, ıslah imar planı yapılmasını ve 1975 onay tarihli imar planının değiştirilmesini gerekli kılan koşulların bulunup bulunmadığının araştırılarak, sonucuna göre bir karar verilmesi gerekeceğinden mahkemece yeterli inceleme yapılmadan iptal kararı verilmesinde yasal isabet görülmemiştir. Ayrıca, 3194 sayılı Yasanın 17. maddesi uyarınca bedelsiz geri verme söz konusu olamayacağında mahkemece bilirkişi raporu doğrultusunda parselasyona terkten sonraki 116 m2 alanlı parselin değil, terkten önceki 148 m2 alanlı parselin esas alınması ve davacıya yapılaşmaya uygun parsel oluşturulması gerektiği gerekçesiyle parselasyon işleminin iptaline yönelik olarak verilen kararda da isabet bulunmamaktadır.
+Açıklanan nedenlerle, İdare Mahkemesinin kararının bozulmasına karar verildi.
