@@ -1,0 +1,26 @@
+7. Daire 1998/2300 E. , 1999/1241 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+YEDİNCİ DAİRE
+Esas No: 1998/2300
+Karar No: 1999/1241
+
+Temyiz İsteminde Bulunan : Başbakanlık Gümrük Müsteşarlığı adına …
+Karşı Taraf : ... Pazarlama Metal Ahşap Sanayi ve Ticaret
+Limited Şirketi
+Vekili : Av. ...
+İstemin Özeti : Yükümlü şirket adına tescilli giriş beyannamesi muhteviyatı eşyanın beyan edilen kıymetinin düşük beyan olunduğundan bahisle 10.10.1996 gün ve 34 sayılı cevaplı rapora istinaden yapılan ek tahakkuka vaki itirazın reddine dair işlemi; 1615 sayılı Yasanın 3968 sayılı Yasa ile değişik 65'inci maddesinden bahsedilerek, dosyanın incelenmesinden, yükümlü şirket tarafından ithal edilen eşyanın beyan edilen kıymetinin düşük bulunması üzerine, idarece belirlenen kıymet esas alınarak ek tahakkuk yapıldığının anlaşıldığı, Gümrük Tarifeleri ve Ticaret Genel Anlaşmasının VII'nci Maddesinin Uygulanmasına Dair Anlaşmaya İlişkin Yönetmeliğin 5'inci maddesinde, yönetmeliğin 6 ila 12'nci maddelerinde yer alan yöntemlerin sırasıyla uygulanması ve eğer eşyanın gümrük kıymeti, 7'nci maddede belirtilen aynı eşyanın satış bedeli yöntemine göre belirlenecekse, bu miktarda satılan aynı eşyanın kıymetinin emsal alınması gerektiği, araştırmada ek tahakkuka esas alınabilecek nitelikte bilgilere yer verildiği, fiyatı düşük beyan edilen eşyalara ilişkin ayrıntılı dökümlere ise yer verilmediği, bu konuda yeterli tespit ve araştırmanın yapılmadığı ve ayrıca ithal eşyaya ait faturanın dosya içerisinde bulunmadığı görülmekte olup, yapılan ek tahakkukta yasal isabet bulunmadığı gerekçesiyle iptal eden .... Vergi Mahkemesinin ... gün ve E:...; K:...sayılı kararının; yapılan ek tahakkukun yerinde olduğu ileri sürülerek bozulması istenilmektedir.
+Savunmanın Özeti : Savunma verilmemiştir.
+Tetkik Hakimi ...'in Düşüncesi : Dava konusu uyuşmazlık, mahkemece İtalya gümrük idaresi nezdinde gerçekleştirilen kıymet araştırması neticesinde elde edilen fiyatlar üzerinden yapılan ek tahakkuktan kaynaklanan bir uyuşmazlık olarak ele alınıp karar tesis edilmiş ise de, dosyada bulunan belgelerin incelenmesinden, yükümlü şirketçe gerçekleştirilen ithalatlarda çifte fatura kullanıldığının tespit edildiğinden bahisle, belirlenen ikinci fatura kıymeti üzerinden ek tahakkuk yapılmış olduğu görüldüğünden olayda gerçekten çifte fatura kullanılmış olup olmadığı hususu irdelenerek, elde edilecek sonuca göre bir karar verilmesi gerektiğinden, yazılı gerekçeyle verilen mahkeme kararında isabet görülmemiştir.
+Açıklanan nedenlerle, temyiz isteminin kabulü ile mahkeme kararının bozulması gerektiği düşünülmektedir.
+Danıştay Savcısı ...'ın Düşüncesi: Temyiz dilekçesinde öne sürülen hususlar, 2577 sayılı İdari Yargılama Usulü Yasasının 49'uncu maddesinin 1'inci fıkrasında belirtilen nedenlerden hiçbirisine uymayıp, vergi mahkemesince verilen kararın dayandığı hukuki ve yasal nedenler karşısında, anılan kararın bozulmasını gerektirir nitelikte görülmemektedir.
+Açıklanan nedenle, temyiz isteminin reddi ile vergi mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay Yedinci Dairesince işin gereği görüşüldü:
+Mahkemece, uyuşmazlığın, kıymet araştırması neticesinde, İtalya gümrük idaresince tespit edilerek gönderilen kıymetler üzerinden ek tahakkuk yapılmasından kaynaklandığı kabul edilmek suretiyle, olay bu çerçevede incelenerek hüküm tesis edilmiş ise de, Dairemizin 1.12.1998 gün ve E:1998/2297 sayılı ara kararına cevaben gönderilen belgelerin incelenmesinden, uyuşmazlığın konusunu, gerçekleştirilen ithalatlarda çifte fatura kullanıldığının tespit edildiğinden bahisle 10.10.1996 gün ve 34 sayılı cevaplı rapora istinaden yapılan ek tahakkukun oluşturduğu anlaşılmaktadır.
+Dosyanın incelenmesinden, İtalya'dan ithal edilen eşyanın kıymetinin düşük bulunması üzerine gümrük müfettişince düzenlenen cevaplı raporda belirtilen kıymetler esas alınarak aradaki fark üzerinden ek tahakkuk yapıldığı anlaşılmıştır. Gümrük Başmüfettişince, ithalatçı firma hakkında bilgi talep formu doldurularak ve satıcı ... Ltd. şirketinin düzenlediği 14.9.1994 ve 16.9.1994 günlü ve 2763 ve 2765 sayılı faturalar eklenerek, faturanın ihracatçı firma tarafından düzenlenip düzenlenmediği ve faturada yer alan kıymetin önerilen fiyat olup olmadığı hususu AT ve Dış İlişkiler Genel Müdürlüğü aracılığıyla İtalya gümrük idaresinden sorulmuş ve İtalya Maliye Muhafaza Genel Komutanlığı tarafından gönderilen cevabi yazıdan, ithalat esnasında Türk gümrüğüne ibraz edilen faturanın, İtalya gümrüğüne ibraz edilen faturaya uygun olmadığı, beyan edilen fiyatların daha düşük olduğu ve imzaların uyuşmadığı saptanmıştır.
+Bir ithalatta çifte fatura kullanıldığının tespit edilmesi durumunda, normal fiyatın araştırılmasına ve bu hususun irdelenmesine gerek olmayıp gerçek kıymeti, yüksek değerli faturanın yansıttığının kabulü gerekir.
+Açıklanan nedenlerle, temyiz isteminin kabulüne; yukarıda belirtilen hususlar irdelenip, araştırılarak sonucuna göre yeniden bir karar verilmek üzere mahkeme kararının bozulmasına, bozma kararından sonra verilecek kararla birlikte
+yargılama giderleri de hüküm altına alınacağından, bu hususta ayrıca karar verilmesine gerek bulunmadığına, 23.3.1999 gününde oybirliği ile karar verildi.
