@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "1. Daire",
+  "chamber_as_listed": "1. Daire",
+  "esas_no": "1996/16",
+  "karar_no": "1996/47",
+  "decision_date": "1996-02-29",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=17573200",
+  "source_id": "17573200",
+  "source_sha256": "8a0950c5c439e440b225755890d700f1c3f2e080913a2def0904ac4bb6d0924c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:17573200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
