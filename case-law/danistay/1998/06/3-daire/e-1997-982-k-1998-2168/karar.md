@@ -1,0 +1,12 @@
+3. Daire 1997/982 E. , 1998/2168 K.
+
+"İçtihat Metni"Daire : ÜÇÜNCÜ DAİRE
+Karar Yılı : 1998
+Karar No : 2168
+Esas Yılı : 1997
+Esas No : 982
+Karar Tarihi : 04/06/998
+MURİSİN ÖLÜM TARİHİ İTİBARİYLE İŞLETMESİNDE KAYITLI BULUNAN MAL VE DEMİRBAŞIN, ÖLÜMÜNDEN SONRA YASAL MİRASÇILAR TARAFINDAN İŞLETMENİN FAALİYETİNE DEVAM OLUNMAMASI NEDENİYLE İŞLETMEDEN ÇEKİLDİĞİNİN KABULÜ İLE EMSAL BEDELİYLE DEĞERLENDİRİLEREK VERGİLENDİRİLMESİNİN VERGİNİN KANUNİLİĞİ PRENSİBİNE AYKIRI OLDUĞU HK.
+
+… bayiliği ve dayanıklı tüketim malları ticaretinden dolayı gelir vergisi mükellefi bulunan ...'ın 20.4.1991 tarihinde vefatı üzerine 1991 yılı defter ve belgelerinin veraset ve intikal vergisi yönünden incelenmesi sırasında inceleme raporu ile tespit edilen matrah farkı üzerinden varisleri adına ikmalen salınan gelir vergisi ile kesilen kaçakçılık cezasına karşı açılan davayı; Danıştay Üçüncü Dairesinin bozma kararına uyularak yapılan inceleme sonucu murisin ölüm tarihi itibariyle işletmesinde kayıtlı bulunan ... liralık mal ve ... liralık demirbaşın, ölümünden sonra yasal mirasçıları tarafından işletmenin faaliyetine devam olunmaması nedeniyle, işletmeden çekildiğinin kabulü ile bu mal ve demirbaşın emsal bedeliyle değerlendirilerek vergilendirilmesinin, verginin kanuniliği prensibine aykırı olduğu, Türk Medeni Kanununun 586.maddesinde bazı sınırlamalar saklı kalmak kaydıyla mirasçıların terekeyi diledikleri gibi taksim edebilecekleri öngörüldüğünden, miras yoluyla intikal eden malların satışı halinde elde edilecek gelirin değer artış kazancı olarak vergiye tabi tutulmasına olanak bulunmadığı gerekçesiyle kabul ederek yapılan cezalı tarhiyatı kaldıran … Vergi Mahkemesinin … gün ve … sayılı kararının; 213 sayılı Vergi Usul Kanununun 81.maddesine göre yapılan ikmal tarhiyatta yasal isabetsizlik bulunmadığı ileri sürülerek bozulması istemidir. Mahkeme kararlarının Danıştay tarafından bozulması hallerinde, mahkemelerce bozmaya ilişkin kararlar üzerine yeniden verilmiş olan kararlara karşı yapılacak temyiz başvuruları, mahkemece bozma kararındaki esaslara uyulmuş olup olmadığı yönünden incelenebileceği, dosyadan da temyiz konusu mahkeme kararının Dairemizin 1996/879 sayılı kararındaki esaslar doğrultusunda verildiği anlaşıldığından temyiz dilekçesinde ileri sürülen sebepler sözü edilen kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+Açıklanan nedenlerle temyiz isteminin reddine ve kararın onanmasına karar verildi.
