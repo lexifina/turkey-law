@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "11. Daire",
+  "chamber_as_listed": "11. Daire",
+  "esas_no": "2000/7781",
+  "karar_no": "2001/2253",
+  "decision_date": "2001-10-18",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=17904700",
+  "source_id": "17904700",
+  "source_sha256": "b47d388ea8f2000bda2f2efc866270cbc5ecd321cad6252efe5c916f2ff20fc6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:17904700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
