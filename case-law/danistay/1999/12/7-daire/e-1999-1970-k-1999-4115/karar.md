@@ -1,0 +1,25 @@
+7. Daire 1999/1970 E. , 1999/4115 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+YEDİNCİ DAİRE
+Esas No: 1999/1970
+Karar No: 1999/4115
+
+Temyiz İsteminde Bulunan : Maliye Bakanlığı
+Karşı Taraf : ...
+İstemin Özeti : Yükümlü tarafından verilen beyanname üzerine tarh ve tahakkuk ettirilen veraset ve intikal vergisinin şikayet yoluyla düzeltilmesi talebinin reddine ilişkin Maliye Bakanlığının 23.7.1997 gün ve 30932 sayılı işlemini; 7338 sayılı Veraset ve İntikal Vergisi Kanununun 10'uncu maddesinin (b) bendinden bahsedilerek, 28.9.1996 tarihinde vefat eden kardeşinden intikal eden gayrimenkullere ilişkin olarak rayiç bedel üzerinden beyanda bulunan davacının, aslında 7338 sayılı Yasa hükümlerine göre gayrimenkullerin emlak vergisi değeri üzerinden vergi ödemesi gerektiği, Danıştay Dokuzuncu Dairesinin 12.6.1996 gün ve E:1996/1260; K:1996/2209 sayılı kararının da bu yönde olduğu, idarece tesis edilen işlemde yasal isabet bulunmadığı gerekçesiyle iptal eden ...'inci Vergi Mahkemesinin ... gün ve E:...; K:...sayılı kararının; 22 seri nolu Tebliğe göre, mirasçılar tarafından beyan edilen değerin en az gayrimenkulün emlak vergisi değeri kadar olması gerektiği, bu miktarın üstünde de beyan edilebileceği, ayrıca beyanın bağlayıcı olduğu ve beyan edilen matrahın düşürülmesi için dava açılamayacağı ileri sürülerek bozulması istenilmektedir.
+Savunmanın Özeti : İstemin reddi gerektiği yolundadır.
+Tetkik Hakimi ...'in Düşüncesi :Temyiz dilekçesinde ileri sürülen iddialar, 2577 sayılı Kanunun 49'uncu maddesinin 1'inci fıkrasında sayılan bozma nedenlerine uymadığından, temyiz istemi reddedilerek kararın onanması gerektiği düşünülmektedir.
+Danıştay Savcısı ...'ın Düşüncesi: Temyiz dilekçesinde öne sürülen hususlar, 2577 sayılı İdari Yargılama Usulü Yasasının 49'uncu maddesinin 1'inci fıkrasında belirtilen nedenlerden hiçbirisine uymayıp, vergi mahkemesince verilen kararın dayandığı hukuki ve yasal nedenler karşısında, anılan kararın bozulmasını gerektirir nitelikte görülmemektedir.
+Açıklanan nedenle, temyiz isteminin reddi ile vergi mahkemesi kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay Yedinci Dairesince işin gereği görüşüldü:
+Temyiz başvurusu; 1996 yılında veraset yoluyla intikal eden taşınmaz için verilen beyannamede gösterilen rayiç bedel üzerinden tahakkuk eden verginin şikayet yoluyla düzeltilmesi isteminin reddi yönünde tesis edilen işlemin iptaline dair vergi mahkemesi kararının bozulması istemine ilişkindir.
+7338 sayılı Veraset ve İntikal Vergisi Kanununun 10'uncu maddesinin 2'nci fıkrasında, mükelleflerin ilk tarhiyatta nazara alınmak üzere veraset ve intikal vergisi mevzuuna giren malları, maddede belirtilen değerleme ölçülerinden faydalanarak, belirtilmeyenler bakımından ise Vergi Usul Kanununun servetleri değerleme ile ilgili 3'üncü bölümündeki esaslara göre değerlemek ve beyannamelerinde göstermek zorunda oldukları belirtildikten sonra, (b) bendinde, gayrimenkullerin, ticari işletmeye dahil olsun veya olmasın, emlak vergisine esas olan değerle değerleneceği ve beyan edilen bu değerler üzerinden tarh edilen vergilerin, intikal eden malların Vergi Usul Kanununa göre bulunacak değerlerine göre ikmal edileceği hükmüne yer verilmiştir.
+213 sayılı Vergi Usul Kanununun servetleri değerleme ile ilgili üçüncü bölümünde yer alan 297'nci maddesinde, ticari sermayeye dahil olsun olmasın bilumum binalarla arazinin vergi değeri ile değerleneceği hükme bağlanmış; olay tarihinde yürürlükte bulunan şekli ile 268'inci maddesinde de vergi değerinin, bina ve arazinin rayiç bedeli olduğu, bu bedelin Emlak Vergisi Kanunu hükümlerine göre tespit olunacağı açıklanmıştır.
+Öte yandan; aynı Kanunun 378'inci maddesinin 2'nci fıkrasında ise, mükelleflerin, beyan ettikleri matrahlara ve bu matrahlar üzerinden tarh edilen vergilere karşı dava açamayacakları; ancak, bu kanunun vergi hatalarına ait hükümlerinin saklı olduğu hükme bağlanmış olup; buna göre, uyuşmazlığın, 213 sayılı Vergi Usul Kanununun vergi hatalarına ilişkin hükümlerine göre çözümlenmesi gerekmektedir.
+Vergi Usul Kanununun 116'ncı maddesinde, vergi hatası, vergiye müteallik hesaplarda veya vergilendirmede yapılan hatalar yüzünden haksız yere fazla veya eksik vergi istenmesi veya alınması olarak tanımlanmış; 117'nci maddesinde hesap hataları; 118'inci maddesinde de vergilendirme hataları sayılmıştır.
+Ölüme bağlı intikallerde, değerlemenin, malın ölüm tarihindeki yeri ve durumu dikkate alınarak yapılması icap ettiğinden; olayda, 28.9.1996 tarihinde veraset yoluyla intikal eden taşınmaz için varislerce, 1996 yılı vergi değeri (677.000.000.- lira) yerine, 1996 yılı için hesaplanan rayiç değerinin (3.300.000.000.- liranın) beyan edilmesinde, Vergi Usul Kanununun "Hesap hataları" başlıklı 117'nci maddesinin 1'inci fıkrasında tanımlanan anlamda matrah hatası bulunduğu sonucuna varılmıştır. Bu bakımdan, davacının düzeltme isteminin reddine ilişkin işlemi iptal eden mahkeme kararında yasal isabetsizlik bulunmamaktadır.
+Açıklanan nedenle, temyiz isteminin reddine ve mahkeme kararının onanmasına, 13.12.1999 gününde oybirliği ile karar verildi.
