@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "11. Daire",
+  "chamber_as_listed": "11. Daire",
+  "esas_no": "1995/965",
+  "karar_no": "1995/1136",
+  "decision_date": "1995-04-13",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=17838800",
+  "source_id": "17838800",
+  "source_sha256": "48e9fe8de7990f19ba13d94c47c57fc4e822f5c340d59624e563b0edb48db6a1",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:17838800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
