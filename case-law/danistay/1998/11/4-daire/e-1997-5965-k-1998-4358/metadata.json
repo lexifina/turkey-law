@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "4. Daire",
+  "chamber_as_listed": "4. Daire",
+  "esas_no": "1997/5965",
+  "karar_no": "1998/4358",
+  "decision_date": "1998-11-19",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=17434300",
+  "source_id": "17434300",
+  "source_sha256": "225c3ca24e59e42b1733e55064a3e106d7a7d9b3c1ba8e02bfe828b33ff40edb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:17434300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
