@@ -1,0 +1,46 @@
+Vergi Dava Daireleri Kurulu 1997/62 E. , 1998/272 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+VERGİ DAVA DAİRELERİ KURULU
+Esas No: 1997/62
+Karar No: 1998/272
+
+Temyiz Eden: ... Vergi Dairesi Müdürlüğü
+Karşı Taraf: ... Anonim Şirketi
+
+İstemin Özeti: İnşaat taahhüt işi yapan yükümlü şirketin ... Limited Şirketine satmış olduğu iktisadi kıymetler için düşük bedelle fatura düzenlendiği ve kayıt dışı hasılatı bulunduğunun tesbiti üzerine iktisadi kıymetler için 213 sayılı Yasanın 267 nci maddesi uyarınca takdir edilen emsal bedeller esas alınarak Mayıs ve Eylül 1989 dönemleri için adına resen kaçakçılık cezalı katma değer vergisi salınmıştır.
+Tarhiyata karşı açılan davayı inceleyen ... Vergi Mahkemesi, ... günlü, E:..., K:... sayılı kararıyla tarhiyatı kaldırmıştır.
+Vergi dairesi müdürlüğünün temyiz istemini inceleyen Danıştay Dokuzuncu Dairesi, 26.12.1995 günlü, E:1995/525, K:1995/3659 sayılı kararıyla; 213 sayılı Vergi Usul Kanununun 30 uncu maddesine 2365 sayılı Kanunun 4 üncü maddesiyle eklenen 6 ncı bent uyarınca mükellefin defter ve belgelerinin şeklen düzenli olmasının yeterli olmadığı, bu belgelerin ve beyan edilen matrahın gerçeği yansıtmasının da zorunlu olduğu, satılan iktisadi kıymetlerin satış bedellerinin inceleme elemanınca düşük bulunması ve takdir komisyonunca iktisadi kıymetlerin değerlerinin daha yüksek saptanması nedeniyle bulunan matrah farkına göre resen vergi salınmasının yasaya uygun olduğu, olayda resen takdir nedeni bulunmakla beraber ihtilafa konu iktisadi kıymetlerin satış bedelinin düşük olup olmadığının tespiti amacıyla bilirkişi incelemesi yaptırılması ve bu inceleme sırasında bilirkişi tarafından, satış tarihinde kullanılır haldeki araç ve gereçlerin ortalama fiyatlarının ne olduğunun ilgili kuruluşlardan da bilgi alınmak suretiyle iktisadi kıymetlerin değerlerinin belirlenmesi ve sonucuna göre bir karar verilmesi gerektiği gerekçesiyle vergi mahkemesi kararını bozmuştur.
+Bozma kararına uymayan ... Vergi Mahkemesi, ... günlü, E:..., K:... sayılı kararıyla; davacı adına 213 sayılı Yasanın 30 uncu maddesinin 4 üncü fıkrasına göre resen tarhiyat yapılmasının önerildiği, karşıt inceleme yapılmaksızın faturalardaki satış bedelinin düşük olduğu kanaatinin resen takdir nedeni oluşturamayacağı, dava konusu cezalı tarhiyatın dayanağını oluşturan inceleme raporu ve eklerinde yer alan tespitlerin, 213 sayılı Yasanın 3 üncü maddesinde öngörülen ispatlama aracı olarak kullanılacak delil niteliğinde kabul edilemeyeceği, vergi hukukunda soyut görüşlere ve varsayımlara değil hukuken geçerli belgelere itibar edilebileceği, kişisel görüş ve soyut önerilerle alınmış bir takdir komisyonu kararının da 213 sayılı Yasanın 30 uncu maddesinin 6 ncı fıkrası karşısında tek başına delil sayılamayacağı, tarhiyatın dayanaksız olduğu, aynı matrah farkı üzerinden yapılan cezalı gelir vergisi tarhiyatının da mahkemelerince resen takdir nedeni bulunmadığı gerekçesiyle kaldırıldığı, bu karara karşı yapılan temyiz isteminin Danıştay Üçüncü Dairesince, 16.1.1996 günlü ve E:1995/790, K:1996/9 sayılı kararla reddedildiği gerekçesiyle ilk kararında direnmiştir.
+Direnme kararı vergi dairesi müdürlüğünce temyiz edilmiş, inceleme raporuna dayalı tarhiyatın hukuka uygun olduğu ileri sürülmüştür.
+
+Savunmanın Özeti: Savunma verilmemiştir.
+
+Danıştay Tetkik Hakimi ...'ın Düşüncesi: Temyiz dilekçesinde ileri sürülen iddialar direnme kararının bozulmasını sağlayacak durumda bulunmadığından temyiz isteminin reddi gerektiği düşünülmektedir.
+
+Danıştay Savcısı ...'ün Düşüncesi: Temyiz dilekçesinde öne sürülen hususlar, 2577 sayılı İdari Yargılama Usulü Yasasının 49 uncu maddesinin 1 inci fıkrasında belirtilen nedenlerden hiçbirisine uymayıp vergi mahkemesince verilen kararın dayandığı hukuki ve yasal nedenler karşısında, anılan kararın bozulmasını gerektirir nitelikte
+görülmemektedir.
+Açıklanan nedenle temyiz isteminin reddi ile vergi mahkemesi ısrar kararının onanması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Hüküm veren Danıştay Vergi Dava Daireleri Genel Kurulunca, dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+Bir başka şirkete satılan iktisadi kıymetler için düşük bedelle fatura düzenlediği ve kayıt dışı hasılatı bulunduğu tespit edilen davacı şirket adına uygulanan kaçakçılık cezalı tarhiyatı kaldıran vergi mahkemesi ısrar kararı temyiz edilmiştir.
+İnşaat taahhüt işi yapan yükümlünün ... Limited Şirketine 30.5.1989 tarihinde satmış olduğu konkasör, damperli kamyon, figüre makinası, kaynak makinası, yükleyici elektrik trafosu ve otomobil için düzenlediği fatura ve yasal defter kayıtlarındaki satış tutarları toplamının ...- lira olduğu ve bu miktar inceleme elemanınca düşük bulunarak iktisadi kıymetler için 213 sayılı Vergi Usul Kanununun 267 nci maddesi uyarınca takdir komisyonunca belirlenen emsal bedelleri esas alınarak bulunan farkın kayıt ve beyan dışı bırakıldığı kabul edilmiştir.
+Davacının yapmış olduğu teslimler nedeniyle noksan katma değer vergisi hesaplandığı sonucuna varılabilmesi için kayıt ve beyan dışı bırakılan hasılatın gerçeğe en yakın miktarının saptanması gerekir. Yükümlüler tarafından kayıt ve beyan dışı bırakılmış kazançların gerçeğe en yakın miktarı ile belirlenmesi, yapılacak karşıt incelemelere dayanılması veya matrahı belirleyen ve inceleme yetkisini de haiz olan takdir komisyonlarınca bu kazancın, yeterli veriden yararlanılarak saptanması ve takdir matrahına ilişkin dayanakların Vergi Usul Kanununun 31 inci maddesinin 8 inci fıkrasında da öngörüldüğü şekilde gösterilmesini ifade etmektedir. Takdir Komisyonunun dosyada bulunan ... gün ve ... sayılı kararında genel ifadelerle yetinildiği, hiçbir karşıt
+inceleme ve araştırma yapılmadan emsal bedel takdir edildiği, kısaca kararın yeterli dayanaktan yoksun kaldığı görülmektedir.
+Alıcının kayıt ve belgeleri üzerinde bir inceleme yapılmadan ve ifadesine başvurulmadan, davacının defterlerine yansıyan hasılatın gerçeği yansıtmadığı gibi soyut bir görüşten yola çıkılarak defter kayıtları ve bunlarla ilgili vesikaların vergi matrahının doğru ve kesin olarak tespitine imkan vermeyecek derecede noksan, karışık ve usulsüz olması dolayısıyla ihticaca salih bulunmadığının kabulüne olanak bulunmamaktadır.
+Bu nedenle temyiz isteminin reddine, 23.10.1998 gününde oyçokluğu ile karar verildi.
+
+X - K A R Ş I O Y
+Temyiz isteminin kabulü ile vergi mahkemesi ısrar kararının Danıştay Dokuzuncu Dairesince verilen bozma kararı esasları doğrultusunda bozulması gerektiği görüşünde olduğumuzdan karara katılmıyoruz.
+
+XX - K A R Ş I O Y
+Temyiz başvurusu; davacı şirket tarafından emsaline göre düşük bedelle satıldıkları tespit edilen iktisadi kıymetler için takdir komisyonunca Vergi Usul Kanununun 267 nci maddesi uyarınca takdir olunan emsal bedelleri toplamı üzerinden resen yapılan katma değer vergisi tarhiyatı ve ceza kesme işlemini; olayda resen takdir sebebi bulunmadığı gerekçesiyle iptal eden vergi mahkemesi kararının Danıştay Dokuzuncu Dairesince bozulmasından sonra aynı mahkemece verilen direnme kararının bozulması istemine ilişkindir.
+3065 sayılı Katma Değer Vergisi Kanununun "Emsal Bedeli ve Emsal Ücreti" başlıklı 27 nci maddesinin 2 nci fıkrasında, bedelin emsal bedeline veya emsal ücretine göre açık bir şekilde düşük olması ve bu düşüklüğün mükellefçe haklı bir sebeple açıklanamaması halinde, matrah olarak emsal bedeli veya emsel ücretin esas alınacağı açıklanmıştır.
+Bu hükmü göre; adı geçen Kanunun 20 nci maddesinin ilk fıkrasında, teslim ve hizmet işlemlerinde bu işlemlerin karşılığını teşkil eden bedel olarak tanımlanan katma değer vergisi matrahının, teslim edilen emtianın veya yapılan hizmetin emsal bedelinden ya da ücretinden düşük olmaması; düşüklük halinde ise, mükellefin bunu haklı nedenle açıklaması zorunluluğu mevcuttur. Aksi takdirde; fatura ya da ilgili belgede gösterilen bedel ya da ücret yerine emsal bedelin veya ücretin katma değer vergisi matrahı olarak alınması ve bu miktar üzerinden tarhiyat yapılması gerekmektedir. Böyle bir durumda; emsal bedel üzerinden tarhiyat yapılabilmesi için, ortada, Vergi Usul Kanununun 30 uncu maddesinin ikinci fıkrasında yazılı resen tarh nedenlerinden birinin bulunmasına ihtiyaç yoktur.
+Olayda da; iş makinaları ve taşıtlardan ibaret bulunan iktisadi kıymetlerin emsal bedellerinin, takdir komisyonunca, yıpranmış olup olmadıkları, tamiri gerektiren arızalarının bulunup bulunmadığı gözönünde bulundurulmak ve piyasa araştırılmak suretiyle takdir olunduğu, ... gün ve ... sayılı takdir komisyonu kararının dosyada bulunan örneğinin incelenmesinden anlaşılmış olup; takdir olunan bu bedellerle faturalarında yazılı bedeller arasındaki fahiş farkın davacı şirketçe yapılmış haklı açıklamasına ise, dosyada
+rastlanılamamıştır. Başka anlatımda, olayda, Katma Değer Vergisi Kanununun 27 nci maddesinin yukarıda açıklanan ikinci fıkrası uyarınca davacı şirket tarafından haklı sayılabilecek bir açıklama yapılmış değildir.
+Bu durum karşısında; davacı şirket hakkında yapılan tarh ve ceza kesme işlemlerinde Katma Değer Vergisi Kanununun 27 nci maddesi ile Vergi Usul Kanununun ceza hükümlerine aykırılık olmadığı açık bulunduğundan; uyuşmazlığı Vergi Usul Kanununun 30 uncu maddesi çerçevesinde sonuçlandıran direnm kararında isabet görülmemiştir.
+Bu nedenle, temyiz isteminin kabulü ve direnme kararının bozulması gerekeceği oyu ile aksi yolda verilen karara karşıyım.
