@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "1. Daire",
+  "chamber_as_listed": "1. Daire",
+  "esas_no": "2003/111",
+  "karar_no": "2003/131",
+  "decision_date": "2003-10-08",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=18007900",
+  "source_id": "18007900",
+  "source_sha256": "b0c905ec7db2113b6c445cde631380a20d254e6dfc526fb7735b2a7ed40ae88b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:18007900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
