@@ -1,0 +1,27 @@
+6. Daire 2002/1357 E. , 2003/4407 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No: 2002/1357
+Karar No: 2003/4407
+
+Temyiz İsteminde Bulunan : … Belediye Başkanlığı
+Vekili : Av….
+Karşı Taraf : … İletişim Hizmetleri AŞ;
+Vekili : Av…., Av….
+İstemin Özeti : ….İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir
+Savunmanın Özeti: Temyiz edilen kararda bozma nedenlerinden hiçbiri bulunmadığından, usul ve kanuna uygun olan kararın onanması gerektiği savunulmaktadır.
+Danıştay Tetkik Hakimi …'ın Düşüncesi : 3194 sayılı Yasanın 40.maddesi ile getirilen düzenlenme; enkaz veya birikintilerin, gürültü ve dumana neden olan tesislerin, hususi mecra, lağım, çukur, kuyu, mağara ve bunların benzerlerinin umumun sağlık ve selameti ihlal edenleri veya şehircilik, estetik veya trafik bakımından sakıncılı olanları,kapsamakta olup, uyuşmazlığa konu olaydaki çatıya kurulan baz istasyonunun Yasada yapılan bu tanımlama ve mahzur tevlit eden unsurlar içerisinde yer almadığından anılan maddeye dayanılarak baz istasyonunun kaldırılması yönünde tesis edilen dava konusu işlemde hukuka uyarlık bulunmadığından, dava konusu işlemin iptali yolundaki temyize konu idare mahkemesi kararının belirtilen gerekçeyle onanmasının uygun olacağı düşünülmektedir.
+Danıştay Savcısı …'nun Düşüncesi :Temyiz dilekçesinde öne sürülen hususlar, 2577 sayılı İdari Yargılama Usulü Kanununun 49.maddesinin 1.fıkrasında belirtilen nedenlerden hiçbirisine uymayıp İdare Mahkemesince verilen kararın dayandığı hukuki ve yasal nedenler karşısında anılan kararın bozulmasını gerektirir nitelikte görülmemektedir.
+Açıklanan nedenlerle, temyiz isteminin reddiyle İdare Mahkemesi kararının onanmasının uygun olacağı düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+Dava, …, … İlçesi, … Mahallesi, … pafta, … parsel sayılı taşınmaz üzerindeki davacı şirkete ait baz istasyonunun umumun sağlık ve selametini ihlal ettiğinden 3194 sayalı İmar Kanununun 40.maddesi uyarınca 15 gün üçünde kaldırılmasına ilişkin 14.11.2000 günlü, … sayılı belediye encümeni kararının iptali istemiyle açılmış; İdare Mahkemesince, davalı idarece dava konusu baz istasyonundan kaynaklanan elektromanyetik dalgaların insan sağlığı üzerindeki olumsuz etkileri konusunda yapılmış bir tespit olmadığı gibi Mobil Telekomünikasyon Şebekelerine Ait Baz İstasyonlarının Kuruluş Yeri Ölçümleri, İşletilmesi ve Denetlenmesi Hakkında Yönetmelikte belirlenen kurum ve kuruluşlara yaptırılan ölçüm sonucu limit değerlerin aşıldığının belirlenmesi halinde bu konuda yetkili olan Ulaştırma Bakanlığına başvurulması gerekirken, yönetmelikte öngörülen bu prosedür işletilmeden ve ilgili bakanlık kararı olmadan baz istasyonunun kaldırılması yolunda tesis edilen dava konusu işlemde mevzuata uyarlık bulunmadığı gerekçesiyle iptaline karar verilmiş; karar davalı idare vekili tarafından temyiz edilmiştir.
+3194 sayılı İmar Kanununun Kamununun selameti için alınması gereken tedbirlerin düzenlendiği 40.maddesinde, arsalarda, evlerde ve sair yerlerde umumunun sağlık ve selametini ihlal eden, şehircilik, estetik ve trafik bakımından mahzurlu görülen enkaz veya birikintilerin, gürültü ve duman tevliteden tesislerin hususi mecra, lağım, çukur, kuyu, mağara ve benzerlerinin mahzurlarının giderilmesi ve bunların zuhuruna meydan vermemesinin ilgililere tebliğ edileceği, tebliğde belirtilen müddet içinde tebliğe riayet edilmediği takdirde belediye veya valilikçe mahzurun giderileceği, masrafının %20 fazlasıyla arsa sahibinden alınacağı veya mahzur tevlit edenlerin faaliyetinin durduracağı kuralı yer almıştır.
+Anılan düzenleme ile, kamunun sağlık ve selametini ihlal eden, şehircilik, estetik veya trafik bakımından mahzurlu görülen ve arsalarda, evlerde ve sair yerlerde bulunan enkaz veya birikintilerin, gürültü ve duman tevliteden tesislerin hususi mecra, lağım, çukur, kuyu, mağara ve benzerlerinin mahzurlarının giderilmesi ve bunların oluşumuna meydan verilmemesi amaçlanmaktadır.
+Dosyanın incelenmesinden, binanın çatısına … firmasına ait baz istasyonu konulduğunun davalı idare tarafından tespiti üzerine 3194 sayılı Yasanın 40.maddesi uyarınca kaldırılması yolunda yapılan tebligata karşın mahzurun giderilmemesi üzerine belediye encümeninin dava konusu kararı ile davalı idare tarafından anılan baz istasyonunun kaldırılmasına karar verildiği anlaşılmaktadır.
+3194 sayılı Yasanın 40.maddesi ile getirilen düzenlenme; enkaz veya birikintilerin, gürültü ve dumana neden olan tesislerin, hususi mecra, lağım, çukur, kuyu, mağara ve bunların benzerlerinin umumun sağlık ve selametini ihlal edenleri veya şehircilik, estetik veya trafik bakımından sakıncılı olanları,kapsamakta olup, uyuşmazlığa konu olaydaki çatıya kurulan baz istasyonunun Yasada yapılan bu tanımlama ve mahzur tevlit eden unsurlar içerisinde yer almadığından anılan maddeye dayanılarak baz istasyonunun kaldırılması yönünde tesis edilen dava konusu işlemde hukuka uyarlık bulunmamaktadır.
+Bu durumda, idare mahkemesince dava konusu işlemin iptali yolunda karar verilmesinde sonucu itibariyle isabetsizlik görülmemiştir.
+Dava konusu işlemin iptali yolundaki temyize konu ….İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA, fazla yatırılan ….-lira harcın temyiz isteminde bulunana iadesine, dosyanın adı geçen mahkemeye gönderilmesine 22.9.2003 gününde oybirliğiyle karar verildi.
