@@ -1,0 +1,19 @@
+6. Daire 1994/2182 E. , 1994/4194 K.
+
+"İçtihat Metni"Daire : ALTINCI DAİRE
+Karar Yılı : 1994
+Karar No : 4194
+Esas Yılı : 1994
+Esas No : 2182
+Karar Tarihi : 14/11/994
+BELEDİYE MECLİSLERİNİN 1580 SAYILI YASANIN 71. VE 72.MADDELERİNDE BELİRTİLEN KARARLARI DIŞINDA ALMIŞ OLDUKLARI DİĞER KARARLARIN KESİN OLDUĞU, ANCAK BU KARARLARA KARŞI İLGİLİLERİN DOĞRUDAN YARGI YOLUNA BAŞVURABİLECEKLERİ GİBİ, İTİRAZ YOLUNDA KULLANABİLECEKLERİ, OLAYDA DOĞRUDAN YARGI YOLUNA BAŞVURULMUŞ OLMASI KARŞISINDA, İŞLEMİN ESASININ İNCELENMESİ SURETİYLE HUKUKA UYGUNLUĞUNUN DENETLENMESİ GEREKİRKEN MERCİ TECAVÜZÜ NEDENİYLE DOSYANIN VALİLİĞE GÖNDERİLMESİNDE İSABET GÖRÜLMEDİĞİ HK.<
+
+...İdare Mahkemesinin ... günlü, ... sayılı kararının usul ve yasaya aykırı olduğu öne sürülerek bozulması istenilmektedir.
+Dava, taşınmazın davacıya satışına ilişkin belediye meclisi kararının iptali yolundaki sayılı belediye meclisi kararının iptali istemiyle açılmış,İdare Mahkemesince; iptali istenilen belediye meclisi kararının 1580 sayılı Yasanın belediye meclisinin görevlerini düzenleyen 70.maddesi uyarınca verildiği nedeniyle kesinliğinin kabul edilmesinin zorunlu olduğu, belediye meclisinin kesin kararlarına karşı valiliğe itiraz edilerek İl İdare Kurulunca bir karar verilmesinden sonra dava açılmasının gerektiği bu mercilere başvurulmaksızın doğrudan doğruya idari yargı yerine açılan davada 2577 sayılı Yasanın 14.maddesinde belirtilen idari merci tecavüzünün bulunduğu gerekçesiyle dava
+dosyasının 2577 sayılı Yasanın 15.maddesinin 1/a bendi uyarınca Ankara Valiliği'ne gönderilmesine karar verilmiş,bu karar davacı tarafından temyiz edilmiştir.
+1580 sayılı Belediye Kanununun 73.maddesinde, "belediye meclisleri tarafından ittihaz edilen mukarrerattan 71,72.maddelerde yazılı olan hususattan gayri mevadda mütaallik meclis mukarreratı katidir.
+Ancak bu kabil mukarrerata usulen ilan tarihinden itibaren on gün zarfında vilayet merkezi olmayan beldelerde belediye reisi veya alakadarlar tarafından vilayete, vilayet merkezi olan beldelerde belediye reisi veya alakadarlar tarafından Dahiliye Vekaletine müracaatla itiraz olunabilir. Vilayete işar olunun itirazlar kaymakamın mütalaası alındıktan sonra vilayet idare heyetince nihayet on beş gün zarfında; vilayet merkezi olan beldelerde vekalete yapılan itirazlar valinin mütalaası alındıktan sonra nihayet bir ay zarfında Şürayı Devletçe tetkik ve bir karara raptolunur. Yapılan itiraz ve müracaatların yukarıda yazılı alakadar makamlarca tetkiki neticesine kadar vali meclis kararlarının tatbik ve icrasını tehir ettirebilir" kuralı yer almış bulunmaktadır.
+Öte yandan 2577 sayılı İdari Yargılama Usulü Kanununun 14. maddesinin (d) bendinde ise; kesin ve Yürütülmesi zorunlu işlemlerin idari davaya konu olabilecek işlemler olduğu belirtilmiştir.
+Yukarıda yeralan yasa kurallarına göre belediye meclisinin 1580 sayılı Yasanın 71. ve 72.maddelerinde belirtilen kararları dışında almış olduğu diğer kararların kesin olduğu, ancak bu kararlara karşı belediye başkanının ve ilgililerin istekleri halinde 10 gün içerisinde valiliğe veya İçişleri Bakanlığı'na itiraz edebilecekleri, bu itirazların İl İdare Kurulunca ya da Danıştay'ca karara bağlanacağı belirtilmiş olup, bu maddenin içeriğinden valiliğe veya Bakanlığa başvuru için bir zorunluluk bulunmadığı, belediye meclisi kararlarının kesin olduğu ve ilgililerin bu kesin karara karşı doğrudan yargı yoluna başvurabilecekleri gibi dilerlerse itiraz yolunu kullanabilecekleri açıktır.
+Bu durumda, doğrudan yargı yoluna başvurulmuş olması karşısında dava konusu işlemin esasının incelenmesi suretiyle hukuka uygunluğunun denetlenmesi gerekirken, mahkemece mercii tecavüzü olduğu nedeniyle dosyanın Ankara Valiliği'ne gönderilmesine karar verilmesinde hukuki isabet görülmemiştir.
+Açıklanan nedenlerle İdare Mahkemesinin ... sayılı kararının bozulmasına karar verildi.
