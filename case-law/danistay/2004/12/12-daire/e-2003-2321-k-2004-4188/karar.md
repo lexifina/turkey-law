@@ -1,0 +1,32 @@
+12. Daire 2003/2321 E. , 2004/4188 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+ONİKİNCİ DAİRE
+Esas No: 2003/2321
+Karar No: 2004/4188
+
+Temyiz İsteminde Bulunan (Davalı): …
+Karşı Taraf: …
+
+İsteğin Özeti: … İdare Mahkemesinin … günlü, E:…, K:… sayılı kararının dilekçede yazılı nedenlerle temyizen incelenerek bozulması isteminden ibarettir.
+
+Savunmanın Özeti: Temyizi istenen kararın usul ve kanuna uygun olduğu, ileri sürülen nedenlerin 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesine uymadığı, bu nedenle istemin reddi gerekeceği yolundadır.
+
+Danıştay Tetkik Hakimi: …
+Düşüncesi: Davacının terfi tarihinin düzeltilmesi istemiyle açtığı davanın süresinde olmadığı anlaşıldığından idare mahkemesi kararının bozulması gerektiği düşünülmektedir.
+
+Danıştay Savcısı: …
+Düşüncesi:İdare ve vergi mahkemelerince verilen kararların temyizen incelenerek bozulabilmesi için, 2577 sayılı İdari Yargılama Usulü Kanununun 49 uncu maddesinin birinci fıkrasında belirtilen nedenlerin bulunması gerekmektedir.
+Temyiz dilekçesinde öne sürülen hususlar, söz konusu maddede yazılı nedenlerden hiçbirisine uymadığından, istemin reddi ile temyiz edilen Mahkeme kararının onanmasının uygun olacağı düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Hüküm veren Danıştay Onikinci Dairesince işin gereği düşünüldü:
+Komiser yardımcısı olan davacı, komiser yardımcılarının kıdem sıralamasını gösteren 14.3.2002 tarihli işlemin düzeltilmesi için 20.5.2002 tarihinde yaptığı başvurusunun reddine ilişkin 7.6.2002 günlü işlemin iptali istemiyle dava açmıştır.
+… İdare Mahkemesinin … günlü E:…, K:… sayılı kararıyla; davacının 1998 yılında açılan komiser yardımcılığı kursunu tamamladıktan sonra 30.6.1999 tarihinde komiser yardımcısı olarak göreve başladığı, terfisinin aynı dönemde polis akademisi mezunları ile birlikte yapılmadığı, kıdem sıralamasını gösteren listenin Emniyet Genel Müdürlüğünün … günlü işlemi ile duyurulduğu, davacının bu işlemin iptali istemiyle dava açtığının anlaşıldığı , Emniyet Hizmetleri Sınıfı Personelinin Rütbe Yükselmeleri ile Görev Ünvanlarında Uygulanacak Esaslara Dair Yönetmelik hükümlerinde polis amirlerinden polis akademesi mezunları ile 4 yıllık yükseköğretim kurumlarından mezun olan polis memurlarından 6 aylık komiser yardımcılığı kursunu başarı ile bitirmiş olanlar aynı grup içinde değerlendirildiği ve komiser yardımcılığına atananların aynı yıl yaz dönemi polis akademisi mezunları ile birlikte topluca yapılacağının belirtildiği, bu düzenlemenin emniyet personeli arasındaki eşitliğin sağlanmasına yönelik olduğu, her ne kadar davacının bulunduğu komiser yardımcılığı rütbesine terfi ettiği 30.6.1999 tarihi esas alınarak kıdem sıralaması yapılmış ise de, mevzuat hükümlerine göre davacının aynı yıl yaz dönemi polis akademesi mezunları ile birlikte topluca atanmasının yapılması gerektiğinden, dava konusu işlemde ilgininin atamasının yapıldığı tarihte yürürlükte olan mevzuat hükümlerine uyarlık bulunmadığı gerekçesiyle dava konusu işlem iptal edilmiştir.
+Davalı idare, kararın usul ve yasaya aykırı olduğunu öne sürmekte ve İdare Mahkemesi kararının temyizen incelenerek bozulmasını istemektedir.
+2577 sayılı İdari Yargılama Usulü Kanununun 7/1.maddesinde, dava açma süresinin, özel kanunlarında ayrı süre gösterilmeyen hallerde idare mahkemelerinde altmış gün olduğu, 11.maddesinin ilk üç bendinde ise, ilgililer tarafından idari dava açılmadan önce, idari işlemin kaldırılmasının, geri alınmasının, değiştirilmesinin veya yeni bir işlem tesis edilmesinin üst makamdan, üst makam yoksa işlemi tesis etmiş olan makamdan, idari dava açma süresi içinde istenebileceği, bu başvurunun, işlemeye başlamış olan idari dava açma süresini durduracağı, başvuruya altmış gün içinde cevap verilmezse isteğin reddedilmiş sayılacağı, isteğin reddedilmesi veya reddedilmiş sayılması durumunda ise dava açma süresinin yeniden işlemeye başlayacağı ve başvurma tarihine kadar geçen sürenin de hesaba katılacağı hükme bağlanmıştır.
+Dava dosyasın da bulunan belgelerin incelenmesinden; polis memuru iken 1998 yılında açılan komiser yardımcılığı kursunu tamamlayarak 30.6.1999 tarihinde komiser yardımcılığına atanan ve aynı tarihte göreve başlayan davacıya, bu atama tarihi esas alınarak belirlenen kıdem sıralamasını gösteren … günlü … sayılı listenin tebliği üzerine 10.4.2000 tarihli dilekçesiyle, polis akademisi mezunlarıyla birlikte mezun olmadığını yayımlanan kıdem kitapcığından öğrendiğini belirterek kıdem sıralamasındaki yerinin düzeltilmesi istemiyle idareye başvurduğu, başvurusunun reddine ilişkin 9.5.2000 tarihli işlem davacıya 16.5.2000 tarihinde tebliğ edildiği halde bu işlemin iptali talebiyle dava açmadığı, ancak kendisiyle aynı durumdaki bir kişi tarafından açılan davada İdare Mahkemesince işlemin iptal edilmesi nedeniyle bu kişinin kıdem sıralamasındaki yerinin düzeltildiğini 14.3.2002 tarihli kıdem sıralamasını gösteren listeden öğrendiğinden bahisle kendisinin de kıdem sıralamasındaki yerinin düzeltilmesi için 20.5.2002 tarihinde yaptığı başvurusunun reddedilmesine ilişkin 7.6.2002 günlü, işlemin iptali istemiyle bakılan davanın açıldığı anlamıştır.
+Olayda, 30.6.1999 tarihinde komiser yardımcılığına atanan ve aynı tarihte göreve başlayan davacının, … tarihli kıdem listesinin tebliği üzerine 10.4.2000 tarihinde kıdem sıralamasının düzeltilmesi istemiyle 2577 sayılı Yasanın 11.maddesi uyarınca itirazda bulunduğu, bu başvurusunun reddine ilişkin 9.5.2000 tarihli işlem 16.5.2000 tarihinde kendine tebliğ edildiği halde kalan dava açma süresi içinde söz konusu işlemin iptali istemiyle dava açmadığı, bu süreler geçirildikten çok sonra aynı kıdem ve atama tarihini ihtiva eden 14.3.2002 tarihli kıdem sıralamasını gösterir listede mezuniyet tarihinin hatalı olduğunu öne sürerek 20.5.2002 tarihinde yaptığı başvurunun da yukarıda anılan 11.madde hükmü uyarınca yeni bir dava açma süresi ihya etmeyeceği açık olup İdare Mahkemesince bu hususlar gözetilerek bakılan davanın süre aşımı nedeniyle reddi gerekirken işin esası hakkında karar verilmesinde hukuki isabet görülmemiştir.
+Açıklanan nedenlerle, davalı idarenin temyiz isteminin kabulü ile … İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinin 1/b fıkrası uyarınca bozulmasına, aynı maddenin 3622 sayılı Yasa ile değişik 3. fıkrası gereğince ve yukarıda belirtilen nedenler gözetilmek suretiyle yeniden bir karar verilmek üzere dosyanın adı geçen Mahkemeye gönderilmesine 21.12.2004 tarihinde oybirliği ile karar verildi.
