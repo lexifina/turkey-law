@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2005/25766 E. , 2005/26370 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Sivas İcra Mahkemesi
+TARİHİ : 27/10/2005
+NUMARASI : 233/346
+
+Yargıtay Başkanlar Kurulu’nun 31.01.2005 tarih ve 1 sayılı kararının 3 no’lu bendi gereğince kira alacağı nedeni ile başlatılan takipler üzerine İcra Mahkemelerince verilen itirazın kaldırılması kararlarının temyiz incelemesinin 01.02.2005 tarihinden geçerli olmak üzere 6. Hukuk Dairesi’nde yapılmasına karar verilmiş olmakla dosyanın Yargıtay 6. Hukuk Dairesi’ne gönderilmesine, 27.12.2005 gününde oybirliğiyle karar verildi.
