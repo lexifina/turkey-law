@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2005/10907 E. , 2006/208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 8.4.2002 gününde verilen dilekçe ile tapu iptali tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 6.4.2005 günlü hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, davalıların murisine ait 869 parsel sayılı taşınmazı 1985 yılında bedelini ödeyip satın aldığını,davalıların bilgisi dahilinde bina yaptığını, bina değerinin arsa değerinden fazla olmasından ötürü adına tescilini istemiş, Mahkemece, davanın kabulüne karar verilmiş, hükmü davalılar vekili temyiz etmiştir.
+1-Yapılan yargılamaya,toplanan deliller ve dosya içeriğine göre, davalılar vekilinin diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- Davacı,dava dilekçesinde müddeabihi 450.000.000TL olarak belirtip, harcını yatırmıştır. Mahkemece, yapılan keşifte taşınmazın değeri 5.312.500.000TL olarak belirlenmiş, Harçlar Kanunu’nun 30. maddesi gereğince eksik harç tamamlattırılması yoluna gidilmemiştir.Bu yön izlenmediğinden, kendini vekil ile temsil ettiren davacı yararına dilekçede belirtilen değer yerine, harcı yatırılmamış belirlenen bu miktar üzerinden vekalet ücretinin takdiri doğru olmayıp hükmün bu nedenle bozulması gerekir ise de, yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün HUMK. nun 438/VII. maddesi gereğince düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte yazılı nedenlerle davalının sair temyiz itirazlarının reddine, (2) numaralı bentte yazılı nedenle hüküm fıkrasının dört numaralı bendinin ikinci satırında yer alan “ 637,50 ” rakamının hükümden çıkartılarak, “350” rakamının yazılmasına, hükmün DEĞİŞTİRİLMİŞ VE DÜZELTİLMİŞ BU ŞEKLİ İLE ONANMASINA, 24.01.2006 gününde oybirliği ile karar verildi.
