@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2005/15351 E. , 2006/796 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 204 ada 43 parsel sayılı 66818.38 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı ..., taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne ve dava konusu parselin (A) ile gösterilen 3812 m2'lik, (C) ile gösterilen 6800 m2'lik, (D) ile gösterilen 11250 m2'lik ve (F) ile gösterilen 1271.38 m2'lik bölümlerinin orman niteliği ile Hazine adına, (B) ile gösterilen 20714 m2 ve (E) ile gösterilen 12971 m2'lik bölümlerinin ise, tespit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; dosyada mevcut fenni bilirkişi raporuna göre dava konusu taşınmazın (F) ile gösterilen kısmının yüzölçümü 11271,38 m2 iken, hüküm kısmında bu kısmın yüzölçümünün 1271,38 m2 olarak yazıldığı anlaşılmış olup, bunun daktilo hatasından kaynaklandığı anlaşıldığından ve bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasında yer alan “(F) harfi ile belirtilen 1271,38 m2 yüzölçümündeki” cümlesinin kaldırılmasına; bunun yerine “(F) harfi ile belirtilen 11271,38 m2 yüzölçümündeki” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 02/02/2006 günü oybirliği ile karar verildi.
