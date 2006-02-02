@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2005/15353 E. , 2006/797 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda, kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi ve ... Balıkçı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 04.l2.2000 tarih ve 2000/9l62-l0l05 sayılı bozma kararında özetle; "Mahkemece bozmaya uyulmasına rağmen, bozmanın gerekleri tam olarak yerine getirilmemiştir. Bozma kararına uyulmakla taraflar yönünden usuli kazanılmış hak, mahkeme için de o doğrultuda araştırma ve inceleme yapma yükümlülüğü doğar. Bozma kararında tahdit dışında kalan ... için eski tarihli memleket haritası, ... fotoğrafı ve amenajman planının uygulanarak taşınmazın bu resmi belgelerde ne olarak belirlendiğinin saptanması gereğine değinilmiş olduğu halde, resmi belgelere dayalı usulünce bir inceleme yapılmamış, eksik incelemeyle karar verilmiştir." gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra ... Balıkçı'nın davasının reddine, Orman Yönetiminin davasının kısmen kabulü ile 368 nolu parselin (C) ile gösterilen 8655.24 m2'lik bölümün ... , (A) ile gösterilen 3985.44 ve (B) ile gösterilen 6659.32 m2'lik bölümün orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm Orman Yönetimi ve ... Balıkçı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1942 yılında 3116 sayılı Yasaya göre yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 02/02/2006 gününde oybirliği ile karar verildi.
