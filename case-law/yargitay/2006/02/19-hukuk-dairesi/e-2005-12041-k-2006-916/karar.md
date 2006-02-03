@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2005/12041 E. , 2006/916 K.
+
+"İçtihat Metni"Davacı ... vek.Av. ... ile davalı 1-... vek.Av. ... 2-... Emlak İnş. Taah. Ltd.Şti. vek.Av.... arasında görülen dava hakkında ... Asliye Hukuk Mahkemesinden verilen 30.6.2005 gün ve 821-299 sayılı hükmün temyiz isteminin süre yönünden reddine ilişkin Dairemizin 20.10.2005 gün ve 9639-10395 sayılı ilamına karşı davalılardan ... vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davalılardan ... vekilinin hükme yönelik temyiz isteminin, yasal sürede yapılmadığından dolayı, HUMK.nun 432.maddesi uyarınca reddine ilişkin Dairemiz kararına karşı, istemin süresinde olduğu ileri sürülerek başvuruda bulunulması üzerine yapılan incelemede, temyiz isteminin süresinde olmadığı anlaşılmakla, talebin REDDİNE, 12,60.-YTL harç ve takdiren 137.00.-YTL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 11.2.2005 gününde oybirliğiyle karar verildi.16.1.2006 gününde oybirliğiyle karar verildi
