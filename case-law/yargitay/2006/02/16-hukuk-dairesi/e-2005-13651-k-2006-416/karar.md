@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2005/13651 E. , 2006/416 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında 111 ada 85 parsel sayılı 40.151.69 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle davalı Hazine adına tesbit edilmiştir. Davacı, yasal süresi içerisinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ve çekişmeli parselin 253 metrekarelik kısmının bağ niteliği ile davacı adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, çekişmeli taşınmazın temyize konu bölümünün tarım arazisi niteliğinde bulunduğu ve zilyedlikle mülk edinme şartlarının davacı yararına gerçekleştiği mahallinde yapılan keşif ve uygulama ile belirlendiğine göre Hazine vekilinin diğer temyiz itirazları yerinde değildir. Ancak, Kadastro Hakimi doğru, gerçeğe uygun ve infaz sırasında tereddüt uyandırmayacak şekilde açık sicil oluşturmakla yükümlüdür. Sicil oluşturulurken taşınmazın tamamının veya bir bölümünün kim veya kimler adına tescil edileceğinin doğru olarak hüküm fıkrasında belirtilmesi gerekir. Mahkemece taşınmazın 253 metrekaresi davacı adına tescil edildiği halde, bundan sonra parselin tamamının Hazine adına tescili yönünde hüküm kurulması isabetsiz olup bozma nedeni ise de bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının 2 numaralı bendinin 4.satırındaki "40.151.69" rakamı çıkartılarak yerine "39.898.69" metrekare rakamı yazılmak suretiyle hükmün bu şekilde düzeltilerek ONANMASINA, 3.2.2006 gününde oybirliğiyle karar verildi.
+
+...
