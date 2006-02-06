@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2006/221 E. , 2006/446 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında 23, 24 ve 362 parsel sayılı 11000, 3200 ve 12100 metrekare yüzölçümündeki taşınmazlar mer'a vasfı ile orta malı olarak tescil harici olarak sınırlandırılmış, 362 parselin beyanlar hanesine 2 adet ev, 1 adet dam ve üzüm bağlarının ...'e ait olduğu şerhi verilmiştir. Kadastro Komisyonu tutanağı ile 362 parsel arsa vasfı ile Hazine adına tesciline, ayni hakların beyanlar hanesinde gösterilmesine karar verilmiştir. Davacı ... tarafından satın alma, vergi kaydı ve kazandırcı zamanaşımı zilyetliğine dayanarak süresinde dava açmıştır. Mahkemece yapılan yargılama sonunda; davacının davasının reddi ile çekişme konusu 24 parselin Kadastro Yasası'nın 16/C.maddesince tespit dışı bırakılmasına, 23 parselin teknik bilirkişi rapor ve krokisinde "A" ile gösterilen 8189 metrekarelik kısmının tespit dışı bırakılmasına, "B" ile gösterilen 2811 metrekarelik kısmının ise mer'a olarak sınırlandırılmasına, 362 parselin krokisinde "A" ile gösterilen 1994 metrekarelik kısmının tespit dışı bırakılmasına, "B" ile gösterilen 10106 metrekarelik kısmının mer'a olarak sınırlandırılmasına karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve temyize konu taşınmazların kamu orta malı niteliğinde mer'a olduğu mahallinde yapılan keşif, uygulama, davacının dayandığı 21 ve 22 numaralı parsellere uygulanan ve davaya konu parseller yönünü mer'a okuyan vergi kaydı ile belirlendiğine, mahkemece mer'aların zilyetlikle iktisap edilemiyeceği nazara alınmak sureyitle hüküm kurulmasında bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 6.2.2006 gününde oybirliği ile karar verildi.
+
+...
