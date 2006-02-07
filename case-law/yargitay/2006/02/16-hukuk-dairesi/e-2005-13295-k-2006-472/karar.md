@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2005/13295 E. , 2006/472 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen Hazine vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+Yargıtay bozma ilamında özetle: "Davacı tapusunun kapsamının yöntemine uygun şekilde araştırılması, komşu parsellere ait kayıtların ilk tesisinden itibaren getirtilmesi, davalı Belediyenin taşınmazın kamulaştırıldığı yolundaki savunması üzerinde durulması ve hasıl olacak sonuca göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda; çekişmeli parselin teknik bilirkişi raporunda "b ve e" harfiyle gösterilen bölümlerin haritasında yol olarak gösterilmesine, "a, c, d, f" harfleriyle gösterilen bölümlerinin ise mer'a olarak sınırlandırılmasına karar verilmiş; hüküm, davacılar ... ve arkadaşları tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, çekişmeli taşınmazın davacının dayandığı tapu kaydı kapsamında kaldığı ve davacıların bayii ...'e arazilerin 1505 sayılı Kanun gereğince bedeli ödenmek suretiyle el konulup mer'a olarak tahsis edildiği mahallinde yapılan keşif ve uygulama, anılan yasa gereğince yapılan el koymalara ilişkin belgelerden anlaşıldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 450.00YTL. Avukatlık vekalet ücretinin temyiz eden davacı taraftan alınarak kendisini duruşmada vekille temsil ettiren davalı Hazineye verilmesine, 7.2.2006 gününde oybirliği ile karar verildi.
+
+...
