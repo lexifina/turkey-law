@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/684 E. , 2006/752 K.
+
+"İçtihat Metni"Davacı İl Özel İd. Müd. ile davalı ... vd. aralarındaki tavzih davasına dair ... Asliye Hukuk Mahkemesinden verilen 31.12.2004 günlü ve 2001/46-299 sayılı hükmün onanması hakkında Dairece verilen 12.07.2005 günlü ve 2005/4180-7456 sayılı ilama karşı davalılar vekili tarafından karar düzeltme isteminde bulunulmuştur. Bu istem süre yönünden reddedildikten sonra bu kez red kararın yeniden incelenmesi isteminde bulunulmuştur.
+Y A R G I T A Y K A R A R I
+Dosyanın incelenmesinden Dairenin 12.07.2005 günlü onama kararı davalı Müflis ... İnşaat ve Turizm Sanayi Ticaret A.Ş. vekiline 09.08.2005 tarihinde tebliğ edilmiş, karar düzeltme dilekçesi 12.09.2005 tarihinde harcı alınarak temyiz defterine kaydı yapılmıştır. Kamulaştırma Yasasının 37. maddesine göre bu Yasadan doğan davalara basit yargılama usulünün uygulanacağı, Hukuk Usulü Muhakemeleri Yasasının 176. maddesinin ll. bendi kapsamında olan bu davalara ilişkin kararların tebliğinde ve sürelerinde 177. madde hükmü uygulanamayacağından; süresinde olmayan karar düzeltme isteminin reddinde bir isabetsizlik bulunmamaktadır.
+Yukarıda açıklanan durum karşısında yerinde görülmeyen karar düzeltmenin yeniden incelenmesi istemine ilişkin dilekçenin REDDİNE, 07.02.2006 gününde oybirliğiyle karar verilmiştir.
