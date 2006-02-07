@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2006/82 E. , 2006/634 K.
+
+"İçtihat Metni"Davacı-davalı ... ile davalı-davacı ... , davalı ... ve arkadaşları aralarındaki dava hakkında Bakırköy 5.Asliyel Hukuk Mahkemesinden verilen 17.12.2003 gün ve 2002/906-2003/1167 sayılı hüküm dairemizin 9.5.2005 gün ve 2005/4731-4903 sayılı kararı ile kısmen reddine kısmen de onanmasına karar verilmişti. Süresi içinde davalı-karşı davacı ... ... Sertgümeç vekili Av...., davalılar ... , ... , ... tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HYUY’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 130.00 'ar YTL para cezası ile aşağıda dökümü yazılı 2.20 YTL. kalan red harcının karar düzeltme isteyenlerden alınarak hazineye gelir kaydettirilmesine 7.2.2006 gününde oybirliğiyle karar verildi.
