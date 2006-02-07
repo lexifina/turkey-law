@@ -1,0 +1,9 @@
+(Kapatılan)15. Hukuk Dairesi 2005/8129 E. , 2006/555 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+-K A R A R-
+
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye 1,00 YTL temyiz ilam harcının temyiz eden davacıdan alınmasına, 7.2.2006 gününde oybirliğiyle karar verildi.
