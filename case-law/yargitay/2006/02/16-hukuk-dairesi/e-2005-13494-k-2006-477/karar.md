@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2005/13494 E. , 2006/477 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+MÜDAHİL : ... ve ark. ...,... ve ark.
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... ... vekili Avukat ..., Hazine vekili Avukat ... ile aleyhine temyiz istenilen ... vekili Avukat ... ile ... ... mirasçısı ... ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+Yargıtay bozma ilamında özetle; “Davalıların dayanağını oluşturan tapu ve vergi kayıtlarına miktarları esas alınarak kapsam tayin edilmesi, kayıtların çakışması halinde yüzölçümü fazla olan kayda değer verilmesi ve kayıt miktarına ilave olarak 100 dönüm taşınmazın belgesiz zilyetlik yoluyla edinilebileceğinin dikkate alınması” gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda; çekişmeli 11 sayılı parselin fen bilirkişi raporunda (A) harfiyle gösterilen 197.928 metrekare miktarındaki bölümünün Hazine, geriye kalan (B) bölümü ile nizalı diğer parsellerin ise tespit malikleri ve mirasçıları adlarına tesciline karar verilmiş; hüküm, davacı ... vekili, davacı ... ..., müdahil ... ve arkadaşları vekili ile müdahil ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, mahkemece hükmüne uyulan bozma ilamında belirtildiği şekilde işlem yapılıp sonucuna göre hüküm kurulmuş bulunmasına, müdahillerin murisleri olan ... ve ...’nin tapudaki hisselerinin intikal etmiş olup kayıtta bu şahıslar adına hisse kalmadığının belirlenmiş bulunmasına, delillerin takdiri mahkemeye ait olup takdirde bir isabetsizlik olmadığına göre tüm temyiz itirazlarının reddiyle hükmün ONANMASINA, Yargıtay duruşması için belirlenen 450.00 YTL. vekalet ücretinin temyiz edenlerden alınarak, duruşmada kendilerini vekille temsil ettiren davalılara verilmesine 7.2.2006 gününde oybirliği ile karar verildi.
+
+...
