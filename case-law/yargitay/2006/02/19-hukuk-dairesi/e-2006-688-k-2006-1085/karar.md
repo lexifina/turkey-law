@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2006/688 E. , 2006/1085 K.
+
+"İçtihat Metni" Davacı ... A.Ş. vek.Av.... ile davalı ... Konf. San A.Ş. vek.Av. ... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 27.9.2004 gün ve 742-519 sayılı hükmün bozulmasına ilişkin Dairemizin 21.10.2005 gün ve 473-10556 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R –
+Davacı 1.590.097.099 liralık alacak için istemde bulunmuş, mahkemece 27.9.2004 gününde 1.025.486.925 liranın davalıdan alınmasına, fazlaya ilişkin isteğin reddine karar verilmiştir.
+HUMK.nun değişik 440/III-1.maddesindeki karar düzeltme ile ilgili parasal sınır 21.7.2004 tarih, 25529 Sayılı Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile 6.000.000.000.-TL.ye çıkarılmıştır. Buna göre 6.000.000.000.-TL.den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. HUMK.nun 427.maddesinin 5.fıkrasına göre 6.000.000.000.-TL.lık karar düzeltme sınırının belirlenmesinde bu maddenin 4.fıkrası hükmü uygulanmak gerekir. Bu nedenlerle davacının hüküm altına alınan 1.025.486.925 TL.’ye yönelik Bozma ilamı ile ilgili karar düzeltme isteminin reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 8.2.2006 gününde oybirliğiyle karar verildi.
