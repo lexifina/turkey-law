@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2005/11329 E. , 2006/1258 K.
+
+"İçtihat Metni"Davacı ... Müdürlüğü vek.Av.... ile davalı ... arasında görülen dava hakkında ... Asliye Hukuk Mahkemesinden verilen 6.7.2004 gün ve 283-461 sayılı hükmün bozulmasına ilişkin Dairemizin 15.9.2005 gün ve 12657-8628 sayılı ilamına karşı davalı tarafından karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı 802.565.865.-TL.lık alacak için istemde bulunmuş mahkemece 6.7.2004 tarihinde 436.180.482.-TL. üzerinden itirazın iptaline, fazlaya ilişkin istemin reddine karar verilmiştir.
+HUMK.nun değişik 440/III-1.maddesindeki karar düzeltme ile ilgili parasal sınır 1.1.2000 tarihinden sonra 600.000.000.-TL.ye çıkartılmıştır. Buna göre 600.000.000.-TL.den az olan hükümlerin onanması ve bozulmasına ilişkin Yargıtay Kararları hakkında karar düzeltme yoluna başvurulamaz. Aynı yasanın 427.maddesinin beşinci fıkrasına göre, 600.000.000.-TL.lık karar düzeltme sınırının belirlenmesinde bu maddenin dördüncü fıkrası hükmü uygulanmak gerekir. Bu nedenle davalının hüküm altına alınan 436.180.482.-TL.ye yönelik onama ilamı ile ilgili karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 10.2.2006 gününde oybirliğiyle karar verildi.
