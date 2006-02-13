@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2005/14118 E. , 2006/1374 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı M. ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A RDavacılar, dava dilekçesinde sınırlarını bildirdiği ... Köyü ... ... mevkiinde bulunan tahminen 19 dönüm taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adlarına tescilini istemiştir. Mahkemece, kanıtlanamayan davanın reddine karar verilmiş, hüküm davacı M. ... Kökseven tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu ... Köyünde 1744 Sayılı Yasaya göre tesbit tarihinden önce 27.05.1981 tarihinde ilanı yapılıp kesinleşen orman kadastrosu ve 2. madde uygulaması bulunmaktadır. Daha sonra 3302 Sayılı Yasaya göre 11.04.1989 tarihinde ilanı yapılarak dava tarihinde kesinleşen aplikasyon ve 2/B uygulaması vardır.
+Taşınmazın bulunduğu Selçukgazi Birliğinde genel arazi kadastrosu işlemi 25.08.1980 tarihinde yapılmış ve sonuçları 16.06.1981 - 15.07.1981 tarihleri arasında ilan edilmiş ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada orman tahdidi içinde kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 13/02/2006 gününde oybirliği ile karar verildi.
