@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2005/11755 E. , 2006/1416 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 9.4.2004 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; mahkemenin görevsizliğine dair verilen 21.6.2005 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+
+Uyuşmazlık konusu bağımsız bölüm davacı ...'a kooperatif üyesi ... tarafından temlik edilmiştir. ... ise S.S.Kitle Konut Yapı Kooperatifinin üyesi iken üyelik hakkını davacıya devreden kişi durumundadır. Davalılardan ... oğulları İnşaat Ticaret Ticaret Limited Şirketi ise az yukarıda adı geçen kooperatife ait arsa üzerine iş vereni kooperatif olan bir bina yapmayı taahhüt etmiştir. Adı geçen davalı vekilinin verdiği 13.12.2004 tarihli cevapta uyuşmazlık konusu bağımsız bölümün ferdileştirme suretiyle kooperatif üyesi ...'a tahsis edildiği anlaşılmaktadır. Ferdileşme sırasında kooperatifin yapıcı firmaya olan borçları üyelere bölüştürülmüş ve her bağımsız bölüm sahibi üye kendisine isabet eden borç için yüklenici firmaya ödeme taahhüdünde bulunmuştur. Davacı iddiasına göre yükleniciden satın alan kişi olmayıp arsa sahibi kooperatif üyesi bulunduğuna göre olayda 4077 sayılı Yasanın 3/C maddesi hükmünün uygulama yeri yoktur. Bu nedenle davaya genel mahkemede bakılması gerekir. Aksine düşünceyle görevsizlik kararı ile davanın reddi doğru görülmemiş hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 15.2.2006 gününde oybirliği ile karar verildi.
