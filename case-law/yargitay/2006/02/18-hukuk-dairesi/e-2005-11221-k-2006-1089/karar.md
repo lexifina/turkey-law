@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2005/11221 E. , 2006/1089 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde çatıda onarım yaptırılmasına karar verilmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılardan ... tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Davalılardan ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'ye tebliğe çıkarılan mahkeme kararı muhatapların çarşıda olduklarından tebliğ imkansızlığı nedeniyle Tebligat Yasasının 21. maddesi gereğince muhtara tebliğ edilmiş, 2 nolu ihbarname muhatabın kapısına yapıştırıldığı ve komşusuna bildirildiği açıklanmış ise de, Tebligat Yasasının 21 ve Tüzüğün 28. maddesinde öngörüldüğü biçimde tebliğ memurunca muhatapların komşularının imzalarının alınmamış olması karşısında bu tebligatlar; yine davalılardan ...'e tebliğe çıkartılan karar muhatabın kiracısına tebliğ edilmiş ise de Tebligat Yasasına Ek madde gereğince adı geçenin adresini yöneticiye bırakıp bırakmadığı, bildirmiş ise adresine tebligat çıkarılıp çıkarılmadığı açıklanmadığı gibi sözü edilen maddede belirtilen şekilde apartman girişinde bulundurulacak ilan tahtasına asılmamış olmakla bu tebligat geçersizdir. Mahkeme kararının sözü edilen davalılara usulüne uygun bir biçimde tebliği sağlanarak temyiz sürelerinin beklenmesinden sonra iade edilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.2.2006 gününde oybirliğiyle karar verildi.
