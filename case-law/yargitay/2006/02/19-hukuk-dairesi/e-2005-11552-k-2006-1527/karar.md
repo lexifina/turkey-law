@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2005/11552 E. , 2006/1527 K.
+
+"İçtihat Metni"Davacı .... ve Tic.A.Ş. vek.Av.... ile davalılar 1-... Uluslararası Taşımacılık Ltd.Şti. vek.Av.... 2-... Nak. Ltd.Şti. İhbar Olunan ... Nak.Dış Tic.Şti. vek.Av.... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 23.3.2004 gün ve 329-232 sayılı hükmün onanmasına ilişkin Dairemizin 4.7.2005 gün ve 11070-7478 sayılı ilamına karşı davalı ... Ltd.Şti. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle karar başlığında davalı ... Uluslararası Nak.Ltd.Şti.nin ismindeki yazım hatasının davacı vekilinin talebi üzerine yerel mahkemece düzeltilmiş olmasına göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, 25.10.-YTL harç ve takdiren 137.00.-YTL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 17.2.2006 gününde oybirliğiyle karar verildi.
