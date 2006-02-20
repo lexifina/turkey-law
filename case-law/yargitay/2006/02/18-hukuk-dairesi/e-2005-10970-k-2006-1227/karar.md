@@ -1,0 +1,5 @@
+(Kapatılan) 18. Hukuk Dairesi 2005/10970 E. , 2006/1227 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... vd. aralarındaki ortak yere müdahalenin önlenmesi ve eski hale getirme davasına dair ... Sulh Hukuk Mahkemesinden verilen 8.4.2004 günlü ve 2002/892-2004/277 sayılı hükmün onanması hakkında Dairece verilen 30.6.2005 günlü ve 2005/5492-6919 sayılı ilama karşı davalılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Y A R G I T A Y K A R A R I
+Davacı ... ile davalılar ... vd. aralarındaki ortak yere elatmanın önlenmesi ve eski hale getirme davasına dair ... Sulh Hukuk Mahkemesinden verilen davanın kabulüne dair kararın bir kısım davalılar vekili tarafından temyizi üzerine Dairemizce verilen onama kararına karşı düzeltme isteyen tarafa 15.08.2005 gününde tebliğ yapılmış ve karar düzeltme dilekçesi 12.09.2005 günü verilmiş bulunduğuna göre HUMK'nun 440. maddesindeki 15 günlük süre geçmiş olduğundan süre yönünden dilekçenin REDDİNE, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 20.2.2006 gününde oybirliğiyle karar verildi.
