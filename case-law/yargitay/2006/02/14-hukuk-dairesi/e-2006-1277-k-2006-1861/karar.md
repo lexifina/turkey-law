@@ -1,0 +1,17 @@
+(Kapatılan)14. Hukuk Dairesi 2006/1277 E. , 2006/1861 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 3.12.2003 gününde verilen dilekçe ile intifa hakkının kaldırılması istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 10.2.2005 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+
+Dava, ... 17, aynı ada 21 ve 40219 ada 17 parsellerde ... ve ...’a ... ’den intikal edecek hisselerde ... yararına konulan intifa hakkının kaldırılması istemiyle açılmıştır.
+Mahkemece her üç parseli de davacının intifa yükümlülüğü ile satın aldığı ve intifanın danışıklı tesis edilmediği nedeniyle dava red edilmiş, hükmü davacı temyiz etmiştir.
+Türk Medeni Kanununun 794. maddesince intifa hakkı; taşınırlar, taşınmazlar, haklar veya bir mal varlığı üzerinde kurulabilen ve aksine düzenleme olmadıkça hak sahibine konusu üzerinde tam yararlanma yetkisi sağlayan irtifak haklarındandır. İntifa hakkı sahibi, hakkın konusu üzerinde feri zilyet olduğundan öz ve değerine zarar vermeden o eşyayı kullanabileceği gibi, yasanın zilyede tanıdığı haklardan da yararlanabilir. Buna karşılık intifa hakkı sahibinin hakkın konusunu iyi bir idareci gibi idare etmesi, o şeyin normal bakım ve işletme giderlerine katlanması ve eşyayı intifa süresi bitiminde malike iyi bir şekilde iade etmesi gerekir. Görülüyor ki, intifa hakkı sahibi ile hakkın konusu olan eşya arasında sıkı bir ilişki bulunmaktadır. Zira intifa hakkı başkasına devir ve intikali mümkün olmayan, ölümle mirasçılarına geçmeyen şahsi irtifak haklarındandır. Şahıs ile eşya arasında bir bağlantı yoksa intifa hakkının da bir amacı kalmaz. Yasanın aradığı anlamda intifa ilişkisi ancak hak sahibi ile eşyanın bütünleşmesi sonucu kurulabilir.
+Bu açıklamalardan sonra somut olaya dönüldüğünde; intifa hakkı sahibi .. Amerikan vatandaşıdır. İzmir 4.Sulh Hukuk
+./..
+-2-
+
+2006/1277-1861
+Mahkemesinin 2002/1301 esasında kayıtlı davada tüm aramalara rağmen bulunamamış ve adresi tespit edilemediğinden kendisine ... kayyım olarak tayin edilmiştir. Davacı ise dava konusu taşınmazları izale-i şüyu davası sonunda satın alan üçüncü kişidir. Türk Medeni Kanununun 683.maddesi gereğince malik hukuk düzeni sınırları içinde o şeyi dilediği gibi kullanma, yararlanma ve tasarrufta bulunma yetkisine sahiptir. Davacının maliki olduğu taşınmazlarda intifa şerhi bulunmasının mülkiyet hakkının kullanımına sınırlama getirdiği şüphesizdir. Diğer taraftan, yabancı uyruklu ve tüm aramalara rağmen bulunamayan hak sahibinin taşınmazlar üzerinde eylemli bir yararlanması olmadığı gibi, bu kişinin intifa hakkı sebebiyle borçlarını da yerine getirmediği tüm dosya kapsamından anlaşılmaktadır. Açığını söylemek gerekirse, sadece kayıtlar üzerinde var olan intifa şerhinin hak sahibine sağladığı bir yarar ve intifa şerhinin kayıtlarda kalmasının bir anlamı bulunmamaktadır. Tapu kayıt maliki olan davacı için külfet haline gelen bu hakkın saptanan intifa bedelinin hak sahibi adına milli bir bankada açılacak hesaba depo edilmesi koşuluyla davanın kabulü gerekirken, somut olayın değerlendirilmesinde hataya düşülerek istemin reddine karar verilmesi doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, hükmün davacı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde yatırana geri verilmesine, 22.2.2006 tarihinde oybirliği ile karar verildi.
