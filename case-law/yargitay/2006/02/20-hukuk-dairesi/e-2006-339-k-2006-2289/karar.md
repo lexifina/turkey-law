@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/339 E. , 2006/2289 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki mülkiyetin tesbiti davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ..., Köyünde bulunan dava dilekçesinde sınırlarını belirttiği taşınmazın tapuda kayıtlı olmadığı, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu, DSİ tarafından, 316 parsel numarası verilerek kamulaştırıldığı ve açılan dava sonucunda asliye hukuk mahkemesinin 2003/406-583 sayılı ilamıyla taşınmazın DSİ Genel Müdürlüğü adına tapuya tesciline ve tesbit edilen kamulaştırma bedelinin ileride belirlenecek hak sahiplerine ödenmek üzere .... Bankasına bloke edilmesine karar verildiği, bu sebeple; çekişmeli taşınmazın mülkiyetinin kendisine ait olduğunun tesbiti istemiyle dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu 730.09 yüzölçümlü taşınmazın mülkiyetinin davacıya ait olduğunun tesbitine karar verilmiş, hüküm davalılar Hazine ve Orman Yvnetimi tarafından temyiz edilmiştir.
+Dava, mülkiyetin tesbiti istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 03.06.1991 tarihinde ilanı yapılıp kesinleşen orman kadastrosu ve 3302 Sayılı Yasanın 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi kurulu tarafından kesinleşmiş tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman tahdidi dışında kalan yerlerden olduğu anlaşıldığına ve adlarına tesbit kararı verilen kişi yararına 3402 sayılı yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşulları oluştuğuna göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 24.02.2006 günü oybirliğiyle karar verildi
