@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/1734 E. , 2006/2402 K.
+
+"İçtihat Metni"1-... organisazyon inş. Turz. Elekt. Tar.Gıda Eğit. Hiz.San. Tic. Ltd. Şti. 2-... Hizm.Konf. ... Güv. Hiz. Sağl. Taah. San. tic. Ltd. Şti. vekili avukat ... ... ile 1-1-... Bakanlığı 2-... ... Devlet hastanesi Baştabipliği vekili avukat ... Karabulut aralarındaki dava hakkında ... 2 Asliye Hukuk Mahkemesinden verilen 6.7.2004 tarih ve 1023-330 sayılı hükmün Dairenin 1.12.2005 tarih ve 11400-17757 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davacılar avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, ve aynı kanunun 442 maddesi hükmünce 140 (yüzkırk) YTL para cezası ile 25.10 YTL.red harcının karar düzeltme isteyene yükletilmesine, 24.2.2006 gününde oybirliğiyle karar verildi.
