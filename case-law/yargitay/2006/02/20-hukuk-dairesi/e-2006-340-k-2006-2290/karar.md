@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2006/340 E. , 2006/2290 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki mülkeyetin tesbiti davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davalılar, .... Köyünde bulunan dava dilekçesinde sınırlarını belirttiği 2 parça taşınmazın tapuda kayıtlı olmadığı, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının gerçekleştiği, DSİ Bölge Müdürlüğü tarafından 198 ve 275 parsel numaraları verilerek kamulaştırıldıkları ve açılan davalar sonucunda sırasıyla asliye hukuk mahkemesinin 2002/656-762, 2002/576-727 sayılı ilamlarıyla taşınmazların DSİ Genel Müdürlüğü adına tapuya tescillerine, tesbit edilen kamulaştırma bedellerinin ileride belirlenecek hak sahiplerine ödenmek üzere .... Bankasına bloke edilmesine karar verildiği, bu sebeplerle çekişmeli taşınmazların mülkiyetlerinin kendisine ait olduğunun tesbiti istemiyle dava açmıştır. Mahkemece davanın kabulüne, 198 ve 275 DSİ parsel sayılı sırasıyla 451.05 m2 ve 45.87 m2 yüzölçümlü taşınmazların mülkiyetlerinin payları oranında davacılara ait olduklarının tesbitine karar verilmiş. hüküm davalılar Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, mülkiyetin tesbiti istemidir.
+Çekişmeli taşınmazların bulunduğu yerde genel arazi kadastrosu yapılmamıştır.
+Çekişmeli taşınmazın bulunduğu yerde 03.06.1991 tarihinde ilanı yapılıp kesinleşen orman kadastrosu ve 3302 Sayılı Yasanın 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların, uzman orman bilirkişi kurulu tarafından kesinleşmiş tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman tahdidi dışında kalan yerlerden olduğu anlaşıldığına ve adlarına tesbit kararı verilen kişiler yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşulları oluştuğuna göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine Hazineden harç alınmasına yer olmadığına 24.02.2006 günü oybirliğiyle karar verildi
