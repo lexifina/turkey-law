@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2005/14869 E. , 2006/2404 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 20.04.1999 gün ve 1999/3821-3991 bozma kararında özetle: Kurulan hükmün infaza elverişli olması gerektiği bilirkişi tarafından düzenlenen krokinin 7 parselle irtibatlı olmadığından infaza elverişli olmadığı ve 3402 Sayılı Yasanın 14. maddesinde yazılı kısıtlamaların davacı yönünden araştırılmadığı" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kısmen kabulüne, dava konusu 210 ada 7 sayılı parselin tapusunun iptali ile (A) ile gösterilen 5667.94 m2'lik bölümünün ifrazen davacı adına tapuya tesciline, fazla istemin reddine karar verilmiş, hüküm davalı ... ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptali ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+Dosya kapsamına, mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna ve çekişmeli 5667.94 m2'lik taşınmazın 4 tarafı orman niteliği ile kesinleşen 210 ada 7 nolu parsel ile çevrili olup, orman içi açıklığı niteliğinde olduğu, bu tür yerlerin 6831 Sayılı Yasanın 17. maddesine göre yasa gereği orman sayıldığı için zilyetlik yolu ile kazanılmasına yasal olanak yoksada kesin hüküm ve Dairenin bozma kararı kapsamı karşısında bu husunun inceleme konusu yapılamayacağına, Hazine veya Orman Yönetimi tarafından taşınmazın her zaman kamulaştırma imkanı bulunduğu anlaşıldığına göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 27/02/2006 gününde oybirliği ile karar verildi.
