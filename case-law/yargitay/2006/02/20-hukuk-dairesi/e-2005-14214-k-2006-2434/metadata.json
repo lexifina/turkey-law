@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "20. Hukuk Dairesi",
+  "chamber_as_listed": "20. Hukuk Dairesi",
+  "esas_no": "2005/14214",
+  "karar_no": "2006/2434",
+  "decision_date": "2006-02-27",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=900714700",
+  "source_id": "900714700",
+  "source_sha256": "b169618d19a180a7f1c0f9a23c0df00b4607cf46307d2b6edd2131060a5fa1b0",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:900714700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
