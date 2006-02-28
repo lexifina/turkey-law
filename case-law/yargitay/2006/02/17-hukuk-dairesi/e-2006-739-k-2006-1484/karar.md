@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2006/739 E. , 2006/1484 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki tesbite itiraz davası üzerine yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen hüküm davalı Kadastro Müdürlüğünü temsilen Hazine tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Kadastro sırasında 101 ada 283, 290 parsel sayılı sırasıyla 3652.37, 18613.74 metrekare yüzölçümündeki taşınmazlardan 101 ada 283 parsel kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına, 101 ada 290 parselde 6831 sayılı Yasanın 2/B maddesi gereğince hazine adına tesbit edilmiştir. Askı ilan süresi içinde davacı ..., kadastro müdürlüğü aleyhine açtığı davada dava konusu taşınmazların kadastro tesbit tutanağında ... olarak yazılı baba adının ... olarak düzeltilmesini talep etmiştir. Mahkemece, davanın kabulü ile 101 ada 283 parselin ... oğlu ... adına tapuya tesciline, 101 ada 290 parselin tesbit gibi Hazine adına tapuya tesciline, beyanlar hanesine "6831 sayılı Yasanın 2/B maddesi uyarınca orman dışına çıkarılmıştır. ... oğlu ... kullanımındadır" şerhinin yazılmasına karar verilmiş, hüküm davalı Kadastro Müdürlüğünü temsilen Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davanın taşınmazların zemininin mülkiyetine yönelik olmamasına ve kararda yazılı diğer gerekçelere göre yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca Hazineden harç alınmamasına 28.2.2006 gününde oybirliğiyle karar verildi.
