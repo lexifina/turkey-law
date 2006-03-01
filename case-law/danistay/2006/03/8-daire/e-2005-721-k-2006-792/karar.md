@@ -1,0 +1,19 @@
+8. Daire 2005/721 E. , 2006/792 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No: 2005/721
+Karar No: 2006/792
+Temyiz İsteminde Bulunan : Milli Eğitim Bakanlığı
+Diğer Davalı : …
+Karşı Taraf : …
+İstemin Özeti : … Özel Hedef Dersanesi öğretmeni olan davacının, ön izin belgesinin iptal edilmesine ilişkin Milli Eğitim Bakanlığı Özel Öğretim Kurumları Genel Müdürlüğünün … gün ve … - … sayılı işleminin iptali istemiyle açılan davada; davacının, … İli, … İlçesi .. Köyü ilkokul öğretmeni olarak görev yapmakta iken yasadışı örgüt üyesi olmak suçundan … nolu Askeri Mahkemesinde yargılandığı ve 5 yıl ağır hapis, ömür boyu kamu görevinden men cezası ile cezalandırılması sonrasında, 657 sayılı Yasanın 48/A-5 maddesinde belirtilen memur olma koşullarından birini kaybettiğinden bahisle aynı Yasanın 98/b maddesi uyarınca görevine son verildiği, daha sonra … Ağır Ceza Mahkemesinin 9.10.1997 günlü kararıyla davacının memru haklarının iadesine karar verildiği, bu arada davacının Özel Öğretim Kurumları Genel Müdürlüğünün yeterlilik belgesi vermesiyle birlikte 1995 yılından itibaren özel dershanelerde görev yaptığı, en son 30.9.1998 tarihinden bu yana … Dersanesinde çalışıyor iken 657 sayılı Yasanın 48/A-B maddesinde sayılan koşullardan birini taşımadığından bahisle dava konusu işlem ile ön izin belgesinin iptal edilmesi üzerine anılan işlemin iptal istemiyle bakılan davanın açıldığının anlaşıldığı, memnu hakların iadesi kararı, ister Türk Ceza Yasasından, ister özel bir Yasadan kaynaklansın kamu hizmetlerinden yasaklanma, memuriyetten mahrumiyet, seçme seçilme hakkından yoksun kılınma, meslek ve sanatın tatili ve her nevi ehliyetsizlikleri ortadan kaldırıcı bir karar olduğundan, söz konusu memnu hakların iadesi kararı verilmesinden sonra ilgilinin durumunun bu koşullarda değerlendirilmesinin zorunlu olduğu, bu durumda davacının memnu haklarının iade edilmiş olması nedeniyle 657 sayılı Yasanın 48/A-5 maddesi hükmü açısından memuriyete engel bir halinin bulunmadığı, davalı idare her ne kadar ilgilinin yeniden Milli Eğitim Bakanlığına bağlı resmi bir okulda çalıştırılması noktasında açıktan atama koşulları çerçevesinde takdir yetkisine sahipse de, memur olma şartlarından birini kaybettiği gerekçesiyle özel öğretim kurumlarında çalışmasına ilişkin ön izin belgesinin iptal edilmesinde hukuki isabet bulunmadığı gerekçesiyle dava konusu işlemi iptal eden ... İdare Mahkemesinin … gün ve E:…, K:… sayılı kararının, hukuka aykırı olduğu,davacının ön izin belgesi almak için yaptığı başvuru sırasında eksik beyanda bulunduğu ileri sürülerek 2577 sayılı Yasanın 49. maddesi uyarınca temyizen incelenerek bozulması istemidir.
+Savunmanın Özeti : Savunma verilmemiştir.
+Danıştay Tetkik Hakimi … 'ın Düşüncesi : İstemin reddi gerektiği düşünülmektedir.
+Danıştay Savcısı … 'ın Düşüncesi : İdare ve vergi mahkemelerince verilen kararların temyizen incelenerek bozulabilmesi için, 2577 sayılı İdari Yargılama Usulü Kanununun 49 uncu maddesinin birinci fıkrasında belirtilen nedenlerin bulunması gerekmektedir.
+Temyiz dilekçesinde öne sürülen hususlar, söz konusu maddede yazılı nedenlerden hiçbirisine uymadığından, istemin reddi ile temyiz edilen Mahkeme kararının onanmasının uygun olacağı düşünülmektedir.
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay Sekizinci Dairesince işin gereği görüşüldü:
+İdare ve Vergi Mahkemeleri tarafından verilen kararların temyiz yolu ile incelenip bozulabilmeleri 2577 sayılı İdari Yargılama Usulü Yasasının 49. maddesinin 1. fıkrasında yazılı nedenlerin bulunmasına bağlıdır.
+İdare Mahkemesince verilen kararın dayandığı gerekçe usul ve yasaya uygun olup, bozulmasını gerektiren bir neden bulunmadığından, temyiz isteminin reddi ile anılan kararın onanmasına ve yargılama giderlerinin temyiz isteminde bulunan üzerinde bırakılmasına 01.03.2006 gününde oybirliği ile karar verildi.
