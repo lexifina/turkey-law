@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2005/15383 E. , 2006/2704 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Hazine vekili tarafından, davalılar ... ... ve arkadaşları aleyhine 14/06/2002 gününde verilen dilekçe ile Aşkale Asliye Hukuk Mahkemesinin 1994/239- 2000/5 sayılı dosyasında dava konusu edilip, reddedilen taşınmazların Hazine adına tescilinin istenmesi üzerine yapılan duruşma sonunda krokide I ile gösterilen alana yönelik davanın reddine, (A1)=2750 m2, (C1)=65 m2, (D1)=11875 m2, (E1)=15000 m2, (F1)=10.000 m2, (G1)=8000 m2 ve (H)=5000 m2'lik taşınmazların Hazine adına tesciline dair verilen 09/06/2005 günlü hükmün davanın reddedilen (I) bölümüne yönelik olarak Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve kesinleşen Asliye Hukuk Mahkemesinin 1994/239 sayılı dava dosyası içinde bulunan orman bilirkişisi ... tarafından dosyaya konulan 16/09/1998 tarihli rapora ekli memleket haritasına işaretlenmiş krokiye göre dava konusu krokide (I) işaretli taşınmazın kesinleşen 111 ada 14 nolu orman parseli sınırları içinde kaldığı ve orman sınırının kırmızı çizgilerle gösterildiği, ayrıca yine bu dosyaya kadastro teknisyeni bilirkişi ... tarafından düzenlenen 09/09/1998 tarihli krokide de dava konusu (I) harfli yerin diğer dava konusu yerlerin bir kısmı ile birlikte kesinleşen 111 ada 14 parsel sayılı orman nitelikli taşınmazın içinde kaldığı anlaşılmakla usul ve yasaya uygun bulunan hükmün ONANMASINA, Harçlar Yasasının 13/j maddesi uyarınca Hazineden harç alınmasına yer olmadığına 06/03/2006 gününde oybirliği ile karar verildi.
