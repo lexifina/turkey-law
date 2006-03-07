@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2006/1155 E. , 2006/4499 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 2. İcra Mahkemesi
+TARİHİ : 19/07/2005
+NUMARASI : 2005/128/766
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 01.12.2005 tarih, 19946/23776 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Alacaklının bir bono ve iki çeke dayanarak borçlu K.D. ve S.D. hakkında başlattığı 08.03.2005 tarihli takipte örnek 163 ödeme emri S.D. ölü olduğundan bahisle iade olunmuş borçlu K.D.'ın ise 11.03.2005 tarihinde tebellüğ ettiği ödeme emrine yasal süresi içerisinde borca ve imzaya itiraz ettiği görülmüştür.
+1-Anılan borçlu bu itirazında borçlu S.D.'ın ekteki otopsi tutanağı ile 03.03.2005 tarihinde öldüğü ileri sürülmüştür. 04.05.1978 gün 4/5 tarihli içtihatı Birleştirme Kararı gereğince bu durumda alacaklının ölü kişi hakkında takip yapmasına yasal imkan olmadığından borçlu K.D.'ın (mirasçı sıfatı ile oğlu S.D. hakkındaki takibin iptalini istemesi sonucunda Mahkemece S.D. hakkındaki takibin iptaline öncelikle karar verilebilmesi için (bu hususun kamu düzenine ilişkin olması nedeniyle mahkemece resen dikkate alınarak) S.D'dan alınacak veraset belgesi sonucunda, oluşacak duruma göre (K.D.'ın mirasçı olması halinde) bir karar verilmesi gerekirken bu hususta olumlu olumsuz bir karar verilmemesi isabetsiz olup, kamu düzenine aykırılık aleyhe bozma yasağından önce geleceğinden mahkeme kararının bu nedenle öncelikle bozulması gerekirken onandığı anlaşılmakla;
+2-16.10.2003 tarihli vekaletnamede K.D.'ın oğlu S.D'a çek düzenlemek için açıkça yetki verdiği (ancak bono düzenlemeye yetki vermediği) görülmekle ve çeklerde K.D'a vekaleten atılan imzaların oğlu S.D'a ait olduğu da anlaşıldığından mahkemece bu çeklerle ilgili olarak borçlu K. D'ın itirazının reddine karar vermek gerekirken kabulü ile takibin bu borçlu yönünden tümden iptali isabetsiz olup mahkeme kararının açıklanan nedenle bozulması gerekirken onandığı anlaşılmakla alacaklı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ :Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 01.12.2005 tarih ve 2005/19946-23776 karar sayılı onama ilamının kaldırılmasına karar verildikten sonra mahkeme kararının yukarıda 1 nolu bentte yazılı nedenlerle resen 2 nolu bentte yazılı nedenlerle takip dayanağı iki adet çek yönünden İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA), 07.03.2006 gününde oybirliğiyle karar verildi.
