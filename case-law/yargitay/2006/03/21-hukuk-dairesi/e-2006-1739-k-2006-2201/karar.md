@@ -1,0 +1,12 @@
+21. Hukuk Dairesi 2006/1739 E. , 2006/2201 K.
+
+"İçtihat Metni"
+Mahkemesi : Adana 1.İcra Mahkemesi
+Tarih : 17.05.2005
+No : 300-387
+
+Yukarıda tarih ve numarası yazılı kararın temyizen tetkiki davacı (3.kişi) ile davalı( Borçlu) vekilleri tarafından istenmiş, mahkemece ilamında belirtildiği şekilde davanın açılmamış sayılmasına karar verilmiştir. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Uyuşmazlık, 3. kişinin İ.İ.K.’nun 96 ve onu izleyen maddelerine dayalı istihkak davasına ilişkindir. Mahkemece, davalı alacaklının derdestlik itirazının kabulü ile davanın açılmamış sayılmasına karar verilmiştir.
+H.U.M.K.’nun 187. maddesinde düzenlenen derdestlik ilk itirazı, yeni açılmış bir davada daha önce aynı veya başka bir mahkemede açılmış ve görülmekte olan bir dava sebebiyle ileri sürülebilir. Derdestlik ilk itirazında bulunulabilmek için her iki davanın taraflarının, konusunun ve davanın sebebinin (davanın dayandığı vakıaların) aynı olması gerekir. Somut olayda, davaların konuları aynı olmakla beraber tarafları ve sebebi aynı değildir. Gerçekten, aynı mahkemenin 2005/287 Esas sayılı dosyasında, alacaklı Türkiye İş Bankası A.Ş. tarafından üçüncü kişi....... Holding A.Ş. aleyhine açılan davada, 18.03.2005 tarihinde borçlu Ö. B. hakkında yapılan haciz sırasında üçüncü kişi .... Holding A.Ş. tarafından ileri sürülen istihkak iddiasının reddine karar verilmesi istenildiği, davanın kabulüne karar verildiği, ancak kararın kesinleşmediği anlaşılmaktadır. Temyize konu dava ise, üçüncü kişi ..... Holding A.Ş. tarafından alacaklı Türkiye İş Bankası A.Ş. ile borçlu Ö. B. aleyhine açılmış ve bu davada 18.03.2005 tarihinde yapılan haczin kaldırılması istenilmiştir. Bu durumda, davalı alacaklının derdestlik itirazı reddedilerek, temyiz konusu istihkak davasının sonucuna etkili olan aynı mahkemenin 2005/287 Esas sayılı davasında verilen kararın kesinleşmesi beklendikten sonra oluşacak duruma göre bir karar verilmesi gerekirken, bu yön gözardı edilerek yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı 3. kişi ile davalı borçlunun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edenlere iadesine, 09.03.2006 gününde oybirliğiyle karar verildi.
