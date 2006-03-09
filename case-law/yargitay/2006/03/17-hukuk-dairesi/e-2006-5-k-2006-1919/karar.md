@@ -1,0 +1,12 @@
+(Kapatılan)17. Hukuk Dairesi 2006/5 E. , 2006/1919 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında görülen tesbite itiraz davasının yapılan yargılaması sonunda: Davanın reddine ilişkin Muş Kadastro Mahkemesinden verilen 9.5.2001 gün ve 265/4 sayılı hükmün duruşma yapılması isteğiyle Yargıtay’ca incelenmesi davalılar tarafından istenilmiş olmakla işin duruşmaya tabi olduğu belirlendikten sonra 21.10.2003 Salı günü için taraflara gönderilen çağrı kağıdı üzerine hükmü temyiz eden taraftan kimse gelmedi, karşı tarafdan davacı ... vekili avukat ... ...'in hazır oldukları anlaşılmakla duruşmaya başlandı, temyiz isteğinin süresinde olduğu tesbit edilmekle hazır bulunanların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Kadastro sırasında 127, 129, 133, 148, 164, 184, 191, 281 parsel sayılı ve muhtelif yüzölçümlü taşınmazlar tapu kayıtları ile kısmen irsen intikal ve haricen bağış nedenleriyle ayrı ayrı davalılar ... ... ve arkadaşları adlarına tesbit edilmiştir. Kadastro tesbitinden önce ve asliye hukuk mahkemesinde davacı ... tarafından davalılar ... ... ve arkadaşları aleyhlerine açılmış olan elatmanın önlenmesi, tapu iptali ve tescil davası tapulama mahkemesine aktarılmıştır. Mahkemece, dava konusu parsellerin davacı ... adına tapuya tesciline karar verilmiş, hüküm davalılardan ... ... mirasçısı ve aynı zamanda davalı olan ... ... ve arkadaşları tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, taşınmazların kaçak ve yitik kişilerden kaldığının yerel bilirkişiler tarafından haber verilmesine, taşınmazlara uygunluğu bildirilen tapu kayıtlarının, dayanakları tescil ilamının tarafı olmayan
+
+Hazineyi bağlamayacağına, yerel bilirkişi sözlerinin davalılardan ... ve ... tarafından da kısmen doğrulanmasına, kaçak ve yitik kişilerden kalan yerler devlete intikal ettiğinden zilyetlikle mülk edinilemeyeceğinden davalıların zilyetliklerinin süresi neye ulaşırsa ulaşsın kendilerine bir hak sağlamayacağına ve kararda yazılı diğer gerekçelere göre yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve Yargıtay duruşması için takdir edilen 450.00YTL vekalet ücretinin temyiz eden davalılardan alınarak duruşmada vekil ile temsil edilen davacı Hazineye verilmesine, aşağıda dökümü yazılı 8.96.-YTL. kalan onama harcın temyiz edenden alınmasına 9.3.2006 tarihinde oybirliğiyle karar verildi.
