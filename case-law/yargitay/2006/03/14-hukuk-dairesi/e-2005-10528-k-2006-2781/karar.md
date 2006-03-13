@@ -1,0 +1,11 @@
+(Kapatılan)14. Hukuk Dairesi 2005/10528 E. , 2006/2781 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 7.8.2000 gününde verilen dilekçe ile tapu kayıtlarında vakıf şerhinin kaldırılması istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 11.5.2005 günlü hükmün Yargıtayca incelenmesi davalı ... İdaresi vekili ve davalı Tapu Sicil Müdürlüğü vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+I-Yapılan yargılamaya toplanan deliller ve tüm dosya içeriğine göre davalı ... İdaresi vekilinin sair temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
+II- Davacı tereke mümessili olup miras bırakanı ... dava konusu 69 parsel sayılı taşınmaz dışındaki dava konusu diğer taşınmazlarda paylı mülkiyet esası üzerine tapu kayıtlarında maliktir.
+Vakıf şerhi taşınmazların tümünü kapsar biçimde sicile işlenmiştir. Davacının murisi ... dava konusu 69 sayılı parsel dışındaki taşınmazlarda paydaşlardan yalnızca birisidir. Paylı mülkiyette mülkiyet hakkı kısıtlanan, yükümlenen kişilerin her biri bağımsız biçimde hareket edip kendi yararına hüküm verilmesini isteyebilir, diğer paydaşların vakıf şerhinin silinmesine dair davası bulunmadığı nedeniyle HUMK.nun 72. maddesi gözetilerek davanın sadece muris ...'nın müşterek paylarına hasren kabulüne karar verilecek yerde dava dışı diğer paydaşların paylarına da yansımış olan şerhin silinmesine karar verilmesi yasaya aykırıdır.
+III-Davalı Tapu Sicil Müdürlüğü vekilinin temyizine gelince; Dava tapudaki vakıf şerhinin sicilden silinmesi istemine ilişkindir. Davanın vakıf şerhi lehine konulan davalı ... İdaresine yöneltilmesi yeterli olup Tapu Sicil Müdürlüğüne husumet düşmez. Mahkemece re'sen gözetilmesi gereken bu husus dikkate alınmadan yazılı şekilde tesis edilen karar doğru görülmemiştir.
+SONUÇ: Yukarıda 1 numaralı bentte yazılı nedenlerle davalı ... İdaresi Vekilinin sair itirazlarının reddine, 2 numuralı bent uyarınca hükmün davalı ... İdaresi yararına, 3 numaralı bent uyarınca hükmün davalı Tapu Sicil Müdürlüğü yararına BOZULMASINA, peşin harcın istek halinde yatırana iadesine, 13.3.2006 gününde oybirliği ile karar verildi.
