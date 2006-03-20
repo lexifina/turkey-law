@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2005/11918 E. , 2006/3148 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 4.7.2005 gününde verilen dilekçe ile kiracılığın tespiti, zilyetliğin korunması, tecavüzün önlenmesi, tazminat istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 28.7.2005 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Taraflar arasındaki akdi ilişki düzenlemesi Borçlar Kanunun 270. ve devamı maddelerinde yapılan hasılat kirası sözleşmesi ile kurulmuştur. Yanların kira süresinin (1.6.2004)-(31.5.2005) tarihlerini kapsadığında başka bir deyişle 1 yıl olduğunda uyuşmazlıkları yoktur. Belli bir süre ile yapılan hasılat kira sözleşmesi kural olarak bu sürenin geçmesi ile ve tarafların başka bir hukuki işlemde bulunmaları gerekmeksizin sona erer. Olayda sözleşmenin suskun kalma ile yenilenmesini hükme bağlayan Borçlar Kanununun 287. madde hükmünün uygulamasını gerektiren bir durumda söz konusu olmadığından, mahkemece davanın red edilmiş olmasında yasaya aykırılık yoktur. Yapılan yargılamaya, dosyada toplanan delillere ve tüm dosya içeriğine göre davacının temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 20.3.2006 gününde oybirliği ile karar verildi.
