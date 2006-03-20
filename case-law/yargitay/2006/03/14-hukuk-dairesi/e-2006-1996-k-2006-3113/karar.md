@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2006/1996 E. , 2006/3113 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 11.12.2002 gününde verilen dilekçe ile tapudaki ihtiyati tedbir şerhinin kaldırılması istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 20.5.2005 günlü hükmün Yargıtayca incelenmesi davalı ... dahili davalı idareler vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, Tapu Sicil Müdürlüğü davalı gösterilerek tapu kaydındaki ihtiyati tedbir şerhinin kaldırılması istemi ile açılmış, davalı davanın reddini savunmuş, mahkemece davanın kabulüne, kayıtdaki tedbirin kaldırılmasına karar verilmiş, hükmü davalı vekili temyiz etmiştir.
+1- Yapılan yargılamaya, toplanan deliller ve dosya içeriğine göre davalı vekilinin diğer temyiz itirazları yerinde görülmediğinden reddi gerekmiştir.
+2- Tapu kaydındaki ihtiyati tedbir şerhi ile ilgili belgeler bulunamamış, şerhin kimin tarafından, ne için konulduğu, sebebinin kalıp kalmadığı anlaşılamadığından tedbirin kaldırılması kararı doğru olmuştur. Buradaki davalı ... Sicil Müdürlüğü yasal hasım olduğundan, kendisinin mahkeme kararı olmadan tek taraflı olarak tapudaki tedbir şerhini kaldırması mümkün değildir. Bu nedenle davalı idare yargılama giderleri ve vekalet ücretinden sorumlu tutulamaz. Mahkemece, bu yönün gözetilmemesi hükmün bozulmasını gerektirir ise de düşülen yanlışlığın giderilmesi yeniden yargılama yapılmasına ihtiyaç göstermediğinden karar düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, 2 numaralı bent uyarınca davalı vekilinin temyiz itirazlarının kabulü ile, hükümdeki 3,4 ve 5.paragrafların bütünüyle hükümden çıkarılmasına, yerine 3.paragraf olarak "Yargılama giderlerinin davacı üzerinde bırakılmasına" cümlesinin eklenmesine, hükmün H.U.M.K.nun 438/VII.maddesi uyarınca değiştirilmiş ve DÜZELTİLMİŞ bu haliyle ONANMASINA, 20.3.2006 gününde oybirliği ile karar verildi.
