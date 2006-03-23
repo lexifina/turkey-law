@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2006/1808 E. , 2006/5919 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Sarayköy İcra Hukuk Mahkemesi
+TARİHİ : 13/12/2005
+NUMARASI : 2005/50/58
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Mahcuzun niteliğine 5393 Sayılı Yasanın 15/son maddesine göre, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz sebeplerinin reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 12.20. YTL onama harcı peşin alındığından başkaca harç alınmasına yer olmadığına, 23.03.2006 gününde oybirliğiyle karar verildi.
