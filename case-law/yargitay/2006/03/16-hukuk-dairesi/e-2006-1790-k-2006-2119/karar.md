@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/1790 E. , 2006/2119 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında kazandırıcı zamanaşımı zilyetliği nedeniyle 4886 ada 56 ve 4886 ada 73 parsel sayılı 227.46 ve 4968.14 metrekare yüzölçümündeki taşınmazlar ...., 4886 ada 57 parsel sayılı 7305.98 metrekare yüzölçümündeki taşınmaz ..., 4886 ada 58 parsel sayılı 13820.56 metrekare yüzölçümündeki taşınmaz ..., 4886 ada 74 parsel sayılı 4250.64 metrekare yüzölçümündeki taşınmaz ..., tapu kaydı, harici satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle 4886 ada 79 parsel sayılı 10436.27 metrekare yüzölçümündeki taşınmaz 1/2 hisselerle ...adına tespit edilmiştir. Davacı ... vekili, yasal süresi içinde 73 ve 74 parsellere uygulanması gereken 15.10.1997 tarih 2 numaralı tapu kaydının sınırlarında kaçak ve yitik kişi okuması nedeniyle 73 ve 74 sayılı taşınmazların bu kayıt miktar fazlası, 79 parsele uygulanmış kaydın miktar fazlasının kaçak yitik kişi yerlerinden kazanıldığı iddiaları ile 79 parselin kayıt miktar fazlası, öncelerinin kaçak ve yitik kişi yeri olduğu iddialarıyla 56, 57 ve 58 parsellerin tamamı için ayrı ayrı tespitlerinin iptali ve tescil davası açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda; davaların reddine ve dava konusu taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 23.3.2006 gününde oybirliği ile karar verildi.
