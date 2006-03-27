@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2006/1469 E. , 2006/3976 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki 2/B uygulamasına itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ..., ... Köyünde sınırlarını belirttiği ve 1938 ve 1981 yıllarına ait vergi kayıtları bulunan yaklaşık 20 dönüm taşınmazın 1938 yılından beri zilyetliklerinde olduğunu, taşınmazın orman sınırları içine alındığını, oysa ormanla ilgisinin olmadığını orman sınırlandırılmasının iptali ile adına tapuya tescilini talep etmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosya kapsamına göre dava, altı aylık yasal süre içinde açılan aplikasyon ve 2/B uygulamasına itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede ilk orman tahdidi 1945 yılında 3116 Sayılı Yasaya göre yapılmış ve kesinleşmiştir. Daha sonra 13.04.2005 tarihinde ilan edilen aplikasyon ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre çekişmeli taşınmazın bulunduğu yörede ilk orman tahdidinin 1945 yılında 3116 sayılı yasaya göre yapıldığı ve kesinleştiği anlaşılmakta olup taşınmazın 3116 tahdidine göre tahdit içinde orman alanı olduğu sabittir. 6831 sayılı yasanın 11. maddesi gereğince orman kadastro komisyonlarınca düzenlenen tutanakların askı suretiyle ilanı, ilgililere şahsen yapılan tebliğ hükmündedir. Tutanak, harita ve kararlara karşı askı tarihinden itibaren altı ay içinde kadastro mahkemelerine, kadastro mahkemesi olmayan yerlerde kadastro davalarına bakmakla görevli mahkemeye müracaatla sınırlamaya ve 2 nci maddeye göre orman sınırları dışına çıkarma işlemlerine ... ve Orman Bakanlığı, ... ve hak sahibi gerçek ve tüzel kişiler itiraz edebilir. Bu müddet içinde itiraz olmaz ise komisyon kararları kesinleşir. Bu süre hak düşürücü süredir. Ancak, tapulu gayrimenkullerde tapu sahiplerinin, on yıllık süre içerisinde dava açma hakları mahfuzdur. Davacı, kazandırıcı zamanaşımı zilyetliğine dayanak 13.04.2005 tarihinde ilan edilen aplikasyon ve 2/B madde uygulamasına itiraz etmiş olup, 2945 yılında yapılan ilk orman tahdidine ilişkin itiraz süresi (1 yıllık ve 10 yıllık) geçmiş olduğundan, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 27/03/2006 gününde oybirliği ile karar verildi.
