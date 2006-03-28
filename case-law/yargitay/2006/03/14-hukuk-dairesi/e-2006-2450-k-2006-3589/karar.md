@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2006/2450 E. , 2006/3589 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 27.7.2005 gününde verilen dilekçe ile tapu kaydında isim düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 9.11.2005 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+1- Yapılan yargılamaya, toplanan deliller ve dosya içeriğine göre davalının sair temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
+2- “Mülkiyet Hakkının Tescili” başlıklı Tapu Sicil Tüzüğünün 25.maddesinde kütükte bulunması zorunlu bilgiler; malikin adı, soyadı, baba adı, edinme nedeni, tarih ve yevmiye numarasından ibarettir. Görülüyor ki; bunların arasında malikin doğum tarihi yer almamıştır. Dolayısıyla, tapu kütüğünde bulunması zorunlu olmayan nüfus bilgisinin tapu kaydına ilavesi veya düzeltilmesi dava yoluyla istenemez. Şayet kadastro tespiti sırasında yapılan yanlışlığın düzeltilmesi gerekiyor ise, bu talebi karşılayacak yer mahkeme değil Tüzüğün 87. maddesinde vurgulandığı üzere ilgili Tapu Sicil Müdürlüğüdür.
+Mevzuatın idari mercileri görevli kıldığı bir konuda mahkemece tespit hükmü de kurulamayacağından tapu kütüğüne doğum tarihinin düzeltilmesi isteminin reddi yerine tespit kararı verilmesi doğru görülmemiş ve kararın bu nedenle bozulması gerekmiş ise de; yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K nun 438/VII maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda (1.) bentte yazılı nedenle davalının sair temyiz itirazlarının reddine, (2.) bentte yazılı nedenlerle hükmün beşinci bendinde yazılı “ Dava konusu malik ... oğlu, ...’in doğum tarihinin 1918 (1334) olduğunun tespitine) cümlesinin hüküm fıkrasından çıkartılmasına, kararın DÜZELTİLMİŞ bu hali ile ONANMASINA, 28.3.2006 tarihinde oybirliği ile karar verildi.
