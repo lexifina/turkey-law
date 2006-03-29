@@ -1,0 +1,13 @@
+Hukuk Genel Kurulu 2006/12-31 E. , 2006/112 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Adana 1.İcra Mahkemesi
+TARİHİ : 18/10/2005
+NUMARASI : 2005/651 E. 791 K.
+
+Taraflar arasındaki “şikayet” davasından dolayı yapılan yargılama sonunda; Adana 1.İcra Mahkemesi’nce davanın reddine dair verilen 14.12.2004 gün ve 2004/518 E,- 818 K. sayılı kararın incelenmesi davacılar vekili tarafından istenilmesi üzerine, Yargıtay 12.Hukuk Dairesi’nin 22.07.2005 gün ve 2005/11890-16347 sayılı ilamiyle; (...Müştekiler vekilinin icra mahkemesine başvuru nedeni icra mahkemesince (HUMK.nun 101 ve müteakip maddeleri kapsamında olmayan) İİK hükümlerine göre şikayetin sonucuna kadar takibin durdurulmasına ilişkin verilen karar icra mahkemesince kaldırılmadığı halde iflas masası memurlarının 11.06.2004 tarihli müracaatı üzerine, mahkemece HUMK.nun 112.maddesi gerekçe gösterilerek tedbirin devamına karar verilmediği için kendiliğinden kalktığından söz edilerek verilen karar üzerine icra müdürlüğünce yapılan işlemlerin iptalini içermektedir. Öncelikle belirtelim ki, İİK hükümlerine göre icra mahkemesince takibin geçici olarak durdurulmasına karar verilmesi HUMK.nun 101 ve müteakip maddeler kapsamında kalmadığından duran takibin devamı ancak icra mahkemesince yeniden takibin devamına ilişkin kararın verilmesine bağlıdır. Bu nedenle mahkemece şikayet konusu dosya içerikleri incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken somut olayla örtüşmeyen gerekçelerle şikayetin reddine ve tedbirin kaldırılması şeklinde sonuca gidilmesi doğru olmadığından mahkeme kararının bozulması gerekirken onandığı anlaşılmakla müştekiler vekillerinin karar düzeltme isteminin kabulüne karar vermek gerekmiştir...) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda; mahkemece önceki kararda direnilmiştir.
+TEMYİZ EDEN : Davacılar vekili
+HUKUK GENEL KURULU KARARI
+Hukuk Genel Kurulu’nca incelenerek direnme kararının süresinde temyiz edildiği anlaşıldıktan ve dosyadaki kağıtlar okunduktan sonra gereği görüşüldü:
+Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtlara, mahkeme kararında açıklanan gerektirici nedenlere ve özellikle şikayetin reddine, tedbirin kaldırılmasına karar verilmesine, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre, usul ve yasaya uygun bulunan direnme kararının onanması gerekir.
+S O N U Ç : Davacılar vekilinin temyiz itirazlarının reddi ile, direnme kararının yukarıda açıklanan nedenlerle ONANMASINA, gerekli temyiz ilam harcı peşin alınmış olduğundan başkaca harç alınmasına mahal olmadığına, 29.03.2006 gününde oybirliği ile karar verildi.
