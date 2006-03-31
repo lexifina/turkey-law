@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2006/2473 E. , 2006/3814 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı mahal mahkemesinden verilen hüküm davacı vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+1- Mahkeme kararı davalılardan ..., ..., ..., ..., ..., ... ve ...'e 7201 sayılı Tebligat Kanununun değişik 21 maddesine göre tebliğ edilmiştir. Bu hüküm uyarınca yapılan tebligatın hukuki sonuç doğurabilmesi için tebligat yapılacak kimsenin gösterilen adreste bulunmaması veya tebellüğden kaçınması, tebliğ memurunun de tebliğ olunacak evrakı o yerin muhtar veya ihtiyar azasından birine veyahut zabıta amir veya memuruna imza karşılığında teslim etmesi ve tesellüm edenin adresini ihtiva eden ibranameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya bildirilmesi gerekir.
+Tebligat Tüzüğünün 28.maddesinin 1.fıkrasına göre de tebliğ memurunun muhatabın adreste bulunmaması sebebini bildirmesi muhtemel olan komşu yönetici, kapıcı gibi kimselerden veya o yerin muhtar veya ihtiyar kurulu üyelerinden soruşturularak alınan beyanı tebliğ mazbatasına yazıp altını imzalatması gerekir. Bu husus ayrıca Tebliğ Kanununun 23 ve Tüzüğün 33 maddeleri hükümlerinde de vurgulanmıştır. Eldeki davada tebliğat belgeleri incelendiğinde tebliğatın Tüzüğün 28 maddesi hükümleri aynen yerine getirilerek yapılmadığı görülmektedir. Bu bakımdan mahkeme kararının yukarıda sözü edilen davalılara yeniden yöntemince teblginin sağlanması gerekmektedir.
+2- Aleyhine kurulan ... mirasçısı davalı ...'a hükmün tebliğ edilmediği görülmüştür. Adresinin tesbiti ile adı geçen davalıya hükmün tebliğ ve yasal temyiz süresenin beklenmesi gereklidir.
+Açıklanan bu eksiklikler tamamlanarak yerine getirildikten sonra incelenmek üzere tekrar gönderilmesi için dosyanın MAHALLİNE GERİ ÇEVRİLMESİNE, 31.3.2006 tarihinde oybirliği ile karar verildi.
