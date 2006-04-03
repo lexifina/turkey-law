@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2006/2095 E. , 2006/4410 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm ... ve ... Bahçeci tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Dava konusu ... Köyünde yapılan orman kadastrosuna ait işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin dosyada yer alması,
+2) Çekişmeli taşınmaza komşu ... Köyü 1397, 1379, 1395, 1392 nolu parseller ile kuzeyden komşu ... Köyü kadastro çalışma alanı içinde kalan parsellerin tespiti ile tüm komşu parsellere ait kesinleşme şerhli tapulama tutanaklarının Kadastro Müdürlüğünden, kesinleşmiş olanların tapu kayıtlarının tescil ve iktisap nedeni de yazılmak suretiyle Tapu Sicil Müdürlüğünden istenilmesi, davalı olanların dava dosyalarının aslının,
+3) Komşu parsellerin tespitine esas alınan dayanak tapu ve vergi kayıtları var ise, Tapu Sicil Müdürlüğü ve ... İdare Müdürlüğünden istenerek,
+4) Dava dosyasının, hükme esas alınan raporu düzenleyen ... ve orman bilirkişilerine verilerek keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritasının ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine ablike edilmek suretiyle, çekişmeli taşınmazın konumunu ... parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı rapor alınarak; bundan ayrı, dava konusu yerde kesinleşmiş tahdit var ise tahdit haritası ve kadastro pafta ölçekleri eşitlenerek, en az 4 ya da 5 OSN görülecek şekilde taşınmazın tahdit haritasına göre konumunun gösterilmesi için de ayrıaca ek rapor alınarak,
+5) Orman bilirkişi raporunda taşınmazın ... yüzölçümünün 1800 m2 değil, 1634 m2 olduğu belirtildiği halde, ... bilirkişi raporunda yüzölçümü hesabı yapılmadığından davalı taşınmazın koordinat değerlerine göre yüzölçümünün sağlıklı bir biçimde hesaplanması için keşifte görev ... ... bilirkişi ... Akbaş'dan ek rapor alınarak,
+bu dosya içine konulması; ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın Yerel Mahkemeye Gönderilmesine 03.04.2006 günü oybirliği ile karar verildi.
