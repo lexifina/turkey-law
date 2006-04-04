@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2006/2803 E. , 2006/3934 K.
+
+"İçtihat Metni"MAHKEMESİ:Sulh Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 8.12.2005 gününde verilen dilekçe ile tapu kaydında doğum tarihi eklenmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 15.2.2006 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, tapu kaydına doğum tarihinin eklenmesi isteğine ilişkindir. Taşınmazların, kadastro tespiti ya da tapuya tescili sırasında mülkiyet veya diğer hak sahiplerinin isim, soy isim, baba adı gibi kimlik bilgilerinin kayda eksik ya da hatalı işlenmesi, kayıt düzeltme davalarının kaynağını oluşturur. Bu nedenle de bu tür davalarla kimlik bilgileri düzeltilirken, taşınmaz malikinin değişmemesi, diğer bir anlatımla mülkiyet aktarımına neden olunmaması gerekir.
+Davacı miras bırakanına ait 185 parsel sayılı taşınmazda doğum tarihinin eklenmesini istemiş,mahkemece davanın kabulüne karar verilip, hükmü davalı vekili temyiz etmiştir.Mülkiyet hakkının tescili başlıklı Tapu Sicil Tüzüğünün 25. maddesinde kütükte bulunması zorunlu bilgiler; malikin adı, soyadı, baba adı, edinme nedeni, tarih ve yevmiye numarasından ibarettir. Görülüyor ki bunların arasında malikin doğum tarihi yer almamıştır.
+Dolayısıyla tapu kütüğünde bulunması zorunlu olmayan nüfus bilgisinin ilavesi veya düzeltilmesi dava yoluyla istenemez. Şayet tapunun tesciline dayanak yapılan işlemde düzeltimi gerektirir bir hata yapılmışsa bu hatanın tüzüğün 87. maddesi uyarınca ilgilisinin başvurusu üzerine o maddedeki kurallar araştırılarak idarece düzeltilmelidir. Böyle olunca tapu kütüğündeki doğum tarihinin mahkemece eklenmesi doğru görülmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 04.04.2006 tarihinde oybirliği ile karar verildi.
