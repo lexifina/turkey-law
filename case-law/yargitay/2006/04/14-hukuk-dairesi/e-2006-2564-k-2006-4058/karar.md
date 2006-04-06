@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2006/2564 E. , 2006/4058 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı .... Konut Yapı Kooperatifi vekili tarafından, davalı ... Sicil Müdürlüğüne karşı 8.11.2004 günlü dilekçe ile takyidin tapu kütüğüne işlenmesi Tapu Sicil Müdürlüğü de birleşen dosyalarla davalılar ... .... ve Bel-Koop aleyhine tapu kaydına şerh konulmasını Davacı .......'ta bu dosya ile birleşen davalılar Belediye Başkanlığı Tapu Sicil Müdürlüğü ve Bel-Koop aleyhine tapu kaydındaki şerhin kaldırılmasını istemeleri üzerine yapılan duruşma sonunda davacı Bel-Koop ve Tapu Sicil Müdürlüğü davalarının reddine davacı ... ... ve ... İnşaatın Tapu Sicil Müdürlüğü ve Bel-Koop aleyhindeki davanın kabulüne dair verilen 21.12.2005 günlü hükmün Yargıtayca incelenmesi davacılar Bel-Koop. ve Tapu Sicil müdürlüğü vekilleri tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden .... Konut Yapı Kooperatifine yükletilmesine Harçlar Kanunun 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına, 6.4.2006 tarihinde oybirliği ile karar verildi.
