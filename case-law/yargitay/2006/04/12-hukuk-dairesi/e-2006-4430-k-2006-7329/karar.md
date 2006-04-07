@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2006/4430 E. , 2006/7329 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 8. İcra Mahkemesi
+TARİHİ : 15/02/2006
+NUMARASI : 2006/167-143
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+TTK'nun 119. maddesi uyarınca acenta, aracılıkta bulunduğu veya akdettiği mukavelelerle ilgili her türlü ihtar, ihbar veya protesto gibi hakkı koruyan beyanları müvekkili namına yapmaya ve bunları kabule yetkilidir. Bu gibi mukavelelerde çıkacak ihtilaflardan dolayı acenta, müvekkili namına dava açabileceği gibi kendisine karşı da aynı sıfatla dava açılabilir. Nitekim somut olayda gözlendiği gibi itirazın iptaline dair İ. D. İ. M.ilamının asıl borçlusuna izafeten acenta aleyhine açılan dava sonucunda alındığı ve hükmün de acenta aleyhine değil asıl borçluya izafeten kurulduğu ve icra takibinin de bu kurallara uygun olarak yapıldığı görülmüştür.Yukarıda açıklanan maddeden de anlaşılacağı üzere acentanın sorumluluğu aynen bir vekilin sorumluluğu gibi olup borçtan şahsi sorumluluğu doğmaz. Dairemizin süregelen içtihatlarında ve Hukuk Genel Kurulunun 8.10.1997 tarih 1997/12-517 esas, 1997/776 karar sayılı kararın da açıklandığı üzere (ilamların infaz edilecek kısmı hüküm bölümüdür. Hükmün içeriğinin aynen infazı zorunludur. İcra Mahkemesince ilamın infaz edilecek kısmı yorum yolu ile belirlenemez.) yönündeki kural istisnasız olarak uygulanmakta ise de; bu kural, genel nitelikte olup, takip dayanağı ilamda yer alan asıl borçluya izafeten acentanın sorumluluğu ile (aynen bir vekilin sorumluluğu gibi olduğundan) örtüşmediğinden icra müdürlüğünün, vekil acentanın şahsi mallarına yönelik haciz işleminin iptaline ilişkin şikayetin kabulü gerekirken yazılı şekilde reddi isabetsizdir.
+SONUÇ : Şikayetçi vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA), 07.04.2006 gününde oybirliğiyle karar verildi.
