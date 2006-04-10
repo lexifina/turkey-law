@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/2102 E. , 2006/2657 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 414 parsel sayılı 102600 metrekare yüzölçümündeki taşınmaz Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malikhanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi, davası davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda; davanın kısmen kabulü ile çekişme konusu 414 parselin teknik bilirkişi rapor ve krokisinde (B) harfi ile gösterilen 81.900 metrekarelik kısmın 414 parsel altında mer'a olarak sınırlandırılmasına ve özel siciline yazılmasına, (A) harfi ile gösterilen 20.700 metrekarelik kısmın ise ayrı parsel altında davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, çekişmeli taşınmazın temyize konu bölümünün davacının dayandığı, Hazinenin taraf olduğu tescil ilamı ile oluşan 23.3.1956 tarih 49 nolu tapu kapsamında kaldığı mahallinde yapılan keşif, uygulama, yerel bilirkişi anlatımı ve uzman bilirkişi tarafından düzenlenen kroki ve raporla belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 10.4.2006 gününde oybirliği ile karar verildi.
