@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2006/1797 E. , 2006/4996 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 123 ada 175 parsel sayılı 2388 m2 yüzölçümündeki taşınmaz, belgesizden tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı, kısmen orman olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu parselin A (201 m2) bölümünün orman niteliği ile Hazine adına, geriye kalan kısmının davalı adına tapuya tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 25.05.1972 tarihinde yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+Mahkemece yapılan araştırma ve inceleme hükme yeterli değildir. Hükme dayanak yapılan bilirkişi raporunda taşınmazın (A) bölümünün kesinleşen orman sınırları içinde olduğu bildirilmiş ise de, bilirkişi orman tahdit haritası ile kadastro paftası ölçeklerini eşitleyerek tahdit hattı ile irtibatlı kroki çizmediğinden rapor taşınmazın hukuki durumunu belirlemeye yeterli ve kanaat verici değildir. Yetersiz rapora dayanılarak hüküm kurulamaz. Bu nedenle; önceki bilirkişiler dışında bu konuda uzman ... orman mühendisleri arasından seçilecek bir orman mühendisi ve bir harita mühendisinden veya olmadığı takdirde bir tapu ... memurundan oluşturulacak iki kişilik bilirkişi kurulu aracılığıyla yeniden yapılacak inceleme ve keşifte kesinleşmiş tahdit haritası ve tapulama paftası ölçekleri denkleştirilerek sağlıklı bir biçimde zemine uygulanıp, değişik açı ve uzaklıklarda olan en az 4 ya da 5 orman tahdit sınır (OTS) noktasını gösterecek biçimde çekişmeli taşınmazın tahdit hattına göre konumu duraksamaya yer vermeyecek biçimde saptanmalı; bilirkişilere tahdit hattı ile irtibatlı müşterek kroki düzenlettirilmeli ve oluşacak sonuca göre bir karar verilmelidir. Açıklanan hususlar gözetilmeksizin, eksik inceleme ve yetersiz bilirkişi raporuna dayanılarak hüküm kurulması usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı ...'ın temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde yatırana iadesine 13/04/2006 günü oybirliği ile karar verildi.
