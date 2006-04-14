@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2006/4892 E. , 2006/7942 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kartal 1. İcra Mahkemesi
+TARİHİ : 23/06/2005
+NUMARASI : 2004/550-337
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 19.12.2005 tarih, 21909-25407 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Takip dayanağı çekteki hak A. D. T.A.Ş.nin, A. K S. ve T. A.Ş.ne yaptığı ciro ile geçmiştir. A.K ve S.T.A.Ş.nin cirosu ile de takip alacaklısına geçmiştir. Mahkemece cirolardaki imzaların şirket yetkilisine ait olmadığından bahisle takibin durdurulmasına karar verilmesi yerinde ise de, kendi cirantasından önceki ciro imzasını kontrol etme mükellefiyetinin yerine getirilmemesi somut olayın özelliği nazara alındığında takip alacaklısının kötüniyet ve ağır kusurlu sayılmasını gerektirmeyeceği mahkemece düşünülmeksizin, alacaklı aleyhine kendi cirantasından önceki ciranta (A. D t. A.Ş.) nin imzaya itirazının kabulü nedeniyle İİK'nun 170/4. maddesi gereğince tazminat ve para cezası verilmesi doğru olmadığından mahkeme kararının bu nedenle bozulması gerekir. Ancak bu hatanın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yerine onama kararı verilmesi maddi yanılgıya dayalı olmakla alacaklı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemiz 2005/21909-25407 sayılı ve 19.12.2005 tarihli onama kararının kaldırılmasına ve mahkemenin 2004/550-2005/337 sayılı ve 23.6.2005 tarihli kararının hüküm bölümünde yer alan inkar tazminatı ve para cezası ile ilgili ibarelerin silinerek hüküm bölümünden çıkarılmasına ve mahkeme kararının düzeltilmiş bu şekliyle İ.İ.K. 366 ve H.U.M.K.’nun 438.maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, 14.04.2006 gününde oybirliğiyle karar verildi.
