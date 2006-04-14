@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2006/6691 E. , 2006/8000 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Konya 1. İcra Mahkemesi
+TARİHİ : 05/01/2005
+NUMARASI : 2006/25-11
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 22.2.2006 tarih, 2939-3077 sayılı daire ilamının müddeti içinde tashihen tetkiki davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK. nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442. maddeleri uyarınca (REDDİNE), takdiren 150 YTL para cezasının alınmasına, ilam harcı alınmasına yer olmadığına, 14.04.2006 gününde oybirliğiyle karar verildi.
