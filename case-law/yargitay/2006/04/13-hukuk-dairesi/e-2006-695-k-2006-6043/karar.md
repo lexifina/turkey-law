@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/695 E. , 2006/6043 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliğine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+Davacı, davalı banka ile akdedilen 11.12.2002 tarihli avukatlık sözleşmesi ile davalının çeşitli şubelerine ait icra ve dava dosyalarını takip ettiğini, sözleşmedeki tüm edimlerini yerine getirdiğini, davalının 17.6.2003 tarihli yazı ile sözleşmenin yenilenmeyeceğini belirtmesine rağmen bu tarihe kadar olan ücretini de ödemediğini belirterek sözleşmenin 2 ve 3. maddelerinin geçersizliğinin tespitini, ücretinin saptanmasını ve saptanacak bu ücretten şimdilik 30.000.000.000 Tl.nın faizi ile birlikte tahsilini istemiştir.
+Davalı, davacının vekaletnamesinde vergi numarasının bulunmadığını, banka zararına işlem yapan davacının edimlerini yerine getirmediğini savunarak davanın reddini dilemiştir.Mahkemece taraflar arasındaki sözleşmenin ... kanunun kapsamında bulunduğu için görevsizlik kararı verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Taraflar arasında düzenlenen 11.12.2002 tarihli sözleşmenin birinci maddesinde davacı avukatın, davalı bankanın leh veya alehine açlımış ve açılacak davaları, icra takiplerini takip etmek, ayrıca bankaca kendisine verilecek her türlü hukuki işleri yapıp, yazılı veya sözlü görüş bildirmesi hüküm altına alınmış, devamı maddelerinde de sair hususlar düzenlenmiştir. Hemen belirtmek gerekir ki mahkemenin hükmü ne dayanak olan sözleşmenin birinci maddesi ... kanununda düzenlenen ... sözleşmesi niteliğinde olmayıp davacı avukatın vekalet sözleşmesi kapsamında yapması gereken edimleri düzenlemektedir. Öte yandan davacı avukatın tüm emek ve mesaisini davalı banka için harcayacağına dair sözleşmede bir hüküm bulunmadığı gibi bu husus davalı tarafça da iddia ve ispat edilmiş değildir. Hal böyle olunca taraflar arasındaki uyuşmazlığın çözümünde Genel Mahkemelerin görevli olduğunun kabulü gerekir. Mahkemece değinilen bu yön gözardı edilerek yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle; temyiz olunan hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 17.4.2006 gününde oybirliğiyle karar verildi.
