@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2005/14179 E. , 2006/5214 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 30.03.2004 tarih 2003/11006-2004/3043 bozma kararında özetle: “Çekişmeli ... Köyü 134 ada 60 parselle ilgili olarak yapılan araştırmanın yeterli olmadığı, yörede 1965 yılında ilk orman kadastrosu; daha sonra 1982 yılında 1744 Sayılı Yasaya göre aplikasyon ve 2. madde; 1994 yılında ise 3302 Sayılı Yasaya göre 2/B uygulamasının varlığından söz edildiği halde, bu çalışmalara ilişkin tutanak ve haritaların getirtilmediği, tutanak ve haritalar arasında çelişki bulunması halinde orman sınır noktalarının zemindeki ve genel arazi kadastro paftasındaki yerlerine değil, orman kadastro tutanaklarında tarif edilen yön ve mesafeler ile haritaların yapımında kullanılan ... fotoğraflarına itibar edilmesi gerektiğinin düşünülmediği açıklandıktan sonra kesinleşen orman kadastrosu ile 2. madde ve 2/B uygulamalarına ait tutanak ve haritaların yöntemince uygulanması, kesinleşen ilk orman kadastrosunun esas alınarak sonucuna göre bir hüküm kurulması” gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kısmen kabulüne ve dava konusu parselin (A) ile işaretli 53.12 m2'sinin orman niteliği ile Hazine adına, (B) ile işaretli 1700.89 m2'sinin tespit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 10.12.1965 tarihinde ilan edilerek kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1982 yılında yapılan aplikasyon ve 2. madde, 1994 yılında yapılan 2/B uygulamaları vardır. Bu çalışmalar da kesinleşmiştir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 18/04/2006 gününde oybirliği ile karar verildi.
