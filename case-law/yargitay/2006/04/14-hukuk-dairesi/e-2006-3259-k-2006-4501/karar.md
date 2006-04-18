@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2006/3259 E. , 2006/4501 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 12.5.2005 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davacı sıfatı yokluğu nedeniyle davanın reddine dair verilen 22.2.2006 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, inanç sözleşmesine dayalı tapu iptali ve tescil istemine ilişkindir. 1.600 YTL değer gösterilerek 12.5.2005 tarihinde açılmıştır. HUMK.nun 1.maddesi hükmünce mahkemelerin görevi dava olunan şeyin değerine göre belirtilmiş ise, görevli mahkemelerin tespitinde davanın açıldığı gündeki değeri esas tutulması gerekir. Anılan yasanın 8.maddesi uyarınca da mamelek hukukundan doğan değer ve miktarı 5.000 YTL'yi geçen davalarda Sulh Mahkemesi değil Asliye Hukuk mahkemesi görevlidir. Bu bakımdan mahkemece yerinde keşif yapılarak dava konusunun dava tarihindeki değeri saptanmalı 5.000 YTL'nin üstünde olduğu belirlenirse görevsizlik kararı verilmelidir. Kamu düzeninden olan görev hususu bir yana bırakılarak çekişmenin esası hakkında hüküm kurulması doğru olmamış, kararın açıklanan nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın açıklanan nedenle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin harcın istek halinde yatırana iadesine, 17.4.2006 tarihinde oybirliği ile karar verildi.
