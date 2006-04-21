@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2006/5720 E. , 2006/8608 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Şanlıurfa 2. İcra Mahkemesi
+TARİHİ : 13/02/2006
+NUMARASI : 2006/59-36
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Alacaklı tarafından, borçlu hakkında 26.01.2005 tarihinde genel haciz yolu ile başlatılan icra takibinde, ödeme emri 02.02.2005 günü borçlular ile birlikte aynı çatı altında oturduğu iddia edilen yeğeni H. A'a tebliğ edildiği anlaşılmaktadır. Borçlunun, 08.02.2006 tarihinde icra müdürlüğüne başvurarak takibe itiraz ettiği görülmektedir. İcra Müdürlüğünce, itirazın süresinde olmadığından bahisle takibin durdurulması istemi reddedilmiştir. Borçlunun bu işleme karşı yasal sürede icra mahkemesine başvurarak icra müdürlüğü işleminin iptalini istediği, mahkemece de ilamsız takibe yasal süre içinde itiraz edilidği gerekçesi ile anılan müdürlüğün işleminin iptaline karar verilmiş ise de bu durum somut olaya uygun düşmemektedir. Zira ödeme emri borçluya 02.02.2005 tarihinde tebliğ edilmiş, takibe itiraz ise 08.02.2006 tarihinde olup aradan 1 yılı aşkın süre geçmiş bulunmaktadır. Mahkemece yapılacak iş, borçlu yapılan tebligatın usulsüz olduğunu öne sürdüğünden bu başvurunun HUMK'nun 76/4. maddesi gereğince hukuki tavsif hakime ait olmakla ödeme emri tebligatının usule uygun olarak yapılıp yapılmadığı araştırılarak ve borçlu adına tebliğ yapılan H.A.'un borçlunun yeğeni olup olmadığı ve aynı çatı altında birlikte oturup oturmadıkları belirlendikten sonra oluşacak sonuca göre tebliğ tarihinin düzeltilip düzeltilmediğine dair bir karar verilmesinden ibarettir. O halde, eksik inceleme ile yazılı şekilde hüküm kurulması isabetsizdir.
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 21.04.2006 gününde oybirliğiyle karar verildi.
