@@ -1,0 +1,15 @@
+(Kapatılan)20. Hukuk Dairesi 2006/2151 E. , 2006/5469 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi ... ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 108 ada 70 parsel sayılı 5.292,95 m2 yüzölçümündeki taşınmaz, belgesiz olarak taşlık ve çalılık niteliği ile Hazine adına tesbit edilmiştir. Davacı ..., çekişmeli yerin orman olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne, ... elemanı bilirkişi ... Karabıyık'ın raporunda (A) ile işaretlenen 3.976,25 m2'lik bölümünün orman niteliği ile Hazine adına, (B) ile işaretlenen 537,25 m2, (C) ile işaretlenen 769,68 m2 ve (D) ile işaretlenen 409,77 m2'lik bölümlerinin tespit gibi Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... ve davalı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1975-1977 tarihleri arasında 1744 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman kadastrosu ve 2. madde uygulaması, daha sonra 1995 yılında 3402 Sayılı Yasanın 4. maddesi uyarınca kadastro çalışmalarına esas olmak üzere yapılıp kesinleşmeyen kısmi aplikasyon ve 2/B madde uygulaması vardır.
+Mahkemece verilen karar usul ve yasaya aykırıdır. Hükme dayanak yapılan orman bilirkişi kurul raporunda; çekişmeli taşınmazın (B), (C) ve (D) ile işaretlenen bölümlerinin kesinleşen orman tahdidi dışında olduğu, (A) ile işaretlenen yerin üzerinde kızılçam ağaçlarının bulunduğu, (B), (C) ve (D) ile işaretlenen yerlerin orman sayılmayan, (A) ile işaretlenen yerin orman sayılan yerlerden olduğu açıklanmış ise de; incelenen dosya kapsamından, çekişmeli parselin yüzölçümünün ... ve etrafı orman alanları ile çevrili olup eğimi çok fazla, taşlık ve eylemli orman niteliğinde bulunduğu anlaşılmaktadır.
+Hakim, bilirkişinin görüşü ile bağlı olmayıp, belirlediği teknik bulguları hukuk bilgisi ile serbestçe takdir eder. 18.11.2003 tarihinde yürürlüğe giren 4999 Sayılı Yasanın 6. maddesi ile değişik 6831 Sayılı Yasanın 11/4 maddesi taşınmazın niteliğini belirleme konusunda Hazine’ye takdir hakkı vermeyip fiilen orman olduğu Orman Genel Müdürlüğü bünyesinde çalışan
+
+uzmanlarca düzenlenen raporlarla belirlenen yerlerin, talep üzerine Maliye Bakanlığınca Orman Genel Müdürlüğüne tahsis edileceği ve tahsisi yapılan bu yerlerin Hazine adına tapuya orman niteliği ile tescil edileceği düzenlenmiştir. Somut uyuşmazlıkta davanın tarafları Hazine ve ... olup, uyuşmazlık taşınmazın mülkiyetine değil niteliğine ilişkin bulunduğundan taşınmazın orman niteliği ile Hazine adına tapuya tescile karar verilmesi gerekirken aksi düşünce ile yazılı şekilde hüküm kurulması doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle; Hazinenin temyiz itirazların REDDİNE, davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine 21/04/2006 günü oybirliği ile karar verildi.
