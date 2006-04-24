@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/2370 E. , 2006/3020 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 113 ada 103, 117 ada 39, 128 ada 46, 132 ada 50 ve 152 ada 9 parsel sayılı 25343.57, 30411.22, 10545.77, 1116.71 ve 654.54 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tespit edilmiştir. Davacılar tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi ve tescil davası davaya konu parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktırılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyaları birleştirilerek yapılan yargılama sonunda; davanın kısmen kabulüne, kısmen reddine ve çekişmeli 113 ada 103 ve 117 ada 39 parsellerin 1/3 hissenin davalı ..., 1/3'er hisselerinin ... ve ... mirasçıları adına, çekişmeli 128 ada 46, 132 ada 50 ve 152 ada 9 parsellerin veraset ilamındaki hisseleri oranında davacılar murisi ... mirasçıları adlarına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, çekişmeli taşınmazların tarım arazileri olduğu, adlarına tescil kararı verilenler yararına zilyetlikle mülk edinme şartlarının gerçekleştiği mahallinde yapılan keşif, uygulama, uzman fen ve ziraatçi bilirkişiler raporları ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.4.2006 gününde oybirliği ile karar verildi.
