@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/3115 E. , 2006/5526 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki mera tespitine itiraz ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Hıdırağa Köyü Tüzelkişiliği tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... Köyü 1390, 1391 ve 1392 parsel sayılı sırasıyla 71400 m2, 153350 m2 ve 2.364,300 m2 yüzölçümündeki taşınmazlar, mera niteliği ile köy ... malı olarak tescil harici bırakılmıştır. Davacı ..., bu taşınmazlar hakkında mera tespit komisyonunca mera tahsis kararı verildiği, taşınmazların amenajman planı ve memleket haritasında orman olduğunu bu nedenle, mera komisyon kararının iptali ile orman niteliği ile Hazine adına tescili iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne ve dava konusu taşınmazların 10.01.2005 tarihli krokide 1390 parselin (C)=38800 m2'lik, 1391 parselin (B)=94740 m2'lik ve 1392 parselin (A)=295124 m2'lik bölümlerinde mera tespit komisyonu kararının iptali ile orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine ve Hıdırağa Köyü Tüzelkişiği tarafından temyiz edilmiştir.
+Dava, mera tespitine itiraz ve tescil niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde tespit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılan, kısmen orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Hıdırağa Köy Tüzelkişiliğine yükletilmesine, Hazineden harç alınmasına yer olmadığına 24.04.2006 gününde oybirliği ile karar verildi
