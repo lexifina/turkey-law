@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/2382 E. , 2006/3003 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 103 ada 1, 2, 3, 4 ve 5 parsel sayılı 1.496.56, 1.613.61, 294.10, 6.414.92 ve 1.254.78 metrekare yüzölçümündeki taışnmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tesbit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazın Devletin hüküm ve tasarrufu altındaki yerlerden olup, buraya ait vergi olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parsellerin tesbit gibi davalılar adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dava konusu taşınmazın sınırında orman bulunduğu anlaşılmaktadır. Mahkemece orman yönünden araştırma, inceleme ve uygulama yapılmamıştır. Anayasa’nın 169/2 ve 3402 sayılı Kadastro Kanunu’nun 18/2. maddeleri uyarınca, ormanların zilyetlikle kazanılması mümkün değildir. Hal böyle olunca; bölgede bulunan ormanların kadastronun yapılıp yapılmadığı araştırılmalı, orman kadastrosu yapılmış ise kadastro haritası ve tutanağı ormancı bilirkişiler aracılığı ile usulen mahalline uygulanmalı, taşınmazın bulunduğu bölgede orman kadastrosu yapılmamış ise 1/25.000 ölçekli memleket haritası, amenajman planı ve hava fotoğrafları getirtilerek 6831 sayılı Orman Kanunu’nun 1. maddesi uyarınca ormancı bilirkişilerden düşünce alınmalı, tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmelidir. Eksik inceleme ile hüküm kurulması isabetsiz olduğundan temyiz itirazlarının bu nedenle kabulü ile hükmün BOZULMASINA, 24.4.2006 gününde oybirliğiyle karar verildi.
