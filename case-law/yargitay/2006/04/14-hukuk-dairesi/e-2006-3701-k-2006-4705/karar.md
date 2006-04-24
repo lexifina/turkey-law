@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2006/3701 E. , 2006/4705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacılar vekili tarafından, davalı aleyhine 26.5.2003 gününde verilen dilekçe ile müdahalenin önlenmesi ve ecrimisil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 17.5.2005 günlü hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davada 7 numaralı olarak krokisine işaretlenen dava konusu dükkan mülkiyetine sahip olduğunu ileri süren davacı davalının 7 numaralı haklı bir neden olmadan kullanıldığını belirterek elatmanın önlenmesi ve ecrimisil isteminde bulunmuştur.
+Mahkemece dava red edilmiş hükmü davacılar temyiz etmiştir.
+Eldeki davada amaçlanan sonuç, mülkiyet hakkının korunması ve uğranılan zararın tazminidir. Türk Medeni Kanunun 683.maddesi hükmünce malik o şey üzerinde dilediği gibi kullanma yararlanma ve tasarrufta bulunma yetkisine sahiptir. Diğer yandan malik her türlü haksız elatmanın giderilmesini dava yolu ile talep edebilir. Olayda 439 ada 23 parsel mülkiyetinin iadesi için mevcut kayıt maliklerine karşı tapu iptali ve tescil davası açıldığı anılan davanın ... l.Asliye Hukuk Mahkemesinin 2002/540 esasında kayıtlı ve derdest olduğu ayrıca İmar uygulamasının iptali için de dava açıldığı belirtildiğinden sözkonusu dava sonuçları beklenerek mülkiyet hakkına dayanan davacıların hukuki durumları kesinleştikten sonra elde edilecek sonuç doğrultusunda bir hüküm kurulması yerine davanın eksik araştırma ve inceleme ile reddi doğru olmamış kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, temyiz harcının istek halinde yatırana iadesine, 24.4.2006 gününde oybirliği ile karar verildi.
