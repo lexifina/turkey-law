@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2006/1704 E. , 2006/3788 K.
+
+"İçtihat Metni"
+-K A R A R-
+
+Gerçeğe Aykırı Mal Beyanında bulunmak suçundan sanık ... hakkında yapılan yargılama sonunda; 1 ay hafif hapis cezası ile cezalandırılmasına dair İnegöl İcra Ceza Mahkemesinden verilen 01/06/2005 gün ve 3497 esas 4060 karar sayılı kararına yönelik itirazın reddine dair Bursa 3. Ağır Ceza Mahkemesinin 04/08/2005 gün ve 2005/02-835 müteferrik sayılı havi dosya tetkik olundu.
+CMK’nun 309.maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 18.01.2006 gün ve 965 sayılı yazılı emirlerine müsteniden ihbar ve evrak Yargıtay C.Başsavcılığının 15.03.2006 gün ve 2006/16905 sayılı tebliğnamesi ile dairemize gönderilmekle incelendi ve aşağıdaki karar tespit edildi.
+Yazılı emre dayanan ihbarnamede; tüm dosya kapsamına göre, 01/06/2005 tarihinde yürürlüğe giren 5358 sayılı Kanun’la değişik 2004 sayılı İcra ve İflas Kanunu’nun 338. maddesindeki yaptırım, disiplin hapsi olarak belirlenmiş ise de aynı tarihte yürürlüğe giren 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 5349 sayılı Kanun’la değişik 7. maddesi 1. fıkrasında, “Kanunlarda hafif hapis veya hafif para cezası olarak öngörülen yaptırımlar idari para cezasına dönüştürülmüştür” şeklinde bir düzenlemeye yer verilmiş olması karşısında, 5237 sayılı Türk Ceza Kanunu’nun 7. maddesi nazara alındığında, 5252 sayılı kanunun 7. maddesi 1. fıkrasındaki hükmün sanık lehine olduğu cihetle, sanık hakkında idari para cezasına hükmedilmesi gerektiği gözetilmeden, itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmediği belirtilerek anılan hükmün 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca bozulması lüzumuna işaret edilmiştir.
+Yazılı emre dayanan ihbarnamede ileri sürülen düşünce yerinde görüldüğünden Bursa 3. Ağır Ağır Ceza Mahkemesinin 04/08/2005 gün ve 2005/02-835 müteferrik sayılı kararının BOZULMASINA,
+Bozma üzerine 5271 sayılı CMY 309/4-d maddesi gereğince yeniden uygulama yapılması gerektiğinden;
+İnegöl İcra Ceza Mahkemesinin 01/06/2005 tarih ve 2004/3497 esas 2004/4060 karar sayılı kararındaki sanık hakkında verilen 1 Ay hafif hapis cezasının KALDIRILMASINA,
+Sanık ...’in 5349 sayılı yasa ile değişik 5252 sayılı yasanın 7., 5237 sayılı TCK’nın 52/2 maddeleri dikkate alınarak 1 Ay karşılığı idari para cezası ile cezalandırılmasına,
+Sanığa verilen cezanın günlüğü takdiren 20,00 YTL’den hesaplanarak, sonuç olarak sanığın 600,00 YTL idari para cezasıyla cezalandırılmasına, infazın bu miktar üzerinden yapılmasına, hükmün diğer kısımlarının aynen bırakılmasına, 27.04.2006 tarihinde oybirliğiyle karar verildi.
