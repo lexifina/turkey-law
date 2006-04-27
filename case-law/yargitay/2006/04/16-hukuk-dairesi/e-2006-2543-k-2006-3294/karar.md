@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/2543 E. , 2006/3294 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 273 ada 44 parsel sayılı 878.77 metrekare yüzölçümündeki taşınmaz ifraz, harici satış, tapu kaydı, vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazın orman içi açıklık olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parselin tesbit gibi davalı ... adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazın tarım arazisi niteliğinde bulunduğu, kamu yararına tahsis olunan, Devletin hüküm ve tasarrufu altında bulunan veya yasalar gereğince Devlete intikal eden yerlerle ilgisinin olmadığı, 1969 yılında yapılıp kesinleşen orman tahdit hattına göre ziraat arazileri içerisinde yer aldığı, tesbite esas olup davalı tarafın dayanağını oluşturan 27.2.1942 tarih 32 nolu tapudan gelme 30.4.1975 tarih 5 nolu kaydın davaya konu parsele ait olup kayıt miktar fazlası üzerinde davalı taraf yararına zilyetlikle mülk edinme şartlarının gerçekleştiği mahallinde yapılan keşif, uygulama, yerel bilirkişi, tanık anlatımı ve uzman bilirkişi tarafından düzenlenen kroki ve raporla belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 27.4.2006 gününde oybirliği ile karar verildi.
