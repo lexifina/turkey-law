@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2006/2494 E. , 2006/5815 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 113 ada 21, 47, 165, 120 ada 253, 258, 281, 286, 316, 105 ada 142 ve 130 ada 135 parsel sayılı taşınmazlar, belgesizden tarla- fındık bahçesi niteliğiyle kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı Orman Yönetimi, taşınmazların orman olduğu iddiasıyla, Hazine ise 113 ada 47 parselin ham ... ve çalılık olduğu iddiasıyla dava açmıştır. Mahkemece, Orman Yönetiminin davasının kabulüne, Hazine davasının reddine ve dava konusu 113 ada 21, 47, 165 ve 120 ada 286 parsellerin orman nitleliğiyle Hazine adına, 105 ada 142 parselin A=(1252 m2) bölümünün orman niteliğiyle Hazine adına, B=(575 m2) bölümünün davalı adına, 120 ada 253 parselin A=(2012 m2) bölümünün orman niteliğiyle Hazine, B=(9189 m2) bölümünün davalı adına, 120 ada 258 parselin A=(853 m2) bölümünün orman niteliğiyle Hazine, B=(670 m2) bölümünün davalı adına, 120 ada 281 parselin A=(3446 m2) bölümünün orman niteliğiyle Hazine, B=(3056 m2) bölümünün davalı adına, 120 ada 316 parselin A=(858 m2) bölümünün orman, B=(737 m2) bölümünün davalı adına, 130 ada 135 parselin A=(268 m2) bölümünün orman, B=(928 m2) bölümünün davalı adına tapuya tesciline karar verilmiş, hüküm davacı Hazine tarafından 113 ada 47 parsele yönelik olarak temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada 47 parselin orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 27/04/2006 gününde oybirliği ile karar verildi.
