@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2005/15495 E. , 2006/5883 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 117 ada 141 parsel sayılı 4.440,80 m2 yüzölçümündeki taşınmaz, senetsiz ve belgesiz olarak tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir. Davacı ..., çekişmeli taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın reddine yönelik verilen kararın Orman Yönetimince temyiz edilmesi üzerine bozulmuştur. Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 29.12.2004 ... 2004/9163-14072 sayılı bozma kararında özetle: “Hükme dayanak yapılan orman bilirkişi kurul raporunda çekişmeli taşınmazın memleket haritasında aynı ... dairede temyiz incelemesi yapılan birbirine bitişik veya yakın parsellerden daha uzak yerlerde işaretlendiği, raporlar arasındaki çelişkilerin giderilmediği, bu sebeple eski tarihli memleket haritası, ... fotoğrafları ve amenajman planı getirtilerek yeniden yapılacak keşifte yöntemine uygun orman araştırması yapılması, 117 adada bulunan taşınmazların tümünün memleket haritasında gösterilmesi” gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kısmen kabulüne ve dava konusu parselin kadastro tespitinin iptal edilerek ... bilirkişi ... ... tarafından düzenlenen 11.07.2005 tarihli raporda (A) ile işaretlenen 1.678,79 m2 yüzölçümlü bölümünün orman niteliği ile Hazine adına, (B) ile işaretlenen 2.762,01 m2 yüzölçümlü kesiminin davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 28.04.2006 gününde oybirliği ile karar verildi.
