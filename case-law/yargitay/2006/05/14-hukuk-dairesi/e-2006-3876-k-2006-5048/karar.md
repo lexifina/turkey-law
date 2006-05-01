@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2006/3876 E. , 2006/5048 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 31.5.2005 gününde verilen dilekçe ile tapuda vakıf şerhinin terkini istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 22.12.2005 günlü hükmün Yargıtayca incelenmesi davalı ... İdaresi vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+1-Yapılan yargılamaya toplanan deliller ve tüm dosya içeriğine göre davalı ... İdaresi vekilinin sair temyiz itirazlarının reddi gerekmiştir.
+2- Dava konusu 2978 parsel sayılı taşınmaz davacı .....Küçük Sanayi Sitesi Yapı Kooperatifi ile dava dışı ... ..... adına paylı mülkiyet rejimine tabi olarak tapuda kayıtlıdır. Diğer müşterek malik ... ....’ın davası yoktur. Bu nedenle tapu kaydındaki şerhin sadece davacının (13/16) payına hasren kaldırılması gerekirken HUMK.nun 72. maddesine aykırı olarak taşınmazın tamamı üzerinden şerhin terkini yasaya aykırı ise de, düşülen yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün HUMK.nun 438/VII maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. numaralı bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, 2 numaralı bentte yazılı nedenlerle davalı ... İdaresi vekilinin temyiz itirazlarının kabulüyle kararın hüküm fıkrasının 1 numaralı bendinin karardan bütünüyle çıkarılması bunun yerine “Kayseri İli .... İlçesi ..... Köyü, .... Mevkii 2978 parselde kayıtlı taşınmazın tapu kaydındaki “Karamustafapaşa Vakfı” yazılı olan 13.11.2003 tarihli vakıf şerhinin davacının 13/16 payı üzerinden silinmesine” cümlesinin yazılmasına, ve hükmün HUMK.unn 438/VII.maddesi gereğince DÜZELTİLMİŞ BU ŞEKLİ İLE ONANMASINA 1.5.2006 gününde oybirliği ile karar verildi.
