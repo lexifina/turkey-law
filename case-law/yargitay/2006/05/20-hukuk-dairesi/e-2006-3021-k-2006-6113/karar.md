@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/3021 E. , 2006/6113 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki mera sınırlamasının iptali davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi ... ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 07.12.2004 gün ve 8041-12777 sayılı bozma kararında özetle; “Çekişmeli ..... Kasabası 3199 ve 3206 parsellerin mera olarak sınırlandırılmasının iptali ile orman olarak tescili istemiyle açılan davada 3533 Sayılı Yasaya göre mahkemenin görevsizliğine, dosyanın Kıdemli Hukuk Hakimliğine gönderilmesine karar verilmişse de, 19.07.2003 tarihinde yürürlüğe giren ve bu davada da uygulanması gereken 4916 Sayılı Yasanın 24. maddesi ile değiştirilen 3533 Sayılı Yasanın 4. maddesine göre taşınmazın aynına ilişkin uyuşmazlıkların hakemde görülemeyeceği, davanın esasının incelenerek karar verilmesi” gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kısmen kabulüne, 3206 parselin tamamının ve 3199 parselin (A) işaretli (406.716 m2) bölümünün mera olan vasfının orman olarak değiştirilerek Hazine adına tesciline, (B) bölümüne ilişkin davanın reddine karar verilmiş, hüküm ... ve Hazine tarafından temyiz edilmiştir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılan kısmen orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 02/05/2006 gününde oybirliği ile karar verildi.
