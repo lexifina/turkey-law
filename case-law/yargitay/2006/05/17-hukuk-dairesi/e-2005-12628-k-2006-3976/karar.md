@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2005/12628 E. , 2006/3976 K.
+
+"İçtihat Metni"
+Mal beyanında bulunmamaktan sanık ...‘nin yapılan yargılaması sonunda; İİK.nun 337 maddesi uyarınca 10 gün hafif hapis cezasıyla hükümlülüğüne dair ANKARA 4. İcra Ceza Mahkemesinden verilen 9.5.2005 gün ve 267 esas 1080 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 25.11.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Hüküm tarihinden inceleme tarihine kadar suç tarihi itibariyle sanığın lehine olan 765 sayılı TCK.nun 102/6 maddesinde öngörülen 6 aylık asli zamanaşımının dolmuş bulunduğu görüldüğünden ve 29.3.1939 tarih ve 22/31 sayılı İçtihadı Birleştirme Kurulu Kararı uyarınca bu sürenin uzatılması da mümkün olmadığından sair yönler incelenmeksizin hükmün bu nedenden dolayı İİK.nun 366. maddesi gereğince BOZULMASINA CMUK.nun 322/1 ve 765 sayılı TCK.nun 102/6 maddeleri uyarınca davanın DÜŞÜRÜLMESİNE 4.5.2006 tarihinde oybirliğiyle karar verildi.
