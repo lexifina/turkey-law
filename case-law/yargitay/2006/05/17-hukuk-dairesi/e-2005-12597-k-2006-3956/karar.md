@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2005/12597 E. , 2006/3956 K.
+
+"İçtihat Metni"
+Mal beyanında bulunmamaktan sanık ...’ın yapılan yargılaması sonunda; Dava dilekçesinin görev yönünden reddine, gereği yapılmak üzere dosyanın C.Başsavcılığına tevdiine dair ( İSKENDERUN ) İcra Ceza Mahkemesinden verilen 28.06.2005 gün ve 338 esas, 532 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 25.11.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+5349 Sayılı Yasanın 3. maddesi uyarınca sanığa atılı suç için öngörülen hafif hapis cezası idari para cezasına dönüştürüldüğü ve idari para cezası vermeye C.Savcılığı yetkili olduğu gerekçesiyle, dava dilekçesinin görev yönünden reddine, gereği yapılmak üzere dosyanın C.Başsavcılığına dair verilen kararın temyiz olanağı bulunmayıp, itirazı kabil kararlardan olması nedeniyle, C.savcısının temyiz isteminin itiraz niteliğinde kabulü ile itiraz merciince karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına ( TEVDİİNE ), 04.05.2006 tarihinde oybirliğiyle karar verildi.
