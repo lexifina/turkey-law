@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2006/2144 E. , 2006/4101 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki tesbite itiraz davası üzerine yapılan yargılama sonunda: Davanın kısmen kabulüne kısmen reddine ilişkin verilen hüküm davalı Hazine tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Kadastro sırasında 383 ada 294 parsel sayılı 8903.13 metrekare yüzölçümündeki taşınmaz Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malikhanesi açık bırakılmak suretiyle tespit edilmiştir. Asliye Hukuk Mahkemesinde davacı ... tarafından davalı Hazine aleyhine açılmış olan tescil davası kadastro mahkemesine aktarılmıştır. Vasiliki Kutra davaya katılmıştır. Mahkemece davacı ...’nın davasının reddine, katılan davacı Vasiliki Kutra’nın davasının kabulü ile taşınmazın Vasiliki Kutra adına tapuya tesciline karar verilmiş; hüküm, davalı hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, taşınmazın Devletin hüküm ve tasarrufu altında bulunan yerlerden olmadığının ve sit alanında kalmadığının, tespit günü itibariyle adına tescil kararı verilen katılan yararına 3402 Sayılı Kadastro Yasasının 14.maddesinde öngörülen kazandırıcı zamanaşımı zilyetliğine dayalı mülk edinme koşullarının gerçekleştiğinin, keşif, yerel bilirkişi ve tanık sözleri, ziraatçı ve arkeoloğ bilirkişi raporlarıyla saptanmasına ve kararda yazılı diğer gerekçelere göre yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca Hazineden harç alınmamasına 14.5.2006 gününde oybirliğiyle karar verildi.
