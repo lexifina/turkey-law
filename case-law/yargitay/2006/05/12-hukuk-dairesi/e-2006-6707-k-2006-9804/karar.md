@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2006/6707 E. , 2006/9804 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kozan İcra Hukuk Mahkemesi
+TARİHİ : 19/10/2005
+NUMARASI : 2005/62/147
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 25.01.2006 tarih ve 24704/406 sayılı daire ilamının tashihen tetkiki davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü:
+Yargıtay ilamı, kararın düzeltilmesini isteyene 13.02.2006 tarihinde tebliğ edildiği halde karar düzeltme dilekçesi belirli süre geçirildikten sonra, 24.02.2006 tarihinde verilip kaydettirilmiştir.
+Karar düzeltme dilekçesinin süre aşımı bakımından (REDDİNE) 04.05.2006 gününde oybirliğiyle karar verildi.
