@@ -1,0 +1,12 @@
+(Kapatılan)14. Hukuk Dairesi 2006/4203 E. , 2006/5340 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 23.12.2004 gününde verilen dilekçe ile vakıf şerhinin terkini istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 25.1.2006 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, 118, 3007, 3242 parsellerdeki vakıf şerhinin terkini istemiyle açılmıştır.
+Mahkemece dava kabul edilmiş, hükmü davalı ... Genel Müdürlüğü temyiz etmiştir.
+1-Dava konusu 118 parsel sayılı taşınmazda davacının 3/20 payı vardır. Taşınmazın diğer paydaşları tarafından açılmış bir dava bulunmadığı halde vakıf şerhinin davacı payına hasren kaldırılması gerekirken tüm parselden terkinine karar verilmiş olması doğru değildir.
+2- 3007 ve 3242 parseller elbirliği mülkiyet rejimine tabidir.
+Elbirliği halinde mülkiyette (somut olayda olduğu gibi) mirasçılar arasında ortaklık bağı vardır. Bu kişiler mirasçı sıfatı ile bir mala veya hakka birlikte malik olmak durumundadır. Medeni Kanunun 701-703 maddeleri uyarınca bu tür mülkiyetin “ortaklığın” tüzel kişiliği bulunmadığından ortaklardan herbirinin eşya üzerinde doğrudan bir hakkı da yoktur. Bu anlatımın doğal sonucu olarak da mülkiyet bütünüyle ortakların tümüne aittir. Elbirliği mülkiyetinde malikler mülkiyet payını ayırmadığından eşya üzerinde paydaş değil, ortaktır. Yine bu tür mülkiyette işin özelliği gereği ortaklar arasında zorunlu dava arkadaşlığı vardır. Şayet davalı olacaklarsa davanın ortakların tümü aleyhine açılması gerekir. Medeni Kanunumuzda bir ortağın tek başına dava açabileceği, nevarki, açtığı bu davanın devam edebilmesi için öteki ortakların açılan davaya olur vermeleri yada davanın miras şirketine atanacak temsilci aracılığı ile sürdürülebileceği kural olarak benimsendiğinden ve dava ehliyetinin varlığı Mahkemece resen araştırılması gereken hususlar arasında bulunduğundan davaya katılmayan ortakların olurları alınmaksızın veya Medeni Kanunun 640.maddesi uyarınca miras şirketine atanacak temsilci aracılığı ile davanın sürdürülebileceği gözardı edilerek çekişmenin esasının incelenip dava kabul edildiğinden karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda 1 ve 2 numaralı bentlerde açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde yatırana iadesine, 5.5.2006 tarihinde oybirliği ile karar verildi.
