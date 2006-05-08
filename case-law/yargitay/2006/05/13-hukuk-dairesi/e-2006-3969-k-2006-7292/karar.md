@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/3969 E. , 2006/7292 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davacı avukatı tarafından duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... ... ile davalı vekili avukat ... gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalılara borç para verdiğini karşılığında iki adet senet düzenlendiğini öne sürerek, bu senetlerin toplam bedeli olan 9.000.000.000 liranın tahsiline karar verilmesini istemiştir.
+Davalı ... , davanın reddini savunmuş, diğer davalı ise davaya cevap vermemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının, aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2-Davacı, davalılara verdiği borç para karşılığında, her biri 4.500.000.000 lira değerinde iki adet senet düzenlendiğini belirterek, bu senet bedellerinin tahsili için bu davayı açmıştır. Davalılar BK'nun 101/2 maddesi gereğince dava konusu senetlerin vade tarihlerinde temerrüde düşmüşlerdir. Mahkemece hükmedilen senet miktarlarına, senetlerin vade tarihlerinden itibaren faiz yürütülmesi gerekirken, Mahkemece dava tarihinden itibaren faize karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+Ne varki bu yanlışlığın giderilmesi, yeniden yargılama yapılmasını gerektirmediğinden, kararın düzeltilerek onanması, HUMK'nun 438/7.maddesi hükmü gereğidir.
+SONUÇ: Birinci bentte açıklanan nedenlerle davacının diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hüküm fıkrasının birinci bendindeki "dava tarihi olan 19.8.2003 tarihinden itibaren değişken oranda yürütülecek yasal faiz ile birlikte" sözlerinin ve yine aynı bentteki "senet tarihlerinden itibaren faiz talebinin reddine" cümlesinin çıkarılmasına, birinci bendin sonuna "4.500.000.000 liraya 30.1.1999 tarihinden, 4.500.000.000 liraya 30.2.1999 tarihinden itibaren değişen oranda yasal faiz yürütülmesine" cümlesinin eklenmesine, kararın değiştirilmiş ve düzeltilmiş bu şekliyle ONANMASINA, peşin harcın istek halinde iadesine, 8.5.2006 gününde oybirliğiyle karar verildi.
