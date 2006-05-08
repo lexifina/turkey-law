@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/4175 E. , 2006/6297 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ..... köyü 164 ada 2 parsel sayılı 6672 m2 yüzölçümündeki taşınmaz, belgesizden ve kazandırıcı zamanaşımı zilyetliği nedeniyle davacı ... adına tespit edilmiştir. Davacı, taşınmazı 1976 yılında ... ... ve Seyfettin ... isimli şahıslardan iki parça halinde satın aldığını, birleştirerek bir bütün halinde 17000 m2 olarak kullandığı halde, kadastroda eksik olarak tespitinin yapıldığı iddasıyla dava açmıştır. Mahkemece dava konusu edilen ve 2 numaralı parselin bitişiğinde kalan yerle ilgili tespit tutanağı düzenlenmediği gerekçesiyle mahkemenin görevsizliğine karar verilerek dosya görevli sulh hukuk mahkemesine gönderilmiş, sulh hukuk mahkemesince de davanın reddine karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, 2/B ile orman sınırları dışına çıkartılan yerde kadastro tespitine itiraz ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 3116 Sayılı Yasaya göre 07.01.1948 tarihinde ilanı yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1744 Sayılı Yasaya göre 20.08.1981 tarihinde yapılıp dava tarihinde kesinleşen aplikasyon ve 2. madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve dava konusu taşınmazın 1948 yılında yapılıp kesinleşen orman kadastrosu içerisinde kaldığı ve Anayasanın 169. ve 3402 Sayılı Yasanın 16 ve 17. maddeleri hükümlerine göre de zilyetlikle kazanılamayacağından davanın reddine karar verilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 08.05.2006 gününde oybirliği ile karar verildi.
