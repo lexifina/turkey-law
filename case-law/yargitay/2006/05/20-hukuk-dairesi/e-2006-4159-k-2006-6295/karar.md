@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/4159 E. , 2006/6295 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ..., dava dilekçesinde sınırlarını bildirdiği ... Köyünde bulanan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece davacının keşif sırasında gösterdiği ... bilirkişisi krokisinde (A) ve (C) ile işaretli bölümlerin 2126 ve 2127 parsel sayılı taşınmazlar içinde kaldığı ve Hazine adına tapuda kayıtlı olduğu, davacının 1990 yılı itibariyle tahakkuk ettirilen ecrimisil bedellerini ödediği, (B) ile gösterilen bölüm üzerinde de imar ve ihyadan sonra 20 yıllık kazandırıcı zamanaşımı süresi dolmadığı gerekçesiyle davanın reddine, müdahil davacılar yönünden davanın açılmamış sayılmasına karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazlarIn tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamış, genel arazi kadastrosu işlemi ise, 10.09.1963 tarihinde yapılmış ve sonuçları 04.02.1967 - 06.03.1967 tarihleri arasında ilan edilmiş ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve davacı taraf yararına zilyetlikle mülk edinme koşullarının oluşmadığı saptanarak davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 08/05/2006 gününde oybirliği ile karar verildi.
