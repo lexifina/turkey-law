@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/1676 E. , 2006/7265 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... , ... vekili avukat ... aralarındaki dava hakkında ... 4 Asliye Hukuk Mahkemesinden verilen 11.11.2004 ... ve 1264-588 sayılı hükmün dava cı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... gelmiş davalı taraftan gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunanların sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+Davacının temyiz dilekçesinin karşı tarafa tebilğine ilişkin dosyada bir bilgi ve belge yoktur. Tebliğ belgesinin eklenmesi, yok ise kayıtlara dayanılarak tebliğ gününün açıklanması tebliğ tarihi saptanamıyorsa gerekli tebligat yapıldıktan ve cevap süresi geçtikten sonra iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 8.5.2006 gününde oybirliğiyle karar verildi.
