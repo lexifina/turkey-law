@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/3472 E. , 2006/6368 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Orman Bakanlığı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı Orman Bakanlığı, ... Köyü 6824 ada ve 2 parsel (imar uygulaması ile 6 ve 7 parsel olmuş) sayılı taşınmazın davalı ... adına tapuda kayıtlı olduğunu, yaklaşık 432 m2'lik bölümü orman olduğu halde, yörede 1995 yılında ilk kez yapılan ve 20.02.2002-20.08.2002 tarihleri arasında ilan edilen orman kadastrosu sırasında, taşınmazın kadastro komisyonu tarafından orman sayılmayarak orman alanı dışında bırakıldığını, işlemin iptali ile taşınmazın 432 m2'lik bölümünün orman alanı içine alınmasını istemiştir. Mahkemece davanın kısmen kabulüne, 29.09.2005 tarihli krokide 7 parselin (A1) ile gösterilen 276,44 m2 ve 6 parselin (A4) ile gösterilen 17,70 m2'lik bölümlerinin orman tahdidi içine alınmasına ve 6831 Sayılı Yasanın 11/4. maddesi gereğince orman niteliği ile tesciline, krokide (B2) ile gösterilen alana yönelik davanın esastan reddine, krokide 7 parselin (A2) ile gösterilen ve 6 parselin (A3) ile gösterilen bölümlerinin orman tahdidi içinde kaldığı anlaşıldığından hukuki yarar yokluğundan reddine karar verilmiş, hüküm davacı Orman Bakanlığı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, altı aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesine göre harç alınmasına yer olmadığına 08/05/2006 gününde oybirliği ile karar verildi.
