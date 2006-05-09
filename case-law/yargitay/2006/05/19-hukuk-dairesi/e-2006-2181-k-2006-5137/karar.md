@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2006/2181 E. , 2006/5137 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki takibin iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, icra takibinin dayanağı malen veya nakden kaydı olmayan bononun kahvehane sahibi davalıya kumar borcu nedeniyle verildiğini, taraflar arasında başka bir ticari ilişki bulunmadığını ileri sürmüş ve söz konusu bonoya dayalı takibin iptali ile %40 tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, iddianın yerinde olmadığını davanın reddi gerektiğini savunmuştur.
+Mahkemece, bononun kumar borcuna dayalı olduğu iddiasının tanıkla ispatlanabileceği kanaati ile taraf tanıkları dinlenmiş ve bononun kumar borcu nedeniyle verildiği, davalı tarafın başka herhangi bir hukuki ilişkiyi kanıtlayamadığı, icra dosyası kapsamında ödenen miktarın iadesi gerektiği gerekçeleri ile davanın kabulüne, 25.1.2000 vadeli 2400 DM bedelli bononun kumar borcundan doğduğunun tesbitine, icra takibinin iptaline, icra dosyasına ödenen 2.000.000.000.-TL’nin 25.3.2004 ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, kötüniyet tazminatı talebinin reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Bono, mücerret bir borç ikrarıdır. O halde, bono borçlusunun ilk önce bonodaki borç ikrarının sebebinin kumar veya bahis olduğunu ispat etmesi gerekir; bu ise, tanıkla ispat edilemez (HUMK.nun md.290). Ancak, senet (kesin delil) ile ispat edilebilir. Aksi halde, yani bononun kumar veya bahis borcu için düzenlendiği iddiasının tanıkla ispat edilebileceğinin kabulü durumunda bono emniyeti kalmaz; her bononun, kumar veya bahis borcu için verildiği yalancı tanıklarla ispat edilerek iptali sağlanabilir. Bu ise, hem HUMK.nun 290.maddesi hükmüne hem de bono emniyetine aykırı düşer (Prof Dr.Baki Kuru, Hukuk Muhakemeleri Usulü 6.Baskı C.2 Sh.2422-2423).
+Somut olayda davacı dava konusu senedin düzenlenme nedeninin kumar borcu olduğunu iddia ettiğine göre bu iddiasını belirtilen ilkeler çerçevesinde yazılı delille kanıtlaması gerektiği gözetilmeden davanın kabulüne karar verilmesinde isabet görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 9.5.2006 günü oybirliğiyle karar verildi.
