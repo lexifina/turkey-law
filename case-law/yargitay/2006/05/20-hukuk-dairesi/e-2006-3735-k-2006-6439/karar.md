@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2006/3735 E. , 2006/6439 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sınırlandırmanın iptali davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi ... ve belediye başkanlığı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Çekişmeli ... .... mevkiinde bulunan 44 ada 83 parsel, yörede 1982 yılında mera olarak sınırlandırılmış, 468079,93 m2 miktar ve mera niteliği ile özel siciline kaydedilmiştir.
+..., 18.04.2005 tarihinde asliye hukuk mahkemesinde açtığı davada çekişmeli yerin kesinleşen OTS içinde kaldığını ileri sürüp mera olarak yapılan sınırlandırmanın iptali, özel sicildeki kaydın silinmesi ve orman niteliği ile Hazine adına tescilini istemiştir.
+Mahkemece; davanın kısmen kabulüne, (A) ile işaretli 78617.19 m2'lik alandaki tapunun iptali ile orman niteliğinde Hazine adına tesciline, (B) ile işaretli 389.462,74 m2'lik alana yönelik davanın reddine, bu alanın mera olarak sınırlandırılmasına ve bu şekilde sicile kaydına karar verilmiş, hüküm ... ve belediye başkanlığı tarafından temyiz edilmiştir.
+Yörede 1986 yılında yapılıp 27.05.1987 tarihinde ilan edilerek kesinleşen orman kadastrosuna ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; meraların tapuya kaydının sözkonusu olmayacağı düşünülmeksizin hüküm kurulması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasında yer alan “(A) ile işaretli 78617.19 m2'lik alandaki tapunun iptali ile orman niteliğinde Hazine adına tesciline” cümlesi kaldırılarak; bunun yerine, “(A) ile işaretli 78617.19 m2'lik alandaki mera sınırlandırması ve özel sicildeki kaydın iptali ile orman niteliğinde Hazine adına tesciline” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 09.05.2006 günü oybirliğiyle karar verildi.
