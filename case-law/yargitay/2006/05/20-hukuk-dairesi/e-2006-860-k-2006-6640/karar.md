@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2006/860 E. , 2006/6640 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davacı ... tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Yargıtayca incelenmesine gerek görülen;
+Çekişmeli taşınmazın bulunduğu yörede 14.02.1982 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 1744 Sayılı Yasanın 2.madde uygulaması ile 22.11.1993 tarihinde ilan edilerek kesinleşen aplikasyon ve 3302 Sayılı Yasanın 2/B madde uygulamasına ilişkin işe başlama, işi bitirme, sonuçları ilan tutanakları, 98-99-100 ve 101 orman sınır noktalarına ait çalışma tutanakları ile çekişmeli taşınmazın bulunduğu yeri 98-99-100 ve 101 orman sınır noktalarıyla birlikte gösterir orman tahdit haritası ve orman rejimi dışına çıkarma haritalarının orijinalinden çekilmiş renkli fotokopi örnekleri, çekişmeli taşınmazı ve komşu taşınmazları gösterir kadastro paftası bulundukları yerlerden getirtilmeli, daha sonra dava dosyası hükme dayanak yapılan orman ve ... raporlarını düzenleyen bilirkişilere teslim edilerek; çekişmeli ve komşu taşınmazların (103 ada 172, 273 ve 698 parsellerin) kadastro paftası ölçekleri ile eldeki dosya içinde bulunan ... Asliye 2. Hukuk Mahkemesinin 1983/461-1985/156 sayılı dosyasında hükme dayanak yapılan orman bilirkişi Şener Dengiz tarafından düzenlenen 10.01.1985 tarihli rapor ekindeki kroki, kesinleşmiş ilk tahdit haritası ve aplikasyon ile orman rejimi dışına çıkarma haritasının ölçeklerinin eşitlenerek değişik açı ve uzaklıklarda olan 98-99-100 ve 101 orman sınır noktalarını gösterecek biçimde çekişmeli taşınmazın ... Asliye 2.Hukuk Mahkemesinin 1983/461-1985/156 sayılı dosyasında hükme dayanak yapılan orman bilirkişi Şener Dengiz tarafından düzenlenen 10.01.1985 tarihli rapor ekindeki kroki, ilk tahdit haritası ve aplikasyon ile orman rejimi dışına çıkarma haritasına göre konumları duraksamaya yer vermeyecek biçimde saptanmalı, taşınmazın bu haritalara göre yapılan uygulamalarla ilgili konumlarını ayrı ayrı renklerle gösteren müşterek kroki düzenlettirilip,
+bu dosya arasına konulması; ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın Yerel Mahkemeye Gönderilmesine 11.05.2006 günü oybirliğiyle karar verildi.
