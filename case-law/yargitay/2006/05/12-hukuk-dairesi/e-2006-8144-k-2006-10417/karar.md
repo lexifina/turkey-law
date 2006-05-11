@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2006/8144 E. , 2006/10417 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gebze İcra Hukuk Mahkemesi
+TARİHİ : 22/07/2005
+NUMARASI : 2005/195-439
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz sebeplerinin reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 11.20 YTL onama harcının mahsubuna, bakiye 1 YTL harcın temyiz edenden alınmasına, 11.05.2006 gününde oybirliğiyle karar verildi.
