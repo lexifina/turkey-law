@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/4959 E. , 2006/7873 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, davalı müteahhit tarafından yapılmakta olan binadan bağımsız bir bölüm satın aldığını, davalının daireyi süresinde teslim etmediğini, dairede eksik işler de bulunduğunu ileri sürerek, her ... 50.000.000 Tl olmak üzere toplam 1.100.000.000 TL geç teslimden doğan tazminat ile 700.000.000 TL eksik işler bedelinin ödetilmesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş, hüküm, davalı tarafından temyiz edilmiştir.
+1-4822 sayılı kanun ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun 1. maddesinde, bu kanunun amacının kamu yararına uygun olarak tüketicinin ... ve güvenliği ile ekonomik çıkarlarını koruyucu, aydınlatıcı, eğitici, zararlarını tazmin edici, çevresel tehlikelerden korunmasını sağlayıcı önlemler almak ve tüketicilerin kendilerini koruyucu girişimlerini özendirmek ve bu konudaki politikaların oluşturulmasında gönüllü örgütlenmeleri teşvik etmeye ilişkin hususları düzenlemek olduğu, 2. maddesinde bu kanunun 1. maddesinde belirtilen amaçla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsadığı belirtilmiş, 3. maddesinde ise alışverişe konu olan mesken amaçlı taşınmaz mallar da bu kanunun kapsamına alınmıştır. Adı geçen kanunun 23. maddesinde de bu kanunun uygulanmasıyla ilgili olarak çıkacak her türlü ihtilafa tüketici mahkemelerinde bakılacağı belirtilmiştir. Yapılan bu değişiklik mahkemenin görevine ilişkin usuli bir değişikliktir. Anılan yasada usule ilişkin
+bu hükmün uygulanabileceği zaman yönünden bir geçiş hükmüne yer verilmediğine göre, bu değişikliğin henüz sonuçlanmamış olan tüm davalarda uygulanması gereklidir. Bu durumda uyuşmazlık Tüketici Yasası kapsamında olup, Tüketici Mahkemesi davaya bakmakla görevlidir. Mahkemece görevsizlik kararı verilmesi gerekirken, yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Birinci bent gereğince temyiz edilen hükmün temyiz eden davalı yararına BOZULMASINA, 2. bent gereğince davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına,peşin harcın istek halinde iadesine, 15.5.2006 gününde oybirliğiyle karar verildi.
