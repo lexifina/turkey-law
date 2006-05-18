@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2005/12972 E. , 2006/4371 K.
+
+"İçtihat Metni"
+Gerçeğe aykırı mal beyanında bulunmaktan sanıklar ..., ... ve ...’ın yapılan yargılaması sonunda; Ceza verilmesine yer olmadığına dair ( ŞİŞLİ ) 3. İcra Ceza Mahkemesinden verilen 08.09.2005 gün ve 3701 esas, 3114 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 07.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Vekil tarafından verilen mal beyanının gerçeğe aykırı oluşundan cezaların şahsiliği ilkesi uyarınca borçlu asil cezai sorumluluk açısından sorumlu tutulamayacağından sanıkların beraati yerine yazılı biçimde ceza verilmesine yer olmadığına karar verilmesi yasaya aykırı görüldüğünden hükmün CMUK.nun 321. maddesi uyarınca ( BOZULMASINA ), ancak bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden CMUK.nun 322. maddesi uyarınca sanıkların ( BERAATİNE ),18.05.2006 tarihinde oybirliğiyle karar verildi.
