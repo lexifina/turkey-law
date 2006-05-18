@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/3002 E. , 2006/3792 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 153 ada 255 parsel sayılı 17377.72 metrekare yüzölçümündeki taşınmaz vergi kaydı, harici satış ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazın çalılık niteliğinde Devletin hüküm ve tasarrufu altındaki yerlerden olduğu içindeki su kaynağının genel sulardan olduğu iddiasına dayanarak tespitin iptali, ... ve ... 'nun su kaynağından faydalanma hakkı olduğuna dair beyanlar hanesindeki şerhin iptali için dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ve çekişmeli parselin fen bilirkişisi rapor ve krokisinde "A" ile gösterilen 6760.67 metrekarelik kısmın tespit gibi davalı adına tesciline, "B" ile gösterilen 10617.05 metrekarelik kısmın çalılık vasfı ile Hazine adına tesciline, beyanlar hanesindeki şerhin iptaline karar verilmiş; hüküm, davacı Hazine vekili, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, çekişmeli taşınmazın teknik bilirkişi tarafından düzenlenen krokide "A" ile gösterilen bölümünün tarım arazisi niteliğinde bulunduğu ve zilyedlikle mülk edinme şartlarının davalı ... yararına gerçekleştiği, aynı krokide "B" harfi ile gösterilen bölümün çalılık ve fundalık niteliğinde olup davalılar tarafından imar ihyaya konu edildiği ve adlarına iktisap şartları oluşmadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.5.2006 gününde oybirliği ile karar verildi.
