@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2005/12974 E. , 2006/4394 K.
+
+"İçtihat Metni"
+Mal beyanında bulunmamaktan sanıklar ... ve ...’ın dosya üzerinde yapılan inceleme sonunda; Mahkemenin görevsizliğine ve karar kesinleştiğinde dava dosyasının 5252 Sayılı Kanunun 7.maddesinin uygulanması bakımından C.Başsavcılığına gönderilmesine dair ( GAZİANTEP ) 3. İcra Ceza Mahkemesinden verilen 28.06.2005 gün ve 1107 esas, 1198 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 07.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Sanıklara atılı suçla ilgili olarak mahkemenin görevsizliğine ve karar kesinleştiğinde dava dosyasının 5252 Sayılı Kanunun 7.maddesinin uygulanması bakımından C.Başsavcılığına gönderilmesine dair verilen kararın temyiz olanağı bulunmayıp, itirazı kabil kararlardan olması nedeniyle, müşteki vekilinin temyiz isteminin itiraz niteliğinde kabulü ile itiraz merciince karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına ( TEVDİİNE ), 18.05.2006 tarihinde oybirliğiyle karar verildi.
