@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/4634 E. , 2006/8072 K.
+
+"İçtihat Metni"1-... 2-... vekili avukat ... ile TC Başbakanlık Toplu Konut İdaresi Başkanlığı vekili avukat ... İhbar Olunan 1-... İnş San Tic AŞ vekili avukat ... 2-Su Yapı Müh ve Müş AŞ vekili avukat ... aralarındaki dava hakkında ... 2.Tüketici Mahkemesinden verilen 13.5.2005 tarih ve 1741-2430 sayılı hükmün Dairenin 29.12.2005 tarih ve 13459-19417 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde taraflar avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan her iki tarafın karar düzeltme isteğinin REDDİNE ve usulün 442.maddesi hükmünce 140'ar (yüzkırk) YTL para cezasının karar düzeltme isteyenlere yükletilmesine, davalının peşin harcının red harcından çıkartılmasına, 25.10 YTL red harcının davacıdan alınmasına, 18.5.2006 gününde oybirliğiyle karar verildi.
