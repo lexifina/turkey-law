@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2006/4490 E. , 2006/5743 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 2.12.2002 gününde verilen dilekçe ile muhdesat bedelinin tesbiti, tapuda yarı payın iptal ve tescili istenmesi üzerine bozma ilamına uyularak ve davalar birleştirilerek yapılan duruşma sonunda; birleştirilen 1999/601 esas sayılı dosyada Medeni Kanunun 650 maddesine dayalı temliken tescil davasının reddine, birleştirilen 1999/606 esas sayılı dosyada hisseye vaki müdahalenin önlenmesi davasının kısmen kabulüne, birleştirilen 2001/537 esas sayılı dosyada müdahalenin önlenmesi davasının reddine, 2002/861 esas sayılı dosyada muhdesat bedelinin tesbiti ve harici satın almaya dayalı tapu iptali ve tescil davasının kısmen kabulü ile, muhdesat bedelinin tesbitine, harici satın almaya dayalı yarı payın iptal ve tescili talebinin reddine dair verilen 28.2.2006 günlü hükmün Yargıtayca incelenmesi davacı ve davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yerel mahkemece, Dairemiz bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 22.5.2006 tarihinde oybirliği ile karar verildi.
