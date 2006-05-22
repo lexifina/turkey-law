@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/3024 E. , 2006/4217 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Tebligat Yasasının 21. ve Tüzüğün 28 inci maddesi hükmü uyarınca yapılacak tebliğlerde, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmazsa, tebliğ memurunun adreste bulunmama sebebini anılan tüzük maddesinde gösterilen bilmesi muhtemel kişilerden soruşturup beyanlarını tebliğ tutanağına yazıp altını imzalatması, imzadan çekinmeleri halinde de bu durumu yazarak imzalaması gerekir. Bu soruşturmada, muhatap ve onun yerine tebliğ yapılabilecek kimseler, o adreste bulundukları halde tebliğin yapılacağı sırada orada mevcut olmadıklarının saptanması durumunda, Tüzüğün 30. maddesine göre tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti veya meclis azasından birine veyahut zabıta amir yada memuruna imza karşılığında teslim edip, usulünce düzenlenen ihbarnameyi gösterilen adresteki kapıya yapıştıracak ve durumu muhatabına duyurmasını en yakın komşularından birine ismi ve imzasını alarak bildirecektir.
+Somut olayda, dava dilekçesinin davalılardan Hanım ve Halide'ye tebliğine ilişkin belgede gösterilen adresin kapalı olduğu yazılmış ancak muhatabın adresten ayrılma nedeni açıklanmamış, komşusuna durum imzası ile bildiril- miştir.
+Mahkeme kararının sözü edilen davalılara bildirilmesi için aynı adreste mahkemece Tebligat Yasasının 35.maddesi uyarınca tebligat yapılmışsa da Yasa ve Tüzüğün yukarıda açıklanan emredici kural ve koşullarına uyulmamış olması nedeni ile dava dilekçesinin tebliğine ilişkin işlemler
+geçersizdir. Tebligat Yasasının 35.maddesine göre tebligat yapılabilmesi, ilgiliye daha önce yasaya uygun bir tebligat yapılmış olması koşuluna bağlı olup, bu koşul gerçekleşmemiş olduğundan mahkeme kararının davalılara tebliği işlemleri de geçerli değildir. Bu nedenle davalılar ... ve ... 'a usulüne uygun bir şekilde mahkeme kararının tebliğinin yapılması sağlanıp temyiz süresi beklendikten,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 22.05.2006 gününde oybirliğiyle karar verildi.
