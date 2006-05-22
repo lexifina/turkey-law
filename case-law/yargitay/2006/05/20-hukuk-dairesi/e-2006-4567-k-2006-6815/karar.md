@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/4567 E. , 2006/6815 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalı Hazine vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 29.01.2002 gün ve 2002/117-474 sayılı bozma kararında özetle: "Orman Yönetiminin temyizi yönünden; ... Köyünde bulunan 101, 2029, 2028 numaralı OTS'lerle çevrili VI nolu 2/B parseli içinde kalan 144 ada 54 sayılı parselle ilgili olarak bir kısım gerçek kişiler hakkında 6831 Sayılı Yasaya muhalefet suçundan kamu davası açıldığı ve bu yerlerle ilgili olarak düzenlenen suç zabıtlarının 1990 tarihli oldukları anlaşıldığına göre çekişmeli bu yerin 31.12.1981 tarihinden önce bilim ve ... bakımından orman niteliğini tam olarak yitirdiğinden söz edilemeyeceğinden davanın kabulüne karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu ... Köyü 144 ada 54 sayılı parselin orman tahdit sınırları içerisine alınarak 6831 Sayılı Yasanın 11. maddesine göre orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... ve davalı Hazine vekilleri tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 1969-1970 yıllarında yapılıp eldeki dava nedeniyle kesinleşmeyen orman kadastrosu ve 2/B madde uygulaması vardır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 22/05/2006 gününde oybirliği ile karar verildi.
