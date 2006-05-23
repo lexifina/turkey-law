@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2006/4241 E. , 2006/6989 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Çekişmeli ... Mahallesi 316 ada 9 parsel yörede 2001 yılında yapılan genel arazi kadastrosu sırasında 68477.47 m2 tarla niteliği ile belgesizden davalılar adlarına tesbit ve tapuya tescil edilmiştir.
+Hazine taşınmazın mütegayıp eşhasın iken Hazineye kalan ve Hazineye ait Mart 1972 tarih 11 nolu tapu kapsamındaki yer olduğunu ileri sürerek tapunun iptali ve Hazine adına tescilini istemiştir. Orman Yönetimi, orman olduğu iddiası ile harçlı katılımda bulunmuştur.
+Mahkemece, davacı Hazinenin davasının reddine, müdahil Orman Yönetiminin davasının kabulüne, taşınmazın (A) ile işaretli 25029.23 m2'lik bölümünün 9 nolu parsel ve orman niteliği ile Hazine adına tesciline, (B) ile işaretli 43409.10 m2'lik bölümün son parsel numarası verilerek tespit gibi tapuya tesciline karar verilmiş, hüküm Hazine tarafından (B) bölüme yönelik olarak temyiz edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; davanın kadastro tespitine itiraz davası şeklinde nitelendirilmesi doğru değilse de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeble, hüküm fıkrasında yeralan "kadastro tesbit tutanağının iptali ile çekişmeli parselin ... elemanı krokisinde (A) ile gösterdiği kısmın orman niteliği ile Hazine adına tesciline, (B) ile gösterilen bölümün tesbit gibi son parsel nosu verilerek tapuya tesciline" cümlesi kaldırılarak, bunun yerine "davalı gerçek kişiler adına olan tapunun iptaline, ... elemanı krokisinde (A) ile gösterilen bölümün orman niteliği ile Hazine adına tesciline, (B) ile gösterilen bölümüne yönelik davanın reddine ve bu bölümün davalılar üzerinde bırakılmasına" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 23/05/2006 günü oybirliğiyle karar verildi.
