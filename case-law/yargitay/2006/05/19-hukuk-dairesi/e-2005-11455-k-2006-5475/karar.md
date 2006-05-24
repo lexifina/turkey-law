@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2005/11455 E. , 2006/5475 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirket ile davalı arasında bayilik sözleşmesi ve araç sözleşmesi imzalandığını, araç sözleşmesi ile kararlaştırılan 22.500.-USD. bedelin taksitler halinde ödenmesine rağmen davalı tarafça aracın devrinin verilmediğini, öncelikle aracın trafik kaydının müvekkili şirkete devrine, mümkün olmadığı takdirde ödenen miktarın TL. karşılığının yasal faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, taraflar arasındaki bayilik sözleşmesi nedeniyle aracın davacıya iki yıllık süreyle kiralandığını ve bedelinin alındığını, araç satışının sözkonusu olmadığını, kira müddeti bitiminde aracın davacıdan geri alındığını, davacının bayilik sözleşmesinden doğan yükümlülüklerini yerine getirmediğini bildirerek davanın reddini istemiştir.
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, araç sözleşmesinde taraflar arasındaki bayilik sözleşmesine atıf yapılmadığı, bayilik sözleşmesinin ihlali iddialarının araç sözleşmesi yönünden bağlayıcı olmadığı, davacının araç sözleşmesinden doğan yükümlülüklerini yerine getirdiği ve aracın devir yükümlülüğünün doğduğu, davacı vekilinin yargılama aşamasında 11.000.000.000.-TL. araç bedelini talep etmesi nedeniyle davanın kısmen kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 24.05.2006 gününde oybirliğiyle karar verildi.
