@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2006/4307 E. , 2006/7158 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili tarafından, davalılar aleyhine açılan davada ... Köyü 186 parsel sayılı 254 m2 yüzölçümündeki davalılar murisi ... adına tapuda kayıtlı olan taşınmazın yörede yapılarak kesinleşen orman kadastrosu ve 2/B madde uygulaması neticesinde 2/B uygulamasına konu olarak orman sınırı dışına çıkarıldığı belirtilerek tapu kaydının iptali ile adına tescilini talep etmiştir. Mahkemece davanın kabulü ile tapu kaydının iptali ile Hazine adına tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescil davası niteliğindedir.
+Yörede 1973 ve 1988 yıllarında yapılarak kesinleşen orman kadastrosu, aplikasyon ve 2/B madde uygulaması bulunmaktadır.
+Toplanan deliller, uzman bilirkişi raporları ve tüm dosya kapsamından çekişmeli taşınmazın yörede 1988 yılında ilan edilerek kesinleşen 2/B madde uygulamasında Hazine adına orman rejimi dışına çıkarıldığı saptanarak mahkemece davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak, mahkemece davanın açılmasına davalıların sebebiyet verdikleri gerekçesiyle yargılama giderlerinin davacı üzerinde bırakılması ve lehine vekalet ücreti takdir edilmemesi doğru değildir. Zira, H.Y.U.Y.'nın 413. ve devamı maddeleri gereğince davada haksız çıkan tarafa yargılama giderleri ve kendisini vekil ile temsil ettiren taraf lehine takdir edilecek vekalet ücreti yükletilir. Bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür.
+Bu nedenle, hükümdeki 3. ve 4. bentlerin hükümden çıkarılması ile bunun yerine "davacı tarafından yapılan 503.00.- YTL. yargılama giderinin müşterek ve müteselsilen davalılardan tahsil edilmesine ve davada kendisini vekil ile temsil ettiren davacı taraf lehine 350.00.- YTL. vekalet ücreti takdir edilmesine" cümlelerinin eklenmesi sureti ile düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesi gereğince bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 25/05/2006 gününde oybirliği ile karar verildi.
