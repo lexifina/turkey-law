@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2006/3624 E. , 2006/5553 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki iflasın ertelenmesi davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı T.... Bankası T.A.O vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+1- Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, alacaklı ... A.Ş’nin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-İflasın ertelenmesi kararının sonuçları İİK.nun 179/b maddesinde düzenlenmiştir. Hükme göre erteleme sırasında taşınır, taşınmaz veya ticari işletme rehniyle temin edilmiş alacaklar nedeniyle rehnin paraya çevrilmesi yoluyla takip başlatılabilir veya başlamış olan takiplere devam edilebilir; ancak bu takip nedeniyle muhafaza tedbirleri alınamaz ve rehinli malın satışı gerçekleştirilemez. Mahkemece anılan hüküm gözetilmeden rehnin paraya çevrilmesi yoluyla takiplerin durdurulması isabetsiz ise de yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün HUMK.nun 438/7.maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün 11.fıkrasının çıkarılarak yerine “rehnin paraya çevrilmesi yoluyla takipler yönünden İİK.nun 179/b-II maddesi hükmü uyarınca işlem yapılmasına” rakam ve sözcüklerinin yazılarak hükmün düzeltilmiş bu şekliyle ONANMASINA, 25.5.2006 gününde oybirliğiyle karar verildi.
