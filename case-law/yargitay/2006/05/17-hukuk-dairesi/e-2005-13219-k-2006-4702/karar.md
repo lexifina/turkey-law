@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2005/13219 E. , 2006/4702 K.
+
+"İçtihat Metni"
+Gerektiği halde sermaye şirketinin iflasını istememekten sanıklar ..., ... ve ...’ın yapılan yargılamaları sonunda; Sanıklara atılı suçla ilgili olarak 5252 Sayılı Yasanın 7. maddesi gereğince, gereğinin takdiri ve yerine getirilmesi için dosyanın İzmir C.Başsavcılığına gönderilmesine dair ( İZMİR ) 5. İcra Ceza Mahkemesinden verilen 29.06.2005 gün ve 220 esas, 1320 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 15.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Sanıklara atılı suçla ilgili olarak 5252 Sayılı Yasanın 7. maddesi gereğince, gereğinin takdiri ve yerine getirilmesi için dosyanın C.Başsavcılığına gönderilmesine dair verilen kararın temyiz olanağı bulunmayıp, itirazı kabil kararlardan olması nedeniyle, sanıklar müdafiinin temyiz isteminin itiraz niteliğinde kabulü ile itiraz merciince karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına (TEVDİİNE),25.05.2006 tarihinde oybirliğiyle karar verildi.
