@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2005/13221 E. , 2006/4665 K.
+
+"İçtihat Metni"
+Taahhüdü ihlalden sanık ...’nin dosya üzerinde yapılan inceleme sonunda ; Beraatine dair ( GEBZE ) İcra Ceza Mahkemesinden verilen 08.02.2005 gün ve 445 esas, 81 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 15.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü :
+Duruşma açılarak verilmesi gereken kararın duruşma açılmadan evrak üzerinde verilmesinin karara karşı temyiz yolunu kapatmadığı anlaşılmakla yapılan temyiz incelenmesinde :
+Taahhüdü ihlal suçunun sanığın lehine olan 765 sayılı TCK.nun 102/5. madde ve fıkrasında gösterilen 2 yıllık zamanaşımına tabi olduğu, aynı yasanın 104. maddesi uyarınca zamanaşımının kesildiği dava tarihi olan 18.03.2004 tarihinden inceleme tarihine kadar anılan sürenin gerçekleştiği anlaşıldığından, sair yönler incelenmeksizin kurulan hükmün bu nedenle CMUK.nun 321. maddesi uyarınca ( BOZULMASINA ), ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK.nun 322. maddesine dayanılarak 765 sayılı TCK.nun 102/5. ve 104/2 madde ve fıkraları uyarınca davanın ( DÜŞÜRÜLMESİNE ), 25.05.2006 gününde oybirliğiyle karar verildi.
