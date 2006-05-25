@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2005/13220 E. , 2006/4666 K.
+
+"İçtihat Metni"
+Yedieminlik görevini suistimalden sanık ...’ın yapılan yargılaması sonunda; Beraatine dair ( GEBZE ) İcra Ceza Mahkemesinden verilen 24.12.2004 gün ve 811 esas, 1264 karar sayılı hükmün, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 15.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yedieminlik görevini suistimal suçunun sanığın lehine olan 765 sayılı TCK.nun 102/5. ve 104/2. madde ve fıkraları uyarınca belirlenen 3 yıllık zamanaşımına tabi olduğu, suç ve inceleme tarihleri arasında anılan sürenin fazlasıyla gerçekleştiği anlaşıldığından, sair yönler incelenmeksizin kurulan hükmün bu nedenle CMUK.nun 321. maddesi uyarınca ( BOZULMASINA ), ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK.nun 322. maddesine dayanılarak 765 sayılı TCK.nun 102/5. ve 104/2 madde ve fıkraları uyarınca davanın ( DÜŞÜRÜLMESİNE ), 25.05.2006 gününde oybirliğiyle karar verildi.
