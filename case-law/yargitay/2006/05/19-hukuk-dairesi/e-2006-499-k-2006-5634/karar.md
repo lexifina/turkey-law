@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2006/499 E. , 2006/5634 K.
+
+"İçtihat Metni" Davacı S.S. ... Koop.vek.Av.... ile davalı İl Defterdarlığı vek.Av.... arasında görülen dava hakkında ... Asliye Hukuk Mahkemesinden verilen 31.12.2003 gün ve 1090-1481 sayılı hükmün onanmasına ilişkin Dairemizin 12.10.2005 gün ve 248-9952 sayılı ilamına karşı davalı vekilince süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle menfi tespit davasında İİK.nun 72/4. maddesi uyarınca alacaklı lehine tazminata hükmedilebilmesi için ihtiyati tedbir kararı dolayısı ile alacaklının alacağına kavuşmasının engellenmesi gerekir. Somut olayda tedbir kararı verilmediğinden davalının alacağına kavuşmasının engellenmesinden söz edilemeyeceğinden, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, 26.05.2006 gününde oybirliğiyle karar verildi.
