@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2006/1117 E. , 2006/5669 K.
+
+"İçtihat Metni" Davacı ... ile davalı 1-T.C. ... Bankası A.Ş. vek.Av.... 2-... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 15.12.2004 gün ve 345-812 sayılı hükmün onanmasına ilişkin Dairemizin 13.10.2005 gün ve 4365-9990 sayılı ilamına karşı davalı Banka vekili tarafından her ne kadar duruşmalı olarak süresi içinde karar düzeltme yoluna başvurulmuş ise de, davanın niteliği itibariyle bu isteğin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle 5411 sayılı yasanın 136.maddesinde öngörülen koşulların gerçekleşmemesi nedeniyle davalı banka alacağının imtiyazlı olarak kabul edilmeyecek olmasına göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, 29.5.2006 gününde oybirliğiyle karar verildi.
