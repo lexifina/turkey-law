@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/3704 E. , 2006/4472 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dosya, mahkeme kararının davalılara tebliğ edilmesi için geri çevrilmiş ise de karar gereği tam olarak yerine getirilmemiştir.
+Tebligat Kanununun 21. ve Tüzüğün 28’inci maddesi hükmü uyarınca yapılacak tebliğlerde, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmazsa, tebliğ memurunun adreste bulunmama sebebini, anılan tüzük maddesinde gösterilen bilmesi muhtemel kişilerden soruşturup beyanlarını tebliğ tutanağına yazıp altını imzalatması, imzadan çekinmeleri halinde de bu durumu yazarak imzalaması gerekir. Bu soruşturmada, muhatap ve onun yerine tebliğ yapılabilecek kimseler, o adreste bulundukları halde tebliğin yapılacağı sırada orada mevcut olmadıklarının saptanması durumunda, Tüzüğün 30 uncu maddesine göre tebliğ memuru, tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti veya meclis azasından birine veyahut zabıta amir veya memuruna imza karşılığında teslim edip, usulünce düzenlenen ihbarnameyi, gösterilen adresteki kapıya yapıştıracak ve durumu muhatabına duyurmasını en yakın komşularından birine ismi ve imzasını alarak bildirecektir.
+Somut olayda, tebliğ evrakında gösterilen adreste hiç kimsenin bulunmaması üzerine, bulunmama nedeninin tesbiti için herhangi bir işlem yapılmamış, muhatabın adresinin kapalı olduğu, nerede ve ne zaman döneceğinin bilinmediği tebliğ tutanağına yazılmış, ancak bu bilgiyi veren kişi veya kişilerin isim ve imzaları alınmadığı gibi bu durumun haber verildiği komşunun ismi yazılmış ise de, Yargıtay uygulamalarına göre gerektiği halde ismi yanında imzası alınmamıştır. Yasa ve Tüzüğün yukarıda açıklanan emredici kural ve koşullarına uyulmamış olması nedeni ile davalılardan ..., ..., ..., ..., ..., ... ve ... adlarına çıkartılan tebligatlar geçersizdir.
+Açıklanan nedenlerle, mahkeme kararı adları geçen davalılara usulünce tebliğ edildikten ve temyiz süresi de beklendikten sonra iade edilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 29.05.2006 gününde oybirliğiyle karar verildi.
