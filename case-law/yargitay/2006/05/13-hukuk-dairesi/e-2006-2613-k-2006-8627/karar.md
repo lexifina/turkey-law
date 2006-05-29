@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/2613 E. , 2006/8627 K.
+
+"İçtihat Metni"... Ltd. Şti. vekili avukat ... ile ... Valiliği (... İdaresi) vekili avukat ... ... aralarındaki dava hakkında ... 10.Asliye Ticaret Mahkemesinden verilen 25.10.2005 ... ve 869/631 sayılı hükmün davacı avukatı tarafından duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... ile davalı vekili avukat ... ...'ın gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+İncelenmesine gerek görülen, ... 5. Vergi Mahkemesinin 16.12.2004 ... 2003/2365 E,2004/2572 K. sayılı ilamın kesinleşiğine dair şerh de verdirilmek suretiyle bahsi geçen mahkeme ilamının eklenerek birlikte gönderilmesi için dosyanın mahalline GERİÇEVRİLMESİNE, 29.5.2006 gününde oy birliğiyle karar verilmiştir.
