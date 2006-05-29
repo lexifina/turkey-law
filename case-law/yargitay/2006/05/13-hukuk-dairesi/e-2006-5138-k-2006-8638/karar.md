@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/5138 E. , 2006/8638 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... 2-... İnş.Tur.Tic.Ltd.Şti vekili avukat ... aralarındaki dava hakkında ... 3.Asliye Hukuk Mahkemesinden verilen 13.12.2005 ... ve 90-555 sayılı hükmün davalı(karşı davacılar) avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Dosyanın incelenmesinde davalı-karşı davacılar vekili olarak Av.... yargılama aşamasında temsil ettiği, ancak vekaletnamesinde Av....'ın sadece davalı şirkete vekil tayin edildiği, davalı ...'un Av....'ı vekil tayin ettiğine dair vekaletname bulunmadığı, ayrıcı Av....'ın dosya içinde bulunan vekaletname örneğinde de temyizden feragat edebileceğine dair ... yetkisinin bulunmamasına rağmen 27.4.2006 tarihli dilekçe ile temyizden feragat ettiğini bildirdiği anlaşılmış olmakla, Av ... davacı-karşı davalı ...'unda vekili olduğuna dair vekaletname ile temyizden feragat etme yetkisini de içerir vekaletname örneğinin var ise eklenerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 29.5.2006 gününde oybirliğiyle karar verildi.
