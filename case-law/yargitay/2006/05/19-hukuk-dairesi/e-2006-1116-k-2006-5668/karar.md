@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2006/1116 E. , 2006/5668 K.
+
+"İçtihat Metni" Davacı-davalı 1-... Tic.San. ve Paz. A.Ş. 2-... 3-... vek.Av.... ile davalı-davacı ... Bank A.Ş. vek.Av.... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 24.5.2004 gün ve 827-612 sayılı hükmün bozulmasına ilişkin Dairemizin 7.10.2005 gün ve 12808-9796 sayılı ilamına karşı davacılar vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle ihtiyati tedbir kararı uygulanmak suretiyle davalı alacaklının alacağına kavuşması geçiktirilmiş olduğundan İİK.’nun 72/4.maddesi uyarınca davalı alacaklı yararına tazminata hükmedilmesi gerekmesine ve borcun tamamının ödenmeden teminatların iade edilemeyecek olmasına göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, 2.20.-YTL harç ve takdiren 137.00.’ar-YTL. para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine, 29.5.2006 gününde oybirliğiyle karar verildi.
