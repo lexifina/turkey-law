@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/4979 E. , 2006/8583 K.
+
+"İçtihat Metni"... vekili ... ile ... Dahili Davalılar 1-... 2- ... aralarındaki dava hakkında ... 1.Asliye Hukuk Mahkemesinden verilen 22.3.2005 ... ve 1541-124 sayılı hükmün taraflar avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Davacı, her bir davalıdan hissesi oranında olmak üzere toplam 5.325.000.000 TL’nin tahsilini istemiş olup, mahkemece bir kısım davalılar hakkındaki davanın husumet nedeniyle reddine, diğer davalılar yönünden ise her bir davalıdan hissesi oranında kararda belirtilen miktarların tahsiline karar verilmiş, hüküm, taraflarca temyiz edilmiştir.
+HUMK. nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 5219 sayılı kanunla yapılan değişiklikle 1.000.000.000 TL’sına çıkarılmıştır. Yargıtay Hukuk Genel Kurulunun 23.2.2005 ... ve esas 2005/13-32, karar 2005/85 sayılı kararında, yerel mahkemelerce kurulan hükümlerin temyizinde karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Mahkemece, her bir davalı yönünden ayrı ayrı kabul edilen miktar ile reddedilen bölüm 1.000.000.000 TL’sını geçmediğinden tarafların temyiz hakkı bulunmamaktadır. Bu nedenle miktar itibariyle kesin olan karara ilişkin tarafların temyiz dilekçelerinin reddine karar verilmesi gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenle davacı ve davalıların temyiz dilekçelerinin REDDİNE, peşin harcın istek halinde iadesine, 29.5.2006 gününde oybirliğiyle karar verildi.
