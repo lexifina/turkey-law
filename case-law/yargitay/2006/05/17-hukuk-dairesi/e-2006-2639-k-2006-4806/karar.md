@@ -1,0 +1,15 @@
+(Kapatılan)17. Hukuk Dairesi 2006/2639 E. , 2006/4806 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+-K A R A R-
+
+1-Davacılar ... ile ...'nın ölü iseler nüfus aile kayıt tablolarının getirtilip davadan taraf olmayan yada temyize gelen Avukat ...,...'e vekaletname vermeyen mirasçıları var ise kararın bunlara usulen tebliği ile temyiz süresinin beklenmesi,
+2-Mahkemenin 1990/23 esas 2000/2 karar sayılı dava dosyasının bulunduğu yerden,
+3-Davalı taşınmazla evvelce bir bütün olduğu belirtilen 2174 parsel davalı ise dava dosyasının bulunduğu yerden getirtilmesi, davalı değilse bu taşınmazın kadastro tutanak örneği ile dayanağı kayıt ve belgelerin ilk tesisinden itibaren tüm değişiklikleri ile birlikte merciinden getirtimesi,
+4-Davalı taşınmazın tesbitine esas alınan Şubat 1949 tarih 1 sıra nolu tapunun geldisi olan kanuni sani 293 tarih 188 sıra nolu tapu kaydının ilk tesisinden itibaren Tapu Sicil Müdürlüğünden ve gerektiğinde Tapu Kadastro Genel Müdürlüğü Arşiv dairesi Başkanlığından getirtilmesi, bulunamaması halinde eski yazı olduğu belirtilen kaydın tercümesinin yaptırılarak evraka eklenmesi (dosyada bulunan K.Sani 1293 tarih 225 sıra nolu kaydın maliki, sınırları miktarı tesbite esas alınan kayıtlardan farklı olması nedeniyle ilk tesisi olamayacağı düşünüldüğünden),
+5-Dava konusu taşınmazın tesbitine esas alınan tapu kayıtları ile 1938 tarih 180 tahrir nolu vergi kaydının başka parsellere revizyon görüp görmediğinin Tapu Sicil Müdürlüğünden sorularak revizyon gördüğü parseller varsa bunlarında kadastro tutanak örneklerinin getirtilerek evraka eklenmesi,
+6-Davacılar dayanağı tapu kayıtlarının tesislerinden 17.9.1943 tarih 89, 91, 22.7.1937 tarih 116-118, 29.10.1930 tarih 171, 20.10.1930 tarih 168, Ağustos 1293 tarih 11, 29 Şaban 294 tarih 40, Ağustos 1293 tarih 116 sıra nolu tapu kayıtlarının ilk tesisinden itibaren tüm değişiklikleri ile birlikte Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından,
+7-Davalıya ait tapu kaydı uygulanmasında ... yeri darak gösterilen 1705, 1706 ila 1788 parsellere ait kadastro tutanak örnekleri ile dayanakları kayıt ve belgelerin ilk tesisinden itibaren tüm değişilikleri ile birlikte merciilerinden,
+8-Davalı taşınmaza komşu 1775, 1742, 1740, 1741, 1736, 1774, 1764, 1763, 1704, 1751, 1752 parsellere revizyon gören sırasıyla 11.1.1972 tarih 327, Ocak 1972 tarih 165, 11.1.1972 tarih 163, 11.1.1972 tarih 115, 164, 28.2.1972 tarih 213, 6.2.1976 tarih 35, 11.1.1972 tarih 187,11.1.1972 tarih 187,186, Haziran 1335 tarih 17, 11.1.1972 tarih 174, 175 sıra numaralı tapu kayıtlarının ilk tesisinden itibaren tüm değişiklikleri ile birlikte varsa harita yada krokiside eklenerek mercilerinden,
+9-Komşu 1775, 1742, 1740, 1741, 1736, 1774, 1764, 1763, 1751, 1752 parsellere revizyon gören sırasıyla ... mevkii 3585, 3552, 3550, 3551, 3546, 3584, 3574, 3573, 3561, 3542 tahrir nolu vergi kayıtlarının Özel İdare Müdürlüğünden getirtilmesi,ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 30.5.2006 tarihinde oybirliğiyle karar verildi.
