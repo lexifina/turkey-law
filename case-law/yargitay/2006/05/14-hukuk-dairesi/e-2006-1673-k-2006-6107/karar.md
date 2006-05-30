@@ -1,0 +1,11 @@
+(Kapatılan)14. Hukuk Dairesi 2006/1673 E. , 2006/6107 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 08.02.2002 ve 08.03.2002 gününde verilen dilekçeler ile tapu iptali ve tescil mümkün olmadığı takdirde tazminat istenmesi üzerine yapılan muhakeme sonunda; tapu iptali ve tescil isteminin reddine, tazminat isteminin kabulüne dair verilen 11.03.2005 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 30.05.2006 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av.... .... karşı taraf davalı....vekili Av.... ...., davalı .....vekili Av...... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davada, davalılar arasındaki arsa payı devri karşılığı inşaat yapım sözleşmesi uyarınca davalı yükleniciye bırakılan bağımsız bölümün yükleniciden satın alındığı iddiasıyla tapu iptali tescil, mümkün olmadığı takdirde tazminat istenmiştir.
+Mahkemece, tazminat isteminin yüklenici yönünden kabulüne, tapu iptal tescil isteminin reddine karar verilmiş; hükmü davacı temyiz etmiştir.
+İddia şekline göre ; davacının konut olan bu yeri oturmak amacıyla satın aldığı anlaşılmaktadır.
+4077 Sayılı Tüketicinin Korunması hakkındaki yasada değişiklik yapan 4822 Sayılı Yasanın 3/c maddesi ile “konut ve tatil amaçlı taşınmaz mallar” da tüketicinin korunması hakkındaki yasa kapsamına alınmıştır. Aynı yasanın 23. maddesi uyarınca tüketicinin korunması hakkındaki yasa uygulamasından kaynaklanan her türlü uyuşmazlıkların Tüketici Mahkemesinde görülmesi gerekir. Açıklanan bu olgu karşısında, mahkemece, ayrı bir tüketici mahkemesi varsa görevsizlik kararı verilmesi, yok ise davaya tüketici mahkemesi sıfatıyla bakılarak karar verilmesi yerine Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre diğer hususların incelenmesine yer olmadığına, peşin harcın istek halinde yatırana iadesine, 450.YTL Yargıtay duruşma vekalet ücretinin davalılardan alınıp davacıya verilmesine, 30.05.2006 gününde oybirliği ile karar verildi.
