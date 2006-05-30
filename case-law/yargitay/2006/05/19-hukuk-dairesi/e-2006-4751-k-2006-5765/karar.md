@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2006/4751 E. , 2006/5765 K.
+
+"İçtihat Metni" Davacı 1-... Teks.Ür.Tic.San.Ltd.Şti. 2-... vek.Av.... ile davalı 1-... Day.Tük.ve Teks.Mam.San.Tic.A.Ş. 2-... Yatak ve Yorgan San.A.Ş. vek.Av.... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 01.06.2005 gün ve 208-325 sayılı hükmün bozulmasına ilişkin Dairemizin 10.02.2006 gün ve 8770-1256 sayılı ilamına karşı taraf vekillerince süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı 956.000.000.-TL.lık alacak için istemde bulunmuş, mahkemece 01.06.2005 gününde 956.000.000.-TL.lık liranın davalıdan alınmasına karar verilmiştir.
+HUMK.nun değişik 440/III-1.maddesindeki karar düzeltme ile ilgili parasal sınır 21.7.2004 tarih, 25529 Sayılı Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile 6.000.000.000.-TL.ye çıkarılmıştır. Buna göre 6.000.000.000.-TL.den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. HUMK.nun 427.maddesinin 5.fıkrasına göre 6.000.000.000.-TL.lık karar düzeltme sınırının belirlenmesinde bu maddenin 4.fıkrası hükmü uygulanmak gerekir. Bu nedenlerle tarafların hüküm altına alınan 956.000.000.-TL.ye yönelik bozma ilamı ile ilgili karar düzeltme isteminin reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 30.05.2006 gününde oybirliğiyle karar verildi.
