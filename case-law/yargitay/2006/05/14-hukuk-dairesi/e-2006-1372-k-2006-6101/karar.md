@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2006/1372 E. , 2006/6101 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Bölge Müdürlüğü vekili tarafından, davalılar aleyhine 13.3.2001 ve 22.11.2002 gününde verilen dilekçeler ile elatmanın önlenmesi, kal, ecrimisil, karşı davacılar ve birleşen dosyada davacı ..... tarafından verilen 20.1.2003 ve 25.3.2003 günlü dilekçeler ile tapu iptali tescil istenmesi üzerine yapılan muhakeme sonunda; davanın kısmen kabul kısmen reddine, karşı davanın reddine dair verilen 12.5.2005 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalılar- karşı davacılar duruşmasız olarak davalı ... ve davalı-davacı ... tarafından istenilmekle, tayin olunan 30.5.2006 günü için yapılan tebligat üzerine temyiz edenler vekilleri gelmedi. karşı taraftan ... Genel Müdürlüğü vekili Av.....geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 450 YTL duruşma vekalet ücretinin davalı k.davacılardan tahsili ile davacı k.davalılara verilmesine, aşağıda yazılı onama harcının diğer temyiz edenlere yükletilmesine 30.5.2006 tarihinde oybirliği ile karar verildi.
