@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/5900 E. , 2006/7613 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi, Hazine ve Karayolları Genel Müdürüğü vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, dava dilekçesinde sınırlarını bildirdiği Topluca Köyü Koruklar Mahallesi ... arkası ve Harman yanı mevkiilerinde bulunan 2 parça taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, davanın kısmen kabulü ile 20.12.2005 tarihli krokide 1 nolu taşınmaz olarak gösterilen 3689m2 ve 2 nolu taşınmaz olarak gösterilen 3816 m2 yüzölçümündeki taşınmazların davacı adına tapuya tesciline, (A1), (B1) ile gösterilen taşınmazlar hakkındaki davanın reddine karar verilmiş, hüküm Orman Yönetimi, Hazine ve Karayolları Genel Müdürlüğü vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır. Bu güne kadar da genel arazi kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada taşınmazların temyize konu ve davacı adına tescile karar verilen bölümlerinin orman sayılmayan yerlerden olduğu ve zilyetlikle mülk edinme koşullarının davacı yararına oluştuğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazine ve Karayolları Genel Müdürlüğünden harç alınmasına yer olmadığına 30/05/2006 gününde oybirliği ile karar verildi
