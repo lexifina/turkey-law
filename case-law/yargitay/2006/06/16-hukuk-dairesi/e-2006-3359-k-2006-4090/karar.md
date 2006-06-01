@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/3359 E. , 2006/4090 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 273 ada 46 parsel sayılı 2712.20 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazın orman içi açıklık olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, kısmen reddine ve çekişmeli parselin 13.5.2005 tarihli rapor ve krokisinde”A” harfi ile ve kırmızı kalemle taralı olarak gösterilen 726.19 metrekare yüzölçümlü bölümünün orman vasfıyla davacı Hazine adına tesciline, 46 rakamıyla kırmızı taralı olarak gösterilen 1986.01 metrekarelik kısmının tesbit gibi davalı ... adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazın temyize konu bölümünün tarım arazisi niteliğinde bulunduğu, kamu yararına tahsis edilen Devletin hüküm ve tasarrufu altında bulunan veya yasalar gereğince Devlete intikal eden yerlerle ilgisinin olmadığı, zilyetlikle mülk edinme şartlarının adına tescil kararı verilenler yararına gerçekleştiği mahallinde yapılan keşif, uygulma, yerel bilirkişi anlatımı ve uzman bilirkişi tarafından düzenlenen kroki ve raporla belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 1.6.2006 gününde oybirliği ile karar verildi.
