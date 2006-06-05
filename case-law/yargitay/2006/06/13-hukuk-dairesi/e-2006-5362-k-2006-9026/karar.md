@@ -1,0 +1,9 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/5362 E. , 2006/9026 K.
+
+"İçtihat Metni"
+... aralarındaki dava hakkında ... 5. Asliye Ticaret Mahkemesinden verilen 28.4.2004 ... ve 274-564 sayılı hükmün davacı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+K A R A R
+
+Tebligat Kanununun 21. maddesine göre, kendisine tebliğ yapılacak kimse gösterilen adreste bulunmaz veya tebellüğden çekinirse, tebliğ memuru tebliğ olunacak evrakı o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memuruna imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça, en yakın komşularından birine bildirir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır. Tebligat Tüzüğünün 28. maddesinin 1.fıkrası uyarınca da tebliğ memurunun muhatabın adreste bulunmama sebebini bilmesi muhtemel olan komşu, kapıcı gibi kimselerden veya o yerin muhtar veya ihtiyar kurulu üyelerinden veyahut zabıta amir veya memurlarından soruşturarak vaki olacak beyanı tebliğ mazbatasına yazıp altını imzalatması gerekir. Bu yön özellikle Tebligat Kanununun 23. ve Tüzüğün 33. maddeleri hükmünde de ayrıca vurgulanmıştır. Mahkemece verilen 12.9.2005 tarihli kararın ve davacı temyiz dilekçesinin davalı ...’e tebliğini içeren tebligat parçasının arkasının incelenmesinde keyfiyeti haber verecek olan komşunun beyanı ve imzası bulunmadığından geçersiz olduğu anlaşılmaktadır. Temyiz incelemesi yapılabilmesi için ilamın davalı ...’e usulüne uygun tebliğinin yapılıp,temyiz için gerekli süre beklendikten sonra dosyanın tekrar Yargıtay’a gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklik giderilmek üzere, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 5.6.2006 gününde oybirliğiyle karar verildi.
