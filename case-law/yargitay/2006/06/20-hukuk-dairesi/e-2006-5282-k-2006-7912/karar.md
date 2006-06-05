@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/5282 E. , 2006/7912 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişi ile davalılardan Hazine vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyü Yararası mevkiinde bulunan 90.000 m2 yüzölçümündeki taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı gerçek kişi vekili tarafından esastan, Hazine vekili tarafından ise, vekalet ücreti yönünden temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 26.11.2001 tarihinde ilan edilip kesinleşen orman kadastrosu bulunmaktadır. Genel arazi kadastrosu işlemi ise, 1954 yılında yapılarak kesinleşmiştir.
+İncelenen dosya kapsamına, toplanan kanıtlara ve kararın dayandığı gerekçeye göre, davacı gerçek kişi tarafından açılan tescil davasının reddine karar verilmesinde bir isabetsizlik bulunmamaktadır. Ancak, Orman Yönetimi ve Hazinenin yararına ayrı ayrı vekalet ücretine hükmedilmesi gerekirken yönetimlerin her ikisine birden bir vekalet ücretine karar verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasının 3. bendindeki "400.00.- YTL" kelimesinin tamamen kaldırılarak, bunun yerine "400.00'şer .- YTL." kelimesi yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının gerçek kişiye yükletilmesine, Hazineden harç alınmasına yer olmadığına 05/06/2006 günü oybirliği ile karar verildi.
