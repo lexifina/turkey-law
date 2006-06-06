@@ -1,0 +1,12 @@
+(Kapatılan)17. Hukuk Dairesi 2006/2114 E. , 2006/5062 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen tapu iptali ve tesçil davasının yapılan yargılaması sonunda: Davanın reddine ilişkin Kadıköy 2.Asliye Hukuk Mahkemesinden verilen 23.12.2005 gün ve 180/521 sayılı hükmün duruşma yapılması isteğiyle Yargıtay’ca incelenmesi davacılar vekili tarafından istenilmiş olmakla işin duruşmaya tabi olduğu belirlendikten sonra 6.6.2006 Salı günü için taraflara gönderilen çağrı kağıdı üzerine hükmü temyiz eden davacılar ... ve müşterekleri vekili avukat ... geldi, karşı tarafdan dahili davalı ... vekili avukat ...'nün hazır oldukları anlaşılmakla duruşmaya başlandı, temyiz isteğinin süresinde olduğu tesbit edilmekle hazır bulunanların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı ... ve arkadaşlarının 1948 yılında yapılan kadastro tesbitinin kesinleşmediğine, temessük kaydına ve irsen intikale dayanarak, anılan kadastro çalışmasıyla Hazine adına tesbit ile 1949 yılında tescil edilen taşınmazda imar uygulaması sonucu ifrazen davalılar İstanbul Büyükşehir Belediyesi vs, şahıslar adlarına oluşan tapu kayıtlarının iptali ve tescil istemiyle açtıkları, Hazinenin dahil edildiği davalar birleştirilerek görülmüştür. Mahkemece, hak düşürücü süre nedeniyle davanın reddine karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davanın tutanakların kesinleştiği
+
+tarihten ve 3402 sayılı K.Y.nın 12/3 maddesinde öngörülen 10 yıllık süre geçtikten sonra açılmasına, söz konusu sürenin hak düşürücü süre olup mahkemece re’sen nazara alınacağına, biran için davanın süresinde açıldığı kabul edilse bile, dayanılan temessük kayıtlarının 3402 sayılı K.Y.nın 14. maddesinin 3-C maddesinde öngörülen belgeler arasında olup tapu kaydı niteliğinde olmadığından zilyetlikle birleşmediği sürece değer verilemeyeceğine, kaldı ki dava dilekçesinde açıkça taşınmazların zilyet edildiklerine dair bir iddiasına yer verilmemesine ve kararda yazılı gerekçelere göre davacıların yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve 450YTL vekalet ücretinin davacılardan alınarak dahili davalı Hazineye verilmesine, aşağıda dökümü yazılı 1.00YTL kalan onama harcın temyiz edenden alınmasına 6.6.2006 tarihinde oybirliğiyle karar verildi.
