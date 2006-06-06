@@ -1,0 +1,11 @@
+(Kapatılan)14. Hukuk Dairesi 2006/5070 E. , 2006/6488 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 14.2.2005 gününde verilen dilekçe ile tapuda isim düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 17.2.2006 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+1-Yapılan yargılamaya,toplanan kanıtlara ve dosya içeriğine göre davalı vekilinin sair temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
+2-Davacı, murisine ait olduğunu iddia ettiği 354 ve 571 parsel sayılı taşınmazların tapu kaydında baba adı ve doğum tarihinin düzeltilmesini istemiş,Mahkemece davanın kabulüne karar verilmiş,hükmü davalı temyiz etmiştir.
+Mülkiyet hakkının tescili başlıklı Tapu Sicil Tüzüğü’nün 25.maddesinde kütükte bulunması zorunlu bilgiler;malikin adı,soyadı,baba adı,edinme nedeni ile tarihi ve yevmiye numarasından ibarettir.Bunların arasında malikin doğum tarihi yer almamıştır.
+Dolayısıyla tapu kütüğünde bulunması zorunlu olmayan nüfus bilgisinin ilavesi veya düzeltilmesi dava yoluyla istenemez.Şayet tapunun tesciline dayanak yapılan işlemde düzeltimi gerektirir bir hata yapılmışsa,bu hatanın tüzüğün 87. maddesi uyarınca ilgilisinin başvurusu üzerine o maddedeki kurallar araştırılarak idarece düzeltilmelidir.Böyle olunca tapu kütüğündeki doğum tarihinin mahkemece düzeltilmesi doğru görülmemiş,kararın bu nedenle bozulması gerekmiş ise de,yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,hükmün HUMK.nun 438/VII. maddesi gereğince düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte yazılı nedenlerle davalının sair temyiz itirazlarının reddine, (2) numaralı bentte yazılı nedenle hüküm fıkrasının bir numaralı bendinin üçüncü satırında yer alan “ ayrıca 571 sayılı parsel tapulama tutanağında ... ...’in doğum tarihinin 1332 olarak“ sözlerinin ve rakamlarının hükümden çıkarılmasına, hükmün değiştirilmiş ve DÜZELTİLMİŞ bu şekli ile ONANMASINA, 06.06.2006 tarihinde oy birliği ile karar verildi.
