@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2005/13589 E. , 2006/5181 K.
+
+"İçtihat Metni"Yedieminlik görevini suistimalden sanık ...'nin yapılan yargılaması sonunda; Usulü muamelelerin durdurulmasına dair İSTANBUL 10.icra ceza mahkemesinden verilen 21.10.2005 gün ve 1742 esas,3847 karar sayılı hükmün,yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 30.12.2005günü daireye gönderilmekle incelenip gereği düşünüldü:
+Nihai hüküm niteliğinde bulunmayan durma kararlarının temyiz olanağı bulunmayıp itirrazı kabil kararlardan olması nedeniyle sanık müdafiinin temyiz isteğinin CMUK.nun 317.maddesi uyarınca REDDİ ile,sanık müdafiinin temyiz isteminin itiraz niteliğinde kabulu ile itiraz merciince karar verilmek üzere mahahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE,8.6.2006 tarihinde oybirliğiyle karar verildi.
