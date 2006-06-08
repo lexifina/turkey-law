@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2005/13583 E. , 2006/5176 K.
+
+"İçtihat Metni"Mal beyanında bulunmamaktan sanık ...’nun yapılan yargılaması sonunda; İİK.nun 337 , 5252 sayılı Kanunun 7/1. ve 5237 Sayılı Kanunun 52. maddeleri uyarınca 200 YTL. idari para cezası ile cezalandırılmasına dair ( ANKARA / GÖLBAŞI ) İcra Ceza Mahkemesinden verilen 12.09.2005 gün ve 366 esas, 282 karar sayılı hükmün süresi içinde incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 30.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+İdari para cezası verilmesine dair kararların temyiz olanağı bulunmayıp, itirazı kabil kararlardan olması nedeniyle, sanığın temyiz isteminin itiraz niteliğinde kabulü ile itiraz merciince karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına ( TEVDİİNE ), 08.06.2006 tarihinde oybirliğiyle karar verildi.
