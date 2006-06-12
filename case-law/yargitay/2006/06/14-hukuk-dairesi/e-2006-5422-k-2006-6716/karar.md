@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2006/5422 E. , 2006/6716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 24.10.2005 gününde verilen dilekçe ile tapuda isim düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 23.02.2006 günlü hükmün Yargıtayca incelenmesi davalı idare vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, tapu sicilinde yanlış yazılan kimlik bilgilerinin düzeltilmesi istemine ilişkindir. Kaydında düzeltme isteminde bulunulan taşınmaz ... iline bağlı ... ilçesinin ... köyünde bulunmaktadır. ... ilçesinde adli teşkilat bulunmayıp bu ilçe adli hizmet bakımından Kadirli'ye bağlı ise de, ... ilçesinde Tapu Sicil Müdürlüğü teşkilatlanmış olup, davaya konu 463 parsele ait tapu kaydı da bu müdürlükçe gönderilmiştir. Davada davalı safında davalı idare olarak ... Tapu Sicil Müdürlüğü yer alması gerekir. Dava dilekçesinde davalı safında...Tapu Sicil Müdürlüğünün gösterilmesi doğru değildir. Dava dilekçesi temsilde hata nedeniyle...Tapu Sicil Müdürlüğü'ne tebliğ edilmiştir. Dava dilekçesinin gerçek hasım olan ... Tapu Sicil Müdürlüğüne tebliği ile idarenin savunması alınmalı, toplanan deliller birlikte değerlendirilerek bir karar verilmelidir.
+SONUÇ : Yukarıda açıklanan nedenle davalı idare vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, 12.06.2006 tarihinde oybirliği ile karar verildi.
