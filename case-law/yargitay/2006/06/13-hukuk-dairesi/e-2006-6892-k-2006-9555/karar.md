@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/6892 E. , 2006/9555 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, davalının ortağı olduğu ... Kur Limited Şirketinde hizmet akdi ile bir süre çalıştığını ve emekli olduktan sonra da kar ortağı olarak çalışmaya devam ettiğini bu ilişki içinde 2000 yılı Haziran ayında davalıya 6000 Dolar borç para verdiğini ve karşılığında belge imzalayıp verdiğini ancak borcunu ödemediğini, yapılan takibe de haksız itiraz edildiğini ileri sürerek itirazın iptali ile %40 icra inkar tazminatına karar verilmesini istemiştir.
+Davalı, davacı iddialarının doğru olmadığını, sunulan belgenin şirketin müsvette notları arasında bir şekilde davacı tarafından elde edilmiş bir belge olduğunu, borç ikrarını içermediğini savunarak davanın reddini dilemiştir.
+Mahkemece dairemizin bozma ilamına uyularak yapılan yargılama sonucunda davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair itirazlarının reddi gerekir.
+2-BK 101 maddesi gereğince muaccel bir borcun borçlusu alacaklının ihtarıyla mütemerrit olur. Davacı icra takibinden önce davalıyı temerrüde düşürdüğünü iddia ve ispat edemediğine göre icra takibinden önceki süreye ilişkin işlemiş faiz talep edemez. Öte yandan icra inkar tazminatı döviz borcunun icra takip tarihindeki TL. karşılığı üzerinden hesaplanmalıdır. Mahkemece infazda tereddüt yaratacak şekilde bu konuda açıklama getirilmeden hüküm tesisi usul ve yasaya aykırı olup bozma nedenidir. Ayrıca; 3095 sayılı Yasa’nın 4/a maddesi uyarınca dövize devlet Bankalarının 1 yıl vadeli dövize uyguladığı en yüksek faizinin hüküm altına alınması gerektiğinin de gözetilmemiş olması bozmayı gerektir.
+
+Ne var ki bu yanlışlıkların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK. 438/7 maddesi gereğidir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2.bentte açıklanan nedenlerle temyiz olunan kararın hüküm fıkrasının 1, 2 ve 3.bentlerinin tümünün karardan çıkartılarak yerlerine; ( 1- ... 13.İcra müdürlüğünün 2001/17296 nolu takip dosyasında davalı borçlunun 6000 USD asıl alacağa vaki itirazının iptali ile takibin bu miktar üzerinden devamına işlemiş faize ilişkin istemin reddine. 2- Asıl alacak olan 6000 USD’ye takip tarihinden tahsil tarihine kadar devlet bankalarınca dövize uygulanan bir yıllık en yüksek mevduat faizinin uygulanmasına, 3-Asıl alacak olan 6.000 USD nin takip tarihindeki TL karşılığı üzerinden %40’ı olan 3.283.200.000 Tl icra inkar tazminatının davalıdan alınarak davacıya verilmesine. ) söz ve rakamlarının yazılmasına, hükmün düzeltilmiş bu şekli ile ONANMASINA, peşin harcın istek halinde iadesine, 13.6.2006 gününde oybirliğiyle karar verildi.
