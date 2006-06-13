@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2006/6278 E. , 2006/6767 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+K A R A R
+
+Dava, kredi kartı sözleşmesine dayanılarak yapılan icra takibine itirazın iptali isteğine ilişkin olduğundan, 2797 sayılı Yargıtay K.nun 14.maddesi gereğince temyiz incelemesi 13.Hukuk Dairesine ait bulunmaktadır.
+Yukarıda belirtilen nedenle dosyanın görevli sözü edilen Yüksek Daire Başkanlığına gönderilmesine, 13.6.2006 tarihinde oybirliği ile karar verildi.
