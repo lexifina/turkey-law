@@ -1,0 +1,13 @@
+21. Hukuk Dairesi 2006/4593 E. , 2006/6416 K.
+
+"İçtihat Metni"
+Mahkemesi : Uşak İcra Mahkemesi
+Tarihi : 26.10.2005
+No : 402-581
+
+Yukarıda tarih ve numarası yazılı kararın temyizen tetkiki davalı (alacaklı) vekili tarafından istenmiş, mahkemece ilamında belirtildiği şekilde isteğin kabulüne karar vermiştir.Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Uyuşmazlık, İ.İ.K'nun 96. ve onu izleyen maddelerine dayalı 3.Kişinin istihkak davasına ilişkindir.Mal,hak veya alacağın borçlu elinde haczedilmesi durumunda üçüncü kişi tarafından açılacak istihkak davasında davalı kural olarak takip alacaklısıdır.Bu nedenle istihkak davası açılırken dava dilekçesinde takip alacaklısının davalı gösterilmesi gerekir.
+Dava dilekçesinde, maddi hata sonucu takip alacaklısı yerine başka bir kişinin davalı gösterilmesi, davanın gerçek takip alacaklısı huzurunda görülmesine engel değildir.Çünkü,davacının amacı,dava konusu mala haciz koyduran alacaklıyı dava etmektir.Maddi hataya dayalı yanlışlıkların HUMK 80.maddesi uyarınca düzeltilmesi mümkündür.Bu nedenle, dava dilekçesinde, gerçek takip alacaklısı yerine, maddi hata sonucu başka bir kişinin davalı gösterilmesi durumunda üçüncü kişiye gerçek takip alacaklısının davaya katılmasını sağlamak üzere uygun bir süre verilmesi ve taraf teşkili sağlandıktan sonra yargılamanın sürdürülmesi gerekir.
+Somut olayda takip alacaklısı M.A. olduğu halde davacı üçüncü kişi tarafından alacaklı vekili Avukat Ö.S.’ın davalı alacaklı gösterilmek suretiyle dava açıldığı incelenen takip dosyası ile dava dilekçesinden anlaşılmaktadır.Hal böyle olunca,dava dilekçesinde açıkça icra dosyasının numarasının belirtilmesine ve istihkak davasının kabulünün istenilmesine göre,alacaklı vekilinin davalı olarak gösterilmesinin maddi hatadan kaynaklandığı kabul edilerek, HUMK 80.maddesi uyarınca maddi hatanın düzeltilmesi her zaman mümkün bulunduğundan, gerçek takip alacaklısı M. A. huzuruyla davanın yürütülmesi için adına dava dilekçesi ve davetiye tebliğ olunarak,sonucuna göre karar verilmek gerekirken, davada pasif husumet ehliyeti bulunmayan davalının huzurunda yargılamanın sürdürülerek davanın esası hakkında yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine, 13.06.2006 gününde oybirliğiyle karar verildi.
