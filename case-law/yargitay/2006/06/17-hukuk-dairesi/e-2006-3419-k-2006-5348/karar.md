@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2006/3419 E. , 2006/5348 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVAYA KATILAN :...
+
+Taraflar arasındaki tesbite itiraz davası üzerine yapılan yargılama sonunda: Davanın reddine ilişkin verilen hüküm davacı Hazine tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Kadastro sırasında 158 ada 21 parsel sayılı 444.72 metrekare yüzölçümündeki taşınmaz zilyedinin isminin bilinememesi, Devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle arsa vasfı ile hazine adına tespit edilmiştir. İtirazı tapulama komisyonunda reddedilen... satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak açtığı davanın feragat nedeniyle reddine, taşınmazın tespit gibi hazine adına tesciline dair 24.1.1989 tarih 1987/127-1989/275 sayılı kararın tapuya tescili yapılmış, bu dava derdest iken davacı ... ..., 24.5.1988 tarihli dava dilekçesi ile satınalma, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak hazine aleyhine açtığı dava birleştirme ve tefrik sonucu 2004/15 esasına alınmış, davacı ...’nın 31.10.1991 tarihinde Sulh Hukuk Mahkemesinin 1.7.1992 gün 1991/180-1992/105 sayılı dosyasına satın alma, kazandırıcı zamanaşımı zilyetliğine dayanarak açtığı tapu iptali, tescil davası sonunda taşınmazın ... adına tapuya tesciline dair kararı derecattan geçerek kesinleşmiş ve tapuya tescil edilmiş yine davacı ... ...’ın Asliye Hukuk Mahkemesinin 29.5.1992 gün, 1991/267-1992/264 sayılı dosyasında 19.11.1991 tarihli dava dilekçesi ile kazandırıcı zamanaşımı zilyetliğine dayanarak açtığı dava sonunda davalı taşınmazın davacı ... ... adına tapuya tesciline dair kararı deracattan geçerek
+
+kesinleşmiş, davacı ... ...’ın mahkemenin 1988/118 esasında açtığı birleştirme ve tefrikle 2004/15 esasına alınan dava dosyasına ... satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak katılmıştır. Mahkemece davacı ... ... tarafından açılan davanın reddine, dava konusu 158 ada 21 parsele ilişkin Sulh Hukuk Mahkemesinin 1991/180-1992/105 karar sayılı 31.1.1994 tarihli Yargıtay onama ilamı uyarınca yapılan tespit ve tescilin iptali ile taşınmazın katılan ... adına tapuya tesciline karar verilmiş; hüküm, davalı hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, taşınmazın Sulh Hukuk Mahkemesinin 1.7.1992 gün 1991/180-1992/105 sayılı kararına konu olmasına, bu kararın tarafı olan hazineyi bağlamasına ve kararda yazılı diğer gerekçelere davalı hazinenin temyiz talebinin reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca Hazineden harç alınmamasına 13.6.2006 gününde oybirliğiyle karar verildi.
