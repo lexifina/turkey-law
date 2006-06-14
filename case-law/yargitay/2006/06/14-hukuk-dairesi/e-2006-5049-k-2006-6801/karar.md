@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2006/5049 E. , 2006/6801 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 4.11.2003 gününde verilen dilekçe ile çekişmenin giderilmesi, alacak, kal istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 12.12.2005 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne dava değerinin duruşmalı işlerde belirlenen değerden az olmasından duruşma isteminin reddine karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 14.6.2006 tarihinde oybirliği ile karar verildi.
