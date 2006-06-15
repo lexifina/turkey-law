@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/3834 E. , 2006/4616 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 51 ve 53 parsel sayılı 10497.78 ve 14875.13 metrekare yüzölçümündeki taşınmazlar irsen intikal, tapu kaydı, ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... ve müşterekleri adına tesbit edilmiştir. Davacı Hazine, yasal süresi içerisinde tapu kaydı miktar fazlasının zilyetlikle kazanılamıyacak yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parsellerin tespit gibi tescillerine karar verilmiş; hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazların tarım arazisi niteliğinde bulunduğu, kamu yararına tahsis edilen, Devletin hüküm ve tasarrufu altında bulunan veya yasalar gereğince Devlete intikal eden yerlerle ilgisinin bulunmadığı, 1969 yılında yapılıp 1970 yılında kesinleşen orman tahdit hattı dışında bulunup orman sayılmayan yerlerden olduğu tesbite esas olan ve davalıların dayanağını oluşturan tapu kaydının davaya konu taşınmaza ait olup, kayıt miktar fazlası üzerinde adına tescil kararı verilenler yararına zilyetlikle mülk edinme şartlarının gerçekleştiği mahallinde yapılan keşif, uygulama, yerel bilirkişi tanık anlatımı ve uzman bilirkişi, tarafından düzenlenen kroki ve raporla belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.06.2006 gününde oybirliği ile karar verildi.
