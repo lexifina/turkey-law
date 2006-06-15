@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2005/12970 E. , 2006/5461 K.
+
+"İçtihat Metni"Ticari terk hükmüne aykırılıktan sanık ...'in yapılan yargılaması sonunda; Beraatine dair ANKARA 7.İcra Ceza Mahkemesinden verilen 11.5.2005 gün ve 2005/746 esas, 571 karar sayılı hükmün, yargıtay'ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 07.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Hükmü süre tutum dilekçesi ile temyiz eden müşteki vekiline gerekçeli karar tebliğine ilişkin belge dosyada bulunmadığından, gerekçeli kararın isteği doğrultusunda müşteki vekiline tebliği sağlanarak, tebligat parçası ile verilir ise gerekçeli temyiz dilekçesinin içerisine konulmasından sonra geri gönderilmek üzere dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE, 15.6.2006 gününde oybirliğiyle karar verildi.
