@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2006/5416 E. , 2006/6883 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 28.04.2005 gününde verilen dilekçe ile vakıf şerhinin terkini istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 16.03.2006 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+1- Yapılan yargılamaya, toplanan deliller ve dosya içeriğine göre davalı vekilinin diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- Dava, tapudaki vakıf şerhinin sicilden silinmesi istemine ilişkindir. Çekişmeli parsel paylı mülkiyet üzere tapuda kayıtlıdır. Davacılar ve mirasbırakanlarının kayıtta toplam 5428/5760 payları bulunmaktadır. Bunlar dışında kalan ve toplam 332/5760 hisse maliki olan paydaşların vakıf şerhinin silinmesine dair davası yoktur. Mahkemece, davacılar ve mirasbırakanlarının paylarına yönelik olarak davanın kabulü gerekirken, kaydın tamamı üzerinden şerhin terkinine karar verilmesi doğru değil ise de; bu husus kararın bozulmasını ve yeniden yargılamayı gerektirmediğinden hükmün, HUMK.nun 438/VII.maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
+SONUÇ : Yukarıda 1.bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, 2.bent uyarınca hükmün 1.bendinde yer alan ve "Dedepınarı Mevkii" sözlerinden sonra gelen sözlerin hükümden çıkarılmasına, yerine "....277 parsel sayılı taşınmazın tapu kaydındaki ...VAKFINDAN şerhinin davacılar ve mirasbırakanlarına ait paylar üzerinden TERKİNİNE" sözlerinin yazılmasına, hükmün değiştirilmiş bu şekli ile HUMK.nun 438/VII.maddesi uyarınca DÜZELTİLEREK ONANMASINA, 15.06.2006 tarihinde oybirliği ile karar verildi.
