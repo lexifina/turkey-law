@@ -1,0 +1,9 @@
+(Kapatılan)17. Hukuk Dairesi 2006/3320 E. , 2006/5424 K.
+
+"İçtihat Metni"-K A R A R-
+
+Mal Beyanında bulunmamak suçundan sanık ... hakkında yapılan yargılama sonunda; 10 gün disiplin hapsi ile cezalandırılmasına dair SAMSUN 1. İcra Ceza Mahkemesinden verilen 14/12/2005 gün ve 2534 esas 2787 karar sayılı kararına yönelik itirazın kabulü ile yeniden karar verilmek üzere mahkemesine gönderilmesine dair Samsun 2. Ağır Ceza Mahkemesinin 20/02/2006 tarih ve 2006/42 sayılı kararını havi dosya tetkik olundu.
+CMK’nun 309.maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 18.04.2006 gün ve 16383 sayılı yazılı emirlerine müsteniden ihbar ve evrak Yargıtay C.Başsavcılığının 23.05.2006 gün ve 2006/82894 sayılı tebliğnamesi ile dairemize gönderilmekle incelendi ve aşağıdaki karar tespit edildi.
+Yazılı emre dayanan ihbarnamede; Samsun 1. İcra Ceza Mahkemesince verilmiş bulunan karara karşı yapılan itirazın kabul edilerek cezanın kaldırılmasına karar verilmiş olunmasına göre, 5271 Sayılı Ceza Muhakemesi Kanunu’nun 271/2 maddesi hükmü doğrultusunda itirazın konusu hakkında da bir karar verilmesi gerektiği gözetilmeksizin, dosyanın mahkemesine gönderilmesine dair yazılı şekilde hüküm kurulmasında isabet görülmediği belirtilerek anılan kararın 5271 sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca bozulması lüzumuna işaret edilmiştir.
+Yazılı emre dayanan ihbarnamede ileri sürülen düşünce yerinde görüldüğünden Samsun 2. Ağır Ceza Mahkemesinin 2006/42 sayılı kararının BOZULMASINA,
+5271 Sayılı Ceza Muhakemesi Kanunu’nun 271/2 maddesi hükmü doğrultusunda itirazın konusu hakkında bir karar verilmek üzere dosyanın Samsun 2. Ağır Ceza Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.06.2006 tarihinde oybirliğiyle karar verildi.
