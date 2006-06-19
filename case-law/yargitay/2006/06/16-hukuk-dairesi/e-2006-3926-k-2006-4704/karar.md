@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/3926 E. , 2006/4704 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Kad.Mah.Sıf.)
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 122 ada 11 parsel sayılı 30.37 metrekare yüzölçümündeki taşınmaz Kadastro Komisyonu tarafından malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı Hazine, Kadastro Yasası’nın 18. maddesi gereğince malik hanesinin Hazine adına doldurulması gerektiği iddiasına, davacı Kilise Vakfı ise tapudaki kaydın muvazaalı olup, kilise malı olarak tasarruf edildiği 1936 yılı beyanname ile eşhası Hükmiye cetvelinde kayıtlı olduğundan malik hanesinin Arnavutköy Rum Ortodoks Taksiarhi Kilisesi Vakfı olarak doldurularak tescil edilmesi istemi ile dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda; davacı Hazine’nin davasının reddine, diğer davacının davasının kabulü ile çekişme konusu 122 ada 11 parselin boş olan malik hanesinin Arnavutköy Rum Ortodoks Taksiarhi Kilisesi Vakfı adına doldurularak kayıt ve tesciline karar verilmiş; hüküm, davacı (karşı davalı) Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazın davacı-davalı Arnavut Rum Ortodoks Taksiarhi Kilisesi Vakfı'nın malı olduğu, 1936 yılında verilen beyanname, 1328 tarihli Eşhas-ı Hükmiye Cetveli ve ... süreli nizasız kullanma ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 19.6.2006 gününde oybirliği ile karar verildi.
