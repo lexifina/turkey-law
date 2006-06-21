@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2006/905 E. , 2006/3766 K.
+
+"İçtihat Metni"Davacı ... Kooperatifi ile davalı .... arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 16.05.2003 gün ve 1999/253-2003/415 sayılı hükmü onayan Dairemizin 04.10.2004 gün ve 2004/5053-4825 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış eksiklik nedeniyle mahalline iade edilen dosya ikmal edildikten sonra gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dairemizin 07.12.2005 günlü geri çevirme kararında, onama ilamının davalı vekili avukat ...’e tebliğ tarihinin araştırılıp bildirilmesi, ayrıca davalı vekili avukat ... tarafından verilen ve hakim havalesi bulunmayan karar düzeltme dilekçesinin temyiz defterine kaydının yapılıp yapılmadığının araştırılarak bildirilmesi istenmiştir. Mahkemece davalı vekili avukat ...’e Dairemizin onama ilamının tebliğ tarihi ... PTT Müdürlüğü’nden sorulmuşsa da, PTT Müdürlüğü’nün üst yazısı dosyaya konulduğu halde, ilişikte olduğu bildirilen tebligata ilişkin belgenin dosyaya konulmadığı, davalı vekili avukat ... tarafından verilen karar düzeltme dilekçesinin temyiz defterine kaydının olup olmadığı hususunda herhangi bir bilgi de verilmediğinden, bu eksikliklerin giderilmesi için dosyanın yeniden mahalline GERİ ÇEVRİLMESİNE, 21.06.2006 gününde oybirliğiyle karar verildi.
