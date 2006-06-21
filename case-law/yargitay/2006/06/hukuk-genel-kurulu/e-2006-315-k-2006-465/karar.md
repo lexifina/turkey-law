@@ -1,0 +1,19 @@
+Hukuk Genel Kurulu 2006/9-315 E. , 2006/465 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 1.İş Mahkemesi
+TARİHİ : 22/03/2006
+NUMARASI : 2005/830-2006/158
+
+Taraflar arasındaki "işçilik hak ve alacakları" davasından dolayı yapılan yargılama sonunda; İstanbul 1.İş Mahkemesince davanın kısmen kabulüne dair verilen 15.12.2004 gün ve 2002/1594-2004/888 sayılı kararın incelenmesi taraf vekilleri tarafından istenilmesi üzerine, Yargıtay 9.Hukuk Dairesinin 20.9.2005 gün ve 2005/5398-30625 sayılı ilamı ile, (...1.Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, tarafların aşağıdaki bendlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2.Davacı işçi işyerinde 29.7.1994 tarihinde çalışmaya başladığı gerekçesiyle fark isteklerde bulunmuştur. Mahkemece kıdem tazminatı farkı ile izin ücreti isteklerinin kabulüne karar verilmiştir. Davacı işçinin belirtilen dönem içinde başka bir işverene ait işyerinde sigortalı olarak gösterildiği anlaşılmaktadır. Ancak, davalı işverence verilen teşekkür belgesinde Mart 1995 tarihinde işe girdiği hususu kabul edilmiştir. Böyle olunca işe giriş tarihinin Mart 1995 olarak kabulü ile davaya konu isteklerin bu süreye göre hesaplanması gerekir.
+3.İkramiye konusunda davacı taraf, davalı şirket yetkililerinden bir kısmının isimleri vererek dinlenmelerini talep etmiştir. Bu şahıslar tanıklıktan çekilme yönünde dilekçe vermişler ise de, davacının bu talebi isticvap talebi olarak değerlendirilmeli ve adı geçen şirket yetkilileri yönünden bu doğrultuda gerekli usuli işlemler yerine getirilerek sonuca gidilmelidir.
+4.Davacı taraf ikramiye konusunda tanık listesinde isimleri bulunan şahıslardan ikisini tanık sıfatıyla dinletmek istemiş, mahkemece, ikramiyenin taşınmaz verilmesi konusunda olması sebebiyle tanık dinlenemeyeceği gerekçesiyle isteğin reddine karar verilmiştir.
+Davacının iddiasını kanıtlama hakkı kısıtlanmış durumdadır. Adı geçen tanıklar dinlendikten sonra dosyadaki tüm deliller yeniden bir değerlendirmeye tabi tutularak ikramiye konusunda olumlu olumsuz bir karar verilmelidir...) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
+TEMYİZ EDEN: Taraf vekilleri
+HUKUK GENEL KURULU KARARI
+Hukuk Genel Kurulunca incelenerek direnme kararının süresinde temyiz edildiği anlaşıldıktan ve dosyadaki kağıtlar okunduktan sonra gereği görüşüldü:
+Tüzel kişinin taraf olduğu bir davada, o tüzel kişinin kanuni temsilcisi durumunda bulunan kişiler tanık olarak dinlenemezler (Prof.Dr.Baki Kuru, Hukuk Muhakemeleri Usulü, 6.baskı, cilt 3, s.2568). Bir davada taraf yada kanuni temsilcilerinin vakıalar hakkında beyanı isticvap yolu ile alınabilecektir.
+HUMK.nun 230 ve müteakip maddelerinde düzenlenen isticvap, bir davada o dava ile ilgili belli vakıaların açıklığa kavuşturulması, varlığı ve yokluğu konusunda aleyhine olan tarafın ikrarının sağlanması amacıyla hakimin kendiliğinden veya taraflardan birinin isteminin kabulü ile başvurabileceği usuli bir işlemdir. Başlı başına bir ispat vasıtası değildir. Davacı, miktar ve dayanağı hukuki muamelenin niteliğine göre iddiasını yasal delillerle ispat etmek zorundadır.
+Davacı tarafından tanık olarak ifadesine başvurulmak istenen bir kısım kişilerin davalı tüzel kişinin kanuni temsilcisi olduğu anlaşılmaktadır. Özel Dairece, anılan kişilerin tanık olarak değil, taraf (kanuni temsilcisi) olarak isticvap edilmelerini istediğinden Hukuk Genel Kurulu'nca da benimsenen Özel daire bozma kararına uyulmak gerekirken, önceki kararda direnilmesi usul ve yasaya aykıdır.
+SONUÇ:Taraf vekillerinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429. Maddesi gereğince BOZULMASINA, istek halinde temyiz peşin harcının geri verilmesine, 21.6.2006 gününde oybirliğiyle karar verildi.
