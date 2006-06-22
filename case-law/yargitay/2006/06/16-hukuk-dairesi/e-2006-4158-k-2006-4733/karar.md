@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/4158 E. , 2006/4733 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 5758 ve 5759 parsel sayılı 2275 ve 8938 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malikhaneleri açık bırakılmak suretiyle tesbit edilmiştir. Davacılar tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi davasının açılmamış sayılmasına karar verilmiştir. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda; davanın kısmen kabulüne, kısmen reddine ve çekişmeli 5758 parselin 11.7.2005 tarihli krokide “A”, 5759 parselin aynı tarihli krokide “C” ile gösterilen kısımlarının genel harman yeri olarak sınırlandırılarak ... sicillerine yazılmasına, 5758 parselin “B” ile gösterilen kısmının davacı ... ..., 5759 parselin “D” ile gösterilen kısmının davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, çekişmeli taşınmazların temyize konu bölümlerinin tarım arazisi niteliğinde bulunduğu, kamu yararına tahsis edilen ve Devletin hüküm ve tasarrufu altındaki yerlerle ilgisinin bulunmadığı, tespite esas olan ve davacıların dayanağını oluşturan tapu kaydının mevkii, miktar ve hudutları itibariyle bu yerleri kapsadığı mahallinde yapılan keşif, uygulama, uzman bilirkişi raporları ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 22.6.2006 gününde oybirliği ile karar verildi.
