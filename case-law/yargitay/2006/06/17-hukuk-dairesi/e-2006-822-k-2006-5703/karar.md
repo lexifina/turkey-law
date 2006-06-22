@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2006/822 E. , 2006/5703 K.
+
+"İçtihat Metni"
+Mal beyanında bulunmamaktan sanıklar ..., ... ve ...’nin yapılan yargılamaları sonunda; Sanıklara atılı suçla ilgili olarak 5252 Sayılı Yasanın 7. maddesi gereğince, gereğinin takdiri ve yerine getirilmesi için dosyanın Ödemiş C.Başsavcılığına gönderilmesine dair ( ÖDEMİŞ ) İcra Ceza Mahkemesinden verilen 29.07.2005 gün ve 979 esas, 1360 karar sayılı hükmün incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 17.02.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Sanıklara atılı suçla ilgili olarak 5252 Sayılı Yasanın 7. maddesi gereğince, gereğinin takdiri ve yerine getirilmesi için dosyanın C.Başsavcılığına gönderilmesine dair verilen kararın temyiz olanağı bulunmayıp, itirazı kabil kararlardan olması ve mahkeme kararında kararın Yargıtay yolu açık olarak verilmesinin de kararın tabi olduğu itiraz kanun yolunu değiştirmemesi karşısında, C.Savcısının istemi hakkında itiraz merciince bir karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE , 22.06.2006 tarihinde oybirliğiyle karar verildi.
