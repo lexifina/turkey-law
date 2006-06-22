@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/805 E. , 2006/5686 K.
+
+"İçtihat Metni"Mal beyanında bulunmamaktan sanıklar ... ve ...’nin yapılan yargılamaları sonunda; Sanıklara atılı suçla ilgili olarak 5252 Sayılı Yasanın 7. maddesi gereğince, gereğinin takdiri ve yerine getirilmesi için dosyanın Ödemiş C.Başsavcılığına gönderilmesine dair ( ÖDEMİŞ ) İcra Ceza Mahkemesinden verilen 22.07.2005 gün ve 738 esas, 1136 karar sayılı hükmün incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 17.02.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Hükümden sonra şikayetçi vekilinin vermiş olduğu 04.08.2005 tarihli dilekçesi ile şikayetinden vazgeçtiği ve davanın İİK.nun 354. maddesi gereğince düşürülmesine karar verildiği, böylece C.Savcısının inceleme isteğinin konusu kalmadığından dosyanın tetkiksiz Yargıtay C.Başsavcılığına ( İADESİNE ), 22.06.2006 tarihinde oybirliğiyle karar verildi.
