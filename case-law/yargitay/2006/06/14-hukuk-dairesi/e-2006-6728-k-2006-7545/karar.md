@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2006/6728 E. , 2006/7545 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı mahal mahkemesinden verilen hüküm davalı vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Yerel mahkemenin 23.1.2006 tarihli duruşma tutanağı dosya içerisine konularak birlikte Dairemize gönderilmesi için dosyanın MAHKEMESİNE İADESİNE, 28.6.2006 gününde oybirliği ile karar verildi.
