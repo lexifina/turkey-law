@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2006/6812 E. , 2006/7629 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı temsilcisi tarafından, davalı aleyhine 29.6.2004 gününde verilen dilekçe ile tapu iptali ve yayla olarak sınırlandırma istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 1.2.2006 günlü hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, Hazine tarafından çekişmeli taşınmazın yayla yeri olduğu iddiası ile açılmış, mahkemece istek kabul edilerek dava konusu taşınmaza ait tapu kaydının iptaline yayla niteliği ile özel siciline kaydedilmesine karar verilmiş, hükmü davalı temyiz etmiştir.
+Mahallinde tarafların gösterimi sonucu davalıya ait dava konusu 149 ada 8 parsel numaralı taşınmazın keşfi yapılarak harita mühendisi ve zıraat mühendisi bilirkişilerce bu parsel hakkında rapor düzenlenmiş iken, orman mühendisi ... dava konusu olmayan 148 ada 8 parsel numaralı taşınmaz için rapor düzenleyerek taşınmazın orman sayılmayan yerlerden olduğunu bildirmiştir. Orman mühendisi bilirkişi tarafından dava konusu 149 ada 8 numaralı parsel hakkında düzenlenmiş rapor bulunmamaktadır. Bu durumda; mahallinde yeniden keşif yapılarak, serbest orman mühendisi bilirkişi tarafından dava konusu 149 ada 8 parsel numaralı taşınmazın orman olup olmadığı konusunda, kadastro bilirkişi tarafından da keşfi izlemeye yeterli kroki düzenlendikten ve tüm çelişki giderildikten sonra bir hüküm kurulması gerekirken eksik inceleme ve araştırma ile sonuca gidilmesi doğru görülmediğinden hüküm bozulmalıdır.
+SONUÇ: Yukarıda yazılan nedenlerle hükmün BOZULMASINA, temyiz harcının istek halinde yatırana iadesine, 28.6.2006 tarihinde oybirliği ile karar verildi.
