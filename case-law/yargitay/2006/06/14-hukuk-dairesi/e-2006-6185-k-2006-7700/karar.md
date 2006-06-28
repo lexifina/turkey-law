@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2006/6185 E. , 2006/7700 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 27.10.2005 gününde verilen dilekçe ile satış vaadi sözleşmesine dayalı tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 28.3.2006 günlü hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Savunma hakkı Anayasa ( m.36 ) ile güvence altına alınmış olup, HUMK.nun 73. maddesinde de ayrıca düzenlenmiştir. Hâkim, tarafları dinlemeden veya iddia ve savunmalarını bildirmeleri için kanuna uygun biçimde davet etmeden hükmünü veremez. ( HUMK mad. 73 ).Buna göre hâkim Anayasa ile güvence altına alınan ve HUMK'da da ayrıca düzenlenmiş bulunan iddia ve savunma haklarını kullanabilmeleri için tarafların duruşmaya çağırmak zorundadır. Duruşmanın belirtilen gün ve saatte yapılması Kamu düzenine ilişkin bir usul kuralı olup mahkemeler bu kuralla bağlıdır.
+Somut olayda, davalının adresine yapılan tebligatta, duruşma günü 2.2.2005 olarak gösterilmesine rağmen duruşma 2.2.2006 tarihinde yapılmıştır. Dava tarihine göre duruşmanın 2.2.2005 tarihine yapılamayacağı açık ise de doğru tarihin bildirilmemesi nedeniyle davalının duruşma gününden haberdar olduğundan söz edilemez. Mahkemece yukarıda açıklanan kurallar gözardı edilerek, davalının savunma hakkı açıkça kısıtlandığından, işin esasına girilerek yazılı şekilde hüküm tesisi doğru değildir.
+SONUÇ: Yukarıda yazılan nedenlerle, davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde yatırana geri verilmesine, 28.6.2006 tarihinde oybirliği ile karar verildi.
