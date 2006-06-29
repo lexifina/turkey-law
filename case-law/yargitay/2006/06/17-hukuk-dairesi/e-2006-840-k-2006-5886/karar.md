@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2006/840 E. , 2006/5886 K.
+
+"İçtihat Metni"
+Mal beyanında bulunmamaktan sanık ...’nın dosya üzerinde yapılan inceleme sonunda; Sanığa atılı suçla ilgili olarak 5252 Sayılı Yasanın 7. maddesi gereğince, gereğinin takdiri ve yerine getirilmesi için dosyanın İzmir C.Başsavcılığına gönderilmesine dair ( İZMİR ) 3. İcra Ceza Mahkemesinden verilen 12.07.2005 gün ve 1153 esas, 2023 karar sayılı hükmün incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 17.02.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Sanığa atılı suçla ilgili olarak 5252 Sayılı Yasanın 7. maddesi gereğince, gereğinin takdiri ve yerine getirilmesi için dosyanın C.Başsavcılığına gönderilmesine dair verilen kararın temyiz olanağı bulunmayıp, itirazı kabil kararlardan olması ve C.Savcısının isteminin de itiraz niteliğinde olması nedeniyle itiraz merciince karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına ( TEVDİİNE ), 29.06.2006 tarihinde oybirliğiyle karar verildi.
