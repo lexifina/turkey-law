@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2006/771 E. , 2006/5853 K.
+
+"İçtihat Metni"
+Mal beyanında bulunmamaktan sanık ... ...’in yapılan yargılaması sonunda; Beraatine dair ANKARA 6. İcra Ceza Mahkemesinden verilen 22.6.2005 gün ve 2005/998 esas, 2005/939 karar sayılı hükmün süresi içinde, incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 17.2.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yargıtay ceza genel kurulu'nun 2006/123 esas,2006/127 karar ve 25.4.2006 günlü kararında da belirtildiği üzere, disiplin ve tazyik hapsini gerektiren fiiller nedeniyle 1.6.2005 tarihinden sonra verilen her türlü kararın itiraz yasa yoluna tabi olması karşısında, ağır ceza mahkemesince Sanık hakkında hükmün temziye tabi olduğunun kabülü ile dosyanın Yargıtay ilgili dairesine gönderilmek üzere mahkemesine iadesine dair vediği kararın hukuken geçerli olmadığı anlaşılarak, müşteki vekilinin temyiz isteğinin itiraz niteliğinde kabülü ile itiraz merciince karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE, 29.6.2006 gününde oybirliğiyle karar verildi.
