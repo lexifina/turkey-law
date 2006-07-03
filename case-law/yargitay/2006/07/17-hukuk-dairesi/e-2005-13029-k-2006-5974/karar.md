@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2005/13029 E. , 2006/5974 K.
+
+"İçtihat Metni"
+Gerçeğe aykırı beyanda bulunmaktan sanık ...'un yapılan yargılaması sonunda; İİK.nun 349/5 maddesi uyarınca şikayet hakkının düşürülmesine dair KARTAL 1.İcra Ceza Mahkemesinden verilen 23.2.2005 gün ve 1087 esas 396 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 13.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+1-26.1.2005 tarihli oturumda duruşmanın 23.3.2005 tarihine bırakılmasına karşın, duruşma gününden önceki bir tarihte (23.2.2005) oturum açılarak müşteki vekilinin hazır bulunmadığından bahisle yazılı şekilde hüküm kurulması,
+2-5237 sayılı Türk Ceza Kanunun 7.maddesinde “zaman bakımından uygulama”, 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 9. maddesinde ise “ lehe olan hükümlerin uygulanmasında usul” kurallarının düzenlenmesi, aynı kanunun 12. maddesi ile 765 sayılı Türk Ceza Kanunun yürürlükten kaldırılmış olması, 5271 sayılı Ceza Muhakemesi Kanunu, 5358 sayılı İcra ve İflas Kanununda Değişiklik Yapılmasına Dair Kanun ve anılan kanunların hükümden sonra 01.06.2005 tarihinde yürürlüğe girmiş bulunması karşısında;
+5237 sayılı Kanunun 7. ve 5252 Sayılı Kanunun 9.maddeleri uyarınca sanığın hukuki durumunun 5271 sayılı Ceza Muhakemesi Kanunu ve 5358 sayılı İcra ve İflas Kanununda Değişiklik Yapılmasına Dair Kanun hükümleri de nazara alınarak yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş müşteki vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA 3.7.2006 tarihinde oybirliğiyle karar verildi.
