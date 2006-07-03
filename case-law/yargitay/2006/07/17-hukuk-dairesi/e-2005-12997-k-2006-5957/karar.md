@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2005/12997 E. , 2006/5957 K.
+
+"İçtihat Metni"
+Taahhüdü ihlalden sanık .... ‘nin yapılan yargılaması sonunda; Beraatine dair SARAYKÖY İcra Ceza Mahkemesinden verilen 16.7.2004 gün ve 23 esas 64 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 15.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+1- Dava dosyası içerisinde suça konu Sarayköy İcra Müdürlüğünün 2003/219 esas sayılı takip dosyasının aslı veya onaylı örneğinin bulunmadığı anlaşılmakla; denetime olanak sağlamak bakımından Sarayköy İcra Müdürlüğünün 2003/219 esas sayılı takip dosyasının bulundurulması zorunluluğu,
+2- 5237 sayılı Türk Ceza Kanunun 7.maddesinde “zaman bakımından uygulama”, 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 9. maddesinde ise “ lehe olan hükümlerin uygulanmasında usul” kurallarının düzenlenmesi, aynı kanunun 12. maddesi ile 765 sayılı Türk Ceza Kanunun yürürlükten kaldırılmış olması, 5271 sayılı Ceza Muhakemesi Kanunu, 5358 sayılı İcra ve İflas Kanununda Değişiklik Yapılmasına Dair Kanun ve anılan kanunların hükümden sonra 01.06.2005 tarihinde yürürlüğe girmiş bulunması karşısında;
+5237 sayılı Kanunun 7. ve 5252 Sayılı Kanunun 9.maddeleri uyarınca sanığın hukuki durumunun 5271 sayılı Ceza Muhakemesi Kanunu ve 5358 sayılı İcra ve İflas Kanununda Değişiklik Yapılmasına Dair Kanun hükümleri de nazara alınarak yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, müşteki vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün BOZULMASINA 3.7.2006 tarihinde oybirliğiyle karar verildi.
