@@ -1,0 +1,14 @@
+(Kapatılan)15. Hukuk Dairesi 2006/2350 E. , 2006/4137 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla eksiklik nedeniyle mahalline iade edilen dosya ikmal edildikten sonra gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+Dava İİK.nun 277 ve devamı maddeleri uyarınca açılmış olup, tasarrufun iptali istemine ilişkindir.
+Yerel mahkemece yapılan yargılama sonucunda tapu kaydında ipotek kaydından başka bir takyidadın bulunmadığı, taşınmazın takipten çok önce el değiştirdiği, satın alan kişilerin kötüniyetinden sözedilemeyeceği ve satış bedelinin düşük gösterilmesinin tek başına muvazaa iddiasını kanıtlamaya yeterli olmadığından bahisle davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+İptal davasından maksat İİK.nun 278, 279. maddelerinde yazıldığı gibi alacağın tahsilini temin için borcun doğumundan sonra yapılan tasarruflarının butlanına hükmettirmektir. Bu davanın önkoşulu ise, borçlu hakkına alınmış kesin veya geçici aciz
+belgesinin (İİK.nun 277 md) bulunmasıdır. Ön koşulun bulunması halinde ise İİK.nun 278, 279 ve 280. maddelerinde yazılı iptal şartlarının bulunup bulunmadığı araştırılmalıdır. Özellikle İİK.nun 278.maddede akdin yapıldığı sırada kendi verdiği şeyin değerine göre borçlunun ivaz olarak pek aşağı bir fiyat kabul ettiği ve yasanın bağışlama hükmünde olarak iptale tâbi tuttuğu tasarrufların iptali gerektiğinden mahkemece ivazlar arasında fark bulunup bulunmadığı incelenmelidir. Aynı maddede sayılan akrabalık derecesi vs. araştırılmalıdır. Keza İİK.nun 280.maddesinde malvarlığı borçlarına yetmeyen bir borçlunun alacaklılarına zarar vermek kastıyla yaptığı tüm işlemler, borçlunun içinde bulunduğu mali durumu ve zarar verme kastının işlemin diğer tarafınca bilindiği veya bilinmesini gerektiren açık emarelerin bulunduğu hallerde tasarrufun iptal edileceği hususu düzenlendiğinden yapılan işlemde mal kaçırma kastı irdelenmelidir. Öte yandan İİK.nun 279.maddesinde de iptal nedenleri sayılmış olup bu maddede yazılan iptal nedenlerinin gerçekleşip gerçekleşmediği de takdir olunmalıdır. Bu nedenlerle mahkemece davanın bu yönde incelenmesi yapılıp kanun maddelerinde düzenlenen iptal şartlarının oluşup oluşmadığı değerlendirilerek, borcun doğumu da dikkate alınmak suretiyle, sonucuna göre hüküm kurulması gerekmektedir. Bu hususlar gözetilmeden, davanın nitelendirilmesinde hataya düşülerek, eksik incelemeyle davanın reddine karar verilmesi doğru olmamış kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan sebeplerle kararın temyiz eden davacı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 03.07.2006 gününde oybirliğiyle karar verildi.
