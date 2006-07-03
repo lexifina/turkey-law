@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/1744 E. , 2006/7260 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının müvekkiline ait işyerini 1.11.2001 başlangıç tarihli 5 yıl süreli sözleşme ile kiraladığını, davalının 2002 Ağustos ayında taşınmazı icra kanalıyla tahliye ettiğini 15.4.2004 tarihine kadar kira bedelini ödememesi üzerine girişilen icra takibinin davalının haksız itirazı sonucu durduğunu belirterek itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, sözleşmenin 2001 Aralık ayı itibariyle feshedildiğini, tarafların ticari defterleri incelendiğinde bu hususun görüleceğini, davacı yanca daha önceden yapılan takibe itiraz sırasında fesih iradesinin iletildiğini KDV talep edilemeyeceğini bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davalının sözleşmenin feshine dair yazılı delil sunamadığı gibi, taşınmazın 15.4.2004’den önce teslim edildiğini iddia ve ispat etmediği, takibe konu aylara ilişkin olarak ödeme definde de bulunmadığı gerekçesiyle davanın kısmen kabulüne davalının itirazının kısmen iptaliyle takibin 329.328.94.YTL kira borcu, 59.279.21.YTL: KDV ve 331.871.60.YTL: işlemiş faiz olmak üzere toplam 720.479.76.YTL: üzerinden devamına, davalının %40 oranında inkar tazminatıyla sorumluluğuna karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle kira sözleşmesine dayalı kira alacağının likit olduğu gözetilerek İİK.’nin 67/2. maddesi uyarınca icra inkar tazminatına hükmedilmesinde isabetsizlik bulunmamasına göre davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 3.7.2006 gününde oybirliğiyle karar verildi.
