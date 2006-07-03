@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/3977 E. , 2006/7211 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki karşılıklı tazminat davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davaların kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı-karşı davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı-karşı davalı vek.Av. ... ile davalı- karşı davacı vek.Av. ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+1-Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine ve özellikle davalı ... A.Ş'nin akdi haksız fesih ettiğinin anlaşılmasına göre aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Davacının akdin haksız feshi nedeniyle oluşan zararının hesaplanmasında şirketin ticari faaliyetlerinde kullandığı demirbaş alımları , çıkartılan personele ödenen tazminatlar toplamı 8.198.418.194.TLda zarar olarak nitelendirilmiş ve davalıdan tahsiline karar verilmiştir. Oysa söz konusu giderler ticari faaliyetin bir gereği olup zarar olarak nitelendirilemez.
+Diğer yandan ticari bir şirket olan davacının kişilik haklarının ne şekilde zarar gördüğü ve ihlal edildiği kanıtlanmadan manevi tazminata hükmedilmesi isabetsizdir.
+SONUÇ:Yukarıda (1) sayılı bentte açıklanan nedenle davalı ... A.Ş'nin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle hükmün davalı ... A.Ş yararına BOZULMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı-karşı davacı yararına takdir edilen 450.00 YTL duruşma vekalet ücretinin davacı-karşı davalıdan alınarak, davalı-karşı davacıya ödenmesine, peşin harcın istek halinde iadesine, 3.7.2006 gününde oybirliğiyle karar verildi.
