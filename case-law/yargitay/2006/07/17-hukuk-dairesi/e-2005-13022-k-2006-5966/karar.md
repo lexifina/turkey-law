@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2005/13022 E. , 2006/5966 K.
+
+"İçtihat Metni"
+
+Gerçeğe aykırı beyanda bulunmaktan sanık ...‘ın yapılan yargılaması sonunda; İİK.nun 338 maddesi uyarınca 1 ay hafif hapis cezasıyla hükümlülüğüne ilişkin kararın 5252 sayılı Kanunun 7. ve 5237 sayılı TCK.nun 52. maddeleri uyarınca 600.YTL idari para cezasına dönüştürülmesine dair KARADENİZ/EREĞLİ İcra Ceza Mahkemesinden verilen 6.7.2005 gün ve 2006/1616 esas 2005/539 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 15.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu’nun 2006/123 esas, 2006/127 karar ve 25.04.2006 günlü kararında da belirtildiği üzere, disiplin veya tazyik hapsini gerektiren fiiller nedeniyle verilen her türlü kararın itiraz yasa yoluna tabi olması ve yine idari yaptırıma mahkemece karar verilmesi halinde 5326 sayılı kanunun 29. maddesi uyarınca yargı çevresi içinde yer aldığı ağır ceza mahkemesine itiraz edilebileceğinden, sanık müdafiinin temyiz isteğinin itiraz niteliğinde kabulü ile itiraz merciince karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına ( TEVDİİNE ),03.07.2006 gününde oybirliğiyle karar verildi.
