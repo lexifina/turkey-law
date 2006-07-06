@@ -1,0 +1,19 @@
+(Kapatılan)16. Hukuk Dairesi 2006/1319 E. , 2006/5271 K.
+
+"İçtihat Metni"MAHKEMESİ : Bafra İcra Mahkemesi
+
+Ödeme şartını ihlal suçundan sanık ...’in 2004 Sayılı İcra ve İflas Kanunu’nun 340. maddesi uyarınca 1 hafif hapis cezası ile cezalandırılmasına dair, Bafra İcra Mahkemesinin 29.12.2004 tarih ve 2004/1199-1359 sayılı kararın infazı sırasında, 01.06.2005 tarihinde yürürlüğe giren 5358 sayılı Kanun’la değişik 2004 sayılı İcra ve İflas Kanunu’nun 340.maddesi uyarınca 3 ay süreyle tazyik hapsi ile cezalandırılmasına dair, aynı Mahkemenin 16.06.2006 tarihli ve 2004/1199-1359 sayılı ek kararını kapsayan dosya aleyhine Adalet Bakanlığından verilen 30.12.2005 gün ve 57065 sayılı yazılı emrini içeren Yargıtay C.Başsavcılığının 22.02.2006 gün ve 2006/6607 sayılı tebliğnamesi ile dava dosyası Daireye gönderilmekle incelendi,
+Tebliğnamede, dosya kapsamına göre, 01.06.2005 tarihinde yürürlüğe giren 5358 sayılı Kanun’la değişik 2004 Sayılı İcra ve İflas Kanunu’nun 340.maddesindeki yaptırım, tazyik hapsi olarak belirlenmiş ise de aynı tarihte yürürlüğe giren 5252 sayılı Türk Ceza Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 5349 sayılı Kanun'la değişik 7.maddesi 1.fıkrasında, "Kanunlarda hafif hapis veya hafif para cezası olarak öngörülen yaptırımlar idari para cezasına dönüştürülmüştür”şeklinde bir düzenlemeye yer verilmiş olması karşısında 5237 sayılı Türk Ceza Kanunu’nun 7.maddesi nazara alındığında, 5252 sayılı Kanun’un 7.maddesi 1.fıkrasındaki hükmün sanık lehine olduğu cihetle, sanık hakkında idari para cezasına hükmedilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden anılan hükmün 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca bozulması gereğine işaret edilmiştir.
+GEREĞİ DÜŞÜNÜLDÜ:
+Dosya kapsamına göre, 1 Haziran 2005 tarihinde yürürlüğe giren 5252 Sayılı Türk Ceza Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 5349 sayılı Kanun’un 3.maddesi ile değişik 7.maddesinin 1.fıkrası ile “Kanunlarda hafif hapis veya hafif para cezası olarak öngörülen yaptırımlar idari para cezasına dönüştürülmüştür.....”, yine 1 Haziran 2005 tarihinde kabul edilip, aynı gün mükerrer Resmi Gazete’de yayımlanarak yürürlüğe giren ve 2004 sayılı İİK’nunda Değişiklik Yapılmasına Dair 5358 Sayılı Kanun’un 7.maddesi ile İİK’nun 340.maddesindeki eylemin müeyyidesi 3 aya kadar tazyik hapsine dönüştürülmüştür. Ancak 5237 sayılı Türk Ceza Kanunu’nun 7.maddesi göz önünde tutulduğunda 5349 Sayılı Yasa ile değişik 5252 sayılı Kanun’un 7.maddesi sanığın lehine olduğundan aynı maddenin 1.fıkra 1.cümlesi ve 5326 sayılı Kabahatler Yasası’nın 24.maddesine göre müeyyidenin İcra Mahkemesince idari para cezası olarak belirlenmesi gerekir. Mahkemenin 29.12.2004 tarihli 2004/1199-1359 karar sayılı ilamı ile
+./...
+
+SH:2
+2006/1319-5271
+
+sanık hakkında verilen 1 ay hafif hapis cezası, sanık yönünden kazanılmış hak olduğu ve yeniden tayin edilecek cezanın 1 aylık süreyi geçemeyeceği nazara alınmak suretiyle, Yargıtay C.Başsavcılığının yazılı emre atfen düzenlediği tebliğname yerinde görülmekle ve kanuna aykırılık halinin giderilmesinin de başkaca hallinin mümkün bulunmadığı anlaşılmakla, uygulamada birliğin sağlanması amacıyla Yazılı Emre dayanan ihbarnamede ileri sürülen düşünce yerinde görüldüğünden, Bafra İcra Mahkemesinin 2004/1199-1359 sayılı ek kararının BOZULMASINA,
+Bozma üzerine 5271 sayılı CMY’nın 309/4-d maddesi gereğince yeniden uygulama yapılması gerektiğinden;
+Sanık ...’in 5349 sayılı Yasa ile Değişik 5252 sayılı Yasa'nın 7.,5237 sayılı TCK’nun 52/2. maddeleri dikkate alınarak 1 ay tazyik hapsi karşılığı idari para cezası ile cezalandırılmasına,
+Sanığa verilen cezanın günlüğü takdiren 20.00YTL’den hesaplanarak sonuç olarak 600.00YTL idari para cezası ile cezalandırılmasına, infazın bu miktar üzerinden yapılmasına, hükmün diğer kısımlarının aynen bırakılmasına, 6.7.2006 gününde oy birliği ile karar verildi.
+
+...
