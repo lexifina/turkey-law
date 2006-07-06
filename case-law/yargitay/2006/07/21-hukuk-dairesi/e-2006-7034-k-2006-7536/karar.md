@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2006/7034 E. , 2006/7536 K.
+
+"İçtihat Metni"
+Mahkemesi : Didim Asliye Hukuk (İş) Mahkemesi
+Tarih : 28.11.2005
+No : 45-481
+
+Davacı iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+1-Dava, davacının maluliyeti ile sonuçlandığı ileri sürülen zararlandırıcı sigorta olayının iş kazası olduğu iddiasına dayalı, bu olay sonucunda davacının uğradığı maddi ve manevi zararın giderilmesi istemine ilişkindir.
+Mahkemece istemin reddine karar verilmiştir.
+Dava, nitelikçe Sosyal Sigortalar Kurumu tarafından karşılanmayan zararın giderilmesi istemine ilişkindir. Bu nedenle, bu tür uyuşmazlıklarda, öncelikle zararlandırıcı sigorta olayının iş kazası niteliğinde olup olmadığı, sigortalının meslekte kazanma güç kayıp oranı ve bu orana göre kurum tarafından bağlanan peşin sermaye değerinin, hiçbir kuşku ve duraksamaya yer vermeksizin araştırılıp saptanması gerektiği söz götürmez. Bu halde, mükerrer ödemeyi ve haksız zenginleşmeyi önlemek için kurum tarafından sigortalıya bağlanan gelirin peşin sermaye değerinin kurumdan sorularak, bildirilen miktarın en son zarardan indirilmesi suretiyle tazminatın saptanması gerektiği, Yargıtay'ın oturmuş ve yerleşmiş görüşlerindendir. Bu bakımdan, davanın niteliği göz önünde tutularak öncelikle sigortalıya Sosyal Sigortalar Kurumu tarafından iş kazası nedeniyle gelir bağlanıp bağlanmadığının araştırılması, gelir bağlanmış ise, kurum tarafından bildirilen miktarın (bağlanan gelirin peşin sermaye değerinin), tazminattan düşülmesi, gelir bağlanmamış ise bu yön, sigortalının tazminat hakkını doğrudan etkileyeceğinden, davanın niteliği göz önünde tutularak, davacıya olayın iş kazası sayılması, meslekte kazanma güç kayıp oranının saptanması ve buna bağlı olarak kurumdan gelir bağlanması için Sosyal Sigortalar Kurumu aleyhine dava açması için önel verilmesi ve verilen önelin sonucuna göre karar verilmesinde yasal zorunluluk olduğu açıktır. Oysa, mahkemece, açıklanan doğrultuda inceleme ve araştırma yapılmadığı ortadadır.
+2-Kabule göre de, bir çok Yargıtay kararında vurgulandığı üzere, alacaklının alacak hakkından vazgeçmesini ve bu suretle borçlunun borçtan kurtulmasını kapsayan akde “ibra” denir. İbranamenin kural olarak işçiye veya hak sahiplerine yapılmış olan ödeme ile sınırlı olmak üzere bağlayıcılığı asıldır. Gerçek anlamda ibranameden söz edebilmek için işçiye veya hak sahiplerine yapılan ödemenin niteliği ve miktarı açık olarak ibranamede gösterilmelidir.
+Somut olayda, 15.09.2003 tarihli “Feragatname ve ibraname” başlıklı Belge içeriğinde ödemenin hangi tazminat türüne (maddi-manevi) ait olduğu belli olmadığı gibi, miktarlar da belirtilmemiştir.
+Maluliyet durumu ve kusur oranları konusunda kesin fikir sahibi olması mümkün olmayan işçinin olaydan çok kısa bir süre sonra verdiği genel ve soyut bir açıklamayı içerdiği kuşkusuz olan ibranameyi geçerli saymak, İş Hukuku ve Sosyal Güvenlik Mevzuatının temel prensibi olan “işçinin korunması temel ilkesi” ne de uygun düşmeyecektir. Kaldı ki, bu belge dışında işyeri kayıtları ile de davacıya belli bir miktar ödeme yapıldığı kanıtlanamamıştır.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın yazılı şekilde davanın reddine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 06.07.2006 gününde oybirliğiyle karar verildi.
