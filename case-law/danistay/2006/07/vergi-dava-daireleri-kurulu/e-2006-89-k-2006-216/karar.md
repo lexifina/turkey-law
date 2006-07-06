@@ -1,0 +1,36 @@
+Vergi Dava Daireleri Kurulu 2006/89 E. , 2006/216 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+VERGİ DAVA DAİRELERİ KURULU
+Esas No: 2006/89
+Karar No: 2006/216
+
+Temyiz Eden: ... Vergi Dairesi Müdürlüğü
+Karşı Taraf: ... Limited Şirketi
+
+İstemin Özeti: Davacı şirketin 1999 yılına ilişkin işlemlerinin incelenmesi sonucu düzenlenen vergi tekniği ve vergi inceleme raporlarında komisyon karşılığında içeriği itibarıyla sahte ve yanıltıcı fatura düzenlediğinin tespit edilmesi üzerine hesaplanan komisyon gelirini beyan etmemesi nedeniyle adına re'sen vergi ziyaı cezalı kurumlar vergisi salınmış, fon payı hesaplanmıştır.
+... Vergi Mahkemesi ... gün ve E: ..., K: ... sayılı kararıyla; dava konusu cezalı tarhiyatın dayanağı vergi tekniği ve vergi inceleme raporlarında davacı şirketin Eylül 1998 dönemi itibarıyla gayrifaal olduğunun açık olduğu, Eylül 1998 ve Mart 1999 döneminde kullanıldığı kabul edilen ... ila ... seri numaralı 13 cilt faturadan, Ocak 1999 döneminde ... Anonim Şirketi'ne düzenlenen ..., ..., ..., ..., ..., ..., ..., ..., ..., ... seri numaralı faturalar dışındaki faturaların kullanılıp kullanılmadığı hususunda hiçbir tespit bulunmadığından, sadece adı geçen şirkete Ocak 1999 döneminde %2 komisyon karşılığında sahte fatura düzenlendiği sonucuna ulaşıldığı, buna göre bu dönemde düzenlenen 10 adet fatura tutarı esas alınarak hesaplanan matrah farkı üzerinden yapılan cezalı tarhiyatta hukuka aykırılık görülmediği, fazlaya ilişkin kısmın ise kaldırılması gerektiği gerekçesiyle matrahı azaltmak suretiyle davayı kısmen kabul etmiştir.
+Vergi dairesi müdürlüğünün temyiz istemini reddeden Danıştay Üçüncü Dairesi karar düzeltme istemini kabul ederek 6.7.2005 günlü ve E:2005/884, K:2005/1696 sayılı kararıyla; cilt halindeki faturaların belli bir sırayı takip etmesi ve bu sıra dahilinde kullanılmış olmasının mutad olması karşısında aynı ciltte yer alan faturalardan sıra gözetmeksizin aradaki numaraları içeren faturaların düzenlenmiş olması, aksi ispat edilmediği sürece o cildin tamamının kullanılmış olduğunun kabulünü gerektirdiğinden Mahkemece verilen kararın karşıt inceleme ile kullanıldığı tespit edilen 10 adet faturanın yer aldığı ...- ... arası (1) cilt faturaya ilişkin hüküm fıkrasında hukuka uygunluk görülmediği gerekçesiyle ...- ... numaralar arası (1) cilt faturadan kaynaklanan matrah farkı ile ilgili hüküm fıkrasını bozmuştur.
+Bozma kararına uymayan ... Vergi Mahkemesi ... günlü ve E: ..., K: ... sayılı kararıyla; ilk kararında yer alan hukuksal nedenler ve gerekçeye ek olarak, kullanıldığı karşıt incelemeyle tespit edilen 10 adet fatura dışında kalan ve kullanılıp kullanılmadığı yönünde hiçbir tespit bulunmayan faturalar esas alınarak belirlenen matrah üzerinden yapılan cezalı tarhiyatta yasaya uygunluk bulunmadığı gerekçesiyle ısrar etmiştir.
+Israr kararı vergi dairesi müdürlüğü tarafından temyiz edilmiş, vergi inceleme raporuna dayalı tarhiyatta yasal düzenlemeye aykırılık bulunmadığı ileri sürülerek bozulması istenmiştir.
+
+Savunmanın Özeti: Savunmada bulunulmamıştır.
+
+Danıştay Tetkik Hakimi ...'in Düşüncesi: Danıştay Üçüncü Dairesinin bozma kararında yer alan hukuksal nedenler ve gerekçe uyarınca ısrar kararının bozulması gerektiği düşünülmektedir.
+
+Danıştay Savcısı ...'nun Düşüncesi: İdare ve vergi mahkemelerince verilen kararların temyizen incelenerek bozulabilmesi için, 2577 sayılı İdari Yargılama Usulü Kanununun 49 uncu maddesinin birinci fıkrasında belirtilen nedenlerin bulunması gerekmektedir.
+Temyiz dilekçesinde ileri sürülen hususlar, söz konusu maddede yazılı nedenlerden hiçbirisine uymadığından, istemin reddi ile temyiz edilen Mahkeme ısrar kararının onanmasının uygun olacağı düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Hüküm veren Danıştay Vergi Dava Daireleri Kurulunca, dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+1999 yılı işlemleri incelenen yükümlü şirketin içeriği itibarıyla sahte ve yanıltıcı fatura düzenleyerek elde ettiği komisyon gelirini beyan etmediğinden bahisle adına salınan vergi ziyaı cezalı kurumlar vergisi ile hesaplanan fon payına karşı açılan davada karşıt incelemeyle düzenlendiği tespitli 10 adet faturaya isabet eden kısım dışındaki tarhiyatı kaldıran vergi mahkemesi ısrar kararı vergi dairesi müdürlüğü tarafından temyiz edilmiştir.
+213 sayılı Vergi Usul Kanununun 3 üncü maddesinde; vergilendirmede vergiyi doğuran olay ve bu olaya ilişkin muamelelerin gerçek mahiyetinin esas olduğu, vergiyi doğuran olay ve bu olaya ilişkin muamelelerin gerçek mahiyetinin, yemin hariç her türlü delille ispatlanabileceği, iktisadi, ticari ve teknik icaplara uymayan veya olayın özelliğine göre normal ve mutad olmayan bir durumun iddia olunması halinde, ispat külfetinin bunu iddia eden tarafa ait olduğu kurala bağlanmış, aynı Kanunun, fatura nizamına ilişkin 231 inci maddesinin 1 inci fıkrasında da, faturaların sıra numarası dahilinde teselsül ettirileceği belirtilmiştir.
+Dosyanın incelenmesinden, Ağustos 1998 tarihinden itibaren hiç bir ticari faaliyeti olmadığı iş yerini tamamen boşalttığı hususu şirket yetkilisinin ifadesiyle sabit olan davacının, Eylül 1998 ve Mart 1999 döneminde kullandığı kabul edilen ... ile ... seri numaralı 13 cilt faturadan Ocak 1999 döneminde ... Anonim Şirketine düzenlendiği tespit edilen ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... seri numaralı faturalardan hareketle elde edilmesi gereken hasılata ulaşılarak %2 komisyon oranına göre matrah farkı hesaplanmış, vergi mahkemesince, karşıt inceleme ile kullanıldığı tespit edilen ...- ... numaralar arasındaki ciltten kullanıldığı tespitli 10 adet fatura tutarına göre matrah azaltılarak tarhiyat onanmıştır.
+Cilt halinde bastırılan faturaların takip ettikleri sıraya göre düzenlenmiş olması gerektiğinden, aynı ciltten kullanıldığı tespitli faturaların bulunması halinde, bu numaralar arasında yer alan diğer faturaların da kullanıldığının kabulü zorunludur. Vergi Usul Kanununun 3 üncü maddesine göre, normal ve mutad olan bu durumun aksini kanıtlama yükü kendisine düşen davacının, bu faturaların kullanılmadığını hukuken geçerli belgelerle kanıtlayamamış olması karşısında, defterlerindeki ve kullanıldığı saptanan faturalardaki hasılat tutarı esas alınarak hesaplanan, ibraz edilmeyen her bir fatura ile elde edilebilecek ortalama komisyon gelirine göre bulunan matrah farkı üzerinden tarhiyat yapılması hukuka uygun olduğundan, tarhiyatın ...-... numaralı faturalar arasındaki ibraz edilmeyen faturalara ilişkin kısmının kaldırılması yolundaki vergi mahkemesi ısrar kararında isabet görülmemiştir.
+Ayrıca, vergi ziyaı cezası hakkında, vergi mahkemesince karar verilirken, vergi ziyaı cezasının hesaplanış şeklinin Anayasaya aykırı olduğu yolundaki ... Mahkemesinin ... günlü ve K:... sayılı iptal kararı ile Danıştay İçtihatları gözönüne alınarak karar verilmesi gerekmektedir.
+Açıklanan nedenlerle, temyiz isteminin kabulü ile ... Vergi Mahkemesinin ... günlü ve E: ..., K: ... sayılı ısrar kararının bozulmasına, yeniden verilecek kararda karşılanacağından yargılama giderleri yönünden hüküm kurulmasına gerek bulunmadığına, 6.7.2006 gününde oyçokluğu ile karar verildi.
+
+X - K A R Ş I O Y
+Temyiz dilekçesinde ileri sürülen iddialar ısrar kararının bozulmasını sağlayacak durumda bulunmadığından temyiz isteminin reddi gerektiği görüşüyle karara katılmıyoruz.
