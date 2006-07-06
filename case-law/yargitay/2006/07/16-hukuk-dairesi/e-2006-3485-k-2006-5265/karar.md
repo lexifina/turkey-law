@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2006/3485 E. , 2006/5265 K.
+
+"İçtihat Metni"MAHKEMESİ : MANİSA İCRA MAHKEMESİ
+
+Mal beyanında bulunmamak suçundan sanık ...'ın 2004 sayılı İcra ve İflas Kanunu’nun 337. maddesi uyarınca 10 gün hafif hapsi cezası ile cezalandırılmasına dair, Manisa İcra Mahkemesinin 24.03.2005 tarih ve 2004/2449 esas ve 2005/461 sayılı kararın infazı sırasında, 01.06.2005 tarihinde yürürlüğe giren kanunlardan lehe olan Kanun'un uygulanması amacı ile dosyanın re'sen ele alınarak hafif hapis cezasının daha lehe olduğundan bahisle, değişiklik yapılmasına yer olmadığına dair, aynı Mahkemenin 27.06.2006 tarihli ve 2004/2449 esas 2005/461 sayılı ek kararı aleyhine Adalet Bakanlığından verilen 13.03.2006 gün ve 11004 sayılı Yazılı Emrini içeren Yargıtay C.Başsavcılığının 16.05.2006 gün ve 2006/57336 sayılı tebliğnamesi ile dava dosyası Daireye gönderilmekle incelendi,
+GEREĞİ DÜŞÜNÜLDÜ:
+
+Tebliğnamede, Dosya kapsamına göre, 01.06.2005 tarihinde yürürlüğe giren 5358 sayılı Kanun’la değişik 2004 Sayılı İcra ve İflas Kanunu’nun 337.maddesindeki yaptırım, disiplin hapsi olarak belirlenmiş ise de aynı tarihte yürürlüğe giren 5252 sayılı Türk Ceza Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 5349 sayılı Kanunla değişik 7.maddesi 1.fıkrasında “Kanunlarda hafif hapis veya hafif para cezası olarak öngörülen yaptırımlar idari para cezasına dönüştürülmüştür” şeklinde bir düzenlemeye yer verilmiş olması karşısında 5237 sayılı Türk Ceza Kanunu’nun 7.maddesi nazara alındığında, 5252 sayılı Kanun’un 7.maddesi 1.fıkrasındaki hükmün sanık lehine olduğu cihetle, sanık hakkında idari para cezasına hükmedilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden anılan hükmün 5271 sayılı CMK’nun 309.maddesi uyarınca bozulması gereğine işaret edilmiştir.
+Dosya kapsamından; Tebliğnamede ileri sürelen husus yerinde görülmekle birlikte müşteki vekilinin sanık hakkındaki şikayetinden vazgeçmesi nedeniyle hüküm olunan cezanın mahkemesince düşürülmesine karar verildiği, böylece dosyanın konusuz kaldığı anlaşılmakla, dosyanın incelenmeksizin İİK.nun 354. maddesi gereğince yerel mahkemesine gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 06.07.2006 gününde oybirliğiyle karar verildi.
+
+...
