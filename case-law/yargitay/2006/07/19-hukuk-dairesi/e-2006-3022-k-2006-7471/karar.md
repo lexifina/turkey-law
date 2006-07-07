@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2006/3022 E. , 2006/7471 K.
+
+"İçtihat Metni"
+Davacı ... T.A.Ş (...) vek.Av. ... ile davalı 1- ... Elyaf İplik San.Tic.A.Ş 2- .... vek.Av. ... arasında görülen dava hakkında ...Asliye Ticaret Mahkemesinden verilen 16.12.2003 gün ve 660-1761 sayılı hükmün onanmasına ilişkin Dairemizin 18.11.2005 gün ve 249-11402 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı takip talebinde davalı asıl borçlu şirketin 6.2.2001 tarihinde temerrüde düştüğünü iddia ederek bu tarih itibariyle oluşan 2.265.906.204.602.TL banka alacağına temerrüt faizi uygulanmasını talep etmiş ise de, davalı borçluya ödeme emri 5.2.2001 tarihinde tebliğ edilmiş olup, tanınan 3 günlük süre gözetildiğinde borçlunun bilirkişi raporunda da saptandığı gibi 9.2.2001 tarihinde temerrüde düştüğü anlaşılmaktadır. Bu durumda borçlunun temerrüde düştüğü 9.2.2001 tarihine kadar akdi faiz bu tarihten sonra temerrüt faizi uygulanması gerektiği halde mahkemece 6.2.2001-9.2.2001 tarihleri arasındaki dönemde akdi faiz uygulanmadan alacağın belirlenerek yazılı şekilde hüküm kurulması doğru olmadığı gibi davanın reddedilen kısmı yönünden davalı yararına fazla vekalet ücretine hükmolunması usul ve yasaya aykırı olup, hükmün bu nedenlerle bozulması gerekirken ilamda yazılı gerekçe ile onandığı anlaşıldığından davacı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 18.11.2005 gün ve 2005/2449-11402 karar sayılı onama kararının kaldırılarak, yerel mahkeme hükmünün BOZULMASINA, 7.7.2006 gününde oybirliğiyle karar verildi.
