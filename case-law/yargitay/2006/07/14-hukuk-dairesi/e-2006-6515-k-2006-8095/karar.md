@@ -1,0 +1,13 @@
+(Kapatılan)14. Hukuk Dairesi 2006/6515 E. , 2006/8095 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 01.07.2005 gününde verilen dilekçe ile zararın önlenmesi istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 21.02.2006 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, komşuluk hukukuna aykırı davranışın giderilmesi isteğine ilişkindir. Medeni Kanunun 683. (önceki Medeni Kanunun 618.) maddesi “Bir şeye malik olan kimse, hukuk düzeninin sınırları içerisinde o şey üzerinde dilediği gibi kullanma, yararlanma ve tasarrufta bulunma yetkisine sahiptir.” hükmü ile malikin mülkiyet hakkının yasal sınırlar içinde kullanabileceğini düzenlemiştir. Anılan Kanunun taşınmaz mülkiyet hakkının kısıtlamalarını düzenleyen “Komşu hakkı” bölümünde yer alan 740. maddesi, başkasının mülküne geçip zarar veren dal ve köklerin, zarar gören mülk sahibi tarafından kesilebileceği hükmünü içermektedir. Bu madde ile de mülkiyetin aşkın kullanımına kısıtlama getirilmiştir. Mülk sahibi bu hakkını kendisi kullanabileceği gibi bu zararın mahkeme aracılığıyla da giderilmesini isteyebilir.
+Burada esaslı unsur, zarar görmedir. Mahkemece, davalı taşınmazındaki bitkilerin gölge yaparak ya da köklerin geçmesi nedeniyle, davacı taşınmazında verim kaybının olup olmadığı saptanmalıdır. Zararın varlığının saptanması halinde ise, uzman bilirkişiler aracılığı ile hangi ağaçların(bitkilerin) zarar verdiği, bunların kökünden yada dalları kesilerek mi zararın giderileceği saptanarak, zararın giderim şekli hükümde açıkça gösterilmelidir.
+Somut olayda;
+Mahallinde yapılan keşif sonucu 22.12.2005 tarihli ziraat bilirkişisi... tarafından düzenlenen raporda davalıya ait 2770 parsel üzerinde bulunan 40-50 yaşlarında bir adet ceviz ağacının, davalının 1089 parseline doğru yan yatmış vaziyette yetişmiş olduğu, izdüşümünün 80 m2'lik alanı kapsadığı, gölgede kalan kısımlarda yetiştirilen bitkilerin yeterli miktarda güneş alamadığı için verim ve kalite kaybı meydana geleceği, zararın önlenmesi için ceviz ağacının dibinden kesilmesi gerektiği belirtilmiştir. Zararın giderilmesi başka şekilde sağlanamayacaktır. Orta yerde komşuluk hukukuna aykırılığı saptayan bilirkişi raporu varken hakimin genel hukuki bilgisiyle çözemeyeceği bir konuda bilirkişi yerine geçerek yazılı şekilde hüküm tesisi doğru olmadığından karar bozulmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 07.07.2006 tarihinde oybirliği ile karar verildi.
