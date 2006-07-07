@@ -1,0 +1,9 @@
+(Kapatılan)17. Hukuk Dairesi 2005/13614 E. , 2006/6263 K.
+
+"İçtihat Metni"
+Ticareti terk suçundan sanık ...‘in yapılan yargılaması sonunda; Beraatine dair MERSİN 1. İcra Ceza Mahkemesinden verilen 26.9.2005 gün ve 2005/793 esas 2005/1023 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 15.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+1-Borçlu şirketin ticaret sicil kayıtlarında faal durumda görünmesinin ticari faaliyetini fiilen sürdürdüğü anlamına gelmemesi karşısında, şirketin suç tarihinde başka bir adreste ticari faaliyetini sürdürüp sürdürmediği araştırılıp sonucuna göre karar verilmesi gerektiği gözetilmeden eksik inceleme ile yazılı biçimde hüküm kurulması.
+2-Ticaret sicil memurluğu yazısından şirket ortağı olduğu anlaşılan sanığın şirketi temsile yetkili olup olmadığı araştırılmadan karar verilmesi.
+3-5237 sayılı Türk Ceza Kanunun 7.maddesinde “zaman bakımından uygulama”, 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 9. maddesinde ise “ lehe olan hükümlerin uygulanmasında usul” kurallarının düzenlenmesi, aynı kanunun 12. maddesi ile 765 sayılı Türk Ceza Kanunun yürürlükten kaldırılmış olması, 5271 sayılı Ceza Muhakemesi Kanunu, 5358 sayılı İcra ve İflas Kanununda Değişiklik Yapılmasına Dair Kanun ve anılan kanunların hükümden sonra 01.06.2005 tarihinde yürürlüğe girmiş bulunması karşısında;
+5237 sayılı Kanunun 7. ve 5252 Sayılı Kanunun 9.maddeleri uyarınca sanığın hukuki durumunun 5271 sayılı Ceza Muhakemesi Kanunu ve 5358 sayılı İcra ve İflas Kanununda Değişiklik Yapılmasına Dair Kanun hükümleri de nazara alınarak yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş müşteki vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA 10.7.2006 tarihinde oybirliğiyle karar verildi.
