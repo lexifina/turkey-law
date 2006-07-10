@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2005/13609 E. , 2006/6342 K.
+
+"İçtihat Metni"
+Taahüdü ihlalden sanık ...’ın yapılan yargılaması sonunda; Beraatine dair ANKARA 2. İcra Ceza Mahkemesinden verilen 7.7.2005 gün ve 2005/575 esas, 2005/2105 karar sayılı hükmün incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 30.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yargıtay ceza genel kurulu'nun 2006/123 esas,2006/127 karar ve 25.4.2006 günlü kararında da belirtildiği üzere, disiplin ve tazyik hapsini gerektiren fiiller nedeniyle 1.6.2005 tarihinden sonra verilen her türlü kararın itiraz yasa yoluna tabi olması karşısında, ağır ceza mahkemesinin beraat kararının Yargıtay tarafından incelenmesi gerektiğinden karar verilmesine yer olmadığına, dosyanın temyiz incelemesi yapılmak üzere Yargıtay'a gönderilmek üzeremahkemesinegönderilmesine dair verdiği kararın hukuken geçerli olmadığı anlaşılarak,müşteki vekilinin temyiz isteği hakkında itiraz merciince karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE, 10.7.2006 gününde oybirliğiyle karar verildi.
