@@ -1,0 +1,9 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/7096 E. , 2006/11380 K.
+
+"İçtihat Metni"
+... vekili avukat ... ile 1-...ve Gıda San. 2-... 3-... vekili avukat Soner ... aralarındaki dava hakkında Hayrabolu Asliye Hukuk Mahkemesinden verilen 22.11.2001 gün ve 432-187 sayılı hükmün Dairemizin 22.2.2006 tarih ve 15748-2268 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde taraflar avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+K A R A R
+1-Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. Maddesinde sayılan nedenlerden hiçbirisine uygun olmamasına göre davacının karar düzeltme talibinin reddi gerekir.
+2-Davalılardan ...ve Gıda San. Ltd. Şti.nin isminin mahkeme kararında ve Dairemiz 22.2.2006 tarihli kararında şirket unvanı belirtilmeksizin sadece “...ve Gıda San” olarak yazılıp “Ltd.Şti.” sözcüklerinin yazılmaması, ayrıca yine 22.2.2006 tarihli bozma kararında hükmün davalı yararına bozulmuş olmasına rağmen sonuç kısmında hükmün davacı yararına bozulduğunun yazılması maddi hataya dayanmakta olup bunun da her zaman düzeltilmesi mümkün bulunmakla, davalıların bu yöndeki karar düzeltme taleplerinin kabulü gerekmiştir.
+SONUÇ. Birinci bentte açıklanan nedenlerle davacının karar düzeltme talebinin reddine, ikinci bentte açıklanan nedenlerle davalıların karar düzeltme taleplerinin kabulüne, dairemizin 22.2.2006 tarih, 2005/15748, 2006/2268 sayılı bozma ilamının başlık kısmındaki “ ...ve Gıda San” şeklindeki davalı adının “... ve Gıda San. ltd. Şti. olarak düzeltilmesine, yine aynı bozma ilamının sonuç kısmının (2) .bendinin 3. satırında yer ... “hüküm davacı yararına” sözcüklerinin çıkartılarak, yerine “hükmün davalılar yararına" sözcüklerinin yazılmasına ve dairemizin bozma kararındaki belirtilen maddi hataların bu şekilde düzeltilmesine, 10.7.2006 gününde oybirliğiyle karar verildi.
