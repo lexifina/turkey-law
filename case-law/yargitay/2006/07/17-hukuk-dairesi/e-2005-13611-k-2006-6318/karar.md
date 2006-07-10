@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2005/13611 E. , 2006/6318 K.
+
+"İçtihat Metni"
+Mal beyanında bulunmamak suçundan sanık ... Ünlüer'in yapılan yargılaması sonunda; sanığa atılı suçla ilgili olarak 5252 Sayılı Yasanın 7. maddesi gereğince, gereğinin takdiri ve yerine getirilmesi için dosyanın İzmir C.Başsavcılığına gönderilmesine dair ( İZMİR 1. ) İcra Ceza Mahkemesinden verilen 5.7.2005 gün ve 225 esas, 1608 karar sayılı hükmün incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 30.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Sanıklara atılı suçla ilgili olarak 5252 Sayılı Yasanın 7. maddesi gereğince, gereğinin takdiri ve yerine getirilmesi için dosyanın C.Başsavcılığına gönderilmesine dair verilen kararın temyiz olanağı bulunmayıp, itirazı kabil kararlardan olması ve mahkeme kararında kararın Yargıtay yolu açık olarak verilmesinin de kararın tabi olduğu itiraz kanun yolunu değiştirmemesi karşısında, C.Savcısının istemleri hakkında itiraz merciince bir karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE 10.7.2006 tarihinde oybirliğiyle karar verildi.
