@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2006/7357 E. , 2006/10295 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında... Köyü 101 ada 364 parsel sayılı taşınmaz, orman niteliği ile belgesizden Hazine adına tesbit edilmiştir. Davacı ..., bu taşınmaz içinde kendisine ait tarla olduğu, bu kısmın tespitinin iptali ile adına tescili iddiasıyla dava açmıştır. Mahkemece, davanın reddine ve dava konusu parselin tespit gibi orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1946 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 3402 Sayılı Yasaya göre yapılıp dava tarihinde kesinleşmeyen aplikasyon ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada orman tahididi içinde kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, duruşmaları vekil aracılığıyla takip ettiği anlaşılan Hazine lehine vekalet ücretine hükmedilmemesi doğru değil ise de, bu husus hükmün bozulmasına ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasına 5. bent olarak "5- Kendisini vekil ile temsil ettiren Hazine lehine takdir edilen 350.00.- YTL. vekalet ücretinin davacıdan alınarak davalı Hazineye verilmesine" cümlesinin eklenmesi suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 10/07/2006 gününde oybirliği ile karar verildi.
