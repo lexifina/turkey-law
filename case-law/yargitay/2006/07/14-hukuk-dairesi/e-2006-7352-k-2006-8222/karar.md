@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2006/7352 E. , 2006/8222 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 13.2.2006 gününde verilen dilekçe ile tapuda baba adı tashihi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 6.4.2006 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava tapu sicilinde yanlış yazılan malikin baba adının düzeltilmesi istemine ilişkindir. Davayı bizzat tapu maliki olduğunu söyleyen nüfus kaydında ... oğlu ... açmıştır. Tapu kaydındaki "..." olan baba adının nüfus kaydındaki "..." olarak düzeltilmesini istemektedir. Davacının nüfustaki baba adının "..." olduğu tapu kaydındaki malikin baba adının ise "..." olduğu kayıtlarının incelenmesinden anlaşılmaktadır. Taşınmazın tapulama tespit tutanağındaki edinme sütunu incelendiğinde tapu maliki olarak tespit yapılan ...'ın baba adının ... olduğu, taşınmazın ondan kendisine intikal ettiği ve ...'ın 1956 yılında öldüğü, ölümü ile mirasçıları tespit edilemediğinden kendi adına ve ölü olarak tespit yapılmış tapu kaydınada ölü şerhi düşülmüştür. Davacı tarafından böyle bir davanın açılması malikinin kendisi olduğu istemine dayandırılması halinde kayıtlarla davacının iddiası arasında çelişki oluşturmaktadır. Bu hali ile yapılan düzeltme mülkiyet nakline neden olabilecek bir sonuç hasıl eder duruma girmiştir. Nüfus kaydında düzeltme yapılırken bir başkasına ait mülkiyetin diğer bir kişiye aktarılmasına sebebiyet verilmemelidir.
+Açıklanan nedenlerle tapu iptali ve tescil davasına konu edilebilecek istem hakkında mülkiyet nakleder şekilde tapuda isim tashihi davasında hüküm kurulması doğru olmadığından davanın reddi yerine kabulüne karar verilmesi bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı hazine vekili temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 11.7.2006 gününde oybirliği ile karar verildi.
