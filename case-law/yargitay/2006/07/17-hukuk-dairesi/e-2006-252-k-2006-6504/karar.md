@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2006/252 E. , 2006/6504 K.
+
+"İçtihat Metni"
+Mal beyanında bulunmamaktan sanık ...’in yapılan yargılaması sonunda; 5252 sayılı Yasa’nın 5349 sayılı Yasa ile değişik 7/1 ve CMK.nun 4. maddeleri uyarınca hafif hapis cezalarının idari para cezasına dönüştürüldüğü ve bu cezanın Cumhuriyet savcılığınca verilmesi gerektiğinden bahisle “karar verilmesine yer olmadığına” dair Bursa 6. İcra Ceza Mahkemesinden verilen 16.06.2005 gün ve 2005/1920 esas, 2005/1996 karar sayılı ilamına yapılan itiraz üzerine, Bursa 2. Ağır Ceza Mahkemesinin 08.07.2005 tarih ve 2005/351 müteferrik sayılı itirazın reddine dair kararını havi dosya tetkik olundu.
+CMK’nun 309.maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 13.12.2005 gün ve 53009 sayılı yazılı emirlerine müsteniden ihbar ve evrak Yargıtay C.Başsavcılığının 05.01.2006 gün ve 2005/218112 sayılı tebliğnamesi ile dairemize gönderilmekle incelendi ve aşağıdaki karar tespit edildi.
+Hükümden sonra şikayetçi vekilinin vermiş olduğu 22.08.2004 havale tarihli dilekçesi ile şikayetinden vazgeçtiği anlaşılmakla, İİK. nun 354. maddesi gereğince mahallinde bir karar verilmek üzere dosyanın tetkiksiz Yargıtay C. Başsavcılığına (TEVDİİNE) , 13.07.2006 gününde oybirliği ile karar verildi.
