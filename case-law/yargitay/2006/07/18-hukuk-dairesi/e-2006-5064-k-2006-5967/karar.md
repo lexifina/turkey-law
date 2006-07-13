@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/5064 E. , 2006/5967 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Dava dilekçesinde nüfus kayıtlarında "..." olarak yazılı doğum yerinin "Tefenni" olarak düzeltilmesi istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava nüfus kütüğünde "... (...)" olan doğum yerinin Tefenni olarak değiştirilmesi istemine ilişkindir. Mahkemece davanın reddine karar verilmiştir.
+Dosya içindeki bilgi ve belgelerden davacının doğum yerinin ... köyü olduğu, ... köyünün adının daha sonra ... olarak değiştirildiği, ...'ın Burdur ilinin Tefenni ilçesine bağlı olduğu anlaşılmaktadır. Davacının 40 yıla yakın süredir tüm resmi ve özel evrak ve kayıtlar da doğum yerinin adının "Tefenni" olarak yazıldığını ileri sürmüş olması ve bu iddiasını dosyadaki delillerle ispatlamış bulunması karşısında böyle bir davayı açmakta haklı nedeninin varlığını kabul etmek gerekir. Öte yandan Nüfus ve Vatandaşlık Hizmetlerine Ait kuruluş, Görev ve Çalışma Yönergesinin 66. maddesinde doğum bildirimi için müracaat eden vatandaşın köyde ve ilçede doğan çocuklarının doğum yeri olarak doğum tutanağına sadece ilçe adının, ilde doğmuş olanların ise il adının yazılacağı ve aile kütüklerine bu şekilde tescil edileceği, doğum yeri köy olarak yazılmış olanların kayıtların olduğu gibi muhafaza edileceği ancak, ilgilinin talebi halinde doğum yerinin İlçe adı yazılmak suretiyle tamamlanacağı öngörülmüştür.
+Açıklanan nedenlerle toplanan delillere göre davanın kabulü yönünde hüküm kurulması gerekirken reddi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 13.7.2006 gününde oybirliğiyle karar verildi.
