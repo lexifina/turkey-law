@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/5782 E. , 2006/6011 K.
+
+"İçtihat Metni"Davacı ... Turizm Tic.A.Ş. ile davalı 1-... vd. 2-... vd. aralarındaki ortaklığın giderilmesi davasına dair Beykoz Sulh Hukuk Mahkemesinden verilen 20.10.2005 günlü ve 2005/13-1306 sayılı hükmün onanması hakkında Dairece verilen 20.4.2006 günlü ve 2006/2147-3351 sayılı ilama karşı bir kısım davalılar vekilleri tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Mahkeme kararının onandığı 20.4.2006 gününden sonra 27.4.2006 günü Dairemize 6. Hukuk Dairesinin 25.4.2006 gün ve 103 sayılı yazısı ekinde gönderilmiş bulunan 18.4.2006 günlü olup davacılar adına vekilleri Avukat ... ile bir kısım davalılar vekili Avukat ... ... imzasını taşıyan sulh ve feragat sözleşmesinde adları geçenler dışında kalan davalıların da davadan feragat ettiklerine yada sulh olduklarına ilişkin bir belge bulunmamaktadır.
+Karar düzeltme isteminde bulunan davalılar ... ve ... karar düzeltme istemli dilekçesinde kendilerininde davadan feragat ettiklerine ilişkin 27.4.2006 tarihli dilekçeyi mahkemeye gönderdiklerini bildirmiş iseler de dosya içerisinde böyle bir dilekçeye rastlanmamıştır.
+Bu durum karşısında davalılardan ... ile ...'nun doğrudan veya vekilleri olan Avukat ... aracılığı ile bu ortaklığın giderilmesi davasından feragat ettiklerine ya da diğer paydaşlarla bu konudan sulh olduklarına ilişkin belgenin adı geçenlerden ve özellikle karar düzeltme isteminde bulunanların vekilleri Av. ...'dan temin edilip dosyaya konulmasından sonra gönderilmesi için dava dosyasının mahkemesine GERİ ÇEVRİLMESİNE, 13.7.2006 gününde oybirliğiyle karar verildi.
