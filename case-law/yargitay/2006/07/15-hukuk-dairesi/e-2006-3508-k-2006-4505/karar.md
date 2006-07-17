@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2006/3508 E. , 2006/4505 K.
+
+"İçtihat Metni"
+Davacı ... T.A.Ş (Temlik Alan RCT Varlık Yön.A.Ş) ile davalılar 1-... 2-... arasındaki davadan dolayı İzmir 2. Asliye Ticaret Mahkemesince verilen 19.02.2004 gün ve 2001/1295-2004/47 sayılı hükmü onayan Dairemizin 18.10.2005 gün ve 2005/2007-5504 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R-
+Dava tasarrufun iptâli istemiyle açılmıştır. Mahkemece İİK.nun 278. maddesinde öngörülen iptâl koşullarının gerçekleşmemesinden dolayı davanın reddine karar verilmiş, davacı vekilinin temyizi üzerine karar Dairemizce 18.10.2005 tarihinde onanmış, bu defa davacı TMSF vekilince karar düzeltme talebinde bulunulmuştur.
+1)Yargıtay ilâmında belirtilen gerektirici nedenler karşısında davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair karar düzeltme isteklerinin reddi gerekmiştir.
+2)Davacı fona devredilen bankalardan olup, 19.10.2005 gün ve 5411 sayılı Bankacılık Kanunu’nun 140. maddesi uyarınca harçtan muaf bulunmaktadır. Hal böyleyken mahkemece davacı bankanın harçla yükümlü tutulması yasaya aykırı bulunduğundan karar düzeltme istemi bu nedenle yerinde bulunmaktadır. Ancak düşülen bu hatanın giderilmesi yeniden yargılama yapılmasına ihtiyaç göstermediğinden HUMK.nun 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davacının sair karar düzeltme talebinin reddine, 2. bent uyarınca kabulüyle, Dairemizin 18.10.2005 gün ve 2005/2007 E.-5504 K. sayılı onama kararının kısmen kaldırılarak mahkeme kararının hüküm fıkrasının 3, 4 ve 5. satırlarının tamamen karardan çıkartılarak yerine (davacı 5411 Sayılı Kanunun 140. maddesi uyarınca harçtan muaf olduğundan harç alınmasına yer olmadığına, peşin alınan 270 milyon lira harcın talebi halinde davacıya iadesine,) kelimelerinin yazılmasına ve hükmün değiştirilmiş bu şekliyle düzeltilerek ONANMASINA, 17.07.2006 gününde oybirliğiyle karar verildi.
