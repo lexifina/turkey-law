@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2006/9574 E. , 2006/10728 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVALILAR : ...... - ......
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ...Köyü 103 ada 404 parsel sayılı 410,26 m2 yüzölçümündeki taşınmaz senetsiz ve belgesiz olarak fındık bahçesi niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tespit edilmiştir. Davacı ..., çekişmeli taşınmazın orman sayılan yerlerden olduğu, ... Kadastro Mahkemesinin 1991/1 - 1998/18 sayılı kararı ile de orman sayılan yerlerden olduğunun belirlendiği iddiasıyla dava açmıştır. Mahkemece, davanın reddine, dava konusu taşınmazın tespit gibi davalılar adlarına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir. İncelenen dosya kapsamından Orman Yönetiminin 12.12.1983 tarihinde ... ... ve ... ...’ı taraf göstererek orman kadastrosuna itiraz davası açtığı, ... Kadastro Mahkemesinin 1991/1-1998/18 sayılı ilamı ile davanın kabulüne, ... bilirkişi ... İnci tarafından düzenlenen 24.11.1998 tarihli krokide yeşil renk ile taralı olarak işaretlenen 23.000 m2 yüzölçümlü taşınmazın orman sınırları içerisine alınmasına karar verildiği, temyiz edilmeksizin 22.02.1999 tarihinde kesinleştiği anlaşılmaktadır.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 14.2.1982 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 1744 Sayılı Yasanın 2.madde uygulaması daha sonra 22.11.1993 tarihinde ilan edilerek kesinleşen aplikasyon ve 3302 Sayılı Yasanın 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, kesinleşmiş mahkeme kararı gözetilerek hüküm kurulduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 18/07/2006 günü oybirliği ile karar verildi.
