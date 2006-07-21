@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2006/13128 E. , 2006/16250 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa 6. İcra Mahkemesi
+TARİHİ : 09/05/2006
+NUMARASI : 2006/223/378
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü.
+İİK.nun 4949 Sayılı Kanunla değiştirilen 363/1.maddesinin son cümlesindeki kesinlik sınırının aynı kanunun ek 1.maddesinin 1.fıkrası uyarınca 01.01.2006 tarihinden itibaren artırılan miktarı dikkate alındığında uyuşmazlık konusu değerin 3.120.YTL.yi geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur.
+Temyiz dilekçesinin (REDDİNE), 21.07.2006 gününde oybirliğiyle karar verildi.
