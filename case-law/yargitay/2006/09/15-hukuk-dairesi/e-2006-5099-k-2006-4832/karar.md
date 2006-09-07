@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/5099 E. , 2006/4832 K.
+
+"İçtihat Metni"Davacı-k.davalı ... Proje İnş.Dek.Elek.Malz.Mad.Taah.Tic. San.Ltd.Şti. ile davalı-k.davacı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 02.03.2005 gün ve 2003/825-2005/52 sayılı hükmü onayan Dairemizin 01.06.2006 gün ve 2005/3874-2006/3226 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Asıl davada 6.440.000.000 TL.nın tahsili talep edilmiş, 5.134.000.000 TL.ya hükmedilmiştir. Karşı davada ise 1 milyar TL. talep edilmiş, mahkemece davanın reddine karar verilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2006 tarihinden itibaren miktar ve değeri 6.580.000.000 TL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davalıya geri verilmesine, 07.09.2006 gününde oybirliğiyle karar verildi.
