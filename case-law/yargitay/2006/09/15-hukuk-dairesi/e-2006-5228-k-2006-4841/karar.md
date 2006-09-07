@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/5228 E. , 2006/4841 K.
+
+"İçtihat Metni"Davacı SS ... Konut Yapı Kooperatifi ile davalılar ... ve 12 arkadaşı arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 21.4.2004 gün ve 1999/529-2004/285 sayılı hükmü bozan Dairemizin 3.4.2006 gün ve 2006/330-1892 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 6.064.255.000 TL.nın tahsili talep edilmiş, 4.846.462.310 TL.ya hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2006 tarihinden itibaren miktar ve değeri 6.580.000.000 TL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davacıya geri verilmesine, 07.09.2006 gününde oybirliğiyle karar verildi.
