@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/5176 E. , 2006/4838 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 04.03.2005 gün ve 2003/413-2005/95 sayılı hükmü onayan Dairemizin 29.05.2006 gün ve 2005/3597-2006/3123 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R-
+Davada meni müdahale ve 112.500.000 TL. ecrimisil talep edilmiş ve mahkemece kabul kararı verilmiş olup, davalı vekilinin karar düzeltme talebi sadece hükmolunan ecrimisile yöneliktir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2006 tarihinden itibaren miktar ve değeri 6.580.000.000 TL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalıya geri verilmesine, 07.09.2006 gününde oybirliğiyle karar verildi.
