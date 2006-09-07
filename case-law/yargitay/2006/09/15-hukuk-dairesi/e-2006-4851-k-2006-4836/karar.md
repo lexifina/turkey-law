@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/4851 E. , 2006/4836 K.
+
+"İçtihat Metni"Davacı ... San.Tic.Ltd.Şti. ile davalı ... Elektrik Makine Yapı Donatım Malz.San.Tic.Ltd.Şti. arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 31.05.2004 gün ve 2002/515-2004/245 sayılı hükmü onayan Dairemizin 27.04.2006 gün ve 2005/2912-2006/2496 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R-
+Davada 2.830.000.000 TL.nın tahsili talep edilmiş, talep aynen kabul edilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2006 tarihinden itibaren miktar ve değeri 6.580.000.000 TL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalıya geri verilmesine, 07.09.2006 gününde oybirliğiyle karar verildi.
