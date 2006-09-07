@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/5103 E. , 2006/4831 K.
+
+"İçtihat Metni"Davacı ... ile davalı ...Ticaret-... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 20.10.2005 gün ve 2004/407-2005/371 sayılı hükmü onayan Dairemizin 04.05.2006 gün ve 2006/619-2666 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada davacı iş sahibi fazlaya ilişkin haklarını saklı tutarak 3.100.000.000 TL.nın tahsilini talep etmiş, mahkemece 41.380.477 TL.ya hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2006 tarihinden itibaren miktar ve değeri 6.580.000.000 TL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davacıya geri verilmesine, 07.09.2006 gününde oybirliğiyle karar verildi.
