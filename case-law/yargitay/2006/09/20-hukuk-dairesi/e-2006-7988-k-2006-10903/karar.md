@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/7988 E. , 2006/10903 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 104 ada 310, 134 ada 1, 104 ada 61, 105 ada 8, 104 ada 67, 104 ada 6 parsel sayılı sırasıyla 625.14 m2, 687.73 m2, 9563.39 m2, 19165.37 m2, 414.33 m2 ve 4133.48 m2 yüzölçümündeki taşınmazlar, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı ..., taşınmazların orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulü ile 104 ada 310 nolu parsel ile 104 ada 6 nolu parselin (B) ile gösterilen 309.94 m2'lik, 104 ada 67 nolu parselin (B) ile gösterilen 180.22 m2'lik ve 105 ada 8 nolu parselin (A) ile gösterilen 2528.99 m2'lik kısımlarının orman niteliği ile Hazine adına, 104 ada 61, 134 ada 1 nolu parseller ile 104 ada 6, 104 ada 67 ve 105 ada 8 nolu parsellerin kalan kısımlarının tespit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... ve davalı ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada 104 ada 310 parselin orman, 105 ada 8, 104 ada 6, 67 parsellerin kısmen orman, 104 ada 61, 134 ada 1 parsellerin orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlere ayrı ayrı yükletilmesine 11/09/2006 gününde oybirliği ile karar verildi
