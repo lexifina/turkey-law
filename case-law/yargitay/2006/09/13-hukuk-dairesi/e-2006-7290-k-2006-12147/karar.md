@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/7290 E. , 2006/12147 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın feragat nedeniyle reddine yönelik olarak verilen hükmün davacı avukatı tarafından duruşmalı olarak temyiz edilmesi üzerine ilgililere ... kağıdı gönderilmişti. Belli günde davacı vekili avukat ... ... gelmiş davalı tarafından gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı idareden satın aldığı konut için sözleşmeye aykırı olarak maliyet artışı ve şerefiye bedeli istendiğini ileri sürerek borçlu olmadığının tespitine, fazla ödenen paranın ödeme tarihinden itibaren yasal faizi ile birlikte istirdadına karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine ilişkin verilen karar davacı tarafça temyiz edildikten sonra davacının davadan feragat etmesi üzerine dairece, mahkeme kararı feragate göre işlem yapılmak üzere bozulmuş, bozmaya uyularak yapılan yargılama sonunda, davanın feragat nedeniyle reddine 854.404.140. TL nispi ücreti vekaletin davacıdan tahsili ile davalı tarafa verilmesine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+1-Bankalar Kurulunun toplu konut idaresince satılan konutlarda maliyet artışı yansıtılan konut alıcılarının taksitlerinin ve borç bakiyelerinin 2005 yılının birinci altı aylık dönem başlangıcına kadar sabitlenmesine ilişkin 2002/4702 sayılı kararnamesine ek 28.8.2002 günlü kararnamesinde; özetle bu kararnamenin yürürlüğe girdiği tarihten itibaren 3 ay içerisinde müracaat etmeleri ve bu
+konuda dava açmış olanların davadan feragat etmeleri şartıyla borç bakiyesi ve taksit tutarlarının 2005 yılının birinci altı aylık dönem başlangıcına kadar sabitleneceği hükmünü getirmiştir. Bahsedilen kararnamelerden faydalanmak maksadı ile 30.9.2003 günlü dilekçe ile davadan feragata da yetkili davacı vekili davadan feragat ettiğini bildirmiş, dava neticesinde feragat nedeniyle reddine karar verilmiştir. Dava konusu ihtilafı çözmek için çıkarılan kararnameden faydalanmak için açılan davalardan feragat edilmesi hükmü getirildiğinden, bu amaçla feragat eden davacının davalı tarafa vekalet ücreti ödemekle sorumlu tutulmaması gerekirken yazılı şekilde davacı aleyhine ücreti vekalete hükmedilmesi usul ve yasaya aykırı olup, bozmayı gerektirir. Ne varki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK.'nun 438/7. maddesi gereğidir.
+SONUÇ: Yukarıda açıklanan nedenle hüküm fıkrasındaki "854.404.140. TL nispi vekalet ücretinin davacıdan alınıp davalıya verilmesine cümlesinin çıkarılarak (2) nolu bentte açıklanan nedenle "davalı yararına ücreti vekalet takdirine yer olmadığına" cümlesi yazılarak düzeltilmesine, kararın düzeltilmiş bu şekliyle ONANMASINA, 450.00 YTL duruşma avukatlık parasının davalıdan alınarak davacıya ödenmesine, peşin alınan harcın istek halinde temyiz edene iadesine, 20.9.2006 gününde oybirliğiyle karar verildi.
