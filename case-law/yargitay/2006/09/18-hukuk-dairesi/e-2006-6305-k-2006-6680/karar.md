@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/6305 E. , 2006/6680 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... Apartmanı kat maliklerini temsilen yönetici .....18.12.2003 günlü dava dilekçesinde, ortak gider alacağı ile ilgili icra takibine davalı ...'ın itirazının iptalini; 7.9.2004 günlü dava dilekçesinde de davalı ...'nin bağımsız bölümüne ilişkin genel giderler ve yakıt giderine katılma oranının diğer bağımsız bölümlerin 2,5 misli fazla olması yönünde yönetim planında değişiklik yapılmasını, davacı karşı davalı ..... ..... ise 22.6.2004 günlü dava dilekçesinde kendisine ait işyerinin (bağımsız bölümün) yakıt ödeme oranını düzenleyen yönetim planı maddesinin değiştirilmesine yönelik olarak kat malikleri kurulunca alınan 16.1.2003 günlü kararın iptalini istemiştir. Mahkemece dava dosyaları birleştirilerek yargılama Sulh Hukuk Mahkemesinin 2004/1019 esas sayılı dava dosyası üzerinden yürütülüp, sonuçta icra takibine itirazın iptali ile yönetim planının değiştirilmesi istemlerin ilişkin davaların reddine, kat malikleri kurulu kararının iptali istemli davanın ise kabulüne hükmedilmiştir. Hüküm davacı (birleştirilen davanın davalısı) .... Apartmanı Yöneticisi tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 21.9.2006 gününde oybirliğiyle karar verildi.
