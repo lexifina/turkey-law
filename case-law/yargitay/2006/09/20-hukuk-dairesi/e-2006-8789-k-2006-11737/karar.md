@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/8789 E. , 2006/11737 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 129 ada 68 parsel 11.389,35 m2 yüzölçümündeki taşınmaz senetsiz ve belgesiz olarak çalılık niteliği ile ... adına tespit ve tescil edilmiştir. Davacı ...; kazandırıcı zamanaşımı zilyetliğine tutunarak çekişmeli taşınmazın bir bölümünün adına tapuya tescili istemiyle dava açmıştır. Orman Yönetimi davaya konu taşınmazın orman sayılan yerlerden olduğu iddiasıyla davaya harçlı katılmıştır. Mahkemece, davacının davasının reddine, müdahil Orman Yönetiminin davasının kabulüne dava konusu taşınmazın tapu kaydının iptal edilerek orman niteliği ile ... adına tapuya tesciline karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava, tapu iptal ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve temyize konu taşınmazın uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına, tapu ve zilyetlikle ormandan ... kazanma olanağı sağlayan 3402 Sayılı Yasanın 45. maddesinin ilgili fıkralarının, Anayasa Mahkemesinin 01.06.1988 gün ve 31/13 E.K.; 14.03.1989 gün ve 35/13 E.K. ve 13.06.1989 gün ve 7/25 E.K. sayılı kararları ile iptal edildiği, diğer fıkraları da 03.03.2005 tarihinde yürürlüğe giren 5304 Sayılı Yasa ile yürürlükten kaldırıldığından, bu yollarla ormandan yer kazanılamayacağına göre yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 21/09/2006 gününde oybirliği ile karar verildi.
