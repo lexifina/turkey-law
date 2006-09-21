@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/8638 E. , 2006/11740 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 146 ada 10 parsel 132.521,29 m2 yüzölçümündeki taşınmaz, senetsiz ve belgesiz olarak orman niteliği ile 146 ada 11 parsel sayılı 6.352,34 m2 yüzölçümündeki taşınmaz orman rejimi dışına çıkarılan tarla niteliği ile Hazine adına tespit edilmişlerdir. Davacı ...; tapu kaydı, ırsen intikal ve kazandırıcı zamanaşımı zilyetliğine tutunarak 146 ada 10 parselin bir bölümü, 146 ada 11 parselin tamamının adına tapuya tescili istemiyle dava açmıştır. Mahkemece, davanın reddine, dava konusu taşınmazların tespit gibi tapuya tescillerine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasının 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve temyize konu taşınmazların uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden oldukları ve eylemli orman niteliğinde bulundukları anlaşıldığına, tapu ve zilyetlikle ormandan ... kazanma olanağı sağlayan 3402 Sayılı Yasanın 45. maddesinin ilgili fıkraları, Anayasa Mahkemesinin 01.06.1988 gün ve 31/13 E.K.; 14.03.1989 gün ve 35/13 E.K. ve 13.06.1989 gün ve 7/25 E.K. sayılı kararları ile iptal edildiği, diğer fıkraları da 03.03.2005 tarihinde yürürlüğe giren 5304 Sayılı Yasa ile yürürlükten kaldırıldığından bu yollarla ormandan yer kazanılamayacağına göre yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 21/09/2006 gününde oybirliği ile karar verildi.
