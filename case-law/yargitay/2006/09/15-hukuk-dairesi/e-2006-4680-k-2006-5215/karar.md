@@ -1,0 +1,6 @@
+(Kapatılan)15. Hukuk Dairesi 2006/4680 E. , 2006/5215 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vs. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 28.02.2006 gün ve 375-51 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davalılardan ... vekilleri 15.09.2006 tarihli dilekçelerinde, mahkemece verilen tedbir kararının devamına şeklinde nihai kararda bir açıklama yapılmadığından tedbirin kendiliğinden kalktığından mahkemede tedbirin kaldırılmasına dair talepte bulunulmasına rağmen dosya Yargıtay’da olduğundan bahisle dosyanın ivedilikle incelenmesi ve tedbirin kaldırılmasına karar verilmesini talep etmişlerdir. İhtiyati tedbirlerle ilgili verilen kararların müstakilen temyiz kabiliyeti yoktur. Dosyanın acele incelenmesi için gerekli nedenleri de bulunmamaktadır. Dosyanın Dairemize geliş tarihi dikkate alındığında uzun bir sürenin de geçeceği anlaşıldığından gerekli masrafın talepte bulunanlardan alınarak dosyanın mahalline çevrilmesine ve tedbirle ilgili karar verildikten sonra dosyanın yeniden Dairemize gönderilmek üzere mahalline gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeplerle dosyanın mahalline İADESİNE, 22.09.2006 gününde oybirliğiyle karar verildi.
