@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5037 E. , 2006/5928 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 846 parsel sayılı 907.80 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazın Devletin hüküm ve tasarrufu altındaki yerlerden olduğu ve Kaymakamlık men kararı bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulü ile çekişme konusu 101 ada 846 parselin teknik bilirkişi rapor ve krokisinde (B) harfi ile gösterilen 646.74 metrekarelik kısmının ayrı parsel altında davalı ... adına tesciline, (B)'deki evin tapunun beyanlar hanesinde gösterilmesine, (A) ile gösterilen 261.06 metrekarelik kısmının ham toprak vasfı ile davacı Hazine adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazın temyize konu bölümünün kültür arazisi niteliğinde olduğu, zilyetlikle mülk edinme şartlarının davalı yararına gerçekleştiği belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.9.2006 gününde oybirliği ile karar verildi.
