@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2006/7918 E. , 2006/9729 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı tarafından, davalı aleyhine 2.5.2005 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 29.12.2005 günlü hükmün Yargıtayca incelenmesi davalı idare temsilcisi tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, tapulu taşınmazın harici satın alma iddiasına dayalı tapu iptali ve tescil istemine ilişkindir.
+Mahkemece, dava kabul edilmiş, hükmü davalı Hazine temyiz etmiştir.
+Davacı ile davacının bayii Necati arasındaki 4.11.1987 günlü onaylama şeklinde yapılan sözleşme gayrimenkul satış vaadi sözleşmesi niteliğinde değildir. Diğer yandan, tapuda kayıtlı taşınmaz malların satışı Türk Medeni Kanununun 706, Borçlar Kanunun 213, 2644 sayılı Tapu Kanununun 26 ve 1512 sayılı Noterlik Kanununun 60. maddesi hükümlerince resmi biçimde yapılmadıkça geçerli sayılmaz ve biçim koşuluna uygun yapılmayan satış senetleri alıcısına taşınmazın tescili için hak sağlamaz. Çünkü, kanun koyucu resmi şekil şartını ararken kamu menfaatini korumayı ve hukuk güvenliğini sağlamayı amaçlamıştır. Kamu düzeninin söz konusu olduğu hallerde hukuki ilişkinin kapsamını tayin ederken dürüst davranma kuralına da sığınılamaz. Böyle olunca davacının dayandığı onaylama şeklindeki senet biçim koşuluna uygun yapılmadığından buna dayanılarak tescil isteme olanağı yoktur. Davanın açıklanan bu nedenle reddi yerine geçerli satış sözleşmesi varmışçasına istemin hüküm altına alınması doğru olmamış kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, 25.09.2006 tarihinde oybirliği ile karar verildi.
