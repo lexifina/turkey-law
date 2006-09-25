@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2006/8388 E. , 2006/11979 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ..., davalı Orman Bakanlığı ve müdahil Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi gereği düşünüldü:
+K A R A R
+Davacı ..., ... Köyü 6283 ada 1 parsel sayılı 1491.87 m2 yüzölçümlü taşınmazın adına tapuda kayıtlı olduğunu, yörede 2000 yılında ilk kez yapılan ve 21.07.2000-21.01.2001 tarihleri arasında ilan edilen orman kadastrosu sırasında, öncesi tamamen orman alanı dışında olan taşınmazın kadastro komisyonu tarafından orman sayılarak orman sınırı içinde bırakıldığını, işlemin iptali ile taşınmazın tamamının orman alanı dışına çıkartılmasını istemiştir. Mahkemece davanın reddine, krokide (A1)= 688,107 m2'lik kısmının 2/B sahası olarak Hazine adına tesciline, (A2)= 290,866 m2 ve (B)= 512,900 m2 ile gösterilen kısımların tapu maliki üzerinde bırakılmasına karar verilmiş, hüküm davacı ..., davalı Orman Bakanlığı ve müdahil Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, altı aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 25/09/2006 gününde oybirliği ile karar verildi.
