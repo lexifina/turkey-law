@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "1. Hukuk Dairesi",
+  "chamber_as_listed": "1. Hukuk Dairesi",
+  "esas_no": "2006/9117",
+  "karar_no": "2006/9158",
+  "decision_date": "2006-09-25",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=16513500",
+  "source_id": "16513500",
+  "source_sha256": "9be7fabd031c3d98b55a63dc9c4d457a7e7d7f6abdf7742a2552649de5327fe3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:16513500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
