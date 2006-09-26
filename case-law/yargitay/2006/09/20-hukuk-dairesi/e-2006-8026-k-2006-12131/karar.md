@@ -1,0 +1,24 @@
+(Kapatılan)20. Hukuk Dairesi 2006/8026 E. , 2006/12131 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 103 ada 111 parsel sayılı 2783,14 m2 yüzölçümündeki taşınmaz, belgesizden tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Davacı, orman iddiasıyla dava açmıştır. Mahkemece, davanın reddine ve dava konusu parselin tespit gibi davalı gerçek kişi adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+Uzman orman bilirkişi tarafından resmi belgelere dayalı araştırma ve inceleme sonucu dava konusu taşınmazın orman sayılmayan yerlerden olduğu belirtilmiş, mahkemece de davanın reddi yolunda hüküm kurulmuştur.
+Dosya içeriğinden, 103 adadaki 100, 110 ve 111 parsellerin bütün olduğu, tüm çevresinin kadastro sırasında orman niteliği ile tespit görüp, itirazsız kesinleşen 140 parsel sayılı taşınmazla çevrili olduğu anlaşılmaktadır.
+Taşınmaz bu konumu gereği 6831 Sayılı Yasanın 17. maddesinde açıklanan ve zilyetlik yolu ile özel mülke dönüşmesi olanaklı olmayan yerlerdendir.
+6831 Sayılı Yasanın 17. maddesi, orman içi açıklıklarda ... ve inşaat yapılmasına, hayvancılık amacı ile ağıl yapılmasına, bu kesimlerin özel mülke dönüşmesine izin vermez.
+6831 Sayılı Yasa, madde: 17/1-2
+Devlet ormanları içinde bu ormanların korunması, istihsal ve imarı ile alakalı olarak yapılacak her nevi bina ve tesisler müstesna olmak üzere; her çeşit bina ve ağıl inşaası ve hayvanların barınmasına mahsus yerler yapılması ve tarla açılması, işlemesi, ekilmesi ve orman içinde yerleşilmesi yasaktır.
+Devlet ormanlarının herhangi bir suretle yanmasından veya açıklıklarından faydalanılarak işgal, açma veya herhangi şekilde olursa olsun kesme, sökme, budama veya boğma yollarıyla elde edilecek yerlerle buralarda yapılacak her türlü ... ve tesisler, şahıslar adına tapuya tescil olunamaz. Buralara doğrudan doğruya Orman İdaresince el konulur. Yanan yerlerde husule gelen enkaz hiçbir suretle eşhasa satılamaz. Bunlar resmi daire ve müesseseler ihtiyacına tahsis olunur.
+Yasa metninden açıkça anlaşıldığı gibi, hangi nedenle olursa olsun orman içi açıklıklarda ..., inşaat ve hayvancılık yapmak amacı ile ağıl yapılamaz. Bu tür yerler özel
+mülk olamaz. Yönetim derhal el koyma hakkına sahiptir. Orman içi açıklıklardan yararlanabilmek için zorunlu olarak orman kullanılacaktır. Bu kullanım nedeniyle ... açma, genişletme, yangın oluşması önlenemeyecek ve orman bütünlüğü bozulacaktır.
+Ayrıca, bu tür taşınmazların öncesinin orman olma zorunluluğu yoktur. Zira, öncesi orman olan ve ormandan açılan taşınmazlar, 6831 Sayılı Yasanın 1. maddesi ve Yargıtay uygulamaları gereği oluşan kesin içtihatlara göre zaten orman sayılmaktadır. 17. maddede tanımı yapılan olgu, öncesi orman iken açılan yerlerle beraber ayrıca [HANGİ NEDENLE OLURSA OLSUN ORMAN İÇİ AÇIKLIKLARIN KAZANILAMAYACAĞI İLKESİNİ İÇERMEKTEDİR VE AMACI ORMAN BÜTÜNLÜĞÜNÜ KORUMAKTIR].
+Yasa koyucu ayrı bir kavram oluşturmuş ve hangi nedenle olursa olsun orman içi açıklıklarda ... ve inşaat ile özel mülke dönüşme yolunu kapamıştır. Bu itibarla, dava konusu taşınmazın memleket haritasında açık alanda gözükmesi bu olguyu değiştirmez. Etrafı ormanla çevrili olan taşınmazlar özel mülke dünüşüp, ... ve inşaata açıldığında orman bütünlüğünün bozulacağı tartışmasızdır. Dairemizin bu yoldaki kararları Yargıtay Hukuk Genel Kurulunca benimsenmiş ve yerleşik kararlar halini almıştır [Yargıtay Hukuk Genel Kurulunun 10.12.1997 gün ve 1997/20-830/1034, 10.12.1997 gün ve 1997/20-808/1039, 22.10.2003 gün ve 2003/20-665/614 sayılı kararları].
+Tapu ve zilyetlik yoluyla kişi ve kurumların ormandan ... kazanmasını sağlayan 3402 Sayılı Yasanın 45. maddesinin ilgili fıkraları da Anayasa Mahkemesinin 01.06.1988 gün ve 31/13 E.K.; 14.03.1989 gün ve 35/13 E.K. ve 13.06.1989 gün ve 7/25 E.K. sayılı kararları ile iptal edilmiştir.
+Ayrıca; Bu tür yerler yasa gereği orman sayıldığı için, orman içi açıklık ve boşlukların zilyetlik yolu ile kazanılmasına yasal olanak yoktur. Dolayısıyla bu yollarla ormandan ... kazanımından söz edilemez.
+Mahkemece değinilen yönler gözetilerek davacı ... Yönetiminin davasının kabulü gerekirken, dava konusu taşınmazın özel mülke dönüşmesini sağlayacak biçimde davanın reddi yolunda hüküm kurulması usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 26.09.2006 günü oybirliği ile karar verildi.
