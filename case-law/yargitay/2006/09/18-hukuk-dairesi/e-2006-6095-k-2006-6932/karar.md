@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/6095 E. , 2006/6932 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili, dava dilekçesinde davacının 01.07.1980 olan doğum tarihinin 15.04.1976 olarak düzeltilmesini istemiştir. Mahkemece davanın kabulü ile davacının doğum tarihinin 01.01.1978 olarak düzeltilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, davacı ...'nın gerçek doğum tarihi 15.04.1976 olduğu halde yanlışlıkla nüfusa 01.07.1980 doğumlu olarak kaydedildiğini ileri sürerek bu yanlışlığın düzeltilmesine karar verilmesini istemiş, davacının doğum tarihinin 01.01.1978 olarak düzeltilmesine karar verilmiştir.
+Dosya içindeki bilgi ve belgelerden; yaşının düzeltilmesi istenen ...'ya Eskişehir Devlet Hastanesi Sağlık kurulu tarafından verilen 11.02.2005 günlü raporda, 20 yaşlarında olduğu belirtilmesine karşın mahkemece, aynı hastaneye tekrar sevki sonucu 23.11.2005 günlü raporda ise bu kez aynı kişinin 29 yaşında olduğu bildirilmiştir. Birbirine çelişik 2 rapor bulunduğuna göre yaşının düzeltilmesi istenenin gerçek yaşının saptanması için, sözkonusu raporlara dayanak teşkil eden hastane belgelerinin (rontgen grafileri vs.) ilgili hastaneden getirtilerek Adli Tıp Kurumu Başkanlığına gönderilip adı geçen'in kaç yaşlarında bulunduğunu saptayan rapor alınıp bunun diğer delillerle birlikte değerlendirilmesi sonucu oluşacak kanaat doğrultusunda bir karar verilmesi gerekirken, eksik inceleme ve yetersiz araştırma sonucu yazılı şekilde hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 26.09.2006 gününde oybirliğiyle karar verildi.
