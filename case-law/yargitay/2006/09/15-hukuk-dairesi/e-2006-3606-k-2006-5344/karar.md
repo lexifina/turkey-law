@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/3606 E. , 2006/5344 K.
+
+"İçtihat Metni"Davacı Maliye Hazinesi adına ... ile davalılar 1-... 2-... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 09.11.2005 gün ve 2003/208-2005/179 sayılı hükmün Yargıtayca incelenmesi davacı ile davalı ... vekillerince istenilmiş eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Getirtilen ... İcra Müdürlüğü’nün 1998/557 takip sayılı dosyası kapsamından; sayısı belirtilen icra takibinin, borcun itfası sebebiyle ... İcra Tetkik Mercii Hakimliği’nin 2001/31 Esas sayılı kararı ile iptâline karar verildiği; ancak kararda geçerli kesinleşme şerhinin bulunmadığı ve ayrıca davayla ilgili ... Asliye Ceza Mahkemesi’nin 2004/49 Esas sayılı kararının da bulunduğu anlaşılmakla, incelenmesine gerek görüldüğünden sayıları belirtilen dosyaların getirtilerek birlikte gönderilmesi için dava dosyasının mahalline GERİ ÇEVRİLMESİNE, 27.09.2006 gününde oybirliğiyle karar verildi.
