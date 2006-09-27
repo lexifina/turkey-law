@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/6262 E. , 2006/6993 K.
+
+"İçtihat Metni"Davacı ... Sitesi A-8 Blok Yönt. ile davalı ... aralarındaki ortak yere müdahalenin önlenmesi ve eski hale getirme davasına dair Üsküdar 3.Sulh Hukuk Mahkemesinden verilen 19.04.2005 günlü ve 2004/123-2005/380 sayılı hükmün düzeltilerek onanması hakkında dairece verilen 05.12.2005 gün ve 2005/8320-10689 sayılı ilama karşı davalı vekili tarafın karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Üsküdar 3.Sulh Hukuk Mahkemesi tarafından verilen 19.04.2005 gün ve 2004/123-2005/380 sayılı karar tüm yönleriyle incelenmiş ve Dairemizin 05.12.2005 gün, 2005/8320-10689 sayılı ilamı ile düzeltilerek onanmıştır. Bu karara karşı süresi içerisinde davalı vekili tarafından yapılan karar düzeltme istemi üzerine dava dosyası tekrar incelenmiş ve "Düzeltilmesi istenilen Yargıtay ilamında benimsenen ve mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK.'nun 440 maddesindeki yazılı hallerden hiçbirine uymadığından vaki karar düzeltme isteğinin reddine, şeklinde karar verilmesi gerekirken, davalı vekilinin karar düzeltme isteminin salt görevsizlik kararına ilişkin bulunduğu kabul edilerek, karar düzeltme isteminin HUMK.'nun 440/III-3 madde ve fıkrasına istinaden reddedildiği, oysa davalı vekilinin görevsizlik kararına karşı karar düzeltme isteminin bulunmadığı bu kez yapılan incelemeden anlaşıldığından davalı vekilinin isteminin kabulüne, Dairemizin 12.04.2006 gün ve 2006/1938-3053 sayılı kararının kaldırılmasına yukarıda açıklanan şekilde davalı vekilinin karar düzeltme isteminin REDDİNE, 27.09.2006 gününde oybirliğiyle karar verildi.
