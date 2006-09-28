@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/3542 E. , 2006/5385 K.
+
+"İçtihat Metni"Davacı ... Dek.San.Tic.Ltd.Şti. ile davalı ... arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 28.12.2004 gün ve 2004/294-1081 sayılı hükmü bozan Dairemizin 08.02.2006 gün ve 2005/2513-2006/587 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçeslerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında tarafların Usulün 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK.nun 442. maddesi hükmünce 150,00 YTL para cezasının karar düzeltme isteyen davacıya, 150,00 YTL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 19.10.2005 gün 5411 sayılı Bankacılık Kanunu’nun 140. maddesi gereğince davalı harçtan muaf olduğundan harç alınmasına yer olmadığına, 28.09.2006 gününde oybirliğiyle karar verildi.
