@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5028 E. , 2006/5973 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 138 ada 180 parsel sayılı 11515.30 metrekare yüzölçümündeki taşınmaz kadim köy mer’ası olması nedeniyle mer’a olarak sınırlandırılmak suretiyle tespit edilmiştir. 138 ada 166 parsel tespit maliki davacı ... ile 138 ada 165 parselin tespit maliki davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak ayrı ayrı dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda; davaların reddine ve çekişmeli parselin mer’a olarak tespitine ve mer’a özel defterine kaydına karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli parselin kamu orta malı niteliğinde mer'a olduğu mahallinde yapılan keşif ve uygulama ile belirlendiğine, 3402 sayılı Kadastro Kanunu'nun 18/2.maddesi uyarınca mer'aların zilyetlikle iktisabı mümkün bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.9.2006 gününde oybirliği ile karar verildi.
