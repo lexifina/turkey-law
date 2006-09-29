@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5154 E. , 2006/6115 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 110 ada 216 parsel sayılı 278.33 metrekare yüzölçümündeki taşınmaz Sulh Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tesbit edilmiştir. Davacı tarafından davalı aleyhine Sulh Hukuk Mahkemesinde açılan men'i müdahale davası davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda, davanın reddine ve çekişmeli parselin ham toprak vasfı ile Hazine adına tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, taşınmaz üzerinde taraflar yararına zilyetlikle mülk edinme şartlarının gerçekleşmediği mahallinde yapılan keşif ve uygulama ile belirlendiğine; Mahkemece gerçek malik Hazine adına tescil kararı verilmesinde yasaya aykırı bir yön bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 29.09.2006 gününde oybirliği ile karar verildi.
