@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/2569 E. , 2006/7464 K.
+
+"İçtihat Metni"Mal beyanında bulunmamaktan sanık ... ‘nin yapılan yargılaması sonunda; Beraatine dair ADANA 3. İcra Ceza Mahkemesinden verilen 29.12.2005 gün ve 1426 esas 1654 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 28.4.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 2006/123 esas,2006/127 karar ve 25/04/2006 günlü kararında da belirtildiği üzere, disiplin ve tazyik hapsini gerektiren fiiller nedeniyle 01/06/2005 tarihinden sonra verilen her türlü kararın itiraz yasa yoluna tabi olması karşısında, müşteki vekilinin temyiz isteğinin itiraz niteliğinde kabulü ile itiraz merciince karar verilmek üzere mahalline gönderilmesi için dosyanın incelekmeksizin Yargıtay C.Başsavcılığına (TEVDİİNE) 2.10.2006 gününde oybirliğiyle karar verildi.
