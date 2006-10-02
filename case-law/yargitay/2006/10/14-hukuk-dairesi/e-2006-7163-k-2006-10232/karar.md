@@ -1,0 +1,13 @@
+(Kapatılan)14. Hukuk Dairesi 2006/7163 E. , 2006/10232 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 1.8.2002 gününde verilen dilekçe ile taviz bedeline tabi olmadığının tesbiti ve tapuda vakıf şerhinin terkini istenmesi üzerine yapılan duruşma sonunda; davanın kısmen kabulüyle vakıf şerhinin terkini talebinin hak düşürücü süre nedeniyle reddine, taviz bedeline tabi olmadığının tesbitine dair verilen 21.4.2005 günlü hükmün Yargıtayca incelenmesi davalı ... İdaresi vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, vakıf şerhinin terkini istemine ilişkindir.
+Mahkemece, dava konusu 312 ada 1 numaralı parsel tapu kaydı üzerindeki “Sultan Beyazıt Vakfı” şerhinin terkini isteminin hak düşürücü süre nedeniyle reddine, tespite ilişkin istem bölümünün kabulü ile Sultan Beyazıt vakfının taviz bedeline tabi nitelikte vakıf olmadığının tespitine karar verilmiş, hükmü davalı ... temyiz etmiştir.
+Burada öncelikle belirtilmelidir ki vakıf şerhinin terkini için 10 yıllık süreye bakılmaksızın dava açılabilir. 10 yıllık süre geçmiş olsa bile açılan davada önemli olan vakfın niteliğinin belirlenmesidir. Şayet terkini istenen şerh gayrisahih bir vakfa ait ise kayıtlardaki vakıf şerhi ... İdaresinin ivaz hakkı bulunmadığından bedelsiz kaldırılacak ve fakat bu şerh sahih bir vakfa ait ise terkin ivaz karşılığı yapılacaktır. Çünkü vakıf taşınmazlardaki ... İdaresinin hakkı taviz bedeliyle sınırlıdır.
+Somut uyuşmazlıkta, mahkemece kurulan hüküm sonucu davacı tarafından temyiz edilmediğinden aleyhine kesinleşmiştir. O yüzden davada davacı tapu kayıtlarındaki vakıf şerhinin terkinini istediğine, bu istek hak düşürücü sürenin geçirilmesi nedeniyle reddedildiğine, aleyhine olan bu hükmü davacı temyiz etmediğine göre mahkemece kamu düzenine ilişkin hak düşürücü
+sürenin varlığı saptanarak sadece davanın reddi ile yetinilmesi gerekir. Zira hak düşürücü sürenin varlığı davanın görülmesini engelleyen olumsuz dava koşullarındandır. Bir davanın edaya ilişkin istek bölümü hak düşürücü süre nedeniyle reddedilmişse artık aynı sonucu sağlayacak şekilde tespit hükmü de kurulamaz. Mahkemece davanın hak düşürücü sürenin geçirilmesi nedeniyle reddedilmesi ile yetinilmesi yerine ayrıca, vakfın niteliği hakkında tespit hükmü kurulması doğru olmamış, hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde yatırana iadesine, 02.10.2006 tarihinde oybirliği ile karar verildi.
