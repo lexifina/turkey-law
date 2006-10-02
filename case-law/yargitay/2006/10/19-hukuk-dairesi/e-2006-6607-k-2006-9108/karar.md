@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2006/6607 E. , 2006/9108 K.
+
+"İçtihat Metni"Davacı ... Bankası T.A.Ş vek. Av. ... ile davalı 1) ... Tekstil ürünleri İth. İhr. San. Tic. AŞ. 2)... Konfeksiyon ve Tekstil Ürünleri San. Tic. AŞ. 3) ... aralarındaki itirazın iptali davası hakkında ... Asliye Ticaret Mahkemesinden verilen 26.4.2005 gün ve 967/258 sayılı hükmün davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dairemizin 08.05.2006 günlü ilamıyla, davalıların temyiziyle ilgili olarak temyiz harcı belgesinin eklenmesi, harç alınmamışsa HUMK 434. maddesi gereğince işlem yapılmak üzere dosyanın mahkemesine çevrilmesine karar verilmiştir. Çevirme kararından sonra yerel mahkemece harç yatırılması için çıkarılan muhtırada harç miktarının belirtilmediği ve davalı tarafça eksik harç yatırldığı görülmüştür. Mahkemece, Dairemiz çevirme kararları gereğinin titizlikle yerine getirilerek , hükmü temyiz eden davalı yanca yatırılması gereken temyiz harcındaki esikliğin tamalattırılarak yeniden gönderilmek üzere dosyanın yerel mahkemesine ÇEVRİLMESİNE, 02.10.2006 gününde oybirliğiyle karar verildi.
