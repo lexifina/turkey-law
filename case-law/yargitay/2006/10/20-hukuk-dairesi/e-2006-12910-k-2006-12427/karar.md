@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/12910 E. , 2006/12427 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... mirasçıları ... ve müşterekleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 128 ada 12 parsel sayılı 178890.46 m2 yüzölçümündeki taşınmaz, orman niteliği ile 118 ada 7 parsel sayılı 3100.53 m2 yüzölçümündeki taşınmaz 2/B alanında kalması nedeniyle tarla niteliği ile Hazine adına tesbit edilmiştir. Davacı, tapu ve vergi kaydı ile kazandırıcı zamanaşımı zilyetliğine dayanarak 128 ada 12 parselin kısmen, 118 ada 7 parselin tamamı için kadastro tesbitinin iptali istemiyle dava açmıştır. Mahkemece davanın reddine ve dava konusu parsellerin tesbit gibi Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... mirasçıları ... ve müşterekleri tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsellerden 12 parselin orman alanı dışında, 7 parsel de 2/B alanında bırakılmış, dava nedeniyle kesinleşmemiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli 128 ada 12 parselin orman sayılan, 118 ada 7 parselin ise öncesi orman olup, 2/B madde uygulaması ile Hazine adına orman sınırları dışına çıkarıldığı, davacının dayandığı tapu kaydının 4785 Sayılı Yasa karşısında hukuki değerini yitirdiği anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 02/10/2006 gününde oybirliği ile karar verildi
