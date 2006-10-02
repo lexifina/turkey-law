@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/2585 E. , 2006/7454 K.
+
+"İçtihat Metni"Mal beyanında bulunmamaktan sanık ...'un yapılan yargılaması sonunda; 5252 sayılı yasanın 7. maddesi uyarınca dosyanın İZMİR Cumhuriyet Başsavcılığına gönderilmesine" dair İzmir 11. İcra Ceza Mahkemesinden verilen 8.6.2005 gün ve 578 esas 1413 karar sayılı hükmün incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 28.4.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Sanıklara atılı suçla ilgili olarak 5252 sayılı yasanın 7. maddesi gereğince "gereğinin takdiri ve yerine getirilmesi için İzmir Cumhuriyet Başsavcılığına gönderilmesine" dair verilen kararın temyiz olanağı bulunmayıp itirazı kabil kararlardan olması nedeniyle C.Savcısının itiraz istemi hakkında itiraz merciince bir karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C. Başsavcılığına TEVDİİNE 2.10.2006 tarihinde oybirliğiyle karar verildi.
