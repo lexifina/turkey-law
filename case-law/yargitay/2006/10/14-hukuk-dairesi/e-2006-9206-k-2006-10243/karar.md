@@ -1,0 +1,13 @@
+(Kapatılan)14. Hukuk Dairesi 2006/9206 E. , 2006/10243 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 27.05.2004 gününde verilen dilekçe ile tapuda vakıf şerhinin terkini istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 06.07.2004 günlü hükmün Yargıtayca incelenmesi davalı ... İdaresi vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+1- Yapılan yargılamaya, toplanan deliller ve dosya içeriğine göre davalı ... İdaresinin sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2- Dava konusu 201 ada 16 parsel sayılı taşınmaz davacı ... ile birlikte dava dışı başka şahıs adına müşterek mülkiyet rejimine tabi olarak tapuda kayıtlıdır. Müşterek paylı ortaklardan diğer paydaşın davası yoktur. Tapudaki şerhin sadece davacı ... Belediyesi Tüzel Kişiliği payına hasren kaldırılması gerekirken dava dışı diğer paydaşın payını da kapsayacak şekilde şerhin terkini HUMK.nun 72.maddesine aykırı olduğu gibi, Dava, tapu kaydında yazılı olan vakıf şerhinin silinmesi istemine ilişkindir. Bu tür davalarda harç ve Avukatlık ücretinin dava değerine bakılmaksızın, maktu tayin ve takdiri gerekir. Mahkemece değinilen yön bir yana bırakılarak harcın ve vekalet ücretinin nisbi tarife uyarınca hesaplanması doğru değildir.
+Kararın bu nedenle bozulması gerekmiş ise de, bu hususlarda düşülen yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK.nun 438/VII maddesi gereğince hükmün aşağıda belirtilen şekilde düzeltilerek onanması gerekmiştir.
+SONUÇ : Yukarıda yazılı nedenlerle davalı vekilinin 1.bentte yazılı nedenlerle sair temyiz itirazlarının reddine,
+2.bent uyarınca hükmün davanın kabulü ile, cümlesinden sonra gelen fıkralarının tümüyle çıkartılarak yerine "davanın kabulü ile Korkuteli ilçesi
+Bozova Köyünde bulunan 201 ada 16 parsel numaralı taşınmazdaki yazılı "Sultan II.... Vakfı" ibaresinin davacı ... Belediyesinin tapudaki 445/771 payından kaldırılmasına "10.10.YTL. maktu ilam harcından peşin olarak yatırılan harcın mahsubuna, davacı tarafından yapılan 10.10.YTL. maktu ilam harcı ile 7.YTL. posta pulu olmak üzere toplam 17.10.YTL. yargılama giderinin davalıdan alınarak davacıya verilmesine, davacı yararına, Avukatlık Asgari Ücret Tarifesi uyarınca 300.YTL. maktu vekalet ücretinin davalıdan alınarak davacıya verilmesine" cümlesinin yazılmasına, hüküm fıkrasının son iki satırının aynen bırakılmasına ve hükmün DÜZELTİLMİŞ BU ŞEKLİ İLE ONANMASINA, 02.10.2006 tarihinde oybirliği ile karar verildi.
