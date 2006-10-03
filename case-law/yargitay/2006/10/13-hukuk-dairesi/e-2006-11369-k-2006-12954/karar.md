@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/11369 E. , 2006/12954 K.
+
+"İçtihat Metni"
+
+... ile Vakıflar Bankası Şube Müdürlüğü aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden (Tük.Mah.Sıf.) verilen 16.11.2005 tarih ve 354-425 sayılı hükmün Dairenin 25.4.2006 tarih ve 2198-6426 sayılı ilamiyle onanmasına karar verilmişti. Süresi içinde davalı avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+
+Davacı ,davalı aleyhinde başlattığı takibe davalının 1.338.000.000 TL7Lik kısmına itiraz ettiğini ileri sürerek itirazın iptali istemi ile eldeki davayı açmış.Mahkemece davanın kısmen kabulüne dair verilen karar dairemizce onanmıştır.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 440/III-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6.000.000.000 TL’ye çıkarılmıştır. Yine 1.1.2006 tarihinde yürürlüğe giren 26.5.2004 tarih ve 5236 sayılı yasanın 19.maddesiyle eklenen Ek madde 4. uyarınca karar düzeltme parasal sınırı ... Bakanlığınca tespit ve ilan olunan yeni den değerlendirme oranında artırılıp her takvim yılı başından geçerli olacak şekilde uyarlanacağı hükme bağlanmıştır. Yeniden değerlendirme oranı 2006 yılı için 9,8 olarak açıklanmış olmakla bu durumda karar düzeltme sınırı 6.580.000.000 Tl. (6.580.00 YTL) dir. Anılan yasalarda derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 ... ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyiz incelemesi sonucunda Yargıtay daireleri tarafından verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Bu durumda 1.1.2006 tarihinden sonra verilen ve 6.580.000.000 TL den az olan hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Karar düzeltme isteği dairemizin 25.4.2006 günlü kararına ilişkin olduğuna göre Davalı tarafın karar düzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle karar düzeltme dilekçesinin REDDİNE, peşin alınan harcın istek halinde iadesine 3.10.2006 gününde oybirliğiyle karar verildi.
