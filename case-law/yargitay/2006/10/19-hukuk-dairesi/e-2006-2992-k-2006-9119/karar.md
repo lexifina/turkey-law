@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/2992 E. , 2006/9119 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı davalıya olan borcundan dolayı 3000 dolar bedelli senet verdiğini, davalıya kısmi ödemeler yaptığını, 9.4.2003 tarihinde davalıyla 1400 dolar ödeme konusunda anlaştıklarını, davalıya 900 dolar bedelli senet verdiğini, 600 dolar da ödeme yaptığını ileri sürerek ... İcra Müdürlüğü'nün 2002/623 sayılı dosyasındaki borcundan mahsup edilmek üzere 2.145 YTL borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı davacı ile 1400 dolar ödenmesi karşılığında anlaştıklarını, davacının 900 dolarlık ödemeyi anlaşma tarihinden önce ödediğini, bu nedenle anlaşma ile ilgisinin olmadığını, 600 doları ise anlaşma tarihinden sonra ödediğini beyan ederek davanın reddini savunmuştur.
+Mahkemece 9.4.2003 tarihinde davacı ile davalının 1400 dolar ödeme yapılması konusunda anlaştıklarının ve davacının davalıya 600 dolar ödediğinin tarafların kabulünde olduğu, davacının anlaşma tarihinden sonra davalıya dava dışı ... aracılığıyla 900 dolar daha ödeme yaptığı, davalının bu ödemeyi kabul etmekle beraber anlaşma tarihinden önce olduğunu öne sürdüğü, bu durumda ödemenin anlaşma tarihinden önce olduğu iddiasını davalının ispatlaması gerektiği, bunu ise ispatlayamadığı gerekçesiyle davanın kabulüne, davacının ... İcra Dairesi'nin 2002/623 sayılı dosyası üzerinden yapılan 1500 dolar karşılığı 2.145 YTL borçlu olmadığının tesbitine karar varilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 3.10.2006 gününde oybirliğiyle karar verildi.
