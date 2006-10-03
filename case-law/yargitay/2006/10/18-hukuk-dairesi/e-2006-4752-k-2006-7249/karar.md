@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/4752 E. , 2006/7249 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde fazlaya ilişkin saklı tutulan 5.057,81 YTL ve 226.078 ABD doları eğitim ve öğretim alacağının tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde davalı ...’nin Dumlupınar Üniversitesi tarafından lisansüstü eğitim yapmak amacıyla Amerika Birleşik Devletlerine gönderildiğini, yüksek lisans eğitimini tamamladıktan sonra Michigan State Ünivercity Matematik bölümünde doktora çalışmasına başladığını ancak davalının süresinde doktora eğitimini tamamlayamadığını ve yurda dönüp üniversitedeki görevine başlamadığı böylece müstafi sayıldığını, yurtdışına çıkarken alınan yüklenme senedine göre davalıların sorumlu olduğunu, bununla ilgili olarak Kütahya 1. Asliye Hukuk Mahkemesinin 2002/749 Esas sayılı dosyası ile fazlaya ilişkin haklar saklı tutulmak suretiyle dava açıldığını ve davanın sonuçlandığını, saklı tutulan fazla kısım olan 5057,81 YTL asıl alacak ve işlemiş faiz toplamı ile 226.078 ABD Doları anapara ve işlemiş faiz toplamının tahsili ile kararın kesinleşmesinden itibaren işleyecek yasal faizinin davalılardan tahsili istenilmiştir.
+Dava, zorunlu hizmet karşılığı olan kurum alacağının tahsili istemine ilişkin olup, taraflar arasındaki uyuşmazlığın 8.7.2006 günlü Resmi Gazetede yayımlanarak yürürlüğe girmiş bulunan 5535 sayılı “Bazı Kamu Alacaklarının Tahsil ve Terkinine İlişkin Yasa”nın 2. maddesiyle 2547 sayılı Yüksek Öğretim Yasasına eklenen Geçici 53. madde hükmü çerçevesinde değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmek üzere mahkeme hükmünün bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 3.10.2006 gününde oybirliğiyle karar verildi.
