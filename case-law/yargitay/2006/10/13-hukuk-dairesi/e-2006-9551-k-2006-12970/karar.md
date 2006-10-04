@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/9551 E. , 2006/12970 K.
+
+"İçtihat Metni"
+
+... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... 6. Asliye Hukuk Mahkemesinden verilen 5.7.2005 ... ve 155-266 sayılı hükmün dairenin 27.3.2006 tarih ve 96-4448 sayılı ilamiyle onanmasına karar verilmişti. Süresi içinde davacı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+K A R A R
+
+Davacı 3.10.2002 tarihinde açtığı bu dava ile aleyhine başlatılan icra takibi nedeni 3.060.000.000 lira alacak için borçlu olmadığının tespitine karar verilmesi talebinde bulunmuş, mahkemece davanın reddine karar verilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK'nun 440/III-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6.000.000.000 TL'ye çıkarılmıştır. Yine 1.1.2006 tarihinde yürürlüğe giren 26.5.2004 tarih ve 5236 sayılı yasanın 19. maddesiyle eklenen Ek madde 4. uyarınca karar düzeltme parasal sınırı ... Bakanlığınca tespit ve ilan olunan yeniden değerlendirme oranında artırılıp her takvim yılı başından geçerli olacak şekilde uyarlanacağı hükme bağlanmıştır. Yeniden değerlendirme oranı 2006 yılı için 9,8 olarak açıklanmış olmakla bu durumda karar düzeltme sınırı 6.580.000.000 TL ( 6.580.00 YTL) dir. Anılan yasalarda derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 ... ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyiz incelemesi sonucunda Yargıtay daireleri tarafından verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Bu durumda 1.1.2006 tarihinden sonra verilen ve 6.580.000.000 TL'den az olan hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Karar düzeltme isteği dairemizin 27.3.2006 günlü kararına ilişkin olduğuna göre davacı tarafın reddedilen 3.060.000.000 Lira hukuki menfaatine yönelik karar düzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle karar düzeltme dilekçesinin REDDİNE, peşin alınan harcın istek halinde karar düzeltme isteyene iadesine, 4.10.2006 gününde oybirliğiyle karar verildi.
