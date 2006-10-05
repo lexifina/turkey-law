@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2006/2971 E. , 2006/7607 K.
+
+"İçtihat Metni"-K A R A R-
+
+Ödeme şartını ihlal suçundan sanık ...'un hakkında yapılan yargılama sonunda; 1800.00 YTL idari para cezası ile cezalandırılmasına dair İSTANBUL 6. İcra Ceza Mahkemesinden verilen 23/1/2006 gün ve 5467 esas 5648 karar sayılı ek kararı havi dosya tetkik olundu.
+5358 sayılı yasa ile değişik 2004 sayılı İcra ve İflas Kanunu’nun 353/1 maddesinde “İcra mahkemesinin bu Bap hükümlerine göre verdiği tazyik ve disiplin hapsine ilişkin kararlara karşı, tefhim veya tebliğ tarihinden itibaren yedi gün içinde, yargı çevresinde bulunduğu ağır ceza mahkemesine itiraz edilebilir...” şeklinde belirtilen ve yargılama yasalarının zaman bakımından uygulanmasında “derhal uygulama” ilkesinin geçerli olmasına, bu ilkenin doğal sonucu olarak usul işlemlerinin yapılacağı sırada, yürürlükte bulunan yargılama yasası hükümlerine tabi olacağı, yeni usul yasasının uygulanmasında, sanığın leh veya aleyhinde sonuç doğurmasına da bakılamayacağına göre disiplin ve tazyik hapsine ilişkin kararların itiraza tabi olduğu ve ilgili Ağır Ceza Mahkemesince bir karar verilmesi gerektiği anlaşıldığından dosyanın incelenmeksizin mahalline gönderilmek üzere C.Başsavcılığına TEVDİİNE 5/10/2006 tarihinde oybirliğiyle karar verildi.
