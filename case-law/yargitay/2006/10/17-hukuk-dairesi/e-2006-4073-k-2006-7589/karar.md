@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4073 E. , 2006/7589 K.
+
+"İçtihat Metni"İİK.nun 331. maddesine muhalefetten sanık ...‘in yapılan yargılaması sonunda; Mahkemenin yetkisizliğine dair KARTAL 2. İcra Ceza Mahkemesinden verilen 7.12.2005 gün ve 836 esas 1685 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 10.7.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yetkisizlik kararlarının temyiz olanağı bulunmayıp itirazı kabil kararlardan olması nedeniyle sanığın temyiz isteğinin CMUK.nun 317. maddesi uyarınca REDDİ ile, asliye mahkemesi statüsünde bulunan icra mahkemesinin yetkisizlik kararı konusunda karar verilmek üzere dosyanın 5271 sayılı Yasanın 18, 264 ve 268. maddeleri uyarınca icra mahkemesinin yargı çevresi içinde bulunduğu ağır ceza mahkemesine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE 5.10.2006 gününde oybirliğiyle karar verildi.
