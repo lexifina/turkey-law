@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4129 E. , 2006/7592 K.
+
+"İçtihat Metni"Mal beyanında bulunmamaktan sanıklar ... ve ...‘nin yapılan yargılamaları sonunda; TCK.nun 102/6 ve 105/2. maddeleri gereğince dava zamanaşımı dolmuş olduğundan davanın ortadan kaldırılmasına dair KARABURUN İcra Ceza Mahkemesinden verilen 14.11.2003 gün ve 6 esas 8 karar sayılı hükmün, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 19.7.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yapılan yargılamaya, toplanan delillere, uygulanan kanun maddelerine ve kararda yazılı gerektirici sebeplere göre müşteki vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün İcra ve İflas Kanunu’nun 366. maddesi uyarınca ONANMASINA 5.9.2006 tarihinde oybirliğiyle karar verildi.
