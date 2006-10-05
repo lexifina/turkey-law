@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5212 E. , 2006/6255 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 117 ada 138 parsel sayılı 12017 metrekare yüzölçümündeki taşınmaz tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve 3.5.1996 tarihinde tescil edilmiş ve 26.9.1997 tarihinde davalıya satılmıştır. Davacı Hazine vekili, 12.6.2002 tarihli dava dilekçesi ile tapu kaydına dayanarak tapu iptali ve tescil davası açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, çekişmeli taşınmazın davalı tarafın dayanağını oluşturan ve Toprak Fevzi Komisyonu çalışmaları sonunda tesis edilmiş tapu kaydı kapsamında kaldığı, davacı Hazine dayanağı tapu kaydının çekişmeli taşınmazı kapsamadığı mahallinde yapılan keşif, uygulama, dinlenen bilirkişi beyanı, belirtmelik tutanağı ve haritası ile tüm dosya içeriğiyle saptandığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 5.10.2006 gününde oybirliği ile karar verildi.
