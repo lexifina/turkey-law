@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/5285 E. , 2006/7303 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde projesine ve site yönetim planına aykırı olarak kapatılan balkonun eski hale getirilmesi istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, kat mülkiyetli anataşınmazda kat maliki olan davalıların bağımsız bölümlerinin balkonlarını mimari projeye ve yönetim planı hükümlerine aykırı olarak kapattıklarını ileri sürerek sözü edilen değişikliğin projesine uygun eski hale getirilmesine karar verilmesini istemiştir.
+Kat Mülkiyeti Yasasının 19. maddesi hükmüne göre kat malikleri anataşınmazın mimari durumunu titizlikle korumakla yükümlü oldukları gibi kat maliklerinden biri diğer tüm kat maliklerinin rızası olmadıkça ortak yerlerde inşaat, onarım, tesis ve değişiklikler yaptıramaz. Yargıtay'ın yerleşmiş uygulamlarına göre bir bağımsız bölümün balkonlarının dış duvar ve cepheleri Yasanın 4. maddesi hükmü uyarınca ortak yer olarak tanımlanmaktadır. Ana taşınmazdaki tüm kat maliklerini bağlayan sözleşme niteliğindeki yönetim planının 22. maddesinde açıkça bağımsız bölümlerin balkonlarının kapatılamayacağı, balkon ve pencerelere güneşlik, jaluzi ve benzeri dış elamanların taktırılamayacağı hükme bağlanmış- tır.
+Yerinde yapılan inceleme sonucu düzenlenen bilirkişi raporundan davalıların bağımsız bölümlerinin salona açılan balkonlarını cam ile kapattığı, bu camların ... ray üzerinde kayarak açılıp kapandığı anlaşılmaktadır. Bilirkişinin yerinde saptadığı bu sistemin varlığı taraflar arasında çekişmeli değildir. Yargıtay'ın yerleşmiş uygulamalarına göre balkonu kapatma malzemesinin saydam (cam) ya da ışık geçirmeyen nitelikte olması ve/veya tek parçadan ya da bir kaç parçadan oluşması sonucu değiştirmez. Saptanan bu durum karşısında davalıların bağımsız bölümlerinin balkonlarını mimari projeye ve yönetim planına aykırı olarak tüm kat maliklerinin rızası bulunmaksızın kapatmış olmasının Kat Mülkiyeti Yasasının yukarıda değinilen 19. maddesi hükmüne aykırılık oluşturduğu gözetilerek davanın kabulü ile dava konusu edilen balkonun eski hale getirilmesine karar verilmesi gerekirken, mahkemece yerinde olmayan gerekçeyle davanın reddi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 05.10.2006 gününde oybirliğiyle karar verildi.
