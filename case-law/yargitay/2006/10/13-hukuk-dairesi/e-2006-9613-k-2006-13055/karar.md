@@ -1,0 +1,9 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/9613 E. , 2006/13055 K.
+
+"İçtihat Metni"
+
+T.C. Emekli Sandığı Genel Müd. vekili avukat ... ... ile ... Üniversitesi Rektörlüğü vekili avukat ... aralarındaki dava hakkında ... 4.Asliye Hukuk Mahkemesinden verilen 29.9.2005 tarih ve 697-193 sayılı hükmün Dairenin 24.4.2006 tarih ve 1370-6303 sayılı ilamiyle onanmasına karar verilmişti. Süresi içinde taraflar avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 440/III-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6.000.000.000 TL’ye çıkarılmıştır.Yine 5236 sayılı kanun hükmü uyarınca parasal sınırın yeniden değerlendirme oranına göre belirleneceği belirtilmiştir. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 ... ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyiz incelemesi sonucunda Yargıtay daireleri tarafından verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Bu durumda 1.1.2006 tarihinden sonra verilen ve 6.580.000.000 TL den az olan hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Karar düzeltme isteği dairemizin 24.4.2006 günlü kararına ilişkin olduğuna göre davalı ve davacı tarafın hüküm altına alınan 588.010.149 Türk Lirasına yönelik karar düzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle karar düzeltme dilekçelerinin REDDİNE, peşin harcın istek halinde iadesine, 5.10.2006 gününde oybirliğiyle karar verildi.
