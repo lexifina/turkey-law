@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4074 E. , 2006/7591 K.
+
+"İçtihat Metni"Gerçeğe aykırı mal beyanında bulunmaktan sanık ...'nin yapılan yargılaması sonunda; İİK.nun 338, 5252 Sayılı Kanunun 7 ve 5237 Sayılı Kanunun 52.maddeleri uyarınca 600 YTL idari para cezası ile cezalandırılmasına dair ERZURUM İcra Ceza Mahkemesinden verilen 12.4.2006 gün ve 2 esas 1373 karar sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 10.7.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+İdari para cezası verilmesine dair kararların temyiz olanağı bulunmayıp, itirazı kabil kararlardan olması nedeniyle, sanık müdafiinin temyiz isteğinin itiraz niteliğinde kabulü ile itiraz merciince bir karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına (TEVDİİNE), 5.10.2006 gününde oybirliğiyle karar verildi.
