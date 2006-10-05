@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2006/4774 E. , 2006/6272 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 319 ada 10 parsel sayılı 1000.71 metrekare yüzölçümündeki taşınmaz beyanlar hanesinde evin davacılar tarafından yapıldığı şerhi verilerek, 4753 sayılı Yasa ile oluşan tapu kaydı nedeniyle davalı Hazine adına tespit edilmiştir. Davacılar ... ve ..., tapu kaydı, harici satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parselin tespit gibi tesciline karar verilmiş; hüküm, davacı ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davacıların dayanağını oluşturan 17.1.1956 tarih 367 numaralı tapu kaydının temyize konu 10 numaralı parseli kapsamadığı, taşınmaz üzerinde Hazine tapusunun oluşmasından önce davacılar yararına zilyetlikle mülk edinme şartlarının gerçekleşmediği mahallinde yapılan keşif ve uygulama ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 5.10.2006 gününde oybirliği ile karar verildi.
