@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2006/3463 E. , 2006/7632 K.
+
+"İçtihat Metni"-K A R A R-
+
+Mal beyanında bulunmamak suçundan sanık ...'nun hakkında yapılan yargılama sonunda; Şikayet hakkının düşürülmesine dair ANKARA 13. İcra Ceza Mahkemesinden verilen 5/01/2006 gün ve 1875 esas 2425 karar sayılı kararı havi dosya tetkik olundu.
+5358 sayılı yasa ile değişik 2004 sayılı İcra ve İflas Kanunu’nun 353/1 maddesinde “İcra mahkemesinin bu Bap hükümlerine göre verdiği tazyik ve disiplin hapsine ilişkin kararlara karşı, tefhim veya tebliğ tarihinden itibaren yedi gün içinde, yargı çevresinde bulunduğu ağır ceza mahkemesine itiraz edilebilir...” şeklinde belirtilen ve yargılama yasalarının zaman bakımından uygulanmasında “derhal uygulama” ilkesinin geçerli olmasına, bu ilkenin doğal sonucu olarak usul işlemlerinin yapılacağı sırada, yürürlükte bulunan yargılama yasası hükümlerine tabi olacağı, yeni usul yasasının uygulanmasında, sanığın leh veya aleyhinde sonuç doğurmasına da bakılamayacağına göre disiplin ve tazyik hapsine ilişkin kararların itiraza tabi olduğu ve ilgili Ağır Ceza Mahkemesince bir karar verilmesi gerektiği anlaşıldığından dosyanın incelenmeksizin mahalline gönderilmek üzere C.Başsavcılığına TEVDİİNE 5/10/2006 tarihinde oybirliğiyle karar verildi.
