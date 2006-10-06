@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2006/13239 E. , 2006/12880 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 126 ada 3 ve 49 parsel sayılı sırasıyla 5.410,70 m2 ve 634,58 m2 yüzölçümündeki taşınmazlar senetsiz ve belgesizden ham toprak niteliği ile Hazine adına tespit edilmiştir. Davacı ..., çekişmeli taşınmazların orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne, dava konusu 126 ada 3 parsel sayılı taşınmazın tamamının, 126 ada 49 parselin fen bilirkişi raporunda 49/2 ile işaretlenen bölümünün orman niteliği ile Hazine adına, 49/1 ile işaretlenen kesiminin tespit gibi tapuya tesciline karar verilmiş, hüküm davacı ... ve Hazine tarafından temyiz edilmiş, Hazine, 10.04.2006 havale tarihli dilekçe temyizinden vazgeçmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+... Orman İşletme Şefliği; 126 ada 3 parsel sayılı taşınmazın bulunduğu yerde orman kadastrosunun yapılmadığını, 126 ada 49 parsel sayılı taşınmazın bulunduğu yerde 11.10.2000 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2/B madde uygulamasının bulunduğunu belirtmiştir.
+1) Hazine; 10.04.2006 havale tarihli dilekçe ile temyizinden vazgeçtiğinden TEMYİZ DİLEKÇESİNİN REDDİNE,
+2) Davacı ... Yönetiminin temyiz itirazları 126 ada 49 parselin fen bilirkişi raporunda 49/1 ile işaretlenen bölümüne yönelik olup incelenen dosya kapsamına, kararın dayandığı gerekçeye ve temyize konu yerin, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada orman tahdidi dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşagıda yazılı onama harcının Orman Yönetimine yükletilmesine 06/10/2006 gününde oybirliği ile karar verildi.
