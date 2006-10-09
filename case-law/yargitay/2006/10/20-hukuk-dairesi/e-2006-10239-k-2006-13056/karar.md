@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/10239 E. , 2006/13056 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 105 ada 131 parsel sayılı 2531.60 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı adına tesbit edilmiştir. Davacı ..., taşınmazın orman sayılan yerlerden olduğu iddiası ile dava açmıştır. Mahkemece davanın kısmen kabulüne ve dava konusu 105 ada 231 nolu parselin (A) ile gösterilen 394.36 m2'lik kısmının orman niteliği ile Hazine adına, kalan kısmının tesbit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı içinde bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve özellikle keşif sonucu düzenlenen bilirkişi raporunda taşınmazın eylemli biçimde orman olduğu saptandığına göre, mahkemece davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; 105 ada 131 parsel sayılı taşınmaza yönelik olarak açılmış olup tüm inceleme bu taşınmaza yönelik olarak yapıldığı halde, kısa kararda ve gerekçeli kararda daktilo hatası ile 105 ada 231 parsel numarasının yazılmış olması hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasının 2 bendinde yer alan “105 ada 231 parsel” cümlesinin kaldırılarak, bunun yerine hükmün 2. bendine “105 ada 131 parsel “cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 09/10/2006 gününde oybirliği ile karar verildi.
