@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/9771 E. , 2006/12985 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyü ... mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, davacının davasının reddine, müdahil Orman Yönetiminin davasının kabulüne, fen bilirkişi krokisinde gösterilen A=41790 m2 ve B=15.335 m2'lik taşınmazların orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır. Genel arazi kadastrosu işlemi 28.03.1958 tarihinde yapılmış ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın çalılık yerlerden olması nedeniyle tesbit harici bırakıldığı, taşınmaza bitişik ve yakın komşu parsellerde yakın zamanlarda yapılan keşiflerde dahi bu yerlerin çalılık ve taşlık olarak gösterildiği, keşif tarihlerinden dava tarihine kadar zilyetlikle taşınmaz edinme koşullarının davacı yararına oluşmadığı, esasen bu gibi yerlerin kazandırıcı zamanaşımı yoluyla kazanılacak yerlerden de olmadığı belirlendiğine göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 09/10/2006 gününde oybirliği ile karar verildi.
