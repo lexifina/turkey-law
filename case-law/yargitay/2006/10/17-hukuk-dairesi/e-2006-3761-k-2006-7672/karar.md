@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2006/3761 E. , 2006/7672 K.
+
+"İçtihat Metni"
+
+Mal beyanında bulunmamak suçundan sanık ...'un yapılan yargılaması sonunda; Taahhüdü ihlalden Beraatine dair ... 1. İcra Ceza Mahkemesinden verilen 7.2.2006 gün ve 2879 esas 124 karar sayılı ilama yapılan itiraz üzerine ... Ağır Ceza Mahkemesinin 1.3.2006 tarih ve 142 sayılı "Dosyanın mahkemesince Yargıtay ilgili dairesine gönderilmek üzere iadesine" dair kararını içeren dava evrakı C.Başsavcılığından 20.6.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 2006/123 esas,2006/127 karar ve 25/04/2006 günlü kararında da belirtildiği üzere, disiplin ve tazyik hapsini gerektiren fiiller nedeniyle 01/06/2005 tarihinden sonra verilen her türlü kararın itiraz yasa yoluna tabi olması ve ağırceza mahkemesince beraat kararın temyizi kabil olması nedeniyle "dosyanın mahkemesince Yargıtay ilgili dairesine gönderilmek üzere iadesine" dair verilen kararın hukuken geçerli olmadığının anlaşılması karşısında, müşteki vekilinin itiraz isteği hakkında itiraz merciince karar verilmek üzere mahalline gönderilmesi için dosyanın incelekmeksizin Yargıtay C.Başsavcılığına TEVDİİNE 9.10.2006 gününde oybirliğiyle karar verildi.
