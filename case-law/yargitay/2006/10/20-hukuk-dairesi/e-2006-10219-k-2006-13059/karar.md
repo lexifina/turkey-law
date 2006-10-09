@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/10219 E. , 2006/13059 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 105 ada 129, 197, 166 ve 233 parsel sayılı sırasıyla 4777.97 m2, 783.78 m2, 1644.60 m2 ve 5216.23 m2 yüzölçümündeki taşınmazlar, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tesbit edilmiştir. Davacı ..., taşınmazların orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulü ile 105 ada 129 parselin (A) ile gösterilen 439.80 m2, 105 ada 197 parselin (A) ile gösterilen 12.04 m2 ve (B) ile gösterilen 117.19 m2, 105 ada 166 parselin (A) ile gösterilen 510.86 m2'lik bölümlerinin orman niteliği ile Hazine adına, 105 ada 233 parselin tamamı ile 105 ada 129, 197 ve 166 parsellerin kalan bölümlerinin tesbit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parseller kısmen orman alanı içinde bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazlardan 105 ada 129, 197 ve 166 parsellerin kısmen orman sayılan, 105 ada 233 parselin orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 09/10/2006 gününde oybirliği ile karar verildi
