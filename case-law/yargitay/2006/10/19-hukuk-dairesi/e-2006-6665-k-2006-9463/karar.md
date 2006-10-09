@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2006/6665 E. , 2006/9463 K.
+
+"İçtihat Metni"Davacı 1-... Gıda San.Tic.Ltd.Şti. 2-... 3-... vek.Av.... ile davalı ... A.Ş vek.Av.... aralarındaki menfi tesbit davası hakkında ... Asliye Hukuk Mahkemesinden verilen 12.10.2004 gün ve 438-402 sayılı hükmün davacılar vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Mahkemece Dairemizin geri çevirme kararında numarası yazılı ceza dosyasının bulunamadığı gerekçesiyle geri çevirme kararının gereği yerine getirilmeden dosyanın iade edildiği anlaşıldığından, Heyetçe incelenmesine gerek görülen ceza dosyasının daha ayrıntılı şekilde yeniden araştırılıp bulunması gerektiğinde bu konuda taraflardan bilgi alınması ve tüm araştırmalara rağmen bulunmaması halinde karar kartonundan bu dosyaya ilişkin kararın tasdikli bir suretinin çıkarılarak esas defterindeki kayıtların da incelemek suretiyle kesinleşip kesinleşmediğinin belirlenmesinden sonra yeniden gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 9.10.2006 gününde oybirliğiyle karar verildi.
