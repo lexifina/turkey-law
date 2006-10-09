@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/13856 E. , 2006/13010 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 101 ada 255 parsel sayılı 26186416 m2 yüzölçümündeki taşınmaz, orman niteliğiyle Hazine adına tespit edilmiştir. Davacıların ayrı ayrı açtıkları davalar birleştirilmiş olup, davacılar 255 parsel içerisinde kalan ve dava dilekçelerinde sınırları yazılı taşınmazlar için irsen intikal, taksimen ve haricen satın alma, zilyetlik, tapu ve vergi kaydına dayanarak dava açmışlardır. Mahkemece davacıların davalarının reddine ve dava konusu parselin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişiler kurulu tarafından düzenlenen raporda; resmi belgelerin uygulanması sonucunda taşınmazların büyük bir bölümünün orman sayılan yerlerden olduğu, memleket haritasında beyaz renkli açık alan görülen yerlerin dahi, 6831 Sayılı Yasanın 17/1-2. maddesine göre orman içi açıklığı konumunda bulunduğu, orman içi açıklıkları yasa gereği orman sayıldığı için zilyetliğe değer verilemeyeceği, geniş orman parseli içinde bazı bölümlere yönelik açılan davada davalı taşınmazların halen eylemli orman bitki örtüsüyle kaplı olduğu, öncesi itibariyle orman olan yerlerde dayanılan tapu kayıtlarının hukuki değerini yitireceğinin anlaşılmasına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 09.10.2006 gününde oybirliği ile karar verildi.
