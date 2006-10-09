@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2006/8951 E. , 2006/9406 K.
+
+"İçtihat Metni"Davacı ....Tic.A.Ş.vek.Av.... ile davalı ... vek.Av.... arasında görülen dava hakkında ... Asliye Ticaret Hukuk Mahkemesinden verilen 26.05.2005 gün ve 355-274 sayılı hükmün bozulmasına ilişkin Dairemizin 07.06.2006 gün ve 10301-6087 sayılı ilamına karşı davacı vekilince süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı 4.000.000.000.- liralık alacak için istemde bulunmuş, mahkemece 26.05.2005 gününde 1.883.54.-YTL.nın davalıdan alınmasına, fazlaya ilişkin isteğin reddine karar verilmiştir.
+HUMK.nun değişik 440/III-1.maddesindeki karar düzeltme ile ilgili parasal sınır 21.7.2004 tarih, 25529 Sayılı Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile 6.000.000.000.-TL.ye çıkarılmıştır. Buna göre 6.000.000.000.-TL.den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. HUMK.nun 427.maddesinin 5.fıkrasına göre 6.000.000.000.-TL.lık karar düzeltme sınırının belirlenmesinde bu maddenin 4.fıkrası hükmü uygulanmak gerekir. Bu nedenlerle davacı vekilinin hüküm altına alınan 1.883.54.-YTL.ye yönelik bozma ilamı ile ilgili karar düzeltme isteminin reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 09.10.2006 gününde oybirliğiyle karar verildi.
