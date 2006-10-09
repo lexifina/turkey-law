@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5232 E. , 2006/6499 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., tapu kaydına ve kadastro öncesi nedene dayanarak kendisine ait 64 ada 1 parsel sayılı taşınmazına davalı ...’a ait 64 ada 4 nolu parsel ve davalı ... ve ... adına eşit paylarla tescil edilen 64 ada 5 parsel sayılı 1100.50 metrekare yüzölçümündeki taşınmazlarına tecavüzde bulunduğu iddiasına dayanarak eski tapu kayıtlarına göre yüzölçümlerinin tesbiti ile malikleri adına tescili isteği ile dava açmıştır. Mahkemece 8.11.2005 tarih 2005/23 esas ve 24 karar sayılı ilamı ile 4 sayılı parsele ilişkin davanın kısmen kabulüne, 5 nolu parsele ilişkin davanın reddine karar verilmiş, davacı vekilinin temyizi üzerine Yargıtay 16. Hukuk Dairesi tarafından karar 4 nolu parsele yönelik olarak infazı kabil sicil oluşturulmadığından bahisle bozulmuştur. Bozmadan sonra 64 ada 5 parsele ilişkin dava tefrik edilerek mahkemece yapılan yargılama sonunda; davanın kesin hüküm nedeniyle reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA 12.10.2006 gününde oybirliği ile karar verildi.
