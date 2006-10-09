@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5038 E. , 2006/6401 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 864 parsel sayılı 222.40 metrekare yüzölçümündeki taşınmaz zilyetlikle iktisap şartları yararına oluştuğu belirtilerek davalı ... adına tesbit edilmiştir. Davacı Hazine, yasal süresi içinde çekişmeli parselin Devletin hüküm ve tasarrufu altında bulunan yerlerden olup zilyetlikle iktisap edilemeyeceği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ve çekişmeli parselin fen bilirkişisi krokisinde “A” harfi ile gösterilen 127.79 metrekarelik bölümünün ifraz edilerek ayrı bir parsel numarası altında davacı Hazine adına tapuya tesciline, krokide “B” harfi ile gösterilen 94.61 metrekarelik bölümünün de ifraz edilerek davalı ... adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve taşınmazın temyize konu bölümünün tarım arazisi niteliğinde bulunduğu, zilyetlikle mülk edinme şartlarının davalı yararına gerçekleştiği belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 9.10.2006 gününde oybirliği ile karar verildi.
