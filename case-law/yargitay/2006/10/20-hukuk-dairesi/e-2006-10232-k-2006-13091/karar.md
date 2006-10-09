@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/10232 E. , 2006/13091 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 103 ada 341, 154 ada 37, 154 ada 32 ve 131 ada 1 parsel sayılı sırasıyla 3580.35 m2, 1260.24 m2, 2484.32 m2 ve 1732.73 m2 yüzölçümündeki taşınmazlar, belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı adına tesbit edilmiştir. Davacı ..., taşınmazların orman sayılan yerlerden olduğu iddiası ile dava açmıştır. Mahkemece davanın kısmen kabulü ile 154 ada 37 parsel ile 103 ada 341 parselin (B) ile gösterilen 1316.80 m2'lik, 154 ada 32 parselin (A) ile gösterilen 1325.19 m2'lik ve 131 ada 1 parselin (A) ile gösterilen 239.77 m2 ve (B) ile gösterilen 224.15 m2'lik bölümlerin orman vasfı ile Hazine adına, 103 ada 341, 154 ada 32 ve 131 ada 1 nolu parsellerin kalan kısımlarının tespit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından 103 ada 341, 154 ada 32 ve 131 ada 1 nolu parsellere yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yörede orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli 154 ada 32 ve 131 ada 1 nolu parseller kısmen orman alanı içinde, 103 ada 341 parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 09/10/2006 gününde oybirliği ile karar verildi
