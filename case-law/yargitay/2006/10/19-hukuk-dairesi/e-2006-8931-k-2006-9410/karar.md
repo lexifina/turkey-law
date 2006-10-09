@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2006/8931 E. , 2006/9410 K.
+
+"İçtihat Metni"Davacı ... vek.Av.... ile davalı 1-... İlköğretim Okulu 2-... 3-... vek.Av.... 4-T.... Bankası vek.Av.... arasında görülen dava hakkında ... Asliye Hukuk Mahkemesinden verilen 14.10.2004 gün ve 464-810 sayılı hükmün bozulmasına ilişkin Dairemizin 11.4.2006 güh ve 8806-3782 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+- K A R A R -
+Davacı toplam 1.852.100.000 TL'lık menfi tesbit ve istirdat talebinde bulunmuş, mahkemece 14.10.2004 gününde bir kısım davalılar yönünden davanın kabulüne, davalı T.... Bankası bakımından davanın husumetten reddine karar verilmiştir.
+HUMK.nun değişik 440/III-1.maddesindeki karar düzeltme ile ilgili parasal sınır 21.7.2004 tarih, 25529 Sayılı Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile 6.000.000.000.-TL.ye çıkarılmıştır. Buna göre 6.000.000.000.-TL.den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. HUMK.nun 427.maddesinin 5.fıkrasına göre 6.000.000.000.-TL.lık karar düzeltme sınırının belirlenmesinde bu maddenin 4.fıkrası hükmü uygulanmak gerekir. Bu nedenlerle davacı vekilinin, Dairemiz bozma kararı ile ilgili karar düzeltme istemin reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 9.10.2006 gününde oybirliğiyle karar verildi.
