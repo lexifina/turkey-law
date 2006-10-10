@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "1. Daire",
+  "chamber_as_listed": "1. Daire",
+  "esas_no": "2006/797",
+  "karar_no": "2006/870",
+  "decision_date": "2006-10-10",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=17264700",
+  "source_id": "17264700",
+  "source_sha256": "8ccee3bb475a353a6c998332a0f9a7aacba4a89976384342c47b67172ed5f9fe",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:17264700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}

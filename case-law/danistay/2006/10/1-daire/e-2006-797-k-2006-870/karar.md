@@ -1,0 +1,28 @@
+1. Daire 2006/797 E. , 2006/870 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+BİRİNCİ DAİRE
+Esas No : 2006/797
+Karar No : 2006/870
+
+K A R A R
+Hakkında Soruşturma
+İzni İstenen : … - … Bakanlığı Mülkiye Başmüfettişi
+
+İtiraz Edilen Karar : … hakkında soruşturma izni verilmemesine ilişkin İçişleri Bakanının … günlü, … sayılı kararı
+
+Karara İtiraz Eden : Şikayetçi …
+
+Soruşturulacak Eylem : Şikayetçinin … İli, … İlçesi Kaymakamı olarak görevli olduğu döneme ilişkin yaptığı inceleme ve soruşturmada, şikayet dilekçesindeki iddialarla ilgili sekiz ayrı ön inceleme raporu düzenleyerek adı geçen hakkında çok sayıda soruşturma olduğu kanaatini uyandırmaya çalışmak, şikayetçiyi uzun süre soruşturma tehdidi altında bırakmak, yanlı rapor düzenlemek
+
+Eylem Tarihi : 2002- 2004 Yılları
+
+İçişleri Bakanlığının … günlü … sayılı yazısı ile gönderilen dosya, İçişleri Bakanının … günlü, … sayılı soruşturma izni verilmemesine ilişkin kararı ve bu karara yapılan itiraz, Tetkik Hakimi …'un açıklamaları dinlendikten sonra 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun uyarınca incelendi;
+
+Gereği Görüşülüp Düşünüldü :
+Dosyanın incelenmesinden, şikayetçinin … İli, … İlçesi Kaymakamı olarak görevli olduğu döneme ilişkin biri sahte isimle diğeri isimsiz iki adet şikayet dilekçesinde ileri sürülen iddiaların araştırılması gerekiyorsa 4483 sayılı Yasaya göre ön inceleme yapılması görevinin Bakanlık makamının … günlü ve … sayılı emriyle ilgiliye verildiği, anılan emir uyarınca benzer nitelikteki iki şikayet dilekçesindeki iddialarla ilgili olarak şikayetçi kaymakam hakkında 8 ayrı ön inceleme yapıldığı, bu 8 ön inceleme raporunda getirilen soruşturma izni verilmesi yönündeki öneriler doğrultusunda …Valisi tarafından 8 adet soruşturma izni verildiği, … Valisince soruşturma izni verilmesi kararlarının kaldırılması istemiyle şikayetçi tarafından… Bölge İdare Mahkemesine itiraz edildiği, bu itirazlar üzerine Valiliğin 7 adet kararının adı geçen Mahkemece kaldırıldığı, … günlü, … sayılı soruşturma izni verilmesi kararına ise süresinde itiraz edilmediği için dosyanın Cumhuriyet Savcılığına gönderildiği ve … Ağır Ceza Mahkemesinde dava açıldığı, bu davaya dayanak olan ve ilgili tarafından düzenlenen 29.1.2003 günlü ön inceleme raporunda "… İlçesi ve Köylerine Hizmet Götürme Birliğinin Devlet Demir Yollarından işyeri yapmak üzere kiralanan taşınmazın bir bölümünü bir vatandaşa ihale yapılmadan Birlik Yönetim Kurulu kararıyla verildiği, ayrıca … Sosyal Yardımlaşma ve Dayanışma Vakfı tarafından üretilen ürünlerin tanıtımı amacıyla İspanya'nın Barcelona kentinde gerçekleştirilen 1.Türk İhraç Ürünleri fuarına katılan şikayetçi kaymakam ve ailesinin özel harcamalarının Birlik bütçesinden karşılandığı" görüşüyle soruşturma izni verilmesi önerisinde bulunulduğu ancak, … Ağır Ceza Mahkemesinde yapılan yargılama sonucunda "Birliğin 2886 sayılı Devlet İhale Kanunu ile 1050 sayılı Muhasebe-i Umumiye Kanununa tabi olmadığından Birlik Yönetim Kurulu kararıyla Birliğin yararı düşünülerek yapılan kiralama işleminde ve Barcelona kentinde gerçekleştirilen fuarda şikayetçinin ve ailesinin özel harcamalarının Birlik bütçesinden karşılandığını gösteren hiç bir delilin bulunmadığı gerekçesiyle görevin kötüye kullanıldığı suçunun unsurları itibariyle oluşmadığından sanıkların beraatlerine" karar verildiği, ilgili tarafından Barcelona kentinde yapılan fuarda şikayetçinin ve ailesinin kişisel harcamalarının Birlik bütçesinden karşılandığı belirtilmesine rağmen … Ağır Ceza Mahkemesinin kararında bu konuya ilişkin hiç bir delilin olmadığının saptandığı, … İlçesi ve Köylerine Hizmet Götürme Birliği 2886 sayılı Yasaya tabi olmamasına rağmen Birlikçe yapılan bazı kiralama ve yapım işlerinde salt ihale yapılmadığı beliritilerek kamu zararı oluşup oluşmadığı tespit edilmeden üçüncü kişilere çıkar sağlandığı kanaatine ulaşıldığı, şikayetçi hakkında ön inceleme raporu düzenlemekle yükümlü bulunan ilgilinin düzenlediği raporlarda bazı bulguları ve gerçekleri saptırdığı, benzer nitelikteki iki şikayet dilekçesindeki iddialarla ilgili olarak şikayetçi hakkında 8 ayrı ön inceleme yaparak hakkında çok sayıda soruşturma olduğu kanaatini uyandırmaya çalıştığı, şikayetçiyi ilk ön inceleme raporunun düzenlendiği … tarihi ile son ön inceleme raporunun düzenlendiği … tarihleri arasında uzun bir süre soruşturma tehdidi altında bıraktığı, bu nedenle, ilgiliye isnat edilen eylemin, hakkında hazırlık soruşturması yapılmasını gerektirecek nitelikte bulunduğu anlaşıldığından, itirazın kabulüyle İçişleri Bakanının … günlü, … sayılı soruşturma izni verilmemesine ilişkin kararının kaldırılmasına, dosyanın … Cumhuriyet Başsavcılığına, kararın bir örneğinin İçişleri Bakanlığı ile itiraz edene gönderilmesine 10.10.2006 gününde oyçokluğuyla karar verildi.
+
+K A R Ş I O Y
+
+Dosyanın incelenmesinden, ilgilinin Bakanlık Makamının emriyle ön inceleme yapmakla görevlendirildiği, şikayet dilekçelerindeki iddiaları 8 ayrı ön inceleme raporu çerçevesinde değerlendirmenin ilgilinin takdirinde olduğu, düzenlenen ön inceleme raporlarında bulguların saptırılması ve karartılması hallerinin bulunmadığı, düzenlenen raporlarda getirilen tekliflerden, karar verme konumunda olmaması nedeniyle ilgilinin sorumlu tutulmasına hukuken olanak olmadığı, bu nedenle, aldıkları ifadelere ve belgelere dayalı olarak ön inceleme raporu düzenleyen ilgiliye isnat edilen eylemin, hakkında hazırlık soruşturması yapılmasını gerektirecek nitelikte bulunmadığı anlaşıldığından, soruşturma izni verilmemesine ilişkin yetkili merci kararına yapılan itirazın reddine karar verilmesi gerektiği görüşüyle çoğunluk kararına katılmıyorum.
