@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/13077 E. , 2006/13205 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan yargılaması sonunda; davanın reddi yolunda kurulan 11.10.2005 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davacı ... vekili tarafından istenilmekle, tayin olunan 28.02.2006 günü için yapılan tebligat üzerine, temyiz eden ... vekili Av. ... ile karşı taraftan Hazine vekili Av. ..., Orman Yönetimi vekili Av. ... geldiler, başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra, gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+Davacı, 17.04.2003 tarihli dava dilekçesinde sınırlarını bildirdiği ... Köyü ... (...) mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı gerçek kişi vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamış; genel arazi kadastrosu işlemi ise, 1972 yılında yapılarak kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın uzman bilirkişi raporunda orman sayılan yerlerden olduğu belirlendiğine ve yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen 450.00.-YTL. vekalet ücretinin davacı gerçek kişiden alınarak davalılar Hazine ve Orman Yönetimine ayrı ayrı verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine 10/10/2006 gününde oybirliği ile karar verildi.
