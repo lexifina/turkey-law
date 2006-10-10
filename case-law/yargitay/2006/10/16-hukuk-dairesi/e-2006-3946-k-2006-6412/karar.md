@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2006/3946 E. , 2006/6412 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen Hazine vekili Avukat ... ile ... vekili Avukat ... geldiler. Gelen tarafın yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle: "Hükmüne uyulan bozma ilamı gereklerinin eksiksiz olarak yerine getirilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda; davanın reddine ve çekişmeli parselin tespit gibi Hazine adına tesciline karar verilmiş; hüküm, müdahil davacılar ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 450.00YTL. vekalet ücretinin temyiz eden taraftan alınarak duruşmada kendisini vekil ile temsil ettiren davalı Hazineye verilmesine, 10.10.2006 gününde oybirliği ile karar verildi.
