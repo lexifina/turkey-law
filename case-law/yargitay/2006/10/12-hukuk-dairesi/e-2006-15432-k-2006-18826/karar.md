@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2006/15432 E. , 2006/18826 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gaziosmanpaşa İcra Hukuk Mahkemesi
+TARİHİ : 21/04/2006
+NUMARASI : 2005/856-318
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Alacaklının ilamda kamulaştırmasız el atmadan dolayı lehine hükmedilen tazminat alacağını takip konusu yaptığı görülmektedir. Hükmedilen alacak tazminat niteliğinde olduğundan bu alacak için 3095 Sayılı Yasadaki yasal faiz oranlarının uygulanması gerekmektedir. Anayasa’nın 4709 Sayılı Kanunun 18. maddesi ile değişik 46/son maddesinde kamulaştırma bedelleri ile mahkemece kesin hükme bağlanan artırım bedellerine hasren son fıkraya göre kamu alacakları için öngörülen en yüksek faiz oranının uygulanacağı belirlendiğinden tazminat niteliğinde olan kamulaştırmasız el atmadan dolayı alacaklar anılan madde kapsamı dışında kalmaktadır. Alacaklı yasal faiz oranları doğrultusunda borcun ödendiğini kabul ederek kamu alacakları için öngörülen en yüksek faiz oranlarına göre faiz farkı alacağı nedeniyle icra takibi yaptığına göre sair temyiz itirazları yerinde değil ise de;
+Yargılama sırasında yaptırılan bilirkişi incelemesi nedeniyle bilirkişiye ödenen 100,00YTL. ücretin alacaklı tarafça yatırılmış olmasına rağmen, bu miktarda borçlu tarafça sarfedilmiş gibi, borçlu tarafından yapılan yargılama giderlerine dahil edilerek alacaklıdan tahsiline karar verilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile Gaziosmanpaşa İcra Mahkemesi'nin 21.04.2005 tarih ve 2005/856- esas- 2006/318 karar sayılı kararının hüküm bölümünün (5). bendinde yer alan "100.00 YTL bilirkişi ücreti olmak üzere toplam 131,40 YTL yargılama giderinin" sözcüklerinin silinerek karar metninden çıkartılmasına, yerine "toplam 31.40 YTL yargılama giderinin" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekli ile İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına mahal olmadığına, 10.10.2006 gününde oybirliğiyle karar verildi.
