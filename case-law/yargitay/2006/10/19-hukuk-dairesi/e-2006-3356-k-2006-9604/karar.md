@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/3356 E. , 2006/9604 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı hastanesinde tedavi görenlerde kullanılan malzemeye ilişkin olarak fatura düzenlendiğini, borcun ödenmediğini, girişilen icra takibine itiraz edildiğini belirterek itirazın iptaline, takibin devamına, % 40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davaya konu malları alanın müvekkili olmadığını, hastanenin sadece malzemeleri sağlık hizmetinde ilgili hastaya kullandığını, hastanın dava edilmesi gerektiğini, faturanın taraflarına teslim edilmediğini, fatura ve irsaliyeyi kabul etmediklerini, hastanenin olaydaki ilgisinin sadece hastanın malzemeye olan ihtiyacını reçetede belirtip, raporda da kullanıldığını belirtmek olduğunu, emekli Sandığı ile olay tarihinde sözleşmeleri olduğunu, bu dönemle ilgili alacaklarının ... Asliye Hukuk Mahkemesinin 2004/100 Esas sayılı dosyasında konu edildiğini, bu davada dava konusu malzemenin hastaya uygulaması dolayısıyla sadece hizmet bedelinin talep edildiğini ileri sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, iddia, savunma, icra dosyası, Emekli Sandığı’nın cevabi yazısı, belgeler, bilirkişi raporu, toplanan delillere göre davanın kısmen kabulüne, davalının itirazının asıl alacak yönünden iptaline, takibin devamına, fazlaya dair istemlerin reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 12.10.2006 gününde oybirliğiyle karar verildi.
