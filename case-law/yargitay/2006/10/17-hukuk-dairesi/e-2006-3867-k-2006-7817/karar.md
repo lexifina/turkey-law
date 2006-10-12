@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2006/3867 E. , 2006/7817 K.
+
+"İçtihat Metni"
+Mal beyanında bulunmamaktan sanık ...'nın yapılan yargılaması sonunda; İİK.nun 337 maddesi uyarınca 10 gün hafif hapis cezasıyla cezalandırılmasına dair ... İcra Ceza Mahkemesinden verilen 23.1.2006 gün ve 2005/983 esas 2996/70 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 19.9.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 2006/123 esas,2006/127 karar ve 25/04/2006 günlü kararında da belirtildiği üzere, disiplin ve tazyik hapsini gerektiren fiiller nedeniyle 01/06/2005 tarihinden sonra verilen her türlü kararın itiraz yasa yoluna tabi olması karşısında, C.Savcısının temyiz isteğinin itiraz niteliğinde kabulü ile itiraz merciince karar verilmek üzere mahalline gönderilmesi için dosyanın incelekmeksizin Yargıtay C.Başsavcılığına (TEVDİİNE), 12.10.2006 gününde oybirliğiyle karar verildi.
