@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4737 E. , 2006/7805 K.
+
+"İçtihat Metni"
+Mal beyanında bulunmamaktan sanık ...‘ın yapılan yargılaması sonunda; Sanığa atılı suçla ilgili olarak 5252 sayılı yasanın 7. maddesi gereğince Mahkemenin görevsizliğine gereğinin takdiri ve yerine getirilmesi için dosyanın Ödemiş C.Başsavcılığına gönderilmesine dair ... icra ceza mahkemesinden verilen 19/04/2005 gün ve 2005/2564 esas , 2006/718 karar sayılı hükmün incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava evrakı C. Başsavcılından 29/09/2006 günü daireye gönderilmekle incelenip gereği düşünüldü.
+Sanığa atılı ilgili suçla ilgili olarak 5252 sayılı yasanın 7. maddesi gereğince Mahkemenin görevsizliğine "gereğinin takdiri ve yerine getirilmesi için dosyanın Cumhuriyet Başsavcılığına gönderilmesine" dair verilen kararın temyiz olanağı bulunmayıp itirazı Yargıtay yolu açık olarak verilmesinin de kararın tabi olduğu itiraz kanun yolunu değiştirmemesi karşısında, C.Savcısının istemleri hakkında itiraz merciince bir karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE 12/10/2006 tarihinde oybirliğiyle karar verildi.
