@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2005/13560 E. , 2006/7785 K.
+
+"İçtihat Metni"
+
+Yedieminlik görevini suistimal suçundan sanık ...‘un yapılan yargılaması sonunda; Beraatine dair ... 2. İcra Ceza Mahkemesinden verilen 14.9.2005 gün ve 405 esas 1038 karar sayılı hükmün incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 29.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Sanığın teslim aldığı hacizli malları isteğe karşın icra dairesine vermeme biçiminde ve 1.6.2006 tarihinden önce gerçekleşen eyleminin, 5358 sayılı Kanunun 23. maddesi ile yürürlükten kaldırılan İİK.nın 336/a maddesi hükmüne uyduğu, ancak bu madde kapsamında kalan suçun cezasının 5252 sayılı Yasanın 7.maddesi ile idari para cezasına dönüştürüldüğü suçun, 5237 sayılı TCK'nın 52. maddesi gereğince hesaplanan idari para cezasının miktarına göre, 5326 sayılı Kabahatler Yasası'nın 20/2-d maddesi uyarınca 2 yıllık zamanaşımı süresine tabi olduğu, yasada zamanaşımını kesen ve durduran nedenler de öngörülmediğinden, suçun oluştuğu tarihe göre temyiz süreci içinde 2 yıllık soruşturma zamanaşımının gerçekleştiği anlaşıldığından hükmün bu nedenle İİK'nın 366. maddesi uyarınca BOZULMASINA, CMUK'nun 322. maddesine dayanılarak davanın DÜŞÜRÜLMESİNE 12.10.2006 tarihinde oybirliği ile karar verildi.
