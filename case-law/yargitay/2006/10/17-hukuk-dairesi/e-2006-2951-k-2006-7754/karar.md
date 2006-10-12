@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2006/2951 E. , 2006/7754 K.
+
+"İçtihat Metni"
+Alacaklısını zarara uğratmak kastıyla mevcudunu eksiltmek suçundan sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... hakkında yapılan yargılama sonucu; mahkemenin yetkisizliğine dair ÇEŞME İcra Ceza Mahkemesinden verilen 15.12.2005 gün ve 2005/148 esas 2004/87 karar sayılı hükmün süresi içinde, Yargıtay'ca incelenmesi sanık ... vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 18.5.2006 günü daireye gönderilmekle incelenip gereği düşünüldü.
+Yerel mahkemece verilen yetkisizlik kararı 5271 sayılı Ceza Muhakemesi Yasasının 18/3 maddesi uyarınca itirazı kabil olup temyiz yeteneği bulunmadığından aynı yasanın 268.maddesi uyarınca itiraz incelemesi yönünden gereği yerel mahkemece incelenmek üzere 5230 Sayılı Yasanın 8.maddesi uyarınca yürürlükte bulunan 1412 Sayılı CMUY.nın 317.maddesi uyarınca temyiz isteğinin reddine ve dosyanın incelenmeksizin mahalline gönderilmek üzere C.Başsavcılığına TEVDİİNE 12.10.2006 tarihinde oybirliğiyle karar verildi.
