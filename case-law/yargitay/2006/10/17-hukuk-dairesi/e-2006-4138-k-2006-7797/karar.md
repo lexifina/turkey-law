@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4138 E. , 2006/7797 K.
+
+"İçtihat Metni"
+
+İİK.nun 89.maddesi uyarınca gerçeğe aykırı beyanda bulunmaktan cezalandırılması ve tazminattan sorumlu tutulması istenen sanık ... ile yine tazminattan sorumlu tutulması istenilen davalı ... Tekstil San. ve Tic.Şti'nin yapılan yargılamaları sonunda; İİK.nun 89/4 maddesi gereğince dosyanın, mahkememizin icra ceza esasına kayıt edilmek üzere gönderilmesine, esasın bu şekilde kapatılmasına dair ... 3 İcra Hukuk Mahkemesinden verilen 3.5.2006 gün ve 600 esas 258 karar sayılı hükmün, Yargıtay'ca incelenmesi sanığın ve davalının vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 19.7.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Nihai hüküm niteliğinde bulunmayan "İİK.nun 89/4.maddesi gereğince dosyanın, mahkemenin icra ceza esasına kaydedilmek üzere gönderilmesine ve esasın bu şekilde kapatılmasına dair" kararın temyiz olanağı bulunmayıp itirazı kabil kararlardan olması nedeniyle temyiz isteğinin CMUK.nun 317.maddesi uyarınca REDDİ ile temyiz isteminin itiraz niteliğinde kabulü ile itiraz merciince karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE 12.6.2006 tarihinde oybirliğiyle karar verildi.
