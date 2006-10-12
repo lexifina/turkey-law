@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4064 E. , 2006/7796 K.
+
+"İçtihat Metni"
+
+Ticareti terk hükmüne aykırılıktan sanık... Tekstil İnşaat, Gıda, Petrol Ürünleri Ticaret Limited Şirketi yetkilisi ...'ın yapılan yargılaması sonunda; Beraatine dair ... 15 İcra Ceza Mahkemesince verilen 13.9.2005 gün ve 3014 esas, 2214 karar sayılı hükmün Yargıtay'ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 19.7.2006 günü daireye gönderilmekle incelenip gereği düşünüldü.
+Gerekçeli karar başlığına... Teks. Gıda. Pet. Ürün. Tic. Ltd. Şti biçiminde yanlış yazılan sanık adının... teks. Gıda Pet. Ürün. Tic. Ltd. Şti yetkilisi ... şeklinde mahallinde düzeltilmesi olanaklı görülmüştür.
+Ticareti terk hükmünün aykırılık suçunun sanığın lehine olan 765 sayılı TCK.nun 102/5.madde ve fıkrasında gösterilen 2 yıllık zamanaşımına tabi olduğu, aynı yasanın 104.maddesi uyarınca zamanaşımının kesildiği sanığın savunması için talimat mahkemesince duruşma davetiyesi çıkarılmasına karar verildiği 15.9.2004 tarihinden inceleme tarihine kadar anılan sürenin gerçekleştiği anlaşıldığından, sair yönler incelenmeksizin kurulan hükmün bu nedenle CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK.nun 322.maddesine dayanılarak 765 sayılı TCK.nun 102/5 ve 104/2 madde ve fıkrası uyarınca davanın DÜŞÜRÜLMESİNE 12.10.2006 tarihinde oybirliğiyle karar verildi.
