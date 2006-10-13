@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2006/3764 E. , 2006/9678 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasındaki ticari ilişki kapsamında davalı yanın faturaya dayalı aldığı mallara karşılık 6.400.000.000.TL. bedelli çek vermiş ise de bu çekin karşılıksız çıktığını çek bedeli ve açık hesap alacağının tahsili için aleyhine takip başlatılmış ise de davalı borçlunun itirazı sonucu takibin durduğunu belirterek, itirazın iptali takibin devamı ve %40 oranında icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddi gerektiğini savunmuş ve %40 oranında tazminatın davacıdan tahsilini istemiştir.
+Mahkemece benimsenen bilirkişi raporu doğrultusunda davanın kısmen kabulüyle davacı yanın 9.449.750.000.TL: tutarlı talebiyle ilgili dava açmakta hukuki yararı olmadığından, bu istemin reddine, davalı yanın 445.619.742.TL.'ye yönelik itirazının iptaliyle bu tutar içindeki 438.300.000.TL. asıl alacağa takip tarihinden itibaren reeskont faiz yürütülmesine, tarafların tazminat istemlerinin ayrı ayrı reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, tarafların aşağıdaki bentlerin kapsamı dışında kalan öteki temyiz itirazlarının reddi gerekmiştir.
+2- Mahkemece davanın kısmen kabulüne karar verilmiş olup, kabul-edilen kısma ilişkin alacak likit (bilenebilir, belirlenebilir) olduğundan, bu miktar üzerinden İİK.'nun 67/2 maddesi uyarınca davacı lehine icra inkar tazminatına hükmedilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+3- 9.749.750.000.TL. lik bölüm yönünden davacı alacaklı olduğunu iddia ederek dava açmış olduğuna göre mahkemece iddiaya konu bu miktar alacağın ödendiği saptandığından bu kısımla ilgili olarak esastan red kararı verilmesi ve davalı yararına vekalet ücretinin de buna göre belirlenmesi gerekirken hukuki yarar yokluğu nedeniyle red kararı verilmesinde isabet görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle tarafların öteki temyiz itirazlarının reddine, (2) nolu bentte belirtilen nedenlerle davacı yararına, (3) nolu bentte açıklanan nedenlerle davalı yararına hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 13.10.2006 gününde oybirliğiyle karar verildi.
