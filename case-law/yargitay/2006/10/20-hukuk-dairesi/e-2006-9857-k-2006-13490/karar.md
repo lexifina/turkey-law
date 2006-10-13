@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/9857 E. , 2006/13490 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 103 ada 101 parsel sayılı 12.879,29 m2 yüzölçümündeki taşınmaz, senetsiz ve belgesiz olarak tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle ¼'... pay itibariyle ... çocukları ..., ..., ... ve ... adlarına tespit ve tescil edilmiştir. Davacı Hazine, çekişmeli taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne, dava konusu taşınmazın tapu kaydının iptal edilerek ... ve orman bilirkişi tarafından müşterek düzenlenen raporda (B) ile işaretlenen 3.925,47 m2 yüzölçümlü bölümünün tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline, (A) ile gösterilen 8953.82 m2 bölüm yövnünden davanın REDDİNE karar verilmiş, hüküm davacı Hazine tarafından taşınmazın (A) bölümüne yönelik olarak temyiz edilmiştir.
+Dava, tapu iptali ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 Sayılı Yasının 4. maddesi hükmüne göre yapılarak 25.10.1994 - 24.11.1994 tarihleri arasında ilan edilip kesinleşen orman kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, ... ve orman bilirkişi tarafından çekişmeli taşınmazın temyize konu (A) ile işaretlenen bölümünün orman bilirkişi kurulu tarafından kesinleşmiş orman tahdit haritasına ve resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada orman tahdidi dışında kalan ve orman sayılmayan yerlerden olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 13/10/2006 gününde oybirliği ile karar verildi.
