@@ -1,0 +1,30 @@
+10. Daire 2003/2204 E. , 2006/5608 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2003/2204
+Karar No : 2006/5608
+
+Temyiz Eden (Davalı) : İstanbul Defterdarlığı İSTANBUL
+Karşı Taraf (Davacı) : …
+Vekili : …
+İstemin Özeti : Davacıların Hazine ile paydaş oldukları … İlçesi … Mahallesi, … ada, … parselde kayıtlı taşınmazın işgali nedeniyle 1.1.1989-31.5.2001 dönemi için 24.956.000.000.-TL ecrimisil istenilmesine ilişkin 1.8.2001 tarih ve … sayılı işlemin iptali istemiyle açılan dava sonucunda ... İdare Mahkemesince; davanın kısmen reddi, dava konusu işlemin kısmen iptali yolunda verilen kararın, davalı idarece iptale ilişkin kısmının temyizen incelenerek bozulması istenilmektedir.
+Savunmanın Özeti : Yerinde olmadığı ileri sürülen temyiz isteminin reddi gerektiği savunulmaktadır.
+D.Tetkik Hakimi : …
+Düşüncesi :. Temyiz isteminin reddi ile mahkeme kararının onanması gerektiği düşünülmektedir.
+Danıştay Savcısı : …
+Düşüncesi : Temyiz dilekçesinde öne sürülen hususlar, 2577 sayılı İdari Yargılama Usulü Kanununun 49.maddesinin 1.fıkrasında belirtilen nedenlerden hiçbirisine uymayıp idare mahkemesince verilen kararın dayandığı hukuki ve yasal nedenler karşısında anılan kararın bozulmasını gerektirir nitelikte görülmemektedir.
+Açıklanan nedenlerle temyiz isteminin reddiyle idare mahkemesi kararının onanmasının uygun olacağı düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay Onuncu Dairesince, gereği görüşüldü :
+Dava, davacıların Hazine ile paydaş oldukları … İli, … İlçesi, …. Mahallesi, … ada, … parselde kayıtlı taşınmazın işgali nedeniyle 1.1.1989-31.5.2001 dönemi için 24.956.000.000.-TL ecrimisil istenilmesine ilişkin 1.8.2001 tarih ve … sayılı işlemin iptali istemiyle açılmıştır.
+İdare Mahkemesince, 1.1.1989-31.5.2001 dönemi için ecrimisil tahakkuk ettirildiği, on yıllık süre için ecrimisil tahakkuk ettirilebileceği, 2 yıl 5 ay süre için fazladan yapılan ecrimisil tahakkukunun zamanaşımı nedeniyle davacıdan istenilemeyeceği, 10 yıllık süre için bilirkişi incelemesiyle davacıdan istenilecek miktarın, 670 m² alan için Hazine'nin hisse oranı dikkate alınarak 2.629.324.000.-TL olarak saptandığı gerekçesiyle bu miktara yönelik davanın reddi, dava konusu işlemin fazlaya ilişkin kısmının iptaline karar verilmiştir.
+Davalı idarece, anılan Mahkeme kararının iptale yönelik kısmının temyizen incelenerek bozulması istenilmektedir.
+2886 sayılı Devlet İhale Yasasının 75. maddesinin 1. fıkrasında, Devletin özel mülkiyetinde veya hüküm ve tasarrufu altında bulunan taşınmaz malların, gerçek ve tüzel kişilerce işgali üzerine, fuzuli şagilden ecrimisil isteneceği, son fıkrasında da, işgal edilen taşınmaz malın, idarenin talebi üzerine, bulunduğu yer mülkiye amirince en geç 15 gün içinde tahliye ettirilerek, idareye teslim edileceği hükme bağlanmış, ayrıca, Devlete ait veya Devletin hüküm ve tasarrufundaki taşınmaz mallara yapılan tecavüz veya müdahalelerin süre şartı aranmaksızın önlenmesi, tasarrufa ilişkin güvenliği ve kamu düzenini sağlamayı amaçlayan 3091 sayılı Yasa kapsamına alınmış, aynı mütecaviz tarafından ikinci defa veya onun yararına başkaları tarafından yapılacak tecavüz veya müdahalelere altı aydan iki yıla kadar hapis cezası getirilmiştir.
+Aynı Yasanın 74. maddesine dayanılarak Maliye Bakanlığı'nca çıkarılan Devlete Ait Taşınmaz Mal Satış Trampa, Kiraya Verme, Mülkiyetin Gayri Ayni Hak Tesis, Ecrimisil ve Tahliye Yönetmeliğinin Tanımlar başlıklı 2. maddesinde, Ecrimisil: Bir malın, sahibinin rızası dışında ve onun bu malı kullanmamakla bir zarara uğrayıp uğramayacağı söz konusu edilmeksizin bu maldan işgal, tasarruf veya her ne şekilde olursa olsun yararlanılması sebebiyle şagil tarafından ödenen veya idarece talep edilen tazminat; Fuzuli Şagil ise, kusuru aranmaksızın kendisine ait olmayan ve sahibinin de rızası veya muvafakatı bulunmayan bir malın zilyetliğini eline geçiren, elinde tutan veya her ne şekilde olursa olsun bu maldan tasarrufta bulunan kimseler olarak tanımlanmıştır. Aynı yönetmeliğin 78. maddesinde, Hazinenin özel mülkiyetinde ve Devletin hüküm ve tasarrufu altındaki taşınmaz malların milli emlak servislerince bir program dahilinde fiili durumları mahallinde tesbit edilerek, tesbitten önceki sürelere ait işgal ve tasarruf sebebi ile ecrimisil tesbit, takip ve tahsilatı yapılacağı, sonraki sürelere ait fuzuli işgal ve tasarrufun devamına meydan verilmeden denetim ve idare altına alınacağı açık bir şekilde hükme bağlanmıştır.
+Dosyanın incelenmesinden, uyuşmazlık konusu taşınmazın tapu kayıtlarına göre 7389/14266 payının Hazine, 1000/14266 payın davacı ve geri kalan payların da muhtelif paydaşlar adına kayıtlı bulunduğu, taşınmazın tapuda arsa olarak kayıtlı olmasına rağmen 670 m²'lik kısmında davacıya ait oto hizmet binasının bulunduğu, davalı idarece Hazineye ait 347,1 m²'lik hissenin işgal edildiğinden bahisle ecrimisil tahakkuk ettirildiği anlaşılmaktadır.
+Davalı idarece taşınmazın 7389/14266 hissesinin Hazineye ait olduğu gerekçesiyle ecrimisil tahakkuk ettirilmiş ise de; olay tarihinde yürürlükte bulunan 743 sayılı Türk Medeni Kanununun 623 ila 631 inci maddelerinde müşterek mülkiyet ile iştirak halinde mülkiyete ilişkin esaslar düzenlenmiş olup; anılan Yasa maddeleri uyarınca paydaşlardan her biri, paydaşlık giderilmediği sürece taşınmazın her noktası üzerinde payı oranında hak sahibi olduklarından, davacı tarafından payından fazla kullanıldığı belirlenen kısmın diğer hissedarlara ait olabileceği, idarenin hissedarı olduğu taşınmazdaki kendi payını gerekçe göstererek diğer
+paydaşları işgalci olarak kabul etmesi ve paylı taşınmazın kendisine göre belirlediği bir bölümünü kullanma olanağının bulunmaması karşısında, mahkemece ecrimisil ihbarnamesinin kısmen iptaline ilişkin olarak verilen kararın bu kısmında sonucu itibariyle isabetsizlik bulunmamaktadır.
+Açıklanan nedenle, davalı idarenin temyiz isteminin reddi ile … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının, iptale ilişkin kısmının yukarıda belirtilen gerekçeyle ONANMASINA, 13.10.2006 tarihinde oybirliğiyle karar verildi.
