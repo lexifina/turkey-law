@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5389 E. , 2006/6567 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 283 parsel sayılı 17.282.02 metrekare yüzölçümündeki taşınmaz Devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle davalı Hazine adına tespit edilmiştir. Davacı, yasal süresi içinde irsen, intikal ve kazandırıcı zamanaşımı zilyedliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ve çekişmeli parselin teknik bilirkişinin 25.4.2006 tarihli raporunda A=3.746.21 metrekarelik kısmının tespitinin iptali ile aynı adada son parsel numarası ile Aziz Sağnık mirasçıları adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, çekişmeli taşınmazın temyize konu bölümünün tarım arazisi niteliğinde bulunduğu ve zilyedlikle mülk edinme koşullarının adına tescil kararı verilenler yararına gerçekleştiği belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA,13.10.2006 gününde oybirliği ile karar verildi.
