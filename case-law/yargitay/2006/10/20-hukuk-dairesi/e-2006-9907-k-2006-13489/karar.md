@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/9907 E. , 2006/13489 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne, davacının duruşma isteminin değerden reddine karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, vergi kaydı ve kazandırıcı zamanaşımı zilyetliğine tutunarak ... Köyünde bulunan dava dilekçesinde sınırlarını belirttiği 1 parça taşınmazın orman sayılmayan yerlerden olduğu ancak orman kadastro komisyonunca 6831 Sayılı Yasanın 2/B madde uygulaması ile Hazine adına orman rejimi dışına çıkarıldığı, orman kadastrosunun iptal edilerek, adına tapuya tescili istemiyle dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın 6831 Sayılı Yasanın 2/B maddesi uyarınca mülkiyeti hazineye ait olmak üzere orman sınırları dışında bırakılmasına karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava 6831 Sayılı Yasanın 11. maddesi uyarınca 6 aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yörede genel arazi kadastrosu yapılmamış olup, 02.03.2005 tarihinde ilan edilerek kesinleşmeyen orman kadastrosu ve 3302 Sayılı Yasanın 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu, orman bütünlüğü içinde yer aldığı ancak orman kadastro komisyonunca Hazine adına orman rejimi dışına çıkarıldığı anlaşıldığına, Orman Yönetiminin; orman sayılan yerlerden olduğu iddiası ile dava açmadığına, süresinde açılan temyize konu davaya katılmadığına ve aleyhteki kararı da temyiz etmediğine göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 13.10.2006. gününde oybirliği ile karar verildi.
