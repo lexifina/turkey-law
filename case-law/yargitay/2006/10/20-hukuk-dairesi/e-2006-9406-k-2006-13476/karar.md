@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/9406 E. , 2006/13476 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 105 ada 80 parsel sayılı 82.910,39 m2 yüzölçümündeki taşınmaz senetsiz ve belgesiz olarak orman niteliği ile Hazine adına tespit edilmiştir. Davacı ...; tapu kaydı, ırısen intikal , paylaşım ve kazandırıcı zamanaşımı zilyetliğine tutunarak çekişmeli taşınmazın bir bölümünün adına tapuya tescili istemiyle dava açmıştır. Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava, 6831 Sayılı Yasanın 11. maddesi uyarınca 10 yıllık süre içinde tapuya dayalı açılan orman kadastrosuna itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılarak 18.2.2002 -19.3.2002 tarihleri arasında ilan edilip kesinleşmeyen orman kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu ve eylemli orman niteliğinde bulunduğu anlaşıldığına, tapu ve zilyetlikle ormandan ... kazanma olanağı sağlayan 3402 Sayılı Yasanın 45. maddesinin ilgili fıkraları, Anayasa Mahkemesinin 01.06.1988 gün ve 31/13 E.K.; 14.03.1989 gün ve 35/13 E.K. ve 13.06.1989 gün ve 7/25 E.K. sayılı kararları ile iptal edilmiş olduğu, diğer fıkraları da 03.03.2005 tarihinde yürürlüğe giren 5304 Sayılı Yasa ile yürürlükten kaldırıldığından bu yollarla ormandan yer kazanılamayacağına göre yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 13/10/2006 gününde oybirliği ile karar verildi.
