@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2006/9337 E. , 2006/9754 K.
+
+"İçtihat Metni"Davacı ... vek.Av. ... ile davalı ... Eletrik Dağıtım A.Ş Vek. Av. ... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 20.10.2005 gün ve 429/335 sayılı hükmün onanmasına ilişkin Dairemizin 21.6.206 gün ve 362/6783 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı 11.414.800.000 TL için borçlu olmadığının tesbitini istemiş mahkemece 20.10.2005 gününde menfi tesbit istemi kısmen kabul edilmiş ve davacının davalıya 5.178.197.354 TL borçlu bulunmadığının tesbitine karar verilmiştir.
+HUMK.un değişik 440/III-1. maddesindeki kara düzeltme ile ilgili parasal sınır 21.7.2004 tarih, 25529 Sayılı Kanun ile 6.000.000.000.-TL.ye çıkarılmıştır. Buna göre 6.000.000.000.-TL. den az olan hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz HUMK.nun 427. maddesinin 5. fıkrısına göre 6.000.000.000.-TL lık karar düzeltme sınırının belirlenmesinde bu maddenin 4. fıkrası hükmü uygulanmak gerekir. Bu nedenle hüküm altına alının 5.178.197.354. Liraya yönelik onama kararı ile ilgili davalı vekilinin karar düzeltme isteminin reddi gerekmektidir.
+SONUÇ : Yukarıda açıklanan nedenlerle Yargıtay ilamlarına karşı karar düzeltme yoluna başvurulamayacağından davalı vekilinin karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 16.10.2006 gününde oybirliğiyle karar verildi.
