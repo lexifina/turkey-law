@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2006/3742 E. , 2006/7841 K.
+
+"İçtihat Metni"
+
+Mal beyanında bulunmamaktan sanık ...‘ın yapılan yargılaması sonunda; Beraatlerine dair ... 1. İcra Ceza Mahkemesinden verilen 3.4.2006 gün ve 86 esas 614 karar sayılı hükme yapılan itiraz üzerine ... 3. Ağır C.Mahkemesi 12.4.2006 tarih ve 143 sayılı "itirazın reddine ve dosyanın temyiz istemi olduğunun kabülü ile buna göre işlem yapmak üzere mahkemesine gönderilmesine" dair dava evrakı C.Başsavcılığından 20.6.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 2006/123 esas,2006/127 karar ve 25/04/2006 günlü kararında da belirtildiği üzere, disiplin ve tazyik hapsini gerektiren fiiller nedeniyle 01/06/2005 tarihinden sonra verilen her türlü kararın itiraz yasa yoluna tabi olması ve ağır ceza mahkemesince beraat kararlarının temyize tabi olması gerekçesiyle "itirazın reddine ve dosyanın temyiz istemi olduğunun kabülü ile buna göre işlem yapmak üzere mahkemesine gönderilmesine" dair verilen kararın hukuken geçersiz olması karşısında müşteki vekilinin temyiz isteği hakkında itiraz merciince karar verilmek üzere mahalline gönderilmesi için dosyanın incelekmeksizin Yargıtay C.Başsavcılığına (TEVDİİNE),16.10.2006 gününde oybirliğiyle karar verildi.
