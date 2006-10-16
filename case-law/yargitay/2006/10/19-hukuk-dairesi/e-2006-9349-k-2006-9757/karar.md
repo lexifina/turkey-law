@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2006/9349 E. , 2006/9757 K.
+
+"İçtihat Metni"Davacı ... Genel Müdürlüğü vek. Av. ... ile davalı ... San. Ltd. Şti. vek. Av. ... araında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 11.5.2006 gün ve 341-273 sayılı hükmün onanmasına ilişkin Dairemizin 25.4.2006 gün ve 8776-4463 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı 5.907.748.080.TL'lik alacak için istemde bulunmuş, mahkemece 11.5.2005 gününde davanın reddine karar verilmiştir.
+HUMK.nun değişik 440/III-1.maddesindeki karar düzeltme ile ilgili parasal sınır 21.7.2004 tarih, 25529 Sayılı Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile 6.000.000.000.-TL.ye çıkarılmıştır. Buna göre 6.000.000.000.-TL.den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. HUMK.nun 427.maddesinin 5.fıkrasına göre 6.000.000.000.-TL.lık karar düzeltme sınırının belirlenmesinde bu maddenin 4.fıkrası hükmü uygulanmak gerekir. Bu nedenlerle hüküm altına alınan 5.907.748.080.TL'ye yönelik onama kararı ile ilgili davacı vekilinin karar düzeltme isteminin reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 9.10.2006 gününde oybirliğiyle karar verildi.
