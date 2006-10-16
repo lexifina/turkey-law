@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/10539 E. , 2006/13591 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve müdahil Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 101 ada 43 parsel sayılı 15692.19 m2 yüzölçümündeki taşınmaz, 525 nolu vergi kaydı ile davalı adına tesbit edilmiştir. Davacı ..., taşınmazın orman sayılan yerlerden olduğu iddiası ile dava açmış; Hazine ise, taşınmazın orman sayılan yerlerden olduğu iddiası ile davaya müdahil olmuştur. Mahkemece davanın kısmen kabulüne, dava konusu parselin (A) ile gösterilen 6410.04 m2'lik bölümünün orman niteliği ile Hazine adına, (B) ile gösterilen 9282.15 m2'lik bölümünün tesbit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... ve müdahil Hazine tarafından taşınmazın (B) kısmına yöneli+k olarak temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 23.08.1983 tarihinde ilan edilip kesinleşen orman kadastrosu ve 1744 Sayılı Yasanın değişik 2. madde uygulaması ile 4999 Sayılı Yasanın değişik 7. maddesine göre 2004 yılında yapılan orman kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada ve çekişmeli taşınmazın temyize konu bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 16/10/2006 gününde oybirliği ile karar verildi.
