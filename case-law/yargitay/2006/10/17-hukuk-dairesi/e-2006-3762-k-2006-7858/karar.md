@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2006/3762 E. , 2006/7858 K.
+
+"İçtihat Metni"
+Mal beyanında bulunmamaktan sanık ...‘ın yapılan yargılaması sonunda; davanın düşürülmesine dair ... 1. icra Ceza Mahkemesinden verilen 20/12/2005 gün ve 2005/235 esas 2005/4930 karar sayılı hükme yapılan itiraz üzerine ... Ağır ceza Mahkemesinin 01/03/2006 tarih ve 2006/138 sayılı " karar verilmesine yer olmadığına dair kararını içeren dava evrakı C.Başsavcılığından 20/06/2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 2006/123 esas,2006/127 karar ve 25/04/2006 günlü kararında da belirtildiği üzere, disiplin ve tazyik hapsini gerektiren fiiller nedeniyle 01/06/2005 tarihinden sonra verilen her türlü kararın itiraz yasa yoluna tabi olması karşısında, Ağır ceza Mahkemesince davanın düşürülmesi kararlarının temyizi kabil olması nedeniyle " karar verilmesine yer olmadığına "dair verilen kararın hukuken geçerli olmadığı anlaşılarak müşteki vekilinin itiraz isteği hakkında itiraz merciince karar verilmek üzere mahalline gönderilmesi için dosyanın incelekmeksizin Yargıtay C.Başsavcılığına(TEVDİİNE), 16/10/2006 gününde oybirliğiyle karar verildi.
