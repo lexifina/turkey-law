@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2006/4872 E. , 2006/6627 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 253 parsel sayılı 54000 metrekare yüzölçümündeki taşınmaz kadimden beri köy harman yeri olarak kullanıldığı belirtilerek bu vasfı ile sınırlandırılmıştır. Davacı Hazinenin itirazı Kadastro Komisyonunca red edilmiş, davalıların itirazı ise Komisyonunca kabul edilerek taşınmazın davalılar adına tesciline karar verilmiştir. Davacı Hazine, çekişmeli parselin Devletin hüküm ve tasarrufu altında bulunan yerlerden olup zilyetlikle kazanılamayacağı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli parselin harman yeri olarak sınırlandırılarak özel siciline kaydedilmesine karar verilmiş; hüküm davalılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazın kamu orta malı niteliğinde harman yeri olduğu, mahallinde yapılan keşif ve uygulama ile belirlendiğine, mahkemece bu tür yerlerin zilyetlikle iktisap edilemeyeceği nazara alınmak suretiyle hüküm kurulmasında bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 16.10.2006 gününde oybirliği ile karar verildi.
