@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/10985 E. , 2006/13809 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescili davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili ... Köyü 3619 parselin öncesinde devlet ormanı iken, 6831 Sayılı Yasanın 2/B madde uygulaması nedeniyle Hazine adına orman sınırları dışına çıkarıldığını belirterek davalılar adına kayıtlı tapunun iptalini ve Hazine adına tescilini istemiştir. Mahkemece, davanın reddine karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B maddesi uygulamasına dayalı tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1744 Sayılı Yasaya göre yapılan ve 08/03/1982 tarihinde ilan edilip kesinleşen orman kadastrosu, 11.11.1985 tarihinde ilan edilerek dava tarihinde kesinleşen, 2896 Sayılı Yasaya göre yapılan aplikasyon ve 2/B uygulaması ile 30.10.1991 tarhinde ilan edilerek dava tarihinde kesinleşen 3302 Sayılı Yasaya göre yapılan orman kadastrosu ve 2/B uygulaması vardır. Genel arazi kadastrosu işlemi ise, 14/01/1956 günü kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, çekişmeli taşınmazın 1982 yılında 1744 Sayılı yasaya göre yapılan orman kadastro çalışmasında "... Çitliği ... Özel Ormanı" olarak sınırlandırıldığı, daha sonra 1985 yılında 2896 Sayılı Yasaya göre yapılan çalışmada 31.12.1981 tarihinden önce orman niteliğini kaybettiği belirlenerek PV. poligon numarası ile sahipleri adına orman sınrları dışına çıkarıldığı ve işlemin kesinleştiği, Hazine adına çıkarılan yerlerden olmadığından davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre, Hazinenin temyiz itirazlarının reddi ile hükmün ONANMASINA, Harçlar yasasının değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 17/10/2006 gününde oybirliği ile karar verildi.
