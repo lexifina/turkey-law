@@ -1,0 +1,13 @@
+Hukuk Genel Kurulu 2006/9-612 E. , 2006/662 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 2. İş Mahkemesi
+TARİHİ : 18/04/2006
+NUMARASI : 2006/84-143
+
+Taraflar arasındaki “İş Kanunundan doğan alacak“ davasından dolayı yapılan yargılama sonunda; Ankara 2.İş. Mahkemesince davanın kısmen kabulüne dair verilen 22.2.2005 gün ve 2004/769 E. 2005/43 K. sayılı kararın incelenmesi davacı vekili tarafından istenilmesi üzerine, Yargıtay 9.Hukuk Dairesinin 5.12.2005 gün ve 2005/11653 E. 2005/37901 K. sayılı ilamı ile, (...Dosya içeriğine göre, davacının 17/4/2004 tarihinde izin istemesine rağmen işverence izin verilmediği, ancak davacı işçinin işyerinden izinsiz ayrıldığı, davalı işverenin iş sözleşmesini takip eden günlerde ise gelmeme nedeni ile feshetmediği, davacıya 22/4/2004 tarihli ihtarname göndererek davet ettiği anlaşılmaktadır. Davalı işveren, daha sonra 6/5/2004 tarihli ihtarname ile davacının davete rağmen işe gelmediği ve devamsızlık yaptığı gerekçesi ile iş sözleşmesini feshetmiştir. Ancak tanık anlatımlarına göre, davacının davet üzerine işyerine 23/4/2004 tarihinde geldiği ve işveren temsilcisi ile tartıştığı, bu tartışmadan sonra işyerinden ayrıldığı saptanmıştır. İşyerinde uzun süredir çalışan, mazereti için izin isteyen ve işe davete olumlu yanıt veren bir işçinin, tazminatlarından vazgeçecek şekilde işten kendi isteği ile ayrılması hayatın olağan akışına uygun değildir. Olayın bu gelişimine göre, fesih işlemi 23/4/2004 tarihinde davalı işverence gerçekleşmiştir. Davalı işverenin 23-24/04/2004 tarihinde tutmuş olduğu devamsızlık tutanaklarının, sonuca etkisi yoktur. Kaldı ki bu tutanaklarda gelmediği günler olarak belirtilen gün Pazartesi değil, Cuma ve Cumartesi günleridir. Bu durumda tutanakların içeriğinin doğru olmadığı sonucunu doğurmaktadır. Kıdem ve ihbar tazminatlarının reddi hatalıdır...) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
+TEMYİZ EDEN: Davacı vekili
+HUKUK GENEL KURULU KARARI
+Hukuk Genel Kurulunca incelenerek direnme kararının süresinde temyiz edildiği anlaşıldıktan ve dosyadaki kağıtlar okunduktan sonra gereği görüşüldü:
+Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtlara, bozma kararında açıklanan gerektirici nedenlere göre,Hukuk Genel Kurulu’nca da benimsenen Özel Daire bozma kararına uyulmak gerekirken,önceki kararda direnilmesi usul ve yasaya aykırıdır.Bu nedenle direnme kararı bozulmalıdır.
+SONUÇ:Davacı vekilinin temyiz itirazlarının kabulü ile,direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429. Maddesi gereğince BOZULMASINA,istek halinde temyiz peşin harcının geri verilmesine, 17.10.2006 gününde oybirliğiyle karar verildi.
