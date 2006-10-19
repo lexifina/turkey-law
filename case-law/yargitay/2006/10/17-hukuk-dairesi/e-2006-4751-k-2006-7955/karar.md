@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4751 E. , 2006/7955 K.
+
+"İçtihat Metni"
+Taahhüdü İhlalden sanık ...‘nun yapılan yargılaması sonunda; İİK.nun 340 maddesine göre 1 ay hafif hapis cezasıyla cezalandırılmasına dair KORKUTELİ İcra Ceza Mahkemesinden verilen 22.1.2004 gün ve 2004/339 esas 2004/412 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 29.9.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+1-Denetime olanak sağlamak açısından şikayete konu Korkuteli İcra Müdürlüğünün 2004/708 esas sayılı takip dosyasının aslı yada onaylı suretinin bu dosya içerisinde bulundurulması zorunluluğu
+2-5237 sayılı Türk Ceza Kanunun 7.maddesinde “zaman bakımından uygulama”, 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 9. maddesinde ise “ lehe olan hükümlerin uygulanmasında usul” kurallarının düzenlenmesi, aynı kanunun 12. maddesi ile 765 sayılı Türk Ceza Kanunun yürürlükten kaldırılmış olması, 5271 sayılı Ceza Muhakemesi Kanunu, 5358 sayılı İcra ve İflas Kanununda Değişiklik Yapılmasına Dair Kanun ve anılan kanunların hükümden sonra 01.06.2005 tarihinde yürürlüğe girmiş bulunması karşısında;
+5237 sayılı Kanunun 7. ve 5252 Sayılı Kanunun 9.maddeleri uyarınca sanığın hukuki durumunun 5271 sayılı Ceza Muhakemesi Kanunu ve 5358 sayılı İcra ve İflas Kanununda Değişiklik Yapılmasına Dair Kanun hükümleri de nazara alınarak yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA 19.10.2006 tarihinde oybirliğiyle karar verildi.
