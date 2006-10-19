@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4902 E. , 2006/8007 K.
+
+"İçtihat Metni"
+Gerçeğe aykırı mal beyanında bulunmak suçundan sanık ... hakkında yapılan yargılama sonunda; dosyanın C.Savcılığına gönderilmesine dair ... 6. İcra Ceza Mahkemesinden verilen 19/06/2006 gün ve 1447 esas 1852 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi o yer Cumhuriyet savcısı ve sanık vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 24/09/2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Niteliği itibariyle durma kararı mahiyetinde olan "iddianame ile dava açılması gerekirken dilekçe ile dava açılması mümkün olmadığından gereğinin taktir ve ifası için dosyanın Cumhuriyet Başsavcılığına gönderme" kararı, 5271 Sayılı CMK. nun 223/8. maddesi gereği itiraza tabi olduğundan CMK.nun 267. maddesi uyarınca, itiraz merciince bir karar verilmek üzere dosyanın incelenmeksizin mahalline gönderilmek üzere C. Başsavcılığına TEVDİİNE, 19/10/2006 tarihinde oybirliğiyle karar verildi.
