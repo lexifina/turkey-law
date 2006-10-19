@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2006/760 E. , 2006/7991 K.
+
+"İçtihat Metni"
+Gerçeğe aykırı mal beyanında bulunmaktan sanık ...’ın yapılan yargılaması sonunda; Beraatine dair ( ... ) 3. İcra Ceza Mahkemesinden verilen 07.06.2005 gün ve 400 esas, 621 karar sayılı hükmün, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 17.02.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Gerçeğe aykırı mal beyanında bulunmak suçunun sanığın lehine olan 765 sayılı TCK.nun 102/5. madde ve fıkrasında gösterilen 2 yıllık zamanaşımına tabi olduğu, aynı yasanın 104. maddesi uyarınca zamanaşımının kesildiği sanığın savunması için duruşma davetiyesi çıkarılmasına karar verildiği 12.10.2004 tarihinden inceleme tarihine kadar anılan sürenin gerçekleştiği anlaşıldığından, sair yönler incelenmeksizin kurulan hükmün bu nedenle CMUK.nun 321. maddesi uyarınca ( BOZULMASINA ), ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK.nun 322. maddesine dayanılarak 765 sayılı TCK.nun 102/5. ve 104/2 madde ve fıkraları uyarınca davanın ( DÜŞÜRÜLMESİNE ), 19.10.2006 gününde oybirliğiyle karar verildi.
