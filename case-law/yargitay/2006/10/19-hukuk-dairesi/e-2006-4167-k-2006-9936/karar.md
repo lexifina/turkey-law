@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/4167 E. , 2006/9936 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalıya ait işyerinin deneme süresi sonunda davacıya devredileceği hususunda tarafların anlaştığını, kapora olarak 500.00.-YTL. ile teminat tutarı ile birlikte toplam 12.000.00.-YTL.tutarlı iki senedin davalıya verildiğini, işyerinin beklenen ciroyu yapmaması üzerine işyeri anahtarının davacının oğluna verilip, senetlerin iadesinin istendiğini, senetlerin iade edilmeyip, aleyhe icra takibine geçildiğini belirterek borçlu olunmadığının tespiti ile senetlerin ve takibin iptaline % 40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, işyerinin davacıya devri hususunda anlaşmaya varılıp, işletmenin içindeki malzemelerle teslim edildiğini, karşılığında senet alındığını, deneme süreli anlaşma olmadığını, senetlerin teminat özelliği olmadığını, davacının işyerinden ayrılırken dükkanda bulunan satışa yönelik market malzemelerini de aldığını bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, senetlerin ihdas nedeninin nakten olduğu, tarafların senedi talil ettikleri, ispat yükünün davacıda olduğu, davacının senetleri davalıya ait marketin deneme süreli işletilmesi, beğenilmemesi halinde marketin geri verilip, senetlerin iade edilmesine dair teminat senedi olduğunu ispat edemediği, teklif edilen yeminin davalı yanca eda edildiği gerekçesiyle ispat edilemeyen davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 19.10.2006 gününde oybirliğiyle karar verildi.
