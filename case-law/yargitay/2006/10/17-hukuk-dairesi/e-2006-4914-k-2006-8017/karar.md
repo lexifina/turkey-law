@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4914 E. , 2006/8017 K.
+
+"İçtihat Metni"
+Ödeme şartını ihlal suçundan sanık ... hakkında yapılan yargılama sonunda; 10 gün tazyik hapsi ile cezalandırılmasına dair BİGA İcra Ceza Mahkemesinden verilen 14/12/2005 gün ve 858 esas 941 karar sayılı kararını havi dosya tetkik olundu.
+CMK’nun 309.maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 07/09/2006 gün ve 40536 sayılı yazılı emirlerine müsteniden ihbar ve evrak Yargıtay C.Başsavcılığının 21/09/2006 gün ve 2006/211212 sayılı tebliğnamesi ile dairemize gönderilmekle incelendi ve aşağıdaki karar tespit edildi.
+Yazılı emre dayanan ihbarnamede; 2004 sayılı İcra ve İflas Kanunu’nun “muhakeme usulü” başlıklı 349. maddesi ile “duruşma” başlıklı 350. maddesine nazaran icra mahkemesince duruşma açılarak yargılama yapılması gerektiği gözetilmeden, sanığın savunma hakkı kısıtlanmak suretiyle evrak üzerinden karar verilmesinde isabet görülmediği belirtilerek anılan hükmün 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca bozulması lüzumuna işaret edilmiştir.
+Yazılı emre dayanan ihbarnamede ileri sürülen düşünce yerinde görüldüğünden Ceza Muhakemesi Kanununun 309. maddesi uyarınca Biga İcra Ceza Mahkemesinin 2005/858 Esas, 2005/941 Karar sayılı hükmünün BOZULMASINA, hükmolunan cezanın çektirilmemesine, 19.10.2006 tarihinde oybirliğiyle karar verildi.
