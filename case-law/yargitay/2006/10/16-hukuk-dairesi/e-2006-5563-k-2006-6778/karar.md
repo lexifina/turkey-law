@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5563 E. , 2006/6778 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 150 ada 26 parsel sayılı 35.837 metrekare yüzölçümündeki taşınmaz, komşu 14 ila 19 ve 25 parsellere uygulanan tapu kaydının mer'a okuması nedeni ile davalı Hazine adına tespit edilmiştir. Davacılar, yasal süresi içinde tapu kaydı ve kazandırıcı zamanaşımı zilyedliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli parselin 1/2'şer oranında davacılar adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve tarafların dayanağını oluşturan tapu kayıtlarının davaya konu parseli kapsadığı mahallinde yapılan keşif ve uygulama ile belirlendiğine, mahkemece eski tarihli ve doğru temele dayanan tapu kaydına değer verilerek hüküm kurulmasında yasaya aykırı bir yön bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.10.2006 gününde oybirliği ile karar verildi.
