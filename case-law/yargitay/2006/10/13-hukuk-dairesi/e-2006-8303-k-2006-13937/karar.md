@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/8303 E. , 2006/13937 K.
+
+"İçtihat Metni"
+... vekili avukat ... ile 1-...2-... vekili avukat ... aralarındaki alacak davası hakkında ... Asliye Hukuk Hakimliğinden verilen 8.11.2005 ... ve 552-661 sayılı hükmün davalı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı 2.000 YTL. alacak için istemde bulunmuş, mahkemece 8.11.2005 gününde 1.000 YTL. nin davalıdan alınmasına, fazlaya ilişkin isteğin reddine karar verilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL’ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 ... ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davacı/davalı tarafından temyiz edilen bölüm karar tarihi itibariyle 1.000.000.000 TL yi geçmediğinden mahkemenin kararı da 8.11.2005 tarihli olduğundan HUMK.nun 5219 sayılı yasa ile değiştirilen 427 maddesinin 2.fıkrası gereğince davalıların temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan harcık istek halinde temyiz eden tarafa iadesine 30.10.2006 gününde oybirliğiyle karar verildi.
