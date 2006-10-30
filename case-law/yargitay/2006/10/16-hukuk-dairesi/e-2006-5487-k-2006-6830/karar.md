@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5487 E. , 2006/6830 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 137 ada 319 parsel sayılı 1140431,68 metrekare yüzölçümündeki taşınmaz Devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek hali arazi vasfı ile davalı Hazine adına tesbit edilmiştir. Davacı ..., yasal süresi içinde çekişmeli taşınmazın bir kısmı için kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli 319 nolu parselin fen bilirkişisi krokisinde “A” harfi ile gösterilen 1017.98 metrekarelik bölümünün davacı adına tespit edilen 266 nolu parsele ilave edilmek suretiyle 266 nolu parselin 1317.98 metrekare olarak davacı adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, çekişmeli taşınmazın temyize konu bölümünün tarım arazisi niteliğinde bulunduğu ve zilyetlikle mülk edinme şartlarının davacı yararına gerçekleştiği belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 30.10.2006 gününde oybirliği ile karar verildi.
