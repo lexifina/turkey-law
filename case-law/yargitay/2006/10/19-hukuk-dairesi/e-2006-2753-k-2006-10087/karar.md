@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2006/2753 E. , 2006/10087 K.
+
+"İçtihat Metni"Davacı ... Yayın Dağ. Rek. Ltd.Şti. vek.Av. ... ile davalı ... vek.Av. ... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 26.7.2005 gün ve 71-513 sayılı hükmün onanmasına ilişkin Dairemizin 14.12.2005 gün ve 10395-12519 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı 6.629.000.000.TL.’lik alacak için istemde bulunmuş mahkemece, 26.7.2005 gününde 1.901.409.998 TL. için itirazın iptaline, fazlaya ilişkin istemin reddine karar verilmiştir.
+HUMK.’nun değişik 440/III. Maddesindeki karar düzeltme ile ilgili parasal sınırı 21.7.2004 tarih, 25529 sayılı Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 sayalı kanun ile 6.000.000.000.TL’ye çıkarılmıştır. Buna göre 6.000.000.000.TL’den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. HUMK.’nun 427.maddesinin 5.fıkrasına göre 6.000.000.000.TL. ‘lik karar düzeltme sınırının belirlenmesinde bu maddenin 4.fıkrası hükmü uygulanmak gerekir. Bu nedenle reddolunan 4.727.590.012.TL. ye yönelik onama ilamı ile ilgili karar düzeltme isteminin miktar itibariyle reddi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 30.10.2006 gününde oybirliğiyle karar verildi.
