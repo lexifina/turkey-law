@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5547 E. , 2006/6808 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 622, 623, 624 parsel sayılı 364, 520 ve 568 metrekare yüzölçümündeki taşınmazlar ifraz, satış, vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle 622 parsel ..., 623 parsel ..., 624 parsel ... adına tespit edilmiştir. Davacılar ... ve arkadaşları, yasal süresi içinde tapu kaydına dayanarak kök muris kuru ... oğlu ... mirasçılarından olmaları nedeniyle hisseleri bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda; davanın reddine ve çekişme konusu 622, 623, 624 parsellerin tespit gibi tescillerine karar verilmiş; hüküm, davacılar ..., ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazların tarafların ortak kök miras bırakanı kuru ...'e ait iken ölümü ile taksimde davalı tarafa isabet ve intikal ettiği mahallinde yapılan keşif, uygulama ve çok uzun süreli nizasız kullanma ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 30.10.2006 gününde oybirliği ile karar verildi.
