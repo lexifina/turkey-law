@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2006/3797 E. , 2006/10075 K.
+
+"İçtihat Metni"Davacı-davalı ... Tekstil Kimya San.A.Ş.vek.Av.... ile davalı-davacı ... Tic.A.Ş.vek.Av.... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 27.06.2003 gün ve 181-594 sayılı hükmün bozulmasına ilişkin Dairemizin 23.01.2006 gün ve 11128-270 sayılı ilamına karşı davacı-davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle, 14.11.1998 tarihli protokolün 2. maddesi uyarınca damga vergisi ve karar pulu kesintilerinin davacı satıcıya ait olmasına ve mal bedelinden bakiye bir alacak bulunmamasına göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, 25.10.-YTL harç ve takdiren 137.00.-YTL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 30.10.2006 gününde oybirliğiyle karar verildi.
