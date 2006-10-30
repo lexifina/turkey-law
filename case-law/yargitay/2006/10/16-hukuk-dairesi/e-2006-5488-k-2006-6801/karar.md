@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5488 E. , 2006/6801 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 498 ada 5, 19, 20 parsel sayılı 16568.12, 21075.69 ve 14690.09 metrekare yüzölçümündeki taşınmazlar öncesi ham toprak niteliğinde iken davacının emek ve masraf harcayarak 1996'da tarla haline getirdiği, kaymakamlık men kararlarının bulunduğu belirtilerek, zilyetlikle iktisap şartlarının oluşmaması nedeniyle davalı Hazine adına tescil edilmiştir. Davacı ..., yasal süresi içinde irsen ve taksimen intikal ile kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddi ile niza konusu 498 ada 5, 19 ve 20 parsellerin tespit gibi tescillerine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve 3402 sayılı Kadastro Kanunu'nun l4.maddesinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleşmediği mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık sözleri ile saptandığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 30.10.2006 gününde oybirliği ile karar verildi.
