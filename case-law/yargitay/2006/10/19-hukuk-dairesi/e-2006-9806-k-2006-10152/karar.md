@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2006/9806 E. , 2006/10152 K.
+
+"İçtihat Metni"Davacı ...Ş (TMSF) vek.Av.. ile davalı 1- . Hurdacılık San. ve Tic.Ltd.Şti.2-. arasında görülen dava hakkında . Asliye Hukuk Mahkemesinden verilen 11.5.2005 gün ve 85-155 sayılı hükmün onanmasına ilişkin Dairemizin 24.5.2006 gün ve 10530 -5488 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava 2.500 YTL'ye yönelik olarak açılmış ve mahkemece 11.5.2005 tarihinde davanın reddine karar verilmiştir.
+HUMK.nun değişik 440/III-1.maddesindeki karar düzeltme ile ilgili parasal sınır 21.7.2004 tarih, 25529 Sayılı Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile 6.000.000.000.-TL.ye çıkarılmıştır. Buna göre 6.000.000.000.-TL.den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. HUMK.nun 427.maddesinin 5.fıkrasına göre 6.000.000.000.-TL.lık karar düzeltme sınırının belirlenmesinde bu maddenin 4.fıkrası hükmü uygulanmak gerekir. Bu nedenlerle davacının hüküm onama ile ilgili karar düzeltme isteminin reddi gerekmektedir. SONUÇ : Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 31.10 .2006 gününde oybirliğiyle karar verildi.
