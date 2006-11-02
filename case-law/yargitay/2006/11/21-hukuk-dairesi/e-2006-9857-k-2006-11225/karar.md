@@ -1,0 +1,8 @@
+(Kapatılan)21. Hukuk Dairesi 2006/9857 E. , 2006/11225 K.
+
+"İçtihat Metni"
+Davacı ... vekili Avukat ... ... ile davalı ...-Kur Genel Müdürlüğü vekili Avukat ... ... aralarındaki tesbit dava hakkında Çorum İş Mahkemesinden verilen 20.4.2006 günlü ve 416/183 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacının ilk Bağ-Kur prim kesintisinden sonra varsa diğer yıllardaki kesinti tarihleri ve Zirraat Odası kaydının başlanğıç tarihi ilgili kuruluşlardan sorulup verilecek cevap eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 2.11.2006 gününde oybirliğiyle karar verildi.
