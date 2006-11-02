@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5245 E. , 2006/6916 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadasatro sırasında 137 ada 94 ve 96 parsel sayılı 7030.54 ve 5317.54 metrekare yüzölçümündeki taşınmazlardan 94 parsel sayılı taşınmaz tapu kaydı ve hisse bağışı nedeniyle 1/4 pay ., 3/4 pay ... Karaahmetoğlu adına tesbit ve tescil edilmiş daha sonra satışla ...'a intikal etmiştir. 137 ada 96 parsel sayılı taşınmaz ise irsen intikal, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar .ve . adına tescil edilmiştir. Davacı ..., Asliye Hukuk Mahkemesine kendilerine ait 94 nolu parselin 200 metrekarelik kısmının sehven 96 sayılı parsele katılarak tesbit edildiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, mahkemece davacının dayanağını oluşturan tapu kaydının davaya konu parseli kapsamadığı, taraflar arasındaki ortak sınırın davacı aleyhine değiştiğine dair yeterli delil bulunamadığı ve davacının çapa dayanarak taşınmazı satın aldığı ve kadastrodan önceki nedenlere dayanarak dava açamayacağı nazara alınarak hüküm kurulmasında bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 02.11.2006 gününde oybirliği ile karar verildi.
