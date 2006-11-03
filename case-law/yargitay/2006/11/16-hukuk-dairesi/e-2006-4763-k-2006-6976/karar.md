@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/4763 E. , 2006/6976 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 121 ada 1 parsel sayılı 67102.34 metrekare yüzölçümündeki taşınmaz ..., adına 1/4'er paylı olarak, 121 ada 2 parsel sayılı 17682.64 metrekare yüzölçümündeki taşınmaz ...adına, 121 ada 3 parsel sayılı 16107.21 metrekare yüzölçümündeki taşınmaz ... adına, 121 ada 4 parsel sayılı 17375.02 metrekare yüzölçümündeki taşınmaz ... Öner adına, 121 ada 5 parsel sayılı 14440.86 metrekare yüzölçümündeki taşınmaz... adına, 121 ada 6 parsel sayılı 15089.76 metrekare yüzölçümündeki taşınmaz b...adına, 121 ada 7 parsel sayılı 21430.97 metrekare yüzölçümündeki taşınmaz ... Öner adına vergi kaydı, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle tespit edilmişlerdir. Davacı Hazine vekili, Toprak Komisyonu çalışmaları oluşturulan tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davacının davasının reddine ve çekişmeli parsellerin tespit gibi tescillerine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve Hazine tapusunun oluşturulduğu tarihe kadar 3402 sayılı Kadastro Kanunu'nun 46/1 ve 14. maddelerinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği mahkemece yapılan keşif, uygulama, bilirkişi ve tanık sözleri ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 03.11.2006 gününde oybirliği ile karar verildi.
