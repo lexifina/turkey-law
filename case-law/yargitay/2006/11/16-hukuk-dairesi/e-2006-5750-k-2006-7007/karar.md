@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5750 E. , 2006/7007 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 337 ada 9 parsel sayılı 1084.90 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir. Davacı Hazine vekili, taşınmazın T. evvel 1317 tarih 1 numaralı tapu kaydı ile ... Vakfından Hazineye intikal eden yerlerden olduğuna dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parselin tespit gibi davalı adına tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazın tarım arazisi niteliğinde bulunduğu, kamu yararına tahsis edilen Devletin hüküm ve tasarrufu altında bulunan veya yasalar gereğince Devlete intikal eden yerlerle ilgisinin bulunmadığı, Hazine'nin dayanağını oluşturan tapu kaydının davaya konu parseli kapsamadığı, 3402 sayılı Kadastro Kanunu'nun 14.maddesinde öngörülen zilyetlikle mülk edinme şartlarının adına tescil kararı verilen yararına gerçekleştiği mahallinde yapılan keşif, uygulama yerel bilirkişi, tanık anlatımı, teknik ve uzman bilirkişi raporları ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 6.11.2006 gününde oybirliği ile karar verildi.
