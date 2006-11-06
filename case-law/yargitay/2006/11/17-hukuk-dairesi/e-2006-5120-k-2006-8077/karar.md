@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2006/5120 E. , 2006/8077 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki tesbite itiraz davası üzerine yapılan yargılama sonunda: Davanın kısmen kabul, kısmen reddine ilişkin verilen hüküm davacı Hazine tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Kadastro sırasında 294 ada 13 parsel sayılı 18004,92 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve paydaşları adlarına tesbit edilmiştir. Askı ilan süresi içinde hazine tapu kaydına dayanarak dava açmıştır. Mahkemece davanın kısmen kabul, kısmen reddine ve dava konusu parselin 10004,93 metrekarelik kısmının ... ve paydaşları, 8000 metrekarelik kısmın Hazine adına tapuya tesciline karar verilmiş, hüküm davacı hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, taşınmazın hazinenin dayandığı tapu kaydının kapsamında kalmadığının, tesbit günü itibariyle davalı yararına 3402 sayılı Kadastro Yasasının 14. maddesinde öngörülen irsen intikale ve kazandırıcı zamanaşımı zilyetliğine dayalı mülk edinme koşullarının gerçekleştiğinin yerinde yapılan keşif, uygulama, yerel bilirkişi ve tanık sözleri, ziraatçi bilirkişi raporu ve teknik bilirkişinin raporlu krokileriyle saptanmasına ve kararda yazılı diğer gerekçelere göre yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca Hazineden harç alınmamasına 6.11.2006 gününde oybirliğiyle karar verildi.
