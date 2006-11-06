@@ -1,0 +1,9 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4497 E. , 2006/8085 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki tesbite itiraz davası üzerine yapılan yargılama sonunda: Davanın kısmen kabulüne kısmen reddine ilişkin verilen hüküm davacılar ... ve arkadaşları ile davalı ... tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+Kadastro sırasında 4862 ada 216 parsel sayılı 2135.54 metrekare yüzölçümündeki taşınmaz satınalma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tesbit edilmiştir. Askı ilan süresi içinde Hazinenin taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu, ... ve arkadaşlarının mahkeme ilamı ve kazandırıcı zamanaşımı zilyetliğine dayanarak ayrı ayrı açtığı davalar birleştirilmiştir. Mahkemece ... ve arkadaşlarının davasının reddine, Hazinenin davasının kabulüne ve dava konusu parselin davacı Hazine adına tapyua tesçiline karar verilmiş, hüküm davacılar ... ve arkadaşları ile davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davacılardan ... ve arkadaşlarının dayandığı kararın taşınmaza uyduğunun saptanamamasına, 3402 sayılı Kadastro Yasasının 14. maddesinde öngörülen zilyetlikle mülk edinme koşullarının davacılardan ... ve arkadaşları ile davalı ... yararına gerçekleşmediğinin ve taşınmazın ham toprak niteliğinde olduğunun yerinde yapılan keşif, uygulama, yerel bilirkişi ve tanık sözleri ile ziraatçi ve fen bilirkişilerinin raporlu krokileriyle saptanmasına ve kararda yazılı diğer gerekçelere göre davacılardan ... ve arkadaşları ile davalı ...'in yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümleri yazılı 12.20.-'er YTL peşin harcların onama harclarına mahsubuna 6.11.2006 gününde oybirliğiyle karar verildi.
