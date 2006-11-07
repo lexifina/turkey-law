@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2006/10814 E. , 2006/14403 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Orman Yönetimi ve Hazine vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyü Ziyaret mevkiinde bulunan 10 dönüm miktarındaki taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, davanın H.Y.U.Y.'nın 409/5. maddesi gereğince açılmamış sayılmasına karar verilmiş, hüküm davalılar Orman Yönetimi vekili ile Hazine vekili tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 26/11/2001 tarihinde ilan edilen orman kadastrosu bulunmaktadır. Genel arazi kadastro işlemi 1958 yılında yapılarak kesinleşmiştir.
+İncelenen dosya kapsamına kararın dayandığı gerekçeye ve davacı gerçek kişinin 30/06/2004 tarihli celseye mazeret bildirmeden gelmediği, davalı Hazine ve Orman Yönetiminin dava dosyasının işlemden kaldırılmasını istemeleriyle, dava dosyasının işlemden kaldırılmasından sonra üç aydan fazla süre geçtiği belirlenerek, davanın açılmamış sayılmasına karar verilmesinde isabetsizlik bulunmamaktadır. Ancak, Orman Yönetimi ve Hazinenin yararına ayrı ayrı vekalet ücretine hükmedilmesi gerekirken yönetimlerin her ikisine birden bir vekalet ücretine karar verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle hüküm fıkrasının 3. bendindeki "150.00.- YTL" kelimesinin tamamen kaldırılarak, bunun yerine "150.00'şer .- YTL." kelimesi yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 07/11/2006 günü oybirliği ile karar verildi.
