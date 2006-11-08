@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/11151 E. , 2006/14655 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı,davalı ... ...’in ürettiği malları müstahsil makbuzları karşılığı satın aldığını ve tediye makbuzları ile de 35.000.000.000 TL mal bedelinin tamamını ödediğini,diğer davalı ... ile ticari ilişkisi olmadığı halde bu davalının aleyhine icra takibi başlattığını ileri sürerek borçlu olmadığının tespitine karar verilmesini istemiştir.
+Davalılar,davacıdan alacakları olduğunu savunarak davanın reddini dilemişlerdir.
+Mahkemece davanın reddine karar verilmiş; hüküm davacı tarafından temyiz edilmiştir.
+Davacı, davalı ...’in İlamsız icra yoluyla yapmış olduğu icra takibine karşı mükerrer ödeme yapmamak için menfi tespit davası açmıştır.Mahkemece de İİK’nun 68. maddesinde belirtilen belgelerden olmayan müstahsil makbuzlarına istinaden yapılan ilamsız takibe davacı tarafından itiraz edilip takibin durması ve süresinde itirazın iptali davası açılmadığı için haczin de kalkmış sayılmasına rağmen durmuş takibe karşı menfi tespit davası açılmasında davacının hukuki yararı bulunmadığından davanın reddine karar verilmiştir. İcra İflas Yasasının 72. maddesinin 1. bendine göre borçlu,icra takibinden önce veya takip sırasında borçlu bulunmadığını ispat için menfi tespit davası açabilir.Borçlunun itirazı üzerine icra takibinin durması icra takibini ortadan kaldırmaz. Davalılar her zaman alacak davası açar. Böyle bir davaya muhatap alma tahdidi altında olan davacının bu belirsizliği ortadan kaldırmak, uyuşmazlığı kesin hükme bağlamak için menfi tespit davası açmakta hukuki yararı vardır. Bu durumda davanın iddia ve savunma çerçevesinde incelenerek esası hakkında karar verilmesi gerekirken hukuki yararı olmadığından davanın reddi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, 8.11.2006 gününde oybirliğiyle karar verildi.
