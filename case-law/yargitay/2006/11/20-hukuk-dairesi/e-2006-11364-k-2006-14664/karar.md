@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2006/11364 E. , 2006/14664 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü 101 ada 927 parsel sayılı 758.64 m2 yüzölçümündeki taşınmaz belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına, tesbit edilmiştir. Davacı ... çekişmeli taşınmazın kısmen kesinleşen orman sınırları içinde kaldığı ve orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kabulüne, taşınmazın A=728.91 m2 bölümünün orman niteliği ile Hazine adına, C=29.71 m2 bölümünün ise davalı gerçek kişi adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 1949 yılında yapılan orman kadastrosu ,1976 ve 1984 yıllarında yapılan aplikasyon ve 2 ve 2/B, 1995 yılında 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılan aplikasyon ve 2/B madde uygulamaları bulunmaktadır.
+İncelenen dosya kapsamına kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre çekişmeli taşınmazın yörede 1949 yılında yapılan orman kadastro çalışmalarında kısmen orman sınırları içinde kısmen de orman sınırları dışında kaldığı saptanarak, mahkemece davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ne var ki, çekişmeli 101 ada 927 parsel sayılı taşınmaz 758.64 m2 yüzölçümünde olup tamamı ve paftadaki konumu dikkate alındığında (C) ile gösterilen 29.71 m2’lik bölüm tecviz dahilinde olduğunda tamamının orman niteliği ile Hazine adına tapuya tesciline karar verilmesi gerekirken bu bölümün davalı adına tapuya tesciline karar verilmesi doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenlerle hüküm fıkrasının 1. paragrafının tamamen çıkartılarak bunun yerine “davanın kabulü ile 101 ada 927 parsel sayılı taşınmazın kadastro tesbitinin iptaline ve orman niteliği ile Hazine adına tapuya tesciline” cümlesi yazılmak sureti ile hükmün düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 09/11/2006 günü oybirliğiyle karar verildi.
