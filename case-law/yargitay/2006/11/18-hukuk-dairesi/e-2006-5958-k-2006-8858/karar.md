@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/5958 E. , 2006/8858 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Tebligat Yasasının 21. ve Tüzüğün 28 inci maddesi hükmü uyarınca yapılacak tebliğlerde, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmazsa, tebliğ memurunun adreste bulunmama sebebini anılan tüzük maddesinde gösterilen bilmesi muhtemel kişilerden soruşturup beyanlarını tebliğ tutanağına yazıp altını imzalatması, imzadan çekinmeleri halinde de bu durumu yazarak imzalaması gerekir. Bu soruşturmada, muhatap ve onun yerine tebliğ yapılabilecek kimseler, o adreste bulundukları halde tebliğin yapılacağı sırada orada mevcut olmadıklarının saptanması durumunda, Tüzüğün 30. maddesine göre tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti veya meclis azasından birine veyahut zabıta amir yada memuruna imza karşılığında teslim edip, usulünce düzenlenen ihbarnameyi gösterilen adresteki kapıya yapıştıracak ve durumu muhatabına duyurmasını en yakın komşularından birine ismi ve imzasını alarak bildirecektir.
+Somut olayda, mahkeme kararının tebliğine ilişkin belgede yukarıda açıklanan yasa ve tüzük hükümlerine uygun olarak davalının adreste bulunmaması nedeniyle muhtar mühür ve imzası ile komşu imzası alınmamış olmakla tebligat geçersizdir.
+Mahkeme kararının yasa ve tüzük hükümlerine uygun şekilde davalıya tebliği sağlanak temyiz süresi beklendikten sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 9.11.2006 gününde oybirliğiyle karar verildi.
