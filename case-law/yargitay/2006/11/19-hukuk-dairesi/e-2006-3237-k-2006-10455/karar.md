@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2006/3237 E. , 2006/10455 K.
+
+"İçtihat Metni"Davacı 1-TMSF (. A.Ş.) vek.Av.. 2-.Elektronik San.İth.İhr.ve Dahili Tic.Ltd.Şti. 3-..ile davalılar 1-. 2-. Asansör San.Tic.Ltd.Şti.vek.Av.... aralarındaki itirazın iptali davası hakkında ... 4. Asliye Ticaret Mahkemesinden verilen 02.12.2005 gün ve 715-825 sayılı hükmün davalılar ve birleşen dosya davacıları . Ltd.Şti., ., .As.San.Şti.ve . vekillerince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı-karşı davalı vek.Av..ile davalılar-karşı davacılar vek.Av....'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü:
+- K A R A R -
+Heyetçe incelenmesine gerek görülen 30.11.1997 keşide tarihli, 6.000.000.000.-TL. bedelli çekin gönderilmesi için dosyanın mahkemesine ÇEVRİLMESİNE, 09.11.2006 gününde oybirliğiyle karar verildi.
