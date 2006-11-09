@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2006/2950 E. , 2006/8221 K.
+
+"İçtihat Metni"-K A R A R-
+
+Mal beyanında bulunmamak suçundan sanık ... hakkında yapılan yargılama sonunda; 3 aya kadar tazyik hapsi ile cezalandırılmasına dair BOZÜYÜK İcra Ceza Mahkemesinden verilen 30/09/2005 gün ve 30 esas 134 karar sayılı kararına yapılan itirazın reddine ilişkin Bozüyük Ağır Ceza Mahkemesinin 25/11/2005 tarihli ve 2005/549 müteferrik sayılı kararının süresi içinde Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 09.05.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+5358 sayılı yasa ile değişik 2004 sayılı İcra ve İflas Kanunu’nun 353/1 maddesinde “İcra mahkemesinin bu Bap hükümlerine göre verdiği tazyik ve disiplin hapsine ilişkin kararlara karşı, tefhim veya tebliğ tarihinden itibaren yedi gün içinde, yargı çevresinde bulunduğu ağır ceza mahkemesine itiraz edilebilir. İtiraz üzerine verilen kararlar kesindir.” şeklinde belirtilen hükme göre disiplin ve tazyik hapsine ilişkin kararların itiraza tabi olduğu ve ilgili Ağır Ceza Mahkemesince verilen kararların da kesin bulunduğu nazara alınarak sanığın temyiz isteminin REDDİNE, 09/11/2006 tarihinde oybirliğiyle karar verildi.
