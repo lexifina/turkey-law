@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/1959 E. , 2006/8257 K.
+
+"İçtihat Metni" Yedieminlik görevini suistimal suçundan sanık ...’ın yapılan yargılaması sonunda; Beraatine dair KONYA 2. İcra Ceza Mahkemesinden verilen 06.12.2005 günlü ve 950 esas, 1465 karar sayılı hükmün incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 03.04.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yapılan yargılamaya, toplanan delillere, sanığın lehine olan ve suç tarihinde yürürlükte bulunan İİK.nun 336/a maddesine uyarınca, sanığa kendisine teslim olunan menkullerin teslimi ile ilgili olarak 7 günlük ihtaratlı muhtıra gönderilmemesi nedeniyle atılı suçun oluşmamasına göre, müşteki vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle gerekçesi yanlış, sonucu itibariyle doğru olan hükmün ( ONANMASINA ), 09.11.2006 gününde oybirliğiyle karar verildi.
