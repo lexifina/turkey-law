@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4617 E. , 2006/8268 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki tesbite itiraz davası üzerine yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen hüküm davalı Hazine vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Kadastro sırasında 180 ada 8 parsel sayılı 5757,34 metrekare yüzölçümündeki taşınmaz tarla niteliğiyle davalı hazine adına tesbit edilmiştir. Askı ilan süresi içinde davacı ... satınalma ile kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın kabulüne ve dava konusu parselin davacı adına tapuya tesciline karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olmadığının, tesbit gününe kadar davacı yararına satınalma ve kazandırıcı zamanaşımı zilyetliğine dayalı taşınmaz edinme koşullarının gerçekleştiğinin yerel bilirkişi ve tanık sözleri vede ziraatçi bilirkişi raporları ile saptanmasına, eylemli durumda sınırda mer'a yada orman olmamasına, taşınmazın tümünün yada bir bölümünün dere yatağından kazanıldığı kabul edilse bile koşulların varlığı halinde metruk çay ve dere yataklarının zilyetlik ile kazanılabileceğine ve kararda yazılı diğer gerekçelere göre yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca Hazineden harç alınmamasına 9.11.2006 gününde oybirliğiyle karar verildi.
