@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2006/11935 E. , 2006/12298 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 3. İş Mahkemesi
+TARİHİ : 13/06/2006
+NUMARASI : 28-236
+
+Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve nanevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davacı ile davalı vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+1-Dosyadaki yazılara toplanan delillere kararın dayandığı gerektirici sebeplere göre davalıların aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, davacıların yakınlarının iş kazası sonucu ölümü nedeniyle uğradıkları maddi zararının giderilmesi istemine ilişkindir. Yargılama sırasında davacılar dava dilekçesini ıslah ile maddi tazminat miktarını artırmış ve ayrıca dava dilekçesinde yer almayan manevi tazminat isteminde bulunmuşlardır.
+Mahkemece,manevi tazminata ilişkin açılmış bir dava olmadığı halde, ıslah dilekçesi ile manevi tazminat istemi dikkate alınarak, manevi tazminatın kısmen kabulüne karar verilmesi yanlıştır. HUMK.’nun 83. ve devam maddelerinde düzenlenmiş olan ıslah müessesesi, mahkemeye yöneltilmesi gereken tek taraflı ve açık bir irade beyanı ile tarafların dilekçelerinde belirttikleri vakıaları, dava konusunu veya istem sonucunun değiştirebilmesi imkanını sağlamaktadır. Usule ilişkin işlemlerin tamamen ya da kısmen ıslahı mümkündür. Ancak, her iki durumda da usulüne uygun açılmış bir davanın bulunması şarttır. Başka bir anlatımla ıslah, açılmış bir davada taraflarca yapılmış usule ilişkin işlemlere yönelik olarak yapılmalıdır. Bu bağlamda, yargılaması devam eden bir dava içinde ıslah ile ikinci bir davanın açılması olanağı bulunmamaktadır. Davacı isterse dava dilekçesini tamamen ıslah ederek dava konusunu değiştirebilirse de, yeni dava konusu önceki dava konusunun yerine geçer ve yine tek bir dava söz konusu olur. Öte yandan harca tabi davalarda her dava açılırken davalıdan başvurma harcı ile nispi harca tabi davalarda nispi karar ve ilam harcının dörtte biri peşin olarak alınır. Gerekli harçlar alındıktan sonra dava dilekçesi esas defterine kaydedilir ve dava, dava dilekçesinin esas defterine kayıt edildiği tarihte açılmış sayılır. İnceleme konusu olan bu olayda manevi tazminata ilişkin dilekçenin nispi harç yatırılmak suretiyle mahkemeye verildiği ve ancak başvuru harcının yatırılmadığı anlaşılmaktadır. Dilekçenin bu haliyle bir ek dava dilekçesi olarak kabulü dahi mümkün değildir.
+Islahta dava konusu olmayan bir istemin dava kapsamına alınması mümkün değildir. Bu nedenle “ davacıların ayrıca dava açma hakkı saklı kalmak üzere manevi tazminata ilişkin ıslah istemlerinin reddine” şeklinde karar verilmesi gerekirken “davacının manevi tazminat talebinin kısmen kabulü ile eş için 60.000.000.-YTL çocuk için 50.000.-YTL manevi tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine” şeklinde hüküm kurularak söz konusu ıslaha değer verilmesi doğru bulunmamıştır.
+Mahkemece, yukarda belirtilen maddi ve hukuksal olgular gözetilmeden yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 13.11.2006 gününde oybirliğiyle karar verildi.
