@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "14. Hukuk Dairesi",
+  "chamber_as_listed": "14. Hukuk Dairesi",
+  "esas_no": "2006/11030",
+  "karar_no": "2006/13034",
+  "decision_date": "2006-11-13",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=854746600",
+  "source_id": "854746600",
+  "source_sha256": "eead9c8b1759d00612a9158d06d49f9e055661c966b51c66e0ef11987314146a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:854746600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
