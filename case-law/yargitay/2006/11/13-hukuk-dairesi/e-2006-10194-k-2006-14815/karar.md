@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/10194 E. , 2006/14815 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, davalı ile imzaladıkları 6.8.2001 tarihli sözleşmeyle kendisini sigortalatıp kızınıda menfaatter olarak gösterdiğini, bugüne kadar 1850 dolar ödediğini, sigortadan ayrılmak istediğini, ancak davalı ... şirketinin 1100 dolar ödemeyi kabul ettiğini, ayrıca yapılan kesintilerinde yersiz olduğunu ileri sürerek yapılan haksız kesintilerin ortadan kaldırılmasını ve ödediği tüm sigorta primlerinin tahsilini istemiştir.
+Davalı tüketici mahkemesinin değil , genel mahkemenin görevli olduğunu, davanın haksız olduğunu savunarak davanın reddini dilemiştir.
+Mahkemece 2.350.200.981 TL nın davalıdan tahsiline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin korunması Hakkında Kanunun amaç başlıklı 2.maddesinde “Bu kanun 1.maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiş; yasanın 3.maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan ... veya tüzel kişileri kapsar. Tüketici ise mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan ... yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için, yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta taraflar arasındaki ilişkinin sigorta hukukundan kaynaklandığı, 4077 sayılı yasa kapsamında bulunmadığı anlaşılmaktadır. Bu duruma göre uyuşmazlığın çözümü genel mahkemelerin görevi içeresindedir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Bu durumda mahkemece görevsizlik kararı verilmesi gerekirken işin esasının incelenerek yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırıdır. Bozmayı gerektirir.
+2-Bozma nedenine göre davalının diğer temyiz itirazlarının incelenemsine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle ; temyiz olunan hükmün BOZULMASINA, (2) numaralı bent uyarınca davalının diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz edene iadesine, 13.11.2006 gününde oybirliğiyle karar verildi.
