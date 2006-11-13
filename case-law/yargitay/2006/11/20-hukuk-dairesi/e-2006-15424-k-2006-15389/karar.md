@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2006/15424 E. , 2006/15389 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Kocaibrahimoğlu tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı, dava dilekçesinde sınırlarını bildirdikleri Yeniyurt Beldesi Köyü Domuzdamı mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, davanın reddine karar verilmiş, hüküm davacı ... Kocaibrahimoğlu tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır. Genel arazi kadastrosu işlemi 1967 yılında yapılmış ve sonuçları 04/02/1967- 06/03/1967 tarihleri arasında ilan edilmiş ve kesinleşmiştir.
+Davaya konu taşınmaz, 1967 yılında yapılan genel kadastro sırasında orman sayılan yerlerden olması nedeniyle orman niteliğiyle tespit dışı bırakılmış ve işlem kesinleşmiştir. Dava konusu taşınmazın tespit tarihinde yürürlükte bulunan yasa hükümlerine göre orman sayılan yerlerden olması nedeniyle tespit dışı bırakılarak orman olduğunun belirlenmesi olgusu karşısında taşınmazın orman olmadığı, ancak yörede yapılıp kesinleşecek orman tahdidi dışında kalması halinde kabul edilecek ve tahdidin kesinleşmesi tarihi zilyetliğin başlangıcına esas olacaktır. Başka bir anlatımla, yörede yapılacak orman kadastrosunun kesinleştiği güne kadar taşınmaz orman sayılan yerlerden olma özelliğini sürdüreceğinden o tarihe kadar süren zilyetliğe değer verilemeyecektir (Yüksek H.G.K.nun 24/10/2001 ... 2001/8- 464/ 751 sayılı kararı da bu yöndedir.). Çekişmeli taşınmazın bulunduğu yörede dava tarihine kadar orman kadastrosu işlemi yapılmamış olup çekişmeli taşınmazın orman sayılan yerlerden olma özelliğini koruduğundan incelenen dosya kapsamına, kararın dayandığı gerekçeye göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 13/11/2006 gününde oybirliği ile karar verildi.
