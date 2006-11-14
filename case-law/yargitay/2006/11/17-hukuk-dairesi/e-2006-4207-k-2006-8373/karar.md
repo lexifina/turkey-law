@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4207 E. , 2006/8373 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki tesbite itiraz davası üzerine yapılan yargılama sonunda: Davanın reddine ilişkin verilen hüküm davacı Hazine tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Kadastro sırasında 497 ada 24 ve 29 parsel sayılı sırası ile 5657,63 ve 42619,59 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmişlerdir. Askı ilan süresi içinde davacı hazine dava konusu taşınmazların Devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu iddasına dayanarak ayrı ayrı dava açmıştır. Mahkemece davaların birleştirilerek yapılan yargılaması sonunda, davanın reddine ve dava konusu parsellerin tespit gibi ... adına tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Çekişmeli parselin tarım arazisi olduğu, davalı tarafın taşınmazların üzerindeki zilyetliğinin tesbit tarihine kadar çekişmesiz, aralıksız ve malik sıfatıyla 20 yılı aşan bir süre devam ettiği, 3402 sayılı Kadastro Yasasının 14. maddesinde öngörülen kazandırıcı zamanaşımı zilyetliği ile mülk edinme koşullarının gerçekleştiği mahkemece yerinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık beyanları, düzenlenen teknik bilirkişi raporu ile belirlenmiştir. Delillerin takdiri mahkemeye ait olup takdirde de bir isabetsizlik bulunmamaktadır. Bu nedenlerle ve kararda yazılı diğer gerekçelere göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca Hazineden harç alınmamasına 14.11.2006 tarihinde oybirliğiyle karar verildi.
