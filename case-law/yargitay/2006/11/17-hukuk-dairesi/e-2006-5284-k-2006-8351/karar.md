@@ -1,0 +1,12 @@
+(Kapatılan)17. Hukuk Dairesi 2006/5284 E. , 2006/8351 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı adına kayıtlı ve idaresinde bulunan ... plakalı aracıyla davacıya ait yol çizgi çalışması yapan aracın arkasında bulunan uyarı römorkuna çarpması nedeniyle meydana gelen 21.650.00YTL hasar bedelinin olay tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsilini talep etmiştir.
+Davalı duruşmalara katılmamış, savunma yapmamıştır. Mahkemece toplanan deliller benimsenen bilirkişi raporuna göre davanın kabulü ile 21.650.00YTL'nin olay tarihinden işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş hüküm davalı vekili tarafından temyiz edilmiştir
+1-Dosyadaki yazılara kararın dayandığı delillere gerektirici sebeplere ve dava dilekçesinin usulüne uygun olarak davalıya tebliğ edilmiş olmasına göre,davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava trafik kazasından kaynaklanan maddi tazminat davasıdır.Trafik kazalarında sürücülerin kusur durumlarının ve ona ilişkin tazminat miktarının gerçeğe uygun olarak saptanması, tüm delillerin toplanması sonucunda mümkün olabilir. Somut olayda; dava dilekçesi davalıya tebliğ edildiği halde davaya karşı cevap vermemiştir. Bu durumda, davalının davayı inkar ettiği ve inkarında bir savunma türü olduğunun kabülü gerekir. Davacı trafik kazasından kaynaklanan alacağını talep ettiğinden ispat külfeti davacıda olup, zarara uğradığını ispatlamak zorundadır.
+Mahkemece davacı tarafın tek taraflı yaptırdığı delil tespiti sonucu bilirkişiden alınan rapora itibar edilerek karar verilmesi doğru değildir. Ohalde yapılacak iş, zarar miktarının konusunda uzman bilirkişi veye bilirkişi kurulundan alınacak raporla tesbit ettirilerek varılacak uygun sonuç çerçevesinde bir karar vermek gerekirken eksik inceleme ile hüküm kurulması doğru görülmemiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazının reddine (2) nolu bentte açıklanan nedenlerle hüküm BOZULMASINA peşin alınan harcın istek halinde temyiz edene geri verilmesine 14/11/2006 tarihinde oybirliğiyle karar verildi.
