@@ -1,0 +1,17 @@
+Hukuk Genel Kurulu 2006/13-644 E. , 2006/707 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul Asliye 6. Ticaret Mahkemesi
+TARİHİ : 08/12/2005
+NUMARASI : 2005/361-876
+
+Taraflar arasındaki “tazminat” davasından dolayı yapılan yargılama sonunda; İstanbul Asliye 6.Ticaret Mahkemesince davanın kısmen kabulüne dair verilen 25.05.2004 gün ve 2003/103-2004/590 sayılı kararın incelenmesi Davalı vekili tarafından istenilmesi üzerine, Yargıtay 13.Hukuk Dairesinin 28.03.2004 gün ve 2004/14812-2005/4986 sayılı ilamı ile;(...Davacı, davalı müteahhitten satın aldığı dairenin zamanında teslim edilmediğini öne sürerek, yoksun kalınan kira geliri ve eksik işler bedeli olarak 25.000.000(000) TL.nın tahsiline karar verilmesini istemişlerdir.
+Davalı , davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafça temyiz edilmiştir.
+1-4822 sayılı kanun ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun 1. maddesinde, bu kanunun amacının kamu yararına uygun 6larak tüketicinin sağlık ve güvenliği ile ekonomik çıkarlarını koruyucu, aydınlatıcı, eğitici, zararlarını tazmin edici, çevresel tehlikelerden korunmasını sağlayıcı önlemler almak ve tüketicilerin kendilerini koruyucu girişimlerini özendirmek ve bu konudaki politikaların oluşturulmasında gönüllü örgütlenmeleri teşvik etmeye ilişkin hususları düzenlemek olduğu, 2. maddesinde bu kanunun 1. maddesinde belirtilen amaçla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsadığı belirtilmiş, 3. maddesinde ise alışverişe konu olan mesken amaçlı taşınmaz mallar da bu kanunun kapsamına alınmıştır. Adı geçen kanunun 23. maddesinde de bu kanunun uygulanmasıyla ilgili olarak çıkacak her türlü ihtilafa tüketici mahkemelerinde bakılacağı belirtilmiştir. Yapılan bu değişiklik mahkemenin görevine ilişkin usuli bir değişikliktir. Anılan yasada usule ilişkin bu hükmün uygulanabileceği zaman yönünden bir geçiş hükmüne yer verilmediğine göre, bu değişikliğin henüz sonuçlanmamış olan tüm davalarda uygulanması gereklidir. Bu durumda uyuşmazlık Tüketici Yasası kapsamında olup, Tüketici Mahkemesi davaya bakmakla görevlidir. Mahkemece görevsizlik kararı verilmesi gerekirken, davanın esası hakkında karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre davalı tarafın diğer temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir....) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
+TEMYİZ EDEN : Davalı vekili
+HUKUK GENEL KURULU KARARI
+Hukuk Genel Kurulunca incelenerek direnme kararının süresinde temyiz edildiği anlaşıldıktan ve dosyadaki kağıtlar okunduktan sonra gereği görüşüldü:
+Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtlara, bozma kararında açıklanan gerektirici nedenlere ve özellikle taraflar arasındaki sözleşmenin mesken niteliğindeki taşınmaz satımına ilişkin bulunmasına, aynı ilkelerin Hukuk Genel Kurulu’nun 14.12.2005 gün ve 2005/13-637-731 sayılı ilamında da vurgulanmış olmasına göre, Hukuk Genel Kurulu’nca da benimsenen Özel Daire bozma kararına uyulmak gerekirken, önceki kararda direnilmesi usul ve yasaya aykırıdır. Bu nedenle direnme kararı bozulmalıdır.
+S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı H.U.M.K.nun 429.maddesi gereğince BOZULMASINA, istek halinde temyiz peşin harcının geri verilmesine 15.11.2006 gününde, oyçokluğu ile karar verildi.
