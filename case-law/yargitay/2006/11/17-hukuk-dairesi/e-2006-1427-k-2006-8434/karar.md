@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2006/1427 E. , 2006/8434 K.
+
+"İçtihat Metni"Gerçeğe aykırı Mal beyanında bulunmaktan sanık ...’ın yapılan yargılama sonununda; Tazminat isteminin reddine dair ANKARA 16. İcra Ceza Mahkemesinden verilen 13.10.2005 gün ve 2005/805 esas, 2005/488 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 11.7.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+21.7.2004 günlü resmi gazetede yayımlanarak yürürlüğe giren 5219 sayılı kanunla HUMK. nun 427. madde'nin 1 fıkrasında yer alan 40 milyon Türk Liralık kesinlik sınırı 1 milyar T.Lirasına yüksetilmiştir. 5219 sayılı kanunun yürürlüğe girmesinden sonra verilen miktar veya değer 1 milyar Türk Lirayı geçmeyen taşınır mal ve alcak davalarına ilişkin nihai kararlar kesindir. Uyuşmazlık ve hüküm 200.00 YTL'ye ilişkin olup karar tarihi itibariyle temyiz edilebilirlik sınırına ulaşmadığından kesindir.
+Müşteki vekilinin temyiz itirazlarının anılan gerekçeyle REDDİNE 16.11.2006 gününde oybirliğiyle karar verildi.
