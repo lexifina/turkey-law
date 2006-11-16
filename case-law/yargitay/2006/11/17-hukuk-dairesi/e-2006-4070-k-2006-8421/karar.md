@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4070 E. , 2006/8421 K.
+
+"İçtihat Metni"-K A R A R-
+
+Mal beyanında bulunmamaktan sanık ...’un yapılan yargılaması sonunda; İİK.nun 337. maddesi uyarınca 10 gün disiplin hapsi ile cezalandırılmasına dair verilen karara karşı bulunulan itirazın reddedilmesi üzerine, yapılan temyiz talebinin reddine dair ( ANKARA ) 10. İcra Ceza Mahkemesinden verilen 25.04.2006 gün ve 862 esas, 2360 ek karar sayılı hükmün, Yargıtay’ca incelenmesi sanık vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 10.07.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Sanığın İİK.nun 337. maddesi uyarınca 10 gün disiplin hapsi ile cezalandırılmasına dair karara karşı yapılan itiraz üzerine, Ankara 3. Ağır Ceza Mahkemesi tarafından verilen itirazın reddi kararının İİK.nun 353. maddesi uyarınca kesin nitelikte olduğu anlaşıldığı cihetle, itirazın reddi kararı üzerine yapılan temyiz isteğinin Yerel Mahkeme tarafından reddine karar verilmesinde bir isabetsizlik görülmediğinden, sanık vekilinin temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan temyiz isteğinin reddine ilişkin kararın istem gibi ( ONANMASINA ), 16.11.2006 gününde oybirliğiyle karar verildi.
