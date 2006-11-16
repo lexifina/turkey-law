@@ -1,0 +1,18 @@
+(Kapatılan)20. Hukuk Dairesi 2006/12522 E. , 2006/15522 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davalı tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Çekişmeli parselin yer aldığı ... Köyü 295 adada yer alan kadastro parsellerinin bir çoğunun aynı nedenle, Hazine tarafından dava konusu edildiği anlaşıldığından,
+Temyiz incelemesi yapılabilmesi için Yargıtay’ca incelenmesine gerek görülen;
+a) 295 sayılı adada yer alan diğer parsellerin tümünün kadastro tesbit tutanakları onaylı suretleri ile var ise tesbitlerine esas alınan tapu ve vergi kayıtları, itirazsız kesinleşen var ise bu yolla oluşan tapu kayıtları, hükmen kesinleşenlerin hüküm dosyası yada tutanak sureti, mahkeme kararı, bu kararın dayanağı bilirkişi raporu ve var ise ilgili Yargıtay kararı onaylı suretinin,
+b) Adayı çevreleyen ve orman sınırları içinde kaldığı anlaşılan yerler için kadastro tesbit tutanağı düzenlenip düzenlenmediği sorularak, düzenlenmiş ise ilgili kadastro tesbit tutanağı onaylı sureti, itirazsız kesinleşmiş ise bu yolla oluşan tapu kaydı, itirazlı yada hükmen kesinleşmiş ise dava dosyası, tutanak düzenlenmeden tapuya kayıt edilmiş ise nedenini de gösteren tapu kaydı örneğinin,
+c) Çekişmeli taşınmazın bulunduğu adadaki tüm kadastro parsellerini bir ada gösterir orijinalinden fotokopi kadastro paftası onaylı fotokopisinin,
+d) Çekişmeli yeri gösterir 1981 yılından önce ve 1981 yılından sonra düzenlenmiş amenjman planlarının,
+e) Çekişmeli yeri gösterir, memleket haritası orijinalinden renkli fotokopisinin,
+olanaklı ise her dosya için ayrı ayrı, olanak bulunamıyor ise aynı adaya ilişkin dosyalardan birisi klavuz dosya seçilerek, istenen belgelerin bu dosya içine konularak aynı adadaki parsellere ilişkin tüm dava dosyalarının aynı zamanda temyiz incelemesi yapılmak üzere gönderilmesi,
+Ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın Yerel Mahkemeye Gönderilmesine 16/11/2006 günü oybirliği ile karar verildi.
