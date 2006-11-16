@@ -1,0 +1,16 @@
+(Kapatılan)15. Hukuk Dairesi 2006/5960 E. , 2006/6597 K.
+
+"İçtihat Metni"
+Mahkemesi :Sulh Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+K A R A R
+
+Dava eser sözleşmesinden kaynaklanan iş bedelinin tahsili için yapılan ilamsız icra takibine itiraz üzerine İİK.nun 67.maddesi uyarınca itirazın iptali ve takibin devamı istemine ilişkindir. Mahkemece davanın reddine, davacının kötüniyet tazminatı ile sorumlu tutulmasına dair verilen karar davacı vekilince temyiz edilmiştir.
+Davacı davalılara ait bağımsız bölümlere atarboorde (köpük) döşenmesi konusunda anlaştıklarını, davacının edimini yerine getirdiğini, iş bedelinin ödenmediğini iddia etmiş ise de bu işlerin yapılması konusunda yazılı sözleşme ibraz edememiş, yanlar arasında adi yazılı şekilde düzenlenip imzalanan tarihsiz kat karşılığı inşaat sözleşmesini ibraz etmiştir. Yemin teklifi üzerine davalılar söz konusu işlerin yapılması konusunda aralarında anlaşma bulunmadığı, işin yapılıp yapılmadığı konusunu bilmediklerini beyan etmişlerdir. Davacı yanca keşif deliline de dayanılmış olup, 22.12.2005 tarihli duruşmada keşif talebinden vazgeçilmiş ise de bu beyanı imzasız olduğu ve davacı bilahare keşif yapılmasını istediğinden vazgeçme beyanı HUMK.nun 151/son maddesi uyarınca geçerli değildir. Davacı tarafından belirtilen işlerin yapıldığının ve bu işlerin davalılar için yararlı olacağının saptanması durumunda BK.nun 410 ve devamı maddeleri uyarınca vekaletsiz iş görme hükümlerine göre yapıldığı yıl mahalli rayiçlerine göre bedelini iş sahiplerinden isteyebilir. Sözleşme dışı işlerin yapılıp yapılmadığının tesbiti de ancak sözleşme konusu inşaat üzerinde keşif ve bilirkişi incelemesi yaptırılmak suretiyle mümkün olacaktır, bu nedenle keşif yapılması zorunludur.
+
+Bu durumda mahkemece konusunda uzman bir inşaat bilirkişisi ile birlikte yerinde tetkik ve inceleme yapılarak dava konusu işlerin yapılıp yapılmadığı yanlar arasındaki sözleşme kapsamında kalıp kalmadığı, sözleşme dışı ve davalı iş sahiplerinin yararına olduğunun saptanması durumunda yapıldığı yıl mahalli rayiçlerine göre iş bedelinin belirlenerek sonucuna uygun bir karar verilmesi gerekirken eksik inceleme sonucu yazılı şekilde hüküm tesisi doğru olmamıştır.
+Öte yandan İİK.67/2.maddesi uyarınca itirazın iptali davalarında alacaklının icra inkâr tazminatı ile sorumlu tutulabilmesi için davanın reddi tek başına yeterli olmayıp, ayrıca takipte haksız ve kötüniyetli olduğunun kanıtlanmış olması gerekir. Yanlar arasında kat karşılığı inşaat yapılması konusunda sözleşme bulunduğuna göre yapıldığı iddia olunan işlerin sözleşme dışı olup olmadığının saptanması yargılamayı gerektirdiği ve davacının kötüniyetli olduğu açıkça kanıtlanamadığından koşulları oluşmayan, icra inkâr tazminatı isteminin reddine karar verilmesi gerekirken kabulüne karar verilmesi de kabul şekline göre usul ve yasaya aykırı olmuştur.
+Karar belirtilen nedenlerle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 16.11.2006 gününde oybirliğiyle karar verildi.
