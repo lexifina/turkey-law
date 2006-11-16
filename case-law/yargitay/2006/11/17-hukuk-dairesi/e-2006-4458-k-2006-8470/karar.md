@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4458 E. , 2006/8470 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+-K A R A R-
+1- Davacıların dayanağı Eylül 1305 tarih 507 nolu kaydın yerel tapu sicil müdürlüğü nezdinde bilirkişi ... tarafından çıkarılan ve 22.11.1979 tarih 1709 sayılı örneğinde geldi kaydı olarak gösterilen ve Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından getirtilen varak no:69 ve 43 sıra nolu tapu kaydı miktarın 500 dönüm yazmasına karşın davacıların temyiz dilekçesi ekinde ibraz ettikleri ve ek-8 olarak gösterilen eylül 1305 tarih 507 nolu kaydın fotokopi örneğinde miktar 183 cedit 500 Atik 21 evlek 5 arşın 51 murabba gösterildiğinden her iki kaydın tapu kadastro genel müdürlüğüne yazılacak yazıya eklenerek tapu kaydı miktarları arasındaki farkın nereden ileri geldiğinin ve hangisinin gerçek miktar olduğunun sorulması, şayet davacıların yukarıda açıklandığı gibi ek-8'de ibraz ettikleri kayıttaki miktarlar doğru ise bu miktarın kaç metrekareye tekabül ettiğinin yerel tapu sicil müdürlüğünden ve tapu kadastro genel müdürlüğü arşiv daire başkanlığından sorulması, gerektiğinde bu hususta bilirkişi görüşüne başvurulması alınacak yazı cevap ve bilirkişi mütalaasının evraka eklenmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 16.11.2006 tarihinde oybirliğiyle karar verildi.
