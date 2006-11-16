@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/6870 E. , 2006/9234 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Yargıtay’ın yerleşmiş uygulamalarına göre davanın niteliği gereği yargılamada kendisini vekille temsil ettiren taraflar yararına maktu vekalet ücretine hükmedilmesi gerekirken, mahkemece “taraf vekillerinin emek ve mesaisi ve hakkaniyet gereği” gerekçe gösterilerek nispi vekalet ücretine hükmedilmesi doğru değil ise de, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden davacı ve davalı yararına vekalet ücretine hükmedilen gerekçeli kararın 7 ve 8. bentlerinde yazılan “davanın niteliği gereği ,taraf vekillerinin emek ve mesaisi ve hakkaniyet gereği taktiren 50,46 YTL” ibarelerinin hükümden çıkarılarak yerlerine “Avukatlık Asgari Ücret Tarifesi gereğince 400 YTL maktu”ibarelerinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu hali ile ONANMASINA, 16.11.2006 gününde oybirliğiyle karar verildi.
