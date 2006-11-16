@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/6411 E. , 2006/9294 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+... Belediye Başkanlığının 8.9.2006 günlü yazısında dava konusu taşınmazın Organize Sanayi Bölgesi gelişme alanı içinde kalıp imar durumu ve alt yapı hizmetlerinin Organize Sanayi Müdürlüğü tarafından yürütüldüğü bildirilmiş olup, taşınmazın vasfının tayini yönünden gelen yazı cevabı yetersizdir. Taşınmazın değerlendirme tarihi (23.08.2005 olan dava tarihi) itibariyle belediye veya mücavir alan sınırları, imar planı içinde olup olmadığı, imar planı içinde ise tarihi, ölçeği ve türü (nazım-uygulama) belediye ve diğer alt yapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskun olup olmadığı, nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine mesafesi, gelişme istikametinde olup olmadığı hususlarının Belediye Başkanlığı ve Organize Sanayi Bölgesi Müdürlüğünden ayrı ayrı sorularak alınacak cevap yazıların ve paydaş Müzeyyen Tekbaş ile davalılar arasındaki ilişkiyi gösterir mirasçılık belgesinin ve emsal olarak değerlendirmeye esas alınan taşınmazların incelenen satış tarihi itibarıyla alıcısını, satıcısını, satış bedeli ve miktarını gösterir tapı kaydının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine bir kez daha GERİ ÇEVRİLMESİNE, 16.11.2006 gününde oybirliğiyle karar verildi.
