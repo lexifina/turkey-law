@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/5067 E. , 2006/8425 K.
+
+"İçtihat Metni"Mal beyanında bulunmamaktan sanık ...’nün yapılan yargılaması sonunda; Ceza verilmesine yer olmadığına dair ( BEYOĞLU ) 2. İcra Ceza Mahkemesinden verilen 09.03.2006 gün ve 5936 esas, 585 karar sayılı hükmün süresi içinde, incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 16.10.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu’nun 2006/123 esas, 2006/127 karar ve 25.04.2006 günlü kararında da belirtildiği üzere, disiplin ve tazyik hapsini gerektiren fiiller nedeniyle 01.06.2005 tarihinden sonra verilen her türlü kararın itiraz yasa yoluna tabi olması karşısında, müşteki vekilinin itiraz isteğinin itiraz merciince incelenip, karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına ( TEVDİİNE ), 16.11.2006 gününde oybirliğiyle karar verildi.
