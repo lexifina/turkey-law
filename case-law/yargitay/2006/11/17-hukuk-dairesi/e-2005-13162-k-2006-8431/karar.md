@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2005/13162 E. , 2006/8431 K.
+
+"İçtihat Metni"Gerçeğe aykırı mal beyanında bulunmaktan sanık ...’un yapılan yargılama sonunda; Mahkemenin görevsizliğe, 5252 Sayılı Yasanın 7.maddesine göre dosyanın C.Başsavcılığına gönderilmesine dair MARMARİS İcra Ceza Mahkemesinden verilen 13.6.2005 gün ve 2005/96 esas 2005/225 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 15.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Mahkemenin görevsizliğine ve dosyanın C.Başsavcılığına gönderilmesine dair kararın temyiz incelemesinde;
+Mahkemenin görevsizliğine ve 5252 sayılı yasanın 7.maddesine göre işlem yapılmak üzere dosyanın C.Başsavcılığına gönderilmesine dair kararın temyiz olanağı bulunmayıp itirazı kabil kararlardan olması nedeniyle itiraz hakkında itiraz merciince bir karar verilmek üzere mahalline gönderilmesi için dosyanın C.Başsavcılığına TEVDİİNE 16.11.2006 tarihinde oybirliğiyle karar verildi.
