@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2006/1954 E. , 2006/8417 K.
+
+"İçtihat Metni"Yedieminlik görevini suistimalden sanık ...'in yapılan yargılaması sonunda; Davanın İİK.nun 347. maddesi uyarınca düşürülmesine dair SAMANDAĞ İcra Ceza Mahkemesinden verilen 13.10.2005 gün ve 11 esas 60 karar sayılı hükmün süresi içinde, incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 3.4.2004 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Sanığın üzerine atılı yedieminlik görevini suistimal suçunun İcra ve İflas Kanunundan kaynaklanmadığı, 6183 sayılı Amme Alacakları Tahsili Usulü Hakkındaki Kanuna göre yapılan hacizden kaynaklandığı, dolayısıyla İİK.nun 336/a maddesine uymadığı gözetilmeden ve yargılama görevininde icra mahkemesine ait olmadığı gözetilmeden yargılamaya devamla yazılı biçimde hüküm kurulması
+Bozmayı gerektirmiş, müşteki vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebebden dolayı BOZULMASINA 16.11.2006 gününde oybirliğiyle karar verildi.
