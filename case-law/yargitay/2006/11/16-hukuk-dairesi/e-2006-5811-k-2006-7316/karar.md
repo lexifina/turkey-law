@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5811 E. , 2006/7316 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle: "Davacı vekilinin Asliye Hukuk Mahkemesine sunduğu dava dilekçesinde sınırlarını ve miktarlarını bildirdiği Toprak Tevzi Komisyonunun 48 ada 13 ve 47 ada 5 sayılı parsellerinin davacı adına tescili istemiyle dava açtığı, çekişmeli parsellerin tutanaklarının edinme sütunlarında bu durumun belirtilerek Asliye Hukuk Mahkemesinde davalı olmaları nedeniyle malik hanelerinin açık bırakıldığı anlaşılmakla, Mahkemece 3402 sayılı Yasa'nın 30/2.maddesi gereğince re'sen lüzum görülen tüm delillerin toplanarak taşınmazların tamamı hakkında tescil hükmü oluşturulması" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda, çekişmeli 101 ada 3 parselin 07.04.2006 tarihli teknik bilirkişi raporunda "A" harfi ile gösterilen 9661.93 metrekarelik bölümünün davacı ..., "B" ile gösterilen 14038.98 metrekarelik bölümünün ... adına, 102 ada 48 parselin de aynı tarihli teknik bilirkişi raporunda "B" harfi ile gösterilen 26815.13 metrekarelik kısmının ..., "A" ile gösterilen 7641.08 metrekarelik bölümünün ... adına tesciline karar verilmiş; hüküm, Hazine'yi temsilen Mal Müdürü tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 17.11.2006 gününde oybirliği ile karar verildi.
