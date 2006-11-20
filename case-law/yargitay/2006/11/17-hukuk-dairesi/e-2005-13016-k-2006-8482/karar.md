@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2005/13016 E. , 2006/8482 K.
+
+"İçtihat Metni"-K A R A R -
+Yedieminlik görevini suistimal suçundan sanık ...’ın yapılan yargılaması sonunda; Beraatine dair ESKİŞEHİR 2 İcra Ceza Mahkemesinden verilen 28.6.2005 günlü ve 969 esas, 2207 karar sayılı hükmün incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 13.12.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+1-Dava dosyası arasında şikayete konu Seyitgazi İcra Müdürlüğünün 2005/49 Talimat sayılı İcra dosyasının tamamının bulanmadığı anlaşılmakla; Denetime olanak sağlamak bakımından Seyitgazi İcra Müdürlüğünün 2005/49 talimat sayılı icra dosyasının yedieminlik muhtırası ve buna ilişkin tebligat parçalarını da içerecek şekilde tamamının onaylı örneğinin veya aslının dosya içinde bulundurulması zorunluluğu,
+2-5358 sayılı Kanunun 23. maddesiyle İİK.da yedieminlik görevini suistimal suçunun düzenlendiği 336/a maddesi yürürlükten kaldırılmakla birlikte, anılan suçun 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun 289. maddesinde düzenlendiği ve suç olmaktan çıkarılmadığı gözetilmeden yazılı biçimde sanığın beraatine hükmolunması
+3.5358 sayılı Kanunla yürürlükten kaldırılan İİK.nun 336/a maddesinde düzenlenen yedieminlik görevini suistimal suçu için öngörülen hafif hapis cezası yaptırımının, anılan kanun maddesinin yürürlük tarihi itibariyle kapsamında kalan fiiller için, 5252 sayılı Kanunun 7. maddesi uyarınca idari para cezasına dönüştürüldüğü gözetilmeden yazılı biçimde hüküm kurulması,
+Bozmayı gerektirmiş, müşteki vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan başka yönler incelenmeksizin hükmün bu sebeblerden dolayı BOZULMASINA 20.11.2006 tarihinde oybirliğiyle karar verildi.
