@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2006/13694 E. , 2006/15945 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne, karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü 120 ada 20 parsel sayılı 2755.81 m2 yüzölçümündeki taşınmaz, vergi kaydı ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adına tesbit edilmiştir. Davacı ..., taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu parselin fen bilirkişi kroksinde mavi boyalı 2139.10 m2'lik bölümünün tesbit gibi davalılar adına, geriye kalan bölüm orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın maviye boyalı olan 2139.10 m2'lik bölümün orman sayılmayan, (A)=616.7l m2'lik bölümünün ise vergi kaydı miktar fazlası olarak orman sayılan yerlerden olduğu, kabul edilerek davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak, hüküm yerinde taşınmazın geriye kalan bölümünün yüzölçümünün belirtilmemiş olması doğru değil ise de, husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle; hüküm yerinde (...geri kalan bölümün kadastro tesbitinin iptali ile orman niteliğiyle Hazine adına tapuya kayıt ve tesciline) cümlesi çıkartılarak bunun yerine (... geriye kalan ve fen bilirkişi krokisinde (A) harfi ile gösterilen 616.7l m2'lik bölüme ilişkin kadastro tesbitinin iptali ile aynı adanın son parsel numarası verilerek orman niteliği ile Hazine adına tapuya kayıt ve tesciline) cümlesinin yazılmak suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesi uyarınca düzeltilmiş bu şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 20.11.2006 gününde oybirliği ile karar verildi.
