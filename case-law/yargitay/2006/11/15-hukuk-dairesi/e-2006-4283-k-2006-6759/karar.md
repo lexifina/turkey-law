@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2006/4283 E. , 2006/6759 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+K A R A R
+Dava, iş bedelinin tahsili için başlatılan icra takibinin davalının itirazı üzerine durması nedeniyle itirazın iptali ve icra takibinin devamına karar verilmesi istemiyle açılmış, mahkemece verilen karar davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Davacı yüklenici icra takibine eklediği 3 adet fatura toplamı olan 18.761.472.127 TL iş bedelinden icra takibinden önce yapılan ödemeleri düşmek suretiyle Kahramanmaraş 2.İcra Müdürlüğü’nün 2002/3671 sayılı takip dosyasıyla 12.200.000.000 TL asıl alacak, 7.320.000.000 TL işlemiş faiz olmak üzere 19.520.000.000 TL üzerinden icra takibini başlatmıştır. İşlemiş faizin karar altına alınabilmesi için davalı iş sahibinin icra takibinden önce Borçlar Kanunu'nun 101.maddesi uyarınca temerrüde düşürülmüş olması gerekir. Somut olayda davalı iş sahibi icra takibinden önce temerrüde düşürülmediği için işlemiş faiz yönünden olan isteminin reddi gerekir. Davalı iş sahibi icra takibinin başlatılmasından sonra ve itirazın iptali davasının açılmasından önce 26.11.2002 tarihinde icra veznesine 8.250.000.000 lira ödeme yaptığına göre, icra takibine konu asıl alacak miktarı olan 12.200.000.000 liradan 8.250.000.000 TL ödeme düşülmek suretiyle, kalan 3.950.000.000 TL yönünden icra takip tarihinden itibaren %60 oranını geçmemek üzere değişen oranlarda yasal faiz yürütülmek suretiyle icra takibinin devamına, fazla istemin reddine karar verilmesi gerekirken, yazılı şekilde karar oluşturulması doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2.bentte açıklanan nedenlerle kararın temyiz eden davalı yararın BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 22.11.2006 gününde oybirliğiyle karar verildi.
