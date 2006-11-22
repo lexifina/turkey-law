@@ -1,0 +1,39 @@
+13. Daire 2006/883 E. , 2006/4435 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONÜÇÜNCÜ DAİRE
+Esas No: 2006/883
+Karar No: 2006/4435
+
+Davacı: ... A.Ş.
+Vekili: ...
+Davalı: Rekabet Kurumu
+
+İstemin Özeti: 4054 sayılı Rekabetin Korunması Hakkında Kanun'un 4. maddesinin ihlâl edildiğinden bahisle, Rekabet Kurulu'nun 24.11.2005 tarih ve ... sayılı kararının hukuka aykırı olarak verildiği ileri sürülerek davacıya yönelik kısmının iptali istenilmektedir.
+
+Savunmanın Özeti: Dava konusu işlemin hukuka uygun olduğu, davanın reddi gerektiği savunulmaktadır.
+
+Danıştay Tetkik Hâkimi ...'nin Düşüncesi: Rekabetin Korunması Hakkında Kanunun Bazı Maddelerinin Değiştirilmesine Dair 5388 sayılı Kanun'un 7. maddesinde bu Kanun'un yayımı tarihinde yürürlüğe gireceği hükme bağlandığından, Kanun'un yürürlüğe girdiği 13.07.2005 tarihinden itibaren yedi üyeden teşekkül eden Kurul'un bu sayının üzerinde toplantı ve karar yeter sayısı oluşturarak karar alınmasında hukua uyarlık bulunmamaktadır.
+Dava konusu işlemin yasayla zorunlu görülen şekil kuralına uyulmadan, 8 üyeyle toplanıp alınması nedeniyle 4054 sayılı Kanun'a aykırı olduğundan, iptali gerektiği düşünülmüştür.
+
+Danıştay Savcısı ...'nun Düşüncesi : Dava, davacı Kurumun, 4054 sayılı Rekabetin Korunması Hakkında Kanunun 4. maddesini ihlal ettikleri gerekçesiyle aynı Kanunun 16. maddesi uyarınca para cezasıyla cezalandırılmasına ilişkin 24.11.2005/günlü ve ... sayılı Rekabet Kurulu Kararının iptali istemiyle açılmıştır.
+4054 sayılı Kanunun 4. maddesinin 1. fıkrasında; belirli bir mal veya hizmet piyasasında doğrudan veya dolaylı olarak rekabeti engelleme, bozma ya da kısıtlama amacını taşıyan veya bu etkiyi doğrunan yahut doğurabilecek nitelikte olan teşebbüsler arası anlaşmaların, uyumlu eylemlerin ve teşebbüs birliklerinin bu tür karar ve eylemlerinin hukuka aykırı ve yasak olduğu hükmüne yer verilmiştir.
+Buna göre, 4. maddede belirtilen ve doğrudan veya dolaylı olarak rekabeti engelleme, bozma ya zda kısıtlama amacını taşıyan anlaşmaların hukuka aykırı ve yasak olduğu, keza bu amacı taşımasa dahi rekabeti engelleme, bozma ya da kısıtlama etkisi doğuran yahut doğurabilme olasılığı bulunan anlaşmaların yasak olduğu açıktır.
+Aynı Kanunun 16. maddesinde ise, bu Kanunun 4 ve 6. maddesinde yasaklanmış olan davranışları gerçekleştirdiği kurul kararı ile sabit olanlara yasada öngörülen miktardan aşagı olmamak üzere para cezası verileceği hükme bağlanmıştır..
+Bu düzenlemeler uyarınca, Kanunun 4. maddesinde yasaklanan davranışlardan birinin işlenmesi halinde saptanan bu davranış para cezasının konusunu oluşturacaktır.
+Bakılan davada, alçı sektörtünde faaliyet gösteren ve davacı şirketin aralarında bulunduğu şirketlerin ürün satış fiyatlarını birlikte belirledikleri yolundaki şikayet üzerine yapılan soruşturma sonucu, ürün fiyatını birlikte belirledikleri iddia edilen şirketlerin (..., ...-... ve ...) alçı pazarında yüksek pazar paylarını sahip oldukları, adı geçen şirketlerin toz alçı ve türev ürünlerinin fiyatını belirledikleri yolunda şirket içi yazışmaların mevcut olduğu, ... Şirketince Yönetim Kurulu üyesine yollanan 7.10.1997 tarihli yazıda bu hususta açık beyanların yer aldığı, keza şirketler arası yazışmalarda da fiyat belirlemeyi hedefleyen ifadelere yer verildiği, firmalardan talep edilen bilgi ve belgelerden fiyat anlaşmasına işaret eden sonuçlara ulaşıldığının tespit edildiği anlaşılmıştır.
+Bu durumda, oligopol piyasa niteliğinde bulunan ürün (alçı) pazarında fiyat anlaşması yoluna gittikleri yapılan soruşturma ile saptanan davacı şirket hakkında alınan dava konusu kararda mevzuata aykırılık bulunmamaktadır.
+Açıklanan nedenlerle, davanın reddine karar verilmesinin uygun olacağı düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Karar veren Danıştay Onüçüncü Dairesi'nce Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü.
+Dava, 4054 sayılı Rekabetin Korunması Hakkında Kanun'un 4. maddesinin ihlâl edildiğinden bahisle, Rekabet Kurulu'nun 24.11.2005 tarih ve ... sayılı kararının davacıya yönelik kısımlarının iptali istemiyle açılmıştır.
+4054 sayılı Rekabetin Korunması Hakkında Kanun'un 22. maddesinde, Rekabet Kurulu'nun biri Başkan, biri ikinci Başkan olmak üzere toplam 11 üyeden teşekkül edeceği, 47. maddesinde, sözlü savunma toplantısının, Kurul Başkanı veya ikinci Başkan ile en az 7 Kurul üyesinin katılımı ile yapılacağı, 51. maddesinde de, Kurul'un, nihaî kararlarında Başkan ya da ikinci Başkan dahil en az 8 üyenin katılımı ile toplanacağı ve en az 6 üyenin aynı yönde oy kullanması ile karar vereceği, ilk toplantıda karar için gerekli nisabın sağlanamadığı durumlarda, Başkan'ın ikinci toplantıya tüm üyelerin iştirakini sağlayacağı, ancak bunun mümkün olmaması halinde kararın toplantıya katılanların salt çoğunluğu ile alınacağı, bu durumda da toplantı nisabının birinci fıkrada belirtilenden az olmayacağı, ikinci toplantıda oylarda eşitlik olması halinde Başkan'ın bulunduğu tarafın oyunun üstün sayılacağı, nihaî karar haricindeki diğer kararların ve özellikle tedbir ve tavsiye niteliğindeki kararlar ve işlemler için Kurul üyelerinden en az üçte birinin toplanmasının ve toplantıya katılanların salt çoğunluğunun kararının gerekeceği hükmü yer almıştı.
+4054 sayılı Kanun'da değişiklik yapan ve 13.07.2005 tarihinde yürürlüğe giren 5388 sayılı Kanun'un 3. maddesinde, Rekabet Kurulu'nun biri Başkan biri ikinci Başkan olmak üzere toplam yedi üyeden teşekkül edeceği hükmüne yer verilmiş, 5. maddesinde, 4054 sayılı Kanun'un 47. maddesinin ikinci fıkrasında geçen "7" ibaresi "dört" olarak, 51. maddesinin birinci fıkrasındaki "8" ibaresi "beş" olarak ve "6" ibaresi "dört" olarak değiştirilmiş, 4054 sayılı Kanun'a eklenen Geçici 4. madde ile de, Kurul üye sayısı yediye ininceye kadar boşalan üyelikler için seçim ve atama yapılmayacağı hükme bağlanmıştır.
+Bu kuralların birlikte değerlendirilmesi sonucunda; kanun koyucunun, Kurul'un üye sayısını yediye indirdiği, toplantı ve karar yeter sayılarını yeniden belirlediği ve üye sayısının halen yediden fazla olduğunu gözönüne alarak Geçici 4. madde ile de, Kurul'un üye sayısı yediye ininceye kadar boşalan üyelikler için seçim ve atama yapılmamasını düzenlediği, madde hükmü ile Kurul'un bu dönemde toplantı ve karar sayısına yönelik herhangi bir düzenleme getirilmediği görülmektedir.
+Olayda, dava konusu Rekabet Kurulu kararının sekiz üyenin katılımı ile alındığı görülmektedir.
+Kollektif işlem niteliğinde olan Rekabet Kurulu kararlarının; 4054 sayılı Kanun uyarınca, Kurul'un inceleme ve araştırmalarında uyulması zorunlu usulleri ayrıntılı olarak saptayan usule uygun olarak, elde edilen bilgi ve belgelerin yapılan toplantı ve müzakerelerde değerlendirilmesi üzerine, tarafların iddia ve savunmaları ile ileri sürülen delillerinin, Kurul'u oluşturanlarca ortaya konulan görüş ve karşı görüşlerin tartışılması sonunda, birden çok iradenin katılımı ile oluştuğu gözönüne alındığında, Kurul'un üye sayısının belirsiz olmayıp, en çok ve en az kaç üyeyle toplanacağının ve karar alacağının yasayla getirilen düzenlemeye uygun olması, işlemin şekil unsuru yönünden esaslı bir koşuldur.
+Bu bağlamda 5388 sayılı Kanun'un 7. maddesinde bu Kanun'un yayımı tarihinde yürürlüğe gireceği hükme bağlandığından, Kanun'un yürürlüğe girdiği 13.07.2005 tarihinden itibaren yedi üyeden teşekkül eden Kurul'un, bu sayının üzerinde toplantı ve karar yeter sayısı oluşturarak karar almasında hukuka uyarlık bulunmamaktadır.
+Açıklanan nedenlerle, Rekabet Kurulu'nun 24.11.2005 tarih ve ... sayılı kararının davacıya yönelik kısımlarının iptaline, aşağıda dökümü yapılan ... YTL yargılama giderleri ile Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen ...YTL avukatlık ücretinin davalı idareden alınarak davacıya verilmesine, artan posta ücretinin istemi halinde davacıya iadesine, 22.11.2006 tarihinde oybirliğiyle karar verildi.
