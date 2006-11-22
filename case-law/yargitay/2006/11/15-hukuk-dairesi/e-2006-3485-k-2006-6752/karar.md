@@ -1,0 +1,8 @@
+(Kapatılan)15. Hukuk Dairesi 2006/3485 E. , 2006/6752 K.
+
+"İçtihat Metni"
+
+Davacı Tasfiye Halinde ...A.Ş. ile davalılar 1-... 2-... 3-... arasındaki davadan dolayı ... Asliye Hukuk (Ticaret) Hakimliğince verilen 02.12.2003 tarih ve 1999/337-2003/1009 sayılı hükmün duruşmalı olarak temyizen tetkiki davacı ile davalılar ... ve ... vekilleri tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat ... ile davalı ... vekili avukat ...ve davalı ... vekili avukat... .... Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+Daire'mizin 15.04.2005 tarihli geri çevirme kararının 1. bendinde mahkeme kararının davalı ...’a tebliğine ilişkin dosyada bir belgeye rastlanmadığı belirtilerek karar tebliğ edilmişse tebligat parçasının eklenmesi, tebliğ edilmemişse usulen tebliğ edilerek temyiz süresi de beklendikten sonra dosyanın Daire'mize gönderilmesi istenmiş, ancak mahkemece geri çevirme kararının gereği yerine getirilmemiştir. Davalıya mahkeme kararı tebliğ edilmişse tebligat parçasının eklenmesi, aksi halde ise davalı ...’ın Tapu Sicil Müdürlüğü’nde işlem yaparken bildirdiği adresin “... Caddesi No:36 .../....” olduğu gözönüne alınarak kararın davalının bu adresine tebliğe çıkarılması, tebliğ edilememesi halinde aynı adrese Tebligat Kanunu’nun 35. maddesinin son fıkrası uyarınca tebligatın yapılmasının sağlanması ve temyiz süresi de beklendikten sonra dosyanın yeniden Daire'mize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 22.11.2006 gününde oybirliğiyle karar verildi.
