@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4744 E. , 2006/8569 K.
+
+"İçtihat Metni"Gençeğe aykırı mal beyanında bulunmaktan sanık ... 'in yapılan yargılaması sonunda; İİK.nun 338. maddesine göre 1 ay hafif hapis cezasıyla cezalandırılmasına dair SİLİFKE İcra Ceza Mahkemesinden verilen 27.12.2005 gün ve 2005/182 esas 2005/195 karar sayılı hükmün süresi içinde, Yargıtay'ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 29.9.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Gerçeğe aykırı mal beyanında bulunmamak suçunun suç tarihi itibariyle sanığın lehine olan 765 sayılı TCK.nun 102/5. ve 105/2. maddelerinde gösterilen zamanaşımına tabi olduğu, suç ve ineleme tarihleri arasında üç yıllık sürenin gerçekleştiği anlaşıldığından, sair yönler incelenmeksizin hükmün bu nedenle İİK.nun 366. maddesi uyarınca BOZULMASINA, CMUK.nun 322. maddesine dayanılarak davanın DÜŞÜRÜLMESİNE 23.11.2006 tarihinde oybirliğiyle karar verildi.
