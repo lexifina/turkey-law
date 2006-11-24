@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/4644 E. , 2006/7533 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mal beyanında bulunmamak suçundan sanık ...'ın beraatine dair ... İcra Mahkemesinin 01.02.2006 tarihli ve 2005/648 esas, 2006/56 sayılı kararına vaki itirazın kabulü ile anılan Mahkemenin 01.02.2006 tarihli kararının kaldırılmasına, dosyanın ... İcra Mahkemesine iadesine ilişkin ... 2. Ağır Ceza Mahkemesinin 14.04.2006 tarihli ve 2006/117 sayılı müteferrik sayılı kararını kapsayan dosya aleyhine ... Bakanlığından verilen 26.06.2006 gün ve 28699 sayılı yazılı emrini içeren Yargıtay C.Başsavcılığının 10.07.2006 gün ve 2006/155011 sayılı tebliğnamesi ile dava dosyası Daireye gönderilmekle incelendi,
+Tebliğnamede, Dosya kapsamına göre, anılan karara karşı yapılan itirazın kabulüne karar verilmesi karşısında 5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesi uyarınca itirazın konusu hakkında da karar verilmesi gerektiği gözetilmeksizin, yazılı şekilde karar verilmesinde isabet olmadığından hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi gereği bozulmasına işaret edilmiştir.
+Dosya kapsamına göre ... İcra Mahkemesinin 01.02.2006 tarihli ve 2005/648 esas, 2006/56 karar sayılı sanığın beraatine yönelik karara karşı yapılan itirazın kabulüne karar verildikten sonra, 5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesi gereğince itirazın konusu hakkında da karar verilmesi gerektiği gözetilmeksizin yazılı şekilde dosyanın tekrar mahkemesine gönderilmesine karar verilmesi isabetsizdir.
+Bu nedenle Yargıtay C.Başsavcılığının yazılı emre atfen düzenlediği tebliğname yerinde görülmekle ve kanuna aykırılık halinin giderilmesinin de başkaca hallinin mümkün bulunmadığı anlaşılmakla, uygulamada birliğin sağlanması amacıyla ... 2. Ağır Ceza Mahkemesinin 2006/117 müteferrik sayılı kararının BOZULMASINA, dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 24.11.2006 gününde oybirliğiyle karar verildi.
