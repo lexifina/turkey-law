@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/8068 E. , 2006/9726 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece hükme esas alınan bilirkişi kurulu raporu karar vermeye yeterli değildir.
+Şöyle ki;
+1-2942 Sayılı Yasanın (4650 Sayılı yasa ile değişik) 15. maddesinin son fıkrası hükmüne göre, bilirkişilerce yapılan değer tespitinde idarece belgelerin mahkemeye verildiği günün esas tutulması gerekir. Somut olayda davacı idarece belgelerin mahkemeye sunulduğu gün gözönünde bulundurulduğunda -karar tarihi itibarıyla da 2004 yılı verilerinin belirlenmiş olduğu da gözetilerek- dava konusu taşınmazın değerinin tespitinde bilirkişi kurulunun 2004 yılı yerine 2003 yılına ilişkin verileri esas alan raporuna itibarla hüküm kurulması,
+2-Yargıtay'ın yerleşmiş uygulamalarına göre, iklim koşulları, arazinin toprak ve topoğrafik yapısı ile bölgesindeki konumu (büyük yerleşim yerlerine uzaklığı vb) gözetildiğinde, dava konusu taşınmazın bulunduğu yerle benzer nitelikte olan ülkemizin değişik yörelerindeki sulu tarım arazilerinin değerlendirilmesinde, (değeri önemli biçimde etkileyen kanıtlanmış, farklı ve özel bir etkinin bulunması durumu dışında) kapitalizasyon faiz oranı %5 olarak alınmaktadır. Hal böyle iken, bilirkişi kurulu raporunda taşınmazın değerinin belirlenmesinde kapitalizasyon faizi oranının %5 yerine %4 olarak kabulü,Doğru görülmemiştir.Mahkemece İlçe Tarım Müdürlüğünden bilirkişilerce münavebeye alınan buğday, pamuk ve domates ürünleri için 2004 yılı itibariyla dekar başına ortalama verim, dökümlü üretim gideri ve kg başına ortalama satış fiyatları getirtilerek bu verilere uygun olarak bilirkişi kurulundan ek rapor alınmalı, raporun bozma gereklerine uygunluğu denetlenerek hasıl olacak sonuca göre karar verilmelidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 27.11.2006 gününde oybirliğiyle karar verildi.
