@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2006/1949 E. , 2006/8643 K.
+
+"İçtihat Metni"-K A R A R-
+
+Ticareti terk suçundan sanık ...'in hakkında yapılan yargılama sonunda; Temiz talebinin reddine dair ADANA 1. İcra Ceza Mahkemesinden verilen 7.11.2005 gün ve 2005/799 esas 2005/2853 ek karar sayılı hükmün süresi içinde, Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 3.04.2006 günü daireye gönderilmekle incelenip gereği düşünüldü.
+İdari para cezası verilmesine ilişkin kararların temyiz olanağı bulunmayıp, itirazı kabil kararlardan olması ve idari yaptırıma mahkemece karar verilmesi halinde 5326 sayılı kanunun 29. maddesi uyarınca yargı çevresi içinde yer aldığı Ağır Ceza Mahkemesine itiraz edebileceğinin anlaşılması karşısında, kararın kesin olduğu gerekçesiyle temyiz isteğinin reddine dair ek kararın hukuken geçersiz ve hükümsüz bulunması nedeniyle sanığın idari para cezası ile cezalandırılmasına dair karara karşı sanık tarafından yapılan temyiz talebinin itiraz niteliğinde kabulü ile itiraz merciince incelenip bir karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE 27.11.2006 tarihinde oybirliğiyle karar verildi.
