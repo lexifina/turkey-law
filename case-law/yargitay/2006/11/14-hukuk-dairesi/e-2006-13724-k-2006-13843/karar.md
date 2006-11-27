@@ -1,0 +1,13 @@
+(Kapatılan)14. Hukuk Dairesi 2006/13724 E. , 2006/13843 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 26.09.2005 gününde verilen dilekçe ile tapuda vakıf şerhinin terkini istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 13.04.2006 günlü hükmün Yargıtayca incelenmesi davalı ... İdaresi vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili 26.09.2005 tarihli dilekçesiyle 39 sayılı parsel 55.000 m2 tarla cinsli taşınmazın maliki olup, 10 yıllık hak düşürücü süreden sonra tapuya konulan ... Vakfı şerhinin tapudan terkinini istemiştir.
+Davalı vekili 03.03.2005 tarihinde meriyete giren 5304 sayılı yasa yönünden usul ve yasaya aykırı davanın reddini savunmuştur.
+Mahkemece taşınmazın tapulama tespitinin 19.07.1963 tarihinde yapıldığı 07.05.1997 tarihinde vakıf şerhinin tek taraflı olarak tapuya konulduğu nedeniyle davanın kabulüne karar verilmiştir. Davalı ... İdaresi vekili kararı temyiz etmiştir.
+Dava tapuda vakıf şerhinin terkini isteğine ilişkindir. Dava konusu 39 sayılı parselin Dairemizce getirtilen tapulama tutanağı ve tescil hükmüne göre, hükmen 29.12.1970 tarihinde vakıf şerhi bulunmadan tescil edilmiştir. 3402 sayılı yasanın 12/3. maddesinde belirtilen 10 yıllık hak düşürücü süre geçtikten sonra 07.05.1997 tarihinde tapu kaydına ... Vakfı şerhi işlenmiştir.
+Bu durumda; 3402 sayılı kanunda 5304 sayılı Yasanın 11. maddesi ile yapılan değişiklik, 03.03.2005 tarihli resmi gazetede yayımlanmış ve yayım tarihinde yürürlüğe girmiştir. Yasada değişiklik hükmünün yasanın yürürlüğünden önce tekemmül etmiş hukuksal durumlara uygulanacağına ilişkin bir hüküm yoktur. Esasen Yasa koyucunun kazanılmış hakları ortadan kaldırıcı nitelikte bir kural koymaması hukuk devleti ilkesinin bir gereğidir. Bu nedenlerle davalı ... İdaresinin olaya 03.03.2005 tarihinde yürürlüğe giren 5304 sayılı kanununun uygulanması gerekeceğine dair temyiz itirazları yersizdir. Burada olaya uygulanması zorunlu Yargıtay İçtihadı Büyük Genel Kurulunun 02.04.2004 tarih 2003/1 ve 2004/1 sayılı kararı uyarınca 10 yıllık hak düşürücü sürenin geçtiği doğrudan doğruya hakim tarafından gözönünde tutularak uygulanması gerekir. Mahkemece davanın kabul edilmesi özellikle bu nedenle yerinde olduğundan, yapılan yargılamaya toplanan delillere ve dosya içeriğine göre davalı idarenin tüm temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 27.11.2006 gününde oybirliği ile karar verildi.
