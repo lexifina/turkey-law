@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/3764 E. , 2006/8649 K.
+
+"İçtihat Metni" Yedieminlik görevini suistimalden sanık ...’ın yapılan yargılaması sonunda; Beraatine dair İZNİK İcra Ceza Mahkemesinden verilen 18.1.2006 gün ve 2006/1 esas, 2006/18 karar Sayılı hükmün, süresi içinde Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 19.6.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Suç tarihinde uygulanan ve sanığın lehine olan kanuna göre sanığa tebliğ edilen muhtırada mahcuzların 7 gün içinde icra müdürlüğüne teslimine ilişkin ihtiratın bulunmadığının anlaşılması karşısında suçun oluşmamasına göre müşteki vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, gerekçesi yanlış sonucu itibarıyle doğru olan hükmün İcra ve İflas Kanunu'nun 366. maddesi uyarınca ONANMASINA 27.11.2006 tarihinde oybirliğiyle karar verildi.
