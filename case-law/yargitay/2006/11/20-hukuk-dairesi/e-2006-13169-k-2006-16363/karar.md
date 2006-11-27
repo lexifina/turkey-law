@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2006/13169 E. , 2006/16363 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 09.05.2005 tarih 2005/192-5988 sayılı bozma kararında özetle: "Uzman bilirkişi raporunda; çekişmeli 261 ada 4 ve 6 parsel sayılı taşınmazların 1962 çekimi ... fotoğraflarına göre düzenlenen 1963 baskılı memleket haritasında, taşınmazların kuzeyinin kısmen yeşil alan orman alanı, güneyinin ormansız açık alan olarak nitelendirildiği bildirilmiş ve memleket haritasında da yerleri kısmen orman alanı kısmen açık alanda işaretlenmiş, sonuç olarak taşınmazların orman sayılmayan yerlerden olduğu bildirilmiştir. Davacı ... Yönetimi tarafından dosyaya ibraz edilen ve memleket haritası ile kadastro paftasının bilgisayar ortamında çakıştırıldığı haritalarda, çekişmeli 261 ada 4 ve 6 parsellerin yeşil orman alanı içinde kaldığı görülmektedir. Ayrıca, çekişmeli taşınmazlara komşu 261 ada 1 parsel ayni dosya ile orman olmuş ve karar temyiz edilmeksizin kesinleşmiş, 261 ada 2 nolu parsel Dairemizin 2005/167 esasında kayıtlı, 261 ada 3 nolu parsel de, Dairemizin 2005/187 esasında kayıtlı dava dosyaları ile kesin bozma görmüş olup orman olmuştur. Bu durumda çekişmeli taşınmazların memleket haritası ve ... fotoğraflarında orman sayılmayan yerlerden olduğu kabul edilse dahi, 4 tarafı orman alanları ile çevrili orman içi açıklığı niteliğinde olan parsellerin orman niteliği ile Hazine adına tesciline karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu 261 ada 4 ve 6 nolu parsellerin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 27/11/2006 gününde oybirliği ile karar verildi.
