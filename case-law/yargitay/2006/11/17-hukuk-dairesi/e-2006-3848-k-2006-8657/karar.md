@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/3848 E. , 2006/8657 K.
+
+"İçtihat Metni" Yedieminlik görevini suistimalden sanık ...’in yapılan yargılaması sonunda; Beraatine dair NİZİP İcra Ceza Mahkemesinden verilen 20.12.2005 gün ve 2005/14 esas, 2005/23 karar Sayılı hükmün, süresi içinde Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 22.6.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yapılan yargılamaya, toplanan delillere ve sanığa tebliğ edilen muhtırada mahcuzların 7 gün içinde icra müdürlüğüne teslimine dair ihtaratın bulunmaması nedeniyle atılı suçun oluşmamasına göre müşteki vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle gerekçesi yanlış sonucu itibariyle doğru olan hükmün İcra ve İflas Kanunu'nun 366. maddesi uyarınca ONANMASINA 27.11.2006 tarihinde oybirliğiyle karar verildi.
