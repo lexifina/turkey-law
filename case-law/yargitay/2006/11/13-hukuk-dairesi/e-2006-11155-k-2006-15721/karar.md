@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/11155 E. , 2006/15721 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, davalı ile aralarında 6.1.2000 tarihinde devre mülk satış sözleşmesi düzenlendiğini, resmi şekilde yapılmadığı için sözleşmenin geçersiz olduğunu, ancak sözleşmenin 10. maddesinden yararlanarak sözleşmeyi fesh ettiğini davalıya bildirdiği halde paranın iade edilmediğini,tahsili için yaptığı icra takibine de davalı borçlunun itiraz ettiğini ileri sürerek itirazın iptaline, takibin devamına ve % 40 icra inkar tazminatına karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, Davanın kabulüne, itirazın iptali ile takibin 71.500 DM üzerinden devamına, alacak yargılamayı gerektirdiğinden %40icra inkar tazminatı talebinin reddine, asıl alacak miktarı olan 55.000 DM’ye takip tarihinden itibaren talep 3095 sayılı yasanın 4/a maddesi hükmü uyarınca faiz yürütülmek suretiyle ve takip talebindeki diğer koşullar ile devamına karar verilmiş ; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2-Taraflar arasındaki devre mülk satış sözleşmeleri harici sözleşme olup, resmi şekilde yapılmadığı için MK. 706, BK, 213 ve Tapu Kanununun 26. maddeleri gereğince geçersizdir. İlke olarak geçersiz sözleşmelerde herkes aldığını aynı anda iade ile yükümlüdür. Her ne kadar taraflar arasındaki sözleşmenin 10. maddesinde, devre mülk
+bedelini peşin ödeyen alıcının, devre mülkü ikinci yılın sonunda almaktan vazgeçmesi halinde sözleşme tarihi esas alınarak mark bazında en az %30 net karı ile birlikte ana paranın iade edileceği belirtilmiş ise de, davacı iki yıllık dönem bitmeden sözleşmeden caydığını hemen bildirmiştir, böyle olunca sözleşmenin 10. maddesindeki şartın gerçekleştiği söylenemez. Bu durumda davacı davalıyı usulune uygun temerrüde de düşürmediğinden , davalının icra takip tarihinde temerrüde düştüğü kabul edilerek bu tarihten itibaren anaparaya yönelik itirazın iptali ile 3095 sayılı yasanın 4/a maddesi gereğince faiz yürütülmesi gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Yukarıda 1 nolu bentte yazılı nedenlerle davalının sair temyiz itirazlarının reddine, temyiz edilen hükmün (2) nolu bentte açıklanan nedenlerle davalı yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, 28.11.2006 gününde oybirliğiyle karar verildi.
