@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4299 E. , 2006/8784 K.
+
+"İçtihat Metni"İİK.nun 333/a maddesine aykırılıktan sanık ...’ın yapılan yargılaması sonunda; Beraatine dair BARTIN İcra Ceza Mahkemesinden verilen 03.05.2006 gün ve 280 esas, 321 karar sayılı hükmün, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 31.07.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Hükmü süre tutum dilekçesi ile temyiz eden müşteki vekiline gerekçeli karar tebliğine ilişkin belge dosyada bulunmadığından, gerekçeli kararın isteği doğrultusunda müşteki vekiline tebliği sağlanarak, tebligat parçası ile verilir ise gerekçeli temyiz dilekçesinin içerisine konulmasından sonra geri gönderilmek üzere dosyanın incelenmeksizin Yargıtay C.Başsavcılığına ( TEVDİİNE ), 30.11.2006 gününde oybirliğiyle karar verildi.
