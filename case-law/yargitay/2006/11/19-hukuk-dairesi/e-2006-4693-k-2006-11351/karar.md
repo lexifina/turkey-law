@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/4693 E. , 2006/11351 K.
+
+"İçtihat Metni"Mahkemesi:Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalıdan fatura ile satın aldığı mallara karşılık çek verdiğini ancak 15.3.2001 gün, 151 ve 152 sıra nolu gider pusulası belgeleriyle malları iade ettiğini, böylelikle çekin karşılıksız kaldığını, çekin iade edilmeyip, icra takibine konu edildiğini belirterek, çek nedeniyle borçlu olunmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacıya satılan mal karşılığı çek alındığını, mal iadesinin söz konusu olmadığını gider belgesinde sadece davacı-borçlu imzası olduğunu, davalının depo sorumlusu ve bölge müdürünün müşterek imzası olmadığını, müvekkilinin imzası olmayan belgenin teslim belgesi olamayacağı gibi , belgede aslı gibidir ibaresi ile imzası bulunan .'ın muhasebe görevlisi olup, yetkisiz ve sorumsuz olduğunu, sadece borçlu-davacı imzası olan belgeyi niye tastik ettiğinin anlaşılamadığını, bu imzanın teslim imzası olmadığını, belgeyi kabul etmediklerini, alacaklı olduklarını bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, davacının davalıdan satın aldığı mal karşılığı davaya konu çeki verdiği, ancak aldığı malı gider pusulalarıyla davalıya iade ettiği bu suretle çekin bedelsiz kaldığı gerekçesiyle, davanın kabulüne davacının davaya konu çek nedeniyle davalıya borçlu olmadığının tespitine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 30.11.2006 gününde oybirliğiyle karar verildi.
