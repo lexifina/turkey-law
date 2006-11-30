@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2006/19331 E. , 2006/22681 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Turhal İcra Hukuk Mahkemesi
+TARİHİ : 10/05/2006
+NUMARASI : 2006/28-39
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 18.07.2006 tarih, 13105-15934 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+TTK'nun 730/5. maddesi göndermesi ile çekler hakkında da uygulanması gereken aynı yasanın 599. maddesinde yer alan "poliçeden dolayı kendisine müracaat olunan kimse keşideci veya önceki hamillerden biriyle kendi arasında doğrudan doğruya mevcut olan münasebetlere dayanan defileri müracaatta bulunan hamile karşı ileri süremez. Meğer ki, hamil poliçeyi iktisap ederken bile bile borçlunun zararına hareket etmiş olsun" hükmü gereği takip konusu çekin lehtarı ile keşidecisi arasındaki ilişki hamile karşı ileri sürülemez. Somut olayda, lehine çek keşide edilenlerin çekin karşılığı olan malı vermediklerinden dolayı alacakl olmadıklarını ve çekleri iade edecekleri beyanını içeren taahhütname çeki ciro yolu ile eline geçirmiş taahhütname altında imzası bulunmayan ve başka bir nedenle taahhütten haberdar olduğu belirlenemeyen takip alacaklısı .......................'ya ileri sürülemez. Söz konusu taahhütname lehtar ile keşideci arasındadır. Bu nedenle, Dairemizin 18.07.2006 tarih 2006/13105-15934 sayılı onama kararının gerekçesi yasaya ve dosya kapsamına uygun değildir.
+Ayrıca, takip dayanağı çek lehine düzenlenen .................. ve ........................'ın çek arkasında geçerli ciroları bulunmakta olup, ciro imzalarının yan yana veya alt alta atılmış olması sonucu değiştirmez. Takip alacaklısı her iki çek lehtarının cirosu ile çeki eline geçirmiş olmakla yetkili hamildir. O halde, borçlunun bu yöne ilişkin itirazının reddi gerekirken kabulü yönündeki icra mahkemesi kararı doğru değildir. Hükmün bozulması gerekirken onandığı anlaşılmakla karar düzeltme talebinin kabulü yoluna gidilmiştir.
+SONUÇ : Alacaklı vekilinin karar düzeltme talebinin kabulü ile Dairemizin 18.07.2006 tarih 2006/13105-15934 sayılı onama kararının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 30.11.2006 gününde oybirliğiyle karar verildi.
