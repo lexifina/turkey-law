@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/4635 E. , 2006/11348 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin .’da bulunan Yapı Tasarruf Sandığından 29.700 DM kredi kullandığını, davalı bankanın bu krediye kefil olduğunu yapılan sözleşme ile davalının sandığa ödeme yapması halinde teminat olarak davacının taşınmazı üzerine davalı lehine 55.115.470 TL tutarında maksimal limit ipoteği tesis edildiğini taşınmazın bu arada başka bir şahsa ipoteği ile satıldığını, ödemenin aksaması üzerine davalının sandığa ödeme yaptığını ve 3.851.397.427.TL. nin tahsili için ipoteğin paraya çevrilmesi yoluyla icra takibine giriştiğini, ipoteğin maksimal limit ipoteği olması nedeniyle borcun en çok 55.115.470 TL. alacağın belirterek fazla kısımdan borçlu bulunulmadığının tesbitine, aksi kanıya varılırsa akit tablosunda belirtilen 55.115.478.TL ana para üzerinden takip açılması bu tutara faiz yürütülmesi ödemelerin nazara alınarak borcun belirlenmesi suretiyle 55.115.478.TL.’den fazla borçlu olunmadığının tesbitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Mahkemece, iddia,savunma, icra dosyası, 2.İcra Tetkik Mercii dosyası, borçlanma sözleşmesi, ipotek akit tablosu bilirkişi raporu toplanan delillere göre ipoteğin kesin borç ipoteği olduğu, bankanın edimini yerine getirdiği halde davacının kredi borcunu ödemediği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 30.11.2006 gününde oybirliğiyle karar verildi.
