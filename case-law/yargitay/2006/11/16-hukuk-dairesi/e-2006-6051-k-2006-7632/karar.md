@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2006/6051 E. , 2006/7632 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 108 ada 162 ve 249 parsel sayılı 8.636, 9.233 metrekare yüzölçümündeki taşınmazlar kimsenin mülkiyet iddiasında bulunmaması nedeniyle ... Hazinesi adına tespit edilmiştir. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ve çekişmeli parsellerin kararda gösterilen bölümlerin davacı adına tesciline karar verilmiş; hüküm, davalı davalı Hazine vekili tarafından temyiz edilmiştir.
+1- Dosya içeriğine, kararın dayandığı delillerle, yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, 108 ada 162 sayılı parselin temyize konu bölümünün tarım arazisi niteliğinde bulunduğu, kamu yararına tahsis edilen Devletin hüküm ve tasarrufu altında bulunan veya yasalar gereğince Devlete intikal eden yerlerle ilgisinin olmadığı, zilyetlikle mülk edinme şartlarının adına tescil kararı verilen yararına gerçekleştiği mahallinde yapılan keşif, uygulama, yerel bilirkişi anlatımı ve uzman bilirkişi raporu ile belirlendiğine göre Hazine temsilcisinin yerinde bulunmayan temyiz itirazlarının reddi ile 108 ada 162 sayılı parselle ilgili hükmün ONANMASINA,
+2- Hazine temsilcisinin 108 ada 249 sayılı parsele ilişkin temyizine gelince; mahkemece toplanan ve doğru olarak değerlendirilen delillere göre Hazine temsilcisinin sair temyiz itirazları yerinde değildir. Ancak, parsel numarasının hüküm fıkrasında 429 olarak yazılması isabetsiz olup bozma nedeni ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının 4/a bendinin ikinci satırındaki "429" rakamı çıkarılarak yerine "249" rakamı yazılmak suretiyle ve hükmün düzeltilmiş bu şekli ile ONANMASINA, 30.11.2006 gününde oy birliği ile karar verildi.
