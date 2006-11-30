@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2006/13632 E. , 2006/16594 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı gerçek kişiler vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Hazine, 28.11.2002 tarihli dilekçesiyle, ... Köyü 104 parsel sayılı taşınmazın 1941 yılında yapılıp kesinleşen orman kadastro sınırları içindeyken yine, 1979 yılında yapılıp kesinleşen 2. madde uygulamasıyla kısmen Hazine adına orman sınırları dışına çıkarıldığı iddiasıyla, orman sınırları içinde kalan bölümün ve Hazine adına orman sınırları dışına çıkarılan bölümlerin davalılar adlarına olan tapu kaydının iptali ve Hazine adına tapuya tescilini istemiştir. Mahkemece davanın kabulüne, ... Bilirkişi ... Sözeyataroğlu tarafından düzenlenen krokide kırmızı ile boyanarak (B) ile gösterilen 3827 m2 bölümün tapu kaydının iptaline ve Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı gerçek kişiler vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre tapu iptal ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 1941 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1744 Sayılı Yasaya göre 1979 yılında yapılıp, 18.06.1980 tarihinde ilan edilerek 18.06.1981 tarihinde kesinleşen (itirazlı yerlerde komisyon kararlarının 10.03.1981 tarihinde ilan edilerek 10.03.1982 tarihinde kesinleşmiştir) aplikasyon, orman kadastrosu ve 2. madde uygulaması, 1987 yılında yapılıp, 27.06.1988 tarihinde ilan edilerek dava tarihinden önce kesinleşen aplikasyon ve 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve kesinleşmiş orman kadastro haritası ve 2. madde uygulamasına ilişkin harita ve tutanakların uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi ve ... elemanı bilirkişi raporlarıyla çekişmeli parselin kısmen kesinleşen orman kadastro sınırları içindeyken, 1979 yılında 2/B madde uygulamasıyla Hazine adına orman sınırları dışına çıkarıldığı belirlenerek bu bölüme ilişkin davanın kabulüne karar verilmesinde isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 30/11/2006 gününde oybirliği ile karar verildi.
