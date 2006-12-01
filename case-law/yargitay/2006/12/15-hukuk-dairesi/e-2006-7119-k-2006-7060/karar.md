@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/7119 E. , 2006/7060 K.
+
+"İçtihat Metni"Davacı .... ile davalı ... İnş.San.Tic.A.Ş. arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 10.11.2004 gün ve 2001/831-2004/927 sayılı hükmü onayan Dairemizin 20.07.2006 gün ve 2006/2324-4649 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R
+Yargıtay ilâmına karşı davalı ... İnş.Tic.A.Ş vekilince karar düzeltme isteminde bulunulmuş ise de Yargıtay ilamının adı geçene 25.09.2006 tarihinde tebliğ edildiği, istemin 16.10.2006 tarihinde 15 günlük yasal süre geçirildikten sonra yapıldığı, ibraz olunan sağlık raporunda kendi ihtiyarı dışında başkasının yardımıyla iş yapacağına dair bir kayıt yer almadığından davalının eski hale getirme isteminin ve süresinde yapılmadığı anlaşılan karar düzeltme isteminin REDDİNE ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalıya yükletilmesine, 01.12.2006 gününde oybirliğiyle karar verildi.
