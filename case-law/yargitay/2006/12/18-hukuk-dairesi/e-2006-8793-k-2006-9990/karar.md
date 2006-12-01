@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/8793 E. , 2006/9990 K.
+
+"İçtihat Metni"Davacı ... Rektörlüğü ile davalı ... vd. aralarındaki eğitim ve öğretim gideri alacağı davasına dair Hatay 1. Asliye Hukuk Mahkemesinden verilen 6.10.2005 günlü ve 2003/158-2005/304 sayılı hükmün bozulması hakkında Dairece verilen 26.6.2006 günlü ve 2006/4841-5316 sayılı ilama karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davacı üniversite tarafından davalılar aleyhine açılan eğitim ve öğretim giderinin tahsili davasında mahkemece davanın kısmen kabulüne karar verilmiş ve dairemizce bu karar bozulmuş ise de, dairemizin bozma kararından sonra 08.07.2006 günlü Resmi Gazetede yayımlanarak yürürlüğe girmiş bulunan 5535 sayılı "Bazı Kamu Alacaklarının Tahsili ve Terkinine İlişkin Yasa"nın 2. maddesi ile 2547 Sayılı Yüksek Öğretim Yasasına eklenen geçici 53. madde hükmü somut olayda uygulanma olasılığı bulunduğundan bu yasa hükümlerinin değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmesi gerekeceğinden davalı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 26.6.2006 gün ve 2006/4841-5316 sayılı bozma kararının kaldırılmasına, yukarıda açıklanan hususlardan dolayı yerel mahkeme kararının BOZULMASINA, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 1.12.2006 gününde oybirliğiyle karar verildi.
