@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2006/11527 E. , 2006/16868 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 116 ada 28 parsel sayılı 2.721,09 m2 yüzölçümündeki taşınmaz, senetsiz ve belgesizden tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ... ... ve ... ... adlarına tespit edilmiştir. Davacı ..., çekişmeli taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi davalılar adlarına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılmayan yerlerden olduğu anlaşıldığına göre, mahkemece davanın reddi yönünde kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; çekişmeli taşınmaz kadastro sırasında ½ ‘şer pay itibarıyla ... ... ve ... ... adlarına tespit edildikleri halde karar başlığında yanlışlıkla davalı olarak tespit maliklerinden ... ... yerine ... ...’ın adının yazılması ve hükümde de taşınmazın tespit gibi davalılar adlarına tapuya tesciline denilmiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 2. bölümünün tamamen kaldırılarak bunun yerine “... ili ... Köyü 116 ada 28 parsel sayılı taşınmazın tespit gibi toplam 2 pay itibariyle ½ payının ... ..., ½ payının ... ... adlarına tapuya tesciline” cümlesinin yazılması suretiyle hükmün düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 04/12/2006 gününde oybirliği ile karar verildi.
