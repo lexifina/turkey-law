@@ -1,0 +1,16 @@
+(Kapatılan)20. Hukuk Dairesi 2006/14395 E. , 2006/16835 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+... Köyünde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükümlerine göre yapılan kadastro sırasında 119 ada 85 parsel sayılı 2126,68 m2 yüzölçümündeki taşınmaz üzerinde antep fıstığı ağacı bulunmasına rağmen zilyetliğe konu olmadığı nedeniyle ve niteliği belirtilmeden kadastro tespit tutanağının edinme sütununa "ormanla ilgili sınırlandırma ve tespit çalışması neticesinde, çalışma alanı ekibinde bulunan ormancı üyenin taşınmazın orman sayılan ziraatçi üyenin de ... arazisi niteliğinde yer olduğu konusunda görüş bildirdikleri ve teknisyenlerin de bu görüşü benimsedikleri, taşınmazın niteliği konusunda görüş ayrılığı çıktığı niteliğinin ve malikinin kadastro komisyonunca belirlenmek üzere kadastro müdürlüğüne gönderilmesi gerektiği" yazılarak 23.03.2006 tarihinde düzenlenen tutanak kadastro komisyonuna gönderilmiştir. Kadastro komisyonunun 03.04.2006 tarihli kararıyla "taşınmazın ... arazisi olduğundan orman sınırları dışına çıkarılmasına, orman sınırlarının bu şekilde düzeltilmesine, orman parsellerinin ilan edilerek kesinleşmesinden sonra kadastro işlemine tabi tutularak hak sahipleri adına tespitinin yapılmasına ormancı üyenin karşı oyuyla ve oyçokluğu ile karar verildiği" kadastro ekibince yeniden 09.05.2006 tarihinde düzenlenen tutanakla, 119 ada 85 sayılı parselin, aynı miktar ve ham ... niteliği ile Hazine adına tespit edilerek 09.05.2006 - 08.06.2006 tarihleri arasında askı ilanına çıkarıldığı anlaşılmaktadır.
+Davacı ... 17.04.2006 tarihli dilekçe ile açtığı davada 119 ada 85 sayılı parsel orman sayılan yerlerden olduğu halde, Kadastro Komisyonunca 07.04.2006 tarihinde kısmi ilana çıkartılan orman kadastrosu dışında bırakılmasının yasaya aykırı olduğunu ileri sürerek tespitin iptalini ve taşınmazın orman sınırları içine alınıp orman niteliğinde Hazine adına tapuya tescilini istemiştir. Mahkemece davanın kabulüne, dava konusu 119 ada 85 sayılı parselin orman niteliği ile Hazine adına tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitinine ve orman kadastrosuna itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılan ve 07.04.2006 tarihinde kısmi ilana çıkartılıp, dava konusu taşınmaz yönünden kesinleşmeyen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde
+
+-2- 2006/14395-16835
+
+hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar yasasının değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 04/12/2006 gününde oybirliği ile karar verildi.
