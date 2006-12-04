@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2006/4900 E. , 2006/7072 K.
+
+"İçtihat Metni"Davacı-k.davalı ... ile davalı-k.davacı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 23.12.2004 gün ve 2002/1695-2004/670 sayılı hükmü onayan Dairemizin 26.04.2006 gün ve 2005/2512-2006/2484 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+... Asliye Hukuk Hakimliği'nin 2002/1695 Esas sayılı dosyasındaki davacı ...'in davasında 1.980.341.000 TL.nın tahsili talep edilmiş, 882.340.372 TL.ya hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2006 tarihinden itibaren miktar ve değeri 6.580.000.000 TL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından tarafların karar düzeltme dilekçelerinin REDDİNE,
+Aynı dosyadaki karşılık davacı ... tarafından açılan davadaki tarafların karar düzeltme istemlerine gelince;
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında tarafların HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK.nun 442. maddesi hükmünce 150,00'er YTL para cezasının karar düzeltme isteyen taraflara yükletilmesine, 04.12.2006 gününde oybirliğiyle karar verildi.
