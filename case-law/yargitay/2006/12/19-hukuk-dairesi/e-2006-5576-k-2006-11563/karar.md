@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/5576 E. , 2006/11563 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, dava konusu ... plakalı minibüsü müvekkilinin davalıdan 7 milyar TL karşılığı aldığını, 6.5 milyarını ödediğini bakiye 500 milyarın aracın devri sırasında ödeneceğinin kararlaştırıldığını davalının aracı bağlatarak zor durumdaki müvekkilinden 1.5 milyar daha para tahsil ettiğini ve bir milyar TL'lık de senet aldığını, senedin de tahsil edilmesi sonucu toplam 9 milyar TL ödeme yaptığını, ancak aracın müvekkili üzerine tescilinin yapılmadığını ... sürerek, ödenen 9 milyar TL'nin 9.4.2003 tarihinden itibaren davalıdan faiziyle birlikte tahsilini talep ve dava etmiştir.
+Davalı duruşmadaki isticvabında, mülkiyetindeki aracı 9.5 milyar TL karşılığında davalıya satıp teslim ettiğini, 6 milyarı peşin aldığını, geri kalanının ödenmediğini., davalıya aracı üzerine alması ve bakiye parayı ödemesi için uyarıda bulunmasına rağmen yapmadığını davacının aracı başka kişilere satmaya kalktığını, bu arada kendi işleride bozulunca aracının icra yoluyla 3.şahısa satıldığını ve davacı ile araca ait satış sözleşmesi imzalamadığını belirterek, davanın reddi gerektiğini savunmuştur.
+Mahkemece davalının ikrarı ile denkleştirici adalet ilkesi dikkate alınarak, davanın kısmen kabulüne, 6.466.938.982.TL alacağın taleple bağlı kalınarak 9.4.2003 tarihinden itibaren değişen oranlarda yasal faizi ile davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 4.12.2006 gününde oybirliğiyle karar verildi.
