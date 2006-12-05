@@ -1,0 +1,6 @@
+(Kapatılan)14. Hukuk Dairesi 2006/10972 E. , 2006/14420 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalılar aleyhine 16.7.2002 gününde verilen dilekçe ile tapu iptali tescil olmadığı takdirde tazminat, davacı-davalı ... tarafından verilen 1.10.2004 tarihli dilekçe ile de sözleşmenin iptali istenmesi üzerine yapılan muhakeme sonunda; dava ve birleştirilen davanın reddine dair verilen 10.5.2006 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davacı-davalı ... vekili tarafından istenilmekle, tayin olunan 5.12.2006 günü için yapılan tebligat üzerine temyiz eden davacı-davalı ... vekili Av.Ç.... ... geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 5.12.2006 tarihinde oybirliği ile karar verildi.
