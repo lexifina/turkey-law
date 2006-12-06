@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/3438 E. , 2006/7163 K.
+
+"İçtihat Metni"Davacı .... ile davalı T.... A.Ş. arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 01.07.2004 gün ve 2001/1176-2004/503 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 19.10.2005 tarihli geri çevirme kararında dosyaya konulması istenilen taraflar arasındaki “Şehiriçi Telefon Şebekesi Kablo ve Yeraltı Boru Tesisine Ait Sözleşme”nin dosyada bulunmadığı, yine geri çevirme kararında getirtilmesi istenilen ... Asliye Ticaret Mahkemesi’nin 1999/609 Esas, 2001/804 Karar sayılı dosyasının Dairemizce temyiz incelemesinin yapılarak mahkemesine gönderilmiş olduğu anlaşıldığından, yukarıda anılan sözleşmenin ve ... Asliye Ticaret Mahkemesi’nin 1999/609 Esas, 2001/804 Karar sayılı dosyasının mahkemesinden istenerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.12.2006 gününde oybirliğiyle karar verildi.
