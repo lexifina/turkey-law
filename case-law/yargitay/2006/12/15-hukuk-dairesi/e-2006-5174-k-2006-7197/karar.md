@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2006/5174 E. , 2006/7197 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekmiştir.
+2-Bir alacağa temerrüt faizi yürütülebilmesi için o alacağın sadece muaccel olması yeterli olmayıp, aynı zamanda alacak miktarı gösterilmek suretiyle alacaklının ihtarı ile borçlunun temerrüde düşürülmesi de gerekir (BK.Md.101).
+Somut olayda ise, mahkemece hakedişlerin onay tarihlerinden itibaren asıl alacağa faiz yürütülmüştür. Onay tarihi, yasanın anladığı anlamda temerrüde düşürücü bir işlem değildir. O halde alacağa dava tarihinden itibaren temerrüt faizi yürütülmesi gerekirken, yazılı gerekçe ile onay tarihinin faize başlangıç yapılması doğru olmamış, kararın bu nedenle bozulması gerekmiştir. Ne var ki, yapılan yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmeden HUMK.nun 438/VII.maddesi uyarınca hükmün düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1.bentte gösterilen nedenlerle davalının diğer temyiz itirazlarının reddine, 2.bent uyarınca davalı itirazının kabulü ile mahkeme kararının hüküm fıkrasının dördüncü satırında yeralan “…lirasının…” kelimesinden sonra gelen “…davacı tarafa hakediş kesintilerinin onay tarihinden” kelimeleri çıkartılarak yerine “…22.09.2003 dava tarihinden…” rakam ve kelimelerinin yazılması suretiyle hükmün düzeltilmiş bu biçimi ile ONANMASINA, 21.1.1982 Sayılı Kanunla değiştirilen 492 Sayılı Harçlar Kanununun 13. maddesine eklenen (J) bendi gereğince davalıdan harç alınmasına yer olmadığına, 07.12.2006 gününde oybirliğiyle karar verildi.
