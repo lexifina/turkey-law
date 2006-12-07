@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/4396 E. , 2006/7192 K.
+
+"İçtihat Metni"Davacı .... ile davalı ... A-5, A-6, B-1 ve B-2 Blok Kat Maliklerini temsilen ... Yönetim Kurulu arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 08.12.2004 gün ve 2004/940-661 sayılı hükmü onayan Dairemizin 20.04.2006 gün ve 2005/2092-2006/2349 sayılı ilamı aleyhinde davacı vekili tarafından duruşmalı olarak karar düzeltilmesi isteğinde bulunulmuş ise de karar düzeltme aşamasında duruşma istenemeyeceğinden duruşma isteği reddedilerek incelemenin evrak üzerinde yapılmasına karar verilmiş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK.nun 442. maddesi hükmünce 150,00 YTL para cezasının karar düzeltme isteyen davacıya yükletilmesine, 07.12.2006 gününde oybirliğiyle karar verildi.
