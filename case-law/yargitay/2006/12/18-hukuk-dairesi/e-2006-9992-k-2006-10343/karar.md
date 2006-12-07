@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/9992 E. , 2006/10343 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Dava, sigorta şirketinin sigortalıya ödediği hasar bedelinin rücu'an tahsili istemine ilişkindir.
+Davanın bu niteliğine göre, inceleme görevi Yargıtay 11.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 11.Hukuk Dairesine gönderilmesine, 7.12.2006 gününde oybirliğiyle karar verildi.
