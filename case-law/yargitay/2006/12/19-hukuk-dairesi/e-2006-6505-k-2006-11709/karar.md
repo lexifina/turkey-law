@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/6505 E. , 2006/11709 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalı arasında 2003 model ... 0403 SHD modelindeki otobüsün satılması hususunda anlaşma yapıldığını ve otobüsün davalı şirkete teslim edildiğini, ödemelerin Euro olarak ödeme günündeki ... Türk A.Ş.nin belirlediği kur üzerinden hesaplanacağının kararlaştırıldığını, davalının yaptığı ödemeler sonucunda müvekkilinin davalıdan alacağı kaldığını, bu miktarın tahsili için girişilen takibe davalının haksız olarak itiraz ettiğini belirterek itirazın iptali ile takibin devamına ve % 40 tazminata hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, taraflar arasındaki otobüs satımına ilişkin anlaşma uyarınca müvekkilinin davacı şirkete 230.000 Euro tutarında ödemede bulunduğu ve tüm borcun kapatıldığını anlaşmanın, döviz bazında yapıldığını, davacının haksız takibe geçtiğini belirterek davanın reddiyle % 40 tazminata hükmedilmesini istemiştir.
+Mahkemece yapılan yargılama sonucunda taraflar arasında otobüs satışına ilişkin olarak anlaşma yapıldığı aracın fiyatının 230.000 Euro olarak belirlendiği ve davalı tarafından aracın tüm bedelinin ödendiği, davalının en son taksidi ödemesinden sonra faturanın ödeme günündeki Türk Lirası karşılığı üzerinden düzenlendiği ve davacının tüm alacağını tahsil ettiği gerekçesiyle davanın reddiyle davalı yararına % 40 tazminata karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 7.12.2006 gününde oybirliğiyle karar verildi.
