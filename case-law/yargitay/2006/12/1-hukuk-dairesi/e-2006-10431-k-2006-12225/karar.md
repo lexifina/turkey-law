@@ -1,0 +1,22 @@
+1. Hukuk Dairesi 2006/10431 E. , 2006/12225 K.
+
+"İçtihat Metni"
+MAHKEMESİ : GAZİANTEP 3. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 25/07/2006
+NUMARASI : 2005/202-337
+
+Taraflar arasında görülen davada;
+Davacı, dava konusu .parselde paydaş olduğunu, davalıların kendisine ait özel parsele bina inşa ederek elattıklarını ileri sürerek elatmanın önlenmesi ve yıkım isteklerinde bulunmuştur.
+Davalılar, dava konusu yeri satın aldıklarını, davacının hakkının bulunmadığını belirterek davanın reddini savunmuşlardır.
+Mahkemece, davalıların davacıya ait kısma elattıkları gerekçesiyle davanın kabulü ile elatmanın önlenmesi ve yıkıma karar verilmiştir.
+Karar, davalılar vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla; Tetkik Hakimi ün raporu okundu, düşüncesi alındı. Dosya incelendi, duruşma isteğinin değerden reddiyle gereği görüşülüp düşünüldü.
+KARAR-
+Dava, paydaşlar arasında elatmanın önlenmesi ve yıkım isteğine ilişkindir.
+Mahkemece, yıkım suretiyle davanın kabulüne karar verilmiştir.
+Dosya içeriğinden,toplanan delillerden; çekişme konusu .parsel sayılı taşınmazın paylı mülkiyet üzere olduğu, taşınmazda davanın tarafları ile birlikte başkaca paydaşlarında bulunduğu görülmektedir.
+Davacı taşınmazda kendi payına karşılık özgülenen yere davalıların elattığını ileri sürerek eldeki davayı açmıştır.
+Bilindiği üzere,paylı mülkiyette taşınmazdan yararlanamıyan paydaş, engel olan öteki paydaş veya paydaşlardan payına vaki elatmanın önlenilmesini her zaman istiyebilir. Hatta elbirliği mülkiyetinde dahi paydaşlardan biri öteki paydaşların olurlarını almadan veya miras şirketine temsilci atanmadan tek başına ortak taşınmazdan yararlanmasına engel olan ortaklar aleyhine elatmanın önlenilmesi davası açabilir. Ancak, o paydaşın, payına karşılık çekişmesiz olarak kullandığı bir kısım yer varsa açacağı elatmanın önlenilmesi davasının dinlenme olanağı yoktur. Yerleşmiş Yargıtay İçtihatlarına ve aynı doğrultudaki bilimsel görüşlere göre payından az yer kullandığını ileri süren paydaşın sorununu elatmanın önlenilmesi davası ile değil, kesin sonuç getiren taksim veya şuyun satış yoluyla giderilmesi davası açmak suretiyle çözümlemesi gerekmektedir.
+Öte yandan, yurdumuzda sosyal ekonomik nedenlerle kırsal kesimlerden kentlere aşırı akım, nüfus çoğalması, büyük mesken ve işyeri ihtiyacı nedeniyle hızlı yapılaşma karşısında görevli mercilerin aciz kalmaları veya çeşitli nedenlerle göz yummaları sonucu, izinsiz, ruhsatsız, resmi kayıtlara bağlanmayan büyük yerleşim alanları oluştuğu, bu arada paylı taşınmazların tapuda resmi ifrazları yapılmadan paydaşlar arasında haricen veya fiilen taksim edilip üzerlerine büyük mahalleler hatta beldeler yapıldığı bir gerçektir. Bilindiği üzere M.K.nun 706, B.K.nun 2l3, T.K.nun 26. maddeleri hilafına tapulu taşınmazlarda harici veya fiili taksim ile payların mülkiyeti ana taşınmazdan ayrılamaz. Nevarki, taşınmazın kullanma biçimi tüm paydaşlar arasında varılan bir anlaşma ile belirlenmiş yada fiili bir kullanma biçimi oluşmuş, uzun süre paydaşlar bu durumu benimsemişlerse kayıtta paylı, eylemsel olarak ( fiilen) bağımsız bu oluşumun tapuda yapılacak resmi taksime veya şuyun satış suretiyle giderilmesine yahut o yerde bir imar uygulaması yapılmasına kadar korunması, " akte vefa" kuralının yanında M.K.nun 2. maddesinde düzenlenen iyi niyet kuralının da bir gereğidir. Aksi halde, pekçok kimse zarar görecek toplum düzeni ve barışı bozulacaktır.
+O halde, paydaşlar arasındaki elatmanın önlenilmesi davalarında öncelikle tüm paydaşları bağlayan harici bir taksim sözleşmesi ve özel bir parselasyon planın olup olmadığı veya fiili kullanma biçiminin oluşup oluşmadığı üzerinde özenle durulmalı, varsa çekişmeli yerin kimin kullanımına terk edildiği saptanılmalı, harici veya fiili taksim yoksa uyuşmazlık yukarıda değinildiği gibi, M.K.nun müşterek mülkiyet hükümlerine göre çözümlenmelidir.
+Somut olaya gelince; mahkemece yukarıda değinildiği anlamda bir araştırma yapılmış değildir. Eksik soruşturma ile hüküm kurulmuştur.
+Hal böyle olunca, yukarıda açıklanan ilkeleri kapsar biçimde gerekli araştırmanın yapılması, sonucuna göre bir karar verilmesi gerekirken yazılı olduğu üzere hüküm kurulması doğru değildir. Diğer taraftan yargılama aşamasında taşınmazdaki payını devreden davalı M... E...ün bu durumunun da dikkate alınmamış olmasında da isabet yoktur. Davalıların temyiz itirazları yerindedir.Kabulü ile hükmün açıklanan nedenlerle HUMK’nun 428 md. gereğince BOZULMASINA,alınan peşin harcın temyiz edene geri verilmesine,7.12.2006 tarihinde oybirliğiyle karar verildi.
