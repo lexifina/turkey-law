@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/5940 E. , 2006/7930 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 104 ada 144 parsel sayılı 3740.28 metrekare yüzölçümündeki taşınmaz Devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek davalı Hazine adına tespit edilmiştir. Davacılardan ..., taşınmazın bir bölümü için yasal süresi içerisinde satın alma ve kazandırıcı zamanaşımı zilyetliğine, davacı ... de irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak ayrı ayrı dava açmışlardır. Mahkemece dosyalar birleştirilerek yapılan yargılama sonunda; çekişmeli parselin fen bilirkişisi krokisinde “A” harfi ile gösterilen 1856.15 metrekarelik kısmın ifrazen davacı ..., “B” ile gösterilen 417.81 metrekarelik bölümün davacı ...; “C” ile gösterilen 1466.32 metrekarelik bölümün de davalı Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Çekişmeli parselin temyize konu bölümlerinin tarım arazisi olduğu, taşınmaz üzerindeki zilyetliğin tesbit tarihine kadar çekişmesiz, aralıksız ve malik sıfatıyla 20 yılı aşan bir süre devam ettiği, 3402 sayılı Kadastro Kanunu'nun 14. Maddesinde öngörülen kazandırıcı zamanaşımı zilyetliği ile mülk edinme şartlarının gerçekleştiği mahkemece mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık beyanları, düzenlenen teknik bilirkişi raporu ile belirlenmiştir. Delillerin takdiri mahkemeye ait olup takdirde de bir isabetsizlik bulunmamaktadır. Bu nedenlerle ve kararda yazılı diğer gerekçelere göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA 11.12.2006 gününde oybirliği ile karar verildi.
