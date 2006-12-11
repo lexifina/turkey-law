@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2006/13955 E. , 2006/14748 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Taraflar, arasındaki tapu iptali ve tescil davasından dolayı mahal mahkemesinden verilen yukarıda ... ve sayısı yazılı hükmün; Dairemizin 28.06.2006 ... ve 2006/6580-7702 sayılı ilamiyle onanmasına karar verilmişti. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş mahkemece, Sulh Hukuk Mahkemesi kararlarında tashihi karar yönünden kapalı olduğu nedeniyle davacı vekilinin tashihi karar talebinin reddine, dair verilen 22.09.2006 tarihli karar davacı vekili tarafından süresi içersinde temyiz edilmiş olmakla dosya içersindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yerel mahkeme kararlarının onanması ya da bozulmasına ilişkin Yargıtay ilamlarına karşı yapılan karar düzeltme isteminin incelenmesi görevi, kararı veren ilgili daireye aittir. Bu nedenle, karar düzeltme isteminin, süresinde yapılmadığı, değeri veya niteliği gereği karar düzeltmeye tabi olmayan işlerden olduğu gerekçesiyle reddine de ilgili dairece karar verilir.
+Açıklanan nedenlerle, yerel mahkemenin, karar düzeltme istemini içerir dilekçenin reddine dair 22.09.2006 tarihli kararı kaldırılarak, davacı vekilinin karar düzeltme istemi HUMK.nun 440/III-2. maddesine göre, istisnaları hariç olmak üzere, Sulh Hukuk Mahkemesi kararları karar düzeltmeye tabi olmadığından bu dava da, yasanın öngördüğü, istisnalardan bulunmadığına göre, karar düzeltme istemi incelenemez.
+SONUÇ: Yukarıda açıklanan sebeplerle, karar düzeltme istemine ilişkin dilekçenin REDDİNE, 11.12.2006 tarihinde oybirliği ile karar verildi.
