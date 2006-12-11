@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/11182 E. , 2006/11820 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Mahkemesi
+
+- K A R A R -
+
+Karar düzeltme istemi Yargıtay 13.Hukuk Dairesinin onama ilamına ilişkin bulunmasına göre dosyanın anılan Daireye gönderilmesi gerekmektedir.
+
+SONUÇ : Yukarıda açıklanan nedenlerle dosyanın Yüksek 13.Hukuk Dairesi Başkanlığına gönderilmesine, 11.12.2006 gününde oybirliğiyle karar verildi.
