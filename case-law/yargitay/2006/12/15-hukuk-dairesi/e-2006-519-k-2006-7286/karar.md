@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/519 E. , 2006/7286 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vs. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 25.10.2005 tarih ve 2003/1679-2005/447 sayılı hükmün duruşmalı olarak temyizen tetkiki davalılar vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat ... ile davalı ... vekili avukat ... Davalılar ... vekili gelmedi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü
+- K A R A R -
+İncelenmesine gerek görüldüğünden, tasarrufun iptali davasına konu olan ... Mahallesi 168 pafta 3224 (eski 1153) ada 76 parsel numaralı taşınmazda kayıtlı zemin kat 3 nolu dükkan ile 4 nolu dükkanın borçlu ... tarafından üçüncü kişi ...’na satışına ilişkin resmi senet akit tablosunun ilgili Tapu Sicil Müdürlüğünden celbedilerek eklenip gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 12.12.2006 gününde oybirliğiyle karar verildi.
