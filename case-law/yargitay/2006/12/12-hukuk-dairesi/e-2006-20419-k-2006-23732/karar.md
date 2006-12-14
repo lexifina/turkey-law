@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2006/20419 E. , 2006/23732 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gebze İcra Hukuk Mahkemesi
+TARİHİ : 20/03/2006
+NUMARASI : 2006/108-93
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Borçlunun haczedilmezlik şikayeti ile ilgili verilen karar İİK.nun 363.madde nedeniyle temyizi kabil kararlardandır. Bu nedenle temyiz isteminin reddine ilişkin 19.7.2006 tarih 2006/108-93 sayılı mahkemenin ek kararının kaldırılmasına karar verildikten sonra 20.3.2006 tarihli kararın temyiz incelemesinde;
+Kural olarak teferruatın taşınmazdan ayrı olarak haczi mümkündür. Yani, alacaklılar fabrika binasını satmadan, fabrikadaki teferruatı ( Medeni Kanunun 686. maddesine göre teferruat olduğu bilirkişilerce saptandığı takdirde) ayrı ayrı haczedebilir ve satabilirler. Çünkü, teferruatın taşınmaz telef, tahrif veya tağyir edilmeden ondan ayrılması mümkündür. Ayrıca, İİK’ nun 83/c maddesi gereğince ipotek akit tablosunda sayılan teferruatın da bu madde gereğince taşınmazdan ayrı olarak haczi mümkün bulunmamaktadır. Bu maddenin uygulanabilmesi için mahcuzun hem ipotek akit tablosunda yazılı olması, hem de Medeni Kanunun 686. maddesinde tarif edilen şekilde teferruat niteliğini taşıması zorunludur. Bilirkişi raporu mahcuzların Medeni Kanunun 686. maddesinde öngörülen nitelikte ve taşınmaz telef, tahrif veya tağyir olunmadan ondan ayrılıp ayrılamayacağı ve bu makinelerin bulunmaması halinde fabrikanın amacına uygun şekilde çalışıp çalışmayacağını açıklayacak ayrıntıyı içermemektedir. Örneğin somut olayda haczedilen makinaların M.K. 686 maddesi kapsamına giren eklenti niteliğini taşıyıp taşımadığı mahkemece yapılacak kesif ve bilirkişiler kurulundan yukarıda açıklanan ilkelere uygun biçimde alınacak rapordan sonra oluşacak sonuca göre bir karar vermek gerekirken eksik inceleme ile istemin reddine karar verilmesi isabetsizdir.
+SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA), 14.12.2006 gününde oybirliğiyle karar verildi.
