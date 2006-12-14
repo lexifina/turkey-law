@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/6460 E. , 2006/7395 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... İnş.Tur.Tic. Ltd.Şti. 2-... 3-... 4-... 5-... 6-... 7-... 8-... arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 12.03.2004 gün ve 2002/527-2004/199 sayılı hükmü onayan Dairemizin 27.10.2005 gün ve 2004/6885-205/5776 sayılı ilamı aleyhinde davalı ..., ..., ..., ..., ..., ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK.nun 442. maddesi hükmünce 150,00 YTL para cezasının karar düzeltme isteyen davalı ..., ..., ..., ..., ..., ...’e yükletilmesine, 14.12.2006 gününde oybirliğiyle karar verildi.
