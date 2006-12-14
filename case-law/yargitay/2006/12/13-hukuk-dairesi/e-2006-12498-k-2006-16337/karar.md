@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/12498 E. , 2006/16337 K.
+
+"İçtihat Metni"
+... ve İşçi Bulma Kurumu Genel Müd. vekili avukat ... ile 1-... Tekstil San. Tic. Ltd. Şti. 2-... 3-.. 4-... 5-... ... 6- ... A.Ş. 7- ... 9-... v.s. vekili avukat ... v.s. aralarındaki dava hakkında Denizli 3.Asliye Hukuk Mahkemesinden verilen 23.12.2005 ... ve 822-760 sayılı hükmün davalılar avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Davacı, 15.5.2000 tarihinde açtığı dava ile davalılardan 956.831.000 TL alacağın tahsilini istemiş, mahkemece 23.12.2005 tarihinde davanın kabulüne karar verilmiştir.
+HUMK. nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 5219 sayılı kanunla yapılan değişiklikle 1.000.000.000 TL ye çıkarılmıştır. Yargıtay Hukuk Genel Kurulunun 23.2.2005 ... ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinde o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Bir kısım davalıların temyiz ettiği karar, miktar itibariyle 1.000.000.000 TL yi geçmediğinden mahkemenin kararı da 23.12.2005 tarihli olduğundan davalıların temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçelerinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz eden davalıların temyiz dilekçelerinin REDDİNE, peşin harcın istek halinde 51.70 YTL'nin ... ..., ..., ... , ..., ... , ..., ...,...'a, 12.20 YTL'nin ...Tekstil'e, 14.30 YTL'inn ... Teks.'e, 12.20 YTL'nin Füsun Köse'ye, 12.20 YTL'nin Kayalar Tekstil'e iadesine, 14.12.2006 gününde oybirliğiyle karar verildi.
