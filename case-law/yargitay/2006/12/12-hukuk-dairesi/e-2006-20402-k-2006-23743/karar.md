@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2006/20402 E. , 2006/23743 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 8. İcra Hukuk Mahkemesi
+TARİHİ : 04/07/2006
+NUMARASI : 313/605
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Alacaklının kambiyo senetlerine mahsus haciz yoluyla başlattığı takipte dayanak bonodaki imza inkar edilmiştir. İcra Mahkemesince İİK.nun 170.madde koşullarında yapılan inceleme sonunda borçlu itirazın reddine karar verilmesi yerinde ise de, Mahkemece duruşmadan önce yapılan incelemede takibin İİK.nun 170/2.maddesi gereğince durdurulmadığı görülmüştür. Yargılama aşamasında asıl alacağın %40 oranında teminat karşılığında takip durdurulduğundan ve bu durumda kararın İİK.nun 170/3.fıkrasında açıklandığı gibi takibin 2.fıkraya göre durdurulmasını kapsamayacağından anılan fıkra hükmüne aykırı olarak borçlu aleyhine inkar tazminatına hükmedilmesi isabetsiz olduğu gibi masrafın borçlu üzerinde bırakılmasına karar vermek gerekir iken mükerrer tahsil sonucu yaratacak biçimde borçludan alınarak alacaklıya verilmesi biçiminde hüküm kurulması doğru değildir. Ne var ki, bu eksikliklerin giderilmesi yeniden yargılama yapılmasını gerektirmediğinden mahkeme kararının düzeltilerek onanması cihetine gidilmiştir.
+SONUÇ :Borçlu vekilinin temyiz itirazlarının yukarıda belitilen nedenlerle kabulü ile Ankara 8.İcra Mahkemesinin 04.07.2006 tarih ve 2004/313 E. - 2006/605 K. sayılı kararının hüküm bölümünün 2.bendinde yazılı "%40 icra inkar tazminatına ilişkin ibarelerin ve 4.bentte yazılı yargılama giderinin (davacıdan alınarak davalıya verilmesine)" cümlesinin karar metninden çıkarılmasına, 4.bendin yerine "muteriz borçlunun yaptığı yargılama masraflarının üzerinde bırakılmasına" sözcüklerinin yazılmasına, mahkeme kararının düzeltilmiş bu şekliyle İİK.366. ve HUMK.438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, 14.12.2006 gününde oybirliğiyle karar verildi.
