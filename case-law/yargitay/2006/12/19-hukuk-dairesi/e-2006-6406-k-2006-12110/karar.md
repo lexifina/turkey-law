@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/6406 E. , 2006/12110 K.
+
+"İçtihat Metni"
+Mahkemesi :İstanbul 3. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketin cari hesap ve fatura alacağının tahsili için başlatılan icra takibinin davalı borçlunun haksız itirazı sonucu durduğunu belirterek, itirazın iptaliyle takibin devamına % 40 tazminata karar verilmesini talep ve dava etmiştir
+.Davalı vekili, Antalya İcra Müdürlükleri ve Mahkemelerinin yetkili olduğunu, takibe konu faturaya ilişkin mal veya hizmet teslim alınmadığı ve faturanın iade edildiğini, yasal faiz oranı uygulanması gerektiğini bildirerek davanın reddini istemiştir.Mahkemece, toplanan delillere ve bilirkişi raporlarına göre, takibe konu 31.07.2003 tarihli 58.274.028.880 TL' lik FMİP açıklamalı faturanın neden kaynaklandığı anlaşılamadığı ve davalı defterlerinde kayıtlı olmadığı, davalı ticari defterlerine göre bu fatura hariç takip tarihi itibariyle toplam 49.440.338.796 TL' lik borç görüldüğü ve alacağın likit bulunduğu gerekçesiyle davanın kısmen kabulüne, davalı itirazının 49.440.34 YTL üzerinden iptali ile takibin devamına, bu miktara takipten itibaren değişen oranlarda yasal faiz uygulanmasına, fazla istemin reddine, davalının % 40 tazminattan sorumluluğuna karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere ve özellikle temyize konu uyuşmazlığın cari hesap alacağından kaynaklanması nedeniyle HUMK.' nun 10., B.K.' nun 73/1. ve İİK.' nun 50. maddeleri uyarınca alacaklının ikametgahı icra dairesi ve mahkemesinin yetkili olduğunun kabulünde, davalının cari hesap kaydındaki davacı alacağı gözetilerek hüküm kurulmasında bir isabetsizlik bulunmamasına göre ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 15.12.2006 gününde oybirliğiyle karar verildi.
