@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2006/16816 E. , 2006/17789 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacılar dava dilekçesinde sınırlarını bildirdikleri ... Köyündeki 2 parça taşınmazın tapuda kayıtlı olmadığını, kadastro sırasında da 41 ve 45 parsel numaraları verilip, ... sınırları içinde kalması nedeniyle tapulama dışı bırakıldığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu iddia ederek Medeni Yasanan 713. maddesi hükmüne göre adlarına tescilini istemişlerdir. Mahkemece ... Köyü 41 ve 45 parseller hakkındaki davanın kabulü ile davacı ... mirasçıları adlarına tapuya tesciline karar verilmiş, hüküm davalı Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce orman kadastrosu yapılmamıştır. Genel arazi kadastrosu işlemi 1985 yılında yapılmış ve sonuçları 23.01.1986-21.02.1986 tarihleri arasında ilan edilmiş ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, orman olmadığı ve adına tescil kararı verilen kişiler yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır.
+Ancak, 3303 Sayılı Yasanın 3. maddesi gereğince tapunun beyanlar hanesine şerh konulması gerektiği halde, bu konunun düşünülmemesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple hükmün birinci bendinin sonuna "3303 Sayılı Yasanın 3. maddesi gereğince arzın altındaki madenlerin devlete ait olduğu konusunda tapunun beyanlar hanesine şerh konulmasına" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.nın 438/7. maddesi gereğince bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 18.12.2006 gününde oybirliği ile karar verildi.
