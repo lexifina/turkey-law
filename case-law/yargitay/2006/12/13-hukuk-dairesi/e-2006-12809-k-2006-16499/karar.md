@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/12809 E. , 2006/16499 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı,... komisyoncusu olduğunu, daire satın almak isteyen davalıya üç adet daire gezdirdiğini, sözleşme imzaladıklarını, davalının gezip beğendiği daireyi kendisini devre dışı bırakarak annesi adına malikinden satın aldığını, sözleşme gereğince, komisyon ücretinden ve cezai şarttan sorumlu olduğunu, ileri sürerek 1.080.000.000 TL komisyon ücretinden ve 1.080.000.000 TL cezai şartın tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, sözleşme kapsamı ve tanık anlatımları esas alınarak davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekir.
+2-Hakimin aşırı gördüğü cezaları indirmekle ödevli olduğu BK.md. 161/3 de apaçık belirtilmiştir. Durum böyle olmasına karşın yerel mahkemece saptanan ceza koşulunun aşırı olup olmadığı yönünden tartışma yapılmamış yukarıda sözü edilen yasa hükmü gözardı edilmiştir. Öyle ise konunun üzerinde durulmalı ve tartışma açılmalıdır. Burada kararlaştırılan ceza koşulunun aşırı olup olmadığını belirlemede başvurulması gereken kıstas önem taşır. Gerçekte de, aşırılığı saptamak için hakimin gözönünde bulundurmak zorunda olduğu yönler vardır. Şöyle ki; ceza koşulunun sözleşenler arasındaki ilişkiye uygun düşmeyecek 2006/12809-16499 ölçüde yüksek tutulması ve açıkca hakkaniyete aykırı bulunması durumunda aşırılığın varlığı kabul edilmelidir. Böyle bir sonucun benimsenebilmesi için, alacaklının asıl edimi yerine getirmesindeki çıkarı ile ceza ... olarak saptanan miktar arasındaki oranın ve borçlunun borca aykırı davranmasındaki kusur derecesinin ve de borçlunun ekonomik durumunun gözönünde tutulması gerekir. Öte yandan alacaklının çıkarların hesabında, borçlunun ifa etmeme yüzünden sağlıyacağı kazançlar da gözardı edilmemelidir. Alacaklının, borcun yerine getirmemesinin yol açtığı zararları kapsamı üzerinde de durulmalıdır. Aşırılığın belirlenmesinde, ceza koşulunun borcun yerine getirilmesi için borçlu üzerinde ruhsal bir baskı yaptığı da gözetilmeli, böyle bir baskının ortadan kalkmasına yol açacak biçimde indirimden kaçınılmalıdır. Mahkemece anılan yasa maddesinin uygulunması doğrudan yerine getirilmesi gerekir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenle temyiz olunan kararın davalı yararına BOZULMASINA, 19.12.2006 gününde oybirliğiyle karar verildi.
