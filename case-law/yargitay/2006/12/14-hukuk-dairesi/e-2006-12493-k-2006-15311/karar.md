@@ -1,0 +1,6 @@
+(Kapatılan)14. Hukuk Dairesi 2006/12493 E. , 2006/15311 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalılar aleyhine 1.8.2005 gününde verilen dilekçe ile ipoteğin kaldırılması istenmesi üzerine yapılan muhakeme sonunda; Tapu Sicil Müdürlüğü aleyhine açılan davanın husumetten, diğer davalılar yönünden esastan reddine dair verilen 16.5.2006 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle tayin olunan 19.12.2006 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av.... ile karşı taraftan davalılar vekilleri Av.... ... ... ile Hazine vekili Av.... geldiler. Açık duruşmaya başlandı. süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 500.00'... YTL duruşma vekalet ücretinin davacıdan alınarak davalılara verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine 19.12.2006 tarihinde oybirliği ile karar verildi.
