@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2006/11811 E. , 2006/15309 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 26.4.2005 gününde verilen dilekçe ile Türk Medeni Kanunun madde 724'e dayalı tapu iptali tescil, davalı-karşı davacılar tarafından verilen 13.5.2005 tarihli dilekçe ile de ecrimisil istenmesi üzerine yapılan muhakeme sonunda; davanın reddine, ... bırakıldığından karşı istem konusunda karar verilmesine yer olmadığına dair verilen 28.6.2005 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... vekili tarafından istenilmekle, tayin olunan 19.12.2006 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av.... ... ile karşı taraftan davalılar vekili Av.... ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 500.00 YTl. duruşma vekalet ücretinin davacıdan alınarak davalılara verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine 19.12.2006 tarihinde oybirliği ile karar verildi.
