@@ -1,0 +1,6 @@
+(Kapatılan)14. Hukuk Dairesi 2006/11671 E. , 2006/15256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalı aleyhine 27.04.2000 ve 26.06.2000 gününde verilen dilekçeler ile tapu iptali ve tescil mümkün olmadığı takdirde tazminat istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 28.02.2006 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 19.12.2006 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraf davalı vekili Av. ... ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 500.00 YTL Yargıtay duruşma vekalet ücretinin davacıdan alınıp, davalıya verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 19.12.2006 tarihinde oybirliği ile karar verildi.
