@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2006/5425 E. , 2006/7489 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R
+Dava, kat karşılığı inşaat sözleşmesi uyarınca, dairelerin sözleşmeye aykırı olarak küçük yapılması nedeniyle uğranılan zararın tazmin, geç teslimden kaynaklanan kira alacağının ve sözleşme gereği ödenmesi gereken kira bedelinin tahsili istemleriyle açılmış, yargılama sonucunda davanın kısmen kabulüne dair verilen karar taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacıların tüm, davalının ise aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekmiştir.
+2-Mahkemece hüküm altına alınan alacaklara tesbit tarihinden itibaren faiz yürütülmüştür. Oysa davalı dava tarihinden önce temerrüde düşürülmediğinden dava tarihi yerine belirtilen tarihten faiz yürütülmesi doğru olmamıştır. Kararın bu nedenle bozulması gerekir ise de, düşülen bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK.nun 438/VII.maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda (1.)bentte yazılı nedenlerle davacının tüm, davalının diğer temyiz itirazlarının reddine, (2.)bent yarınca mahkeme kararının hüküm kısmı 1.bendi dördüncü satırındaki olan kelimesinden sonra gelen “27.05.1998” ve 2.bendi ikinci satırında olan kelimesinden sonra gelen “27.05.1998” tarihlerinin karar metninden çıkartılmasına ve yerlerine “26.04.2002 dava” tarih ve kelimelerinin yazılmasına ve hükmün değişik bu şekliyle düzeltilerek ONANMASINA, aşağıda yazılı bakiye 207,80 YTL temyiz ilam harcının temyiz eden davalıdan alınmasına, fazla alınan temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 20.12.2006 gününde oybirliğiyle karar verildi.
