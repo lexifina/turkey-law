@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2006/15238 E. , 2006/17961 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 07.03.2006 tarih 2006/15248-3040 sayılı bozma kararında özetle: "Çekişmeli ... Köyü 113 ada 275 ve 276 parseller arasından geçen yol güzergahının orman sayılan yer olduğu iddiasıyla açılan davada, tutanak düzenlenmediğinden görevsizlik kararı verilmişse de davanın aynı zamanda taşınmazın orman sınırı içine alınması istemiyle açılan orman kadastrosuna itiraz davası olduğu ve 6831 Sayılı Yasanın 11/1. maddesine göre askı ilan süresi içinde açıldığı, bu nedenle kadastro mahkemesinin görevli olduğu" açıklanmıştır. Mahkemece, bozma kararına uyulduktan sonra davanın kısmen kabulüne ve dava konusu parselin 25.07.2005 tarihli raporda (b) işaretli 665.17 m2 bölümünün orman niteliği ile Hazine adına, (a) işaretli 193.85 m2 bölümü hakkındaki davanın reddine karar verilmiş, hüküm Orman Yönetimi ve Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 20/12/2006 gününde oybirliği ile karar verildi.
