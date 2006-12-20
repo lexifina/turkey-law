@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/5651 E. , 2006/7516 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... 3-... dahili davalılar 1-... 2-... 3-... 4-... 5-... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 09.03.2005 gün ve 2004/375-2005/74 sayılı hükmü onayan Dairemizin 14.06.2006 gün ve 2005/3948-2006/3576 sayılı ilamı aleyhinde davalılar ..., ... ve ... vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK.nun 442. maddesi hükmünce 150,00 YTL para cezasının davalılar ..., ...'a, 150,00 YTL para cezasının ...’na yükletilmesine, fazla alınan karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalılara geri verilmesine, 20.12.2006 gününde oybirliğiyle karar verildi.
