@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/320 E. , 2006/7539 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... 3-... 4-... 5-... 6-... 7-... 8-... 9-... 10-... 11-... 12-... dahili davalılar 1-... 2-... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 24.05.2005 tarih ve 1997/936-2005/269 sayılı hüküm davacı ve davalı ..., ..., ..., ... vekillerince istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat ... ile davalı ... vekili avukat ..., davalı ... vs. vekili avukat ... Diğer davalılar ve dahili davalılar gelmediler. Hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı.Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü
+K A R A R
+Mahkeme kararı ve davacı vekilinin temyiz dilekçesinin davalı ...’in İflas İdaresine tebliğ edilerek temyiz süresinin geçmesi beklendikten ve temyiz edildiği takdirde gerekli işlemlerin tamamlanmasından sonra temyiz incelemesi yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.12.2006 gününde oybirliğiyle karar verildi.
