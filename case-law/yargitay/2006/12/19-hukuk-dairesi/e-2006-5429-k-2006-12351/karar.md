@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/5429 E. , 2006/12351 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere ... kağıdı gönderilmişti. Belli günde davacı vek.Av.... ... ile davalı vek.Av.... ...'un gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketin davalıdan avans mukabili zeytinyağı satın aldığını, yapılan teslimatlar düşüldüğünde 11.470.000.000.TL alacaklı olduklarını alacağın tahsili için başlatılan icra takibine itiraz edildiğini iddia ederek itirazın iptalini talep ve dava etmiştir.
+Davalı savunmasında, davacı ile aralarındaki ilişkinin alım-satım akdi değil komisyon akdi olduğunu, komisyon ücretinin ödenmemesi nedeniyle üreticiden temin olunan zeytinyağı üzerinde hapis haklarını kullandıklarını beyan ederek davanın reddini istemiştir.
+Mahkemece, taraflar arasındaki akdi ilişkinin alım-satım akdi olduğu, davalının mal teslimini kanıtlayamadığı gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davalının davacı yana teslim ettiği zeytinyağlarına ilişkin olarak faturaları satıcı olarak düzenlediğinin anlaşılmasına ve komisyoncu olduğu yolundaki savunmasını kanıtlayamadığı gözetilerek yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamasına göre davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 500.00.-YTL. duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına 22.12.2006 gününde oybirliğiyle karar verildi.
