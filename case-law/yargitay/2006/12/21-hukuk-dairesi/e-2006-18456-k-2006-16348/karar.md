@@ -1,0 +1,13 @@
+(Kapatılan)21. Hukuk Dairesi 2006/18456 E. , 2006/16348 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, ilk ... primi kesintisi yapıldığı tarihi takip eden aybaşından itibaren tarım ... sigortalısı olduğunun tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekilince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere göre davalı ...-Kur vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Davacı, davalı Kurum’a 1995 yılında ilk Prim kesintisinin yapıldığı tarihi takip eden ay başından itibaren tarım ... sigortalısı olduğunun tesbitine karar verilmesini istemiştir. Mahkemece, davanın kabulü ile davacının 01.05.1996 tarihinden itibaren tarım ... sigortalısı olduğunun tesbitine karar verilmiş ise de, bu sonuç usul ve yasaya uygun bulunmamaktadır.
+Davanın yasal dayanağını oluşturan 2926 sayılı yasanın 6/b ve 506 sayılı yasanın 3/I-F ve K maddelerine göre, bir kimsenin aynı anda çifte sigortalı olması sosyal güvenlik sistemimize göre mümkün bulunmamaktadır. Bu nedenle, davacının Sosyal Sigortalar Kurumu’na tabi zorunlu sigortalılığı ile çakışan dönemde tarım ... sigortalısı kabul edilemeyeceği dikkate alınmalıdır. Dosya içerisindeki belgelerden, davacının, tesbitine karar verilen süre ile çakışan 1996 yılında 10 gün, 1997 yılında 25 gün, 2000 yılında 80 gün 2001 yılında 95 gün ve 2004 yılında 36 gün Sosyal Sigortalar Kurumu’na tabi zorunlu sigortalılığı olduğu anlaşılmaktadır. Bu durumda, davacının Sosyal Sigortalar Kurumu’na tabi zorunlu sigortalılığı ile çakışan sürelerde çifte sigortalılığa yol açacak şekilde tarım ... sigortalısı olduğunun tesbitine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının birinci bendinin silinmesine, yerine “Davanın kısmen kabulü ile davacının 01.05.1996 tarihinden itibaren 1996 yılında 10 gün, 1997 yılında 25 gün, 2000 yılında 80 gün, 2001 yılında 95 gün, 2004 yılında 36 gün Sosyal Sigortalar Kurumu’na tabi çakışan zorunlu sigortalılıkları dışında kalan sürede 2926 sayılı yasa kapsamında tarım ... sigortalısı olduğunun tesbitine,” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, 25.12.2006 gününde oybirliği ile karar verildi.
