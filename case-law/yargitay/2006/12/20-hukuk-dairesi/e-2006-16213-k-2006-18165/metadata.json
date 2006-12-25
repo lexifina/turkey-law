@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "20. Hukuk Dairesi",
+  "chamber_as_listed": "20. Hukuk Dairesi",
+  "esas_no": "2006/16213",
+  "karar_no": "2006/18165",
+  "decision_date": "2006-12-25",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=911106900",
+  "source_id": "911106900",
+  "source_sha256": "5e7492d3da0c01f46f0b8bf0dd4a9b0205a8a9a9c25edc38f753f85e0039848c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:911106900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
