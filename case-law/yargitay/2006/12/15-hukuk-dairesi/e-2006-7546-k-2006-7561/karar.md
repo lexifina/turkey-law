@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/7546 E. , 2006/7561 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... arasındaki davadan dolayı ... Asliye (Tic) Hukuk Hakimliğince verilen 25.11.2004 gün ve 2002/1251-2004/536 sayılı hükmü onayan Dairemizin 25.09.2006 gün ve 2005/5673-5265 sayılı ilamı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 7.680.000.000 TL.nın tahsili talep edilmiş, 1.801.207.840 TL.ya hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2006 tarihinden itibaren miktar ve değeri 6.580.000.000 TL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davalılara geri verilmesine, 25.12.2006 gününde oybirliğiyle karar verildi.
