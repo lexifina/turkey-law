@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/7601 E. , 2006/7574 K.
+
+"İçtihat Metni"Davacı ... İnş.San.Tic.Ltd.Şti. ile davalı ... arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 02.11.2004 gün ve 2004/152-996 sayılı hükmü onayan Dairemizin 20.07.2006 gün ve 2006/2198-4652 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 6.335.940.000 TL.nın tahsili talep edilmiş, 3.864.500.000 TL.ya hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2006 tarihinden itibaren miktar ve değeri 6.580.000.000 TL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalıya geri verilmesine, 25.12.2006 gününde oybirliğiyle karar verildi.
