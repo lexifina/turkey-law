@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2006/21797 E. , 2006/24786 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Eyüp İcra Hukuk Mahkemesi
+TARİHİ : 01/09/2006
+NUMARASI : 2006/647-660
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Alacaklı tarafından çeke dayalı olarak borçlu hakkında kambiyo senetlerine mahsus haciz yolu ile icra takibine geçilmiş ve 10 örnek ödeme emri adı geçene 28.8.2006 tarihinde tebliğ edildiği, borçlu vekilinin ise İ.İ.K.’nun 168/5.maddesinde öngörülen yasal süresi içerisinde İcra hakimliğine başvurarak takip dayanağı çekin süresinde muhatap bankaya ibraz edilmediği nedeni ile takibin iptalinin istendiği anlaşılmıştır.
+T.T.K.’nun 720/2.maddesi gereğince çekin süresinde muhatap bankaya ibraz edildiği (ibraz günü de gösterilmek suretiyle) çekin üzerine yazılmış olan tarihli bir beyanla tespit edilmelidir. Aksi taktirde alacaklı müracaat hakkını kaybeder. TTK. nun 708/1.maddesi uyarınca ise çekin keşide edildiği yer ile ödeme yerinin (muhatap bankanın bulunduğu yerin) aynı olması halinde ibraz süresi 10 gündür. Somut olayda, takip dayanağı çekin keşide yeri İstanbul olup, muhatap bankanın bulunduğu yer ise Bayrampaşa/İstanbul’dur. İstanbul ilinin yerel idari yapısı Büyükşehir Belediyesi ve büyük şehir belediyesinin altında ilçe belediyeleri şeklinde olup, Bayrampaşa’da Büyükşehir Belediyesi içinde yer alan bir ilçe belediyesidir. Bu şekilde Büyükşehir belediyesi içinde kalan alt belediyelerin aynı yer olduğunun kabulü gerekir. Bu duruma göre çekin keşide yeri ve muhatap bankanın bulunduğu yer aynı olduğundan takip dayanağı çek yönünden ibraz süresi 10 gün olarak kabul edilmelidir. Takip dayanağı çekin keşide tarihinin 30.06.2006 olup, çekin muhatap bankaya ibrazının ise 10 günlük süreden sonra 11.07.2006 tarihinde yapılmış olması nedeniyle alacaklı müracaat hakkını kaybetmiştir. O halde Mahkemece İ.İ.K.’nun 170/a-2.maddesi gereğince takibin iptaline karar verilmesi gerekirken yazılı gerekçe ile şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 26.12.2006 gününde oybirliğiyle karar verildi.
