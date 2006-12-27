@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2006/6501 E. , 2006/8356 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... 8. İcra Mahkemesi
+
+Yargıtay C.Başsavcılığı 18.12.2006 tarih ve 2006/214932 sayılı yazılarıyla;
+Dairemizce ... 8.İcra mahkemesinden verilen 26.04.2005 gün ve 2005/638 esas, 2005/447 karar sayılı hükmün mahalline gönderilmek üzere tevdiine karar verildiği, sanığın üzerine atılı ve cezalandırılmasına esas İİK'nun 337/1.maddesinde düzenlenen suça ait dava, suç tarihi itibarıyla yürürlükte bulunan ve sanığın lehine olan 765 sayılı TCK'nun 102/6. ve 105/2.maddesinde belirlenen "bir yıllık" zamanaşımına tabi bulunmakla, suç tarihinden inceleme tarihine kadar bu süre geçtiğinden, hükmün bozulması ve davanın zamanaşımı nedeniyle ortadan kaldırılmasına karar verilmesi gerektiği, ancak Dairemizce "...müşteki vekilinin temyiz isteminin itiraz niteliğinde kabulü ile, itiraz merciince karar verilmek üzere mahalline gönderilmek üzere dosyanın incelenmeksizin Yargıtay C.Başsavcılığına tevdiine" karar verildiği anlaşılmakla, yazım hatası olabileceği nazara alınarak, özgün kararın kontrol edilip, söz konusu hususun bu yönden değerlendirilmesi talep edilmiştir.
+Yargıtay C.Başsavcılığının istemi yerinde görülmekle, Dairemizin 2006/5593 esas ve 2006/7132 karar sayılı ilamındaki maddi yanılgının aşağıdaki şekilde düzeltilmesine karar verildi.
+Mal beyanında bulunmamak suçundan sanık ... hakkında açılan davada ceza tertibine yer olmadığına karar verilmiş; hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, dosya Yargıtay C.Başsavcılığı tarafından, Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak,
+GEREĞİ GÖRÜŞÜLDÜ:
+Suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar suç tarihi itibarıyla sanığın lehine olan 765 sayılı TCK'nun 102/6.,104/2. ve 105/2.maddelerinde öngörülen bir yıllık zamanaşımı süresinin geçtiği belirlenmiştir. Sair yönler incelenmeksizin hükmün zamanaşımı nedeniyle İİK'nun 366.maddesi gereğince BOZULMASINA, 5271 sayılı CMK'nun 303/1-a ve 765 sayılı TCK'nun 102/6.maddeleri gereğince davanın ORTADAN KALDIRILMASINA, dosyanın mahkemesine iadesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.12.2006 gününde oybirliğiyle karar verildi.
