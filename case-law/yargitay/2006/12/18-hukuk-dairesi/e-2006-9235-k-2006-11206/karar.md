@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/9235 E. , 2006/11206 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde çatı yaptırılması istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Tebligat Kanununun 21. ve Tüzüğün 28’inci maddesi hükmü uyarınca yapılacak tebliğlerde, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmazsa, tebliğ memurunun adreste bulunmama sebebini, anılan tüzük maddesinde gösterilen bilmesi muhtemel kişilerden soruşturup beyanlarını tebliğ tutanağına yazıp altını imzalatması, imzadan çekinmeleri halinde de bu durumu yazarak imzalaması gerekir. Bu soruşturmada, muhatap ve onun yerine tebliğ yapılabilecek kimseler, o adreste bulundukları halde tebliğin yapılacağı sırada orada mevcut olmadıklarının saptanması durumunda, Tüzüğün 30 uncu maddesine göre tebliğ memuru, tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti veya meclis azasından birine veyahut zabıta amir veya memuruna imza karşılığında teslim edip, usulünce düzenlenen ihbarnameyi, gösterilen adresteki kapıya yapıştıracak ve durumu muhatabına duyurmasını mümkünse en yakın komşularından birine, varsa yönetici veya kapıcıya da ismini ve imzasını alarak bildirecektir.
+Somut olayda, mahkeme kararı ve temyiz dilekçesi için dahili davalı ... ... ...'ye çıkartılan tebliğ mazbatasında muhatabın adresinde bulunamadığı yazılmış, ancak bu bilgiyi veren kişinin ismi yazılmışsa da imzası alınmadığı gibi bu durumun haber verildiği komşunun ismi yazılıp imzası da alınmamıştır. Yasa ve Tüzüğün yukarıda açıklanan emredici kural ve koşullarına uyulmamış olması nedeni ile tebligat geçersizdir.
+Yukarıda açıklanan esaslar gözönünde tutularak mahkeme kararının ve temyiz dilekçesinin dahili davalı ... ... ...'ye usulüne uygun olarak tebliğ edilerek temyiz ve cevap süresinin beklenmesinden,
+2-Dava konusu anataşınmazda (2441 Ada 10 parsel sayılı) dahili davalı Nuray Yalvaç'ın tapu kayıt maliki olup olmadığı sorularak malik ise maliki olduğu bağımsız bölüme ait tapu kaydının ilgili Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulmasından,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 28.12.2006 gününde oybirliğiyle karar verildi.
