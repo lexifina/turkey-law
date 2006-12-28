@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2006/6401 E. , 2006/8376 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 114 ada 257 ve 115 ada 81 parsel sayılı 3217.78 ve 4100 metrekare yüzölçümündeki taşınmazlar Sulh Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tesbit edilmiştir. Davacılar tarafından davalılar aleyhine Sulh Hukuk Mahkemesinde açılan tescil davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsellerin tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda, davanın kabulüne ve çekişmeli parsellerin davacıların murisi ... ... mirasçıları adlarına payları oranında tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve dayanak vergi kaydının değişebilir sınırlı ve miktarıyla geçerli olduğu, kaydın ihdas tarihinden tesbit tarihine kadar yirmi yılı aşkın süre geçtiği,kayıt miktar fazlasının zilyetlikle kazanılmaya elverişli bulunduğu, 3402 sayılı Kadastro Kanunu'nun l4.maddesinde öngörülen kazandırıcı zamanaşımı zilyetliği ile mülk edinme şartlarının oluştuğu mahkemece mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık sözleri, düzenlenen teknik bilirkişi raporu ile saptandığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.12.2006 gününde oybirliği ile karar verildi.
