@@ -1,0 +1,13 @@
+(Kapatılan)14. Hukuk Dairesi 2006/15382 E. , 2007/60 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 20.08.1996 gününde verilen dilekçe ile tapuda vakıf şerhinin terkini istenmesi üzerine bozma ilamına uyularak yapılan duruşma sonunda; davanın kabulüne dair verilen 22.09.2006 günlü hükmün Yargıtayca incelenmesi davalı ... İdaresi vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, tapu kaydındaki vakıf şerhinin kaldırılması istemiyle açılmıştır.
+Mahkemece dava kabul edilmiş, hükmü davalı ... İdaresi temyiz etmiştir.
+Hükmüne uyulan Yargıtay bozma ilamında vurgulandığı üzere bu tür davalarda vakıf türünün saptanması ve belirlenen vakıf türüne göre çekişmeli parsellerde vakfın bir hakkı kalıp kalmadığının taviz bedeli ödenip ödenmeyeceğinin, vakıf şerhinin doğrudan kaldırılması gerekip gerekmediğinin duraksamaya yer bırakmadan belirlenmesi gerekmektedir.
+Somut olayda; bilirkişi incelemesi dosya üzerinden yaptırılmış ve alınan rapor hükme dayanak yapılarak istem kabul edilmiştir. Ancak;
+Vakfiye kapsamındaki her taşınmazın coğrafi konumu ve hukuki durumları ayrı ayrı olacağından konumları keşfen saptanıp haritasına işaret ettirilerek, bu taşınmazların kadim köy, kasaba ya da şehir içindeki mülk toprak nevinden veya miri arazi niteliğinde bir yer olup olmadığı belirlenmeden ve Yargıtay denetimi açısından taşınmazın durumu ile köy, kasaba ve şehirlerin durumu müşterek paftaya işaret ettirilerek bilirkişiden ayrıntılı ve gerekçeli rapor alınmadan sadece dosya üzerinden yaptırılan bilirkişi incelemesine bağlı kalınarak bir sonuca ulaşılamaz. Zira uygulama ayni vakfiye kapsamındaki bir kısım yerlerin sahih bir kısım yerlerin ise gayrisahih kabilinden vakıf olabileceğini ortaya koymuştur.
+Böyle olunca mahkemece yapılması gereken iş; rapor düzenleyen bilirkişinin katılımı ve dava konusu taşınmazın yeri haritaya işaretleyecek harita mühendisi bilirkişide bulundurarak keşif yapmak ve bu keşifteki taşınmazın yerinin kadim köy ya da kasaba içinde mülk toprak nevinden olup olmadığını kuşkuya yer bırakmadan belirlemek vakfın türü hakkında ancak bundan sonra bir sonuca varmak olmalıdır. Araştırma ve incelemenin keşfen yapılması gereği ilamda işaret edilmesine rağmen değinilen biçimde keşfen inceleme ve araştırma yapılmaksızın davanın kabulü doğru olmamış kararın bu bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, peşin harcın istek halinde yatırana iadesine, 15.01.2007 gününde oybirliği ile karar verildi.
