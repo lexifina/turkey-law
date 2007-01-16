@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2007/39 E. , 2007/111 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+K A R A R
+
+Dava, ortak yere elatmanın önlenmesi isteğine ilişkin olup uyuşmazlığın çözümünde Kat Mülkiyeti Kanunu hükümleri uygulanacağından, 2797 sayılı Yargıtay K.nun 14.maddesi gereğince temyiz incelemesi 18.Hukuk Dairesine ait bulunmaktadır.
+Yukarıda belirtilen nedenle dosyanın görevli sözü edilen Yüksek Daire Başkanlığına gönderilmesine, 16.1.2007 tarihinde oybirliği ile karar verildi.
