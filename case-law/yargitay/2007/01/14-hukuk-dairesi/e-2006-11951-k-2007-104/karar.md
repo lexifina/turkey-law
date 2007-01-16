@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2006/11951 E. , 2007/104 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalılar aleyhine 7.2.2001 gününde verilen dilekçe ile yaylak ve otlakiyenin intifa hakkının tespiti istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 21.4.2006 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi ... Köyü Tüzel Kişiliği, duruşmasız temyizi ise Hazine vekili tarafından istenilmekle, tayin olunan 16.1.2007 günü için yapılan tebligat üzerine temyiz eden davalı ... Köyü Tüzel Kişiliği vekili Av.... Hazine vekili Av.... ile karşı taraftan davacı ... Köyü vekili Av.... ve Orman İşletme Şefliği vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, davacı vekili için 500 YTL. vekalet ücretinin davalı ... Köyü Tüzelkişiliğinden alınarak davacıya verilmesine, aşağıda yazılı onama harcının temyiz eden dahili davalıya yükletilmesine, Harçlar Kanununun 13/J maddesi gereğince Hazine'den harç alınmasına yer olmadığına, 16.1.2007 tarihinde oybirliği ile karar verildi.
