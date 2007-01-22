@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2006/16506 E. , 2007/541 K.
+
+"İçtihat Metni"MAHKEMESİ:Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar ... ve ... Kıprızlı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 01.07.2004 tarih 2004/2431-7009 sayılı bozma kararında özetle: "H.Y.U.Y.’nın 73. maddesinde de belirtildiği gibi, mahkeme davanın taraflarını usulüne uygun olarak çıkaracağı tebligatlarla duruşmaya çağırmak zorundadır. Hakim, tarafları dinlemeden, iddia ve savunmalarını bildirmeleri için yasaya uygun biçimde davet etmeden, uyuşmazlığın esasına girerek hüküm kuramaz. Taraf teşkili, dava şartıdır.
+Temyize gelen gerçek kişilerin temyiz dilekçesi ekinde sunduğu veraset ilamından davalının yargılama sırasında ... olduğu anlaşılmaktadır. Bu nedenlerle; mahkemece, öncelikle ölü olduğu anlaşılan davalının mirasçılarının, tebligata elverişli adresleri araştırılmalı ve tüm mirasçılar adlarına, dava dilekçesinin, Tebligat Yasasında belirtildiği şekilde usulüne uygun olarak tebliğ edilmesi ile taraf teşkilinin tamamlanması ve daha sonra davalıların savunması ve delilleri alınıp işin esasına girilerek gerekli araştırma yapılması ve ulaşılacak sonuca göre hüküm kurulması gerekirken, taraf teşkili yapılmadan sadece gazete ilanı ile yetinilerek davanın esasının görülüp hüküm kurulması usul ve yasaya aykırı olduğu" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu parselin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalılar ... ve
+tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı içinde bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 22.01.2007 gününde oybirliği ile karar verildi.
