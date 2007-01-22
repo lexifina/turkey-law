@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/12840 E. , 2007/462 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalının satın aldığı yem bedelini ödemediğini, alacağın tahsili için yapılan takibe haksız itiraz edildiğini ileri sürerek, itirazın iptali ile, %40 icra-inkar tazminatına karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, itirazın iptali ile takibin devamına, hüküm altına alınan miktarın %40’ı inkar tazminatının davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2-Davacı, davalı aleyhine yaptığı icra takibinde 20.000 YTL. asıl alacak, 723,29 YTL. işlemiş faiz olmak üzere toplam 20.723,29 YTL.nın tahsilini istemiştir. Yargılama sonunda davalının itirazının iptaline karar verildiğine göre, davacı yararına ancak asıl alacak üzerinden icra inkar tazminatına hükmedilebilir. Oysa ki, mahkeme kararında takip konusu alacak üzerinden icra inkar tazminatına hükmedilmiş olmasına göre, bu durumda işlemiş faiz üzerinden de icra inkar tazminatına hükmedilmiş bulunulmaktadır. Mahkemece değinilen bu yön göz ardı edilerek sadece asıl alacak üzerinden tazminata hükmedilmesi gerekirken, işlemiş faizi de kapsayacak şekilde takip konusu alacak üzerinden icra inkar tazminatına hükmedilmiş olması usul ve yasaya aykırıdır. Bozmayı gerektirir. Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden usulün 438/7 maddesi uyarınca, hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, (2) numaralı bent gereğince mahkeme kararının hüküm başlıklı bölümünün 3.paragrafındaki ibarelerin karardan çıkartılarak yerine aynen “ takip konusu asıl alacak olan 20.000 YTL üzerinden % 40 inkar tazminatı 8.000 YTL.nın davalıdan tahsiline “ söz ve rakamlarının yazılmasına, hükmün bu değiştirilmiş ve düzeltilmiş şekliyle ONANMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, 22.1.2007 gününde oybirliğiyle karar verildi.
