@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/5430 E. , 2007/10 K.
+
+"İçtihat Metni" İİK'nun 333/a maddesine muhalefetten sanık ...’ün yapılan yargılaması sonunda; Beraatine dair ANKARA 11. İcra Ceza Mahkemesinden verilen 04.07.2006 gün ve 2005/962 esas, 2006/868 karar Sayılı hükmün süresi içinde Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 13.11.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yapılan yargılamaya,toplanan delillere ve sanık hakkında suçu işlediğine dair yeterli ve inandırıcı delil elde edilmemesine göre müşteki vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sonucu itibariyle doğru olan hükmün istem gibi icra ve İflas Kanunu'nun 366. maddesi uyarınca ONANMASINA 22.1.2007 tarihinde oybirliğiyle karar verildi.
