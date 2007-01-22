@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2006/3850 E. , 2007/3 K.
+
+"İçtihat Metni" Alacaklısını zarara uğratmak için mevcudunu eksiltmek suçundan sanık ... 'ün yapılan yargılaması sonunda; Beraatine dair ANKARA 7. İcra Ceza Mahkemesinden verilen 1.03.2006 gün ve 2005/1183 esas, 2006/223 karar Sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 21.6.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+KARAR
+27.6.2005 tarihli şikayet dilekçesinde müşteki vekili tarafından bildirilen, borçlu-sanığın takibin iptaline ilişkin açtığı Ankara 7. icra ceza mahkemesinin 2005/52 Esas sayılı dosyası ile Ankara C.Başsavcılığı'nın resmi evrakta sahtekarlık suçundan sanık hakkında yürüttüğü 2005/47203 nolu hazırlık dosyası getirtilip incelenmeden; keza icra dosyasında yapılan araştırma yeterli görülmediği takdirde sanığın borcu karşılamaya yetecek başkaca malvarlığı bulunup bulunmadığı'nın ve 1.3.2005 tarihinde 1500 YTL. bedelle satıldığı anlaşılan aracın piyasadan düşük bedelle mi satıldığı araştırılmadan eksik inceleme ile yazılı şekilde hüküm kurulması
+Bozmayı gerektirmiş müşteki vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 22.01.2007 gününde oybirliğiyle karar verildi.
