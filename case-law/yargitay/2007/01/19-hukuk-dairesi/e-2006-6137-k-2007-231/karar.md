@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2006/6137 E. , 2007/231 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekillerince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekl.Av. ... ve Av. ... ile davalı ... 'nun gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatlar ile davalının sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Dava, keşidecisi davacı ..., lehdarı ... olan 45.500.000.000.TL'lık bono ile borçlu olunmadığının tesbiti istemine ilişkindir.
+Davacı vekili, davalının müvekkilinin belediye ile ilgili olan bir problemini halletmek için üstü kurşun kalemle yazılı belgeler imzalattırdığı, kurşun kalemle yazılı yerin silinerek belgenin bilgisayarda bono haline getirildiğini, Cumhuriyet Savcılığına yapılan şikayet üzerine soruşturmanın devam ettiğini belirterek bono ile borçlu olmadığının tespitini talep ve dava etmiştir.
+Davalı, davacının borcunu ödememek için bahane aradığını, kendisinin davacıdan alacaklı olduğunu belirterek davanın reddini istemiştir.
+Mahkemece iddia, savunma, Ağır Ceza Mahkemesi Kararı ve ceza davasında alınan raporlara göre senet metnini oluşturan bölümlerde silinti, kazıntı ve evvelce yazılmış, sonradan silinmiş kurşun kalem bakiyelerinin saptanmadığı, imzadan yararlanılacak üst tarafın bilgisayar ortamında senet haline getirilip getirilmediği hususunda teknik saptama yapılamadığı davacının iddiasını HUMK.nun 288.maddesinde belirtildiği şekilde senetle ispat edemediği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle BK.nun 53.maddesi hükümne göre hukuk hakimi ceza hakminin beraat kararı ile bağlı değil ise de, ceza mahkemesince verilen ve kesinleşen kararda saptanan maddi olgularla bağlı olmasına, ceza dosyasında Adli Tıp Kurumundan alınan raporda senet metnini oluşturan bölümde silinti, kazıntı ve evvelce yazılmış olup sonradan silinmiş kurşun kalem bakiyelerine rastlanmadığının belirlenmiş olmasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 22.1 .2007 gününde oybirliğiyle karar verildi.
