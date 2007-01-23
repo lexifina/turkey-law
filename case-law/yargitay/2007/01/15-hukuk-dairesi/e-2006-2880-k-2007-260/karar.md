@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2006/2880 E. , 2007/260 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davacılar vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacılar vekili avukat Mesut Sevim ile davalı vekili avukat Alev Yalçın .... Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü.
+
+K A R A R
+
+Dava, eksik ve ayıplı işler bedelleriyle, ödenen cezanın ve gecikme nedeniyle kira bedellerinin tahsili istemiyle açılmış, mahkemece davalı yönünden pasif husumet yokluğu nedeniyle davanın reddine karar verilmiş, karar davacılar vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle davacı ...’nun 3 numaralı dubleks villayı dava dışı ... Mimarlık İnşaat San. ve Tic.Ltd.Şti.’den satın aldığı anlaşıldığından, adı geçen davacının temyiz itirazlarının reddi gerekmiştir.
+2-Dava konusu 2 numaralı villa asıl sözleşmenin altındaki “anlaşma protokolü” başlıklı belgeyle ... tarafından ...’tan satın alınmıştır. Daha sonra 2 numaralı dubleks villanın tapu kaydı ...’nun rızası ile diğer davacı ...’na devredilmiştir. Dava konusu 2 numaralı villanın maliki davacı ...'dur. Bu villanın “anlaşma protokolü” başlıklı belgeden davalı ... tarafından satıldığı anlaşılmaktadır. Davalı ...’un 03.03.2005 günlü oturumdaki imzalı beyanı da satışın ... tarafından yapıldığını doğrulamaktadır. Bu durumda 2 numaralı villanın maliki ...’nun davasının davalı ...’a yönlendirmesinde bir isabetsizlik bulunmamaktadır. Mahkemece bu durum gözden kaçırılarak, 2 numaralı villa yönünden de davalı ...’un davada husumet ehliyeti bulunmadığı belirtilerek, pasif husumet yokluğu nedeniyle 2 numaralı villa hakkındaki istekler yönünden de davanın reddine karar verilmesi doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle davacı ...’nun 3 numaralı villaya ilişkin temyiz itirazlarının reddine 2.bent uyarınca kararın 2 numaralı villa yönünden davacı ... yararına BOZULMASINA, 500,00 YTL duruşma vekâlet ücretinin davacı ...’ndan alınarak davalı ...’a verilmesine, 500,00 YTL duruşma vekâlet ücretinin davalı ...’tan alınarak davacı ...’na verilmesine, aşağıda yazılı bakiye 0,90 YTL temyiz ilam harcının temyiz eden davacı ...'ndan alınmasına, 23.01.2007 gününde oybirliğiyle karar verildi.
