@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2006/5651 E. , 2007/69 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki tesbite itiraz davası üzerine yapılan yargılama sonunda: Davanın reddine ilişkin verilen hüküm davacı Hazine tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Kadastro sırasında 120 ada 4 parsel sayılı 6506.95 metrekare yüzölçümündeki taşınmaz vergi kaydı, irsen intikal, ifraz, satım, taksim, bağış ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Askı ilan süresi içinde davacı hazine tapu kaydına dayanarak dava açmıştır. Mahkemece davanın reddine ve dava konusu taşınmazın tesbit gibi tapuya tesciline karar verilmiş, hüküm davacı hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına,Hazine tapusunun dayanağını oluşturan belirtmelik tutanağının düzenlendiği tarihe kadar 3402 sayılı Yasanın 46/1 ve 14. maddelerinde öngörülen vergi kaydı ve kazandırıcı zamanaşımına dayalı mülk edinme koşullarının davalı taraf yararına gerçekleştiğinin yerinde yapılan keşif, uygulama, bilirkişi ve tanık sözleri ile saptanmasına, tapunun dayanağı olan belirtmelik tutanağında taşınmazın mer'a olduğuna, kaçak ve yitik kişilerden kaldığına yer verilmediği gibi davalı ve miras bırakanların aleyhinde delil teşkil edecek bağlayıcı beyanlarının da olmamasına ve kararda yazılı diğer gerekçelere göre yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca hazineden harç alınmamasına 23.1.2007 tarihinde oybirliğiyle karar verildi.
