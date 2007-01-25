@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2006/3981 E. , 2007/75 K.
+
+"İçtihat Metni" Alacaklısını zarara uğratmak için mal kaçıkmaktan sanıklar ...’ün yapılan yargılaması sonunda; İİK.nun 349/5 maddesi uyarınca müştekinin şikayet hakkının düşürülmesine dair ANKARA 10.İcra Ceza Mahkemesinden verilen 2.2.2006 gün ve 2005/836 esas, 2006/18 karar Sayılı hükmün, süresi içinde Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 16.3.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Müşteki vekili tarafından 2.2.2006 tarihinde aynı günlü oturum için verilen ve fakat 2005/936 esas sayılı dosya içerisine konulduğundan dikkate alınmayan mazeret dilekçesi hakkında olumlu yada olumsuz bir karar verilip sonucuna göre sanıklar hakkında hüküm kurulması gözetilmeden mazeretsiz duruşmaya katılmadıklarından bahisle yazılı şekilde şikayet hakkının düşürülmesine karar verilmesi,
+Bozmayı gerektirmiş müşteki vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA 25.1.2007 tarihinde oybirliğiyle karar verildi.
