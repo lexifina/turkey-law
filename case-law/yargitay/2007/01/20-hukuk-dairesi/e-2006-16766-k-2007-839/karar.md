@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2006/16766 E. , 2007/839 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Belediyesi ... mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, fenni bilirkişi rapornuda gösterilen 10.889,84 m2 yüzölçümündeki taşınmaz hakkındaki davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır. Genel arazi kadastrosu işlemi 1972 yılında yapılmış ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın 1972 yılında yapılan arazi kadastrosu sırasında ... niteliği ile kadastro harici bıraklıdığı, resmi belgelere dayalı olarak yapılan araştırma ve uygulama sonucunda orman sayılan yerlerden olduğu ve davanın devamı sırasında yörede yapılan henüz ilana çıkarılmayan orman kadastro çalışması sırasında "Dereağzı Devlet Ormanı" olarak 105 ve 106 orman sınır noktaları ile sınırlandırılarak orman kadastro sınırları içine alındığı ve halen eylemli orman olduğu saptanarak mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığına ve takdir edilen vekalet ücretinde yasaya aykırı bir durum bulunmadığına göre, davacının temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 25.01.2007 gününde oybirliği ile karar verildi.
