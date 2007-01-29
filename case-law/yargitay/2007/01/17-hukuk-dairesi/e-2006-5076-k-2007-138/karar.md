@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/5076 E. , 2007/138 K.
+
+"İçtihat Metni" Gerçeğe aykırı beyanda bulunmaktan sanık ...’in yapılan yargılaması sonunda; Beraatine dair BURDUR İcra Ceza Mahkemesinden verilen 11.7.2006 gün ve 498 esas, 667 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 15.10.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yapılan yargılamaya, toplanan delillere ve şikayet tarihinden önce üzerinde başka icra dosyalarından hacizli olduğu anlaşılan taşınır ve taşınmaz malları bildirmemenin atılı suçu oluşturmamasına göre müşteki vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sonucu itibariyle doğru olan hükmün İcra ve İflas Kanunu'nun 366. maddesi uyarınca ONANMASINA 29.1.2007 tarihinde oybirliğiyle karar verildi.
