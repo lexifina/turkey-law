@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/223 E. , 2007/19 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle: "Davaya konu taşınmazın 7269 sayılı Umumi Hayata Müessir Afetler Dolayısıyla Alınacak Tedbirlerle Yapılacak Yardımlara Dair Kanun uyarınca yapılan kadastro sırasında 5.10.1963 tarihli tutanak ile Hazine adına tespit ve 16.10.1963 tarihinde tapuya tescil edildiği, tutanak usulüne uygun askıya çıkarılmadığından tutanağın kesinleştiğinden söz edilemeyeceği, tutanağı kesinleşmeyen taşınmazlarla ilgili davalara Genel Hukuk Mahkemelerinde değil Kadastro Mahkemesinde bakılması gerektiği, bu nedenlerle tarafların iddia ve savunmaları ile ilgili tüm delilleri toplanarak uyuşmazlığın esastan çözümlenmesi gerekirken tutanağın kesinleştiğinden bahisle görevsizlik kararı verilmesinin isabetsizliği" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda; çekişmeli parselin davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazın Hazine tarafından temlik olunduğu saptandığına, 3402 sayılı Kadastro Kanunu’nun 46/2. maddesi uyarınca bu tür yerlerin işlemleri tamamlanmamış olsa dahi başka bir şart aranmaksızın hak sahipleri adına tespit ve tescil olunacağı öngörüldüğüne ve mahkemece bu doğrultuda hüküm kurulduğuna göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 29.1.2007 gününde oybirliği ile karar verildi.
