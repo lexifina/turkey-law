@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2006/16618 E. , 2007/1020 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 20.06.2005 tarih 2005/5780-8027 sayılı bozma kararında özetle: "Orman sınırı içinde bırakılan taşınmazlar hakkında ancak hak sahibi olan tapu malikleri tarafından orman kadastrosuna itiraz davası açılabilir. Dava askı ilan süresi içinde açılmış olsa bile çalışma sırasında orman kadastro sınırı içinde bırakılmış olan taşınmazlar hakkında Orman Yönetiminin orman kadastro davası açmasının mantığı olamaz. Çünkü, çalışma sırasında orman sınırı içinde bırakılan bir taşınmazın bu işlem yok sayılarak yeniden sınır içine alınması isteği ile açılan davada Orman Yönetiminin hukuki yararı bulunmamaktadır. Bu nedenle, orman kadastrosu sınırları içinde bırakılan taşınmazın tapu kaydının iptali isteğiyle genel mahkemede açılan dava, askı ilan süresi içinde açılmış olsa bile orman kadastrosuna itiraz davası olarak nitelendirilemez. Davanın orman kadastrosuna itiraz değil, tapu iptal ve tescil davası olduğu gözönünde bulundurularak Asliye Hukuk Mahkemesinin görevli olduğundan bahisle görevsizliğe karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu parselin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman sınırları içinde kalan taşınmazın tapusunun iptali ve tescili niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 05.12.1992 tarihinde ilan edilip kesinleşen orman kadastrosu ve 2/B uygulaması bulunmaktadır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, 5018 Sayılı Yasa gereğince harç alınmasına yer olmadığına 29/01/2007 gününde oybirliği ile karar verildi.
