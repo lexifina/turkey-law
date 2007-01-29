@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2006/5083 E. , 2007/140 K.
+
+"İçtihat Metni"Yedieminlik görevini suistimal suçundan sanık ...’ın yapılan yargılaması sonunda; Beraatine dair AKDAĞMADENİ İcra Ceza Mahkemesinden verilen 31.06.2006 gün ve 2005/406 esas, 2006/1 karar Sayılı hükmün, süresi içinde Yargıtay’ca incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 15.10.2005 günü daireye gönderilmekle incelenip gereği düşünüldü:
+5358 sayılı kanunun 23. maddesiyle İİK'da yedieminlik görevini suistimal suçunun düzenlendiği 336/a maddesi yürürlükten kaldırılmakla birlikte, anılan suçun 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nun 289. maddesinde düzenlendiği ve suç olmaktan çıkarılmadığı, keza suçun yeni yasa döneminde işlendiği de dikkate alındığında, iddianame düzenlenmesi için mahkemece durma kararı verilerek dosyanın C.Savcılığı'na gönderilmesi gerekirken davaya devamla yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş C.Savcılarının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 29.1.2007 gününde oybirliğiyle karar verildi.
