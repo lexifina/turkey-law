@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2006/3843 E. , 2007/144 K.
+
+"İçtihat Metni"K A R A R
+Alacaklısı zarara uğratmak için mevcudunu eksiltmek suçundan sanık ...’in yapılan yargılaması sonunda; TCK'nun 102/6 ve 105/2 maddeleri uyarınca davanın zamanaşımı nedeniyle ortadan kaldırılmasına dair KONYA 2. İcra Ceza Mahkemesinden verilen 27.02.2006 gün ve 2005/139 esas, 2006/352 karar Sayılı hükmün, süresi içinde Yargıtay’ca incelenmesi Müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 24.06.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+İİK'nun 331. maddesinde düzenlenen "Alacaklısını zarara sokmak için mevcudunu eksiltmek" suçunun, suç tarihi itibariyle sanığın lehine olan TCK'nun 102/4 ve 104/2 maddesinde öngörülen 5-7,5 yıllık kesintili zamanaşımı süresine tabi olduğu, zamanaşımını en son olanak kesen işlem olan mahkümiyet kararının 25.3.2002 tarihinde verildiği ve anılan zamanaşımı sürelerinin dolmadığı anlaşılmakla, davaya devamla yargılama sonucuna göre bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş müşteki vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 29.01.2007 gününde oybirliğiyle karar verildi.
