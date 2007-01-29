@@ -1,0 +1,13 @@
+(Kapatılan)15. Hukuk Dairesi 2005/7829 E. , 2007/410 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hüküm taraf vekillerince temyiz edilmiş davalı vekili tarafından duruşma istenmiş ise de miktar itibariyle duruşma isteği reddedilerek incelemenin evrak üzerinde yapılmasına karar verildikten sonra temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+K A R A R
+
+Davada, iki ihale arasındaki farkın tahsili istenmiş, mahkemece davanın kısmen kabulüne dair verilen hüküm taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin tüm, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
+2-Dava dilekçesinde alacağa 07.08.2001 fesih tarihinden itibaren faiz istenmiş, mahkemece dava dışı ikinci yükleniciye yapılan ödeme tarihinden (26.11.2001) itibaren faize hükmedilmiştir.
+Dava konusu alacak, yanlar arasında imzalanan 07.06.2001 tarihli sözleşmeden kaynaklanmıştır. Sözleşme ilişkisinden doğan bir alacağa temerrüt faizi yürütülebilmesi için o alacağın sadece muaccel (istenebilir) hale gelmesi yeterli olmayıp, alacaklının borçluyu ihtarla temerrüde düşürmesi de gerekir (BK.Md.101/1). Dava konusu alacak sözleşmenin feshedilmesiyle birlikte muaccel hale gelmiş, muaccel hale geldikten sonra ödenmesi istemiyle davalıya ihtar keşide edilmemiştir. Bu durumda temerrüdün davanın açıldığı 18.02.2002 tarihinde oluştuğunun kabulü ile bu tarihten itibaren faize hükmedilmesi gerekirken, dava dışı ikinci yükleniciye yapılan ödeme tarihinin faize başlangıç alınması doğru olmamıştır. Kararın bu nedenle bozulması gerekirse de düşülen hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK.nun 438/VII. maddesi gereğince hükmün düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1.bentte yazılı nedenlerle davacının tüm, davalının sair temyiz itirazlarının reddine, 2.bent uyarınca kabulüyle mahkeme kararının hüküm fıkrasının ikinci satırındaki “ödeme tarihi olan 26.11.2001” kelimelerinin karardan çıkartılarak yerine “dava tarihi olan 18.02.2002" kelimelerinin yazılmasına, hükmün değiştirilmiş bu şekli ile düzeltilerek ONANMASINA, aşağıda yazılı bakiye 98,20 YTL temyiz ilam harcının temyiz eden davalıdan alınmasına, 21.1.1982 Sayılı Kanunla değiştirilen 492 Sayılı Harçlar Kanununun 13. maddesine eklenen (J) bendi gereğince davacıdan harç alınmasına yer olmadığına, 29.01.2007 gününde oybirliğiyle karar verildi.
