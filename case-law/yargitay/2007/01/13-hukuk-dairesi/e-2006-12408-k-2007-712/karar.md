@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/12408 E. , 2007/712 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı dava dilekçesinin görev yönünden reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacılar, davalının murisinden intikal eden 796 nolu parseldeki hissesini 23.9.1994 tarihli noterde düzenlenen satış vaadi sözleşmesi ile murisleri ... ’a sattığını ancak tapu ferağının verilmediğini ve izale’i şuyu davası açtığını ileri sürerek, taşınmazın dava tarihindeki değerinden fazla hakları saklı kalarak 5.100 YTL.nın ödetilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, satış vaadi sözleşmesindeki satış bedelinin 10,00 YTL. olarak belirlendiği gözetilerek, dava dilekçesinin görev yönünden reddine istek halinde dosyanın görevli ve yetkili Sulh Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm; davacı ve davalı tarafından temyiz edilmiştir.
+Davacılar, gayrimenkul satış vaadi sözleşmesi ile satın alınan taşınmazın tapu ferağının verilmemesi nedeni ile, taşınmazın dava tarihindeki değerinin davalıdan tahsilini istemiş ve yargılama harcını da fazla haklarını saklı tutarak, 5.100 YTL. üzerinden yatırmıştır. Taraflar arasında düzenlenen 23.9.1994 tarihli gayrimenkul satış vaadi sözleşmesi resmi şekilde yapıldığı için geçerlidir. Geçerli satışlarda, davacının, ifanın imkansız hale geldiği tarih itibariyle satışa konu taşınmazın kaim değerini isteyebileceğinin kabulü gerkir. Buna göre, davanın değerinin (müddeabih ) sözleşmeye konu taşınmazın ifanın imkansız hale geldiği tarihteki ikame değerine göre belirlenmesi gerekir. Kaldı ki, dava olunan miktara göre de işin esası incelenmeli ve ortaya çıkacak sonuca uygun bir karar verilmelidir. Mahkemece aksine düşüncelerle, davanın kısmi dava olduğu gözden kaçırılarak sözleşmedeki satış bedelinin müddeabih kabul edilmek suretiyle dava dilekçesinin görev yönünden reddedilmiş olması usul ve kanuna aykırı olup bozma nedenidir.
+2-Bozma nedenine göre tarafların diğer temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda açıklanan 1. bentteki nedenlerle temyiz olunan kararın bozulmasına, 2.bent gereğince diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde taraflara iadesine, 29.1.2007 gününde oybirliğiyle karar verildi.
