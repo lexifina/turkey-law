@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2007/100 E. , 2007/143 K.
+
+"İçtihat Metni" Yedieminlik görevini suistimalden sanık ...’un yapılan yargılaması sonunda; Beraatine dair MALATYA İcra Ceza Mahkemesinden verilen 21.12.2006 gün ve 2005/3425 esas, 2005/4931 karar Sayılı hükmün, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 9.1.2007 günü daireye gönderilmekle incelenip gereği düşünüldü:
+5358 sayılı kanunun 23. maddesiyle İİK'da yedieminlik görevini suistimal suçunun düzenlendiği 336/a maddesi yürürlükten kaldırılmakla birlikte, anılan suçun 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nun 289. maddesinde düzenlendiği ve suç olmaktan çıkarılmadığı, keza suçun yeni yasa döneminde işlendiği de dikkate alındığında, iddianame düzenlenmesi için mahkemece durma kararı verilerek dosyanın C.Başsavcılığı'na gönderilmesi gerekirken yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş Müşteki vekili'nin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 29.1.2007 gününde oybirliğiyle karar verildi.
