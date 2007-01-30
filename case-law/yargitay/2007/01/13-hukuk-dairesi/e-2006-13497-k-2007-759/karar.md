@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/13497 E. , 2007/759 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, ... komisyoncusu olduğunu, yaptığı tavassut işlemleri sonucunda davalının bir taşınmaz satın aldığını, aralarındaki sözleşmeye rağmen davalının ücretini ödemediğini, girişilen icra takibine de itiraz ettiğini ileri sürerek itirazın iptaline %40 tazminatın tahsiline karar verilmesini istemiştir.
+Davalı davalın reddini dilemiştir.
+Mahkemece, 2580 YTL üzerinden davanın kabulüne, %40 tazminatın tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+TTK'nun tatbikine ilişkin 6763 sayılı yasanın 41. maddesi ile değiştirilen B.K nun 404/son fıkra hükmü uyarınca gayri menkul tellallığı akdi yazılı şekilde yapılmadıkça muteber olmaz anılan yasa maddesi hükmü buyurucu niteliktedir. Tellallık sözleşmesi için öngörülen yazılı biçim ispat değil geçerlik koşuludur. O nedenle taraflar ileri sürmeseler dahi mahkemece doğrudan gözetilir. Yazılı olarak yapılması yasaca öngörülen ve özellikle Tellallık Sözleşmesinde olduğu gibi tarafları karşılıklı yüküm altına sokan bir sözleşmenin hukuken geçerlik kazanabilmesi ancak borç yüklenenlerin imzaların bulunmasıyla mümkündür. (B.K. Md.13) sadece bir tarafça imzalanmış bulunan belge hukuken ... taraflı bir irade açıklanması niteliğini taşır ve hakkın esasına yönelik bulunan biçim eksikliği nedeniyle tarafları bağlayıcı kabul edilemez. Bu nitelikteki bir belgeye dayanan tarafın iyi niyetli olması dahi az yukarıda açıklanan yazılı biçime ilişkin hukuki esasları etkilemez. O nedenle tellallık akdinde her iki tarafın imzalarının bulunması şarttır. Olayda dayanılan belge sadece davalının imzasını taşdığı açıktır. Bu durumda geçerli bir tellallık sözleşmesinin varlığından sözedilemez. Yargıtayın sapma göstermeyen kökleşmiş içtihatları bu doğrultudadır. (Y.H.G.K. 10.7.1971 gün E, 1968.T -805, Y.H.G.K. 11.10.1974 gün k, 1971/4-467, Y.13.H.D. 1.10.1991 t. A, 5835, K.8712) Mahkemece açıklanan yasal kurallar gözden kaçırılarak Tellallık ücretine dayanan istemin reddi yerine kabulüne karar verilmesi usul ve yasaya aykırıdır. Bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz eden tarafa iadesine, 31.1.2007 .2007 gününde oybirliğiyle karar verildi.
