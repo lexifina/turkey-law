@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2006/23502 E. , 2007/1423 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 13. İcra Hukuk Mahkemesi
+TARİHİ : 09/05/2006
+NUMARASI : 2006/145/358
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasına mutazammın 12.10.2006 tarih, 14668/19039 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+BK.nun 83.maddesine 3678 Sayılı Kanunla eklenen son fıkraya göre “Yabancı Para borcunun vadesinde ödenmemesi halinde alacaklı bu borcun vade veya fiili ödeme günündeki rayice göre Türk Parası ile ödenmesini isteyebilir”. Ancak İİK.’nun 58/3. maddesine göre alacağın Türk parası ile tutarının takip talepnamesinde gösterilmesi zorunludur. Aynı zorunluluk, İİK.’nun 60/1. maddesi gereğince ödeme emri için de geçerlidir. İncelenen takip talepnamesinde ve ödeme emrinde söz konusu yasa hükmünün yerine getirilmediği görülmüştür. Bu noksanlık kamu düzeni ve devletin hükümranlık hakları ile ilgili olup, takibin her safhasında doğrudan doğruya göz önünde tutulmalıdır. (Hukuk Genel Kurulu’nun 12.05.1999 tarih, 99/12-271 esas, 99/301 karar sayılı kararı) HGK.nun 6 Ekim 2004 tarih ve 2004/1-433 E. sayılı kararında da benimsendiği üzere kamu düzenine aykırılıkta aleyhe bozma ilkesi irdelenemeyeceğinden , Mahkemece re’sen takibin iptaline karar verilmesi gerekirken bu hususun gözardı edilerek tebliğ tarihinin düzeltilmesi ile yetinilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekirken onandığı anlaşılmakla, alacaklı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile Dairemizin 12.10.2006 tarih ve 2006/14668-19039 sayılı onama kararının kaldırılarak, mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, 30.01.2007 gününde oybirliğiyle karar verildi.
