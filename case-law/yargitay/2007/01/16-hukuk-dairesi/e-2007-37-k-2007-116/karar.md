@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/37 E. , 2007/116 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Temyiz incelemesi sırasında 133 ada 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49 ve 53 nolu parsel tutanaklarının incelenmesine gerek görülmüştür.
+Belirtilen parsellere ait kadastro tespit tutanaklarının tasdikli suretleri ile başka dosyalardan davalı iseler buna ilişkin inceleme zaptının dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 30.01.2007 gününde oybirliğiyle karar verildi.
