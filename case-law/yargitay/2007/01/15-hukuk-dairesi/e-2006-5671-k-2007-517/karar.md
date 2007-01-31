@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2006/5671 E. , 2007/517 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar 1-... 2-... 3-... 4-... 5-... 6-... 7-... İnş.Tic.San.A.Ş. 8-... 9-... Mirasçıları a-... b-... c-... d-... e-... f-... (...)10-... 11-...12-... 13-... 14-... 15-... 16- ... 17-... 18-... (...) 19-... 20-... İhbar Olunanlar:1-Türkiye Futbol Federasyonu Başkanlığı 2-Türkiye 1.Lig Profesyonel Futbol Klüpleri Vakfı 3-... 4-... 5-... 6-... İnş. Ve Tic.Ltd.Şti. arasındaki davadan dolayı ... 26. Asliye Hukuk Hakimliğince verilen 23.06.2004 gün ve 2002/233-2004/280 sayılı hükmü bozan Dairemizin 13.02.2006 gün ve 2005/7551-2006/641 sayılı ilamı aleyhinde davalılar Remziye Türkyılmaz, Salim Türkyılmaz, ..., ..., ..., İsmail Hakkı Beycan, ... vekillerince karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R
+
+Dairemizin 13.02.2006 tarihli bozma ilamının karar düzeltme isteminde bulunan davalılar ..., ..., ..., ... vekili Av...'e tebliğ edildiğine ilişkin dosyada herhangi bir bilgi ve belgeye rastlanmamıştır. Ayrıca davalılar ... ve ...'e de Dairemiz ilamının tebliğ edildiğine ilişkin bir belge ve bilgi bulunmamaktadır. Dairemiz ilamının Av...., ... ve ...'e tebliğine ilişkin tebligat parçasının dosyaya konulması tebliğ edilmemişse Dairemiz ilamının tebliği sağlanarak dosyanın yeniden Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 31.01.2007 gününde oybirliğiyle karar verildi.
