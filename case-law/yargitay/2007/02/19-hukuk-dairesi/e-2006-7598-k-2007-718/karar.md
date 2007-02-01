@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/7598 E. , 2007/718 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin turizm işletme belgesine sahip olup, davalı kurumun elektrik abonesi olduğunu, Turizmi Teşvik Kanunu uyarınca elektrik tüketimi nedeni ile davalı kuruma en düşük tarifenin uygulanması gerekmesine rağmen 12.1.2002 tarih ve 2002/4100 sayılı Bakanlar Kurulu Kararına aykırı olarak yüksek tarife uygulanmak süreti ile müvekkilinden haksız tahsilat yapıldığını bu nedenle dava açma zarureti doğduğunu belirterek tahsil edilen bedelin faizi ile davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davaya bakma görevinin idari yargıyı ait bulunduğunu, ayrıca müvekkili kurumun özelleştirme kapsam ve proğramına alındığını, bu nedenle 233 sayılı kanun hükmünde kararname ve 2002/4100 sayılı Bakanlar Kurulu Kararının müvekkili yönünden uygulanamayacağını, müvekkili tarafından yapılan uygulamanın hukuka uygun olduğunu öne sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda, davalı kurumun özel hukuk hükümlerine tabi olması nedeni ile davaya bakma görevinin Adli Yargıya ait olduğu, ayrıca her ne kadar davalı kurumun 4046 sayılı özelleştirme uygulamasına ilişkin kanun uyarınca özelleştirme proğramına alınmış, olsa bile 12.4.2002 gün ve 2002/4100 sayılı Bakanlar Kurulu Kararının halen yürürlükte olduğu bu nedenle davacıya indirimli tarife uygulanması gerektiği nedeni ile davanın kısmen kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 1.2.2007 gününde oybirliğiyle karar verildi.
