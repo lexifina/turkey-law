@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2007/164 E. , 2007/262 K.
+
+"İçtihat Metni"
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+
+Kadastro sırasında 152 ada 19 parsel sayılı 348,35 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tesbit edilmiştir. Davacı ... dava konusu taşınmazın Köy Tüzel Kişiliğinin ihtiyaçları ve özellikle köyün yeni yerleşim alanı olarak adlarına tescili istemiyle dava açmıştır. Mahkemece davanın reddine, 152 ada 19 parsel sayılı taşınmazın tesbit gibi davalı taraf adına tapuya tesciline karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+
+Dava ve temyize konu 152 ada 1 parsel sayılı taşınmaz üzerinde tespit gününde adına tescile karar verilen zilyet davalı taraf yararına 3402 sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Davacı ... Kişiliğinin dava konusu taşınmaza köyün yeni yerleşim yeri olarak ihtiyacının bulunması Anayasa ile teminat altına alınan davalının mülkiyet hakkını ortadan kaldırmaz. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ... Kişiliğinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 0,90 YTL. harcın hükmü temyiz edenden alınmasına, 01.02.2007 gününde oybirliğiyle karar verildi.
