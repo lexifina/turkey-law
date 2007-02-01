@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/7971 E. , 2007/610 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Taşınmazın 964.87 m2’lik bölümünde (bina ve tesis yapmamak, ağaç dikmemek kaydıyla) davacı idare lehine daimi irtifak hakkı kurulmuş olup, irtifaklı alanın içerisinde kaldığı tespit edilen 15 adet vişne ve 12 adet kiraz ağacının boru hattının geçirilmesi çalışmaları nedeniyle kesilip kaldırılacağı ve yerine yeniden ağaç da dikilemeyeceği cihetle, bu ağaçların kaim değerlerinin yöntemine uygun biçimde saptanması gerekirken, bilirkişi kurulunca düzenlenen raporlarda sözü edilen ağaçların bedelleri tespit edilmemiştir. Yargıtay uygulamalarında benimsenen kaim değer yöntemine göre; irtifak hakkının kurulduğu alan önce kapama vişne ve kiraz bahçesi olarak değerlendirilmeli, daha sonra açık tarım arazisi olarak çevrede yetiştirilmesi mutad olan ürünlere göre saptanan net gelirine (sulu tarım arazisi niteliğine uygun) %5 oranında kapitalizasyon faizi uygulanmak suretiyle ağaçsız değeri bulunmalı, bu iki değer arasındaki fark ağaçların kaim değeri olacağından; enkaz bedeli de düşüldükten sonra kalan değere hükmedilmelidir. Şu halde açıklanan bu kaim değer belirleme yöntemine göre irtifaklı alanda kalan ağaçlara değer biçmeyen bilirkişi kurulu raporunun hükme esas alınması,2-Mahkemece hükme esas alınan 7.4.2006 günlü ek raporda kamulaştırma bedeli 2605,93 YTL olarak belirlenmiş olduğu halde maddi hata sonucu kamulaştırma bedelinin 6605,93 YTL olarak tespiti,
+3-Kabule göre 2455 YTL yerine 1545,08 YTL.nın davacıya iadesine karar verilmesi,
+4-Kamulaştırma Yasasının 27. maddesi gereğince bankaya bloke edilen bedel ile mahkemece belirlenen bedel arasındaki farkın davalı tarafça varsa bankadan çekilmesine kadar işlemiş olan mevduat faiziyle birlikte davacı idareye ödenmesine karar verilmesi gerekirken ödeme tarihinden itibaren işleyecek en yüksek banka mevduat faizi ile tahsiline karar verilmesi,
+Doğru görülmemiştir.
+Mahkemece, yukarıda değinilen hususlar eksiksiz yerine getirilmeli, bu bağlamda bilirkişi kurulundan bozma gereklerine uygun ve denetime elverişli ek rapor alınmalı, oluşacak sonuç doğrultusunda karar verilmelidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 1.2.2007 gününde oybirliğiyle karar verildi.
