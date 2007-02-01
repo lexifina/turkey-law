@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2006/11070 E. , 2007/560 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece yapılan araştırma ve inceleme ile alınan raporlar hüküm kurmaya yeterli değildir.
+Şöyle ki;
+1-Kamulaştırma Yasasının 11. maddesinin birinci fıkrasının (f) bendinde taşınmaz malın kamulaştırma (değerlendirme) tarihindeki mevki ve şartlarına göre olduğu gibi kullanılması halinde getireceği net gelire göre değerinin belirleneceği öngörülmektedir. Bu yöntemle taşınmazın değerinin saptanmasında münavebeye alınacak ürünler yönünden sulu yada kuru tarım arazisi niteliğinde olup olmaması önem taşır.
+Bilirkişi kurulunca düzenlenen raporda “taşınmazın sulu tarım arazi olduğu” belirtilmekle yetinilmiş, taşınmazın fiilen sulanıp sulanmadığı, sulanıyor ise kaynağı, suyun kendi doğal akışı ile mi taşınmaza ulaştığı, dereden sulanıyorsa bu suyun taşınmazın tamamının sulanmasında her mevsim için yeterli olup olmadığı, ayrıca dereden sulanamadığı zamanlarda taşınmazın ne şekilde sulandığı, yapılan sulamanın daimi ve geçerli kabul edilebilmesi için kaynak üzerinde dava konusu taşınmaz lehine bir mükellefiyet kurulmuş olması gerektiğinden bu hususun varlığı ve suyun yeterliliği vb. gibi hususlar araştırılmadan, taşınmaz sulu tarla kabul edilip sulu tarım arazilerinde münavebeye alınabilecek şeker pancarı, patates, buğday ve haşhaş ürünlerine göre değerlendirme yapan rapora göre hüküm kurulması,2-Kamulaştırma Yasasının 29.maddesine göre yargılama giderleri davacı üzerinde bırakılması gerekir. Buna göre yargılama giderlerinden olan karar ve ilam harcının davacıya yükletilmesine karar verilmesi gerekirken bakiye l YTL. harcın davalıya yükletilmesi,
+Doğru görülmemiştir.
+Mahkemece, yukarıda (1) numaralı bentte belirtildiği üzere taşınmazın sulu ya da kuru tarım arazisi niteliği açıkça ve denetime olanak verecek biçimde saptanmalı, kuru tarım arazisi olduğunun anlaşılması durumunda kuru arazilerde münavebeye alınacak ürünlere ilişkin İl Tarım Müdürlüğünün bildireceği 2005 yılına ilişkin dekar başına ortalama verim ve üretim giderleri ile kg başına toptan satış fiyatları esas alınarak değerlendirme yapılıp diğer bentteki bozma gereği de yerine getirilmek suretiyle kamulaştırma bedelinin belirlenmesi için bilirkişi kurulundan ek rapor alınmalı, raporların bozma gereklerine uygunluğu denetlenerek ve kazanılmış haklar da gözetilerek oluşacak sonuca göre karar verilmelidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 1.2.2007 gününde oybirliğiyle karar verildi.
