@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/7596 E. , 2007/716 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin Turizm İşletme Belgesine sahip olup, davalı kurumun elektrik abonesi olduğunu, Turizm Teşvik Kanunu uyarınca tüketimine en düşük tarifenin uygulanması gerekirken davalının kanun ve 12.04.2002 gün 2002/4100 sayılı Bakanlar Kurulu Kararına aykırı olarak müvekkiline yüksek tarifeden fatura keşide edip haksız tahsilatta bulunduğunu bu nedenle dava açma zarureti doğduğunu belirterek müvekkilinden fazla tahsil edilen bedelin faizi ile istirdatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davaya bakma görevinin idari yargının görev alanına girdiği ayrıca müvekkili kurumun özelleştirme programına alınması nedeni ile 233 sayılı kanun hükmündeki kararname ve 2002/4100 sayılı Bakanlar Kurulu kararının müvekkili hakkında uygulanamayacağını müvekkilinin yaptığı işlemin hukuka uygun olduğunu belirterek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonucunda davalı kurumun özel hukuk hükümlerine tabi olması nedeni ile davaya bakma görevinin Adli Yargıya ait olduğu, ayrıca her nekadar davalının 4046 sayılı özelleştirme uygulamalarına ilişkin kanun uyarınca özelleştirme programına alınmış olsa bile 12.04.2002 gün ve 2002/4100 sayılı Bakanlar Kurulu kararının hükmü yürürlükte olduğu bu nedenle davacı şirkete indirimli tarife uygulanması gerektiği nedeni ile davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 01.02.2007 gününde oybirliğiyle karar verildi.
