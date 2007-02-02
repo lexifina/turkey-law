@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/7218 E. , 2007/805 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı şirket yetkililerinin 30.05.2005 tarihinde müvekkilinin işyerine gelerek kaçak elektrik kullanıldığı iddiası ile elektriği kestiklerini, müvekkilinin kaçak elektrik kullanmadığını, 1992 yılından bu zamana kadar elektrik faturalarını düzenli ödediğini iddia ederek 08.01.2004 tarihli tutanak ile tahakkuk ettirilen 6.488.573.276 TL cezaya ilişkin bir borçları bulunmadığının tespitini talep ve dava etmiştir.
+Davalı vekili cevabında, yetki itirazında bulunarak. müvekkili idare elemanları tarafından yapılan kontroller sırasında davacı işyerinde " kare buattan sayaçsız direk bağlı olarak " kaçak elektrik kullanıldığının tespit edilip, tutanak düzenlendiğini ve davacıya borç tahakkuk ettirilerek bildirimde bulunulduğunu, davacının borç miktarını taksitlendirip, ilk taksiti ödediğini, taksit sözleşmesi sırasında borca yönelik itiraz beyanları olmadığını, davacının tutanak tarihinde abone olmayıp, 07.09.2004 tarihinde abone olduğunu, yapılan işlemin mevzuat çerçevesinde gerçekleştiğini savunarak davanın reddini istemiştir.
+Mahkemece toplanan delillere göre davacı işyerinde, sayaçtan geçirmeden kaçak elektrik kullanıldığı, kaçak tüketim miktarının bilirkişi raporuna göre 6.488.517.693 TL olduğu gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 02.02.2007 gününde oybirliğiyle karar verildi.
