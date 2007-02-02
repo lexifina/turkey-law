@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2007/259 E. , 2007/240 K.
+
+"İçtihat Metni"Hazine, ... Mirasçıları ile ..., katılan ... vs. aralarındaki dava hakkında SİLVAN Kadastro Mahkemesinden verilen 28.3.2006 gün ve 2005/18-2006/35 sayılı hüküm dairemizin gün 2.10.2006 ve 2006/4218-7495 sayılı kararı ile bozulmasına karar verilmişti. Süresi içinde davalı tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HYUY’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 160.00.-YTL para cezası ile aşağıda dökümü yazılı 14.80.-YTL kalan red harcının karar düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine 2.2.2007 tarihinde oybirliğiyle karar verildi.
