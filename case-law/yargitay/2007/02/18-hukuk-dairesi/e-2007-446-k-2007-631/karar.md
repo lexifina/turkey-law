@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/446 E. , 2007/631 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Bilirkişi raporlarında değerlendirmeye alınan şeftali ürünü için 2004 yılına ait olmak üzere dekar başına ortalama üretim giderlerinin dökümünün yapıldığı (masrafları oluşturan kalemler ayrı ayrı yazılmak suretiyle) detaylı üretim giderleri cetvelinin İl Tarım Müdürlüğünden getirtilmesinden,
+2-Bozmadan sonra dosyaya getirtilen 15.6.2006 gün ve 4316 sayılı veri cetveli ile dosyada mevcut 30.9.2004 gün/5999 sayılı cetvelde bildirilen ve bilirkişilerce değerlendirmeye alınan şeftali ürününün 2004 yılına ilişkin dekar başına ortalama verim miktarı arasındaki farklılıkların nedenlerinin yine İl Tarım Müdürlüğünden sorulup alınacak açıklama ve cevap yazılarının dosyaya konulmasından,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 5.2.2007 gününde oybirliğiyle karar verildi.
