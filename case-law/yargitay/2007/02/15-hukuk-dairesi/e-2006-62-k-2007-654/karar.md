@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2006/62 E. , 2007/654 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davacı yüklenici, yapılan ... bedelinden bakiye alacağının tahsili için girişilen icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek icra takibine itirazın iptâli ile %40 icra inkâr tazminatına hükmedilmesini istemiştir.
+Davalı cevabında, davacının işi sözleşmeye uygun olarak yapmadığını, yağmur yağdığı zaman tüm işyerinin çatısından aşırı derecede yağmur suları girdiğini, ihtara rağmen ayıpların giderilmediğini, ayıp ve kusurlar giderildiği takdirde idare uhdesinde bulunan bakiye yüklenici alacağının ödeneceğini ileri sürerek davanın reddini savunmuştur.
+Mahkemece, davacının kesin kabul tutanağında tesbit edilen eksik ve ayıpları gidermediği bu nedenle binanın teslim alınmış sayılamayacağı, kendi edimini yerine getirmeyen davacının bakiye alacağını isteyemeyeceği gerekçesiyle davanın reddine karar verilmiş, karar davacı tarafından temyiz edilmiştir.
+Davacı yüklenici, davalı belediyeye ait prefabrik otobüs terminalinin yapım işini %6 tenzilat ile 64.860.000.000 TL. bedelle üstlenmiş, işin kesin kabulü 15.08.2002 tarihinde yapılmıştır. Sözleşme konusu ... nedeniyle davacının 1 ve 2 nolu hakedişler bakiyesi olarak 9.800.000.000 TL. alacaklı olduğu davalı ... sahibinin de kabulündedir. Mahkemece yapılan keşif sonucu düzenlenen bilirkişi raporuna göre kesin kabul tutanağında belirtilen eksik ve
+ayıplı işlerin dava tarihi itibariyle tutarı 4.966.000.000 TL.dır. Ayrıca 200.000.000 TL. nefaset farkı kesilmesi gerekmektedir. Bu durumda eksik ve ayıplı işler bedeli ile nefaset farkı tutarı 5.166.000.000 TL. olup davacının bakiye alacağından daha düşüktür. O halde mahkemece davacının bakiye alacağı 9.800.000.000 TL.dan eksik, kusurlu ... ve nefaset farkı tutarı 5.166.000.000 TL.nın mahsubu ile kalan miktar üzerinden davanın kabulü ile icra takibine itirazın bu miktar üzerinden iptâline ve takibin devamına karar verilmesi gerekirken bu yön gözetilmeyerek davacının kendi edimini yerine getirmediğinden bahisle davanın tümden reddi doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle kararın temyiz eden davacı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 06.02.2007 gününde oybirliğiyle karar verildi.
