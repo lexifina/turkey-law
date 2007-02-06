@@ -1,0 +1,6 @@
+(Kapatılan)15. Hukuk Dairesi 2006/7293 E. , 2007/616 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 29.09.2006 gün ve 2006/160-219 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davacı vekilinin 09.11.2006 tarihli temyiz dilekçesi temyiz defterine kaydedildiği halde temyiz harcının alınmadığı anlaşılmaktadır. HUMK.nun 434/III.maddesinde temyiz dilekçesi verilirken harç ve giderlerin eksik ödenmiş olduğunun sonradan anlaşılması halinde kararı veren hakim veya mahkeme başkanı tarafından verilecek 7 günlük kesin süre içinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirileceği hükmü getirilmiş, 25.01.1985 gün ve 5/1 sayılı Yargıtay İçtihadı Birleştirme Kararı ile de temyiz harcının hiç ödenmemesi halinde de HUMK.nun 434/III.maddesi gereğince işlem yapılması gerektiği kabul edilmiştir.
+Mahkemece davacı tarafa yukarıda açıklanan şekilde süre verilerek sonucuna göre temyiz incelemesi yapılmak üzere dosyanın gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 06.02.2007 gününde oybirliğiyle karar verildi.
