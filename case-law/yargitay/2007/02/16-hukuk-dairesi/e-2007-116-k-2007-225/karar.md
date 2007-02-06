@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/116 E. , 2007/225 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 06.06.2006 gün ve saatte temyiz eden ... ile aleyhine temyiz istenilen ... vs. vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 250 ada 82 ve 143 parsel sayılı 12.589.34 ve 69.303.50 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adına tesbit edilmiştir. Davacı, yasal süresi içerisinde taşınmazların müşterek kök muristen kaldığı ve taksim edilmediği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın reddine ve çekişmeli parsellerin tesbit gibi davalılar adına tesciline karar verilmiş; hüküm, davacı vasisi ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli parsellerin tarafların ortak miras bırakanından kaldığı hususunda uyuşmazlık olmadığına, terekenin mirascılar arasında haricen ve rızaen paylaşıldığı mahallinde yapılan keşif, uygulama, dinlenen bilirkişi ve tanık sözleri ile saptandığına, paylaşımda paydaşların paylarının eşit olması zorunlu bulunmadığına, uzun süreli eylemli kullanma paylaşımın karinesi olduğuna göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 475.00 YTL. vekalet ücretinin temyiz eden davacıdan alınarak duruşmada kendisini vekil ile temsil ettiren davalılara verilmesine, 06.02.2007 gününde oybirliği ile karar verildi.
