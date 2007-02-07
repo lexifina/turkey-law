@@ -1,0 +1,31 @@
+2. Daire 2006/1719 E. , 2007/406 K.
+
+"İçtihat Metni"T.C.
+D A N I Ş T A Y
+İKİNCİ DAİRE
+Esas No : 2006/1719
+Karar No: 2007/406
+
+Temyiz İsteminde Bulunan (Davalı) : … Valiliği - ...
+Karşı Taraf: …
+İsteğin Özeti : ... İdare Mahkemesi'nce verilen ... tarih ve E:..., K:... sayılı kararın iptale ilişkin kısmının dilekçede yazılı nedenlerle 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesi uyarınca bozulması isteminden ibarettir.
+Danıştay Tetkik Hakimi : …
+Düşüncesi: İdare Mahkemesi kararının bozulması gerektiği düşünülmektedir..
+Danıştay Savcısı : …
+Düşüncesi: Mesleki ve teknik unvanlar görülen öğrenim sonucu kazanılmakla bu kadrolara atanma, sadece sınıf ve unvan değişikliği olup, görevde yükselme niteliği taşımamakla davacının atanma isteminin görevde yükselme koşullarına göre değerlendirilerek reddinde hukuka uyarlık bulunmamakla birlikte tekniker unvanını kazanmış davacının bu kadroya atanabilmesi için öncelikle tekniker alımları için yapılan sınavı kazanması gerekir.
+Açıklanan nedenlerle temyize konu İdare Mahkemesi kararının belirtilen gerekçeyle onanması gerekeceği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Hüküm veren Danıştay İkinci Dairesi'nce işin gereği düşünüldü:
+Dava, ... İlköğretim Okulu'nda yardımcı hizmetler sınıfında memur olarak görev yapmakta olan davacının, mezun olduğu okullar itibariyle mesleği ile ilgili herhangi bir kadroya yatay geçiş yapılmak suretiyle atamasının yapılması yolundaki başvurusunun reddine ilişkin … tarih ve … sayılı … Valililği İl Milli Eğitim Müdürlüğü işleminin iptali istemiyle açılmıştır.
+... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararıyla; davacının ... Lisesini bitirerek "sağlık memuru" unvanını almakla birlikte ara kararına cevaben davalı idarece gönderilen bilgi ve belgelerden Milli Eğitim Bakanlığı'nda sağlık memuru kadrosunun bulunmadığının görüldüğü, olmayan bir kadroya atama yapılamayacağı gerekçesiyle bu istem bakımından davanın reddi, davacının ... Meslek Yüksek Okulunun "Seracılık" programını bitirerek "tekniker" unvanını kazandığı dikkate alındığında tekniker kadrosuna atamasının yapılması yönündeki isteminin sınıf ve unvan değişikliği niteliğinde olduğu, görevde yükselme niteliği taşımadığı, kadro ve ihtiyaç durumu gözetilerek 657 sayılı Yasanın 71. maddesi hükmü uyarınca talebinin değerlendirilmesi gerekir iken isteminin reddinde hukuka uyarlık bulunmadığı gerekçesiyle işlemin bu kısmının iptaline karar verilmiştir.
+Davalı idarece, dava konusu işlemin Milli Eğitim Bakanlığı Personeli Görevde Yükselme Yönetmeliği hükümlerine göre tesis edildiği, ayrıca bu konu ile ilgili genel yönetmelikle unvan değişikliğinin de sınav koşuluna bağlandığı belirtilerek İdare Mahkemesince verilen kararın iptale ilişkin kısmının temyizen incelenerek bozulması istenilmektedir.
+657 sayılı Devlet Memurları Kanununun "bir sınıftan başka bir sınıfa geçme" başlıklı 71. maddesinin birinci fıkrasında; memurların eşit dereceler arasında veya derece yükselmesi suretiyle sınıf değiştirebilecekleri; bu şekilde sınıf değiştireceklerin geçecekleri sınıf ve görev için bu Kanunda veya kuruluş kanunlarında belirtilen niteliklere sahip olmalarının şart olduğu; bu durumda sınıfları değişenlerin eski sınıflarının derecesinde elde ettikleri kademelerde geçirdikleri sürelerin yeni sınıflardaki derecelerinde dikkate alınacağı hükme bağlanmıştır.
+Öte yandan 5442 sayılı İl İdaresi Kanununun 8. maddesinde; "Yetiştirme ve ikmal kaynakları Bakanlıklar veya tüzel kişiliği haiz genel müdürlüklere bağlı olup il genel teşkilatı içinde birden fazla istihdam yerleri bulunan meslek, fen ve uzmanlık kadrolarına dahil görevlerden:
+A) İlçe idare şube başkanı sıfatını haiz olanlarla il merkezinde Devlet gelir, giderlerinin ve mallarının tahakkuk, tahsil, ödeme ve idaresiyle ilgili ikinci derecedeki müdürler, şube şefleri ve kontrol memurları, nakit muhasipleriyle, lise, orta ve o derecelerdeki okul müdür ve öğretmenleri, hastaneler mütehassıs hekimleri, Bakanlıklar veya tüzelkişiliği haiz genel müdürlükler tarafından tayin edilirler.
+B) Bunun dışında kalan bütün memurlar Bakanlıklar veya tüzelkişiliği haiz genel müdürlükler tarafından valilik emrine tayin edilerek il idare şube başkanının inhası üzerine valiler tarafından istihdam yerleri tesbit olunur.
+C) Yukarıdaki fıkralarda yazılı bütün memurların lüzumu halinde il içinde nakil ve tahvilleri mensup olduğu il idare şube başkanlarının inhası üzerine valiler tarafından icra edilmekle beraber mensup oldukları Bakanlıklar veya genel müdürlüklere sebebiyle bildirilir." hükmüne yer verilmiştir.
+Yukarıda anılan Yasa hükümlerinin birlikte değerlendirilmesi sonucunda görüleceği üzere Devlet memurlarının sınıf ve unvan değişikliği yapılmak suretiyle başka kadrolara atanmaları hususunda İl Valiliklerine herhangi bir yetki tanınmamış olup, Valiliklere sadece il emrine ataması yapılan personelin il içindeki görev yerlerini belirleme ve değiştirme yetkisi tanınmıştır.
+Bu durumda, yardımcı hizmetler sınıfında görev yapmakta olan davacı tarafından bitirdiği okullar sonucu almış olduğu unvanlardan bahisle sağlık hizmetleri sınıfında yer alan "sağlık memuru" veya teknik hizmetler sınıfında yer alan "tekniker" kadrolarından birine atamasının yapılması yolunda görev yapmakta olduğu ... İlköğretim Okulu Müdürlüğü'ne hitaben yazmış olduğu dilekçe ile yaptığı başvurunun iletildiği … Valiliği'nin sınıf ve unvan değişikliği yapmak suretiyle atama yetkisinin bulunmadığı açık olup, her ne kadar davacı istemi hatalı bir şekilde görevde yükselme olarak değerlendirilmiş ise de; Milli Eğitim Bakanlığı'na başvuruda bulunması halinde kadro unvanının değişebileceği yolunda tesis edilen dava konusu işlemde bu yönüyle hukuka ve mevzuata aykırılık, aksi yönde verilen temyize konu İdare Mahkemesi kararında ise hukuki isabet bulunmadığı sonucuna varılmıştır.
+Açıklanan nedenlerle davalı idarenin temyiz isteminin kabulüyle ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararının 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin 1/b fıkrası uyarınca bozulmasına, aynı maddenin 3622 sayılı Kanun'la değişik 3. fıkrası uyarınca ve yukarıda belirtilen hususlarda gözetilerek yeniden bir karar verilmek üzere dosyanın adı geçen Mahkemeye gönderilmesine, 07.02.2007 tarihinde oybirliğiyle karar verildi.
