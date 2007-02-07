@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/6369 E. , 2007/697 K.
+
+"İçtihat Metni"Davacı-k.davalı ... ile davalılar-birleşen 1993/330 E. Sayılı ve 1994/395-396-397-398-399 E. İle 2.As.1994/398-399-400-401-402 ve 483 E. Sayılı davada davacılar 1-... 2-.................... birleşen 1995/62 E. Sayılı davanın davalıları 9-........... Asliye Hukuk Hakimliğince verilen 06.04.2004 gün ve 1995/62-2004/195 sayılı hükmü onayan Dairemizin 29.06.2006 gün ve 2006/2619-4056 sayılı ilamı aleyhinde davacı-k.davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK.nun 442. maddesi hükmünce 160,00 YTL para cezası ile 27,00 YTL red harcının karar düzeltme isteyen davacı-k.davalı ...’ye yükletilmesine, 07.02.2007 gününde oybirliğiyle karar verildi.
