@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2006/3520 E. , 2007/628 K.
+
+"İçtihat Metni"
+
+213 sayılı kanuna muhalefetten sanık ... hakkında yapılan duruşma sonunda: Hükümlülüğüne dair ANKARA 4.Ağır Ceza Mahkemesinden verilen 16.12.2005 tarihli hükmün Yargıtayca incelenmesi sanık müdafii tarafından süresinde istenilerek dava evrakı Cumhuriyet Başsavcılığının onama isteyen 13.3.2006 tarihli tebliğnamesiyle daireye verilmekle dosyadaki kağıtlar okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü:
+I-Sahte oldukları iddia olunan suça konu faturaları düzenlediği belirtilen Yahya Galip Vergi Dairesi Mükellefi Karaman İnşaat Alt Yapı Ticaret ve Limited Şirketi hakkında, Yahya Galip Vergi Dairesi Müdürlüğü'nün 2.12.2004 gün ve 8979 sayılı yazısı ile; "Şirket Yetkilisi Musa Karaman hakkında Ankara 4.Ağır Ceza Mahkemesinin 2004/13 Esas numarasında 213 sayılı yasaya muhalefetten yargılamasının sürdüğünün" belirtilmiş olması karşısında; yukarıda mahkemesi ve esas numarası belirtilen dava dosyası celp ile deliller birlikte değerlendirilerek sonucuna göre bir hüküm tesisi,
+II-Dosyada mevcut, sanık tarafından alınan faturalar ile sanık tarafından düzenlenen faturalar incelendiğinde; söz konusu faturalarda belirtilen emtianın türü itibariyle nakliyesinin zorunlu olduğu anlaşıldığından bu emtianın nakliyesi gerçekleştirilmiş ise nakliye faturalarının, varsa sevk irsaliyeleri celbedilip sonucuna göre karar verilmesi gerekirken,
+Yazılı şekilde eksik inceleme ile sanık hakkında verilen mahkumiyet hükmü yasaya aykırı bulunduğundan sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, 8.2.2007 günü oybirliğiyle karar verildi.
