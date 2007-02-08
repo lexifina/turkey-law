@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/7712 E. , 2007/1002 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalının elektrik abonesi olup, turizm işletme belgesine haiz bir şirket olduğunu, Turizmi Teşvik Kanunu uyarınca elektrik su tüketimine ilişkin faturalardan en düşük tarifenin uygulanarak hesaplama yapılması gerekmesine rağmen davalının kanun ve 12.4.2002 tarih, 2002/4100 sayılı Bakanlar Kurulu Kararına aykırı olarak müvekkili hakkında yüksek tarife uygulandığını ve haksız tahsilatta bulunduğunu bu nedenle dava açma zarureti doğduğunu belirterek müvekkilinden haksız tahsil edilen bedelin faizi ile istirdadına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davaya bakma görevinin idari yargıya ait olduğunu ayrıca müvekkilnin özelleştirme kapsamı ve programına alındığı bu nedenle 233 sayılı kanun hükmündeki kararname ve 2002/400 sayılı Bakanlar Kurulu kararının müvekkili hakkında uygulanamayacağını öne sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda davalı kurum Özel Hukuk Hükümlerine tabi olması nedeniyle davaya bakma görevinin Adli Yargıya ait olduğu ayrıca her ne kadar davalı kurum 4046 sayılı özelleştirme uygulamalarına ilişkin kanun uyarınca özelleştirme programına alınmış olsa bile 12.4.2002 gün ve 2002/4100 sayılı Bakanlar Kurulu kararının halen yürürlükte olduğu bu nedenle davacıya indirimli tarife uygulanması gerektiği nedeniyle davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 8.2.2007 gününde oybirliğiyle karar verildi.
