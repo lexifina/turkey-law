@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2006/6244 E. , 2007/267 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İcra Ceza Mahkemesi
+
+Alacaklısını zarara uğratmak için mevcudunu eksiltmek ve bu suca iştirak suçundan sanıklar ... ve ... hakkında açılan davanın reddi kararı verilmiş; hüküm, yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden Yargıtay C. Başsavcılığının düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Müşteki vekilinin sair temyiz itirazlarının reddine; ancak suç ve şikayet tarihi itibariyle sanıkların üzerine atılı olan ve 2004 sayılı İİK'nun 331. maddesinde düzenlenen suçtan dolayı yapılan yargılamalar İcra Mahkemelerinin görevi dışında bulunup Asliye Ceza Mahkemesinin görevi alanına girmesi karşısında şikayet süresinin de 765 sayılı TCK'nun 108. maddesine göre hesaplanması gerekeceği dikkate alındığında, TCK'nun 108.maddesi gereğince davanın düşürülmesi yerine davanın reddine karar verilmesi yasaya aykırı olduğundan hükmün CMUK'nun 321. maddesi gereğince BOZULMASINA, ancak sanığın 3.4.2003 tarihli mal beyanı dilekçesinde beyan ettiği taşınmazın üzerine kayıtlı olmadığının 8.7.2003 havale tarihli ... Tapu Sicil Müdürlüğü müzekkeresi ile ilgili icra takip dosyasına bildirildiği, ve 26.9.2003 tarihinde icra takip dosyasında işlem yapan alacaklı vekilinin durumdan haberdar olmasına karşın TCK'nun 108. maddesinde öngörülen 6 aylık süre içinde şikayetçi olmadığı anlaşıldığından hükmün CMUK'nun 322. maddesi uyarınca "TCK'nun 108, maddesi gereğince davanın düşürülmesine" şeklinde DÜZELTİLEREK ONANMASINA, 9.2.2007 gününde oybirliği ile karar verildi.
