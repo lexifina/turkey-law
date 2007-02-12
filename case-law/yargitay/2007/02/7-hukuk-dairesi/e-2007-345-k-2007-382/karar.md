@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2007/345 E. , 2007/382 K.
+
+"İçtihat Metni"
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+
+İddia ve savunmaya mahkemece toplanıp değerlendirilen delillere, duruşma tutanaklarına yansıyan bilgi ve belgelere göre kadastro davaları adına tespit yada kadastro komisyonunca tescile karar verilen gerçek yada tüzel kişiler arasında görülür. Bir başka deyişle kadastro davalara hakları çatışanlar arasında görülür. Eski 296 yeni 1230 ada 1 parsel sayılı taşınmazın ...oğlu ... adına tespit edilip kesinleştiği dosya içeriğinden anlaşılmaktadır. Hazine 26.6.2003 günlü dava dilekçesinde ...’i hasım göstermek suretiyle dava açmıştır. Hal böyle olunca davanın açıldığı günde gerçek hasma yöneltilen bir dava bulunmamaktadır.
+Kural olarak 4.5.1978 tarih 4/5 sayılı İBK’na göre ıslah yoluyla da olsa hasım değiştirilmesi olanaksızdır. Mahkemece bu olgular dikkate alınarak davanın husumet yönünden reddine tutanak ve eki belgelerin kütüklerin devri halinde Tapu Sicil Müdürlüğüne aksi halde Kadastro Müdürlüğüne geri çevrilmesine karar verilmesi gerekirken işin esası hakkında yazılı şekilde hüküm kurulması isabetsiz davacı hazinenin temyiz itirazları yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 12.02.2007 gününde oybirliğiyle karar verildi.
