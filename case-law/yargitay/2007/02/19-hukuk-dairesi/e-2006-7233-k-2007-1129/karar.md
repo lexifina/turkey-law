@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/7233 E. , 2007/1129 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davacılar vekilince duruşmasız davalılar tarafından da duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacılar vek.Av. ... ile davalı ... diğer davalı ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukat ile davalıların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, 2005/430 esas sayılı icra takibi dayanağı olan kambiyo senedi ile borçlu bulunulmadığının tesbiti istemine ilişkindir.
+Davacı, icra takibi, dayanağı olan bononun davalı ... ile dava dışı ... ve ... Ltd.Şti’nin Ziraat Bankasından kullandıkları ve geri ödemedikleri için icra takibine konu edilen kredi borcunun teminatı olmak üzere Ziraat Bankasına verildiğini kredinin ödenmesi neticesinde bononun bedelsiz kaldığını ancak davalı ...’nın her nasılsa bonoyu ele geçirerek diğer davalıya ciro edip alacak yaratma peşinde olduğunu iddia etmiştir.
+Bu durumda öncelikle mahkemece iddianın ispatının davacı yanda olduğu gözetilerek, Ziraat Bankasından kredi kullanılıp kullanılmadığı, kullanılmış ise bu borca yönelik bankaya veya banka vekiline teminat bonoları verilip verilmediği, banka adına vekil olarak bono alınmışsa, bonoyu alan avukatın o tarihte bankayı temsile yetkili olup olmadığı, kredi borcunun ödenip ödenmediği, teminatların iade alınıp alınmadığı araştırılıp, tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı ... yararına BOZULMASINA, bozma nedenine göre tarafların temyiz itirazlarının incelenmesine yer olmadığına, peşin harcın istek halinde iadesine,12.2 .2007 gününde oybirliğiyle karar verildi.
