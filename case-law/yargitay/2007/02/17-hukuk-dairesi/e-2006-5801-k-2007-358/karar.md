@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2006/5801 E. , 2007/358 K.
+
+"İçtihat Metni" Mal beyanında bulunmamaktan sanık ...’ın yapılan yargılaması sonunda; İİK.nun 337. maddesi uyarınca 10 gün disiplin hapsi ile cezalandırılmasına dair ISPARTA İcra Ceza Mahkemesin'in 5.7.2005 tarih ve 682 esas, 1075 karar sayılı ilamına yönelik, Isparta Ağır Ceza Mahkemesinin itirazın reddine ilişkin 31.7.2006 tarih ve 2006/443-443 müteferrik sayılı kararını içeren dosya incelendi.
+Sanığa atılı suçun gerektirdiği cezanın nev'i ve miktarına, kararın verildiği 5.7.2005 tarihi ile Isparta Ağır Ceza Mahkemesince itirazın incelendiği 31.7.2006 tarihi arasında, suç tarihi itibariyle sanığın lehine olan 765 sayılı TCK'nun 102/6 ve 105/2 maddelerinde öngörülen zamanaşımı sürecinin gerçekleşmiş olduğu gözetilmeden sanığın mahkumiyetine karar verilmiş olmasında isabet görülmemiştir.
+Dosya Yargıtay C.Başsavcılığının 7.12.2006 tarih ve 2006/293546 Y.E. sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi, gereği düşünüldü:
+Yazılı emre dayanan ihbarnamede ileri sürülen düşünce yerinde görüldüğünden 5271 sayılı CMK'nun 309/4-d madde ve fıkrası uyarınca Isparta Ağır Ceza Mahkemesi'nin 31.7.2006 tarih ve 2006/443-443 müteferrik sayılı hükmünün BOZULMASINA ve CEZANIN KALDIRILMASINA (cezanın çektirilmemesine) 12.2.2007 tarihinde oybirliğiyle karar verildi.
