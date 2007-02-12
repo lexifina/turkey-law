@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/185 E. , 2007/317 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro çalışmaları sırasında 104 ada 408 parsel kayılı 66865.54 metrekare yüzölçümündeki taşınmaz ham toprak vasfı ile Hazine adına tespit edilmiştir. Davacılar taşınmazın muhtelif bölümlerine kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli parselin teknik bilirkişi raporunda (C) harfi ile gösterilen 7226.23 metrekarelik bölümünün ... , (D) harfi ile gösterilen 7518.36 metrekarelik bölümünün ..., (B) harfi ile gösterilen 17097.22 metrekarelik bölümün ..., (A) harfi ile gösterilen 28709.76 metrekarelik ve (E) ile gösterilen 6391.12 metrekarelik bölümlerin Hazine adına tesciline karar verilmiş; hüküm, davalı Hazineyi temsilen Mal Müdürü tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, çekişmeli taşınmazın temyize konu bölümlerinin tarım arazisi niteliğinde bulunduğu, kamu yararına tahsis edilen, Devletin hüküm ve tasarrufu altında bulunan veya yasalar gereğince Devlete intikal eden yerlerle ilgisinin olmadığı, 3402 sayılı Kadastro Kanunu'nun 14. maddesinde öngörülen zilyetlikle mülk edinme şartlarının adına tescil kararı verilenler yararına gerçekleştiği mahallinde yapılan keşif, uygulama, yerel bilirkişi, tanık anlatımı, uzman ve teknik bilirkişi tarafından düzenlenen kroki ve raporla belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 12.2.2007 gününde oybirliği ile karar verildi.
