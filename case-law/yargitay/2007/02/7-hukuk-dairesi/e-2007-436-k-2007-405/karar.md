@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2007/436 E. , 2007/405 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi davalı ...Ş. tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi. Dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi, gereği görüşüldü:
+Dava niteliği ve içeriği itibariyle tacir yada (tacir sayılan) taraflar arasında haksız fiilden kaynaklanan maddi tazminat istemine ilişkindir. İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdirine, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA- peşin alınan harcın mahsubu ile geriye kalan 55,39 YTL ilam harcının davalıdan alınmasına, 13.02.2007 gününde oybirliği ile karar verildi.
