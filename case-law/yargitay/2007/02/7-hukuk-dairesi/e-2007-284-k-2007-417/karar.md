@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2007/284 E. , 2007/417 K.
+
+"İçtihat Metni"
+Davacı ... vekili Av....ün vekaletnamesi dosyada bulunmamaktadır. Vekaletname varsa aslının yada onaylı örneğinin harçlandırılmış şekilde getirtilerek dosyaya konulması, aksi takdirde hükmün davacı ...’ya 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun olarak tebliği, temyiz süresinin beklenmesi, gereksiz yazışma ve yargılama giderine sebebiyet verilmeksizin eksikliklerin tam olarak yerine getirilmesi, aksi halde ilgili hakim hakkında Hakimler ve Savcılar Yüksek Kurulu’na ilgili kalem personeli hakkında o yer C.Başsavcılığına suç duyurusunda bulunulacağının gözönünde bulundurulması, eksikliklerin tümü yerine getirildikten sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.02.2007 gününde oybirliğiyle karar verildi.
