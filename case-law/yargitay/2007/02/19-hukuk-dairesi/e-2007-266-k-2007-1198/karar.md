@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/266 E. , 2007/1198 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalı arasında kredi kartı üyelik sözleşmesi bulunduğunu, davalının borcunu ödememesi üzerine alacağın tahsili için yapılan icra takibinin haksız itiraz üzerine durduğunu ileri sürerek itirazın iptaline, %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili davacının müvekkiline gönderdiği kredi kartının dava dışı Mustafa Kuzu tarafından teslim alınıp bankaya karşı dolandırıcılık sucunun işlendiğini, dava dışı kişinin takibe konu alacaktan dolayı Hatay Ağır Ceza Mahkemesi’nin 2001/300 Esas ve 2002/28 Karar sayılı ilamıyla dolandırıcılık sucundan dolayı mahkum olduğunu beyan ederek davanın reddini savunmuş, %40 tazminata karar verilmesini istemiştir.
+Mahkemece benimsenen bilirkişi raporu doğrultusunda davacı bankanın kredi kartı sahibi davalıya kredi kartını bizzat teslim etmesi gerekirken yanında çalışan işçiye teslim ettiği ve daha sonra kuryeyi takip eden Mustafa Kuzu’nun kartı işçiden aldığı ve kullandığı, Mustafa Kuzu’nun bu suçtan yargılanarak mahkum olduğu, davacının kredi kartını davalıya teslim etmesi gerekirken işçisine teslim ederek gerekli özeni göstermediği, zararın meydana gelmesine sebebiyet verdiği, davalının takibe itirazının yerinde olduğu gerekçesiyle davanın ve davalının kötüniyet tazminatı talebinin reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına,13.2.2007 gününde oybirliğiyle karar verildi.
