@@ -1,0 +1,6 @@
+(Kapatılan)14. Hukuk Dairesi 2007/383 E. , 2007/1180 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı tarafından, davalı aleyhine 03.09.2003 gününde verilen dilekçe ile tapu iptali, tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 10.10.2006 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yerel mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğu gibi özellikle taraflar arasında adiyen düzenlenen 15.08.1994 günlü sözleşme düzenlemesi Borçlar Kanunun 232.maddesinde yapılan trampa sözleşmesi olup, satım hükümlerine tabi olduğundan mülkiyet naklini gerektiren bu tür sözleşmelerde Borçlar Kanunun 213.maddesindeki gayrimenkul satımına ilişkin biçim koşuluna uyulması zorunlu bulunduğundan biçime uyulmadan yapılan sözleşmenin geçersizliği sebebi ile taraflar verdiklerini denkleştirici adalet kuralları gereği geri isteyebileceğinden davalının bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 13.02.2007 tarihinde oybirliği ile karar verildi.
