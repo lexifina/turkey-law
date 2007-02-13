@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2006/17124 E. , 2007/1532 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı Hazine, ... Beldesi 903 parsel sayılı taşınmazın tamamının öncesinin orman olduğunu, yörede 13.04.1999 tarihinde ilan edilen ve kesinleşen 2/B uygulaması sınırları içinde kaldığını, davalı adına olan tapu kaydının iptali ile Hazine adına tescilini istemiştir. Mahkemece davanın kabulüne, çekişmeli parselin 6831 Sayılı Yasanın 2/B maddesi ile orman sınırları dışına çıkarıldığı anlaşıldığından davalı adına olan tapu kaydının iptaline ve orman niteliği ile Hazine adına tesciline, tapunun beyanlar hanesinde 2/B uygulaması ile orman sınırları dışına çıkarıldığının şerh verilmesine karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen parselin tamamının öncesinin orman olduğu, 2/B uygulaması sınırları içinde kaldığı iddiası ile açılan tapu kaydının iptal ve tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 1942-1943 yıllarında 3116 Sayılı Yasaya göre yapılan ve kesinleşen orman kadastrosu ile 13.04.1990 tarihinde ilan edilerek kesinleşen aplikasyon ve 2/B uygulaması bulunmaktadır.
+Yapılan incelemede; yerel mahkemenin yargılamayı sonuçlandırdığı son oturumda oluşturulan kısa kararda (davanın kabulüne, ... İli, ... İlçesi, ... Köyü 903 nolu taşınmazın Hazine adına, tapuya kayıt ve tesciline, tapu kaydının beyanlar hanesine 6831 Sayılı Yasanın 2/B maddesi gereğince orman dışına çıkarılan saha olduğunun belirtilmesine) dendiği halde, gerekçeli kararda (davanın kabulü ile ... İli, ... İlçesi, ... Köyü 903 nolu parselde tapuya kayıtlı olan taşınmazın, davalı adına olan tapu kaydının iptali ile orman niteliği ile Hazine adına tapuya kayıt ve tesciline, tapu kaydının beyanlar hanesine 6831 Sayılı Yasanın 2/B maddesi gereğince orman dışına çıkarılan saha olduğunun belirtilmesine) denmiştir. Oysa, kısa kararla gerekçeli kararın çelişik olması mutlak bozma nedeni oluşturur (İ.B.B.G.K. 10.04.1992 t, 1991/7 E. – 1992/4 K.).
+SONUÇ. Yukarıda açıklanan nedenlerle; davacı Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair yönlerin bu aşamada incelenmesine yer olmadığına 13/02/2007 günü oybirliği ile karar verildi.
