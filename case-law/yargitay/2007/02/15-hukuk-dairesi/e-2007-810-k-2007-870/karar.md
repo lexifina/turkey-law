@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2007/810 E. , 2007/870 K.
+
+"İçtihat Metni"Davacı ... Turz.İnş.Paz.Ltd.Şti. ile davalı .... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 14.03.2006 gün ve 2004/268-2006/49 sayılı hükmü onayan Dairemizin 22.11.2006 gün ve 2006/3845-6758 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R-
+Davada 2.398.491.171 TL.nın tahsili talep edilmiş, 818,35 YTL.ya hükmedilmiştir. 14.07.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2006 tarihinden itibaren miktar ve değeri 6.580.000.000 TL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davacıya geri verilmesine, 13.02.2007 gününde oybirliğiyle karar verildi.
