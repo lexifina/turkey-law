@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2005/17573 E. , 2007/765 K.
+
+"İçtihat Metni"
+
+2918 sayılı kanuna muhalefetten sanık ... hakkında yapılan duruşma sonunda: Hükümlülüğüne dair YERKÖY Sulh Ceza Mahkemesinden verilen 28.2.2005 tarihli hükmün Yargıtayca incelenmesi sanık tarafından süresinde istenilerek dava evrakı Cumhuriyet Başsavcılığının 2005-86360 sayılı ve 10.12.2005 tarihli yazısı ekinde daireye verilmekle dosyadaki kağıtlar okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü:
+18.5.2005 gün ve 25819 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5349 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunda Değişiklik Yapılmasına Dair Kanunun 3. maddesi ile değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 7. maddesi uyarınca, sanığın eylemine uygulanabilecek müeyyide idari para cezasına dönüştürüldüğü cihetle hükmün BOZULMASINA, uygulanabilecek idari para cezasının miktarına göre suç tarihi olan 27.1.2005 günü itibariyle temyiz inceleme tarihinde 5326 sayılı Kabahatler Kanununun 20/2-d maddesinde yazılı soruşturma zamanaşımının dolmuş olması karşısında anılan maddenin 1. fıkrası ve CMUK.nun 322. maddesi uyarınca ilgili kişiye İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 14.2.2007 günü oybirliğiyle karar verildi.
