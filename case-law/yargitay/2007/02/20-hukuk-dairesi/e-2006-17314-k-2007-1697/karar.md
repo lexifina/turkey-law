@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2006/17314 E. , 2007/1697 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 101 ada 54, 55, 56, 57 ve 58 parsel 103 ada 22, 33, 34, 35, 36 ve 37 parsel sayılı taşınmazlar, belgesizden ..., bahçe, tarla niteliğiyle kazındırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tesbit edilmiştir. Davacı ...; tüm taşınmazlarda hissedar oduğu iddiasıyla, Orman Yönetimi; 101 ada 54 ve 103 ada 22 parsellerin orman olduğu iddiasıyla, Hazine ise; 101 ada 54 ila 58, 103 ada 22 ve 36 parsellerin devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmışlar, mahkemece davalılardan ..., ... ve ... hakkında açılan davanın husumet yönünden reddine, 101 ada 54 parselin orman niteliğiyle Hazine adına, 101 ada 55, 56, 57 ve 58 parsellerin tespit gibi tesciline, 103 ada 22 ve 36 parsellerin orman niteliği ile Hazine adına, 103 ada 33, 34, 35 ve 37 parsellerin tesbit gibi tesciline karar verilmiş hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasının 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli 101 ada 54 ila 58 sayılı parsellerin orman sayılmayan yerlerden oldukları ve zilyedlik koşullarının davalılar yararına oluştuğu, 103 ada 33, 34, 35 ve 37 sayılı parsellerin ise meradan açıldıkları anlaşılmakla birlikte bu parsellerin kişiler arasında davalı olduğu, Hazine tarafından açılmış bir davanın bulunmadığı, ancak; Hazinenin her zaman dava açabileceği gözönünde bulundurularak yazılı şekilde hüküm kurulmasında isabetsizlik bulunmadığına göre, Hazinenin temyiz itirazlarının reddi ile hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 15/02/2007 gününde oybirliği ile karar verildi.
