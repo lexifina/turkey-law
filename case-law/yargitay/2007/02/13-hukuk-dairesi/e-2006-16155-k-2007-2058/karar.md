@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/16155 E. , 2007/2058 K.
+
+"İçtihat Metni"1-.... Müsteşarlığı Bağlı bulunduğu Devlet Bakanlığı 2-Dış Ticaret Müş. bağlı bulunduğu devlet Bakanlığı vekili avukat ....le 1-.... tic. Ltd. Şti 2-... san. Tic. Ltd. Şti. 3... San. Ltd. Şti. 4-... Tic. San. Ltd. Şti. 5-... San. Ltd. Şti. vekili avukat ... aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 5.7.2005 tarih ve 8-419 sayılı hükmün Dairenin 5.10.2006 tarih ve 8516-13016 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalılar avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, ve aynı kanunun 442 maddesi hükmünce 160 (yüzatmış) YTL para cezası ile aşağıda dökümü yazılı 1.90 YTL. kalan harcın karar düzeltme isteyene yükletilmesine, 15.2.2007 gününde oybirliğiyle karar verildi.
