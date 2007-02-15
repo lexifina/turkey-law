@@ -1,0 +1,6 @@
+7. Ceza Dairesi 2006/15650 E. , 2007/839 K.
+
+"İçtihat Metni"
+4389 sayılı kanuna muhalefetten sanık ... hakkında yapılan duruşma sonunda; Hükümlülüğüne dair MANİSA Ağır Ceza Mahkemesinden verilen 10.8.2006 tarihli hükmün Yargıtayca incelenmesi sanık müdafii tarafından süresinde istenilerek dava evrakı Cumhuriyet Başsavcılığının bozma isteyen 10.11.2006 tarihli tebliğnamesiyle daireye verilmekle dosyadaki kağıtlar okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü.
+Sanık 22.8.2006 tarihli temyiz dilekçesinde tazminine karar verilmiş olan parayı ödediğini, ödeme makbuzlarının Salihli şubesinde bulunduğunu ve yerel mahkemece ödemeleriyle ilgili kendisine hiçbir şey sorulmadığını belirtmesine ve borcunu ödediğine ilişkin 8.9.2006 tarihli dilekçesi ekinde ise Ziraat Bankası Salihli şubesinin İcra Müdürlüğüne alacağın tahsil edildiğine yönelik yazısı içeriğine nazaran, iddia edilen ödemenin hükümden önce gerçekleşip gerçekleşmediğinin araştırılıp saptanması, sonucuna göre sanığın hukuki durumunun değerlendirilmesinin gerekmesi,
+Bozmayı gerektirmiş, sanık müdafii`nin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün sair yönleri incelenmeksizin istem gibi BOZULMASINA, 15.02.2007 günü oybirliğiyle karar verildi.
