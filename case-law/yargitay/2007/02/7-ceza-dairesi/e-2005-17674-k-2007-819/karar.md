@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2005/17674 E. , 2007/819 K.
+
+"İçtihat Metni"
+213 sayılı kanuna muhalefetten sanık ... hakkında yapılan duruşma sonunda; 1996 ve 1997 yılları itibariyle isnad olunan suçtan TCK.nun 102/4 ve 104/2.maddeleri gereği zamanaşımı nedeniyle kamu davasının ortadan kaldırılmasına 1998 yılı için ise hükümlülüğüne ve ertelemeye dair KONYA 1. Ağır Ceza Mahkemesinden verilen 27.9.2005 tarihli hükmün Yargıtayca incelenmesi müdahil vekili tarafından süresinde istenilerek dava evrakı Cumhuriyet Başsavcılığının bozma isteyen 14.12.2005 tarihli tebliğnamesiyle daireye verilmekle dosyadaki kağıtlar okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü.
+I-Müdahil vekilinin 1996 ve 1997 yıllarında işlenen suçlara ilişkin olarak verilen zamanaşımı nedeniyle davanın ortadan kaldırılması kararına yönelik temyiz itirazlarına göre yapılan incelemede;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere gösterilen gerekçeye ve takdire göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II-Müdahil vekilinin 1998 yılında işlenen suça ilişkin olarak kurulan mahkumiyet hükmüne yönelik temyizine gelince;
+Zamanaşımını kesen son işlem olan sanığın savunmasının alındığı 15.09.2000 günü itibariyle temyiz inceleme gününde 765 sayılı TCK.nun 102/4.maddesinde öngörülen zamanaşımı süresi tahakkuk etmiş olduğundan hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, anılan madde uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 15.2.2007 gününde oybirliğiyle karar verildi.
