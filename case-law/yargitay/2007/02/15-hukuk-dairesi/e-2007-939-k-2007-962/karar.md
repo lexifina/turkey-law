@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2007/939 E. , 2007/962 K.
+
+"İçtihat Metni"Davacılar... vs. ile davalılar ...vs. arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 14.10.2005 gün ve 2005/44-529 sayılı hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davacılar, 27 parselde yapılan binada kat malikidir. Davalı yüklenici ve çatı katını işgal eden kişiler aleyhine ortak yere el atmanın önlenmesi ve çatı katının kâl’i talebiyle Kat Mülkiyeti Yasası’na dayanarak Sulh Hukuk Mahkemesinde açmış oldukları dava sonucu verilen kararı Yargıtay Yüksek 18. Hukuk Dairesi’nce görev yönü benimsenerek incelenmiş, davaya genel hükümlere göre bakılıp sonuçlandırılması gerektiği belirtilmek suretiyle karar görev yönünden bozulmuştur. Bozmaya uyularak verilen kararın temyizen inceleme görevi daha önce görev yönü benimsendiğinden ve taraflar arasında eser sözleşmesi mevcut olmadığından Dairemize ait olmayıp Yargıtay Yüksek 18.Hukuk Dairesine aittir.
+Ne var ki, sözü edilen Daire tarafından da görevsizlik kararı verildiğinden oluşan görev uyuşmazlığının giderilmesi için dosyanın Yargıtay Yüksek 1. Başkanlığı’na gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle Dairemizle Yargıtay Yüksek 18.Hukuk Dairesi arasında oluşan olumsuz görev uyuşmazlığının çözümü için dosyanın Yargıtay Yüksek 1. Başkanlığına GÖNDERİLMESİNE, 16.02.2007 gününde oybirliğiyle karar verildi.
