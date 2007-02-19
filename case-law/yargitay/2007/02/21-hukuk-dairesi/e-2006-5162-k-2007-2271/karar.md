@@ -1,0 +1,16 @@
+(Kapatılan)21. Hukuk Dairesi 2006/5162 E. , 2007/2271 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalı işveren nezdinde 1976-4. ayından itibaren çalıştığının tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, hak düşürücü süre nedeniyle reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+Dava, davacının 1976 yılından beri davalıya ait işyerinde hizmet akdine dayalı olarak geçen ve Kuruma kayıt ve tescil edilmeyen çalışmalarının tesbiti istemine ilişkindir.
+Mahkemece, davanın hak düşürücü süre nedeniyle reddine karar verilmiş ise de bu sonuç usul ve yasaya uygun bulunmamaktadır.
+Davacı 17.02.2006 tarihli duruşmadaki beyanı ile hizmet süresinin tesbitine ilişkin talebini sigortalılık başlangıç tarihinin 15.06.1978 tarihi olduğunun tesbiti istemi şeklinde değiştirmiştir. Davanın yasal dayanağı belirgin olarak 506 sayılı Yasanın 79/10. maddesidir. Anılan maddede yönetmelikle tesbit edilen belgeleri işveren tarafından verilmeyen sigortalılar çalıştıkları hizmetlerinin geçtiği yılın sonundan başlayarak 5 yıl içerisinde dava açacakları hükmü öngörülmüştür. Madde de belirtildiği üzere yönetmelikle tesbit edilen belgelerin (işe giriş bildirgesi) verilmesi durumunda 5 yıllık hakdüşürücü süreden bahsedilemiyeceği açık- seçiktir. Somut olayda davacının 15.06.1978 tarihinde, 188311301 nolu ... adlı işyerinde işe alındığına dair işe giriş bildirgesi 04.07.1978 tarihinde kuruma verildiğine göre sigortalılığın başlangıcının tesbitine yönelik davada hak düşürücü süreden bahsedilmesi mümkün değildir.
+Ancak işe giriş bildirgesinin verilmiş olmasına rağmen çalışmanın gerçek ve fiili olup olmadığının araştırılması gerekir.
+Yapılacak iş, davanın nitelikçe kamu düzenine ilişkin olduğu göz önünde tutularak davacı ile aynı tarihte birlikte çalışan ve Sosyal Sigortalar Kurumu’na verilen dönem bordrolarında, özellikle 1978 yılı 2.dönemine ait bordroda, kayıtlı tanıklar belirlenerek, bu tanıkların bilgilerine başvurmak ve gerektiğinde, davacının tesbitini istediği dönemde davacının çalıştığını iddia ettiği işyerine komşu olan işyerlerini belediye, emniyet veya jandarma vasıtasıyla saptamak, saptanan bu işyerlerinin kayıtlarına geçmiş kişileri, başka bir anlatımla, ...’da, Sosyal Sigortalar Kurumu’nda veya diğer sosyal güvenlik kuruluşlarında kayıtları olan komşu işyeri veya benzer işi yapan işyeri sahiplerinin veya çalışanlarının bilgilerine başvurulmak ve olabildiğince delilleri toplayıp, bunları birlikte değerlendirerek sonucuna göre karar vermektir. Nitekim, Yargıtay Hukuk Genel Kurulu’nun 16.06.1999 gün ve 1999/21-510-527 sayılı, 30.06.1999 gün ve 1999/21-549-555 sayılı, 05.02.2003 gün ve 2003/21-35-64 sayılı, 15.10.2003 gün ve 2003/21-634-572 sayılı kararları da aynı yöndedir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 19.02.2007 gününde oybirliğiyle karar verildi.
