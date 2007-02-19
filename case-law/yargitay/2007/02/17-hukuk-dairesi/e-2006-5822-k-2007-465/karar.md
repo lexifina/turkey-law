@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2006/5822 E. , 2007/465 K.
+
+"İçtihat Metni"C.BAŞSAVCILIK NO :2006/299773
+
+Mal beyanında bulunmamaktan sanık ...'ın yapılan yargılaması sonunda; İİK.nun 337. maddesi uyarınca 10 gün disiplin hapsi ile cezalandırılmasına dair KARABÜK İcra Ceza Mahkemesinin 22.5.2006 tarih ve 2006/79 esas 2006/287 karar sayılı ilamına yönelik Karabük Ağır Ceza Mahkemesinin 7.6.2006 tarih ve 2006/237 müteferrik sayılı itirazın reddine ilişkin kararını içeren dosya incelendi:
+1.6.2005 tarihinde yürürlüğe giren 5358 sayılı kanunla değişik 2004 sayılı İcra ve İflas Kanunun 337. maddesindeki yaptırım disiplin hapsi olarak belirlenmiş ise de aynı tarihte yürürlüğe giren 5252 sayılı Türk Ceza kanunun yürürlük ve Uygulama şekli hakkında kanunun 5349 sayılı kanunla değişik 7. maddesinin 1. fıkrasında " kanunlarda hafif hapis veya hafif para cezası olarak öngörülen yaptırımlar idari para cezasına dönüştürülmüştür." şeklinde bir düzenlemeye yer verilmiş ve 5237 sayılı kanunun 7/1 maddesinin sanık lehine olması karşısında sanık hakkında idari para cezasına hükmedilmesi gerektiği gözetilmeden itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiştir.
+Dosya Yargıtay C.Başsavcılığının 12.12.2006 tarih ve 2006/299773 Y.E sayılı tebliğnamesi ile dairemize gönderilmekle incelendi, gereği düşünüldü:
+Yazılı emre dayanan ihbarnamede ileri sürülen düşünce yerinde görüldüğünden Karabük Ağır Ceza Mahkemesinin 7.6.2006 tarih ve 2006/237 müteferrik sayılı hükmünün BOZULMASINA,
+Bozma üzerine 5271 sayılı CMUK.nun 309/4-d maddesi uyarınca yeniden uygulama yapılması gerektiğinden;
+Sanık ...'ın 5349 sayılı yasa ile değişik 5252 sayılı yasanın 7., 5237 sayılı TCK.nun 52/2. maddeleri gereğince 10 gün karşılığı idirai para cezası ile cezalandırılmasına sanığa verilen cezanın günlüğü takdiren 20.00.YTL'den hesaplanarak sonuç olarak sanığın 200.000.YTL idari para cezasıyla cezalandırılmasına infazın bu miktar üzerinden yapılmasına hükmün diğer kısımlarının ayne bırakılmasına 19.2.2007 tarihinde oybirliğiyle karar verildi.
