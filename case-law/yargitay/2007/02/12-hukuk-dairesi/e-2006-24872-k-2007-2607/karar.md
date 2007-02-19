@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2006/24872 E. , 2007/2607 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 9. İcra Mahkemesi
+TARİHİ : 30/05/2005
+NUMARASI : 2005/755/786
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde borçlu ...'ye (163) ödeme emri 24.04.2002 tarihinde; diğer borçlu Ersin Atılır'a ise 27.4.2002'de tebliğ edilmiştir. Borçlulardan ...için; 27.5.2002 tarihinde alacaklı vekili talebiyle üçüncü kişi belediyeye haciz ihbarı gönderilmiş, daha sonra aynı borçlu yönünden 24.11.2004 tarihinde aracının trafikten men edilmesi talebinde bulunulmuş, diğer borçlu açısından ise dava tarihi 2.5.2005 tarihine kadar hiçbir işlem yapılmamıştır.
+Borçluların İcra Mahkemesine başvuruları İİK.nun 78.maddesine göre dosyanın işlemden kaldırılması ve borçlulardan ...'in aracına konan haczin kaldırılmasına yöneliktir.
+Bilindiği üzere alacaklının haciz isteme hakkı, bir yıllık süreye tabidir. Haciz isteme hakkı, ödeme emrinin tebliği tarihinden itibaren bir yıl geçmekle düşer. (İİK. m. 78/II.C.1) Alacaklı, bir yıllık süresi (İİK.78/II) içinde haciz talebinde bulunmaz veya (bir yıl içinde yaptığı) haciz talebini geri alıpda bu (aynı) bir yıllık süre içinde yeniden haciz talebinde bulunmaz ise, takip dosyası işlemden kaldırılır.(m.78/IV y.m.101/II) Bu halde takip dosyası yalnız işlemden kaldırılır; yoksa icra takibi düşmez.(son bulmaz) Yani icra takibi derdest kalmakta devam eder. Bu halde alacaklı yenileme talebinde bulunmak suretiyle aynı takip dosyasında haciz isteyebilir. (m.78/V) Alacaklı, bir yıllık süresi içinde haciz talebinde bulunmuş ise, ayrı bir yıllık süre içinde (hatta daha sonra) haciz uygulanamamış (borçlunun mallarının haczedilememiş) olması haciz isteme hakkının düşmesini ve dolayısıyla takip dosyasının işlemden kaldırılmasını gerektirmez.
+Somut olayda, borçlulardan ...için ödeme emri tebliğinden itibaren bir yıl içinde haciz istendiğinden bu borçlu yönünden Mahkemece şikayetin reddi kararı yerinde ise de, Diğer borçlu ... yönünden ödeme emrinin kendisine tebliğ tarihlerinden (27.4.2002) itibaren bir yıl içinde haciz istenmediği için bu borçlu yönünden İİK.78/IV maddesi uyarınca şikayetin kabulü ile takip dosyasının işlemden kaldırılması için icra müdürlüğüne talimat verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Borçlu ... vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle ve adı geçen borçlu yönünden İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA), 19.02.2007 gününde oybirliğiyle karar verildi.
