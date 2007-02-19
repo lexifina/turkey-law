@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/81 E. , 2007/1016 K.
+
+"İçtihat Metni"Davacı ... vs. ile davalılar ... vs. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 14.03.2005 gün ve 2000/744-2005/214 sayılı hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yerel mahkemenin 14.03.2005 günlü gerekçeli kararı davalılardan ...’a usulen tebliğ edilmemiştir. Adı geçen davalılar adına mahkeme kararı Tebligat Kanunu’nun 35 ve 21.maddelerine göre tebliğ edilmiş ise de, ... ve Salih yönünden adres araştırması yolu ile saptanan adreslere daha önce tebligat yapılmadığından TK.35’e göre geçersiz olup, davalı ... yönünden ise karar tebliği TK.21.maddesine uygun bulunmadığından geçersizdir. Adı geçen tüm davalılar aleyhine hüküm kurulmuş olduğundan, mahkemenin gerekçeli kararının saptanan adreslerine usulen tebliği ile, temyiz süresinin dolması beklenerek temyiz incelemesi için dosya yeniden Dairemize gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, 19.02.2007 gününde oybirliğiyle karar verildi.
