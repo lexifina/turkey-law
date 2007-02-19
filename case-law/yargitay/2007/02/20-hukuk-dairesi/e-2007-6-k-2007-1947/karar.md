@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2007/6 E. , 2007/1947 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve İl Özel İdaresi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi, ... Köyü 101 ada 165-166-190-172-173-174-193 ve 175 nolu parseller ile 109 ada 4-5-13-14-21-25-26-27-30 ve 31 nolu parseller arasındaki yolun orman sayılan yerlerden olduğunu iddia ederek, orman niteliği ile Hazine adına tescilini istemiştir. Mahkemece davanın kabulüne ve dava konusu 19.12.2005 tarihli krokide (a) harfi ile gösterilen 11368,84 m2'lik taşınmazın orman niteliği ile Hzaine adına tapuya tesciline, arzın altındaki madenlerin devlete ait olduğunun beyan hanesine şerh verilmesine karar verilmiş, hüküm davalı Hazine ve İl Özel İdaresi tarafından temyiz edilmiştir.
+Dava, tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; 6831 Sayılı Yasanın 17. maddesi gereğince devlet ormanları üzerine kısıtlayıcı hiç bir şerh konulamayacağı hükmü getirilmesine rağmen orman niteliği ile tesciline karar verilen çekişmeli taşınmazın tapudaki beyanlar hanesine "arzın altındaki madenlerin Devlete ait olduğu yönünde" kısıtlayıcı şerh konulması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün birinci fıkrasının sonunda yer alan “Medeni Yasanın 718. maddesi gereğince sözkonusu yerin ... havzası içerisinde kaldığından, altındaki madenlerin devlete ait olduğunun beyanlar hanesine şerh verilmesine” cümlesinin kaldırılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının İl Özel İdare Müdürlüğüne yükletilmesine, Hazineden harç alınmasına yer olmadığına 19/02/2007 günü oybirliğiyle karar verildi.
