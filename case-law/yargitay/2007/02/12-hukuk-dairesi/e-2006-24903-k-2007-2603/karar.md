@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2006/24903 E. , 2007/2603 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 9. İcra Mahkemesi
+TARİHİ : 19/10/2006
+NUMARASI : 2005/254-854
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından, borçlu hakkında (20.000 USA doları) bedelli bono ile ilgili olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine geçilmiş; borçluya örnek (163) numaralı ödeme emri tebliğ edilmiştir. Borçlu vekili tarafından yasal süre içerisinde icra hakimliğine başvurularak dayanak bonodaki vade tarihinin rakamla belirtilen kısmının 02.11.2000 olarak yazılmasına rağmen, sonradan günü gösteren bölümdeki (2) rakamının (3) olacak şekilde tahrif edildiği, böylece yazı ile belirtilen vade tarihi ile aynı tarihe dönüştürülerek senedin geçerli hale getirilmeye çalışıldığını bildirmiştir. Takip dosyasındaki bono fotokopisi incelendiğinde bonodaki rakamla belirtilen tarihin gün hanesinde bir oynama yapıldığı haricen görülmektedir. İcra mahkemesince bono aslı incelenmeksizin ve herhangi bir inceleme yapılmaksızın bu konudaki itiraz reddedilmiştir. HUMK'nun 275.maddesi uyarınca çözümü özel veya teknik bir bilgiyi gerektiren hallerde mahkeme, bilirkişinin oy ve görüşünü almak zorundadır. Somut olayda vade tarihindeki (günü) gösteren rakamın (2) iken (3) e dönüştürüldüğü iddia edildiğine göre (TTK'nun 690.madde yollamasıyla uygulanması gereken TTK'nun 615/son madde hükmü gözetilerek) bu iddianın bilirkişi incelemesi ile araştırılıp itirazın sonuçlandırılması gerekirken eksik inceleme ile yazılı şekilde sonuca gidilmesi isabetsiz olduğu gibi, kabule göre de; İİK'nun 170/a maddesine dayalı şikayetlerde para cezasının öngörülmemesine ve İİK'nun 170.maddesi hükmüne dayalı olarak bir imza incelemesi yapılmamasına ve takibin durdurulmamış bulunmasına göre borçlu aleyhine para cezasına hükmedilmesi de doğru değildir.
+SONUÇ : Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 19.02.2007 gününde oybirliğiyle karar verildi.
