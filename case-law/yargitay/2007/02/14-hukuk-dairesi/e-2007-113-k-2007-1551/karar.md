@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2007/113 E. , 2007/1551 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 13.6.2003 gününde verilen dilekçe ile müdahalenin men'i ve alacak istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 23.2.2005 günlü hükmün Yargıtayca incelenmesi davacı vekilleri tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava düzenlemesi B.K.nun 270 ve devamı maddelerinde yapılan hasılat kira ilişkisinin haksız bozulmasından kaynaklanan kar yoksunluğu zararının tahsili ve elatmanın önlenmesi istemleriyle açılmıştır.
+Mahkemece dava reddedilmiş, hükmü davacı temyiz etmiştir.
+Gerçekten, davalılardan Alke A.Ş. ile davacı arasındaki 22.3.2000 başlangıç tarihli ve 3 yıl süreli sözleşme hasılat kira sözleşmesidir. Aktin süresi 22.3.2003 tarihinde dolmaktadır. Sözleşmede fesih ile ilgili özel bir hüküm bulunmadığından muayyen bir süre için yapılan bu sözleşmede fesih ihbarının olaya uygulanması zorunlu Borçlar Kanununun 287. maddesine uygun yapılıp yapılmadığı yönü üzerinde durulmalıdır. Anılan hüküm uyarınca fesih ihbarının sözleşmenin bir senelik bir müddetin hitamından 6 ay evvel yapılması ve yine bu süre içinde karşı tarafa tebliğ edilmesi gerekir. Davalıya 27.12.2002 tarihli fesih ihbarı 31.12.2002 tarihinde tebliğ edilmiştir. Ancak sözleşme süresi 22.3.2003 tarihinde bittiğinden ihbarın en geç 22.9.2002 tarihinden önce tebliğ edilmesi gerekir. Fesih ihbarı süresinde yapılmadığından kiracının tahliyesini isteyemez. Ne var ki, somut uyuşmazlıkta kiracı olan davacı davalı kiralayan Alke A.Ş.nin aynı yerde yeniden yaptığı ihaleye 30.3.2003 tarihinde katılmış, böylelikle davalı kiralayanın aktin fesih işlemine rıza göstermiştir. Davanın reddedilmiş olması sonuç olarak doğru olduğundan davacının bütün temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 20.2.2007 tarihinde oybirliği ile karar verildi.
