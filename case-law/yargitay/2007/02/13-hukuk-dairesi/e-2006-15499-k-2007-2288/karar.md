@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/15499 E. , 2007/2288 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tük.Mah.Sıf.)
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne ve kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalının abone olup kullanılan elektrik bedelinden sorumlu olduğunu, elektrik kullanım bedeli içen tahakkuk eden borcu ödemediği gibi icra takibine de itiraz edildiğini ileri sürerek, itirazın iptalini ve icra inkar tazminatının tahsilini istemiştir.
+Davalı, dava konusu abonenin kayıtlı olduğu taşınmazı 23.6.2000 tarihinde tahliye ettiğini, bu tarihten sonra kullanılan bedelden sorumlu olmadığını savunmuştur.
+Mahkemece, davalının taşınmazı 23.6.2000 tarihinde tahliye ettiği, istenilen bedelin 24.12.2001-20.1.2005 tarihlerinde tüketilen elektrik bedeli olduğu, uzunca bir süre kullanılıp bedeli ödenmeyen elektriğin kesilmeyip kullanılmasına izin veren davacının %95 kusurlu olduğu, bu nedenle istenilen bedelden %95 indirim yapılması gerektiği sonucuna varılarak davanın kısmen kabulüne karar verilmiş; Hüküm davacı tarafından temyiz edilmiştir.
+Davacı ile davalı arasında abone sözleşmesi yapılmış olup, kiracı olan davalı taşınmazı tahliye edip ayrılmasına rağmen sözleşmeyi iptal ettirmemiştir. Davacı, abone sözleşmesine dayanarak tüketilen elektrik bedelinin ödetilmesini talep etmekte olup, sözleşme ayakta olduğuna göre, yapılan harcamalardan, tahliye ettiği halde abonesini iptal ettirmeyen davalı abone sorumludur. Davacının, abone olan davalının konutu terk ettiği halde haksız veya kötüniyetli olarak bir başkasının abonelik konusu taşınmazda elektrik kullanımına izin verdiği hususu kanıtlanmış değildir. Ayrılırken aboneliğini iptal ettirmeyen davalının bunun sonuçlarına katlanması gerekir. Mahkemece aksi düşüncelerle yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ : Yukarıda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacı yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, 20.2.2007 gününde oybirliğiyle karar verildi.
