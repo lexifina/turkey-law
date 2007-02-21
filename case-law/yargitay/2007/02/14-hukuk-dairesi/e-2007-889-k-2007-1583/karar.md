@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2007/889 E. , 2007/1583 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalı aleyhine 18.4.2006 gününde verilen dilekçe ile tapuda kayıt düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 21.9.2006 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, murislerine ait 9 parsel sayılı taşınmazda "..." olan soyadlarının "..." olarak düzeltilmesini istemiş, Mahkemece davanın kabulüne karar verilmiş, hükmü davalı idare vekili temyiz etmiştir.
+Dava, Türk Medeni Kanununun 1027. maddesi gereğince tapuda isim düzeltilmesi isteğine ilişkindir. Dosyaya celbedilen tapu kaydı incelendiğinde davacının anne ve babasının soyadı nüfus kaydında olduğu gibi ... olarak gelmiş, ancak tescile dayanak resmi senette ... olarak geçtiği anlaşılmaktadır. Tapu Sicil Tüzüğünün 87.maddesi uyarınca tapunun tescile dayanak yapılan işlemde düzeltimi gerektirir bir hata yapılmış ise ilgilinin başvurusu ile idarece düzeltme yapılmalıdır. Aksi takdirde tüzüğün 25.maddesinde belirtilen ve bulunması gerekli tapu kaydı bilgileri, nüfus kaydı ile aynı ise davacının bu davayı açmakta hukuki yararı bulunmadığından davanın reddi gerekir. Bu nedenle tekrar kayıtlarda araştırma yapılarak sonucuna göre bir karar vermek gerekir iken yazılı gerekçeler ile eksik inceleme sonucu hüküm kurulması doğru görülmemiş ve hüküm bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, 21.2.2007 gününde oybirliği ile karar verildi.
