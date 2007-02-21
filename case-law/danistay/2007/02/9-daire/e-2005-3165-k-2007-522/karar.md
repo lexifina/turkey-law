@@ -1,0 +1,23 @@
+9. Daire 2005/3165 E. , 2007/522 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+DOKUZUNCU DAİRE
+Esas No : 2005/3165
+Karar No: 2007/522
+
+Temyiz İsteminde Bulunan : Kaçkar Vergi Dairesi Müdürlüğü-RİZE
+Karşı Taraf : …
+İstemin Özeti : Gıda maddeleri ticareti yapan davacı adına bir kısım kayıt dışı alım ve satımlarının bulunduğundan bahisle takdir komisyonu kararına dayanılarak 1997/Aralık dönemi için re'sen salınan ağır kusur cezalı katma değer vergisinin kaldırılması istemiyle açılan davayı; davacı adına 1997 takvim yılına ilişkin olarak düzenlenen 10.1.2003 günlü vergi inceleme raporlarına dayanılarak ağır kusur cezalı gelir vergisi, Mayıs-Aralık dönemleri için cezalı gelir (stopaj) vergisi ve Aralık 1997 dönemi için cezalı katma değer vergisi tarhiyatları yapıldığı, bu tarhiyatlara karşı açılan davalarda mahkemelerince verilen kararlarla, matrah takdiri için takdir komisyonuna başvurulmasının zamanaşımını durdurabilmesinin, takdir komisyonunun ilgili dönemler için matrah takdir etmesi ve bu matrah üzerinden tarhiyat yapılması durumunda söz konusu olabileceği, matrah takdiri yapılmadan sadece takdir komisyonuna başvurulduğundan, zamanaşımı durmadığı gibi, davacının havale ettiği paraların havale yolu ile geri gönderilmemesinin, belgesiz mal alım ve satımına karine oluşturduğundan bahisle tarhiyat yapılmasının tahmin ve varsayıma dayalı olarak vergilendirme yapılması anlamına geleceği ve bu şekilde somut tespit olmaksızın yapılan tarhiyatın hukuka uygun düşmediğine karar verildiği ve söz konusu kararların temyiz ve itiraz edilmeksizin kesinleştiği, daha sonra 11.12.2002 tarihli sevk fişleri ile takdir komisyonuna sevk edilen davacı adına 6.1.2005 tarihinde matrah takdir edildiği, takdir edilen matrahların inceleme raporlarına göre salınan vergi ve kesilen ceza tutarları ile aynı olduğu ve takdir komisyonu kararına istinaden dava konusu tarhiyatın yapıldığının anlaşıldığı, vergi hukuku ile idari yargılama usul hukukunun genel ilkeleri uyarınca, kaldırılmış bir tarhiyat veya iptal edilmiş diğer vergilerin tüm sonuçları ile ortadan kalktığı, incelenmekte olan bu davada kaldırılması talep edilen tarhiyatın muhatabı, işlemin sebebi, olaylar ve tespitleri içeren inceleme raporu ve tarh edilen vergi ve ceza tutarı ile mahkemelerinin … gün ve K:… sayılı temyiz edilmeksizin kesinleşen kararına konu olan re'sen tarhiyatın muhatabının, vergi ve kesilen ceza tutarının aynı olduğu, mahkemelerinin yukarıda belirtilen kararıyla tarhiyat kaldırılmak suretiyle uyuşmazlık davacı lehine kesin olarak çözümlendiğinden ve aynı olaylara dayalı aynı konuda yeni tarhiyata sebep olacak yeni bir tespit de ortaya konulamadığından yapılan tarhiyatın hukuka uygun düşmediği, öte yandan 11.12.2002 tarihinde takdir komisyonuna sevk edilen dava konusu tarhiyata ilişkin takdir komisyonu kararının 6.1.2005 tarihinde verildiği ve bu kararın dairelerine ulaşması üzerine dava konusu tarhiyatın yapıldığı belirtilmekte ise de, mahkemelerinin yukarıda tarih ve sayıları belirtilen temyiz ve itiraz edilmeksizin kesinleşen kararlarında, zamanaşımı süresi dolduktan sonra tarhiyat yapıldığı saptandığından takdir komisyonu kararının daha sonra vergi dairesine ulaşmasının da mahkeme kararı ile belirlenen hukuki durumu değiştirmeyeceği gerekçesiyle kabul eden … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararının; olayda, zamanaşımı süresi dolmadan matrah takdiri için dosyanın takdir komisyonuna sevk edildiği, takdir komisyonu kararına dayalı olarak yapılan tarhiyatta hukuka aykırılık bulunmadığı ileri sürülerek bozulması istenilmektedir.
+
+Savunmanın Özeti : Cevap verilmemiştir.
+
+Danıştay Savcısı …'nın Düşüncesi : İdare ve vergi mahkemelerince verilen kararların temyizen incelenerek bozulabilmesi için, 2577 sayılı İdari Yargılama Usulü Kanununun 49 uncu maddesinin birinci fıkrasında belirtilen nedenlerin bulunması gerekmektedir.
+Temyiz dilekçesinde öne sürülen hususlar, söz konusu maddede yazılı nedenlerden hiçbirisine uymadığından, istemin reddi ile temyiz edilen Mahkeme kararının onanmasının uygun olacağı düşünülmektedir.
+
+Tetkik Hakimi …'nın Düşüncesi :İleri sürülen iddialar usule ve hukuka uygun Vergi Mahkemesi kararının bozulmasını gerektirecek nitelikte bulunmadığından temyiz isteminin reddi gerekeceği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Hüküm veren Danıştay Dokuzuncu Dairesince işin gereği görüşüldü:
+Dayandığı hukuki ve kanuni nedenlerle gerekçesi yukarıda açıklanan Vergi Mahkemesi kararı, aynı gerekçe ve nedenlerle Dairemizce de uygun görülmüş olup, temyiz istemine ilişkin dilekçede ileri sürülen iddialar, sözü geçen kararın bozulmasını sağlayacak durumda bulunmadığından, temyiz isteminin reddine ve kararın onanmasına, 21.2.2007 tarihinde oybirliği ile karar verildi.
