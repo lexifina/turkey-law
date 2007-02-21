@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/14563 E. , 2007/2340 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mah. Sıfatıyla)
+
+Taraflar arasındaki tazminat, tesbit, muarazaanın önlenmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddinie yönelik olarak verilen hükmün davacı avukatınca duruşmasız, davalı ... Turizm ve Otelcilik A.Ş avukatı tarafından duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... geldi, davalılar tarafından gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan her iki tarafın bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 500.00 YTL duruşma avukatlık parasının davalı ... Turizm ve Otelcilik A.Ş'den alınarak davacıya ödenmesine, 28.40 YTL peşin alınan harcın istek halinde davacı tarafa iadesine, aşağıda dökümü yazılı 84.96 YTL kalan davalı ... Turizm ve Otelcilik A.Ş'den alınmasına, 21.2.2007 gününde oybirliğiyle karar verildi.
