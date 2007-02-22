@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2007/774 E. , 2007/1605 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalı aleyhine 07.10.2005 gününde verilen dilekçe ile vakıf şerhinin terkini istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 07.11.2006 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, vakıf şerhinin terkini istemiyle açılmıştır.
+Çekişme konusu 4824 ada 6 parsel sayılı taşınmaz kadastro yolu ile 1944 yılında tutanağı düzenlenen 488 ada 26 parselden gelmektedir. Bu parsel kaydında terkini istenen "Zapnos Paşa Vakfı" şerhi bulunmaktadır. Yasa uyarınca şerhin taşınmazın gitti kayıtlarına işlenmemiş olması başlangıçta var olan şerhin hukuki niteliğini etkilemez. Bu şerhin kayıtlara 21.07.1997 tarihinde yeniden yazılmış olması da gereksiz bir işlemdir. Dolayısı ile mahkemece davanın 10 yıllık hak düşürücü sürenin geçmesinden sözederek kabul edilmiş olması doğru değildir. Ancak, kayıtlarda yazılan vakfın taviz bedeline tabi vakıflardan olmadığı bilirkişinin denetime elverişli raporu ile saptandığından davalının bütün temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 22.02.2007 tarihinde oybirliği ile karar verildi.
