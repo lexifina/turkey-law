@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2007/148 E. , 2007/550 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki tesbite itiraz davası üzerine yapılan yargılama sonunda: Davanın reddine ilişkin verilen hüküm davacılar vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Kadastro sırasında 119 ada 57, 146 parsel sayılı sırasıyla 3185.72 ve 18590.27 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davacılar ve davalıların ortak miras bırakanlarından intikal ettiğinden söz edilerek miras payları oranında adlarına tesbit edilmiştir. Askı ilan süresi içerisinde davacı ... ve arkadaşları taşınmazların ortak miras bırakandan kalmayıp babaları muris ...'dan kendilerine intikal eden taşınmazlar olduğu sebebine dayanarak dava açmıştır. Mahkemece davanın reddine ve dava konusu taşınmazların davacı ve davalılar adına tesbit gibi tapuya tescillerine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, taşınmazların davacıların babası ...'den kalmayıp tarafların ortak miras bırakanı 1944 yılında ölen ....'dan kaldığının ve ...'ında terekesinin geçerli bir biçimde taksim edilmemediğinin bilirkişi ve tanık sözleri, toplanan ve doğru olarak değerlendirilen delillerle saptanmasına, yine muris ...'den kalan ve kadastro mahkemesinin 1999/70 esasında kayıtlı dava dosyasına konu edilen bir çok taşınmazında aynı gerekçe ile payları oranında .. mirasçıları adına tescili yolunda verilen kararın Yargıtay denetiminden geçerek kesinleştiğinin getirtilen dosyasının incelenmesinden anlaşılmasına kesinleşen iş bu kararın eldeki dava içinde maddi olgular yönünden kesin delil teşkil etmesine ve kararda yazılı diğer gerekçelere göre yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 00.90.-YTL kalan onama harcın temyiz edenden alınmasına 22.2.2007 gününde oybirliğiyle karar verildi.
