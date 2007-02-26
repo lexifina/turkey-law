@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/6784 E. , 2007/1179 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-....ile davalılar 1-............. dahili davalılar ... ve 17 arkadaşı arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 28.04.2005 gün ve 2004/56-2005/166 sayılı hükmü onayan Dairemizin 22.06.2006 gün ve 2006/1526-3841 sayılı ilamı aleyhinde davalı ...tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R
+Dairemizce yerel mahkeme kararının onanmasına ilişkin verilen 2006/1526 E 2006/3841 K. sayılı ilamının davalılardan ....’e tebliğ edilmediği ve ayrıca davalılardan ...’nun temyiz dilekçesinde “74/b ... No:17 D.10 .... ...” olarak gösterilen yasal ikâmetgahı yerine başka bir adres üzerinden bu davalıya ilâmın tebliğ edildiği anlaşıldığından; Dairemizce verilen ve sayısı belirtilen onama ilâmının davalı ....e ve az yukarda belirtilen tebliğe yarar adres üzerinden de davalılardan ...’a tebliği ile karar düzeltme süresinin dolmasından sonra dosyanın gönderilmesi için mahalli mahkemesine GERİ ÇEVRİLMESİNE, 26.02.2007 gününde oybirliğiyle karar verildi.
