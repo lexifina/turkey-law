@@ -1,0 +1,4 @@
+(Kapatılan)17. Hukuk Dairesi 2006/4746 E. , 2007/567 K.
+
+"İçtihat Metni" İİK'nun 89/4 maddesi uyarınca cezalandırılması istenen sanık ...’in yapılan yargılaması sonunda; Beraatine dair BURDUR İcra Ceza Mahkemesinden verilen 13.06.2006 gün ve 2006/576 esas, 2006/602 karar Sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 20.9.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Gerçeğe aykırı beyanda bulunmak suçunun suç tarihi itibariyle sanığın lehine olan 765 sayılı TCK'nun 102/5 ve 104/2 maddelerinde öngörülen 2 yıllık zamanaşımına tabi olduğu, verilen kararın niteliği itibariyle zamanaşımını kesmediği, suç ve inceleme tarihleri arasında anılan sürenin gerçekleştiği anlaşıldığından, sair yönler incelenmeksizin hükmün bu nedenle İİK'nun 366.maddesi uyarınca BOZULMASINA, CMUK'nun 322. maddesine dayanılarak davanın DÜŞÜRÜLMESİNE, 26.2.2007 tarihinde oybirliğiyle karar verildi.
