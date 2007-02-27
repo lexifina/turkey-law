@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2006/7292 E. , 2007/1244 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı ...vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava İİK.nun 277 ve devamı maddelerinde düzenlenen tasarrufun iptâli istemine ilişkin olup, mahkemece davanın kabulüne dair verilen karar davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Tasarrufun iptâli davalarında tasarruf konusu malın değeri ile icra takibine konu olan alacak miktarından az olana göre vekalet ücreti ve harcın hesaplanması gerekir. Mahkemece bu husus dikkate alınmadan fazla vekalet ücretine hükmedilmesi ve harcın yüksek tahsil edilmesi doğru olmamıştır. Kararın bu nedenle bozulması gerekir ise de, mahkemece yapılan bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın HUMK.nun 438/VII. maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda yazılı nedenlerden dolayı 1. bent uyarınca davalının sair temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile kararın hüküm fıkrasının harçla ilgili 2. bendinin ilk satırında bulunan “…… 2.295,00 ……” sayısı ile aynı bendin ikinci satırında bulunan “…… 1.721,25 ……” sayısının karar metninden çıkartılarak yerlerine sırası ile “…… 1.713,85 ……” ve “…… 1.140,10 ……” sayılarının yazılması, kararın hüküm fıkrasının avukatlık ücreti ile ilgili 4. bendinin ilk satırında bulunan “…… 3.880,00 ……” sayısının karar metninden çıkartılarak yerine “…… 3.019,04 ……” sayısının yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, aşağıda yazılı bakiye 1.140,00 YTL temyiz ilam harcının temyiz eden davalı....tan alınmasına, 27.02.2007 gününde oybirliğiyle karar verildi.
