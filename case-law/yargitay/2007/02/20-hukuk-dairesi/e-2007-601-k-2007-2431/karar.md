@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/601 E. , 2007/2431 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan ... ... ve ... ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 31.03.2005 gün ve 12042-3779 sayılı bozma kararında özetle; "Çekişmeli ... Mahallesi 406 ada 51 parsel hakkında açılan davanın reddine karar verilmişse de, aynı gün Dairede temyiz incelemesi yapılan komşu parsellere ilişkin dava dosyalarında taşınmazların memleket haritasında farklı farklı yerlerde işaretlenmiş olması nedeniyle çekişmeli taşınmazın ve komşularının orman olup olmadığı konusunda tereddüt oluştuğu, bu nedenle keşif yapılması" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan ve komşu 175 parsel ile ilgili dava dosyası bu dosya ile birleştirildikten sonra davanın kısmen kabulüne ve dava konusu parselin 17.01.2006 tarihli krokide 51 parselde (D) işaretli (2520.59 m2) bölümünün tespit gibi ... ... adına, (E) (1484.27 m2) bölümünün ... ... adına, (A)=141.94 m2, (B)=6862.16 m2 ve (C)=612.05 m2 bölümlerinin orman niteliği ile Hazine adına, 175 parselde 29.06.2006 tarihli krokiye göre (B)=396.01 m2 bölümünün ..., ... ve ... ... adlarına, (A)=1482.77 m2 bölümünün ise, orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalılardan ... ... ve ... ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 28/02/2007 gününde oybirliği ile karar verildi.
