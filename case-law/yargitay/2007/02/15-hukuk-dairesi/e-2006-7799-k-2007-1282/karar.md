@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/7799 E. , 2007/1282 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... ile davalı... Mobilya San.Tic.Ltd.Şti. arasındaki davadan dolayı ... 23. Asliye Hukuk Hakimliğince verilen 07.06.2005 gün ve 2004/485-2005/247 sayılı hükmü bozan Dairemizin 04.10.2006 gün ve 2005/5901-2006/5500 sayılı ilamı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle dava tarihi itibariyle davacı arsa sahiplerinin, BK.nun 81. maddesi uyarınca öncelikli edimlerini yerine getirmemiş olmalarına göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK.nun 442. maddesi hükmünce 160,00 YTL para cezası ile bakiye 1,90 YTL red harcının karar düzeltme isteyen davacılara yükletilmesine, 28.02.2007 gününde oybirliğiyle karar verildi.
