@@ -1,0 +1,11 @@
+(Kapatılan)14. Hukuk Dairesi 2007/1288 E. , 2007/1923 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 7.4.2006 gününde verilen dilekçe ile tapuda kayıt düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 13.6.2006 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, dava konusu parsellerde murisinin tapuda yazılı olmayan soyadının nüfus kaydına uygun "kılıç" olarak eklenmesi ve kaydın düzeltilmesini istemiştir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekili tarafından temyiz edilmiştir.
+Dava Medeni Kanunun 1027. maddesi gereğince tapuda isim düzeltilmesi isteğine ilişkindir. Tapu kayıtlarının düzgün tutulmasında kamu yararı bulunup kamu düzenine ilişkin kayıt düzeltme davalarında mülkiyet nakline meydan vermemek için tapu maliki ile adının düzeltilmesi istenen kişinin aynı şahıs olup olmadığının saptanması gerekir. Mahkemece yapılan araştırma ve inceleme hüküm vermeye yeterli değildir. Dava konusu parsellere ait tapulama tutanaklarında belirtilen akrabalık ilişkileri ile dosya içindeki murise ait nüfus kayıtları ve veraset ilamında belirtilen akrabalık ilişkileri, özellikle kardeşlerinin adları hususunda çelişkiler bulunmaktadır. Bu çelişkilerin giderilmesi için dava konusu parsellere tapulama tespiti sırasında uygulanan dayanak kayıtları ve tescili hükmen oluşan parsellerin de hüküm dosyaları incelenmeli, gerekir ise tapu tesbit maliklerinden kişiler dinlenmeli, kaydı düzeltilecek kişinin nüfus kaydı, tapu ve dayanakları ile bağlantı oluşturacak şekilde incelenmeli, tüm bu araştırmalar sonucu hala kesin bir kanaat oluşmamış ise, tanıklar ve mahalli bilirkişileri de taşınmaz başında yapılacak keşifte dinlenerek tapuda kayıtlı kişi ile isim tashihi istenen kişinin aynı kişi olup olmadığını tespit etmek suretiyle, yukarıda açıklanan ilkeler doğrultusunda sonuca varılması gerekirken yazılı şekilde hüküm kurulması doğru görülmemiş, hükmün bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı idare temsilcisinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 28.2.2007 tarihinde oybirliği ile karar verildi.
