@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2007/1040 E. , 2007/1214 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali ve Tescil
+
+...., mirasçıları; ...ve müşterekleri ile ... ve müşterekleri aralarındaki dava hakkında ... 1.Asliye Hukuk Hâkimliğinden verilen 02.05.2006 tarih ve 56/113 sayılı hükmün Dairenin 30.11.2006 gün ve 6843/7405 sayılı ilâmiyle onanmasına karar verilmişti. Davacılar vekili tarafından süresinde kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+K A R A R
+Dava dilekçesinde dava değeri 5,100 YTL. olup, mahallinde keşif yapılmamıştır.Mahkemece, 02.05.2006 tarihinde karar verilmiş, bu karar Dairemizin 30.11.2006 tarih, 2006/6843 esas, 2006/7405 karar sayılı ilâmıyla onanmıştır. Davacılar vekili, 24.01.2007 tarihinde karar düzeltme talebinde bulunmuştur.
+HUMK.nun 440/III-1. maddesindeki karar düzeltme sınırı 14.07.2004 tarih 5219 sayılı Kanunla “altımilyar” liraya çıkarılmıştır. Kanun 21.07.2004 tarihinde 25529 sayılı Resmi Gazetede yayınlanarak yürürlüğe girmiştir. 01.06.2005 tarihinde yürürlüğe giren 5236 sayılı Kanunun ek 4. maddesi gereğince karar düzeltme sınırı 01.01.2006 tarihinden itibaren 6.580.000.000.-TL (6.580,00 YTL)'ye yükseltilmiştir. HGK’nin 23.02.2005 tarih 2005/13-32 esas, 2005/85 sayılı kararına göre “...Yargıtay Daireleri ya da HGK’ca verilen kararlara karşı karar düzeltme yoluna gidilmesinin mümkün olup olmadığı belirlenirken temyiz ya da karar düzeltme istemi hangi karara yönelik ise o karar tarihinde yürürlükte bulunan Kanun hükmü esas alınmalıdır...”. Dairemizin onama karar tarihi 30.11.2006 ve dava değeri de 5,100 YTL. olduğuna ve HUMK.nun 440/III-1. maddesinde belirlenen 6.580,00 YTL' lik karar düzeltme sınırının altında bulunduğunun anlaşılmasına göre davacılar vekilinin karar düzeltme talebinin değerden REDDİNE ve 27,00 YTL peşin harcın istek halinde karar düzeltme isteyene iadesine 01.03.2007 tarihinde oybirliğiyle karar verildi.
