@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/8187 E. , 2007/1945 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin dava dışı ... Balıkçılık Şirketi ile yaptığı alışveriş sonucu çeki keşide edip adı geçen dava dışı şirket çalışanı yine dava dışı ... isimli kişiye teslim ettiğini, ancak bu kişinin şirket kazancına ait paraları zimmetine geçirdiği ve şirket kasasından müvekkilinin keşideci olduğu çekleride çalıp, davalıya verdiğini ve müvekkili aleyhine takibe geçildiğini bu nedenle dava açma zarureti doğduğunu belirterek müvekkilinin davalıya borçlu olmadığının tespiti ile % 40 tazminata hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, dava konusu çeklerde lehdarın ... Gıda Ltd. olup,bu şirket tarafından müvekkiline ciro edildiğini, müvekkilinin iyiniyetli hamil olup keşideci davacının iddialarını müvekkiline yöneltemeyeceğini, davacının çekleri ödememek için bu davayı açtığını belirterek davanın reddi ile % 40 tazminata hükmedilmesini istemiştir.
+Mahkemece yapılan yargılama sonucunda dava konusu çeklerin lehdarı ... Gıda Ltd. olup bu şirket tarafından davalıya ciro edildiği, davacının çeklerden dolayı borçlu olduğunu kabul etmekle birlikte, çeklerin rızası dışında elinden çıktığı iddiasına dayandığı, davacının çek bedellerini ödemekle yükümlü olduğu, çeklerin rızası dışında elinden çıktığı iddia olunan lehdarın iddiasına dayanarak bu davayı açmasının mümkün olmadığı gerekçesi ile davanın reddine davacı aleyhine % 40 tazminata karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 01.03.2007 gününde oybirliğiyle karar verildi.
