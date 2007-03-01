@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2007/517 E. , 2007/411 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Şenkaya İcra Mahkemesi
+
+Ödeme şartını ihlal suçundan sanık ...'un 2004 Sayılı İcra ve İflas Kanunu’nun 340. maddesi gereğince 1 ay hafif hapis cezası ile cezalandırılmasına dair, Şenkaya İcra Mahkemesinin 15.6.2004 tarih ve 2004/71-49 sayılı kararın infazı sırasında, 01.06.2005 tarihinde yürürlüğe giren 5358 sayılı Kanun’la değişik 2004 sayılı İcra ve İflas Kanunu’nun lehe hükümlerinin uygulanması talebi üzerine, sanığın anılan Kanun'un 340. maddesi uyarınca 3 aya kadar tazyik hapsi ile cezalandırılmasına ilişkin, aynı Mahkemenin 17.1.2006 tarihli ve 2005/60 esas, 2006/1 sayılı kararını kapsayan incelendi,
+Dosya kapsamına göre, hükmün kesinleşmesinden sonra, 01.06.2005 tarihinde yürürlüğe giren 5358 sayılı Kanun’la değişik 2004 sayılı İcra ve İflas Kanunu’nun 340. maddesindeki yaptırım, tazyik hapsi olarak belirlenmiş ise de aynı tarihte yürürlüğe giren 5252 sayılı Türk Ceza Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 5349 sayılı Kanun'la değişik 7.maddesi 1.fıkrasında, "Kanunlarda hafif hapis veya hafif para cezası olarak öngörülen yaptırımlar idari para cezasına dönüştürülmüştür” şeklinde bir düzenlemeye yer verilmiş olması karşısında 5237 sayılı Türk Ceza Kanunu’nun 7.maddesi nazara alındığında, 5252 sayılı Kanun’un 7.maddesi 1.fıkrasındaki hükmün sanık lehine olduğu cihetle, sanık hakkında idari para cezasına hükmedilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmemekle kararın 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 12.1.2007 gün ve 1517 sayılı kanun yararına bozma taleplerine atfen Yargıtay C.Başsavcılığının 31.1.2007 gün ve 2007/11355 sayılı tebliğnamesiyle istenilmiş olmakla,
+GEREĞİ DÜŞÜNÜLDÜ:
+Dosyanın incelenip karar verilebilmesi için öncelikle Şenkaya İcra Müdürlüğünün 2004/136 esas sayılı takip dosyasının aslının veya onaylı fotokopisinin dosya içerisinde bulunması gerekmektedir.
+Eksikliğin giderildikten sonra dosyanın incelenmek üzere Dairemize gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 1.3.2007 gününde oy birliği ile karar verildi.
