@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2007/867 E. , 2007/1200 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali ve Tescil
+
+... , birleşen dosyanın davacısı ... ... ile ..., ... ...., dahili davalılar ... ve müşterekleri aralarındaki dava hakkında Karadeniz Ereğli 1.Asliye Hukuk Hâkimliğinden verilen 22.12.2005 tarih ve 285/782 sayılı hükmün Dairenin 12.10.2006 gün ve 4591/6248 sayılı ilamiyle onanmasına karar verilmişti. Birleşen dosyanın davacısı ... ... vekili tarafından süresinde kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+K A R A R
+Dava dilekçesinde dava değeri 500.000.000 TL olup, mahallinde yapılan keşifte gayrimenkulun değeri belirlenmemiştir. Mahkemece, 22.12.2005 tarihinde karar verilmiş, bu karar Dairemizin 12.10.2006 tarih 2006/4591 esas 2006/6248 karar sayılı ilâmıyla onanmıştır. Birleşen dosyanın davacısı ... ... vekili 05.12.2006 tarihinde karar düzeltme talebinde bulunmuştur.
+HUMK.nun 440/III-1. maddesindeki karar düzeltme sınırı 14.07.2004 tarih 5219 sayılı Kanunla “altımilyar” liraya çıkarılmıştır. Kanun 21.07.2004 tarihinde 25529 sayılı Resmi Gazetede yayınlanarak yürürlüğe girmiştir. 01.06.2005 tarihinde yürürlüğe giren 5236 sayılı Kanunun ek. 4. maddesi gereğince karar düzeltme sınırı 01.01.2006 tarihinden itibaren 6.580.000.000 TL (6.580,00 YTL)’ye yükseltilmiştir. HGK’nin 23.02.2005 tarih 2005/13-32 esas, 2005/85 sayılı kararına göre “...Yargıtay Daireleri ya da HGK’ca verilen kararlara karşı karar düzeltme yoluna gidilmesinin mümkün olup olmadığı belirlenirken temyiz ya da karar düzeltme istemi hangi karara yönelik ise o karar tarihinde yürürlükte bulunan Kanun hükmü esas alınmalıdır...”. Dairemizin onama karar tarihi 12.10.2006 ve dava değeri de 500.000.000 TL. olduğuna ve HUMK.nun 440/III-1. maddesinde belirlenen 6.580,00 YTL’lik karar düzeltme sınırının altında bulunduğunun anlaşılmasına göre birleşen dosyanın davacısı ... ... vekilinin karar düzeltme talebinin değerden REDDİNE ve 19,90 YTL peşin harcın istek halinde karar düzeltme isteyene iadesine 01.03.2007 tarihinde oybirliğiyle karar verildi.
