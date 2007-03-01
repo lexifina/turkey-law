@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2006/14363 E. , 2007/2426 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Adana Asliye 7. Hukuk Hakimliği
+
+Davacı TC Ziraat Bankası vekili Avukat ....., tarafından, davalı ... ve diğerleri aleyhine 10.5.2000 gününde verilen dilekçe ile haksız eylem nedeniyle itirazın iptalinin istenmesi üzerine mahkemece yapılan yargılama sonunda; verilen kararın dairece bozulması üzerine bozmaya uyularak davanın kısmen kabulüne dair verilen 9.5.2006 günlü kararın Yargıtayca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isa¬betsizlik bulunmamasına göre davacının tüm, davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalıların diğer temyiz itirazlarına gelince; dava, haksız eylem nedeniyle başlatılan icra takibine davalıların yaptığı itirazın iptaline ilişkindir. Mahkemece verilen kararın dairece bozulması üzerine bozmaya uyularak dava kısmen kabul edilmiş, kararı taraflar temyiz etmişlerdir.
+Dairece bozulan önceki kararda, davalıların zararın %50’sine karşılık gelen kısmından sorumlu oldukları kabul edilerek, takibin bu kısmına yönelik itiraz iptal olunmuş, bu konu bozma kapsamı dışında kalarak davalılar yararına kazanılmış hak oluşmuştur. Buna rağmen bozmaya uyularak verilen kararda, davalıların zararın tamamından sorumluluğunu gerektirir şekilde tüm itirazın iptaline hükmedilmesi davalıların kazanılmış hakkının ihlaline neden olacağından; davalıların, zararın %50 sine karşılık gelen kısımdan müteselsilen sorumluluğuna hükmedilmek üzere kararın bozulması gerekmiştir.
+SONUÇ. Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle davalılar yararına BOZULMASINA, davacının tüm, davalıların diğer temyiz itirazlarının yukarıda (1) nolu bentte gösterilen nedenlerle reddine ve temyiz eden davalılardan peşin alınan harcın istek halinde geri verilmesine 1.3.2007 gününde oybirliğiyle karar verildi.
