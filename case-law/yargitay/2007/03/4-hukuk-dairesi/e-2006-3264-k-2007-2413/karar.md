@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2006/3264 E. , 2007/2413 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Samsun Asliye 1. Hukuk Hakimliği
+
+Davacı ... vekili Avukat ...tarafından, davalı ... vd.leri aleyhine 2.4.2004 gününde verilen dilekçe ile haksız eylem nedeniyle tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 23.12.2005 günlü kararın Yargıtayca duruşmalı olarak incelenmesi davalılar ... vekili, duruşmasız olarak incelenmesi de diğer davalılar tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne ve miktar itibariyle duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı ka¬nıtlarla yasaya uygun gerektirici nedenlere, özel¬likle delillerin değerlendirilmesinde bir isabetsiz¬lik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalıların diğer temyiz itirazlarına gelince; dava, haksız eylem nedeniyle uğranılan zararın tazminine ilişkindir. Yerel mahkemece dava kısmen kabul edilmiş, kararı ... dışındaki davalılar temyiz etmişlerdir.
+Dava, davalıların da kat maliklerinden bulunduğu binanın teras balkon duvarının davacının aracı üzerine düşerek verdiği zararın tazminine ilişkindir. Mahkeme, davalı kat malikleri dışında kat malikleri bulunsa da, davalıların ihtiyari dava arkadaşı olması nedeniyle zarardan müteselsilen sorumlu olacaklarının kabulü ile, kat maliki olan davalılardan zararın müteselsilen tahsiline hükmetmiştir. Kat Mülkiyeti Kanunu gereği, kat malikleri üçüncü kişiye verilen zarardan arsa payları oranında sorumludurlar. Bu husus göz ardı edilerek davalıların zararın tamamından sorumlu tutulmaları usul ve yasaya aykırı görüldüğünden kararı bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle temyiz eden davalılar yararına BOZULMASINA, davalıların diğer temyiz itirazlarının yukarıda (1) nolu bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 1.3.2007 gününde oybirliğiyle karar verildi.
