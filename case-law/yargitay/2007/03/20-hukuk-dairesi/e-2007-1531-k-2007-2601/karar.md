@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/1531 E. , 2007/2601 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ..., daha önce ... Kadastro Mahkemesinin 31.03.2005 gün ve 2002/2 Esas, 2005/5 Karar sayılı dosyasında gerçek kişilerle arasında görülen orman kadastrosuna itiraz davası sonunda, uzman ve ... bilirkişilerce düzenlenen 21.03.2005 tarihli rapor ekinde yer alan krokide (A) harfiyle gösterilen 7814 m2 yüzölçümündeki taşınmaza yönelik gerçek kişilerce açılan orman kadastrosuna itiraz davasının reddine dair verilen karar kesinleştiğinden taşınmazın orman niteliği ile Hazine adına tesciline karar verilmesini talep etmiştir. Mahkemece davanın kabulüne ve dava konusu ... İlçesi, ... Mahallesinde bulunan 21.03.2005 tarihli rapor ve krokisinde (A) harfi ile gösterilen 7814 m2 yüzölçümündeki taşınmazın orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalılar Hazine ve ... Belediye Başkanlığı vekilleri tarafından temyiz edilmiştir.
+Dava, hükmen kesinleşen orman kadastrosu sınırları içinde kalan tapusuz taşınmazın tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden sonra 03.05.1989 tarihinde ilanı yapılıp hükmen kesinleşen orman kadastrosu ve 2/B uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi kurulu tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına ve H.Y.U.Y.'nın 237. maddesine göre kesin hükmün sonuçları da dikkate alınarak hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Belediye Başkanlığına yükletilmesine, Hazineden harç alınmasına yer olmadığına 05/03/2007 gününde oybirliği ile karar verildi.
