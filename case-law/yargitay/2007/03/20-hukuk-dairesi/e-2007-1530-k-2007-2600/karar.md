@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/1530 E. , 2007/2600 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ile ... Belediye Başkanlığı vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... daha önce ... Kadastro Mahkemesinin 2002/1-2005/4 K. sayılı dosyasında gerçek kişilerle arasında görülen orman tahdidine itiraz davası sonunda uzman ve ... bilirkişilerce düzenlenen 18.03.2005 tarihli rapor ekinde yer alan krokide A harfiyle gösterilen 2310 m2 yüzölçümündeki taşınmaza yönelik gerçek kişilerce açılan orman kadastrosuna itiraz davasının reddine dair verilen karar kesinleştiğinden taşınmazın orman niteliğiyle Hazine adına tesciline karar verilmesini talep etmiştir. Mahkemece davanın kabulüne ve dava konusu 18.03.2005 tarihli rapor ve krokisinde A harfiyle gösterilen 2310 m2'lik taşınmazın orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalılar Hazine ile ... Belediye Başkanlığı vekilleri tarafından temyiz edilmiştir.
+Dava, hükmen kesinleşen orman kdastrosu sınırları içinde kalan tapusuz taşınmazın tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden sonra 03.05.1989 tarihinde ilanı yapılıp hükmen kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi kurulu tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına ve H.Y.U.Y.'nın 237. maddesine göre kesin hükmün sonuçları da dikkate alınarak hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Belediye Başkanlığına yükletilmesine, Hazineden harç alınmasına yer olmadığına 05/03/2007 gününde oybirliği ile karar verildi
