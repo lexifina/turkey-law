@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2006/7009 E. , 2007/3293 K.
+
+"İçtihat Metni"
+Mahkemesi : Kuşadası İcra Mahkemesi
+Tarihi : 08.02.2006
+No : 204-32
+
+Yukarıda tarih ve numarası yazılı kararın temyizen tetkiki davacı (3.Kişi) vekili tarafından istenmiş, mahkemece ilamında belirtildiği şekilde konusu kalmayan dava hakkinda karar vermeye yer olmadığına karar vermiştir.Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici nedenlere göre davacı 3. kişinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine.
+2-Uyuşmazlık 3.kişinin İcra İflas Kanun'nun 96. ve devamı maddelerine dayalı istihkak davasına ilişkindir.
+Davacı 3. kişi tarafından davalı alacaklı aleyhine açılan istihkak davası hakkında borcun ödenmesi nedeniyle konusu kalmadığından karar verilmesine yer olmadığına ilişkin mahkemece verilen hüküm doğrudur.
+Davacı 3.kişi A.Ş.'nin Sermaye Piyasa Kurulu'na bağlı bir Anonim Şirket olduğu davacı ile borçlu arasında düzenlenen 22.07.2003 tarihli kira sözleşmesi ile davacıya ait Kuştur Tatil Köyünün makina teçhizat ve ekipmanları ile birlikte A. Otelcilik Tarım İnşaat ve Ticaret A.Ş.'ye kiralandığı kira sözleşmesinin davacı tarafından Sermaye Piyasası Kuruluna gönderildiği, 24.07.2003 tarihinde kurum kayıtlarına girdiği adı geçen kurulun 24.02.2006 tarihli yazısı ile açıkça ortadadır.
+Dava konusu haciz 12.07.2005 tarihinde yapılmıştır. Davacı tarafından sunulan kira sözleşmesinin tarihi ve Sermaye Piyasası Kurulu kayıtlarına girdiği tarih gözetildiğinde kira sözleşmesinin 01.01.2004-15.11.2007 tarihlerini kapsadığı açıktır.
+Bu durumda mahkemece sözleşme ekindeki fatura ve diğer belgelere göre haczedilen ve dava konusu edilen B. 51 Ekran TV.'leri içerip içermediğinin uzman bilirkişi ile mahallinde keşif yapılarak alınacak raporla saptanması, davacı belgelerin hacizli mallara uygunluğu saptandığı takdirde davacı 3. kişinin haklı olduğu sonucuna varılarak yargılama giderleri bu arada avukatlık ücretinin davalıya yükletilmesi aksi halde şimdi olduğu gibi yargılama giderlerinin davacı üzerinde bırakılarak davacının avukatlık ücreti ile sorumlu tutulması gerekir.
+Kabule görede; karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 6. maddesi uyarınca dava delillerin toplanmasına ilişkin ara kararının yerine getirilmesinden önce borcun ödenmesi dolayısıyla konusuz kaldığından avukatlık ücretinin 1/2 oranında hükmedilmesi gerektiğinin mahkemece gözetilmemeside hatalı olmuştur.
+O halde, davacı 3.kişinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine, 06.03.2007 gününde oybirliğiyle karar verildi.
