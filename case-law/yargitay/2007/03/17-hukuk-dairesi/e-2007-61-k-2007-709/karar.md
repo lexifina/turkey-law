@@ -1,0 +1,12 @@
+(Kapatılan)17. Hukuk Dairesi 2007/61 E. , 2007/709 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki tesbite itiraz davası üzerine yapılan yargılama sonunda: Davanın reddine ilişkin verilen hüküm davacı ... tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Hükmüne uyulan Yargıtay bozma kararında özetle; çekişmeli taşınmazlara uygulanan tapu kayıtları ile onları dıştan çevreleyen komşu taşınmazlara ait, kayıt ve belgelerin tümünün merciilerinden getirtilmesi kamulaştırma belge ve haritaları ile birlikte gereği gibi yerlerine uygulanması, taşınmazların kamulaştırma sahasında kalıp kalmadığı, kalıyorsa tümünün iade edilip edilmediğinin kesinlikle belirlenmesi, uzman bilirkişi raporunda kamulaştırma haritası ile davalıların dayandığı tapu kayıtlarında yazılı sınır yerlerinin gösterilmesi, uygulamada komşu parsel kayıtlarından yararlanılarak bilirkişi ve tanık sözlerinin denetlenmesi, bilinmeyen sınırlar yönünden taraflara tanık dinletme olanağının sağlanması, toplanacak deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi gereğine değinilmiştir. Mahkemece bozmaya uyulduktan sonra davacı ... kamulaştırma iddiasını ispat edemediğinden davasının bu yönü ile reddine, davacı ... ... ile müdahil davacı ... ...’ün feragati nedeniyle davalarının reddine, müdahil davacı ... ...’ün davasının kısmen kabulüne kısmen
+reddine 99, 100, 101, 102 ve 103 nolu parsellerden feragat ettiğinden davasının reddine, 107, 108 ve 109 nolu parsellere ilişkin davasının kabulüne, diğer müdahil davacıların davalarının reddine, dava konusu 99, 100, 101, 102 ve 103 nolu parsellerde hazinenin hissesi adına kesinleştiğinden tasdikine, bunun dışında kalan kısımlara ilişkin tespitin iptali ile isimleri belirtilen ... ... mirasçıları adına tapuya kayıt ve tesciline, birleşen dosyadaki 107, 108 ve 109 nolu parsellerin tespitinin iptaline, tamamının müdahil davacı ... ... adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca Hazineden harç alınmamasına 6.3.2007 tarihinde oybirliğiyle karar verildi.
