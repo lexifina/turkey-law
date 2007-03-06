@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2006/8400 E. , 2007/2140 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince hernekadar duruşmalı olarak temyiz edilmişse de, bu isteğin miktar itibariyle reddi ile incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Dava, satıştan kaynaklanan faturaya dayalı bakiye alacağın tahsili için girişilen icra takibine yönelik itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
+Davalı vekili, malı teslim alan kişinin dava dışı ... olduğunu, müvekkili şirketin adı geçen bu şahıs ile götürü usulü sözleşme imzalayarak düğün salonu yapılması hususunda anlaşıldığını, müvekkili aleyhine icra takibine girişilmesinin doğru olmadığını belirterek davanın reddi ile % 40 tazminatın davacıdan tahsili gerektiğini savunmuştur.
+Mahkemece yapılan keşif neticesinde faturaya konu klimaların davalıya ait otelde takılı bulunduğu anlaşıldığından benimsenen mali müşavir ...’ın raporuna göre davanın kısmen kabulüne, takibin 7.099.200.000.-TL. üzerinden devamına, hükmolunan miktarın % 40’ı oranındaki icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Davalı, davacı ile aralarında akdi ilişki bulunmadığını, sahibi oldukları otelin toplantı salonunun dekorasyon işini ... Ev isimli firma sahipleri ... , ... ... ile yaptıkları sözleşme uyarınca götürü usulle bu firmaya verdiklerini, takılan klimaların anılan firma tarafından davacıdan alınıp belirtilen sözleşme uyarınca monte edildiğini savunmuştur.
+Dava konusu klimaların yetkili servis tarafından ... isimli kişiye, faturanın ise ... firmasının sahiplerinden ... imzasına teslim edildiği anlaşılmaktadır. Hernekadar mahkemece mahallinde keşif yapılarak dava konusu klimaların otelde takılı olduğunun görülmesi üzerine yazılı şekilde hüküm kurulmuş ise de, keşifte saptanan klimaların davalı ile dava dışı ... Ev firması arasındaki sözleşmede belirtilen klimaları mı, yoksa o sözleşme dışında kalan başka klimalar mı olduğu hususu araştırılmamıştır. Bu durumda mahkemece belirtilen eksik araştırmanın tamamlanması ve sonucuna göre bir karar verilmesi için hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, bozma nedenine göre öteki yönlerin şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde iadesine, 06.03.2007 gününde oybirliğiyle karar verildi.
