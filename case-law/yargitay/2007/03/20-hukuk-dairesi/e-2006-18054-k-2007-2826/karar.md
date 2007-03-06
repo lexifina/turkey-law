@@ -1,0 +1,23 @@
+(Kapatılan)20. Hukuk Dairesi 2006/18054 E. , 2007/2826 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm temyiz edilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne, duruşma talebinin değerden ve pul yokluğundan reddine karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1) ... Köyünde 1957 yılında yapıldığı anlaşılan genel arazi kadastrosu sırasında düzenlenen çalışma alanını ve orman alanını gösteren sınır krokisinin Kadastro Müdürlüğünden ve Tapu Sicil Müdürlüğünden istenerek,
+2) Kuşadası ... Mahallesinde yapılan genel arazi kadastrosu sırasında düzenlenen kadastro çalışma alanı ile orman çalışma alanının gösteren pafta örneklerinin Kadastro Müdürlüğünden ve Tapu Sicil Müdürlüğünden ayrı ayrı istenerek,
+3) ... Köyü 1255, 1243, 1256, 1257, 1684, 1685, 1686, 1656, 1688, 1657, 1688, 1250, 1251 ve 1258 nolu parsellerin kadastro tespit tutanak örnekleri ile dayanakları olan tapu ve vergi kayıtlarının tüm revizyonları ile birlikte, keza bu parsellerin kadastro sonucu oluşan tapu kayıtlarının tescil tarihi ve iktisap nedenleri yazılmak sureti ile ilk oluştuğu günden itibaren tüm gittileri ile şayet bu parseller hükmen tescil edilmiş ise hüküm dosyalarının,
+4) Kuşadası ... Mahallesi 374 ada 2, 7, 8, 13, 15, 11 ve 25 nolu parsellerin tutanak evrakları ile revizyon gören tapu kayıtlarının tüm geldi ve gitti kayıtları ile keza, bu parsellerin kadastro sonucu oluşan tapu kayıtlarının tescil tarihi ve iktisap nedenleri yazılmak sureti ile ilk oluştuğu günden itibaren tüm gittileri ile şayet bu parseller hükmen tescil edilmiş ise hüküm dosyalarının,
+5) ... Köyü 33 ve 35 nolu kadastro parsellerinin fotokopi örneklerinin,
+6) Kuşadası ... Mah. 372 ve 374 adaların içinde bulunduğu kadastro paftalarının fotokopi örneklerinin,
+7) ... Köyünde 1967 yılında yapıldığı bildirilen orman tahdidine, incelenmesine gerek görülen ve çekişmeli taşınmazın bulunduğu yörede yapıldığı anlaşılan orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin,
+8) Kuşadası ... Mahallesinde kadastro yapılıp yapılmadığı, yapıldı ise evraklarının, incelenmesine gerek görülen ve çekişmeli taşınmazın bulunduğu yörede yapıldığı anlaşılan orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin,
+9) Kadastro sırasında uygulandığı bildirilen ... M- 18 - b4 nolu 1/25000 ölçekli memleket haritasının orjinal renkli örneği Orman İşletme Müdürlüğünden veya Harita Genel Komutanlığından istenerek mahallinde yapılan 3. keşif sırasında dinlenen orman, ziraatçi ve ... bilirkişilerine verilerek keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritasının ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine ablike edilmek suretiyle, çekişmeli taşınmazın konumunu ... parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı rapor kendilerinden alınarak,
+10) 1255 parsele uygulanan T.Sani 1329 tarih 20 nolu tapu ilk oluştuğu andan itibaren tüm gittileri ile birlikte Tapu Kadastro Müdürlüğünden istenerek,
+11) Davalıların dayanağı Nisan 1945 tarih 47 nolu ve Mart 1965 tarih 9 nolu tapu kayıtları ilk oluştuğu günden itibaren tüm gittileri ile birlikte Tapu Kadastro Genel Müdürlüğü ile yerel Tapu Sicil Müdürlüğünden istenerek dosyaya eklenmesi ve tapu kadastrosu sırasında ifraz edilmiş ise geldi kayıtları içerisindeki ifraz krokisi ve ifraz ilmuhaberlerinin de (fotokopi örneklerinin),
+12) Davacıların dayandığı Mart 1965 tarih 9 nolu tapu kaydının kadastro sırasında herhangi bir parsele uygulanıp uygulanmadığı kadastro müdürlüğünden ve tapu sicil müdürlüğünden ayrı ayrı sorularak uygulandığı parsel varsa, bunlara ilişkin tespit tutanakları ve kadastro sonucu oluşan tapu kayıtlarının getirtilerek,
+bu dosya içerisine konulması; ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklik giderilmek üzere, dosyanın Yerel Mahkemeye Gönderilmesine 06/03/2007 günü oybirliği ile karar verildi.
