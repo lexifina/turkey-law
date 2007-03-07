@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/16022 E. , 2007/3017 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalıdan 18.7.2005 tarihinde satın aldığı mobilyaların ayıplı ve hasarlı olduğunu, davalının mobilyalardaki ayıpları gideremediğini ... sürerek sözleşmenin feshi ile ödediği bedelin iadesini talep etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece,davaya konu mobilyaların ayıplı olduğunun kabulü ile 4077 sayılı kanunun 4.maddesi uyarınca tüketicinin seçimlik hakları arasında sözleşmeden dönme ,malın ayıpsız misli ile değişimi veya ayıp oranında bedel indirimi veya ücretsiz onarım isteme hakları düzenlendiğini ,satıcının tüketicinin tercih ettiği talepleri yerine getirmekle yükümlü ise de tüketicinin sözleşmeyi sona erdirmesi durumun gereği olarak haklı gözükmezse bedel den indirim ile yetinileceği ,mobilyadaki ayıpların niteliği davacı tüketicinin sözleşmeyi sona erdirmesini haklı kılmadığından davanın bedel indirimi olarak kabulü ile 350,00 ytl nin faizi ile davalıdan tahsiline,fazla talebin reddine karar verilmiş hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, davalıdan satın aldığı mobilyalarda meydana gelen ayıplar nedeniyle, sözleşmenin feshi ile ödediği bedelin tahsilini talep ettiği halde mahkemece mobilyadaki ayıpların niteliğinin davacının sözleşmeden dönme hakkını vermediğine ilişkin gerekçe ile davayı bedel indirimi olarak kabul ederek davacının diğer taleplerinin reddine karar verilmiştir. Dava konusu mobilyalarda ayıplı olduğu dosya içeriği ile ... olduğu gibi bu husus mahkemenin de kabulündedir. 4077 sayılı Kanunun 4. maddesi ilk fıkrasında ayıplı malın tanımı yapılmış, ikinci fıkrasında tüketicinin ayıplı mal konusundaki tercih haklarını düzenlemiş, üçüncü
+2006/16022-2007/3017
+fıkrasında tüketicinin seçimlik haklarından dolayı kimlerin sorumlu tutulacağı belirtilmiştir. Davacı ayıplı mal satışı nedeniyle bu haklardan her hangi birinin kullanabilir. Davacı bu hakkını, sözleşmeden dönme, ödediği bedelin iadesi şeklinde kullandığından ve dava konusu mobilyaların ayıplı olduğu anlaşılmakla, ayıplı malın iadesi ile satış bedelinin tahsiline karar verilmesi gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA, 7.3.2007 gününde oybirliğiyle karar verildi.
