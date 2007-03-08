@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2007/194 E. , 2007/735 K.
+
+"İçtihat Metni"
+-K A R A R-
+
+Mal beyanında bulunmamak suçundan sanık ... ... hakkında yapılan yargılama sonunda; 10 ... disiplin hapsi ile cezalandırılmasına dair ANKARA 9. İcra Ceza Mahkemesinden verilen 29/11/2005 tarih ve 1471 esas, 1442 karar sayılı hükmün infazı sırasında müşteki vekilinin infazın durdurulmasına yönelik talebi üzerine sanık hakkındaki cezanın düşürülmesine yönelik itirazın kabulü ile kararın kaldırılmasına dair Ankara 7. Ağır Ceza Mahkemesinin 07/08/2006 tarih ve 2006/156-156 değişik iş sayılı kararı ve dosyası tetkik olundu.
+CMK’nun 309.maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 06/10/2006 ... ve 57612 sayılı yazılı emirlerine müsteniden ihbar ve evrak Yargıtay C.Başsavcılığının 05.01.2007 ... ve 2006/314109 sayılı tebliğnamesi ile dairemize gönderilmekle incelendi ve aşağıdaki karar tespit edildi.
+Kanun yararına bozmaya dayanan ihbarnamede; dosya kapsamına göre, 5464 sayılı Banka Kartları Ve Kredi Kartları Kanunu'nun geçici 4. maddesi uyarınca kredi kartı borçlusu sanık ile kredi kartı veren alacaklı taraf arasında bir ödeme planının yapılmış olması karşısında, merci Ankara 7. Ağır Ceza Mahkemesince itiraz kabul edilerek icra ceza mahkemesinin kararının kaldırılmasına karar verilmiş olunması karşısında itiraz konusu olan borç ödeninceye kadar infazın durdurulması hakkında da bir karar verilmesi gereği gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediği belirtilerek anılan hükmün 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca bozulması lüzumuna işaret edilmiştir.
+Kanun yararına bozmaya dayanan ihbarnamede ileri sürülen düşünce yerinde görüldüğünden Ankara 7. Ağır Ceza Mahkemesinin 07/08/2006 tarih ve 2006/156-156 değişik iş sayılı kararının BOZULMASINA, müşteki vekilinin 24/05/2006
+tarihli itirazının kabulü ile ANKARA 9. İcra Ceza Mahkemesinden verilen 29/11/2005 tarih ve 1471 esas, 1442 karar sayılı hükmündeki 10 ... disiplin hapsi cezasının infazının DURDURULMASINA, 08.03.2007 tarihinde oybirliğiyle karar verildi.
