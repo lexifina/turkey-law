@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/800 E. , 2007/601 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 113 ada 84 parsel sayılı 1962.59 metrekare yüzölçümündeki taşınmaz davalı ... adına tespit edilmiş, davacı ..., yasal süresi içinde tespitin iptali istemiyle dava açmış, mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiştir. Gerekçeli karar, 4.8.2006 tarihinde davacı asile tebliğ edilmiş ve 8.9.2006 tarihinde davacı vekili tarafından temyiz edilmiştir. Mahkemece süresinde yapılmayan temyiz isteğinin reddine karar verilmiş, bu karar 27.9.2006 tarihinde davacı vekiline tebliğ edilmiş ve davacı vekili tarafından 10.10.2006 tarihli dilekçe ile temyiz edilmiştir.
+3402 sayılı Kadastro Kanunu'nun 29/son maddesine göre Kadastro Mahkemeleri adli tatile tabi değildir. Hukuk Usulü Muhakemeleri Kanunu'nun 432/1.maddesine göre, temyiz süresi on beş gündür. Aynı Kanun'un 432/4.maddesine göre, temyiz kanuni süre geçtikten sonra yapılırsa mahkemece temyiz isteminin reddine karar verilir ve 432/5.maddesine göre bu ret kararı tebliğinden itibaren yedi gün içinde temyiz edilebilir. Mahkemece verilen davacı vekilinin temyiz isteminin reddine dair 19.9.2006 tarihli karar, 27.9.2006 tarihinde davacı vekiline tebliğ edilmiş ve 10.10.2006 havale ve harç tarihli dilekçe ile temyiz edilmiştir. Temyiz isteminin reddine dair kararın Hukuk Usulü Muhakemeleri Kanunu'nun 432/5. maddesinde öngörülen yedi günlük sürede temyiz edilmediği anlaşılmaktadır. Bu nedenlerle süresinde yapılmayan davacı vekilinin temyiz isteminin REDDİNE, 8.3.2007 gününde oy birliği ile karar verildi.
