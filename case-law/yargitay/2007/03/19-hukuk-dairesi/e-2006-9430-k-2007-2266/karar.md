@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/9430 E. , 2007/2266 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketin dava dışı ... Bilgisayar Mal. San. ve Tic. Ltd. Şti.' nin temlik ettiği fatura alacağının tahsili için başlatılan ilamsız icra takibinin, davalı borçlunun itirazı sonucu durduğunu belirterek, itirazın iptaliyle takibin devamına, % 40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, dava dışı temlik eden şirketten alınan fatura muhteviyatı ürünlerin sahte ve taklit ürün olduğunu, bu nedenle iade etmek zorunda kaldıklarını, daha sonra alacağın temlik edildiğini öğrendiklerini, üçüncü şahıs ... Bilgisayar Ltd. Şti.' ne borçlu bulunmadıklarını bildirerek davanın reddini istemiştir.
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, ayıplı emtianın davacının temlik edenine iade olunduğu hususunun davalı tarafça kanıtlanamadığı, davacının ve temlik edenin ticari defterlerinin tasdiksiz olmasının sonucu etkilemeyeceği, teklif olunan yeminin de davacı tarafça eda edildiği ve alacağın likit bulunduğu gerekçesiyle, davanın kısmen kabulüne, takibin 17.000.70 YTL asıl alacak üzerinden, 3095 Sayılı Yasanın' nın 2/2. maddesindeki faiz ve oranları uygulanmak suretiyle devamına, işlemiş faize ilişkin talebin reddine, davalının % 40 tazminattan sorumluluğuna karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 09.03.2007 gününde oybirliğiyle karar verildi.
