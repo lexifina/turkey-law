@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/10759 E. , 2007/2298 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili banka ile davadışı BT Ltd.Şti. arasında akdedilen kredi sözleşmeleri kapsamında adı geçen şirkete krediler kullandırıldığını, kredilerin teminatı olarak taşınmazlarını ipotek veren davalılar aleyhine girişilen takibe davalı borçluların itirazları sonucu takibin durduğunu belirterek, itirazın iptali, takibin devamı ve %40 oranında icra inkar tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davacı bankanın mükerrer takip yaptığını, müvekkillerinin borçları bulunmadığını bildirerek davanın reddi gerektiğini savunmuşlardır.
+Mahkemece, benimsenen bilirkişi raporu doğrultusunda davanın kısmen kabulüyle Antalya 3.İcra Müdürlüğünün 2004/3720 takip sayılı dosyasında davacı banka alacağının işlemiş faiziyle birlikte toplam 22.223.029.239.TL olduğuna, davalıların bu borçtan sorumluluklarının toplam 17.943.281.250.TL olup alacak aslı 15.000.000.000.TL'ye takip tarihinden itibaren yıllık %97,5 oranında temerrüt faizi uygulanmak suretiyle diğer takip dosyaları ile tahsilde tekerrüre meydan vermemek kaydıyla davalıların itirazlarının iptaline ve takibin devamına, asıl alacak tutarı 15.000.000.000.TL'nin %40’ı oranında icra inkar tazminatının davalılardan tahsiline karar verilmiş, hüküm davalılar vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, 9.3.2007 gününde oybirliğiyle karar verildi.
