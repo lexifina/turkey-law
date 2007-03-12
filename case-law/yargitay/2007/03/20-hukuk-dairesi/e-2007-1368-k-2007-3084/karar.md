@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/1368 E. , 2007/3084 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 20.02.2006 gün ve 2005/13274-2006/1991, 20.02.2006 gün 2005/13275-2006/1992, 20.02.2006 gün 2005/13273-2006/1988 sayılı bozma kararlarında özetle: "Mahkemece yeniden yapılacak keşifte tapulama paftası ve orman tahdit haritası ölçekleri eşitlenerek sağlıklı bir biçimde zemine uygulanmalı, çekişmeli parsellerin tahdit hattına göre konumu belirlenmeli ve oluşacak sonuca göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davalı 223, 224 ve 225 parsel dosyaları birleştirilerek görülmüş ve davanın kısmen kabulüne, ... Köyü 134 ada 223 parselin 12.09.2006 tarihli krokide (A)= 1302,75 m2'lik kısmının tespit gibi tesciline, (B)= 34,05 m2'lik kısmının orman niteliği ile Hazine adına, 134 ada 224 parselin (A1)= 259,03 m2'lik kısmının tespit gibi tesciline, (B1)= 279,85 m2'lik kısmının orman niteliği ile Hazine adına, 134 ada 225 parselin (A2)= 119,17 m2'lik kısmının tespit gibi tesciline, (B2)= 288,65 m2'lik kısmının orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 09.06.1969 tarihinde ilanı yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 12/03/2007 gününde oybirliği ile karar verildi.
