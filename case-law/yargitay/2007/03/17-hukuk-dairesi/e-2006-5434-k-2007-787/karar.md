@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2006/5434 E. , 2007/787 K.
+
+"İçtihat Metni"
+
+Alacaklısını zarara uğratmak için mevcudunu eksiltmek suçundan sanıklar ... ..., ... ..., ..., ... ve ...'nun yapılan yargılamaları sonunda; Beraatlerine dair İZMİR 7. İcra Ceza Mahkemesinden verilen 10.7.2006 ... ve 2005/1396 esas, 2006/1973 karar sayılı hükmün süresi içinde, Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 19.11.2006 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Borçlu-sanıkların yetkilisi oldukları şirket hakkında başlatılan icra takibinden kısa bir süre önce 4.5.2001 tarihinde şirkete ait bir kısım menkullerin sanık ...'na rehin sözleşmesi ile rehnedildiğinin ... Gıda San. ve Tic.AŞ'ne ait taşınmazın içindeki menkullerle birlikte 1.5.2001 tarihinde Turgutlu Üzüm ve ... İşletmeleri AŞ'ne kira sözleşmesi ile kiralandığının anlaşılması karşısında; kiralama ve rehin işlemlerinin hangi bedel ve sebeple gerçekleştiği araştırılıp keza takip borçlusu şirketin (... Gıda San. ve Tic.AŞ'nin) borcu karşılamaya yetecek başka malvarlığı bulunup bulunmadığı ve hakkında aciz belgesi alınıp alınmadığı da araştırılarak sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, müşteki vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA 12.3.2007 tarihinde oybirliğiyle karar verildi.
