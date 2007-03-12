@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/9685 E. , 2007/2336 K.
+
+"İçtihat Metni"Davacı ... Tekstil San. ve Tic. A.Ş. vek. Av. ... ile davalı ... Dekorasyon San. ve Tic. Ltd. Şti. vek. Av. ... arasında görülen dava hakkında Bursa 2. Asliye Hukuk Mahkemesinden verilen 20.10.2005 gün ve 467-522 sayılı hükmün temyiz edilmemiş sayılmasına ilişkin Dairemizin 05.06.2006 gün ve 634-5960 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Mahkemece davanın kısmen kabulüne dair verilen karar davalı şirket vekilinin temyizi üzerine, Dairemizin 05.05.2006 günlü kararı ile temyiz istemi süresinde olmadığından davalı vekilinin hükmü temyiz etmemiş sayılmasına karar verilmiş olup, anılan bu Dairemiz kararına karşı davalı vekili, temyiz istemlerinin süresinde olduğu gerekçesiyle karar düzeltme isteminde, bulunmasıyla yeniden yapılan inceleme sonucu:
+Hükmü temyiz eden davalı şirket vekilinin temyiz dilekçesi ile yeterli miktarda temyiz posta giderini yatırmaması üzerine mahkemece HUMK' nun 434/3. maddesi gereğince çıkarılan 7 gün süreli muhtıra 03.01.2006 tarihinde tebliğ edilmiş davalı vekilinin masrafları aynı gün PTT kanalı ile gönderdiği, 17.01.2006 tarihinde süre geçtikten sonra ulaştığı anlaşılmaktadır.
+Anılan yasa maddesinden de açıkça anlaşılacağı üzere yasal temyiz süresi masrafların postaya verilme süresi olmayıp mahkeme veznesine yatırma süresidir.
+Bu nedenle, davalı vekilinin masrafları kanunda gösterilen sürede yatırdığının kabulü mümkün değildir. O halde Dairemizin hükmün temyiz edilmemiş sayılmasına yönelik kararında usul ve yasaya herhangi bir aykırılık bulunmadığından davalı şirket vekilinin karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme isteminin REDDİNE, 1.90.-YTL harç ve takdiren 160.00.-YTL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 12.03.2007 gününde oybirliğiyle karar verildi.
