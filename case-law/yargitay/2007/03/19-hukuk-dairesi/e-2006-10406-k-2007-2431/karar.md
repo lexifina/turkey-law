@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/10406 E. , 2007/2431 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalıya ticari araç sattığını, davalının 16.4.2004 tarihli fatura miktarının KDV'ye ilişkin kısmını ödemediğini müvekkilinin bu miktarı Maliye Hazinesine yatırdığını ileri sürerek 5.040.00 YTL alacağın 1.6.2004 tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, aracın satış bedeli toplamının 58.000.000.000.TL olduğunu, bu bedelin içinde KDV'nin bulunduğunu, alınan araca karşılık 17.000.000.000:TL' bedelli aracın, 13.000.000.000.TL'lık peşinat senedinin 20.000.000.000.TL'lık 10.7.2004 vade tarihli 8.000.000.000.TL bedelli 15.12.2004 vade tarihli senetlerin verildiğini beyan ederek davanın reddini savunmuştur.
+Mahkemece davacı satıcının davalıya bir adet araç sattıktan sonra aracın bedelini tahsil ettiği, aracın bedelinin düşük gösterilmesi nedeniyle davacı defter ve kayıtları üzerinde yapılan vergi incelemesi sırasında aracın gerçek satış bedelinin 33.040.00 YTL olduğu belirtilerek buna ilişkin fatura ibraz edildiği, noterdeki satış bedeli ile faturadaki satış bedeli arasındaki fiyat farkından doğan KDV borcunun ek beyanname ile davacı tarafından maliyeye yatırıldığı,davacı tarafından düzenlenen 16.4.2004 tarihli faturadaki KDV'nin davalı yanca kabul edildiğine dair faturada ibare bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 13.3.2007 gününde oybirliğiyle karar verildi.
