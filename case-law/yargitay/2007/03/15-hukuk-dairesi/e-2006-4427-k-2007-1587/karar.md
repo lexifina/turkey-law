@@ -1,0 +1,14 @@
+(Kapatılan)15. Hukuk Dairesi 2006/4427 E. , 2007/1587 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+K A R A R
+
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-... 1.İcra Müdürlüğü’nün 2004/2853 sayılı dosyasında davalı borçlu hakkında ilâmsız icra takibi yapılmış ödeme emrinde asıl alacak ile birlikte 450.000.000 TL işlemiş faiz talebinde bulunulmuştur. İcra takibinin dayanağı olan fatura 29.05.2004 tarihli olup takibe 21.09.2004 tarihinde geçilmiştir. Fatura tarihi ile takip tarihi arasında geçen süre için işlemiş faiz talebinde bulunulduğu anlaşılmaktadır. Temerrüt faizine hükmedilebilmesi için alacağın muaccel olması yeterli olmayıp, borçlunun ayrıca ve usulen temerrüde düşürülmesi zorunludur. Salt fatura düzenlenmesi temerrüde esas teşkil eden bir işlem olarak kabul edilemez. Bu itibarla 450.000.000 TL işlemiş faiz alacağına da hükmedilmesi doğru olmadığı gibi, işlemiş faiz tutarı ile birlikte toplam alacak miktarı üzerinden faiz yürütülmesi BK.104/son maddesine aykırı olmuştur.
+Davalı itirazının iptâli ile takibin devamına karar verilmiş, asıl alacak ile birlikte işlemiş faiz tutarı üzerinden İİK.nun 67.maddesi uyarınca davacı yararına 2.052.800.000 TL. icra inkâr tazminatına hükmedilmiştir. İcra inkâr tazminatı asıl alacak tutarı üzerinden hesaplandığında 1.873.009.500 TL iken, işlemiş faiz tutarı da alacağa dahil edilerek bu miktarın üzerinde icra inkâr tazminatına hükmedilmesi de bozma nedenidir.
+Nevar ki, değinilen tüm bu yanlışlıkların giderilmesi yeniden yargılamayı gerektirmediğinden HUMK.nun 438/VII.maddesi gereğince hükmün düzeltilerek onanması uygun görülmüştür.
+SONUÇ:Yukarıda 1.bentte yazılı nedenlerle davalının diğer temyiz itirazlarının reddine, 2.bentte açıklanan nedenlerle yerel mahkeme kararının hüküm fıkrası 1.bendi 2.satırında yer alan “..iptâline, takibin aynen devamına” kelime dizelerinin hüküm fıkrasından çıkartılmasına, yerine “kısmen iptâliyle takibin 4.682.523.750 TL asıl alacak üzerinden ve asıl alacağa takip tar,hinden itibaren yıllık %30 faiz yürütülmek koşuluyla devamına” kelime dizelerinin yazılmasına, yine hüküm fıkrasının 2.bendinde yer alan “2.052.800.000 TL” rakamının hüküm fıkrasından çıkarılmasına, yerine “1.873.009.500 TL” rakamının yazılmasına, hükmün değiştirilmiş bu şekliyle düzeltilerek ONANMASINA, aşağıda yazılı bakiye 183,50 YTL temyiz ilam harcının temyiz eden davalıdan alınmasına, 13.03.2007 gününde oybirliğiyle karar verildi.
