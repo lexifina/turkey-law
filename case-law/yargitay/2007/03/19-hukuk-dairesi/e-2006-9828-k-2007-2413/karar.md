@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/9828 E. , 2007/2413 K.
+
+"İçtihat Metni"Davacı ... ve Tarım Ürn.Turizm İnş.ve Taah.San.Tic.Ltd. adına ... ile davalı ...-... Ticaret arasında görülen dava hakkında Devrek Asliye Hukuk Mahkemesi'nden verilen 29.07.2005 gün ve 224-418 sayılı hükmün reddine ilişkin Dairemizin 05.05.2006 gün ve 11698-5003 sayılı ilamına karşı davacı şirket temsilcisi tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Mahkemece, davanın reddine dair verilen karar davacı şirket temsilcisinin temyizi üzerine Dairemizin 05.05.2006 günlü kararı ile temyiz isteminin süre yönünden reddine karar verilmiş olup, anılan bu karara karşı davacı şirket temsilcisi temyiz isteminin süresinde olduğunu bildirerek karar düzeltme isteminde bulunmasıyla yeniden yapılan inceleme sonucu;
+1-Davacı şirket temsilcisinin tashihi karar dilekçesi ekine eklediği, mahkemenin 10.11.2005 günlü yazısı ve posta havale emri posta alındısı makbuzları fotokopisinden davacı temyizinin süresinde olduğu anlaşılmakla, davacı şirket temsilcisinin karar düzeltme isteminin kabulü ile Dairemizin temyiz isteminin süre yönünden reddine dair söz konusu kararının kaldırılarak temyiz incelemesi yapılması gerekmiştir.
+2-Davacı şirket temsilcisinin temyiz itirazlarının incelenmesine gelince;
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davacı yanca teklif edilen yeminin davalı tarafça usulüne uygun eda edilmiş olduğu gözetilerek davanın reddine karar verilmesinde bir usulsüzlük bulunmadığından yerel mahkeme hükmünün onanması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı şirket temsilcisinin karar düzeltme isteminin kabulü ile 05.05.2006 gün ve 2005/11698 Esas, 2006/5003 Karar sayılı temyiz isteminin süre yönünden reddi kararının kaldırılmasına, (2) nolu bentte gösterilen nedenlerle yerel mahkeme kararının ONANMASINA, fazla ödenen peşin harcın istek halinde iadesine, 13.03.2007 gününde oybirliğiyle karar verildi.
