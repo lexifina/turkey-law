@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/415 E. , 2007/3603 K.
+
+"İçtihat Metni"... A.Ş vekili ... ... ... ile ... ... vekili ... ... aralarındaki dava hakkında ... 2. Asliye Hukuk Mahkemesinden verilen 23.11.2006 gün ve 1069-563 sayılı hükmün davacı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+K A R A R
+Davacı, 1.097,30 YTL asıl alacak ve ferilerinin tahsili için başlattığı icra takibinde, davalının asıl alacağın 822,85 YTL’sine vaki itirazın iptali isteminde bulunmuş, mahkemece 23.11.2006 gününde davanın kısmen kabulü ile takibin 497,50 YTL asıl alacak ve ferileri üzerinden takibin devamına, %40 tazminat alınmasına karar verilmiştir.
+HUMK. nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 5219 sayılı kanunla yapılan değişiklikle 1.000.000.000 TL ye, 5236 sayılı yasa ile de 1.1.2006 tarihinden itibaren geçerli olmak üzere 1.090.000.000 TL’ye çıkarılmıştır. Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinde o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davacı tarafından temyiz edilen asıl alacak miktarı karar tarihi itibariyle 1.090.000.000 TL yi geçmediğinden mahkemenin kararı da 23.11.2006 tarihli olduğundan HUMK.nun 5219 sayılı yasa ile değiştirilen 427 maddesinin 2.fıkrası gereğince davacının temyiz ... bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davacının temyiz dilekçesinin REDDİNE, peşin alınan harcın istek halinde temyiz eden tarafa iadesine, 15.3.2007 gününde oybirliğiyle karar verildi.
