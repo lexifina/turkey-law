@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/687 E. , 2007/721 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 193 ada 9 ve 25 parsel sayılı 18.575.18 ve 15200 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malikhanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda; davacı ... ... ve ...'ın davalarının kabulüne, davacı... ve müdahil davacı ...'in davalarının reddine, fen bilirkişisinin 1.12.2004 tarihli rapor ve krokisinde kırmızı renkle gösterilen 6000 metrekarelik kısmı 125 ada 9 parsel sayılı taşınmazla birleştirilmek suretiyle 21000 metrekare büyüklüğünde ölü davacı ... ... mirasçıları adına payları oranında tesciline, davalı ...'ın (A) harfli ve kırmızı renkte gösterilen 6000 metrekarelik yere müdahalesinin men'ine, krokide yeşil renkte gösterilen 9179.72 metrekare büyüklüğündeki kısmın davacı ...'ın murisi ... mirasçıları adlarına miras payları oranında tesciline, davalı ... ve arkadaşlarının bu kısma vaki müdahalelerinin men'ine karar verilmiş; hüküm, müdahil davacı-davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.3.2007 gününde oybirliği ile karar verildi.
