@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/810 E. , 2007/735 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 139 ada 194 parsel sayılı 12373.70 metrekare yüzölçümündeki taşınmaz 42 numaralı Toprak Tevzi Komisyonunun haritasında 1972 tarih 337 parsel numarasıyla mera olarak kayıtlı olması nedeniyle orta malı olarak tesbit edilmiştir. Davacı ..., yasal süresi içerisinde irsen intikal, vergi kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın kısmen kabulüne, kısmen reddine ve çekişmeli parselin fen bilirkişisinin 28.9.2006 ve 20.11.2006 tarihli rapor ve krokilerinde 194 parsel olarak gösterilen 7000.11 metrekarelik kısmının davacı ... adına tesciline, "A" harfi ile gösterilen 5373.59 matrekarelik kısmın tesbit gibi mera olarak sınırlandırılmasına karar verilmiş; hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli parselin temyize konu bölümünün tahsisli veya kadim mer'a niteliğinde bulunmadığı mahallinde yapılan keşif, uygulama, uzman bilirkişinin açıklamalı ve ayrıntılı raporu, komşu köylerden seçilen tarafsız yerel bilirkişi ve tanık anlatımları ile saptandığına, 3402 sayılı Kadastro Kanunu'nun 14.maddesinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.03.2007 gününde oybirliği ile karar verildi.
