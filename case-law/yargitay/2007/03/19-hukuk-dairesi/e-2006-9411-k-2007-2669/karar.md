@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/9411 E. , 2007/2669 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, İsviçre' de faaliyet gösteren müvekkili şirket ile davalı arasında yapılan 23.10.1998 tarihli sözleşme ile davalının 20.000 Kg. fındık içi göndermeyi kabul ettiğini, müvekkili şirketin 83.200 $' ı davalı şirkete ödemesine rağmen malın teslim edilmediğini, talebe rağmen ödenen paranın iade edilmediğini, müvekkili şirketin daha sonra alacağın 31.457.20 $' ını vekili vasıtasıyla tahsil ettiğini, bakiye alacağı 51.652.80 $' nın tahsili için girişilen icra takibine haksız olarak itiraz edildiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
+Davalı vekili cevabında, müvekkili şirketin davacıya borcu bulunmadığını, alacağın yazılı delille ispatı gerektiğini savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma, dosya içeriği, deliller, bilirkişi raporuna göre taraflar arasındaki ticari ilişki nedeniyle davalıya 83.000 USD ödendiği ancak davalının borcuna karşılık 31.547.20 USD ödeme yaptığı bakiye 51.652.20 USD' yi ödediğine dair delil ve belge sunmadığı, bakiye borcunu ödediğini ispatlayamadığı, böylece davacının davalıdan 51.652.20 USD alacaklı olduğu alacağın likit bulunduğu gerekçesi ile davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 16.03.2007 gününde oybirliğiyle karar verildi.
