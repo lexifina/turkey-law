@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/9156 E. , 2007/2692 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı ...vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı ... ve Av....'un gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirket tarafından davalılara 84.612 m3 mobilya kerestesi satıldığını, mal bedeli olarak verilen çek ve bonoların gününde ödenmediğini, çek ve bonoların icra takibine konulduğunu ve davalıların imza inkarı üzerine içra takiplerinin iptal edildiğini, alacaklarının ödenmediğini iddia ederek 22.000.000.000.TL'nın tahsilini talep ve dava etmiştir.
+Davalılardan ..., hakkında açılan ceza davasında beraat ettiğini, teslim aldıkları malın bedelinin ödendiğini beyan ederek davanın reddini istemiştir.
+Mahkemece, taraflar arasında iki parti satış olduğu, davalıların birinci parti malın bedelini ödedikleri ancak ikinci parti malın bedelinin ödendiğinin kanıtlanamadığı gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davalı ...vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere ve özellikle satım konusu kerestelerin bedelinin ödendiğinin kanıtlanamadığı gözetilerek yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamasına göre davalı ... vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 500.00 YTL duruşma vekalet ücretinin davalı ...'dan alınarak, davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 19.3 .2007 gününde oybirliğiyle karar verildi.
