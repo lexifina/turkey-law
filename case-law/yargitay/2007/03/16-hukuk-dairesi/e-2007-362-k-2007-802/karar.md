@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/362 E. , 2007/802 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden Hazine vekili Avukat ... ile aleyhine temyiz istenilen ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 109 ada 1 parsel sayılı 6.134.72 metrekare yüzölçümündeki taşınmaz, irsen intikal ve kazandırıcı zamanaşımı zilyetiği nedeniyle davalı adına tesbit edilmiştir. Davacı ..., yasal süresi içinde zilyetlikle mülk edinme koşullarının oluşmadığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli taşınmazın tesbit gibi tesciline karar verilmiş; hüküm, davacı ... temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli parselin tarım arazisi olduğu, tesbit tarihine kadar taşınmaz üzerindeki zilyetliğin çekişmesiz, aralıksız ve malik sıfatıyla yirmi yılı aşan bir süre devam ettiği, böylece 3402 sayılı Kadastro Kanunu'nun l4.maddesinde öngörülen zilyetlikle mülk edinme şartlarının oluştuğu mahkemece yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık sözleri, teknik bilirkişinin açıklamalı raporu ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 500.00 YTL.vekalet ücretinin temyiz eden davacı taraftan alınarak duruşmada kendisini vekil ile temsil ettiren davalıya verilmesine,20.3.2007 gününde oybirliği ile karar verildi.
