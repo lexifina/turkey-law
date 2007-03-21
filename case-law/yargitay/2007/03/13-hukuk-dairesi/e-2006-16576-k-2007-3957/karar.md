@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/16576 E. , 2007/3957 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın zamanaşımı nedeniyle reddine yönelik olarak verilen hükmün süresi içinde davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı müteahit ...’ın inşaa ettiği binayı tapuda dava ihbar olunan ... ...’den 24.12.1987 tarihinde satın aldığını,binanın imar mevzuatına, projesine aykırı gizli ayıplı ve eksik imalatlar yapıldığı için zarara uğratıldığını ... sürerek gizli ayıplı ve eksik imalatlar,nediniyle oluşan zararlarının faizi ile tahsilini istemiştir.
+Mahkemece, davanın zamanaşımı nedeniyle reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının sair temyiz itirazlarının reddi gerekir
+2-Mahkemece, taraf vekilleri lehine ücreti vekalete hükmolunurken ,dava ihbar olunan ... ... lehine de vekalet ücretine karar verilmiştir.Davanın kabul edilen şekline göre davaya ihbar olunan Fehmi ... yararına vekalet ücretine hükmedilmesi usul ve yasaya aykırı olup, bozmayı gerektirir. Ne varki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK.’nun 438/7. maddesi gereğidir.
+SONUÇ: Yukarıda 1. bentte açıklanan gerekçelerle davacının sair temyiz itirazlarının reddine, 2. bentte açıklanan gerekçelerle hüküm fıkrasında ki’ davalılar ... ... ve ... kendilerini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık asgari ücret tarifesi gereğince ayrı ayrı 4480,00 ytl nispi vekalet ücretinin davacıdan alınarak davalılara verilmesine ” sözlerinin karardan çıkartılmasına, yerine “Davalı ... lehine karar tarihindeki Avukatlık Asgari ücret Tarifesine göre 4480,00 ytl vekalet ücretinin davacıdan alınarak davalıya verilmesine sözlerinin yazılmasına hükmün bu şekilde düzeltilerek ONANMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, 21.3.2007 gününde oybirliğiyle karar verildi.
