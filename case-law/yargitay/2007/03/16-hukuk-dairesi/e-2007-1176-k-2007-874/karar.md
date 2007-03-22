@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1176 E. , 2007/874 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 118 ada 10 ve 92 parsel sayılı 149.46 ve 3480.92 metrekare yüzölçümündeki taşınmazlar zilyetlikle iktisabı mümkün olan yerlerden oldukları, ... Köylülerinin zilyet ve tasarrufunda bulunmakla birlikte malik veya maliklerinin tam ve kesin olarak bilinemediği açıklanarak davalı ... adına tesbit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli 118 ada 10 parsel ile 118 ada 92 parselin 22.9.2006 tarihli bilirkişi ek raporunda (A) harfi ile gösterilen kısmının davacı ... adına, 118 ada 92 parselin aynı bilirkişi raporunda (B) harfi ile gösterilen kısmının tespit gibi Hazine adına tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Çekişmeli parselin temyize konu bölümünün tarım arazisi olduğu, taşınmazlar üzerindeki zilyetliğin tesbit tarihine kadar çekişmesiz, aralıksız ve malik sıfatıyla 20 yılı aşan bir süre devam ettiği, 3402 sayılı Kadastro Kanunu'nun 14. Maddesinde öngörülen kazandırıcı zamanaşımı zilyetliği ile mülk edinme şartlarının gerçekleştiği mahkemece mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık beyanları, düzenlenen teknik bilirkişi raporu ile belirlenmiştir. Delillerin takdiri mahkemeye ait olup takdirde de bir isabetsizlik bulunmamaktadır. Bu nedenlerle ve kararda yazılı diğer gerekçelere göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA 22.3.2007 gününde oybirliği ile karar verildi.
