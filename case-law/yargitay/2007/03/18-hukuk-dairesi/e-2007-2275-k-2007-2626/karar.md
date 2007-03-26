@@ -1,0 +1,22 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/2275 E. , 2007/2626 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, irtikak hakkı , kamulaştırma bedelinin tespiti ile irtifak hakkının BOTAŞ adına tescili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava, 2942 Sayılı Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik 10. maddesi uyarınca irtifak hakkı kamulaştırma bedelinin tespitiyle kamulaştırma yoluyla taşınmaz üzerinde kurulan irtifakın tescili istemine ilişkindir.
+Dosya içindeki bilgi ve belgelerden dava konusu taşınmazın davalıların murisi adına kayıtlı olduğu ve kamulaştırmayı yapan idarece Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik 8. maddesi hükmüne uygun biçimde taşınmaz mal sahiplerine uzlaşma konusunda yönteme uygun çağrı yapılmadan bu davanın açıldığı, davanın yargılaması sırasında davalılardan Muhittin, A.Seydi, Bekir ve Mehmet... vekilinin ilk oturumda taşınmaza takdir olunan değerin düşük olduğunu bu nedenle kabul etmediklerini bildirdiği, diğer davalıların ise duruşmalara katılmadığı ve herhangi bir cevap da vermediği anlaşılmaktadır.
+Yukarıda açıklanan hususlar gözönünde tutulduğunda yukarıda adı geçen davalılar dışındaki davalılara Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik 8. maddesi hükmünde öngörülen tebligatlar yapılmadan hakkında dava açılmış olması karşısında mahkemece bu davalılar yönünden davanın reddine karar verilmiş olmasında bir isabetsizlik yoktur.
+Ancak;
+Davalılardan Muhittin, A.Seydi, Bekir ve Mehmet... vekili yargılamanın ilk oturumuna gelerek taşınmaza biçilen bedelin az olduğunu bu nedenle kabul etmediklerini açıkça bildirmiş bulunduğuna göre Yasanın 8. maddesinde öngörülen biçimde uzlaşma konusunda tebligat yapılmış olsa bile bu davalıların anlaşmaya yanaşmayacağı (yargılama tutanağına geçen vekilinin beyanlarından da) anlaşıldığından kendilerine 8. madde gereğince
+./..
+
+2007/2275-2626 -2-
+
+tebligat yapılmasının sonucu değiştirmeyeceği gözetilerek ve dava ekonomisi de gözönünde bulundurularak bu davalılar yönünden davaya bakılıp, toplanacak kanıtlar doğrultusunda hüküm kurulması gerekirken yerinde olmayan gerekçeyle davanın reddine karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 26.3.2007 gününde oybirliğiyle karar verildi.
