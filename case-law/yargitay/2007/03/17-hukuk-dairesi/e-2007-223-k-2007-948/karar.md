@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2007/223 E. , 2007/948 K.
+
+"İçtihat Metni"
+17.HUKUK DAİRESİ
+
+Mal beyanında bulunmamaktan sanık ... hakkında dosya üzerinde yapılan inceleme sonunda; İİK.nun 337. maddesi uyarınca 10 ... hafif hapis cezasıyla hükümlülüğüne ilişkin kararın, 5252 sayılı Kanunun 7, 5237 sayılı TCK'nun 52 ve 647 sayılı Kanunun 4.maddeleri uyarınca 10YTL idari para cezasına dönüştürülmesine dair İSTANBUL 1. İcra Ceza Mahkemesinden verilen 20.9.2005 günlü ve 896 esas, 3263 karar sayılı ek kararın incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 28.1.2007 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 2006/123 esas, 2006/127 karar ve 25/04/2006 günlü kararında da belirtildiği üzere, disiplin ve tazyik hapsini gerektiren fiiller nedeniyle 01/06/2005 tarihinden sonra verilen her türlü kararın itiraz yasa yoluna tabi olması ve yine idari yaptırıma mahkemece karar verilmesi halinde 5326 sayılı Kanunun 29. maddesi uyarınca yargı çevresi içinde yer aldığı ağır ceza mahkemesine itiraz edilebileceği ve bu halde ağır ceza mahkemesince "ek kararın, temyiz yolu açık kararlardan olması nedeniyle bu hususta bir karar verilmesine yer olmadığına" dair verilen kararın hukuken geçerli olmadığı anlaşılarak, C.Savcısının itiraz isteminin itiraz merciince incelenip, karar verilmek üzere mahalline gönderilmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına (TEVDİİNE), 26.3.2007 gününde oybirliğiyle karar verildi.
