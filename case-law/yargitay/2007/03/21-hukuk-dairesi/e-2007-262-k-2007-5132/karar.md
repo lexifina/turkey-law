@@ -1,0 +1,25 @@
+(Kapatılan)21. Hukuk Dairesi 2007/262 E. , 2007/5132 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davacının tüm, davalının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava zararlandırıcı sigorta olayı sonucu % 43 oranında meslekte kazanma gücünü kaybede sigortalının maddi ve manevi tazminat istemine ilişkindir.
+Olayın oluş şekline, müterafik kusur oranlarına, davacının duyduğu elem ve ızdırabın derecesine, tarafların sosyal ve ekonomik durumuna, 26.06.1966 gün 1966/7-7 sayılı İçtihadı Birleştirme Kararı’nın içeriğine ve öngördüğü koşulların somut olayda gerçekleşme biçimine ve hak ve nesafet kurallarına göre 55.000,00-YTL manevi tazminat yerine 70.000,00-YTL manevi tazminata hükmedilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; hüküm fıkrasının 2.bendinde yer alan hükmolunan manevi tazminata ilişkin “70.000.00-YTL” rakamı silinerek yerine, “55.000.00-YTL” rakamının yazılmasına, hüküm fıkrasının 4. bendinde yer alan alınması gereken harç ile ilgili “4.104.21-YTL” rakamı silinerek yerine, “3.294,21-YTL” rakamının, bakiye harç ile ilgili “2.661,91-YTL” rakamı silinerek yerine, “1.851,91-YTL” rakamının yazılmasına, hüküm fıkrasının 6. bendinde yer alan davacı yararına hükmedilen manevi tazminat miktarı üzerinden hesaplanan avukatlık ücretine ilişkin “5.880,00-YTL” rakamı silinerek yerine,”4.880,00–YTL” rakamının yazılmasına, 7. bentte yer alan reddedilen manevi tazminat miktarı üzerinden davalı yararına hükmolunan avukatlık ücretine ilişkin “2.880,00-YTL” rakamı silinerek yerine “4.080,00 –YTL” rakamının yazılmasına, 9. bentte yer alan davalıya yükletilen yargılama gideri ile ilgili “2.013,67YTL” rakamı silinerek yerine “1.288,66 –YTL” rakamının yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, aşağıda yazılı temyiz harclarının temyiz edenlere yükletilmesine, 26.03.2007gününde oyçokluğu ile karar verildi.
+
+KARŞI OY YAZISI
+Düzelterek Onama yönündeki çoğunluk görüşüne aşağıdaki nedenlerle karşıyım:
+1-Yüksek Mahkeme, bir inceleme mahkemesidir. Hüküm mahkemesi değildir. Denetim makamı, temel olarak hükmü bozma veya onama ile yetkilidir. Düzeltilerek Onama, istisnai bir yetkidir. İstisnai yetkiler yorumla genişletilemez. Manevi tazminatta düzelterek onama yetkisi genel olarak başvurulan bir yetki değildir. Nitekim dairemizin önceki uygulaması ve diğer tazminat dairelerinin uygulamaları manevi tazminatta düzelterek onama yetkisini işletme biçiminde olmamıştır. İstikrarlı uygulamada bu şekilde teşekkül etmiştir.
+2-Manevi tazminatı takdir hakkı, hüküm mahkemesinindir (BK.45.47.49 ve MK. 24). Yasa koyucunun bu yetkiyi alt mahkemeye vermesinin temel nedeni alt mahkemenin hukukun yanında vakıaları değerlendiren bir mahkeme oluşudur. Yargı makamlarından olaya ve maddi delillere en yakın olan organ alt mahkemedir. Manevi tazminat çoğunlukla olayların takdirinden kaynaklanan bir tazminat şeklidir. Yüksek Mahkeme elbette alt mahkemenin takdirini inceleyebilecektir. Ancak alt mahkemenin yerine geçerek takdiri bizzat kendisi yapamayacaktır.
+3-Düzelterek onama Prof. Kuru’nun isabetle vurguladığı gibi hukuk kuralının uygulanmasında hata edilmiş olması ön şartına bağlıdır. Yeniden yargılamayı gerektirmemek gerekli ve fakat yeterli olmayan bir şarttır. Takdir hakkının az veya çok kullanılması bir hukuk hatası anlamına gelmez. Bu bir tercih meselesidir.
+4- 3 nolu gerekçemin doğal uzantısı, bu tür bir uygulamanın hakimin direnme hakkını ve bozma aleyhinde olan tarafın direnmeyi isteme imkanını ortadan kaldırmaktadır. Usul dengesi, HUMK. 438 hükmü yanlış yorumlanarak bozulmaktadır.
+5-Düzeltilen miktar ile hükmedilen miktar arasında büyük bir fark yoktur. Özellikle enflasyonun para değerini hızlı bir şekilde çökertmeyi karşısında her ikisi arasındaki fark önemsenemez. Takdir ve hakkaniyet hukuku terimiyle, Yargıtay’ın müdahalesini haklı kılacak fahiş bir hata yoktur. Bu yönden düzelterek onama gerekçesinin hakkaniyet ve hak temelinde de dayanağı bulunmamaktadır. Daha ötesi olayın niteliğine, manevi tazminatın amacına ve para değerinin azalıcı karakterine göre hükmedilen tazminat dahi azdır. Ne var ki davacı temyizi olmaksızın Yüksek Mahkemenin böyle bir gerekçe ile davacı lehine dokunma hakkı yoktur.
+Yukarıda açıkladığım nedenlerle manevi tazminatın çokluğu gerekçesine dayalı olarak miktarın azaltılması suretiyle hükmün düzeltilerek onanması yönündeki sayın çoğunluk görüşüne katılmamaktayım. 26.03.2007
