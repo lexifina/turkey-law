@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2006/6620 E. , 2007/5163 K.
+
+"İçtihat Metni"
+Mahkemesi : Balıkesir İş Mahkemesi
+Tarih : 05.04.2006
+No : 325-288
+
+Davacı, 31.12.1985-08.07.1991 tarihleri arası isteğe bağlı sigortalıktan sayılmasına karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava, 31.12.1985 ile 08.07.1001 arasında isteğe bağlı Bağ-Kur sigortalılığının geçerli olduğunun tesbiti istemine ilişkindir.
+Mahkemece istemin reddine karar verilmiş ise de, bu sonuç usul ve yasaya uygun bulunmamaktadır.
+01.04.1972 tarihinde yürürlüğe giren, 1479 sayılı yasanın 24. maddesi ilk şekliyle, sigortalılığın oluşumu için, kendi ad ve hesabına bağımsız çalışma olgusunun gerçekleşmesi yanında, ayrıca, kanunla kurulu meslek kuruluşlarına kayıtlı olma koşulunu da aramıştır. Bu kuruluşlara kayıt tarihi ise, sigortalılığın başlangıcı yönünden, yasal karine kabul edilmiştir. 04.05.1979 tarihinde yürürlüğe giren 2229 sayılı yasa, Bağ-Kur’lu olabilme yönünden, söz konusu 24. maddenin öngördüğü meslek kuruluşlarına kayıtlı olma koşulunu kaldırmış, sadece yasanın temel ilkesi olan kendi ad ve hesabına çalışma koşulunun gerçekleşmesi durumunda, sigortalılığın oluşacağını yeterli görmüştür. Buna karşın, 20.04.1982 tarihinde yürürlüğe giren 2654 sayılı yasa bağımsız çalışanların sigortalı olabilmeleri yönünden vergi yükümlülüğünü öngörmüş, vergiden muaf olanların da kanunla kurulu meslek kuruluşlarına kayıtlı olmaları durumunda yine sigortalı sayılacaklarını kabul etmiştir. Nihayet, 22.03.1985 yürürlük tarihli 3165 sayılı yasa, sigortalılığa karine yönünden vergi kaydının, bu kaydın bulunmaması veya vergiden muaf olunması halinde, esnaf ve sanatkar sicili veya kanunla kurulu meslek kuruluşu kayıtlarının esas alınacağını belirlemiştir.
+Davacının şahsi sicil dosyasının incelenmesinden, kuruma verilen giriş bildirgesine istinaden, 05.09.1985 tarihi itibariyle Bağ-Kur sigortalısı olarak kayıt ve tescilinin yapıldığı anlaşılmaktadır.
+Davacının 05.09.1985-31.12.1985 tarihleri arasında ve 08.07.1991 tarihinden itibaren vergi kaydı, 12.07.1991 tarihinden itibaren esnaf ve sanatkarlar sicil kaydı bulunmaktadır. Bu durumda, davacının uyuşmazlık konusu dönem olan 31.12.1985-08.07.1991 tarihleri arasında vergi kaydı, esnaf ve sanatkar sicili kaydı veya kanunla kurulu meslek kuruluşu kaydı bulunmadığından zorunlu Bağ-Kur sigortalısı değildir. Ancak, Dosyada mevcut hizmet döküm cetveline göre, davacının 24.02.1992 tarihinden itibaren prim ödemeye başladığı ve 4 taksit halinde prim ödediği görülmektedir.
+Yapılacak iş, 24.02.1992 tarihinden itibaren ödenen primlerin uyuşmazlık konusu dönemi de kapsayıp kapsamadığının başka bir deyişle, ne kadar sürenin primi olduğunun kurumdan sorularak, sonucuna göre değerlendirme yapılmak, daha açık bir anlatımla, eğer davalı kurum geçmişe yönelik (uyuşmazlık konusu dönemi de kapsar şekilde ) prim tahsil etmiş ve uzun süre bu primleri kullanmış ise, daha sonra davacının sigortalılığının iptal edilmesi Medeni Kanun’un 2. maddesinde ifadesini bulan objektif iyi niyet kurallarıyla bağdaşmayacağından, davanın kabulüne; geçmişe yönelik prim tahsil edilmediğinin saptanması halinde ise şimdiki gibi davanın reddine karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve karar bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine, 26.03.2006 gününde oy birliği ile karar verildi.
