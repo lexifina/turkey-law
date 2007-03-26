@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/868 E. , 2007/4162 K.
+
+"İçtihat Metni"... ... vekili ... ... ... ile ... vekili ... Tarık ... aralarındaki dava hakkında Küçükçekmece 2 Asliye Hukuk Mahkemesinden verilen 28.12.2005 tarih ve 997-848 sayılı hükmün Dairenin 5.10.2006 tarih ve 9286-13014 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde taraflar avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+1-Davalının, karar düzeltme dilekçesi davacıya, 28.12.2006 tarihinde tebliğ edilmiş davacı 10 günlük karşı karar düzeltme süresi geçtikten sonra 12.1.2007 tarihinde karar düzeltme dilekçesi vermiştir. Yargıtay ilamı ise davacıya, 1.11.2006 tarihinde tebliğ edilmiş olup, 15 günlük yasal karar düzeltme süresi de geçmiştir. Davacının süresinde olmayana karardüzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
+2-Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan davalının karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Birinci bentte açıklanan nedenlerle davacının karar düzeltme dilekçesinin REDDİNE, ikinci bentte açıklanan davalının karar düzeltme itirazlarının REDDİNE, ve aynı kanunun 442 maddesi hükmünce 160 (yüzatmış) YTL para cezası ile aşağıda dökümü yazılı 1.90 YTl.nın karar düzeltme isteyen davalıya yükletilmesine, davacının peşin harcın istek halinde iadesine, 26.3.2007 gününde oybirliğiyle karar verildi.
