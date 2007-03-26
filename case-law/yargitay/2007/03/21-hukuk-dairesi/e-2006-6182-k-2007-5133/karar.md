@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2006/6182 E. , 2007/5133 K.
+
+"İçtihat Metni"
+Mahkemesi : Bursa 3. İş Mahkemesi
+Tarih : 13.03.2006
+No : 240-767
+
+Davacı, davalı kuruma borçlarını ödediğinden borcun iptaline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Davacı, 06.01.1983-03.05.1983 ve 22.03.1985-25.12.1996 tarihleri arasında, 12.yıl 1. ay Bağ-Kur sigortalısı olduğunu, borçlarını taksitlendirme ile ödediğini, ancak davalı kurumun haksız olarak 30.09.2004 tarihi itibariyle 8.569,00YTL. borç tahakkuk ettirdiğini belirterek borçlu olmadığının tesbitini istemiştir.
+İstem, mahkemece reddedilmiş ise de; sonuç usul ve yasaya uygun bulunmamaktadır.
+Davacının, 06.01.1983-03.05.1983 ve 22.03.1985-25.12.1996 tarihleri arasında Bağ-Kur zorunlu sigortalısı olduğu dosya içerisindeki yazılardan anlaşılmaktadır. Bağ-Kur sigortalılarının prim borçlarına ilişkin 4692 sayılı yasanın geçici 1. maddesinin son fıkrası 24.07.2003 tarihinde 4956 sayılı yasanın 56. maddesi ile ortadan kaldırıldığından ödenmeyen prim borçlarına uygulanması olanağı kalmamıştır.Davacı yönünden, ödenmeyen primlerin ve gecikme zammının hesaplanmasında 05.03.2006 tarihinde yürürlüğe giren 5458 sayılı Yasa ile değişik 1479 sayılı Yasa’nın 53. maddesinin uygulanması gerektiği açık-seçiktir. Davalı kurumdan davacı adına tahakkuk ettirilen prim borcu ile gecikme zammının hesaplama yöntemi açıkça sorulmadığı gibi, karara dayanak yapılan bilirkişi raporunda da açıklığa kavuşturulmamıştır. Halbuki 1479 sayılı Yasa’nın 22.02.2006 tarihli 5458 sayılı Yasanın 10. maddesi ile değişik 53. maddesinin 3. fıkrasında; “ Sigortalılar tarafından ödenmesi gereken primlerin süresi içinde ve tam olarak ödenmemesi halinde, primlerin ödenmeyen kısmına, sürenin bittiği tarihten itibaren ilk üç aylık sürede her ay için % 3 oranında gecikme cezası; ayrıca her ay için bulunan bu tutarlara ödeme süresinin bittiği tarihten başlamak üzere borç ödeninceye kadar, her ay için ayrı ayrı Hazine Müsteşarlığınca açıklanacak bir önceki aya ait YTL cinsinden iskontolu ihraç edilen Devlet iç borçlanma senetlerinin aylık ortalama faizi, bileşik bazda uygulanarak gecikme zammı hesaplanır. Yapılan prim ödemeleri, öncelikle ödemenin yapıldığı aya ait prim borcuna, fazlası ise en eski dönem prim ve prime ilişkin gecikme zammı ve faiz borcuna, artan olması halinde diğer borçlara mahsup edilir.” hükmü ile prim borcu ve gecikme zammı hesaplama yöntemi anlatılmıştır.
+Mahkemece yapılacak iş, davaya konu olan ve davalı kurumca tahakkuk ettirilen prim borcu ile gecikme zammının hesaplama yönteminin davalı kurumdan sorulduktan sonra, yukarıda sözü edilen yasa maddesinde belirtilen yönteme göre uzman bilirkişi veya bilirkişiler heyetine yeniden hesap raporu düzenlettirerek , alınacak rapor ve diğer tüm deliller birlikte değerlendirilerek sonucuna göre karar vermekten ibarettir.
+Mahkemece bu maddi ve hukuki olgular gözönünde tutulmaksızın eksik inceleme sonucu yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 26.03.2007 gününde oybirliğiyle karar verildi.
