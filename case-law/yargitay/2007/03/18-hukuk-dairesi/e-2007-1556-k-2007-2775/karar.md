@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/1556 E. , 2007/2775 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... aralarındaki eğitim ve öğretim giderinden dolayı borçlu olmadığının tesbiti davasına dair Ankara 4.Asliye Hukuk Mahkemesinden verilen 20.12.2005 günlü ve 2005/65-491 sayılı hükmün bozulması hakkında Dairece verilen 17.10.2006 günlü ve 2006/5832-7951 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Yargıtay Hukuk Genel Kurulunca verilen ve Dairemizce de benimsenen 22.11.2006 gün ve 2006/15-743-740 sayılı kararında yükümlüler tarafından askeri okullara verilen taahhüt ve kefalet senetlerinde ilgililerin personel-amortisman ve atış giderlerinden sorumlu olacaklarına dair bir açıklama bulunmadığı takdirde yükümlülerin bu kalemlerden sorumlu tutulmamaları gerektiğinden, dosya içerisinde bulunan ve hükme esas alınan bilirkişi raporunda ve bu rapora uygun olmakla mahkemece verilen kararda yükümlünün ödemesi gereken miktarın tespitinde personel amortisman ve atış giderleri hesaplamaya dahil edilmediğinden davacı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 17.10.2006 gün ve 2006/5832-7951 sayılı bozma kararının kaldırılmasına, dosyadaki yazılara kararın dayandığı deliller ile yasal gerektirici nedenlere göre yerinde görülmeyen temyiz itirazlarının reddi ile usule ve yasaya uygun olan yerel mahkeme hükmünün ONANMASINA, aşağıda yazılı fazla alınan temyiz peşin harcının istek halinde düzeltme isteyene iadesine, 27.3.2007 gününde oybirliğiyle karar verildi.
