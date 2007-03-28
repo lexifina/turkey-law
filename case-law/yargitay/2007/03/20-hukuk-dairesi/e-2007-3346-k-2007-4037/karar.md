@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2007/3346 E. , 2007/4037 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 150 ada 317 parsel (2277 m2) hali arazi niteliğiyle 935 ve 971 tahrir nolu vergi kayıtları revizyon gösterilmek suretiyle Hazine adına tespit edilmiş, ..., taşınmazın orman olduğu iddiasıyla dava açmış, mahkemece davanın reddine, çekişmeli taşınmazın tespit gibi tesciline karar verilmiş, hüküm ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Yörede orman kadastro çalışması yapılmamıştır.
+Mahkemece çekişmeli taşınmazın eski tarihli resmi belgelerin uygulanması sonucu orman sayılmayan yerlerden olduğu, 1969 yılında 4753 Sayılı Yasa hükümlerine göre 717 parsel numarası verilerek ... Kızkapan ve müşterekleri adına dağıtım yapılmışsa da o tarihten sonra kullanılmadığı için hali arazi vasfını kazandığı, yapılan tespitin doğru olduğu gerekçesiyle hüküm kurulmuşsa da delillerin değerlendirilmesi konusunda hataya düşülmüştür. Şöyle ki; çekişmeli taşınmazın 1969 yılında 4753 Sayılı Topraksız Çiftçiyi Topraklandırma Yasalarının uygulanması sebebiyle dağıtıldığı ancak kullanılmadığı, 2003 yılında yapılıp 09.03.2004 tarihinde askıya çıkarılan arazi kadastro çalışmaları öncesinde Maliye Bakanlığı Milli Emlak Genel Müdürlüğü’nün 22.05.2001 tarihli kararı gereğince ... Köyünde çekişmeli taşınmazın da içinde bulunduğu devletin hüküm ve tasarrufu altındaki yer niteliğinde 1.500.000 m2 yüzölçümünde taşınmazın 178 Sayılı Kanun Hükmünde Kararnamenin 13/d maddesi gereğince Orman Genel Müdürlüğüne ağaçlandırılmak üzere tahsis edildiği ve kısmen ağaçlandırıldığı, çekişmeli taşınmazın üzerinde de halen 5-6 yaşlarında ... fidanları bulunduğu, eğiminin % 30-40 civarında olduğu, orman yönetimince ... tel ile çevrildiği anlaşılmaktadır.
+O halde, yerel mahkemece, çekişmeli taşınmazın ... tarafından ağaçlandırma projesine göre ağaçlandırma yapılarak etrafının tel örgü ile çevrildiği, eylemli durum itibari ile ... fidanları ile kaplı olduğu bu durumda taşınmazın niteliğinin hali arazi olmayıp orman olduğu gözetilerek orman niteliği ile Hazine adına tesciline karar verilmesi gerekirken farklı görüş ve düşüncelerle davanın reddine karar verilmesi isabetsizdir.
+SONUÇ: Yukarıda açıklanan nedenlerle ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde yatırana iadesine 28.03.2007 günü oybirliği ile karar verildi.
