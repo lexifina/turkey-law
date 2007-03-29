@@ -1,0 +1,14 @@
+(Kapatılan)21. Hukuk Dairesi 2006/9689 E. , 2007/5379 K.
+
+"İçtihat Metni"
+Mahkemesi : İstanbul 11. İcra Mahkemesi
+
+Yukarıda tarih ve numarası yazılı kararın temyizen tetkiki davacı (3.Kişi) vekili tarafından istenmiş, mahkemece ilamında belirtildiği şekilde isteğin reddine karar verilmiştir. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+
+1-Dosyadaki yazılara toplanan delillere hükmün dayandığı gerektirici sebeplere göre davacı 3.kişinin aşağıda yazılı bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Uyuşmazlık İİK.’nun 96. ve onu izleyen maddelere dayalı 3.kişinin istihkak davasına ilişkindir.
+Alacaklı Tekstil Bankası A.Ş. tarafından borçlu Kurtuluş Petrolleri Akaryakıt Dağıtım Nak.Paz.Ltd.Şti aleyhine yürütülen icra takibi sırasında borçluya ait işyerinde 30.11.2004 tarihinde yapılan akaryakıt haczi üzerine 3.kişi Hürriyet Otolastik Akaryakıt Dağ.Paz.Ltd.Şti tarafından istihkak iddiasında bulunulmuştur.
+Mahkemece, 20.12.2004 tarihli tensip zaptında, dava konusu mahcuzların % 40’ı oranında teminat yatırılması halinde takibin ertelenmesine karar verilmiştir. İİK.’nun 97/3. maddesine göre “Takibin talikine karar verilirse, haksız çıktığı takdirde alacaklının muhtemel zararına (İİK.Md.97/13) karşı davacıdan 36. maddede gösterilen teminat alınır.” hükmü öngörülmüştür. Yasanın, Mahkemece teminat alınarak takibin ertelenmesi kararı verilmişse, haczedilen mal veya hakka ilişkin takip işlemleri ertelenmiş sayılır. Ancak takip işlemlerinin ertelenmiş sayılması için, İİK.’nun 97/3. maddesi uyarınca alacaklının muhtemel zararı karşılığı 36. maddede gösterilen teminatın alınması zorunludur. Mahkeme, takibin ertelenmesine karar vermiş olmasına karşın 3.kişiden teminat alınmasını kararlaştırmamış veya karar altına almış olsa bile bu teminat 3.kişi tarafından yatırılmamışsa, İcra Müdürlüğü takibe devam eder. Çünkü böyle bir durumda istihkak davası yüzünden alacağın tahsilinin geciktiğinden söz edilemez.
+Somut olayda, Mahkemece takibin ertelenmesine karar verilmiş olmasına karşın, 3.kişiden teminat alınmadığından, davacının %40 tazminatla sorumlu tutulmasına ilişkin İİK.’nun 97/13. maddesi koşulları alacaklı yararına oluşmamıştır. Bu nedenle davacının tazminatla sorumlu tutulması doğru değildir. Ancak bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın H.U.M.K’nun 438/7. maddesi uyarınca düzeltilmesi gerekmiştir.
+SONUÇ: Yukarıdaki gerekçelerle hükmün 2. bendinde yer alan “asıl alacağın % 40’ı oranında alacağın davacıdan tahsili ile davalı Alacaklıya verilmesine” rakam ve sözcüklerinin hükümden çıkarılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 29.03.2007 gününde oybirliğiyle karar verildi.
