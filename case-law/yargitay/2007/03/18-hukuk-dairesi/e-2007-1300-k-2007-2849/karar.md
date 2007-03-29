@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/1300 E. , 2007/2849 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde eski hale getirme istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı dava dilekçesinde; davalının kat malikleri kurulu kararlarına aykırı olarak dış görünüşü bozacak şekilde bağımsız bölümünün eskiyen pencerelerini değiştirdiğini ileri sürerek bu değişikliğin eski hale getirilmesini istemiştir.
+Mahkemece, bilirkişi raporu ve keşifteki gözlem doğrultusunda yapılan değişikliğin projeye aykırılık oluşturmadığı, mimari bütünlüğü bozmadığı, yapılan değişiklikten önce alınmış ve bağlayıcı bir kat malikleri kurulu kararı bulunmadığı ve daha vahim değişiklikler var iken pencereler için dava açılması hakkın kötüye kullanılması olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Dosya içerisindeki tapu kaydı içeriğinden, tarafların (davacı ile davalının) kat mülkiyetli anataşınmazda kat maliki oldukları anlaşılmaktadır. 634 Sayılı Kat Mülkiyeti Yasasının 19.maddesi hükmüne göre kat malikleri, anataşınmazın mimari durumu ile güzelliğini ve sağlamlığını titizlikle korumaya yükümlü oldukları gibi; kat maliklerinden biri, bütün kat maliklerinin rızası olmadıkça, anataşınmazın ortak yerlerinde inşaat, onarım, tesis ve değişiklikler yaptıramaz. Yasanın bu buyurucu kuralına aykırı eylem ve davranışta bulunan kat malikine karşı öteki kat maliklerinden her birinin dava açma ve vaki değişikliklerin eski hale getirilmesini isteme hakları vardır. Yargıtay’ın yerleşmiş uygulamalarına göre, ortak yerlerde aynı ya da benzer nitelikte değişiklikler yapılmış olması, dava konusu edilen aykırılığın eski hale getirilmesinin istenmesine engel oluşturmaz ve bu amaçla dava açmış olması kötü niyetli davranış olarak yorumlanamaz.
+O halde mahkemece, tarafların gösterdikleri tüm kanıtlar toplanıp, özellikle anataşınmazın yerinde bilirkişi incelemesi yaptırılarak davalının gerçekleştirdiği ileri sürülen değişikliklerin mimari projeye ve bu bağlamda Kat Mülkiyeti Yasasının 19.maddesinde öngörülen kurallara aykırı olup olmadığı yöntemince saptanmadan; yetersiz araştırma ve eksik inceleme ile yazılı olduğu biçimde hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 29.3.2007 gününde oybirliğiyle karar verildi.
