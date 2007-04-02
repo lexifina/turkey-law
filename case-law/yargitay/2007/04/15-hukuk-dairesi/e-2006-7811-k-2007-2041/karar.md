@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2006/7811 E. , 2007/2041 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava eser sözleşmesinden kaynaklanan ayıplı iş nedeniyle onarım bedelinin tahsili istemine ilişkindir. Mahkemece davanın kabulüne dair verilen karar davalı tarafça temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davacının tahsil istemini içeren 01.08.2005 tarihli ihtarnamesine 05.08.2005 tarihli cevabi ihtarname ile karşı çıkmış olduğundan davalı bu tarih itibari ile temerrüde düşmüştür. Davalının temerrüdünün gerçekleştiği bu tarihten itibaren kabul edilen alacağa işin ticari ve temerrüt tarihine göre talep edilen %48 oranı yasal faiz oranından fazla olup avans faizi istendiği kabul edilerek değişen oranlarda avans faizi uygulanmasına karar verilmesi gerekirken temerrüde esas teşkil etmeyen tarihten başlatılarak oranı belirtilmeksizin temerrüt faizi yürütülmesi doğru olmamıştır. Hüküm bu nedenle bozulmalıdır. Ne var ki düşülen bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda (1.) bentte yazılı nedenlerle davalının diğer temyiz itirazlarının reddine, (2.) bent uyarınca kabulü ile mahkeme kararının hüküm kısmı birinci fıkrasındaki “11.10.2004 tarihinden itibaren işleyecek temerrüt” cümlesinin karar metninden çıkartılmasına, yerine “05.08.2005 temerrüt tarihinden itibaren %48 oranını aşmamak koşuluyla değişen oranlarda avans” cümlesinin yazılmasına ve kararın değişik bu şekli ile düzeltilerek ONANMASINA, aşağıda yazılı bakiye 230,80 YTL temyiz ilam harcının temyiz eden davalıdan alınmasına, 02.04.2007 gününde oybirliğiyle karar verildi.
