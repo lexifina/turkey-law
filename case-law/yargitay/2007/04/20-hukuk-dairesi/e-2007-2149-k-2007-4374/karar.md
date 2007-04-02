@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2007/2149 E. , 2007/4374 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Yönetimi ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... İli ... İlçesi ... ... Köyünde bulunan ve Ocak 1979 tarih 1 nolu tapulu taşınmazın arazi kadastrosu sırasında tesbit harici bırakıldığını, orman kadastro sınırları dışında kaldığını, kaldı ki; zilyetlik yoluyla taşınmaz edinme koşullarının da yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece dava dilekçesinde sınırları yazılı 26.10.2005 tarihli krokide yeşile taralı 90, 91, 92 ve 153 orman sınır noktaları arasında kalan 9000 m2 yüzölçümündeki taşınmaz hakkındaki davanın kabulü ile davacı adına tapuya tesciline karar verilmiş, hüküm davalı ... Yönetimi ve Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, arazi kadastrosunda tesbit harici bırakılan taşınmazın kadastroda uygulanmayan tapu kaydına dayalı taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 10.04.1980 tarihinde ilanı yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 10.12.1996 tarihinde ilanı yapılarak kesinleşen aplikasyon ve 2/B uygulaması vardır. Genel arazi kadastrosu işlemi ise 1978 yılında yapılmış ve sonuçları 17.11.1978 - 18.12.1978 tarihleri arasında ilan edilmiş ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın orman sınırı içine alınmasına dair orman kadastrosu komisyonunun kararına davacı tarafın itirazı sonucu orman kadastro komisyonunca orman sınırı dışında bırakıldığı ve bu işlemin kesinleştiği, davacının tutunduğu ... tevzi yoluyla oluşturulan Aralık 1944 tarih 275 nolu sicilden gelen Ocak 1979 tarih 1 nolu tapu kaydının da sınır ve yüzölçümü olarak dava konusu taşınmaza uyduğu, mahkemece tapu kaydının yüzölçümüne değer verilerek davanın kabul edildiği anlaşıldığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 02/04/2007 gününde oybirliği ile karar verildi.
