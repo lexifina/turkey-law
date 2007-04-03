@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2006/16013 E. , 2007/3593 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Davacı vekilleri tarafından, davalılar aleyhine 15.3.2002 ve 14.10.2002 gününde verilen dilekçe ile kişisel hakka dayalı tapu iptali ve tescil istenmesi üzerine bozma ilamına da uyuyarak yapılan muhakeme sonunda; davacı ...'nın davasının kabulüne ...'ın davasının reddine dair verilen 3.10.2006 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... vekili ve davalı ... Mühendislik İşletmecilik A.Ş. tarafından, duruşmasız temyizi ise ... İmar İnş.Ltd.Şti. vekili tarafından istenilmekle, tayin olunan 3.4.2007 günü için yapılan tebligat üzerine temyiz eden davalı ... ve vekili ... ve ... İmar İnşaat Ticaret Limited vekili Av.... ile karşı taraftan davacı vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yerel mahkemece, Dairemiz bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 500.00 YTL. duruşma vekalet ücretinin davalılardan alınarak, davacı ...ya verilmesine, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 3.4.2007 tarihinde oybirliği ile karar verildi.
