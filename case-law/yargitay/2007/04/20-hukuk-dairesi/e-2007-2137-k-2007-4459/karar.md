@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/2137 E. , 2007/4459 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında çekişmeli ... Kasabası 299 ada 54 parsel belgesizden, kazandırıcı zamanaşımı zilyetliği nedeniyle 3398 m2 yüzölçümüyle davalı adına tespit edilmiş, davacı ... taşınmazın orman olduğu iddiasıyla açtığı davanın kabulüne, taşınmazın orman niteliğiyle Hazine adına tesciline karar verilmiş, karar davalı tarafından süresinde verilen 29.12.2005 tarihli dilekçe ile temyiz edilmiş, ancak gerekli temyiz giderlerinin yatırılmaması nedeniyle davalıya H.Y.U.Y.'nın 434. maddesi gereğince muhtıra çıkarılarak 15.11.2006 tarihinde (tutuklu bulunduğu cezaevinde) tebliğ edilmiş, muhtıra gereğinin yerine getirilmemesi üzerine mahkemece 13.12.2006 tarihli ek kararla "mahkeme hükmünün temyiz edilmemiş sayılmasına" karar verilmiş, ek karar davalı tarafından temyiz edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve eski tarihli resmi belgelerin yöntemince yerine uygulanması sonucu çekişmeli taşınmazların orman sayılan yerlerden olduğu belirlenerek yazılı şekilde hüküm kurulmasında isabetsizlik bulunmamaktadır. Ne var ki; hükmü temyiz eden ...'in temyiz dilekçesini gönderdiği sırada cezaevinde bulunduğu ve bu nedenle H.Y.U.Y.nın 434. maddesinde yazılı temyiz giderlerini yatıramadığı gözönünde bulundurulmadan 13.12.2006 tarihli ek kararla "hükmün temyiz edilmemiş sayılmasına" karar verilmiş, olması doğru değildir. Bu nedenle, makemece verilen 13.12.2006 tarihli ek kararın kaldırılarak davacının hükmün esasına yönelik temyiz itirazlarının reddi ile usul ve yasaya uygun olan 28.04.2006 tarihli hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 04.04.2007 gününde oybirliği ile karar verildi.
