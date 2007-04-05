@@ -1,0 +1,43 @@
+21. Hukuk Dairesi 2007/1165 E., 2007/5768 K.
+
+BAĞ-KUR SİGORTALISI
+
+RESEN TECİL MÜKELLEFİYETİ
+
+SİGORTALILIK BAŞLANGICI
+
+506 S. SOSYAL SİGORTALAR KANUNU(MÜLGA) [ Madde 79 ]
+
+2926 S. TARIMDA KENDİ ADINA VE HESABINA ÇALIŞANLAR SOSY... [ Madde 7 ]
+
+2926 S. TARIMDA KENDİ ADINA VE HESABINA ÇALIŞANLAR SOSY... [ Madde 9 ]
+
+2926 S. TARIMDA KENDİ ADINA VE HESABINA ÇALIŞANLAR SOSY... [ Madde 10 ]
+
+2926 S. TARIMDA KENDİ ADINA VE HESABINA ÇALIŞANLAR SOSY... [ Madde 36 ]
+
+2926 S. TARIMDA KENDİ ADINA VE HESABINA ÇALIŞANLAR SOSY... [ Madde 5 ]
+
+"İçtihat Metni"
+
+Davacı, 1.6.1995-1.7.2002 tarihleri arasında tarım Bağ-Kur sigortalısı olduğunun tesbitine karar verilmesini istemiştir.
+
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+1-Dosyadaki yazılara toplanan delillere hükmün dayandığı kanuni gerektirici nedenlere göre davalı vekilinin tüm temyiz itirazlarının reddine,
+
+2- Davacının temyizine gelince;
+
+Dava, davacının 1.6.1995 tarihi ile kayıt ve tescil edildiği 1.7.2002 tarihleri arasında tarım Bağ-Kur sigortalısı olduğunun tesbiti istemine ilişkindir.
+
+Davanın yasal dayanağını oluşturan 2926 sayılı Yasa'da 506 sayılı Yasa'nın 79.maddesine koşut geçmiş tarım Bağ-Kur hizmetlerinin tesbitine ilişkin bir düzenleme mevcut değildir. 2926 sayılı Yasa'nın 7. maddesi hükmüne göre, bu yasaya göre sigortalı sayılanlar, sigortalı sayıldıkları tarihten itibaren en geç üç ay içinde Kurum'a başvurarak kayıt ve tescillerini yaptırmak zorundadırlar. Anılan Yasa'nın 5. maddesi ile 7. madde de belirtilen süre içinde kayıt ve tescillerini yaptırmayan sigortalıların hak ve yükümlülüklerinin kayıt ve tescil edildikleri tarihi takip eden aybaşından itibaren başlayacağı hükmü getirilmiştir. 2926 sayılı Yasa'nın 2. ve 3. maddeleri kapsamında, kendi nam ve hesabına tarımsal faaliyette bulunanlardan yasanın uygulanma tarihinde 50 yaşını dolduran kadınlarla, 55 yaşını dolduran erkekler dışındakiler bakımından tarım Bağ-Kur sigortalılığı zorunlu sigortalılık niteliğinde bulunmaktadır.Başka bir ifade ile sigortalı olmak hak ve yükümlülüğünden vazgeçip kaçınmak mümkün değildir. Diğer yandan resen tescil başlığını taşıyan 9.maddeye göre bu yasa kapsamında sigortalı sayılanların sigortalılıklarının başladığı tarihten itibaren 3 ay içinde Kurum'a kayıt ve tescilini yaptırmayanların tescil işlemlerinin Kurum'ca re'sen yapılması gerekmektedir. 2926 sayılı Yasa'nın 36.maddesi kapsamında Kurum'un prim alacaklarını Bakanlar Kurulu Kararı ile ürün bedellerinden tevkifat suretiyle tahsil etmesi mümkündür. Bu bağlamda 2.madde kapsamına girenlerin belirtilen şekilde prim borçlarının ürün bedellerinden tevkifat suretiyle kesilerek Bağ-Kur'a ödenmesi halinde kayıt ve tescil için kurum'a başvuru olmasa dahi bahse konu biçim de prim ödenmesi suretiyle kayıt ve tescil konusundaki iradelerini ortaya koydukları tartışmasızdır. Bağ-Kur'un iş bu prim ödenmesine rağmen, sigortalıyı re'sen kayıt ve tescil etmemesi yasanın kendisine yüklediği re'sen tescil mükellefiyetine aykırılık teşkil etmektedir. 2926 sayılı Yasa'nın 10.maddesine göre kayıt ve tescil işlemlerinde Valilik, Kaymakamlık, Özel İdare, Belediye, Muhtarlık ve Nüfus İdareleri kayıtları ile diğer kamu kurum ve kuruluşlarının, kanunla kurulu meslek kuruluşlarının, tarım satış kooperatifler kanununa göre kurulan pancar ekicileri İstihsal Kooperatifleri ile Birliği, T.Şeker Fabrikaları Anonim Şirketi ve tarım kesimine yönelik faaliyette bulunan milli bankaların kayıtlarının esas alınacağı bildirilmiştir. Bu kayıtların tarımda kendi adına ve hesabına bağımsız çalışmanın yasal karinesi olduğu ortadadır.
+
+Davacının 1.7.2002 tarihi itibariyle tarım Bağ-Kur sigortalısı olarak tescil edildiği, ilk tevkifat kesintisinin 1995 yılı Temmuz ayında yapıldığı ziraat odası kaydının 1.10.1994 tarihinden itibaren devam ettiği, görülmektedir.
+
+Mahkemece sigortalılık başlangıcının 1.8.1995 olarak kabulü ile 1.8.1995-30.9.1995 tarihleri arasında davacının tarım Bağ-Kur sigortalısı olduğunun tesbitine ilişkin hüküm yerinde ise de, ziraat oda kaydının 1994 yılından beri devam ettiği tarımsal faaliyeti bulunduğu halde 1.10.1995-1.7.2002 tarihleri arasındaki döneme ilişkin istemin reddine karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 5.4.2007 gününde oybirliğiyle karar verildi.
