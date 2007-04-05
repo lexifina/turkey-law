@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2007/144 E. , 2007/2127 K.
+
+"İçtihat Metni" Davacı-k.davalı ... ile davalı-k.davacı ... Müh.Tic.Ltd.Şti. arasındaki davadan dolayı Ankara 9. Asliye Ticaret Mahkemesince verilen 14.04.2005 gün ve 2001/840-2005/179 sayılı hükmü onayan Dairemizin 25.09.2006 gün ve 2005/4685-2006/5279 sayılı ilamı aleyhinde davalı-k.davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle davalı ve birleşen davanın davacısı yüklenici şirketin işi itirazı kayıtsız olarak teslim aldığının ve bu şekilde ceza isteme hakkının düştüğünün anlaşılmasına göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK.nun 442. maddesi hükmünce 160,00 YTL para cezası ile bakiye 1,90 YTL red harcının karar düzeltme isteyen davalı-k.davacıya yükletilmesine, 05.04.2007 gününde oybirliğiyle karar verildi.
