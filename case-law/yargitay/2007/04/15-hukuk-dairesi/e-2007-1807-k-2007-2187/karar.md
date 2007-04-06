@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2007/1807 E. , 2007/2187 K.
+
+"İçtihat Metni"Davacı .... ile davalı ... arasındaki davadan dolayı Uşak 1. Asliye Hukuk Hakimliğince verilen 23.09.2004 gün ve 2003/718-2004/304 sayılı hükmün davalı vekilince temyizi üzerine Dairemizin 04.04.2006 gün ve 2005/2505-2006/1966 sayılı ilamı ile temyiz isteği reddedilmiş ve davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R-
+Davada 1.090.464.000 TL.nın tahsili talep edilmiş, 694.590.000 TLya hükmedilmiştir. 14.07.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK’nın 440. maddesi uyarınca 01.01.2006 tarihinden itibaren miktar ve değeri 6.580.000.000 TL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalıya geri verilmesine, 06.04.2007 gününde oybirliğiyle karar verildi.
