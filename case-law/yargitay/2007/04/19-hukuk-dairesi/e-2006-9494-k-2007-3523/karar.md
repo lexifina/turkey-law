@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/9494 E. , 2007/3523 K.
+
+"İçtihat Metni"
+Davacı ... arasında görülen dava hakkında İstanbul 9. Asliye Ticaret Mahkemesinden verilen 11.05.2004 ... ve 1030-468 sayılı hükmün bozulmasına ilişkin Dairemizin 24.11.2005 ... ve 2024-11608 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Taraflar arasında düzenlenen 20.08.1994 tarihli protokol içeriğine göre; davalının 14.120.000.000.-TL. tutarındaki borcuna karşılık 5.500.000.000.-, 5.500.000.000.-TL. ve 3.120.000.000.-TL. olmak üzere 3 adet çeki davacıya verdiği, söz konusu çekler karşılığının teminatı olarak da yine davalıya ait Massey Ferguson Beko Loder Liebherr kule vinç makinaların verildiği, söz konusu makinaların satışının taraflarca birlikte yapılarak tahsil edilen meblağın borçtan tenzilinin kararlaştırıldığı anlaşılmaktadır.
+Öte yandan; söz konusu makinalar KDV hariç 9.441.607.462.-TL.ye satılıp bedelinin davacı tarafından tahsil edildiği, keza davacıya verilen çeklerden 01.09.2004 tarihli çekin bedelinin de İstanbul 2. İcra Müdürlüğü’nün 94/11253 sayılı dosyadan yine davacı tarafından tahsil edildiği anlaşılmaktadır.
+Bu durumda davacının 14.120.000.000.-TL. alacağına karşılık davalıya ait makine bedelinden KDV hariç tahsil ettiği, 9.441.607.462.-TL. ve yine davacı tarafından tahsil edilen 5.500.000.000.-TL. çek bedelinin düşülerek davadaki haklılık durumunun belirlenip sonucuna göre bir karar verilmesi gerektiğinden, tahsil edilen çek bedeli gözetilmeden yeterli incelemeyi içermeyen bilirkişi raporunun hükme esas alınması doğru olmayıp, bu konuda rapor alınarak oluşacak sonuca göre karar verilmesi gerekmekte olup, Dairemizin bozma kararı usul ve yasaya uygun bulunmakla davacının yerinde görülmeyen karar düzeltme isteminin REDDİNE, 3.30.-YTL. harç ve takdiren 160.00.-YTL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kadedilmesine, 09.04.2007 gününde oybirliğiyle karar verildi.
