@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2007/2094 E. , 2007/2265 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Müh. Ve Müş.Hiz.Ltd.Şti. arasındaki davadan dolayı Ankara 10. Asliye Hukuk Hakimliğince verilen 19.03.2003 gün ve 2000/470-2003/210 sayılı hükmü onayan Dairemizin 25.12.2006 gün ve 2005/7634-2006/7596 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 5.534.677.500 TL.nın tahsili talep edilmiş, talep aynen kabul edilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2006 tarihinden itibaren miktar ve değeri 6.580.000.000 TL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davalıya geri verilmesine, 09.04.2007 gününde oybirliğiyle karar verildi.
