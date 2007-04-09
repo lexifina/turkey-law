@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2007/3100 E. , 2007/3818 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 12.08.2002 gününde verilen dilekçe ile tapu iptali ve tescil mümkün değilse satış bedelinin ödeme tarihinden yasal faizi ile tahsili istenmesi üzerine yapılan duruşma sonunda; tapu iptali ve tescil talebinin kabulüne dair verilen 20.06.2005 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü: _K A R A R_
+Heyetçe incelenmesi gerekli görüldüğünden;
+I- Davaya konu ... Mahallise 456 ada 4 parsel numaralı taşınmazın açık artırma suretiyle satışına ilişkin ... Belediye Encümeninin 09.09.1997 tarih 547 numaralı kararının Encümene katılan Başkan ve Üyeler tarafından imzalanıp, imzalanmadığının, imzalanmış ise katılan hangi üye ve Başkan tarafından imzalanmadığının Belediye'den sorularak alınacak cevabın evrak arasına konulması, anılan karardan bir suretinin dosyaya konulması,
+II- Yine 09.09.1997 tarih 547 numaralı Encümen kararı ile açık arttırma suretiyle satışına karar verilen taşınmazların "Bu arada ... Mahallesi 456 ada 4 parsel sayılı taşınmazın" işbu satışlarına ilişkin 09.09.1997 tarihinden evvel alınmış Belediye Meclis Kararı bulunup bulunmadığı, Belediyeden sorularak, böyle bir karar varsa karardan bir örneği de istenerek, buna ilişkin belgelerinde evrak arasına alınmasından sonra gönderilmesi için dosyanın MAHALLİNE İADESİNE, 09.04.2007 gününde oybirliği ile karar verildi.
