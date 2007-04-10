@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2007/1924 E. , 2007/4844 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü 107 ada 346 parsel sayılı 3395.85 m2 yüzölçümündeki taşınmaz, 2/B ile orman sınırları dışına çıkarılan yerlerden olduğundan Hazine adına tesbit edilmiştir. Davacı ..., taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, Çevre ve Orman Bakanlığı aleyhine açılan davanın husumet nedeniyle reddine, Hazine aleyhine açılan davanın kabulü ile dava konusu parselin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... ve davalı Hazine tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 3116 Sayılı Yasaya göre 1942 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 3402 Sayılı Yasanın 4. maddesine göre yapılıp dava tarihinde kesinleşmeyen aplikasyon ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kabulü ile çekişmeli 107 ada 346 parsel sayılı taşınmazın orman niteliği ile Hazine adına tescili yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak, dava aynı zamanda 6831 Sayılı Yasanın 2/B madde uygulamasına itiraz davası niteliğinde olup 6831 Sayılı Yasanın 11. maddesi gereğince Çevre ve Orman Bakanlığı yasal hasım olduğundan, Çevre ve Orman Bakanlığı aleyhine açılan davanın husumet nedeniyle reddine karar verilmesi doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasının 1. ve 2. bendinin tamamen kaldırılarak bunun yerine "davanın kabulü ile İzmir İli Bergama İlçesi ... Köyü Gıygınaltı mevkiinde bulunan 107 ada 346 nolu parselin kadastro tespitinin iptali ile taşınmazın orman niteliği ile Hazine adına tespit ve tesciline" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 10/04/2007 gününde oybirliği ile karar verildi.
