@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2007/2222 E. , 2007/4908 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında, ... Köyü 101 ada 243, 245, 246, 248, 253 ve 276 parsel sayılı taşınmazlar, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tesbit edilmiştir. Davacı Hazine, taşınmazların Hazineye ait 101 ada 247 parselin devamı ve tapu miktar fazlası niteliğinde zilyetlikle iktisaba elverişli olmayan yer olduğu iddiasıyla Orman Yönetimi, 101 ada 245, 246, 253 ve 276 parsellerin orman olduğu iddiasıyla, müdahil ... ise, 101 ada 276 parselin bir bölümünün kendisine ait olduğu iddiasıyla dava açmışlardır. Mahkemece, Hazinenin davasının kısmen kabulüne, 101 ada 243 parselin A (11.395 m2) bölümünün 247 parselin devamı niteliğinde olduğundan Hazine adına tesciline, (B) bölümünün tespit gibi ... adına tesciline, 101 ada 276 parselde Orman Yönetimi ile müdahilin davasının kısmen kabulüne, (A) bölümünün (35842 m2) orman niteliği ile Hazine adına tesciline, (B) bölümünün (28669 m2) ... adına tesciline, (C) bölümünün (59538 m2) tespit gibi tesciline, 101 ada 245, 246, 248 ve 253 parsellere yönelik davanın reddine, tesbit gibi tescile karar verilmiş, hüküm Orman Yönetimi ve Hazine tarafından 245, 246, 248 ve 253 parsellere yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazlardan 101 ada 276 parselin (A) bölümünün orman sayılan, bunun dışında kalan (B) ve (C) bölümleri ile 243, 245, 246, 248 ve 253 parsellerin orman sayılmayan yerlerden olduğu, 243 parselin (A) bölümünün Hazineye ait Mayıs 1965 tarih 2 nolu 247 parsele revizyon gören tapu kapsamında kaldığı ve 247 parselin devamı niteliğinde olduğu, (B) bölümü ile bunlar dışında kalan diğer parsellerin ise, Hazineye ait tapu kaydı kapsamı dışında kaldığı, orman veya Hazine yeri olmayıp davalılarca zilyet edildiği ve yapılan kadastro tespitlerinin doğru olduğu belirlenerek yazılı biçimde hüküm kurulmasında isabetsizlik olmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 11/04/2007 gününde oybirliği ile karar verildi.
