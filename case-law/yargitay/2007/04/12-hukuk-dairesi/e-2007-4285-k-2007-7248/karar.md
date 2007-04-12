@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2007/4285 E. , 2007/7248 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 8. İcra Mahkemesi
+TARİHİ : 20/12/2006
+NUMARASI : 2006/1801-1786
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Borçlu hakkında kambiyo senetlerine mahsus yolla yapılan takip nedeniyle, alacaklı vekilinin talebi ile borçlu R. Ç. adına kayıtlı bulunan taşınır kültür varlıklarının, tarihi eserlerin kaydına haciz konulmasına, adı geçen adına kayıtlı eserlere ait envanter bilgilerinin birer sureti ile bu eserlerin bulunduğu adreslerin bildirilmesine karar verilmiştir.
+TC. Kültür ve Turizm Bakanlığı’na izafeten İstanbul Muhakemat Müdürlüğü vekili 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu’nun “Devlet malı niteliği” başlıklı 5. md; ve İİK’nun 82/1. md. Uyarınca haciz işleminin iptalini icra mahkemesinden istemektedir.
+İcra mahkemesi anılan maddeler uyarınca şikayetin kabulü ile haciz işleminin iptaline karar vermiştir.
+2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu’nun 24 ve devamı maddelerinde; gerçek kişilerin Bakanlıktan izin almak ve müze envanter defterine kaydettirmek koşulu ile taşınır kültür varlığını edinebilecekleri ve bu malları yasada belirtilen prosedüre uymak suretiyle tasarruf edebilecekleri düzenlenmiştir.
+2863 sayılı Kanun’un “Yönetim ve gözetim” başlıklı 24.maddesi; Devlet malı niteliğini taşıyan korunması gerekli taşınır kültür ve tabiat varlıklarının Devlet elinde ve müzelerde bulundurulması ve bunların korunup değerlendirilmelerinin Devlete ait olduğunu belirttikten sonra; alımı, satımı serbest bırakılacak etnografik eserlerin hangi devirlere ait olacağı ve diğer nitelikleri ile kayıt ve tescil şartlarının bir yönetmelikle belirleneceğini hüküm altına almıştır. Aynı Kanun’un 26/2. maddesinde ise gerçek ve tüzel kişilerle vakıfların, Kültür ve Turizm Bakanlığı’ndan izin almak şartıyla, kendi hizmet konularının veya amaçlarının gerçekleştirilmesi için her çeşit kültür varlığından oluşan koleksiyonları meydana getirebilecekleri, müzeler kurabilecekleri düzenlenmiştir. Yine, aynı maddenin son fıkrasında, koleksiyoncuların, ilgili müzeye tescil ettirerek, koleksiyonlarındaki her türlü eseri onbeş gün önce Kültür ve Turizm Bakanlığı’na haber vermek şartı ile kendi aralarında değiştirebilecekleri ve satabilecekleri, satın almada öncelik hakkının Kültür ve Turizm Bakanlığı’na ait olduğu belirtilmiştir. Bu konu ayrıca yönetmeliğin “El değiştirme” başlıklı 12. maddesinde de kapsamlı olarak düzenlenmiştir.
+İcra mahkemesince: haczin yukarıda açıklanan yasa ve yönetmelik hükümlerine uygun yapılıp yapılmadığının denetlenerek, sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde eksik inceleme ile haciz işleminin iptaline dair hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 12.04.2007 gününde oybirliğiyle karar verildi.
