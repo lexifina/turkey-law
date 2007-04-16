@@ -1,0 +1,8 @@
+(Kapatılan)21. Hukuk Dairesi 2006/7657 E. , 2007/6442 K.
+
+"İçtihat Metni"Davacı ... ile davalı S.S.K. Başkanlığı aralarındaki tesbit davası hakkında. İzmir 2.İş Mahkemesinden verilen 01.05.2006 gün ve 549-278 sayılı hükmün davalı vekili tarafından duruşmalı olarak temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu ve temyiz konusu hükme ilişkin dava, Hukuk Usulü Muhakemeleri Kanununun 438. maddesinde sayılı ve sınırlı olarak gösterilen hallerden hiçbirine uymadığından Yargıtay incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi. davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+K A R A R
+
+Hukuk Usulü Muhakemeleri Kanunu’nda değişiklik yapan 5219 ve 5236 sayılı Yasalar uyarınca 01.01.2006 tarihinden sonra, anılan yasanın 427.maddesindeki kesinlik sınırı, 1.090 .-YTL.’ye çıkarılmış olup, inceleme konusu karar bu tarihten sonra verilmiş ve kesinlik sınırının altında bulunmuş olmakla, söz konusu maddelere göre hüküm kesin nitelik taşıdığından 01.06.1990 tarih ve E: 1989/3, K: 1990/4 sayılı Yargıtay İçtihadı Birleştirme kararı da gözönünde tutularak, davalı Kurumun temyiz dilekçesinin, kararın kesinlik sınırları içinde kalması nedeniyle Dairemizce reddine karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenle davalı Kurumun temyiz dilekçesinin hükmün kesinliği nedeniyle REDDİNE,temyiz harcının istek halinde temyiz edene iadesine, 16.04.2007 gününde oybirliğiyle karar verildi.
