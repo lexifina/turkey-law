@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/11865 E. , 2007/3900 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Mahkemesi
+
+- K A R A R -
+
+Uyuşmazlığın, KSUB bedelinden kaynaklanmasına göre, kararın temyiz incelemesi Dairemizin görevi dışındadır.
+
+SONUÇ : Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yüksek 13.Hukuk Dairesi Başkanlığına gönderilmesine, 16.04.2007 gününde oybirliğiyle karar verildi.
