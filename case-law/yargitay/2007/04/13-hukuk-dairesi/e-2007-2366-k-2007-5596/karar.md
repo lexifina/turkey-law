@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/2366 E. , 2007/5596 K.
+
+"İçtihat Metni"
+... Genel Med. vekili avukat ... ... ile ... .... İzafeten Milli savunma .... vekili avukat ... aralarındaki dava hakkında Ankara 4.Tüketici Mahkemesinden verilen 14.4.2006 gün ve 43-514 sayılı hükmün Dairemizin 22.11.2006 tarih ve 10943-15269 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davacı avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+1-Mahkemenin 14.4.2006 günlü, kararının davalı tarafından temyiz edilmesi üzerine Dairemizin 22.11.2006 tarihli ve 2006/10943 esas 2006/15269 karar sayılı kararı ile mahkeme kararının görev yönünden bozulmasına karar verilmiş olup, bu kez davacı tarafından karar düzeltme tabebinde bulunulmakla dosya incelendiğinde; mahkemenin mercii tayini üzerine davaya bakıp sonuçlandırdığı anlaşıldığından, bu itibarla mahkeme kararının zuhulen bozulmasına karar verildiği yapılan incelemeden anlaşılmakla, Dairemizin 22.11.2006 tarihli bozma kararının kaldırılmasına ve davalının temyiz itirazlarının incelenmesine karar vermek gerekmiştir
+2-Davalının esasa yönelik temyiz itirazlarının incelenmesinde; dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun geretirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün Onanmasına karar vermek gerekmiştir.
+SONUÇ: 1 nolu bentte açıklanan nedenlerle davacının karar düzeltme talebinin kabulu ile Dairemizin 22.11.2006 tarihli ve 2006/10943 esas 2006/15269 karar sayılı kararının kaldırılmasına, 2 nolu bentte açıklanan nedenlerle temyiz edilen hükmün ONANMASINA, 18.4.2007 gününde oybirliğiyle karar verildi.
