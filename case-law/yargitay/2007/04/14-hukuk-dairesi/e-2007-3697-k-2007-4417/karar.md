@@ -1,0 +1,11 @@
+(Kapatılan)14. Hukuk Dairesi 2007/3697 E. , 2007/4417 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 12.06.2006 gününde verilen dilekçe ile tapuda isim tashihi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 27.11.2006 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Davacı dava konusu taşınmazda yanlış yazan soyadının düzeltilmesini istemiştir.Mahkemece davanın kabulüne karar verilmiş, hükmü davalı vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, davalı vekilinin aşağıda açıklanan neden dışındaki sair temyiz itirazları yerinde görülmemiş reddi gerekmiştir
+2-“Mülkiyet Hakkının Tescili” başlıklı Tapu Sicil Tüzüğünün 25.maddesinde kütükte bulunması zorunlu bilgiler; malikin adı, soyadı, baba adı, edinme nedeni, tarih ve yevmiye numarası olarak belirlenmiştir. Görülüyor ki; bunların arasında malikin doğum tarihi yer almamıştır. Dolayısıyla, tapu kütüğünde bulunması zorunlu olmayan nüfus bilgisinin ilavesi veya düzeltilmesi dava yoluyla istenemez. Şayet, tapunun tesciline dayanak yapılan işlemde düzeltimi gerektirir bir hata yapılmışsa, bu hatanın tüzüğün 87. maddesi uyarınca, ilgilisinin başvurusu üzerine o maddedeki koşullar araştırılarak, idarece düzeltilmelidir.
+Bu duruma göre, doğum tarihinin ve anne adının düzeltilmesi ve ilavesi ile ilgili davacı talebi de bulunmadığı halde mahkemece hüküm fıkrasına bunların da eklenmesi doğru değil ve kararın bu nedenle bozulması gerekir ise de düşülen yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden; hükmün HUMK.nun 438/VII. maddesi gereğince düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddine, 2 numaralı bentte yazılı nedenlerle yerel mahkeme kararının hüküm fıkrasının 3 numaralı bendinde yazılı “ ... oğlu 10/01/1957 doğumlu” sözcüklerinin hükümden çıkarılarak hükmün DÜZELTİLMİŞ BU ŞEKLİYLE ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 18.4.2007 tarihinde oybirliği ile karar verildi.
