@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2006/2326 E. , 2007/2518 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R
+Dava, kat karşılığı inşaat sözleşmesinin feshi ile gecikme tazminatının tahsiline ilişkindir. Davalı reddini savunmuş, mahkemenin kısmen kabule dair kararı davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Davada aktin feshi yanında sözleşmenin 6.maddesi uyarınca teslimin gecikmesi halinde ödenmesi kararlaştırılan aylık 100.000.000 lira cezai şartın ödetilmesi de istenilmiştir. Kural olarak eser sözleşmesinin bir türü olan kat karşılığı inşaat sözleşmelerinde, temerrüdün gerçekleşmesi halinde alacaklı Borçlar Yasasının 106.maddesi uyarınca seçimlik hakkını akdin feshi doğrultusunda kullanması durumunda, sözleşmenin ifa ile sonuçlanmamış olması nedeniyle uğradığı zararları isteyebilir (BK.108.madde). Bunlar akdin ifa edileceğine güvenilerek yapılan masraf ve zararlardan ibarettir ve menfi (olumsuz) zarar olarak isimlendirilir. Oysa B.K'nın 158.maddesi uyarınca istenen ceza ifaya ekli olup, olumlu zarar kapsamındadır. Akdin feshi durumunda ifaya bağlı ceza (olumlu zarar) istenemeyeceğinden davacının cezai şart isteminin reddine karar verilmesi yerine kabulü usul ve yasaya aykırı olmuş, bu nedenle kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, 2.bent uyarınca kabulüyle hükmün açıklanan nedenlerden ötürü BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 18.04.2007 gününde oybirliğiyle karar verildi.
