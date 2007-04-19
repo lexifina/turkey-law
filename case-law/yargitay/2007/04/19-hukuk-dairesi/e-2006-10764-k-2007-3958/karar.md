@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2006/10764 E. , 2007/3958 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av. ... gelmiş davalı tarafından kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin dava dışı ... adlı kişi ile birlikte davalıya 24.000 USD tutarında şemsiye siparişi verdiklerini, bedel olarakta her biri 12.000 USD tutarında iki adet bononun davalıya tanzim olunduğunu, davalının sipariş edilen şemsiyeleri göndermediği gibi yapılan görüşmelerde 62.600 USD borçları olduğunu ve 4 adet bononun elinde bulunduğunu söylediğini ve 28.9.1999 vade tarihli bir bono içinde protesto evrakı tebliğ ettirdiğini iddia ederek davalıya borçlu olmadıklarının tesbitini talep ve dava etmiştir.
+Davalı savunmasında, davacının kendilerine 4 adet toplam 62.600 USD borcu bulunduğunu, vadesi gelen 15.000 USD bedelli 28.9.1999 tarihli bononun ödenmemesi üzerine takibe konulduğunu, iddia edildiği gibi ellerinde iki adet 12.000 USD'lık bono bulunmadığını beyan ederek davanın reddini istemiştir.
+Mahkemece, dava konusu edilen 28.9.1999 vade tarihli bononun sipariş edilen mala karşılık verildiği yolundaki iddianın kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle bononun satın alınacak malın avansı olarak verildiğinin kanıtlanamamış olmasına ve teklif edilen yeminin davalı yanca usulen eda edilmiş olduğunun anlaşılmasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 19.4 .2007 gününde oybirliğiyle karar verildi.
