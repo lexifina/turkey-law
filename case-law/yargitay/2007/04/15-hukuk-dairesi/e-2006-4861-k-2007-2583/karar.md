@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2006/4861 E. , 2007/2583 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... 3-... 4-... 5-... 6-... 7-... 8-... 9-... arasındaki davadan dolayı İstanbul 8. Asliye Ticaret Mahkemesince verilen 14.12.1998 tarih ve 1998/63-2005/36 numaralı hükmün duruşmalı olarak temyizen tetkiki davalı ... , ..., ..., ... vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat .... Davalı ... vs. vekili ve diğer davalılar gelmediler. Hazır bulunan davacı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+İncelenmesine gerek görüldüğünden; ... İlçesi, ... Köyü, Arapalanı mevkii, 153 ada 9 parsel nolu taşınmaz üzerine yapıldığı iddia edilen inşaatın ilgili belediyeden getirtilecek işlem dosyasının ve tapuya şerh edilen 11.11.1997 tarih 1667 yevmiye nolu kat karşılığı inşaat sözleşmesinin bir örneğinin birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 19.04.2007 gününde oybirliğiyle karar verildi.
