@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2007/1857 E. , 2007/5284 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... 27.12.2002 tarihli dilekçesiyle sınırlarını bildirdiği, ... Beldesinde (...) sınırlarını bildirdiği tahminen 2500 m2 yüzölçümündeki taşınmazı eklemeli olarak, 40 yılı aşkın süredir ... sıfatıyla çekişmesiz ve aralıksız zilyet ettiği, yararına kazandırıcı zamanaşımı yoluyla taşınmaz edinme koşullarının oluştuğu iddiasıyla adına tapuya kayıt ve tescilini istemiştir. Hazine, taşınmazın Hazine adına tescilini istemiştir. Mahkemece gerçek kişinin davasının REDDİNE, Hazinenin Medeni Yasanın 713/6 maddesine dayalı davasının kabulüne, bilirkişi raporunda (A) ile gösterilen 897 m2, yüzölçümündeki taşınmazın 3402 Sayılı Yasanın 18/1. maddesi gereğince Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı gerçek kişi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, arazi kadastrosunda tapulama harici bırakılmış taşınmazın, imar ihya ve kazandırıcı zamanaşımı zilyetliği nedeniyle, Medeni Yasanın 713. maddesi gereğince tapuya tesciline ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 3116 Sayılı Yasaya göre 1946 yılında yapılıp kesinleşen orman tahdidi bulunmaktadır. Daha sonra 1974 yılında yapılıp, 20.10.1975 tarihinde ilan edilerek kesinleşen 1744 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2. madde uygulaması, 1988 yılında yapılıp 14.02.1988 tarihinde ilan edilerek dava tarihinden önce kesinleşen aplikasyon, orman kadastrosu yapılmamış yerlerin kadastrosu ve 3302 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2/B madde uygulaması vardır.
+Taşınmazın bulunduğu Çamköyde 1 ila 135 sayılı parsellerin kadastro çalışmaları 1963 yılında yapılıp, sonuçları 23.11.1963 ila 23.12.1963 tarihleri arasında ilan edilmiş, ikinci arazi çalışması 1976 ila 1980 yıllarında yapılıp, sonuçları 17.06.1980 tarihinde ilan edilmiş dava konusu taşınmaz 1964 yılında yapılan çalışmada tapulama dışı bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve davacı gerçek kişi yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluşmadığı belirlenerek, davacı gerçek kişinin davasının reddine, Hazinenin davasının kabulüne karar verilmesinde isabetsizlik bulunmadığına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 19/04/2007 gününde oybirliği ile karar verildi.
