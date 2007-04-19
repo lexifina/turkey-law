@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2007/3900 E. , 2007/4491 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının iptali ile yayla olarak sınırlandırılması davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 27.12.2006 gün ve 2006/15620-15984 sayılı ilamiyle onanmasına karar verilmişti. Süresi içinde davalı tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, Hazine tarafından çekişmeli taşınmazın yayla yeri olduğu iddiası ile açılmış, mahkemece istek kabul edilerek dava konusu taşınmaza ait tapu kaydının iptaline yayla niteliği ile özel siciline kaydedilmesine karar verilmiş, hükmü davalı temyiz etmiş, Dairemizin 27.12.2006 gün ve 2006/15620-15984 sayılı kararı ile onanmış,davalı karar düzeltme isteminde bulunmuştur.
+Orman Mühendisi bilirkişi tarafından düzenlenen rapor ve krokide dava konusu taşınmazın 1951 yılında kesinleşen orman tahdit sınırları içinde bulunduğu bildirilmiştir. Davacı Hazine’nin orman iddiası ile açtığı bir davası yoktur. Dava, yayla iddiası ile açılmış ve taşınmazın orman sayılan yerlerden olduğu belirlenmiş olduğuna göre, davanın reddi gerekirken bu yön gözden kaçırılarak tapunun iptaline yayla niteliği ile özel siciline yazılmasına karar verilmesi doğru olmamıştır. Bu nedenle mahkeme hükmünün bozulması gerekirken yanılgılı değerlendirmeyle onandığı bu defa yapılan incelemeden anlaşılmıştır. Davalının karar düzeltme istemi kabul edilerek Dairemizin onama ilamı kaldırılarak hüküm bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının karar düzeltme isteminin kabulüne, Dairemizin 27.12.2006 gün ve 2006/15620-15984 sayılı ilamının KALDIRILMASINA, yazılan nedenlerle hükmün BOZULMASINA, 19.04.2007 tarihinde oybirliği ile karar verildi.
