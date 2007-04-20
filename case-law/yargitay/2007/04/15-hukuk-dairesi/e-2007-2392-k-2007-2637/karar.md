@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2007/2392 E. , 2007/2637 K.
+
+"İçtihat Metni"Davacı ...Ş. ile davalı ... San.Tic.Ltd.Şti. arasındaki davadan dolayı İstanbul 8. Asliye Ticaret Mahkemesince verilen 08.06.2004 gün ve 2003/740-2004/796 sayılı hükmü bozan Dairemizin 20.12.2006 gün ve 2006/6018-7512 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R-
+Davada 4.963.540.263 TL.nın tahsili talep edilmiş, 1.482.817.663 TL ya hükmedilmiştir. 14.07.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2006 tarihinden itibaren miktar ve değeri 6.580.000.000 TL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalıya geri verilmesine, 20.04.2007 gününde oybirliğiyle karar verildi.
