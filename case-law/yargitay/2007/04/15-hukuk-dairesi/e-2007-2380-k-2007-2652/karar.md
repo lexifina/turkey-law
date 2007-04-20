@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2007/2380 E. , 2007/2652 K.
+
+"İçtihat Metni"Davacı ....San.Tic.Ltd.Şti. ile davalılar 1-... San.A.Ş. 2-... arasındaki davadan dolayı Beykoz Sulh Hukuk Hakimliğince verilen 27.09.2005 gün ve 2005/439-1182 sayılı hükmü onayan Dairemizin 25.12.2006 gün ve 2006/5699-7602 sayılı ilamı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 1.698.000.000 TL.nın tahsili talep edilmiş, talep aynen kabul edilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2006 tarihinden itibaren miktar ve değeri 6.580.000.000 TL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davalılara geri verilmesine, 20.04.2007 gününde oybirliğiyle karar verildi.
