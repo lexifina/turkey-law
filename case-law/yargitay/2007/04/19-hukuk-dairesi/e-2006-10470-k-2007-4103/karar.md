@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2006/10470 E. , 2007/4103 K.
+
+"İçtihat Metni"
+Davacı ... arasında görülen dava hakkında İstanbul 5. İcra Mahkemesi'nden verilen 12.05.2005 ... ve 1459-555 sayılı hükmün bozulmasına ilişkin Dairemizin 08.12.2005 ... ve 8178-12287 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Dava sıra cetveline itiraz istemine ilişkin olup, davanın reddine ilişkin İcra Mahkemesi kararı Dairemizce 08.12.2005 ... ve 2005/8178-12287 E.K. sayılı ilamla bozulmakla, davalı vekili kararın düzeltilerek hükmün onanmasına karar verilmesini talep etmiştir.
+Dosyadaki yazılara, Yargıtay ilamında benimsenen gerektirici sebeplere ve özellikle 4389 sayılı Bankalar Kanunu’nun Ek 5 nci maddesi uyarınca 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un uygulanmasının, ancak üçüncü kişilerin muvazaadan ari hakları aleyhine sonuç doğurmamak şartına bağlanmış olmasına; anılan yasanın 21/I nci maddesi çerçevesinde davacının ilk hacze iştiraki halinde davalı bankanın hakları aleyhine bir sonuç doğup doğmayacağı hususundaki değerlendirmenin, bozma üzerine yapılacak yargılama sırasında hakim tarafından değerlendirileceğinin tabii bulunmasına göre İcra ve İflas Kanunu'nun 366 ncı maddesi ve Hukuk Usulü Muhakemeleri Kanunu'nun 440 ncı maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, 27.00.-YTL harç ve takdiren 160.00.-YTL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 26.04.2007 gününde oybirliğiyle karar verildi.
