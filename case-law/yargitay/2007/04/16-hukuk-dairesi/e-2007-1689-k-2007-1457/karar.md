@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1689 E. , 2007/1457 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında 121 ada 1 parsel sayılı 75829,20 metrekare yüzölçümündeki taşınmaz kadimden beri ... Köyü halkı tarafından mera vasfı ile kullanıldığı gerekçesiyle mera olarak sınırlandırılmıştır. Davacı ..., yasal süresi içinde çekişmeli taşınmazın iki dönümlük bölümü üzerinde 50 yıl önce yaptığı iki adet evinin bulunduğu, bu kısmın mera ile ilgisinin bulunmadığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parselin tespit gibi orta malı olarak özel siciline tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, dava konusu taşınmazın öncesinde mera olduğu ve eylemli durumda da dört tarafının mera ile çevrili bulunduğunun anlaşılmasına göre davacının diğer temyiz itirazları yerinde değildir. Ancak, kadastro hakimi doğru, gerçeğe uygun, tescil sırasında tereddüt uyandırmayacak şekilde sicil oluşturmakla yükümlüdür. Buna göre gerekçeli kararın hüküm fıkrasında çekişmeli parselin “mera vasfı ile sınırlandırılarak özel siciline yazılmasına” şeklinde karar verilmesi gerekirken infazda tereddüt yaratacak şekilde “özel siciline tapuya kayıt ve tesciline” şeklinde karar verilmesi isabetsiz olup hükmün bu nedenlerle bozulması gerekmekte isede; bu eksikliklerin giderilmesi yeniden yargılama yapılmasını gerektirmediğinden; hüküm fıkrasının 2 numaralı bendindeki “kamu orta malı olarak özel siciline tapuya kayıt ve tesciline” ibaresinin hüküm fıkrasından çıkartılarak yerine “mera vasfı ile sınırlandırılarak özel siciline yazılmasına” sözcüklerinin yazılmasına ve hükmün düzeltilmiş bu şekli ile ONANMASINA, 30.4.2007 gününde oybirliği ile karar verildi.
+
+...
