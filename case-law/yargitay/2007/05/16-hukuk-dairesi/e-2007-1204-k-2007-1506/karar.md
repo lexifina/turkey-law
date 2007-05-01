@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1204 E. , 2007/1506 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle: "Uyuşmazlığın davacı yararına taşınmaz edinme koşullarının oluşup oluşmadığı yönünde olduğu, davacının babası ... tarafından Milas Kaymakamlığına verilen 28.7.1967 tarihli dilekçede taşınmazın 3573 sayılı Yasa hükümleri gereğince açılıp, imar edilmek istendiğinin yazılı olduğu, hal böyle olunca zilyetliğin 28.7.1967 tarihinde başladığının kabulü gerektiği, söz konusu tarih ile tesbit tarihi arasında 20 yıllık sürenin geçmemesi nedeniyle davanın reddine ve taşınmazın tesbit gibi Hazine adına tesciline karar verilmesi" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda, çekişmeli parselin tespit gibi davalı Hazine adına tesciline, taşınmaz üzerindeki tüm zeytin ağaçlarının davacıya ait olduğunun beyanlar hanesine şerhine, karar verilmiş, hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, 01.05.2007 gününde oybirliği ile karar verildi.
