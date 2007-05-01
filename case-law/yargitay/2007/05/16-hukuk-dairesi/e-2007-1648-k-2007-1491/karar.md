@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1648 E. , 2007/1491 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelen tarafın yüzlerine karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 147 ada 23 parsel sayılı 7.698.14 metrekare yüzölçümündeki taşınmaz tapu kaydı, harici satın alma, taksim ve intikal, 133 ada 22 parsel sayılı 13.774.61 metrekare yüzölçümündeki taşınmaz ise kazandırıcı zamanaşımı zilyetliği ve irsen intikal nedeniyle ... ... mirasçıları olan davalılar adına tesbit edilmiştir. Davacılar ..., yasal süresi içinde çekişmeli taşınmazların müşterek kök muris ... ...’dan kaldığı ve mirasının taksim edilmediği iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli taşınmazların “... ...’nın mirasçıları adına veraset belgesindeki payları oranında” tesciline, karar verilmiş; hüküm, davalılardan ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 1.5.2007 gününde oybirliği ile karar verildi.
