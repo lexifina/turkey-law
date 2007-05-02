@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2006/7032 E. , 2007/2905 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+K A R A R
+
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı-k.davalının tüm temyiz itirazlarının reddi gerekmiştir.
+2-Davalı-k.davacının temyiz itirazlarına gelince; asıl davada 8.784 Euro alacak ve 1 milyar TL manevi tazminatın tahsili, birleşen davada ise yüklenici şirket tarafından yapılan icra takibinde 6.076.822.050 TL’lik alacak kısmına itirazın iptâli talep edilmiş asıl davanın reddine, birleşen davanın kabulüne karar verilmiştir. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 3.kısmı uyarınca konusu para olan veya para ile değerlendirilebilen hukuki yardımlar için vekille temsil olunan ve dava lehine sonuçlanan taraf yararına nispi vekâlet ücreti tayini gerekir. Asıl davada maddi tazminat reddedildiğinden davanın yüklenici lehine 1.556,00 YTL nispi avukatlık ücretine hükmedilmesi gerekirken 350,00 YTL maktu avukatlık ücreti takdiri doğru olmamıştır. Hükmün bu nedenle bozulması gerekir. Nevar ki düşülen bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/VII.maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda (1.)bentte yazılı nedenlerle davacı- birleşen dosya davalısının tüm temyiz itirazlarının reddine; (2.)bent uyarınca davalı-birleşen dosya davacısının temyiz itirazlarının kabulü ile mahkeme kararının hüküm fıkrası 1-b bendi ikinci satırında hesaplanan kelimesinden sonra gelen “350,00” rakamının karar metninden çıkartılmasına yerine “1.556,00” rakamının yazılmasına ve kararın değiştirilen bu şekilde düzeltilerek ONANMASINA, aşağıda yazılı bakiye 329,00 YTL temyiz ilam harcının temyiz eden davacı-k.davalıdan alınmasına, ödediği temyiz peşin harcının istek halinde temyiz eden davalı-k.davacıya geri verilmesine, 02.05.2007 gününde oybirliğiyle karar verildi.
