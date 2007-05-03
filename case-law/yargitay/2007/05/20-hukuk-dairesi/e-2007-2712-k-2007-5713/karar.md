@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/2712 E. , 2007/5713 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Köy Tüzelkişiliği ve katılan Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 111 ada 1 parsel sayılı 227 hektar 978,98 m2 yüzölçümündeki taşınmaz orman niteliği ile Hazine adına tespit edilmiştir. Davacı ... Köy Tüzel Kişiliği, çekişmeli taşınmazın 763,23 dönümlük bölümünün İl ... Müdürlüğü tarafından 4342 Sayılı Yasa uyarınca mera olarak sınırlandırıldığı, orman sayılmayan yerlerden olduğu, tespitin iptal edilerek mera olarak sınırlandırılması istemiyle dava açmıştır. Hazine, çekişmeli taşınmazın 768,23 dekar yüzölçümlü kesiminin mera niteliği ile sınırlandırılması istemiyle davaya katılmıştır. Mahkemece davanın reddine, dava konusu taşınmazın orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... Köy Tüzelkişiliği ve katılan Hazine tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde 3402 Sayılı Yasanın 5304 Sayılı Yasayla değişik 4. maddesine göre yapılıp 26.08.2005 - 26.09.2005 tarihleri arasında ilan edilerek kesinleşmeyen orman kadastrosu, 13.03.2006 - 14.04.2006 tarihleri arasında ilan edilen genel arazisi kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Köy Tüzelkişiliğine yükletilmesine, Hazineden harç alınmasına yer olmadığına 03/05/2007 gününde oybirliği ile karar verildi.
