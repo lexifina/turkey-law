@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1754 E. , 2007/1592 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davalı taşınmaza komşu 122 ada 8, 9, 10 ve 126 ada 9, 10 parsellerin kadastro tutanak örneklerinin, davalı taşınmaz ile ilgili Yüksekova Kadastro Mahkemesinin 2004/249-397 esas-karar sayılı dava dosyası ve komşu 125 ada 5, 6, 8, 9 parsellerle ilgili Kadastro Mahkemesinin 2004/175, 2004/94, 2004/188, 2004/122 esas sayılı 125 ada 3 parsel ile ilgili Yüksekova Asliye Hukuk Mahkemesinin 2000/227 esas sayılı dava dosyasının incelenmesine gerek duyulmuştur. 122 ada 8, 9, 10 ve 126 ada 9, 10 parsellerin kadastro tutanak örnekleri ile varsa dayanağı kayıtların, Yüksekova Kadastro Mahkemesinin 2004/249-397 esas-karar sayılı ve 2004/175, 2004/94, 2004/188, 2004/122 esas sayılı Yüksekova Asliye Hukuk Mahkemesinin 2000/227 esas sayılı dava dosyalarının getirtilerek dosyasına konulması ve bu eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 3.5.2007 gününde oybirliğiyle karar verildi.
