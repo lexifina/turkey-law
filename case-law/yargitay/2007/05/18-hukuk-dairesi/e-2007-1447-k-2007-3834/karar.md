@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/1447 E. , 2007/3834 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Yargıtay'ca da kısmen benimsenen Bakanlar Kurulunun 28.2.1983 gün ve 1983/6122 sayılı Kararı uyarınca taşınmazın arsa olarak değerlendirilebilmesi için sınırları içerisinde yer aldığı idari birimin belediye veya mücvir alan sınırları içerisinde olması, taşınmazın iskan edilebilmesi veya meskun olduğu için belediye ve diğer kamu kuruluşlarınca getirilmiş yol, su, elektrik, ulaşım, çöp toplama, kanalizasyon, aydınlatma gibi belediye ve altyapı hizmetlerinden yararlanan yerler arasında bulunması gerekir.
+Dosya içerisindeki Belediye Başkanlığının 5.10.2005 tarih ve 2005/1082 sayılı yazısında dava konusu taşınmazın bulunduğu köyün Orman Köyü Statüsü ile Belediyeye bağlandığı, 1/25000'lik nazım imar planı içerisinde kaldığı, köy yerleşik alanında olduğu, 1/1000'lik planı olmadığı, yol, su, elektrik, çöp toplama ve benzeri hizmetlerden yararlanacak konumda olduğu, köye 150 m. mesafede, Belediyeye 8 km. mesafede olduğu 12.10.2005 günlü yazıda da Belediye sınırları ve mücavir alan dışında kaldığı belirtilmiştir. Taşınmazın belirtilen bu niteliklerine göre arsa olarak değerlendirilip bedelinin buna göre tespit edilmesi doğru görülmemiştir.
+Mahkemece, İlçe Tarım Müdürlüğünden değerlendirme tarihi itibariyle çevrede ekilmesi mutat ürünler münavebesini gösterir veriler getirtilerek, taşınmazın tarım arazisi niteliği ile değer belirleyen birinci bilirkişi kurulunca düzenlenen rapor değerlendirerek gerek görülürse ek rapor alınmalı, raporun verilere ve bozmaya uygunluğu denetlenmeli ve hasıl olacak sonuç doğrultusunda hüküm kurulmalıdır.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçların istek halinde temyiz edenlerden davalı tarafa iadesine, 03.05.2007 gününde oybirliğiyle karar verildi.
