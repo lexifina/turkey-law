@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2007/4440 E. , 2007/5021 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 15.2.2006 gününde verilen dilekçe ile tapu iptali istenmesi üzerine yapılan duruşma sonunda; dosyanın birleştirilmesine dair verilen 16.5.2006 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, muvazaa hukuksal nedenine dayalı tapu iptali ve tescil istemi ile 15.02.2006 tarihinde Sulh Hukuk Mahkemesinde açılmıştır. Mahkemece, davanın Bakırköy 4. Asliye Hukuk Mahkemesi’nin 2003/455 Esas numarasında kayıtlı dava ile birleştirilmesine karar verilmiş, hükmü davalı vekili temyiz etmiştir.
+Mahkemelerin görev konusunu düzenleyen HUMK.’nun 1. maddesi gereğince görev, dava olunan şeyin değerine göre belirtilmiş ise görevli mahkemenin tespitinde, davanın açıldığı gündeki değer esas tutulması gerekir. Davanın açıldığı 15.02.2006 tarihinde Sulh hukuk Mahkemeleri mamelek hukukundan doğan, değer ve miktarı 5.490YTL.yi geçmeyen davaları görmekle görevlidir. Dava, dava değeri 6.000YTL olarak belirtilerek 15.02.2006 tarihinde açılmıştır. Dava tarihinde dava değeri Sulh Hukuk Mahkemesi’nin görev alanında değildir. Diğer yandan muvazaa hukuksal nedenine dayalı davalar münhasıran Sulh Hukuk Mahkemelerinin görevini tayin eden HUMK.’nun 8. madde kapsamında da değildir. Mahkemece, görevsizlik kararı verilmesi gerekirken davanın birleştirilmesine karar verilmesi doğru görülmemiş hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığı, peşin harcın istek halinde yatırana iadesine, 03.05.2007 tarihinde oybirliği ile karar verildi.
