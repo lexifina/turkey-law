@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1738 E. , 2007/1602 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 131 ada 47 parsel sayılı 12520.89 metrekare yüzölçümündeki taşınmaz hibe, hisse satışı, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle davacı ve davalılar adına hisseli olarak tespit edilmiştir. Davacı ..., ... ve ..., yasal süresi içinde taşınmazın 30 yıla aşkın bir süre önce hak sahipleri arasında yapılan taksim ile ikiye bölündüğü, bölünen yerin bir kısmının kendilerine düştüğünü iddia ederek hudutları belli olan kendilerine ait kısmın adlarına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parselin kadastro tespiti gibi tesciline, tutanağın beyanlar hanesinde bulunan 3303 sayılı yasa uyarınca verilen şerhin aynen yazılmasına karar verilmiş; hüküm, davacı ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davacı tarafca taksim iddiası kanıtlanamadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 7.5.2007 gününde oybirliği ile karar verildi.
