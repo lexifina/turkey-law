@@ -1,0 +1,17 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/1286 E. , 2007/4044 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiş, temyiz incelemesinin duruşmalı olarak yapılması ise davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı Vek.Av.... ile davacı Vek.Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dava konusu taşınmaz malın tarım arazisi olarak kabulünde bir isabetsizlik bulunmadığından davalılar vekilinin bu yöne ilişkin temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-2942 Sayılı Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik 15. maddesinin son fıkrası hükmüne göre, bilirkişilerce yapılan değer tespitinde, idarece belgelerin mahkemeye verildiği günün (dava tarihinin) esas tutulması gerekir. Somut olayda idarece belgelerin mahkemeye verildiği güne göre 2006 yılı verilerinin getirtilip buna göre bedel tespiti yapılması gerektiğinde kuşku yoktur. Her ne kadar taşınmazın yerinde yapılan inceleme ve bilirkişi kurulunun raporunu düzenlediği tarihte 2006 verilerinin henüz belli olmadığı gerekçesiyle bir önceki yılın verileri üzerinden hesaplama yapılmış ise de hüküm tarihinde 2006 yılı verilerinin saptanmış bulunması olasılığı gözönünde tutularak bilirkişi kurulunca münavebeye alınan ürünlere ilişkin 2006 yılı resmi verilerinin getirtilip raporların denetlenmesi ve bu yönden ek rapor alınması gerektiğinin dikkate alınmaması,
+Kabule göre;
+2-Yargıtay uygulamalarında, Tarım Müdürlüklerinin resmi veri cetvellerinde asgari ve azami rakamların bildirildiği hallerde bunların aritmetik ortalamalarının esas alınarak değerlendirme yapılması gerektiği kabul edilmektedir. Dosyada mevcut İl Tarım Müdürlüğü resmi verilerinde (resmi verilerin ait olduğu yıl ile ilgili olarak yukarıdaki bentteki bozma nedeni saklıdır) ortalama verim miktarları buğdayda 525 kg/dk. ve yeşil soğanda 1500 kg/dk. olduğu halde, sırasıyla 400 ve 1000 kg üzerinden değerlendirme yapılmak suretiyle eksik bedel tespit edilmiş olması,
+3-Karşılık dava yönünden olumlu veya olumsuz bir karar verilmemiş olması,
+4-T.C. ... 5018 sayılı Yasaya ekli I sayılı cetvelde genel bütçeye dahil kamu idareleri kapsamına alınmış olup, anılan Yasanın 45. maddesinin birinci fıkrası uyarınca genel bütçe kapsamındaki kamu idarelerinin edindiği taşınmazların Hazine adına tapu sicilinde tescil olunacağı gözetilmeden dava konusu taşınmazın doğrudan idare adına tesciline karar verilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davacı ve davalı yararına takdir edilen 500,00 YTL. vekalet ücretinin davacıdan alınarak davalı tarafa, davalıdan alınarak davacı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 08.05.2007 gününde oybirliğiyle karar verildi.
