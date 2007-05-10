@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1811 E. , 2007/1698 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yenileme kadastrosu sırasında davacıya ait eski 3920 parsel sayılı 2860 metrekare yüzölçümündeki taşınmaz yeni 203 ada 225 parsel numarası ile 2415.58 metrekare olarak, davalı ...'e ait eski 1312 parsel sayılı 10280 metrekare yüzölçümündeki taşınmaz yeni 203 ada 224 parsel numarası ile 13768.49 metrekare olarak ve davalı ... ...'e ait 3921 parsel sayılı 2000 metrekare yüzölçümündeki taşınmaz yeni 203 ada 226 parsel numarası ile 2013.24 metrekare olarak tespit edilmiştir. Davacı ..., kendi taşınmazındaki eksikliğin davalılara ait taşınmazlara katıldığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, kısmen reddine ve 14.8.2006 havale tarihli bilirkişi raporunda (C) ve (E) harfleri ile gösterilen alanların davacı 225 nolu parsele ilavesine, diğer kısımlar yönünden davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 10.5.2007 gününde oybirliği ile karar verildi.
