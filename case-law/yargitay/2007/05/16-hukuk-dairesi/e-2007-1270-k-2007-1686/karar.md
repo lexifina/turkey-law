@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1270 E. , 2007/1686 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 103 ada 112 parsel sayılı 58600 metrekare yüzölçümündeki taşınmaz Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tesbit edilmiştir. Davacı tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi, davası davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda, davanın kısmen kabulüne, kısmen reddine ve çekişmeli parselin fen bilirkişisinin 2.6.2005 tarihli rapor ve krokisinde "B" harfi ile gösterilen 39066.67 metrekarelik kısmının davacı ..., adına, "A" harfi ile gösterilen 19533.33 metrekarelik kısmının davalı ..., ..., ... ve ... ... adlarına müştereken tesciline, müdahilin davasının reddine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 10.05.2007 gününde oybirliği ile karar verildi.
