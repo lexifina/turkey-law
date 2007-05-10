@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2007/368 E. , 2007/4769 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+Tarih : 10.03.2006
+No : 812-109
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacılardan ... vekilince her ne kadar duruşmalı olarak temyiz edilmişse de davanın miktar itibariyle bu isteğin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten sonra temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili, müvekkillerinin davalı ... in kiracısı olduklarını, diğer davalının ... in oğlu ve onun adına sözleşme imzalamaya yetkili temsilcisi olduğunu, kira konusu taşınmazla ilgili olarak davacılar tarafından kira bedelleri karşılığı ve ayrıca teminat bonosu verildiğini, davalılarca teminat şartı gerçekleşmeden anlaşmalı olarak senedin ciro edilip, icra takibine girişildiğini belirterek, bononun ve takibin iptaline, borçlu olunmadığının tespitine, tazminata karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, bononun teminat vasfı olmadığını, müvekkilinin davacılardan ...' e vermiş olduğu borç para karşılığı alındığını belirterek davanın reddi ile tazminata karar verilmesini istemiş, davalı ... isticvap beyanında bononun teminat vasfı olmadığını, sözleşme sırasında teminat senedi alınmadığını, bononun... e verilen borç para karşılığı oğlu tarafından alındığını savunmuştur.
+Mahkemece, nakden kaydı taşıyan bononun nakit verilen borç karşılığı alındığını savunan davalıların bu savunmasının aksinin yazılı delille ispatlanamadığı, verilen kesin süre içinde davacı yan yemin teklif hakkını da kullanmadığından, kanıtlanamayan davanın reddine, alacağın % 40' ı oranında tazminatın davacılardan müteselsilen alınıp, davalı ...' e verilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılardan ... vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 10.05.2007 gününde oybirliğiyle karar verildi.
