@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2007/226 E. , 2007/1602 K.
+
+"İçtihat Metni"
+Alacaklısını zarara uğratmak maksadı ile mevcudunu eksiltmek suçundan sanıklar... ve ... hakkında yapılan yargılama sonunda; beraatlarına dair Antalya 4.İcra Ceza Mahkemesinden verilen 10.10.2006 gün ve 3219 esas, 3052 karar sayılı hükmün süresi içinde, incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından 22.1.2007 günü daireye gönderilmekle incelenip gereği düşünüldü:
+Sanığın evinde yapılan 30.5.2006 tarihli haciz sırasında tespit edilen menkul malların haczin devamı sırasında borçlu-sanık tarafından kaçırıldığının anlaşılması karşısında, takip borçlusu hakkında aciz belgesi alınıp alınmadığı ile borcu karşılamaya yetecek başkaca mal varlığı bulunup bulunmadığı konusunda icra takip dosyasında yapılan araştırma yeterli görülmediği takdirde yargılama aşamasında sözkonusu araştırma yapılıp sonucuna göre sanıkların hukuki durumunun tayini gerekirken eksik soruşturma ile yazılı şekilde hüküm tesisi,
+Yasaya aykırı müşteki vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün CMUK’nun 321'inci maddesi uyarınca bu sebeplerden dolayı istem gibi BOZULMASINA, 10.5.2007 tarihinde oybirliğiyle karar verildi.
