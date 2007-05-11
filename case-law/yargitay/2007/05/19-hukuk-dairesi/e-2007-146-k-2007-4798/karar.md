@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2007/146 E. , 2007/4798 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av. ... ile davalı vek.Av...'in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacının maliki bulunduğu taşınmazın 79/200 hissesini 200.977.000.000.TL. bedelle 3.şahıs sıfatı ile davadışı ...' nün davalıya olan borcunun teminatı olarak ipotek verdiği konusunda uyuşmazlık bulunmamaktadır.
+Dava, ipotek bedelinin ödenmiş olması nedeniyle borçlu olunmadığının tespiti ve TMK.’nun 883-884. maddeleri uyarınca ipoteğin terkini istemine ilişkindir.
+Davalı vekili, Borç tasfiye anlaşmasının (x) maddesine göre ipoteğin ...’nün doğmuş ve doğacak borçlarının teminatını teşkil etmek üzere verildiğini ...’nün borcunun halen devam ettiğini belirterek davanın reddini istemiştir.
+Mahkemece, iddia, savunma, ipotek akit tablosu, borç tasfiye anlaşması ve taraflarca imzalanan protokol başlıklı belgenin incelenmesi sonucu ipoteğin belirli ve mevcut bir borcu için verildiği ipotekle temin edilen borcun ödendiği gerekçesi ile davanın kabulüne ipotek nedeniyle davacının davalıya borçlu olmadığının tespitine ipoteğin terkinine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle ipotekle sağlanan teminat kapsamının (sorumluluğun) sonradan yapılan anlaşma ile genişletilemeyecek olmasına göre davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 500.00.YTL duruşma vekalet ücretinin, davalıdan alınarak, davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 11.5.2007 gününde oybirliğiyle karar verildi.
