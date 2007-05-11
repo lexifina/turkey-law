@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2007/4232 E. , 2007/5475 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 29.06.2004 gününde verilen dilekçe ile tapu iptali ve yayla olarak sınırlandırma istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 25.11.2005 günlü hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R _
+1-Yapılan yargılamaya, toplanan deliller ve dosya içeriğine göre davalı tarafın diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Yapılan keşifte taşınmazın durumunu ve yöreyi bilen yerel bilirkişiler dava tarihinde taşınmazın metrekare fiyatının 15 YTL olduğunu bildirmişlerdir. Bu durumda 15 YTL/m2'ye göre taşınmazın bulunacak değeri esas alınarak davalıdan alınacak karar harcı ve vekalet ücretinin hesaplanması gerekirken bu konuda uzman olmayan fen memurunun taşınmaz değeri olarak bildirdiği 13.000 YTL esas alınarak takdir ve tayini, doğru değil ise de, bu yanlışlığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK.nun 438/VII maddesi gereğince hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 numaralı bentte yazılı nedenlerle davalı tarafın diğer temyiz itirazlarının reddine, 2 numaralı bent gereğince yerel mahkeme kararının hüküm fıkrasının 2 numaralı bendinde yer alan "702.000.000 Tl" rakamı hükümden çıkarılarak yerine "445.50 YTL" rakamı yazılmak, 4 numaralı bendinde yer alan "1.410.000.000 Tl. " rakamı hükümden çıkarılarak yerine "935.00 YTL" rakamı yazılmak, suretiyle hükmün düzeltilmesine ve DÜZELTİLMİŞ bu şekli ile ONANMASINA, peşin harcın istek halinde yatırana iadesine, 11.5.2007 tarihinde oybirliği ile karar verildi.
