@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1911 E. , 2007/1720 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 107 ada 38 parsel sayılı 6.678,76 metrekare ve 107 ada 39 parsel sayılı 353,77 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davacı ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde kadastro çalışmaları sonucu 107 ada 38 ve 39 parseller arasında bırakılan yolun iptali için dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parsellerin tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava, kadastro sırasında davacı adına tespit edilen taşınmazların arasında bulunan ve yol olarak tesbit dışı bırakılan bölüme ilişkindir. Dava konusu taşınmaz hakkında tutanak düzenlenmediğine göre, bu tür davalara kadastro mahkemesince bakılamaz. Tutanak düzenlenmeyen davalara bakmak görevi genel mahkemelere aittir. Hukuk Usulü Muhakemeleri Kanunu'nun 7. maddesi gereğince mahkemelerin görevi kamu düzenine ilişkin olup, bu hususun re'sen gözetilmesi gerekir. Mahkemece görevsizlik kararı verilmesi gerekirken, yazılı şekilde hüküm kurulması isabetsiz olduğundan temyiz itirazlarının bu nedenle kabulü ile hükmün BOZULMASINA, 14.5.2007 gününde oy birliği ile karar verildi
