@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/5957 E. , 2007/6312 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAHİLİ DAVALILAR : ORMAN YÖNETİMİ-...BELEDİYESİ
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Orman Yönetimi ve Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, ... İlçesi, ...Köyü .....Mevkiinde bulunan ve Mayıs 1951 tarih 23 nolu tapuda adına kayıtlı bulunan taşınmazın öncesinin Hazineye ait iken, babası ......'ya müzayede ile satışından sonra hibe yolu ile kendisine intikal ettiğini, ...-...Beldesi arazi kadastrosunda bu yerin tapulama harici bırakıldığını orman kadastrosunda da 10 numaralı ziraat poligonu içerisinde kaldığını, tapuda adına kayıtlı bulunan ve tahminen sekiz dönüm olan taşınmazın zeytinlik niteliği ile adına tescili istemiyle dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu ... bilirkişi krokisinde (A) harfi ile gösterilen 4592 m2 yüzölçümündeki ... ağaçlı taşınmazın ... oğlu ... adına tapuya tesciline karar verilmiş, hüküm Orman Yönetimi ve Hazine vekili tarafından temyiz edilmiştir.
+Dava, tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu (...) Köyünde dava tarihinden önce 13.02.1981 tarihinde ilanı yapılıp kesinleşen orman kadastrosu ve 2. madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılmayan yerlerden olduğu anlaşıldığına ve davacının dayanağı olan tapu kaydının Hazineden müzayede yoluyla yapılan satış sonunda davacı tarafa intikal ettiği, mahkemece tapu kaydının miktarına değer verilerek kapsamı belirlendiğine ve miktar fazlası da bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 14/05/2007 gününde oybirliği ile karar verildi.
