@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/134 E. , 2007/4879 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av. ... ile davalı vek.Av. ...'nin gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı şirketin ... Bölge bayii olduklarını karşılıklı anlaşarak akdi ilişkiyi sona erdirdiklerini davalıdan 12.761.402.647.TL: alacaklı olmalarına rağmen davalının yedinde bulunan teminat mektubunun 8.172.423.910 TL. kısmını paraya çevirdiğini iddia ederek cari hesap alacağı 12.761.402.647.TL: haksız tazmin edilen teminat mektubu bedeli 8.172.423.910 TL: ve 10.000.000.000.TL. manevi tazminatın tahsilini talep ve dava etmiştir.
+Davalı savunmasında akdin sona erdiği tarih itibariyle davacının 8.172.423. 910 TL borçlu olduğunu ve alacağın teminat mektubunun tazmini yolu ile tahsil edildiğini beyan ederek davanın reddini istemiştir.
+Mahkemece, tarafların incelenen ticari kayıtları sonunda alınan bilirkişi raporuna göre davacının fazla ödemesi bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davacının davalıya mal iadesinde bulunduğunu kanıtlayamadığı ve kendi ticari defter ve kayıtlarına göre de davalıya borçlu olduğu gözetilerek yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 500.00.YTL duruşma vekalet ücretinin, davacıdan alınarak, davalıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 14.5 .2007 gününde oybirliğiyle karar verildi.
