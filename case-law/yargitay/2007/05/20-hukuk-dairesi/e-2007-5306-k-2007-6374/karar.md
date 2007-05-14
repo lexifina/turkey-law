@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2007/5306 E. , 2007/6374 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki mera tahsis kararına itiraz ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ..., davalılar Hazine ve köy tüzelkişiliği tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında, ... Köyü 105 ada 16, 102 ada 82, 125 ada 76, 104 ada 29, 112 ada 24 parsel sayılı taşınmazlar, belgesizden mera niteliği ile köy ... malı olarak sınırlandırılmıştır. Daha sonra il mera komisyonu kararı ile mera olarak tahsis edilip, 17.12.2002-20.01.2003 tarihleri arasında ilan edilmiştir. Davacı ..., askı ilan süresi içinde taşınmazların orman olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne ve dava konusu 102 ada 82, 104 ada 29 ve 105 ada 16 parsellerin mera tahsis kararlarının iptali ile orman niteliği ile Hazine adına tapuya tesciline, 112 ada 24 parselin ... ... tarafından düzenlenen krokideki (A)=29722 m2'lik kısmı ile 125 ada 76 parselin (A)=38376 m2'lik kısımların mera tahsis kararlarının iptali ile orman niteliğinde Hazine adına tesciline karar verilmiş, hüküm davacı ..., davalılar Hazine ve köy tüzelkişiliği tarafından temyiz edilmiştir.
+Dava, mera tahsis kararına itiraz ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazlardan, 105 ada 16, 102 ada 82, 104 ada 29 sayılı parsellerin tamamı ile 112 ada 24 ve 125 ada 76 sayılı parsellerin (A) harfi ile gösterilen bölümlerinin uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan, 112 ada 24 ve 125 ada 76 sayılı parsellerin kalan bölümlerinin orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının ... ve köy tüzelkişiliğine yükletilmesine, Hazineden harç alınmasına yer olmadığına 14.05.2007 gününde oybirliği ile karar verildi.
