@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2007/5795 E. , 2007/6329 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVALILAR : ..., ......
+MÜDAHİL DAVACI : ... ......, MALİYE HAZİNESİ
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ile müdahiller Hazine ve ... ...... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 116 ada 32 ve 99 parsel sayılı sırasıyla 17088.69 m2 ve 4378.81 m2 yüzölçümündeki taşınmazlar, fıstıklık niteliği ile davalılar adlarına tespit edilmiştir. Davacı ..., taşınmazların orman olduğu iddiasıyla dava açmıştır. Maliye Hazinesi taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu, ... ... ...'de 116 ada 32 parselin kendisine ait olduğunu ileri sürerek davaya müdahil olmuşlardır. Mahkemece, davacı ... Yönetiminin davasının reddine, müdahil Hazine ile ... ... ...'in davalarının kısmen kabul, kısmen reddi ile dava konusu 32 nolu parselin ... bilirkişi rapor ve krokisinde A=284.71 m2 harfiyle gösterilen kısmının ... ... ... adına, B=16803.93 m2 harfiyle gösterilen kısmı ile 99 nolu parselin tamamının davacı Maliye Hazinesi adına tespitteki nitelikleri ile tapuya tesciline karar verilmiş, hüküm davacı ... ile müdahil davacılar Hazine ve ... ... ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+Çekişmeli taşınmazların resmi belgeye dayalı uygulaması sonucu orman sayılmayan yerlerden olduğu anlaşıldığından Orman Yönetiminin; 32 parselin A ile işaretli bölümü üzerinde, adına tescil kararı verilen kişi yararına 3402 Sayılı Yasanın 14. maddesindeki koşullar oluştuğundan, bu bölüm yönünden müdahil davacı Hazinenin; 32 parselin kalan bölüm yönü ile 99 nolu parselin tamamının belgesiz 100 dönüm fazlası olması nedeniyle müdahil ... ......'in temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimi ve gerçek kişiye ayrı ayrı yükletilmesine, Hazineden harç alınmasına yer olmadığına 14.05.2007 günü oy birliği ile karar verildi.
