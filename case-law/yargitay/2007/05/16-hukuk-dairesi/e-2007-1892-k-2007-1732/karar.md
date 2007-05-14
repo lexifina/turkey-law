@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1892 E. , 2007/1732 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 130 ada 17 ve 20 parsel sayılı 1233.33 ve 11230.87 metrekare yüzölçümündeki taşınmazlar irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adına tespit edilmiştir. Davacı ..., yasal süresi içinde satın alma ve kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ve çekişmeli 20 nolu parselin fen bilirkişisi krokisinde “B” harfi ile gösterilen 6551.80 metrekarelik bölümü ile çekişmeli 17 nolu parselin krokide “A” harfi ile gösterilen 765.58 metrekarelik bölümünün davacı adına; 20 nolu parselin krokide “A” harfi ile gösterilen parçası ile 17 nolu parselin “B” harfi ile gösterilen parçasının da tespit gibi davalılar adına tesciline karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.5.2007 gününde oybirliği ile karar verildi.
