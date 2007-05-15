@@ -1,0 +1,11 @@
+(Kapatılan)14. Hukuk Dairesi 2007/4535 E. , 2007/5678 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından davalılar aleyhine 7.11.2006 gününde verilen dilekçe ile tapuda isim düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; konusuz kalan dava hakkında karar verilmesine yer olmadığına dair verilen 28.12.2006 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, dava konusu 589 ada 1 ve 583 ada 1 parsel numaralı taşınmazların maliki olan murisinin, tapu kayıtlarında yanlış yazılan baba isminin düzeltilerek soyisminin de yazılması isteğinde bulunmuştur.
+Mahkemece tapu kayıtlarının mirasçılar adına revizyon görmesi sebebiyle konusu kalmadığından davanın reddine karar verilmiş, hüküm davalı yan yararına ücreti vekalet takdir edilmediği gerekçesi ile davalı idarece temyiz edilmiştir.
+Avukatlık Asgari Ücret Tarifesinin 6. maddesi gereğince, anlaşmazlık davanın konusuz kalması, feragat, kabul ve sulh nedenleriyle; delillerin toplanmasına ilişkin ara kararının yerine getirilmesinden önce giderilirse, Tarife hükümleri ile belirlenen ücretlerin yarısına, karar gereğinin yerine getirilmesinden sonraki aşamada ise tamamına hükmedilir.
+HUMK.nun 417 maddesi uyarınca hüküm verilirken yargılama giderlerinin davada haksız çıkana yükletileceği öngörülmüştür. Avukatlık Ücreti de yargılama giderlerinden olup, bu tür davalarda maktu tarifeye göre hüküm altına alınır. Dava reddedildiğine ve davada davalı idare de vekille temsil edildiğine göre davalı idare yararına avukatlık ücretine hükmedilmemesi bozma nedenidir. Ne var ki bu yön yeniden yargılamayı gerektirmediğinden HUMK.nun 438/7 maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı idare vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasına 5. bent olarak “davalı idare vekili için takdir olunan 450.00 YTL vekalet ücretinin davacıdan alınarak davalı idareye verilmesine şeklinde düzenlenmesine ve hükmün düzenlenmiş ve DEĞİŞTİRİLMİŞ BU ŞEKLİYLE ONANMASINA, 15.5.2007 tarihinde oybirliği ile karar verildi.
