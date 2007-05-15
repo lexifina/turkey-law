@@ -1,0 +1,13 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1423 E. , 2007/1761 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Zonguldak İcra Mahkemesi
+
+İİK’nun 333/a maddesine muhalefet etmek suçundan sanık ...'ın beraatine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden,Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak,
+GEREĞİ GÖRÜŞÜLDÜ:
+Müşteki 19.11.2003 tarihli şikayet dilekçesinde, borçlu sanık hakkında İİK’nun 333/a ve 339.maddelerine muhalefet etmekten dolayı şikayette bulunmuş, mahkemece yapılan yargılama sonucunda; Sanığın İİK’nun 339.maddesine muhalefet eyleminden dolayı beraatine, İİK’nun 333/a maddesine muhalefet etmek suçundan ise mahkemenin görevsizliğine dair, verilen kararın temyizi sonucunda, Dairemizin 2004/11348 esas ve 2004/14620 karar numaralı ilamıyla Mahkemece suç maddesi olarak İİK’nun 331.maddesi yerine 333.maddesinin yazılması maddi yanılgı olarak görülmüş, bu husus bozma nedeni sayılmamış, İİK’nun 331.maddesi yönünden yapılan temyiz incelemesi sonucu, verilen kararın onanmasına, İİK’nun 339.madde yönünden ise verilen kararın zamanaşımı süresinin dolması nedeniyle bozulmasına ve ortadan kaldırımasına karar verilmiştir.
+Mahalli Mahkemesince dosya, iddianame tanzimi için tevdi edildiği, C.Başsavcılığınca sanığın İİK’nun 331.maddesi gereğince tecziyesine karar verilmesi talebiyle Zonguldak Asliye Ceza Mahkemesinde açılan davada verilen görevsizlik kararı nedeniyle dosyanın İcra Mahkemesine intikal ettiği ve yapılan yargılama sonucunda sanığın beraatine karar verildiği anlaşılmıştır.
+Her ne kadar müşteki şikayet dilekçesinde, İİK’nun 339.maddenin yanında aynı Yasa’nın 333/a maddesine de yer vermiş ise de, dilekçe içeriğinden ve özellikle sanığın muvazaalı işlemleriyle borcu ödemediğinin ileri sürülmesi nedeniyle Dairemizce 333.maddeden hüküm kurulması bozma sebebi kabul edilmemiş ve anılan Kanunun 331.maddesine göre verilmiş bir karar olarak değerlendirilerek görevsizlik kararının onanmasına karar verilmiş, bozma kararı doğrultusunda İİK’nun 331.maddesine aykırılıktan dolayı iddianame ile açılan davanın İcra Mahkemesinde yapılan yargılaması sonunda sanığın beraatine karar verildiği gözetildiğinde, tebliğnamedeki bozma düşüncesine iştirak edilmemiş,
+İİK’nun 331.maddesine muhalefet etmek suçundan verilen beraat kararında ise herhangi bir usulsüzlüğe ve yasaya aykırılığa rastlanmamıştır.
+Bu nedenle sanık ... hakkında İİK’nun 331.maddesine muhalefet etmek suçundan dolayı verilen beraat kararının ONANMASINA, 15.5.2007 gününde oy birliği ile karar verildi.
