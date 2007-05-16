@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2007/7459 E. , 2007/10085 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Denizli 1. İcra Mahkemesi
+TARİHİ : 07/12/2006
+NUMARASI : 2006/1129-949
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Borçlu A. G.. hakkında 13.05.2005 tarihinde ilama dayalı olarak ilamlı icra takibi yapıldığı ve icra emri tebliği üzerine takip kesinleştikten sonra borçlunun 23.11.2006 tarihinde vefat ettiği anlaşılmaktadır. Bu durumda borçlu takipten sonra öldüğünden İİK.nun 53. maddesi gereğince alacaklının tereke aleyhine veya mirasçıların aleyhine takibin devamını istemesi gerekir. Eğer mirasçılar hakkında takibin devamını isterse reddi miras için Medeni Kanun gereğince tayin edilen 3 aylık süre içerisinde takibin geri bırakılması icabeder. Alacaklı terekeye karşı takibe devam etmek isterse bundan sonraki işlemlerin tereke mümessillerine tebliği icabeder. Ancak bu durumda üç aylık mirasın reddi süresi beklenmez. İcra takip dosyasının incelenmesinde, şikayet tarihi itibari ile, alacaklı vekilinin tereke veya mirasçılar adına takibin devamına yönelik bir talebinin bulunmadığı görülmektedir. Alacaklı bunlardan hangisini ihtiyar ettiğini bildirmeden takibin yürütülmesi mümkün değildir. Bu nedenle İcra Müdürlüğünce takibin durdurulmasına karar verilmesi doğru ise de, alacaklının takibe tereke aleyhine veya mirasçıların aleyhine devamına yönelik talebinden sonra yukarıda belirtilen ilkeler uyarınca işlem yapılması gerekirken, mirasçılar hakkında takibin devamı yönünde herhangi bir talep olmaksızın, takibin üç ay süre ile durdurulması yönünde karar verilmesi doğru değildir. O halde Mahkemece şikayetin kabulü yerine reddine karar verilmesi isabetsizdir.
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 16.05.2007 gününde oybirliğiyle karar verildi.
