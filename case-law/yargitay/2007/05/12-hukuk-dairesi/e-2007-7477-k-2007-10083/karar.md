@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2007/7477 E. , 2007/10083 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Menderes Sulh Hukuk Mahkemesi
+TARİHİ : 24/01/2007
+NUMARASI : 2006/608-35
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK.nun 134/2. maddesi uyarınca ihalenin feshini, satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler isteyebilirler.Somut olayda ihalenin feshi talebinde bulunan şikayetçi, icra takibinde taraf olmadığı gibi tapu sicilinde ilgili sıfatı da bulunmamaktadır. Öte yandan şikayet konusu ihaleye de pey sürmek suretiyle katılmamıştır. Bu nedenlerle ihalenin feshi davası açmasına yasal imkan yoktur. O halde, Mahkemece şikayetin aktif husumet yokluğundan reddi gerekirken işin esasının incelenmesi doğru değil ise de sonuçta şikayet reddedildiğinden karar sonucu itibari ile doğrudur. Ancak İİK. nun 134. maddesinin ikinci fıkrasının son cümlesine göre işin esasına girilmeden ihalenin feshi talebinin reddi halinde davacının para cezasına hükmedilemeyeceği öngörülmektedir. Bu durumda şikayetçinin ihalenin feshi istemi aktif husumet yokluğu nedeniyle ve işin esasına girilmeden reddedileceğinden aleyhine ihale bedelinin %10’u oranında para cezasına hükmedilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekmekle beraber anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından karar düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Şikayetçi vekilinin temyiz itirazlarının kısmen kabulü ile Menderes Sulh Hukuk Mahkemesi'nin 24.01.2007 tarih ve 2006/608 esas, 2007/35 karar sayılı kararının hüküm bölümünün (1) numaralı bendinde yer alan (davanın mahiyeti itibari ile ihalenin feshi niteliğinde olduğundan davacı tarafın %10 para cezası ile cezalandırılmasına) sözcüklerinin karar metninden çıkartılmasına, mahkeme kararının düzeltilen bu şekli ile İİK 366 ve HUMK’nun 438.maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına mahal olmadığına, 16.05.2007 gününde oybirliğiyle karar verildi.
