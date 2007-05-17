@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1821 E. , 2007/1800 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 139 ada 21 ve 22 parsel sayılı 980, 64 ve 592,81 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle 21 nolu parsel ...ve ..., 22 nolu parselde ... ve ... adına eşit paylarla tespit edilmiştir. Davacı ... yasal süresi içinde taşınmazın yarı payının ...'nin değil ... ...'nin olduğu ve ondanda kendisinin satın aldığı iddiasına dayanarak dava açmıştır. Yargılama sırasında ... ve ... Bezen, taşınmazın murisleri ... adına tespiti ve ... payının önalım hakkı nedeniyle adlarına tescili gerektiği, bu nedenle ...'inde davaya müdahil davalı olarak katılması gerektiği iddiasına dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne taşınmazlarda 1/2 ...'e ait hissenin iptali ile davacı ... adına tesciline, asli müdahale dava dilekçesinin görev yönünden reddine, istek halinde Sulh Hukuk Mahkemesine gönderilmesine karar verilmiş; hüküm, müdahil davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.5.2007 gününde oybirliği ile karar verildi.
