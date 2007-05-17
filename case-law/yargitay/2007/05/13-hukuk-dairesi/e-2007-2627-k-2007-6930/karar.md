@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/2627 E. , 2007/6930 K.
+
+"İçtihat Metni"
+... vekili avukat ... ile 1-... 2-... vs. vekili avukat ... aralarındaki dava hakkında ... 1 Asliye Hukuk Mahkemesinden verilen 21.12.2005 ... ve 1325-653 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Davacı, emanet olarak verdiği menkullerin aynen iadesi veya bedeli olan 650.000.000 TL nin tahsili isteğinde bulunmuş, mahkemece 21.12.2005 gününde menkullerin iadesine, aynen iade mümkün olmaması halinde 342.00 YTL in tahsiline karar verilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 ... ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davalı tarafından temyiz edilen bölüm karar tarihi itibariyle 1.000.000.000 TL yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427 maddesinin 2.fıkrası gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçelerinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin harcın istek halinde temyiz edene iadesine, 17.5.2007 gününde oybirliğiyle karar verildi.
