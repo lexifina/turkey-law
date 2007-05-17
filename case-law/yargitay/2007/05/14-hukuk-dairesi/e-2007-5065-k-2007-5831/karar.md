@@ -1,0 +1,14 @@
+(Kapatılan)14. Hukuk Dairesi 2007/5065 E. , 2007/5831 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 16.12.2005 gününde verilen dilekçe ile tapu iptali tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 30.11.2006 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, 6.11.1991 tarihli ihale satışına dayalı tapu iptali ve tescil istemine ilişkindir.
+Davalı ihalenin Milli Emlak Genel Müdürlüğünce onaylanmadığını, arada geçen sürede taşınmaz değerinin arttığını, dava tarihindeki bedelin ödenmesi halinde dava konusu taşınmazın davalıya ihalesiz temlik edileceğini, açılan davanın reddini savunmuştur.
+Mahkemece ihale bedeli olan 836.50 YTL ile bunun dava tarihine kadar işlemiş faizi 12.918.91 YTL. toplamı 13.755.41 YTL davalıya ödenerek istemin kabulüne karar verilmiştir.
+Hükmü davalı temyiz etmiştir.
+Dosya kapsamındaki bilgi ve belgelerden; 1405 parsel sayılı taşınmaz satış ihalesinin 6.11.1991 tarihinde 836.50 YTL bedel üzerinden yapıldığı ihale şartnamesi gereği onay makamı olan Milli Emlak Genel Müdürlüğünce ihalenin onaylanmadığı, 9.12.1991 günlü onaylamama işleminin iptali için davacı tarafından İdare Mahkemesine dava açıldığı, İdare Mahkemesince onaylanmama işleminin iptal edildiği, kararın Danıştay 6.Dairesince 9.02.2000 tarihinde onaylandığı, karar düzeltme isteminin de 12.6.2001 tarihinde sözü edilen dairece reddolunduğu, böylece bu tarihte satış işleminin onaylanmama kararının ortadan kalktığı anlaşılmaktadır. Görülüyor ki, 12.6.2001 tarihine
+kadar geçen süredeki taşınmaz değerindeki artışlara davacının kusuru ile sebebiyet vermediği yargı kararları ile sabittir. Dolayısıyla davacıyı 12.6.2001 tarihine kadar geçen süredeki taşınmaz değer artışından sorumlu tutmak mümkün değildir.
+Ancak, dava 16.12.2005 tarihinde açılmış, davacı davayı geç açmak suretiyle davalı Hazinenin zararının artmasına sebebiyet vermiştir. Hal böyle olunca mahkemece; ihalenin onaylamama işleminin iptaline ilişkin yargı kararının kesinleştiği 12.06.2001 tarihindeki taşınmazın olası değeri ile davanın açıldığı 16.12.2005 tarihindeki olası değeri yerinde keşif yapılarak ve bu husustaki taraf delilleri toplanarak bilirkişiye yöntemince hesap ettirilmeli, 16.12.2005 tarihi ile 12.6.2001 tarihleri arasında tespit edilecek değer farkına ilk ihale bedeli olan 836.50 YTL. ilave edilerek davacıya bu tutarın depo ettirilmesi suretiyle istem hüküm altına alınmalıdır. Değinilen yön bir yana bırakılarak taşınmaz değerini faiz hesabı ile bulan bilirkişi raporuna bağlı kalınarak davanın kabulü doğru olmamış kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, 17.5.2007 tarihinde oybirliği ile karar verildi.
