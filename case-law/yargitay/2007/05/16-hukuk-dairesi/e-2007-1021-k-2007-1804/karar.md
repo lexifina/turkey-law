@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1021 E. , 2007/1804 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1-Davacı taraf dayanağı Eylül 1339 tarih (65), Temmuz 1341 tarih (34), 8.10.1942 tarih (26) ve (42) ve 21.12.1972 tarih (48) sayılı tapu kayıtlarının tesislerinden itibaren tüm tedavül, varsa haritaları ve revizyonlarıyla (revizyon gördükleri taşınmazların onaylı tutanak örnekleri ve tespit tapu kayıtlarıyla) merciilerinden celbiyle dosya içine konulması,
+2-Davalı taraf ve tespit dayanağı T.Sani 1928 tarih (4) numaralı tapu kaydının gittileri arasında görünen Nisan 1976 tarih (37) numaralı tapu kaydının tüm tedavül ve revizyonlarıyla merciinden celbiyle dosya içine konulması, bu kayıt ve tespit dayanağı T.Sani 928 tarih (4) nolu tapu kaydının gittileri arasında görünen 16.6.1950 tarih (55), 2.1.1948 tarih (2), 30.11.1960 tarih (130), 3.4.1962 tarih (6) ve 16.9.1954 (42) sayılı tapularda 1.11.1975 tespit tarihinden sonra yapılmış tüm intikal ve tedavüllerin merciinden celbiyle dosya içine konulması,
+3-Çekişmeli taşınmaz ile komşu taşınmazlara uygulanmış 1936 tarih 910, 911, 912, 949, 953, 5373 ve 6513/9 nolu vergi kayıtlarının merciinden celbiyle dosya içine konulması,
+4-Gerekçeli kararın; davacılar ...’na tebliğ edildiğine dair dosyada bilgi bulunmadığından, kendilerine tebligat yapılmışsa mazbatalarının dosyasına konulması veya kayıtlara dayanılarak tebliğ günlerinin açıklanması, kendilerine tebligat yapılmamışsa usulen tebligat yapılarak mazbatalarının dosyasına konulması,
+5-Karar tarihinde reşit olan ...’ya ait vekaletname veya karar tebliğine ilişkin mazbatalar dosyada bulunmamaktadır. Reşit olmalarından sonra düzenlenmiş vekaletnameleri varsa dosyasına konulması, yoksa kararın usulen kendilerine tebliğinin sağlanarak mazbatalarının dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 17.5.2007 gününde oybirliğiyle karar verild
