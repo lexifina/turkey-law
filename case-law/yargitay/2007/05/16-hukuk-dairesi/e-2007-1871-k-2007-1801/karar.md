@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1871 E. , 2007/1801 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 135 ada 94, 137 ada 108 ve 109 parsel sayılı 26988,23, 1933,75 ve 4585,95 metrekare yüzölçümündeki taşınmazlardan 94 nolu parsel ham toprak olması diğerleri 1.4.1947 tarih 3 sıra nolu tapu kaydın nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde tapu kayıtları ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli 135 ada 94 parsel sayılı taşınmazın fen bilirkişilerin 14.6.2006 havale tarihli rapor ve krokilerinde "A" ile kırmızı renkle gösterilen 3622,26 metrekare miktarındaki kısmının davacı ... adına, geri kalan kısmının davalı Hazine adına tesciline, 137 ada 108 ve 109 parsel sayılı taşınmazların davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.5.2007 gününde oybirliği ile karar verildi.
