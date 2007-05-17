@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/4818 E. , 2007/6457 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+MÜDAHİL : HAZİNE
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişiler ile Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ...Beldesi 147 ada 16 parsel sayılı 20852 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ... Bük adına tesbit edilmiştir. Davacı ... ve müdahil Hazine, taşınmazın orman olduğu iddiasıyla, diğer davacılar ise taşınmazlara ortak muris ... Bük'ten intikal eden miras payları olduğu iddiasıyla dava açmışlardır. Mahkemece, Orman Yönetiminin davasının kısmen kabulüne, gerçek kişilerin davasının reddine ve dava konusu parselin (b) 6662.42 m2 bölümünün orman niteliği ile Hazine, (a) 14184.68 m2 bölümünün tespit gibi ... Bük adına tapuya tesciline karar verilmiş, hüküm davacı gerçek kişiler ile Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 02.07.1979 tarihinde ilan edilip kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın (b) bölümünün kesinleşen orman kadastro sınırları dışında kalmakla birlikte eylemli orman niteliğinde olduğu, (a) bölümünün ise orman sayılmayan yer olup, davacı ve davalı gerçek kişilerin ortak murisi ... Bük tarafından sağlığında davalı ...'e hibe edildiği gözönünde bulundurularak yazılı şekilde hüküm kurulmasında isabetsizlik olmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimi ve gerçek kişilere ayrı ayrı yükletilmesine, Hazineden harç alınmasına yer olmadığına 17/05/2007 gününde oybirliği ile karar verildi.
