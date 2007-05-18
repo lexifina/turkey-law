@@ -1,0 +1,13 @@
+(Kapatılan)14. Hukuk Dairesi 2007/4790 E. , 2007/5937 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mah. Sıf.)
+
+Davacı vekili tarafından, davalılar aleyhine 24.4.2006 gününde verilen dilekçe ile tapu iptali tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 13.2.2007 günlü hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, yükleniciden kazanılan şahsi hakka dayalı tapu iptali ve tescil istemine ilişkindir.
+Mahkemece, istem red edilmiş, kararı davacı temyiz etmiştir.
+Dosyada yer alan bilgi ve belgelerden davalılar arasında biçimine uygun düzenlenmiş 28.6.2005 tarihli arsa payı devri karşılığı inşaat yapım sözleşmesi bulunduğu, anılan sözleşme uyarınca dava konusu 5 numaralı mesken niteliğindeki bağımsız bölümün davalı yüklenici ... ...’a bırakıldığı anlaşılmaktadır.
+Davacı ile davalı yüklenici arasında düzenlenen 16.09.2005 günlü taşınmaz mal satış vaadi sözleşmesinden ise 5 numaralı bağımsız bölümün 5000 YTL ve 3758 ada 7 parselde yapılacak inşaatın mimari projesinin davacı yanca çizilmesi karşılığı satışının vaad edildiği görülmektedir. Davacı, davalı yüklenici ile dava dışı arsa sahipleri arasında yapılan arsa payı devri karşılığı inşaat yapım sözleşmesinin tarafı olmadığı gibi 16.09.2005 günlü taşınmaz mal satış vaadi sözleşmesinde bu sözleşme hükümlerine gönderme de yapılmamıştır. Dolayısıyla, 23.06.2005 günlü sözleşme hükümleri tarafları bakımından hüküm ve sonuç meydana getireceğinden, ruhsat alınması için kararlaştırılan süre o sözleşmenin tarafı olmayan davacıyı bağlamaz. Kaldı ki, 16.09.2005 günlü sözleşmede davacının çizimini üstlendiği proje için bir süre
+de öngörülmemiştir. Borçlar Kanununun 74. maddesi gereğince yanlar ifa için süre kararlaştırılmamışsa borcun hemen ifa ve derhal icrası alacaklı tarafından talep edilerek borçlu temerrüde düşürülmeden borçlu temerrüdünden bahsedilemez. Bütün bunların dışında ilgili odalardan alınan yanıta göre davacı tarafından çizilen projenin kabul görerek işlem dosyasına alındığı da sabittir. 16.09.2005 günlü sözleşmenin bedel koşulunu yerine getiren davacı davalı yükleniciden sözleşmenin karşı edimin olan mülkiyet aktarımını isteyebileceğinden delillerin açıklanan doğrultuda değerlendirilerek sonucuna uygun bir hüküm kurulması yerine istemin somut olaya uygun düşmeyen bazı gerekçelerle reddi doğru olmamış kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, peşin yatırılan harcın iadesine, 18.05.2007 tarihinde oybirliği ile karar verildi.
