@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2007/5295 E. , 2007/5899 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 31.10.2005 gününde verilen dilekçe ile tapu iptali ve yayla olarak özel siciline yazılması istenmesi üzerine yapılan muhakeme sonunda davanın kabulüne dair verilen 11.05.2006 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle tayin olunan 21.11.2006 günü mürafaa icrasından sonra dosyada görülen eksikilik nedeniyle evrak mahalline iade edilmiştir. Anılan eksikliğin giderildiğinden bahisle dosya tekrar Dairemize gönderilmiş olmakla içerisindeki bütün kağıtlar incelenerek gereği düşünüldü.
+_K A R A R _
+Bir önceki geri çevirme kararı uyarınca işaret edilen eksiklikler temin edilerek gönderilmiş ise de kayıtların dayanağını teşkil ettiği anlaşılan Tarsus Tapu Sicil Müdürülüğünden Şubat 340 tarih 146 sıra numaralı tapu kaydının eski yazı ile yazılı olmasından ötürü mütercim bulunmaması nedeniyle çıkarılamadığı anlaşılmaktadır. Mahkemece uygun bilirkişinin tespitinden sonra elamanın bulunduğu yerde nazara alınarak gerektiğinde yolluk ücretide hesap edilmek suretiyle bilirkişi ücreti belirlenerek davacı Hazineden alındıktan sonra Tarsus Tapu Sicil Müdürülüğünden Şubat 340 tarih 146 sıra numaralı tapu kaydı ve ilk tesis tarihine kadar bunun geldileri Türkçe'ye çevriltirilerek alınacak bilirkişi raporunun evraka eklenmesinden sonra dosyanın temyiz incelemesi için Dairemize yeniden gönderilmek üzere MAHALLİNE İADESİNE, 18.05.2007 gününde oybirliği ile karar verildi.
