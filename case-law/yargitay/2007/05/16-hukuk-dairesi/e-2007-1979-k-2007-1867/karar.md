@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1979 E. , 2007/1867 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 7817 parsel sayılı 30802552 metrekare yüzölçümündeki taşınmaz orman vasfıyla Hazine adına tespit edilmiştir. Davacı, yasal süresi içinde vergi kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parselin tespit gibi orman vasfıyla Hazine adına tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Mahkemece çekişmeli parselin kesinleşmiş orman tahdidi kapsamında kaldığı gerekçesiyle orman vasfı ile Hazine adına tesciline dair hüküm kurulmuş isede, davacının talep ettiği taşınmaz bölümü 28.09.2003 tarihinde kesinleşen ve 7817 parsel numarası altında Hazine adına orman vasfı ile tespit edilen parsel içerisinde kalmaktadır. 3402 sayılı Kadastro Yasasının 26. maddesi uyarınca tespiti kesinleşen taşınmazlar hakkında görevli mahkemenin Kadastro Mahkemesi olmayıp genel hukuk mahkemeleri olduğunun mahkemece gözardı edilmesi ve görevsizlik kararı verilmesi gerektiği düşünülmeden işin esasına ilişkin yazılı şekilde hüküm kurulması isabetsiz bulunmaktadır. Temyiz itirazlarının bu nedenle kabulü ile usul ve yasaya aykırı olan hükmün BOZULMASINA, 21.5.2007 gününde oybirliği ile karar verildi.
