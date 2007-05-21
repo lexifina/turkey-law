@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2007/3181 E. , 2007/5151 K.
+
+"İçtihat Metni"
+Davacı ...Ş İflas İdaresi vek.Av....ile davalı ... vek.Av.... aralarındaki itirazın iptali davası hakkında...1. Asliye Ticaret Mahkemesinden verilen 15.5.2006 gün ve 311-172 sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+Dairemiz geri çevirme kararında icra takip dosyası aslı istenmiş ise de, mahkemece icra takip dosyasının dosya içinde bulunduğu gerekçesiyle dosyanın yeniden Dairemize gönderildiği anlaşılmıştır. Oysa dosya içindeki icra takip dosyası içinde bulunan belgelerin büyük çoğunluğunun bu arada heyetçe incelenmesine gerek görülen takip talebinin "aslı gibidir" şerhi verildikten sonra ... 6.İcra Müdürlüğünce tasdik edilmiş olduğu ve böylece dava dosyası içindeki icra dosyasının asıl dosya olarak değerlendirilemeyeceği sonucuna varılmıştır. Davacı taraf kefilin kefalet limitinin takip talebinin arka sayfasında açıklandığını iddia etmekte olup, icra dosyasındaki takip talebi örneğinin 1.sahifesinde de aynı açıklama yer almasına rağmen takip talebinin arka sayfasının örneğinin dosyaya konulmaması sebebiyle iddiaların değerlendirilmesi olanağının bulunmadığı anlaşıldığından bu noksanlığın tamamlanması ve ayrıca ödeme emrinin aslının arka sayfasında da aynı şekilde açıklamalar var ise bunların da ikmal edilerek dosyaya konulmasından sonra yeniden gönderilmek üzere dosyanın mahkemesine ÇEVRİLMESİNE, 21.5.2007 gününde oybirliğiyle karar verildi.
