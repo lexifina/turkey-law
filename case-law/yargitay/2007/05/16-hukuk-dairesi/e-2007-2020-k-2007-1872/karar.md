@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2020 E. , 2007/1872 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 343 ada 31 parsel sayılı 44.656.17 metrekare yüzölçümündeki taşınmaz 4753 sayılı Kanun hükmüne göre oluşturulan tapu kaydına istinaden Hazine adına tespit edilmiştir. Davacı eski tarihli ve Hazine temlikiyle oluşan tapu kaydına dayanarak dava açmıştır. Yargılama sırasında müdahiller tapu kaydına dayanarak davaya katılmışlardır. Mahkemece yapılan yargılama sonunda; davacının ve müdahiller....'nın davasının kabulüne, ... ...'in davasının sübut bulmadığından, diğer müdahillerin davasının feragat nedeniyle reddine ve çekişmeli parselin tamamı 3072 hisseden 2928 hissesinin ..., 24'er hissesinin.... adlarına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, eski tarihli ve Hazine temlikiyle oluşan sabit sınırlı davacı tapusuna değer verilerek hüküm kurulması doğru bulunduğuna göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.5.2007 gününde oybirliği ile karar verildi.
