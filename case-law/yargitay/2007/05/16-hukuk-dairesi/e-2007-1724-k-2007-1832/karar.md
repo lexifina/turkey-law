@@ -1,0 +1,5 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1724 E. , 2007/1832 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava, miras yolu ili gelen hak iddiasına dayalı tapu iptal ve tescil isteğine ilişkin olduğu, davada davacı tarafından herhangi bir tapu kaydına dayanılmadığı gibi 1.Hukuk Dairesinin gönderme kararında belirtildiği gibi 2981 sayılı yasanın da uygulanmasının söz konusu olmadığı, söz konusu olsa dahi 29.1.2007 tarih 1 sayılı Yargıtay Başkanlar Kurulu kararı gereğince 2981 sayılı yasadan kaynaklanan uyuşmazlıklara 1.2.2007 tarihinden itibaren 1.Hukuk Dairesince bakılacağı anlaşılmakla, kararın temyiz incelemesi görevi 2797 sayılı Yargıtay Kanunu ve 23.1.1998 tarihli Yargıtay Başkanlar Kurulu kararı gereğince Dairemize ait bulunmadığı, temyiz inceleme görevinin Yargıtay 1.Hukuk Dairesine ait bulunduğu, ancak 1.Hukuk Dairesince 2007/2742-3738 sayılı kararı ile Dairemize aidiyet kararı verildiğinden, görevli Dairenin belirlenmesi için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kurulu’na GÖNDERİLMESİNE, 21.5.2007 gününde oy birliği ile karar verildi.
