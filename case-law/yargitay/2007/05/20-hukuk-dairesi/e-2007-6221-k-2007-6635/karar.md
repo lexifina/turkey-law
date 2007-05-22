@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/6221 E. , 2007/6635 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ve davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 101 ada 34, 44, 56 ve 547, 102 ada 227 ve 111 ada 238 parsel sayılı taşınmazlar, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı ..., taşınmazların orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulü ile 101 ada 547 parselin tamamı ile 101 ada 34 parselin A=1658.96 m2'lik, 56 parselin A=626.74 m2'lik, 44 parselin A=1140.69 m2'lik ve 111 ada 238 parselin A=169.41 m2'lik bölümlerinin orman niteliği ile Hazine adına, 102 ada 227 parselin tamamı ile 101 ada 34, 44, 56 ve 111 ada 238 parsellerin kalan bölümlerinin tesbit gibi davalı ... adına tapuya tesciline karar verilmiş, hüküm davacı ve davalı tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parseller kısmen orman alanı içinde bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli 101 ada 547 parsel sayılı taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan, 102 ada 227 parsel sayılı taşınmazın orman sayılmayan, 101 ada 34, 44 ve 56 parsel sayılı taşınmazlar ile 111 ada 238 parsel sayılı taşınmazın ise, kısmen orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, davacı ... ve davalı ...'ın bu parsellere yönelik olarak yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 22/05/2007 gününde oybirliği ile karar verildi.
