@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1843 E. , 2007/1908 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "İmar parsellerinin dayanağını teşkil eden idari kararın iptalinden sonra imar öncesi kadastral mülkiyet durumunun geri döneceği, bu nedenle öncelikle idari işlemin idari yargı yerinde iptalinin sağlanması konusunda davacılara süre verilmesi, idari yargı yerinden alınacak karara göre değerlendirme yapılıp uyuşmazlığın bundan sonra sonuçlandırılması gerektiği, ayrıca davalıların gerçekte iyi niyetli olup olmadığı, tapuya güven ilkesinin uygulama imkanının bulunup bulunmadığının araştırılıp, tartışılması" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda; davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA 22.5.2007 gününde oybirliği ile karar verildi.
