@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2007/8313 E. , 2007/10655 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kadıköy 2. İcra Mahkemesi
+TARİHİ : 14/07/2006
+NUMARASI : 2006/820-973
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 13.02.2007 tarih, 24172-2104 sayılı daire ilamının müddeti içinde tashihen tetkiki davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK. nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442. maddeleri uyarınca (REDDİNE), takdiren 160 YTL para cezası karar düzeltme isteyenden alınarak hazineye gelir yazılmasına, ilam harcı tam yatırıldığından başkaca harç alınmasına mahal olmadığına, 23.05.2007 gününde oybirliğiyle karar verildi.
