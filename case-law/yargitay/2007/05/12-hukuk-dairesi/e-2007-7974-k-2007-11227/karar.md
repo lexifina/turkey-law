@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2007/7974 E. , 2007/11227 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kadıköy 2. İcra Mahkemesi
+TARİHİ : 01/11/2006
+NUMARASI : 2006/936/1352
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasına mutazammın 01.02.2007 tarih, 2006/23977-2007/1561 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Genel haciz yolu ile başlatılan takibe karşı borçlular vekili alacaklı olarak belirtilen şahsa karşı herhangi bir borçları olmadığını itirazen ileri sürmesi üzerine alacaklı taraf, itirazın kaldırılmasını İcra Mahkemesinden talep etmiştir.
+Takip, borçlular tarafından alacaklı tarafın katılımı ile düzenlenmiş 23.02.2006 tarihli borç tasfiye protokolüne dayanmaktadır. Söz konusu protokolde, borçlular tek taraflı beyana bulunarak alacaklı ile aralarında mevcut bulanan borcun nasıl ödeneceğini belirttikten sonra eski hesapta kalan borcun kapanacağını, yeni borç ile borcun 165.700. EURO olduğunu kabul ve taahüt ettikleini ve bu alacağın en son 28.02.2006 tarihinde ödenmemesi halinde 165.700. EURO üzerinden yasal işleme geçilmesini borçlular kabul ve taahüt etmişlerdir. Görüldüğü gibi bu belge borçluların beyan ve taahütlerini içermektedir. Alacaklı tarafın bir katılımı veya bir edimi söz konusu değildir. Yani borçlular protokolde hiçbir kayıt ve şart ileri sürmeksizin borçlu olduklarını ikrar etmektedirler. Belge bu haliyle İİK.nun 68/1. maddesinde yazılı belge niteliğindedir. Borçlular İcra Müdürlüğüne yaptıkları itirazlarında belge altındaki imzalarına karşı çıkmayıp borçlu olmadıklarını ileri sürmüşlerdir. Mahkemece, bu durumda borcun ödendiği de kanıtlanamadığına göre borçlu itirazının kaldırılmasına karar vermek gerekirken belgenin açık borç ikrarı olmadığından bahisle reddine karar verilmesi isabetsiz olup mahkeme kararının bu sebeple bozulması gerekir iken onandığı anlaşılmakla alacaklı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 01.02.2007 tarih, 2006/23977 esas, 2007/1561 sayılı onama kararının kaldırılmasına mahkeme kararının yukarıda belirtilen nedenlerle, İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 24.05.2007 gününde oybirliğiyle karar verildi.
