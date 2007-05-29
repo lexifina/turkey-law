@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/6375 E. , 2007/7138 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+D. DAVALI : ORMAN YÖNETİMİ
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine ve dahili davalı Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyü ... (... Tepesi) mevkiinde bulunan taşınmazın, tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek, Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, (A) ile işaretli 8526.94 m2 yüzölçümlü taşınmaz hakkındaki davanın kabulü ile davacı ... adına tapuya tesciline, karar verilmiş, hüküm davalı Hazine ve dahili davalı Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır. Genel arazi kadastrosu işlemi ise, 1966 yılında yapılmış ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 29/05/2007 gününde oybirliği ile karar verildi.
