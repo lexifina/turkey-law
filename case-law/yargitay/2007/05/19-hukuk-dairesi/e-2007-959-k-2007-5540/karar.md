@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2007/959 E. , 2007/5540 K.
+
+"İçtihat Metni"
+Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalıdan faturalara dayalı olarak toplam 3.160.84.-YTL. alacağı bulunduğunu, alacağın tahsili için yapılan icra takibinden sonra davalının 30.05.2006 keşide tarihli ve 3.160.00.-YTL. bedelli çeki gönderdiğini, müvekkili şirketin 09.05.2006 tarihli noter ihtarıyla çeki iade ettiklerini, bu tarihten sonra yapılan posta yoluyla yapılan havaleyi de kabul etmediklerini, davalının avukatlık ücretini ve diğer masrafları ödemekten kaçındığını ileri sürerek davalının itirazının iptaline, % 40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin ödeme emrinin tebliğinden önce borcunu ödemek için davacıya çek gönderdiğini, çekin kabul edilmemesi üzerine havale yoluyla konutta ödemeli olarak fatura bedellerini posta yoluyla gönderdiğini, davacının bu ödemeyi de kabul etmediğini, davacının icra takibine geçerek takip giderleri, faiz ve vekalet ücretini talep ettiğini, asıl alacağı ödemeye hazır olduklarını beyan ederek davanın reddini savunmuştur.
+Mahkemece davalının asıl alacak tutarını kabul ettiği için takibe itirazının haksız olduğu, davalının borcunu ödeme emrinin bildirilmesi üzerine icra dosyasına yatırması ve itiraz etmemesi gerekirken, posta aracılığıyla borcunu ödemek istediğini belirterek borca itiraz yolunu seçtiği, bunun ödeme emrinin tebliğinden sonra temerrüde düşmesini engellemediği gerekçesiyle ... 10.İcra Müdürlüğü’nün 2006/3586 sayılı dosyasındaki icra takibinin 3.160.84.-YTL. asıl alacak üzerinden sürmesine, asıl alacağa takip tarihinden itibaren reeskont faizi uygulanmasına karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 29.05.2007 gününde oybirliğiyle karar verildi.
