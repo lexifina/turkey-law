@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/3991 E. , 2007/7139 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAHİLİ DAVALI : ... ...
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı Hazine, ... Beldesi 1696 parsel sayılı taşınmazın yörede 1976 yılında yapılan ve kesinleşen 2/B uygulaması sınırları içinde kaldığını, davalı adına olan tapu kaydının iptali ile Hazine adına tescilini istemiştir. Mahkemece davanın kısmen kabulüne, taşınmazın (A) ile işaretli 409.27 m2'lik bölümünün tapusunun iptali ile Hazine adına, (B) ile işaretli 352.73 m2 bölümünün 1/2 hisse itibarı ile ... çocukları ... ...ve ... ... adlarına tesciline karar verilmiş, hüküm davacı Hazine ve davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen 2/B uygulaması sınırları içinde kalan tapu kaydının iptal ve tesciline ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; 6831 Sayılı Yasanın 2/B madde uygulaması ile orman sınırları dışına çıkarıldığı belirlenen taşınmaz bölümününe ait tapu kaydının beyanlar hanesine bu yolda şerh verilmesi gerekirken, değinilen yönün gözardı edilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasına “taşınmazın (A) ile işaretli bölümünün tapu kaydındaki beyanlar hanesine 6831 Sayılı Yasanın 2/B madde uygulaması ile Hazine adına orman sınırları dışına çıkarılan yerlerden olduğunun şerh verilmesine" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının gerçek kişiye yükletilmesine, Hazineden harç alınmasına yer olmadığına 29/05/2007 günü oybirliğiyle karar verildi.
