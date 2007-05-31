@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2007/3981 E. , 2007/7153 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı, dava dilekçesinde sınırlarını bildirdiği, ... Köyü, ... alanı- ... beleni mevkiinde bulunan tahminen 4-5 dönüm yüzölçümündeki taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adlarına tescilini istemiştir. Mahkemece davanın REDDİNE karar verilmiş, hüküm davacı gerçek kişi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazn tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde, 1945 yılında yapılıp kesinleşen orman kadastrosu ile 1980 yılında yapılıp 02.04.1981 tarihinde ilan edilen aplikasyon ve 1744 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2. madde uygulaması, 1985 yılında yapılıp, 23.05.1986 tarihinde ilan edilen aplikasyon ve 2896 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2/B madde uygulaması vardır.
+Taşınmazın bulunduğu ... Köyünde genel arazi kadastrosu 04.10.1963 ila 24.02.1981 tarihleri arasında yapılmış, sonuçları 18.05.1981 ila 19.06.1981 tarihleri arasında ilan edilmiş, çekişmeli taşınmaz bu çalışmalarda orman olarak tapulama dışı bırakılmış, aynı köyde daha sonra 1999 ila 2000 yıllarında kullanım kadastrosu yapılmış, çekişmeli taşınmaz için kadastro tesbit tutanağı düzenlenmemiş, sadece 1753 parsel sayısı verilmiştir.
+
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve kesinleşmiş orman kadastro haritasının uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporuyla çekişmeli taşınmazın 3116 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman kadastrosu sınırları içinde olduğu ve 1744 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2. madde ve 3302 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2/B madde uygulamasına konu edilmediği, genel arazi kadastrosunda ve 2924 Sayılı Yasa hükümlerine göre yapılan arazi kadastrosunda orman sınırları içinde bulunduğu için kadastro dışı bırakıldığı, taşınmaz makiye ayrılmışsa da, davacının zilyetliğe dayandığı, özel yasaları gereği oluşturulmuş bir tapu kaydının bulunmadığı, makiye yarılan yerlerin kazandırıcı zamanaşımı yoluyla edinilemeyeceği belirlenerek davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 31/05/2007 gününde oybirliği ile karar verildi.
