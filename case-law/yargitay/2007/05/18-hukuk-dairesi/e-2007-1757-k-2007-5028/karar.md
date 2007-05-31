@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/1757 E. , 2007/5028 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde kamulaştırma bedelinin arttırılması istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiş, temyiz incelemesinin duruşmalı olarak yapılması ise davacı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davacı Vek.Av.... ile davalı Vek.Av....geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosya eksilklik nedeniyle mahkemesine geri çevrilmiş bu kez iade edilmekle dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-2942 Sayılı Yasanın 4650 Sayılı Yasa ile değişik ll.maddesinin l.fıkrasının f bendi uyarınca bilirkişi kurulu, arazi niteliğindeki taşınmaz malın kamulaştırma tarihindeki mevki ve şartlarına göre ve olduğu gibi kullanılması halinde getireceği net gelirini esas tutarak düzenleyeceği raporda, bedelin tespitinde etkili olacak bütün nitelik ve unsurları ve her unsurun ayrı ayrı değerini belirtmek suretiyle ve ilgililerin de beyanını dikkate alarak gerekçeli bir değerlendirme raporuna dayalı olarak taşınmaz malın değerini tespit etmelidir. Yargıtay’ın yerleşmiş uygulamalarında ise özel ve dikkate alınması gereken haklı bir neden bulunmadıkça tarım arazilerinin olduğu gibi kullanılması halinde getireceği net gelir üzerinden bilimsel yöntemle yapılacak değerlendirmede münavebeye alınacak ürünler için dekar başına elde edilecek ortalama verim, üretim gideri ve toptan satış fiyatına ilişkin olarak ciddi istatistiki bilgilere dayalı olduğu bilinen o yerdeki Tarım Müdürlüğü verilerinin esas alınması aranmaktadır.
+Geri çevirme kararı üzerine dosyaya getirtilen İlçe Tarım Müdürlüğünün 2004 yılı veri cetvelinde susamın dekar başına ortalama üretim gideri 42.000.000 TL, domatesin 265.000.000 TL olarak bildirildiği halde sırasıyla 20.640.000 TL, 387.000.000 TL olarak alınmak suretiyle hesaplama yapılması,
+2-Davalı idare harçtan muaf olduğu halde, hükmolunan bedel üzerinden harç hesap edilerek davacıdan tahsili,
+3-Karar tarihinde geçerli olan avukatlık asgari ücret tarifesine göre kabul ve red olunan miktarlar dikkate alınarak davacı ve davalı yararına nisbi avukatlık ücretine hükmedilmesi gerekirken yerinde olmayan gerekçe ile avukatlık asgari ücret tarifesinin 3. maddesine göre eksik avukatlık ücreti takdiri,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davalı ve davacı yararına takdir edilen 500,00 YTL. vekalet ücretinin davacıdan alınarak davalı tarafa, davalıdan alınarak davacı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edenlerden davacı tarafa iadesine, 31.5.2007 gününde oybirliğiyle karar verildi.
