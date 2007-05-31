@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2069 E. , 2007/2093 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 593 parsel sayılı 16.000 metrekare yüzölçümündeki taşınmaz ve 570 parsel sayılı 16.300 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. İtirazı Kadastro Komisyonunda reddedilen davacı Hazine, ... taşınmazların metruken Hazine’ye geçen yerlerden olduğu iddiasına dayanarak dava açmıştır. Yargılama sırasında .... kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacı Hazine ve müdahil davacıların davasının reddine ve çekişmeli parsellerin payları oranında davalı ... mirasçıları adına tesciline karar verilmiş; hüküm, davacı Hazine vekili ve müdahil ... tarafından temyiz edilmiştir.
+1- Davacı Hazine vekili kendisine 7.3.2006 tarihinde tebliğ edilen kararı 21.04.2006 tarihinde temyiz süresi geçirildikten sonra temyiz ettiğinden Hazine’nin çekişmeli her iki parsel yönünden temyiz talebinin süre yönünden REDDİNE,
+2- Müdahil davacı ...’ın 593 parsele ilişkin temyiz itirazlarına gelince; Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, çekişmeli taşınmazın önceleri davalı ...’in ölümü ile mirasçılarının zilyetliğinde olduğu, müdahil davacı ...’ın hiçbir şekilde taşınmaza zilyet olmadığı belirlendiğine göre yerinde olmayan tüm temyiz itirazlarının reddi ile hükmün ONANMASINA, 31.5.2007 gününde oybirliğiyle karar verildi.
