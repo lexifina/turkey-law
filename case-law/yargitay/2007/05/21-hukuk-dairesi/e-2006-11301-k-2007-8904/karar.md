@@ -1,0 +1,16 @@
+21. Hukuk Dairesi 2006/11301 E. , 2007/8904 K.
+
+"İçtihat Metni"
+Mahkemesi : Diyarbakır İş Mahkemesi
+Tarih : 07.06.2006
+No : 911-348
+
+Davacı, 01.11.1994 tarihinden itibaren davalı işveren nezdinde çalıştığının tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Davacı, Diyarbakır Valiliği ve Sosyal Sigortalar Kurumu aleyhine açtığı davada, D. Öğretmenevi’nde 01.11.1994 tarihinden itibaren hizmet akdine dayalı olarak sürekli çalıştığının tesbitini istemiştir. Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hizmet tesbiti davaları sonuçta, tesbiti istenilen süreye ilişkin sigorta primlerinin tahsili istemini de içerdiğine göre, 506 sayılı Sosyal Sigortalar Kanunu’nun 80. maddesinin açık hükmü de dikkate alındığında, bu yolda yapılacak işlemin sonradan işverenin hak alanını da ilgilendireceği açıktır. Hal böyle olunca da bu tür davalarda gerçek işverenin de taraf bulunması doğal ve hatta zorunludur. Yargıtay’ın yerleşik uygulaması da bu doğrultudadır. Nitekim, Hukuk Genel Kurulu’nun 04.10.2000 gün ve E. 2000/21-1241, K.2000/1236 sayılı kararı da aynı esasları içermektedir.
+3797 sayılı M.E.B.’nın Teşkilat ve Görevleri Hakkında Kanun’un 37. maddesinin a) bendine göre M.E.B.nın birimlerinden olan Öğretmenevi Hizmet ve Sosyal İşler Dairesi Başkanlığı’nın görevleri arasında öğretmenevleri, öğretmen lokalleri, öğretmen eğitim merkezi ve tatil köyleri ile diğer sosyal tesisleri açmak, kurmak, bu tesislerin yönetimi ile ilgili hizmetleri düzenlemek ve yürütmek bulunmaktadır. Ayrıca, M.E.B. Öğretmenevleri, Öğretmenevi ve Akşam Sanat Okulları, Öğretmen Lokalleri ve Sosyal Tesisler Yönetmeliği’nin 6. maddesine göre, öğretmenevi/öğretmenevi ve akşam sanat okulları, sosyal tesisler ile öğretmenevi/öğretmenevi ve akşam sanat okullarına bağlı olarak öğretmen lokali, milli eğitim müdürlüğünün teklifi, valiliğin uygun görüşü ve bakanlık onayı ile açılır ve kapanır. Bu durumda, öğretmenevleri M.E. B.’na bağlı olduğundan, öğretmenevinde geçen hizmetlerin tesbiti davasının da M.E. B.aleyhine açılması gerekmektedir. Hal böyle olunca, dava ekonomisi, hizmet tespiti davasının Anayasa’da ifadesini bulan temel haklardan sosyal güvenliğe ilişkin oluşu, davacının dava dilekçesinden anlaşılan iradesi dikkate alınarak, bu eksikliğin (hatanın) mahkemece doğrudan (resen) dikkate alınıp, gerçek hasma husumetin yöneltilerek davanın sonuçlandırılması gerekirken, taraf teşkili sağlanmadan yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Mahkemece yapılacak iş, M.E.B.’na husumetin yöneltilmesini sağlamak, M.E.B.’nın gösterdiği deliller toplanmak ve tüm deliller birlikte değerlendirilmek ve sonucuna göre karar vermekten ibarettir.
+O halde, davalı Kurum’un bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, 31.05.2007 gününde oybirliğiyle karar verildi.
