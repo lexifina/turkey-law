@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2118 E. , 2007/2070 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 109 ada 19 parsel sayılı 3220,97 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Davacı ..., yasal süresi içerisinde emlak kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Davacının 40 yıldan fazla bir süre taşınmazı ile ilgilenmediği ve davalı taraf yararına 3402 sayılı Kadastro Kanunu'nun 14.maddesinde belirtilen zilyetlikle iktisap şartlarının oluştuğu belirlendiğinden davacı tarafın tüm temyiz itirazının reddine, ancak kadastro hakimi doğru ve infazı kabil sicil oluşturmak zorunda olduğu halde davanın reddine karar verilmekle yetinilmesi isabetsiz ve bozma nedeni ise de bu husus yeniden yargılamayı gerektirmediğinden kararın hüküm kısmına birinci satıra "davanın reddine"den sonraki kısma "ve çekişmeli parselin tespit gibi davalı adına tesciline" ibarelerinin eklenmesine ve kararın düzeltilmiş bu şekli ile ONANMASINA, 31.05.2007 gününde oybirliğiyle karar verildi.
