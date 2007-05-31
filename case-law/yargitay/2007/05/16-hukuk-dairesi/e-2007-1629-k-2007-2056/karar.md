@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1629 E. , 2007/2056 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Doğuda okunan metruke yerine ait 8 nolu parsel ile onunda doğusunda bulunan parsellere ait kadastro tutanağı ile dayanağı kayıt ve belgelerin varsa krokileri ile birlikte getirtilip yerel ve uzman bilirkişi aracılığı ile yerine uygulaması, metruke yerin tevziye tabi tutulup tutulmadığı, sabit sınır haline dönüşüp dönüşmediğinin araştırılması, taşınmazın kaçak ve yitik kişilerden kaldığının anlaşılması halinde Hazine'ye kalacağından davanın reddedilmesi, aksi halde varsa kayıt miktar fazlası üzerinde davacı yararına 3402 sayılı Yasa'nın 14. maddesindeki koşulların gerçekleşip gerçekleşmediğinin araştırılması" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda, çekişmeli parselin davacı ... mirasçıları adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 31.05.2007 gününde oybirliği ile karar verildi.
