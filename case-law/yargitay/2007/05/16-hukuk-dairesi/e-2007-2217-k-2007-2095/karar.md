@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2217 E. , 2007/2095 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 203 ada 52 parsel 34.623.11 metrekare, 203 ada 54 parsel 10.789.88 metrekare, yüzölçümündeki taşınmazlar tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adına tesbit edilmiştir. Davacı Hazine, yasal süresi içinde Hazine adına kayıtlı 203 ada 53 parsel sayılı taşınmazdaki 3.491.69 metrekare eksikliğin tesbiti ile yüzölçümünün 18.750 metrekare olarak düzeltilmesi için tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, fen bilirkişisinin 17.4.2006 tarihli raporunda "A" ile gösterilen 600,94 metrekarelik kısmın ve "B" ile gösterilen 2.744.63 metrekarelik kısmın 203 adada son parsel numarası verilerek Hazine adına ayrı ayrı tesciline, 203 ada 52 parselin 34.022,17 metrekare olarak davalı ... ... adına, 203 ada 54 parselin 8.045,25 metrekare olarak davalı ... adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 31.05.2007 gününde oybirliği ile karar verildi.
