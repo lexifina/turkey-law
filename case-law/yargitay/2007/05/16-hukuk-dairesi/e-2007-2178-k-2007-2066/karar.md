@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2178 E. , 2007/2066 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Davacının dayandığı tapu kaydının tescil ilamına dayalı olarak oluşturulduğu, Hazine ve Köy Tüzel Kişiliğinin ilamın tarafları olduğu ve kendilerini bağlayacağı kesin hükmün kamu düzeni ile ilgili olduğu bu maddi ve hukuksal olgular karşısında davanın kabulü ile dava konusu 185 ada 1 nolu parselin 10.4.2006 günlü raporlu krokide (T) ile gösterilen 5963.78 metrekarelik kısmının 185 ada 1 nolu parselden ifrazı ile yeni bir parsel numarası altında davacı adına tesciline karar verilmesi" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda; çekişmeli parselin teknik bilirkişilerin rapor ve krokilerinde (T) harfi ile gösterilen 5963.78 metrekarelik kısmının ayrı bir parsel numarası altında davacı ... adına tesciline, geri kalan kısmının mera vasfıyla özel siciline yazılmasına karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA 31.5.2007 gününde oybirliği ile karar verildi.
