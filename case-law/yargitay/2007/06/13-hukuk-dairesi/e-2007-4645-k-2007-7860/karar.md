@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/4645 E. , 2007/7860 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne ve kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalının 2.10.2004 tarihli sözleşme ile konut abonesi olduğunu, sözleşmeye aykırı olarak 18.10.2004 tarihinde Metropol Kıraathanesinde digitürk kartını kullanarak futbol maçının yayınlanmasını sağladığının tespit edildiğini, abonelik ücretinin üç katı cezai şartın tahsili için yaptıkları icra takibine itiraz ettiğini bildirip, davalının itirazının iptaline karar verilmesini talep etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, daval ıtarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının, aşağıdaki bentlerin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2-Davalı tarafından, mesken aboneliğine ait Digitürk kartının kullanılarak futbol maçının yayınının kıraathanede ... olarak izlenmesi nedeniyle, sözleşme hükümlerine göre kararlaştırılan cezai şart miktarı Mahkemenin de kabulünde olduğu gibi 5.250 YTL dir. Taraflar ceza miktarını tayin etmekte serbest iselerde, BK'nun 161/son maddesi hükmüne göre hakim fahiş gördüğü cezaları re'sen tenkis etmekle yükümlüdür. Ceza koşulunun fahiş olup olmadığı, tarafların iktisadi durumu, ... olarak borçlunun ödeme kabiliyetiyle beraber borçlunun borcunu yerine getirmemiş olması, yani sözleşmeye aykırı davranması nedeniyle sağladığı menfaat, borçlunun kusur derecesi ve borca aykırı davranışın ağırlığı ölçü alınarak tayin edilmeli ve hüküm altına alınan ceza miktarı hak, adalet ve nesafet kurallarına uygun olarak
+2007/4645-7860
+takdir ve tespit edilmelidir. Davalının iktisadi durumu ile ceza miktarının fahiş olup olmadığı konusunda yukarıda açıklanan ilkeler doğrultusunda araştırma ve değerlendirme yapılmamıştır. Bu tür suç işleyenlere, 5846 Sayılı Yasanın 80/son-b maddesine göre verilecek cezanın 50.000 YTL olduğu belirtelerek ve bununla kıyaslanarak kararlaştırılan cezai şart miktarının, hak ve nesafete uygun olduğu sonucuna varılması doğru değildir. Mahkemece yukarıda açıklanan ilkeler doğrultusunda inceleme yapılıp, sonucuna uygun bir karar verilmesi gerekirken, aksi düşüncelerle yazılı şekilde hüküm tesisi, usul ve yasaya aykırıdır.
+SONUÇ: Birinci bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, 4.6.2007 gününde oybirliğiyle karar verildi.
