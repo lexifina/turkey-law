@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/6046 E. , 2007/7392 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Mahallesi 284 ada 51 parsel sayılı 10740,79 m2 yüzölçümündeki taşınmaz, fındık bahçesi niteliği ile davalılar adına tescil edilmiştir. Davacı ..., taşınmazın orman sayılan yerlerden olduğu, tapusunun iptali ile orman niteliği ile Hazine adına tescili iddiasıyla dava açmıştır. Mahkemece davanın reddine ve dava konusu parselin tespit gibi davalılar adlarına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılmayan yerlerden olduğu anlaşılarak mahkemece davanın reddi yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; zaten davalılar adlarına tapuya kayıtlı bulunan taşınmazın tekrar davalılar adlarına tapuya tesciline karar verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün ikinci bendi olan "2-Dava konusu ... İli ... İlçesi ... Mahallesi, ... meviinde, 284 ada 51 parsel nolu 10740,79 m2 miktarındaki fındık bahçesi niteliğindeki taşınmazın tapudaki malikleri adına tapuya hisseleri oranında kayıt ve tesciline" cümlesinin hükümden kaldırılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 04.06.2007 günü oybirliği ile karar verildi.
