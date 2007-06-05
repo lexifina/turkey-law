@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1519 E. , 2007/2151 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... ve arkadaşları vekili Avukat ... ile aleyhine temyiz istenilen ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davacılar vekili 06.11.2006 havale tarihli dava dilekçesi ile, Patnos Asliye Hukuk Mahkemesinin 1942/87 esas, 1942/45 karar sayılı ilamının yargılama sırasında uygulanmadığı ve değerlendirilmediği iddiasına dayanarak Patnos Kadastro Mahkemesinin 1991/983 esas, 1998/51 karar sayılı dosyası hakkında yargılamanın yenilenmesi talebinde bulunmuştur. Mahkemece yapılan yargılama sonunda; talebin reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+İstek, yargılamanın yenilenmesine ilişkin bulunmaktadır. Hukuk Usulü Muhakemeleri Kanunu'nun 445.maddesinde yargılamanın yenilenmesi nedenleri sınırlı olarak belirtilmiştir. İleri sürülen hususlar bu nedenlerden hiçbirine uymamaktadır. Hükümde açıklanan diğer gerekçelere göre de temyiz itirazları yerinde olmadığından reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, 5.6.2007 gününde oy birliği ile karar verildi.
