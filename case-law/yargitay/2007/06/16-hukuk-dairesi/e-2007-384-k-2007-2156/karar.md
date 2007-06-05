@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2007/384 E. , 2007/2156 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... mirasçıları vekili Avukat ... ile aleyhine temyiz istenilen Hazine vekili Avukat ... ve ... Holding A.Ş. vekil Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 04.04.2006 tarih 1002-2541 sayılı geri çevirme kararı gerekleri tam olarak yerine getirilmemiştir. Geri çevirme kararında sözü edilen ve dava konusu taşınmaza komşu olan parsellerden 13 ada 5 (1993/15 esas), 11 ada 1 (1990/3 esas, 1996/1 karar) ve 13 ada 2 sayılı parsellerin dava konusu oldukları anlaşılmaktadır. Söz konusu parsellere ilişkin dava dosyalarının bulundukları yerlerden celbi ile dosya içerisine konulması, bundan sonra inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 05.06.2007 gününde oybirliğiyle karar verildi.
