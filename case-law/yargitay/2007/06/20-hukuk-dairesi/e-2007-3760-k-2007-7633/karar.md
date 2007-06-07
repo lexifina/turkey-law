@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/3760 E. , 2007/7633 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 117 ada 92 parsel sayılı 3682,14 m2 yüzölçümündeki taşınmaz 1964 tarih 680 vergi kaydı ile 117 ada 193 parsel sayılı 2963,57 m2 yüzölçümündeki taşınmaz ve 130 ada 151 parsel sayılı 984.71 m2 yüzölçümündeki taşınmazlar ise, belgesizden davalıların murisi ... adına tesbit edilmiştir. Davacı ..., çekişmeli taşınmazların orman niteliğinde olduğu iddiasıyla dava açmıştır. Mahkemece çekişmeli 117 ada 92 parselin kadastro tesbit tutanağının iptaline, (A) ile gösterilen 1279.10 m2'lik bölümünün orman niteliği ile Hazine, (B1) ve (B2) ile gösterilen 2212.36 m2 ve 190.68 m2'lik bölümlerinin ise davalılar adlarına, 117 ada 193 parselin kadastro tesbit tutanağının iptaline, (A1) ile gösterilen 1913.13 m2 ve (A2) ile gösterilen 275.91 m2 bölümlerin orman niteliği ile Hazine, (B) ile gösterilen 774.53 m2 bölümün ise davalılar adına, 130 ada 151 parselin kadastro tesbit tutanağının iptali ile orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 07/06/2007 gününde oybirliği ile karar verildi.
