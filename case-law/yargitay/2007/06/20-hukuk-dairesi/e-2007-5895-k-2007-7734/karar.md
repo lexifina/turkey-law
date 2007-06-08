@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/5895 E. , 2007/7734 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılardan ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar ... ve ... vekilleri, dava dilekçesinde sınırlarını bildirdikleri ... Köyü'nde bulunan birer parça taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının müvekkilleri yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre müvekkilleri adlarına tapuya tescili istemiyle ayrı ayrı dava açmışlar, dava dosyaları H.Y.U.Y.’nın 45. maddesi uyarınca birleştirilmiştir. ... ve ... çekişmeli taşınmazların kendilerine ait olduğu iddiası ile davaya katılmışlardır. Mahkemece, dava konusu taşınmazların orman sayılan yerlerden olduğu, imar ihya ve zilyetlikle kazanılamayacağı gerekçesi ile ..., ..., ... ve ...’nin davalarının reddine karar verilmiş, hüküm davacılardan ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazların tesciline ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 18.07.1998 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 3302 sayılı yasanın 2/B madde uygulaması vardır. Genel arazi kadastrosu işlemi 1955 yılında yapılmış ve sonuçları 15.01.1955 - 13.02.1955 tarihleri arasında ilan edilmiş ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların, kesinleşmiş tahdit haritası içinde kaldıkları, aksi düşünülse dahi zilyetlikle kazanılamayacak yerlerden oldukları anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 08.06.2007gününde oybirliği ile karar verildi.
