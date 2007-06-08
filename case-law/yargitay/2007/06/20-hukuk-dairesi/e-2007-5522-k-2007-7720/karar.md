@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/5522 E. , 2007/7720 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 108 ada 158 parsel sayılı 14.613 m2 yüzölçümündeki taşınmaz, 1937 tarih 560 yazım numaralı vergi kaydı uygulanıp ...’ın zilyetliğinde olduğu, ancak taşınmaz hakkında ... Kadastro Mahkemesinde 2005/156 Esas sayılı dava bulunduğundan söz edilerek malikleri mahkemece belirlenmek üzere davalı olarak tespit edilmiştir. Davacı ..., 22.09.2005 havale tarihli dilekçe ile; Hazine, ... Köy Tüzel Kişiliği ve ...’ı taraf göstererek dava dilekçesine ekli koordinatlı krokide işaretlenen 108/886-108/1946 nolu koordinatlar arasında kalan taşınmazın orman sayılan yerlerden olduğu, kadastro tespitinin iptal edilerek orman niteliği ile Hazine adına tapuya tescili istemiyle dava açmıştır. Mahkemece, çekişmeli 108 ada 158 parsel sayılı taşınmazın kadastro tespit tutanağının aslı aktarılan dava dosyası ile birleştirilerek davanın kabulüne, dava konusu taşınmazın orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalılardan Hazine tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde 3402 Sayılı Yasanın 5304 Sayılı Yasayla değişik 4. maddesine göre yapılıp 26.08.2005 - 26.09.2005 tarihleri arasında ilan edilerek kesinleşmeyen orman kadastrosu, 13.03.2006 - 14.04.2006 tarihleri arasında ilan edilen genel arazisi kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 08/06/2007 gününde oybirliği ile karar verildi.
