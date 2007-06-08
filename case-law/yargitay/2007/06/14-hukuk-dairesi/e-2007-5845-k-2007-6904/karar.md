@@ -1,0 +1,6 @@
+(Kapatılan)14. Hukuk Dairesi 2007/5845 E. , 2007/6904 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalılar aleyhine 27.9.2006 gününde verilen dilekçe ile tavzih istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 26.12.2006 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Hukuk Usulü Muhakemeleri Kanunun 455 ve devamı maddelerinde düzenlenen tavzih yolu iki taraftan herbirinin hükmün müphem ve gayrıvazıh yada mütenakız fıkraları ihtiva etmesi halinde açıklanmasının sağlanması ve tenakuzun kaldırılmasını amaçlayan kanun yoludur. Somut olayda ise davacı şirket hasım değiştirmek suretiyle mahkemeden yeni bir karar kurulmasını istemiştir. Tavzih yoluyla bu istemin hüküm altına alınma olanağı bulunmadığından ve temyiz edenin sıfatına göre, davacının bütün temyiz itirazlarının reddi ile sonuç olarak yasaya uygun mahkemenin tavzihe ilişkin 26.12.2006 tarihli kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 8.6.2007 gününde oybirliği ile karar verildi.
