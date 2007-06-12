@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/4218 E. , 2007/8288 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalıya ait tarlanın 1.9.2003 tarihli sözleşme ile 4 yıllığına kiracısı olduğunu, davalının ikinci yılın sonunda anılan tarlayı üçüncü şahsa kiraya verdiğini ileri sürerek 7.500.000.000 TL tazminatın tahsiline karar verilmesini istemiştir.
+Davalı davanın reddine dilemiştir.
+Mahkemece, bilirkişi raporu esas alınarak 1.949 YTL'nın tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacı ... bu davasında uğradığı kar kaybı nedeniyle 7.500.000.000 TL'nın tahsiline karar verilmesini istemiş; mahkamece, bilirkişi raporu benimsenmek suretiyle davanın 1.949 YTL üzerinden kabulüne karar verilmesine rağmen "davanın kabulüne" şeklinde hüküm kurulması ve reddedilen miktar yönünden de yapılan giderlerden davalının sorumlu tutulmuş olması, ayrıca reddedilen miktar yönünden davada kendisini vekil ile temsil ettiren davalı yararına vekalet ücretine hükmedilmemiş olması, usul ve yasaya aykırı olup, bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi, yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanmasına HUMK 438/7 maddesi hükmü gereğidir.
+2007/4218-8288
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine ikinci bentte açıklanan nedenle temyiz olunan kararın hüküm fıkrasının birinci bendindeki (Davanın) sözcüğünden sonra gelecek şekilde (Kısmen) sözcüğünün yazılmasına; yine anılan hükmün dördüncü bendinin ikinci satırındaki (307.00 YTL'nin) söz ve rakamlarından sonra gelecek şekilde (kabul ve redde göre hesaplanan 79.77 YTL'lik kısmının) söz ve rakamlarının yazılmasına, anılan bendin sonuna gelecek şekilde (davalı kendisini vekil ile temsil ettirdiğinden reddedilen miktar üzerinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre hesaplanan 666.12 YTL vekalet ücretinin davacıdan alınarak davalıya verilmesine, hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, 12.6.2007 gününde oybirliğiyle karar verildi.
