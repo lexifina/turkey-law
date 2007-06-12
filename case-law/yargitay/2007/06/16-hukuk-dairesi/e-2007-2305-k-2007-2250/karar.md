@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2305 E. , 2007/2250 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 72 parsel sayılı 1423.35 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Davacı ... vekili, yasal süresi içerisinde nizalı taşınmazın memleket haritasında orman olarak gözüktüğünden öncesinin orman olduğu iddiasına dayanak dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın kısmen kabulüne, çekişmeli 101 ada 72 sayılı parselin, fen bilirkişisinin 11.12.2006 tarihli raporunda "A" harfi ile gösterilen 825.34 metrekare miktarındaki kısmın son parsel numarası verilmek suretiyle ve orman vasfıyla Hazine adına, bilirkişi raporunda "B" harfi ile gösterilen 598.01 metrekare olarak belirtilen kısmın davalı ... adına tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 12.06.2007 gününde oybirliği ile karar verildi.
