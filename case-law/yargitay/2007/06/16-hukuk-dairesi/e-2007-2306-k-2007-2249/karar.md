@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2306 E. , 2007/2249 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 113 ada 146 parsel sayılı 4150.82 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Davacı Hazine vekili, yasal süresi içinde nizalı taşınmazın memleket haritasında orman gözüktüğünden öncesinin orman olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, çekişmeli 113 ada 46 parselin, fen bilirkişinin 11.12.2006 tarihli krokili raporunda (A) harfi ile gösterilen, 2175,67 metrekare miktarındaki kısmının son parsel numarası verilmek suretiyle ve orman vasfıyla Hazine adına tesciline, bilirkişi raporunda (B) harfi ile gösterilen 1975,15 metrekare olarak gösterilen kısmın davalı ... adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 12.6.2007 gününde oybirliği ile karar verildi.
