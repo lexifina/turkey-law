@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/6572 E. , 2007/8062 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 101 ada 43 parsel sayılı 17324 m2 yüzölçümündeki taşınmaz, belgesizden ev, samanlık ve bahçe niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı, taşınmazın kesinleşen orman kadastro sınırları içinde kaldığı iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne ve dava konusu parselin A=2620 m2 bölümünün orman niteliği ile Hazine adına tesciline, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 02.02.2000 tarihinde ilan edilerek kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada kısmen kesinleşen tahdit içinde kalan yerlerden olduğu anlaşılarak Orman Yönetiminin davasının kısmen kabulüne karar verilmesinde isabetsizlik bulunmamaktadır. Ancak, taşınmazın kalan bölümü hakkında sicil oluşturulmaması doğru değil ise de, bu hukuk hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasının 1. bend birinci paragrafının sonuna gelmek üzere, "aynı bilirkişi tarafından düzenlenen krokide (B) işaretli 14.704.34 m2 yüzölçümündeki bölümün davalı ... adına tapuya kayıt ve tesciline" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesi göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 13/06/2007 gününde oybirliği ile karar verildi.
