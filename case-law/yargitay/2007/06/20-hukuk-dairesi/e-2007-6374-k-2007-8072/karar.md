@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/6374 E. , 2007/8072 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, ... Mahallesi 4700 ada 1 parselin öncesi orman iken, halen 2/B madde sahasında kalan yerlerden olduğunu belirterek davalı adına kayıtlı tapunun iptali ile Hazine adına tescilini istemiş, mahkemece davanın kabulü ile 4700 ada 1 parselin tapusunun iptaline ve Hazine adına 2/B madde sahası niteliği ile tapuya tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B madde uygulamasına dayalı tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1944 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1951 yılında 5653 Sayılı Yasaya göre makiye ayırma işlemi 1944 yılında 3302 - 3373 Sayılı Yasaya göre yapılıp dava tarihinde kesinleşen aplikasyon ve 2/B uygulaması vardır. Genel arazi kadastrosu işlemi 28.01.1970 tarihinde yapılmış ve kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve davanın kabulüne karar verilen taşınmaz bölümünün öncesi Devlet Ormanı iken 1998 yılında yapılan aplikasyon sırasında 2/B madde sahasında bırakıldığı ve işlemin kesinleştiği, öncesi itibariyle orman sınırı içinde kalan yerlerde oluşan tapu kayıtlarının 4785 Sayılı Yasa karşısında yasal değerinin bulunmadığı, kesinleşen 2/B madde sahalarında mülkiyetin 2924 Sayılı Yasanın 3. maddesi gereğince Hazineye ait olacağı belirlenerek davanın kabulüne karar verilmesinde isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 13/06/2007 gününde oybirliği ile karar verildi.
