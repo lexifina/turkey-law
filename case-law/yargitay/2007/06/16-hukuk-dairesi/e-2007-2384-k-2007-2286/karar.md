@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2384 E. , 2007/2286 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 298 ada 6, 320 ada 1 ve 338 ada 1 parsel sayılı 17932, 3145 ve 3193 metrekare yüzölçümündeki taşınmazlar davalılardan ... ve müşterekleri adına tespit ile 27.06.1984 ve 26.04.1985 tarihlerinde tapuya tescil edilmiştir. Davacı ... vekili, 05.10.2004 tarihli dava dilekçesi ile davacının ....'nın mirasıçısı olduğu, davalıların hile ile aldıkları vekaleti kötüye kullanarak birbirlerine satış yaptıkları iddialarına dayanarak taşınmazlardaki ...'ın ...'den gelen hisselerinin iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın 3402 sayılı Kadastro Kanunu'nun 12/3.maddesindeki hak düşürücü sürenin geçmiş olması nedeniyle reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.06.2007 gününde oybirliği ile karar verildi.
