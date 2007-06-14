@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/5594 E. , 2007/8153 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar Hazine ve Orman Bakanlığı vekili, ... Köyü 865 ada 3, 4, 5, 6 ve 9 parsel sayılı taşınmazların 6831 Sayılı Yasanın 2/B madde uygulaması ile Hazine adına orman rejimi dışına çıkarıldığı, tapu kayıtlarının üzerinde “6831 Sayılı Yasanın 2/B maddesi kapsamında kaldığı” şerhinin bulunduğunu, davalılar adlarına olan tapu kaydının iptali ile Hazine adına tapuya tescili istemiyle her bir parsel hakkında ayrı ayrı dava açmış, dava dosyaları H.Y.U.Y’nın 45. maddesi uyarınca birleştirilmiştir. Mahkemece dava konusu taşınmazların tahdit dışında kaldıkları gerekçesi açılan davanın reddine karar verilmiş hüküm davacı Bakanlıklar vekili tarafından temyiz edilmiştir.
+Dava, 2/B madde uygulamasına dayalı tapu kaydının iptali ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 3116 Sayılı Yasa hükümlerine göre 1945 yılında yapılan orman kadastrosu, 1950 yılında 5653 Sayılı Yasa hükmüne göre makiye ayırma işlemi, 1958 yılında arazi kadastrosu 1979 yılında 1744 Sayılı Yasaya göre ilk tahdidin aplikasyonu ve 2. madde uygulaması ile 1993 - 1995 yılları arasında 3302 Sayılı Yasa hükümlerine göre yapılan 2/B uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada orman tahdidi dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 14/06/2007 gününde oybirliği ile karar verildi.
