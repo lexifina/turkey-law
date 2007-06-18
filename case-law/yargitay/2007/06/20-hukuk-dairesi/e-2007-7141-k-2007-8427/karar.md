@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/7141 E. , 2007/8427 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 134 ada 36, 52, 53, 54, 55, 61 ve 49 parsel sayılı taşınmazlar, 101-102 tahrir nolu vergi kayıtlarının miktar fazlası olması ve 2/B madde uygulama alanında kalması nedeniyle 52, 54, 55, 61 ve 49 nolu parseller tarla niteliğiyle Hazine adına, 36 ve 53 nolu parseller ise, orman niteliği ile Hazine adına tesbit edilmiştir. Davacı gerçek kişiler, taşınmazların vergide kayıtlı ve 60-70 yılı aşkın süredir de tasarruflarında bulunduğu iddiasıyla dava açmışlardır. Orman Yönetimi, taşınmazların orman sayılan yerlerden olduğu iddiasıyla davaya müdahil olmuştur. Mahkemece, davacıların davasının reddine, müdahil Orman Yönetiminin davasının kabulüne, 134 ada 49 parselin tefrikine ve dava konusu 134 ada 36, 52, 53, 54, 55 ve 61 sayılı parsellerin tesbitlerinin iptaline ve orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parseller kısmen orman alanı içinde, kısmen de 2/B alanında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların, uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 18/06/2007 gününde oybirliği ile karar verildi.
