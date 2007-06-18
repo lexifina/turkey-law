@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/4292 E. , 2007/8496 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı şirket, davalıya satmış oldukları dairenin teslim edilmesine rağmen 38.000 Mark bakiye satış bedelinin ödenmediğini, sözleşme gereğince ödenmeyen miktara %2 akdi faiz uygulanması gerektiğini ileri sürerek, 38.000 Markın 4.12.2000 tarihinden itibaren faiziyle birlikte tahsilini talep etmiş, birleştirilen 2001/390 E. sayılı davada da, %2 gecikme faizinden toplam 5.084 Mark gecikme faizinin tahsili için başlatmış oldukları icra takibine yapılan itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, asıl ve birleşen davaların reddine karar verilmiş, hüküm, davacı tarafından temyiz edilmiştir.
+1-4822 sayılı kanun ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun 1. maddesinde, bu kanunun amacının kamu yararına uygun olarak tüketicinin sağlık ve güvenliği ile ekonomik çıkarlarını koruyucu, aydınlatıcı, eğitici, zararlarını tazmin edici, çevresel tehlikelerden korunmasını sağlayıcı önlemler almak ve tüketicilerin kendilerini koruyucu girişimlerini özendirmek ve bu konudaki politikaların oluşturulmasında gönüllü örgütlenmeleri teşvik etmeye ilişkin hususları düzenlemek olduğu, 2. maddesinde bu kanunun 1. maddesinde belirtilen amaçla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsadığı belirtilmiş, 3. maddesinde ise alışverişe konu olan mesken amaçlı taşınmaz mallar da bu kanunun kapsamına alınmıştır. Adı geçen kanunun 23. maddesinde de bu kanunun uygulanmasıyla ilgili olarak çıkacak
+2007/4292-8496
+her türlü ihtilafa tüketici mahkemelerinde bakılacağı belirtilmiştir. Yapılan bu değişiklik mahkemenin görevine ilişkin usuli bir değişikliktir. Anılan yasada usule ilişkin bu hükmün uygulanabileceği zaman yönünden bir geçiş hükmüne yer verilmediğine göre, bu değişikliğin henüz sonuçlanmamış olan tüm davalarda uygulanması gereklidir. Bu durumda uyuşmazlık Tüketici Yasası kapsamında olup, Tüketici Mahkemesi davaya bakmakla görevlidir. Bu durumda mahkemece görevsizlik kararı verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davacının diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: 1. bentde açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, 2. bent gereğince bozma nedenine göre davacının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde temyiz edene iadesine, 18.6.2007 gününde oybirliğiyle karar verildi.
