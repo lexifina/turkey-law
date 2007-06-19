@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/6534 E. , 2007/8543 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 25.09.2006 gün ve 2006/9513-11946 sayılı kararında özetle; "Çekişmeli 101 ada 150 nolu parselin 1957 tarihli memleket haritasında tamamının açık alanda kaldığı 1997 tarihli memleket haritasında ise (A)ile gösterilen 225.03 m2'lik kısmının yeşil alanda kaldığı ve sonuç olarak (A) kısmının orman sayılan yerlerden olduğu kalan kısmının ise orman sayılmayan yerlerden olduğu bildirilmiştir. Dosyada mevcut kadastro paftası ile memleket haritasının çakıştırıldığı harita incelendiğinde ve dava konusu parsel ,komşu 101 ada 144, 147,149,148 ve 151 nolu parsellerle birlikte değerlendirildiğinde orman içi açıklık niteliğini taşımamaktadır ve taşınmazın tamamı 1957 tarihli memleket haritasında açık alanda kalmakta olup öncesinin orman sayılmayan yerlerden olduğu, 4785 ve 5658 Sayılı Yasalarla ilişkisinin olmadığı sabittir. Bu nedenle; mahkemece bu parsele yönelik davanın reddine ve 101 ada 150 nolu parselin tespit gibi davalı adına karar verilmesi gerektiği" gereğine değinilmiştir. Mahkemece, bozma kararın uyulduktan sonra davanın reddine ve dava konusu parselin tespit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 19/06/2007 gününde oybirliği ile karar verildi.
