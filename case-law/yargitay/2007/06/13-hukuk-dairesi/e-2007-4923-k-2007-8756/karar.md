@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/4923 E. , 2007/8756 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliğine yönelik olarak verilen hükmün süresi içinde davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, elektrik abonesi olan davalının sahte mühür ile apartman otomatiğine ait elektriği kullandığının tesbit edildiğini, bu nedenle yapılan tahakkuktan doğan alacağın tahsili için başlattıkları icra takibine davalının haksız olarak itiraz ettiğini iddia ederek itirazın iptaline karar verilmesini istemiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece, dava konusu borcun haksız fiilden kaynaklandığından mahkemenin görevsizliğine, karar kesinleştiğinde ve istek halinde dosyanın görevli Sulh Hukuk Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde
+2007/4923-8756
+tanımlanmıştır. Yine anılan yasanın 3/d maddesinde, “hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyet” olarak tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta davacı ile davalı arasında abonelik sözleşmesi olup dava kısmen sözleşmeden ve kısmen haksız fiilden kaynaklanmaktadır. Her ne kadar haksız fiilden kaynaklanan uyuşmazlıklar da görevli mahkeme genel mahkemeler ise de sözleşmeden kaynaklanan kısmı yönünden Tüketici Mahkemeleri görevlidir. Bir davada hem özel ve hem de genel hukuk kurallarının uygulanması söz konusu olduğunda öncelikle daha özel olan kanun hükümleri uygulanacağından davaya bakmaya tüketici mahkemesi görevlidir. Öyle ise mahkemece işin esası incelenmeli ve ortaya çıkacak sonuca uygun bir karar verilmelidir. Nitelendirmede hataya düşülerek görevsizlik kararı verilmiş olması usul ve yasaya aykırı olup bozma nedenidir
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, 19.6.2007 gününde oybirliğiyle karar verildi.
