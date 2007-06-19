@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2462 E. , 2007/2369 K.
+
+"İçtihat Metni"MAHKEMESİ : Finike İcra Mahkemesi
+
+İİK'nun 331.maddesine muhalefet etmek suçundan sanıklar ..., ... ve ... haklarında açılan davada; sanık ...'ın İİK'nun 331/1, TCK'nun 522/1. ve 59/2. maddeleri gereği 2 ay 27 gün hapis cezası ile cezalandırılmasına, sanıklar ... ve ...'ın İİK'nun 331/1., TCK'nun 65/3, 522/1, 59/2.maddeleri gereğince 1 ay 13 gün hapis cezasıyla cezalandırılmalarına karar verilmiş; hüküm, yasal süresi içerisinde sanıklar tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma, ortadan kaldırma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suç, İİK'nun 331.maddesinde düzenlenmiştir. Yasa'da bu suç için öngörülen cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar borçlu sanıkların lehine olan 765 sayılı TCK'nun 102/4, 104/2.maddelerinde göngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı süresinin dolduğu anlaşılmakla, sair yönler incelenmeksizin hükmün İİK'nun 366.maddesi gereğince istem gibi BOZULMASINA, 1412 sayılı CMUK'un 322/1 ve 765 sayılı TCK'nun 102/4, 104/2.maddeleri uyarınca davanın ORTADAN KALDIRILMASINA, 19.06.2007 gününde oybirliğiyle karar verildi.
