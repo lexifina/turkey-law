@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/6655 E. , 2007/8576 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 123 ada 38 parsel sayılı 1643 m2 yüzölçümündeki taşınmaz, 5 nolu vergi kaydı ile kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiştir. Davacı ..., taşınmazın kesinleşen orman kadastro sınırları içinde kaldığı iddiasıyla dava açmıştır. Mahkemece davanın reddine, 123 ada 33 parselin tesbit gibi davalı mirasçıları adlarına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 30.11.1979 tarihinde ilan edilip kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, çekişmeli 123 ada 38 parsel hakkında açılan davada, taşınmazın kesinleşen orman kadastro sınırları dışında kaldığı belirlenerek davanın reddine karar verilmiş olmasında isabetsizlik bulunmamaktadır. Ancak, dava 38 parsel hakkında açıldığı, keşif ve uygulama da bu parsel üzerinde yapıldığı halde hüküm yerinde "123 ada 33 parselin davalılar adına tapuya tesciline" kararı verilmiş olması doğru değilse de maddi hata niteliğindeki bu yanılgının giderilmesi hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle; 20.06.2006 tarihli hüküm fıkrasının 2 nolu bendinin hükümden çıkarılarak, bunun yerine "dava konusu ... Köyü 123 ada 38 parselin tespit gibi ...mirasçıları adlarına tapuya tesciline" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y. 'nın 438/7. maddesi gereğince düzeltilmiş bu haliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 20/06/2007 gününde oybirliği ile karar verildi.
