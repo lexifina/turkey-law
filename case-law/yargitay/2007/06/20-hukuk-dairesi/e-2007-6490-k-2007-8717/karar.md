@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/6490 E. , 2007/8717 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 04.05.2006 gün ve 2006/2275-6233 sayılı bozma kararında özetle “... Köyü 140 ada 119 parsel sayılı taşınmaza uygulanan vergi kaydının değişir sınırlı olduğu, 3402 Sayılı Yasanın 20/C maddesi uyarınca miktarıyla geçerli kapsamının belirlenmesi, kayıt miktar fazlasının sınırda bulunan eylemli ormandan açma yapmak suretiyle oluşturulduğunun gözetilerek, vergi kaydının miktarı kadar yerin 3402 Sayılı Yasanın 20/C, 21, 32/3 maddeleri uyarınca sabit sınırlarla bağlantı kurularak (140ada 120 parsel tarafından ) fen bilirkişiden alınacak ek raporla ifrazı yapılarak tesbit gibi tesciline, vergi kaydı miktar fazlasının orman niteliği ile Hazine adına tapuya tescile karar verilmesi ” gereğine değinilmiştir. Mahkemece bozma kararına uyulduktan sonra davanın kısmen kabulüne ve dava konusu parselin kadastro tespitinin iptal edilerek fen bilirkişi ... tarafından düzenlenen 28.12.2006 havale tarihli raporda (B) ile işaretlenen 1.741,41 m2 yüzölçümlü bölümünün orman niteliği ile Hazine adına, (A) ile işaretlenen 1.200 m2 yüzölçümlü kesiminin tespit gibi davalılar adlarına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 21/06/2007 gününde oybirliği ile karar verildi.
