@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2394 E. , 2007/2401 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle: "635 parsele komşu tüm taşınmazların tutanak ve dayanak belgelerinin getirtilmesi, komşu köylerden seçilen yerel bilirkişiler huzuru ile keşif yapılması, keşif sırasında vergi kaydı uygulanıp kapsamının belirlenmesi, taşınmazın niteliği, intikali ve tasarrufu hususunda maddi olaylara dayalı bilgi alınması, keşfi takibe imkan verir kroki düzenlettirilmesi" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda; temyize konu 635 parsele ilişkin davanın kısmen kabulüne, 635 parselin tamamı 10 pay kabul edilerek 1/10'ar payın davacı murisi ... mirasçılarından ... , ..., ..., ... adına, 6/10 payın davalı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 21.6.2007 gününde oybirliği ile karar verildi.
