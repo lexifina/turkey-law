@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2575 E. , 2007/2417 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 188 ada 7 parsel sayılı 20030.36 metrekare yüzölçümündeki taşınmaz tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... Arslan adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parselin tespit gibi tesciline karar verilmiş; hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazın Hazine tarafından temlik olunduğu saptandığına, 3402 sayılı Kadastro Kanunu’nun 46/2. maddesi uyarınca bu tür yerlerin işlemleri tamamlanmamış olsa dahi başka bir şart aranmaksızın hak sahipleri adına tespit ve tescil olunacağı öngörüldüğüne ve mahkemece bu doğrultuda hüküm kurulduğuna göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 25.6.2007 gününde oybirliği ile karar verildi.
