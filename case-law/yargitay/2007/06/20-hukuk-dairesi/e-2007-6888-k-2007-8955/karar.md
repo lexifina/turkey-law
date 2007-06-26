@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/6888 E. , 2007/8955 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Çekişmeli ... Köyü, 387 parsel sayılı 11860 m2 yüzölçümündeki taşınmaz, yörede 1956 yılında yapılan genel arazi kadastrosu sırasında gerçek kişiler adına tespit görmüş olup, halen tapuda ..., ... ve ... adına kayıtlıdır. Davacı 387 nolu parselin yörede yapılan orman kadastrosu sırasında orman sınırları içine alındığını, oysa orman ile ilgisinin olmadığını bildirerek orman kadastrosunun iptali ile taşınmazın orman sınırları dışına çıkarılmasını talep etmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 6831 Sayılı Yasanın 11. maddesi hükmüne göre 10 yıllık süre içinde tapuya davalı olarak açılan orman tahdidine itiraz davasıdır.
+Çekişmeli taşınmazın bulunduğu yörede 21.05.1997 tarihinde ilan edilen orman kadastrosu ve 2/B madde uygulaması vardır.
+İncelenen dosya kapsamından çekişmeli 387 nolu parselin yörede yapılan orman kadastrosu sırasında (A) ile gösterilen 3686.63 m2'lik ve (C) ile gösterilen 131.81 m2'lik kısmın orman tahdit sınırları içine alındığı, kalan ve (D) ile gösterilen 8143.86 m2'lik kısmın tahdit dışında bırakıldığı anlaşılmaktadır. Kararın dayandığı gerekçeye ve uzman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada tahdit içine alınan ve dava konusu olan (A) ve (C) ile gösterilen kısmın orman sayılan yerlerden olduğu anlaşılmakla ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, davacının yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 26/06/2007 gününde oybirliği ile karar verildi.
