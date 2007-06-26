@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/5378 E. , 2007/9033 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki KADASTRO TESPİTİNE İTİRAZ davasının yapılan yargılaması sonunda kurulan 01/12/2006 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi DAVALI ... VEKİLİ tarafından istenilmekle, tayin olunan 26/06/2007 günü için yapılan tebligat üzerine, temyiz eden ... vekili Av. ... ile karşı taraftan Orman Yönetimi vekili Av. ... geldiler, başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra, gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Daha sonra dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 277 ada 1 parsel sayılı taşınmaz, tarla niteliği ile belgesiz kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu 277 ada 1 parsel sayılı taşınmazın tespitinin iptali ile orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... VEKİLİ tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen 500.00.YTL. vekalet ücretinin davalıdan alınarak davacı ... Yönetimine verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine 26/06/2007 gününde oybirliği ile karar verildi.
