@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2502 E. , 2007/2494 K.
+
+"İçtihat Metni"MAHKEMESİ : Kadıköy 3. İcra Mahkemesi
+
+Taahhüdü ihlal suçundan sanık ... hakkında açılan davada unsurları oluşmadığı gerekçesiyle beraat kararı verilmiş, hüküm yasal süresi içinde şikayetçi vekili tarafından temyiz edildiğinden Yargıtay C.Başsavcılığının mahalline iade istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜDÜL:
+Yargıtay Ceza Genel Kurulu’nun 25.04.2006 gün, 2006/123 esas ve 2006/127 sayılı kararında da işaret olunduğu üzere, 1 Haziran 2005 tarihinde yürürlüğe giren 5358 sayılı Yasa’nın 21. maddesi ile değiştirilen İİK’nun 353. maddesi uyarınca müeyyidesi disiplin ve tazyik hapsi olarak belirlenen eylemlerden dolayı yapılacak yargılama sonuncu verilecek tüm kararların niteliğine bakılmaksızın tefhim ve tebliğ tarihinden itibaren 7 gün içerisinde yargı çevresinin bulunduğu Ağır ceza Mahkemesine itiraz edilebileceği açıkçı hükme bağlandığı gözetilmeden temyiz yoluna başvurulması isabetsizdir. Bu nedenle temyiz isteminin reddiyle, İİK’nun 353/1 ve devamı maddeleri gereğince itiraz merciince karar verilmek üzere dosyanın incelenmeksizin istem gibi mahalli mahkemesine İADESİNE 26.6.2007 gününde oybirliğiyle karar verildi.
