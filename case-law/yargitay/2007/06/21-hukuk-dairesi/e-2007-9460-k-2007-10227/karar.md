@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2007/9460 E. , 2007/10227 K.
+
+"İçtihat Metni"MAHKEMESİ : Kadirli 1. İcra Mahkemesi
+
+Yukarıda tarih ve numarası yazılı kararın temyizen tetkiki davacı (3. Kişi) vekili tarafından istenmiş, mahkemece bozmaya uyularak ilamında belirtildiği şekilde isteğin kısmen kabulüne karar verilmiştir. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı ( 3. Kişi) vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan kararın ONANMASINA, 26.6.2006 gününde oybirliğiyle karar verildi.
