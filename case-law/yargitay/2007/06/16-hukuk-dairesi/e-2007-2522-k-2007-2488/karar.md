@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2522 E. , 2007/2488 K.
+
+"İçtihat Metni"MAHKEMESİ : Sivaslı İcra Mahkemesi
+
+Mal beyanında bulunmamak suçundan sanık ... hakkında açılan davada 5358 sayılı kanunla değişik İİK'nun 337/1. maddesi gereğince 10 gün disiplin hapsi cezasıyla cezalandırılmasına karar verilmiş, hükme itiraz edilmiş Uşak Ağır Ceza Mahkemesi itirazın reddine karar vermiş bu kararın temyizi üzerine Sivaslı İcra Mahkemesi temyiz talebinin reddine karar vermiş bu kararda sanık tarafından temyiz edildiğinden Yargıtay C. Başsavcılığının onama istemli tebliğnamesiyle dosya daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sivaslı İcra Mahkemesi 27.12.2006 gün ve 2006/7-6 sayılı mahkumiyet kararına yapılan itiraz üzerine Uşak Ağır Ceza Mahkemesi 31.1.2007 gün ve 2007/76 değişik iş sayılı kararıyla itirazın reddine dair verilen karar İİK'nun 353/1. maddesi uyarınca kesin olduğundan bu kararın sanığın temyizi üzerine Sivaslı İcra Mahkemesinin 16.2.2007 gün ve 2006/7-6 sayılı temyiz talebinin reddi kararında bir isabetsizlik görülmediğinden usul ve yasaya uygun bulunan hükmün istem gibi ONANMASINA 26.6.2007 gününde oybirliği ile karar verildi.
