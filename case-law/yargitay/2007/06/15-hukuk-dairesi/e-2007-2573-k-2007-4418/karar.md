@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2007/2573 E. , 2007/4418 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar 1-... 2-... arasındaki davadan dolayı Ankara 1. Asliye Hukuk Hakimliğince verilen 25.10.2005 gün ve 2003/699-2005/440 sayılı hükmü bozan Dairemizin 20.12.2006 gün ve 2006/307-7485 sayılı ilamı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R
+Dava, İİK’nın 277 ve devamı maddeleri uyarınca tasarrufun iptâli istemine ilişkindir.
+Mahkemece, tasarruf tarihi ile icra takip tarihi arasında iki yıllık hak düşürücü sürenin geçtiği ve ayrıca dava konusu taşınmaz bedelinin şirket hissesinin devredilmesi suretiyle ödendiği gerekçeleri ile davanın reddine karar verilmiştir.
+Dairemizce, İİK’nın 280.maddesinde belirtilen kişiler arasındaki tasarruflarda hak düşürücü sürenin beş yıla çıkartıldığı ve davalı üçüncü kişinin, borçlunun eşiyle de akrabalık bağının bulunduğu ve ayrıca taşınmazda halen borçlunun oturduğu nedenleriyle davanın kabulüne karar verilmesi gereğine işaretle yerel mahkeme kararı bozulmuştur.
+Davalı borçlunun karar düzeltme istemi üzerine yeniden yapılan incelemede; dava konusu taşınmazın 07.07.2000 tarihinde satıldığı, borcun ise bu tasarruftan sonra 21.04.2002 tanzim tarihi itibariyle doğduğu, dolayısıyle borcun doğumunun tasarruf tarihinden önce olmasına ilişkin dava şartının somut olayda gerçekleşmediği anlaşıldığından, kararın bu nedenle onanması yerine, yazılı gerekçeyle bozma yapılması doğru olmamış, karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ:Dairemizin 20.12.2006 tarih ve 2006/307-7485 sayılı bozma kararının kaldırılmasına ve yerel mahkeme kararının yukarıda açıklanan sebeplerle ONANMASINA, aşağıda yazılı bakiye 1,90 YTL temyiz ilam harcının temyiz eden davacıdan alınmasına, ödediği karar düzeltme peşin harcının istek halinde davalı ...'ya geri verilmesine 28.06.2007 gününde oybirliğiyle karar verildi.
