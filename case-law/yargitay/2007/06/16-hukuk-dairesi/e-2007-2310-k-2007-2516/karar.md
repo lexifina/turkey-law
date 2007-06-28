@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2310 E. , 2007/2516 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacıların dayanağı olan Nisan 1336 tarih 36 ve 38 nolu tapu kayıtlarının ihdasından itibaren tüm tedavülleri ile birlikte ve varsa kroki ile haritası da getirtilerek, revizyon gördüğü taşınmazlar da belirlenerek dosya içerisine konulması,
+2- 1470, 1540 ve çekişmeli 1541 nolu parselleri dıştan çevreleyen komşu 1524, 1531, 1523, 1525, 1469, 1459 ve 1480 parsel sayılı taşınmazların tesbite esas alınan dayanak belgelerinin tüm tedavülleri ile getirtilerek dosya içerisine konulması,
+3- Davacılar vekili olarak karar başlığında gösterilen Avukat ...'ün davacı ..., ..., ..., ... , ..., ..., ...., ..., ..., ..., ..., ... , ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... , ..., ..., ..., ..., ... ve ... adına düzenlenmiş vekaletnamesi dosyasında bulunmamaktadır. Vekalet verilmiş ise; vekaletnamenin dosyasına konulması, vekalet verilmemiş ise durumun belgelendirilerek, bu davacılar adına dava açan avukat ...'e vekalet verilmiş ise vekaletnamelerinin dosyasına konulması, vekalet verilmemiş ise durumun belgelendirilerek bildirilmesi ve adı geçen davacılara kararın usulen tebliğ edilerek temyiz süresinin beklenmesi, bundan sonra inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 28.06.2007 gününde oybirliğiyle karar verildi.
