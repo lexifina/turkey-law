@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/7923 E. , 2007/9421 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı, ... Köyü Palantepe Köyü Yaylası ... Mevkiindeki zilyetliğinde bulunan taşınmazın, yörede 10/08/1999 tarihinde ilk kez yapılan ve 04/12/2003 tarihinde ilan edilen orman kadastrosu sırasında, kadastro komisyonu tarafından orman alanı içinde bırakıldığını, işlemin iptali ile taşınmazın tamamının orman alanı dışına çıkarılmasını istemiştir. Mahkemece, davanın feragat nedeniyle reddine, dava konusu yerin tespit gibi bırakılmasına karar verilmiş, hüküm davalı Hazine ve Orman Yönetimi tarafından vekalet ücretinin eksik takdir edildiği ve resen görülecek nedenlerle temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, altı aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve 3402 Sayılı Yasanın 31. maddesindeki ilkeler gözönünde tutularak davalılar yararına vekalet ücreti takdir edilmesinde bir isabetsizlik bulunmadığına göre diğer temyiz itirazları yerinde değildir, reddine. Ancak, hükmün 7. fıkrasında davalı Hazine yararına takdir edilen vekalet ücretinin Hazine yerine Orman İdaresine ödenmesine denilmiş olması doğru değil ise de, bu husus hükmün bozulmasını, yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle; hükmün 7. fıkrasındaki "Orman İdaresine" cümlesinin kaldırılarak bunun yerine "Hazineye" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 02/07/2007 gününde oybirliği ile karar verildi.
