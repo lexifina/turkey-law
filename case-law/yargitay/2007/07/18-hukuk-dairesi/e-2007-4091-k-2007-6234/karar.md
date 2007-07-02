@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/4091 E. , 2007/6234 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... vd. aralarındaki kamulaştırma bedelinin mahkemece tespiti ve taşınmaz malın idare adına tescili davasına dair Nevşehir 2.Asliye Hukuk Mahkemesinden verilen 20/6/2006 günlü ve 2005/187-2006/114 sayılı hükmün bozulması hakkında Dairece verilen 20/11/2006 günlü ve 2006/8476-9435 sayılı ilama karşı davacı vekilleri tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Mahkemece verilen kararın Dairemizce incelenmesi sonucunda dava konusu anataşınmazın tapu kaydında bulunan şerhlerin bedele yansıtılmamasından dolayı bozulması gerekirken davalılar lehine hükmedilecek miktarla ilgili pay hesabının yanlış yapıldığı gerekçesi ile de bozulmuş olduğu bu kez yapılan incelemeden anlaşıldığından davacı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 20.11.2006 gün ve 2006/8476-9435 sayılı bozma kararının kaldırılmasına karar verilip dosya içindekilerin yeniden incelenip değerlendirilmesi sonucunda;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Kamulaştırılan taşınmazın tapu kaydı üzerinde bulunan haciz ve ipotek şerhlerinin bedele yansıtılmamış olması doğru değil ise de, bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden yerel mahkemenin gerekçeli kararın hüküm fıkrasının 2 numaralı bendinin sonuna gelmek üzere "dava konusu taşınmaza ait tapu kaydına göre davalılardan ...'nun payı üzerindeki haciz şerhi ile davalılardan ...'in payı üzerinde bulunan Türkiye Emlak Bankası lehine olan ipotek şerhinin tespit edilen kamulaştırma bedeline yansıtılmasına" ibaresinin eklenmesi suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, alınmamışsa 13,10 YTL onama harcının temyiz edenden alınmasına, 02.07.2007 gününde oybirliğiyle karar verildi.
