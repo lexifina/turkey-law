@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2007/2916 E. , 2007/10664 K.
+
+"İçtihat Metni"
+Mahkemesi : Erzurum İş Mahkemesi
+Tarih : 07.07.2006
+No : 55-81
+
+Davacı, 01.01.1994 tarihinden itibaren tarım Bağ-Kur sigortalısı olduğunun tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Davacı, 01.01.1994 tarihinden itibaren 2926 Sayılı Yasa’ya göre tarım Bağ-Kur sigortalısı olduğunun tesbitini istemiştir. Mahkemece, davanın kabulüne karar verilmiş ise de, bu sonuç usul ve yasaya uygun bulunmamaktadır.
+Gerçekten, davanın yasal dayanağını oluşturan 2926 Sayılı Yasa’da 506 Sayılı Yasa’nın 79. maddesine koşut geçmiş tarım Bağ-Kur hizmetlerinin tespitine ilişkin bir düzenleme mevcut değildir.
+Somut olayda, davacının tarım Bağ-Kur sigortalısı olarak istek tarihi itibarıyla tescil kaydı bulunmamaktadır. Ayrıca, 2926 Sayılı Yasa’nın 7. maddesi hükmüne göre, bu yasaya göre sigortalı sayılanlar, sigortalı sayıldıkları tarihten itibaren en geç üç ay içinde Kurum’a başvurarak kayıt ve tescillerini yaptırmak zorundadırlar. Anılan yasanın 5. maddesi ile 7. maddede belirtilen süre içinde kayıt ve tescillerini yaptırmayan sigortalıların hak ve yükümlülüklerinin kayıt ve tescil edildikleri tarihi takip eden aybaşından itibaren başlayacağı hükmü getirilmiştir.
+Öte yandan, re’sen tescil başlığını taşıyan 9. maddeye göre bu yasa kapsamında sigortalı sayılanların sigortalılıklarının başladığı tarihten itibaren 3 ay içinde Kurum’a kayıt ve tescillerini yaptırmayanların tescil işlemlerinin Kurum’ca re’sen yapılması gerekmektedir. 2926 Sayılı Yasa’nın 36. maddesi kapsamında Kurum’un prim alacaklarını Bakanlar Kurulu kararı ile ürün bedellerinden tevkifat suretiyle tahsil etmesi mümkündür. Bu bağlamda 2. madde kapsamına girenlerin belirtilen şekilde prim borçlarının ürün bedellerinden tevkifat suretiyle kesilerek Bağ-Kur’a ödenmesi halinde kayıt ve tescil için Kurum’a başvuru olmasa dahi bahse konu biçimde prim ödenmesi suretiyle kayıt ve tescil konusundaki iradelerini ortaya koydukları tartışmasızdır. Başka bir anlatımla sadece prim tevkifatının yapıldığı hallerde tevkifat tarihini izleyen aybaşından itibaren tarım Bağ-Kur sigortalılığının kabulü mümkündür.
+Somut olayda ise davacının 01.07.1999 tarihinden itibaren Re’sen 2926 sayılı yasaya göre tarım Bağ-kur sigortalı olarak kayıt ve tescili yapılmıştır. Davacının 23 dönüm arazisi, 27 adet büyükbaş hayvanı olduğu ve 27.11.1996 tarihinden itibaren Tarım Kredi Kooperatifinde kayıtlı olduğu dosyadaki belgelerden anlaşılmakta ise de tevkifat yolu ile prim ödemesi bulunmadığından tescil tarihinden önceki dönem için hizmet elde etmesi mümkün bulunmamaktadır. Bu nedenle prim tevkifatı bunmayan 01.01.1994-01.07.1999. tarihleri arasındaki süre yönünden tarım Bağ-kur hizmetlerinin tesbiti mümkün bulunmadığından, davanın reddi yerine 01.01.1994 tarihinden itibaren tarım Bağ-Kur sigortalısı olduğunun tesbitine dair hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 02.07.2007 gününde oybirliğiyle karar verildi.
