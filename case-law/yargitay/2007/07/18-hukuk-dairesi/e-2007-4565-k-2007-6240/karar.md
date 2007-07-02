@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/4565 E. , 2007/6240 K.
+
+"İçtihat Metni"
+Davacı ..., müdahil...ile davalı ... vd. aralarındaki güneş enerjisi sistemlerinin kaldırılması ile verdiği zararın tazmini davasına dair Gerede Sulh Hukuk Mahkemesinden verilen 26.9.2006 günlü ve 2006/166-653 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 15.2.2007 günlü ve 2007/776-1168 sayılı ilama karşı davacı ve müdahil vekillerince karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Mahkemece verilen kararın dairemizce incelenmesi sonucunda yargılama giderlerinin davacı taraf üzerinde bırakılması ve davacı yararına vekalet ücretine hükmedilmemesinin yanlışlığına da değinilmesi gerektiği bu kez yapılan incelemeden anlaşıldığından, davacı ... vekilinin karar düzeltme isteminin kabulüne, yukarıda sözü edilen hususların düzeltilmesi yeniden yargılamayı gerektirmediğinden dairemizin 15.2.2007 gün ve 2007/776-1168 sayılı onama kararının ikinci sayfasının birinci paragrafının sonundaki "ödenmesine" kelimesinden sonra gelmek üzere "ayrıca yapılan yargılama giderlerinin davacı taraf üzerine bırakılmasına" ibaresinin eklenmesi ve devamına "kendisini vekille temsil ettirmiş bulunan davacı yararına vekalet ücretine hükmedilmemesi", ikinci paragrafın ondördüncü satırındaki "verilmesine" kelimesinden sonra gelmek üzere gerekçeli kararın hüküm fıkrasının 5 numaralı bendinde "davacı taraf üzerinde bırakılmasına" sözcüklerinin metinden çıkartılarak yerine "davalı taraftan alınarak davacıya verilmesine", 6 numaralı bendin sonuna gelmek üzere "200 YTL vekalet ücretinin davalılardan alınarak kendisini vekille temsil ettirmiş bulunan Gerede Belediye Başkanlığına verilmesine" sözcüklerinin eklenmesi suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 2.7.2007 gününde oybirliğiyle karar verildi.
