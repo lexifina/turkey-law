@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/7919 E. , 2007/9423 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 115 ada 68 ve 69 parsel sayılı sırasıyla 9811.69 m2 ve 1039.65 m2 yüzölçümündeki taşınmazlar, 2/B uygulaması nedeniyle tarla niteliği ile Hazine adına tesbit edilmiştir. Davacı, taşınmazların 50 yıldır zilyetliğinde olduğu iddiasıyla dava açmıştır. Mahkemece davanın reddine ve dava konusu parsellerin tesbit gibi Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel 2/B alanı içinde bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların resmi belgelere dayalı olarak yapılan incelemede öncesinin orman sayılan yerlerden oldukları ve doğal yoldan nitelik yitirmedikleri anlaşıldığına göre, taşınmazların orman niteliği ile bitişikteki geniş orman parseli ile birlikte tesciline karar verilmesi gerekirken, hüküm yerinde tesbit gibi Hazine adına tesciline denilmiş olması doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle; hüküm fıkrasındaki "tesbit gibi" cümlesi kaldırılarak bunun yerine "bitişikteki geniş orman parseli ile birlikte 6831 Sayılı Yasanın 11. maddesi uyarınca orman niteliği ile" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, 02/07/2007 gününde oybirliği ile karar verildi.
