@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/7912 E. , 2007/9419 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, dava dilekçesinde sınırlarını bildirdiği Hacınuhlu Köyü Eşekler mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, keşif ve uygulama yapmadan dava dilekçesindeki değere göre mahkemenin görevsizliğine, dosyanın görevli Sulh Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davacının temyizi üzerine 20. Hukuk Dairesinin 29.05.2005 gün ve 2005/4934-7506 sayılı ilamı ile H.Y.U.Y.'nın 8. maddesinde değişiklik yapan 5219 Sayılı Yasa uyarınca 21.07.2004 tarihinde Sulh Hukuk Mahkemesinin görev sınırı 400.00.- YTL.'den 5.000.00.- YTL'ye çıkarılmış olduğundan, Asliye Hukuk Mahkemesinin görevli olduğu gereğine değinilerek bozulmuştur. Mahkemece bozma ilamına uyularak davanın reddine karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 04.09.1996 tarihinde ilanı yapılıp kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır. Genel arazi kadastrosu işlemi 1981 yılında yapılmıştır. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve 19.01.2007 gün ve 2005/1-2007/1 sayılı Y.İ.B.B.G.Kurulu kararı gözönönde bulundurularak davanın reddine karar verilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 02/07/2007 gününde oybirliği ile karar verildi.
