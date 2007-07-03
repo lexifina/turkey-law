@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2461 E. , 2007/2604 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İstanbul 4. İcra Mahkemesi
+
+İİK.nun 89/1. maddesine muhalefet ve tazminat istemli olarak sanık Hasdayı İnşaat San.ve Tic.Ltd.Şti. ve yetkilileri haklarında açılan davada tazminat talebinin reddine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden Yargıtay C.Başsavcılığınca dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Müşteki vekili 09.04.2004 tarihli şikayet dilekçesiyle, İİK’nun 89/4. fıkrası uyarınca 265.000.000.000TL tazminatın dava tarihinden itibaren işleyecek %67 reeskont faizi ile birlikte şirket yetkililerinden tahsiliyle kendilerine verilmesini, şirket yetkililerinin İİK’nun 338/1.maddesi uyarınca cezalandırılmalarını talep etmiş, yapılan yargılama sonucunda, İstanbul 4.İcra Mahkemesinin 23.06.2004 tarih ve 2004/1145 esas, 2004/3049 sayılı kararıyla sanığın beraatine, beraat hükmü ve içeriğine göre müştekinin tazminat taleplerinin de reddine karar verilmiş, müşteki tarafça hüküm temyiz edilmiştir. 17.Hukuk Dairesince yapılan temyiz incelemesi sonucunda 24.4.2006 tarihli ve 2005/4504-2006/3625 sayılı ilamıyla;
+Cezai yönden yapılan inceleme sonucunda, zamanaşımı süresinin dolması nedeniyle hükmün bozulmasına ve ortadan kaldırılmasına, tazminat talebi yönünden yapılan inceleme sonucunda ise, müşteki vekilinin mazereti konusunda bir karar verilmeden müşteki ve vekilinin yokluğunda yargılamaya devam edilerek hüküm kurulmasının isabetsiz olması nedeniyle hükmün bozulmasına karar verilmiş, mahkemece bozmaya uyularak yapılan yargılama sonucunda, davacı tarafın tazminat isteminin reddine karar verilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK.’nun 366. maddesi uyarınca ONANMASINA, 3.7.2007 gününde oybirliğiyle karar verildi.
