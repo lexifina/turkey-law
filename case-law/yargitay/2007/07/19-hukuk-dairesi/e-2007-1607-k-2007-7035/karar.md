@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/1607 E. , 2007/7035 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının Küçükçekmece İcra Müdürlüğü' nun 2004/7973 sayılı dosyasında takibe konu ettiği senette tanzim eden olarak ... Gıda Ltd. Şti.' nin gözüktüğünü, müvekkilinin senedi şahsi borçlu sıfatıyla imzalamadığını beyan ederek müvekkilinin takipten dolayı davalıya borçlu olmadığının tespitine, % 40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, takibe konu senette açığa ve şirket yetkilisi olması nedeniyle şirket kaşesi üzerine atılan iki adet imzanın bulunduğunu, kaşe üzerine atılan imzanın şirket nam ve hesabına açığa atılan imzanın ise, davacı nam ve hesabına atıldığını, bonoya iki adet imza atılmasının başka açıklaması olmadığnı beyan ederek davanın reddini savunmuş, % 40 tazminata karar verilmesini talep etmiştir.
+Mahkemece TTK' nun 612-614 maddeleri uyarınca senet ön yüzüne atılan her imzanın aval niteliğinde olup atanı bağladığı, yine TTK.' nun 688. maddesi uyarınca bonoyu imzalayan borçlunun ad ve soyadının senede yazılmasının şart olmadığı, sadece imzanın yeterli olduğu, davacının imzası nedeniyle şahsen borçlu olma sıfatını taşıdığı ve söz konusu işyerinde ortak olduğu, sipariş fişlerinden de bu durumun anlaşıldığı gerekçesiyle ispatlanamayan davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 03.07.2007 gününde oybirliğiyle karar verildi.
