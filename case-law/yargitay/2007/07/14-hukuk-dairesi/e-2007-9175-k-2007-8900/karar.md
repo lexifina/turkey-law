@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2007/9175 E. , 2007/8900 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+
+Dava, harici satış suretiyle oluşan zilyetlik hukuki nedenine dayalı tapu iptali ve tescil istemine ilişkin olup, 2797 sayılı Yargıtay K.nun 14.maddesi gereğince temyiz incelemesi 8.Hukuk Dairesine ait bulunmaktadır.
+Yukarıda belirtilen nedenle dosyanın görevli sözü edilen Yüksek Daire Başkanlığına gönderilmesine, 5.7.2007 tarihinde oybirliği ile karar verildi.
