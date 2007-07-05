@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/5566 E. , 2007/9623 K.
+
+"İçtihat Metni"... vekili avukat ... ile Afyonkarahisar Spor Kulubü Derneği vekili avukat ... aralarındaki dava hakkında Afyonkarahisar 2. Asliye Hukuk Mahkemesinden verilen 2.11.2006 gün ve 267-208 sayılı hükmün davalı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+2.11.2006 günlü ilam, temyiz eden davalı vekili Avukat ...’e 22.11.2006 tarihinde tebliğ edilmiş, davalı vekilinin yasal temyiz süresi olan 15 günlük süre geçtikten sonra 11.12.2006 tarihinde verdiği dilekçe ile davalının vekilliğinden çekildiğini bildirmesi üzerine mahkemece karar, davalı asıla 21.12.2006 tarihinde yeniden tebliğ edilmiş ve davalı asıl 19.2.2007 tarihli dilekçesi ile kararı temyiz etmiş ise de; 3156 sayılı Yasanın 20. maddesiyle değiştirilen HUMK.nun 432/1. maddesi uyarınca yasanın yürürlüğe girdiği 6.4.1985 tarihinden itibaren verilen kararlarda temyiz süresi 15 gündür.
+Davalı vekilinin vekillikten çekilme dilekçesi 15 günlük yasal temyiz süresi geçtikten sonra verildiğinden bu dilekçenin dikkate alınarak kararın yeniden tebliğe çıkarılması ve buna göre işlem yapılması mümkün değildir.
+Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 1.6.1990 gün ve esas 1989/3, karar 1990/4 sayılı İçtihadı Birleştirme Kararı uyarınca, temyiz süresi geçtikten sonra verilen temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz dilekçesinin süre yönünden reddine, peşin alınan harcın istek halinde temyiz eden tarafa iadesine, 5.7.2007 gününde oybirliğiyle karar verildi.
