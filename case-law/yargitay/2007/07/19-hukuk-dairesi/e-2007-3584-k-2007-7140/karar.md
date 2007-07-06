@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/3584 E. , 2007/7140 K.
+
+"İçtihat Metni"
+Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacılardan H.... ve vek.Av.... ile davalılar vek.Av.... ve Av....'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan davacı ... avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine ve özellikle 10.03.1997 tarihli satış sözleşmesi içeriğinden davacının finansal kiralama konusu makinanın alımı hususunda satıcı Grapihc Web Systems B.V. ile anlaştığı ve daha sonra anılan makinayı konu alan 06.06.1997 tarihli Finansal Kiralama Sözleşmesi'nin bağıtlandığı ve Finansal Kiralama Şirketinin davacının alımında anlaştığı 10.03.1997 tarihli sözleşme konusu makine ile ilgili belgelere göre ithalat işlemini yaptığı dosya kapsamı ve özellikle davacının davalı ... Şirketine verdiği 06.06.1997 tarihli belge içeriğinden anlaşılmasına, bu durumda mahkemece davacının belirlediği makinanın Finansal Kiralama Şirketi tarafından ithalatının yapıldığı kabul edilerek yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmamasına göre, davacılar vekilinin temyiz itirazlarının reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı ... Şirketi yararına takdir edilen 500.00.YTL duruşma vekalet ücretinin davacılardan alınarak davalı ... Şirketine ödenmesine, 06.07.2007 gününde oybirliğiyle karar verildi.
