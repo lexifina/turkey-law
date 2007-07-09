@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2007/7018 E. , 2007/8976 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 21.6.1990 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 29.12.2005 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, tapu kaydı miktar fazlasına ait davalılar tapusunun iptali ve tescili istemiyle açılmıştır.
+Mahkemece dava reddedilmiş, hükmü davacı Hazine temyiz etmiştir.
+Gerçekten 8560 metrekare yüzölçümündeki 536 parsel toprak tevzi komisyonunun dağıtımı sonucu oluşan 23.9.1943 tarihli tapu kaydına dayanılarak davalıların bayileri olan kişileri adına tespit ve tescil edilmiştir. Davalılar kayıtta pay sahibi olan kişilerdir. 3402 sayılı Kadastro Kanununun 20/A ve Türk Medeni Kanununun 719.maddeleri hükmünce kayıt ve belgelerin harita, plan ve krokiye dayanması halinde bunların yerlerine uygulanması olanaklı ise harita, plan ve krokideki sınırlara itibar edilerek kapsamının tayini gerekir. Hazinenin mera iddiası karşısında davada 3402 sayılı Kadastro Kanununun hak düşürücü süreye ilişkin 12/3 maddesi uygulanamaz ve öncesi mera olan taşınmazlar ayrıcalıkları dışında özel mülkiyete konu teşkil etmez ise de, az yukarıda sözü edildiği üzere taşınmaza ait 23.9.1943 tarihli toprak tevzi haritası bütün aramalara rağmen yetkili merciden sağlanamamıştır. Taşınmazın toprak tevzi haritasının elde edilememesi davalılar aleyhine yorumlanamayacağından davanın reddi sonuç olarak doğrudur.
+Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davacı Hazinenin bütün temyiz itirazlarının reddi ile sonuç olarak usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Kanununun 13/J maddesi gereğince Hazineden harç alınmasına yer olmadığına, 9.7.2007 tarihinde oybirliği ile karar verildi.
