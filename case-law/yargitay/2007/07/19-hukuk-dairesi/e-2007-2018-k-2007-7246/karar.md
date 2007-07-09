@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/2018 E. , 2007/7246 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit- istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan kimse gelmemiş olduğundan, incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketin faaliyette bulunduğu 54 nolu taşınmazın yanında bulunan 55 nolu yerin idari büro olarak kullanılmak üzere 01.02.2004 tarihinde kiralanıp iki işyerinin birleştirildiğini, davalının 29.12.2004 tarihinde 55 nolu işyerinde yapılan kontrolde kaçak kullanım olduğu savıyla 45.717 YTL' lik fatura gönderildiğini, 54 nolu işyerinde kaçak kullanım olmadığı halde bu kısmında tutanak kapsamına alındığını iddia ederek 39.000 YTL borçlu olmadıklarının tespitini talep ve dava etmiştir.
+Davalı savunmasında, davacıya ait işletmede 29.12.2004 tarihinde yapılan kontrolde, sayaçtan geçirilmeden harici gizli devre üzerinden kaçak elektrik kullanıldığının belirlendiğini, sistemin düzeltilmesinden sonra tüketim miktarının iki katına çıktığını beyan ederek davanın reddini istemiştir.
+Mahkemece, davacının 55 nolu taşınmazı 2000 yılından itibaren kullanmaya başladığı ve 29.12.2004 tarihli tutanak ile kaçak elektrik kullanıldığının tespit olunduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davacının kaçak elektrik kullandığı gözetilerek düzenlenen, oluşa ve dosya içeriğine uygun denetime elverişli bilirkişi raporunun hükme esas alınmasında bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 09.07.2007 gününde oybirliğiyle karar verildi.
