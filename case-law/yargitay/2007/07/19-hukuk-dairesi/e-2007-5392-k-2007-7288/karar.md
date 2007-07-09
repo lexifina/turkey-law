@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/5392 E. , 2007/7288 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketle davalı şirket arasında yapılan 13.6.2000 tarihli sözleşme ve 20.7.2000 tarihli ek sözleşmeye göre, davalı şirkete (... Otel) yaz sezonunda müşteri gönderildiğini, ödemenin ...Bankası ... şubesinin 17.8.2000 tarihli 6.000 YTL ve 11.9.2000 tarihli 10.000 YTL: bedelli iki adet çekle yapıldığını, toplam ödemenin 19.131.024.YTL olduğunu, buna rağmen teminat olarak verilen 14.000 YTL'lik çekin iade edilmediğini ve bedelsiz olduğu halde tahsile konulduğunu 7.6.2001 tarihli protokol yaptıklarını, protokol gereği davacı şirket ortağı ... 10.000. YTL'lik teminat bonusu verdiğini anlaşma sağlanamadığını, davalının ellerine nasıl geçtiği belli olmayacak şekilde çeklerle takibe geçtiğini, itirazlarının zamanaşımı yönünden kabul edildiğini ileri sürerek müvekkilinin davalıya borçu olmadığı, ,14.000 YTL'lik çekin teminat çeki olması, İş Bankasına ait 6.000 YTL ve 12.500 YTL'lik çeklerin zamanaşımına uğramış olması ve çekteki imzaların yetkili kişilere ait olmaması nedeniyle davalıya borçlu olmadıklarının tespiti ile %40 tazminatın davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, taraflarca 7.6.2001 tarihinde düzenlenen protokol kapsamına göre, davacı vekilinin yerinde görülmeyen davasının reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 9.7.2007 gününde oybirliğiyle karar verildi.
