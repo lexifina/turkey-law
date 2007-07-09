@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2006/2438 E. , 2007/4656 K.
+
+"İçtihat Metni"
+Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat.... ... .... Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan ve eksik ödenen iş bedelinin tahsili istemine ilişkindir. Mahkemece hakedişlere, delil sözleşmesi niteliğinde olan sözleşme eki BİGŞ.nin 39. maddesine uygun biçimde itiraz edilmediği ve taahhütlerin baskı altında imzalandığına dair delil bulunmadığı gerekçesiyle davanın reddine dair verilen karar davacı vekilince temyiz edilmiştir.
+23.09.1999 tarihli sözleşme Kayseri Valiliği tarafından imzalanmış ise de; ihale ve sözleşmenin il encümeni kararına istinaden yapıldığı sözleşmenin 10-A maddesi hükmüne göre hakediş ödemeleri de İl Özel İdaresince yapıldığından husumetin İl Özel İdare Müdürlüğü’ne yöneltilmesi gerekmektedir. Bayındırlık ve İskân Bakanlığı sözleşmenin tarafı olmadığı ve kendisine husumet yönetilmesi mümkün bulunmadığından hakkındaki davanın husumet yönünden reddi yerine esastan reddi ve husumetten ret halinde Avukatlık Asgari Ücret Tarifesi’ne göre davalı lehine maktu vekalet ücreti tayini gerekirken nispî vekalet ücreti takdiri doğru olmamış ise de red kararı sonucu itibariyle doğru olduğu ve vekalet ücretinde yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, sonucu itibariyle doğru olan kararın HUMK’nın 438/son maddesi uyarınca gerekçesi değiştirilerek ve HUMK’nın 438/VII. maddesine göre düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda açıklanan nedenlerle mahkeme kararının hüküm kısmı dördüncü fıkrasında yer olmadığına kelimelerinden sonra gelen “12.650,57” rakamının karardan çıkartılarak yerine “400,00” rakamının yazılmasına ve sonucu itibariyle doğru olan kararın değiştirilmiş gerekçe ile Düzeltilerek ONANMASINA, 500,00 YTL duruşma vekalet ücretinin davalıdan alınarak Yargıtay duruşmasında vekille temsil olunan davacıya verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 09.07.2007 gününde oybirliğiyle karar verildi.
