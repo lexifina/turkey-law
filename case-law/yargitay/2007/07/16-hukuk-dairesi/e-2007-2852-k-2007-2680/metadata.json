@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "16. Hukuk Dairesi",
+  "chamber_as_listed": "16. Hukuk Dairesi",
+  "esas_no": "2007/2852",
+  "karar_no": "2007/2680",
+  "decision_date": "2007-07-09",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=864262000",
+  "source_id": "864262000",
+  "source_sha256": "b29fb08ed10cd713b7559cf0aaacc36b754c721cba205c99496b1d6656697873",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:864262000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
