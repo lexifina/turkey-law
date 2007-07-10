@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2007/1240 E. , 2007/2790 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Emirlere muhalefet suçundan sanıklar ... ve ... hakkında yapılan hazırlık soruşturması neticesinde, Ankara Cumhuriyet Başsavcılığınca verilen 13.12.2005 tarihli ve 2005/80652-88282 sayılı takipsizlik kararına yapılan itirazın reddine dair, mercii Sincan 2.Ağır Ceza Mahkemesinin 30.10.2006 tarihli 2006/546 müteferrik sayılı kararını kapsayan dosya incelendi,
+5271 sayılı Ceza Muhakemesi Kanunu’nun “Bir suçun işlendiğini öğrenen Cumhuriyet Savcısının görevi” başlıklı 160.maddesinde belirtildiği üzere; Cumhuriyet Savcısının kendisine yapılan şikayet karşısında soruşturma başlatıp delilleri toplamak suretiyle sonucuna göre bir karar vermesi gerektiği, somut olayda şüphelilerin ifadesi dahi alınmaksızın meselenin hukuki mahiyet arzettiğinden bahisle takipsizlik kararı verildiği görülmüş ise de, şüphelilerin alacaklıdan mal kaçırdıklarının iddia edilmiş olunması karşısında, öncelikle ifadelerinin alınıp söz konusu iddiayı destekler nitelikte deliller tespit edilip sonucuna göre 5358 sayılı Kanunla 2004 sayılı İcra ve İflas Kanunu’nun 333/a maddesindeki suç yönünden dava açılıp açılmayacağına karar verilmesi gerektiği gözetilmeksizin, itirazın kabulü yerine yazılı şekilde karar verilmesinde isabet görülmemekle kararın 5271 sayılı CMK.nun 309.maddesi uyarınca bozulması lüzumu, Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü’nün 21/2/2007 ... ve 8634 sayılı Kanun Yararına Bozma istemine atfen Yargıtay C.Başsavcılığının 15/03/2007 ... ve K.Y.B.2007/37010 sayılı tebliğnamesiyle istenilmiş olmakla,
+GEREĞİ GÖRÜŞÜLDÜ:
+Dosya kapsamına göre, sanığa isnat edilen eylemin oluşup oluşmadığının belirlenebilmesi için hakkında icra takibi yapılan Ankara 10.İcra Müdürlüğünün 2004/12802 esas nolu dosyasının ya da okunaklı ve onaylı örneğinin gönderilmesi gerekmektedir. Bu eksikliğin giderilmesi için dosyanın Yargıtay C.Başsavcılığına İADESİNE, 10.07.2007 gününde oybirliği ile karar verildi.
