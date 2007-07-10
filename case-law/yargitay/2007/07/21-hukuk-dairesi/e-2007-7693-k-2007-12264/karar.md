@@ -1,0 +1,17 @@
+(Kapatılan)21. Hukuk Dairesi 2007/7693 E. , 2007/12264 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Asliye Hukuk ( İş) Mahkemesi
+
+Davacı, sigortalılık başlangıç tarihinin 1994 olduğunun ve bu tarihten itibaren tarım ... sigortalısı sayılması gerektiğinin tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalının tüm davacının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava , davacının 2926 sayılı Yasa’ya tabi Tarım ... sigortalısı olduğunun tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne ve davacının 1.4.1996 tarihinden itibaren tarım Bağ Kur sigortalı olduğunun tespitine karar verildiği halde davacı yararına avukatlık ücretine hükmedilmemesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı, HUMK’ un 438/7. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle hüküm fıkrasının 4. bendinin tümüyle silinerek, yerine “ Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi’ne göre 450 YTL avukatlık ücretinin davalı Kurum’dan alınıp davacıya verilmesine” rakam ve sözcüklerinin yazılmasına, hükmün bu düzeltilmiş şekliyle ONANMASINA, 10.7.2007 gününde oybirliğiyle karar verildi.
