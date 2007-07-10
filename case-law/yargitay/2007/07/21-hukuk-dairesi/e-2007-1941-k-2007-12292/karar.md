@@ -1,0 +1,16 @@
+(Kapatılan)21. Hukuk Dairesi 2007/1941 E. , 2007/12292 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İş Mahkemesi
+
+Davacı, ilk prim kesintisinin yapıldığı tarihi takip eden aybaşından itibaren tarım ... sigortalısı olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava nitelikçe 2926 sayılı yasanın 36.maddesine göre bakanlar kurulu kararı gereğince davacının teslim ettiği ürün bedellerinden tevkifat yapılmak suretiyle primlerin tahsil edildiği gözetilerek , ilk kesintinin yapıldığı tarihi takip eden aybaşından itibaren Tarım ... sigortalısı olduğunun tespiti istemine ilişkindir. Mahkemece 2926 sayılı yasanın 10.maddesine göre,tarımda kendi nam ve hesabına bağımsız çalışmanın yasal karinesi olan belge ve kayıtlarında temin edilmesinden sonra, ilk tevkifat tarihi olan 24.05.2004 tarihini takip eden aybaşı olan 01.06.2004 tarihinden itibaren dava konusu dönemde kesintisiz olarak 2926 sayılı yasaya tabi sigortalılığın kabulüne karar verilmiş ise de varılan bu sonuç hatalı olmuştur.Gerçekten davacının 2004 yılında 6,7,8,9 aylarda 120 gün ve aynı yıl 11,12. aylarda 60 gün 506 sayılı yasa kapsamında zorunlu sigortalı çalışmalarının olduğu dosya içerisindeki bilgi ve belgelerden anlaşılmaktadır.Öte yandan 2926 sayılı yasanın 6/b maddesinde “Diğer sosyal güvenlik kuruşları kapsamına tabi bir işte çalışanların çalışmaya başladıkları tarihten itibaren sigortalıklarının sona ereceği” düzenlenmiştir.Bu duruma göre ve özelikle 2004 yılında 6-9 aylar arasındaki çalışmanın kesintisiz olduğu dikkate alındığında, 506 sayılı yasa kapsamında çalışmanın sona erdiği tarihe göre Tarım ... sigortalılığının 01.10.2004 tarihinden başlatılması gerektiği ortadadır.
+Mahkemece bu maddi ve hukuki olgulara aykırı biçimde ve özelikle SSK sigortalısı olarak çalışılan dönemden Tarım ... sigortalılığının başlatılarak yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının birinci bendinde yazılı bulunan “Davacının 2004 yılında 180 günlük SSK’lı çalışmaları dışında kalan Amasya Şeker Fabrikasına ilk ürün tevkifatının 24.05.2004 tarihinde yapıldığı anlaşıldığından 01.06.2004 tarihinden itibaren Tarım ... kapsamında olduğundan sigortalılığının tespitine” sözcüklerinin silinmesine, yerine “Davacının 2004 yılının 11-12. aylarındaki 60 günlük 506 sayılı yasa kapsamındaki kısa süreli çalışmaları dışında, 01.10.2004-29.05.2006 (dava tarihi) tarihleri arasında kalan sürede, Tarım ... sigortalısı olduğunun tespitine” sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, 10.07.2007 gününde oybirliği ile karar verildi.
