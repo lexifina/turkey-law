@@ -1,0 +1,17 @@
+(Kapatılan)21. Hukuk Dairesi 2007/2043 E. , 2007/12300 K.
+
+"İçtihat Metni"
+
+Mahkemesi :İş Mahkemesi
+
+Davacı, 01.01.1985-dava tarihleri arasında SSK.'lı hizmetleri hariç 2926 sayılı Yasa kapsamında tarım ... sigortalısı olduğunun tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava nitelikçe, davacının 01.01.1985 ile 24.08.2006 dava tarihi arasında 506 sayılı yasaya tabi çalışmalar dışında 2926 sayılı yasaya tabi sigortalı olduğunun tespiti istemine ilişkindir. Mahkemece davacının 01.01.1985 ile 24.08.2006 dava tarihi arasında 506 sayılı yasaya tabi kısa süreli toplam 884 günlük zorunlu SSK’lı hizmetleri dışında kalan sürede davalı kurumda Tarım-Bağ Kur sigortalısı olduğunun tespitine karar verilmişse de varılan bu sonuç sigorta başlangıcının belirlenmesi bakımından hatalı olmuştur. Gerçekten davacının 2926 sayılı yasa kapsamında olduğu kabul edilerek 01.01.1985 tarihinden geçerli olmak üzere davalı kurum tarafından resen tescil edildiği, ancak davacının hizmet birleştirilmesi talebi üzerine 01.10.1984-30.11.1985 tarihleri arasındaki 180 günlük SSK’lı çalışma nedeniyle, tescil tarihinde davacının SSK sigortalısı olduğundan bahisle başlangıcı itibarıyla Tarım ... sigortasının iptal edildiği, davacının dava konusu dönemde 2926 sayılı yasanın 10.maddesindeki koşullara sahip olduğu dosya içerisindeki bilgi ve belgelerden anlaşılmaktadır. Tarım ... sigortası kapsamında kesintisiz tarımsal faaliyetin bulunduğunun anlaşıldığı hallerde, 506 sayılı yasa kapsamındaki kısa süreli çalışmaların 2926 sayılı yasa kapsamındaki sigortalılığı tümden sona erdirmeyeceği, 2926 sayılı yasanın 36 ve 10.maddesindeki şartlarında gerçekleşmesi halinde 506 sayılı yasa kapsamındaki kısa süreli çalışmalar dışında kalan süreler bakımından Tarım ... sigortalısı olunduğunun kabulünün gerekeceği dairemizin giderek Yargıtay’ın yerleşmiş görüşlerindendir.
+Somut olayda davacının tarımsal faaliyetinin kesintisiz olduğunun kabulü ile kısa süreli SSK’lı çalışmaların dışında kalan süreler bakımından Tarım ... sigortalısı olarak kabulü doğrudur. Öte yandan 2926 sayılı yasanın 6/b maddesinde “Diğer sosyal güvenlik kuruşları kapsamına tabi bir işte çalışanların çalışmaya başladıkları tarihten itibaren sigortalıklarının sona ereceği” düzenlenmiştir. Bu duruma göre, davacının 2926 sayılı yasaya tabi sigortalılığının 506 sayılı yasa kapsamındaki çalışmanın sona erdiği tarihi takip eden aybaşından, diğer bir deyişle 01.10.1984 tarihinde başlayan 180 günlük SSK’lı çalışmanın sona erdiği 30.11.1985 tarihini takip eden aybaşı olan 01.12.1985 tarihinden başlatılması gerekirken yazılı şekilde 01.01.1985 tarihinden başlatılması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasında yer alan “01.01.1985” tarihinin silinerek yerine “01.12.1985” tarihinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, 10.07.2007 gününde oybirliği ile karar verildi.
