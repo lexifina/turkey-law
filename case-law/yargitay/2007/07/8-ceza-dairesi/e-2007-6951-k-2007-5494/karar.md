@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2007/6951 E. , 2007/5494 K.
+
+"İçtihat Metni"
+
+6136 sayılı Kanuna aykırılık suçundan sanık ...'nun yapılan yargılaması sonunda; 765 sayılı TCK.nun sanık lehine olduğu anlaşılmakla yeniden hüküm kurulmasına yer olmadığına dair (KARAMÜRSEL) Asliye Ceza Mahkemesinden verilen 23.2.2006 ... ve 700 esas, 60 karar sayılı hüküm C.Başsavcılığından tebliğname ile 25.6.2007 günü daireye gönderilmekle incelendi:
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+1.6.2005 tarihinden önce verilen hükmün temyizi üzerine Yargıtay C.Başsavcılığına gönderilmiş bulunan dava dosyasının, Yargıtay Cumhuriyet Başsavcılığınca 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 8/2. madde ve fıkrası uyarınca lehe kanun hükümlerinin uygulanması yönünde mahkemesince değerlendirme yapılması gerektiğinden bahisle iadesi üzerine, duruşma açılarak sanığın yokluğunda verilen 23.2.2006 ... ve 700-60 sayılı ... kararın resen temyize tabi olmadığı, yasa yollarına başvurma hakkı bulunan kişilerce temyiz edilmediği ve Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 27.6.2006 ... ve 2006/3-177-173 sayılı kararında da belirtildiği gibi, yasa gereği ortadan ... önceki hükme ilişkin sanık temyizinin verilen ... karar açısından geçerli olamayacağı; ancak, ... kararın hüküm fıkrasında tebliğ tarihinden itibaren bir hafta içerisinde kararın temyiz edilerek Yargıtay'a başvurma olanağının bulunduğu hususuna yer verilmemesi suretiyle 5271 sayılı CMK.nun 232/6. madde ve fıkrasına aykırılık yapıldığı anlaşılmakla, sanığa hakkındaki hükme ilişkin başvurabileceği yasa yolu, mercii ve süresi, temyiz etmediği takdirde hakkındaki hükmün kesinleşeceği tereddüde yer vermeyecek şekilde belirtilmek suretiyle kararın yöntemine uygun olarak yeniden tebliği sağlanıp, temyiz ettiği takdirde temyiz dilekçesi dosya içerisine konulduktan sonra incelenmek üzere geri gönderilmesi kaydıyla dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 11.7.2007 gününde oybirliğiyle karar verildi.
