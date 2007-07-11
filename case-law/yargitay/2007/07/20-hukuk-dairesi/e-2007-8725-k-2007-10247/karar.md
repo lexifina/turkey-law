@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2007/8725 E. , 2007/10247 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılardan Hacıkadın ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, Ahiler Köyü 116 ada 83, 84, 88, 94, 97 ve 99, 117 ada 45, 52 ve 58, 128 ada 10, 11 ve 12, 135 ada 6, 7 - 136 ada 12, 15, 16 ve 17 taşınmazlar, vergi kayıtlarına dayalı olarak kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarıına tespit edilmişlerdir. Davacılar taşınmazların ortak muris ... ...'den kaldığı ve kendilerinin de paydaş olduğu iddiasıyla dava açmışlardır. Mahkemece, ... Kavi dışındaki mirasçıların, miras paylarını davalılara devrettiği gerekçesiyle ... Kavi'nin davasının kabulüne karar verilmiş, hüküm davacılardan Hacıkadın ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce 21.09.1966 tarihinde kesinleşen orman kadastrosu bulunmaktadır.
+1) Orman Yönetiminin temyiz itirazları bakımından; Orman Yönetimi 28.03.2007 tarihli dilekçesiyle dava konusu 135 ada 6-7 ve 31 sayılı parsellerin orman olduğu iddiasında bulunmuştur. Kadastro mahkemesine ancak, yargılamanın devamı sırasında katılmak mümkündür, hakimin davadan el çekmesinden sonra katılma mümkün değildir. Ancak, Orman Yönetiminin ve Hazinenin kararın kesinleşmesinden sonra tapu malikleri aleyhine her zaman orman savıyla dava açabileceğine göre Orman Yönetiminin temyiz dilekçesinin REDDİNE;
+2) Davacı Hacıkadın ...'in temyiz itirazlarına gelince; mahkemece davacının imzalamış olduğu 27.12.2004 tarihli senet içeriği ve davacının 10.11.2006 tarihli mahkemedeki oturumda miras payını devrettiğine ilişkin sözleri karşısında mahkemece Hacıkadın ... yönünden davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre davacının temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 02/07/2007 gününde oybirliği ile karar verildi.
