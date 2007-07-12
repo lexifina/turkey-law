@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2007/3194 E. , 2007/7426 K.
+
+"İçtihat Metni"Mahkemesi :Ankara 16. İcra Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı banka vekili dava dışı borçluya ait taşınmazın satışından sonra düzenlenen sıra cetvelinde müvekkili banka ile davalı ... Dairesinin garameye dahil edildiğini, oysa 5411 sayılı Bankacılık Kanunu’nun Geçici 13 ncü maddesi yollaması ile aynı yasanın 136 ncı maddesi uyarınca alacaklarının imtiyazlı kamu alacağı niteliğinde bulunduğu ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 69 ncu maddesi uyarınca satış bedelinin tamamının kendilerine isabet ettirilmesi gerektiğini ileri sürerek sıra cetvelinin iptaline karar verilmesini talep ve dava etmiştir.
+İcra Mahkemesi'nce davacı banka alacağına bir kısım ayrıcalıklar tanınmışsa da, bu alacağın kamu alacağı haline dönüşmeyeceği gerekçesiyle davanın reddine karar verilmiş; hüküm davacı banka vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere ve özellikle 5411 sayılı Bankacılık Kanunu’nun Geçici 13 ncü maddesinin uygulanmasının, üçüncü kişilerin muvazaadan ari hakları aleyhine sonuç doğurmamak şartına bağlanmış olmasına, davada muvazaa iddiası bulunmadığı gibi, davacının iddiasının kabulü halinde davalıya garameten pay ayrılmaması sonucunda, davalı aleyhine sonuç doğacağına göre, davacı banka vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan İcra Mahkemesi kararının İcra ve İflas Kanunu’nun 366 ncı maddesi uyarınca ONANMASINA, 12.07.2007 gününde oybirliğiyle karar verildi.
