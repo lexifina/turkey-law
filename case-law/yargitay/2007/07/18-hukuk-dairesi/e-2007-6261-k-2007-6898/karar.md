@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/6261 E. , 2007/6898 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde ortak alanlara elatmanın önlenmesi istenilmiştir. Mahkemece davanın husumet nedeniyle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, davalı kooperatife ait özel depolarla, kat maliklerine ait sığınak, kalorifer dairesi, banyo gibi ortak alanların ve yerlerinin yapılacak keşifle tespit edilerek davalının kat maliklerine ait ortak alanlara elatmasının önlenmesine karar verilmesini istemiş, mahkemece davacı apartman yönetiminin tüzel kişiliği bulunmadığı gerekçesiyle dava husumet yönünden reddedilmiştir.
+634 Sayılı Kat Mülkiyeti Yasasının 19. maddesinin 2. fıkrasına göre kat maliklerinden biri, bütün kat maliklerinin rızası olmadıkça anataşınmazın ortak yerlerinde onarım, tesis ve değişiklik yaptıramaz. Davalı tarafından anataşınmazın ortak yerlerinde yapıldığı iddia edilen müdahalenin önlenmesini kat malikleri veya kat maliklerinden alacağı yetkiye dayanarak yönetici (kat maliki olsun olmasın) isteyebilir. Dosya içindeki bilgi ve belgelerden; davacının kat mülkiyetli anataşınmazın 32 numaralı bağımsız bölümünde malik olduğu gibi 23.10.2005 tarihli kat malikleri kurulu toplantısında da yöneticiye ortak yerlerle ilgili hukuki sorunların çözümlenmesi konusunda yetki verildiği anlaşılmaktadır. Buna göre mahkemece işin esasına girilerek tüm deliller toplanıp oluşacak sonuç doğrultusunda bir karar verilmesi gerekirken davacının yönetici olduğu ve davayı yönetim adına açtığı ileri sürülerek davalının husumet ehliyetinin bulunmadığı gerekçesiyle davanın reddi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 12.7.2007 gününde oybirliğiyle karar verildi.
