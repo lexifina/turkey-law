@@ -1,0 +1,16 @@
+(Kapatılan)21. Hukuk Dairesi 2007/15597 E. , 2007/13008 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Davacı, ilk prim kesinti tarihinden itibaren tarım ... sigortalısı olduğunun tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+1- Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre, davalı Kurum’un aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2- Dava, davacının ilk ... prim kesintisi yapılmaya başlandığı tarihi takip eden aybaşından itibaren tarım ... sigortalısı olduğunun tesbiti istemine ilişkindir. Mahkemece, davanın kabulü ile 1.5.1996 tarihinden itibaren davacının tarım ... sigortalısı olduğunun tesbitine karar verilmiştir.
+Dosya içerisindeki belgelerden, davacının, tesbitine karar verilen süre içinde 1.12.1996-24.3.1997 tarihleri arasında 50 gün Sosyal Sigortalar Kurumu’na tabi zorunlu sigortalılığı olduğu anlaşılmaktadır.
+Gerçekten Tarım ... sigortası kapsamında kesintisiz tarımsal faaliyetin bulunduğunun anlaşıldığı hallerde, 506 sayılı Yasa kapsamındaki kısa süreli çalışmaların 2926 sayılı Yasa kapsamındaki sigortalılığı tümden sona erdirmeyeceği, 2926 sayılı Yasanın 36 ve 10.maddesindeki şartlarında gerçekleşmesi halinde 506 sayılı Yasa kapsamındaki kısa süreli çalışmalar dışında kalan süreler bakımından Tarım ... sigortalısı olunduğunun kabulünün gerekeceği, 506 sayılı Yasa kapsamındaki çalışmaların uzun süreli olduğu hallerde ise, tarımsal faaliyetin kesintiye uğradığının ve SSK’lı çalışmanın sona ermesinden sonra, 2926 sayılı Yasa kapsamında sigortalılığın yeniden başlatılabilmesi için, doğrudan prim yatırılması veya aynı yasanın 36.maddesine göre ürün bedelinden tevkifat yapılması yoluyla yeniden kayıt ve tescil yolundaki iradenin ortaya konulması gerektiği Dairemizin giderek Yargıtay’ın yerleşmiş görüşlerindendir.
+Davanın yasal dayanağını oluşturan 2926 sayılı Yasa’nın 6/b ve 506 sayılı Yasa’nın 3/I-F ve K maddelerine göre, bir kimsenin aynı anda çifte sigortalı olması sosyal güvenlik sistemimize göre mümkün bulunmamaktadır. Bu nedenle, davacının Sosyal Sigortalar Kurumu’na tabi zorunlu sigortalılığı ile çakışan dönemde tarım ... sigortalısı kabul edilemeyeceği dikkate alınmalıdır. Bu durumda, davacının Sosyal Sigortalar Kurumu’na tabi zorunlu sigortalılığı ile çakışan 1.12.1996-24.3.1997 tarihleri arasında da tarım ... sigortalısı olduğunun tesbitine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının 1.bendinin tümüyle silinerek yerine; Davacının“1.12.1996-24.3.1997 tarihleri arasındaki 50 günlük Sosyal Sigortalar Kurumu’na tabi zorunlu sigortalı olduğu süre dışında 01.05.1996 tarihinden itibaren tarım ... sigortalısı olduğunun tesbitine” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, 12.07.2007 gününde oybirliği ile karar verildi.
