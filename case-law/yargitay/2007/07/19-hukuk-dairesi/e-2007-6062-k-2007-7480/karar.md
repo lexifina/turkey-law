@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/6062 E. , 2007/7480 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının müvekkili şirkete 16.260.60 YTL borçlu bulunan dava dışı ... Prodüksiyon Ltd.Şti. nin borcunu devraldığını, bu borcun kendi cari hesaplarına borç olarak kaydedilmesinin 24.9.2004 tarihli yazı ile müvekkili şirkete bildirildiğini, ayrıca davalı adına kesilen fatura bedellerinin ödenmediğini, alacağın tahsili için başlatılan icra takibinin itiraz sonucu durduğunu belirterek itirazın iptaliyle takibin devamına, %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı tarafça talep edilen alacak miktarının müvekkili şirket kayıtlarıyla uyuşmadığını,yapılan bir kısım ödemelerin cari hesaptan düşülmediğini takipten önce temerrüde düşürülmediklerinden işlemiş faiz talebinin yerinde olmadığını alacak yargılamayı gerektiğinden tazminat talep edilemeyeceğini bildirerek davanın reddini istemiştir.
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davacının temlik edilen 16.260.60 YTL’lik dava dışı şirket borcu ile birlikte davalıdan takip tarihi itibariyle 26.933.80 YTL asıl alacaklı olduğu, ödemeye ilişkin belge sunulmadığı davalı takipten önce temerrüde düşürülmediğinden işlemiş faiz talebinin yerinde olmadığı ve alacağın likid bulunduğu gerekçesiyle davanın kısmen kabulüne, davalının %40 tazminattan sorumluluğuna karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 13.7.2007 gününde oybirliğiyle karar verildi.
