@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3038 E. , 2007/2869 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Mal beyanında bulunmamak suçundan sanık ... hakkında yapılan yargılama sonucunda disiplin hapsi cezası verilmesine yer olmadığına dair Torbalı İcra Mahkemesinin 5.7.2006 tarih ve 2006/424-2006/332 sayılı kararına yapılan itirazın kabulüne, sanığın 2004 sayılı İcra ve İflas Kanunu'nun 337/1. maddesi uyarınca 10 ... disiplin hapsi ile cezalandırılmasına ilişkin İzmir 6. Ağır Ceza Mahkemesinin 7.8.2006 tarihli ve 2006/422 müteferrik sayılı kararını kapsayan dosya aleyhine Adalet Bakanlığından verilen 21.05.2007 ... ve 26238 sayılı yazılı emrini içeren Yargıtay C. Başsavcılığının 20.06.2007 ... ve 2007/109788 sayılı tebliğnamesi ile dava dosyası Daireye gönderilmekle incelendi.
+Tebliğnamede; 7201 sayılı Tebligat Kanunu'nun 23/8. maddesi uyarınca tebligat memurunun isim ve soyadının tebliğ mazbatasına yazılmasının zorunlu olduğu ve tebligat parçasında bulunmayan bu eksiklik nedeniyle tebligatın geçersiz bulunduğu gözetilmeden, itirazın reddi yerine yazılı şekilde itirazın kabulüne karar verilmesi isabetsiz olduğundan, anılan hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi gereği bozulmasına işaret edilmiştir.
+GEREĞİ GÖRÜŞÜLDÜ:
+Dosya kapsamına göre, borçlu sanık hakkında Torbalı İcra Müdürlüğü'nün 2006/971 esas sayılı dosyası ile yapılan takipte ödeme emrinin 4.4.2006 tarihinde "Birlikte sakin ehil bulunan yeğeni ... ... imzasına verilmiştir" şerhi düşülerek tebliğ edildiği, 7201 sayılı Tebligat Kanunu'nun 23/8. maddesi uyarınca tebligatı yapan memurun isim ve soyadının tebliğ mazbatasında yazılması zorunluluğuna rağmen memur isminin yazılmadığı, böylelikle tebligatın geçersiz olduğu gözetilmeksizin yazılı şekilde itirazın kabulüne karar verilmesi isabetsizdir.
+Bu nedenle Yargıtay C. Başsavcılığının kanun yararına bozma atfen düzenlediği tebliğname yerinde görülmekle ve kanuna aykırılığın giderilmesinin başkaca bir çözümü bulunmadığından, İzmir 6. Ağır Ceza Mahkemesinin 7.8.2006 tarihli ve 2006/422 müteferrik sayılı kararının 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi gereğince BOZULMASINA, hükümlü hakkında cezanın çektirilmemesine, dosyanın mahalline iadesi için Yargıtay C. Başsavcılığına TEVDİİNE, 13.7.2007 gününde oybirliği ile karar verildi.
