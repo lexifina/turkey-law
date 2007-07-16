@@ -1,0 +1,18 @@
+(Kapatılan)21. Hukuk Dairesi 2007/7190 E. , 2007/13204 K.
+
+"İçtihat Metni"
+
+Mahkemesi :İş Mahkemesi
+
+Davacı, 1998 yılından itibaren SSK.'lı sigortalılığı dışında tarım ... sigortalısı olduğunun tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere göre davalıların aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacı, 10.07.1998-29.06.2006 tarihleri arasında 506 ve 1479 sayılı Yasa'lar kapsamında zorunlu sigortalı olunan süreler dışında 2926 sayılı Yasa’ya göre tarım ... sigortalısı olduğunun tespitini istemiştir. Mahkemece, davacının 10.07.1998 ile 29.06.2006 tarihleri arasında Tarım ... sigortalısı olduğunun tespitine karar verilmiş ise de, bu sonuç usul ve yasaya uygun bulunmamaktadır.
+Tarım ... sigortası kapsamında kesintisiz tarımsal faaliyetin bulunduğunun anlaşıldığı hallerde diğer Sosyal Güvenlik Kurumları kapsamındaki kısa süreli çalışmaların 2926 sayılı Yasa kapsamıdaki sigortalılığı tümden sona erdirmeyeceği 2926 sayılı Yasanın 36 ve 10. maddesindeki şartlarında gerçekleşmesi halinde kısa süreli çakışmalar dışında kalan süreler bakımından tarım ... sigortalısı olduğunun kabulü gerekeceği diğer Sosyal Güvenlik Kurumları kapsamından, çalışmaların uzun süreli olduğu hallerde ise tarımsal faaliyetin kesintiye uğradığının ve bu çalışmaların sona ermesinden sonra 2926 sayılı Yasa kapsamındaki sigortalılığın yeniden başlatılması için doğrudan prim yatırılması veya aynı Yasa'nın 36. maddesine göre ürün bedelinden tevkifat yapılması yoluyla yeniden kayıt ve tescil yolundaki iradenin ortaya konulması gerektiği Dairemizin giderek Yargıtay'ın yerleşmiş görüşlerindendir. Öte yandan 2926 sayılı Yasa'nın “sigortalılığın sona ermesi” başlıklı 6/b maddesinde “Diğer sosyal güvenlik kuruluşları kapsamına tabi bir işte çalışanların, çalışmaya başladıkları tarihten bir gün önce sigortalılıklarının sona ereceği” düzenlenmiştir.
+Dosyadaki kayıt ve belgelerden davacının 01.02.1989 tarihinde tarım ... sigortalısı olarak kayıt ve tescil edildiği, 10.07.1998-06.08.1998 tarihleri arasında 506 sayılı Yasa'ya tabi zorunlu sigortalı olduğu durumun davalı Kurumca öğrenilmesi üzerine sigortalılığının 9.7.1998 tarihi itibariyle sona erdirildiği, ziraat odası kaydının 17.4.1998, kooperatif kaydının 27.9.1985 tarihinden devam ettiği, 1995, 1996, 1997, 1998,2000,2001,2002 yıllarında ürün bedelinden prim kesildiği anlaşılmaktadır. Mahkemece davacının 506 sayılı Yasa'ya tabi kısa süreli sigortalılığı dışlanmaksızın çifte sigortalılığa yol açacak şekilde yazılı biçimde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının 1 ve 2 nolu bentlerinin tümüyle silinerek yerine;
+“1-DAVANIN KABULÜ ile davacının 506 sayılı Yasa kapsamındaki 10.07.1998 ile 06.08.1998 tarihleri arasındaki çakışan 26 günlük zorunlu sigortalılığı dışında 6.8.1998 ile 29.06.2006 tarihleri arasında Tarım ... sigortalısı olduğunun TESPİTİNE", rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA 16.07.2007 gününde oybirliği ile karar verildi.
