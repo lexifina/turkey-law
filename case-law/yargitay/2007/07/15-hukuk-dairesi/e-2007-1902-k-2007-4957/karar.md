@@ -1,0 +1,8 @@
+(Kapatılan)15. Hukuk Dairesi 2007/1902 E. , 2007/4957 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Hakimliği
+
+K A R A R
+
+Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesi artık mümkün olmamasına göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye 533,40 YTL temyiz ilam harcının temyiz eden davalıdan alınmasına, 18.07.2007 gününde oybirliğiyle karar verildi.
