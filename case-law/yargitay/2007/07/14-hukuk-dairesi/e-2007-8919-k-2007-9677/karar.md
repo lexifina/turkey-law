@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2007/8919 E. , 2007/9677 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapuda isim düzeltilmesi davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 27.3.2007 gün ve 2007/2448-3291 sayılı ilamı ile bozulmasına karar verilmişti. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yerel mahkeme kararı dairemizce yasal ve hukuki dayakları gösterilmek suretiyle bozulmuştur. Davacı vekili karar düzeltme isteminde bulunmuş, bozma ilamının ikinci sayfasının 27.satırındaki "... kızı ..." olarak düzeltilmesini istemiştir cümlesindeki "..." ismi aslında "..." olması gerekeceğinden zuhulen bu şekilde yazılmış olduğu, bu hususun karar düzeltme istemine getirildiğinden zuhulen yazılan isimle ilgili düzeltmenin kabul edilerek diğer hususlarda karar düzeltme istemi H.U.M.K.nun 440.maddesindeki nedenlerden hiçbirisine dayanmamaktadır. Bu nedenlerle kabul edilen kısım dışındaki yerinde olmayan diğer istemlerin reddi gerekmiştir.
+SONUÇ: Davacı vekilinin isimde yapılan hata nedeniyle karar düzeltme isteminin kabulü ile Dairemizin 27.3.2007 tarih 2007/2448-3291 karar sayılı ilamının 2.sayfasının 27.satırındaki "... kızı ..." cümlesindeki "..." isminin kaldırılarak yerine "..." isminin yazılmasına, ilamın bu şekilde düzeltilmesine, davacı vekilinin diğer karar düzeltme istemleri H.U.M.K. 440.maddesinde gösterilen nedenlerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, 160 YTL para cezasının düzeltme isteyenden tahsiline, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 18.7.2007 tarihinde oybirliği ile karar verildi.
