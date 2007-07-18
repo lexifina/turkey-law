@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/6699 E. , 2007/7511 K.
+
+"İçtihat Metni"Davacı ... vek.Av..... ile davalı 1-.... 2-.... 3-.... Tur.Otel Tic.Ltd.Şti. arasında görülen dava hakkında Köyceğiz Asliye Hukuk Mahkemesinden verilen 9.2.2006 gün ve 253-19 sayılı hükmün bozulmasına ilişkin Dairemizin 30.6.2006 gün ve 3981-7174 sayılı ilamına karşı davalılar vekili tarafından tavzih yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+HUMK.nun 455.maddesine göre Yargıtay kararları hakkında da tavzih yoluna başvurabilir. Bu husus 7.6.1944 tarih 40/22 sayılı İçtihadı Birleştirme kararında da belirtilmiş bulunmaktadır. Hangi hallerde bir hükmün tavzihinin istenebileceği anılan yasa maddesinde yazılıdır.
+Buna göre müphem ve gayrı vazıh olan veya mütenakız, yani birbirine aykırı fıkralar içeren hükümlerin tavzihi istenebilir.
+Somut olayda, Dairemizin 30.6.2006 gün 2006/3981 Esas, 2006/7174 karar saylıı bozma ilamının (2) nolu bendinin (2). satırındaki "davacı" kelimesinin "davalı " olması gerektiği halde maddi hata sonucu "davacı" olarak yazıldığı anlaşılmaktadır.
+Öte yandan aynı bendin son satırındaki bozma nedeninin taraflar yararına olmasına karşın yanlış olarak "davacı" yararına bozulduğu ve bu şekilde hükmün çelişkili fıkralar ihtiva ettiği aynı çelişkinin hükmün sonuç bölümüne de yansımış olduğu anlaşıldığından HUMK.nun 455.maddesi uyarınca koşulları oluşan tavzih talebinin kabulü gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin tavzih talebinin kabulü ile Dairemizin 30.6.2006 tarih 2006/3981 Esas, 2006/7174 Karar sayılı bozma ilamının (2) bendinin (2) satırındaki "davacı" sözcüğünün hükümden çıkartılarak yerine "davalı" sözcüğünün yazılmasına, aynı bendin son satırındaki "davacı" sözcüğünden sonra gelmek üzere " ve davalı" sözcüklerinin eklenmesine ve sonuç bölümünün 2.satırındaki "2 nolu bentte açıklanan nedenlerle davacı" sözcüklerinden sonra gelmek üzere " ve davalı" sözcüklerinin eklenmesi suretiyle Dairemiz bozma kararının tavzihine 18.7.2007 tarihinde oybirliğiyle karar verildi.
