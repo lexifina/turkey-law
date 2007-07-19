@@ -1,0 +1,13 @@
+(Kapatılan)15. Hukuk Dairesi 2006/3080 E. , 2007/5009 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Asliye Hukuk Hakimliği
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Asıl dava ile birleşen davalar, arsa payı karşılığı inşaat yapım sözleşmesi uyarınca gecikme tazminatı, ifanın tamamlanması için tazminat istemlerine ilişkindir. Mahkemece birleşen 2005/196 Esas sayılı dosyadaki davanın kısmen kabulüne, diğer davaların kabulüne dair verilen karar davalı vekilince temyiz edilmiştir.
+1) Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2) Muaccel bir alacağa temerrüt faizi yürütülebilmesi için alacaklının usulüne uygun ihtarı ile borçlunun temerrüde düşürülmesi zorunludur (BK.mad.101). Bunun yanında HUMK.’nın 74. maddesi uyarınca kural olarak hakim her iki tarafın iddia ve savunmalarıyla bağlı olup ondan fazlasına veya başka bir şeye hüküm veremez. Somut olayda 2003/59 Esas sayılı asıl davada davadan önce temerrüt ihtarı olmadığı halde dava tarihi yerine daha önceki bir tarihten, birleşen 2003/175 Esas sayılı dosyada alacağın miktarı ve faiz talebi 29.08.2005 ıslah tarihinde yapıldığından ıslah tarihi yerine davadan önceki bir tarihten itibaren faize hükmedilmesi ve birleşen 2003/191 Esas sayılı dava yönünden ise faiz istemi olmadığı halde dava tarihinden itibaren faiz yürütülmesi doğru olmamıştır. Hükmün, bu nedenle bozulması gerekir. Ne var ki düşülen bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda (1.) bentte yazılı nedenlerle davalının diğer temyiz itirazlarının reddine, (2.) bent uyarınca kabulü ile mahkeme kararının hüküm kısmı (1.) bendi ikinci fıkrasındaki “17.09.2002” tarihinin karar metninden çıkartılarak yerine “10.03.2003 dava” tarih ve kelimesinin, 2.bendi ikinci fıkrasındaki “02.06.2003” tarihinin karardan çıkartılarak yerine “29.08.2005 ıslah” tarih ve kelimesinin yazılmasına, (3.) bendi ikinci satırında “dava tarihi 12.06.2003 tarihinden itibaren yasal faizi ile birlikte” tarih ve kelimelerinin karar metninden çıkartılmasına ve kararın değişik bu şekliyle Düzeltilerek ONANMASINA, aşağıda yazılı bakiye 55.005,00 YTL temyiz ilam harcının temyiz eden davalıdan alınmasına, 19.07.2007 gününde oybirliğiyle karar verildi.
