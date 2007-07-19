@@ -1,0 +1,14 @@
+(Kapatılan)15. Hukuk Dairesi 2006/3994 E. , 2007/5023 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı ... davalı ... İnş.San.Tic.Ltd.Şti. vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesine dayalı fazla ödemenin iadesine ilişkindir. Davalı fazla ödemeyi faizi ile iade ettiğini, davanın reddini savunmuştur. Mahkemenin kısmen kabule dair kararı davacı ... davalı ... İnş.San. ve Tic.Ltd.Şti. vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı ... davalı ... İnş.San. ve Tic.Ltd.Şti'nin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Taraflar arasında 04.06.2001 tarihli (17) nolu hakedişten, 16 yerine 15 nolu hakedişin mahsubu sonucu küsurları bir yana 82 milyar TL. fazla ödeme yapıldığı uyuşmazlık konusu değildir. Uyuşmazlık, fazla ödemeye hangi tarihten faiz başlatılacağı konusundadır. Hükme dayanak bilirkişi raporunda yüklenici bakımından ödeme tarihi, idare elemanları yönünden Sayıştay ilâmının tebliğ tarihine göre faiz hesabı yapılmıştır. İdare elemanları yönünden dava reddedilmiştir. Oysa yüklenici şirketle eser sözleşmesi ilişkisi bulunduğundan f azla ödemenin iadesi konusunda ödeme miktarı belirtilmek ve istenilmek
+suretiyle yüklenicinin usulen temerrüde düşürülmesi zorunludur (BK. 101/1. md.). idare elemanları yönünden ise akdî ilişki bulunmadığından fazla ödemeye dair eylemleri haksız fiil kabul edilip, ödeme tarihinden itibaren faiz ile sorumlu tutulmaları gerekir. Davalı yükleniciden 04.09.2002 tarihli ihtarla fazla ödemenin 15 gün içinde iadesi istenilmiş ise de ihtarın tebliğ tarihi belirtilmiş değildir. O halde mahkemece yapılması gereken iş; bilirkişilerden ek rapor alınarak yüklenici bakımından ihtarnamenin tebliğ tarini araştırılmak, bu tarihe 15 gün ödeme süresi de eklendikten sonra bulunacak temerrüt tarihinden, idare elemanları yönünden ise fazla ödemenin yapıldığı 04.07.2001 tarihinden itibaren faiz hesaplatmak, buna göre davalının yaptığı ödemelerin BK’nın 84. maddesi uyarınca öncelikle faiz alacağından düşülerek sonucuna göre hükme varmaktan ibarettir. Bu hususlar üzerinde durulmadan yazılı gerekçe ile davanın kısmen kabulü usul ve yasaya aykırı olmuş, kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenle davacı ... davalı ... İnş.San. ve Tic.Ltd.Şti'nin sair temyiz itirazlarının reddine, 2. bent uyarınca hükmün temyiz eden davacı ... davalı ... İnş.San. ve Tic.Ltd.Şti. yararına BOZULMASINA, ödedikleri temyiz peşin harcının istek halinde temyiz eden davacı ... davalı ... İnş.San.Tic.Ltd.Şti.ne geri verilmesine, 19.07.2007 gününde oybirliğiyle karar verildi.
