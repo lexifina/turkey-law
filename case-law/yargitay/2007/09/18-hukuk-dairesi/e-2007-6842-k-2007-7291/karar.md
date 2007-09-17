@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/6842 E. , 2007/7291 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı dava dilekçesinde, kızı ...'in nüfus kütüğünde 1990 olan doğum yılının 1985 olarak düzeltilmesini istemiş, mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı dava dilekçesinde, nüfus kütüğünde 27.2.1990 doğumlu olarak kayıtlı bulunan kızı ...'in gerçek doğum tarihinin 1980 yılı olmasına rağmen her nasılsa nüfusa küçük yazıldığını ileri sürerek ay ve gün baki kalmak kaydıyla doğum tarihinin 1980 olarak düzeltilmesini istemiş, yargılama sırasında da verdiği dilekçe ile ...'nin doğum tarihinin 1985 olarak düzeltilmesini talep etmiştir. Dosya içindeki bilgi ve belgelerden ve özellikle yaşının düzeltilmesi istenen ...'e Adli Tıp Kurumu 6.İhtisas Kurulu tarafından 26.1.2007 günü verilen yaş tespitine ilişkin raporda bu kişinin 25 yaşın üzerinde olduğu belirtildiği anlaşılmaktadır. Bu duruma göre yaşının düzeltilmesi istenenin nüfustaki kayıtlı yaşının Adli Tıp Kurumu tarafından saptanan yaşı ile uyumlu olmadığı, bu tür anlaşmazlıklarda yasal ve kayden bir engel bulunmadığı takdirde kişilerin bilimsel verilere göre saptanan yaşlarının esas alınması gerekeceğinde kuşku bulunmamaktadır. Mahkemece yukarıda değinilen hususlar dikkate alınarak ve toplanan delillere göre dava kanıtlanmış bulunduğundan, istem gibi yaşının düzeltilmesi istenenin yaşının düzeltilmesine karar verilmesi gerekirken davanın reddi uygun görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 17.9.2007 gününde oybirliğiyle karar verildi.
