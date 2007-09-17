@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/8777 E. , 2007/10451 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine ve orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ...Köyü 129 ada 34 parsel sayılı 4150.70 m2 yüzölçümündeki taşınmazın, belgesizden davalı ...'e ait ve zilyetliğinde olduğu belirtilerek askı ilan süresi içerisinde ... tarafından orman tespit ve sınırlandırılmasına itiraz davası açılması nedeniyle tutanağın ... hanesi boş olarak tespit edilip, 3402 Sayılı Yasanın 5. maddesine göre kadastro mahkemesine gönderilmiştir. Davacı ..., çekişmeli taşınmazın 129 ada 3 parsel numaralı Yukarıkarapaşalar Devlet Ormanı kapsamında kaldığı ve orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın reddine ve dava konusu parselin davalı ... adına tapuya tesciline, 129 ada 3 nolu parsel davalı olmadığından kadastro tutanağının olağan usullere göre kesinleştirilerek tapuya devri için kadastro müdürlüğüne gönderilmesine karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine ve orman kadastrosuna itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 17/09/2007 gününde oybirliği ile karar verildi.
