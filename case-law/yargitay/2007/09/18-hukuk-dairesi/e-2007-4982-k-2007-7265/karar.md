@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/4982 E. , 2007/7265 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde ortaklığın giderilmesi istenilmiştir. Mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalılar vekili Av.... tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve yasaya uygun olan hükmün ONANMASINA, Taşınmazın satış bedeli üzerinden temyiz edenlerin payına düşen paranının binde 9 oranında hesaplanacak onama harcından, peşin alınan harcın mahsubu ile artanının alınmasına, 17.9.2007 gününde oybirliğiyle karar verildi.
