@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2007/9186 E. , 2007/10460 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine ve orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 151 ada 19 parsel sayılı 7789.77 m2 yüzölçümündeki taşınmaz, belgesizden davalı ...'in zilyetliğinde olduğu belirtilerek askı ilan süresi içerisinde ... tarafından orman tespit ve sınırlandırılmasına itiraz davası açılması nedeniyle ... hanesi boş olarak tespit edilmiştir. Davacı ..., çekişmeli taşınmazın 151 ada 18 parsel numaralı Karaçam Devlet Ormanı kapsamında kalan ve orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu parselin ... bilirkişi krokisinde (A) harfiyle gösterilen 4226.22 m2’lik bölümünün aynı parsel numarası ile davalı adına tapuya kayıt ve tesciline, krokide (B) harfiyle gösterilen 3563.55 m2 bölümünün komşu 151 ada 18 nolu orman parseli ile bütünleştirilmek suretiyle ... Köyü 151 ada 18 nolu orman parseli olarak orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... ve davalı ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine ve orman kadastrosuna itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 5304 sayılı yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada (A)= 4226.22 m2'lik bölümünün orman sayılmayan, (B)= 3563.55 m2'lik bölümünün orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 17/09/2007 gününde oybirliği ile karar verildi.
