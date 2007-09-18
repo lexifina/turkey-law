@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2007/6836 E. , 2007/10360 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 10.05.1999 gününde verilen dilekçe ile kişisel hakka dayalı tespit ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 30.01.2007 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalılar ..., ... ve ..., ... vekili tarafından istenilmekle, tayin olunan 18.09.2007 günü için yapılan tebligat üzerine temyiz eden davacı ..., ... ve vekili Av. ... vekili Av. ... ile karşı taraftan ... vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Heyetçe incelenmesine gerek görülen; Bursa 3. Asliye Hukuk Mahkemesinin 1997/312, Bursa 5. Asliye Hukuk Mahkemesinin 1997/324 E, Ankara 31. Asliye Hukuk Mahkemesinin 1999/432, Ankara 23. Asliye Hukuk Mahkemesinin 2000/247 E, 2007/238 K. Ankara 27. Asliye Hukuk Mahkemesinin 1995/306 E, ve Bursa 3. Sulh Hukuk Mahkemesinin 1996/278-1035 K. sayılı dosyalarının merciilerinden getirtilerek evrak arasına konulduktan sonra yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 18.09.2007 gününde oybirliği ile karar verildi.
