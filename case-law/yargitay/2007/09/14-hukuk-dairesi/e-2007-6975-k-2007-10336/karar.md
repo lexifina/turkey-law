@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2007/6975 E. , 2007/10336 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 30.10.2001 gününde verilen dilekçe ile ölünceye kadar bakma sözleşmesine dayalı tapu iptali ve tescil karşı davacı ... tarafından verilen 31.12.2001 günlü dilekçe ile de sözleşmenin iptali istenmesi üzerine yapılan muhakeme sonunda; dava ve karşı davanın kısmen kabul kısmen reddine dair verilen 07.11.2006 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı-k.davalı ... vekili tarafından istenilmekle, tayin olunan 18.09.2007 günü için yapılan tebligat üzerine temyiz eden davacı ... vekili Av. ... ile karşı taraftan davalı-davacı ... vekili Av. ...geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 500,00 YTL duruşma vekalet ücretinin davacı-k.davalıdan alınarak davalı-k.davacı ...'e verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 18.09.2007 tarihinde oybirliği ile karar verildi.
