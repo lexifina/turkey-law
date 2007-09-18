@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/4946 E. , 2007/7416 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, irtifak kamulaştırma bedelinin tespiti ve taşınmazın 906.38 m2'sinin daimi irtifak hakkkının idare lehine tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilip temyiz incelemesinin duruşmalı olarak yapılması ise davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalı vekili Av.... ile davacı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Dava konusu 382 parsel sayılı taşınmazın sınır komşusu 381 parselle ilgili olan ve Dairemizce aynı gün incelenen Mahkemenin 2006/432-2007/5 sayılı dosyasına aynı bilirkişi kurulu tarafından sunulan raporda aynı tarih itibarıyla ve aynı somut emsalle karşılaştırma yapılarak 26.90 YTL/m2 bedel belirlenmiş iken, sözü edilen dosyadaki taşınmazdan hiç bir üstün özelliği de belirtilmemiş olduğu halde davaya konu 382 parselin 40.00 YTL/m2 değerinde olduğunun kabulü suretiyle yüksek değer üzerinden kamulaştırma bedelinin tespit edilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davacı yararına takdir edilen 500,00 YTL. vekalet ücretinin davalıdan alınarak davacı tarafa verilmesine, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 18.09.2007 tarihinde liğiyle karar verildi.
