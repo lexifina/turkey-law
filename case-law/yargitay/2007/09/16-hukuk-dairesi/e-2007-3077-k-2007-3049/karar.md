@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3077 E. , 2007/3049 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 554 ve 555 parsel sayılı 4434.56 ve 4096.82 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Davacı Hazine vekilleri, yasal süresi içinde 1957 yılı memleket haritasında orman olarak görünen ve halen orman olan taşınmazların zilyetlikle kazanılamayacağı iddialarına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ve 10.8.2006 tarihli bilirkişi raporunda çekişmeli 101 ada 554 ve 555 parsellerin (A) harfleri ile gösterilen kısımlarının orman vasfıyla davacı Hazine, 101 ada 554 parselin 2912,71 metrekare ve 101 ada 555 parselin 3295,55 metrekare olarak gösterilen kısımlarının davalı ... adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve kesinleşmiş orman tahdidi dışında kalan çekişmeli taşınmazların temyize konu bölümlerinin tarım arazisi niteliğinde bulunduğu, tespit tarihine kadar davalı taraf yararına 3402 sayılı Kadastro Kanunu’nun 14. maddesinde öngörülen zilyetlikle mülk edinme şartlarının oluştuğu mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık sözleri ile düzenlenen uzman bilirkişiler raporlarıyla belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 20.9.2007 gününde oybirliği ile karar verildi.
