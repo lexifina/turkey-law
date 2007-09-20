@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2007/3827 E. , 2007/2724 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Mahkemece, birleştirilerek görülen davalardan itirazın iptali davasının takip konusu senedin sahte olduğu, tasarrufun iptali davasının da koşullarının oluşmadığı gerekçesiyle reddine karar verilmişse de, varılan sonuç dosya içeriğine ve yasal hükümlerine uygun düşmemektedir. Davacının ... 23. Asliye Hukuk Mahkemesinin 2005/394 esasına kayıtlı dosyasında açmış olduğu dava tasarrufun iptali, ... 5. Asliye Hukuk Mahkemesinin 2005/353 esas sayılı dosyasında açmış olduğu dava ise, itirazın iptali davasıdır. Davalar birleştirilerek görülüp sonuçlandırılmıştır. İtirazın iptali davasının yasal dayanağını İ.İ.Y.’nın 67, tasarrufun iptali davasının yasal dayanağını ise aynı yasanın 277 ve takip eden maddeleri teşkil etmektedir. Davacı alacaklarının borçludan gerçek bir alacağının bulunması ve davacı alacaklının borçlu hakkında yaptığı icra takibinden sonuç elde edememesi ve bunun sonucu olarak borçlu hakkında yapılan icra takibinin kesinleşmesi tasarrufun iptali davalarının görülebilme koşullarındandır. Davacı tarafından borçlu aleyhine açılmış bir itirazın iptali davası bulunduğuna göre icra takibinin kesinleştiğinden söz edilemez. Hal böyle olunca davaların birleştirilerek görülmesi olanağı yoktur.
+
+Kaldıki her iki dava hakkında verilecek kararların temyiz inceleme yerleride farklıdır. Usul yasası hükümlerine göre bir davada davanın görülebilme koşullarının oluşup oluşmadığının mahkemece re’sen göz önünde bulundurulması gerekir. İtirazın iptali davası sonuçlanıp kesinleşmeden tasarrufun iptali davasının esası hakkında karar verilmesi mümkün değildir. Başka bir anlatımla itirazın iptali davası tasarrufun iptali davası için ön mesele teşkil eder. Bu durumda mahkemece itirazın iptali davasının sonuçlanmasının ve verilen kararın kesinleşmesinin beklenilmesi ve ondan sonra tasarrufun iptali davasının incelenip, hasıl olacak sonuca göre bir karar vermek gerekirken bu yönler göz ardı edilerek yazılı olduğu üzere davaların birleştirilerek, görülüp, sonuçlandırılması doğru görülmemiştir.
+SONUÇ: Davacının temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nedenlerden ötürü BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına 20.09.2007 tarihinde oy birliği ile karar verildi.
