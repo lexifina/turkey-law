@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/5867 E. , 2007/10945 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davalı avukatı tarafından duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili avukat ... ile davacı vekili avukat ... ...'nın gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalıya ait işyerini aylık 1.350.000.000 TL'na kiraladığını, davalının işyerinin kullanıma hazır hale getirilebilmesi için yapılması gereken tadilat ve tamiratı yapmayı üstlendiğini, ancak davalının bu işleri yapmaya yanaşmaması üzerine kendilerinin yaptığını ileri sürerek 24.113.617.000 TL'nın faiziyle birlikte tahsilini istemiştir.
+Dava kira sözleşmesinde yapılan bazı ilavelere muvafakatinin olmadığını, muvafakati olmadan gerçekleştirilen masrafların istenemeyeceğini savunarak davanın reddini dilemiştir.
+Mahkemece 20.815.200.000 TL'nın davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Davacı bu davada davalıdan kiraladığı taşınmaz için yaptığı imalat ve tadilata ilişkin masraflarını talep etmektedir. Dosya kapsamından gerek dava ve gerekse karar tarihinde davacının taşınmazda kiracı olarak bulunduğu anlaşılmaktadır. Hemen belirtmek gerekirki kiracı olduğu taşınmazda imalat ve tadilattan dolayı masraf yapan kiracı şahıs, kiralananda bulunduğu sürece bu masrafları isteme hakkına sahip değildir. Davacıda dava tarihinde taşınmazda kiracı olarak bulunduğuna ve sözleşmeninde feshedildiği iddia edilmediğine göre eldeki dava için dava şartının oluştuğundan bahsedilemez. Mahkemece değinilen bu yön gözetilerek henüz dava şartı oluşmadığı için davanın reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulmuş olması usül ve yasaya aykırıdır. Bozmayı gerektirir.
+2-Yukarıda açıklanan bozma nedenine göre davalının diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle; temyiz olunan hükmün BOZULMASINA, (2) numaralı bent uyarınca davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde temyiz eden tarafa iadesine, 500,00 YTL duruşma avukatlık parasının davacıdan alınarak davalıya ödenmesine, 21.9.2007 gününde oybirliğiyle karar verildi.
