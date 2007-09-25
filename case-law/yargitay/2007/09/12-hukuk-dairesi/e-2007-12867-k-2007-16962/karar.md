@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2007/12867 E. , 2007/16962 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ereğli(Konya) 1. İcra Mahkemesi
+TARİHİ : 14/05/2007
+NUMARASI : 2007/28-85
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İ.İ.K.’nun 82/12.maddesinde borçlunun haline münasip evinin haczolunamayacağı belirlendikten sonra aynı maddede, “ancak evin kıymeti fazla ise bedelinden haline münasip bir yer alınabilecek miktarı borçluya bırakılmak üzere haczedilerek satılır” hükmüne yer verilmiştir. Hükme esas alınan bilirkişi raporunda “borçlunun haline münasip evi alabileceği bedel” tespit edilmemiştir. Mahkemece borçlunun haline münasip evi kaç liraya alabileceğinin , bilirkişiden ek rapor alınarak tespitinden sonra bu miktar mahcuzun değerinden az ise mahcuzun satılarak, borçlunun haline münasip ev alması için gerekli bedelin kendisine, artanın alacaklıya ödenmesine, satışın borçlunun haline münasip ev alabileceği miktardan az olmamak üzere yapılmasına karar verilmesi gerekirken, eksik inceleme ile ve yetersiz rapora dayalı olarak yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 25/09/2007 gününde oybirliğiyle karar verildi.
