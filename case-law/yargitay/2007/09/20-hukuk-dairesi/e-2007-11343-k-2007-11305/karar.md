@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2007/11343 E. , 2007/11305 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Karabük Kadastro Mahkemesi
+
+Taraflar arasındaki aplikasyon çalışmasına itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili, Merkez, Yenişehir Mah, 196 ada 255 parselin 2001 yılında 29 nolu orman kadastro komisyonu tarafından yapılan çalışmada P XXIII nolu 2/B madde poligonu olarak T.D.Ç.İ. adına orman sınırı dışına çıkarıldığını, oysa Çamkent Sitesi Konut Yapı Koop. adına çıkarılması gerektiğini belirterek orman sınırlamasına itiraz etmiş; mahkemece davanın kabulüne, 29 nolu Orman Kadastro Komisyonunça T.D.Ç.İ. adına yapılan tesbitin iptaline, 03/03/2004 tarihli tesbit tutanağında hak sahibi ve yasal muhatap olarak, Çamkent Yapı Kooperatifinin gösterilmesine karar verilmiş, hüküm Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, altı aylık süre içinde açılan aplikasyon çalışmasına itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın öncesinin 68 ada 1 nolu kadastro parseli olduğu, daha sonra 1945 yılında yapılan orman kadastrosunda Karakaya Devlet Ormanı I sınırları içinde bırakılmışsa da T.D.Ç.İ. tarafından açılan dava sonucu halen 168 ada 1 parselden ifraz edilen 253, 254, 258 nolu parsellerle bir bütün halinde T.D.Ç.İ. müessese ormanı olarak sınırlandırıldığı ancak, 253 nolu ifraz parselinin 9131 m2 olarak davacı kooperatife 1976 yılında satıldığı, 2001 yılında 9131 m2 yüzölçümlü 253 nolu parselin XXIII poligon numarasıyla 2/B madde uygulaması sonucu orman rejimi dışına tapu maliki adına çıkarıldığı, ancak çıkarma işlemi tarihinde davacı kooperatif malik olduğu halde evraklara önceki malik T.D.Ç.İ. müessesesi (özelleştirme soncu Kardemir A.Ş.) isminin yazıldığı, mahkemece çıkarma tarihinde taşınmaza malik olan davacı kooperatifin muhatap olarak gösterilmesi şeklinde karar verilmesinde isabetsizlik bulunmadığına göre Orman Yönetiminin temyiz itirazlarının reddi ile hükmün ONANMASINA aşağıda yazılı onama harcının temyiz edene yükletilmesine 26/09/2007 gününde oybirliği ile karar verildi.
