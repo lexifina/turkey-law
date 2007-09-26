@@ -1,0 +1,9 @@
+(Kapatılan)15. Hukuk Dairesi 2006/2741 E. , 2007/5728 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hüküm taraf vekillerince temyiz edilmiş, davacı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı şirket temsilcisi.... ile davalı vekili avukatı .... Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı temsilcisi ile davalı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı.Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü
+K A R A R
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının tüm temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
+2-Davalının temyizine gelince; dava esastan reddedildiğine göre, vekille temsil olunan davalı lehine karar tarihinde yürürlükte bulunan tarifeye göre 2.772,00 YTL nisbi vekâlet ücreti verilmesi gerekirken daha az miktarda maktu vekâlet ücretine hükmedilmesi doğru olmamıştır. Hükmün bu nedenle bozulması gerekirse de yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/VII.maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda birinci bentte yazılı nedenlerle davacının tüm temyiz itirazlarının reddine, ikinci bent uyarınca davalının temyiz itirazlarının kabulüyle mahkeme kararının hüküm kısmı beşinci bendi, birinci satırında yer alan “400,00” rakamlarının karar metninden çıkartılmasına, yerine “2.772,00” rakamlarının yazılmasına ve kararın değiştirilen bu şekliyle düzeltilerek ONANMASINA, 500,00 YTL duruşma vekâlet ücretinin davacıdan alınarak Yargıtay duruşmasında vekille temsil olunan davalıya verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 26.09.2007 gününde oybirliğiyle karar verildi.
