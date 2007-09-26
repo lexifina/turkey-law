@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2007/11132 E. , 2007/11283 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili, ... Beldesi 3177 parselin 6831 Sayılı Yasanın 2/B madde uygulama sahasında kaldığı iddiasıyla davalı adına kayıtlı tapunun iptalini ve Hazine adına tescilini istemiştir. Mahkemece davanın kısmen kabulü ile 3177 parselin A=18.80 m2 bölümünün 2/B sahası niteliği ile Hazine adına tesciline, B=5181 m2 bölümünün ise, tapu maliki üzerinde bırakılmasına karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava, 2/B'lik alanda kalan taşınmazın tapu iptali ve tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1939 yılında yapılıp kesinleşen orman kadastrosu ile daha sonra 18.05.2005 tarihinde ilan edilen aplikasyon ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve davacı Hazine tarafından 2/B madde uygulama sahasında kalan bölümle sınırlı olarak iptal ve tescil davası açıldığı, mahkemece 2/B madde uygulamasına ilişkin harita ve tutanaklar aynen kadastro paftası üzerine aplike edilerek dava konusu yer belirlenip Hazinenin davası kabul edildiğine, 2/B madde uygulama sahası dışında kalan bölüm yönünden Hazinenin bir davası bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 26/09/2007 gününde oybirliği ile karar verildi.
