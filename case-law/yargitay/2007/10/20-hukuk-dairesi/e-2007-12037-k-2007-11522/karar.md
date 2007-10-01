@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2007/12037 E. , 2007/11522 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki mera tahsisinin iptali, tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 14.11.2005 tarih 2005/8979-10503 sayılı bozma kararında özetle: "4916 Sayılı Yasanın 24. maddesi ile değiştirilen 3533 Sayılı Yasanın 4. maddesi gereğince taşınmazların aynına yönelik olan uyuşmazlıkların hakemde görülemeyeceği hükümleri getirildiğinden bu davanın hakem mahkemesinde görülmesine olanak yoktur. Dava, mera komisyonu tespit ve tahdit kararına karşı 30 günlük askı ilan süresi içinde açılmış ise de, mera komisyon kararı askı ilanından önce 1983 yılında bu köyde genel arazi kadastrosu kesinleştiğine ve mera tespit ve tahdit kararının iptali ile birlikte tapu iptali ve tescil de istendiğine göre davaya bakma görevinin Asliye Hukuk Mahkemesine ait olduğu" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kısmen kabulüne ve dava konusu Altınova Köyü 118 ada 1 parselin 18.09.2006 tarihli krokide (B)= 153316,26 m2'lik kısmın da mera olarak sınırlandırılma işleminin iptali ile orman niteliği ile Hazine adına tesciline, fazlaya ilişkin istemin reddine karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, mera tahsisinin iptali ile tapu iptali ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 01/10/2007 gününde oybirliği ile karar verildi.
