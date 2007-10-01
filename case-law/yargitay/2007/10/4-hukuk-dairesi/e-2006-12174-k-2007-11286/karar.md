@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2006/12174 E. , 2007/11286 K.
+
+"İçtihat Metni"MAHKEMESİ :Kırıkkale Asliye 1. Hukuk Hakimliği
+
+Davacı ... vekili Avukat ... tarafından, davalı Kırıkkale ... aleyhine 27/05/2005 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 05/06/2006 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı ka¬nıtlarla yasaya uygun gerektirici nedenlere, özel¬likle delillerin değerlendirilmesinde bir isabetsiz¬lik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince; dava, haksız eylem nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz olunmuştur.
+Tapulu taşınmazdan izinsiz alınan malzeme bedeli dava konusu edilmiş ve bilirkişi raporundaki hesaplanan miktar hüküm altına alınmıştır. Taşınmazdan alınan malzemenin bedeli, taşınmazın sürüm (rayiç) değerini geçemez. Zira, maddi zararın kapsamı gerçek zarar ile sınırlıdır.(BK m.42/2). Şu durumda, dava konusu malzeme çıkarılan taşınmazın sürüm değerinin belirlenmesi; malzeme bedeli ile sürüm değerinin karşılaştırılması ve miktar itibariyle az olana hükmedilmesi gerekir. Taşınmazın değerinin hüküm altına alınması durumunda ise; tapu kaydının davacıların üzerinde bulunması nedeniyle de uygun bir miktar indirim yapılması gerekir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) nolu bentte gösterilen nedenle BOZULMASINA; diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 01/10/2007 gününde oybirliğiyle karar verildi.
