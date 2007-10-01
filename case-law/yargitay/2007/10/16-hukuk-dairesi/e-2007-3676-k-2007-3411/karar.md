@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3676 E. , 2007/3411 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 243 ada 32, 252 ada 110 parsel sayılı 13037,21 ve 4509,69 metrekare yüzölçümündeki taşınmazlar öncesinde ...’ın zilyet ve tasarrufunda iken 35-40 yılı aşan bir süredir zilyetliğe ara verdiği, taşınmazın tarla vasfını kaybettiği gerekçesiyle ham toprak vasfı ile davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli parsellerin davacı adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve 3402 sayılı Kadastro Kanunu'nun l4.maddesinde öngörülen zilyetlikle mülk edinme şartlarının davacı taraf yararına gerçekleştiği mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık sözleri ile saptandığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 1.10.2007 gününde oybirliği ile karar verildi.
