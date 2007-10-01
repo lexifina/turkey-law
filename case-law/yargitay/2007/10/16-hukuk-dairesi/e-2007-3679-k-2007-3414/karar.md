@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3679 E. , 2007/3414 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+MÜDAHİL : ...
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 244 ada 157, 267 ada 32 parsel sayılı 4435,16 ve 1258,53 metrekare yüzölçümündeki taşınmazlardan 157 parsel ... ...’ın, 32 parsel de Mahbup Kar’ın zilyetliğinde iken 35-40 yılı aşan bir süredir zilyetliklerine ara verdikleri, taşınmazların tarla vasfını kaybettiği gerekçesiyle ham toprak vasfı ile davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak dava açmıştır. Yargılama sırasında ... 157 parsel hakkında irsen intikal ve kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli 32 sayılı parselin davacı Mahbup Kar, 157 sayılı parselin ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve 3402 sayılı Kadastro Kanunu'nun l4.maddesinde öngörülen zilyetlikle mülk edinme şartlarının adına tescil kararı verilenler yararına gerçekleşdiği mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık sözleri ile saptandığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 1.10.2007 gününde oybirliği ile karar verildi.
