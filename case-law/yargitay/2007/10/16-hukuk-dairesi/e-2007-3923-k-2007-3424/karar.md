@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3923 E. , 2007/3424 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 124 Ada 73 parsel sayılı 11063,59 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde çekişmeli taşınmazın halen hayatta bulunan babası Hüseyin’e ait olup kendisinin muhtemel mirasçısı olduğunu iddia ederek taşınmazın babası Hüseyin yada tüm çocukları adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda; davacının ... aleyhine açtığı davanın husumet sebebiyle reddine; ... aleyhine açtığı davanın menfaat yokluğu sebebiyle reddine ve birleşen dosyada dava konusu olan ve temyize konu olmayan 72 parselin fen bilirkişisi krokisinde “A” harfi ile gösterilen bölümün bu parselden ifrazı ile çekişmeli 73 sayılı parsele ilave edilmek suretiyle ... adına tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 1.10.2007 gününde oybirliği ile karar verildi.
