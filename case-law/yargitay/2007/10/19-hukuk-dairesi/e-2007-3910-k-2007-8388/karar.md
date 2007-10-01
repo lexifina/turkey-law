@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2007/3910 E. , 2007/8388 K.
+
+"İçtihat Metni"Davacı Devlet Hava Meydanları İşl. Gen. Müd. vek. Av. ... ile davalı...GMBH Co. Luftverkehrs - KG İflas İdaresi vek. Av. Dr. ... arasında görülen dava hakkında Ankara 9. Asliye Ticaret Mahkemesinden verilen 25.05.2006 gün ve 164- 222 sayılı hükmün onanmasına ilişkin Dairemizin 09.02.2007 gün ve 10676- 1106 sayılı ilamına karşı taraf vekilleri tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+1- Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle, mahkemenin milletler arası yetkisinin olmamasına göre davacının karar düzeltme isteminin reddi gerekmiştir.
+2- Davalı yerel mahkeme hükmünün kendisine 27.07.2006 tarihinde tebliğ edilen davacı vekilinin temyiz dilekçesine verdiği cevap ile 28.07.2006 tarihinde temyiz ettiği halde zuhulen 11.07.2006 tarihi dikkate alınarak, temyiz istemi red olunmuştur. Davalının temyiz isteminin süresinde olduğu anlaşıldığından Dairemizin 09.02.2007 tarih 10676- 1106 sayılı temyiz isteminin süre yönünden reddine dair kararının kaldırılmasına,
+Davalının temyiz itirazlarının incelenmesine geçildi.
+Davalının temyizi vekalet ücretine yöneliktir. Dava mahkemenin milletler arası yetkisinin bulunmaması nedeniyle usul yönünden red olunduğundan, davalı yararına maktu vekalet ücretine hükmedilmesinde bir usulsüzlük bulunmamaktadır.
+SONUÇ : Yukarıda (1) sayılı bentte açıklanan nedenle davacının karar düzeltme isteminin REDDİNE, (2) nolu bentte açıklanan nedenle 09.02.2007 tarih , 10676- 1106 sayılı kararın temyiz isteminin reddine ilişkin (1) nolu parağrafının kaldırılarak yerel mahkeme hükmünün ONANMASINA, takdiren 160.00.-YTL.para cezasının karar düzeltme isteyen davacıdan alınmasına, davalının fazla yatırdığı peşin harcın istek halinde iadesine, 01.10.2007 gününde oybirliğiyle karar verildi.
