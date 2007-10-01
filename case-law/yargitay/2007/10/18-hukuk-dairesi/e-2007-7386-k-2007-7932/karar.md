@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/7386 E. , 2007/7932 K.
+
+"İçtihat Metni"Davacı ... Gn.Md. ile davalı ... Genel Müdürlüğü aralarındaki kamulaştırma bedelinin mahkemece tespiti ve taşınmaz malın idare adına tescili davasına dair Karaisalı Asliye Hukuk Mahkemesinden verilen 10/6/2003 günlü ve 2002/59-2003/344sayılı hükmün bozulması hakkında Dairece verilen 18/12/2006 günlü ve 9695-10724 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Mahkemece, Kamulaştırma Yasasının 30. maddesi hükmü çerçevesinde davalı idareye yazılan 29.4.2003 günlü yazıya verilen 16.5.2003 tarih 318/694 sayılı cevap yazısı ve ekindeki komisyon kararından davalı idarenin taşınmaz malın devri hususuna karşı çıkmayıp yalnızca önerilen bedeli kabul etmediği anlaşılmakta olduğundan anılan maddede hükme bağlanmış olan zorunlulukların davacı idare tarafından yerine getirilmiş olduğunun kabulü gerekmektedir.
+Taraflar arasındaki uyuşmazlığın taşınmaz malın mülkiyetinin devri hususunda olmadığı bu defa yapılan inceleme sonucu anlaşıldığından 18.12.2006 gün 2006/9695 Esas, 10724 Karar sayılı bozma kararının kaldırılmasına karar verildikten sonra davanın esasının incelenmesine geçildi. Dosyadaki bütün kağıtlar okunup gereği düşünüldü
+Y A R G I T A Y K A R A R I
+Mahkemece yaptırılan bilirkişi incelemeleri sonucunda düzenlenen raporlar yasa hükümlerine uygundur.
+Taşınmazın tarım arazisi niteliğinde kabulü ile olduğu gibi kullanılması halinde getireceği net geliri esas alınarak bilimsel yöntemle değerinin belirlenmesinde ve buna göre adil ve hakkaniyete uygun bir kamulaştırma bedeli tespitinde isabetsizlik görülmemiştir.
+Bu itibarla temyiz itirazları yerinde görülmediğinden reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, alınmamışsa 13,10 YTL temyiz onama harcının mahallinde temyiz eden davalıdan tahsiline 01.10.2007 gününde oybirliğiyle karar verildi.
