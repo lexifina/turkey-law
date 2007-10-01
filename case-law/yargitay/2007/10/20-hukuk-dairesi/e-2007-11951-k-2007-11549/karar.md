@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/11951 E. , 2007/11549 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi, ...Köyü 358 parsel sayılı taşınmazın yörede 1986 yılında yapılan ve 21.08.1986 tarihinde ilanı yapılıp kesinleşen orman kadastro sınırları içinde kaldığını, davalı adına olan tapu kaydının iptali ve orman niteliği ile Hazine adına tescilini istemiştir. Mahkemece davanın kısmen kabulüne, ... Bilirkişi ... 'ın krokisinde (B)=432 m2'lik bölümün kadastro tespitinin iptali ve orman niteliğinde Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosu sınırları içinde kalan tapu kaydının iptal ve tesciline ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada kısmen orman tahdidi dışında kalan yerlerden olduğu anlaşılarak yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, hüküm yerinde krokide (B) ile gösterilen bölüm yönünden tapunun iptaline karar vermek gerekirken kadastro tespitinin iptaline karar verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 1. bendinin 2. fıkrasında yer alan “kadastro tespitinin iptali ile” kelimeleri kaldırılarak; bunun yerine, “tapu kaydının iptali ile” kelimelerinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 01/10/2007 günü oybirliğiyle karar verildi.
