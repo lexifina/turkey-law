@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3431 E. , 2007/3465 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 25 parsel sayılı 49.687,19 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına, 103 ada 35 parsel sayılı 94.744,52 metrekare yüzölçümündeki taşınmaz ham toprak vasfıyla Hazine adına tespit edilmiştir. Davacı, yasal süresi içerisinde kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda, 101 ada 25 parsele yönelik davanın feragat nedeniyle reddine ve taşınmazın tespit gibi tesciline, 103 ada 35 parsele yönelik davanın kısmen kabulüne ve çekişmeli 103 ada 35 parselin teknik bilirkişi raporunda “B” harfiyle gösterilen 79.764,87 metrekarelik bölümünün tarla vasfıyla davacı adına, “A” harfi ile gösterilen 14.979,65 metrekarelik bölümünün ham toprak vasfıyla Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 02.10.2007 gününde oybirliği ile karar verildi.
