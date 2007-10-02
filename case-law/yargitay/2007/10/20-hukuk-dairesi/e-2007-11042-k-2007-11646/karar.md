@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/11042 E. , 2007/11646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+... Köyü ... mevkiinde bulunan çekişmeli taşınmaz, yörede 3302 Sayılı Yasa uyarınca ilk kez 1993 yılında yapılan ve 12.01.1996-12.07.1996 tarihleri arasında ilan edilen orman kadastrosu sırasında orman sınırları içine alınarak, 2/B madde uygulamasına konu edilmiştir. Davacı ..., ilk kez yapılan bu uygulamaya süresi içinde Kadastro Mahkemesinde itiraz etmiş, öncesinin ... alanı olduğunu ileri sürmüştür. Mahkemece davanın kabulüne, 31.750 m2 miktarındaki taşınmazla ilgili orman tahdidinin iptaline, tescil istemi yönünden genel mahkemeler görevli olduğundan mahkemenin görevsizliğine, istem halinde dosyanın İzmir Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş, karar 20. Hukuk Dairesince onanarak kesinleşmiştir.
+Davacı ..., bu kez orman tahdidine itiraz davasının konusunu oluşturan yerin adına tescili istemi ile temyize konu davayı açmıştır. Mahkemenin, ... bilirkişi krokisinde (A) ile işaretli 31.750 m2 yerin davacı ... adına tescili yolundaki kararını Orman Yönetimi ve Hazine temyiz etmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 02/10/2007 gününde oybirliği ile karar verildi.
