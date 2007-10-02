@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/3795 E. , 2007/8483 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptili davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, kaçak elektrik kullanımından kaynaklanan alacağın tahsili için girişilen icra takibine yönelik itirazın iptali istemine ilişkindir.
+Davalı vekili, müvekkilinin söz konusu işyerinde 2002 ile 2005 yılları arasında kiracı sıfatı ile bulunduğunu, sayacın mühürleri sökülmek suretiyle kaçak kullanımını 22.3.2001 tarihinde başladığı iddia edildiğine göre müvekkilinin iradesi dışında gerçeleşen bu durumdan sorumlu tutulmasının söz konusu olamayacağını, davacının müvekkilinden önceki kiracıları araştırması gerektiğini, müvekkilinin işyerinde kullanılan makine ve diğer aletlerin kapasitesinin belli olduğunu kullanılan elektrik bedelinin ödendiğini kıyaslama yolu ile yapılan tahakkukun da yerinde olmadığını belirterek davanın reddi ile %40 tazminatın davacıdan tahsili gerektiğini savunmuştur.
+Mahkemece benimsenen bilirkişi raporuna göre davacının kiracılık döneminde tükettiği aylık elektrik miktarının yaptığı işle orantılı olduğu kiracılık dönemi boyunca kaçak kullanımına işaret edecek tüketim dengesizliğinin bulunmadığı hal böyle olunca sayaç mühürlerine müdahale işleminin davalının kiracılık döneminde yapılmadığı gerekçeleriyle kanıtlanamayan davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere ve özellikle 16.12.2004 tarihli protokol içeriğine göre davalının kiracılığı döneminde elektrik sayacına müdahale edilmediği, sayaçların normal çalıştığının tespit edilmesi nedeniyle davalının kaçak elektrik kullandığının kanıtlanamadığı gözetilerek yazılı şekilde hüküm kurulmasında isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 2.10 .2007 gününde oybirliğiyle karar verildi.
