@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2007/9786 E. , 2007/11330 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 14.11.2006 gününde verilen dilekçe ile tapuda baba adı ve doğum tarihi düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kısmen kabulüne dair verilen 6.2.2007 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, 495 ve 516 parsel sayılı taşınmazlarda tapu kayıt malikinin yazılmayan doğum tarihinin yazılmasını, 36 parsel sayılı taşınmazda yanlış yazılan doğum tarihinin düzeltilmesini ve 38 parsel sayılı taşınmazda baba adının düzeltilmesini istemiştir. Yerel mahkemece 495, 516 ve 36 parsel sayılı taşınmazlarla ilgili talep reddedilmiş, 38 parsel sayılı taşınmazla ilgili davanın kabulüne karar verilmiş, hükmü davalı idare vekili temyiz etmiştir.
+1-Yapılan yargılamaya, topalanan deliller ve dosya içeriğine göre davalı vekilinin sair temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
+2- Dava konusu 495, 516 ve 36 parsel sayılı taşınmazlarla ilgili olarak davanın reddine karar verilmiştir. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince yargılama sırasında kendini vekil ile temsil etmiş olan davalı yararına davanın niteliğine göre maktu vekalet ücretine hükmedilmesi gerekirken bu konuda hüküm kurulmamış olması yanlış ise de, yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden HUMK.nun 438/VII. maddesi gereğince kararın düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bent gereği yerel mahkeme kararının hüküm fıkrasına "450,00 YTL Avukatlık ücretinin davacıdan alınarak davalıya verilmesine" sözcük dizisi yazılarak hükmün DÜZELTİLMESİNE ve bu şekliyle ONANMASINA, 3.10.2007 tarihinde oybirliği ile karar verildi.
