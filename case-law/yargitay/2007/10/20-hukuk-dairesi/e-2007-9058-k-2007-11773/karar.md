@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2007/9058 E. , 2007/11773 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ve davalı gerçek kişi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 123 ada 339 ve 340 parsel sayılı sırasıyla 2.241,94 m2 - 2.906,34 m2 yüzölçümündeki taşınmazlar, senetsiz ve belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliği ile davalı ... adına tespit edilmiştir. Davacı Hazine, çekişmeli taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne, dava konusu 123 ada 339 parselin kadastro tespitinin iptal edilerek ... bilirkişi raporunda (A) ile işaretlenen bölümünün ham ... niteliği ile Hazine adına, (B) ile işaretlenen kesiminin ve 123 ada 340 parselin davalı adına tapuya tesciline karar verilmiş, hüküm davacı Hazine ve davalı kişi tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesine göre yapılmıştır.
+1- Mahkeme hükmü davalı ...’e 26.3.2007 tarihinde tebliğ edilmiş, temyiz dilekçesi ise, H.Y.U.Y.nın 432. maddesinde öngörülen 15 günlük yasal süre geçirildikten sonra davalı tarafından 11.04.2007 tarihinde verilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 Sayılı İnançları Birleştirme Kararı uyarınca, Yargıtayca da bu yolda karar verilebileceğinden, süresinden sonra yapılan temyiz isteminin reddi gerekmiştir.
+2- Hazinenin temyiz itirazlarına gelince; İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli 123 ada 340 parselin tamamının, 123 ada 339 parselin (B) bölümünün, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA karar vermek gerekmiştir.
+SONUÇ: 1- Yukarıda 1 numaralı bölümde açıklanan nedenlerle davalı ...’in temyiz dilekçesinin süre yönünden REDDİNE, peşin alınan temyiz harcının istek halinde iadesine
+2- 2 numaralı bölümde açıklanan nedenlerle; davacı Hazinenin temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 03.10.2007 günü oybirliğiyle karar verildi.
