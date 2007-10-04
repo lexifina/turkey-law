@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2007/7348 E. , 2007/11901 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+- K A R A R -
+
+Davacı gerçek kişi vekili, 07.08.2006 tarihli dilekçesiyle ... Merkez ... Köyü 387 ada 10 ve 389 ada 1 parsel sayılı taşınmazların geldisi olan Kadastro parsellerinin, tapu kaydının 3573 Sayılı Yasa hükümlerine göre oluştuğunu, tapu kaydının oluştuğu tarihteki mevzuata göre tapu kaydının beyanlar hanesine “3573 sayılı Yasa kapsamında olup, veriliş amacı dışında kullanılamaz, miras dahil bölünemez, veriliş tarihindeki yüzölçümü küçültülemez, aksi taktirde Hazinece geri alınır” şeklinde şerh konulduğunu, 3573 Sayılı Yasada, 4086 Sayılı Yasa ile yapılan değişiklikten sonra, bu şerhin yasal dayanağı kalmadığını, bu nedenle tapu kaydının beyanlar hanesine bu yönde konulan şerhin silinmesini istemiştir. Mahkemece, davanın kabulüne, tapunun beyanlar hanesindeki şerhin silinmesine karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesine ve dosya kapsamına göre, davacı gerçek kişi ile Hazine arasındaki uyuşmazlık, çekişmeli parsellerin tapu kayıtlarının beyanlar hanesine 04.03.2003 tarihinde yazılan “3573 Sayılı Yasa kapsamında olup, veriliş amacı dışında kullanılamaz, miras dahil bölünemez, veriliş tarihindeki yüzölçümü küçültülemez, aksi taktirde Hazinece geri alınır” şeklindeki şerhin, 3573 Sayılı Yasada 4086 Sayılı Yasa ile yapılan değişiklikten sonra yasal dayanağının kalıp kalmadığı yönündedir. bu nedenle, hükme yöneltilen temyiz itirazlarının incelenmesi, 2797 Sayılı Yargıtay Yasasının 14. maddesi ve Yüksek Başkanlar Kurulunun 23.01.1992 tarihli kararı uyarınca Yargıtay Yüksek 14. Hukuk Dairesine ait olup, Dairemizin görevi dışındadır.
+SONUÇ: Yukarıda açıklanan nedenlerle; dosyanın görevli Yargıtay Yüksek 14. Hukuk Dairesi Başkanlığına gönderilmesine 04.10.2007 gününde oybirliği ile karar verildi.
