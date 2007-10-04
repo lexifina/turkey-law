@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/2810 E. , 2007/8560 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı müvekkili kooperatife ait iş makinasinin noter satım senedi ile davalı şirkete satıldığını, satım bedelinin KDV' sinin de davalı şirket tarafından ödeneceğine ilişkin olarak noterlikçe düzenlenen taahhütname imzalandığını, ancak davalının bu taahhüdünü yerine getirmemesi üzerine müvekkiline vergi cezası geldiğini Vergi Mahkemesine açılan davanın da reddedildiğini ve müvekkilinin vergi dairesine ödemek zorunda kaldığı bedel nedeni ile davalıdan alacaklı olduğunu bu alacağın tahsili için girişilen takibe davalının haksız olarak itiraz ettiğini belirterek, haksız itirazın iptali ile % 40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin davacıdan iş makinesi satın aldığını, davacının fatura düzenlememesi nedeni ile müvekkilinin KDV' yi ödeyemediğini, ayrıca müvekkilinin KDV ödeme yükümlülüğüde bulunmadığını öne sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda, taraflar arasıdaki sözleşme uyarınca, davacının, davalı şirkete iş makinesi sattığı, davalının satım bedelinin KDV' sini ödemeyi taahhüt ettiği, ancak bu taahhüdünü yerine getirmemesi üzerine, davacının vergi cezası ödemek zorunda kaldığı ve bu nedenle davalıdan alacaklı olduğu gerekçesi ile davanın kısmen kabulüne ve davacı yararına % 40 tazminata karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 04.10.2007 gününde oybirliğiyle karar verildi.
