@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4009 E. , 2007/3600 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 193 ada 67 ve 196 ada 2 parsel sayılı taşınmazlar, kazandırıcı zamanaşımı zilyedliği nedeniyle davacı ... adına tesbit edilmiştir. Davacı ..., yasal süresi içerisinde kazandırıcı zamanaşımı zilyedliğine dayanarak adına tespit edilen taşınmazlar arasında yol olarak bırakılan kısım için dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Kadastro tesbiti sırasında dava konusu taşınmazla ilgili tutanak düzenlenmediği anlaşılmaktadır. Kadastro mahkemelerinde davaya bakılabilmesi için davaya konu olan taşınmaz hakkında tutanak düzenlenmiş olması zorunludur. Hukuk Usulü Muhakemeleri Kanunu'nun 7.maddesi gereğince mahkemelerin görevi kamu düzenine ilişkin olup, re'sen gözetilmesi gerekir. Bu nedenle mahkemece dava dilekçesinin görev yönünden reddine, dava dosyasının görevli Asliye Hukuk Mahkemesine gönderilmesine karar verilmesi gerekirken, işin esasına girilerek yazılı şekilde hüküm kurulması isabetsiz olduğundan temyiz itirazlarının bu nedenle kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair yönlerin incelenmesine yer olmadığına, 04.10.2007 gününde oybirliğiyle karar verildi.
