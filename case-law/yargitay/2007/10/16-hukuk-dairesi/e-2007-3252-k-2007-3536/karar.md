@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3252 E. , 2007/3536 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 120 ada 23 parsel sayılı 294,35 metrekare yüzölçümündeki taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Davacı ... ..., yasal süresi içerisinde satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli parselin davacı ... adına tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Çekişmeli taşınmazın tespiti 25.8.1998 gününde yapılmış; davacı, 16.10.1998 tarihli senet ile satın alma iddiasına dayanarak dava açmıştır. 3402 sayılı Kadastro Kanunu'nun 25/son maddesine göre, kadastro tutanağının düzenlendiği günden sonra doğan haklara dair istekler kadastro mahkemelerinin görevi dışındadır. Davacı, tespit gününden sonra doğan hakka dayanarak dava açtığına göre, mahkemece görevsizlik kararı verilerek dosyanın görevli ve yetkili genel mahkemeye gönderilmesine karar verilmesi gerekirken yazılı şekilde esastan karar verilmesinde isabet bulunmamaktadır. Temyiz itirazlarının bu nedenlerle kabulü ile hükmün BOZULMASINA, 04.10.2007 gününde oybirliğiyle karar verildi.
