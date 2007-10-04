@@ -1,0 +1,10 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/9919 E. , 2007/11516 K.
+
+"İçtihat Metni"
+... Gayrimenkul Paz. Ltd. Şti. vekili avukat ... ile 1-H.Sever Zırh 2-... vekili avukat ... Deprem aralarındaki dava hakkında ... 1.Asliye Hukuk Mahkemesinden verilen 22.6.2006 gün ve 1145-252 sayılı hükmün Dairemizin 1.2.2007 tarih ve 13206-1087 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davacı avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Davacı, davalılara ait taşınmazın satışı için 7.8.2003 tarihli tellallık sözleşmesi imzalandığını, satışın yapılmış olmasına rağmen sözleşme ile kararlaştırılan ücretin ödenmediğini, yapılan icra takibine itiraz edildiğini ileri sürerek itirazın iptali ile inkar tazminatının tahsiline karar verilmesini istemiştir.
+Davalılar, alıcıyı kendilerinin bulduğunu savunarak davanın reddini dilemiştir.
+Mahkemece, Semine hakkındaki davanın reddine, ... için kabulüne karar verilmiş; hüküm davacı ile davalı ... tarafından temyiz edilmiş; Karar Dairemizin 1.2.2007 gün 2006/13206 esas,2007/ 1087 sayılı kararı ile bozulmuş, davacı bu kez karar düzeltme talebinde bulunmuştur.
+Davacı ve davalının temyizi sonucu hüküm Dairemizin 1.2.2007 tarihli kararı ile bozulmuştur. Davacı tarafça dosyaya ibraz edilen 20.10.2006 tarihli "Tahsilat makbuzu ve İbranamedir." başlıklı taraflar ve avukatlarınca imzalanmış belgede tarafların temyizden karşılıklı olarak feragat ettikleri anlaşılmış ise de; temyiz incelemesi aşamasında bu belgenin dosyaya ibraz edilmemiş olduğu görülmüştür. Vekaletnamelerinde temyizden feragat yetkisi bulunan taraf vekillerinin imzaları doğrulayan beyanları da gözetilerek davacının karar düzeltme talebinin kabulü ile bozma ilamının kaldırılarak feragat nedeniyle temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının karar düzeltme isteminin kabulüne, Dairemizin 1.2.2006 tarih ve 2006/13206 esas, 2007/1087 karar sayılı bozma kararının kaldırılmasına, feragat nedeniyle temyiz dilekçesinin reddine, evvelce alınan onama harcı ile peşin harcın istek halinde iadesine, 4.10.2007 gününde oybirliğiyle karar verildi.
