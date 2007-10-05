@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/3058 E. , 2007/8674 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki teminat mektubu iadesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında yapılacak ticari ilişkinin teminatı olarak müvekkilinin 28.03.2006 tarihli bir yıl süreli teminat mektubunu davalıya verdiğini, ancak süregelen süreçte davalı şirketle müvekkilinin herhangi bir ticari alışverişi olmadığını, verilen teminatın bir anlamı kalmadığını, davalı şirketin dava dışı .. Ltd. Şti. ile olan ticari ilişkisini ileri sürerek teminat mektubunu nakde çevirme hazırlığı içinde bulunduğunu iddia ederek mektubun geçersiz sayılarak iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevabında, davacının dava konusu teminat mektubunun iadesi ile ilgili olarak hiçbir talepte bulunmadığını, tamamen kötüniyetli olarak davanın açıldığını savunarak teminat mektubunu iade etme hakları saklı kalmak kaydı ile davanın reddini istemiştir.
+Mahkemece yanlar arasında ilerde gerçekleşmesi muhtemel ticari ilişki nedeniyle davacının davalı şirkete 28.03.2006 tarih ve 1 yıl süreli kesin teminat mektubu verdiği, yanlar arasında bugüne kadar herhangi bir ticari ilişkinin oluşmadığı, davalının davacıdan herhangi bir alacağının bulunmadığı ve davalının teminat mektubunu iade etmeyi kabul ettiği göz önüne alındığında davacının dava konusu teminat mektubu nedeniyle borçlu olmadığı ve bu teminat mektubunun iptali gerektiği gerekçesi ile davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 05.10.2007 gününde oybirliğiyle karar verildi.
