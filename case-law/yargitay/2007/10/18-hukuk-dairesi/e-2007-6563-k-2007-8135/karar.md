@@ -1,0 +1,17 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/6563 E. , 2007/8135 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim borcu olarak talep edilen miktardan 18.737,26 YTL kadar borçlu olmadıklarının tespiti istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, davacının oğlu ... Deniz Lisesi hazırlık sınıfı öğrencisi iken başarısızlık nedeniyle okuldan ilişiğinin kesildiğini ve 18.737.266.319 TL borçlarının olduğunun bildirildiğini, tasdiknameyi alabilmek için ilk taksit tutarı olan 750.000.000 TL.yi ödediğini, oysa istenen bu giderlerin güncelleştirilmiş giderler olduğunu, personel ve amortisman giderinden sorumlu olmadıklarını, miktarın yüksek olduğunu belirterek 18.737.266,319 TL kadar borçlarının olmadığının tespiti ile fazla ödeme varsa ödeme tarihinden itibaren yasal faiziyle iadesini istemiş, mahkemece, alınan bilirkişi raporu doğrultusunda davacının 4.913.94 YTL kadar borcunun olduğuna ve adlarına çıkarılan borcun 13.823,33 YTL’lik kısmından borçlu olmadığının tespitine karar verilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Dosya içerisinde bulunan Ankara 48.Noterliğince 20.8.2003 tarihinde 11657 yevmiye numarasıyla düzenlenmiş yüklenme senedinde "yetkili merciler veya mahkemelerce hakkında verilen herhangi bir ceza nedeniyle yetkili merci veya kurullarca ittihaz olunan karara istinaden okuldan çıkarılmam halinde Silahlı Kuvvetler adına askeri öğrenci olarak öğrenime başladığım tarihten ilişiğimin kesilmesine kadar Milli savunma Bakanlığınca zimmetime tahakkuk ettirilecek tazminatı (yiyecek, yemek pişirme ve su masrafı dahil), giyim-kuşam, öğrenci aylıkları, kitap ve kırtasiye, vize, diploma, sınav ve benzeri harçlar, öğretim ve eğitimin gerektirdiği ulaşım hizmetleri, ilaç ve tedavi giderleri, barındırma (aydınlatma, ısıtma, temizlik, yakıt, yatı masrafları ve benzeri masraflar hazırlık sınıfı yabancı dil eğitimi, atış, amortisman, personel giderleri sarf tarihinden tahsil tarihine kadar geçen süre için hesap edilecek kanuni faizi ile birlikte ayrıca hükme gerek kalmaksızın hazine emrine ödeyeceğimi şimdiden kabul eyler, yüklenirim." denilerek taahhüt altına girilmiştir.
+
+Sözü edilen yüklenme senedinden de anlaşılacağı üzere 13.2.1992 tarihli Resmi Gazetede yayımlanan yönetmeliğe uygun olarak düzenlenmiş bulunan maliyet çizelgesinde yer alan personel ve amortisman giderinden de davacı sorumludur. Buna rağmen mahkemece davacının personel ve amortisman giderinden sorumlu olmadığı düşüncesiyle hazırlanan bilirkişi raporunun hükme esas alınarak davacının borçlu olduğu miktarın tespit edilmesi doğru görülmemiştir.
+Mahkemece, yukarıda sözü edilen bozma doğrultusunda davacıyı personel ve amortisman giderinden de sorumlu tutmak suretiyle borçlu olduğu ve olmadığı miktarı tespit eden ek rapor alınmalı ve oluşacak sonuç doğrultusunda karar verilmelidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 08.10.2007 gününde oybirliğiyle karar verildi.
