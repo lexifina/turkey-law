@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3824 E. , 2007/3624 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... ve arkadaşları vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Temyiz incelemesi sırasında davacıların dilekçelerinde bahsettikleri ve duruşma tutanağında dosyalarının imha edildiği ancak karar suretlerinin gönderildiği yazılı olan Fatsa Asliye Hukuk Mahkemesinin 1966/187 esas, 1968/92 karar, Fatsa Asliye Hukuk Mahkemesi’nin 1966/33 esas, 1967/837 karar ve Fatsa Sulh Hukuk Mahkemesi’nin 1955/475 esas, 1973/26 karar sayılı ilam suretleri ile tarafların kök murisleri Feyzullah’ın bütün mirasçılarını, doğum ve ölüm tarihleri ile birlikte gösterir nüfus kayıt tablolarının bulunmadığı görülmüştür. Sözkonusu karar suretleri ile nüfus kayıtlarının bulundukları yerlerden celbedilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 9.10.2007 gününde oybirliğiyle karar verildi.
