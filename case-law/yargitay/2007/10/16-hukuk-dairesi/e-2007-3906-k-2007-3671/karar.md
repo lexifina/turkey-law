@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3906 E. , 2007/3671 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 104 ada 12 parsel sayılı 610,02 metrekare yüzölçümündeki taşınmaz irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adına tespit edilmiştir. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli parselin fen bilirkişisi krokisinde “A” harfi ile gösterilen kırmızı renge boyalı 82,34 metrekare yüzölçümlü yerin 12 parselden alınarak 104 ada 5 parsel sayılı taşınmaza ilavesi suretiyle 104 ada 12 parsel sayılı taşınmazın 527,68 metrekare yüzölçümü ile davalılar ... ... ve müşterekleri adına; 104 ada 5 parsel sayılı taşınmazın da 527,68 metrekare yüzölçümü ile davacı ... adına tesciline karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.10.2007 gününde oybirliği ile karar verildi.
