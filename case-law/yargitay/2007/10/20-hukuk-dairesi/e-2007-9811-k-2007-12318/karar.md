@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2007/9811 E. , 2007/12318 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında, çekişmeli ... Köyü 110 ada 40 parsel sayılı 2948,13 m2 yüzölçümündeki taşınmaz belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak ... adına tespit edilmiştir. Davacı ... Yönetimi taşınmazın orman sayılan yerlerden olduğu iddiası ile dava açmıştır.
+Davacı ... Yönetimi; birleştirilen 2006/359 sayılı dava ile Hazine, Köy Tüzelkişiliği ve davalı taşınmazların zilyedini taraf göstererek açtığı davada çekişmeli taşınmazların resmi belgelerin uygulanması neticesinde orman sayılan yerlerden olduğunu belirterek orman niteliği ile Hazine adına tesciline karar verilmeni talep etmiştir. Mahkemece davanın kabulü ile 110 ada 40 nolu parselin orman vasfı ile Hazine adına tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Çekişmeli taşınmazın bulunduğu yörede 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi gereğince yapılan ve dava tarihi itibariyle kesinleşmeyen orman kadastrosunun ve orman kadastro çalışmalarının bulunduğu ve çekişmeli taşınmazların bu işlem sırasında orman sınırları dışında bırakıldığı anlaşılmaktadır.
+Çekişmeli taşınmazların bulunduğu yörede 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi gereğince yapılan ve dava tarihi itibariyle kesinleşmeyen orman kadastrosunun bulunduğundan kısmi ilana çıkartılan orman parsellerinin dışında kalan taşınmazlar yönünden ... ve Orman Bakanlığı ya da Orman Genel Müdürlüğü tarafından orman savı ile otuz günlük askı ilan süresi içinde kadastro mahkemelerinde açılacak orman kadastrosuna itiraz davalarında, yapılan kadastro işleminin özelliği ve açılacak davanın niteliği gereği, husumetin Hazine veya taşınmazın içinde bulunduğu Köy Tüzelkişiliği ya da taşınmazda hak sahibi olduğu varsayılan gerçek veya tüzel kişilere karşı açılabileceğini kabul etmek gerekir. Bu nedenle; Orman Yönetimi, birleştirilen 2006/359 esas sayılı dava dosyası ile Hazine, Köy Tüzelkişiliği ve davalı taşınmazın zilyedini taraf göstererek dava açmış bulunmaktadır.
+Daha sonra yapılan ve ilan edilen genel arazi kadastrosu sırasında, çekişmeli taşınmaz davalı gerçek kişi adına tespit görmüş olup, davalı Hazinenin davada taraf sıfatı kalmadığı gibi davaya H.Y.U.Y.'nın 26/D maddesi gereğince harcını yatırarak usulüne uygun şekilde müdahalesi ve kararı temyiz etmekte hukuki yararı bulunmadığından temyiz dilekçesinin REDDİNE 15/10/2007 günü oybirliği ile karar verildi.
