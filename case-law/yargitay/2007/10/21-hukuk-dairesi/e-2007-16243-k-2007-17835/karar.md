@@ -1,0 +1,20 @@
+(Kapatılan)21. Hukuk Dairesi 2007/16243 E. , 2007/17835 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen 15.045.79 YTL. maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi taraf vekillerince istenilmesi ve davacı vekilincede duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 16.10.2007 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı vekili Avukat ... ile karşı taraf vekili ... geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü, ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere, temyizin kapsamı ve temyiz nedenlerine göre, davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Dava 19.10.2004 tarihinde meydana gelen zararlandırıcı sigorta olayı sonucu % 7 oranında sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece maddi tazminattan Borçlar Kanununun 43 nci maddesi gereğince % 20 oranında hakkaniyet indirimi yapılmak suretiyle davacının maddi ve manevi tazminat isteminin kısmen kabulüne karar verilmiş olup maddi tazminatın belirlenmesinde yanılgıya düşüldüğü anlaşılmaktadır.
+Tarafların hal ve mevkiine, kusur oranlarına, olayın oluşuna, ve olay tarihinden itibaren yürütülecek yasal faiz ile birlikte hükmedilen tazminat miktarına göre, dava konusu olayda Borçlar Kanununun 43 nci maddesinin öngördüğü koşulların oluşmadığı gözetilmeksizin anılan maddeye dayanılarak maddi tazminattan indirim yapılmak suretiyle maddi tazminatın noksan belirlenmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının tümüyle silinerek yerine;
+“1- 8.557,24-YTL maddi tazminat ile takdiren 9.000,00-YTL manevi tazminat olmak üzere toplam 17.557,24-YTL tazminatın olay tarihi olan 19.10.2004 tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazla manevi tazminat talebinin reddine,
+2-Alınması gereken 948.09-YTL ilam harcından peşin alınan 386.03-YTL’nin indirimi ile kalan 562,06-YTL ilam harcının davalıdan tahsili ile Hazine’ye gelir kaydına,
+3-Davacı tarafından başvurma ve peşin harç olmak üzere yatırılan toplam 411,13-YTL harcın davalıdan tahsili ile davacıya verilmesine,
+4-Red edilen ve kabul edilen miktarlar nazara alınarak, davacı tarafça yapılan toplam 348,00-YTL yargılama giderinden takdiren 215,00-YTL’nin davalıdan alınarak davacıya verilmesine, bakiye kısmın davacı üzerinde bırakılmasına,
+5-Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre, vekil ile temsil edilen davacı yararına hüküm altına alınan maddi tazminat miktarı üzerinden 1026,87-YTL, manevi tazminat miktarı üzerinden 1.080,00-YTL avukatlık ücretinin davalıdan alınarak davacıya verilmesine,
+6- Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre, vekil ile temsil edilen davalı yararına reddedilen manevi tazminat miktarı üzerinden tarifenin 10/2 maddesi dikkate alınarak 1.080,00-YTL avukatlık ücretinin davacıdan alınarak davalıya verilmesine,” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, Davacı yararına takdir edilen 500.00 YTL duruşma Avukatlık parasının karşı tarafa yükletilmesine, fazla alınan temyiz harcının istek halinde davacıya iadesine, aşağıda yazılı temyiz harcının temyiz edenlerden davalıya yükletilmesine, 16.10.2007 gününde oybirliği ile karar verildi.
