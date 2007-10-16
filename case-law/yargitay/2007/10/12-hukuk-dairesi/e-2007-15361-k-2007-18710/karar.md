@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2007/15361 E. , 2007/18710 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İzmir 2. İcra Mahkemesi
+TARİHİ : 03/05/2007
+NUMARASI : 2007/130-2007/266
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Harçlar Kanunu'nun 28/a maddesine göre "karar ve ilam harcı ödenmedikçe ilgiliye ilam verilmez" aynı kanunun 32. maddesinde ise "yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemlerin yapılamayacağı" öngörülmüştür. Harçlar Kanunu'nun bu hükümleri doğrudan doğruya kamu düzenini ilgilendirdiklerinden re'sen dikkate alınmaları zorunludur. Bu durumda, Harçlar kanunu'nun 32. maddesi hükmünce ve icra işlemlerinin devamının mümkün olmadığı göz önünde tutularak icra müdürü tarafından harcın ödenmesi için takip alacaklısına mehil verilerek, sonucuna göre işlem yapılması gerekir.(Hukuk Genel Kurulu 09.04.1975 tarih ve 12/253-526 karar)
+Bu durumda icra müdürlüğünce yukarıda açıklanan kurallara göre işlem yapılması ve verilen süre içerisinde harcın yatırılmaması halinde takibin açılmamış sayılmasına karar verilmesi gerekir. İcra mahkemesince icra müdürünün bu yönde hareket etmesini sağlayacak biçimde bir karar verilmesi yerine takibin iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 16.10.2007 gününde oybirliğiyle karar verildi.
