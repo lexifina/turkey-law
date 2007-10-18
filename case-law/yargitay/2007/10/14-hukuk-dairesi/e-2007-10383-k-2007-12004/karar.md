@@ -1,0 +1,11 @@
+(Kapatılan)14. Hukuk Dairesi 2007/10383 E. , 2007/12004 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 15.10.2004 gününde verilen dilekçe ile geçit ... tesisi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 19.12.2006 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+
+Davalı ... ...'ya gerekçeli kararın Tebligat Kanununun 21. maddesine göre tebliğ edildiği anlaşılmaktadır. Bu nedenle öncelikle anılan madde uyarınca geçerli tebligatın ne şekilde olacağının incelenmesi gerekir.
+Tebligat Kanununun 21. maddesine göre kendisine tebligat yapılacak kimse, gösterilen adreste bulunmaz veya tebellüğden çekinirse tebliğ memuru tebliğ olunacak evrakı o yerin muhtar veya ihtiyar heyeti azasından birine veya memuruna imza karşılığı teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yaptırmakla beraber tebliğ olunacak şahsa keyfiyetin haber verilmesi de mümkün oldukça en yakın komşularından birine bildirir. İhbarnamenin kapıya yapıştırıldığı tarih tebliğ tarihi sayılır. Tebligat Tüzüğünün 28. maddesinin 1. fıkrası uyarınca da tebliğ memurunun muhatabın adreste bulunmama sebebini bilmesi muhtemel komşu, kapıcı gibi kimselerden veya o yerin muhtar veya ihtiyar kurulu üyelerinden veyahut zabıta amir veya memurlarından soruşturularak, alınan beyanı tebliğ mazbatasına yazıp altını imzalatması gerekir. Bu yön özellikle Tebligat Kanununun 23 ve Tüzüğün 33. maddeleri hükmünde de ayrıca vurgulanmıştır.
+Bu davada davalı ... ...'ya gerekçeli kararın Tebligat Kanununun 21. maddesine göre tebliğ edildiği, davalının gösterilen adreste tevziat saatinde bulunmadığı, mahalle muhtarına teslim edilip, komşusu ... 'a haber verildiği yazılı olmakla beraber komşunun imzası alınmıştır. Yukarıda yapılan açıklamalar gereğince gerekçeli kararın adı geçen davalıya usule uygun olarak tebliğ edilmediği anlaşıldığından,
+SONUÇ:Gerekçeli kararın davalı ... ...'ya usulüne uygun olarak tebliğ edilip, temyiz süresi beklendikten sonra yeniden gönderilmek üzere dava dosyasının MAHKEMESİNE GERİ ÇEVRİLMESİNE, 18.10.2007 gününde oybirliği ile karar verildi.
