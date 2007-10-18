@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4183 E. , 2007/3803 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 11 parsel sayılı 66404.95 metrekare yüzölçümündeki taşınmaz 25.8.2005 tarih 20 nolu tapu kaydı nedeniyle ve üzerindeki muhdesatlardan (C) harfi ile gösterilenin davacı ... diğerlerinin de dava dışı 3.şahıslara ait olduğu beyanlar hanesinde gösterilerek davalı Hazine adına tesbit edilmiştir. Davacı ..., yasal süresi içinde taşınmaz içinde krokide (C) harfi ile gösterilen muhdesatının kullanılan alanlardan küçük belirtildiğini ve soyadının zuhulen ... yazıldığını bu hususların düzeltilmesi gerektiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli parselin beyanlar hanesinde fen bilirkişisinin 2.7.2007 havale tarihli rapor ve krokisinde (C1) olarak gösterilen temel üzerine tablo beton muhdesatın davacı ...’e aidiyetinin gösterilmesine karar verilmiş; hüküm, davalı Hazine Temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 18.10.2007 gününde oybirliği ile karar verildi.
