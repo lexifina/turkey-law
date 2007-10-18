@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4228 E. , 2007/3818 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 131 ada 1 parsel sayılı 583,20 ve 131 ada 5 parsel sayılı 1.398,40 metrekare yüzölçümündeki taşınmazlar köy halkı tarafından sağlık ocağı, okul, köy konağı yapılmak üzere satın alınması ve halen de Köy Tüzel Kişiliğince kullanılması nedeniyle davalı ... adına tesbit edilmiştir. Davacılar, yasal süresi içinde irsen intikal, satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak ayrı ayrı dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda; davanın kabulüne ve çekişmeli 131 ada 1 parselin davacı ... ..., 131 ada 5 parselin davacı Selahatin ... adına tesciline, 131 ada 5 parseldeki tüm meyve ağaçlarının ...’e ait olduğunun kütüğün beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davalı Köy Tüzel Kişiliği temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.10.2007 gününde oybirliği ile karar verildi.
