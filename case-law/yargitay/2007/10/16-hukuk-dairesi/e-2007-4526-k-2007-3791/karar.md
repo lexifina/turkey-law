@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4526 E. , 2007/3791 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 104 ada 8 parsel sayılı 159598,16 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altındaki ham toprak nitelikli yerlerden olması nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parselin tespit gibi ancak, teknik bilirkişinin raporu doğrultusunda 146133,18 metrekare olarak tapuya tesciline kadar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Gerekçeli karar davacı vekiline 30.7.2007 tarihinde tebliğ edilmiş, hüküm, 3.9.2007 tarihli dilekçe ile temyiz edilmiştir. Gerekçeli kararın davacı vekiline tebliğ edildiği tarih ile temyiz tarihi arasında Hukuk Usulü Muhakemeleri Kanunu'nun 432/1.maddesinde öngörülen 15 günlük temyiz süresi geçmiştir. 3402 sayılı Kadastro Kanunu'nun 29/son maddesi uyarınca Kadastro Mahkemeleri adli tatile de tabi değildir. Bu nedenler ve Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu'nun 1.6.1990 tarih 1989/3-1990/4 sayılı kararı ile Hukuk Usulü Muhakemeleri Kanunu'nun 432/4.maddesi gereğince davacı vekilinin temyiz isteminin süre yönünden REDDİNE, 18.10.2007 gününde oy birliği ile karar verildi.
