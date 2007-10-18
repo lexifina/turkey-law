@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4249 E. , 2007/3809 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 1221, 102 ada 24 ve 38 parsel sayılı 21609,69, 1016,19 ve 13095,07 metrekare yüzölçümündeki taşınmazlar irsen intikal, ifraz, taksim, pay hibesi, satışı ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacılar ..., yasal süresi içinde taşınmazların ortak murisleri ...'den intikal ettiğini, anneleri ... kendi payını davalı ...'ye hibe ettiğini, davalı adına tespit edilen taşınmazların toplamının kendilerininkinden fazla olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parsellerin tespit gibi davalı ... adına tesciline karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Hükmü temyiz eden tarafa kararın tebliğ edildiği tarih ile temyiz tarihi arasında Hukuk Usulü Muhakemeleri Kanunu'nun 432/1. maddesinde öngörülen temyiz süresinin geçtiği belirlenmiştir. Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu'nun 1.6.l990 tarih l989/3 esas ve l990/4 sayılı kararı ile Hukuk Usulü Muhakemeleri Kanunu'nun 432/4 maddesi gereğince temyiz isteminin süre yönünden REDDİNE 18.10.2007 gününde oybirliğiyle karar verildi.
