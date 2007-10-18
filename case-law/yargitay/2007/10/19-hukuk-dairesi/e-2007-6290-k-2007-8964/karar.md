@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/6290 E. , 2007/8964 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin faturalar ile davalıya sattığı mal bedelinin ödenmediğini, girişilen icra takibine itiraz edildiğini bildirerek itirazın iptali ile tazminata karar verilmesini talep etmiş, davalı vekili davanın reddi gerektiğini savunmuş, mahkemece toplanan delillere göre davanın kabulüne, davalının itirazının iptaliyle takibin devamına, alacak likit olduğundan icra inkar tazminatının davalıdan tahsiline karar verilmiş, hükmün davalı vekili tarafından temyiz edilmesi üzerine Dairemiz 2005/320 Esas, 12602 Karar, 15.12.2005 günlü ilam ile “mahkemece takipten sonrası için işlemiş faize faiz yürütülmesine olanak sağlayacak biçimde hüküm kurulması B.K.nun 104/son maddesine aykırılık oluşturur, bu nedenle hükmün temyiz eden davalı yararına bozulmasına” karar verilmiş, mahkemece bozma ilamına uyulduktan sonra davanın kabulünü, davalının icra takibine itirazının iptaline, takibin devamına, % 40 oranında icra inkar tazminatının davalıdan alınıp davacıya verilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Mahkemece, Dairemiz bozma kararına uyulduğu halde bozma gereği yerine getirilmemiştir. Zira bozma kararımızda takipten sonrası için faize faiz yürütülmesine olanak sağlayacak biçimde hüküm oluşturulmasının B.K.nun 104/son maddesine aykırı olduğu belirtilmiştir. Buna rağmen mahkemece bu aykırılık giderilmeden faiz yönünden bozmadan önceki gibi hüküm kurulmuştur. Bu yön usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 18.10.2007 gününde oybirliğiyle karar verildi.
