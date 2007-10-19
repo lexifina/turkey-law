@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2007/7034 E. , 2007/12547 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+1989 yılında yapılan kadastro sırasında 106 ada 20 parsel sayılı 12.192,94 m2 yüzölçümündeki taşınmaz ... 1952 tarih 57 ve Ekim 1983 tarih 2 sıra nolu tapu kayıtları uygulanarak tarla niteliği ile davalılar adlarına tespit ve tescil edilmiştir. Davacı ... Yönetimi, çekişmeli taşınmazın orman sayılan yerlerden olduğu iddiası ile dava açmıştır. Mahkemece davanın kabulüne yönelik verilen kararın davalılar tarafından temyizi üzerine Dairemizce bozulmuştur.
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 07.07.2004 gün 2004/2202 - 7541 sayılı bozma ilamında özetle; “Hükme dayanak yapılan bilirkişi tarafından düzenlenen raporun yetersiz olduğu, bu sebeple üç orman mühendisi ve bir harita mühendisinden oluşturulacak bilirkişi kurulu aracılığıyla yeniden yapılacak keşifte kesinleşmiş tahdit haritası ve tapulama paftası ölçekleri eşitlenerek zemine uygulanıp, değişik açı ve uzaklıklarda olan en az 4 yada 5 orman sınır noktasını gösterecek şekilde çekişmeli taşınmazın tahdit haritasına göre konumunun duraksamaya yer vermeyecek biçimde saptanması, bilirkişilere tahdit hattı ile irtibatlı müşterek kroki düzenlettirilmesi, oluşacak sonuca göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak davanın kısmen kabulüne, dava konusu taşınmazın bilirkişiler tarafından düzenlenen krokili raporda (A1) ve (B2) ile işaretlenen tahdit içinde kalan bölümlerinin tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi ve davalılar tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescildir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 Sayılı Yasanın 4. maddesine göre yapılıp kesinleşen orman kadastrosu vardır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 19/10/2007 gününde oybirliği ile karar verildi.
