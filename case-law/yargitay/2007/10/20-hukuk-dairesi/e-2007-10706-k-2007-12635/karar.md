@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2007/10706 E. , 2007/12635 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili, dava konusu Merkez-... İlçesi 101 ada 401 parsel sayılı taşınmazın kadastro sırasında orman niteliği ile tesbit edilmişse de bu parsel içerisinde yaklaşık 10 dönümlük bölümün davacı adına tesbit edilen bitişik 315 ve 316 sayılı parsellerle bir bütün halinde tapuda kayıtlı ve kullanımında olduğu iddiasıyla dava açmıştır. Mahkemece kadastro mahkemesi görevli olmadığı gerekçesiyle dava dilekçesinin reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 16.12.1939 tarihinde 3116 Sayılı Yasa gereği yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+Mahkemece yapılan araştırma ve inceleme hükme yeterli değildir. Kadastro Müdürlüğünden gelen 17.05.2007 tarihli yazıda; çekişmeli taşınmazın evvelce 6831 Sayılı Yasa gereğince orman kadastrosuna tabi tutulduğundan Tapu Kadastro Genel Müdürlüğünün 1996/4 ve 2005/22 sayılı genelgeleri gereğince dava konusu taşınmaz ile ilgili olarak yeniden kadastro tesbit tutanağı düzenlenmediği, ada ve parsel numarası verildiği bildirilmiştir.
+Bu durumda; davanın kadastro tesbit tutanağı düzenlenmeyen ancak 3402 Sayılı Yasanın 22 nci maddesine göre tapu kütüğüne olduğu gibi aktarılması için 101 ada 401 parsel numarası verilen orman parselinin bir bölümü için açıldığı anlaşılmaktadır. O halde; 3402 Sayılı Yasaya göre yapılan arazi kadastrosu sonuçlarının aynı Yasanın 11. maddesine göre ilanlarının hangi tarihte yapıldığı sorulduktan sonra, dava askı ilan süresi içinde açılmışsa; 3402 Sayılı Yasanın 22 nci maddesi uyarınca yapılan aktarma işlemi de bir kadastro işlemi olduğu, daha önce kesinleşen orman kadastro sınırlarına uygun olarak mı 101 ada 401 sayılı parselin çap sınırları düzenlenerek aktarma işlemi yapıldığı konularının incelenmesi, kadastro mahkemesinin görevli olduğu düşünülerek orman kadastrosuna ilişkin tutanak, harita ve belgeler getirtildikten sonra işin esasına girilip sonucuna göre karar verilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle; ...'nın temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer yönlerin bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde yatırana iadesine 22/10/2007 günü oybirliği ile karar verildi.
