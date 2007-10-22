@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2007/12586 E. , 2007/12287 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 23.11.2005 gününde verilen dilekçe ile tapuda vakıf şerhinin terkini istenmesi üzerine yapılan duruşma sonunda; davalı Vakıflar Genel Müdürlüğüne yönelik davanın kabulüne dair verilen 05.04.2007 günlü hükmün Yargıtayca incelenmesi davalı ... İdaresi vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+
+1-Yapılan yargılamaya toplanan deliller ve tüm dosya içeriğine göre davalı ... İdaresi vekilinin sair temyiz itirazlarının reddi gerekmiştir.
+2- Dava konusu Maltepe İlçesi ... Mahallesi 14/3 pafta 272 ada 16 parsel sayılı taşınmaz üzerinde davacı ... 3. Kat 5 numaralı meskenin kat irtifakına ayrılan 150/1600 arsa payı üzerinde bağımsız bölümün maliki olup tapu kaydındaki şerhin sadece davacının mülkiyet hakkına hasren kaldırılması gerekirken HUMK.nun 72. maddesine aykırı olarak 272 ada 16 sayılı parselin tamamı üzerinden davada taraf olmayan malikleri de kapsayacak şekilde şerhin terkini yasaya aykırı ise de, düşülen yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün HUMK.nun 438/VII maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. numaralı bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, 2 numaralı bentte yazılı nedenlerle davalı ... İdaresi vekilinin temyiz itirazlarının kabulüyle kararın hüküm fıkrasının 2 numaralı bendinin karardan bütünüyle çıkarılmasına bunun yerine "çekişmeli Maltepe İlçesi, ... Mahallesi, 14/3 pafta, 272 ada 16 parsel nolu taşınmaz üzerinde 3. kat 5 numaralı meskenin kat irtifakına ayrılan 150/1600 arsa payı maliki ... oğlu ... ... ''ın maliki olduğu bağımsız bölüm üzerindeki ... ... Vakfı şerhinin bila bedel terkinine" cümlesinin yazılmasına ve hükmün HUMK.unn 438/VII.maddesi gereğince DÜZELTİLMİŞ BU ŞEKLİ İLE ONANMASINA, peşin harcın istek halinde yatırana geri verilmesine, 22.10.2007 gününde oybirliği ile karar verildi.
