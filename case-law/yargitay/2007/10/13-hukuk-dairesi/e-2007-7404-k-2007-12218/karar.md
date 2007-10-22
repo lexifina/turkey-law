@@ -1,0 +1,10 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/7404 E. , 2007/12218 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında Akşehir Asliye Hukuk Mahkemesinden verilen 28.12.2005 tarih ve 766-921 sayılı hükmün Dairenin 3.4.2007 tarih ve 3088-4651 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalı avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Davacı, davalıya kiraz ve vişne sattığını, bedelinin ödenmediğni, yaptığı icra takibine de itiraz ettiğini öne sürürek, itirazın iptaline karar verilmesini talep etmiştir.
+Davalı taraf, davanın reddini savunmuş, davanın kabulüne dair Mahkeme kararı Dairemizce onanmıştır.
+Davalı, bu kez karar düzeltme talebinde bulunmuştur.
+1-Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre davalının aşağıdaki bendin kapsamı dışında kalan diğer karar düzeltme itirazlarının reddi gerekir.
+2-Davacı, davalıya sattığı kiraz ve vişne bedelinden 11.674.000.000 Tl'sinin ödenmediğini, bu nedenle yaptığı icra takibine davalının itiraz ettiğini belirterek, itirazın iptali talebi ile bu davayı açmıştır. Davalı ise, borcunun 1.500.000.000 TL. olduğunu, bakiye borcun ödendiğini savunmuş, ancak bu savunmasını yazılı delillerle ispatlayamamış ise de, davalı delil listesinde acıkça yemin deliline de dayandığına göre mahkemece davalıya savunmasını ispat için, davacıya yemin teklif etme hakkı olduğu hatırlatılıp, sonucuna göre karar verilmesi gerektiği şeklinde bozulması gerekirken zuhulen onandığı bu kez yapılan inceleme ile anlaşıldığından, davalının karar düzeltme talebinin kabulü ile, Dairemizin onama kararının kaldırımasına ve mahkeme kararının bozulmasına karar verilmesi gerekmiştir.
+SONUÇ: Birinci bentte açıklanan nedenlerle davalının diğer karar düzltme itirazlarının reddine, ikinci bentte açıklanan nedenlerle Dairemizin 3.4.2007 gün 2007/3088-4651 sayılı onama kararının kaldırılmasına ve mahkeme kararının BOZULMASINA, peşin harcın istek halinde iadesine, 22.10.2007 gününde oybirliğiyle karar verildi.
