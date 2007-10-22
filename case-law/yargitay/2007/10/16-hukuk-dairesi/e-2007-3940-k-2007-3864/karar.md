@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3940 E. , 2007/3864 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Davalı tarafın dayanağı olan tapu ve vergi kaydı değişebilir sınırlı olup kapsamlarının miktarlarına göre saptanması gerektiği, vergi kaydının ihdas tarihi ile tespit tarihi arasında yirmi yıllık kazandırıcı zamanaşımı zilyetliği süresinin dolmadığı belirtilerek çekişmeli parselin 45000 metrekarelik bölümünün ifrazen payları oranında davalılar, geri kalanının ise Hazine adına tapuya tesciline karar verilmesi” gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda; davanın kısmen kabulüne, çekişmeli parselin 17.12.2005 tarihli bilirkişi krokisinde “B” harfi ile gösterilen 53250 metrekarelik bölümünün davacı Hazine, aynı krokide “A” harfi ile gösterilen 45000 metrekarelik bölümün de payları oranında davalılar adına tesciline karar verilmiş; hüküm davacı Hazine vekili ile davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA 22.10.2007 gününde oybirliği ile karar verildi.
