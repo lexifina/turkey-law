@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3810 E. , 2007/3912 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 146 ada 246 parsel sayılı 18.616,73 metrekare yüzölçümündeki taşınmaz 1/3'er paylı olarak ..., ..., ... ... adına, 134 ada 34 parsel sayılı 9903.90 metrekare yüzölçümündeki taşınmaz 1/2'şer paylı olarak ... ve ... ... adlarına kazandırıcı zamanaşımı zilyetliği nedeniyle tespit edilmiştir. Davacılar vekili, yasal süresi içinde taşınmazların taksim edildiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabul ve kısmen reddine, 146 ada 246 parselin tamamı 5 hisse kabul edilerek 2/5 hissesinin ... ... mirasçıları adına, 1/5 hissesinin ..., 1/5 hissesinin ..., 1/5 hissesinin ... adına tesciline, 134 ada 34 parselin tamamı 8 hisseden 4/8 hissesinin ... ... mirasçıları adına, 1/8 hissesinin yine ... ... mirasçıları adına, 1/8 hisessinin ..., 1/8 hissesinin ..., 1/8 hissesinin ... adına tesciline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 23.10.2007 gününde oybirliği ile karar verildi.
