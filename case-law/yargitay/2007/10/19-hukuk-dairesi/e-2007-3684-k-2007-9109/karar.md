@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/3684 E. , 2007/9109 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili banka ile dava dışı ... ... arasında yapılan 28.10.2004 tarihli 100.000.000 TL bedelli genel kredi sözleşmesini davalının müşterek borçlu ve müteselsil kefil olarak imzaladığını, ayrıca 70.000.000.000 TL bedelli ipotek verdiğini, davalının toplam kredi alacağı olan 100.000.000.000 TL' den ipotek bedeli düşüldükten sonra kalan 30.000.000 TL' ye itirazının haksız olduğunu ... sürerek davalının 30.241.50 YTL' ye itirazının iptaline, % 40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili davacının toplam alacaktan ipotek bedeli olan 70.000.00 YTL' yi düştükten sonra halen 63.146.46 YTL için takip yapmasının yasaya aykırı olduğunu, müvekkilinin ipotek limiti dışında sorumlu olmadığını beyan ederek davanın reddini savunmuştur.
+Mahkemece benimsenen bilirkişi raporu doğrultusunda davalının sorumluluğunun 100.000.00 YTL ile sınırlı olduğu, ipotek bedelinin indirilmesinden sonra davacının alacağının karşılanamayan kısmının 30.000.00 YTL olduğu gerekçesiyle ... 20. İcra Müdürlüğü' nün 2005/ 13522 sayılı dosyasında itirazın kısmen iptaline, 30.000.00 YTL ' nin takip tarihi olan 14.11.2005 tarihinden itibaren % 58 oranında faizi ile birlikte davalıdan tahsili için takibin devamına, % 40 icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 23.10.2007 gününde oybirliğiyle karar verildi.
