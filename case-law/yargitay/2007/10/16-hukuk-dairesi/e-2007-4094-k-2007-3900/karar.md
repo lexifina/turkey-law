@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4094 E. , 2007/3900 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVALILAR : ... ...
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 918 parsel sayılı ve 6400 metrekare yüzölçümündeki taşınmaz 30.09.1978 tarihinde kesinleşen tapulama çalışmaları sırasında ölçü ve sınırlandırılması yapıldığı halde tapu kütüğünde bu parsele ait bilgilerin boş bırakılmış olması nedeniyle Asliye Hukuk Mahkemesinin yazısı üzerine Tapu Kadastro Genel Müdürlüğünün talimatı doğrultusunda tutanağı yeniden düzenlenerek tapu kaydına istinaden davalılar adına tespit edilmiştir. Davacı Hazine vekili, tespite esas tapu kaydının uymadığı ve taşınmazın Hazineye ait olduğu iddiasına dayanarak dava açmıştır. Davacı ...’ın Asliye Hukuk Mahkemesinde açtığı tapu iptal ve tescil dava dosyasıda görevsizlik kararı ile Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde dava dosyaları birleştirilerek yapılan yargılama sonunda; gerçek kişilerin davasının kabulüne ve çekişmeli parselin tamamının payları belirtilmek suretiyle adlarına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 23.10.2007 gününde oybirliği ile karar verildi.
