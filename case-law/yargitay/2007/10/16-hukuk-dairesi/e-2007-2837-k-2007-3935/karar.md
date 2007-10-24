@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2837 E. , 2007/3935 K.
+
+"İçtihat Metni" MAHKEMESİ : Sakarya İcra Mahkemesi
+
+Alacaklısını zarara uğratmak için mevcudunu eksiltmek suçundan sanık ...'nın İİK'nun 331.maddesi gereği 6 ay hapis ve 100.00 YTL. adli para cezasıyla cezalandırılmasına karar verilmiş; hüküm, yasal süresi içerisinde sanık savunmanı tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığı'nın bozma istemli tebliğnamesi ile dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+1- Sanığa isnat edilen suç, İİK'nun 331.maddesinde düzenlenmiştir. Buna göre "Haciz yolu ile takip talebinden sonra veya bu talepten önceki iki yıl içinde borçlu; alacaklısını zarara sokmak maksadıyla, mallarını veya bunlardan bir kısmını mülkünden çıkararak, telef ederek veya kıymetten düşerek hakiki surette yahut gizleyerek muvazaa yoluyla başkasının uhdesine geçirerek veya asıl olmayan borçlar ikrar ederek mevcudunu suni surette eksiltirse, aleyhine aciz belgesi aldığını veya alacaklı alacağını alamadığını ispat ettiği takdirde, altı aydan üç yıla kadar hapis ve bin güne karar adli para cezası ile cezalandırılır. "hükmü karşısında :
+a- Sakarya 2.Asliye Hukuk Mahkemesinde borçlu sanığın yaptığı satım işlemlerine yönelik olarak 2006/249 esas sayılı dosya ile açılan tasarrufun iptali davasının sonucunun beklenmemesi,
+b- Borçlu sanığın alacaklıları zarara uğratmak maksadıyla taşınmazlarını satmadığına yönelik olarak gösterdiği tanıkların bu doğrultudaki ifadelerine neden itibar edilmediği kararda tartışılmadan, borçlu sanığın sadece tedbirin devamına karar verilmemesinden bir gün sonra satış işlemlerini yapmış olması yeterli kabul edilerek eksik gerekçe ile sanık hakkında mahkumiyet kararı verilmesi,
+İsabetsiz olduğundan hükmün istem gibi BOZULMASINA, 24.10.2007 gününde oybirliğiyle karar verildi.
