@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4511 E. , 2007/3992 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 117 ada 13 parsel sayılı 8.509,27 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazın mera olarak sınırlandırılması gerektiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine çekişmeli 117 ada 13 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Mahkemece temyize konu 117 ada 13 sayılı parselin devletin hüküm ve tasarrufu altındaki yerlerden olmadığı etrafında mera bulunmayıp, mera olarak tespit gören yerin köy çayırı olduğu kabul edilmek suretiyle hüküm kurulmuş ise de değerlendirme dosya kapsamına uygun düşmemektedir. Konumuna, etrafının kadim mera olarak kesinleşen aynı ada 256 parsel ile çevrili bulunmasına, zirai bilirkişi raporuna ve tüm dosya kapsamına göre öncesinin mera olduğunun kabulü ile nizalı parselin mera olarak sınırlandırılmasına karar vermek gerekmektedir. Bu nedenlerle davacı Hazine temsilcisinin temyiz itirazları yerinde olduğundan kabulü ile hükmün BOZULMASINA, 25.10.2007 gününde oy birliği ile karar verildi.
