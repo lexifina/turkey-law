@@ -1,0 +1,21 @@
+1. Hukuk Dairesi 2007/8859 E. , 2007/10138 K.
+
+"İçtihat Metni"
+MAHKEMESİ : BAĞCILAR 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 18/07/2006
+NUMARASI : 2005/223-2006/381
+
+Taraflar arasında görülen davada;
+Davacılar, miras bırakanın mal kaçırmak amacıyla 28 nolu bağımsız bölümü davalıya ölünceye kadar bakma akdi ile temlik ettiğini, murisin bakım ihtiyacının bulunmadığını ileri sürüp muvazaa nedeniyle tapu kaydının iptali ile miras payları oranında adlarına tesciline karar verilmesini istemişlerdir.
+Davalı, dava konusu taşınmazın temlikinin bakım ihtiyacı nedeniyle yapıldığını, bakım ödevini yerine getirdiğini belirtip davanın reddini savunmuştur.
+Mahkemece, çekişme konusu taşınmazın davalıya temlikinin muvazaalı olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacılar tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi poru okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Dosya içeriğinen, toplanan delilerden; miras bırakanın çekişme konusu 28 nolu bağımsız bölümü 09.12.2003 tarihli akitle ölünceye kadar bakıp beslemek, görüp gözetmek kaydıyla davalıya temlik ettiği anlaşılmaktadır.
+Davacılar, anılan bu temlikin mirasçıdan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek eldeki davayı açmışlardır.
+Bilindiği üzere; ölünceye kadar bakıp gözetme sözleşmesi, taraflarına karşılıklı hak ve borçlar yükleyen bir bağıttır. (B.K.m.511). Başka bir anlatımla ivazlı sözleşme türlerindendir. Bu sözleşme ile bakım alacaklısı, sözleşme konusu malın mülkiyetini bakım borçlusuna geçirme; bakım borçlu suda bakım alacaklısına yasanın öngördüğü anlamda ölünceye kadar bakıp gözetme yükümlülüğü altına girer.(B.K.m.5l4).Hemen belirtmek gerekirki, bakıp gözetme koşulu ile yapılan temliki işlemin geçerliliği için sözleşmenin düzenlendiği tarihte bakım alacaklısının özel bakım gereksinimi içerisinde bulunması zorunlu değildir. Bu gereksinmenin sözleşmeden sonra doğması,yada alacaklının ölümüne kadar çok kısa bir süre sürmüş bulunması da sözleşmenin geçerliliğine etkili olamaz.
+Kural olarak bu tür sözleşmeye dayalı bir temlikinde muvazaa ile illetli olduğunun ileri sürülmesi her zaman mümkündür. En sade anlatımla muvazaa,irade ile beyan arasında kasten yaratılan aykırılık olarak tanımlanabilir.Böyle bir iddia karşısında, aslolan tarafların akitteki gerçek ve müşterek amaçlarının saptanmasıdır.(B.K.m.18). Şayet bakım alacaklısının temliki işlemde bakıp gözetilme koşulunun değil de, bir başka amacı gerçekleştirme iradesini taşıdığı belirlenirse (örneğin mirasçılarından mal kaçırma düşüncesinde ise), bu takdirde akdin ivazlı (bedel karşılığı) olduğundan söz edilemez;akitte bağış amacının üstün tutulduğu sonucuna varılır.Bu haldede Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 1.4.1974 gün ve 1/2 Sayılı İnançları Birleştirme Kararı olayda, uygulama yeri bulur.
+Miras bırakanın,ölünceye kadar bakıp gözetme karşılığı yaptığı temlikin muvazaa ile illetli olup olmadığının belirlenebilmesi içinde, sözleşme tarihinde murisin yaşı, fiziki ve genel sağlık durumu, aile koşulları ve ilişkileri,elinde bulunan mal varlığının miktarı,temlik edilen malın,tüm mamelekine oranı,bunun makul karşılanabilecek bir sınırda kalıp kalmadığı gibi bilgi ve olguların gözönünde tutulması gerekir. Somut olaya gelince, miras bırakanın tek mal varlığını teşkil eden meskenin belli bir pay oranında temlikini yapması mümkün iken tamamının temlike konu edildiği, dosya kapsamı ile murisin ölümüne yakın zamanda diğer mirasçıları ile dargın olması nedeniyle bir kızgınlık sonucu temliki gerçekleştirdiği gözükmektedir. Böylece elde edilen bilgiler, yukarıdaki ilke ve olgularla değerlendirildiğinde, miras bırakanın diğer mirasçıları miras hakkından yoksun bırakmak amacıyla hareket ettiği sonucuna varılmaktadır.
+Hal böyle olunca; davanın kabulüne karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı olduğu üzere hüküm tesisi isabetsizdir. Davacıların temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nedenlerle HUMK.'nun 428. maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edenlere geri verilmesine, 25.10.2007 tarihinde oybirliğiyle karar verildi.
