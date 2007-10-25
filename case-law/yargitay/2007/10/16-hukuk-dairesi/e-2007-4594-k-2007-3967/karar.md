@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4594 E. , 2007/3967 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 153 ada 211 parsel sayılı 19388.69 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine vekili, yasal süresi içinde çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki mera nitelikli yerlerden olduğu iddialarına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli 153 ada 211 parselin mera olarak sınırlandırılarak özel siciline yazılmasına karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli parselin kamu orta malı niteliğinde mer'a olduğu mahallinde yapılan keşif ve uygulama ile belirlendiğine, 3402 sayılı Kadastro Kanunu'nun 18/2.maddesi uyarınca mer'aların zilyetlikle iktisabı mümkün bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.10.2007 gününde oybirliği ile karar verildi.
