@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2007/10671 E. , 2007/12569 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 25.8.2006 gününde verilen dilekçe ile mera komisyon kararının iptali, tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 30.4.2007 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, mera komisyonu tahsis kararının iptali istemiyle açılmıştır.
+Mahkemece dava reddedilmiştir.
+Hüküm davacı Hazine temyiz etmiştir.
+Dava konusu taşınmazların tapulama tespiti 2003 yılında yapılmış ve taşınmazlar hali arazi niteliği ile Hazine adına tespit ve tescil edilmiştir. Daha sonra yörede 4342 sayılı Mera Kanununu uygulamasına geçildiği ve Hazine adına tespit ve tescil edilen dava konusu taşınmazların yasanın 5.maddesi hükmünce mera kaynakları kapsamına alınarak mera niteliği ile davalı ... adına tahsis edildiği görülmektedir. Dava konusu parsellerin Hazinenin özel mülkiyetindeki yerlerden olduğu tartışmasızdır. 4342 sayılı Mera Kanununun 9.maddesi hükmünce Hazinenin özel mülkiyetindeki arazilerin Maliye Bakanlığının izni olmaksızın mera kapsamına alınma olanağı yoktur. Ne var ki, 17.3.2006 tarihli mera komisyon kararı yasanın 13.maddesi hükmüne göre davacı Hazineye 16.5.2006 tarihinde tebliğ edilmiş bulunmaktadır. Dava ise, 13.maddenin son fıkrasında öngörülen 30 günlük süre geçtikten sonra 25.8.2006 tarihinde açılmıştır. Mahkemece komisyon kararının kesinleşmesinden ve mera komisyonu çalışma sonuçları Tapu Sicil Müdürlüğüne gönderilerek özel siciline kaydından sonra açılan davanın bu nedenle reddi yerine hükmün esasının incelenerek ve yasaya uygun düşmeyen bazı nedenlerle reddi doğru değil ise de hüküm sonuçta davanın reddine ilişkin bulunduğundan sonucu bakımından doğru yerel mahkeme kararının HUMK.nun 438/son maddesince gerekçesi değiştirilerek DÜZELTİLMİŞ bu şekli ile ONANMASINA, 25.10.2007 tarihinde oybirliği ile karar verildi.
