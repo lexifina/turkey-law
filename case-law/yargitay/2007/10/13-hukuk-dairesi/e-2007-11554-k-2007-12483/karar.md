@@ -1,0 +1,6 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/11554 E. , 2007/12483 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... Üniversite Rektörlüğü vekili avukat ... aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden (Ticaret Mahkemesi Sıfatıyla) verilen 12.10.2006 tarih ve 281-444 sayılı hükmün Dairenin 30.5.2007 tarih ve 3558-7709 sayılı ilamıyla düzeltilerek onanmasına karar verilmişti. Süresi içinde taraflar avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+Temyiz ilamında belirtilen gerektirici nedenler karşısında ve özellikle Dairemizin 30.5.2007 tarih ve 2007/3558 esas, 2007/7709 karar sayılı düzelterek onama ilamının “Sonuç” kısmının 4. satırında bulunan “...2. bendinin” rakam ve sözcüğünün “...3. bendinin” olarak yazılması gerekirken maddi hataya müsteniden “2. bendinin” şeklinde yazıldığının anlaşılmasına ve bu hususun her zaman düzeltilmesinin mümkün bulunmasına göre usulün 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan her iki tarafın karar düzeltme isteğinin REDDİNE ve Dairemizin 30.5.2007 tarih ve 2007/3558 esas 2007/7709 karar sayılı düzelterek onama ilamının “Sonuç” kısmının 4. satırında bulunan “...2. bendinin” rakam ve sözcüğünün “3. bendinin” şeklinde DÜZELTİLMESİNE, peşin alınan harcın istek halinde davacı tarafa iadesine, 25.10.2007 gününde oybirliğiyle karar verildi.
