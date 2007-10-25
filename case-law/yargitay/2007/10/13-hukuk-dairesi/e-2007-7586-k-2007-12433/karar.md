@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/7586 E. , 2007/12433 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı dava dışı kuruma ait hak edişlerin hazırlanması için verilen ve para çekme yetkisi verilmemiş olan vekaletname ile hak edişlerini davalının dava dışı Karayolları Bölge Müdürlüğünden bilgisi dışında çektiği halde kendisine teslim edilmeyen alacağının tahsili için yaptığı icra takibine yapılan itirazın iptalini ve icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı,davanın reddini dilemiştir.
+Mahkemece davanın kısmen kabulüne kısmen reddine karar verilerek kabul edilen kısım üzerinden davacı yararına %40 oranda icra inkar tazminatına,reddedilen kısım üzerinden davalı yararına %40 oranında kötüniyet tazminatına hükmedilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının sair temyiz itirazlarının reddi gerekir.
+2-İİK.nun 67/2 maddesi uyarınca icra takibinde bulunan alacaklı aleyhine tazminata hükmedilebilmesi için alacaklının takibinde haksız olmasının yanısıra kötüniyetli bulunması da şarttır. Diğer bir değişle davacı alacaklının icra takibinde haksız olması tazminata hükmedilebilmesi için yeterli olmayıp ayrıca kötüniyetli bulunması gerekir. Davalı bu davada davacının kötüniyetli olduğunu iddia ve ispat etmemiştir. 2007/7586-12433
+Kaldı ki somut olay değerlendirildiğinde davacının kötü niyetli olmadığı da anlaşılmaktadır. Mahkemece bu yön gözardı edilerek kötü niyet tazminatına hükmedilmiş olması usul ve yasaya aykırıdır. Bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK.nun 438/7 maddesi gereğince hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenle davacının sair temyiz itirazlarının reddine,2.bentte açıklanan nedenle kararın hüküm fıkrasında,reddedilen kısım üzerinden %40 oranında(14.176,82 YTL) kötüniyet tazminatının davacıdan tahsili ile davalıya verilmesine ilişkin bendin hüküm fıkrasından tamamen çıkarılarak kararın düzeltilmesine ve bu şekliyle düzeltilerek ONANMASINA, peşin alınan harcın istek halinde temyiz eden tarafa iadesine, 25.10.2007 gününde oybirliğiyle karar verildi.
