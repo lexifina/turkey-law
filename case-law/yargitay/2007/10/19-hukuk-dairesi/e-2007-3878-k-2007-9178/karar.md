@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/3878 E. , 2007/9178 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere ... kağıdı gönderilmişti. Belli günde davacı vekili Av. ... ... gelmiş davalı tarafından kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, davalıya fatura karşılığı satılan ayakkabı bedellerinin tahsili için yapılan icra takibine yönelik itirazın iptali ve tazminat istemine ilişkindir.
+Davalı vekili; Davacıya borçları olmadığını ticari ilişki devam ederken davacıya müşteri çekleri verildiğini, ayakkabıların iade faturası kesilerek iade edildiğini belirterek davanın reddini istemiştir.
+Mahkemece iddia, savunma toplanan deliller ve bilirkişi raporuna göre davalının mal iadesini kanıtlayamadığı gibi çeklerle davacının bir ilgisi olmadığı, çeklerin davacıya verildiğinin ispatlanamadığı gerekçesi ile 39.911.463.053 TL üzerinden itirazın iptaline asıl alacağa takip tarihinden itibaren değişen oranlarda avans faizi uygulanmasına %40 icra inkar tazmintının davalıdan tahsiline, fazla istemin reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle mal iadesinin davalı tarafından kanıtlanamamasına ve alacak likit olup İİK' nun 67. maddesi uyarınca tazminata hükmedilmesinde bir isabetsizlik bulunmamasına göre hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 500.00.YTL duruşma vekalet ücretinin, davalıdan alınarak, davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 25.10.2007 gününde oybirliğiyle karar verildi.
