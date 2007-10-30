@@ -1,0 +1,11 @@
+(Kapatılan)14. Hukuk Dairesi 2007/11512 E. , 2007/12874 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 13.04.2007 gününde verilen dilekçe ile temliken tescil istenmesi üzerine yapılan duruşma sonunda; dava dilekçesinin görev yönünden reddine dair verilen 01.06.2007 günlü hükmün Yargıtayca incelenmesi davacılar tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Dava, Medeni Kanunun 724. maddesine dayalı temliken tescil istemine ilişkindir.
+Mahkemece, dava değerine göre Asliye Hukuk Mahkemesi görevli olduğundan dava dilekçesinin görev yönünden reddine karar verilmiş; hükmü vekalet ücreti yönünden davacılar vekili temyiz etmiştir.
+Avukatlık Asgari Ücret Tarifesinin 3. maddesinin 2. bendi uyarınca, Müteselsilen sorumlu olanlar aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek avukatlık ücretine hükmolunur. Aynı Tarifenin 7. maddesinde ise , görevsizlik delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce verilmesi durumunda tarifede yazılı ücretin yarısına, karar gereğinin yerine getirilmesinden sonraki aşamada ise tamamına hükmolunacağı öngörülmüştür. Bu ücret , 12/son maddesi uyarınca da Tarifenin ikinci kısmının ikinci bölümüne göre tespit edilen ücretten az olamayacağı öngörülmüştür.
+Somut olayda ; Delillerin toplanmasından önce dava dilekçesinin görev yönünden reddine karar verildiği ve ret sebebinin ortak olduğu nazara alınarak yukarıda açıklanan hükümler uyarınca davalılar yararına tek Avukatlık Ücretine hükmolunmak gerekirken davalı vekilleri için ayrı ayrı vekalet ücretine hükmolunması bozmayı gerektirir ise de; yapılan yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün H.U.M.K.nun 438/VII maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle; hükmün 3 fıkrasının çıkartılarak yerine “ 3- Avukatlık Asgari Ücret Tarifesi Uyarınca 250.00 Y.T.L Avukatlık Ücretinin davacılardan alınıp davalılara verilmesine “ tümcesinin eklenmesine , kararın DÜZELTİLMİŞ bu hali ile ONANMASINA , peşin harcın istek halinde yatırana iadesine, 30.10.2007 tarihinde oy birliği ile karar verildi.
