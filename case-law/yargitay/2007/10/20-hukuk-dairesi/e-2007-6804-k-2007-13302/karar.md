@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2007/6804 E. , 2007/13302 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ..., davalılar ... ve ... ... ile müdahil Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 101 ada 424 parsel sayılı 4867.95 m2 yüzölçümündeki taşınmaz, tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle belgesizden davalılar adlarına tesbit edilmiştir. Davacı ..., taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmış, müdahil Hazine orman niteliğiyle Hazine adına tescilini istemiştir. Mahkemece, Hazinenin davasının kabulüne, Orman Yönetiminin davasının (A1), (B1) ve (B3) ile gösterilenler yönünden kabulüne, çekişmeli parselin tesbitinin iptaline ve orman niteliğiyle Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ..., davalılar ... ve ... ... ile müdahil Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 27.11.1979 tarihinde ilanı yapılarak kesinleşen orman kadastrosu bulunmaktadır.
+1) Davalı ... Yönetiminin ve gerçek kişilerin temyiz itirazları bakımından;
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada kısmen orman tahdidi dışında kısmen içinde kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine,
+2) Davalı Hazinenin temyiz itirazlarına gelince;
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belglere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada 6831 Sayılı Yasanın 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu saptanarak davanın kabulüne karar verilmiş olduğundan ve müdahil Hazinenin hükmü temyiz etmekte hukuki yararı bulunmadığından temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 30/10/2007 gününde oybirliği ile karar verildi.
