@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/10549 E. , 2007/13279 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 101 ada 58, 60 ve 61 parsel sayılı sırasıyla 4490.59 m2, 3445.96 m2 ve 5187.05 m2 yüzölçümündeki taşınmazlar, tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle 364 tahrir nolu vergi kaydı ile davalılar adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazların orman sayılan yerlerden oldukları iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu parsellerin tesbitlerinin iptaline, krokide 58 parselin (A)=1311.33 m2, (B1)=1164.31 m2, 60 parselin (A)=307.84 m2, (B1)=225.05 m2, 61 parselin (A)=264.17 m2 ve (B1)=291.50 m2'lik bölümlerinin orman niteliğiyle Hazine adına, 60 parselin (B2)=2913.08 m2, 58 parselin (B2)=2014.95 m2 ve 61 parselin (B2)=4631.38 m2'lik kısımlarının tespit gibi davalılar adlarına tapuya kayıt ve tescillerine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde 27.11.1979 tarihinde ilanı yapılarak kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada kısmen orman tahdidi dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 30/10/2007 gününde oybirliği ile karar verildi.
