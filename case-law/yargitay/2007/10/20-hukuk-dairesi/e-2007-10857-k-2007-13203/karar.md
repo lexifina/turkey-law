@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2007/10857 E. , 2007/13203 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 03.07.2006 tarih 2006/8564-9837 sayılı bozma kararında özetle: "Dosyada mevcut memleket haritası ve amenejman planı incelendiğinde çekişmeli taşınmazın konumunun bitişiğinde ve yakınında bulunan orman parselleri ile ayni olduğu anlaşılmaktadır. Orman bilirkişiler çekişmeli taşınmazın memleket haritasında yeşil alan içinde kaldığını ancak ... fotoğraflarında orman yapısında olmadığını bu nedenle orman sayılmayın yerlerden olduğunu bildirmişler ; taşınmazın durumunu yakınındaki orman parselleri ile kıyaslamamışlar ,aradaki farkları ve benzerlikleri tespit etmemişlerdir. Çekişmeli taşınmazın memleket haritası ve amenejman planındaki konumlarının birbiri ile kıyaslanması bu taşınmazı orman parselinden ayıran unsurların belirlenmesi gerektiği" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kısmen kabulüne ve dava konusu parselin (1-A) ile gösterilen 6499,07 m2'lik kısmının orman niteliği ile Hazine adına, (1-B) ile gösterilen 8382,45 m2'lik kısmının tespit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 30/10/2007 gününde oybirliği ile karar verildi.
