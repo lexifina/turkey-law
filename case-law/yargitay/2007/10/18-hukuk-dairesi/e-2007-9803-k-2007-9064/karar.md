@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/9803 E. , 2007/9064 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Dava, kooperatif aidat borcunun ödenmemesinden dolayı elektriğin kesilmesine ilişkin müdahalenin men'i ve manevi tazminat istemine ilişkindir.
+Davanın bu niteliğine göre, inceleme görevi Yargıtay 11.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 11.Hukuk Dairesine gönderilmesine, 31.10.2007 gününde oybirliğiyle karar verildi.
