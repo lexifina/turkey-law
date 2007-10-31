@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/8364 E. , 2007/9017 K.
+
+"İçtihat Metni"Davacı ... Müdürlüğü ile davalı ... vd. aralarındaki kamulaştırma bedelinin mahkemece tespiti ve taşınmaz malın idare adına tescili davasına dair Malatya 1.Asliye Hukuk Mahkemesinden verilen 5.10.2007 günlü ve 2004/846-2006/436 sayılı hükmün bozulması hakkında Dairece verilen 14.6.2007 günlü ve 2007/4924-5582 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı ... Müdürlüğü vekilinin karar düzeltme istemine ilişkin dilekçesi ile birlikte dava dosyası içerisindeki belgelerin yeniden incelenmesi sonucunda yerel mahkemece verilen kısa kararda kamulaştırılan taşınmaz malın miktarı 7146,98 m2 olarak gösterildiği ve bu miktar üzerinden kamulaştırma ve değer tesbiti yapıldığı halde gerekçeli kararın hüküm fıkrasında kamulaştırılan yerin yüzölçümünü yanılgı sonucu 4146,98 m2 olarak belirtildiği bu hususla ilgili olarak ayrıca bozma kararına 5. bir bent eklenmesi gerektiği bu kez yapılan incelemeden anlaşıldığından davacı vekilinin karar düzelme isteminin kabulüne Dairemizin 14.6.2007 ... ve 2007/4924-5582 sayılı bozma kararına "5-Mahkemece verilen kısa kararda kamulaştırılan taşınmaz malın miktarının 7146,98 m2 olduğu belirtilip bu miktar üzerinden kamulaştırma bedelide tespit edilmiş olmasına karşın gerekçeli kararın hüküm fıkrasında kamulaştırılan yerin yüzölüçümünün 4146,98 m2 olarak gösterilmesi" bendinin eklenmesi suretiyle bozma kararının düzeltilmesine, 31.10.2007 gününde oybirliğiyle karar verildi.
