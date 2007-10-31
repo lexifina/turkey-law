@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2007/3946 E. , 2007/6796 K.
+
+"İçtihat Metni"
+Davacı ....Tic.Ltd.Şti. ile davalı ... Boya ve İnş.San. Tic.Ltd.Şti. arasındaki davadan dolayı ... 5. Asliye Ticaret Mahkemesince verilen 21.04.2005 gün ve 2002/769-2005/187 sayılı hükmü bozan Dairemizin 21.12.2006 gün ve 2005/6044-2006/7537 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yüklenici tarafından taşeron hakkında açılan dava ile eksik malzeme bedeliyle hatalı ve kusurlu işlerden kaynaklanan alacak talep edilmiştir. Mahkemece davanın kısmen kabulüne dair verilen karar Dairemizin 21.12.2006 günlü ilâmı ile bozulmuş, bozma ilâmına karşı taraf vekilleri tashihi karar talebinde bulunmuşlardır.
+1-Yargıtay ilamında belirtilen gerektirici nedenler karşısında tarafların aşağıdaki bendin kapsamı dışında kalan sair karar düzeltme itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Dairemizin bozma ilâmının 3. bendinde ayıplı imalâtın davalı tarafından gerçekleştirildiğinin kanıtlanamaması nedeniyle ayıplı imalât bedelinin reddi gerektiği açıklanmıştır. Oysa davacı yüklenicinin hüküm altına alınan alacak miktarı hesaplanırken ayıplı imalâtın da dikkate alındığı anlaşılmaktadır. Talep olunan ayıplı imalât bedelinin bu gerekçeyle reddedilmesi gerekir. Bu nedenle karar tashihi talebinin kabulü ile Dairemizin 21.12.2006 günlü bozma ilâmının 3. bendinin gerekçesinin yukarıda açıklandığı şekilde değiştirilmesi uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte yazılı nedenlerle tarafların sair karar düzeltme taleplerinin reddine, 2. bent uyarınca kabulü ile Dairemizin 21.12.2006 gün ve 2005/6044 Esas, 2006/7537 Karar sayılı bozma ilâmının 3. bendinin gerekçesinin yukarıda açıklandığı gibi değiştirilmesine, mahkeme kararının 21.12.2006 tarihli bozma ilâmının 2. bendi ve aynı ilâmın 3. bendinin gerekçesinin yukarıda 2. bentte açıklanan gerekçe ile değiştirilmesi suretiyle BOZULMASINA, ödedikleri karar düzeltme peşin harcının istek halinde karar düzeltme isteyen taraflara geri verilmesine, 31.10.2007 gününde oybirliğiyle karar verildi.
