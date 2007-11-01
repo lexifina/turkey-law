@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3791 E. , 2007/4104 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 117 ada 129 parsel sayılı 14253,58 metrekare yüzölçümündeki taşınmaz kimsenin mülkiyet iddiasında bulunmadığı, ham toprak vasfındaki yerlerden olması nedeniyle davalı Hazine adına tesbit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ve çekişmeli parselin fen bilirkişisinin 10.5.2007 tarihli krokili raporunda (A) harfi ile gösterilen 12332.89 metrekarelik kısmının davacı ... adına tesciline, (C) harfi ile gösterilen 441,05 metrekarelik kısmının davalı Hazine adına tesciline, (B) harfi ile gösterilen 1479,64 metrekarelik kısmının yol olarak bırakılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli parselin davalı adına tescile karar verilen kısmının tarım arazisi olduğu, tesbit tarihine kadar taşınmaz üzerindeki zilyetliğin çekişmesiz, aralıksız ve malik sıfatıyla yirmi yılı aşan bir süre devam ettiği, böylece 3402 sayılı Kadastro Kanunu'nun l4.maddesinde öngörülen zilyetlikle mülk edinme şartlarının oluştuğu mahkemece yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık sözleri, teknik bilirkişinin açıklamalı raporu ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 1.11.2007 gününde oybirliği ile karar verildi.
