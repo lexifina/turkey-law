@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2007/17110 E. , 2007/20022 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Burdur İcra Hukuk Mahkemesi
+TARİHİ : 26/09/2006
+NUMARASI : 2006/78-2006/115
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 19.12.2006 tarih, 21427/24256 sayılı daire ilamının tashihen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Yargıtay ilamı, kararın düzeltilmesini isteyene 26.4.2007 tarihinde tebliğ edildiği halde karar düzeltme dilekçesi belirli süre geçirildikten sonra, 11.5.2007 tarihinde verilip kaydettirilmiştir.
+Karar düzeltme dilekçesinin süre aşımı bakımından (REDDİNE), 01.11.2007 gününde oybirliğiyle karar verildi.
