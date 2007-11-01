@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/6347 E. , 2007/9396 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, kendisinin...yöneticisi iken kömür alınmak üzere senet düzenlendiğini ve senedin alacaklı şirket tarafından takibe konulup paranın tahsil edildiğini, daha sonra kendisinin yönetimden ayrıldığını ve senedin davalı apartman yönetimine geçtiğini, senette ismi geçen dava dışı ...' yu hiç tanımadığını öne sürerek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının...yöneticisi iken, kömür alımı için toplanan paraların kendisine verildiğini, ancak davacının paraları alıp kaçtığı ve kömür bedelinin bu nedenle ödenmediğini, davacının kömür borcu için senet düzenlediğini, kömür satan şirketin senet bedelini apartman yönetiminden tahsil edip senedi müvekkiline ciro ettiğini, davacının iddiasının haksız olduğunu öne sürerek davanın reddi ile % 40 tazminata hükmedilmesini istemiştir.
+Mahkemece yapılan yargılama sonunda dava konusu bonoların davacı tarafından kömür alımı için dava dışı ... Ltd. Şti. ' ne verildiği ve icra kanalı ile davalı apartman yönetimince ödenip ciro yolu ile alındığının tartışmasız olduğu bedelin apartman maliklerinden toplandığı, ancak davalının iddia ettiği gibi maliklerden iki kez para toplandığı ve Haziran 2005 tarihinden önce kömür alımı için para toplanıp davacıya teslim edildiğine ilişkin kayıt bulunmadığı gerekçesi ile davanın kabulüne karar verilmiş, hükmün davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 01.11.2007 gününde oybirliğiyle karar verildi.
