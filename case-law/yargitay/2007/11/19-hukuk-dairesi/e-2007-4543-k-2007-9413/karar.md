@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/4543 E. , 2007/9413 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vek.Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan, onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalının eşi ...’ın annesi olduğunu, ...’ın 11.08.2004 tarihinde vefat ettiğini, müvekkilinin büyük oğlu ... adına ... plakalı ticari taksi bulunduğunu, ...’ın 08.08.1991 tarihinde çocukları vefat etmesi üzerine taksinin mülkiyetinin mirasçılarına intikal ettiğini, ...’ın baskı, tehdit ve kandırması sonucu davacının hissesini aldığını, yapılan işlemin geçersiz olduğunu ileri sürerek ... plakalı aracın 1/2 hissesinin davacı adına tesciline karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevabında, davanın süresinde açılmadığını, olayda tehdit, ikrah veya hilenin sözkonusu olmadığını belirterek davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre, davanın noterden yapılan satış işleminden 10 yıla yakın süre geçtikten sonra açıldığı, baskı, tehdit ve hileye ilişkin kesin ve inandırıcı delil bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 500.00.YTL duruşma vekalet ücretinin davacıdan alınarak davalıya ödenmesine, 02.11.2007 gününde oybirliğiyle karar verildi.
