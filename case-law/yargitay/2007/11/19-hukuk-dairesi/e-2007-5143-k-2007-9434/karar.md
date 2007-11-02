@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/5143 E. , 2007/9434 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı abonenin elektrik tüketiminden doğan fatura borcunu ödemediğini, alacağın tahsili için girişilen icra takibine de haksız olarak itiraz ettiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
+Davalı vekili cevabında, müvekkili şirketin merkezinin bulunduğu ... Asliye Ticaret Mahkemesi’nin yetkili olduğunu, elektrik sayacının davacının elemanlarınca ters bağlandığını, durumun bilahare tespit edildiğini, aynı adresi müvekkili şirketten sonra iştigal eden ...’ın elektrik tüketimi baz alınarak geçmişe dönük bir şekilde elektrik borcu tahakkuk ettirildiğini ve bu haksız, fahiş, farazi tüketimin tahsili için icra takibi yapıldığını, müvekkili şirketin söz konusu adreste bulunduğu süre boyunca elektrik faturalarını düzenli olarak ödediğini, hiçbir borcu bulunmadığını, alacağın zamanaşımına uğradığını, davacının bir zararı varsa bu zararın muhatabının müvekkili olmadığını savunarak davanın reddini istemiştir.
+Mahkemece toplanan delillere ve benimsenen bilirkişi raporuna göre, davalının 876317 sayılı tesisat abonesi olduğu mahalde, sayacın hatalı bağlanması sonucu, sayacın eksik kayıt yapması nedeniyle eksik kaydedilen tüketim bedelinin 12.375.80.-YTL., gecikme zammının 545.20.-YTL. olduğu gerekçesi ile davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 02.11.2007 gününde oybirliğiyle karar verildi.
