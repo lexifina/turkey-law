@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2007/11259 E. , 2007/13864 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Çökeler Köy Tüzelkişiliği tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Yargıtay 20 Hukuk Dairesinin 13.10.2006 gün ve 2006/11826-13375 bayılı bozma kararında özetle: "3402 Sayılı Yasanın 14. maddesinde; “tapuda kayıtlı olmayan ve aynı çalışma alanı içinde bulunan ve toplam yüzölçümü ... toprakta 40, ... toprakta 100 dönüme kadar olan taşınmaz malı çekişmesiz aralıksız en az 20 yıldan beri ... sıfatıyla zilyetliğini belgelerle, bilirkişi ve yahut tanık beyanlarıyla ispat eden zilyedi adına tespit edilir" yine aynı yasanın 16/A maddesinde "Kamu hizmetinde kullanılan bütçelerinde ayrılan, ödenen veya yardımlarla yapılan resmi bina ve tesisler... kayıt, belge veya özel yasalarına göre Hazine, kamu kurum ve kuruluşları, il, belediye, köy veya mahalli idare birlikleri tüzelkişiliği adlarına tespit olunur" hükümleri mevcuttur. 3402 Sayılı Yasanın 14. maddesinde tüzel veya gerçek kişiler arasında bir ayırım yapılmadığı gibi, 4721 Sayılı Medeni Yasanın 713/6. maddesinde açıkça tescil davasında davalı konumunda olan, Hazine ve ilgili kamu tüzel kişilerinin dava konusu taşınmazın adlarına tescilini isteyebilecekleri ifade edilmiştir. Orman Genel Müdürlüğü, Teşkilat ve Görevleri Hakkındaki 3234 Sayılı Yasa gereğince, katma bütçeli ve tüzel kişiliğe sahip bir kamu kuruluş olması nedeniyle kazandırıcı zamanaşımı yoluyla taşınmaz edinebileceği kabul edidiği" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu parselin Orman Genel Müdürlüğü adına tapuya tesciline karar verilmiş, hüküm davalı ... Köy Tüzelkişiliği tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine itiraz. niteliğindedir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 05/11/2007 gününde oybirliği ile karar verildi.
