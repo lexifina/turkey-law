@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/4435 E. , 2007/9484 K.
+
+"İçtihat Metni" Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacılar vek.Av.... ile davalı ... ve vek.Av.... gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan davalı ile avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının müvekkilleri aleyhine bonoya dayalı olarak icra takibi yaptığını, takip konusu bononun tahrif olunmuş olduğunu, bu nedenle borçlu olmadıklarının tespitini talep ve dava etmiştir.
+Davalı savunmasında, davacılar ile taşınmaz satışı konusunda anlaştıklarını ve peşin ödeme yapmalarına rağmen taşınmazın tapu kaydının devir olunmadığını, bononun ödenen bedele karşılık verildiğini ve tahrifat iddiasının yerinde olmadığını beyan ederek davanın reddini istemiştir.
+Mahkemece, icra mahkemesince alınan Adli Tıp Kurumu Başkanlığı’nca düzenlenmiş bilirkişi kurulu raporuna göre dava ve takip konusu bononun 500.000.-TL. iken 75.000.500.000.-TL. olarak tahrif edildiğinin anlaşıldığı gerekçesiyle davacıların davalıya 75.000.000.000.-TL. borçlu olmadıklarının tespitine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle bononun tahrif edilmiş olması nedeniyle mahkemece yazı ile yazılan miktara itibar edilmemesinde isabetsizlik olmasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacılar yararına takdir edilen 500.00.YTL duruşma vekalet ücretinin davalıdan alınarak davacılara ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 05.11.2007 gününde oybirliğiyle karar verildi.
