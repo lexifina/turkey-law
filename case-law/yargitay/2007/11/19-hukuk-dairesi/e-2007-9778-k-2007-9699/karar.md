@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2007/9778 E. , 2007/9699 K.
+
+"İçtihat Metni"Davacı ... A.Ş. vek. Av. ... ile davalı ... vek. Av. ... arasında görülen dava hakkında ... 3. Asliye Ticaret Mahkemesinden verilen 26.12.2006 gün ve 726- 748 sayılı hükmün bozulmasına ilişkin Dairemizin 19.06.2007 gün ve 4372- 6421 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı 3.394.86 USA Doları ( 2.332.292.584 YTL) ve 1.314.476.617 TL’ lik alacak için istemde bulunmuş, mahkemece 26.12.2006 gününde dava konusuz kaldığından karar verilmesine yer olmadığına şeklinde hüküm kurulmuştur.
+HUMK.nun değişik 440/III-1.maddesindeki karar düzeltme ile ilgili parasal sınır 21.7.2004 tarih, 25529 Sayılı Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile 6.000.000.000.-TL.ye çıkarılmıştır. Buna göre 6.000.000.000.-TL.den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. HUMK.nun 427.maddesinin 5.fıkrasına göre 6.000.000.000.-TL.lık karar düzeltme sınırının belirlenmesinde bu maddenin 4.fıkrası hükmü uygulanmak gerekir. Bu nedenlerle davacı vekilinin bozma kararına yönelik karar düzeltme isteminin reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, 06.11.2007 gününde oybirliğiyle karar verildi.
