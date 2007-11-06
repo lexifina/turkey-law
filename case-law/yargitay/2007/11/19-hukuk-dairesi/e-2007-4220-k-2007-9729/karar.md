@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/4220 E. , 2007/9729 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili banka ile davalı ... Tekstil Ltd.Şti. arasında yapılan Genel Kredi ve Teminat Sözleşmesini diğer davalıların müşterek borçlu ve müteselsil kefil olarak imzaladıklarını sözleşme gereğince verilen teminat mektubu için 4.680.000.000.TL’nin ve 21 adet çek yaprağı için 6.510.000.000.TL’nin depo edilmesi için yapılan icra takibinin davalıların haksız itirazı nedeniyle durduğunu, takipten sonra 1 adet çek yaprağının iade edildiğini ileri sürerek itirazın iptaline, %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalılar cevap vermemişlerdir.
+Mahkemece benimsenen bilirkişi raporu doğrultusunda davacı bankanın teminat mektubu depo bedeli ve çek bedelinden dolayı davalılardan 11.190.000.000.TL alacağı olduğu, iade edilen 1 adet çek bedeli düşüldükten sonra 10.880.000.000.TL’nın depo edilmesi gerektiği, yargılama sırasında teminatlar nakde dönüşmediği için davacının faiz ve gider vergisi talebi, hakkı olmadığı gerekçesiyle davalılardan ... A.Ş’ne icra dosyasında ödeme emri tebliğ edilmediğinden ve hemen dava açma zamanı gelmediğinden hakkındaki davanın reddine, diğer davalılar hakkındaki davanın kısmen kabulü ile 10.880.00 YTL’nin davacı bankaya ait vadesiz bir hesaba davalılarca depo edilmesine, davacının %40 icra inkar tazminatı talebinin reddine karar verilmiş, hüküm davacı banka vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 6.11.2007 gününde oybirliğiyle karar verildi.
