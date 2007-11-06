@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/3906 E. , 2007/9720 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili, müvekkili şirketin davalıya olan borcu nedeniyle aleyhine icra takibine girişildiğini, ayrıca diğer müvekkili ... adına kayıtlı taşınmaz üzerine de haciz konulduğunu, borca karşılık müvekkili şirkete ait taşınmazın herhangi bir bedel alınmadan tapudan satış yolu ile davalıya devrinin yapıldığını ve zilyetliğinin de teslim edildiğini, taşınmazın teminat amaçlı davalıya devredildiğini davalının bu taşınmazı üçüncü kişilere sattığını, taraflar arasındaki anlaşma gereğince taşınmazın satış tarihindeki rayiç değerinin borçtan mahsubu gerekirken davalının bunu yapmadan icra takibine giriştiğini ileri sürmüş ve taşınmazın 16.10.2002 satış tarihindeki rayiç değeri olan 110.000 YTL 'nin icra dosyasındaki borçtan mahsubu ile kalan bakiye üzerinden takibin devamına, bu miktar kadar borcumuzun olmadığının tesbitine şimdilik 10.000 YTL ecrimisilin avans faizi ile birlikte davalıdan tahsiline kadar verilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddi gerektiğini savunmuştur.
+Mahkemece ... Asliye 3. Ticaret Mahkemesinin 2002/790 Esas, 2005/69 Karar sayılı kesinleşen red hükmünün bu dava bakımından kesin hüküm teşkil ettiği, davacı ... gerek takip dosyasında gerekse alacak-borç münasebetinde ve taşınmazların devrinde taraf olmayıp davacı .... .... temsilcisi sıfatı ile hareket etmiş bulunduğundan bu davacının aktif husumet ehliyetinin olmadığı gerekçeleriyle davanın reddine karar verilmiş, hüküm davacılar vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 6.11.2007 gününde oybirliğiyle karar verildi.
