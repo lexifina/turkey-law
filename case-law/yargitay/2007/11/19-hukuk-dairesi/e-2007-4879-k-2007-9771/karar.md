@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/4879 E. , 2007/9771 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vek.Av... gelmiş, diğer taraftan kimse gelmemiş olduğundan onların yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili, müvekkilleri oto ticareti ve komisyonculuğu yaptığını, ... Beton A.Ş isimli firmanın davalıdan ... Marka kamyon satın almasını sağladığını, taraflar arasında %2 komisyon ödeneceğine ilişkin sözleşme imzalandığını,davalının kamyon satışından sonra oluşan komisyon borcunu ödemediğini, alacağın tahsili amacıyla başlatılan takibe davalının itiraz ettiğini ileri sürerek itirazın iptaline, %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, ... tarafından atılan imzanın müvekkili şirketi bağlamadığını, her araç için 1000 Euroluk taahhüdün ticaretin amacına ve teamüle aykırı olduğunu belirterek davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre sözleşmede imzası bulunan kişinin davalı şirketi temsil yetkisi bulunmadığı, bu nedenle davacının sözleşmeye dayanarak ücret takip edemeyeceği gerekçesiyle davanın reddine karar verilmiş, karar davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 500.00 YTL duruşma vekalet ücretinin davacılardan alınarak, davalıya ödenmesine, 8.11.2007 gününde oybirliğiyle karar verildi.
