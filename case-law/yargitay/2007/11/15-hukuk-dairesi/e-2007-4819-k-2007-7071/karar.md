@@ -1,0 +1,9 @@
+(Kapatılan)15. Hukuk Dairesi 2007/4819 E. , 2007/7071 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı Mersin 3. Asliye Hukuk Hakimliğince verilen 29.11.2005 gün ve 2005/571-592 sayılı hükmü onayan Dairemizin 28.03.2007 gün ve 2006/3504-2007/1945 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+1-Yargıtay ilamında belirtilen gerektirici nedenler karşısında davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair karar düzeltme itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Mahkemece verilen ilk kararda 14.281.725.227 TL.nın tahsiline karar verilmiş, davalı vekilinin temyizi üzerine karar 11 milyar liranın reddi gerektiğinden bahisle bozulmuş ve böylece hüküm altına alınan miktarın 3.281.725.227 TL.lık bölümünün tahsili gerektiği Dairemizce kabul edilmiştir. Mahkemece bozmaya uyulduğundan bu husus davacı yararına usulî müktesep hak oluşturmuştur. Bu durumda mahkemece 3.281.725.227 TL.nın tahsiline karar verilmesi gerekirken 50.476.000 TL.na hükmedilmesi ve bu kararın Dairemizce onanmasının bu defa yapılan incelemede doğru bulunmadığı anlaşıldığından tashihi karar talebinin kabulüyle kararın bozulması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte yazılı sebeplerle davacı vekilinin sair karar düzeltme isteklerinin reddine, 2. bent uyarınca kabulüyle Dairemizin 28.03.2007 gün ve 2006/3504 Esas 2007/1945 Karar sayılı onama ilamının 2. bendinin ortadan kaldırılarak usul ve yasaya aykırı mahkeme kararının tashihi karar isteminde bulunan davacı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde davacıya geri verilmesine, 08.11.2007 gününde oybirliğiyle karar verildi.
