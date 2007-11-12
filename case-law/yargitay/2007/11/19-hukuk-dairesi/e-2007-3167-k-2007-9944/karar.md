@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2007/3167 E. , 2007/9944 K.
+
+"İçtihat Metni"Davacılar 1-.... Teks.Ltd.Şti. 2-... İhsan ... vek.Av.... .... ile davalı ... Gen.Mdl.... Elektrik Dağ.Mües.vek.Av... arasındaki menfi tespit davası hakkında ... 7. Sulh Asliye Hukuk Mahkemesinden verilen 24.05.2006 gün ve 2142-819 sayılı hükmün taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Mahkeme hükmü davalı vekiline 07.11.2006 tarihinde tebliğ edilmiş, temyiz dilekçesi HUMK.nun 437. maddesinde öngörülen 8 günlük yasal süre geçirildikten sonra 21.11.2006 tarihinde temyiz defterine kaydedilmiştir. HUMK.nun 434/2. maddesi uyarınca temyiz isteği temyiz defterine kaydedildiği tarihte yapılmış sayılır. Öte yandan davacı vekili de hükmü katılma yoluyla temyiz etmiş ise de, katılmalı temyizin incelenebilmesi asıl temyizin incelenmesi koşuluna bağlıdır. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtay’ca da bu yolda bir karar verilebileceğinden süresinden sonra yapılan temyiz istemlerinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz istemlerinin REDDİNE, peşin harcın istek halinde iadesine, 12.11.2007 gününde oybirliğiyle karar verildi.
