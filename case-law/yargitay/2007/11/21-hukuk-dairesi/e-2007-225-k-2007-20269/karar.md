@@ -1,0 +1,7 @@
+(Kapatılan)21. Hukuk Dairesi 2007/225 E. , 2007/20269 K.
+
+"İçtihat Metni"
+Davacı ... vekili Avukat .... ile davalılar 1-SSK Başkanlığı vekili Avukat.... 2.....İnşaat vekili Avukat ... Yücey aralarındaki tespit davası hakkında Osmaniye 1. Asliye Hukuk (İş) Mahkemesinden verilen 18.9.2006 gün ve 196-549 sayılı hükmün davalılar vekili tarafından temyiz edilmesi ve davalılardan Kadiroglu İnşaata A.Ş. vekilincede duruşma talep edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okunduktan ve temyiz konusu hükme ilişkin dava, Hukuk Usulü Muhakemeleri Kanununun 438. maddesinde sayılı ve sınırlı olarak gösterilen hallerden hiçbirine uymadığından Yargıtay incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi
+K A R A R
+
+Osmaniye 1 Asliye Hukuk Mahkemesinin 2003/728 E sayılı dosyası içersinde bulunan SSK müfettişi tarafından düzenlenen 21.03.2002 tarihli tutanakta davacı ...’ın 10.09.2001 tarihinde işe başlayıp, 28.01.2002 tarihinde işten ayrıldığı ve ödenen ücretin asgari ücret olup bordroların imzalı olduğunun tespit edildiği anlaşıldığından, davacıya ait imzalı ücret bordrolarının iş yeri dosyasından temin edilerek dosya içersine konulduktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 12.11.2007 gününde oybirliği ile karar verildi.
