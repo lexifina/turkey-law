@@ -1,0 +1,9 @@
+21. Hukuk Dairesi 2007/20444 E. , 2007/20398 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kocaeli 2. İş Mahkemesi
+TARİHİ : 28/11/2006
+NUMARASI : 2005/641-2006/826
+
+Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen 49.656.13 YTL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davacılar ile davalılardan S.-K. Ltd.Şti. vekillerince istenilmesi ve davalılardan S.-K.Ltd.Şti. vekilince de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 03.07/2007 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılar adına kimse gelmedi. Karşı taraf vekili Av.A.E. geldi. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek bırakılan günde Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıda karar tesbit edildi.
+Davacılar; Kocaeli 6.Noterliğince düzenlenmiş 16.07.2007 gün 13884 sayılı “İbraname” içeriğine göre, Kocaeli 2. İş Mahkemesinin 2006/333E ve 2006/826K sayılı davasından temyiz aşamasında bile olsa FERAGAT ettiklerini bildirdiklerinden 11.4.1940 günlü ve 70 sayılı İçtihadı Birleştirme kararı gereğince, hükümden sonra ortaya çıkan ve esas hükmün temyiz yoluyla incelenmesine engel olan bu durum karşısında mahkemenin feragat hakkında bir karar vermesi için hükmün BOZULMASINA, sair yönlerin incelenmesine şimdilik yer olmadığına davacı yararına takdir edilen 500.00 YTL duruşma Avukatlık parasının karşı tarafa yükletilmesine, temyiz harcının istek halinde temyiz edenlere iadesine, 13.11.2007 gününde oybirliğiyle karar verildi.
