@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2007/12028 E. , 2007/20367 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, davalılardan Milli Reasürans T.A.Ş. hakkındaki davanın açılmamış sayılmasına, 35.000.00 YTL manevi tazminatın yasal faiziyle birlikte davalılardan Bahar Otomatik Otopark Sistemleri Tic.A.Ş.'den alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davacı ve davalılardan Bahar Otomatik Otopark Sistemleri İmalat İnş. Tic.A.Ş. vekilince istenilmesi ve aynı davalı vekilince de duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 27.03.2007 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan Bahar Otomatik Otopark Sis. İm. İnş. San.Tic.A.Ş. vekili Avukat ...... ile karşı taraf vekili Av. ... ......geldiler. Diğer davalı adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek bırakılan günde Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü, ve aşağıdaki karar tesbit edildi.
+K A R A R
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davacı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacı yararına takdir edilen 500.00 YTL. duruşma Avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz edenlere yükletilmesine,13.11.2007 gününde oybirliğiyle karar verildi.
