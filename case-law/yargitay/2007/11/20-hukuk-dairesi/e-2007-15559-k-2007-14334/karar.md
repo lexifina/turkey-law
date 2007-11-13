@@ -1,0 +1,7 @@
+(Kapatılan)20. Hukuk Dairesi 2007/15559 E. , 2007/14334 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+
+Taraflar arasında görülen Şişli 3. Asliye Hukuk Mahkemesinin 2007/69 Esas sayılı manevi tazminat davasının yargılanması sırasında davalı ...'nun 06.06.2007 tarihli dilekçesi ile Hakim ...'ın (30946) dosyadan el çekmesini istediği, Hakim ...'ın bu talebi kabul etmesi üzerine dosyayı inceleyen merci hakimliğince Şişli 4. Asliye Hukuk Mahkemesinin 12.06.2007 gün 2007/125-90 D.İş sayılı kararı ile reddi hakim talebinin kabulüne karar verildiği, bu kararın taraflara tebliğ edilip kesinleşmesi üzerine dosyanın Yazı İşleri Müdürlüğü'nce tevziye tabi tutulmak üzere Tevzi Büro Müdürlüğü'ne gönderildiği, İstanbul Adalet Komisyonu Başkanlığı'nca 27.07.2007 tarihinde Şişli 3. Asliye Hukuk Mahkemesinin 2007/69 esas sayılı dosyasında hakimin reddi talebinin kabul edilmesi nedeniyle davaya bakmaya Şişli 2. Asliye Hukuk Mahkemesi Hakimi ... ...'in görevlendirildiği, davalı ...'nun görevlendirmeye ilişkin komisyon kararının usüle uygun olmadığı gerekçesi ile idari işlemi temyiz eder şekilde dilekçe verdiği, reddi hakim talebinin kabulüne yönelik kararın temyiz edilmeyip kesinleştiği, Adalet Komisyonunun kararı ise idari işlem olup, temyizen incelenmesinin mümkün olmadığı anlaşılmakla, davalı ...'nun talebinin reddi ile dosyanın gereği yapılmak üzere mahkemesine gönderilmesine 13/11/2007 günü oybirliği ile karar verildi.
