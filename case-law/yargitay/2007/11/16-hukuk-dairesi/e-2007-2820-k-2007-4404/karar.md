@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2007/2820 E. , 2007/4404 K.
+
+"İçtihat Metni"MAHKEMESİ : BEYOĞLU 1. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan borçlu sanık ...’ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesi ile dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Kooperatifin kuruluş amacı gözetildiğinde, kural olarak alacaklılarına karşı sadece kooperatifin sorumlu olması ve ortağın kooperatifle olan münasebetleri bakımından kooperatife karşı üçüncü kişi sayılamayacağı hususları gözetildiğinde, kooperatif borcu için üyelerine haciz ihbarı gönderilmesi usulsüz ise de; gerek müşteki vekilinin 09.06.2006 havale tarihli şikayet dilekçesinden, gerekse 25.01.2007 tarihli celsedeki beyanlarından borçlu kooperatifin banka hesabının sanık adına açılmış banka hesabında tutulduğunu, üyelerin ve kooperatife borcu olanların ödemeleri bu hesaba yatırdıklarını ileri sürmüş olmasına ve bu konuda banka şube ve hesap numarası da belirtilmiş olmasına karşın, bu doğrultuda usulüne uygun araştırma yapılarak sonucuna göre sanığın hukuki durumunun tayini gerekirken eksik inceleme ile beraatine karar verilmesi isabetsiz olduğundan hükmün istem gibi BOZULMASINA, 13.11.2007 gününde oybirliğiyle karar verildi.
