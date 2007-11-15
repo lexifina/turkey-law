@@ -1,0 +1,27 @@
+(Kapatılan)14. Hukuk Dairesi 2007/12563 E. , 2007/14172 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar tarafından, davalı aleyhine 26.9.2006 gününde verilen dilekçe ile tapuda kayıt düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 12.7.2007 günlü hükmün Yargıtayca incelenmesi davacılar ve davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, tapu kaydına yanlış yazılan kimlik bilgilerinin düzeltilmesi isteğine ilişkindir.
+Taşınmazların, kadastro tespiti ya da tapuya tescili sırasında mülkiyet veya diğer hak sahiplerinin isim, soy isim, baba adı gibi kimlik bilgilerinin kayda eksik ya da hatalı işlenmesi, kayıt düzeltme davalarının kaynağını oluşturur. Bu nedenle de bu tür davalarla kimlik bilgileri düzeltilirken, taşınmaz malikinin değişmemesi, diğer bir anlatımla mülkiyet aktarımına neden olunmaması gerekir.
+İsim düzeltme davaları, taşınmazın aynına ilişkin bulunduğundan HUMK.nun 13.maddesi uyarınca, taşınmazın bulunduğu yer mahkemesinde açılır.
+Tapuda isim düzeltilmesi davasını, tapu maliki ile mirasçıları açabilir. Bunun yanısıra 1.1.2002 tarihinde yürürlüğe giren Türk Medeni Kanununun 702.maddesinin son fıkrası ile ortaklardan her birinin topluluğa giren hakların korunmasını sağlayabileceği ve bu korumadan bütün ortakların yararlanabileceği öngörüldüğünden, elbirliği mülkiyetinde, ortaklardan herhangi biri de, tek başına tapuda miras bırakanla ilgili düzeltme isteyebilir. Ayrıca bu tür davanın, bir başka dava nedeniyle verilen yetkiye dayanılarak açılması da mümkündür. Böyle bir yetki verildiğinde, yetkiye dayanılarak dava açan kişinin, aktif dava ehliyeti vardır.
+Tapu Sicil Müdürlüğüne yöneltilerek açılması gereken kayıt düzeltme davalarında, mahkemece sağlıklı bir inceleme yapılmalı, kayıt maliki ile ismi düzeltilecek kişinin aynı kişi olduğu kuşkuya yer vermeyecek şekilde saptanmalıdır. Bu saptama yapılırken de aşağıda açıklanan yöntem izlenmelidir.
+1-Düzeltilecek tapu kaydı tüm dayanakları ile birlikte getirtilmelidir.
+2-Nüfus Müdürlüğünden, kayıtta geçen kişi ile aynı kimlik bilgilerine sahip bir başka kişinin kaydının bulunup bulunmadığı sorulmalı, kaydı düzeltilecek kişinin nüfus kaydı, tapu ve dayanakları ile bağlantı oluşturacak şekilde incelenmeli, gerekirse kök kayıtlar da istenmelidir.
+3-Cumhuriyet Savcılığı aracılığıyla, taşınmazın bulunduğu mahalde kayıt maliki ile aynı ismi taşıyan başka kişi bulunup bulunmadığı araştırılmalıdır.
+4-İstem konusunda tanık dinlenmelidir.
+5-Tüm bu araştırmalar sonucu hala kesin bir kanaat oluşmamış ise, tanıklar ve varsa tespit bilirkişileri de taşınmaz başında dinlenerek keşif yapılmalıdır.
+Açıklanan bu hususlar çerçevesinde inceleme ve araştırma sonucu, tapu ve nüfus bilgileri arasında bağlantı ve tutarlılık sağlandığında davanın kabulü yoluna gidilmelidir.
+Davanın niteliği gereğince, yargılama harcı ve vekalet ücreti maktu olarak belirlenmelidir.
+... de yasal hasım olduğundan yargılama giderlerinden sorumlu tutulmamalıdır.
+Bu ilkeler ışığında somut olaya bakıldığında;
+
+Davacılar, dava konusu parselde babaları ..., ilk eşi ... ve ilk eşinden olma oğlu ...’in kayıt bilgilerinin düzeltilmesini istemiştir.
+Mahkemece kayıt malikleri ile davacılar arasında hukuki bağ kurulamadığından davanın reddine karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
+Dava Medeni Kanunun 1027. maddesi gereğince tapuda isim düzeltilmesi isteğine ilişkindir. Tapu kayıtlarının düzgün tutulmasında kamu yararı bulunup kamu düzenine ilişkin kayıt düzeltme davalarında mülkiyet nakline ... vermemek için tapu maliki ile adının düzeltilmesi istenen kişinin aynı şahıs olup olmadığının saptanması gerekir. Mahkemece yapılan araştırma ve inceleme hüküm vermeye yeterli değildir. Dava konusu taşınmaz
+10.12.1958 tarihinde 1771 sayılı kanun uyarınca “... Hoca oğlu ..., zevcesi ..., oğlu ... adına tapuya tescil edilmiştir. Bu tapu kaydı 20.12.1991 tarihinde yapılan kadastro tespitinde uygulanmış ve tapu oluşmuştur. Davacılar bu yerin babaları 1892 doğumlu ... ve ... den olma ... , ilk eşi ... ve oğlu ...’e iskan’en verildiğini, eşi ...’nın 1931 de,baba bir kardeşleri ...’in 1932 yılında öldüğü, ... Nüfus müdürlüğünün 1934 senesinde çıkan yangından sonra sadece yaşayanları nüfusa kaydettiği,babaları ... ...’nün ölmeden önce 1977 tarihinde eşi ...’ya ait veraset belgesi aldığını iddia etmektedirler.Gerçekten tap kaydında düzeltme yaparken mülkiyet nakline yol açmamakla birlikte,hak kaybına da neden olmamak için detaylı bir şekilde araştırma ve inceleme yapmak gerekir. Bu nedenle yukarıda belirtilen ilkeler doğrultusunda zabıta araştırması yapılmalı, nüfus müdürlüğünden detaylı araştırma yapılmalı, kayıt maliklerinin kaydı bulunup bulunmadığı sorulmalı, tanıklar, tesbit bilirkişileri ve mahalli bilirkişileri de taşınmaz başında yapılacak keşifte dinlenerek tapuda kayıtlı kişi ile isim tashihi istenen kişinin aynı kişi olup olmadığını ve zilyetlik durumunu tespit etmek suretiyle, toplanacak tüm deliller bir kez daha değerlendirilerek bir sonuca ulaşmak üzere hükmün eksik incele ve araştırma nedeniyle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı idare temsilcisinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde yatırana iadesine, 15.11.2007 tarihinde oybirliği ile karar verildi.
