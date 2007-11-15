@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2007/11533 E. , 2007/14523 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescili ile elatmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+... ... Çiftliği Mevkii 7679 parsel sayılı 367.125 m2 yüzölçümündeki taşınmaz, tarla- ham ... ve mera nitelikleri ile ... ... A.Ş. adına tapuda kayıtlı olup, 7639, 1646, 4455, 1649, 4445, 4426, 1647, 1648, 4456, 4468 ve 1699 parsel sayılı taşınmazların birleştirilmesiyle oluşmuştur. Davacı ..., 7679 parsel sayılı taşınmazın kesinleşen orman sınırlama haritası içinde kaldığı, tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tescili ve davalı şirketin elatmasının önlenmesi istemiyle dava açmıştır. Davanın devamı sırasında 22/01/2003 havale tarihli dilekçe ile 7679 parsel sayılı taşınmazın sonradan birleştirilen 1646, 4426 ve 7639 parsel sayılı taşınmazlara yönelik bölümlerinin kesinleşen orman sınırlama haritası içinde kaldığı savıyla dava dilekçesini ıslah etmiştir. Mahkemece davanın kısmen kabulüne, 7679 parsel sayılı taşınmazın ... bilirkişi ... ... tarafından düzenlenen 02/08/2005 tarihli krokide (A) ile işaretlenen 987 m2 yüzölçümlü bölümünün tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline, davalı şirketin bu yere yönelik elatmasının önlenmesine, geriye kalan 366.138 m2 yüzölçümlü kesiminin davalı adına tapuya tesciline karar verilmiş, hüküm davacı ve davalı tarafından temyiz edilmiştir.
+Dava kesinleşen orman sınırları içinde kalan tapu kaydının iptali ve tescil ile elatmanın önlenmesi niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 1946 yılında 3116 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman kadastrosu, 1959 yılında genel arazi kadastrosu, 03/05/1979 tarihinde ilanı yapılıp kesinleşen aplikasyon ve 1744 Sayılı Yasanın 2. madde uygulaması, 22/10/1987 tarihinde ilanı yapılıp kesinleşen aplikasyon, orman sınırları dışında kalmış ormanların kadastrosu ve 3302 Sayılı Yasanın 2/B madde uygulamaları vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayra ayrı yükletilmesine 15/11/2007 gününde oybirliği ile karar verildi.
