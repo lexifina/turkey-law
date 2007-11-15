@@ -1,0 +1,14 @@
+(Kapatılan)14. Hukuk Dairesi 2007/11973 E. , 2007/14309 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 8.2.2005 gününde verilen dilekçe ile tapu iptali tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 11.4.2007 günlü hükmün Yargıtayca incelenmesi davalılardan ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava 13.10.1076 tarihli “satış mukavelesi” başlıklı sözleşmeye dayalı tapu iptali ve tescil istemine ilişkindir.
+Davalılardan ... davanın reddini savunmuştur.
+Mahkemece 7465 parselde kat irtifakı kurulmuş, 30 numaralı bağımsız bölümün ...’a ait kaydının iptali ile paylarına göre davacılar adına tesciline karar verilmiştir.
+Hükmü davalılardan ... temyiz etmiştir.
+İstemin dayanağını oluşturan 13.10.1976 günlü sözleşmenin tarafları “... İnşaat Müteahhitliği” ..., ... adi ortaklığı ile davacıların kök miras bırakanı olduğu anlaşılan ..., ...’tir. Sözleşme içeriğinden satıcıların yüklenici, satın alan ... ...’in tüketici, satılanın da konut olduğu anlaşılmaktadır.
+4822 sayılı Kanununla değişik 4077 sayılı Tüketicinin Korunması Hakkındaki Kanununun 3.maddesi ( c) bendi ile konut ve tatil amaçlı taşınmaz mallar da Tüketicinin Korunması Kanunun kapsamına alınmıştır. Dava konusu taşınmaz konut niteliğindedir. Anılan yasanın (e) bendindeki tanıma göre tüketici: bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek veya tüzel kişiyi, (f) bendindeki tanıma göre de satıcı: kamu tüzel kişileri dahil olmak üzere ticari veya mesleki faaliyetler kapsamındaki tüketiciye mal sunan gerçek veya tüzel kişileri ifade eder. 4077 sayılı Tüketicinin Korunması Hakkındaki Kanununun 23.maddesi hükmüne göre de, bu kanun uygulaması ile ilgili çıkacak her türlü itilaflara Tüketici Mahkemelerinde bakılması gerekir.
+Somut olayda da; davacı tüketici yüklenicinin temlikine dayalı tapu kaydı iptali ve tescil isteğinde bulunduğundan o yerde ayrı bir Tüketici Mahkemesi varsa çekişmenin Tüketici Mahkemesinde görülmesi aksi halde davaya Tüketici Mahkemesi sıfatıyla bakılması yasadan kaynaklanan zorunluluktur. Çekişme konusu bağımsız bölümün tapuda davalı yüklenici adına kayıtlı olması hukuksal durumu ortadan kaldırmayacağından mahkemece kamu düzeninden olan görev hususu re’sen gözetilerek yukarıda yazılı olduğu şekilde işlem yapılması yerine çekişmenin esasının incelenip hükme bağlanması doğru olmamış, bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre diğer hususların incelenmesine yer olmadığına, peşin harcın istek halinde yatırana iadesine, 15.11.2007 tarihinde oybirliği ile karar verildi.
