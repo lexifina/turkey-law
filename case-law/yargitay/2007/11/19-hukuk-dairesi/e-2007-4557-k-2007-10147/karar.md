@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/4557 E. , 2007/10147 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tenfiz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili bankanın ... Şubesi tarafından davalıya kredi kullandırıldığını, ancak davalının kredi borcunu ödememesi üzerine ... Asliye Hukuk Mahkemesi'nce davalı borçluya ödeme emri gönderildiğini davalının borcunu ödememesi üzerine de aynı mahkemece icra kararı çıkarılıp, davalıya tebliğ edildiğini ve kararın kesinleştiğini 2675 sayılı MÖHUK -38 ve devamı ve maddeleri uyarınca yabancı mahkeme kararının tenfizi için bu davanın açılması mecburiyeti doğduğunu belirterek, ... Asliye Hukuk Mahkemesi'nin 21.06.1994 gün BK.083144/94 sayılı icra kararının tenfizini talep ve dava etmiştir.
+Davalı davaya cevap vermemiştir.
+Mahkemece yapılan yargılama sonunda yabancı mahkeme kararlarının tenfizinin MÖHUK-34-42. maddelerinde düzenlendiği, Kanunun 34/1 maddesi uyarınca tenfize konu olan karardan, yabancı mahkemelerden hukuk davalarına ilişkin ilam niteliğindeki kararların anlaşılması gerektiği ayrıca bu kararların, ilgili devlet kanunlarına göre kesinleşmiş ilam niteliğinde bulunması gerektiği somut olayda tenfizi istenen kararın ilam niteliğinde bir belge olmayıp, ilamsız ihbara bağımlı olarak verilmiş bir icra kararı olduğu, kararın ... Asliye Hukuk Mahkemesi'nce verilmiş bulunmasına rağmen ilam niteliğinde bulunmadığından tenfizinin de mümkün olmadığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 15.11.2007 gününde oybirliğiyle karar verildi.
