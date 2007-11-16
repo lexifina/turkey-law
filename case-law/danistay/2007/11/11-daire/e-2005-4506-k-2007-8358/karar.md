@@ -1,0 +1,31 @@
+11. Daire 2005/4506 E. , 2007/8358 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONBİRİNCİ DAİRE
+Esas No: 2005/4506
+Karar No: 2007/8358
+
+Temyiz İsteminde Bulunan (Davalı) : ... Valiliği
+Karşı Taraf (Davacı) : ...İlköğretim Okulu
+
+İsteğin Özeti: ...,...ilçe milli eğitim şube müdürlüğünü yürütmek üzere 5542 sayılı İl İdaresi Kanunu 8/c maddesi uyarınca görevlendirilen davacının bu göreve ilişkin zam ve özel hizmet tazminat farkı ödenmemesine dair işlemin iptali ve parasal haklarının yasal faiziyle birlikte ödenmesi istemiyle açılan davada,...İdare Mahkemesi ...gün ve E: ..., K: ...sayılı kararı ile; 657 sayılı Devlet Memurları Kanununun 86. maddesi ile "Zam ve Tazminatlar" başlıklı 152. maddesine göre yayımlanan Bakanlar Kurulu Kararı ile (99) seri Nolu Genel Tebliğde vekaleten görevlendirme ve bu görev için öngörülen zam ve özel hizmet tazminatı ile vekalet aylığı ödenme koşullarının açıklandığı, olayda şube müdürü olarak görevlendirilen ve dört yıllık fakülte mezunu olan davacıya, Anayasanın "angarya" yasağı yolundaki 18. maddesi hükmü gereğince fiilen yürüttüğü görev ve üstlendiği sorumluluk karşılığında bu görev için öngörülen zam ve tazminat farkının ödenmesinin hukuka uygun olacağı gerekçesiyle dava konusu işlemin iptaline, yoksun kalınan zam ve özel hizmet tazminat farkı tutarının yasal faiziyle birlikte tazminine fazlaya ilişkin kısmın süreden reddine karar vermiştir. Davalı idare tarafından, mahkeme kararının; işlemin iptali ve parasal hakların tazminine ilişkin hüküm fıkrasının hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
+
+Savunmanın Özeti: Savunma verilmemiştir.
+
+Danıştay Tetkik Hakimi: ...
+Düşüncesi: Temyiz dilekçesinde ileri sürülen iddialar, 2577 sayılı Kanunun 49. maddesinin 1. fıkrasında sayılan bozma nedenlerine uymadığından, temyiz isteminin reddi ile kararın onanması gerektiği düşünülmektedir.
+
+Danıştay Savcısı: ...
+Düşüncesi: İdare ve vergi mahkemelerince verilen kararların temyizen incelenerek bozulabilmesi için, 2577 sayılı İdari Yargılama Usulü Kanununun 49 uncu maddesinin birinci fıkrasında belirtilen nedenlerin bulunması gerekmektedir.
+Temyiz dilekçesinde öne sürülen hususlar, söz konusu maddede yazılı nedenlerden hiçbirisine uymadığından, istemin reddi ile temyiz edilen Mahkeme kararının onanmasının uygun olacağı düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay Onbirinci Dairesince işin gereği görüşüldü:
+657 sayılı Devlet Memurları Kanununun mülga 213. maddesinden sonra gelen ek maddesi, 631 sayılı Kanun Hükmünde Kararname ile 152. madde olarak "zam ve tazminatlar" başlığıyla kanunda yer almış olup anılan kanun maddesine istinaden hazırlanan ve 657 sayılı Devlet Memurları Kanunu ve aynı Kanunun Ek Geçici 9. maddesi kapsamına giren kurumlardan aylık alanlara ne miktarda zam ve tazminat verileceğine ilişkin 6.2.2004 tarihli ve 2004/6996 sayılı Bakanlar Kurulu Kararına ekli Kararın, 9. maddesinin (A/1) bendinde "Vekaletin 657 sayılı Kanunun 86. maddesine binaen yapılması ve bu hususun onayda belirtilmiş olması,", (A/2) bendinde, "Vekaletin Bakanlar Kurulu veya Müşterek Karar ile atama yapılması gereken kadro veya görevler için ilgili Bakan, diğer kadro veya görevler için asili atamaya yetkili amir tarafından verilmesi (...) , (A/3) bendinde " vekillerin genel ve ilgili özel mevzuatı uyarınca asaleten atanmada aranan tüm şartları bir arada taşımaları kaydıyla vekalet ettikleri kadro ve görevler için bu Karar uyarınca öngörülen zam ve tazminatlarının toplamı asli kadro veya görevleri karşılığında fiilen aldıkları zam ve tazminatların toplam net tutarından fazla olması halinde aradaki fark, 657 sayılı Kanunun 175. maddesindeki oranlar dikkate alınmaksızın, vekalet görevine başlanıldığı tarihten itibaren ve bu görevin fiilen yapıldığı sürece ödenir." hükmü yer almıştır.
+Dosyanın incelenmesinden, davacının ..., ... İlköğretim Okulu öğretmeni iken ...ilçe milli eğitim şube müdürlüğünü yürütmek üzere 5542 sayılı İl İdaresi Kanunu 8/c maddesi uyarınca 11.12.2003 tarihli Valilik onayı ile görevlendirildirildiği, ... Milli Eğitim Müdürlüğünün davacıya bu görevlendirme nedeniyle zam ve özel hizmet tazminat farkı ödenip ödenmeyeceği hususunu 6.7.2004 tarihli yazı ile ...Defterdarlığından sorması üzerine, davalı idarece davacının vekaleten görevlendirilmediği, şube müdürlüğüne atamanın Bakanlık makamınca yapıldığı, davacının ise şube müdürlüğünü yürütmek üzere Valilik tarafından görevlendirildiği belirtilerek 15.7.2004 tarihli dava konusu işlemle zam ve özel hizmet tazminat farkı ödenmeyeceğinin bildirilmesi üzerine bu davanın açıldığı anlaşılmaktadır.
+Bu durumda; 657 sayılı yasanın 86. maddesi uyarınca ancak, vekaleten görevlendirilenlere asilde aranan koşulları taşıması halinde, yukarda anılan Bakanlar Kurulu Kararında öngörülen özel hizmet tazminatı ödenmesi mümkün olup, ilçe milli eğitim şube müdürlüğünü yürütmek üzere görevlendirilen davacının, görevlendirme şekline karşı dava açmadığı, olayda 657 sayılı yasanın 86. maddesi ve 6.2.2004 tarihli ve 2004/6996 sayılı Bakanlar Kurulu Kararında belirtildiği üzere usulüne uygun "vekaleten" görevlendirme yapılmadığı dikkate alındığında, 5542 sayılı İl İdaresi Kanunu 8/c maddesi uyarınca yapılan bu görevlendirme nedeniyle zam ve özel hizmet tazminat farkı ödenmesine hukuken olanak bulunmadığından, dava konusu işlemi iptal eden ve zam ve özel hizmet tazminat farkı ödenmesine hükmeden mahkeme kararında hukuki isabet görülmemiştir.
+Açıklanan nedenle temyiz isteminin kabulü ile ... İdare Mahkemesinin ...gün ve E:..., K:...sayılı kararının bozulmasına yeniden bir karar verilmek üzere dosyanın adı geçen mahkemeye gönderilmesine, gereksiz olarak alınan ...- YTL temyiz başvuru harcının istemi halinde davalı idareye iadesine, 16.11.2007 tarihinde oyçokluğu ile karar verildi.
+
+(X) AZLIK OYU
+Olayda eğitim durumu ve diğer hususlar yönünden asilde aranılan koşulları taşımadığına ilişkin hususa yönelik bir iddia bulunmadığı anlaşılan davacının zam ve özel hizmet tazminat farkından yararlandırılması gerekmekte olup, atamaya yetkili makam tarafından vekaleten görevlendirilmemesi nedeniyle özel hizmet tazminat farkından yararlandırılmamasında hukuka uyarlık görülmediğinden, temyize konu İdare Mahkemesi kararının sonucu itibarıyla onanması gerektiği görüşüyle aksi yönde verilen Daire kararına katılmıyorum.
