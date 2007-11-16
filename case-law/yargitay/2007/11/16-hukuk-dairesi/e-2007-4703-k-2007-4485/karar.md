@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4703 E. , 2007/4485 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 630 ve 660 sayılı parsel sayılı 35.507,21 ve 6.886,39 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... mirasçıları adına, 101 ada 661 parsel sayılı 13.161.04 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle ham toprak niteliği ile Hazine adına tesbit edilmiştir. Davacı Hazine, yasal süresi içinde 101 ada 630 ve 660 sayılı parsellerin devletin hüküm ve tasarrufu altındaki taşlık, kayalık ve delicelik yerlerden olduğu iddiasına, ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak 101 ada 661 sayılı parselin murisi ... mirasçıları adına, 101 ada 630 sayılı parselin taksim nedeniyle kendisi ve kardeşleri ..., ... ve ... adına tescili için dava açmıştır. Mahkemece davalar birleştirilerek yapılan yargılama sonunda; davacı Hazine'nin her iki parsele yönelik davasının reddine, 101 ada 660 sayılı parselin tespit gibi tesciline, ... davasının kabulüne, 101 ada 661 sayılı parselin ... mirasçıları adına payları oranında, 101 ada 630 sayılı parselin davacı ... ile kardeşleri ..., ... ve ... adına tesciline karar verilmiş; hüküm, davacı-davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 16.11.2007 gününde oybirliği ile karar verildi.
