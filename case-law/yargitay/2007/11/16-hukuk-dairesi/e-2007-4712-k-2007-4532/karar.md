@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4712 E. , 2007/4532 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 669 ve 672 parsel sayılı 4024,42 ve 3921,35 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir. Davacı Hazineyi temsilen Mal Müdürü, yasal süresi içinde taşınmazların Devletin hüküm ve tasarrufu altında bulunan yerlerden olduğuna dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine, çekişmeli parsellerin tespit gibi tescillerine karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 19.11.2007 gününde oybirliği ile karar verildi.
