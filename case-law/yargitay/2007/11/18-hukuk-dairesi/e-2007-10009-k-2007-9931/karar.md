@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/10009 E. , 2007/9931 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı dava dilekçesinde babasının ölüm kaydının nüfus kütüğüne işlenmesini istemiş, mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı, dava dilekçesinde babası ...'ın 403 Sayılı Türk Vatandaşlığı Yasasının 25. maddesi (a-f) gereğince Bakanlar Kurulunun 13.09.1971 gün 7/3146 sayılı kararı ile Türk Vatandaşlığından çıkarıldığını, 30.12.1992 günü de Amerika Birleşik Devletlerinde öldüğünü ve orada defnedildiğini, ancak ölüm kaydının Türkiye'de nüfus kütüğüne işlenmediğini bildirerek, babası ...'ın ölümünün nüfus kütüğüne işlenmesini istemiş, mahkemece Türk Vatandaşı olmayan bir kişinin ölümünün tespitiyle ilgili karar verilemeyeceği gerekçesiyle davanın reddine hükmedilmiştir.
+Dosya içindeki bilgi ve belgelerden davacının babası ...'ın 403 Sayılı Türk Vatandaşlığı Yasasının 25. (A.F) maddesi uyarınca Bakanlar Kurulunun 13.09.1971 gün 7.-3.146 sayılı kararı ile Türk Vatandaşlığından çıkartıldığı ve bu nedenle nüfus kaydının kapatıldığı anlaşılmaktadır. 2675 Sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Yasanın 2. maddesinde; hakim tarafından öncelikle Türk Vatandaşı olmayan davacının babası için uygulanacak hukukun belirlenmesi gerekeceği hususuna değinilerek, tüm araştırmalara rağmen ilgiliye uygulanacak hukukun tespitinin mümkün olmaması halinde ancak Türk Hukukunun uygulanacağı açıkça öngörülmüştür. Yasanın bu açık hükmü karşısında gerekli araştırma ve tespitler yapılmadan doğrudan Türk Hukuku uygulanmak suretiyle davanın reddi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 20.11.2007 gününde oybirliğiyle karar verildi.
