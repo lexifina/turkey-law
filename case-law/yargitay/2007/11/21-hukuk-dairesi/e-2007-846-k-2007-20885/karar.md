@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2007/846 E. , 2007/20885 K.
+
+"İçtihat Metni"
+Mahkemesi : Kırklareli İş Mahkemesi
+Tarih : 1.12.2006
+No : 303-646
+
+Davacı 8.12.1983-4.2.1991 tarihleri arasında ödediği Bağ-Kur primlerinin geçerli olduğunun tesbitiyle, 15.1.2006 tarihinden itibaren emekli maaşının faizleriyle birlikte tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davacının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2- Dava davacının 08.12.1983-04.02.1991 tarihleri arasında 1479 sayılı Yasa’ya göre Bağ-Kur sigortalısı olduğunun tespiti ile 15.01.2006 tarihi itibariyle yaşlılık aylığı tahsisi istemine ilişkindir.
+1.4.1972 tarihinde yürürlüğe giren 1479 sayılı Yasa'nın 24. maddesinde zorunlu Bağ-Kur sigortalılığı için esnaf sicili veya kanunla kurulu meslek kuruluşu kaydı aranırken 20.4.1982 tarihinde yürürlüğe giren 2654 sayılı Yasa ile 1479 sayılı Yasa'nın 24. maddesi değiştirilecek zorunlu Bağ-Kur sigortalılığı için gelir vergisi mükellefi olması şartı getirilmiş ancak gelir vergisinden muaf olanlar için meslek kuruluşuna kayıtlı olma yeterli görülmüş, 22.3.1985 tarihinde yürürlüğe giren 3165 sayılı Yasa ile 24. madde değiştirilerek zorunlu Bağ-Kur sigortalılığı için vergi kaydı veya esnaf sicil kaydı veya oda kaydının bulunması yeterli görülmüş, 2.8.2003 tarihinde yürürlüğe giren 4956 sayılı Yasa ile 24. madde değiştirilerek zorunlu Bağ-Kur sigortalılığı için gelir vergisi mükellefi olma şartı getirilmiş ancak gelir vergisinden muaf olanlar için esnaf sicil kaydı ve oda kaydının bir arada bulunması yeterli görülmüştür.
+Dosyadaki kayıt ve belgelerden davacının 13.01.1983 tarihli giriş bildirgesi üzerine davalı kurumca 20.4.1982 tarihi itibariyle 1479 sayılı Yasa'ya tabi sigortalı olarak kayıt ve tescil edildiği, davacının Oda ve Sicil kaydının bulunmadığı, 01.06.1981-08.12.1983 tarihleri arasında vergi kaydının bulunduğu, 18.01.1983-30.05.1997 tarihleri arasında kısmi ödemelerde bulunduğu, davalı kurumca 08.12.1983-04.02.1991 tarihleri arasında vergi kaydının bulunmadığı gerekçesi ile davacının bu döneme ilişkin sigortalılığı iptal edilerek yaşlılık aylığı şartları oluşmadığından yaşlılık aylığı tahsis talebinin reddedildiği anlaşılmaktadır.
+Her ne kadar davacının vergi kaydı 08.12.1983 tarihinde sona ermiş ve davacının uyuşmazlık konusu olan 08.12.1983-04.02.1991 tarihleri arasındaki dönemde 1479 sayılı Yasa kapsamında sigortalılık koşullarını taşımadığı anlaşılmakta ise de; davacının önceden Bağ-Kur’a tescili bulunduğundan, Kurumca hiçbir araştırma yapılmaksızın davacı zorunlu sigortalı sayılarak bir kısım prim borçları tahsil edilmiştir. Davacıyı kendi hatalı işlemi nedeniyle yıllarca sigortalı sayan Kurumun, davacıya sigortalı olduğu inancını verdikten sonra yaptığı yanlışlığın farkına vararak sigortalılık süresini indirmesi iyi niyetten uzaktır.
+Yargıtay H.G.K.’nun 01.10.1997 gün, 1997/10-578 E., 1997/758 K.sayılı kararında da belirtildiği üzere; davacının, Sosyal Güvenlik Hukuku ilkeleri ve Medeni Kanunu’nun 2. maddesinin uygulanmasının zorunlu bir sonucu olarak primi alınan süreler bakımından zorunlu sigortalı kabul edilmesi gerekir.
+Yapılacak iş; davacıdan tahsil edilen primlerin davacının hangi tarihe kadar sigortalılığını karşıladığı, ödemelerin ihtilaf konusu 08.12.1983-04.02.1991 tarihleri arasındaki dönemi kapsayıp kapsamadığını Kurumdan sormak ve alınacak cevaba göre yaşlılık aylığı koşullarının oluşup oluşmadığını tartışarak elde edilecek sonuca göre karar vermekten ibarettir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 20.11.2007 gününde oybirliğiyle karar verildi.
