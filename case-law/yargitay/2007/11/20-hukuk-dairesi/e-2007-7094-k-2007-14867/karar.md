@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2007/7094 E. , 2007/14867 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ile davalılar ... ..., ... ... ve ... ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Hazine, ... Köyü 2439 parsel sayılı taşınmazın tamamının öncesinin orman olduğunu, yörede 09.09.1991 tarihinde ilan edilen ve kesinleşen 2/B uygulaması sınırları içinde kaldığını ileri sürerek, davalı adına olan tapu kaydının iptali ile Hazine adına tescilini istemiştir. Mahkemece, “davalılar ... ve ... ... aleyhinde açılan davaların bu kişilerin dava tarihinden önce ... olmaları nedeniyle reddine, davalılar ... ..., ... ... ve ... ...’e karşı açılan davanın kısmen kabulüne parselin (C) ile işaretli 971.02 m2'sinin ve (A) ile işaretli 7658.39 m2'sinin davalılar hissesinin tapusu kaydının iptaliyle Hazine adına tesciline; parselin kalan bölümlerine yönelik davanın reddine karar verilmiş, hüküm davacı Hazine ile davalılar ... ..., ... ... ve ... ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava; parselin tamamının öncesinin orman olduğu, kesinleşen 2/B uygulaması sınırları içinde kaldığı iddiası ile açılan tapu kaydının iptal ve tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 21.05.1948 tarihinde ilan edilerek kesinleşen orman kadastrosu bulunmaktadır.Daha sonra 3302 Sayılı Yasaya göre 09.09.1991 tarihinde ilan edilip kesinleşen aplikasyon ve 2/B uygulaması vardır.
+Dosya arasında bulunan bilgi ve belgelerden davalılar ... ... ve ... ...’in dava tarihinden önce ... oldukları anlaşılmaktadır. Açıklanan nedenle adı geçen kişilere karşı açılan davanın reddine karar verilmişse de kararın bu hali ile infazı olanaklı değildir. 6831 Sayılı Yasanın 2/B maddesi gereğince orman sınırları dışına çıkartılan taşınmaz bölümü hisseli olarak Hazine ve gerçek kişiler adına tescil edilemez. Mahkemece, ölü olduğu saptanan davalılara ait verasete esas olacak biçimde nüfus aile kayıt tablosu ya da veraset ilamları alındıktan sonra belirlenecek olan mirasçılara karşı ayrı bir dava açmak üzere davacı Hazine’ye süre verilmeli, daha sonra da açılan davalar birleştirildikten sonra işin esası hakkında bir hüküm kurulmalıdır. Değinilen yön gözetilmeksizin kurulan hüküm usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı Hazine ve davalı gerçek kişilerin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde gerçek kişilere iadesine 21/11/2007 günü oybirliği ile karar verildi.
