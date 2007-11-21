@@ -1,0 +1,13 @@
+(Kapatılan)14. Hukuk Dairesi 2007/13180 E. , 2007/14599 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Davacı vekili tarafından, davalılar aleyhine 17.9.2003 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 21.3.2007 günlü hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, yüklenicinin temliki nedeniyle kazanılan kişisel hakka dayalı tapu iptali ve tescil istemine ilişkindir.
+Mahkemece dava kabul edilmiş, hükmü arsa sahibi davalılar temyiz etmiştir.
+Davalılar ile dava dışı ... Ltd. Şti adına münferiden temsile yetkili ... ... arasında 23.2.1988 günlü arsa payı devri karşılığı inşaat yapım sözleşmesi mevcuttur. Bu gibi sözleşmelerde arsa sahibinin borcu üzerine inşaat yapılacak arsayı hukuki ayıptan ari olarak yükleniciye teslim etmek, yüklenicinin önde gelen borcu ise teslim aldığı arsa üzerine fenne, sözleşmeye ve imar mevzuatına uygun bina inşa etmektir.İşte yüklenici böylesine bir yapı meydana getirmişse bir bakıma eserin bedeli olan bağımsız bölümün tescilini arsa sahibinden talebe hak kazanır. Yüklenici kazandığı şahsi hakkını doğrudan arsa sahiplerine karşı iler sürebileceği gibi bu hak onun tarafından üçüncü kişilere temlik edilmiş ise yazılı olmak koşulu ile bu temlike dayanan üçüncü kişiden devraldığı şahsi hak sebebiyle arsa sahibinden mülkiyet naklini isteyebilir.
+Bu tür davalarda yükleniciden temellük edilen hakka dayanan kişinin bu hakkın varlığını devir yapan yükleniciye karşı, alacağa hak kazandığını ise yükleniciyle yapılan sözleşmenin tarafı olan arsa sahiplerine karşı kanıtlaması gerekir. Duraksamadan söylenmelidir ki, bu tür davalarda yüklenici ile arsa sahibi olan davalılar arasında zorunlu dava arkadaşlığı vardır. Zorunlu dava arkadaşlığı olan durumlarda zorunlu dava arkadaşlarından birinin yokluğu halinde taraf teşkilinde eksiklik olacağından hüküm kurulamaz. Böyle olunca mahkemece zorunlu dava arkadaşı olan dava dışı yüklenici ... Ltd.Şti’nin davaya katılması sağlanarak çekişmenin esası onunda katılması suretiyle ve bildirilirse delilleri toplanarak incelenmeli, böylelikle bir sonuca ulaşılmalıdırb
+Eksik taraf teşkili ile davanın yazılı olduğu şekilde kabulü doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde yatırana iadesine, 21.11.2007 günü oybirliği ile karar verildi.
