@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2007/9100 E. , 2007/14855 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Hazine, ... Köyü 2255 parsel sayılı taşınmazın tamamının öncesinin orman olduğunu, yörede 09.09.1991 tarihinde ilan edilen ve kesinleşen 2/B uygulaması sınırları içinde kaldığını ileri sürerek, davalı adına olan tapu kaydının iptali ile Hazine adına tescilini istemiştir. Mahkemece davanın kısmen kabulüne parselin (B) ile işaretli 2837.76 m2'sinin tapusunun iptali ile Hazine adına tesciline, parselin kalan bölümlerine yönelik davanın reddine karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava; parselin tamamının öncesinin orman olduğu, kesinleşen 2/B uygulaması sınırları içinde kaldığı iddiası ile açılan tapu kaydının iptal ve tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 21.05.1948 tarihinde ilan edilerek kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 3302 Sayılı Yasaya göre 09.09.1991 tarihinde ilan edilip kesinleşen aplikasyon ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; 6831 Sayılı Yasanın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkartılan yerlerden olduğu saptanan, (B) ile işaretli 2837.76 m2'lik taşınmaz bölümüne ait tapu kaydının beyanlar hanesinde bu yolda şerh verilmemiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasına "davanın kısmen kabulüne parselin (B) ile işaretli 2837.76 m2'sinin tapusunun iptali ile Hazine adına tesciline, bu kısma ait tapu kaydının beyanlar hanesine 6831 Sayılı Yasanın 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkarılan yerlerden olduğunun şerh verilmesine; parselin kalan bölümlerine yönelik davanın reddine" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 21/11/2007 günü oybirliğiyle karar verildi.
