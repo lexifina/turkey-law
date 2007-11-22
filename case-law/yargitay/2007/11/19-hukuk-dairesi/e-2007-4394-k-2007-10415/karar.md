@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/4394 E. , 2007/10415 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit- istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, 2003 yılı başlarından itibaren davalının abonesi olan müvekkilinin elektrik sayaçlarının bina girişine davalı kurum elemanlarının istemiyle işyerinde 26.11.2004 tarihinde çıkan yangının itfaiye tarafından söndürülüp, sayacın da yangında yanarak hasar gördüğünün tespit edildiğini, davalının haberdar edilmesi ile hasar gören sayacın alınıp, yeni sayaç takıldığını, ardından iki kez güç arttırımı yapıldığını, ancak davalı yanca 10.220.88 YTL tutarlı kaçak elektrik faturası düzenlenip, ödenmemesi halinde icra takibine başlanacağının bildirilmesi nedeniyle icra tehdidi altında faturanın 02.03.2005 tarihinde haklar saklı tutularak ödenmek zorunda kalındığını, müvekkilinin kaçak elektrik kullanmadığını belirterek sayaçta oynama yapılmadığını, sayacın normal okuma yaptığının ve kaçak elektrik kullanımı olmadığının tespiti ile ödenen 10.220.88 YTL' nin ödeme tarihinden işleyecek ticari reeskont faizi ile istirdatına karar verilmesini istemiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Mahkemece, iddia, savunma, tutanaklar, sayaç muayene kağıdı, fatura, ödeme dekontu, elektrik tüketim endeksleri, bilirkişi raporu, toplanan delillere göre, davacının kaçak elektirik kullanımı olmadığı bu suretle düzenlenen faturadan sorumlu tutulamayacağı gerekçesi ile, 10.220.88 YTL' nin ödeme tarihi olan 02.03.2005 ' ten işleyecek değişen oranlarda yasal faizi ile davalıdan tahsiline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 22.11.2007 gününde oybirliğiyle karar verildi.
