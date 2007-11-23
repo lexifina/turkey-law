@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/6084 E. , 2007/10509 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit- senet iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davalı vekilince duruşmasız, davacı vekilince de duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ile davalı vek. Av. ...' nın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçelerinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, davacının keşideci, davalının lehtarı bulunduğu 15.10.2003 tanzim, 30.04.2004 vadeli bononun teminat bonosu olduğu, gerçek borcu yansıtmadığı iddiası ile açılan menfi tespit davasıdır.
+Davalı vekili, teminat iddiasının yazılı belge ile kanıtlanması gerektiğini belirterek davanın reddini ve tazminata hükmedilmesini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre davacının iddiasını yazılı delille kanıtlaması gerektiğini, tarafların akraba olmasının yazılı belgeye karşı tanık dinlenmesine olanak vermediğini, davacının yemin de teklif etmediğini bu nedenle kanıtlanamayan davanın reddine karar verilmiş, hüküm taraf vekilleri tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle, HUMK.’ nun 288. ve devamı maddeleri gereğince davacının iddiasını yazılı delille kanıtlaması gerekmesine, davacı ile davalının akraba olmalarının yazılı belge karşısında tanık dinlenmesine olanak vermeyecek olmasına, icra takibi tedbir yolu ile durdurulmadığından davalı alacaklı yararına tazminata hükmolunmamasında bir isabetsizlik bulunmamasına göre taraf vekillerinin temyiz itirazlarının reddi ile hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 500.00.YTL duruşma vekalet ücretinin, davacıdan alınarak, davalıya ödenmesine, 23.11.2007 gününde oybirliğiyle karar verildi.
