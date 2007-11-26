@@ -1,0 +1,20 @@
+1. Hukuk Dairesi 2007/10745 E. , 2007/11351 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ÇANKIRI 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 27/12/2006
+NUMARASI : 2004/941-2006/934
+
+Taraflar arasında görülen davada;
+Davacılar, ortak miras bırakan babaları C..T..Ö..’ün 147 parsel sayılı taşınmazdaki payını davalı oğluna mirastan mal kaçırmak amacıyla ve muvazaalı olarak temlik ettiğini ileri sürerek, tapu kaydının iptali ile muris adına tescilini istemişlerdir.
+Davalı, davanın reddini savunmuş, dahili davalı ise cevap vermemiştir.
+Mahkemece, muvazaa olgusunun sabit olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar, davalı R..vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptal ve tescil isteğine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; çekişme konusu 147 parsel sayılı taşınmazdaki 1/2 payın miras bırakan C..T..Ö..tarafından 26.05.1995 tarihinde satış yoluyla davalı R...Ö... temlik edildiği, davacıların anılan payın devrinin muvazaalı olduğu iddiasıyla kaydının iptali ve muris adına tescili isteği ile eldeki davayı açtıkları görülmektedir.
+Bilindiği üzere; elbirliği (İştirak) halinde mülkiyet, yasa veya yasada belirtilen sözleşmeler uyarınca aralarında ortaklık bağı bulunan kişilerin, bu ortaklık nedeniyle bir mala veya hakka birlikte malik olma durumudur.
+Medeni Kanunun 701-703 maddelerinde düzenlenen bu tür mülkiyetin ( ortaklığın ) tüzel kişiliği olmadığı gibi eşya üzerinde ortaklardan herbirinin doğrudan doğruya bir hakkı da yoktur. Mülkiyet bir bütün olarak ortaklardan tümüne aittir. Başka bir anlatımla ortaklık tasfiye oluncaya kadar ortaklardan birinin ayrı mal veya hak sahipliği bulunmayıp, hak sahibi ortaklıktır. Değinilen mülkiyet türünde malikler mülkiyet payları ayrılmadığından paydaş değil, ortaktır. Bu kural, Medeni Kanunun 701 maddesinde (... Kanun ve kanunda öngörülen sözleşmeler uyarınca oluşan topluluk dolayısıyla mallara birlikte malik olanların mülkiyeti, elbirliği mülkiyetidir. Elbirliği mülkiyetinde ortakların belirlenmiş payları olmayıp her birinin hakkı, ortaklığa giren malların tamamına yaygındır.) biçiminde açıklanmıştır. Elbirliği (İştirak) halinde mülkiyetin bu özelliği itibariyle ortaklar arasında zorunlu dava arkadaşlığı bulunmaktadır. Şayet yasa veya elbirliği (iştirak) halinde mülkiyeti oluşturan anlaşmada ortaklık adına hareket etme yetkisinin kime ait olacağı belirtilmemişse, ortaklığın tasfiyesini isteme hakkı dışındaki tüm işlemlerde ortakların (iştirakçilerin) oybirliği ile karar almaları ve birlikte hareket etmeleri zorunluluğu vardır. Medeni Kanunun 702/2 maddesi bu yönde açık hüküm getirmiştir. Ancak, açıklanan kural yargısal uygulamada kısmen yumuşatılmış bir ortağın tek başına dava açabileceği, nevarki, davaya devam edebilmesi için öteki ortakların olurlarının alınması veya miras şirketine atanacak temsilci aracılığı ile davanın sürdürülmesi gerektiği kabul edilmiştir. (11.10.1982 tarih 1982/3-2 Sayılı İçtihadı Birleştirme Kararı) Nitekim bu görüş bilimsel alanda da aynen benimsenmiştir.
+Somut olayda, elbirliği (iştirak) halinde mülkiyet söz konusu olup, dava dışı ortaklar bulunmaktadır. Hal böyle olunca, davaya katılmayan ortakların olurlarının alınması yada miras şirketine Medeni K.anunun 640. maddesi uyarınca atanacak temsilci aracılığı ile davanın sürdürülmesi gerekirken, davanın görülebilirlik koşulu gözardı edilerek yazılı olduğu üzere davanın esası hakkında hüküm kurulması doğru olmadığı gibi;
+Kabule göre de; Türk Medeni Kanunun 28. maddesi gereğince ölümle şahsiyet son bulacağı gözetilmeksizin tüm mirasçılar adına mirasçılık belgesindeki payları oranında tescile karar verilmesi gerekirken miras bırakan adına tescile karar verilmiş olması da doğru değildir. Davalının temyiz itirazı yerindedir. Kabulüyle hükmün açıklanan nedenlerden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 26.11.2007 tarihinde oybirliğiyle karar verildi.
