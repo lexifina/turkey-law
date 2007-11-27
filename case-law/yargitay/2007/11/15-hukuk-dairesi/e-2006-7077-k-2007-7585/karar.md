@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2006/7077 E. , 2007/7585 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R
+
+Dava, BK’nın 355 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanan iş bedelinin tahsili için yapılan icra takibine vaki itirazın iptâli istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının tüm, davalının sair temyiz itirazlarının reddine,
+2-Yargılama giderlerinden olan 330,00 YTL bilirkişi ücretini 07.04.2006 tarihli makbuzla davalı taraf karşıladığı halde bu giderin de davacı tarafından yapıldığı kabul edilerek hüküm kurulmuş olması doğru olmamıştır. Kararın açıklanan nedenle bozulması gerekir ise de, mahkemece yapılan bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın HUMK’nın 438/VII.maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1.bentte yazılı nedenlerle davacının tüm, davalının sair temyiz itirazlarının reddine, 2.bent uyarınca davalının temyiz itirazlarının kabulü ile kararın yargılama gideri ile ilgili 6.bendinin ikinci ve üçüncü satırlarında bulunan “..bilirkişi ücreti ve posta gideri 330,00 YTL toplamından ibaret 441,20 YTL yargılama giderinin kabul ve red oranına göre 379,43..” ifadesinin karar metninden çıkartılarak yerine “..olmak üzere 111,20 YTL yargılama giderinden davadaki kabul ve red oranına göre 95,87 YTL’sinin davalıdan alınarak davacıya verilmesine, davalı tarafından yapılan 330,00 YTL yargılama giderinden 46,00 YTL’sinin davacıdan alınarak davalıya verilmesine,..” ibaresinin yazılması suretiyle kararın düzeltilmesine ve değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 0,90 YTL temyiz ilam harcının temyiz eden davacıdan, bakiye 235,30 YTL temyiz ilam harcının temyiz eden davalıdan alınmasına, 27.11.2007 gününde oybirliğiyle karar verildi.
