@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4999 E. , 2007/4719 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle: "Hazineden dayandığı kaydın tarih ve numarası ile taraflardan varsa diğer delillerinin sorulması, dayanılan kayıtlar ilk tesis edildikleri günden itibaren tüm intikalleri ve haritalar ile birlikte Tapu Sicil Müdürlüğünden 4753 sayılı Yasaya göre düzenlenen belirtmelik tutanakları ve krokileri Köy Hizmetleri İl Müdürlüğünden, komşu parsel tutanak örnekleri ile dayanağı kayıt ve belgelerin merciinden getirilmesi, daha sonra tarafların dinletmek istedikleri tanıklar ve tutanak bilirkişileri ile belirtmelik bilirkişileri eşliğinde yerinde yeniden keşif yapılarak dayanılan kayıtlar komşu parsel tutanak ve dayanaklarından da yararlanılmak suretiyle haritaları ile Kadastro Kanunu'nun 20.maddesine göre yerine uygulanması, taşınmazın Hazinenin dayandığı tapu kaydı kapsamında kalması halinde davalı taraf lehine 3402 sayılı Kanun'un 46/1.maddesinde öngörülen zilyetlikle iktisap koşullarının oluşup oluşmadığının tartışılması, ondan sonra toplanan deliller birlikte değerlendirilerek sonuca göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda; çekişmeli parselin davalı adına tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.11.2007 gününde oybirliği ile karar verildi.
