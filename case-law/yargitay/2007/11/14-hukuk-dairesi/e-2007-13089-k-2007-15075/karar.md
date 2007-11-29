@@ -1,0 +1,11 @@
+(Kapatılan)14. Hukuk Dairesi 2007/13089 E. , 2007/15075 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 29.07.1999 gününde verilen dilekçe ile tapu iptali tescil ve alacak istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 23.10.2000 günlü hükmün Yargıtayca incelenmesi davalı ... ... ve ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne duruşma isteminin değer yönünden reddine karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_K A R A R_
+Dava davalı yükleniciden kazanılan kişisel hakka dayalı mülkiyet aktarımı istemine ilişkindir.Mahkemece davanın kabulüne karar verilmiş, hükmü davalılardan ... ve ... ... temyiz etmiştir.
+4822 sayılı Kanunla değişik 4077 sayılı Tüketicinin Korunması Hakkındaki Kanunun 3. maddesi (c) bendi ile konut ve tatil amaçlı taşınmaz mallar da Tüketicinin Korunması Kanununun kapsamına alınmıştır. Dava konusu taşınmaz konut niteliğindedir. Anılan yasanın (e) bendindeki tanıma göre tüketici: bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek veya tüzel kişiyi, (f) bendindeki tanıma göre de satıcı: kamu tüzel kişileri dahil olmak üzere ticari veya mesleki faaliyetler kapsamındaki tüketiciye mal sunan gerçek veya tüzel kişileri ifade eder. 4077 sayılı Tüketicinin Korunması Hakkındaki Kanunun 23. maddesi hükmüne göre de; bu kanunun uygulanması ile ilgili çıkacak her türlü ihtilaflara Tüketici Mahkemelerinde bakılması gerekir.
+Somut olayda da; davacı tüketici yüklenicinin temlikine dayalı tapu kaydı iptali ve tescil isteğinde bulunduğundan o yerde ayrı bir Tüketici Mahkemesi varsa çekişmenin Tüketici Mahkemesinde görülmesi aksi halde davaya Tüketici Mahkemesi sıfatıyla bakılması yasadan kaynaklanan zorunluluktur. Bu nedenle mahkemece kamu düzeninden olan görev hususu resen gözetilerek yukarıda yazılı olduğu şekilde işlem yapılması yerine çekişmenin esasının incelenip hükme bağlanması doğru olmamış, bozmayı gerektirmiştir.
+SONUÇ:Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, peşin harcın istek halinde yatırana iadesine, 29.11.2007 tarihinde oybirliği ile karar verildi.
