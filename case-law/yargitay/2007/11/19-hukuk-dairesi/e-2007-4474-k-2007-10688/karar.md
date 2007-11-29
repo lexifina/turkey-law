@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2007/4474 E. , 2007/10688 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkiline ait çekin müşteriye verilmek üzere hamiline düzenlenip, işyerine bırakıldığını, sonrasında kaybolduğunun farkedilmesiyle durumun 25.03.2004 tarihinde bankaya bildirildiğini, davalının aleyhe icra takibine girişmesiyle çekin bankaya ibrazla arkasına karşılıksız şerhi verildiği halde tarihin yer almadığının görüldüğünü, davacının çekte ilk hamil olarak görünen ...’ı tanımadığı gibi son hamil davalıyı da tanımadığını, bunun çeki çalanın davalıya verdiğini ortaya koyduğunu, çekin çalınması hususunda suç ihbarında bulunulduğunu davalının kötüniyetli hamil olduğunu belirterek, icra takibine konu çekten dolayı borçlu olunmadığının tespitine, tazminata karar verilmesini talep ve dava etmiştir.
+Davalı, ispat külfetinin çekin çalındığı iddiasında bulunan davacıya ait olup, çekin çalıntı olduğunun bilinmediğini, çeki alacaklısı olduğu ...’dan aldığını, çeki ...’a davacının o dönem yanında çalışan ... ...’in vekilliğini yapması nedeniyle vekalet ücreti karşılığı verdiğini, ...’a da davacının verdiğinin öğrenildiğini, iyi niyetli hamil olduğunu bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, iddia, savunma, icra dosyası, takipsizlik kararı, bilirkişi raporu, toplanan delillere göre çekteki keşideci imzasına itirazın olmaması davalının hamil olması bedelsizliğe dayalı iddianın lehtara karşı ispatlanmadığı sürece hamile karşı ileri sürülemeyeceği ve ispat yükü üzerinde olan davacının iddiasını ispat edememiş olmasına göre davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Davacı yan, davalı tarafından aleyhine girişilen icra takibine konu çekin rızası dışında elinden çıktığını, davalının iyiniyetli hamil olmadığı iddiası ile borçlu olmadığının tespitini istemiştir.
+Çekin bankaya kim tarafından ibraz edildiğinin mahkemece sorulması üzerine muhatap bankanın 29.06.2005 tarihli cevabi yazısında, çekin bankaya ...tarafından ibraz edildiği belirtilmiştir. Bu yazıdan çekin ibrazdan sonra hamil davalı eline geçtiği anlaşılmaktadır. İbrazdan sonra çekin devrinde alacağın temliki hükümlerinin uygulanacağı düşünülmeden eksik incemeyle yazılı şekilde hüküm kurulması doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 29.11.2007 gününde oybirliğiyle karar verildi
+.
