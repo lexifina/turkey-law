@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/7516 E. , 2007/10370 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde kamulaştırma bedelinin arttırılması ile faiz ve masrafların davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava, kamulaştırma bedelinin artırılması istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiştir. 2942 Sayılı Kamulaştırma Yasasının bazı maddelerini değiştiren 4650 Sayılı Yasa 5.5.2001 günü resmi gazetede yayınlanarak yürürlüğe girmiştir. Anılan Yasanın geçici 1. maddesine göre bu kanunun yürürlüğe girdiği tarihte kamulaştırma kararı alınmış ancak henüz tebligata çıkarılmamış kamulaştırmalarda bu kanun hükümleri, diğerlerinde ise önceki hükümler uygulanır. Yasanın bu açık hükmü de dikkate alınarak 16.7.1999 günü kamulaştırılan ve 26.11.2001 günü de tapu kaydına kamulaştırma şerhi konulan taşınmaz mal ile ilgili kamulaştırma kararının ilgililer adına tebliğe çıkartılmadığı da gözetilerek 2942 Sayılı Yasanın 4650 Sayılı Yasa ile değişik hükümlerinin uygulanması gerektiği ve böylece kamulaştırılan taşınmaz malın malikinin dava açma hakkı bulunmadığı dikkate alınarak davanın aktif husumet ehliyeti yokluğu nedeniyle reddi gerekirken kabulü yönünde hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 29.11.2007 gününde oybirliğiyle karar verildi.
