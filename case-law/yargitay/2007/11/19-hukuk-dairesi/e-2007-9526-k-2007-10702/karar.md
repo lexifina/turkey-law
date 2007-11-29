@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/9526 E. , 2007/10702 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında 11.10.2003 tarihli sipariş bağlantı formu gereği davalıya verilen sipariş karşılığı her biri 7.000.00 YTL tutarlı, 30.10-30.11-30.12.2003 keşide tarihli üç çekin teslim edildiğini, 30.10-30.11.2003 tarihli çeklerin tahsil edildiğini, diğer çekin tahsili içinde bankaya verildiğini, ancak siparişe konu malların teslim edilmediğini,bu nedenle malların alımından vazgeçildiğini, davalıya teslim edilmeyen mallar nedeniyle 30.12.2003 tarihli 7.000.00 YTL tutarlı çek nedeniyle borçlu olunmadığının tesbitine, 30.10-30.11.2003 tarihli ödenen çek bedelleri nedeniyle 14.000.00 YTL’nin çek tarihlerinden işleyecek en yüksek ticari faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Mahkemece iddia, savunma, tediye makbuzları, banka cevabi yazısı, bilirkişi raporu, toplanan delillere göre 12.938.00.YTL’nin 5.938.00 YTL’sinin 30.10.2003 tarihinden,7.000.00 YTL'nin 1.12.2003 tarihinden işleyecek en yüksek ticari faizi ile davalıdan alınarak, davacıya verilmesine, davalıya verilen 30.12.2003 tarih, 7.000.00 YTL bedelli çekten dolayı davacının davalıya borçlu olmadığının tesbitine, bu çekin davacıya iadesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 29.11 .2007 gününde oybirliğiyle karar verildi.
