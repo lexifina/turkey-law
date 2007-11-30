@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4833 E. , 2007/4835 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 110 ada 28 parsel sayılı 9.834,73 metrekare yüzölçümündeki taşınmaz tapu kaydı nedeniyle ... adına tesbit edilmiştir. Davacı, yasal süresi içinde tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli taşınmazın tesbit gibi tesciline karar verilmiş; hüküm, avukatlık ücretine ilişkin karar verilmemesi nedeniyle davalı idare vekili tarafından temyiz edilmiştir.
+Temyiz istemi sadece avukatlık ücretine yöneliktir. Vekalet ücreti, 3402 sayılı Kadastro Kanunu'nun 31. maddesinde düzenlenmiştir. Buna göre, avukat veya dava vekili ile takip olunan davalarda vekalet ücreti davanın önemi, vekilin sarf ettiği emek, tarafların davada iyi niyetle hareket edip etmediği, hak ve eşitlik kuralları gözönünde tutularak maktuan tayin ve takdir olunur. Ancak takdir edilecek vekalet ücretinin miktarı, keşif yapılmışsa keşifte belirlenen değere göre, avukatlık ücret tarifesinin tayin ettiği nisbi ücret sınırları üstünde olamaz. Keşif yapılmayan durumlarda ise davanın önemi ile aynı Kanunun 36/2.maddesi uyarınca ilgili parsele ait son beyan dönemi emlak vergisi değeri gözönünde bulundurulmalıdır. Hal böyle olunca, davada haklı çıkan yararına Kadastro Kanunu'nun 31 ve 36/2. maddelerinde belirtilen hükümler gözönünde bulundurularak vekalet ücretine hükmedilmesi gerekirken, yazılı şekilde karar verilmesi isabetsizdir. Temyiz itirazlarının bu nedenlerle kabulü ile hükmün BOZULMASINA, 30.11.2007 gününde oybirliğiyle karar verildi.
