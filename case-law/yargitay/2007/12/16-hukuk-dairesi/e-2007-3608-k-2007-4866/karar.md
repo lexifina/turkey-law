@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3608 E. , 2007/4866 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında 154 ada 4 parsel sayılı 651.21 metrekare, 15 parsel sayılı 2662.51 metrekare ve 156 ada 1 parsel sayılı 1307.62 metrekare, 2 parsel sayılı 1390.86 metrekare, 3 parsel sayılı 1048.64 metrekare, 4 parsel sayılı 1426.67 metrekare, 5 parsel sayılı 1295.34 metrekare, 6 parsel sayılı 1041.70 metrekare, 7 parsel sayılı 1224.41 metrekare ila 8 parsel sayılı 1373.79 metrekare yüzölçümündeki taşınmazlar 398 numaralı vergi kaydı ile mera olarak kayıtlı bulundukları, 1978 yılından itibaren parsellenerek üzerlerine evler yapılıp niteliklerinin değiştirildiği belirtilerek Hazine adına tesbit edilmişlerdir. Davacılar, yasal süresi içerisinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. 154 ada 4 parsele ilişkin davanın kabulüne ve taşınmazın davacı adına tesciline dair hükmün Hazine vekili tarafından temyiz edilmesi üzerine, Dairemizin 04.07.2003 gün ve 2003/8046 esas, 2003/6911 sayılı bozma ilamında; "154 ada 1 ila 19, 123 ila 126, 156 ada 1 ila 8 sayılı parsellere ilişkin tüm davaların birlikte görülmesi, çekişmeli parselleri dıştan çevreleyen komşu parsellere ait tutanak suretleri ve dayanaklarının getirtilerek taşınmazın niteliğinin kesin olarak saptanması ve sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak, dava dosyaları da birleştirilerek yapılan yargılama sonunda, çekişmeli parsellerin tespit gibi Hazine adına tescillerine karar verilmiş; hüküm, davacılar ...,...,... vekili, ... ile ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 03.12.2007 gününde oybirliği ile karar verildi.
+
+...
