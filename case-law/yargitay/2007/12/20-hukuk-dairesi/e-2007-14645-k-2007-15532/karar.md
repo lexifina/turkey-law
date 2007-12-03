@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2007/14645 E. , 2007/15532 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki sınırlandırma ve tespitin iptali davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ..., 16.03.2007 tarihli dilekçesi ile adına tespit edilen ... Köyü 115 ada 8 ve 9 sayılı parsellerin 2500 m2 eksik ölçüldüğünü bu eksikliğin bitişikteki Devlet Ormanına ilavesinden kaynaklandığını ileri sürerek tespitin iptali ile taşınmazların adına tesciline karar verilmesini talep etmiştir. Mahkemece, dava konusu taşınmazların da içerisinde bulunduğu 101 ada 1 sayılı parselin kadastro çalışmasında orman niteliği ile tespit edilip, 09/12/2006-08/01/2007 tarihleri arasında kısmi askı ilanının yapılıp 09/01/2007 tarihinde kesinleştiği, 3402 Sayılı Kadastro Yasasının 26/B maddesi uyarınca askı ilan süresi içinde açılan davalara bakma görevinin kadastro mahkemesine ait olduğu, kesinleşen tutanaklara ilişkin davaların genel mahkemelere ait olduğu gerekçesi ile mahkemenin görevsizliğine, dosyanın talep halinde ... Sulh Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davalı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, 5304 Sayılı Yasanın 3. maddesi ile değişik 3402 Sayılı Yasanın 4. maddesine göre yapılarak kesinleşen orman olarak sınırlandırma ve tespitin iptali istemine ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve davanın kısmi askı ilan süresi içerisinde açılmadığı nedeniyle görevsizliğe karar verilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 10/12/2007 gününde oybirliği ile karar verildi.
