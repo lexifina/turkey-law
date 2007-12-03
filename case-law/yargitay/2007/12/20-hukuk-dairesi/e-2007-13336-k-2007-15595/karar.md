@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/13336 E. , 2007/15595 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi gereği düşünüldü:
+K A R A R
+Yörede 1995 yılında yapılan kadastro sırasında, İnebolu İlçesi Yenimahallesinde 301 ada 5, 10, 11, 12 ve 13 parsel sayılı taşınmazların, şahıslar adına 5 ayrı tapuda kayıtları oldukları ve tapu kayıtlarının maliklerinin ayrı ayrı kişilerin olduğu ve sınırlarının kesin olarak belirgin olmadığı ve bu nedenle hak zayiine ... verilmemesi için malikhanesi belirlenmeden kadastro tutanakları, 3402 Sayılı Yasanın 10. maddesinin son fıkrası uyarınca kadastro mahkemesine gönderilmiştir. Mahkemece, Kadastro Müdürlüğünün itirazının kabulüne ve dava konusu 301 ada 5, 10, 11, 12 ve 13 nolu parsellerin bir bütün halinde tapu kaydı malikleri adlarına tapuya tesciline karar verilmiş, hüküm davalı ... Yönetimi vekili tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+Davalı ... Yönetiminin bu dosya ile birleştirilen ve daha sonra ayrılarak Mahkemenin 1995/86 Esasına kaydedilen dosyanın tarafı olduğu, bu davada dava konusu edilen 301 ada 5, 10, 11, 12 ve 13 numaralı parseller hakkında Orman Yönetiminin usulünce açılmış bir davası bulunmadığı gibi, 3402 Sayılı Yasanın 26/D maddesi gereğince davaya da katılmadığı, dolayısla davada taraf sıfatı olmadığı karar başlığında yazılıp kendisine tebliğat yapılmasının Orman Yönetimine taraf sıfatı da vermeyeceği ve davada taraf olmayanların da hükmü temyiz edemeyeceği anlaşıldığından, Orman Yönetiminin temyiz dilekçesinin reddine, peşin alınan temyiz harcının istek halinde yatırana iadesine 03/12/2007 günü oybirliği ile karar verildi.
