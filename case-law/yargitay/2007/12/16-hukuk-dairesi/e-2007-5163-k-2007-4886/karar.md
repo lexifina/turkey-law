@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/5163 E. , 2007/4886 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 165 ada 33 parsel sayılı 4434.18 metrekare yüzölçümündeki taşınmaz tapu kaydı, nedeniyle davalılar ... ve müşterekleri adına tesbit edilmiştir. Davacı ... A.O. Genel Müdürlüğü vekili, yasal süresi içerisinde acele istimlak nedeniyle irtifak hakkının değer tespiti ve tesciline dair mahkeme kararına riayet edilmediği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın husumet nedeniyle reddine ve çekişmeli parselin davalılar adına tesciline karar verilmiş; hüküm, davacı ... A.O. Genel Müdürlüğü vekili tarafından temyiz edilmiştir.
+Mahkemece toplanan ve doğru olarak değerlendirilen delillere göre davacı ... Anonim Ortaklığı Genel Müdürlüğü vekilinin diğer temyiz itirazları yerinde değildir. Ancak, mahkemece taşınmazın parsel numarasının karara yanlış yazılması isabetsiz olup bozma nedeni ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının 2. satırındaki "163" rakamının çıkartılarak yerine "165" rakamının yazılmasına ve hükmün düzeltilmiş bu hali ile ONANMASINA, 04.12.2007 gününde oybirliğiyle karar verildi.
