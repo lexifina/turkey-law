@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/8842 E. , 2007/14717 K.
+
+"İçtihat Metni"... ile 1-... vekili avukat ... 2-... vekili avukat ... aralarındaki alacak davası hakkında ... 5.Tüketici Mahkemesinden verilen 12.4.2007 ... ve 82-374 sayılı hükmün davalı ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Davacı toplam 1.130,00 YTL alacak için istemde bulunmuş, mahkemece 12.4.2007 tarihinde davanın kabulüne karar verilmiş; davalı ... 590,00 YTL için temyiz talebinde bulunmuştur.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL’ye çıkarılmıştır. Yine 1.6.2005 tarih ve 5236 sayılı yasanın 19. maddesiyle eklenen Ek madde 4 uyarınca temyiz parasal sınırı ... Bakanlığınca tespit ve ilan olunan yeniden değerlendirilme oranında arttırılıp her takvim yılı başından geçerli olacak şekilde uyarlanacağı hükme bağlanmıştır.Yeniden değerlendirme oranı 2007 yılı için 7.8 olarak açıklanmış olmakla bu durumda temyiz sınırı 1,170.00 YTL dir. Bu durumda davalı tarafından temyizi istenen bölüm karar tarihi itibariyle 1.170,00 YTL yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427 maddesinin 2.fıkrası gereğince davalının temyiz talebinde bulunma hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davalının temyiz dilekçesinin REDDİNE, peşin harcın istek halinde iadesine, 6.12.2007 gününde oybirliğiyle karar verildi.
