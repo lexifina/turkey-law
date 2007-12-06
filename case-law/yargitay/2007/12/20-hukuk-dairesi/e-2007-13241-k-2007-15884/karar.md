@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/13241 E. , 2007/15884 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü Belarası mevkii 117 ada 16 parsel sayılı 648.66 m2 yüzölçümündeki tarla nitelikli taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu, kazandırıcı zamanaşımı zilyetliği nedeniyle edinilemeyeceği iddiasıyla tesbitinin iptali ve adına tescilini istemiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1949 yılında yapılıp, 26.08.1949 tarihinde ilan edilerek 26.11.1949 tarihinde kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 3402 Sayılı Yasanın 4. maddesi hükümlerine göre yapılıp, arazi kadastrosu sonuçları ile ilan edilen aplikasyon uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve kesinleşmiş orman kadastrosuna ilişkin tutanak ve haritaların uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi, ziraat uzmanı bilirkişi raporları, yerel bilirkişi ve tanık sözleriyle çekişmeli parselin orman ve mera sayılmayan yerlerden olduğu, davalı gerçek kişi yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 06/12/2007 gününde oybirliği ile karar verildi.
