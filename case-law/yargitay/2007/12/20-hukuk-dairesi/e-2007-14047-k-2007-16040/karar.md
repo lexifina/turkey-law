@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/14047 E. , 2007/16040 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+D
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... vekili, ... Kutlu vekili, ... vekili, ... ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar, dava dilekçesinde sınırlarını bildirdikleri .... İlçesi, ... Mahallesi ..... mevkiinde bulunan 35000 m2 yüzölçümlü taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adlarına tescilini istemişlerdir. Mahkemece, davacılar ve müdahil davacıların ... bilirkişi raporunda (A) harfiyle gösterilen 23797.72 m2'lik taşınmaza yönelik tescil taleplerinin reddine, aynı yere ilişkin müdahil davacı Orman Yönetiminin davasının kabulü ile orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... vekili, ... vekili, ... vekili, ... ... vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır. Genel arazi kadastrosu işlemi 08.05.1957 tarihinde yapılmış ve sonuçları ilan edilmiş ve kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve dava konusu taşınmaz, zilyetlikle kazanılacak yerlerden olmadığı gibi çekişmeli taşınmaza bitişik komşu taşınmazların 1989'lu yıllarda yapılan keşiflerinde dava konusu taşınmazın çalılık yer olarak gösterildiği ve böylece dava gününe kadar zilyetlik koşullarının oluşmadığı anlaşıldığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 10/12/2007 gününde oybirliği ile karar verildi.
