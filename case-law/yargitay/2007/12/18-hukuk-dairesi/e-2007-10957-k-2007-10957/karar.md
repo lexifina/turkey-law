@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/10957 E. , 2007/10957 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı, dava dilekçesinde nüfusta ... ve ... çocuğu olarak görünen kaydının iptali ile ... annesi ... ile Babası ... ... nüfusuna tescilini istemiştir. Mahkemece davanın; davalılar ... ... mirasçıları yönünden husumet yokluğu nedeni ile reddine, diğer davalılar yönünden kabulüne karar verilmiş, hükmün kanun yararına bozulması istemi ile dosya Adalet Bakanlığına gönderilmiş, Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğünün 25.9.2006 ... 19781 sayılı yazısı ile dosyanın mahkemesine geri çevrilmesinden sonra herhangi bir temyiz istemi olmadığı halde temyiz incelemesi için dava dosyasının dairemize gönderildiği anlaşılmıştır.
+Y A R G I T A Y K A R A R I
+Hukuk Usulü Muhakemeleri Kanununun 427.maddesinin altıncı fıkrası hükmü uyarınca, kesin olarak verilen hükümlerle niteliği bakımından yürürlükteki hukuka aykırı bir sonucu içeren ve Yargıtay’ca incelenmeksizin kesinleşmiş bulunan hükümler, Adalet Bakanlığının göstereceği lüzum üzerine ancak Yargıtay Cumhuriyet Başsavcısı tarafından kanun yararına temyiz olunabilir.
+Yukarıda değinilen yasa maddesi hükmü ile açıklanan nedenler gözününde bulundurularak, Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğünün geri çevirme kararı üzerine temyiz istemi olup olmadığı araştırılarak temyiz edilmiş olması durumunda dosyanın temyiz incelemesi için dairemize gönderilmesi, temyiz yoluna başvurulmamış olması durumunda ise kanun yararına temyiz konusu edilip edilemeyeceği Adalet Bakanlığının gerek görmesine bağlı bulunduğundan ve bu aşamada Dairemizce yapılacak bir işlem olmadığından gereği yapılmak üzere kanun yararına bozma istemini içeren dilekçenin ve ekindeki dava dosyasının mahkemesine GERİ ÇEVRİLMESİNE, 10.12.2007 gününde oybirliğiyle karar verildi.
