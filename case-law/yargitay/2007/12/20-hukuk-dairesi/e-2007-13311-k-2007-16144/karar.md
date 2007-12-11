@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2007/13311 E. , 2007/16144 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... ve davacı ... Yönetimi tarafından istenilmekle, davalı ...'in temyiz dilekçesinin süre yönünden reddine karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı ... Yönetimi, ... İlçesi ... Köyü 262 parsel sayılı taşınmazın bir kısmının yörede 1948 yılında yapılan ve kesinleşen orman kadastro sınırları içinde kaldığını ileri sürerek, orman sınırları içinde kalan kısmın davalı adına olan tapu kaydının iptali ve orman niteliği ile Hazine adına tescilini, davalının bu yere el atmasının önlenmesini istemiştir. Mahkemece davanın kabulüne, çekişmeli 262 parselin davalılar adına olan tapusunun iptaline, bilirkişi krokisinde (A) ile işaretli 5350 m2l'ik kısmın kesinleşen orman kadastro sınırları içinde kalan ve orman olan yerlerden olduğundan Hazine adına tesciline,bu kısma davalıların elatmasının önlenmesine; geriye kalan (B) ve (C) ile işaretli toplam 2050 m2'lik kısmın davalılar üzerinde bırakılmasına karar verilmiş, hüküm davalılardan ... ile davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosu sınırları içinde kalan tapu kaydının iptal ve tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede ilk orman kadastrosu 1948 yılında yapılarak kesinleşmiştir. Daha sonra 1975 yılında yapılarak 09/11/1976 tarihinde ilan edilip kesinleşen ilk orman kadastrosunun aplikasyonu ile 6831 Sayılı Yasanın 1744 Sayılı Yasa ile değişik 2. madde uygulaması; 1984 yılında yapılıp 06/05/1986 tarihinde ilan edilerek kesinleşen 2896 Sayılı Yasa ile değişik 2/B madde uygulaması, 1997 yılında yapılıp 23/08/1999 tarihinde ilan edilerek kesinleşen 3302 Sayılı Yasa ile değişik 2/B madde uygulamaları vardır.
+1) Davalı ...'in temyiz itirazları yönünden;
+Mahkeme hükmü davalı ...'e 15.06.2007 tarihinde tebliğ edilmiş, temyiz dilekçesi ise, H.Y.U.Y.nın 432. maddesinde öngörülen 15 günlük yasal süre geçirildikten sonra davalı ... tarafından 04.07.2007 tarihinde verilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 Sayılı İnançları Birleştirme Kararı uyarınca, Yargıtayca da bu yolda karar verilebileceğinden, süresinden sonra yapılan temyiz isteminin REDDİNE, istek halinde peşin harcın davalı ...'e geri verilmesine,
+2) Orman Yönetiminin temyiz itirazlarına gelince;
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 11/12/2007 gününde oybirliği ile karar verildi.
