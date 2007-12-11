@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2007/5230 E. , 2007/5113 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İCRA MAHKEMESİ
+
+İİK’nun 331.maddesine muhalefet etmek suçundan sanıklar ... ve ...’in beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma ve ortadan kaldırma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suç, İİK’nun 331.maddesinde düzenlenmiştir. Yasada bu suç için öngörülen cezanın türü ve üst sınırına göre; sanıkların lehine olan 765 sayılı TCK’nun 102/4, 104/2.maddelerinde öngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı süresine tabi olduğu, dosya içerisinde zamanaşımı kesen en son işlemler olan sanık ...’ın sorgusunun 15.05.2002, sanık ...’in sorgusunun ise 05.07.2002 tarihlerinde yapıldığı ve dosya içerisinde zamanaşımı süresini kesen başkaca işlem yapılmadığı, bu tarihlerden inceleme tarihine kadar zamanaşımı süresinin dolmuş olduğu anlaşılmakla, sair yönler incelenmeksizin hükmün İİK’nun 366.maddesi gereğince istem gibi BOZULMASINA, 1412 sayılı CMUK’un 322/1 ve 765 sayılı TCK’nun 102/4, 104/2.maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 11.12.2007 gününde oybirliğiyle karar verildi.
