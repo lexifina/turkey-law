@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2007/14860 E. , 2007/15979 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 7.9.2006 gününde verilen dilekçe ile tapu kaydında isim düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 27.9.2007 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, tapu kaydında malik gözüken kişinin baba adının, soyisminin ve doğum tarihinin düzeltilmesine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, davalı vekili doğum tarihinin düzeltilemeyeceğinden hükmü temyiz etmiştir. Mülkiyet hakkının tescili başlıklı Tapu Sicil Tüzüğünün 25.maddesinde kütükte bulunması zorunlu bilgiler, malikin adı, soyadı, baba adı, edinme nedeni, tarih ve yevmiye numarasından ibarettir. Görülüyor ki, bunların arasında malikin doğum tarihi yer almamıştır.
+Dolayısıyla tapu kütüğünde bulunması zorunlu olmayan nüfus bilgisinin ilavesi veya düzeltilmesi dava yoluyla istenemez. Şayet tapunun tesciline dayanak yapılan işlemde düzeltimi gerektirir bir hata yapılmışsa bu hatanın tüzüğün 87.maddesi uyarınca ilgilisinin başvurusu üzerine o maddedeki kurallar araştırılarak idarece düzeltilmelidir. Böyle olunca tapu kütüğündeki doğum tarihinin mahkemece düzeltilmesi doğru görülmemiş, kararın bu nedenle bozulması gerekmiş ise de, yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün HUMK.nun 438/VII. maddesi gereğince düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle hüküm fıkrasının 1 bendinin (a) fıkrasının hükümden çıkartılmasına, yerine "... ili ... ilçesi ... Köyü 699 parselde kayıtlı bulunan taşınmazın malik hanesindeki ... adının ... oğlu ... olarak düzeltilmesine" cümlesinin eklenmesine, hükmün değiştirilmiş ve DÜZELTİLMİŞ bu şekli ile ONANMASINA, 13.12.2007 tarihinde oybirliği ile karar verildi.
