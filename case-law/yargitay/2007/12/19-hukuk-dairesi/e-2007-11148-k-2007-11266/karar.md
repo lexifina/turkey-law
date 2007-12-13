@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2007/11148 E. , 2007/11266 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı 1- ... İnşaat San. Tic. Ltd. Şti. 2-... 3- ... 4- . ... 5- . ... 6- SSK İl Müdürlüğü 7- İstiklal Vergi Dairesi vek. Av. ... arasında görülen dava hakkında Mersin 2. Asliye Hukuk Mahkemesinden verilen 09.02.2006 gün ve 420- 45 sayılı hükmün onanmasına ilişkin Dairemizin 28.09.2006 gün ve 6292- 8918 sayılı ilamına karşı davalı Mersin Vergi Dairesi Başkanlığı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Dava sıra cetvelinin iptali istemine ilişkindir.
+Dairemizin 28.09.2006 gün ve 2006/6292-8918 E.K. sayılı ilamı ile karar düzeltme talep eden Hazine vekilinin temyiz isteminin süreden reddedildiği; oysa Hukuk Usulü Muhakemeleri Kanunu’nun 432 nci maddesinin ikinci cümlesinin Anayasa Mahkemesi’nce iptali sonrasında, iptal hükmünün 22.04.2006 günü yürürlüğe gireceği ve bu itibarla temyiz isteminin süresinde olduğu anlaşıldığından karar düzeltme isteminin kabulü ile davalı Hazine vekilinin temyiz isteminin reddine ilişkin Dairemiz kararının kaldırılması ve hükmün esastan incelenmesi gerekmiştir.
+Davalı Hazine vekilinin temyiz itirazlarına gelince; dosyadaki yazılara, İcra Mahkemesi’nce uyulan bozma ilamı doğrultusunda inceleme yapılıp karar verilmiş olmasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalı Hazine vekilinin yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan karar onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenle davalı Hazine vekilinin karar düzeltme isteminin KABULÜ ile Dairemizin 28.09.2006 gün ve 2006/6292-8918 E.K. sayılı ilamının birinci bendinde adı geçen davalının temyiz isteminin süreden reddine ilişkin kısmının KALDIRILMASINA; davalı vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 13.12.2007 gününde oybirliğiyle karar verildi.
