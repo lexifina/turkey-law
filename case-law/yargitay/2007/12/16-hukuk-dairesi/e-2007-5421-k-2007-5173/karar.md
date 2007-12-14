@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/5421 E. , 2007/5173 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+2613 sayılı Yasa uyarınca yapılan kadastro sırasında 250 ada 2 parsel sayılı 10.060 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiş iken ...’ün itirazı üzerine ... Derneği adına tespit ve tescil edilmiştir. Davacı ... süresi geçtikten sonra tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın hak düşürücü süre nedeniyle reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+3402 sayılı Kadastro Kanunu’nun 12/3. maddesi gereğince tutanakların kesinleşme tarihinden itibaren 10 yıl geçtikten sonra tespit öncesi nedenlere dayanılarak dava açılamaz. İnceleme konusu olayda tutanağın kesinleştiği tarihi ile tapu iptal ve tescil davasının açıldığı tarih arasında 10 yıllık hak düşürücü süre geçtiğinden mahkemece davanın süre yönünden reddine karar verilmesi isabetlidir. Açıklanan nedenlerle yerinde görülmeyen bütün temyiz itirazlarının reddi ile hükmün ONANMASINA, 14.12.2007 gününde oybirliğiyle karar verildi.
