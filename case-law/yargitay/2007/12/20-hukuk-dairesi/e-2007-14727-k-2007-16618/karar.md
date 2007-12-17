@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/14727 E. , 2007/16618 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ..., Hazine ve davalı vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 15.12.2007 gün ve 12205-1856 sayılı bozma kararında özetle: "Çekişmeli 129 ada 42 parselin uzman bilirkişiler kurulu tarafından resmi belgelere dayalı incelemesinde kısmen orman sayılmayan yerlerden olduğu saptandığı halde, davanın kabulüne karar verilmesinin doğru olmadığı, bu nedenle taşınmazın ... bilirkişi krokisinde (B) harfiyle gösterilen 1701.80 m2'lik bölümüne yönelik açılan davanın reddine, (A) harfiyle gösterilen 10123,47 m2'lik bölümün orman niteliği ile Hazine adına tesciline karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kısmen kabulüne ve dava konusu ... Köyü 129 ada 42 parselin ... bilirkişi krokisinde (B) harfiyle gösterilen 1701.80 m2 bölümüne yönelik davanın reddine, (A) harfiyle gösterilen 10123.47 m2'lik bölümünün tapu kaydının iptali ile orman niteliği ile Hazine adına tesciline, kütüğün beyanlar hanesine "..... Dağı Milli Parkı sınırları içerisinde kalmaktadır" şerhinin düşülmesine karar verilmiş, hüküm davacı ..., Hazine ve davalı vekilleri tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptali ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimi ve gerçek kişiye ayrı ayrı yükletilmesine, Hazineden harç alınmasına yer olmadığına 17/12/2007 gününde oybirliği ile karar verildi.
