@@ -1,0 +1,6 @@
+(Kapatılan)14. Hukuk Dairesi 2007/14959 E. , 2007/16246 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 12.12.2005 gününde verilen dilekçe ile mera ve köy idari sınırlarının tespiti istenmesi üzerine yapılan duruşma sonunda; davanın kısmen kabulüne dair verilen 05.12.2006 günlü hükmün Yargıtayca incelenmesi taraf vekillerince istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne duruşma isteminin değer yönünden reddine karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü: _K A R A R_
+Yerel mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğu gibi özellikle kuru mülkiyeti Hazineye ait olduğu kabul edilen meralarda köy ya da beldelerin bir hak ya da yargı yolu ile sınır belirleme istenebilmeleri için mutasarrılık (kullanma) hakkına dayanmaları gerekir. Eldeki davada, 196 ve 197 parsel numaralı meralar hakkında dava açıldığına göre davacı köyün mutasarrıflık sıfatıyla hareket ettiğini kabulde zaruret vardır. Açıklanan nedenlerle yararlanma hakkı belirler biçimde hüküm kurulmasında yasaya aykırı bir yön bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, 25.12.2007 tarihinde oybirliği ile karar verildi.
