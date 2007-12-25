@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/13077 E. , 2007/16775 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ...tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ......,Köyü 104 ada 14 parsel sayılı 4205,16 m2 yüzölçümündeki taşınmaz, 9 nolu vergi kaydı ile davalı adına tesbit edilmiştir. Davacı ..., 3402 Sayılı Kadastro Yasasının 20. maddesine göre şahıslara ait harita, plan ve krokiye dayanmayan tapu kaydında ve diğer belgelerde belirtilen sınırlar değişebilir ve genişlemeye elverişli nitelikte ise, sınıra değil bu kayıt ve belgelerdeki miktara itibar adilmesi gerektiğini taşınmaza uygulanan vergi kaydının değişebilir sınırlı olup, miktar fazlası olan kısmın değişebilir sınırdan kazanıldığının kabulü gerektiği, ayrıca taşınmazın öncesinin orman olup olmadığının araştırılması gerektiğini bildirerek dava açmıştır. Mahkemece, davanın kısmen kabulü ile çekişmeli taşınmazın (B) ile gösterilen 496,50 m2'lik kısmının orman niteliği ile Hazine adına, (A) ile gösterilen 3708,66 m2'lik kısmının tesbit gibi davalı adına tesciline karar verilmiş, hüküm davalı ...tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi gereğince yapılan orman sıınırlandırılması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmaza revizyon gören vergi kaydı 28000 m2 yüzölçümünde olup, vergi kaydı miktarı kadar yer davalılara verildiği ve vergi kaydı miktar fazlasının sınırda bulunan ormandan açılmış olduğu anlaşıldığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 25/12/2007 gününde oybirliği ile karar verildi.
