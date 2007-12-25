@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2007/15291 E. , 2007/16322 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 8.5.2007 gününde verilen dilekçe ile tapu iptal tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 26.9.2007 günlü hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, bağış amaçlı temlik edilen taşınmazın amacına uygun kullanılmadığı iddiasıyla açılmıştır. Davaya konu 34 parsel numaralı taşınmaz 230 metrekare olup bahçeli ev niteliğindedir. Dava 8.5.2007 tarihinde açılmış olup taşınmazın değeri dilekçede 5000 YTL olarak gösterilmiştir. Davaya konu taşınmaz davalı ... tarafından dava açıldıktan sonra 30.5.2007 tarihinde tapuda satış yoluyla ... temlik edildiğinden, HUMK:nun 186.maddesi uyarınca seçimlik hakkını kullanan davacı tarafından dava taşınmazın aynına yönelik olarak son malik ...'a yöneltilmiştir. ...'a husumet tevcih yapılırken taşınmazın değeri 7000 YTL olarak gösterilmiştir. Belirtilen bu son değer itibariyle davaya bakma görevi Asliye Hukuk Mahkemesinin görev alanına girmektedir. Görev konusu kamu düzeniyle ilgili olup yargılamanın her safhasında nazara alınmalıdır. Mahkemece görevsizlik kararı verilecek yerde işin esası hakkında karar verilmiş olması doğru olmamıştır. Karar bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz itirazının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde yatırana geri verilmesine, 25.12.2007 tarihinde oybirliği ile karar verildi.
