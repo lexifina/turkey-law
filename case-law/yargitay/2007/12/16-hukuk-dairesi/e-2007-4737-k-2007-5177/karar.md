@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4737 E. , 2007/5177 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan, dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; Duruşma için belli edilen gün ve saatte taraflardan gelen olmadığı görülerek evrak üzerinde inceleme yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında kazandırıcı zamanaşımı zilyetliği nedeniyle 102 ada 81 parsel sayılı 3.837,66 metrekare yüzölçümündeki taşınmaz ile 102 ada 161 parsel sayılı 2.386,38 metrekare yüzölçümündeki taşınmazlar eşit hisselerle ... ve ..., 102 ada 77 parsel sayılı taşınmaz ise ... adına tespit edilmiştir. Davacı, yasal süresi içinde tapu kaydına dayanarak dava açmıştır. Mahkemece davalar birleştirilerek yapılan yargılama sonunda, davanın reddine ve çekişmeli taşınmazların tesbit gibi tescillerine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davacı tarafça dayanak tapu kaydının nizalı parselleri kapsadığı kanıtlanamadığına, tapu kaydının uyduğu kabul edilse dahi 3402 sayılı Kadastro Kanunu'nun 13/B-c maddesi uyarınca hukuki kıymetini kaybettiği anlaşıldığına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.12.2007 gününde oybirliği ile karar verildi.
