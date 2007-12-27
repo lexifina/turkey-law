@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/14039 E. , 2007/17058 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi yörede 2001 yılında 2859 Sayılı Yasa gereğince yapılan yenileme kadastro çalışmasında Çıplaklı Beldesi 125 ada 3 parsel sayılı 3364.19 m2 yüzölçümündeki (eski 799 parsel sayılı 3363.70 m2 yüzölçümündeki) davalı adına tapuda kayıtlı olan taşınmazın yörede 1987 yılında yapılan orman kadastro çalışmalarında kısmen orman sınırları içinde kaldığı iddiası ile kadastro mahkemesinde yenileme çalışmasına itiraz etmiş, kadastro mahkemesinin 11.10.2002 tarih 200211-51 sayılı ilamı ile yenileme çalışmasına itiraz davasının reddine, sınırlamaya İtiraz davası yönünden ise mahkemenin görevsizliğine dosyanın asliye hukuk mahkemesine gönderilmesine karar ... ve dosya asliye hukuk mahkemesine gönderilmiştir. Mahkemece yapılan yargılama sonucunda çekişmeli taşınmazın kesinleşen orman sınırına tecavüzü olmadığı saptandığından davanın reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmektedir.
+Dava, tapu iptali ve tescil davası niteliğindedir.
+Yörede 01.07.1987 yılında ilan edilen orman kadastro çalışması ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada 31.12.1981 tarihinden önce - bilim ve ... bakımından orman niteliğini yitirdiği ve 2/B madde koşullarını taşıyan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 27/12/2007 gününde oybirliği ile karar verildi.
