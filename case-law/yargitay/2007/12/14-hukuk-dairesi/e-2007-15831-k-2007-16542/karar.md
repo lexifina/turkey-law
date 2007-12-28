@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2007/15831 E. , 2007/16542 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı tarafından, davalılar aleyhine 18.2.2005 gününde verilen dilekçe ile geçit hakkı istenmesi üzerine yapılan yargılama sırasında Hazine davaya dahil edilip yapılan duruşma sonunda; davanın açılmamış sayılmasına dair verilen 21.3.2006 günlü hükmün Yargıtayca incelenmesi dahili davalı Hazine vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KARAR
+Davanın görevsizlik, yetkisizlik nedeniyle reddine veya davanın nakline ya da açılmamış sayılmasına karar verildiğinde, yargılama giderleri ve yargılama giderlerinden olan vekalet ücretine dair istemlerin de görevsizlik ve yetkisizlik kararı veren mahkemece hüküm altına alınması zorunludur (25.4.1945 tarih, 1944/7-1945/9 sayılı İçtihadı Birleştirme Kararı, HUMK.m.423,426,Avukatlık Asgari Ücret Tarifesi m.7)
+Vekalet ücretinin hangi esaslara göre belirleneceği de yine, 4667 sayılı Avukatlık Kanununda değişiklik yapılmasına dair Kanunun 81/son maddesi, Avukatlık Asgari Ücret Tarifesinin 7.maddesi ve 21.6.1966 tarih 1966/9-9 sayılı İçtihadı Birleştirme Kararı’nda gösterilmiştir.
+Somut olayda da, davanın açılmamış sayılmasına karar verildiğine göre az yukarıda açıklandığı üzere kendini vekille temsil ettiren davalı yararına vekalet ücreti takdir edilmemesi doğru olmamış hükmün bu nedenle bozulması gerekmiş ise de yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK.nun 438/VII maddesi gereğince hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının 4.bent olarak "dahili davalı Hazine kendisini vekille temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesine göre 200,00 YTL ücreti vekaletin davacıdan alınarak dahili davalı Hazineye verilmesine" cümlesinin eklenmek suretiyle hükmün DÜZELTİLMİŞ, bu haliyle ONANMASINA, 28.12.2007 tarihinde oybirliği ile karar verildi.
