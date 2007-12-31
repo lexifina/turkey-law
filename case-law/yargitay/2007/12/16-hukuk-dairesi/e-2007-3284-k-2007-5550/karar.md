@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3284 E. , 2007/5550 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İCRA MAHKEMESİ
+
+İİK’nun 331.maddesine muhalefet etmek suçundan sanıklar ... ve ...’nin İİK’nun 333/a-,1 TCK’nun 52.maddeleri gereği 1 yıl hapis ve 7.300.00 YTL adli para cezasıyla cezalandırılmasına karar verilmiş; hüküm, yasal süresi içerisinde sanıklar vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıkların İİK'nun 331.maddesinde düzenlenen "alacaklısını zarara sokmak kasdiyle mevcudunu eksiltmek" suçundan cezalandırılmaları talep edilmesine, iddianame ve görevsizlik kararları da bu yönde olmasına rağmen, aynı Kanun'un suç tarihi itirabariyle yürürlükte bulunmayan 333/a-1.maddesiyle mahkumiyet hükmü kurulması mahallinde düzeltilebilir bir hata olarak kabul edilmiştir.
+Sanıklara isnat edilen suç, İcra ve İflas Kanunu'nun 331.maddesinde düzenlenmiş olup, bu maddede öngörülen cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar borçlu sanıkların lehine olan 765 sayılı TCK’nun 102/4 ve 104/2.maddelerinde öngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı süresinin dolduğu anlaşılmakla, sair yönler incelenmeksizin hükmün İİK’nun 366.maddesi gereğince BOZULMASINA, 1412 sayılı CMUK’un 322/1 ve 765 sayılı TCK’nun 102/4 ve 104/2.maddeleri uyarınca davanın zamanaşımı nedeniyle zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 31.12.2007 gününde oybirliğiyle karar verildi.
