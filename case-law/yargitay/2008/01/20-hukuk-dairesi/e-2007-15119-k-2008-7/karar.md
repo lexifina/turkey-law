@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/15119 E. , 2008/7 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil ile elatmanın önlenmesi davalarının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı Orman Yönetimi 13.12.2005 tarihli dava dilekçesi ile Safranbolu İlçesi, Ovacuma Beldesi, Kehler Köyü, Yusufbaşoğlu mevkiindeki 101 ada 453 parsel sayılı taşınmazın tesbitinin iptali istemiyle açılan davanın kadastro mahkemesinin 04.04.2005 günü 2005/134-1 sayılı dosyasında mahkemece davanın husumet yokluğundan reddine karar verildiği, açıklanan nedenle dava konusu parselin tapu kaydının iptaline, orman niteliği ile Hazine adına kayıt ve tescili ile davalının elatmasının önlenmesi ve dava sonuçlanıp karar kesinleşinceye kadar tapu kaydına ihtiyati tedbir konulmasını talep etmiştir. Mahkemece davanın kısmen kabulü ile ... bilirkişi ... ...'ın 18.05.2006 tarihli rapor ve krokisinde (A) harfi ile gösterilen yeşil ile taralı 1318.03 m2'lik kısmın tapu kaydının iptali ile orman niteliğiyle Hazine adına kayıt ve tesciline karar verilmiş, hüküm davacı Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılan - kısmen orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 14/01/2008 gününde oybirliği ile karar verildi.
