@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/15231 E. , 2008/70 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili, 26.11.1996 tarihinde Asliye Hukuk Mahkemesine verdiği dava dilekçesinde, Sertavul Yaylası Köyü Yonis mevkiindeki taşınmazların, müvekkilinin zilyedlik ve tasarruflarında olduğu, davalıların müvekkillerinin yurtdışında olmasından yararlanarak taşınmazlarına ev yapmak ve fidan dikmek sureti ile müdahale ettiklerini ileri sürerek elatmalarının önlenmesini istemiştir. Yörede yargılama sırasında 19.07.1995 tarihinde işe başlanıp 27.06.2000 tarihinde ilan edilen orman kadastrosunda taşınmazların kısmen orman tahdit sınırları içerisinde kalması nedeniyle mahkemece görevsizlik kararı verilerek dosya Kadastro Mahkemesine devredilmiştir. Mahkemece yapılan yargılama sonunda, ... bilirkişi krokisinde (B), (D) ve (G) harfleri ile gösterilen toplam 494.31 m2 yüzölçümündeki taşınmaz ... arazisi olarak bırakıldığından, davacıların dava açmakta hukuki yararları olmadığından karar verilmesine yer olmadığına, (A), (Ç) ve (E) harfleri ile gösterilen taşınmazların orman olduğu anlaşıldığında bu bölümler hakkındaki davanın reddine karar verilmiş, hüküm davacı ... tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, altı aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve Orman Yönetimi yararına 3402 Sayılı Yasanın 31. maddesindeki ilkeler gözönünde bulundurularak vekalet ücreti takdir edilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 14/01/2008 gününde oybirliği ile karar verildi.
