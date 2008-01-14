@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/15807 E. , 2008/251 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne ve kısmen reddine yönelik olarak verilen hükmün davacı avukatınca duruşmalı, davalı avukatıncada duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... gelmiş davalı adına gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+1-Mahkeme kararını temyiz eden davalının temyiz dilekçesinin davacı tarafa 16.1.2007 tarihinde tebliğ edildiği ve davacının katılma yoluyla kararı temyiz ettiğine dair dilekçenin 12.4.2007 tarihinde dairemize verildiği anlaşılmaktadır. HUMK.nun 433/II maddesi uyarınca katılma yolu ile temyiz talebinde bulunan tarafın 10 günlük süre içinde temyiz dilekçesini vermesi zorunlu olup, davacı tarafın yasal 10 günlük süre geçtikten sonra katılma yoluyla kararı temyiz etiği anlaşılmakla davacının temyiz dilekçesinin reddi gerekir.
+2-Davalı tarafın temyiz itirazlarının incelenmesinde; Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının yerinde olmayan bütün temyiz itirazlarını reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, peşin yatırılan harcın istek halinde davacıya iadesine, 14.1.2008 gününde oybirliğiyle karar verildi.
