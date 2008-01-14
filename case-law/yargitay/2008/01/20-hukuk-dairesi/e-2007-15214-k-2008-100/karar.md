@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/15214 E. , 2008/100 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... vekili ile diğer davacılar ... ve ... ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 11.03.2002 gün ve 1132-1987 sayılı bozma kararında özetle; "Keşifte görev alan uzman orman yüksek mühendisi bilirkişilerden ... Akan hakkında ... Asliye Ceza Mahkemesinin 2001/145 Esas 22 Karar sayılı, ... hakkında ... Sulh Ceza Mahkemesinin 2000/131 Esas - 195 Karar sayılı ilamları ile ceza davalarının hükme bağlandığı ve temyiz aşamasında olduğu kadastro hakimliğinin cevabi yazısından anlaşılmaktadır. Bu nedenle, adı geçen bilirkişilerle ilgili cezai takibatın ve haklarında verilen kararların kesinleşmesini beklemek ceza davasını bekletici mesele olarak kabul etmek ve oluşacak sonuca göre hüküm kurmak gerekirken, takibata maruz kalan bilirkişiler tarafından düzenlenen rapor esas alınarak hüküm kurulmasının usul ve yasaya aykırı olduğu" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın reddine ve dava konusu (A) harfli yerin tesbit gibi orman olarak bırakılmasına karar verilmiş, hüküm davacı ... vekili ile diğer davacılar ... ve ... ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, altı aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 27.06.2000 tarihinde ilanı yapılıp dava nedeniyle kesinleşmeyen orman kadastrosu ve 2/B uygulaması bulunmaktadır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 14/01/2008 gününde oybirliği ile karar verildi.
