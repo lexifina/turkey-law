@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/13447 E. , 2008/68 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki mera tahsis komisyon kararının iptali ile tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalı Hazine ile Eğiller Köy Tüzelkişiliği tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Yörede 1997 yılında yapılan genel arazi kadastrosu sırasında çekişmeli Eğiller Köyü 102 ada 9 parsel sayılı 497770 m2 yüzölçümündeki taşınmaz, mera niteliği ile sınırlandırılmış olup İzmir İl Mera Tahsis Komisyonunun 13.02.2004 tarih 225 sayılı kararı ile mera olarak tahsis edilmiştir. Davacı ..., taşınmazların orman sayılan yerlerden olduğu iddiası İl Mera Tahsis Komisyonun Kararının kaldırılmasını ve taşınmazın orman vasfı ile Hazine adına tescili talebi ile dava açmıştır. Mahkemece davanın kısmen kabulü ile A-C ve D ile gösterilen kısımlara ilişkin mera komisyon kararının iptali ile bu kısımların orman vasfı ile Hazine adına; (B) ile gösterilen kısma ilişkin davanın reddine karar verilmiş; hüküm davacı ... ve davalı Hazine ile Eğiller Köyü Tüzelkişiliği tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, mera tahsis komisyon kararının iptali ve tapu iptali tescil davası niteliğindedir.
+Çekişmeli taşınmazın bulunduğu Eğiller Köyünde ilk orman tahdidi 1942 yılında 3116 Sayılı Yasaya göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının ... ve Köy Tüzelkişiliğine ayrı ayrı yükletilmesine, Hazineden harç alınmasına yer olmadığına 14/01/2008 gününde oybirliği ile karar verildi.
