@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2007/14239 E. , 2008/119 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 104 ada 149 parsel sayılı 6896.27 m2 yüzölçümündeki taşınmaz, orman niteliğiyle Hazine adına tesbit edilmiştir. Davacı ..., taşınmaz kendisine ait olup, aynı ada 7 ve 16 parsellerle bir bütün halinde tarla olarak kullanıldığını, tesbitin iptali ile adına tescili iddiasıyla dava açmıştır. Mahkemece, davaya bakma görevinin genel mahkemeye ait olduğu gerekçesiyle dava dilekçesinin görev yönünden reddine, 104 ada 7 ve 16 sayılı parsellerin tesbit gibi tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1939 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1744 Sayılı Yasaya göre 2. madde uygulaması yapılmışsa da Orman İşletme Müdürlüğünün 20.04.2007 gün ve 2194 Sayılı Yazısı ile işlemin kesinleşmediği bildirilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve dava konusu taşınmaz kesinleşen ve tapuya tescil edilen orman sınırları içinde kalması nedeniyle kadastro tutanağı düzenlenmediği, 3402 Sayılı Yasanın 22/son maddesi gereğince kesinleşen ve tapuya bağlanan orman parseli içinde olması nedeniyle tapu kütüğüne aynen aktarılması amacı ile ada ve parsel numarası verildiği, bu nedenle 3402 Sayılı Yasanın 26/4. maddesi gereğince kadastro mahkemesinin görevli olmadığı (HGK'nun 28.11.2007 gün ve 20-909/891 S.K.) gözönünde bulundurularak, mahkemesinin görevsizliğine karar verilmesinde bir isabetsizlik bulunmadığına ve orman olarak kesinleşen ve Hazine adına tapuya tescil edilen taşınmazın tapu kaydının iptali istendiğinden yasal hasım olan Hazinenin davada davalı sıfatı ile yer alması gerekli ise de bu yön görevli mahkemece nazara alınacağına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 14/01/2008 gününde oybirliği ile karar verildi.
