@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/14450 E. , 2008/187 K.
+
+"İçtihat Metni"A.. T.. san. ve Tic. Ltd. Şti. vekili avukat ... ile ..... vekili avukat ... aralarındaki dava hakkında İzmir 2 Asliye Ticaret Mahkemesinden verilen 19.1.2006 gün ve 853-5 sayılı hükmün Dairemizin 9.2.2007 tarih ve 13319-1624 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+K A R A R
+
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. Maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442 maddesi hükmünce 170 (yüzyetmış) YTL para cezası ile aşağıda dökümü yazılı 1.90 YTL. kalan harcın karar düzeltme isteyene yükletilmesine, 14.1.2008 gününde oybirliğiyle karar verildi.
