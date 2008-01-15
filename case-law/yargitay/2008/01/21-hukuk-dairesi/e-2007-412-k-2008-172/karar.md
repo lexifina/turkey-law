@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2007/412 E. , 2008/172 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 13. İcra Mahkemesi
+
+Yukarıda tarih ve numarası yazılı kararın temyizen tetkiki davacı(3.kişi) vekili tarafından istenmiş, mahkemece ilamında belirtildiği şekilde isteğin reddine karar verilmiştir. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve Tetkik Hakimi ...... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre davacı(3.kişi) vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, fazla alınan temyiz harcının istek halinde davacı(3.kişi)ye iadesine,15.01.2008 gününde oybirliğiyle karar verildi..
