@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2006/5579 E. , 2008/136 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davacılar vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacılar vekili avukat ... ile davalı vekili avukat ... Dahili davalı vekili gelmedi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Davada arsa payı devri karşılığı inşaat yapımı konusunda imzalanan 15.07.2004 günlü asıl ve 02.10.2004 tarihli ek inşaat yapım sözleşmelerinin feshi ve belediyeye ödenen cezanın davalıdan tahsiline karar verilmesi talep ve dava edilmiş, mahkemece sözleşmeyi arsa sahipleriyle beraber imzalayan ... ’nın feshe icazet vermediği gerekçesiyle TMK’nın 692. maddesi uyarınca davanın reddine karar verilmiş, karar davacılar vekilince temyiz edilmiştir.
+Gerçekten de dava konusu olayda inşaat yapımı kararlaştırılan arsada dava dışı ... ’nın da hissesi mevcut olup akdin feshi için tüm hissedarların birlikte hareket etmeleri gerekmekte ise de, bazı hallerde birlikte işlem yapılmasına icazet verilmemesi hakkın kötüye kullanılması niteliğinde olabileceğinden mahkemece akdin feshine icazet vermeyen davalı ...’nın hakkında ayrı bir dava açıp bu dava ile birleştirilmesi bakımından davacılara mehil verilmeli, dava açılmadığı takdirde, fesih davası şimdiki gibi reddedilmeli, aksi takdirde akdin feshi ile ilgili istem incelenerek sonuca bağlanmalıdır.
+Öte yandan davada belediyeye ödenen cezanın da istirdadı istenmiş ve davalı bununla ilgili talebi kısmen kabul etmiş olduğu ve bu davanın dava dışı ...’nın icazeti ile bir ilgisi bulunmadığı halde reddedilmesi de doğru olmamıştır.
+Karar belirtilen sebeplerle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle kararın temyiz eden davacılar yararına BOZULMASINA, 550,00 YTL vekâlet ücretinin davalıdan alınarak Yargıtay duruşmasında vekille temsil olunan davacılara verilmesine, ödedikleri temyiz peşin harcının istek halinde temyiz eden davacılara geri verilmesine, 16.01.2008 gününde oybirliğiyle karar verildi.
