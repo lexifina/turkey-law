@@ -1,0 +1,6 @@
+(Kapatılan)15. Hukuk Dairesi 2007/4939 E. , 2008/172 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... davalılar 1-... 2-... 3-... Birleşen dosya davalıları 4-... 5-... 6-... arasındaki davadan dolayı Zeytinburnu 1.Asliye Hukuk Hakimliğince verilen 05.10.2006 gün ve 2005/364-2006/286 sayılı hükmü bozan Dairemizin 02.04.2007 gün ve 2006/7710-2007/2034 sayılı ilamı aleyhinde davacılar ... ve ..., davalılar ... ve ... ile birleşen dosya davalısı ... vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan davalılar ... ve ...’ın, davalılardan ..., ... ve ... karar düzeltme itirazlarının REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezası ile 1,90 YTL red harcının karar düzeltme isteyen davacılara 170,00 YTL para cezasının davalılar ... ve ...'a, 170,00 YTL para cezasının davalı ... yükletilmesine, fazla alınan karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalılara geri verilmesine, 17.01.2008 gününde oybirliğiyle karar verildi.
