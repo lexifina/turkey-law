@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/14928 E. , 2008/331 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ..., 05.12.2005 tarihli dilekçeyle vergi kaydı ve zilyetliğe dayanarak yörede 2001 yılında yapılan ve 14.06.2005 ilâ 14.12.2005 tarihleri arasında ilan edilen orman kadastrosu sırasında ... Köyündeki sınırları bildirilen 4 dönüm yüzölçümündeki taşınmazın tamamının, orman sınırı içine alınması işleminin yanlış olduğunu, bu yere ait sınırlamanın iptalini istemiştir. Mahkemece, davanın REDDİNE karar verilmiş, hüküm davacı gerçek kişi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, altı aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yer ... Köyüne bağlıyken, dava tarihinden önce 1949 yılında yapılıp, 21.11.1949 tarihinde ilan edilerek 21.02.1950 tarihide kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 2001 yılında ... Köyünde yapılan orman kadastrosunda kadastrosu yapılan ormanların aplikasyonu, sınırlandırması yapılmamış yerlerin orman kadastrosu ve 3302 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2/B uygulaması yapılıp, 14.06.2005 tarihinde ilan edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve eski tarihli haritalar ile orman kadastrosuna ilişkin tutanak ve haritaların uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi ve ... elemanı bilirkişi raporuyla, çekişmeli taşınmazın orman sayılan yerlerden olduğu, bu nedenle itiraza konu işlemle orman olarak sınırlandırılmasının yerinde olduğu belirlenerek davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre, davacı tarafın yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden gerçek kişiye yükletilmesine 17/01/2008 günü oybirliği ile karar verildi.
