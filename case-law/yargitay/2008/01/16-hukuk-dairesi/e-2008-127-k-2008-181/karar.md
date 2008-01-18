@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/127 E. , 2008/181 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜ... ve .... Köyü arasında belirlenen Kadastro Çalışma Alanı sınırına ... Köyü tarafından itiraz edilmesi üzerine Kars Kadastro Müdürlüğünce itirazın reddine ve daha önce belirlenen Kadastro çalışma alanının Kadastro Çalışma Alanı sınırı olarak belirlenmesine karar verilmiş, ... Köyü Tüzelkişiliği tarafından yasal süresi içinde kadastro sınırının fiili kullanıma uygun olmadığı iddiasına dayanarak Kadastro Mahkemesine itiraz edilmiştir. Mahkemece davacı Köy Tüzel Kişiliğine mahkeme başvurma harcı ve peşin harcın yatırılması için süre verilmiş, ihtarlı tebligata rağmen harcın yatırılmaması nedeniyle de davanın açılmamış sayılmasına karar verilmiş, hüküm itiraz eden ... Köyü Tüzelkişiliği temsilcisi tarafından temyiz edilmiştir.
+3402 sayılı Yasa’nın 4. maddesinde “...Kadastro müdürü, bu itirazı inceleyerek yedi gün içerisinde karara bağlar. İlgililer hazırsa tefhim, değilse derhal tebliğ edilen bu karara karşı yedi gün içerisinde kadastro mahkemesine itiraz edilebilir. Bu itiraz, duruşmasız ve gerektiğinde mahallinde inceleme yapılarak, onbeş gün içinde kesin karara bağlanır.” denilmekle kadastro çalışma alanı sınırına itiraz üzerine Kadastro Müdürlüğünce verilen karara karşı Kadastro Mahkemesine itiraz edilmesi halinde mahkemenin vereceği karar kesin olduğundan temyiz isteminin REDDİNE, 18.01.2008 gününde oybirliği ile karar verildi.
