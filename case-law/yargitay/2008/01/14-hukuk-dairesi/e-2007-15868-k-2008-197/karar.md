@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2007/15868 E. , 2008/197 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 17.9.2004 gününde verilen dilekçe ile müdahalenin men'i, taşkın inşaatın kal'i olmadığı takdirde tazminat; birleşen davada davacı ... tarafından davalı ... aleyhine 23.9.2004 tarihli dilekçe ile taşkın inşaat nedeniyle tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; asıl davanın reddine, birleşen davanın kabulüne dair verilen 23.5.2007 günlü hükmün Yargıtayca incelenmesi davacı ve davalı vekilleri tarafından istenilmiştir. Duruşma isteminin değer yönünden reddine karar verilerek dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkeme hükmü davalı ve birleşen davacı ... vekiline 9.7.2007 tarihinde tebliğ edilmiş olup adı geçen vekilin hükmü temyiz tarihi 11.9.2007 günüdür. Yasada öngörülen süre geçtikten sonra temyiz isteminde bulunan ... vekilinin temyiz dilekçesinin reddine, davacı vekilinin süresinde verildiği anlaşılan temyiz dilekçesinin de ileriye sürdüğü temyiz itirazlarının ise, dosyadaki yazılara, kararın dayandığı delillerle, yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine, davalı tarafından yatırılan temyiz harcının istek halinde iadesine, 22.1.2008 tarihinde oybirliği ile karar verildi.
