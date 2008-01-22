@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2008/292 E. , 2008/15 K.
+
+"İçtihat Metni"
+Kadastro tesbitine dayalı olarak oluşan tapu kaydının iptali istemiyle açılan davada mahkemece verilen karar davacı tarafından süresinde temyiz edildiği anlaşılmakla dosya incelendi. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü;
+Dava kadastro tesbiti sırasında ortak miras bırakan adına tesbit ve tescil edilen taşınmaz üzerinde bulunan muhdesatın aidiyetinin tesbiti ve beyanlarhanesindeki şerhin iptal ve tesciline ilişkindir.
+Dava konusu taşınmazın kadastro tesbitinin kesinleştiği 17.03.1994 günü ile davacı tarafından tapu iptali ve tescil davasının açıldığı 12.02.2007 günü arasında 3402 Sayılı Kadastro Kanunun 12/3 maddesinde öngörülen 10 yıllık hak düşürücü süre geçmiştir. Sözü edilen süre kamu düzenine ilişkin olup, bu nedenle istek olmasa bile yargılamanın her aşamasında mahkemece resen gözetilmesi zorunludur. Mahkemece bu olgular dikkate alınarak davanın reddine karar verilmesinde bir isabetsizlik görülmediğinden davacı tarafın temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 0,90 YTL harcın hükmü temyiz edenden alınmasına, 22.01.2008 gününde oybirliğiyle karar verildi.
