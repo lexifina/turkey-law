@@ -1,0 +1,17 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/10491 E. , 2008/659 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, elektrik abonesi olduğunu davalı yetkililerinin evinde bulunmadığı bir sırada evine gelip kaçak tutanağı düzenlediklerini, kaçak elektrik tüketiminin bulunmadığını ileri sürerek borçsuzluğun tespitine karar verilmesini istemiştir.
+Davalı dava konusu aboneliğin mesken aboneliği olup tahakkukun doğru olduğunu savunarak davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm davalı tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti 2007/10491-2008/659
+ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır. Yine anılan yasanın 3/d maddesinde, “hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyet” olarak tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta davalı TEDAŞ'ın (satıcı), davacı konut abonesine ücret karşılığında elektrik kullanım hizmeti sunduğu, tutulan kaçak tutanağı içerisinde normal kullanımdan ... borcunda bulunacağı aşikar olduğundan ve taraflar arasındaki ilişkinin 4077 sayılı yasa kapsamında kaldığı anlaşılmaktadır.
+4077 sayılı yasanın 23. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. ...’da'da ayrıca Tüketici Mahkemesi var ise dava dilekçesinin görev yönünden reddi aksi durumda davaya Tüketici Mahkemesi sıfatı ile bakılması gerekir.
+2-Bozma nedenine göre davalının temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ:(1) nolu bentte gösterilen nedenle temyiz olunan hükmün BOZULMASINA, (2) nolu bentte gösterilen nedenle diğer temyiz itirazlarının incelenmesine gerek olmadığına, peşin alınan harcın istek halinde temyiz eden tarafa iadesine, 22.1.2008 gününde oybirliğiyle karar verildi.
