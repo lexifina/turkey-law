@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/16971 E. , 2008/676 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Çekişmeli Binecek Köyü 106 ada 9 parsel sayılı 1814,12 m2 yüzölçümündeki, 103 ada 47 parsel sayılı 1594,76 m2 yüzölçümündeki, 104 ada 16 parsel sayılı 1832,22 m2 yüzölçümündeki ve 131 ada 78 parsel sayılı 2946,20 m2 yüzölçümündeki taşınmazlar, yörede 1999 yılında yapılan genel arazi kadastrosu sırasında komşu boyalık köyünden birileri tarafından kullanıldığı, ancak kimin zilyetliğinde olduğu tam olarak tespit edilemediğinden Hazine adına tespit edilmiş olup halen tapuda aynı şekilde kayıtlıdır. Davacı, kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazların Hazine adına olan tapu kaydının iptali ile adına tescili talebi ile dava açmıştır. Mahkemece, Orman Yönetimi aleyhine acılan davanın husumet nedeniyle reddine, Hazine aleyhine açılan davanın kabulü ile 103 ada 47, 131 ada 78, 104 ada 16 ve 106 ada 9 nolu parsellerin tapu kaydının iptaline ve davacı adına tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 10 yıllık yasal süre içinde kazandırıcı zamanaşımı zilyetliğine dayanılarak açılan tapu iptali tescil davası niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların devletin hüküm ve tasarrufu altında olan yerlerden olmadığı ve tespit gününe kadar adına tescil kararı verilen kişi yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığından davalı Hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 23/01/2008 gününde oybirliği ile karar verildi.
