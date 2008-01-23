@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2007/10533 E. , 2008/725 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : A..... Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacılar,murisleri...nun ,1989 yılında Bulgaristan’dan zorunlu olarak göç ettiğini, 1990 yılında Devlet Bakanlığının başlattığı bir proje sonucu İzmir’de kendilerine göçmen evleri yapılacağının taahhüt edildiğini, bu konuda duyurular yapıldığını, 1991 yılında duyuruda gösterilen banka hesabına murislerinin 2.500.000 er TL. yatırıp, davalıya başvurduğunu, konutlarının teslim edilmediğini, ödedikleri paralarının büyük değer kayıplarına uğradığını, o tarihte bu paralara arsa alabileceklerini veya repoda değerlendirilip büyük gelir elde edebileceklerini ileri sürerek 2.500.000 TL. ile 1991 yılında alınabilecek arsanın dava tarihinde ulaşabileceği değerinin hesaplanması, dava dışı bir kısım göçmenlere taahhüt edilip teslim edilen daire değerlerinin tesbiti kira zararlarının tesbiti de yapılmak suretiyle B.K. 105. maddesi anlamında munzam zararlarının ayrıca müsbet ve menfi zararlarının tesbiti yapılarak şimdilik 5100 YTL. nin tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece,bilirkişi raporu uyarınca ,davanın kısmen kabulüne 1161,88 YTL nın dava tarihinden yasal faizi ile davalıdan alınmasına karar verilmiş, hüküm davacı ve davalı tarafından temyiz edilmiştir.
+2007/10533-2008/725
+1-Davacı ,murislerinin....’dan 1989 yılında göçmen olarak geldiklerini, davalının 1990 yılında başlattığı proje kapsamında kendilerine konut yapmayı taahhüt ettiğini, bu taahhüt nedeniyle davalı hesabına 2.500.000 TL. para yatırdığını, konutlarının teslim edilmediğini ileri sürerek talepte bulunmuş, davalı husumet itirazında bulunarak davanın reddini dilemiştir.Dosyadaki delillerden davacıların murisi... tarafından 8.10.1991 tarihinde davalının duyurusu üzerine konut sahibi olmak amacıyla davalı hesabına 2.500.000 TL para yatırdığı, davalının çıkardığı yönerge ve broşürde gösterilen konut dağıtımına ilişkin tahsisi sıra ve puanlarının yetersiz kalması ve böylece sıraların gelmiş olmaması nedeniyle kendilerine konut tahsis edilemediği, bu icap ve kabule göre de taraflar arasındaki uyuşmazlığın taşınmaz satışından kaynaklandığı anlaşılmaktadır. Dairemizin yerleşik uygulamalarına göre geçersiz taşınmaz satımına ilişkin sözleşmelerde denkleştirici adalet ilkesi uygulanarak davacının ödediği paranın ulaşacağı alım gücünün iadesi gerekir ise de; yargılama sırasında yürürlüğe giren 5543 sayılı kanun ile bu konuda özel düzenleme yapılmıştır. Ancak anılan yasa ile ilgili olarak iptal istemi ile Anayasa Mahkemesine başvurulduğu ve yürütmeyi durdurma kararı verildiği anlaşıldığından, mahkemece bu davanın bekletici mesele yapılarak hasıl olacak sonuca göre hüküm tesisi gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+2- Bozma nedenine göre tarafların sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, ikinci bentte açıklanan nedenlerle tarafların temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde davacıya iadesine, 23.1.2008 gününde oybirliğiyle karar verildi.
