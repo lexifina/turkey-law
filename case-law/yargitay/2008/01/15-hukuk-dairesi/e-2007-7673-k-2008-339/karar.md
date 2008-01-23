@@ -1,0 +1,6 @@
+(Kapatılan)15. Hukuk Dairesi 2007/7673 E. , 2008/339 K.
+
+"İçtihat Metni"Davacı ... Küçük ve Orta Ölçekli San. Geliştirme ve Des. İdaresi Başkanlığı ile davalılar ... Dek. San. Tic. Ltd. Şti. vs. arasındaki davadan dolayı Ankara 3.Asliye Ticaret Mahkemesince verilen 11.07.2007 gün ve 668-349 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Taraflar arasındaki uyuşmazlık 12.11.2004 tarihli Bilgisayar Yazılımı Desteği Sözleşmesinden kaynaklanmaktadır. Davacı ... bilgisayar yazılımı desteğinden yararlanacak olan davalı .... Dek. San. Tic. Ltd. Şti’ne bilgisayar yazılımı desteği sağlamış .... Dek. San. Tic. Ltd. Şti’de bu işi diğer davalı ...’ya yaptırmıştır. Sözleşmede 6183 sayılı Yasada öngörülen gecikme zammından sözedilmesi ve sözü edilen kanun hükümlerine göre geri ödeme yapılacağının kararlaştırılmış olması uyuşmazlığın 6183 sayılı Yasadan kaynaklanmış olduğunu göstermez.Uyuşmazlık, Destek sözleşmesinden kaynaklandığından ve ortada 6183 sayılı Yasadan kaynaklanan bir ihtilaf bulunmadığından temyiz incelemesi Dairemize ait değildir.
+SONUÇ:Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesi ile görevli Yargıtay Yüksek 13.Hukuk Dairesine GÖNDERİLMESİNE, 23.01.2008 gününde oybirliğiyle karar verildi.
