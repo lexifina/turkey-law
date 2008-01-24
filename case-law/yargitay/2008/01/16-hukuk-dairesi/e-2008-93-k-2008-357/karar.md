@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/93 E. , 2008/357 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tespitinden doğan, dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 119 ada 1 parsel sayılı 3666.39 metrekare yüzölçümündeki taşınmaz ham toprak vasfındaki yerlerden olması nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, kısmen reddine ve çekişmeli parselin fen bilirkişisinin krokisinde (A) harfi ile gösterilen 1494,531 metrekarelik kısmının davacı ... adına tesciline, (B) harfi ile gösterilen 2171,765 metrekarelik kısmının tespit gibi davalı Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dava konusu taşınmazın sınırında orman bulunduğu anlaşılmaktadır. Mahkemece orman yönünden araştırma, inceleme ve uygulama yapılmamıştır. Anayasa'nın 169/2 ve 3402 sayılı Kadastro Kanunu'nun 18/2.maddeleri uyarınca, ormanların zilyetlikle kazanılması mümkün değildir. Hal böyle olunca, bölgede bulunan ormanların kadastrosunun yapılıp yapılmadığı araştırılmalı, orman kadastrosu yapılmış ise kadastro haritası ve tutanağı ormancı bilirkişiler aracılığı ile usulen mahalline uygulanmalı, taşınmazın bulunduğu bölgede orman kadastrosu yapılmamış ise 1/25.000 ölçekli memleket haritası, amenajman planı ve hava fotoğrafları getirtilerek 683l sayılı Orman Kanunu'nun l.maddesi uyarınca ormancı bilirkişilerden düşünce alınmalı, tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmelidir. Eksik inceleme ile hüküm kurulması isabetsiz olduğundan temyiz itirazlarının bu nedenle kabulü ile hükmün BOZULMASINA 24.1.2008 gününde oybirliği ile karar verildi.
