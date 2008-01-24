@@ -1,0 +1,16 @@
+21. Hukuk Dairesi 2007/3366 E. , 2008/863 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Salihli İş Mahkemesi
+TARİHİ : 22/12/2006
+NUMARASI : 2002/83-2006/138
+
+Davacı, davalılardan işveren ait işyerinde 12.7.1982-15.12.2001 tarihleri arasında geçen sigortalı çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Davacı, davalıya ait işyerinde 12.07.1982-15.12.2001 tarihleri arasında hizmet akdine dayalı olarak sürekli çalıştığının tesbitini istemiştir. Mahkemece davanın kısmen kabulüne, 20.04.1993-21.11.2001 tarihleri arası eksik bildirilen günlerin tesbitine karar verilmiş ise de bu sonuca eksik araştırma ve inceleme ile varılmıştır.
+Gerçekten, davacının, işyerindeki çalışmaları işe giriş bildirgelerine, aylık ve üç aylık bordrolara dayanılarak Kuruma kısmi olarak bildirilmiş ve bildirime uygun olarak da primleri ödenmiştir. Öte yandan işe giriş bildirgesi ve bordrolar davacı çalışmalarının işyerinde kesintili geçtiğinin karinesidir. Karinenin tersinin ise eşdeğerdeki belgelerle kanıtlanması gerektiği söz götürmez. Bu gibi durumlarda çalışma olgusunu ortaya koyabilecek inandırıcı ve yeterli kanıtlar aranmalı, kamu düzenine dayalı bu tür davalarda hakim, görevi gereği doğrudan soruşturmayı genişleterek sigortalılık koşullarının oluşup oluşmadığını belirlemelidir. Bu yön, Yargıtay Hukuk Genel Kurulu’nun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555, 5.2.2003 gün 2003/21-35-64, 15.10.2003 gün 2003/21-634-572, 3.11.2004 gün 2004/21-480-579 ve 2004/21-479-578, 10.11.2004 gün 2004/21-538 ve 1.12.2004 gün 2004/21-629 sayılı kararlarında da vurgulanmıştır.
+Mahkemece yapılacak iş, öncelikle , davacının tesbitini istediği ve eksik incelemeye konu olan 1993/1-2001/3. dönemleri arası tüm sürelerle ilgili olarak imzalı ücret bordrolarının istenerek bordrolarındaki davacı imzaları üzerinde uzman bilirkişilere imza incelemesi yaptırmak; imzaların davacıya ait olduğunun tespit edildiği dönemler varsa, imzalı ücret bordrolarındaki süreler kadar çalışıldığı kabul edilmeli ,dışında kalan sürelerin reddine karar verilmeli.İmzaların davacıya ait olmadığının belirlediği veya imzalı ücret bordrosu olmayan dönemler için ise işverenin kayıtlarına geçmiş bu dönemin tamamında çalışan bordro tanıkları araştırılmalı bulunamadığı takdirde bu dönemler için iş ilişkisini bilen, işverenler tarafından Kuruma bildirilen komşu işyerleri çalışanları veya işverenleri gibi kişilerin bilgilerine başvurmak ve tüm deliller toplandıktan sonra bir arada değerlendirilip elde edilecek sonuca göre karar verilmesinden ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ve yetersiz bilirkişi raporu ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 24.01.2008 gününde oybirliğiyle karar verildi.
