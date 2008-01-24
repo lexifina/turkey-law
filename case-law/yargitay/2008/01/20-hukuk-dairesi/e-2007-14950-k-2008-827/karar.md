@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/14950 E. , 2008/827 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki 2/B madde uygulamasına itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişi ile davalı Bakanlık tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı gerçek kişi, ... Köyü, Kocaoğlanlı Köyü, ... Kepiri mevkiinde bulunan taşınmazın zilyetliğinde olduğunu, ancak yörede 01.06.2005 tarihinde ilan edilen orman kadastro çalışmalarında orman sınırları içine alındığını belirterek çekişmeli taşınmazın orman sınırları dışına çıkarılması talebi ile orman kadastro çalışmasına 6 aylık askı ilan süresi içinde dava açmıştır. Mahkemece yapılan yargılama sonucunda davanın reddine karar verilmiş, hüküm davacı gerçek kişi ile davalı Bakanlık tarafından temyiz edilmiştir.
+Dava, 6 aylık askı ilan süresi içinde açılan orman kadastro çalışması ve 2/B madde uygulamasına itiraz davası niteliğindedir.
+Toplanan deliller, uzman orman bilirkişi ve tüm dosya kapsamından, çekişmeli taşınmazın orman kadastro çalışmalarında tüm yönlerden orman olarak sınırlandırılan taşınmazlar ile çevrili olduğu, resmi belgelerde münhani eğrilerinin sık olduğu, yeşile ... alanda yer aldığı, eğiminin % 45 olduğu, orman sayılan yerlerden olduğu saptanarak mahkemece davanın reddi yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; davalı Orman Bakanlığı, kendisini vekil ile davada temsil ettirmesine rağmen mahkemece vekalet ücreti takdir edilmemesi doğru görülmemiş ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle; hükümde 3. fıkrasındaki "davalı İdare" cümlesi yerine "davalı İdareler" ve 3. fıkra 2. satırdaki "30.00.-YTL" yerine "30.00.-'ar YTL" denilmek suretiyle hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının gerçek kişiye yükletilmesine, Hazineden harç alınmasına yer olmadığına 24/01/2008 günü oybirliğiyle karar verildi.
