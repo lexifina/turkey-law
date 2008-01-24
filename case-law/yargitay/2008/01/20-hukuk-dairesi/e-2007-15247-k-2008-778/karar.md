@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/15247 E. , 2008/778 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı dava dilekçesiyle; Ormana Beldesi, ... Mevkiinde bulunan, 3.5 dönüm miktarındaki taşınmazın, ... süredir zilyetliğinde bulunduğunu, yörede 2004 yılında ilk kez yapılan ve 03.04.2007-03.10.2007 tarihleri arasında ilan edilen orman kadastrosu sırasında, öncesi tamamen orman dışında olan taşınmazın kadastro komisyonu tarafından orman sayılarak orman alanı içinde bırakıldığını, işlemin iptali ile taşınmazın tamamının orman alanı dışına alınmasını istemiştir. Mahkemece; dava konusu taşınmaz her ne kadar eski tarihli memleket haritası ve amenajman haritasına göre makilik alan olarak görünse ve eğiminin % 1 olup ... muhafaza karakteri taşımasa da, 6831 Sayılı Yasanın 17. maddesi gereğince orman içi açıklık niteliğinde olması gerekçesiyle davanın reddine ve teknik bilirkişi raporuna ekli krokide (A) ile gösterilen 2885,93 m² yüzölçümündeki taşınmazın orman sayılan yerlerden olduğunun tespitine karar verilmiş; hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, altı aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada taşınmazın 6831 Sayılı Yasanın 17/2. maddesi kapsamında orman içi açıklık olması nedeniyle orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 24/01/2008 gününde oybirliği ile karar verildi.
