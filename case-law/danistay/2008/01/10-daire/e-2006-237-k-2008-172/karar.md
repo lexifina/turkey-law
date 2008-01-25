@@ -1,0 +1,31 @@
+10. Daire 2006/237 E. , 2008/172 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONUNCU DAİRE
+Esas No : 2006/237
+Karar No: 2008/172
+
+Temyiz Eden (Davalı) : Çevre ve Orman Bakanlığı - ANKARA
+Karşı Taraf (Davacı) : …
+İstemin Özeti :… ili, … İlçesi, … Köyünde tarım ve hayvancılıkla uğraşan davacının, 30.7.2004 tarihinde avlanması yasaklanmış hayvanların saldırısı sonucu 6 adet büyükbaş hayvanından birinin parçalanarak öldürülmesi, üç tanesinin de yaralanması nedeniyle uğranıldığı ileri sürülen toplam 5.500 YTL maddi ve manevi zararın yasal faiziyle birlikte tazmini istemiyle açılan dava sonucunda; … İdare Mahkemesince dilekçenin görevli mercii olan Çevre ve Orman Bakanlığı'na tevdii yolunda verilen … tarih ve E:..., K:… sayılı kararın temyizen incelenerek bozulması istenilmektedir.
+Savunmanın Özeti : Savunma verilmemiştir.
+D.Tetkik Hakimi : …
+Düşüncesi : Uyuşmazlıkta davacı, büyükbaş hayvanlarına saldıran ayıların davalı idarece avlanmasının yasaklanmış olması nedeniyle tüfeğiyle vuramadığını, sadece havaya ateş ederek korkutup kaçırmaya çalıştığını, bu arada da üç ayının saldırısı sonucunda altı adet büyükbaş hayvanından birinin parçalanarak öldürüldüğünü, üç tanesinin de yaralandığını belirterek uğradığı ileri sürülen toplam 5.500 YTL maddi ve manevi zararın yasal faiziyle birlikte tazmini istemiyle davayı açmıştır.
+Bu durumda, zarar; idari eylemden değil, ayıların avlanmasının yasaklandığı av yasağı kararından ve bu kararın icrasındandan doğmaktadır. Dolayısıyla 2577 sayılı Yasanın 13.maddesinde idari eylemden doğan zararlar için öngörülen idareye başvurma şartının aranmaması gerekmektedir
+Belirtilen nedenle, .İdare Mahkemesince merciine tevdi kararı verilmesinde yasal hükümlere uyarlık bulunmadığından, temyize konu mahkeme kararının bozulması gerektiği düşünülmektedir.
+Danıştay Savcısı : …
+Düşüncesi :İdare ve vergi mahkemelerince verilen kararların temyizen incelenerek bozulabilmesi için, 2577 sayılı İdari Yargılama Usulü Kanununun 49 uncu maddesinin birinci fıkrasında belirtilen nedenlerin bulunması gerekmektedir.
+Temyiz dilekçesinde öne sürülen hususlar, söz konusu maddede yazılı nedenlerden hiçbirisine uymadığından, istemin reddi ile temyiz edilen mahkeme kararının onanmasının uygun olacağı düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay Onuncu Dairesince gereği görüşüldü:
+Dava, … ili, … İlçesi, … Köyünde tarım ve hayvancılıkla uğraşan davacının, 30.7.2004 tarihinde avlanması yasaklanmış hayvanların saldırısı sonucu 6 adet büyükbaş hayvanından birinin parçalanarak öldürülmesi, üç tanesinin de yaralanması nedeniyle uğranıldığı ileri sürülen toplam 5.500 YTL maddi ve manevi zararın yasal faiziyle birlikte tazmini istemiyle açılmıştır.
+… İdare Mahkemesince dilekçenin görevli mercii olan Çevre ve Orman Bakanlığı'na tevdiine karar verilmiştir.
+Davalı idare tarafından, hukuka aykırı olduğu ileri sürülerek anılan mahkeme kararının temyizen incelenip bozulması istenilmektedir.
+İdari işlemler; idari makam ve mercilerin idari faaliyetleriyle ilgili alanda, idare hukuku çerçevesinde, tek taraflı irade açıklamasıyla hukuk aleminde sonuç doğuran, kesin ve yürütülmesi zorunlu nitelikteki tasarruflarıdır. Temelinde bir idari karar veya işlem olmayan, fizik alanında görülen iş, hareket, ameliye ve çalışmalar ile idarenin hareketsiz kalması ise, idari eylem olarak adlandırılmaktadır. İdari işlemler hukuk aleminde değişiklik yapan, yenilik doğuran irade açıklamalarını yansıttığı halde, hukuk alanında değişiklik ve yenilik yapmayan idari eylemler, sadece ilgililerin hak ve yetkilerini kullanmaları koşuluyla hukuki etki ve sonuçlar doğurabilir.
+2577 sayılı İdari Yargılama Usulü Hakkında Kanun'un 12.maddesinde; "İlgililer haklarını ihlal eden bir idari işlem dolayısıyla Danıştaya ve idare ve vergi mahkemelerine doğrudan doğruya tam yargı davası veya iptal ve tam yargı davalarını birlikte açabilecekleri gibi ilk önce iptal davası açarak bu davanın karara bağlanması üzerine, bu husustaki kararın veya kanun yollarına başvurulması halinde verilecek kararın tebliği veya bir işlemin icrası sebebiyle doğan zararlardan dolayı icra tarihinden itibaren dava süresi içinde tam yargı davası açabilirler. Bu halde de ilgililerin 11 nci madde uyarınca idareye başvurma hakları saklıdır." hükümleri yer almış; anılan Yasanın 13. maddesinde ise; "İdarii eylemlerden hakları ihlal edilmiş olanların idari dava açmadan önce, bu eylemleri yazılı bildirim üzerine veya başka suretle öğrendikleri tarihten itibaren bir yıl ve her halde eylem tarihinden itibaren beş yıl içinde ilgili idareye başvurarak haklarının yerine getirilmesini istemeleri gereklidir. Bu isteklerin kısmen veya tamamen reddi halinde, bu konudaki işlemin tebliğini izleyen günden itibaren veya istek hakkında altmış gün içinde cevap verilmediği takdirde bu sürenin bittiği tarihten itibaren dava süresi içinde dava açılabilir." hükümleri bulunmaktadır.
+Dosyanın incelenmesinden; davacı, 30.7.2004 tarihinde büyükbaş hayvanlarına saldıran ayıların davalı idarece avlanmasının yasaklanmış olması nedeniyle tüfeğiyle vuramadığını, sadece havaya ateş ederek korkutup kaçırmaya çalıştığını, bu arada da üç ayının saldırısı sonucunda altı adet büyükbaş hayvanından birinin parçalanarak öldürüldüğünü, üç tanesinin de yaralandığını belirterek uğradığı ileri sürülen toplam 5.500 YTL maddi ve manevi zararın yasal faiziyle birlikte tazmini istemiyle davayı açmıştır.
+Görüldüğü üzere, ayıların saldırması ve bu hayvanların avlanmasının idarece yasaklanmış olması nedeniyle, davacının tüfeğiyle vuramaması sonucu zararın oluşmasında her hangi bir idari eylem bulunmamakta; zarar idari işlem olan av yasağı kararından ve bu kararın icrasından doğmaktadır.
+Bu durumda, 2577 sayılı Yasanın 12.maddesi kapsamında bulunan uyuşmazlıkta, anılan Yasanın 13.maddesinde idari eylemden doğan zararlar için öngörülen idareye başvurma şartının aranmaması gerektiğinden, İdare Mahkemesince merciine tevdi kararı verilmesine ilişkin temyize konu mahkeme kararında hukuka uyarlık bulunmamaktadır.
+Açıklanan nedenlerle, 2577 sayılı Yasanın 49. maddesine uygun bulunan temyiz isteminin kabulüyle, … İdare Mahkemesinin … tarih ve E:..., K:… sayılı kararının bozulmasına, dosyanın yeniden karar verilmek üzere anılan idare Mahkemesine gönderilmesine, 25.1.2008 tarihinde oybirliğiyle karar verildi.
