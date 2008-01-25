@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2007/16504 E. , 2008/446 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar, arasındaki tapuda isim tashihi davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 04.07.2007 gün ve 2007/8078-8713 sayılı ilamiyle temyiz isteminin reddine karar verilmişti. Süresi içinde davalı idare vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Davanın kabulüne dair verilen hüküm davalı idarenin temyizi üzerine 04.07.2007 günü incelenmiş, dairece davalı vekili tarafından temyiz süresi geçirildiği gerekçesi ile temyiz isteminin reddine karar verilmiştir. Karar düzeltme üzerine yapılan şimdiki incelemede 25.04.2007 tarihinin davacı vekiline yapılan tebliğe ilişkin olduğu, davalı vekiline hüküm tebliğinin yapılmadığı anlaşılmıştır. Tapu Sicil Müdürlüğü vekilinin 14.05.2007 tarihinde yaptığı temyiz başvurusu süresindedir. Açıklanan nedenle Dairemizin temyiz isteminin reddine dair 04.07.2007 gün ve 2007/8078-8713 sayılı ilamının ortadan kaldırılmasına karar verildi. Süresinde olduğu anlaşılan temyiz itirazlarının incelenmesine geçildi:
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, Harçlar Kanunun 13/J maddesi gereğince Hazineden harç alınmasına yer olmadığına, 25.01.2008 tarihinde oybirliği ile karar verildi.
