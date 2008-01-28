@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/11195 E. , 2008/540 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Geri çevirme kararında dava konusu taşınmazın imar planı içinde olup olmadığı, imar planı içinde ise tarihi, ölçeği ve türü (...-uygulama), belediye ve diğer altyapı hizmetlerinden, (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskun olup olmadığı, ... imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine mesafesi, beldenin gelişme istikametinde olup olmadığı hususlarının belediye başkanlığından sorularak alınacak cevap yazılarının dosyaya konulması isetenilmiş ise de, alınan cevabi yazıda dava konusu taşınmazın 11.01.2007 gün ve 14 sayılı Belediye Meclisi Kararı ile kesinleşen ilave ve revizyon imar planı kapsamına rastladığı, 1/1000 ölçekli imar planı içinde kaldığı bildirilmiştir.
+Dava konusu Günyazı 1581 sayılı taşınmazın değerlendirme tarihi olan 21.11.2005 tarihi itibariyle imar planı içinde olup olmadığı, imar planı içinde ise tarihi, ölçeği ve türü (...-uygulama), belediye ve diğer altyapı hizmetlerinden, (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskun olup olmadığı, ... imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine mesafesi, beldenin gelişme istikametinde olup olmadığı hususlarının belediye başkanlığından sorularak alınacak cevap yazılarının dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere dosyanın iadesi için mahkemesine bir kez daha GERİ ÇEVRİLMESİNE, 28.1.2008 gününde oybirliğiyle karar verildi.
