@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/4174 E. , 2008/551 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin dava dışı ... Seramik A.Ş’ne olan borcunun kapatılması için davalının dava dışı şirketin muhasebe müdürü olduğu sırada davalıya verilen 13 adet senedin 11 adedinin davalı tarafından lehtarı dava dışı anılan şirket yazıldığı halde 2 adedine, lehtar olarak davalının adı yazılarak icra takibine konulduğunu ileri sürerek bu senetlerden dolayı müvekkilinin davalıya borçlu olmadığına %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin dava dışı şirketin yanında muhasebeci olarak çalıştığı sırada ödeme gücü olmayan davacı için dava dışı ...A.Ş’den peşin olarak mal alıp malın vadeli satış fiyatı üzerinden davacıdan davaya konu senetleri aldığını beyan ederek davanın reddini savunmuş, %40 tazminata karar verilmesini talep etmiştir.
+Mahkemece senetlerde malen kaydının bulunduğu, davalının davaya karşı beyanlarında dava konusu senetlerin ihdas sebebini talil etmediği, senetler karşılığında dava dışı ... A.Ş’ne peşin ödeme yaparak davacının mal almasını sağladığını ileri sürdüğü, senetlerin karşılığının satılan mal olduğunun belirlendiği, davacının senet bedellerini ödediğine ilişkin makbuz sunamadığı gibi yemin deliline de dayanmadığı gerekçesiyle davanın reddine, %40 tazminatın davacıdan tahsiline karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 29.01.2008 gününde oybirliğiyle karar verildi.
