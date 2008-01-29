@@ -1,0 +1,17 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/10948 E. , 2008/1074 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davacı ve davalı ... ... avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, konut satın almak için davalılara ait ... ofisine başvurduğunu, beğendiği konut için davalılara satış bedeline mahsuben 2.000.000.000 TL ödediğini ancak tapuda işlem yapılacağı gün davalıların gelmediğini, ödediği bedelin iadesi için davalılar aleyhine icra takibi başlattığını, davalıların haksız olarak takibe itiraz ettiklerini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmedilmesini istemiştir.
+Davalılardan ... yargılamaya katılmamış, diğer davalı ise satılacak olan konutun malikinin kendilerine cayma akçesi alınması konusunda verdiği yetkiye dayanarak davacıdan para aldıklarını, davacının taşınmazı almaktan vazgeçmesi nedeniyle parasının iade edilmediğini savunarak davanın reddini dilemiştir.
+Mahkemece asıl alacak yönünden davanın kabulüne, itirazın iptali ile takibin devamına, davacının icra inkar tazminatı isteminin reddine karar verilmiş; hüküm davacı ve davalı ... tarafından temyiz edilmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı ... ...’ın tüm temyiz itirazlarının reddi gerekir.
+2-Davacının temyiz itirazlarının incelenmesinde; davacı itirazın iptali ile birlikte inkar tazminatını talep etmiştir. İ.İ.K.nun 67 inci maddesinin 2. fıkrası hükmünce, ...icra-inkar tazminatına hükmedilebilmesi için borçlunun takip sırasında ödeme emrine itiraz etmesi ve alacaklının alacağını mahkemede dava ederek haklı çıkması yasal koşullardandır. Burada borçlunun kötüniyetli itiraz etmiş bulunması yasal koşullardan değildir. İnkar tazminatı, aleyhinde yapılan icra kovuşturmasına itiraz edip ... ve işin itirazla çabuk bitirilmesine engel olan borçluya karşı konulmuş bir yaptırımdır.
+Bunlardan ayrı; alacağın likit ve belli olması gerekir. Daha geniş bir açıklama ile borçlu tarafından alacağın gerçek miktarı belli, sabit ve belirlenmek için bütün unsurlar bilinmekte veya bilinmesi gerekmekte, böylece borçlu tarafından tahkik ve tayin edilmesi mümkün nitelikle olması yeterlidir.
+Borçlu yalnız başına ne kadar borçlu olduğunu tesbit edebilir durumda ise, alacağın likit ve muayyen olduğunun kabulü zorunludur. Öte yandan, alacağın muhakkak bir belgeye bağlı olması da şart değildir.
+Açıklanan yasal kuralların ışığında takip konusu alacak değerlendirildiğinde icra-inkar tazminatına hükmedilmesi gerekir. Mahkemece davacının bu istemin reddine karar verilmesi usul ve yasaya aykırıdır. Bozma nedenidir.
+Ne var ki, bu yanlışlıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HUMK.nun 438/7 maddesi hükmü gereğidir.
+SONUÇ: Yukarıda birinci bentte belirtilen nedenle davalının temyiz itirazlarının reddine, ikinci bentte belirtilen nedenle temyiz olunan kararın hüküm fıkrasının (2) nolu bendindeki sözlerin hükümden tamamen çıkarılmasına, yerine “Davacının icra inkar tazminatı talebinin kabulü ile hükmedilen asıl alacak miktarının % 40’ı oranında icra inkar tazminatının davalılardan tahsiline “ sözlerinin eklenmesine, hükmün düzeltilmiş bu şekli ile ONANMASINA, peşin alınan harcın istek halinde iadesine, 29.1.2008 gününde oybirliğiyle karar verildi.
