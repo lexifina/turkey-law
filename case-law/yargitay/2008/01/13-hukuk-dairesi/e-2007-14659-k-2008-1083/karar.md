@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/14659 E. , 2008/1083 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı hakkında ipoteğin paraya çevrilmesi yolu ile icra takibi başlattığını, davalının haksız olarak takibe itiraz ettiğini, ipotek konusu borcun belge karşılığında 4000 YTL nın ödendiğini, başkaca ödeme yapılmadığını, itirazın haksız olduğunu iddia ederek itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı davacıya oğlu ve şirketi aracılığı ile ipotek bedelinin üstünde ödeme yaptıklarını, dava konusu ipotekle ilgili menfi tespit ve ipoteğin fekki davası açtıklarını, davacının tefeci olup hakkında suç duyurusunda bulunduklarını savunarak davanın reddini dilemiştir.
+Mahkemece davanın kısmen kabulüne, itirazın 18.500 YTL üzerinden iptali ile takibin devamına karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı davalının oğluna verdiği borç para karşılığında davalıya ait taşınmaza ipotek tesis edildiğini, davalı ve oğlunun borcu ödememesi nedeniyle başlatılan icra takibine davalının haksız olarak itiraz ettiğini iddia ederek eldeki davayı açmıştır. Davalı ise, ödeme savunmasında bulunmuş ve davacı aleyhine ... 7. Asliye Ticaret Mahkemesine ipoteğin fekki ve menfi tespit davası açtığını, dosyaların birleştirilmesini istemiş ve tefeci olan davacı hakkında suç duyurusunda bulunduklarını bildirmiştir. Dosyaya celbedilen davalı tarafından açılan menfi tespit ve ipoteğin fekki davası 1.11.2006 tarihinde işlemden kaldırılmış ise de karar kesinleşmemiş olup bu dosya içerisinde davacı adına yapılmış bir takım ödemeler bulunmaktadır. Mahkemece öncelikle bu ödeme belgelerinin mahiyeti taraflara açıklattırılmalı, olayla ilgili davacı hakkında suç duyurusunda bulunulduğu bildirildiğinden buna ilişkin evrak celbedilmeli, davalı banka havaleleri ile de ödeme yapıldığını iddia ettiğinden gerekirse ilgili bankalardan belirtilen tarihlerde ödeme yapılıp yapılmadığı sorulmalıdır. Mahkemece eksik inceleme ile yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 29.1.2008 gününde oybirliğiyle karar verildi.
