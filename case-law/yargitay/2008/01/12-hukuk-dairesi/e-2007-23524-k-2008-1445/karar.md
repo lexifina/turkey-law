@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2007/23524 E. , 2008/1445 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 9. İcra Mahkemesi
+TARİHİ : 29/03/2007
+NUMARASI : 2006/1486-2007/293
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasına mutazammın 26.10.2007 tarih, 16232/19628 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu .......Tekstil San. ve Tic. Ltd. Şti. hakkında kambiyo senedine mahsus yapılan takiple ilgili olarak ödeme emri borçlu şirket adına yetkili tasfiye memuru F.G.’na 15.12.2006 tarihinde tebliğ edildiği görülmüştür. Adı geçen tasfiye memuru 04.01.2006 tarih, 2006/221 yevmiye no ile Adana 9. Noterliğinden düzenlemiş olduğu ihtarname ile tasfiye memurluğu görevinden istifa ettiğini tasfiye halindeki borçlu şirkete bildirdiği görülmüştür. Bu istifa tarihinden sonra 19.12.2006 tarihinde F.G.İcra Mahkemesi’ne başvurarak kendisine yapılan tebligatın iptalini talep etmiştir. 7201 Sayılı Tebligat Kanunu 32. maddesi uyarınca tebliğ işleminin usulüne aykırı olarak yapılmış olması halinde bu durumun düzeltilmesi için başvuru hakkı tebliğ yapılan muhataba aittir. Tebliğ yapılan muhatap tasfiye halindeki borçlu ....... Tekstil San. ve Tic. Ltd. Şti olup, bunun yetkilisi tarafından söz konusu tebliğ işleminin iptalinin talep edilmesi gerekir. Şikayetçi, şikayet tarihi itibariyle şirket yetkilisi olmadığından işlemin iptalini istemesinde aktif husumet ehliyeti bulunmamaktadır. Mahkemece husumet sebebiyle şikayetin reddine karar verilmesi yerine kabulüne karar verilmesi isabetsiz olup, mahkemece kararının bu nedenle bozulması gerekirken onandığı anlaşıldığından alacaklı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 26.10.2007 tarih, 2007/16232-2007/19628 sayılı onama kararının kaldırılmasına mahkeme kararının yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 29.01.2008 gününde oybirliğiyle karar verildi.
