@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2007/6525 E. , 2008/574 K.
+
+"İçtihat Metni"
+Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit-istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalı şirketin elektrik abonesi olduğunu, davalı tarafından müvekkili aleyhine kaçak elektrik kullandığından bahisle fatura tanzim edildiğini, yapılan işlemin hukuka aykırı olduğunu, müvekkilinin kaçak kullanımının sözkonusu olmadığı gerekçesi ile müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili elemanları tarafından yapılan kontrolde davacıya ait sayaç makinalarına ve numaratörlerine müdahale edildiğinin tespit edildiğini, bu nedenle dava konusu tahakkukun yapıldığını, yapılan işlemin hukuka uygun olduğunu belirterek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda taraflar arasındaki sözleşme nedeni ile davacının davalı kurumun elektrik abonesi olduğu, davalı tarafından davalı aleyhine kaçak elektrik kullanımı nedeni ile fatura düzenlendiği, ancak davacının kaçak elektrik kullanmadığı gerekçesi ile davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-29.11.2006 tarihli ara kararı ile davalı tarafından karşılanan 750.00.-YTL. ek bilirkişi ücretinin davacı tarafından ödendiğinin kabulü ile bu şekilde hüküm kurulması doğru değil ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK.nun 438/7. maddesi uyarınca hükmün düzeltilerek onanmasına karar verilmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hüküm fıkrasının (3) numaralı bendinin son iki satırında yer alan “davacının yaptığı (1.168.30.-YTL.) yargılama gideri ile birlikte davalıdan alınarak davacıya verilmesine” cümlesinin karar metninden çıkarılarak yerine “davacı tarafından yapılan (418.30.-YTL.) yargılama giderinin davalıdan alınarak davacıya verilmesine, davalı tarafından yapılan (750.00.-YTL.) yargılama giderinin davalı üzerinde bırakılmasına” cümlesinin yazılarak hükmün düzeltilmiş bu şekli ile ONANMASINA, peşin harcın istek halinde iadesine, 31.01 .2008 gününde oybirliğiyle karar verildi.
