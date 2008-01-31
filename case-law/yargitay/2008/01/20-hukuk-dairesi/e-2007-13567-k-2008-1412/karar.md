@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/13567 E. , 2008/1412 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında Apasaraycık Köyü 210 ada 61, 63, 74 ve 75 parsel sayılı sırasıyla 4436,10 m2, 3635,54 m2, 6737,71 m2 ve 4202,94 m2 yüzölçümündeki taşınmazlar, belgesizden tarla nitelikleriyle kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Davacı ..., taşınmazıların orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu 61, 63, 74 ve 75 sayılı parsellerin (B) ile gösterilen sırasıyla 3058,06 m2, 1187,98 m2, 1599,63 m2 ve 1889,38 m2 yüzölçümündeki bölümlerinin orman niteliği ile Hazine adına, aynı parsellerin (A) ile gösterilen sırasıyla 1402 m2, 2399,81 m2, 5149,83 m2 ve 2317,31 m2 yüzölçümündeki bölümlerinin tespit gibi davalı gerçek kişi adına tapuya tesciline karar verilmiş, hüküm davacı ... vekili tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılan yerlerden olduğu anlaşıldığına ve ... bilirkişi tarafından yapılan sayısallaştırma sonucu oluşan koordinatlarına göre taşınmazların gerçek yüzölçümlerinin belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 31/01/2008 gününde oybirliği ile karar verildi.
