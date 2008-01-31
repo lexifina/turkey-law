@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/12213 E. , 2008/1193 K.
+
+"İçtihat Metni"... Su ve Kanalizasyon İdaresi Genel Müdürlüğü vekili avukat ... ile ..., İhbar Edilenler 1-... ... 2-... ... aralarındaki dava hakkında ... 3. Asliye Hukuk Mahkemesinden(Tüketici Mahkemesi Sıfatıyla) verilen 3.4.2007 gün ve 322-87 sayılı hükmün davalı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Davacı 586,82 YTL alacak için istemde bulunmuş, mahkemece 3.4.2007 gününde davanın kısmen kabulüne karar verilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL’ye çıkarılmıştır. Yine 1.6.2005 tarih ve 5236 sayılı yasanın 19. maddesiyle eklenen Ek madde 4 uyarınca temyiz parasal sınırı ... Bakanlığınca tespit ve ilan olunan yeniden değerlendirilme oranında arttırılıp her takvim yılı başından geçerli olacak şekilde uyarlanacağı hükme bağlanmıştır.Yeniden değerlendirme oranı 2007 yılı için 7.8 olarak açıklanmış olmakla bu durumda temyiz sınırı 1,170.00 YTL dir. Bu durumda davalı tarafından temyizi istenen bölüm karar tarihi itibariyle 1.170,00 YTL yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427 maddesinin 2.fıkrası gereğince davalının temyiz talebinde bulunma ... bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davalının temyiz dilekçesinin REDDİNE, peşin harcın istek halinde iadesine 31.1.2008 gününde oybirliğiyle karar verildi.
