@@ -1,0 +1,19 @@
+(Kapatılan)20. Hukuk Dairesi 2007/15261 E. , 2008/1542 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAHİLİ DAVALI : HAZİNE
+
+Taraflar arasındaki pafta yenilenmesine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... Köyü eski 676 parsel sayılı 3589,48 m2 yüzölçümündeki taşınmaz, 2859 Sayılı Yasaya göre yapılan yenileme çalışmaları sonucu ... 115 ada 6 parsel numarası verilerek 5162,01 m2 yüzölçümü ile tespiti yapılıp, 11.02.2005 - 14.03.2005 tarihleri arasında askı ilanına çıkarılmıştır. Davacı ..., taşınmazın kesinleşmiş orman sınırları içinde kaldığını, orman sayılan yerlerden olduğunu ileri sürerek tapusunun iptali ile orman niteliği ile Hazine adına tescili iddiası ile askı ilan süresi içinde dava açmıştır. Mahkemece davanın REDDİNE, çekişmeli parselin 6831 Sayılı Yasanın 2/B maddesi kapsamında kaldığı anlaşılmakla tesbit gibi Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2859 Sayılı Yasa gereğince yapılan pafta yenilemesine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 04.04.1990 tarihinde ilan edilerek kesinleşmiştir.
+2859 Sayılı Yasanın 5. maddesi gereğince yenileme tespitlerine yapılacak itirazlar ve komisyon kararlarına karşı açılacak davalar 3402 Sayılı Yasa hükümlerine göre kadastro mahkemelerinde çözümlenir. Yine aynı yasanın 4. maddesi gereğince “yenileme yalnız teknik çalışmaları kapsar. Tapu siciline geçmiş veya geçmemiş mülkiyet ve mülkiyete ilişkin haklar inceleme konusu yapılamaz...” Somut olayda, dava yenileme tespitine karşı askı süresi içinde açıldığından, 5. madde gereğince davaya bakma görevi kadastro mahkemesine aittir. 4. madde hükmüne göre kadastro mahkemesinin görevi, teknik çalışmaları kapsayan yenileme işleminin yasaya ve yönetmeliğe uygun yapılıp yapılmadığını belirlemek suretiyle sadece bu konuda davanın esası hakkında bir karar vermekten ibarettir. Paftaların yenilenmesine itiraz davalarında tapu siciline geçmiş veya geçmemiş mülkiyet ve mülkiyete ilişkin haklar inceleme konusu yapılamaz.
+-2-
+2007/15261 - 2008/1542
+
+Davalıya ait taşınmazın sınırında devlet ormanı vardır. Temyize konu dava paftaların yenilemesi sırasında hata yapıldığı iddiasıyla birlikte kesinleşen orman tahdidi içinde kalan davalıya ait tapu kaydının iptali ile orman niteliğiyle Hazine adına tescili iddiasını da kapsamaktadır. ..., kesinleşen tahdit içinde kalan taşınmazın tapusunun iptal ve tescili isteği ile herhangi bir süreye bağlı kalmadan genel hukuk mahkemesinde dava açabilir. Ancak, bu konudaki dava görevsiz olan kadastro mahkemesinde açılmıştır.
+O halde; mahkemece yapılması gereken iş, paftaların yenilenmesi sırasında 2859 Sayılı Yasanın 4. maddesi ve bu yasa hükümleri uyarınca çıkartılan yönetmelik hükümlerine aykırı işlem yapılıp yapılmadığını saptayarak süresinde açılan davanın esası hakkında hüküm kurmak, çekişmeli taşınmazın kesinleşen orman tahdidi içinde kaldığı iddiasıyla davalıların tapusunun iptal ve tescili isteğiyle açılan davadan dolayı da görevsizliğe karar vermekten ibarettir.
+Davacı Yönetimin paftaların yenilenmesi işlemine karşı açtığı davanın yönetimin lehine ya da aleyhine karara bağlanması, kesinleşen tahdit içinde kalan tapunun iptal ve tescil davası yönünden H.Y.U.Y.’nın 237. maddesi anlamında bir kesin hüküm oluşturacağı da düşünülemez.
+SONUÇ: Yukarıda açıklanan nedenlerle; Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer yönlerin bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde iadesine 01/02/2008 günü oybirliği ile karar verildi.
