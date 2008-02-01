@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2007/23620 E. , 2008/1734 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Eskişehir 1. İcra Mahkemesi
+TARİHİ : 19/06/2007
+NUMARASI : 2007/338-2007/414
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Borçlunun üçüncü kişilerdeki (bankadaki) alacağı–mevduatı İİK’nun 106/2.maddesi gereğince menkul hükmündedir. Bu nedenle, bankadaki mevduatın haczi menkul haczi gibi yapılır. Ancak, bankadaki mevduat hakkında haciz tutanağı düzenlenmesi için mahalline, yani bankaya gidilmesine gerek yoktur. Haciz tutanağı icra dairesinde düzenlenir ve haczi yapan memur, alacaklı ve borçlu tarafından imza edilir. Bu işlemlerin tamamlanması ile borçlunun bankadaki mevduatı haczedilmiş olur. Haczin tekemmülü için bankaya İİK’nun 89.maddesi gereğince haciz ihbarnamesinin de ayrıca tebliğ edilmiş olması şart değildir. İİK’nun 88.maddesinin üst başlığında da açıkça belirtildiği gibi, bankaya haciz ihbarnamesi gönderilmesi, bankadaki mevduatın borçluya ödenmesini önleyen bir muhafaza tedbiridir. Borçlunun bankada mevduatı varsa, bankaya gönderilen haciz yazısı birinci haciz ihbarnamesindeki şartları ihtiva etmese bile geçerli ve yeterli olup, borçlunun mevduatı haczedilmiş sayılır. Haciz tebliğ yazısını alan banka, artık borçluya ödeme yapamaz. Sadece icra dairesine ödemede bulunabilir. Borçlunun, bankada mevduatı yok ya da borca yeterli değil ise, işte o zaman haciz yazısı ile 89/1 haciz ihbarnamesi arasındaki özellik ortaya çıkar.
+Bir başka deyişle, bankada mevduatın bulunmaması halinde İİK’nun 89.maddesindeki koşulları taşımayan haciz yazısı ile anılan maddedeki sonuçlar doğmaz ve borç bankanın zimmetinde sayılamaz. Somut olayda bankaya gönderilen haciz yazısı üzerine bankaca verilen 08.07.2005 tarihli cevap kapsamına göre hareket edilmesi ve ödeme sırası gelen paranın icra dosyasına yatırılması zorunlu bulunmaktadır (HGK 01.12.1999 tarih ve 1999/12-1003 E. 1017 K.).
+Şikayetin reddi yerine 3.kişi bankaya gönderilen yazının haciz yazısı niteliğini taşımasına rağmen 89/1 haciz ihbarnamesi olduğu yazı içeriğine aykırı biçimde kabul edilerek yazılı şekilde hüküm kurulması isabetsizdir.
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 01.02.2008 gününde oybirliğiyle karar verildi.
