@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/11074 E. , 2008/1264 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki işe iade-tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, Türk Hava Yollarında kabin memuru olarak görev yapmakta iken 11.11.2005 tarihinde tebliğ edilen yazı ile 4857 sayılı ... Kanununun 17, 18 ve 19. maddeleri gereğince “hizmetten gerektiği kadar verim alınamadığı” gerekçe gösterilerek ... akdinin feshedildiğini, sekiz yılı aşkın bir süre ile görevini kusursuz ve özenli bir şekilde yerine getirmiş olduğundan akdin feshedilmesinin hukuka aykırı olduğunu ileri sürerek, işe iadesine, davalının işe iadeden imtina etmesi haline ise fazlaya ilişkin hakları saklı kalmak üzere, son brüt ücreti üzerinden 8 aylık ücret tutarında tazminat ve 4 aylık ücret ve diğer haklarının ödetilmesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, feshin haklı olduğu gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Daha önce ... Mahkemesinde açılan davada davacının, hava taşıma işinde çalışmakta olduğundan, 4857 sayılı yasanın 4/a maddesi gereğince ... kanunu kapsamı dışında bulunduğu belirtilerek görevsizlik kararı verilmiş, bu karar temyiz incelemesinden geçmeksizin kesinleşmiştir. 4857 sayılı yasanın 4/a maddesine göre hava taşıma işi, ... Kanunu kapsamı dışında ise de davacı, dosyada mevcut olan 1.2.1999 tarihli sendika üyeliğine kayıt belgesi gereğince aynı zamanda Hava ... Sendikası üyesi olup, Türk Hava Yolları ile Hava ... Sendikası arasında imzalanan ve işyerinde uygulanan 20. dönem “Toplu ... Sözleşmesi” hükümlerinden de yararlanmaktadır.
+2822 sayılı “Toplu ... sözleşmesi, Grev ve Lokavt Kanunu”nun 66. maddesinde, “Bu Kanunun uygulanmasından doğan bütün uyuşmazlıklar ... davalarına bakmakla görevli mahkemelerde çözümlenir.” Hükmü mevcut olup, uyuşmazlığın çözümünde de anılan yasa hükümlerinin uygulanması gerektiğinden, davada görevli mahkemenin ... mahkemesi olduğunun kabulü gereklidir. Bu nedenle mahkemece görevsizlik kararı verilmesi gerekirken, yazılı şekilde işin esası hakkında hüküm kurulmuş olması usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nedenine göre davacının diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, 2. bent gereğince davacının diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz edene iadesine, 4.2.2008 gününde oybirliğiyle karar verildi.
