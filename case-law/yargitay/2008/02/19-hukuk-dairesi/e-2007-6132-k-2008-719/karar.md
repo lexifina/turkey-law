@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/6132 E. , 2008/719 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının keşide ettiği ve ciro yoluyla müvekkili bankaya verilen çekin karşılıksız çıkması üzerine takibe geçildiğini ve davalı hakkında suç duyurusunda bulunulduğunu, davalının karşılıksız çek keşide etmek suçundan mahkum olduğunu, bu arada davalının açtığı takibin iptali davasının 18.4.2000 tarihinde kabul edildiğini, davalının sırf ceza mahkumiyetinin ortadan kaldırılmasını sağlamak amacıyla takibin iptali kararından altı ay sonra dosya borcunu icraya yatırdığını, yatan paranın müvekkiline ödendiğini, ödeme nedeniyle ceza davasının ortadan kaldırılmasına karar verildiğini, aradan 4.5 yıl geçtikten sonra davalının yatırdığı paranın icraen tahsil edilmiş gibi iadesini talep ettiğini, icra müdürlüğünce bu talebin reddedildiğini davalının şikayeti sonucu İstanbul 5.İcra Müdürlüüğünce şikayetin kabulüne karar verildiğini, davalının parayı icra tehdidiyle ödemediğini, kaldı ki, davalının talep hakkının bir yıl geçmekle zamanaşımına uğradığını, müvekkilince tahsil edilen paranın iadesinin gerekmediğini belirterek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının iptal edilen icra dosyasından para çektiğini bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere göre, davanın kabulüne, davacının davalıya borçlu olmadığının tespitine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 04.02.2008 gününde oybirliğiyle karar verildi.
