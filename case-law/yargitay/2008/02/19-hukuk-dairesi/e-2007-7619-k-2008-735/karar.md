@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2007/7619 E. , 2008/735 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davalı vekilince duruşmasız, davacı vekilince de duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ...gelmiş, davalı tarafından kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçelerinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine ve özellikle davacının vade farkı talep edemeyeceğine ilişkin husus bozma ilamı ile kesinleştiğinden davacı vekilinin bu yöne ilişkin yemin teklifinin reddedilmesinde ve davacı icra takibinde haksız ise de kötüniyeti olduğu kanıtlanamadığından davalının tazminat isteminin red edilmesinde bir isabetsizlik bulunmadığından taraf vekillerinin temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, 04.02.2008 gününde oybirliğiyle karar verildi.
