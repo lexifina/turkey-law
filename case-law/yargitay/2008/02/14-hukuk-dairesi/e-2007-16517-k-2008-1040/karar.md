@@ -1,0 +1,16 @@
+(Kapatılan)14. Hukuk Dairesi 2007/16517 E. , 2008/1040 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 01.02.2007 gününde verilen dilekçe ile tapuda isim düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 05.06.2007 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, murisinin paydaşı olduğu 36496 ada 14 parsel numaralı taşınmaza ait tapu kaydının malik hanesinde “... eşi ...” olarak yazılı bulunan isminin “... eşi ... Karcı” olarak yazılması isteğinde bulunmuştur.
+Davalı davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile tapu kaydının “... ve ...’dan olma, ... eşi 1874 doğumlu ... Karcı” olarak düzeltilmesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava, tapu kaydına yanlış yazılan kimlik bilgilerinin düzeltilmesi isteğine ilişkindir.
+Taşınmazların, kadastro tespiti yada tapuya tescili sırasında mülkiyet veya diğer hak sahiplerinin isim, soy isim, baba adı gibi kimlik bilgilerinin kayda eksik yada hatalı işlenmesi, kayıt düzeltme davalarının kaynağını oluşturur. Bu nedenle de bu tür davalarla kimlik bilgileri düzeltilirken, taşınmaz malikinin değişmemesi, diğer bir anlatımla mülkiyet aktarımına neden olunmaması gerekir.
+Tapu Sicil Müdürlüğüne yöneltilerek açılması gereken kayıt düzeltme davalarında, mahkemece sağlıklı bir inceleme yapılmalı, kayıt maliki ile ismi düzeltilecek kişinin aynı kişi olduğu kuşkuya yer vermeyecek şekilde saptanmalıdır. Bu saptama yapılırken düzeltilecek tapu kaydı tüm dayanakları
+ile birlikte getirtilmeli, nüfus Müdürlüğünden, kayıtta geçen kişi ile aynı kimlik bilgilerine sahip bir başka kişinin kaydının bulunup bulunmadığı sorulmalı, kaydı düzeltilecek kişinin nüfus kaydı, tapu ve dayanakları ile bağlantı oluşturacak şekilde incelenmeli, gerekirse kök kayıtlar da istenmelidir.Mahkemece dava konusu taşınmazın imar uygulamasından önceki 3329 ada 33 parsele ait tapu kaydı getirtilerek tapu maliki ile ismi düzeltilmesi istenen kişinin aynı kişi olup olmadığı hususu denetlenmemiştir.
+Ayrıca, “Mülkiyet hakkının tescili” başlıklı Tapu Sicil Tüzüğü’ nün 25. maddesinde kütükte bulunması zorunlu bilgiler; malikin adı, soyadı, baba adı, edinme nedeni, tarih ve yevmiye numarasından ibarettir. Görülüyor ki, bunların arasında malikin eşinin adı, anne adı ve doğum tarihi yer almamıştır. Dolayısıyla tapu kütüğünde bulunması zorunlu olmayan nüfus bilgisinin ilavesi veya düzeltilmesi dava yoluyla istenemez. Şayet, tapunun tesciline dayanak yapılan işlemde düzeltilmesini gerektirir bir hata yapılmışsa bu hatanın Tüzüğün 87. maddesi uyarınca ilgilisinin başvurusu üzerine o maddedeki kusurlar araştırılarak idarece düzeltilmesi gerekir.
+Mahkemece belirtilen tüm bu hususlar gözetilmeksizin yazılı şekilde hüküm kurulması doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 05.02.2008 gününde oybirliği ile karar verildi.
