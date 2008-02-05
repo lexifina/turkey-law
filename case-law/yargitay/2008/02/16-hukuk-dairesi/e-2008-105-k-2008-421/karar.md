@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/105 E. , 2008/421 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden Hazine vekili Avukat ... ve ... vs. vekili Avukat ... ile aleyhine temyiz istenilen ... vs. vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Temyiz incelemesi sırasında davacı tarafın dayandığı Temmuz 1934 tarih 5, 6, 7, 8, 9 ve 10 sıra numaralı tapu kayıtlarından gelen tapuların revizyon gördüğü parsellere ait kadastro tutanak suretlerinin incelenmesine, kesinleşip kesinleşmediklerinin belirlenmesine ve haklarında dava devam edenlerin dosyalarının tetkikine gerek görülmüştür. Söz konusu parsellere ait kadastro tutanak suretleri ve ekleri celbedilip incelenerek itirazsız kesinleşenlerin kadastro tutanak suretlerinin, itiraza ve davaya konu olanların ise tutanak suretleri, ekleri ve ilgili dava dosyalarıyla birlikte celbedilerek dosya içine konulması, bundan sonra inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 5.2.2008 gününde oybirliğiyle karar verildi.
