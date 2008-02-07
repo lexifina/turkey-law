@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2008/704 E. , 2008/1366 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 31.10.2005 gününde verilen dilekçe ile tapu iptali ve yayla olarak sınırlandırma istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 04.05.2006 günlü hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği dü:
+_K A R A R _
+Dairemizin 18.10. 2006 tarihli geri çevirme kararında dava konusu taşınmazın 499 ada 79 ve 80 parsel sayılı taşınmazların tevhid ve ifrazından oluştuğu anlaşıldığından bu taşınmazların kadastro tespitine dayanak tapu kayıtları ilk tesisinden itibaren tüm tedavülleri ile mahkeme kararı ile tescil edilmişse buna ilişkin dava dosyası merciinden getirtilerek evrak arasına konulduktan sonra gönderilmek üzere mahalline iade edilmesine rağmen geri çevirme kararı eksik olarak yerine getirilmiştir.
+Bu kere; kararın eksiksiz yerine getirilmesine özen gösterilerek 499 ada 79 parsel sayılı taşınmaza uygulanan tapu kaydının dayanağı ... Asliye Hukuk Mahkemesinin 19.09.1955 gün ve 1955/17-72 Esas ve Karar sayılı ilamı ile aynı ada 80 parsel sayılı taşınmaza uygulanan tapu kaydının dayanağı ... Asliye Hukuk Mahkemesinin 14.11.1957 gün ve 1957/226-167 Esas ve karar sayılı ilamının onaylı örneğinin ilgili merciinden getirtilerek evrak arasına konulduktan sonra Dairemize gönderilmesi için dosyanın yeniden MAHALLİNE İADESİNE, 07.02.2008 gününde oybirliği ile karar verildi.
