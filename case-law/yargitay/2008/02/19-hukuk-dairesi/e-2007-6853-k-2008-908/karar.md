@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/6853 E. , 2008/908 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalıya satıp teslim ettiği bir kısım mal bedelinin ödenmediğini, keşide edilen ihtarnameden sonuç alınamadığını belirterek 3.314.063.500 TL’nin temerrüt tarihi olan 05.01.2001’den işleyecek %80 oranındaki temerrüt faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin borcu bulunmadığını bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, iddia, savunma, bilirkişi raporları, ihtarnameler, İstanbul SSK. Müd.’ne , bankalara, Ticaret Sicil Memurluklarına yazılan yazılara verilen cevaplar, tarafların yemin teklif etmeyeceklerine dair beyanları , toplanan delillere göre, davacı ticari defter ve belgelerinde görünen toplam fatura bedeli alacağı olan 3.314.063.500 TL’den davalının ticari defterlerinde yer almayan ve mal teslimi kanıtlanamayan davacının iki fatura toplamı ile davalının iade faturasına konu bedelin anılan alacaktan mahsubu ile 1.310.666.000 TL tutarında davacının davalıdan alacaklı olduğu gerekçesi ile davanın kısmen kabulüne, 1.310.666.000 TL’nin 12.04.2001 tarihinden itibaren % 70 ve değişen oranlarda, % 80’i geçmemek üzere avans faiz oranı uygulanarak davalıdan tahsili ile davacıya verilmesine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden davacıdan alınmasına, 07.02.2008 gününde oybirliğiyle karar verildi.
