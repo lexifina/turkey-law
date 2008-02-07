@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2008/700 E. , 2008/1370 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 31.10.2005 gününde verilen dilekçe ile tapu iptali ve yayla olarak sınırlandırılma istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 04.05.2006 günlü hükmün Yargıtayca incelenmesi davalılardan ... ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+1- Kadastro sırasında dava konusu 506 ada 293 parsel sayılı taşınmaza uygulanan 19.09.1986 tarih 5 sıra numaralı tapu kaydının geldi kayıtlarından olan 28.08.1949 tarih ve 19 sıra numaralı tapu kaydı ilk tesisinden itibaren tüm tedavülleri ile ve mahkeme kararı ile tescil edilmişse, buna ilişkin mahkeme kararının onanmış sureti veya İdare Kurul kararı ile tescil edilmişse buna ilişkin karar sureti ilgili merciinden;
+2- Davalılardan ... ...'a mahkeme kararı 7201 sayılı Tebligat Kanununun değişik 35. maddesi uyarınca tebliğ edilmiştir. Bu madde uyarınca işlem yapılabilmesi muhatabın gösterdiği adrese kaza merciince (yargı organınca) tebliğ yapılması sonradan vaki adres değişikliğinin tebliğ yaptıran kaza merciine bildirilmemesi durumunda olanaklıdır. Somut olayda, davalılar ... ...'a dava dilekçesi Tebligat Kanunu ve tüzük hükümlerine uygun yapılmadığı anlaşılmaktadır. Bu nedenle davalılar ... ...'a
+Tebligat Kanununun 35. maddesine göre tebligat yaptırılan adrese kaza merciinde usulüne uygun bir tebligat yaptırılmamıştır. Bu durumda davalıların ... ...'ın adresleri araştırılarak Tebligat Kanunu ve Tebligat Tüzüğüne uygun şekilde mahkeme kararının tebliğinin sağlanması ve temyiz süresinin beklenmesinden sonra Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 07.02.2008 tarihinde oybirliği ile karar verildi.
