@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/480 E. , 2008/1825 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVALILAR : HAZİNE-ORMAN YÖNETİMİ
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı gerçek kişi, ... ada 3 parsel sayılı taşınmazın yörede yapılan arazi kadastro çalışmasında kendisi adına tesbit edildiğini, ancak halen kullandığı 8000 m2'lik taşınmazın ise 410 ada 1 nolu orman parseli içinde tesbit edildiğini açıklayarak kadastro tesbitine itiraz davası açmıştır. Mahkemece, çekişmeli orman parseli ile ilgili olarak 3402 Sayılı Yasanın 22/son maddesi gereğince kadastro tesbit tutunağı düzenlenmediği yörede yapılan orman kadastro çalışmasının sınırlarına aynen uyulduğunu, yeniden ölçüm veya aplikasyon işlemi yapılmadığı gerekçeleri ile dava dilekçesinin reddine ve 3402 Sayılı Yasanın 26/son maddesi gereğince mahkemenin görevsizliğine, dosyanın görevli sulh hukuk mahkemesine gönderilmesine karar verilmiştir.Hüküm davacı gerçek kişi tarafından temyiz edilmektedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve dava konusu taşınmaz kesinleşen ve tapuya tescil edilen orman sınırları içinde kalması nedeniyle kadastro tutanağı düzenlenmediği, 3402 Sayılı Yasanın 22/son maddesi gereğince kesinleşen ve tapuya bağlanan orman parseli içinde olması nedeniyle tapu kütüğüne aynen aktarılması amacı ile ada ve parsel numarası verildiği, bu nedenle 3402 Sayılı Yasanın 26/4. maddesi gereğince kadastro mahkemesinin görevli olmadığı (HGK'nun 28.11.2007 gün ve 20-909/891 S.K.) gözönünde bulundurularak, mahkemesinin görevsizliğine karar verilmesinde bir isabetsizlik bulunmadığı anlaşılmakla yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 07/02/2008 gününde oybirliği ile karar verildi.
