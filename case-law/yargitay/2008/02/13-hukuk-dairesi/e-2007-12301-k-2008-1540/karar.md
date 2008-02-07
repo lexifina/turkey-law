@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/12301 E. , 2008/1540 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne ve kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı,davalı belediyeye sattığı hurda malzeme bedeli olan 2.815.763.155 TL nin tahsili için başlattığı icra takibine yapılan itirazın iptaline ve % 40 icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı,davanın reddi ile % 40 inkar tazminatının tahsiline karar verilmesini dilemiştir.
+Mahkemece davanın kısmen kabulüne,kabul edilen kısım üzerinden % 40 inkar tazminatının davalıdan tahsiline,reddedilen kısım üzerinden % 40 kötüniyet tazminatının davacıdan tahsiline karar verilmiş,hüküm taraflarca temyiz edilmiştir.
+1- Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının tüm davacının sair temyiz itirazlarının reddi gerekir.
+2-İİK.nun 72.maddesi uyarınca icra takibinde bulunan alacaklı aleyhine tazminata hükmedilebilmesi için alacaklının takibinde haksız olmasının yanısıra kötüniyetli bulunması da şarttır. Diğer bir değişle davalı alacaklının icra takibinde haksız olması tazminata hükmedilebilmesi için yeterli olmayıp ayrıca kötüniyetli bulunması gerekir.Somut olayda davacının kötüniyetli olduğu ispat edilemediği halde kötüniyet tazminatı ile sorumlu tutulmasına karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK.nun 438/7 maddesi gereğince hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenle davalının tüm,davacının sair temyiz itirazlarının reddine,2.bentte açıklanan nedenle kararın hüküm fıkrasında,reddedilen kısım üzerinden davacının kötüniyet tazminatı ile sorumlu tutulmasına ilişkin cümlenin silinmesine yerine “davalının % 40 oranında kötüniyet tazminatının davaçıdan tahsiline ilişkin talebinin koşulları oluşmaması nedeniyle reddine” cümlesi eklenerek kararın düzeltilmesine ve bu şekliyle düzeltilerek ONANMASINA, aşağıda dökümü yazılı 132.31 YTL. kalan harcın davalıdan alınmasına, davacının peşin harcının istek halinde iadesine, 7.2.2008 gününde oybirliğiyle karar verildi.
