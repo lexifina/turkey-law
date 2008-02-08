@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/15237 E. , 2008/1890 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Ormana Belediye Başkanlığı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı dava dilekçesiyle; Ormana Beldesi, ... Mevkiinde bulunan taşınmazın tapulu yerlerden olup eskiden beri beldelerince kullanıldığını yörede 2004 yılında ilk kez yapılan ve 09.08.2006-10.02.2007 tarihleri arasında ilan edilen orman kadastrosu sırasında, öncesi tamamen orman dışında olan taşınmazın kadastro komisyonu tarafından orman sayılarak orman alanı içinde bırakıldığını,işlemin iptali ile taşınmazın tamamının orman alanı dışına alınmasını istemiştir. Mahkemece; eski tarihli memleket haritası ve ... fotoğraflarına göre dava konusu taşınmazın orman sayılan yerlerden olduğu, eğiminin % 14 olup, ... muhafaza karakteri taşıması, üzerinde 30-40 yaşlarında 7 adet ... ağacı, menengiç ve pırnal meşe gibi ağaç ve ağacıklar bulunması gerekçesiyle davanın reddine ve teknik bilirkişi raporuna ekli krokide (A) ile gösterilen 1636,95 m² yüzölçümündeki taşınmazın orman sayılan yerlerden olduğunun tespitine karar verilmiş; hüküm davacı Ormana Belediye Başkanlığı tarafından temyiz edilmiştir.
+Dava, altı aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 08/02/2008 gününde oybirliği ile karar verildi.
