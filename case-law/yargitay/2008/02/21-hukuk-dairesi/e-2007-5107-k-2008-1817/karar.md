@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2007/5107 E. , 2008/1817 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Sivas İş Mahkemesi
+TARİHİ : 07/02/0072
+NUMARASI : 2006/573-2007/26
+
+Davacı, SSK süreleri hariç 26.5.1985-1.1.1986 ve 30.6.1988-1.7.1997 tarihleri arası tarım Bağ-Kur sigortalısı olduğunun tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava, davacının 26.05.1985-01.01.1986 ve 30.06.1988-01.07.1997 tarihleri arasında SSK'lı hizmetleri dışında kalan sürede, tarım Bağ-Kur sigortalısı olduğunun tesbiti istemine ilişkindir.
+Mahkemece isternin reddine karar verilmiştir.
+Davanın, yasal dayanağını oluşturan 2926 sayılı Yasa'da 506 sayılı Yasa'nın 79.maddesine koşut geçmiş tarım Bağ-Kur hizmetlerinin tesbitine ilişkin bir düzenleme mevcut değildir. 2926 sayılı Yasa'nın 7. maddesi hükmüne göre, bu yasaya göre, sigortalı sayılanlar, sigortalı sayıldıkları tarihten itibaren en geç üç ay içinde Kurum'a başvurarak kayıt ve tescillerini yaptırmak zorundadırlar. Anılan Yasa'nın 5. maddesi ile 7. madde de belirtilen süre içinde kayıt ve tescillerini yaptırmayan sigortalıların hak ve yükümlülüklerinin kayıt ve tescil edildikleri tarihi takip eden aybaşından itibaren başlayacağı hükmü getirilmiştir. 2926 sayılı Yasa'nın 2. ve 3. maddeleri kapsamında, kendi nam ve hesabına tarımsal faaliyette bulunanlardan yasanın uygulanma tarihinde 50 yaşını dolduran kadınlarla, 55 yaşını dolduran erkekler dışındakiler bakımından tarım Bağ-Kur sigortalılığı zorunlu sigortalılık niteliğinde bulunmaktadır. Başka bir ifade ile sigortalı olmak hak ve yükümlülüğünden vazgeçip kaçınmak mümkün değildir. 2926 sayılı Yasa'nın 10.maddesine göre, kayıt ve tescil işlemlerinde Valilik, Kaymakamlık, Özel İdare, Belediye, Muhtarlık ve Nüfus İdareleri kayıtları ile diğer kamu kurum ve kuruluşlarının, kanunla kurulu meslek kuruluşlarının, tarım satış kooperatifler kanununa göre kurulan pancar ekicileri İstihsal Kooperatifleri ile Birliği, T.Şeker Fabrikaları Anonim Şirketi ve tarım kesimine yönelik faaliyette bulunan milli bankaların kayıtlarının esas alınacağı bildirilmiştir. Bu kayıtların tarımda kendi adına ve hesabına bağımsız çalışmanın yasal karinesi olduğu ortadadır.
+Yapılan incelemede, davacının Y. Z.O.na, 19.1 1.1998¬12.11.1999 ve 2000 yılından itibaren kayıtlı olduğu, Tarım Bağ-Kur sigortasına 01.01.1985 tarihinde tescil edildiği, 27.05.1985 tarihinde SSK'lı çalışması nedeniyle kurumca terk verildiği ,davacının 1985 yılında 16 gün, 1 988 yılında 60 gün,1991 yılında 93 gün ve 1995 yılında 1 gün olmak üzere kısa süreli SSK'lı çalışmalarının bulunduğu, zabıta araştırması ve tanık beyanlarına göre üzerine kayıtlı taşınmazlarda tarımsal faaliyetlerde bulunduğu, ve prim ödediği görülmektedir.
+Mahkemece 01.01.1985 tarihinde kururnca tescili yapılan davacının 2926 sayılı Yasa'nın 10.maddesi kapsamında tarımsal faaliyeti devam ettiğinden kısa süreli SSK'lı çalışmaları dışlanmak suretiyle kabul kararı verilmesi gerekirken yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 11.02.2008 gününde oybirliğiyle karar verildi.
