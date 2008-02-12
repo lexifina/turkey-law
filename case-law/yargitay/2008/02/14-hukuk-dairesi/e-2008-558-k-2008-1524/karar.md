@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/558 E. , 2008/1524 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 11.04.2006 gününde verilen dilekçe ile tapuda baba ismi tashihi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 20.09.2007 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yerel mahkemece uyulan Dairemiz bozma ilamı doğrultusunda hüküm kurulmuş olmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, Harçlar Kanununun 13/J maddesi gereğince Hazineden harç alınmasına yer olmadığına, 12.02.2008 tarihinde oybirliği ile karar verildi.
