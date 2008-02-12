@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2007/13574 E. , 2008/1517 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 12.12.2005 gününde verilen dilekçe ile sözleşmeden kaynaklanan alacak ve tazminat karşı davacı tarafından verilen dilekçe ile de tazminat istenmesi üzerine yapılan muhakeme sonunda; davanın reddine karşı davanın kısmen kabulüne dair verilen 19.04.2007 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı-davalı .... A.Ş. vekili tarafından istenilmekle, tayin olunan 12.02.2008 günü için yapılan tebligat üzerine temyiz eden davacı-davalı .... ve ... .... vekilleri Av. ....ile karşı taraftan davalı-davacı ... Turizm A.Ş. vekili Av... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. ... karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yerel mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğu gibi özellikle davalılardan ... isminin karar başlığına yazılmamış olması maddi hatadan kaynaklanmış olup HUMK.'nun 80. maddesi gereğince yerelinde düzeltilebileceğine göre hükmün ONANMASINA, 550.00 YTL. Yargıtay duruşma vekalet ücretinin davacı-karşı davalılardan alınarak davalı-karşı davacıya verilmesine, 12.02.2008 tarihinde oybirliği ile karar verildi.
