@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/760 E. , 2008/585 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 288 parsel sayılı 2091,18 metrekare yüzölçümündeki taşınmaz ve 128 ada 3 parsel sayılı 70,33 metrekare yüzölçümündeki taşınmaz çayır vasfıyla,127 ada 5 parsel sayılı 256,80 metrekare yüzölçümündeki taşınmaz arsa vasfıyla kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde çekişmeli taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu, kazandırıcı zamanaşımı zilyetliği ile iktisap koşullarının gerçekleşmediği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parsellerin tespit gibi davalı ... adına tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Çekişmeli parseller üzerindeki zilyetliğin tesbit tarihine kadar çekişmesiz, aralıksız ve malik sıfatıyla 20 yılı aşan bir süre devam ettiği, 3402 sayılı Kadastro Kanunu'nun 14. Maddesinde öngörülen kazandırıcı zamanaşımı zilyetliği ile mülk edinme şartlarının gerçekleştiği mahkemece mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi ve tanık beyanları, düzenlenen teknik bilirkişi raporu ile belirlenmiştir. Delillerin takdiri mahkemeye ait olup takdirde de bir isabetsizlik bulunmamaktadır. Bu nedenlerle ve kararda yazılı diğer gerekçelere göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, 12.02.2008 gününde oybirliği ile karar verildi.
