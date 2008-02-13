@@ -1,0 +1,13 @@
+(Kapatılan)14. Hukuk Dairesi 2008/815 E. , 2008/1612 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 12.12.2006 gününde verilen dilekçe ile tapu kaydında isim tashihi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 31.10.2007 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacılar vekili, davacılar murisi ...'in, ... İli, ... Mah. 81 ada 9 parselde kayıtlı taşınmazın 1/2 oranında maliki olduğunu, tapu kaydında murisin soyadının, ana adının ve doğum tarihinin hiç yazılmadığını belirterek; soyadının "Gerim", ana adının "..." ve doğum tarihinin "1878" olarak yazılmasını ve tapu malikinin, müvekkillerinin mirasbırakanı ile aynı kişi olduğunun tespitini istemiştir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+1-Yapılan yargılamaya toplanan deliller ve dosya içeriğine göre davalı ... vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddi gerekmiştir.
+2-Hüküm kurulurken davacıların murisinin ana adının "...", doğum tarihinin "01.07.1878" olarak yazılmasına karar verilmiştir. Mülkiyet hakkının tescili başlıklı Tapu Sicil Tüzüğünün 25. maddesinde kütükte bulunması zorunlu bilgiler; malikin adı, soyadı, baba adı ve edinme nedeni ile tarihi ve yevmiye numarasından ibarettir. Görülüyor ki, bunların arasında malikin doğum tarihi ile ana adı yer almamıştır. Dolayısıyla, tapu kütüğünde bulunması zorunlu olmayan nüfus bilgisinin ilavesi veya düzeltilmesi dava yoluyla istenemez. Şayet, tapunun tesciline dayanak yapılan işlemde düzeltimi
+gerektirir bir hata yapılmışsa, bu hatanın Tüzüğün 87.maddesi uyarınca ilgilisinin başvurusu üzerine, o maddedeki kurallar araştırılarak idarece düzeltilmesi gerekir. Böyle olunca, mahkemece doğum tarihi ve ana adının tapu kütüğüne yazılması isteminin kabulü doğru görülmemiş, kararın bu nedenle bozulması gerekmiş ise de, yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün HUMK.nun 438/VII.maddesi gereğince düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalı ... vekilinin diğer temyiz itirazlarının reddine, 2.bentte açıklanan nedenle hükmün birinci paragrafının altıncı ve yedinci satırlarındaki "ana adı ..., doğum tarihi 01.07.1878 D.lu." sözcüklerinin hükümden çıkartılarak hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, 13.02.2008 tarihinde oybirliği ile karar verildi.
