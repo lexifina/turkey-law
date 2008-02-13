@@ -1,0 +1,15 @@
+Hukuk Genel Kurulu 2008/6-121 E. , 2008/123 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 12. İcra Hukuk Mahkemesi
+TARİHİ : 25/10/2007
+NUMARASI : 2007/726-2007/847
+
+Taraflar arasındaki “itirazın kaldırılması,tahliye" davasından dolayı yapılan yargılama sonunda; Ankara 12.İcra Hukuk Mahkemesince davanın reddine dair verilen 14.12.2006 gün ve 593-882 sayılı kararın incelenmesi davacı vekili tarafından istenilmesi üzerine, Yargıtay 6.Hukuk Dairesinin 31.5.2007 gün ve 4866-6848 sayılı ilamı ile, (...Davacı alacaklı tarafından kira alacağı nedeniyle tahliye istekli olarak davalı borçlu hakkında başlatılmış olan icra takibine vaki itiraz üzerine davacı mahkemeye başvurarak itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece istemin reddedilmesi üzerine karar davacı tarafından temyiz edilmiştir.
+Davacı tarafından 21.12.2003 başlangıç tarihli bir yıl süreli yazılı kira sözleşmesine dayanılarak 28.04.2006 tarihinde tahliye istekli olarak başlatılan icra takibinde 21.12.2003 ile 21.04.2006 tarihleri arasındaki toplam 5.750.-YTL kira alacağının tahsili istenilmiştir. Ödeme emrinin tebliği üzerine davalı borçlu yasal süresindeki itirazında kira ilişkisine ve borcun miktarına karşı çıkmamış, borcu olmadığı savunmasında bulunmuştur.
+Davalı borçlu ödeme emrinin tebliği üzerine yapmış olduğu itirazında kira ilişkisine ve kira miktarına karşı çıkmayıp borcu olmadığı savunmasında bulunduğuna göre İ.İ.K.’nun 68.maddesindeki belgelerden birisi ile savunmasını kanıtlamak zorundadır. Oysa davalı; İİK.nun 68.maddesinde belirtilen nitelikte bir belge ibraz etmemiş ve savunmasını kanıtlayamamıştır. Ayrıca davalı yargılama aşamasında kapıcı olması nedeniyle kiracılığından söz edilemeyeceği ve kira sözleşmesinin bilmeden imzalatıldığı savunmasında bulunmuş ise de, İ.İ.K.’nun 63.maddesi gereğince borçlu, 62.maddesinin 4.fıkrasındaki istisnalar dışında itiraz değiştiremez ve genişletemez. Bu durumda Mahkemece istemin kabulü ile itirazın kaldırılmasına, takibin devamına ve davalının kiralanandan tahliyesine karar verilmesi gerekirken yazılı gerekçe ile istemin reddine karar verilmesi doğru değildir...) gerekçesiyle bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiştir.
+TEMYİZ EDEN: Davacı vekili
+HUKUK GENEL KURULU KARARI
+Hukuk Genel Kurulunca incelenerek direnme kararının süresinde temyiz edildiği anlaşıldıktan ve dosyadaki kağıtlar okunduktan sonra gereği görüşüldü:
+Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtlara, bozma kararında açıklanan gerektirici nedenlere göre,Hukuk Genel Kurulu’nca da benimsenen Özel Daire bozma kararına uyulmak gerekirken,önceki kararda direnilmesi usul ve yasaya aykırıdır.Bu nedenle direnme kararı bozulmalıdır.
+SONUÇ:Davacı vekilinin temyiz itirazlarının kabulü ile,direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429. maddesi gereğince BOZULMASINA,istek halinde temyiz peşin harcının geri verilmesine, 13.2.2008 gününde oybirliğiyle karar verildi.
