@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2007/931 E. , 2008/854 K.
+
+"İçtihat Metni"Davacı Türkiye ... San. A.Ş. Genel Müdürlüğü ile davalı ... Nakliyat Turz. İnş. Teks. San. Tic. A.Ş. arasındaki davadan dolayı Sakarya 3.Asliye Hukuk Hakimliğince verilen 31.10.2006 gün ve 2004/467-2006/301 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahkeme kararı davalı şirketin avukatı ......’e 01.12.2006 tarihinde, davacının temyiz dilekçesi ise 15.12.2006’da tebliğ edilmiş ise de tebligatlardan birisi oğlu .......’a, diğeri çalışanı ....... imzasına bırakılmıştır. 7201 sayılı Tebligat Kanunu’nun 17.maddesi uyarınca, belli bir yerde devamlı olarak meslek ve sanatını icra edenler o yerde bulunmadıkları takdirde tebliğ aynı yerdeki daimi memur ve müstahdemlerden birine, meslek veya sanatın evinde icra edenlerin memur ve müstahdemlerinden biri bulunmadığı takdirde tebligat aynı konutta oturan kişilere yapılmalıdır. Yapılan tebliğlerde avukat .....’in işyerinde bulunup bulunmadığı tebligat evrakına yazılmadan tebliğ işlemi gerçekleştirildiğinden Yasa uyarınca yapılan tebligat geçerli değildir. Bu nedenle mahkemece, mahkeme kararı ile davacının temyiz dilekçesinin davalı şirket vekiline usulen tebliğ edilmesi, temyiz süresinin beklenmesi, temyiz edildiği takdirde, gerekli işlemlerin ikmâlinden sonra dosyanın yeniden Dairemize gönderilmesi bakımından dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.02.2008 gününde oybirliğiyle karar verildi.
