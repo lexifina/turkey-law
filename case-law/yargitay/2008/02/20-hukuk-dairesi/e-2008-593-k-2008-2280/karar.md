@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2008/593 E. , 2008/2280 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : ... BELEDİYESİ- ... LARA TURİSTİK TESİSLERİ VE İŞL.A.Ş.
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm ... Belediyesi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için dosyaya konulması istenen bir kısım belgelerin getirtilmediği gözlenmiştir. Temyiz incelemesinin ve dolayısıyla Yargılamanın geciktirilmemesi için, istenen belgelerin titizlikle getirtilerek dosyasına eklenmesi gerekmektedir.
+1. ... Köyü 69 sayılı kadastro parselinin tesbitine esas alınan K.Sani 1293 tarih 49 numaralı sicilden gelen Şubat 1309 tarih ve 344 sıra numaralı tapu kaydının tüm miktar ve cins değişikliklerini evrakı müsbitesi ile birlikte içeren tedavüllerinin ve bu tedavüllerin revizyon gördüğü 43, 68, 69, 67, 65, 132 ve 133 sayılı kadastro parsellerinin tesbit tutanaklarının, kadastro tesbitleri itirazsız kesinleşmişse bu yolla oluşan tapu kayıtları, hükmen kesinleşenlerin dava dosyaları yada kesinleşmiş mahkeme kararları ile eki olan bilirkişi raporlarının,
+2. Çekişmeli parselin ifraz edildiği 72 sayılı kadastro parsel ile bir bütün olarak K.Sani 1293 tarih ve 49 sıra numaralı sicilden gelen Şubat 1309 tarih 343 ve 345 sıra numaralı tapu kayıtlarından gelen Mart 1950 tarih ve 59, Nisan 1953 tarih ve 50, Mart 1318 tarih ve 11, Mayıs 1315 tarih ve 395, Nisan 1953 tarirh 50, Mart 1933 tarih 112, Ocak 1955 tarih 68, K.Sani 1932 tarih ve 13 sıra, Ocak 1952 tarih 58, Şubat 1926 tarih 44, Nisan 1955 tarih 59 sıra numaralı tapu kayıtlarının uygulandığı ve dosyada tesbit tutanağı bulunmayan 77, 78, 80, 81, 83, 82, 84, 85, 86, 89, 91, 92, 93 ila 96, 107, 108, 109, 110 ila 115, 116, 117, 118, .... ? , 119 ila 123, 124, 125, 126, 129, 135 sayılı parsellerin kadastro tesbit tutanakları ile kadastro tesbiti itirazsız kesinleşenlerin tapu kayıtları, hükmen kesinleşenlerle ilgili kesinleşmiş mahkeme kararı ve eki olan bilirkişi rapor ve krokilerinin,
+3. ... Köyü 43, 68, 69, 67, 65, 132, 133, 71, 72, ...,...,...107, 108, 109, 110 ila 115, 116, 117, 118, .... ? , 119 ila 123, 124, 125, 126, 129, 135 ila 140, 141 sayılı parselleri bir arada gösteren kadastro paftası ile bu parseller bir bütün olarak düşünüldüğünde çevrelerindeki komşu kadastro parsellerinin kadastro tesbit tutanakları ve kadastro tesbitlerine esas alınan tapu ve vergi kayıtlarının, ilgili yönetimlerden getirtilerek,
+bu dosya içerisine konması, ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın Yerel Mahkemeye Gönderilmesine 14/02/2008 gününde oybirliği ile karar verildi.
