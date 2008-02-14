@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2008/856 E. , 2008/515 K.
+
+"İçtihat Metni"
+Dava dilekçesi içeriği dikkate alındığında iddianın öne sürülüş biçimi, davalı tarafın savunması, mahkemece toplanıp değerlendirilen delillere, duruşma tutanağına yansıyan bilgi ve belgelere göre davanın geçit hakkına dayalı dava niteliğinde olduğu dikkate alındığında yasa gereği inceleme görevi Yargıtay (14).Hukuk Dairesine ait bulunduğundan dosyanın görev yönünden (14).Hukuk Dairesi Başkanlığına SUNULMASINA, 14.02.2008 gününde oybirliği ile karar verildi.
