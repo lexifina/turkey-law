@@ -1,0 +1,20 @@
+(Kapatılan)20. Hukuk Dairesi 2008/1696 E. , 2008/2387 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü 101 ada 32 parsel sayılı 6900 m2 yüzölçümündeki taşınmaz, tarla niteliği ve vergi kaydı ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın reddine ve dava konusu parselin davalı ... adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+Mahkemece yapılan araştırma ve inceleme hükme yeterli değildir. Şöyle ki;
+Keşif sonrası alınan uzman bilirkişi kurulu raporunda taşınmazın, memleket haritasında orman sayılmayan yerlerden olduğu açıklanmışsa da Daire iade kararı üzerine aynı bilirkişi kurulu tarafından düzenlenen ek raporda taşınmazın bir kısmı memleket haritasında yeşil alanda gösterilmiştir. Bilirkişilerin rapor ve ek raporları birbirinden farklı olduğu gibi, hükme dayanak alınan rapor kadastro paftası ile memleket haritası ölçekleri eşitlenip, birbiri üzerine ablike edilmediği ve taşınmaz memleket haritası üzerinde lokal olarak işaretlendiği için denetlenememektedir. Yetersiz bilirkişi raporuna dayanarak hüküm kurulamaz.
+Mahkemece, eski tarihli memleket haritası, ... fotoğrafları ve varsa amenajman planı ilgili yerlerden getirtilip, önceki bilirkişiler dışında halen ... ve Orman Bakanlığı ve bağlı birimlerinde görev yapmayan bu konuda uzman yüksek orman mühendisleri arasından seçilecek üç mühendis ve bir ... elemanı aracılığıyla yeniden yapılacak inceleme ve keşifte, çekişmeli taşınmaz ile birlikte ... araziye de uygulanmak suretiyle taşınmazın öncesinin bu
+
+-2-
+2008/1696-2387
+
+belgelerde ne şekilde nitelendirildiği belirlenmeli; 3116, 4785 ve 5658 Sayılı Yasalar karşısındaki durumu saptanmalı; tapu ve zilyedlikle ormandan ... kazanma olanağı sağlayan 3402 Sayılı Yasanın 45. maddesinin ilgili fıkraları, Anayasa Mahkemesinin 01.06.1988 gün ve 31/13 E.K.; 14.03.1989 gün ve 35/13 E.K. ve 13.06.1989 gün ve 7/25 E.K. sayılı kararları ile iptal edilmiş ve kalan fıkraları da 03.03.2005 gününde yürürlüğe giren 5304 Sayılı Yasanın 14. maddesi ile yürürlükten kaldırılmış olduğundan, bu yollarla ormandan yer kazanılamayacağı, öncesi orman olan bir yerin üzerindeki orman bitki örtüsü yokedilmiş olsa dahi, salt orman toprağının orman sayılan yer olduğu düşünülmeli; ... yapısı, bitki örtüsü ve çevresi incelenmeli; kesinleşmiş orman kadastrosu bulunmadığından, yukarıda değinilen diğer belgeler ... ve uzman orman bilirkişiler eliyle yerine uygulattırılıp; orijinal-renkli (renkli fotokopi) memleket haritasının ölçeği kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritası ölçeğine çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de içine alacak şekilde birbiri üzerine ablike edilmek suretiyle, çekişmeli taşınmazın konumunu ... parsellerle birlikte haritalar üzerinde gösterecekleri yalnız büro incelemesine değil, uygulamaya ve araştırmaya dayalı, bilirkişilerin onayını taşıyan krokili bilimsel verileri bulunan yeterli rapor alınmalı ve oluşacak sonuç çerçevesinde bir karar verilmelidir. Açıklanan hususlar gözetilmeksizin, eksik inceleme ve yetersiz bilirkişi raporuna dayanılarak yazılı biçimde hüküm kurulması usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde Orman Yönetimine iadesine 18.02.2008 günü oybirliği ile karar verildi.
