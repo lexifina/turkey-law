@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2007/15408 E. , 2008/2427 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyü ... mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, davanın kabulü ile sınırları gösterilen 1036 m2 yüzölçümündeki taşınmazın davacı ... adına tapuya tesciline karar verilmiş, hüküm davalı Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede yargılama sırasında yargılama sırasında genel arazi kadastrosu yapıldığı ve taşınmazın ... Köyü 276 ada 6 parsel numarası alarak 1480,14 m2 yüzölçümü ile tek katlı kagir ev ve tarla niteliği ile Asliye Hukuk Mahkemesinin 2002/116 nolu dava dosyası ile davalı olduğu bildirilerek ... hanesi boş bırakılarak sınırlandırıldığı anlaşılmaktadır. 3402 Sayılı Yasanın 27. maddeleri gereğince Mahalli Hukuk Mahkemelerinde görülmekte olan kadastro ile ilgili ve henüz kesinleşmemiş bulunan taşınmaz mala ilişkin davalar hakkında o taşınmaz mal için kadastro tutanağı düzenlendiği tarihte bu mahkemelerin görevi sona erer ve davalara ait dosyalar mahkemesine resen devrolunur. 27. madde hükmü gereğince genel mahkemelerde açılmış bulunana davaların görevsizlik kararı ile kadastro mahkemesine gönderilmesi gerekir.
+Mahkemece 3402 Sayılı Yasanın 27. maddesi hükmü gereğince dosyanın görevsizlik kararı ile kadastro mahkemesine gönderilmesi gerekirken bu husus dikkate alınmaksızın davanın esası hakkında hüküm kurulması usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazine ve Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair yönlerin bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde yatıran Orman Yönetimine iadesine 18/02/2008 günü oybirliği ile karar verildi.
