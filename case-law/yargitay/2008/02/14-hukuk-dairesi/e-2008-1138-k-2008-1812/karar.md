@@ -1,0 +1,11 @@
+(Kapatılan)14. Hukuk Dairesi 2008/1138 E. , 2008/1812 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 05.12.2006 gününde verilen dilekçe ile tapuda kayıt düzeltim istenmesi üzerine yapılan duruşma sonunda; davanın açılmamış sayılmasına dair verilen 12.05.2007 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmiş, mahkemece 12.11.2007 tarihinde davalı vekilinin temyiz isteminin reddine karar verilmiş, bu kararın Yargıtay'ca incelenmesi davalı vekili tarafından talep edilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, tapu sicilinde yanlış yazıldığı ileri sürülen kimlik bilgilerinin düzeltilmesi istemi ile açılmış , ilk oturum günü taraflar ya da vekilleri oturumda hazır bulunmadıklarından dosya işlemden kaldırılmış ve süresi içerisinde yenilenmemesi nedeni ile davanın açılmamış sayılmasına karar verilmiştir.
+Yukarıda özeti yapılan mahkeme hükmü davalı idare vekili tarafından süresinde temyiz edilmiş ise de; mahkeme kararının niteliği itibari ile temyize tabi olmadığı ikinci hükme gerekçe yapılmak sureti ile 12.11.2007 tarihinde temyizin reddine karar verilmiştir.
+Mahkemenin 02.05.2007 tarihinde verdiği davanın açılmamış sayılması kararı HUMK.nun 427. maddesi uyarınca temyizi kabil kararlardandır. Temyizi kabil bir karar hakkında temyiz yoluna başvurulması halinde, bu dilekçenin süresinde verilip verilmediği, verilmiş ise temyiz itirazlarının yerinde bulunup bulunmadığı hususları hükmü inceleyecek Yargıtay’ın ilgili dairesine aittir. Mahkemenin temyizi kabil olmadığı yolundaki 12.11.2007 günlü kararı yargılama hukuk içerisinde yer almayan icapsız bir karar olup, yok hükmünde sayılır. Bu nedenle mahkemenin sözü edilen 12.11.2007 gün ve 2006/129 esas
+2007/29 sayılı kararının yok sayılmasına karar verildikten sonra davalı idare vekilinin süresinde verdiği anlaşılan 28.11.2007 günlü temyiz itirazlarının incelenmesine geçildi.
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre , yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, Harçlar Kanunu 13/J maddesi gereğince Hazineden harç alınmasına yer olmadığına, 18.02.2008 tarihinde oybirliği ile karar verildi.
