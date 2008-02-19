@@ -1,0 +1,5 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1514 E. , 2008/792 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dosyasının Dairemizin 22.10.2007 tarih, 2007/4202 esas, 2007/3869 karar sayılı ilamıyla ve "davanın, davalının kadastro sırasında vesayet görevini kötüye kullanarak taşınmazı adına tespit ve tescil ettirdiği iddiasına dayalı tapu iptali, tescil ve tazminat istemine ilişkin olduğu" gerekçesiyle 1.Hukuk Dairesi Başkanlığına gönderildiği, buna mukabil dava dosyasının yeniden 1.Hukuk Dairesinin 28.01.2008 tarih, 2007/10987 esas, 2008/841 karar sayılı ilamıyla ve "davanın taşınmazın davalı adına yapılan kadastro tespitine karşı, davacının taşınmazın ortak miras bırakana ait iken ölümüyle mirasçılarına kaldığı, mirasçılar arasında bir taksim yapılmadığı halde davalı adına tespit edildiği ve kadastro öncesi nedene dayalı olduğu" gerekçesiyle Dairemize gönderildiği anlaşılmakla, temyiz inceleme görevinin belirlenmesi hususunda bir karar verilmek üzere dosyanın Hukuk Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 19.2.2008 gününde oybirliği ile karar verildi.
