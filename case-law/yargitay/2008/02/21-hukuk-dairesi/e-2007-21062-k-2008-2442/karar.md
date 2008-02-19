@@ -1,0 +1,8 @@
+(Kapatılan)21. Hukuk Dairesi 2007/21062 E. , 2008/2442 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Davacılar murisinin, iş kazası sonucu ölümünden doğan manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen 36.000.00YTL manevi tazminatın davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi taraf vekillerince istenilmesi ve davalılar vekillerince de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 19.02.2008 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan.....Tekstil İnş.Tic.San. A.Ş. vekili Avukat ... ile karşı taraf vekili Avukat ... geldiler. Diğer davalı adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıda karar tesbit edildi.
+K A R A R
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine temyizin kapsam ve nedenlerine göre tarafların yerinde bulunmayan bütün itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacılar yararına takdir edilen 550.00 YTL. duruşma Avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz edenlere yükletilmesine, 19.02.2008 gününde oybirliğiyle karar verildi.
