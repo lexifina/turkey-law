@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1177 E. , 2008/818 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 167 ada 1 parsel sayılı 2402,69 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... ve müşterekleri adına; 4 parsel sayılı 7534,02 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve müşterekleri adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; çekişmeli 167 ada 1 parsel sayılı taşınmaz açısından davanın kısmen kabulü ile fen bilirkişisi raporundaki (A) harfi ile gösterilen 86,06 metrekare yüzölçümündeki kısmın davacı Hazine adına tesciline, geri kalan bölümün tespit gibi davalılar ... ve müşterekleri adına tesciline; 167 ada 4 parsel açısından davanın reddine, tespit gibi davalı ... ve müşterekleri adına tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 19.2.2008 gününde oybirliği ile karar verildi.
