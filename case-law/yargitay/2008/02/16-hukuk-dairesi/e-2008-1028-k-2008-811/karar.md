@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1028 E. , 2008/811 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 108 ada 12 ve 110 ada 2 parsel sayılı 18863.75 ve 43478.17 metrekare yüzölçümündeki taşınmazlardan 108 ada 12 parsel sayılı taşınmaz vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ... ve ... adlarına payları oranında tespit ve 29.1.1999 tarihinde tescil edilmiştir. 110 ada 2 parsel sayılı taşınmaz ise, vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ... ve ... adlarına tespit edilmiş, davacılardan ...'in açtığı dava neticesinde Kadastro Mahkemesinin 14.11.2001 tarih, 1997/17 esas, 2001/125 karar sayılı ilamı uyarınca davalılar ..., ... ve ... adlarına payları oranında 19.2.2002 tarihinde tescil edilmiştir. Davacı ... vekili, yasal süresi içinde tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 19.2.2008 gününde oybirliği ile karar verildi.
