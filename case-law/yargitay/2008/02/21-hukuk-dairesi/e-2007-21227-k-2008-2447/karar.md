@@ -1,0 +1,8 @@
+(Kapatılan)21. Hukuk Dairesi 2007/21227 E. , 2008/2447 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu malüliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen, 14.872.,23 YTL maddi ve manevi tazminatın davalılardan müteselsilen alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalılardan... Oto.A.Ş. vekili ile Em Teknik Çatı İnş.San.Ltd.Şti. tarafından istenilmesi ve davalılardan Em Teknik Çatı İnş.Tic.San.Ltd.Şti. tarafından da duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 19.02.2008 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan..... Otomotiv A.Ş. vekili Avukat ..... geldi. Karşı taraf ile diğer davalılar adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıda karar tesbit edildi.
+K A R A R
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere, temyizin kapsamı ve temyiz nedenlerine ve özellikle davalılar arasındaki kusur dağılımının kendi aralarında görülecek rücu davasında yeniden değerlendirilmesinin mümkün bulunmasına göre davalılar Em Teknik Çatı İnş. Tic. San. Ltd. Şti. ile... Otomotiv AŞ vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılara yükletilmesine,19.02.2008 gününde oybirliğiyle karar verildi.
