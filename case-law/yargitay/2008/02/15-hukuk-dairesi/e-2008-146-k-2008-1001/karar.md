@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2008/146 E. , 2008/1001 K.
+
+"İçtihat Metni"Davacı ... Kooperatifi ile davalı .... İnş.Taah.San. ve Tic.Ltd.Şti., Birleşen 1998/1513 Esas sayılı davada davalı .... Birleşen 1998/1444 Esas sayılı davada davalılar 1-..... Tic.Tur.İnş.Ltd.Şti. 2-.... 3-.... 4-..... arasındaki davadan dolayı Kadıköy 1. Asliye Ticaret Mahkemesince verilen 17.04.2007 gün ve 1997/887-2007/227 sayılı hükmün Yargıtayca incelenmesi davacı temsilcileri ve birleşen dosya davalısı ..... vekillerince istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahkemece verilen karar davalı ..... vekili ile davacı kooperatif temsilcileri tarafından temyiz edilmiş ise de temyiz istemlerinden vazgeçildiğine dair dosyaya dilekçeleri sunulmuştur. Ancak, kooperatif adına temyizden vazgeçen ....,...ve.... tarafından verilen dilekçede kimlik tesbiti yapılmadığı gibi bu kişilerin kooperatifi temsil ve ilzama ve temyizden feragate yetkilerinin bulunup bulunmadığı dosyadaki belgelerden anlaşılamamıştır. Bu nedenle mahkemece anılan konularda gerekli belgelerin celbedilip temyizden feragat yetkilerinin bulunduğunun anlaşılması halinde (mahkemece de temyiz isteminin reddine karar verilebileceğinden) bu yolda işlem yapılıp karar alınması, temsil yetkilerinin bulunmadığının anlaşılması halinde ise yeniden Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 19.02.2008 gününde oybirliğiyle karar verildi.
