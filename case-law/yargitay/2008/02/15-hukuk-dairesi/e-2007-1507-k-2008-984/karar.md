@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2007/1507 E. , 2008/984 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Dava ve birleşen dava, eksik işlerin giderilme bedellerinin tahsili istemiyle açılmış, mahkemece asıl davanın kabulüne birleşen davanın kısmen kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekmiştir.
+2-Yapılan keşif sonrası bilirkişiler tarafından düzenlenen 3.9.2004 günlü bilirkişi raporuna karşı davacı vekili tarafından herhangi bir itiraz ileri sürülmemiştir. Davalı vekilinin itirazları nedeniyle 2.bilirkişi raporu alınmıştır. İlk rapora karşı davacı vekili tarafından itiraz ileri sürülmemesi nedeniyle, bu raporda belirlenen eksiklerin giderilme bedelleri yönünden davalı yararına kazanılmış hak oluşmuştur. Davalının itirazı nedeniyle alınan 2.bilirkişi raporunda peyzaj işleri, banyo bataryası ve doğrama (3 adet kapı) yönlerinden 1.rapora göre daha fazla giderilme bedelleri belirlenmiştir. Belirtilen bu kalemler yönünden kazanılmış hak kuralı ihlal edilerek ilk rapordaki giderilme bedelleri aşılarak karar oluşturulması doğru olmamıştır. Davalı vekilinin temyiz dilekçesinde de belirttiği gibi peyzaj işleri yönünden 5.000,00 YTL, banyo bataryası yönünden 289,00 YTL, doğrama (3 adet kapı) yönünden ise 521,00 YTL giderilme bedeli ve diğer eksik işlerin giderilme bedelleri yönünden ise, 2.bilirkişi raporunda belirlenen bedeller dikkate alınarak karar oluşturulması gerekirken üç kalem yönünden kazanılmış hak kuralı ihlal edilerek daha fazla bedelin karar altına alınması doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2.bent uyarınca kararın davalı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 19.02.2008 gününde oybirliğiyle karar verildi.
