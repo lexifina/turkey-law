@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/406 E. , 2008/886 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 1462, 1463, 1464 ve 1465 parsel sayılı 19646.73, 16054.85, 340.16 ve 1059.11 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malikhaneleri açık bırakılmak suretiyle tesbit edilmiştir. Davacı tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan tescil davasına ... Hatice Mayda taşınmazda hissesi bulunduğu iddialarıyla katılmış ve dava dosyası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda, davanın kabulüne ve çekişmeli 1462 ve 1463 parsel sayılı taşınmazların davacı ... adına, 1464 ve 1465 parsel sayılı taşınmazların taşlık niteliği ile Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine vekili ile müdahil vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.02.2008 gününde oybirliği ile karar verildi.
