@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1021 E. , 2008/889 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 105 ada 11 parsel sayılı 4460,22 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine temsilcisi, yasal süresi içinde çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddialarına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parselin uzman bilirkişi raporunda (A) harfi ile gösterilen kısmının köye ait su deposu olması nedeniyle tespit gibi davalı Köy Tüzel Kişiliği adına, (C) harfi ile gösterilen kısmının köye ait bina olması nedeniyle tespit gibi davalı Köy Tüzel Kişiliği adına ve (B) harfi ile gösterilen kısmının Köy Tüzel Kişiliğinin kullanımında ve kamu hizmetine tahsis edilmiş boşluk olması nedeniyle davalı ... adına tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.2.2008 gününde oybirliği ile karar verildi.
