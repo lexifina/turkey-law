@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/7025 E. , 2008/1512 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin dava dışı ...’ten borç para alıp, üç adet bono verdiğini, ödeme evraklarının bu kişi tarafından iade edildiği halde bonoların iade edilmediğini, tefecilik eyleminden savcılığa şikayette bulunulduğunu ancak dava konusu bononun davalı adına icraya konulduğunu, oysa davacının davalı ile hiçbir ilişkisi bulunmadığını, bonodaki tüm yazılar ve rakamların ...’e ait olup, tefecilik suçlamasından kurtulmak için lehdar hanesi boş olan bonoya davalının adını yazıp, davalı ile birlikte hareket ettiklerini, bononun hile ve ikrah ile davacıdan alınıp, bedeli ödendiği halde iade edilmediğini belirterek, icra takibine konu 22.500.00 YTL tutarlı bononun iptaline, borçlu olunmadığının tespitine, %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, iddiaların asılsız olup senetle ispat edilmesi gerektiğini bildirerek davanın reddi ile tazminata karar verilmesini istemiştir.
+Mahkemece, davaya konu bononun dava dışı kişiye verildiği, davalının yetkili hamil olmadığı, bono bedelinin de dava dışı kişiye ödenmiş olduğu iddiasının bono ile aynı kuvvetle yazılı delille kanıtlanamamasına ve davalının da teklif olunan yemini eda etmesine göre sübut bulmayan davacının davasının ve şartları oluşmayan davalının tazminat isteminin reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 21.02.2008 gününde oybirliğiyle karar verildi.
