@@ -1,0 +1,13 @@
+(Kapatılan)14. Hukuk Dairesi 2008/1226 E. , 2008/2138 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 12.06.2007 gününde verilen dilekçe ile tapu kaydında isim düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 07.08.2007 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Dava, 702 parsel sayılı taşınmaz malikinin tapu kaydında "..." olarak geçen isminin nüfus kaydında olduğu şekli ile " ..." olarak düzeltilmesi istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş " 702 parsel sayılı taşınmazın malik hanesindeki ... oğlu 1929 D.lu ... kaydının iptali ile ... oğlu 1929 D.lu ..." olarak kayıt düzeltilmiştir.
+Hükmü, davalı temyiz etmiştir.
+1-Yapılan yargılamaya toplanan delillere ve tüm dosya içeriğine göre davalının diğer temyiz itirazları yerinde görülmemiş reddi gerekmiştir
+2-Mülkiyet hakkının tescili başlıklı Tapu Sicil Tüzüğünün 25. maddesinde kütükte bulunması zorunlu bilgiler malikin adı, soyadı, baba adı ve edinme nedeni ile tarihi ve yevmiye numarasından ibarettir. Görülüyor ki, bunların arasında malikin doğum tarihi yer almamıştır. Dolayısıyla tapu kütüğünde bulunması zorunlu olmayan nüfus bilgisinin ilavesi veya düzeltilmesi dava yoluyla istenemez. Şayet tapunun tesciline dayanak yapılan işlemde düzeltimi gerektirir bir hata yapılmışsa bu hatanın tüzüğün 87. maddesi uyarınca ilgilisinin başvurusu üzerine o maddedeki kurallar araştırılarak idarede düzeltilmelidir.
+Tüm bu açıklamalar karşısında, mahkemenin davacının istemi olmadığı halde HUMK.nun 76. maddesi hükmüne de aykırı bir şekilde talep aşılarak ve hüküm fıkrasına kayıt malikinin doğum tarihinin de eklenmesi suretiyle kayıtta bulunması zorunlu olmayan unsurda da düzeltme yapılarak hüküm kurması doğru olmamıştır. Kararın bu nedenle bozulması gerekmiş ise de, yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün HUMK.nun 438/VII maddesi gereğince düzeltilerek onanması gerekmiştir.
+SONUÇ:Yukarıda 1 numaralı bentte yazılı nedenlerle davalının sair temyiz itirazlarının reddine, 2 numaralı bentte yazılı nedenle hüküm fıkrasının 2. maddesinin hükümden çıkartılarak yerine ikinci madde olarak “... İli ... İlçesi, ... Kasabası 702 parsel sayılı taşınmazın malik hanesindeki ... oğlu ... isminin ... oğlu ... olarak düzeltilmesine" cümlesinin eklenmesine hükmün DEĞİŞTİRİLMİŞ VE DÜZELTİLMİŞ BU ŞEKLİ İLE ONANMASINA, 21.02.2008 gününde oybirliği ile karar verildi.
