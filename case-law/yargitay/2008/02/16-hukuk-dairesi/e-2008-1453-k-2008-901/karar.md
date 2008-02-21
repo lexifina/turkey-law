@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1453 E. , 2008/901 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 105 ada 85 ve 86 parsel sayılı 3398 ve 933 metrekare yüzölçümündeki taşınmazlar tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle 1/2 hisselerle ... ve ... adlarına tespit edilmiştir. Davacı Hazine vekili, yasal süresi içinde tapu kaydı miktar fazlasının kazanılamayacağı iddialarına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli parsellerin tespit gibi tescillerine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve çekişmeli taşınmazların bulunduğu bölgede orman tahditinin yapıldığı ve 17.3.1971 gününde kesinleştiği, kesinleşmiş orman tahditi dışında kalan çekişmeli taşınmazların tarım arazisi niteliğinde bulunduğu ve tapu kaydı miktar fazlası bölüm üzerinde davalı taraf yararına edinme şartlarının oluştuğu mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişi sözleri ve dosyaya sunulan uzman bilirkişilerin raporları ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.2.2008 gününde oybirliği ile karar verildi.
