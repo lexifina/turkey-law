@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/8006 E. , 2008/1480 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan kimse gelmemiş olduğundan incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının müvekkili firmadan aldığı malların bedelini ödemediğini alacağın tahsili amacıyla başlatılan takibe itiraz ederek takibin durduğunu,itirazın haksız olduğunu ileri sürerek davalının itirazının iptali ile takibin devamına ve %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevabında takibe konu faturalardaki malları davacıdan almadığını, malı teslim aldığı belirtilen ... adlı kişinin 07.09.2004-19.11.2004 tarihleri arasında deneme amaçlı çalıştığını, 19.11.2004 tarihinde iş akdinin feshedildiğini, davalı şirketi temsil yetkisi bulunmayan kişilere yapılan mal tesliminin davalı şirketi bağlamadığını belirterek davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre davacının malları davalı şirket çalışanı ...’a teslim ettiği, bu kişi 19.11.2004 tarihinde işten ayrılmışsa da işten ayrıldığı ilan edilmediği ve üçüncü kişilere duyurulmadığı, işten ayrıldığından haberi olmayan davacının yaptığı mal tesliminden dolayı alacaklı olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 21.02.2008 gününde oybirliğiyle karar verildi.
