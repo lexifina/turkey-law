@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/1706 E. , 2008/2405 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalının su ve atık su abonesi olup,muhtelif aboneliklere ait su bedellerini ödemediği veya geç ödemesine rağmen gecikme zammı ödemediğini, 20.6.2003 tarihine kadar ödenmeyen ve geç ödenen su bedelleri sebebiyle asıl alacak, gecikme cezası ve KDV olmak üzere toplam 144.908.217.497 TL.nın 20.6.2003 tarihinden itibaren gecikme zammı ve KDV si ile tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, bilirkişi raporu doğrultusunda davanın kısmen kabulüne, 33.263.79 YTL fatura bedeli ile toplam 144.661.07 YTL nin dava tarihinden asıl alacağa gecikme faizi uygulanarak davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Taraflar arasındaki yazılı abonelik sözleşmelerinin incelenmesinde, 643160 nolu abonelikte; faturaların süresinde ödenmemesi halinde son ödeme tarihini takip eden ilk ay içinde ödenmesi halinde %10 müteakip aylar için %5 gecikme cezası alınacağı öngörülmüş, olup bu abonelikle ilgili olarak bu kararlaştırmaya bağlı kalınarak ve davacı talebi de aşılmamak kaydı ile hesaplama yapılması gerekir.
+20501 nolu abonelikte ise 6183 sayılı kanun hükümlerine göre gecikme cezası alınacağına ilişkin bir hüküm bulunmadığı gibi,davacı kurum tarafından çıkarılan tarifeler yönetmeliğine de atıf yapılmadığı anlaşılmaktadır. Ayrıca, davacı ödemelerde gecikme olması halinde, fatura bedeline 6183 sayılı yasada belirlenen gecikme zammı uygulanacağına dair bir kararlaştırma bulunduğunu veya uzun süredir devam eden böyle bir uygulamanın olduğunu da ispat edememiştir. Davacı ASKİ, ticari esaslara göre faaliyet göstermek üzere kurulmuş bir kurumdur. Davacının talep ettiği alacak, davalı kurumun su ve atık su tüketim bedelinden kaynaklanmaktadır.Su ve atık su tüketim bedeli olarak tahakkuk ettirdiği alacak, amme alacağı sayılmadığı gibi, geç ödenmesi halinde 6183 sayılı yasada yer alan gecikme zammının uygulanacağına dair, yasalarda da bir hüküm bulunmamaktadır. Ancak davacının çoğun içinde azıda vardır kuralı gereği yasal faiz talep edebileceği nazara alınarak, yasal faize hükmedilmesi gerekir. Bu durumda mahkemece yukarıda belirtilen hususlar göz önüne alınarak bilirkişiden ek rapor alınarak sonucuna uygun bir karar verilmesi gerekirken yazılı şekilde gecikme cezasına hükmedilmesi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, 2. nolu bent uyarınca hükmün davalı yararına BOZULMASINA, 21.2.2008 gününde oybirliğiyle karar verildi.
