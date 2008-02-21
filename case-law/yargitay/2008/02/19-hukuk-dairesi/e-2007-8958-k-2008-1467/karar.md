@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2007/8958 E. , 2008/1467 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Müdahil :... vek.Av...
+Davacı vekilince ... olarak açılan iflasın ertelenmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde müdahil ... ile Yapı Kredi Bankası AŞ. vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı limited şirket iflasın ertelenmesi talebinde bulunmuştur. İflasın ertelenebilmesi için erteleme talebinde bulunan sermaye şirketi veya kooperatifin borca batık durumda olması, mali durumunun iyileştirilmesi ümidinin bulunması ve fevkalade mühletten yararlanmamış olması gerekir. Erteleme talebi TTK.nun 324/2. maddesine göre borca batıklık bildirimi anlamındadır. Bu nedenlerle mahkemenin öncelikle şirketin borca batık durumda olup olmadığını tespit etmesi, borca batık durumda ise ıslahının mümkün bulunup bulunmadığını incelemesi gerekir.
+Sermaye şirketi veya kooperatifin borca batık durumda olması halinde iflasını veya iflasın ertelenmesini düzenleyen İİK.nun 179 ve TTK.nun 324.maddesinde bu istemin ilanına ilişkin bir düzenleme yapılmamıştır. İflasın ertelenmesi kurumu erteleme talebinde bulunan şirketin menfaati gözönüne alınarak düzenlenmiş ise de alacaklıların menfaatleri de şüphesiz korunmalıdır. Bu nedenle şirket borçlarının muvazaalı olarak aktiften fazla olması sonucunu doğuracak kötüniyetli davranışların önüne geçmek ve anonim şirketin borca batık durumda olup olmadığını, iyileştirme projesinin yeterli bulunup bulunmadığını, alacaklılara kanıtlama olanağı vermek amacıyla iflasın ertelenmesi talebinin İİK.nun 166/2.maddesinde öngörülen usulle ilan edilmesi, ilan üzerine borca batıklık durumu ve iyileştirme projesine itiraz eden alacaklıların sunduğu deliller de değerlendirilip erteleme koşullarının mevcut olup olmadığı araştırılarak varılacak uygun sonuç çerçevesinde bir karar verilmelidir.
+Mahkemece yerel gazetede ilan yapılmaması ve ilan tarihinden sonra alacaklılara itiraz imkanı tanınmadan ertesi gün karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 21.02.2008 gününde oybirliğiyle karar verildi.
