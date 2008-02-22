@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2007/3570 E. , 2008/968 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 142 parsel sayılı 15.000 metrekare, 189 parsel sayılı 37.800 metrekare, 190 parsel sayılı 29.600 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malikhaneleri açık bırakılmak suretiyle tesbit edilmiştir. Davacı ... tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan men’i müdahale davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda; davanın kısmen kabulüne ve çekişmeli 142 sayılı parselin toplam 4 pay kabul edilerek birer payının ... oğulları ..., ..., ... ve ... adına, 189 ve 190 sayılı parsellerin 28/84 payının ... mirasçıları adına payları oranında, 28/84 payının ..., 28/84 payının ... adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 22.2.2008 gününde oybirliği ile karar verildi.
