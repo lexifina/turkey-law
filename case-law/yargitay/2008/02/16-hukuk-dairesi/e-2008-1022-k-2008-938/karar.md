@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1022 E. , 2008/938 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 130 ada 2 parsel sayılı 632.028,06 metrekare yüzölçümündeki taşınmaz, tapuda ve vergide kaydına rastlanılmadığı, devletin hüküm ve tasarrufu altında ve ekonomik yarar sağlaması mümkün yerlerden olduğu belirtilerek ham toprak vasfı ile Hazine adına tespit edilmiştir. Davacı ..., çekişmeli taşınmazın bir kısmı hakkında yasal süresi içinde tapu kaydı ve kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne, çekişmeli 130 ada 2 numaralı parselin tespitinin iptali ile, fen bilirkişisi krokisinde (A) harfi ile belirlenen 23185,44 metrekarelik kısmın ifraz edilerek davacı ... adına tapuya tesciline, kalan 608842,62 metrekarelik kısmın da mera vasfı ile sınırlandırılarak özel sicile yazılmasına, karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 22.2.2008 gününde oybirliği ile karar verildi.
