@@ -1,0 +1,15 @@
+(Kapatılan)19. Hukuk Dairesi 2007/6271 E. , 2008/1569 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, davalının müvekkili aleyhine icra takibi yaptığını, takibe konu senedin tanzim tarihi üzerinde tahrifat yapıldığından bono hükmünde olmayıp, adi senet olduğunu, geçerli bir bono olarak kabul edilse bile söz konusu senedin borç senedi olmayıp, hatır senedi olduğunu iddia ederek müvekkilinin davalıya borçlu olmadığının tespitini talep ve dava etmiştir.
+Davalı vekili cevabında, senet üzerinde tahrifat yapılmadığını, tanzim tarihinin bulunduğunu, senedin hatır senedi olmayıp borç senedi olduğunu, davacının iddiasını kanıtlaması gerektiğini savunarak davanın reddi ile lehlerine tazminata hükmolunmasını istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre davaya konu senedin kambiyo senedi unsurlarını taşıdığı, senette malen kaydının bulunduğu, bu kaydın aksini iddia eden davacının bu iddiasını kanıtlaması gerektiği, senedin ticari defterlerinde kaydının bulunmamasının davalı aleyhine delil teşkil etmeyeceği, davacının senedin hatır senedi olduğu yönündeki iddiasını ispat edemediği gerekçesi ile davanın reddine ve asıl alacak üzerinden % 40 tazminatın davacıdan alınarak davalıya verilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-İİK.’ nun 72/ 4. maddesi hükmüne göre menfi tespit davasının reddi üzerine davalı alacaklı lehine tazminata hükmedilebilmesi için dava sırasında verilip, uygulanan bir ihtiyati tedbir kararı ile alacaklının alacağını geç almasına sebebiyet vermiş olmalıdır.
+
+Somut olayda ihtiyati tedbir kararı alındığı halde infaz edilmediği anlaşıldığından bu nedenle ihtiyati tedbir dolayısı ile alacağın geç alınmış olması hali söz konusu olmadığından İİK.’ nun 72/ 4. maddesindeki tazminat koşullarının bulunmaması nedeniyle tazminata hükmedilmemesi gerekirken hükmedilmesi isabetsiz olup, kararın bu nedenle bozulması gerekirse de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK.’ nun 438/7. maddesi uyarınca hükmün düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda (1) sayılı bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddi ile, (2) sayılı bentte açıklanan nedenlerle kararın hüküm fıkrasının 4. paragrafında yer alan “Asıl alacak üzerinden hesap edilen 680.00 YTL % 40 icra inkar tazminatının davacıdan alınarak davalıya verilmesine” ibaresinin karardan çıkartılmasına ve kararın düzeltilmiş bu şekliyle ONANMASINA, peşin harcın istek halinde iadesine, 22.02.2008 gününde oybirliğiyle karar verildi.
