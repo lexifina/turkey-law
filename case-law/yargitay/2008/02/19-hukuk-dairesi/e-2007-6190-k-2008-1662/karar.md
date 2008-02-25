@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/6190 E. , 2008/1662 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında 27.11.2002 tarihli otel kontenjan sözleşmesi imzalanarak müvekkilince davalıya avans verildiğini, sözleşmenin 31.12.2003’te sona erdiğini, bu itibarla müvekkiline cari hesap alacağının iadesi gerektiğini, kaldı ki, davalı şirketçe işletilen otelin bir başka şirkete devredildiğini, müvekkilinin cari hesap alacağının tahsili için girişilen icra takibinin davalının haksız itirazı sonucu durduğunu belirterek itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının edimlerini yerine getirmediğini,sözleşmenin 7.maddesi uyarınca davacı alacağının 2004 yılına devredildiğini, sözleşmenin sona ermediğini bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, yanlar arasındaki sözleşmenin 31.12.2003 tarihinde sona erdiği, bu nedenle rezarvasyonla karşılanmayan davacı ödemesinin iadesi gerektiği gerekçeleriyle davanın kısmen kabulüne, davalının itirazının kısmen iptali ile takibin toplam 28.567.42 YTL üzerinden takip talebindeki esas alacak olan 19.830.84 YTL'ye takipten itibaren %38’i aşmamak üzere değişken oranda ticari faiz yürütülmek suretiyle devamına, davalının %40 oranında inkar tazminatıyla sorumluluğuna karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 25.02 .2008 gününde oybirliğiyle karar verildi.
