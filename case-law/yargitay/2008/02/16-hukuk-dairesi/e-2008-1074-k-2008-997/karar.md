@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1074 E. , 2008/997 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 131 ada 8 parsel sayılı 14080,50 metrekare yüzölçümündeki taşınmaz, 131 ada 16 parsel sayılı 8215,09 metrekare yüzölçümündeki taşınmaz, 131 ada 27 parsel sayılı 960668,30 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle ham toprak vasfıyla Hazine adına tespit edilmiştir. Davacılar ... ve ... , yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulü ile çekişmeli 131 ada 16 parselin davacılar adına tesciline, 131 ada 8 parsel ile 30.5.2007 tarihli fen bilirkişisi raporunda 131 ada 27 parselin içindeki (A) harfi ile gösterilen bölüme ilişkin davanın reddi ile bu taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacılar ... ve ... vekili ile davalı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.2.2008 gününde oybirliği ile karar verildi.
