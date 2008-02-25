@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/11262 E. , 2008/2009 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde eğitim ve öğretim gideri olarak 5.589.650.000 TL alacağın 9.8.2002 tarihinden itibaren faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından duruşmalı olarak temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan ve duruşma istemi miktar yönünden reddedildikten sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, hava kuvvetleri komutanlığında astsubay olarak görev yapmakta olan davalının disiplinsizlik ve ahlaki durum nedeniyle 9.8.2002 tarihinde ilişiğinin kesildiğini, davalının kalan mecburi hizmetine karşılık gelen borcunun 5.589.650.000 TL olduğunu,bu sebeple 5.589.650.000 TL alacağın 9.8.2002 tarihinden itibaren yasal faiziyle tahsilini istemiş, mahkemece, davanın kabulüne karar verilmiştir.
+Eğitim ve öğretim giderlerinin güncelleştirilerek tahsiline yönelik 926 Sayılı Türk Silahlı Kuvvetler Personel Yasasının 112.maddesinin 607 Sayılı Kanun Hükmünde Kararname ile değiştiren hüküm Anayasa Mahkemesinin 21.05.2003 gün ve 2003/39 esas 2003/40 karar sayılı kararı ile 30.11.2003 tarihinden geçerli olmak üzere iptal edilmiş ve daha sonra yürürlüğe konulan 03.07.2003 gün ve 4917 Sayılı Yasanın 5.maddesiyle 112.madde yeniden değiştirilmiş ve Türk Silahlı Kuvvetlerden her ne şekilde olursa olsun mecburi hizmet yükümlülüğünü tamamlamadan ayrılan veya ilişiği kesilen subay ve astsubaylar, her yıl ... ... Komutanlığı tarafından belirlenen askeri öğrenci, subay ve astsubay nasbedildikten sonra kendilerine yapılan öğretim, eğitim ve yetiştirme masraflarını yükümlülük sürelerinin eksik kalan kısmı ile orantılı olarak kanuni faizi ile birlikte tazminat olarak ödeyecekleri belirtilmiş, miktarın güncelleştirilip günün para değerine uyarlanacağına dair hükme yer verilmemiştir. Yükümlü lehine getirtilen bu yasal düzenlemenin davalı hakkında da uygulanması gerekeceği kaçınılmazdır. Mahkemece yükümlünün dosyadaki belgelere göre 1991-1992 yılları arasında
+
+... Okulunda öğrenim gördüğü de dikkate alınarak bu tarihlerde yapılan masrafların gerçek miktarı dosya içersine getirtilip yükümlülük süresinin eksik kalan kısmıyla orantılı olarak ödemesi gereken tazminat miktarı bilirkişiye hesap ettirilip tahsiline karar verilmesi gerekirken, ... Müdürlüğünce bildirilen güncelleştirilmiş giderler üzerinden davalının borcunun belirlenmiş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 25.2.2008 gününde oybirliğiyle karar verildi.
