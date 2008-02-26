@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2007/11315 E. , 2008/1691 K.
+
+"İçtihat Metni"Davacı-dvl ... vek.Av...ile davalı-dvc İktisat Bankası T.A.Ş (Bayındırbank) vek.Av.... Edilen: TMSF vek.Av....arasında görülen dava hakkında ... 1. Asliye Ticaret Mahkemesinden verilen 11.5.2005 gün ve 736-283 sayılı hükmün bozulmasına ilişkin Dairemizin 4.6.2007 gün ve 11729-5811 sayılı ilamına karşı davacı karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, 28.90.-YTL harç ve takdiren 170.00.-YTL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 26.02 .2008 gününde oyçokluğuyla karar verildi.
+(Muhalif) (Muhalif)
+
+-KARŞI OY YAZISI-
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle, hükme esas alınan bilirkişi raporunda da ayrıntılarıyla açıklandığı gibi somut olayda gabin koşullarının oluşmadığı BK.nun 19 ve 20.maddelerinde hükme bağlanan ahlaka , adaba veya kamu düzenine aykırılık hallerinden de söz edilemeyeceği, bankanın kendisinin belirleyip ilan ettiği faiz oranından sorumlu olduğu gözetilerek yazılı şekilde hüküm kurulmasında isabetsizlik bulunmamasına göre, usul ve yasaya uygun bulunan yerel mahkeme kararının onanması gerekirken bozulmasının doğru olmadığı ve bu nedenle karar düzeltme talebinin kabulü gerektiğini düşündüğümüzden sayın çoğunluğun red yönündeki görüşlerine katılamıyoruz.
