@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1576 E. , 2008/1044 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 114 ada 3 parsel sayılı 10.161,82 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı Köy Tüzel Kişiliği adına tespit edilmiştir. Davacı Hazine temsilcisi, yasal süresi içinde taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ve çekişmeli parselin 26.12.2007 tarihli teknik bilirkişi raporunda (B) harfi ile gösterilen 3793.28 metrekarelik bölümünün köye ait tarla olduğundan ... adına, aynı teknik bilirkişi raporunda (A) harfi ile gösterilen 6368.54 metrekarelik bölümün kimsenin kullanımında olmayan sahipsiz arazisi niteliğinde bulunduğundan Hazine adına tapuya tesciline karar verilmiş; hüküm, davacı Hazineyi temsilen Mal Müdürü tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.02.2008 gününde oybirliği ile karar verildi.
