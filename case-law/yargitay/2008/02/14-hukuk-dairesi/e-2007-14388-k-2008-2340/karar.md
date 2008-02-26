@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2007/14388 E. , 2008/2340 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar/K.Davalılar vekili tarafından, davalı/k.davacı aleyhine 30.12.2005 gününde verilen dilekçe ile irtifak hakkı kurulması ve karşı davacı tarafından verilen dilekçe ile de alacak istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne, karşı davanın reddine dair verilen 21.06.2007 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı/k.davacı vekili tarafından istenilmekle, tayin olunan 26.02.2008 günü için yapılan tebligat üzerine temyiz eden davalı/k.davacı vekili Av..., Av.... ile karşı taraftan davacılar-k.davalılar vekili Av... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. ... karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 550.00 YTL Yargıtay duruşma vekalet ücretinin davalı-k.davacı Kooperatiften alınarak davacılar-k.davalılara verilmesine, 26.02.2008 tarihinde oybirliği ile karar verildi.
