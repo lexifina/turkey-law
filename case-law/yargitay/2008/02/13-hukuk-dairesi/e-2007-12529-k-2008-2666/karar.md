@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/12529 E. , 2008/2666 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı avukat olduğunu,davalının lehine sonuçlanan davada hükmedilen avukatlık ücreti alacağının tahsili için başlattığı icra takibine davalının itirazı üzerine İcra Hukuk Mahkemesi’nde itirazın kaldırılmasını istediğini,talebinin reddedildiğini ileri sürerek icra takibine vaki itirazın iptalini istemiştir.
+Davalı, itirazın kaldırılması reddedilen davacının itirazın iptali davası açamayacağını savunarak davanın reddini dilemiştir.
+Mahkemece, mercii de itirazın kaldırılması için dava açan ancak davası reddedilen davacının alacak davası açabileceği, itirazın iptali davasının açılamayacağı gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-17.7.2003 tarihli ve 4949 sayılı kanunun 15. maddesi ile değiştirilen İİK.nun 67/1 maddesinde “takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak, genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir “ hükmü mevcut olup, eski kanun maddesinde yer alan “ ve itirazın kaldırılması için merciie müracaat etmek istemeyen” ibareleri kanun metninden çıkarılmıştır. Anılan kanun değişikliği ile merciide itirazın kaldırılması için dava açan ve ancak davası reddedilen alacaklıya da itirazın iptali davası açma olanağı tanınmıştır. Davacı 4949 sayılı yasa yürürlüğe girdikten sonra icra takibi yaptığına göre, merciie müracaat etmesine rağmen, genel mahkemede de itirazın iptali davası açma hakkına sahiptir. Mahkemece değinilen bu yön gözetilerek işin esasına girilip hasıl olacak sonuca uygun bir karar verilmesi gerekirken yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırıdır. Bozmayı gerektirir.
+2-Bir numaralı bentteki bozma nedenine göre davacının diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle; temyiz olunan hükmün davacı yararına BOZULMASINA, 2 numaralı bent uyarınca diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz edene iadesine, 27.2.2008 gününde oybirliğiyle karar verildi.
