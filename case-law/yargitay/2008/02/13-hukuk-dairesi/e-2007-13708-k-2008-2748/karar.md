@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/13708 E. , 2008/2748 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacılar davalıdan 9.896 YTL borç para aldığını karşılığında 5 adet borç senedi imzalayıp verdiğini,muhtelif tarihlerde 6.500 YTL borcunu ödediği halde davalının bu ödenen kısmı mahsup etmeksizin tamamı üzerinden takip yaptığını,ayrıca işlemiş faize ve oranına da itiraz ederek borçlu olmadığı miktarın tesbitine karar verilmesini talep etmiştir.
+Davalı davanın reddini dilemiştir.
+Mahkemece davanın reddine karar verilmiş;hüküm, davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara,kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacıların yerinde olmayan sair temyiz itirazlarının reddi gerekir.
+2-Davacılar, davalıya 9.896 YTL borçlarından dolayı 5 adet senet verdiklerini ancak 6.500 YTL lik kısmını ödedikleri halde ödenen kısım mahsup edilmeksizin takip yapılması nedeniyle ve işlemiş faizin miktarı ve faiz oranının da fahiş olduğunu bildirerek, borçlu olduğu kısmın belirlenmesi için eldeki davayı açmıştır. Mahkemece, davacılarının borçlarının 6.500 YTL sini muhtelif tarihlerde ödedikleri iddiasının yazılı delillerle ispat edilememesi nedeniyle davanın reddine karar verilmiştir. Davacılar kısmi ödemelerini ispat edememiş iselerde, gerek takibe itirazlarında gerekse dava dilekçelerinde takibe konu asıl alacak için talep edilen işlemiş faiz miktarının ve faiz oranın fahiş olduğu gerekçesi ile borçlu olmadıkları kısmın belirlenmesini talep ettikleri halde mahkemece davacıların bu talepleri üzerinde durulmamıştır. Mahkemece, işlemiş faiz miktarı ile faiz oranı araştırılıp, gerektiğinde bilirkişi incelemesi yaptırılıp sonucuna göre karar verilmesi gerekirken eksik inceme ve yazılı gerekçe ile davanın faize yönelik talebin reddine karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenle davacıların sair temyiz itirazlarının reddine,2.bentte açıklanan nedenle kararın davacılar yararına BOZULMSINA, peşin yatırılan temyiz harcının istek halinde iadesine, 28.2.2008 gününde oybirliğiyle karar verildi.
