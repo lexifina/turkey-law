@@ -1,0 +1,15 @@
+(Kapatılan)20. Hukuk Dairesi 2007/14491 E. , 2008/3086 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil ile elatmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... İlçesi, ... mevkii 164 parsel sayılı 11.820 m2 yüzölçümündeki taşınmaz, Mayıs 1953 tarih 99 sıra nolu tapu kaydı uygulanarak tarla niteliği ile ... ,... adlarına tespit edilmiş, ... Bakan’ın açtığı dava üzerine Tapulama Mahkemesince tespit gibi tescile karar verilmiştir. Daha sonra, imar uygulaması üzerine 1656, 1657, 1660 ve dava dışı parsellere ifraz edilmiştir. 1656, 1657 ve 1660 parsel sayılı sırasıyla 283 m2, 248 m2 ve 541m2 yüzölçümündeki müfrez tarla niteliğindeki taşınmazlar satış yoluyla davalılara geçmiştir. Davacı ..., çekişmeli 1656, 1657 ve 1660 parsel sayılı taşınmazların kesinleşen tahdit içinde kaldıkları, tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tescillerine ve davalıların elatmalarının önlenmesine karar verilmesi istemiyle dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazların tapu kayıtlarının iptal edilerek orman niteliği ile Hazine adına tapuya tescillerine ve davalıların bu yerlere yönelik elatmalarının önlenmesine karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dava, kesinleşen tahdit içinde kalan taşınmazların tapu kayıtlarının iptali, tescil ve el atmanın önlenmesi niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1945 yılında 3116 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman kadastrosu, 1950 yılında 5653 Sayılı Yasa hükümlerine göre yapılan makiye ayırma, 1957 yılında arazi kadastrosu, 3302 Sayılı Yasa hükümlerine göre yapılan ve 23.08.1991 tarihinde ilan edilen aplikasyon ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişiler tarafından yöntemine uygun biçimde yapılan uygulama ve araştırma sonucunda çekişmeli taşınmazların 3116 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman sınırlama haritasında ... Devlet Ormanı sınırları içinde kaldıkları, 1950 yılında makiye ayrıldıkları, ancak
+-2-
+2007/14491 - 2008/3086
+
+1962 yılında makiye ayırma işleminin iptal edildiği, bir an için makiye ayırmanın iptal edilmediği düşünülse dahi makiye ayrılan yerlerde özel yasalar uyarınca oluşturulan tapulara değer verileceği Y.İ.B.B.K.nın 22.03.1996 gün 1993/5-1 sayılı ve H.G.K.'nun Y.K.D.'nin Ekim 2002 sayısında yayınlanan 27.02.2002 gün ve 2002/1-19/97 sayılı kararı ile kabul edildiğine, taşınmaza ilişkin özel yasalar uyarınca oluşturulan tapu kaydı bulunmadığına göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 28/02/2008 gününde oybirliği ile karar verildi.
