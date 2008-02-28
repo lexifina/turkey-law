@@ -1,0 +1,17 @@
+(Kapatılan)20. Hukuk Dairesi 2007/17544 E. , 2008/3125 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : HAZİNE- ORMAN YÖNETİMİ- ... KÖYÜ
+MÜDAHİL : ... - ...
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ..., müdahil ... ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacılar, dava dilekçesinde sınırlarını bildirdikleri ... Köyü ... mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adlarına tescilini istemişlerdir. Mahkemece, tescil davasına konu taşınmazın Gezici Arazi Kadastro Mahkemesinin 1959/19 E.- 1961/135 sayılı kararı ile orman olduğu saptanarak tutanakları iptal edilip tesbit harici bırakılan 451, 452 ve 453 sayılı kadastro parselleri içinde kaldığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı ... ve müdahil ... ve ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1999 tarihinde yapılıp kesinleşen orman kadastrosu bulunmaktadır. Genel arazi kadastrosu işlemi 1955 tarihinde yapılmış ve kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve dava konusu edilen taşınmazın Gezici Arazi Kadastro Mahkemesinin 1959/19 E.- 1961/135 sayılı kararı ile orman olduğu belirlenerek tesbit tutatanakları iptal edilerek tesbit harici bırakılan 451 , 452 ve 453 sayılı parsellerin içinde kaldığı anlaşılmaktadır. 1982 Anayasasının 138/4. maddesindeki "Yasama ve yürütme organlarıyla idare, mahkeme kararlarına uymak zorundadır. Bu organları ve idare, mahkeme kararlarını hiç bir suretle değiştiremez ve bunların yerine getirilmesini geciktiremez" hükmü ile yürürlükte bulunan 15/07/2004 tarihli Resmi Gazetede yayınlanan 6831 Sayılı Yasaya göre Orman Kadastrosu ve Aynı Yasanın 2/B Maddesinin Uygulanması Hakkındaki Yönetmeliğin 26/g. maddesinde, "Devlet Ormanı olduğuna dair kesinleşmiş mahkeme ilamı bulunan yerlerin Devlet Ormanı olarak sınırlandırılacağı" hükmünün bulunduğu, Anayasanın 169. maddesinde belirtildiği gibi ormanların kazandırıcı zamanaşımı yoluyla mülk edinilemeyeceği, 05/11/2003 gün ve 4999 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 7. maddesi hükmüne göre davaya konu taşınmazın "herhangi bir nedenle orman sınırları dışında kalmış orman" olması nedeniyle yeniden yapılacak orman kadastrosunda orman sınırı içine alınabileceği 3402 Sayılı Yasa genel, 6831 Sayılı Orman Yasası özel yasa olduğu ve özel yasada bulunan hükümler karşısında, genel yasa uygulanamayacağından, sonradan yapılacak orman kadastrosu özel yasa hükmüne göre yapılacağından, bu işlem 3402 Sayılı Yasanın 22/1. maddesinde belirtilen ikinci kadastro sayılamayacağı gibi, Orman Yönetimi yada Hazine tarafından dava konusu taşınmazın her
+-2-
+2007/17544- 2008/3125
+
+zaman orman olarak tescilinin mahkemeden de dava yoluyla istenebileceği, bunu engelleyen bir yasa hükmü bulunmadığı gözönünde bulundurularak davacı gerçek kişinin davasının reddine karar verilmesinde bir isabetsizilik bulunmadığına göre, temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 28/02/2008 gününde oybirliği ile karar verildi.
