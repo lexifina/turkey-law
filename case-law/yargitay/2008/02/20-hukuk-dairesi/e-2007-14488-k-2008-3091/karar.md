@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2007/14488 E. , 2008/3091 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil ile elatmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... İlçesi ... mevkii 199 parsel sayılı 47.000 m2 yüzölçümündeki taşınmaz Eylül 1953 tarih 23 sıra nolu tapu kaydı ve gittileri ile 253 yazım numaralı vergi kaydı uygulanarak zeytinlik niteliği ile ... ve ... Karadeniz adlarına tespit ve tescil edilmiş, parselasyon üzerine 3887 ve dava dışı parsellere ifraz edilmiştir. 3887 parsel sayılı 275,40 m2 yüzölçümündeki zeytinlik niteliğindeki taşınmaz satış yoluyla davalı ...’a geçmiştir. Davacı ..., çekişmeli 3887 parsel sayılı taşınmazın kesinleşen tahdit içinde kalan bölümünün tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tescili ve davalının elatmasının önlenmesine karar verilmesi istemiyle dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın bilirkişiler tarafından düzenlenen krokili raporda (A) ile işaretlenen 81,10 m2 yüzölçümlü bölümünün tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline ve davalının bu yere yönelik elatmasının önlenmesine, (B) ile işaretlenen 242,05 m2 yüzölçümlü kesiminin davalı adına tapuya tesciline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dava, kesinleşen tahdit içinde kalan taşınmazların tapu kayıtlarının iptali ve tescil ile elatmanın önlenmesi niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1945 yılında 3116 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman kadastrosu, 1950 yılında 5653 Sayılı Yasa hükümlerine göre yapılan makiye ayırma, 1957 yılında arazi kadastrosu, 3302 Sayılı Yasa hükümlerine göre yapılan ve 23.08.1991 tarihinde ilan edilen aplikasyon ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 28/02/2008 gününde oybirliği ile karar verildi.
