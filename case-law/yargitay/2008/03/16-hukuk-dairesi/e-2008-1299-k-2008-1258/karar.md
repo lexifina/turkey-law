@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1299 E. , 2008/1258 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Çekişmeli parsele komşu tüm taşınmazların tutanak ve dayanaklarını oluşturan belgeler getirtilip dosya ikmal edildikten sonra mahallinde keşif icra edilerek Asliye Hukuk Mahkemesindeki dava dilekçesi uygulanıp kapsamı belirlenmesi, dinlenecek yerel bilirkişi ve tanıklardan zilyetliğin başlangıcı sürdürülüş şekli, ... muris ... ...'a ise ölümünden sonra mirasının taksim edilip edilmediği, taksim edilmiş ise, davacıların murisi ...'ye isabet ... etmediği, diğer mirasçılara ne verildiğinin etraflıca sorulup saptanması, gerektiğinde ... muristen intikal eden taşınmazlarla ilgili tüm tutanaklar getirtilip incelenmesi, ... süreli ve nizasız kullanmanın taksimin karinesi olduğunun gözönünde tutulması, taşınmazın ilk malik ve mirasçıları ile ilgili olarak 3402 sayılı Kadastro Yasası'nın 14. maddesindeki sınırlamalar yönünden araştırma yapılması, bilirkişi ve tanık sözlerinin komşu parsel tutanak ve dayanakları ile denetlenmesi, ve tüm deliller değerlendirilerek sonucuna göre hüküm kurulması" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda çekişmeli parselin ... oğlu ... mirasçıları adına veraset hisseleri oranında tespit ve tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA 4.3.2008 gününde oybirliği ile karar verildi.
