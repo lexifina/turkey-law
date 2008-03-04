@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2008/5290 E. , 2008/4212 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Niğde Sulh Hukuk Mahkemesi
+TARİHİ : 26/07/2007
+NUMARASI : 2007/412-2007/746
+
+Yargıtay 12. Hukuk Dairesinin görevi 2797 Sayılı Kanunun 14. maddesinde gösterilmiştir. Anılan madde hükmü ile 12. Hukuk Dairesinin İİK.nun uygulanmasından doğan dava, itiraz ve şikayetler dolayısıyla icra mahkemesinden verilen diğer Hukuk Dairelerinin görevi dışında kalan hüküm ve kararları inceleyeceği öngörülmüştür.
+İnceleme konusu sulh hukuk mahkemesince verilen itirazın iptali istemi olup belirgin biçimde Dairemizin inceleme görevi dışında kalmakla ve niteliği bakımından Yargıtay 3. Hukuk Dairesinin iş bölümü alanı içine girmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerden ötürü dosyanın Yargıtay 3. Hukuk Dairesine gönderilmesine 04.03.2008 gününde oybirliğiyle karar verildi.
