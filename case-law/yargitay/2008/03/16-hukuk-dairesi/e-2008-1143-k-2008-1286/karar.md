@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1143 E. , 2008/1286 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :AĞIR CEZA MAHKEMESİ
+
+Terör örgütü ... üyesi olmak suçundan Adana 7.Ağır Ceza Mahkemesinin 18.12.2005 tarihli ve 2002/94-245 sayılı ek kararıyla verilen 5.000.00YTL adli para cezasının, hükümlü ... tarafından ödenmemesi üzerine Adana C.Başsavcılığının 26.07.2007 tarihli kararıyla günlüğü 100.00YTL’den 50 ... hapis cezasına çevrilmesini müteakiben, söz konusu cezasının infazında,647 sayılı Cezaların İnfazı Hakkında Kanun’un 19 ve 2148 sayılı Kanun’un Ek-2.maddeleri uyarınca şartla tahliye edilmesine dair ... 2.Ağır Ceza Mahkemesinin 28.09.2007 tarihli ve 2007/498 değişik iş sayılı kararına yapılan itirazın reddine ilişkin ... 1.Ağır Ceza Mahkemesinin 02.11.2007 tarihli ve 2007/455 değişik iş sayılı kararını kapsayan dosyası incelendi.
+Tebliğname ile; sanık ...’ın tayin olunan 5.000.00YTL adli para cezasını ödememesi sebebiyle çevrilen hapis cezasının infazının 3713 sayılı Terörle Mücadele Kanunu’nun 17/1.maddesi ve 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 107/4.maddesi hükümlerinin uygulanmasında yasal zorunluluk bulunduğu gözetilmeden terör suçundan mahkum olan hükümlü hakkında 647 sayılı Cezaların İnfazı Hakkında Kanun’un ve ek 2.maddeleri uygulanmak suretiyle şartla tahliye edilmesine itirazın kabulü yerine yazılı şekilde itirazın reddine karar verilmesinde isabet görülmemekle, kararın 5271 sayılı CMK'nun 309.maddesi uyarınca bozulması lüzumu, Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 26.12.2007 ... ve 65707 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 21.01.2008 ... ve K.Y.B.2007/5751 sayılı tebliğnamesiyle istenilmiş olmakla,
+GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suç ve kanun yararına bozma talep edilen hususun Dairemiz görevine girmediği, tebliğnamenin de Dokuzuncu Ceza Dairesi Yüksek Başkanlığına hitaben düzenlenmesine rağmen sehven Dairemize gelmiş olduğu anlaşılmakla, dosyanın Dokuzuncu Ceza Dairesi Yüksek Başkanlığına gönderilmek üzere Yargıtay C.Başsavcılığına İADESİNE, 04.03.2008 gününde oybirliğiyle karar verildi.
