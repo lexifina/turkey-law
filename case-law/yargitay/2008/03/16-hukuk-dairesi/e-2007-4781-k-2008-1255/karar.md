@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4781 E. , 2008/1255 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 75 ada 30 ve 130 ada 52 parsel sayılı 4.870,18 ve 12.168,79 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malikhaneleri açık bırakılmak suretiyle tespit edilmiştir. Davacılar ... ... ve müşterekleri tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan tescil davası ve bu dava ile birleştirilen ... ... ve arkadaşları tarafından açılan tescile itiraz davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonucunda, davanın kabulüne ve çekişmeli parsellerin ... ... mirasçıları olan davacılar adına payları belirtilmek suretiyle tesciline karar verilmiş; hüküm, tescile itiraz davacısı ... ... ve müşterekleri vekili ile davalı Hazine vekili tarafından temyiz edilmiştir.
+3402 sayılı Kadastro Kanunu'nun 27.maddesi gereğince kadastro hakimi genel mahkemelerden gelen dava dosyası ile kadastro tutanağını birleştirip, aynı Kanun'un 11. maddesi hükmünce askı ilanını yaptırmak, ilan süresi bittikten sonra da duruşmaya başlamak zorundadır. Mahkemece askı ilanının yapıldığına dair dosyada bir kayıt bulunmamaktadır. Askı ilanı yapılmadan davaya bakılmış olması isabetsiz, temyiz itirazları bu nedenlerle yerinde oldu§undan kabulü ile hükmün BOZULMASINA, diğer yönlerin şimdilik incelenmesine yer olmadığına, 04.03.2008 gününde oybirliğiyle karar verildi.
