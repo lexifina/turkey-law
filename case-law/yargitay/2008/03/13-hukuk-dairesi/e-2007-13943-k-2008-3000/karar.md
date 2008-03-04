@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/13943 E. , 2008/3000 K.
+
+"İçtihat Metni"... ile Erçeşmeli Mobilya ve Dayanıklı Tüketim Malları Sanayi Ticaret limited Şirketi aralarındaki davası hakkında Çeşme Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi Sıfatıyla) verilen 31.7.2007 gün ve 327-276 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+31.7.2007 günlü ilam temyiz eden tarafa 22.8.2007 tarihinde tebliğ edilmiş ve temyiz dilekçesi 11.9.2007 tarihinde verilmiştir.
+3156 sayılı Yasanın 20.madesiyle değiştirilen HUMK.nun 432/1 maddesi uyarınca yasanın yürürlüğe girdiği 6.4.1985 tarihinden itibaren verilen kararlarda temyiz süresi 15.gündür. Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 1.6.1990 gün ve esas 1989/3. karar 1990/4 sayılı İçtihadı Birleştirme Kararı uyarınca temyiz süresi geçtikten sonra verilen temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+Bu açıklamalar ışığında davacının yasal günlük temyiz süresini geçirdikten sonra temyiz dilekçesi vermiş olduğu açıkça anlaşıldığından; Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 1.6.1990 gün ve esas 1989/3 karar 1990/4 sayılı İçtihadı Birleştirme kararı uyarınca temyiz süresi geçtikten sonra verilen temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçseinin REDDİNE, peşin alınan harcın istek halinde temyiz edene iadesine, 4.3.2008 gününde oybirliğiyle karar verildi.
