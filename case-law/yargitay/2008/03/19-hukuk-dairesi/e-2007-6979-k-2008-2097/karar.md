@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/6979 E. , 2008/2097 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin Merkeze bağlı Kırmasırt Köyünde tarımsal sulama için kurmuş olduğu trafo ve bu trafonun abonman işlemini yaptıktan belli süre sonra adına kayıtlı abonenin iptali ve yatırdığı depozitonun iadesi için davalı kuruma 09.10.2000 tarihli dilekçesi ile başvurduğunu, gerekli kontrollerden sonra abonelik iptal edilip, depozitonun da iade edildiğini, abonelik iptal edildiği halde 19.06.2002 tarihli fatura ile kaçak elektrik kullanmak suretiyle sulama yaptığı iddiası ile 54.432.17 YTL tutarlı fatura tahakkuk ettirildiğini, yapılan itirazdan sonuç alınamadığını belirterek, tahakkuk ettirilen 54.432.17 YTL tutarlı fatura nedeniyle borçlu olunmadığını tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Mahkemece, iddia, savunma, abone dosyası davacının davalı kuruma aboneliğinin iptali için verdiği 09.10.2000 tarihli dilekçesi ve dilekçe arka yüzüne yazılı davalı kurum elemanlarının kayıtları, bilirkişi raporu, toplanan delillere göre, davacının sulama tesisine ait trafo ve elektrik panosunun montajını yaptırmadan aboneliğini iptali dilekçesini davalı kuruma verdiği ve davalı yanca da aboneliğin iptal edildiği, bu suretle kaçak elektrik kullanmasının söz konusu olamayacağı gerekçesiyle tahakkuk ettirilen 54.432.17 YTL tutarlı fatura nedeniyle davacının davalıya borçlu olmadığının tespitine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 06.03.2008 gününde oybirliğiyle karar verildi.
