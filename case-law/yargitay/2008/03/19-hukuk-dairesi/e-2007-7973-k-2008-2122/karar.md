@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/7973 E. , 2008/2122 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Davacı vekilince hasımsız olarak açılan iflasın ertelenmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde müdahillerden İş Bankası vekili ile ... vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, gıda maddeleri satışıyla iştigal eden ve market işleten müvekkili şirketin sermayesinin 150.000 YTL olduğunu, kullanılan krediler ve market piyasasındaki tekelleşme nedeniyle şirketin mali durumunun bozulduğunu, ancak mali durumunu iyileştirebileceğini,şirket ortaklarının kardeş firmasına ait süpermarketlerinin satılarak paraya çevrileceğini, ortakların taşınmazlarının borçların ödenmesinde kullanılacağını 1 yıl içinde borçların tasfiye edileceğini ileri sürerek iflasın 1 yıl süreyle ertelenmesine karar verilmesini talep ve dava etmiştir.
+Mahkemece davacı şirketin borca batık durumda bulunduğunu, iyileştirme projesinin ciddi ve inandırıcı olduğu, 12 aylık periyot içinde yakalanacak satış ve elde edilecek kar ile borçlarını ödeyebileceği gerekçesiyle iflasın 1 yıl süreyle ertelenmesine karar verilmiş, karar Akbank ve İş Bankası A.Ş vekilince temyiz edilmiştir.
+Mahkemece davacı şirketin borca batık durumda olduğu, iyileştirme projesinin ciddi ve inandırıcı bulunduğu gerekçesiyle iflasın ertelenmesine karar verilmiş ise de, yapılan inceleme yetersiz olup hüküm kurmaya elverişli değildir. Alacaklılar bilirkişi raporuna itirazlarında bazı alacaklıların alacaklarının gerçek olmadığını, bu nedenle şirketin borca batık durumda kabul edilemeyeceğini ileri sürmüşlerdir.Mahkemece alacaklıların bu itirazı üzerinde durulmadan bilirkişi kurulundan itirazla ilgili ek rapor alınmadan hüküm kurulması usul ve yasaya aykırıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 06.03 .2008 gününde oybirliğiyle karar verildi.
