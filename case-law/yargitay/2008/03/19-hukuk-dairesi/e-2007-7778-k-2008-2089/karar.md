@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/7778 E. , 2008/2089 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar itirazın iptali arasındaki davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında imzalanan sözleşme uyarınca, davalıya ait işyerinde müvekkilinin güvenlik hizmeti verdiğini, davalının hiçbir gerekçe göstermeden tek taraflı olarak akti 15.05.2006 tarihinde fesh ettiğini, müvekkilinin verdiği hizmet nedeni ile davalının eksik ödeme yaptığını, gerekçe olarak da müvekkili şirketin eski bir elemanın, İş Mahkemesinde açtığı davayı göstererek, müvekkilinin bir kısım alacağının blokaj uyguladığını, müvekkilinin alacağının tahsili amacı ile takibe geçtiğini ancak itiraz sonucu takibin durduğunu belirterek itirazın iptali ile %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, esasa ilişkin bir beyanda bulunmamaktadır.
+Mahkemece yapılan yargılama sonunda; taraflar arasındaki sözleşme uyarınca davacı şirketçe davalıya güvenlik hizmeti verildiğini, davalının davacıya eksik ödeme yaptığı ve davacının bir kısım alacağına bloke koyduğu gerekçe olarakta; davacı elemanınca İş Mahkemesinde açılan dava ile, yine davacı şirketin eski elemanlarına yaptığı ödemeleri gösterdiği, davalının mahsup talebinin kabul edilmesi için, talepte bulunanın alacağının kesinleşmiş ve ihtilafsız olması gerektiği, somut olayda böyle bir durum söz konusu olmadığı gerekçesi ile davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 06.03.2008 gününde oybirliğiyle karar verildi.
