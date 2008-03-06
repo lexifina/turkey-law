@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/995 E. , 2008/1351 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 164 ada 59 parsel sayılı 55542,39 metrekare yüzölçümündeki taşınmaz ham ... vasfındaki yerlerden olması nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli parselin 8.5.2007 havale tarihli ... bilirkişi krokisinde kırmızı renk ile gösterilen 5416,29 metrekarelik kısmın davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Mahkemece kısa kararda çekişmeli parselin tespitinin iptaline, 8.5.2007 havale tarihli ... bilirkişi krokisinde taşınmazın kırmızı renk ile gösterilen bölümünün 5416,29 metrekare yüzölçümünde tarla vasfında aynı ada içerisinde en son parsel numarası verilmek sureti ile davacı ... adına tesciline, 159 ada 59 parsel sayılı taşınmazın bakiye kısmının Hazine adına ham ... vasfında tapuya kayıt ve tesciline karar verildiği halde, gerekçeli kararda 159 ada 59 parsel sayılı taşınmazın davacı adına tesciline karar verilen 5416,29 meterkarelik kısımdan sonra bakiye kısmı için hüküm kurulmamıştır. Kısa karar ve gerekçeli kararın çelişkili olması hukuka duyulan güveni zedeler ve kamu düzeni ile ilgili olduğu gibi bu kararların infaz kabiliyeti de bulunmamaktadır. Temyiz itirazlarının bu nedenlerle kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların incelenmesine yer olmadığına, 6.3.2008 gününde oybirliği ile karar verildi.
