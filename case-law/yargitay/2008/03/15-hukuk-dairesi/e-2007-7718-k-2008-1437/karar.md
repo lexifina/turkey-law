@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2007/7718 E. , 2008/1437 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1- ... 2- ... arasındaki davadan dolayı Ankara 8.Asliye Hukuk Hakimliğince verilen 30.12.2005 gün ve 2004/587-2005/503 sayılı hükmü bozan Dairemizin 19.09.2007 gün ve 2006/2450 -2007/5486 sayılı ilamı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davalılardan ...’ın tapu sicilindeki tebliğe yarar adresi “... Mah. 15.sk. No:15 ... İstanbul" dosya kapsamındaki 11.11.1998 tarihli Altındağ 5.Noterinden 31333 yevmiye sayısı ile düzenlenen kat karşılığı inşaat sözleşmesinde ise, “Barışyolu caddesi No:6/... ,...” olarak gösterilmiştir. Her iki adrese de anılan davalı adına gönderilen tebligatlar tebliğ edilmeden iade edildiğinden mahkemece, 7201 sayılı Tebligat Kanunu’nun 35.maddesi hükmüne göre yargılama aşamasında da, hükmünden sonraki dönemde de, tebligatlar yapılmış; ancak zabıta aracılığı ile bu davalının tebliğe yarar adresi soruşturulmamıştır. Bu sebeple, davalı ...’nin bilinen adresleri de gözetilerek ve hatta yakını olduğu anlaşılan davacıdan, gerekirse tescilli olduğu nüfus müdürlüğünden sorularak tebliğe yarar adresinin saptanması durumunda Dairemiz bozma ilâmının belirlenecek adres üzerinden davalı ...’ye tebliğe çıkarılması, tebliğe yarar adresin saptanamaması durumunda da, dosyanın iadesi için dava dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.03.2008 gününde oybirliğiyle karar verildi.
