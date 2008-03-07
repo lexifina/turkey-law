@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/26 E. , 2008/2158 K.
+
+"İçtihat Metni"
+Mahkemesi : ... 1.İcra Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+6183 sayılı Kanun’un 21,II hükmü ve İcra ve İflâs Kanunu'nun 206,I hükmü uyarınca eşyanın aynından doğan alacakların rehinli alacaklardan önce ödenmesi gerekir. 6183 sayılı Kanun’un 21,III hükmüne göre ise “Borçlunun iflası, mirasın reddi ve terekenin resmi tasfiyeye tabi tutulması hallerinde amme alacakları imtiyazlı alacak olarak 2004 sayılı İcra ve İflas Kanununun 206 ncı maddesinin üçüncü sırasında, bu sıranın önceliğini alan alacaklar da dahil olmak üzere tüm imtiyazlı alacaklar ile birlikte işleme tabi tutulur.” Bu kanun hükümleri uyarınca, eşyanın aynından doğan alacaklar ile diğer kamu alacakları arasında sıra cetvelindeki öncelik açısından farklılık bulunmaktadır. İflas masasında bulunan araçlara ilişkin Motorlu Taşıtlar Vergisi ile bunların gecikme zamlarının bu araçların satış bedelinden öncelikli olarak ödenmesi gerekirken, trafik para cezası gibi diğer kamu alacaklarının sıra cetvelinin 3’üncü sırasına kaydedilmesi gerekir.
+Yukarıdaki açıklamalar çerçevesinde, trafik kayıtları ve vergi borçlarının ayrıntılı dökümü de dosyaya celp edilmek suretiyle iflâs masasına dahil olan araçların Motorlu Taşıtlar Vergisi ile gecikme zamları hesap edilerek rehinli alacaklardan önce gelecek şekilde rüçhanlı olarak sıra cetveline kayıt edilmeleri eşyanın aynından kaynaklanmayan trafik para cezalarının ise diğer kamu alacakları gibi 3. sırada yazılması gerekir. Bu nedenle, vergi alacaklarının herhangi bir sıraya tâbi olmadan doğrudan ödenmesi gerekeceği şeklindeki gerekçe ile şikayetin reddedilmesi usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, 07.03.2008 gününde oybirliğiyle karar verildi.
