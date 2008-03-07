@@ -1,0 +1,13 @@
+(Kapatılan)15. Hukuk Dairesi 2006/6968 E. , 2008/1459 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davacı vekili ve davalı ... , birleşen davanın davalısı SS ... Yeşilköy Konut Yapı Kooperatifi vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili ile davalı SS ... Yeşilköy Konut Yapı Kooperatifi vekili ve diğer davalılar gelmedi. Davalı ... Davalı ... 'nin temyiz dilekçesinin süresi dışında davacı ve birleşen davanın davalısı SS ... Yeşilköy Konut Yapı Kooperatifi'nin temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı asil ... dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+1- Mahkeme kararı davalılardan ... tarafından temyiz edilmiş ise de dilekçesi deftere kaydedilmediği gibi harç da yatırılmadığından ve böylece temyiz süresi geçirilmiş olduğundan temyiz isteminin reddi gerekir.
+Davacı ile davalı kooperatifin temyiz itirazlarına gelince;
+2- Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre kooperatifin temyiz itirazları reddedilmelidir.
+3- Davacının kooperatif aleyhine açtığı birleşen davada 15.000 dolar karşılığı 20.475,00 YTL’nin tahsiline karar verildiği halde davacı yararına Avukatlık Asgari Ücret Tarifesi gereğince nisbi vekâlet ücreti takdir edilmemesi doğru olmamış kararın bozulması gerekmiştir. Nevar ki düşülen bu yanlışlığın giderilmesi yeniden yargılamaya ihtiyaç göstermediğinden hükmün HUMK’nın 438/VII.maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda (1.) bentte açıklanan nedenlerle davalı ... ’nin temyiz isteminin reddine, (2.) bent gereğince davalı kooperatifin temyiz itirazlarının tümüyle reddine, (3.) bent uyarınca davacının temyiz itirazlarının kabulüyle mahkeme kararının birleşik 2005/413 Esas sayılı dava yönünden başlıklı kısmına “b” bendinden sonra gelmek üzere “c” bendi olarak “Davacı vekilinin çalışması karşılığı hesaplanan 2.118,00 YTL nisbi vekâlet ücretinin davalı kooperatiften alınarak davacıya verilmesine” cümlesinin ilave edilmesine ve hükmün ilaveli bu şekliyle DÜZELTİLEREK ONANMASINA, Yargıtay duruşmasında vekille temsil olunmayan davacı yararına vekâlet ücreti takdirine yer olmadığına, aşağıda yazılı bakiye 897,60 YTL temyiz ilam harcının temyiz eden birleşen dava davalısı kooperatiften alınmasına, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 07.03.2008 gününde oybirliğiyle karar verildi.
