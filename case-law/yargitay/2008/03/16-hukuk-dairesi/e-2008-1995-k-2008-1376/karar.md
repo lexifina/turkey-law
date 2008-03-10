@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1995 E. , 2008/1376 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden ..., dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ.
+Kadastro sırasında 328 ada 1 parsel sayılı 44.62 metrekare yüzölçümündeki taşınmaz çeşme ve arsası vasfı ile ... Köyü Tüzel Kişiliği adına tespit edilmiştir. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak Hazineye karşı dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın husumet nedeniyle reddine; çekişme konusu 328 ada 1 sayılı parselin tespit gibi tesciline karar verilmiş; hüküm, davalı ... vekili tarafından vekalet ücreti yönünden temyiz edilmiştir.
+Temyiz istemi sadece avukatlık ücretine yöneliktir. Vekalet ücreti, 3402 sayılı Kadastro Kanunu'nun 31.maddesinde düzenlenmiştir. Bu maddelere göre, avukat veya dava vekili ile takip olunan davalarda vekalet ücreti davanın önemi, vekilin sarf ettiği emek, tarafların davada iyi niyetle hareket ... etmediği, hak ve eşitlik kuralları gözönünde tutularak maktuan tayin ve takdir olunur. Ancak takdir edilecek vekalet ücretinin miktarı,keşif yapılmışsa keşifte belirlenen değere göre, avukatlık ücret tarifesinin tayin ettiği nisbi ücret sınırları üstünde olamaz. Keşif yapılmayan durumlarda davanın önemi ile aynı Kanunun 36/2.maddesi uyarınca ilgili parsele ait son beyan dönemi ... vergisi değeri gözönünde bulundurulmalıdır. Hal böyle olunca, davada haklı çıkan yararına Kadastro Kanunu'nun 31 ve 36/2.maddelerinde belirtilen hükümler gözönünde bulundurularak vekalet ücretine hükmedilmesi gerekirken, yazılı şekilde karar verilmesi isabetsiz ve temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 10.03.2008 gününde oybirliğiyle karar verildi.
