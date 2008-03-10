@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2006/3146 E. , 2008/3304 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki vekalet ücreti alacağı davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davacı avukatınca duruşmalı davalı avukatınca da duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili ... ... ile davalı vekili avukat ...'un gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+K A R A R
+Davacı avukat, davalı kooperatifin vekili olduğunu, davalı tarafından açılan kadastro tespitine itiraz davasını sonuçlandırdığını, aralarında yazılı bir ücret sözleşmesi bulunmadığını, vekalet ücretinin de ödenmediğini öne sürerek, şimdilik 25.000.000.000 TL'nin tahsiline karar verilmesini talep etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, her iki tarafça temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının tüm temyiz itirazlarının reddi gerekir.
+2-Davacı avukat, davalının vekili olarak açılan davayı sonuçlandırdığını, aralarında yazılı ücret sözleşmesi bulunmadığını belirterek, vekalet ücretinin tahsili için bu davayı açmıştır.
+2006/3146-2008/3304
+Avukatlık Kanunu'na 13.1.2004 tarihinde yürürlüğe giren 5043 Sayılı Yasa ile eklenen geçici 21. madde, Anayasa Mahkemesince 8.2.2008 tarihinde iptal edilmiştir. Bu durumda taraflar arasında Avukatlık ücret sözleşmesinden kaynaklanan ihtilafların çözümünde, vekalet ilişkisinin kurulduğu tarihte yürürlükte bulunan Avukatlık Kanunu hükümlerinin uygulanması gerekir. İki taraf arasında yapılmış yazılı ücret sözleşmesi bulunmamaktadır. Öyle olunca davacının vekaleti üstlendiği ve davalı adına davayı takip etmeye başladığı tarihte yürürlükte olan, 2.5.2001 tarihinde 4667 Sayılı Yasa ile değiştirilmeden önceki Avukatlık Kanunun 163/son maddesi hükümlerine ve yine o tarihte yürürlükte bulunan Asgari Ücret Tarifesine göre, davacı alacağının hesaplanarak ihtilafın çözümlenmesi gerekir. Mahkemece davacı alacağı bu şekilde belirlenip, daha önce ödendiği taraflar arasında ihtilafsız olan kısmın da tenzili ile karar verilmelidir. Açıklanan şekilde yapılmayan hesaplama ile yazılı şekilde davanın kısmen kabulü, usul ve yasaya aykırı olup, bozma nedenidir.
+SONUC:Birinci bentte açıklanan nedenlerle davacının temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA, 550.00 YTL duruşma avukatlık parasının davacıdan alınarak davalıya ödenmesine, 256.00 YTL peşin alınan temyiz harcının davacıya iadesine, 270.00 YTL peşin alınan temyiz harcının davalıya iadesine, 10.3.2008 gününde oybirliğiyle karar verildi.
