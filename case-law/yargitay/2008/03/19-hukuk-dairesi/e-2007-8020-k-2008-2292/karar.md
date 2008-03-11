@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/8020 E. , 2008/2292 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin dava dışı ... Elektrik Dağıtım Müdürlüğü ile yaptığı abonelik sözleşmesi gereğince turizm teşvik belgeli olarak işlettiği oteline elektrik aldığını, davalının indirimli tarifenin uygulanmayacağını dava dışı müdürlüğe bildirdiğini, müvekkilinin ihtirazi kayıtla önceki ödemelerden dolayı oluşan fark faturalarını ihtirazi kayıtla ödediğini ileri sürerek, davalının uygulamasının iptaline, her iki tarife farkından kaynaklanan ve davalıya ödenen 6.000.00 YTL’nin faiziyle birlikte davalıdan istirdadına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davaya konu faturaların, davacının abonesi olduğu dava dışı ... Elektrik Dağıtım Müdürlüğü tarafından tahakkuk ettirildiğini, iadesi talep edilen ödemelerin bu müdürlüğe yapıldığını, ... Müessese Müdürlüğünün ayrı bir tüzel kişiliği bulunduğu için taraf ehliyeti bulunduğunu beyan ederek müvekkili hakkındaki davanın husumet yönünden reddine karar verilmesini talep ve dava etmiştir.
+Mahkemece davacının abonesi olduğu ... ... Elektrik Dağıtım Müessesesinin Ticaret Sicil Gazetesinde 1994 yılında yapılan ilanla ayrı bir tüzel kişilik kazandığının saptandığı, bu müessesenin bilahare ünvan değiştirerek Akdeniz Elektrik Dağıtım A.Ş ... İl Müdürlüğü olduğu, davaya konu hukuksal ilişkinin davalı ... ile değil ayrı bir tüzel kişilik kazanan dava dışı müdürlükle kurulduğu gerekçesiyle davanın pasif husumet yokluğu nedeniyle reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 11.03 .2008 gününde oybirliğiyle karar verildi.
