@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2007/6814 E. , 2008/4101 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, 1.4.1995-31.5.1998 tarihleri arası isteğe bağlı sigortalı olduğunun tespiti ile 1.4.1995 tarihinden itibaren ... sigortalısı olmadığının ve çıkarılan tüm borçların iptaline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılar vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle mahkeme gerekçesi yerinde olmayıp davacı 1.4.1995-12.7.1998 ve 21.03.1999 ile dava tarihi olan 19.09.2005 tarihleri arasında 1479 sayılı Yasa'ya tabi ... zorunlu sigortalılık şartlarını taşıyor ise de davacının primi ödenmeyen beş yıldan fazla sigortalılık süresinin bulunmasına ve 1479 sayılı Yasa’nın 22.02.2006 gün ve 5458 sayılı Yasa’nın 13. maddesi ile değişik 01.03.2006 tarihinde yürürlüğe giren Ek 19. maddesinde bu yasaya ve 2926 sayılı Yasa’ya göre kayıt ve tescili yapıldığı halde, beş yıl ve daha fazla süreye ilişkin prim borcu bulunan sigortalıların bu sürelere ilişkin prim borçlarının Kurumca yapılacak bildirimde belirtilen süre içerisinde ödenmemesi halinde daha önce prim ödemesi bulunan sigortalının ödediği primlerin tam olarak karşıladığı ayın sonu itibariyle, prim ödenmesi bulunmayan sigortalının ise tescil tarihi itibariyle sigortalılığı durdurulması gerektiği belirtilmesine göre davalıların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 13.03.2008 gününde oybirliğiyle karar verildi.
