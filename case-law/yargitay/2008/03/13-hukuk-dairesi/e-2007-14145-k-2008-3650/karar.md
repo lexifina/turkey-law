@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/14145 E. , 2008/3650 K.
+
+"İçtihat Metni"Yapı ve Kredi Bankası A.Ş. vekili avukat ... ile ... aralarındaki dava hakkında ... 2. Tüketici Mahkemesinden verilen 3.7.2007 gün ve 2376-895 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+Davacı 892.52 YTl. asıl alacak istemiyle başlattığı icra takibine itirazın iptalini istemiş, mahkemece davanın kısmen kabulüne karar verilmiş hükmü davacı tarafından temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2007 tarihinden itibaren 1.170.00 YTL.ye ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davacı tarafından temyiz edilen bölüm karar tarihi itibariyle 1.170.000.0 YTL yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427 maddesinin 2.fıkrası gereğince davacının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan harcın istek halinde temyiz edene iadesine, 13.3.2007 gününde oybirliğiyle karar verildi.
