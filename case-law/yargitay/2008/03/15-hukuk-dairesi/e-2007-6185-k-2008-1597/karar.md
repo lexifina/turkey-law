@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2007/6185 E. , 2008/1597 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat ... ile davalı vekili avukat ... Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Asıl ve birleşen dava BK’nın 355 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanan alacağın tahsili amacıyla yapılan icra takibine vâki itirazın iptâli istemine ilişkin olup, mahkemece asıl davanın kabulü, birleşen davanın kısmen kabulüne dair verilen karar davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı tarafın sair temyiz itirazlarının reddi gerekmiştir.
+2-İİK’nın 67/II. maddesi gereğince davalının icra inkâr tazminatı ile sorumlu tutulabilmesi için takibe yapmış olduğu itirazında haksız olması gerekir. Dava konusu alacak miktarı yapılan yargılama sonucunda belirlendiğinden likit değildir. Bu nedenle davalı icra dosyalarına yapmış olduğu itirazında haksız sayılamaz. O halde mahkemece icra inkâr tazminatı talebinin reddine karar verilmesi gerekirken aksi yönde hüküm kurulmuş olması doğru olmamıştır. Kararın bu nedenle bozulması gerekir ise de, mahkemece yapılan hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın HUMK’nın 438/VII. maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalının sair temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile kararın hüküm fıkrasının asıl dava ile ilgili ilk bendinin icra inkâr tazminatı ile ilgili 5. ve 6. satırları ile, birleşen dava yönünden kurulan hükmün icra inkâr tazminatı ile ilgili 6. ve 7. satırlarının tamamının karar metninden çıkartılarak her ikisinin de yerlerine “şartları oluşmadığından davacının icra inkâr tazminatı talebinin reddine” ifadesinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, 500,00 YTL duruşma vekâlet ücretinin davacıdan alınarak davalıya verilmesine, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 13.03.2008 gününde oybirliğiyle karar verildi.
