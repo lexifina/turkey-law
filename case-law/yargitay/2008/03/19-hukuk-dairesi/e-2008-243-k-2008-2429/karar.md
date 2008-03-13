@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/243 E. , 2008/2429 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının müvekkili şirketin abonesi olup, işyerinde kullandığı elektriğin bedelini ödememesi üzerine aboneliğinin iptal edilip, davalı aleyhine takibe geçildiğini, ancak davalının itirazı üzerine takibin durduğunu belirterek, haksız itirazın iptali ile %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, dava konusu alacağa konu aboneliğin 19.1.1989 tarihinde müvekkili adına açılıp, 21.5.1991 tarihinde tüm borcun ödenmesi suretiyle aboneliğin sona erdirildiğini ve yeni taşındığı işyerinde ayrı bir abonelik sözleşmesi imzalandığını, eski işyerinin 21.5.1991-14.5.1997 tarihleri arasında boş durduğunu bu tarihten sonra da işyerinin dava dışı Yasin Ticaret Ltd.tarafından kiralandığını bu şirketin yeni bir abonelik sözleşmesi imzalamayıp, müvekkili adına teminat yatırıp elektriği kullanmaya başladığını daha sonrada borcunu ödemeden işyerini terk ettiğini borcun dava dışı şirkete ait olduğunu öne sürerek davanın reddi ile %40 tazminata karar verilmesini savunmuştur.
+Mahkemece yapılan yargılama sonunda davacı ile davalı arasında abonelik sözleşmesi imzalanıp, sözleşmenin 19.1.1989-20.1.2004 tarihleri arasında devam ettiği dava konusu tüketiminde bu dönem içinde gerçekleştiği gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalının yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 13.03.2008 gününde oybirliğiyle karar verildi.
