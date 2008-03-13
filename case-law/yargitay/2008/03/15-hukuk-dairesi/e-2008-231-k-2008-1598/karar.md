@@ -1,0 +1,8 @@
+(Kapatılan)15. Hukuk Dairesi 2008/231 E. , 2008/1598 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hüküm davacı ... ve yargılamanın iadesini isteyen ... vekillerince temyiz edilmiş, ... vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat ... ile yargılamanın iadesini isteyen ... vekili avukat ... Davalı vekili ile davalılar ... ve ... gelmedi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+- K A R A R -
+
+HUMK.445 vd.maddelerinde düzenlenen iade-i muhakeme davasının dinlenebilmesi için iade yoluyla iptâli istenen mahkeme kararının kesinleşmiş olması gerekir. Dava konusu olayda mahkemenin kararının davalı ...’ye geçersiz şekilde tebliğ edilmiş olması ve adı geçenin mahkeme kararını temyiz etmesi sebebiyle mahkemece verilen kararın kesinleşmediği anlaşılmaktadır. Bu durumda mahkemece iade-i muhakeme talebinin bu gerekçe ile reddi yerine esastan reddedilmesi yerinde bulunmamakta ise de, davanın reddi sonucu itibariyle doğru bulunduğundan kararın HUMK’nın 438/son maddesi uyarınca ONANMASINA, (500,00) YTL duruşma vekillik ücretinin ’den alınarak davacı ...’a, (500,00) YTL duruşma vekillik ücretininde davacı ...’dan alınarak Hatice’ye verilmesine, aşağıda yazılı bakiye 2,80 YTL temyiz ilam harcının temyiz eden davacıdan, bakiye 2,80 YTL temyiz ilam harcının temyiz eden ...’den alınmasına, 13.03.2008 gününde oybirliğiyle karar verildi.
