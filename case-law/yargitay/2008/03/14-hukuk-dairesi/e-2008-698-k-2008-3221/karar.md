@@ -1,0 +1,12 @@
+(Kapatılan)14. Hukuk Dairesi 2008/698 E. , 2008/3221 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar, arasındaki tapu iptali ve yayla olarak sınırlandırma davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 17.10.2006 gün ve 2006/9888-11242 sayılı ilamiyle karar verilmişti. Süresi içinde davalı tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_K A R A R_
+Dava, Hazine tarafından çekişmeli taşınmazın yayla yeri olduğu iddiasıyla açılmış mahkemece istek kabul edilmiş, hüküm davalı tarafından temyiz edilmiş, Dairemizin 17.10.2006 tarih 2006/9888-11242 numaralı kararı ile yerel mahkemece verilen takdir ve gösterilen gerekçeler usul ve yasaya uygun bulunduğundan temyiz itirazları yerinde görülmeyerek reddi ile hükmün onanmasına karar verilmiştir.
+Bu defa da davalı karar düzeltme isteminde bulunarak hükmün bozulmasını istemiştir.
+Dava konusu taşınmazın kadastro tespit tutanağının incelenmesinde; kazandırıcı zamanaşımı zilyetliğine dayanılarak eldeki davanın davalısı ...'in bayii ... adına tespit edilmiş, ancak Hazine tarafından kadastro tespitine itiraz edilmiş olduğu anlaşılmaktadır. Davacı Hazine, ... Kadastro Mahkemesinin 1997/960 Esasına kayıtlı dava dosyasında dava konusu taşınmazın Devletin hüküm ve tasarrufu altında bulunan, özel mülkiyete konu teşkil etmeyen ve fiili olarak da yayla niteliğinde bulunan yerlerden olduğu iddiasıyla dava açmış, Kadastro Mahkemesince, davacı Hazinenin davası reddedilerek dava konusu taşınmazın özel mülkiyete konu teşkil edebilecek yerlerden olduğu belirlenerek, tespit gibi tesciline karar verilmiş ve derecattan geçerek kesinleşmiştir.
+Görüldüğü üzere tarafları ve hukuki sebebi aynı olan her iki davada da tapu kaydının iptali istenen yer aynı taşınmazdır. Mahkemece, davanın kesin hüküm nedeniyle reddi gerektiği düşünülmeksizin davanın kabulüne karar verilmiş olması doğru olmamış, bu nedenle mahkemece hükmün bozulması gerekirken, yanılgılı değerlendirmeyle onandığı, bu defa yapılan incelemeden anlaşılmıştır.
+Davalının karar düzeltme istemi kabul edilerek Dairemizin onama ilamı kaldırılarak hüküm bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davalının karar düzeltme isteminin kabulüne, Dairemizin 17.10.2006 gün ve 2006/9888-11242 Esas ve Karar sayılı ilamının KALDIRILMASINA, yazılan nedenle hükmün BOZULMASINA, istek halinde peşin harcın yatırana iadesine, 13.03.2008 gününde oybirliği ile karar verildi.
