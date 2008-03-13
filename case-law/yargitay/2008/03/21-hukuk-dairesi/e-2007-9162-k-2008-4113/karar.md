@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2007/9162 E. , 2008/4113 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa 3. İcra Mahkemesi
+
+Yukarıda tarih ve numarası yazılı kararın temyizen tetkiki davacı (3.kişi) vekili tarafından istenmiş, mahkemece ilamında belirtildiği şekilde isteğin reddine karar vermiştir.Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan kararın ONANMASINA, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 13.03.2008 gününde oybirliğiyle karar verildi.
