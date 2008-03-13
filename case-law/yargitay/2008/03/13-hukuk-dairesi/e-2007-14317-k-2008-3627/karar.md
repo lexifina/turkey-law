@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/14317 E. , 2008/3627 K.
+
+"İçtihat Metni" ... Mak. ve Kimya San. Tic. vekili avukat ... ile Samanyolu Sitesi Yön. temsilen ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 6.2.2007 gün ve 744-11 sayılı hükmün davalı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Davacı 967 690 850 YTL alacak için istemde bulunmuş, mahkemece 6.2.2007 gününde davanın kısmen kabulüne karar verilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL’ye çıkarılmıştır. Yine 1.6.2005 tarih ve 5236 sayılı yasanın 19. maddesiyle eklenen Ek madde 4 uyarınca temyiz parasal sınırı ... Bakanlığınca tespit ve ilan olunan yeniden değerlendirilme oranında arttırılıp her takvim yılı başından geçerli olacak şekilde uyarlanacağı hükme bağlanmıştır.Yeniden değerlendirme oranı 2007 yılı için 7.8 olarak açıklanmış olmakla bu durumda temyiz sınırı 1,170.00 YTL dir. Hal böyle olunca davalı tarafından temyizi istenen bölüm karar tarihi itibariyle 1.170,00 YTL yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427 maddesinin 2.fıkrası gereğince davalının temyiz talebinde bulunma hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davalının temyiz dilekçesinin REDDİNE, temyiz harcının istek halinde iadesine, 13.3.2007 gününde oybirliğiyle karar verildi.
