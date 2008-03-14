@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2008/2428 E. , 2008/3253 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar, arasındaki tapu iptali ve tescil davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 16.11.2007 gün ve 2007/11650-14375 sayılı ilamiyle temyiz isteminin reddine karar verilmişti. Davacı Hazine vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+HUMK.nun 440/III-2. maddesine göre, istisnaları hariç olmak üzere, Sulh Hukuk Mahkemesi kararları karar düzeltmeye tabi değildir. Bu dava da, yasanın öngördüğü, istisnalardan olmadığına göre, karar düzeltme istemi incelenemez.
+SONUÇ: Yukarıda açıklanan nedenlerle, karar düzeltme isteğini içeren dilekçenin REDDİNE, 14.03.2008 tarihinde oybirliği ile karar verildi.
