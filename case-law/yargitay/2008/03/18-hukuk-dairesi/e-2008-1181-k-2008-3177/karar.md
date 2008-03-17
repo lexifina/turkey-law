@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/1181 E. , 2008/3177 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Keşif sırasında yapılan gözleme göre bir kısmı kapama bağ bir kısmı ... dikilmiş bağ niteliğinde olan davaya konu taşınmazı, bu gözleme uygun olarak ve bir yaşında bağ çubukları ... olan kısmın kapama niteliğinde olmadığını da isabetli olarak saptamak suretiyle değerlendiren birinci bilirkişi kurulu raporunda, 2007 yılı resmi verilerinin henüz oluşmadığı gerekçesi ile değerlendirmenin 2006 yılına ait resmi verilere göre yapılması ve dereden pompajla sulama söz konusu olduğunda bu sulamanın gerektirdiği masrafların da ayrıca hesaplanarak üretim giderlerine eklenmesi gerektiği düşünülmeden salma sulama giderleri üzerinden düzenlenmiş olan üretim gideri resmi verileri esas alınarak değerlendirme yapılması doğru görülmemiştir.
+Mahkemece birinci bilirkişi kurulundan bu yanılgıları giderecek biçimde yeniden değerlendirme yapılan ek rapor alınıp sonucuna göre karar verilmelidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 17.03.2008 gününde oybirliğiyle karar verildi.
