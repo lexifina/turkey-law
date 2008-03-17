@@ -1,0 +1,13 @@
+(Kapatılan)15. Hukuk Dairesi 2006/7438 E. , 2008/1700 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat .... Davalı vekili gelmedi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, arsa payı karşılığı inşaat sözleşmesi uyarınca bağımsız bölümlerin sözleşmede kararlaştırılandan büyük yapılması nedeniyle alacak istemine ilişkindir. Mahkemece davanın reddine dair verilen karar davacı vekilince temyiz edilmiştir.
+Dava dilekçesinde davalı arsa sahibine bırakılacak bağımsız bölümlerin 100’er m2 yerine 125 ve 140’ar m2 yapıldığı davacıya toplamda 260 m2 fazla yer verildiği ileri sürülerek bedelinin ödetilmesi talep edilmiştir. Mahkemenin de kabulünde olduğu gibi Daire’mizin yerleşmiş içtihat ve uygulamalarına göre kat karşılığı inşaat sözleşmelerinde fazladan yer kazanılmış veya sözleşmede yazılı olandan daha büyük yer yapılmışsa aynı yerden paylaşım oranına göre yüklenici de yararlanacağından veya yükleniciye ait bağımsız bölümler de büyüyeceğinden, arsa sahiplerinin sebepsiz zenginleşmesinden söz edilemez ise de; mahkemece bu hususta yeterli inceleme yapılmamıştır.
+Bu durumda mahkemece yapılması gereken iş uyuşmazlık konusu inşaat ile ilgili tasdikli proje, tadilat projesi ve belediye işlem dosyası celp edildikten sonra mahallinde uzman bilirkişiler marifetiyle keşif yapılarak yükleniciye kalan bağımsız bölümlerin de arsa sahiplerine isabet eden bağımsız bölümlerin büyümesi oranında geniş yapılıp yapılmadığı
+sadece davalı arsa sahiplerinin dairelerinin büyük yapılıp yapılmadığı, sadece arsa sahiplerine ait bağımsız bölümler büyük yapılmışsa BK’nın 413 ve devamı maddeleri uyarınca yapıldığı yıl serbest piyasa rayiçlerine göre bedeli konusunda rapor alınıp sonucuna uygun bir karar vermek olmalıdır. Bu hususlar üzerinde durulmadan eksik inceleme sonucu yükleniciye kalan bağımsız bölümlerin de aynı şekilde büyük yapıldığından sözedilerek davanın reddi doğru olmamış kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA, 550,00 YTL duruşma vekâlet ücretinin davalıdan alınarak Yargıtay duruşmasında vekille temsil olunan davacıya verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 17.03.2008 gününde oybirliğiyle karar verildi.
