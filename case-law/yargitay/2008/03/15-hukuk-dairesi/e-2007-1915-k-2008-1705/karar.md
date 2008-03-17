@@ -1,0 +1,14 @@
+(Kapatılan)15. Hukuk Dairesi 2007/1915 E. , 2008/1705 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı ... tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Asıl ve birleşen dava, kat karşılığı inşaat sözleşmesi uyarınca tapu iptâli ve tescil istemine ilişkindir.
+Mahkemenin asıl davanın kabulüne, birleşen davanın husumet yokluğundan reddine dair kararı asıl davanın davalısı ... tarafından temyiz edilmiştir.
+Davacı ile birleşen davada davalılar arasında imzalanan 05.08.1986 tarihli sözleşmede kat karşılığı inşaat yapılması ve bir dairenin arsa payı ile 1.500.000 TL. nakit ödenmesi karşılığında arsa sahibine teslimi kararlaştırılmıştır. Davacı arsa sahibi, davalılar yüklenici, ... ise davalılardan bağımsız bölüm satın alan şahıstır. Sözleşme hükmünce arsanın tapusu tümüyle yüklenicilere devredilmiştir. Yükleniciler bir yıllık sürede inşaatı tamamlayıp kat irtifakı kurmak suretiyle arsa payı ile birlikte bir daireyi davacıya teslim etmeyi taahhüt etmiştir. Kural olarak yüklenicilerin sözleşmeden doğan edimlerini ifa ettiklerinin kabulü için daire mülkiyetinin davacıya geçirilerek teslimi zorunludur. Nevar ki davalılar, arsa sahibinin talimatı doğrultusunda daireyi eşi ...’e tapuda devrettiklerini ve böylece sözleşmeden doğan borçlarını ifa ettiklerini savunmuştur. Gerçekten davacı ile ... 20.10.1972 tarihinde evlenmiş, davanın açıldığı 02.06.2004
+tarihine kadar davaya konu dairede birlikte oturmuşlardır. Arsa tapusu 06.08.1986 tarihinde yüklenicilere verilmiş, 11.10.1994 tarihinde davacıya ait daire yükleniciler tarafından ...’e satılmak suretiyle devredilmiştir. Davacı ile ... eldeki davanın açılmasından 10 gün sonra ...’nın açtığı dava sonucu boşanmışlar, karar 08.03.2006 tarihinde kesinleşmiştir. Görülüyor ki davacı, 10 yıla yakın süredir dairenin eşine devrine itiraz etmeyerek icazet vermiş, evlilik birliği sarsılmaya başlayınca eser sözleşmesine dayanarak ifa istemiyle bu davayı açmıştır. Bu haliyle davacının gerek eşi ...’e gerekse yüklenicilere karşı açtığı davalarında devri bilmediği ve iyiniyetli olduğundan sözedilemeyeceği açık seçik ortadadır. Herkes haklarını kullanırken iyiniyet kurallarına uymak zorundadır (TMK. 2. md.). O halde tapuda her ne kadar satış gösterilmiş ise de davacı talimatıyla ... adına devir işleminin gerçekleştiğinin kabulü gerekir.
+Açıklanan tüm bu nedenlerle asıl davanın da reddine karar verilmesi yerine yazılı gerekçeyle kabulü doğru olmamış, bozulması uygun bulunmuştur.
+SONUÇ:Yukarıda açıklanan gerekçelerle davalı ...’in temyiz itirazlarının kabulü ile hükmün yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalı ...’e geri verilmesine, 17.03.2008 gününde oybirliğiyle karar verildi.
