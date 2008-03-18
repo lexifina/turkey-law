@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2008/1 E. , 2008/4192 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davacı Hazine tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Yargıtayca temyiz incelemesi yapılabilmesi için;
+1- ... ... Köyü 106 ada 55 parsel sayılı taşınmazla ilgili orman bilirkişi raporu dosya arasında bulunamadığından, taşınmaz başında yapılan keşifte orman bilirkişisince bu yerle ilgili araştırma yapılıp yapılmadığı denetlenerek yapılmış ise buna ilişkin raporun,
+2- Çekişmeli taşınmaza komşu bulunan aynı ada 40, 42, 43, 44 parseller ile doğusunda bulunan yol ötesindeki ada nosu belirlenemeyen 1, 2, 3 sayılı parsellere ait tespit tutanaklarının kesinleşme şerhi de bulunan örnekleri ile varsa dayanağı belgelerin; itirazlı olduklarının belirlenmesi halinde ilgili dava dosyalarının,
+3- İncelenmesine gerek görülen ve çekişmeli taşınmazın bulunduğu yörede 3402 Sayılı Yasaya göre yapıldığı anlaşılan orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin,
+4- Orman bilirkişisi tarafından 55 sayılı parselle ilgili olarak rapor hazırlanmış olduğunun belirlenmesi halinde dava dosyasının, hükme esas alınan raporu düzenleyen ... ve orman bilirkişilerine verilerek, kesinleşmemiş orman kadastrosu ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazlar ve komşu taşınmazların orman kadastrosu ve 2/B madde hattına göre konumunu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle gösterilen müşterek imzalı krokili ek raporun,
+5- Yine dava dosyasının, hükme esas alınan raporu düzenleyen ... ve orman bilirkişilerine verilerek yöreye ait en eski tarihli orijinal-renkli (renkli fotokopi) memleket haritasının ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu ... parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı rapor kendilerinden alınarak,
+bu dosya içine konulması; ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın Yerel Mahkemeye Gönderilmesine 18/03/2008 gününde oybirliği ile karar verildi.
