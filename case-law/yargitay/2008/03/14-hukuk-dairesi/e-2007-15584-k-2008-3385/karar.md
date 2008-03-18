@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2007/15584 E. , 2008/3385 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 20.06.2005 gününde verilen dilekçe ile elatmanın önlenmesi kal ve ecrimisil birleşen davada davalı-davacı ... vekili tarafından verilen 19.08.2005 günlü dilekçe ile de tapu iptali tescil ve meni müdahale istenmesi üzerine yapılan muhakeme sonunda; davanın kısmen kabul, kısmen reddine dair verilen 14.06.2007 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı-davacı ... vekili tarafından istenilmekle, tayin olunan 18.03.2007 günü için yapılan tebligat üzerine temyiz eden davalı-davacı vekili gelmedi. Karşı taraftan davacı-davalı ... vekili Av. ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 550,00 YTL Yargıtay duruşma vekalet ücretinin davalı davacıdan alınarak davacı davalıya verilmesine, 18.03.2008 tarihinde oybirliği ile karar verildi.
