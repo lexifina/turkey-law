@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2008/2423 E. , 2008/4201 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı gerçek kişi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü 101 ada 261 parsel sayılı 6106.13 m2 yüzölçümündeki taşınmaz tarla niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı gerçek kişi adına tespit edilmiştir. Davacı, ... taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kabulüne çekişmeli taşınmazın orman niteliği ile Hazine adına tesciline karar verilmiş, hüküm davalı gerçek kişi tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1964 yılında seri bazında orman kadastrosu yapılmış 25/10/1965 tarihinde ilan edilerek kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın kısmen orman sınırları içinde kaldığı, kalan bölümün ise 6831 Sayılı Yasanın 17/2. maddesi hükmüne göre orman sayılan yerlerden olduğu belirlenerek hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 18/03/2008 gününde oybirliği ile karar verildi.
