@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2007/18425 E. , 2008/4219 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACI-DAVALI : ... VE ARK.
+DAVALI-DAVACI : HAZİNE
+
+Taraflar arasındaki orman tahdidine itiraz, şerhin silinmesi, tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı karşı davalı gerçek kişiler vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+... Köyü 1330-1509 sayılı parseller hakkında taraflar arasında görülen orman tahdidine itiraz ve ormanşerhinin silinmesi istemli davada mahkemece davanın kabulü yolunda verilen karar Yargıtay 20. Hukuk Dairesinin 09.11.2006 tarih 14957-14618 sayılı kararıyla bozulmuştur. Dairenin bozma kararında özetle; "yörede yapılan makiye ayırma işleminin geçerli olmadığı, taşınmazların öncesinin tapuda kayıtlı Devlet Ormanı olup, kadastro sırasında bu kesinleşen orman kadastro sonucu oluşturulan tapu kaydı revizyon gösterilerek 1055 ve 1099 sayılı parseller olarak tesbit tutanağı düzenlendiği kişilerin açtığı dava sonucu 1951 yılında yapılan maki işlemine değer verilmeyerek hükmen orman niteliğiyle tapu kaydı oluşturulduğu, davacıların tutunduğu tapu kaydının orman parseli içinde ... tevzi yoluyla oluşmuşsa da 4753 Sayılı Yasada ormanların tevzi edileceğine ilişkin bir hüküm bulunmadığından ... tevzi tapusunun yolsuz tescil niteliğinde bulunduğu gibi, 3402 Sayılı Yasanın 45. maddesinin bir kısım hükümlerinin Anayasa Mahkemesince iptal edildiği, iptal edilmeyen hükümlerinin de 5304 Sayılı Yasa ile tamamen yürürlükten kaldırıldığı, öncesi orman olan ve aplikasyonda dahi bu nitelikle sınırlandırılan taşınmazın tapu kaydına orman şerhi konulmasının yasal olduğundan, gerçek kişilerin davasının reddine karar verilmesi” gerektiğine değinilmiştir. Mahkemece bozma kararına uyulduktan sonra Hazinenin davasının kabulüne, gerçek kişilerin davasının reddine, taşınmazın orman niteliği ile Hazine adına tesciline karar verilmiş, hüküm davacı ve karşı davalılar vekili tarafından temyiz edilmiştir.
+Çekişmeli taşınmazın bulunduğu yerde 1944 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1951 yılında 5653 Sayılı Yasaya göre makiye ayırma işlemi, 04/07/1988 tarihinde kesinleşen aplikasyon ve 2/B uygulaması vardır.
+Dava, orman tahdidine itiraz, orman şerhinin silinmesi ve hazinenin 2/B madde uygulamasına ilişkin tapu iptali tescil istemine ilişkindir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna, çekişmeli taşınmazın aplikasyon sırasında dahi 2/B madde sahası olarak ayrılmayıp orman sınırı içinde bırakıldığına göre, yerinde görülmeyen tüm temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 19/03/2008 gününde oybirliği ile karar verildi.
