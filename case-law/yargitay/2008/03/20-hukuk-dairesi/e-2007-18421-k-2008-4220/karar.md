@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2007/18421 E. , 2008/4220 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı Hazine vekili, ... Köyü 1213 parselin öncesi Devlet Ormanı iken 1986 yılında 2/B madde uygulaması ile orman sınırı dışına çıkarıldığını bildirerek tapu kaydının iptalini ve Hazine adına tescilini istemiş, mahkemece davanın kabulü ile 26.01.2007 tarihli bilirkişi raporunda (A) ile işaretli 2239 m2 bölümün 2/B niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B madde uygulamasına dayalı tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1945 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 07.06.1997 tarihinde kesinleşen aplikasyon ve 2/B uygulaması vardır. 1951 yılında 5653 Sayılı Yasaya göre makiye ayırma işlemi yapılmıştır. Genel arazi kadastrosu işlemi 28.09.1967 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın öncesinin 1945 yılında kesinleşen orman kadastro sınırları içinde kaldığı, 1996 yılında taşınmazın 2/B madde sahasında bırakıldığı ve işlemin kesinleştiği, davacının dayandığı tapu kaydının 1967 yılında yapılan arazi kadastrosu sırasında belgesizden kazandırıcı zamanaşımı yoluyla oluştuğu, öncesi orman olan taşınmaz hakkında Medeni Yasa’nın 1023 (931). maddesinde yazılı iyiniyetle iktisap koşullarının uygulanmayacağı gözönünüde bulundurularak davanın kabulüne karar verilmesinde isabetsizlik bulunmadığına göre, davalının temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 19/03/2008 gününde oybirliği ile karar verildi.
