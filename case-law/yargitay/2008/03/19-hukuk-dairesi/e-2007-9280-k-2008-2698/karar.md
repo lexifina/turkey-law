@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/9280 E. , 2008/2698 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av. ... gelmiş, davalıya yapılan tebligatın bila tebliği dönmesi üzerine davacı vekili tarafından duruşmasız olarak yapılmasını istemesi üzerine incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında 04.07.2000 tarihli bayilik sözleşmesinin imzalandığını, davalıya sözleşme uyarınca ariyet olarak sözleşmede belirtilen demirbaşların verildiğini, davalının başka yerden mal aldığını ve borçlarını ödemediğini, 20.12.2004 tarihli ihtardan sonuç alınamadığını ileri sürerek davalının müdahalesinin men’ine ve tahliyesine, demirbaş malzemelerinin davacıya teslimine, 110.000 USD' nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevabında, ekonomik kriz nedeniyle davacıya olan borçların zamanında ödenemediğini, davacının mal vermemesi nedeniyle borçlarını ödeyemediğini, davacının sözleşme şartlarına uymadığını belirterek davanın reddini savunmuştur.
+Mahkemece iddia, savunma ve toplanan delillere göre aldığı malın bedelini ödemeyen davalının sözleşmeyi fesihte haksız olduğu, davacının tahliye ve cezai şart talebinin yerinde bulunduğu gereçesiyle 10.000 USD' nin tahsiline, taşınmazın tahliyesi ile davacıya teslimine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 18.03.2008 gününde oybirliğiyle karar verildi.
