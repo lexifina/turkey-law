@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/14613 E. , 2008/3980 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı ferağat nedeniyle davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, aralarında düzenlenen 17.9.1998 tarihli gayrimenkul satış sözleşmesiyle davalıdan bir daire satın aldığını, peşinatını ödediğini ve sözleşmede kararlaştırılan taksitleri zamanında ödemesine rağmen kendisinden şerefiye bedeli ve maliyet artışı adı altında 9.300.264.975 TL para istendiğini, bu isteğin yasal dayanağının bulunmadığını ileri sürerek davalıya borçlu olmadığının tespitine karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, feragat nedeniyle davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, aralarında düzenlenen taşınmaz satış vaadi sözleşmesi nedeniyle davalıdan daire satın aldığını, sözleşmeye göre ödemelerini zamanında yapmasına rağmen haksız olarak kendisinden para talep edildiğinden bahisle davalıya borçlu olmadığının tesbitini istemiş, bilahare mahkemeye verdiği 17.09.2003 tarihli dilekçe ile de davadan feragat ettiğini beyan etmiş ve mahkemece de feragat nedeniyle davanın reddine, 758.015.898 TL nisbi vekalet ücretinin davacıdan alınarak davalıya verilmesine karar verilmiştir. Dava açıldıktan sonra yapılan yasal düzenleme gereği davacı davasından feragat ettiğinden vekalet ücretinden davacının sorumlu tutulması doğru değildir. Bu nedenle davalı yararına vekalet ücretine hükmedilmiş olması usul ve yasaya aykırı olup, bozma nedenidir. Ne varki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HUMK.’nun 438/7. maddesi gereğidir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın hüküm fıkrasının 3. bendinde yazılı (Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan 758.015.898 TL. vekalet ücretinin davacıdan alınarak davalıya verilmesine) söz ve rakamlarının karardan çıkartılmasına, kararın düzeltilmiş bu şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde iadesine, 2.3.2008 gününde oybirliğiyle karar verildi.
