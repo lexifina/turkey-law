@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/11254 E. , 2008/3328 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+1-Bakanlar Kurulunun Yargıtay'ca kısmen benimsenen 28.2.1983 ... ve 1983/6122 sayılı kararı uyarınca, dava konusu taşınmazın imar planında yer alıp almadığı, belediye veya mücavir ... sınırları içinde olup olmadığı, belediye hizmetlerinden (belediyece meskun olduğu için veya meskun hale getirileceği için sunulan yol, su, elektrik, ulaşım, çöp toplama, kanalizasyon, aydınlatma vs.) yararlanan ve meskun yerler arasında bulunup bulunmadığı, taşınmaz belediye ... imar planı içinde ise, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 17.4.1998 ... ve 1996/3–1998/1 sayılı kararı uyarınca bu plan kapsamına alındığı tarih ve plandaki konumu, altyapı hizmetlerinden yararlanma ve ulaşım olanakları, belediye merkezine uzaklığı, kullanım biçimi itibariyle iskan amacına yönelik yapılaşma olasılıklarını açıklayıcı yazının Belediye İmar Müdürlüğünden,
+2-Bilirkişiler tarafından dava konusu taşınmazın değerlendirilmesine somut emsal alınan Payas 4464 parsel sayılı taşınmazın 23.11.1987 tarihli alıcı-satıcı, satış tarihi ve miktarını gösterir tapu kaydı ile akit tablosunun Tapu Sicil Müdürlüğünden, İmar uygulaması sonucu meydana gelen parseller olup olmadığının, imar uygulaması sonucu meydana gelen parseller ise Düzenleme Ortaklık Payına karşı gelecek şekilde indirim yapılıp yapılmadığının ise Belediye Başkanlığı ve Tapu Sicil Müdürlüğünden,
+3-Dava konusu taşınmaz ile emsal alınarak incelenen Payas 4464 parsel sayılı taşınmazın sokak, cadde ve bölge olarak 2006 yılı için belirlenen ... vergisine esas asgari vergi oranlarını gösterir listelerin Belediye Başkanlığından,
+4-Dava konusu taşınmazın değerlendirilmesine esas alınan narenciye ürünü tespit edilip değerlendirme tarihi olan 2006 yılı itibariyle dekar başına üretim miktarı, toptan satış fiyatı ve dekara üretim giderlerini gösterir verilerin Tarım İlçe Müdürlüğünden,
+Getirtilerek dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 20.3.2008 gününde oybirliğiyle karar verildi.
