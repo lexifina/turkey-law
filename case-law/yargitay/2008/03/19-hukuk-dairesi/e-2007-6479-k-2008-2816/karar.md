@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/6479 E. , 2008/2816 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil-tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili, müvekkillerinin murisi ... ile davalı arasında sözlü olarak akdedilen inşaat malzemesi satışına konu sözleşme uyarınca davalı yanca keşide edilerek verilen 65.000.000.TL bedelli bononun vadesinde ödenmemesi üzerine davalı aleyhine takip başlatılmış ise de, takip dayanağı bononun zamanaşımına uğraması sonucu takibin iptal edildiğini davalının takip aşamasında borcunu kabul ettiği halde ödemediğini belirterek, davalının sözleşme kapsamında malzeme karşılığı vermeyi taahhüt ettiği taşınmaz üzerindeki alacak tutarını karşılayacak tapu hissesinin iptaliyle miras payları oranında davacılar adına tesciline,aksi halde fazlaya dair haklar saklı tutularak 5.100.000.000.TL’nin dava tarihinden itibaren işleyecek faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiştir. Yargılama sürerken davacı yan vekili davasını ıslah ederek talebini 85.612 YTL’ye yükseltmiştir.
+Davalı zamanaşımı def’inde bulunmuş ve davanın reddini savunmuştur.
+Mahkemece süresinde yapılmayan zamanaşımı def’inin reddiyle benimsenen bilirkişi raporu doğrultusunda ıslah edilen alacak davasının kabulüne, 85.612.00 YTL’nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline, tapu iptali ve tescili isteminin reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 21.03 .2008 gününde oybirliğiyle karar verildi.
