@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/2147 E. , 2008/1719 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 103 ada 37 ve 38,117 ada 4, 127 ada 66 ve 126, 132 ada 8 136 ada 2, 138 ada 6 parsel sayılı 2048,40, 185,51, 1507,34, 1034,94, 4319,97, 1277,71, 841,69 ve 166,99 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle, 2, 8,38 parsel sayılı taşınmazlar arsa vasfı ile, 4 ve 66 parsel sayılı taşınmazlar tarla vasfı ile, 6 parsel sayılı taşınmaz ahşap ev vasfı ile, 37 parsel sayılı taşınmaz okul ve lojmanı vasfı ile, davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde çekişmeli parsellerin devletin hüküm ve tasarrufu altında bulunan taşınmazlardan olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; çekişmeli 2, 4, 6, 8, 66, 78, 126 sayılı parseller yönünden hazinenin davasının kabulü ile 2,8 ve 126 sayılı parsellerin Kadastro Kanununun 16/B maddesi gereğince "Genel Harman yeri" olarak ... siciline yazılmasına, 66 sayılı parselin ve 78 nolu parselin çeşme olarak, 6 sayılı parselinde cami lojmanı olarak davalı Köy Tüzel Kişiliği adına, 4 sayılı parselin köy boşluğu olarak Hazine adına tesciline; 37 nolu parsel yönünden açılan davanın reddine, taşınmazın aynı miktar ve nitelikleriyle tespit maliki adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.3.2008 gününde oybirliği ile karar verildi.
