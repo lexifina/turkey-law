@@ -1,0 +1,22 @@
+(Kapatılan)21. Hukuk Dairesi 2007/8374 E. , 2008/4703 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Davacı, yaşlılık aylığının geç ödenmesinden doğan faiz alacağının tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, kararın dayandığı gerektirici nedenlere göre davalı vekilinin tüm, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Dava, davacının yaşlılık aylığının davalı kurumca geç ödenmesi sebebiyle birikmiş 24.255.54 YTL faiz alacağının tahsili istemine ilişkindir.
+Mahkemece istemin kısmen kabulü ile, 17.559.50 YTL faiz alacağının davacıdan alınıp,davacıya verilmesine,fazlaya ilişkin istemin reddine karar verilmiştir.
+19.12.1984 gününde yürürlüğe giren 3095 sayılı Kanuni Faiz ve Temerrüt Faizine ilişkin Kanun, Murabaha Nizamnamesini yürürlükten kaldırarak bu tarihi kadar % 5 olan kanuni faiz oranını %30 olarak belirlenmiş, ancak Bakanlar Kuruluna bu oranı % 80'ine kadar artırma ve eksiltme yetkisi verilmiş, Bakanlar Kurulunca bu yetkiye dayanılarak 1.1.998 tarihinde kanuni faiz oranı %50'ye çıkartılmış, Anayasa Mahkemesi 15.12.1998 tarihli kararı ile 3095 sayılı Yasa'nın 1 ve 2. maddelerini iptal etmiş, karar 26.11.1999 tarihli Resmi Gazetede yayımlanarak 6 ay sonra 26.5.2006 tarihinde yürürlüğe girmeden önce 15.12.1999 tarihli 4489 sayılı Yasa'nın 1. maddesi ile 3095 sayılı Yasa'nın 1. maddesi değiştirilerek Türkiye Cumhuriyeti Merkez Bankasının önceki yılın 31 Aralık günü kısa vadeli kredi işlemlerinde uyguladığı reeskont oranını yasal faiz oranı olarak belirlemiştir. Ancak 1.4.2003 tarihinde itibaren uygulanan 2003 yılı Bütçe Kanununda ilgili Kanunda düzenleme yapılıncaya kadar Genel Bütçeye dahil daireler ile Katma Bütçeli idarelerin ilama bağlı kararları için 3095 sayılı Yasa'nın 1. maddesindeki kanuni faiz oranı 1.4.2003 tarihinden itibaren aylık %2,5 olarak, 2004 yılı Bütçe Kanununda %1.25 , 2005 yılı Bütçe Kanunu ile 1.1.2005 tarihinden itibaren aylık %1 olarak belirlenmiş, ancak Anayasa Mahkemesince 2003 ve 2004 yılı Bütçe Kanunlarındaki bu hükümler Anayasaya aykırı bulunarak iptal edilmiş, 2005 yılı Bütçe Kanunu ile ilgili iptal başvurusu hakkında henüz karar verilmemiştir. 5335 sayılı Yasa ile 3095 sayılı Yasa'nın 1. maddesi ile değiştirilmiş yasal faiz oranı 1.5.2005 tarihinden itibaren %12 olarak belirlenmiş, bu oran Bakanlar Kurulu Kararı ile 1.1.2006 tarihinden itibaren % 9'a indirilmiştir. Gerek 12. Hukuk Dairesinin oturmuş içtihatlarında gerekse Hukuk Genel Kurulu'nun 1.12.2004 tarihli 2004/12-667 Esas 2004/628 Kararında Bütçe Kanunundaki aylık faiz oranının sadece genel bütçeye dahil dairelerle katma bütçeli idarelerin ilama bağlanmış borçlarıyla sınırlı bir düzenleme getirdiği, bu nitelikte olmayan borçların kapsam dışı tutulduğu bildirilmiştir.
+Bu tesbitler karşısında faiz alacağının hesabına ilişkin bilirkişi raporunda 3095 sayılı Yasa'ya göre uygulanan faiz oranları esas alınarak hesap edilen 24.255.54 YTL faiz alacağının kabulüne karar verilmesi gerekirken, Bütçe Kanunu ile belirlenen faiz oranları esas alınarak hesap edilen 17.559.50 YTL faiz alacağına hükmedilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının tamamen silinmesine, yerine,
+“1- Davanın kabulü ile, 24.255.54 YTL faiz alacağının davalıdan alınıp davacıya verilmesine,
+2- Davalı Kurum harca tabi olmadığından karar harcı alınmasına yer olmadığına,peşin alınan 338.20 YTL harcın karar kesinleştiğinde istek halinde davacıya iadesine,
+3-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince, hüküm altına alınan faiz alacağı miktarı üzerinden hesaplanan 2.625.54 YTL avukatlık ücretinin davalıdan alınarak davacıya verilmesine,
+4- Davacı tarafından yapılan toplam 188.40 YTL yargılama giderinin davalıdan alınarak davacıya verilmesine,” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, aşağıda yazılı temyiz harcının temyiz edenlerden davacıya yükletilmesine, 24.03.2008 gününde oybirliği ile karar verildi.
