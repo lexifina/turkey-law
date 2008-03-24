@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/8464 E. , 2008/2890 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince her ne kadar duruşmalı olarak temyiz edilmiş ise de bu isteğin reddine incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili ,taraflar arasındaki ticari ilişki nedeniyle müvekkilinin davalıdan olan alacağının tahsili için başlatılan icra takibinin davalının haksız itirazı sonucu durduğunu belirterek itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, taraflar arasındaki ticari ilişkinin 2004 yılında başlayıp bir buçuk yıla yakın sürdüğünü, takibe dayanak yapılan cari hesap ekstresindeki satış faturalarından bir çoğunun müvekkiline teslim edilmediği gibi tebliğ de edilmediğini, müvekkilinin satın aldığı malların bedellerini ödediğini, müvekkiline irsaliye ile teslim edilip faturaları tebliğ edilen tüm alışverişleri müvekkilinin defterlerine işleyip ödemelerini yaptığını, takip dayanağı cari hesap ekstresinde alındığı iddia edilen malların irsaliyelerinin mevcut olmadığını, faturaların tek taraflı düzenlendiğini, iddiaların yazılı delille ispatlanması gerektiğini bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, davanın kabulüne, davalının itirazının iptaliyle takibin devamına, davalının %40 oranında icra inkar tazminatıyla sorumluluğuna karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davalının ödeme savunmasını kanıtlayamadığı gözetilerek yazılı şekilde hüküm kurulmasında isabetsizlik bulunmamasına göre davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 24.03.2008 gününde oybirliğiyle karar verildi.
