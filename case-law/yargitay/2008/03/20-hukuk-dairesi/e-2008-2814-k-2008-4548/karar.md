@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2008/2814 E. , 2008/4548 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+
+Taraflar arasında görülen 3. Asliye Hukuk Mahkemesinin 2007/449 Esas sayılı tapu iptali ve tescil davasının yargılaması sırasında davaya bakan Hakim ... Akın (37246)'ın davalının kiracısı olduğu gerekçesi ile H.Y.U.Y.'nın 29/6. maddesi gereğince kendi kendini reddetmesi üzerine dosyayı inceleyen merci hakimliğince hakimin kendi kendini reddetmesinin uygun bulunup kabul edilerek bu dosyanın yargılamasının bundan böyle 1. Asliye Hukuk Mahkemesi Hakimi Şeniz ... tarafından yürütülmesine karar verilmiş, bu karar davacı vekili tarafından temyiz edilmiştir.
+İncelenen dosya kapsamına göre, hakimin kendi kendini reddetmesinde ileri sürdüğü sebepler H.Y.U.Y.'nın 29/6. maddesi anlamında hakimin reddi sebepleri arasında sayılan hususlardan kabul edilerek yazılı olduğu gibi karar verilmesinde bir isabetsizlik bulunmamaktadır.
+Ancak, her ne kadar merci hakimliğince davaya bakacak hakim dahi belirlenmiş ise de reddi hakim talebini inceleyen merci hakimliğinin davaya bundan sonra bakacak mahkemeyi (hakimi) belirleme yetkisi bulunmayıp, bu gibi hallerde davaya bakacak hakim Adalet Komisyonu, nöbetçi mahkeme ya da kıdemli hakim tarafından belirleneceğinden bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, karardaki "... 2. Asliye Hukuk Mahkemesi Hakiminin ... 3. Asliye Hukuk mahkemesi Hakimi ... Akın'ın eşi olması sebebiyle bu dosyanın yargılamasının ... 1. Asliye Hukuk Mahkemesi Hakimi Şeniz ... tarafından yürütülmesine," ilişkin bölümün tümden çıkarılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 24/03/2008 gününde oybirliği ile karar verildi.
