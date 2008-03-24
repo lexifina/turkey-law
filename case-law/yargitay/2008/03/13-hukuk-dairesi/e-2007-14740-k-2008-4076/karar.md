@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/14740 E. , 2008/4076 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı ... hastanede diğer davalı doktor tarafından kalp ameliyatı olduğunu, kusurları nedeni ile nefes darlığı çekmeye başladığını ileri sürerek, fazla hakları saklı kalarak 500 YTL.maddi ve 10.000 YTL. manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir. Davalılar, davanın reddini dilemişlerdir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş, hüküm; davalılar tarafından temyiz edilmiştir.
+1-B.K. nun 386/2. maddesi hükmü uyarınca, diğer ... görme sözleşmeleri hakkındaki yasal düzenlemelere tabi olmayan işlerde, vekalet hükümleri geçerlidir. Somut olayda olduğu gibi, özel hastane (ve onun tarafından istihdam edilen doktorlar) ile hasta arasındaki uyuşmazlıkların vekalet sözleşmesine ilişkin hukuksal düzenlemelere göre çözülmesi gerektiği konusunda, öğreti ve Yargıtay’ın istikrar kazanmış uygulaması arasında paralellik bulunmaktadır. (Öğreti ve uygulamaya örnek olarak: Prof. Dr. ... Tandoğan, Borçlar Hukuku Özel Borç İlişkileri, Cilt: 2,... Matbaası, ... 1977, sayfa: 176 ve devamı; Dairemizin 4.3.l994 gün ve 1994/8557-2l38 sayılı kararı ve aynı doğrultudaki birçok başka karar.)
+Somut olayda, davacı ile davalılar arasında vekil-müvekkil ilişkisi mevcut olup, davadaki talepler vekillerin vekalet görevini ifada özen borcuna aykırı davrandıkları iddiasına dayalı bulunmakla, uyuşmazlığa vekalet hükümleri uygulanmalı ve doğal olarak, uyuşmazlığın da bu çerçevede değerlendirilmesi gerekir.
+Yukarıda açıklandığı üzere, taraflar arasındaki hukuki ilişkinin 4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanun kapsamında değerlendirilmesi mümkün değildir. Tüketici yasası ile güdülen amaç tüketicinin tüketime yönelik mal ve hizmetlere karşı korunması olduğundan , uyuşmazlığın genel mahkemede görülmek üzere mahkemece görevsizlik kararı verilmesi gerekirken tüketici mahkemesi olarak görülüp sonuçlandırılması usul ve yasaya aykırı olup bozma nedenidir.
+2-Bozma nedenine göre, davalıların sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda açıklanan 1.bent gereğince davalı tarafça temyiz olunan kararın BOZULMASINA, 2.bent gereğince diğer temyiz itirazlarının incelenmesine gerek olmadığına, peşin alınan temyiz harcının istek halinde taraflara iadesine, 24.3.2008 gününde oybirliğiyle karar verildi.
