@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/50 E. , 2008/4439 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında Hışıroğlu Köyü 104 ada 20 parsel sayılı 211 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ... ... ve arkadaşları adlarına tesbit edilmiştir. Davacı Hazine, taşınmazın Devletin hüküm ve tasarrufu altında olan yerlerden olduğu iddiasıyla dava açmıştır. Orman Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiası ile davaya müdahil olmuştur. Mahkemece, dava konusu taşınmazın aktif ... yatağı haline geldiği anlaşılmakla konusuz kalan davanın reddine karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın reddi yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; parselin ... yatağı olması sebebi ile davanın reddine ve çekişmeli taşınmazın tespit harici bırakılmasına karar verilmesi gerekirken ; davanın konusuz kayması nedeni ile reddine karar verilmesi doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, 25.11.1998 tarihli kararın hüküm fıkrasının 1. bendinin tamamen kaldırılarak bunun yerine “ Çekişmeli Hışıroğlu Köyü 104 ada 20 nolu parselin süreklilik gösteren Devrek çayı yatağı olduğu anlaşıldığından tespitin iptali ile bu parselin ... yatağı olarak tespit harici bırakılmasına ve paftasında ... yatağı olarak gösterilmesine ” cümlesinin yazılması suretiyle hükmün düzeltilmesine ve H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 21/03/2008 gününde oybirliği ile karar verildi.
