@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2008/219 E. , 2008/1842 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İstanbul 8. İcra Mahkemesi
+
+İİK’nun 333/a maddesine muhalefet etmek suçundan sanık ... hakkında açılan davanın CMK'’nun 223/8. maddesi gereği düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak,
+GEREĞİ GÖRÜŞÜLDÜ:
+İİK’nun 333/a maddesine muhalefet etmek suçundan açılan davada, İstanbul Cumhuriyet Başsavcılığınca sanık hakkında koğuşturmaya yer olmadığına karar verildiği İcra Mahkemesinin bu kez "....dava şartının gerçekleşmediği ve gerçekleşmeyeceği anlaşılmakla... davanın CMK.nun 223/8.maddesi gereğince düşürülmesine" karar verildiği anlaşılmıştır.
+Sanığa isnat edilen suç, 2004 sayılı İİK’nun 333/a maddesinde düzenlenmiş olup, buna göre” Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastıyla ticarî işletmenin borçlarını kısmen veya tamamen ödemeyerek alacaklıları zarara soktukları takdirde, bu işlem ve eylemlerin başka bir suç oluşturmaması hâlinde, alacaklının şikâyeti üzerine cezalandırılacağı” yine anılan Kanun'un 349.maddesinde, muhakeme usulüne yer verilmiş olup, buna göre şikayetin dilekçe ile veya şifahi beyanla İcra Mahkemesine yapılacağı, öte yandan 1 Haziran 2005 tarihinde yürürlüğe giren 5358 sayılı Kanun’un 18.maddesiyle değişik 2004 sayılı İcra ve İflas Kanunu’nun 346.maddesinin son fıkrasına göre de “Bu bapta yer ... suçlarla ilgili davalara İcra Mahkemesinde bakılır" hükümleri karşısında, sanığa yöneltilen suç hakkında iddianame ile dava açılmasının gerekmediği, İcra Mahkemesince verilecek dilekçe ile veya şifahi beyanla yargılamaya başlanacağının gerekmesi ve somut olayda da dilekçe ile İcra Mahkemesine başvurulduğunun anlaşılması karşısında yazılı şekilde karar verilmesi isabetsiz olduğundan hükmün istem gibi BOZULMASINA, 25.3.2008 gününde oybirliğiyle karar verildi.
