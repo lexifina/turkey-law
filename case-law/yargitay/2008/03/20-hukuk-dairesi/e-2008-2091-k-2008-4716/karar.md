@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2008/2091 E. , 2008/4716 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki KADASTRO TESPİTİNE İTİRAZ davasından dolayı Yerel Mahkemece verilen yukarıda gün ve sayılı yazılı hükmün; Dairemizin 30/10/2007 gün ve 2007/10774-13230 sayılı ilamıyla ONANMASINA karar verilmiş, süresi içinde DAVACI ... tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1- Beyören Köyü 102 ada 90 parsel sayılı taşınmazlara ait kadastro tespit tutanağı ile varsa dayanağı kayıtlarının, tutanakları kesinleşmiş ise tapu kayıtlarının iktisap nedeni ve tarihi yazılı olarak, tapu kaydı kadastro tespitine itiraz davası sonucunda hükmen oluşmuş ise hüküm dosyaları ile birlikte,
+2- Çekişmeli taşınmazın bulunduğu yörede 3116 SAYILI YASAYA GÖRE orman sınırlandırılması yapılıp yapılmadığı araştırılarak, yapılmış ise, orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı ASLINA GÖRE RENKLENDİRİLMİŞ, OKUNAKLI orman tahdit harita örneğinin Orman Yönetiminden istenerek,
+4- Çekişmeli taşınmazın bulunduğu yörede 1975 yılında yapıldığı anlaşılan orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı ASLINA GÖRE RENKLENDİRİLMİŞ, OKUNAKLI orman tahdit harita örneğinin Orman Yönetiminden istenerek,
+5- Dava dosyasının, raporları hükme dayanak yapılan orman ve ... bilirkişilerine verilerek; kesinleşmiş orman kadastrosu (varsa 3116 Sayılı Yasaya göre yapılan tahdit ile 1975 yılında yapıldığı anlaşılan orman tahdidine ilişkin) haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek 21 - 22 - 23 - 24 - 25 - 26 - 27 sayılı ve yine kuzeydeki 15 - 16 - 17 - 18 sayılı orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınıp,
+bu dosya içine konulması; ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın Yerel Mahkemeye Gönderilmesine 25/03/2008 gününde oybirliği ile karar verildi.
