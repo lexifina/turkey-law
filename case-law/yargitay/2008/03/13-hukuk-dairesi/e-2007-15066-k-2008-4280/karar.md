@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/15066 E. , 2008/4280 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı idare,izinsiz tesis edilen enerji nakil hatlarının izinli hale getirilmesi için genel müdürlükler bünyesinde 4.4.2002 tarihinde düzenlenen protokol gereği,2003 ve 2004 yıllarına ait arazi tahsis bedeli,ağaçlandırma bedeli,orköy fon bedeli,ağaçlandırma fon bedeli olarak toplam 354.149,16 YTL alacağının gecikme faizi ve KDV’si ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalılar davanın reddini dilemiştir.
+Mahkemece davanın kabulüne karar verilmiş,hüküm davalılar tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirtici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalıların sair temyiz itirazlarının reddi gerekir.
+2-Davalı ... AŞ.233 sayılı KHK.nin 3.maddesi uyarınca TEK kurumundan ayrılarak iki ayrı iktisadi devlet kuruluşu olarak 15.9.19993 tarihli 21699 sayılı Resmi Gazetede yayınlanan Bakanlar Kurulu kararı ile kurulduğu,26.1.1994 günlü 21830 sayılı Resmi Gazetede yayınlanan ana statüsü ile organlarının görev alanlarının belirlendiği,15.1994 gününde yöntemince tescili yapılıp ilan edildiği,bilahare kendi mevzuatı ve 233 sayılı KHK.nin 15 ve devamı maddeleri uyarınca müesseseler oluşturarak faaliyetine devam ettiği,bu
+2007/15066 2008/4260
+müesseselerin de ticaret siciline kaydı yapılarak ilan edildiği ve tüzel kişiliğinin bulunduğu,kendine ait sermayesi ve yönetim organları bulunan müesseselerin kendi faaliyet alanlarında kalan işlemlerle ilgili olarak yasal hasım olarak gösterilmeleri gerekir.Davalılardan ... Elektrik Dağıtım Müessese Müdürlüğü (yeni adı Yeşilırmak Elektrik Dağıtım AŞ.)izah edilen şekilde kurulan ve diğer davalıdan bağımsız tüzel kişiliği bulunması,kendi faaliyet alanındaki enerji nakil hatlarının bedellerinin tahsiline ilişkin davanın da bu ilgili müesseseye yöneltilmesi gerekir.Diğer davalı müessesenin faaliyet alanı içinde kalan enerji nakil hatları bedelinden doğan alacağı tahsili hakkında açılan davada davalı ...’a husumet yöneltilmesi mümkün değildir.(HGK.2000/21-1668-2000/1763 )Açıklanan nedenle davalı ... hakkındaki davanın husumet nedeniyle reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenle davalıların sair temyiz itirazlarının reddine,2.bentte açıklanan nedenle kararın davalı ... yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, 27.3.2008 gününde oybirliğiyle karar verildi.
