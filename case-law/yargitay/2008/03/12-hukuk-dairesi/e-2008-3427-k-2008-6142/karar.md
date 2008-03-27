@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2008/3427 E. , 2008/6142 K.
+
+"İçtihat Metni"MAHKEMESİ : .... 6. İcra Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz sebeplerinin reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 1400 YTL onama harcı alındığından başkaca harç alınmasına yer olmadığına, 27.03.2008 gününde oybirliğiyle karar verildi.
+
+.
