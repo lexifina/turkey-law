@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2007/6964 E. , 2008/1941 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-BK’nın 101/I. maddesine göre muaccel bir borcun borçlusu alacaklının ihtarı ile mütemerrit olur. İcra takibinden önce davalı alacağın miktarı da gösterilmek suretiyle usulüne uygun olarak temerrüde düşürülmediği halde işlemiş faize hükmedilmiş olması ve faiz oranının %80’i geçmemek üzere hüküm altına alınması gerekirken, faiz oranının sabit olarak hüküm altına alınmış olması doğru olmamıştır. Kararın açıklanan nedenlerle bozulması gerekir ise de, mahkemece yapılan hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın HUMK’nın 438/VII. maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalının sair temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile kararın hüküm fıkrasının 1-a bendinin ikinci satırında bulunan “… alacak miktarı ve faiz oranına yönelik …” ifadesinin karar metninden çıkartılarak yerine “… alacağa %80 oranını geçmemek üzere avans faizi uygulanmak suretiyle …” ibaresinin yazılmasına; ayrıca hüküm fıkrasının 2-a bendinin ikinci ve üçüncü satırında bulunan “… alacak ile faiz oranı ve 7.778.745.562 TL.lik asıl alacak üzerinden faiz oranına göre tespit edilmiş faiz miktarı itibariyle …” ifadesinin karar metninden çıkartılarak yerine “… alacağa %80’i geçmemek üzere avans faizi yürütülmek koşuluyla …” ibaresinin yazılmasına ve kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 837,20 YTL temyiz ilam harcının temyiz eden davalıdan alınmasına, 27.03.2008 gününde oybirliğiyle karar verildi.
