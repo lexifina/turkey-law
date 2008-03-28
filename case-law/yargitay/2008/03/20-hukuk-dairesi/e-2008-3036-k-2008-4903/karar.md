@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2008/3036 E. , 2008/4903 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine ve orman sınırlamasına itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi müdahil Hazine ve dahili davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar dava dilekçeleriyle;... Köyü, Tavucak Mevkiinde, tapuda 24.03.1975 tarih ve 8 noda kayıtlı taşınmaza müştereken ... olduklarını,taşınmaz üzerinde bulunan ... ağaçlarına davalılar tarafından el konulduğunu; bu nedenle, davalıların haksız müdahalelerinin menini talep etmişlerdir. Dava, Asliye Hukuk Mahkemesinde açılmış, mahkemece davaca konusu taşınmazların tapulama sırasında 1652 ve 1653 parsel numaraları alarak tespitlerinin yapıldığı gerekçesiyle dosya görevsizlik kararıyla Kadastro Mahkemesine gönderilmiştir.
+Hazine vekili de 29.03.1990 tarihli dilekçesiyle; dava konusu taşınmazların 17 Mayıs 1340 tarih 7 sıra nolu tapu kaydına göre Hazineye ait olduğu iddiasıyla müdahale talebinde bulunmuştur.
+Mahkemece davanın kısmen kabulüne ve 1652 parsel sayılı taşınmazın krokide (B) ile gösterilen 1049 m2'lik bölümünün ifrazından sonra geriye kalan 8271 m2'lik kısmının tespitteki vasfı ile 16/48 payın ... 16/48 pay ..., 3/48 pay ... ..., 3/48 pay ..., 3/48 pay ... ..., 3/48 pay ... Tan, 4/48 pay ... ... adına tapuya kayıt ve tesciline, 1653 parsel sayılı taşınmazın krokide (A) ile gösterilen 2124 m2'lik bölümünün ifrazından sonra geriye kalan 13.785 m2 yüzölçümünün tespitteki vasfı ile 9/24 pay ..., 3/24 pay ..., 4/24 pay Burhanettin ..., 4/24 pay süzan Tokdağ, 4/24 pay İlhan Baklan adına tapuya kayıt ve tesciline,1652 ve 1653 parsellerden ifraz edilen bölümlerinde ayrı ayrı parsel numaraları verilerek Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm müdahil Hazine ve dahili davalı ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine ve orman sınırlamasına itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde 1980 yılında yapılıp, 1981’de ilan edilen orman kadastrosu bulunmaktadır, dava konusu taşınmazlar bu uygulamada tahdit dışında bırakılmışlardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 28.03.2008 gününde oybirliği ile karar verildi.
