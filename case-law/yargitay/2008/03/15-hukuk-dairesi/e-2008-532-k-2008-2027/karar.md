@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2008/532 E. , 2008/2027 K.
+
+"İçtihat Metni"Davacı-k.davalı ... ile davalı-k.davacı Tasfiye Halinde SS... Konut Yapı Kooperatifi birleşen davanın davalısı ... Akansoy arasındaki davadan dolayı Yalova 1. Asliye Hukuk Hakimliğince verilen 09.05.2006 gün ve 2004/1051-2006/201 sayılı hükmü bozan Dairemizin 04.10.2007 gün ve 2006/5096-2007/5988 sayılı ilamı aleyhinde davacı-k.davalı ... ve davalı-k.davacı kooperatif vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle bozma gereğince yapılacak inceleme sonucunda eksik ve kusurlu işlerin ne zaman tamamlandığı ve davanın açılmasına kimin sebebiyet verdiği ve davacının kendisine ait daire dışında husumet ehliyeti bulunup bulunmadığı da değerlendirilerek kurulacak hükümde vekâlet ücretinin hesaplanacak olmasına göre davacı ... ile davalı kooperatifin HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezası ile bakiye 1,90 YTL red harcının karar düzeltme isteyen davacı-k.davalı ...’a, HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezası ile bakiye 1,90 YTL red harcının karar düzeltme isteyen davalı-k.davacı kooperatife yükletilmesine, 31.03.2008 gününde oybirliğiyle karar verildi.
