@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2008/2827 E. , 2008/5081 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davacı ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Dairenin 12.6.2007 tarihli iade kararında çekişmeli taşınmaza komşu olup itirazlı olduğu anlaşılan 180 ada 20 ve 12 parsellere ait dava dosyaları, çekişmeli taşınmazın kuzey batısında bulunan ve yoldan sonra gelen 222 ada 2 ve 23 parsellere ait tespit tutanakları ile itirazlı iseler dava dosyaları ile dava dosyası, hükme esas alınan raporu düzenleyen ... ve orman bilirkişilerine verilerek keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritasının ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine ablike edilmek suretiyle, çekişmeli taşınmazın konumunu ... parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı rapor kendilerinden alınarak dosya içine konulması istendiği halde iade kararının gereği yerine getirilmemiş olup dosya içine konan memleket haritası orijinal renkli değildir .
+Temyiz incelemesi yapılabilmesi için:
+1- Çekişmeli taşınmaza komşu olup, itirazlı olduğu anlaşılan 180 ada 20 ve 12 parsellere ait dava dosyalarının,
+2- Çekişmeli taşınmazın kuzey batısında bulunan ve yoldan sonra gelen 222 ada 2 ve 23 parsellere ait tespit tutanakları ile itirazlı iseler dava dosyalarının,
+3- Dava dosyası, hükme esas alınan raporu düzenleyen ... ve orman bilirkişilerine verilerek keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritasının ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine ablike edilmek suretiyle, çekişmeli taşınmazın konumunu ... parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı rapor kendilerinden alınarak dosya içine konulması gerekmektedir.
+Ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın Yerel Mahkemeye Gönderilmesine 31/03/2008 gününde oybirliği ile karar verildi.
