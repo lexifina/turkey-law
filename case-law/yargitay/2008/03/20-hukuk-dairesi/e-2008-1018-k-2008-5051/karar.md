@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/1018 E. , 2008/5051 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman sınırlandırılması ve kadastro tespitine itiraz davalarının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ..., çekişmeli taşınmazın bulunduğu yörede 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi gereğince orman sınırlandırılması yapıldığını ve 127 ada 100 parsel sayılı taşınmazın orman sayılan yerlerden olduğu halde orman sınırları dışında bırakıldığını bildirerek kısmı ilan süresi içinde dava açmıştır. Çekişmeli Akören İlçesi, ... Köyü 127 ada 100 parsel sayılı 6627,70 m2 yüzölçümündeki taşınmaz kadastro mahkemesinin 2006/40 esas sayılı dava dosyası ile davalı olduğu bildirilip ... hanesi boş bırakılarak sınırlandırılmıştır. Mahkemece davanın reddine 127 ada 100 parsel sayılı taşınmazın kadastro tespit tutanağında belirtilen miktar ile ve tarla vasfı ile davalı ... adına tapuya tesciline karar verilmiş; hüküm davacı ... tarafından temyiz edilmiştir.
+Dava 5304 Sayılı Yasa gereğince yapılan orman sınırlandırılması ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi gereğince yapılan ve 03.04.2006 - 03.05.2006 tarihleri arasında kısmi ilana çıkarılan orman sınırlandırması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 31/03/2008 gününde oybirliği ile karar verildi.
