@@ -1,0 +1,21 @@
+(Kapatılan)14. Hukuk Dairesi 2008/3593 E. , 2008/4337 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 24.10.2005 gününde verilen dilekçe ile meraya elatmanın önlenmesi ve muarazaanın giderilmesi istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 14.11.2007 mün Yargıtayca incelenmesi davacı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, meraya elatmanın önlenmesi istemi ile açılmıştır.
+Davalı ..., dava konusu yerin kendi idaresi sınırları içerisinde kaldığını, açılan davanın reddini savunmuştur.
+Mahkemece, çekişmeli mera davalı köyün idare sınırları içerisinde kaldığı saptandığından, dava reddedilmiştir.
+Hükmü, davacı ... temyiz etmiştir.
+4342 sayılı Mera Kanununun 3.maddesinde yapılan tanıma göre mera; hayvanların otlatılması ve otundan yararlanılması için tahsis edilen veya kadimden beri bu amaçla kullanılan yerlerdir. Meranın kullanılması, bir veya birden fazla köy yada belediye halkına bırakılmış olabilir.
+31.5.1965 tarihli ve 4/2 sayılı İçtihadı Birleştirme Kararı ile “...tek başına bir köye ait bulunan mera, yaylak ve kışlakların tümünün veya bir parçasının bir başka köy sınırı içine alınmış olması halinde, sınır değişikliğinin ikinci köye bir yararlanma hakkı sağlamayacağı ve ilk köyün eskiden olduğu gibi bu yerlerden tek başına yararlanacağı...”öngörülmüş olup, bu karar 4342 sayılı Mera Kanununun 29. maddesi ile de yasa hükmü haline gelmiştir. Böylece, bir köy ya da belediye sınırları içinde kalan mera, yaylak ve kışlaklar üzerinde bir başka köy veya belediyenin de intifa hakkı olabileceği kabul edilmiş, idari sınırların aidiyetin belirlenmesinde önemi olmadığı vurgulanmıştır. İdari sınırlar sadece yetkili mahkemenin saptanmasında önem arz eder.
+Meralar üzerinde, aidiyet iddiasıyla, elatmanın önlenmesi, tapu iptali mera olarak sınırlandırma veya tespitin iptali ve mera olarak sınırlandırma davaları açılabilir.
+Davayı, yararlanma hakkı olan köy veya belediye tüzel kişiliği ya da Hazine açabilir. Davayı açan köy muhtarının veya Belediye Başkanının davayı kabule, vazgeçmeye ya da sulha yetkisi yoktur.
+Mera yaylak ve kışlak davalarında, tahsise ya da kadim kullanma hakkına dayanabilir. Tahsise dayanıldığında, dayanak belgelerin, ayrıca karşı tarafın savunmada ileri sürdükleri verileri tüm geldileri ile birlikte merciinden getirtilmesi, kadimlik iddiası varsa bu hususun yeterince araştırılması gerektiğinde, köyün kuruluş tarihinin İçişleri Bakanlığı aracılığıyla araştırılması ve köyün kadim ya da muhdes olup olmadığının saptanması gerekir.
+Keşifte dinlenecek yerel bilirkişi ve tanıkların çekişmeli mera veya yayla ile herhangibir yararlanma ilişkisi bulunmayan yansız anlatımda bulunabilecek yöreyi iyi bilen ve çevre köy yada kasabalarda yaşayan yaşlı kişilerden seçilmesi gerekir. (Bu kural, dava konusu yerin mera yaylak ya da kışlak olarak kullanılmasında, dinlenecek yerel bilirkişi ve tanıkların yararlarının bulunmaması ve bu nedenle de yansız anlatımda bulunacakları düşüncesinden kaynaklanmaktadır.)
+Mahkemece yapılacak keşifte, tahsise dayanılıyorsa, tahsis kayıtlarının yerel bilirkişi ve tanıklar aracılığı ile uygulanması, dava konusu yeri kapsayıp kapsamadığının belirlenmesi, taşınmazın mera olmadığı iddiasının bulunması halinde varsa çevre taşınmazlara ait kayıtlar da uygulanarak dava konusu yeri ne şekilde okuduğunun , çevre taşınmazlarla toprak yapısı kıyaslanarak, uzman bilirkişiler aracılığı ile uyuşmazlığa konu yerin ve niteliğinin saptanması gerekir.
+Kadimlik iddiasında ise, yerel bilirkişi ve tanıklara taşınmazın kim tarafından ve ne şekilde kullanıldığı ve sınırları sorularak sonuca gidilmelidir.
+Mahkemece, söylenen tüm bu hususlar bir yana bırakılarak salt taraf köylerin idaresi sınır haritaları uygulanarak ve dava idari sınır haritalarının uygulanmasından kaynaklanmış gibi istemin reddi doğru olmadığından, karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 31.03.2008 tarihinde oybirliğiyle karar verildi.
