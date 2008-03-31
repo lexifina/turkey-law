@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2007/1871 E. , 2008/2044 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vs. arasındaki davadan dolayı Ankara 2.Asliye Hukuk Hakimliğince verilen 06.12.2006 gün ve 2005/24-2006/493 sayılı hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davalılardan ..., ... ve ... adlarına mahkeme kararı Tebligat Kanunu’nun 21.maddesi uyarınca tebliğ olunmuştur. 7201 sayılı Tebligat Kanunu’nun 21.maddesi ile Tüzüğün 28.maddesi uyarınca kendisine tebligat yapılacak kimse gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru, tebliğ olunacak evrakı o yerin muhtar veya ihtiyar heyeti arasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de en yakın komşularından birine bildirir. Sözü edilen tebligatlarda muhatapların adreste bulunmama sebebini bilmesi muhtemel komşuların tutanaklarda imzası bulunmadığından ve imzadan çekinmişler ise bu durum tebligat evrakında belirtilmediğinden sözü edilen tebligatlar geçerli değildir. Bu itibarla davalılar ..., ... ve ...’ya yerel mahkemenin gerekçeli kararı Tebligat Kanunu’nun 21. ve Tüzüğün 28.maddesine göre yeniden tebliğ edilerek, temyiz süresinin dolması da beklenmek suretiyle diğer davalının temyizine atfen inceleme yapılmak üzere dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 31.03.2008 gününde oybirliğiyle karar verildi.
