@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2007/15970 E. , 2008/4408 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 17.01.2006 gününde verilen dilekçe ile kişisel hakka dayalı tapu iptali ve tescil, kademeli istek ise tazminat istenmesi üzerine yapılan muhakeme sonunda; tapu iptali ve tescil isteminin reddine, tazminat isteminin yüklenici yönünden kabulüne dair verilen 21.06.2007 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili, duruşmasız incelenmesi ise davalı ... ... vekili tarafından istenilmekle, tayin olunan 21.06.2007 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av..... ile karşı taraf davalı ... ... vekili Av. ... ile davalı .... vekili Av. .....geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 550,00 YTL Yargıtay duruşma vekalet ücretinin davacı ve davalı ...'den alınarak davalı arsa maliki ....'a verilmesine, 01.04.2008 tarihinde oybirliği ile karar verildi.
