@@ -1,0 +1,10 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/1268 E. , 2008/4536 K.
+
+"İçtihat Metni"... Beld. Başk. vekili avukat ... ile 1-... İnş. San. tic. Ltd. Şti.2-... 3-... ... vekili avukat ... aralarındaki dava hakkında Sultanbeyli Asliye Hukuk Mahkemesinden verilen 5.12.2006 gün ve 163-797 sayılı hükmün Dairemizin 30.10.2007 tarih ve 7515-12548 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davalı ... ... avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Davacı, davalı şirkete olan borcu nedeniyle davalı ... ... ile protokol yapıp borcunu ödediği halde, davalıların icra dosyasından haksız olarak 9.189.439.185 TL çektiklerini ileri sürerek bu paranın tahsilini istemiştir.
+Davalılar, davanın reddini dilemişlerdir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm davalı ... ve ... ... tarafından temyiz edilmiş,hüküm,davalılardan ... ... yararına bozulmuş,bu kez diğer davalı ... karar düzeltme isteminde bulunmuştur.
+1-Temyiz ilamında belirtilen gerektirici nedenler karşısında aşağıdaki bendin kapsamı dışında kalan ve usulün 440 maddesinde sayılan nedenlerden hiç birisine uygun olmayan diğer karar düzeltme isteklerinin reddine karar vermek gerekmiştir.
+2-Davalılardan ..., Dairemiz bozma ilamından sonra davacı tarafından verildiğini iddia ettiği 11.12.2007 tarihli yazılı belgeye göre davacının bu davasına konu ettiği alacak yönünden kendisinden talep hakkının bulunmadığını beyan ettiğinden ve altında davalı vekillerinin imzası bulunan belgede bu davaya konu edilen alacak yönünden herhangi bir alacağın bulunmadığı belirtildiğinden, anılan belgenin davacı tarafından verilip verilmediği ve bu belgenin yerinde değerlendirilmesi açısından Dairemiz onama kararının kaldırılması, mahkeme kararı bozulması gerekir.
+SONUÇ: Yukarıda bir nolu bentte açıklanan nedenlerle diğer karar düzeltme taleplerinin reddine,ikinci bentte belirtilen nedenle Dairemiz 30.10.2007 tarih ve 2007/7515-12548 sayılı davalılardan A. ... Barutuçu yönünden onama kararının kısmen kaldırılmasına mahkeme kararının yeniden BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, 1.4.2008 gününde oybirliğiyle karar verildi.
