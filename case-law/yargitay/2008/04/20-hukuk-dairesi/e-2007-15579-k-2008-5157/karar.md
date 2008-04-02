@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2007/15579 E. , 2008/5157 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz ve kadastro tesbitine itiraz davalarının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi avacılardan ... ve ... Köy Tüzel Kişiliği tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü 104 ada 1 parsel sayılı 112 hektar 5.798,43 m2 yüzölçümündeki taşınmaz, senetsiz ve belgesizden orman niteliği ile Hazine adına tespit edilmiştir. Davacı ... Köy Tüzel Kişiliği; çekişmeli taşınmazın bir bölümünün mera olduğu, ...; tapu kaydı, satış ve kazandırıcı zamanaşımı zilyetliğine tutunarak, diğer davacı kişiler kazandırıcı zamanaşımı zilyetliğine tutunarak çekişmeli taşınmazın bir bölümlerinin kendilerine ait olduğu iddiasıyla ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirildikten sonra açılan tüm davaların reddine, dava konusu taşınmazın tespit gibi orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacılardan ... ve ... Köy Tüzel Kişiliği tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı yasının 5304 sayılı yasa ile değişik 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın temyize konu bölümlerinin uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden oldukları anlaşıldığına, davacılardan ...'ın tutunduğu tapu kaydının 4785 sayılı yasa karşısında hukuki değer taşımayacağına, tapu ve zilyetlikle ormandan toprak kazanma olanağı sağlayan 3402 Sayılı Yasanın 45. maddesinin ilgili fıkraları, Anayasa Mahkemesinin 01.06.1988 gün ve 31/13 E.K.; 14.03.1989 gün ve 35/13 E.K. ve 13.06.1989 gün ve 7/25 E.K. sayılı kararları ile iptal edilmiş olduğu, diğer fıkraları da 3.3.2005 tarihinde yürürlüğe giren 5304 sayılı yasa ile yürürlükten kaldırıldığından bu yollarla ormandan yer kazanılamayacağına ; öncesi orman olan bir yerin üzerindeki orman bitki örtüsü yok edilmiş olsa dahi, salt orman toprağının orman sayılan yer olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine, 02.04.2008 gününde oybirliği ile karar verildi.
