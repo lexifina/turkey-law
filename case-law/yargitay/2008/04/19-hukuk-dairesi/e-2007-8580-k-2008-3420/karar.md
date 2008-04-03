@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/8580 E. , 2008/3420 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının işletmecisi olduğu otelde kullanılmak üzere müvekkilinden çeşitli tekstil ürünleri satın aldığını, malların çeşitli tarihlerde davalı şirkete teslim edildiğini ayrıca yine davalının siparişi doğrultusunda davalıya çekyat satılıp bu mallarında teslim edildiğini, davalının kısmi ödemeleri yapıp müvekkilinin davalıdan 8.274.023.800 YTL alacaklı olduğunu belirterek bu bedelin temerrüt faizi ile tahsilini talep ve dava etmiştir.
+Davalı vekili, davaya bakma yetkisinin müvekkilinin ikametgahı mahkemesi olan İstanbul Mahkemelerine ait olduğunu ayrıca davacının dayandığı fatura ve irsaliyeleri kabul etmediklerini müvekkilinin davacının iddia ettiği çekyatları kullanamadığını, müvekkilinin davacıya herhangi bir borcu olmadığını öne sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda davalının yetki itirazının BK.nun 73/1 ve HUMK.nun 10.maddeleri uyarınca yerinde olmadığı , taraflar arasındaki ticari ilişki nedeniyle davacı tarafından davalıya çeşitli tekstil ürünleri ve (52) adet çekyat satıldığı , davalının çekyatların ayıplı olduğu hususunu TTK.nun 25/3.maddesindeki yasal süre içinde davacıya ihtaren bildirmediği, davacının bu nedenle davalıdan alacaklı olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 03.04.2008 gününde oybirliğiyle karar verildi.
