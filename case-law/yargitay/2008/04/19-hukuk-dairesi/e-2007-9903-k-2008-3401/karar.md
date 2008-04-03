@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/9903 E. , 2008/3401 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ile davalılar vek. Av. ...' in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, dava dışı ...’ın müvekkili bankadan kredi kullandığını, davalıların kredi sözleşmesinin kefili olduğunu, kredi borcunun zamanında ödenmemesi üzerine başlatılan ilamsız takibe davalıların itiraz ettiğini, itirazın haksız olduğunu ileri sürerek davalıların itirazının iptali ile takibin devamına, %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalılar vekili cevabında, davacının aynı alacakla ilgili mükerrer takip yaptığını, ipoteğin paraya çevrilmesi yoluyla takibin kesinleştiğini ve taşınmaza 150.000 YTL değer takdir edildiğini, BK.nun 487.maddesinin ipotek veren kefil hakkında uygulanamayacağını belirterek davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre ipotek veren müteselsil kefil aleyhine takip yapılmasında İİK.nun 45.maddesine aykırılık bulunmadığı, mükerrer takipten söz edilemeyeceği gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 550.00.YTL duruşma vekalet ücretinin, davalılardan alınarak, davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 03.04.2008 gününde oybirliğiyle karar verildi.
