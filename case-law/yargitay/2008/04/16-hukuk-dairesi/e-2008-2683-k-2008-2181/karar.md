@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/2683 E. , 2008/2181 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 135 ada 1, 2, 3, 4 ve 134 ada 4, 5, 6 parsel sayılı 689.73, 690.08, 691.67, 703.81, 721.11, 720.83 ve 805.03 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malikhaneleri açık bırakılmak suretiyle tespit edilmiştir. Davacılar , ... ve ... tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan tapu kaydının iptali ve tescil davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda; davanın reddine ve çekişme konusu 135 ada 4 sayılı parselin davalı ... ..., 135 ada 3 sayılı parselin davalı ... , 135 ada 2 sayılı parselin davalı ... ..., 135 ada 1 sayılı parselin davalı ... ..., 134 ada 6 sayılı parselin davalı ... ..., 134 ada 5 sayılı parselin davalı ... ..., 134 ada 4 sayılı parselin davalı ... ... adına tesciline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 7.4.2008 gününde oybirliği ile karar verildi.
