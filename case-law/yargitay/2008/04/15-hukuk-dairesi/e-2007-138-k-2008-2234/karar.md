@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2007/138 E. , 2008/2234 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat ... ile davalı vekili avukat ... .... Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+1- Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekmiştir.
+2- Davacıya teslim olunan malzemelerin ayıplı olduğu iddiası ile davalıya fatura edildiği ve davalının ticari defterlerinde yer aldığı mahkemece yaptırılan bilirkişi incelemesi sonucunda verilen raporda belirtilmiştir. Bu nedenle, davalının malların ayıplı olmadığına ve malzemelerin kendisine teslim edilmediğine dair savunmasında isabet bulunmamaktadır. Nevar ki, davalının malların ayıplı olması nedeniyle bedelden tenzilat amacıyla davacıya 2.750,00 YTL ödediğine dair savunması üzerinde durulmamıştır. Söz konusu ödemeye ilişkin 17.12.2004 tarihli makbuzdaki imzanın davacıya ait olup olmadığı araştırılmadığından, mahkemece makbuzdaki imzanın sıhhati üzerinde durulup, gerektiğinde tarafların isticvap edilmesi suretiyle savunma açıklığa kavuşturulmalı ve ayıplı mal nedeniyle ödendiğinin anlaşılması halinde bu miktar için açılan davanın reddine karar verilmelidir. Mahkemece, bu hususlar üzerinde durulmadan yazılı şekilde hüküm tesisi doğru olmadığından karar bozulmalıdır.
+SONUÇ:Yukarıda 1.bentte yazılı nedenlerle davalının sair temyiz itirazlarının reddine, 2.bent uyarınca kabulü ile hükmün temyiz eden davalı yararına BOZULMASINA, 550,00 YTL duruşma vekillik ücretinin davacıdan alınarak vekille temyiz olunan davalıya verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 07.04.2008 gününde oybirliğiyle karar verildi.
