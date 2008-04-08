@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2008/1181 E. , 2008/5557 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Çekişmeli ... İlçesi, ... Köyü 221 ada 14 parsel sayılı taşınmaz, yörede 2002 yılında yapılan genel arazi kadastrosu sırasında tapu kaydına dayalı olarak 18996.88 m2 miktarla fındık bahçesi niteliğinde davalı gerçek kişiler adına tespit ve tapuya tescil edilmiştir. Davacı Hazine, çekişmeli yerin bir kısmının öncesinin orman olduğunu ileri sürerek, bu kısmın davalılar adına olan tapusunun iptali ve orman niteliği ile Hazine adına tescili istemi ile dava açmıştır.
+Mahkemece davanın kısmen kabulüne, çekişmeli parselin bilirkişi krokisinde (A) harfi ile işaretli 13582.74 m2'lik bölümüne ait tapusunun iptali ile orman niteliğinde Hazine adına tesciline karar verilmiş; hüküm davacı Hazine tarafından temyiz edilmiştir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 Sayılı Yasanın 4. maddesine göre orman kadastrosu yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece çekişmeli parselin (A) ile işaretli bölümünün tapusunun iptali ile orman niteliğinde Hazine adına tapuya tescili yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; Hazine tarafından açılan dava kısmi dava olduğu halde taşınmazın tamamına yönelik olduğu kabul edilerek mahkeme masraflarının kabul ve ret oranına göre hesap edilmiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasında yer alan “Davanın kabul ve ret oranına göre hesap edilen 158.55.- YTL yargılama giderinin davalıdan tahsili ile davacı kuruma ödenmesine, bakiye kalan yargılama giderinin davacı kurum üzerinde bırakılmasına” cümlesi kaldırılarak; bunun yerine, “215.45.- YTL yargılama giderinin davalı taraftan tahsili ile davacı Hazineye verilmesine” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 08/04/2008 günü oybirliğiyle karar verildi.
