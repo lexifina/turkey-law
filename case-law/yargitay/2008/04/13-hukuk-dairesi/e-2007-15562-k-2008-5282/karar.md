@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/15562 E. , 2008/5282 K.
+
+"İçtihat Metni"... A.Ş. vekili avukat ... ile ... aralarındaki dava hakkında İzmir 1. Tüketici Mahkemesinden verilen 26.6.2007 gün ve 156-316 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+Davacı, 4.424.69 YTL alacağın tahsili için yapılan icra takibine vaki itirazın iptali isteğinde bulunmuş, mahkemece 26.6.2007 gününde 4.080.42 YTl.nın üzerinden itirazın iptaline karar verilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2007 tarihinden itibaren 1.170.000.000 TL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davacı tarafından temyiz edilen bölüm karar tarihi itibariyle 1.170.000.000 TL yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427 maddesinin 2.fıkrası gereğince davacının temyiz ... bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan temyiz harcının istek halinde iadesine, 14.4.2008 gününde oybirliğiyle karar verildi.
