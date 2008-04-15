@@ -1,0 +1,12 @@
+(Kapatılan)21. Hukuk Dairesi 2007/11407 E. , 2008/5817 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı kararın temyizen tetkiki davalılardan (Alacaklı)
+vekili tarafından duruşmasız olarak istenmiş, mahkemece ilamında belirtildiği şekilde isteğin kabulüne karar verilmiştir.Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve Tetkik Hakimi ......tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan ve temyiz konusu hükme ilişkin dava, Hukuk Usulü Muhakemeleri Kanununun 438. maddesinde sayılı ve sınırlı olarak gösterilen hallerden hiçbirine uymadığından Yargıtay incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere göre davalı alacaklının sair temyiz itirazlarının reddine,
+2-Uyuşmazlık 3.kişinin İ.İ.K'nun 96 ve onu izleyen maddelerine dayalı istihkak davasına ilişkindir.
+İstihkak davasının kabulü üzerine davacı yararına tazminata hükmedilebilmesi için İ.İ.K.'nun 97/15. maddesi uyarınca alacaklının kötü niyetinin gerçekleşmesi gerekir. Alacaklının 3.kişinin istihkak iddiasına karşı çıkması kötü niyetli bir davranış olarak nitelendirilemez. Alacaklının kötü niyeti kanıtlanmadığından tazminatla sorumlu tutulması usul ve yasaya aykırı olduğu gibi davanın kabulüne karar verildiğine göre, alacak tutarı ile haczedilen malın değerinden hangisi az ise, o değer üzerinden Harçlar Kanununa ekli (1) sayılı Tarifenin Yargı Harçları bölümünün A) III-1-a) maddesi uyarınca %o54 oranında hesaplanacak karar ve ilam harcından peşin alınan karar ve ilam harcı indirilerek kalan karar ve ilam harcının davalıdan alınması gerekirken eksik harca hükmedilmesi de kamu düzenine ilişki olup temyiz edenin sıfatına bakılmaksızın bozma nedenidir.
+Ne var ki, bu yanlışlıkların giderilmesi yeniden yargılamayı gerektirmediğinden hükmün değiştirilerek ve düzeltilerek onanması H.U.M.K.'nun 438/7. maddesi gereğidir.
+SONUÇ:Yukarıda açıklanan nedenlerle hüküm fıkrasının 2.bendinin tümüyle silinerek çıkarılmasına 3.bendinin silinerek yerine ; "Alınması gereken 602.85.YTL ilam harcından peşin alınan 183.65YTL harcın düşülerek kalan 419.20 YTL harcın davalıdan alınarak Hazineye gelir kaydına," rakam ve sözcüklerinin yazılmasına temyiz olunan kararın değiştirilmiş ve düzeltilmiş bu şekli ile ONANMASINA, aağıda yazılı temyiz harcının temyiz edene yükletilmesine,15.4.2000 gününde oybirliğiyle karar verildi.
