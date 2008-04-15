@@ -1,0 +1,16 @@
+1. Hukuk Dairesi 2008/868 E. , 2008/4853 K.
+
+"İçtihat Metni"
+MAHKEMESİ : GEREDE ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 09/11/2006
+NUMARASI : 2004/155-2006/259
+
+Taraflar arasında görülen davada;
+Davacılar,ortak miras bırakan M.G.ın 9 parça taşınmazını mirastan mal kaçırmak amacıyla davalı oğullarına devrettiğini ileri sürerek işlemin iptalini,olmadığı takdirde tenkise tabi tutulmasını istemişlerdir.
+Davalilar,taşınmazların bedellerini ödediklerini belirterek davanın reddini savunmuşlardır.
+Mahkemece,taşınmazların temlikinin muvazaalı olduğu gerekçesiyle davanın kabulüne,davalılara devredilen 8 parça taşınmazın tapu kayıtlarının iptaliyle miras bırakan adına tesciline karar verilmiştir.
+Karar, davalılar tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 15.4.2008 Salı günü için yapılan tebligat üzerine temyiz eden vs. vekili Avukat N.S.ç ile temyiz edilen vs. vekili Avukat U. K. geldiler, duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi . tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+-KARAR-
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali, olmadığı takdirde tenkis isteğine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hemen belirtmek gerekir ki; tapu kaydına dayanılarak açılan bir iptal davasında, ayrıca tescil isteğinde bulunulmamış olması iptal davasının reddi için başlı başına bir sebep teşkil etmez. Bu durumda mahkemece yapılacak iş, iptal isteminin tescili kapsamadığı gözetilerek davacıya ayrıca tescil davası açması için imkan tanımak ve dava açılması halinde her iki davayı birleştirerek karara bağlamaktan ibarettir. Değişik anlatımla sadece iptal davasının kabulüne ve tapunun iptaline karar verilmesi, tapulu bir taşınmazın sicil dışı (kayıtsız) kalması sonucunu doğurur ki, böyle bir uygulama, devletin bütün taşınmazların hukuki ve geometrik durumlarını belirleyerek sicile bağlama yolunda benimsediği-dolu pafta sistemi –genel ilke ile bağdaşmaz. Diğer taraftan, davacı iptal değil, sadece tescil isteğinde bulunmuş ise, Yargıtay’ın yerleşmiş ve kurallaşmış uygulamalarına göre, tescil isteğinin tapu sicilinde mevcut eski kaydın iptali isteğini de kapsadığından, davacının ayrıca tapu kaydının iptalini de dava etmesine gerek yoktur (YHGK 11.11.1983 Tarih, 981/8-80 Esas, 983/1162 Sayılı Kararı.). Hal böyle olunca, somut olayda tescil isteğinde bulunulmadığına göre, yukarıda değinilen ilkeler doğrultusunda tescile yönelik dava açmaları için davacılara önel tanınması ve açtıkları takdirde eldeki dava ile birleştirilerek sonucuna göre bir karar verilmesi gerekirken, yazılı olduğu üzere hüküm kurulması isabetsizdir. Davalıların temyiz itirazı açıklanan nedenden ötürü yerindedir. Kabulüyle, hükmün HUMK.’nun 428. maddesi uyarınca BOZULMASINA,bozma nedenine göre sair hususların incelenmesine yer olmadığına,13.12.2007 tarihinde yürürlüğe giren avukatlık ücret tarifesinin 14. maddesi gereğince gelen temyiz eden vekili için 550.00.-YTL. duruşma avukatlık parasının temyiz edilenden alınmasına,alınan peşin harcın temyiz edene geri verilmesine,15.4.2008 tarihinde oybirliğiyle karar verildi.
