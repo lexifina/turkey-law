@@ -1,0 +1,22 @@
+21. Hukuk Dairesi 2007/19869 E. , 2008/6065 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Çorlu İş Mahkemesi
+TARİHİ : 05/06/2007
+NUMARASI : 2005/734-2007/337
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+Dava, iş kazası sonucu sürekli iş göremezliğe maruz kalan işçinin uğramış olduğu maddi ve manevi zararın giderilmesi istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Zararlandırıcı olaya maruz kalan işçi, olay günü, davalıya ait işyerinde, daire demir testere tezgahında 1 cm. kalınlığında ve 2x7 cm. ebadındaki demir lamayı açılı biçimde kesme işlemi yaparken, daire testere tezgahının kesici bıçağına temas eden sağ elinin üç parmağının kesilmesi sonucu, %23 oranında meslekte kazanma gücünü yitirmiştir.
+İşçilerin iş kazalarına uğramalarını ve meslek hastalığına tutulmalarını önlemek, sağlıklı ve güvenli çalışma ortamını oluşturmak için alınması gereken önlemler dizisi “iş sağlığı ve güvenliği” olarak nitelendirilmektedir.
+4857 sayılı İş Kanunu’nun 77. maddesi uyarınca, işverenler işyerlerinde iş sağlığı ve güvenliğinin sağlanması için gerekli her türlü önlemi almak, araç ve gereçleri noksansız bulundurmak, işçiler de iş sağlığı ve güvenliği konusunda alınan her türlü önleme uymakla yükümlüdürler. İşverenler işyerinde alınan iş sağlığı ve güvenliği önlemlerine uyulup uyulmadığını denetlemek, işçileri karşı karşıya bulundukları mesleki riskler, alınması gerekli tedbirler, yasal hak ve sorumlulukları konusunda bilgilendirmek ve gerekli iş sağlığı ve güvenliği eğitimini vermek zorundadırlar. Anılan madde ile, işverenlere, işçi sağlığı ve iş güvenliği kavramından kapsamlı olarak, her türlü önlemi almak yanında, bir anlamda objektif özen yükümlülüğü de öngörülmektedir. Bu itibarla işverenin, mevzuatın kendisine yüklediği tedbirleri, işçinin tecrübeli oluşu veya dikkatli çalıştığı taktirde gerekmeyeceği gibi bir düşünce ile almaktan sarfınazar etmesi kabul edilemez.
+Uluslararası Çalışma Örgütü (ILO) ile Dünya Sağlık Örgütü’nün (WHO) ortak komisyonunda işçi sağlığının esasları: Bütün işkollarında işçinin fiziksel, ruhsal ve sosyo-ekonomik bakımdan sağlığını en üst düzeye çıkarmak ve bunun devamını sağlamak; çalışma şartları ve kullanılan zararlı maddeler nedeni ile işçi sağlığının bozulmasını engellemek; her işçiyi kendi fiziksel ve ruhsal yapısına uygun işte çalıştırmak; özet olarak işin, işçiye ve işçinin işe uyumunu sağlamak olarak tanımlanmaktadır. Belirlenen amaçlara ulaşmak, dolayısıyla iş kazalarını ve meslek hastalıklarını önlemek temel sorumluluktur (Yargıtay Hukuk Genel Kurulu’nun 08.11.2006 gün ve E:2006/10-696, K:2006/704 sayılı kararı).
+Somut olayda, 27.09.2006 günlü bilirkişi raporunda, işverenin %60, işçinin ise %40 oranında kusurlu olduğu belirtilmiştir. Ancak, hükme dayanak alınan bu raporda, bilirkişinin, İş Kanunu’nun 77. maddesinin öngördüğü koşulları göz önünde bulundurmadan ve özellikle işyerinde kullanılan makinanın eski teknoloji ve koruyucusu olmayan bir daire demir testere tezgahı olduğunu ve bundan dolayı çalışanların iş güvenliğinin kendi dikkatlerine bırakılamayacağı prensibini göz ardı ederek, davacı işçiye fazla kusur izafe ettiği anlaşılmıştır. Hal böyle olunca, kusur raporunun hükme dayanak alınacak nitelikte olduğu söylenemez.
+Mahkemece yapılacak iş, işçi sağlığı ve iş güvenliği konularında uzman üç kişilik bilirkişi heyetine konuyu yeniden İş Kanunu’nun 77. maddesi ve işyerinin niteliğine göre işyerinde uygulanması gereken İşçi Sağlığı ve İş Güvenliği Tüzüğü’nün ilgili maddeleri çerçevesinde inceletmek, alınan raporu, dosyadaki bilgi ve belgelerle birlikte değerlendirerek, sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın, yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre tarafların diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, temyi harcının istek halinde davacıya iadesine, 17.04.2008 gününde oy birliği ile karar verildi.
