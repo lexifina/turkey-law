@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2008/4893 E. , 2008/7939 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Çorum İcra Mahkemesi
+TARİHİ : 05/12/2007
+NUMARASI : 2007/546-2007/696
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz sebeplerinin reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), harç alınmasına yer olmadığına, 17.04.2008 gününde oybirliğiyle karar verildi.
