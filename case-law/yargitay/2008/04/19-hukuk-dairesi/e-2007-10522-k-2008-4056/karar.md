@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/10522 E. , 2008/4056 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan kimse gelmemiş olduğundan incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı ...’ın müvekkili bankadan kredi kullandığını, diğer davalıların kefil olduğunu, kredi borcunun zamanında ödenmemesi üzerine hesabın 07.06.2004 tarihinde katedildiğini, ihtara rağmen ödeme yapmayan davalılar aleyhine ilamsız takibe geçildiğini,davalıların takibe itiraz ederek durduğunu ileri sürerek davalıların itirazının iptali ile takibin devamına, %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, talep edilen faiz oranının fahiş olduğunu, olayda Tüketici Mahkemesinin gerekli bulunduğu, ödemelerin borçtan mahsup edilmediğini belirterek davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre davalıların ödemeleri de gözetildiğinde takibe itirazlarının haksız olduğu, kefillerin 25.000.000.000 TL’den sorumlu bulunduğu gerekçesiyle davalıların itirazının iptali ile takibin devamına, kefillerin 25.000.000.000 TL’den sorumlu tutulmasına, asıl alacağa temerrüt faizi yürütülmesine, alacağın %40’ı tazminatın davalılardan tahsiline karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 17.04.2008 gününde oybirliğiyle karar verildi.
