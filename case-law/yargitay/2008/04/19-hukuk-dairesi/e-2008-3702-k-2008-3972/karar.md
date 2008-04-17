@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2008/3702 E. , 2008/3972 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+- K A R A R -
+
+Uyuşmazlık, sigorta şirketinin sigortalısının dairesinde davalı tarafından oluşturulan zararın rücuen tahsili istemine ilişkin olup, dosyanın temyiz incelemesi Dairemizin görevi dışındadır.
+
+SONUÇ : Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yüksek 17.Hukuk Dairesi Başkanlığına gönderilmesine, 17.04.2008 gününde oybirliğiyle karar verildi.
