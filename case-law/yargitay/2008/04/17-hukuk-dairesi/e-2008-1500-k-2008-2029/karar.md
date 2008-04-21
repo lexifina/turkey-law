@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2008/1500 E. , 2008/2029 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+-K A R A R-
+
+Davacı, dava dışı ... isimli kişiden alacaklı bulunduğunu, ...'in mal kaçırmak amacıyla işyerini kızı ...'a devrettiğini, ...'ın da işyerini yengesi ...'ya devrettiğini açıklayarak B.K. 179 maddesine göre devralan bu davalılar ... ve ...'nın ayrıca bunlarla birlikte iş yerinin devredilmesinden önce işyerinde yapılan hacizde haczedilen malları yeddiemin olarak teslim alan ancak istediğinde teslim etmeyen davalı ...'in de borçlu ...'in borcundan dolayı müteselsilen sorumlu bulunduklarının hükmen tesbitini ve davalı ...'in de haczedilen malların bedelinin tahsiline karar verilmesini istemektedir. Dilekçeden anlaşıldığı gibi talep şekli itibariyle dava tasarrufun iptali davası unsurlarını taşımamaktadır. Davanın açıkça B.K. 179 maddesine dayanarak işyerinin devredilmesi ve devralınması hukuki ilişkisine dayanarak davalıların sorumlu olduklarının tesbitini istemiştir. Dava bu kısmı itibariyle tesbit davası niteliğindedir. Ayrıca yedieminlik görevini kötüye kullanan ... yönünden ise haksız fiile dayalı tazminat talebi niteliğinde değerlendirilmelidir. Bu duruma göre temyiz inceleme görevi Yargıtay Yüksek 4. Hukuk Dairesine ait olmakla beraber anılan dairece gönderme kararı verilmiş olmakla temyiz inceleme yerinin belirlenmesi için, dosyanın Hukuk Daireleri Başkanlar Kuruluna gönderilmek üzere Yüksek Birinci Başkanlığa SUNULMASINA, 21.4.2008 tarihinde oybirliğiyle karar verildi.
