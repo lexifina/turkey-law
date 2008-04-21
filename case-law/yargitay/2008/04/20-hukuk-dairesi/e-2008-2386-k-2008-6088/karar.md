@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/2386 E. , 2008/6088 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar ... ... mirasçıları ..., ..., ... ..., ... ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 26.04.1996 gün ve 4700-5717 sayılı bozma kararında özetle: "Çekişme konusu 158 parselin dayanağı olan 98 ila 105 tahrir numaralı vergi kayıtlarının bir bütünü teşkil eden 157 parsele de uygulandığı, 157 parselin ise; Kadastro Mahkemesinin 1980/662 esasında davalı olduğu, biri hakkında verilecek kararın hukuken diğerini de etkileyeceğinden (H.Y.U.Y.'nın 45. maddesi gereğince davaların birleştirilmesi ve sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra Orman Yönetiminin davasının kabulüne, diğer davacıların davalarının reddine ve dava konusu ... Köyü 158 sayılı parselin tespitinin iptaline orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalılar ... ... mirasçıları ..., ..., ... ..., .... ve ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 11.02.1999 tarihinde ilanı yapılıp eldeki dava nedeniyle kesinleşmeyenen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 21/04/2008 gününde oybirliği ile karar verildi.
