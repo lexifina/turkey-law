@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/11764 E. , 2008/4739 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde itirazın iptali istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Davacı yöneticiden alınacak bilgilere göre dava konusu edilen ... Apartmanının bulunduğu parselde kat mülkiyeti ya da kat irtifakı kurulmuş olup olmadığının, kurulmuş ise anataşınmazdaki tüm bağımsız bölümlerle maliklerini gösteren tapu kayıtlarının ilgili Tapu Sicil Müdürlüğünden,
+Getirtilerek dosya içerisine konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.4.2008 gününde oybirliğiyle karar verildi.
