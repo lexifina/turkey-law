@@ -1,0 +1,18 @@
+(Kapatılan) 18. Hukuk Dairesi 2007/11790 E. , 2008/4740 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde davalının bağımsız bölümünün ön cephe camlarına yaptırdığı demirlerin sökülerek eski hale getirilmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde; davalının, anataşınmazın kendisine ait olan 11 numaralı bağımsız bölümün ön cephesindeki camlarına demir taktırarak müvekkilinin dairesinde oturanların can ve mal güvenliğini tehlikeye attığını ileri sürerek demirlerin sökülerek bağımsız bölümün eski haline getirilmesini istemiş, mahkemece davanın kabulüne, davalı dairesinin pencerelerine projeye aykırı olarak yapılan demir parmaklıkların sökülmesine, eski hale getirilmesine, sözkonusu işlerin davalı tarafından yerine getirilmediği takdirde bedelinin davalıdan alınarak davacı tarafından yerine getirilmesine karar verilmiştir.
+Dosya içindeki bilgi ve belgelerden, özellikle bilirkişi raporları içeriğinden; davalı ile davacının kat mülkiyetli anataşınmazın sırasıyla 11 ve 27 numaralı bağımsız bölümünün maliki oldukları, davalının kendi bağımsız bölümünün ön ve arka tarafındaki pencerelere demir parmaklık yaptırdığı bu durumun onaylı mimari projeye aykırı bulunduğu mevcut demir parmaklığın, binanın duvarı hizasında, çıkıntısız ve üzerine basılamayacak biçimde düşey çubuklardan oluşacak şekilde değiştirilerek davacı dairesi için mevcut tehlikenin giderilmesinin mümkün olacağının belirtildiği anlaşılmaktadır.
+1-Yargıtay uygulamalarında, projede yer almasa bile güvenlik yönünden gerekli görüldüğünde bağımsız bölüm pencerelerine demir parmaklık takılmasına izin verilmekte ise de; bu parmaklığın yapım özelliği ve konum itibariyle üst katların güvenliği açısından tehlike yaratmaması gerekir. Bunun için de ikinci bilirkişi kurulunun raporunda açıklandığı gibi demir parmaklığın binanın duvarı hizasında pencerenin hemen önüne çıkıntısız ve üzerine basılması mümkün olmayacak düşey çubuklardan oluşacak şekilde yapılması kabul edilmektedir. Mahkemece açıklanan bu duruma uygun şekilde davalının ön pencerelerine dava konusu edilen parmaklıklar kaldırılmak suretiyle yeni parmaklık takılmasına karar verilmesi gerekirken parmaklıkların tümden kaldırılması,
+
+2-Davacı dava dilekçesinde salt ön cephe pencerelerindeki demirleri dava konusu etmiş olmasına karşın mahkemece HUMK.nun 74. maddesine aykırı olarak ve istem de aşılarak 11 numaralı bağımsız bölümün arka pencerelerine takılmış bulunan demir parmaklıkların da kaldırılmasına karar verilmesi,
+Kabule göre de;
+3-İcra İflas Yasasının 30. maddesinde bir işin yapılmasına (yerine getirilmesine) ilişkin ilamların ne şekilde infaz edileceği açıkça hükme bağlanmış olup; somut olayda mahkemece dava konusu edilen ortak yerlere davalının müdahalesinin önlenmesi ve demir parmaklıkların yukarıda değinilen, bilirkişi raporunda önerilen biçimde değiştirilmesi ile yetinilmesine karar verilmesi gerekirken infazı da kapsar biçimde verilen "süre içinde yerine getirmediği takdirde davalıdan eski hale getirme bedeli olan 600,00 YTL masrafın alınarak davacı tarafından yerine getirilmesine" yolunda hüküm kurulması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 21.4.2008 gününde oybirliğiyle karar verildi.
