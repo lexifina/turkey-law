@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2007/11707 E. , 2008/4270 K.
+
+"İçtihat Metni"Davacı ... İnteraktif Çöz. İlet. Paz. Org. Yön. Dan. Şti. vek.Av. ... ile davalı ... Rekl. AŞ. vek.Av. ... arasında görülen dava hakkında İstanbul 10.Asliye Ticaret Mahkemesinden verilen 07.11.2006 gün ve 333/655 sayılı hükmün bozulmasına ilişkin Dairemizin 14.06.2007 gün ve 1290/6234 sayılı ilamına karşı taraf vekilleri tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup üşünüldü.
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle 15.Eylül 2001 tarihli sponsorluk sözleşmesini, her ne kadar davalı .... ile dava dışı ... arasında imzalanmış ise de, sözleşmenin 5/d maddesinde "..." "amilliler com." internet sitesine verilen veya verilecek hizmetlerden ... 3.şahıslara karşı olan borçlarının ödenmesi" Kamera Spor tarafından kabul edildiği takdirde .. internet sitesi sahibi olan ... adına üçüncü kişilere, Kamera Spor tarafından ödenecektir." hükmünün yer almasına, davacının Sponsorluk Sözleşmesi sebebiyle 3.kişi olarak hizmet vermiş olmasına göre Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, davacıdan 01.90.-YTL, davalıdan 28.90.-YTL harçların ve takdiren 170.00.'ar -YTL.para cezasının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine, 22.04.2008 gününde oybirliğiyle karar verildi.
