@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/10531 E. , 2008/4315 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davacı ile davalılardan ... vekillerince duruşmasız, diğer davalı vekilince de duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan kimse gelmemiş olduğundan incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçelerinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı ...’ ın bir taşınmazını ... Ltd. Şti.’ nin alacağı malın teminatını teşkil etmek üzere davacı lehine ipotek ettiğini, taşınmazın daha sonra ipotekle yükümlü olarak ...’ e satıldığını, yeni malikin ...’ nun 890. maddesine uygun bildirim yapmaması nedeniyle davalıların takibe itirazlarının haksız olduğunu ileri sürerek davalıların itirazının iptali ile takibin devamına, % 40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili cevabında, ticari alışveriş nedeniyle borç bulunmadığını, İstanbul 8. İcra Müdürlüğünün 2002/16614 sayılı dosyadaki takiple davaya esas takip arasında derdestlik ilişkisi olduğunu belirterek davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre davacının davalı şirketten 20.500.00 YTL asıl, 26.423.11 YTL faiz alacağı bulunduğu, toplam ipotek limiti 40.000 YTL’ ye faiz yürütülemeyeceği gerekçesiyle davalıların itirazının iptali ile takibin devamına, alacağın % 40’ı tazminatın davalılardan tahsiline karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+SONUÇ:Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, 24.04.2008 gününde oybirliğiyle karar verildi.
