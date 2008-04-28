@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2008/2497 E. , 2008/2814 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVACILAR : ..., ...
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 106 ada 46 parsel sayılı 24728,41 metrekare yüzölçümündeki taşınmaz malikinin tam olarak tespit edilemediğinden hak kaybına sebebiyet verememek amacıyla Hazine adına tespit edilmiştir. Davacılar ... ve ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır.Mahkemece yapılan yargılama sonunda; davanın kabulü ile çekişmeli parselin 1/2'şer hisse şeklinde davacılar ... ve ... adına tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.04.2008 gününde oybirliği ile karar verildi.
