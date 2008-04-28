@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2007/1309 E. , 2008/2812 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliğince
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı ... ... ... vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat ... ile davalılar vekili avukat ... Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Asıl dava eser sözleşmesinden kaynaklanan tapu iptâli ve tescil ile kira alacağı, birleşen dava ise tazminat istemine ilişkindir. Mahkemece asıl davanın reddine, birleşen davanın kabulüne dair verilen karar davalı ... ... ... vekilince temyiz edilmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı ... ... vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
+2- Sözleşmelerden doğan uyuşmazlıklarda bir alacağa temerrüt faizi yürütülebilmesi için alacağın muaccel olması yeterli olmayıp ayrıca alacaklının usulüne uygun ihtarı ile borçlunun temerrüde düşürülmesi zorunludur (BK.mad.101). Somut olayda birleşen davadan önce dairelerin bedeli talep edilmediğinden davalı arsa sahibi temerrüde düşürülmemiştir. Bu durumda birleşen davada kabul edilen alacağa dairelerin bedelinin belirlendiği 01.08.2006 değerlendirme tarihi itibariyle yasal faize hükmedilmesi gerekirken ilk dava tarihinden faiz uygulanması doğru olmamıştır. Hüküm bu nedenle bozulmalıdır. Nevar ki düşülen bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1.bentte yazılı nedenlerle davalı ... ...’ın diğer temyiz itirazlarının reddine, 2.bent uyarınca kabulü ile mahkeme kararının hüküm kısmı 2.bent 2.fıkra 3.satırındaki “04.05.2005” tarihinin karardan çıkartılarak yerine “01.08.2006” tarihinin yazılmasına ve kararın değiştirilmiş bu şekli ile DÜZELTİLEREK ONANMASINA, 550,00 YTL duruşma vekâlet ücretinin davacı ...’dan alınarak Yargıtay duruşmasında vekille temsil olunan davalı ... ... ...’a verilmesine, aşağıda yazılı bakiye 22.262,00 YTL temyiz ilam harcının temyiz eden davalı ...’dan alınmasına, 28.04.2008 gününde oybirliğiyle karar verildi.
