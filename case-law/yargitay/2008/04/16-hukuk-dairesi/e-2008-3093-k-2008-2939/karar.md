@@ -1,0 +1,5 @@
+(Kapatılan)16. Hukuk Dairesi 2008/3093 E. , 2008/2939 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Çekişmeli parselin sınırında orman olması nedeniyle orman araştırmasının yapıldığı ve orman tahdidinin kesinleşmediği anlaşılmakla, 2797 sayılı Yasa’nın değişik 14.maddesine ve Başkanlar Kurulu Kararına göre, dosyayı inceleme görevi 20.Hukuk Dairesine aittir. Bu nedenle dosyanın Yargıtay Yüksek 20.Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 29.04.2008 gününde oybirliğiyle karar verildi.
