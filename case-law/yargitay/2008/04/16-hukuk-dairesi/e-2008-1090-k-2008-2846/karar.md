@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1090 E. , 2008/2846 K.
+
+"İçtihat Metni"MAHKEMESİ:KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ve Hazine vekil Avukat Gülderen ... ile aleyhine temyiz istenilen ... Vakfı vekili Avukat ... ve Kilise Rahibi . geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu.
+GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içinde dava konusu 58 ada 9 parselin geldisi olan 58 ada 2 parsel sayılı taşınmaza ait kadastro tutanak aslı ve ekleri ile dava konusu 3 ada 2 parsel sayılı taşınmaza ait kadastro tutanak aslı ve ekleri bulunmamaktadır. Yine, temyiz incelemesi sırasında komşu 3 ada 3 parsele revizyon gören tapu kaydının tüm tesis ve tedavüllerinin, komşu 58 ada 1, 3, 11, 12 ve 13 parsel sayılı taşınmazlara ait kadastro tutanak suretleri ile dayanağı olan belgelerin tüm tesis ve tedavülleri ile birlikte incelenmesine gerek görülmüştür. Sözü edilen tutanak aslı ve ekleri, komşu parsel tutanak suretleri ve dayanak tapu kayıtlarının tesis ve tedavüllerinin bulundukları yerlerden getirtilerek dosya içine konulması, budan sonra temyizen incelenmek üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.04.2008 gününde oybirliğiyle karar verildi.
