@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/33 E. , 2008/5945 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+Davacı, abonesi olan davalının elektrik bedelini ödememesi nedeniyle hakkında İcra takibi yaptığını, davalının takibe İtiraz ettiğini öne sürerek, itirazın iptali ile icra inkar tazminatına karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1- 4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde "Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar." hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaclı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, gorüntü ve benzeri gayri maddi malları, hizmet ; bır ucret veya menfaat karsılığında yapılan mal saglama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı icerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut olayda davacı ile davalı Tedaş arasında yapılan abonelik sozleşmesinin davalıya ait işyerinin elektirik ihtiyacının karsılanması amacıyla yapıldıgı ve 4077 sayılı yasa kapsamında tuketıci olmadığı anlaşılmaktadır. Bu duruma göre uyuşmazlığın çözümü genel mahkemelerin görevi içerisindedir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Bu durumda davaya bakmaya genel mahkemeler gorevlidır. Mahkemece görevsizlik karan verilmesi gerekirken, işin esasına girilerek hüküm kurulması, usul ve yasaya aykın olup bozma nedenidir.
+2-Bozma nedenine göre davacının temyiz itirazlarının incelenmesine şimdilik yer olmadığına.
+SONUÇ : Birinci bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, ikinci bentte açıklanan nedenle davacının temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde iadesine, 30.4.2008 gününde oybirliğiyle karar verildi.
