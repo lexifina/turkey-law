@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/1917 E. , 2008/5359 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde davalılarca ortak yerlerden ana ve balkon duvarlarına takılan reklam tabelası ve klimanın kaldırılarak eski hale getirilmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davada, davacının 6 nolu bağımsız bölümünün balkon dış cephesine monte edilen reklam tabelasının ve klima cihazının kaldırılması istenilmiştir. Dava ... ve ... adlı kişiler aleyhine açılmış olup, mahkemece davanın kabulüne karar verilmiştir.
+Dosyada toplanan bilgi ve belgeler incelendiğinde; dava konusu edilen reklam tabelası ve klima cihazının monte edildiği yerin tapuda davacı ... adına kayıtlı bulunduğu, davalıların anataşınmazda kat maliki olmadıkları, reklam tabelasında yazılı olan "... Gıda"nın dosya içindeki vergi levhası örneğinden ... adlı kişiye ait bulunduğu, dolayısıyla davalılar ... ile ...'ın dava konusu reklam tabelası ve klima cihazı ile ilişki ve bağlantılarının nasıl kurulduğunun dosya kapsamından anlaşılamadığı sonucuna varılmıştır. Bu durum karşısında mahkemece öncelikle dava konusu edilen ve davacının bağımsız bölümünün balkon dış cephesine monte edilen reklam tabelası ile klima cihazının davalılar tarafından kurulmuş olup olmadığı denetime elverişli biçimde saptanmadan "... Gıda" ile ilişkileri ve bağlantıları olup olmadığı belirlenmeden yetersiz araştırma ve eksik inceleme sonucu bu davalılar hakkında açılan davanın kabulü ile işin esası hakkında hüküm kurulmuş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 1.5.2008 gününde oybirliğiyle karar verildi.
