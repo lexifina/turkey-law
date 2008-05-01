@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/2852 E. , 2008/5288 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı, dava dilekçesinde Meryem olan anne adının iptali ile gerçek annesi olan "... " olarak düzeltilmesini istemiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Dosyanın tetkikinde yargılamaya katılan ve son celsede bulunan Cumhuriyet Savcısının gerekçeli kararda görüldü şerhinin bulunmadığından bu eksikliğin giderilmesi için Yargıtay 2. Hukuk Dairesinin 7.11.2007 gün, 2006/20470-2007/15192 sayılı kararı ile dava dosyası mahkemesine geri çevrilmiş, mahkemesince kararın Cumhuriyet Savcısı ... 'ya ... Adliyesinde 25.12.2007 günü tebliğ edildiği ancak, görüldü şerhli karar suretinin dosyaya konulmadığı anlaşılmıştır. Yargıtay uygulamalarında da kabul edildiği gibi Cumhuriyet Başsavcılığı işlemleri bir bütün olduğundan yargılamaya ve karara katılan Cumhuriyet Savcısının gerekçeli karara görüldü şerhi vermezden önce başka yere tayin edilmesi veya meslekten ayrılması hallerinde Cumhuriyet Başsavcılığı makamını temsil eden Kale Cumhuriyet Başsavcısının veya varsa görevlendireceği Cumhuriyet Savcısının dosyayı ve kararı inceleyerek görüldü şerhi vermesinde herhangi bir yasal engel bulunmamaktadır. Açıklanan nedenlerle sözkonusu eksikliğin giderilmesinden ve görüldü şerhli gerekçeli karar örneğinin dosyaya konulmasından,
+2-Mahkemece verilen gerekçeli kararın ve temyiz dilekçesinin davalılardan ... kızları ... ve ..., ... oğlu ölü ... çocukları ..., ..., ..., ..., ... ve ... ile ... oğlu ölü ... çocukları ..., ... ve ... torunu ... oğlu ... (adı geçenlerin ölü olması durumunda vukuatlı nüfus kaydı getirtilerek mirasçılarına) Tebligat Yasası ve Tüzüğü hükümlerine uygun biçimde tebliğ edilmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için mahkemesine GERİ ÇEVRİLMESİNE, 1.5.2008 gününde oybirliğiyle karar verildi.
