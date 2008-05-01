@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2007/16333 E. , 2008/6058 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl davanın kabulüne karşı davanın reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı ile aralarında abone sözleşmesi bulunduğunu, sayaç mührü ile oynandığı gerekçesi ile cezalı tahakkuk yapıldığını, sayacın davalı elemanları tarafından sökülmesi sırasında düzenlenen söküm tutanağında mührün sağlam olduğunun tespit edildiğini, sonradan böyle bir iddianın ortaya atılmasının doğru olmadığını ileri sürerek davalıya 16.811.84 YTL borçlu olmadığının tespitine karar verilmesini istemiştir.
+Davalı, yapılan işlemlerin yasaya uygun olduğunu savunarak davanın reddini dilemiş birleşen davasında tahakkuk ettirdikleri su tüketim bedelinin faizi ile ödetilmesine karar verilmesini istemiştir.
+Mahkemece, asıl, davanın kabulüne, birleşen davanın reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı-birleşen dava davacısının tüm temyiz itirazlarının reddi gerekir.
+2-Davacı-birleşen dava davalısının temyiz itirazları yönünden yapılan incelemede; asıl dava ile birleştirilen alacak davası rededilmiştir. Birleşen davanın davalısı, kendini avukat ile temsil ettirmiştir. Reddedilen birleşen dava yönünden avukatlık asgari ücret tarifesi uyarınca vekalet ücretine hükmedilmesi gerekir. Bu yönün gözardı edilmesi yanlış olup bozmayı gerektirir. Nevarki bu yanlışlığın giderilmesi yeniden yargılama yapımasını gerektirmediğinden hükmün düzeltilerek onanması HUMK'nun 438/7. maddesi gereğidir.
+SONUÇ: Yukarıda birinci bend gereğince davalı-birleşen dava davacısının tüm temyizi itirazlarının reddine, ikinci bentte açıklanan nedenlerle hüküm fıkrasının birleşen dava yönünden bölümüne 3.bent olarak "davalı kendisi vekille temsil ettirdiğinden Asgari Avukatlık Ücret Tarifesi gereğince takdiren 1.881.19 YTL vekalet ücretinin davacıdan alınarak davalıya ödenmesine" sözlerinin eklenmesine, hükmün düzetilmiş bu şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde davacıya iadesine, aşağıda dökümü yazılı 680.85 YTL kalan harcın davalıdan alınmasına, 1.5.2008 gününde oybirliğiyle karar verildi.
