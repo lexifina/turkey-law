@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2008/3448 E. , 2008/6862 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ve Orman Bakanlığı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Bakanlığı ve Hazine vekili tarafından, davalılar Orman Yönetimi ve ... aleyhine 28.10.2005 gününde verilen dilekçe ile Kadastro Mahkemesinin 2000/38 E.-2004/136 K. sayılı dosyasında ... Köyü 15 ve 16 parsellerin (A2) ve (B) bölümleri hakkında görevsizlik kararı verildiğinden bu kısımlara yönelik davanın Asliye Hukuk Mahkemesince incelenerek orman niteliği ile Hazine adına tescilinin istenmesi üzerine yapılan duruşma sonunda; davanın kısmen kabulüne, ... Köyü 5268 ada 15 ve 16 parsellerin Kadastro Mahkemesinin 2000/38-136 sayılı dosyasında bulunan 01.07.2004 tarihli krokisinde 15 parsel (A2)= 35,733 m2, 16 parselin (A2)= 99,984 m2'lik kısımların öncesinin orman olması nedeniyle orman niteliği ile Hazine adına tapuya tesciline, (B) bölümlere yönelik davanın reddine dair verilen 17.05.2007 günlü hükmün Yargıtayca incelenmesi, davacı Hazine ve Orman Bakanlığı tarafından istenilmektedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada davalı parsellerin (A2) bölümlerin orman sayılan, (B) bölümlerin orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 05/05/2008 gününde oybirliği ile karar verildi.
