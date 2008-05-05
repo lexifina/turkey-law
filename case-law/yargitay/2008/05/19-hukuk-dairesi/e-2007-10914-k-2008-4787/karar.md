@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/10914 E. , 2008/4787 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan kimse gelmemiş olduğundan, incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında 24.09.2004 tarihli bayilik sözleşmesi imzalandığını, teminat olarak 30.09.2004 tarihli ipotek tesis edildiğini, borcun süresinde ödenmemesi üzerine ipoteğin paraya çevrilmesi yoluyla ilamsız takibe geçildiğini, davalının takip konusu alacak ve faizine itiraz ettiğini, itirazın haksız olduğunu ileri sürerek davalının itirazının iptali ile takibin devamına, %40’dan aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevabında, davacının takipten önce borçtan şahsen sorumlu olmayan ipotekli taşınmaz malikine muacceliyet ihbarı göndermemesi nedeniyle alacağın muaccel hale gelmeyeceğini, muaccel olmayan olacak için takip yapılamayacağını belirterek davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre davacının icra takibinden önce borçtan şahsen sorumlu olmayan ipotekli taşınmaz malikine muacceliyet ihbarı göndermediği, muaccel olmayan bir alacak için takip yapılmasının MK’nun 887.maddesine aykırı olduğu gerekçesiyle davanın reddine karar verilmiş, hükmün davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 05.05.2008 gününde oybirliğiyle karar verildi.
