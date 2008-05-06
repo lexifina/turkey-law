@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2008/4369 E. , 2008/5865 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davalı vekili tarafından, 10.01.2008 gününde verilen dilekçe ile Giresun Sulh Hukuk Mahkemesinin 05.06.2006 gün ve 2005/1242-2006/602 sayılı kararının temyizinin istenmesi üzerine yapılan mahkemece temyiz talebinin süreden reddine dair verilen 16.01.2008 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_K A R A R_
+
+Dava, tapuda isim düzeltilmesi istemiyle Tapu Sicil Müdürlüğü hasım gösterilmek suretiyle açılmıştır. Tapu Sicil Müdürlüğü genel bütçeye dahil idarelerden olup, Hazine vekilinin bu idareleri temsilen yargılamalara katılma hakkı yasayla öngörülmüştür. Eldeki davada da bu yol izlenmek suretiyle Hazine vekilinin idare adına davayı izlediği anlaşılmaktadır. 7201 sayılı Tebligat Kanununun 11. maddesi uyarıncada vekil vasıtasıyla takip edilen işlerde tebligatın vekile yapılması öngörülmüştür. Usule ilişkin bu kural kamu düzeni ile ilgili olup uyulması zorunlu kuraldır. Dava Hazine vekili tarafından takip edildiğine göre verilen hükmün de Hazine vekiline tebliğ edilmesi gerekirdi. Tapu Sicil Müdürlüğüne yapılan tebligat bu nedenle yasaya aykırı olup, Hazine vekilinin 13.01.2008 tarihinde sunduğu temyiz dilekçesi süresinde verilmiş kabul edilmelidir. Aksi düşünceyle mahkemenin 16.01.2008 tarihinde verdiği temyiz isteminin süreden reddine dair karar yasaya aykırıdır. Sözü edilen bu kararın kaldırılmasına karar verilerek, davalı idarenin, mahkemenin 05.06.2006 günlü hükmüne yönelik temyiz itirazlarının incelemesine geçildi.
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, Harçlar Kanunun 13/J maddesi gereğince Hazineden harç alınmasına yer olmadığına, 06.05.2008 tarihinde oybirliği ile karar verildi.
