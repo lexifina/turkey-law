@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/2503 E. , 2008/3224 K.
+
+"İçtihat Metni"MAHKEMESİ:KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 234 ada 45 parsel sayılı, 236 ada 18 parsel sayılı ve 253 ada 25 parsel sayılı, 12.043.37, 6180.25 ve 13.090 metrekare yüzölçümündeki taşınmazlar, Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malikhaneleri açık bırakılmak suretiyle tespit edilmiştir. Davacı tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan men'i müdahale, tescil ve senet iptali davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda; davaların reddine, çekişmeli 234 ada 45 parselin müdahil ... adına, 236 ada 18 sayılı parsel ile 253 ada 25 sayılı parselin ise tamamı 1/3’er paylı olarak ., ... ve ... adlarına tesciline karar verilmiş; hüküm, davacı vekili ile davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 06.05.2008 gününde oybirliği ile karar verildi.
