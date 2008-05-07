@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/3132 E. , 2008/7026 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılardan ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... KÖYÜ 106 ada 1, 109 ada 1 ve 111 ada 1 parsel sayılı taşınmazlar orman niteliği ile Hazine adına tespit edilmiştir. Davacılar ...., .... ve ... 111 ada 1 parsel sayılı taşınmazın tapulu maliki olduklarını, diğer taşınmazların ise zilyet ve maliki olduklarını ileri sürerek, ...., ... ve ... 110 ada 1 ve 109 ada 1 parsel sayılı taşınmazların tapu ve zilyetlikle maliki olduklarını ileri sürerek, davacılar ..., ... ve ... ise 106 ada 1 ve 111 ada 1 parsel sayılı taşınmazlara zilyet ve ... olduklarını ileri sürerek, adlarına tescili istemiyle ayrı esaslarda dava açmışlar, 110 ada 1 parsel hakkındaki dava tefrik edilip diğer davalar irtibat nedeniyle birleştirilmiştir. Davacılar 106 ada 1 parsel sayılı taşınmaz hakkındaki davalarından feragat etmişlerdir.
+Mahkemece, ... KÖYÜ 106 ada 1 parsel sayılı taşınmaz hakkındaki davanın feragat nedeniyle reddine, diğer parseller hakkındaki davanın esastan reddine, ... KÖYÜ 106 ada 1, 109 ada 1 ve 111 ada 1 parsel sayılı taşınmazların orman niteliği ile Hazine adına tesciline karar verilmiş, hüküm davacı ... vekili tarafından 111 ada 1 parsele yönelik olarak temyiz edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 07/05/2008 gününde oybirliği ile karar verildi.
