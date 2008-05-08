@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2008/4021 E. , 2008/3290 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen kararın bozulmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 705 parsel sayılı 2258.23 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle 1940 doğumlu ... kızı ... adını tespit edilmiş; davacı 1956 doğumlu ... kızı ..., yasal süresi içinde dava konusu taşınmazın adına tespiti gerektiği iddialarına dayanarak ve Kadastro Müdürlüğü’nü davalı göstererek dava açmış; yargılama sırasında dahili davalı sıfatıyla Hazine davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüyle dava konusu taşınmazın davacı adına tesciline karar verilmiş; Hazine vekili tarafından temyiz edilen karar, Dairemizin 3.3.2008 tarih ve 2008/1648-1205 sayılı kararı ile bozulmuştur.
+Sinanpaşa Kadastro Mahkemesinin 24.8.2007 tarih 2006/152-2007/109 sayılı kararı, dava konusu taşınmaza ait kadastro tespit tutanağının aslının dosya içerisinde bulunmaması nedeniyle Dairemizce bozulmuş ise de; dosyanın mahalline iadesinden sonra kadastro tutanak aslının bulunarak dosya içine konulduğu, Dairemizin temyiz incelemesini yaptığı tarihte dava konusu taşınmazın kadastro tutanak aslının mevcut olup dosya içinde bulunmadığı anlaşılmakla davacı ...'in karar düzeltme isteminin kabulüyle Dairemizin 3.3.2008 tarih 2008/1648-1205 sayılı bozma kararının kaldırılmasına,
+Anılan bozma kararı kaldırıldıktan sonra Sinanpaşa Kadastro Mahkemesinin 24.8.2007 tarih 2006/152-2007/109 sayılı kararın esastan yapılan temyiz incelemesi sonunda; dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun yerel mahkeme hükmünün ONANMASINA, 8.5.2008 gününde oybirliği ile karar verildi.
