@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/10671 E. , 2008/4952 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin ...’dan olan alacağının tahsili için mirasçıları olan davalılar aleyhine girişilen icra takibine, mirası reddettiklerini bildirip, itiraz ettiklerini, ancak bu yönde mahkeme kararı alınmadığını belirterek itirazın iptaline, takibin devamına, %40 oranında tazminata karar verilmesini talep ve dava etmiştir.
+Davalı ... icra takibine itiraz etmediğini bildirmiş, diğer davalılar vekili müvekkillerinin icra takibine itirazlarında mirası reddettiklerini belirttikleri gibi mirasın reddine ilişkin olarak ... Sulh Hukuk Mahkemesinin 2006/1284 E, 2007/199 K sayılı ilamı da bulunduğunu, mirasın kabulünün söz konusu olmadığını ileri sürerek davanın reddi ile tazminata karar verilmesini istemiştir.
+Mahkemece iddia, savunma, icra dosyası ... Sulh Hukuk Mahkemesinin 2007/199 Karar sayılı 8.3.2007 günlü "..., ..., ...’ın muris ...’ın mirasını reddettiklerinin tespitine” ilişkin kesinleşmiş kararı toplanan delillere göre, davalı ...’ın icra takibine itirazı bulunmadığından bu davalıya yönelik davanın hukuki yarar yokluğu nedeniyle reddine,diğer davalıların murisin mirasını reddetmeleri nedeniyle borçtan sorumlu tutulamayacaklarından davanın reddine şartları oluşmadığından tarafların tazminat istemlerinin reddine karar verilmiş, hüküm davacı yan tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 08.05.2008 gününde oybirliğiyle karar verildi.
