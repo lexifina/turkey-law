@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/828 E. , 2008/6298 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki vekalet ücreti-alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, 8.3.2004 tarihli vekaletname ile davalını vekili olarak davalı aleyhine açılmış olan 35.000,00 YTL lik tazminat davasını takip ettiğini, karar aşamasında iken kendisinden habersiz olarak davalının karşı taraf ile anlaşıp yazılı protokolle taraf vekillerinden ücret talep edilmeyeceğinin kararlaştırıldığını, davalı ile aralarında yazılı bir ücret sözleşmesinin olmadığını, kendisine ücret ödenmediği gibi karşı taraftan alacağı vekalet ücretinin de engellendiğini ileri sürerek fazlasını saklı tutup 3.280,00 YTL nin faizi ile tahsilini istemiştir.
+Davalı, savunmada bulunmamıştır.
+Mahkemece, vekalet ücretine konu teşkil eden davada, protokol sonrası davacının vekalet ücreti talebinin olduğuna, Yargıtay 2.Hukuk Dairesince protokole göre hüküm kurulduğu gerekçesi ile hükmün onandığına ve avukatlık ücret alacağının yeniden dava konusu yapılamayacağına dayanılarak davanın reddine karar verilmiş: hüküm, davacı tarafından temyiz edilmiştir.
+Davacının, davalının aleyhine açılan tazminat davasında 8.3.2004 tarihli vekaletname ile davacıyı temsil ettiği,davacı dışında düzenlenen 20.10.2005 tarihli protokol ile karşı tarafın davadan vazgeçtiği, davanın vazgeçme nedeniyle redle sonuçlandığı, davacının davayı başından sonuna kadar takip ettiği, taraflar arasında yazılı bir ücret sözleşmesinin bulunmadığı dosya kapsamı ile sabittir.Davacı avukat olarak davalıyı bu davada temsil ettiğine göre, davalı vekil edeninden Avukatlık Kanunu 164. maddesi gereğince ücret istemeye hakkı bulunmaktadır. Mahkemece Avukatlık Kanununun 164/4 maddesi hükmü gereğince davacının hak ettiği vekalet ücretinin belirlenerek sonucuna göre hüküm kurulması gerekirken, yazılı gerekçe ile davanın reddine karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı temyiz olunan kararın davacı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, 8.5.2008 gününde oybirliğiyle karar verildi.
