@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/9882 E. , 2008/4999 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalı arasında “... ve ... 2005 Katılım Formu” başlıklı 11.04.2005 tarihli sözleşme imzalandığını, davalının fuar katılım ve stand kira bedeli olarak müvekkiline borçlu olduğunu bu borcun kısmen ödendiğini, bakiye miktarın tahsili için girişilen takibe davalının haksız olarak itiraz ettiğini belirterek, itirazın iptali ile %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, yetkili mahkemenin ... Sulh Hukuk Mahkemesi olduğunu, ayrıca takip dayanağı belgenin müvekkili şirket yetkilisi tarafından imzalandığını müvekkilinin davacı ile bir takım ... görüşmesi yapıp, aldığı hizmet bedeli olarak davacıya ödeme yaptığını başkada borcun olmadığını, müvekkilinin temerrüde düşmediğini öne sürerek davanın reddi ile %40 tazminata karar verilmesini savunmuştur.
+Mahkemece yapılan yargılama sonunda, aktin ifa edildiği ve imzalandığı yerin ... olduğu ve sözleşmede ... Mahkemelerinin yetkili bulunması nedeni ile davalının İcra dairesi ve Mahkemenin yetkisine itirazının yerinde olmadığı, ayrıca davacının sözleşme ile yüklendiği edimi yerine getirdiği, sözleşmenin davalı şirketin muhasebe müdürü ve ikinci derecede imza yetkilisi tarafından imzalandığı gerekçesi ile davanın kısmen kabulüne davacı yararına tazminata karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 08.05.2008 gününde oybirliğiyle karar verildi.
