@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/2941 E. , 2008/3321 K.
+
+"İçtihat Metni"MAHKEMESİ:KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 148 ada 15 ve 16 parsel sayılı 178,26 ve 912,35 metrekare yüzölçümündeki taşınmazlardan 148 ada 15 sayılı parsel irsen intikal, taksim ve ifraz nedeniyle davacı ile davalı . adına hisseli olarak, 148 ada 16 sayılı parsel irsen intikal, taksim, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak 148 ada 15 sayılı parsel üzerindeki binanın tamamı ile, 148 ada 16 sayılı parsel içinde tespit edilen ve yol olarak kullanıldığı kısmın adına tescili istemi ile ayrı ayrı dava açmıştır. Mahkemece davalar birleştirilerek ve davalı Hazine ile . Köyü Tüzel Kişiliği davaya dahil edilerek yapılan yargılama sonunda; davanın reddine ve çekişmeli parsellerin tespit gibi tescili ile çekişmeli 148 ada 15 sayılı parsel üzerindeki evin 1/2'şer oranda davacı ... ile davalı .'e ait olduğunun tapunun beyanlar hanesine şerh düşülmesine karar verilmiş; hüküm, davacı vekili ile davalılardan Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 9.5.2008 gününde oybirliği ile karar verildi.
