@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/4097 E. , 2008/7200 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 19.06.2006 tarih 2006/4978 E.- 8869 Karar sayılı bozma kararında özetle: "Dairede değişik tarihlerde incelenen ... Köyünde bulunan taşınmaz veya taşınmazlara ait dava dosyalarında hükme esas alınan bilirkişi raporunda dava konusu taşınmaz üzerinde bitki örtüsü itibariyle Antep fıstığı bulunduğu açıklanıp bu ağaçların ne şekilde elde edildiği, sayısı, aşılanma yoluyla elde edilmişse, aşı yaşları konusunda araştırma yapılmadığı gibi alınan raporun hüküm kurmaya yeterli olmadığı, mahkemece eski tarihli memleket haritası, ... fotoğrafları ve varsa amenejman planı ilgili yerlerden getirtilip önceki bilirkişiler dışında seçilecek bilirkişiler aracılığıyla yeniden yapılacak inceleme ve keşif ile değinilen belgeler çekişmeli taşınmazla birlikte çevresine de uygulanmak suretiyle taşınmazın öncesinin bu belgelerde ne şekilde nitelendirildiğinin belirlenmesi" gereğine değinilmiştir. Mahkemece bozma kararına uyulduktan sonra davanın reddine, dava konusu ... Köyü 116 ada 15 ve 112 ada 102 parsel sayılı taşınmazların davalılar ... ve İsmuhan Karaoğlan adlarına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde tespit tarihinden önce orman kadastrosu yapılmamıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 12/05/2008 gününde oybirliği ile karar verildi.
