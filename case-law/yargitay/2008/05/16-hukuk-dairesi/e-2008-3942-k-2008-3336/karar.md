@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/3942 E. , 2008/3336 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 104 ada 28 parsel sayılı 6809.94 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazın imar ve ihya edilmediği, taşlık, kayalık, çalılık yerlerden olduğu ve zilyetlikle mülk edinme şartlarının gerçekleşmediği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişme konusu 104 ada 28 sayılı parselin orman vasfı ile davacı Hazine adına tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davalı yararına zilyetlikle mülk edinme koşullarının gerçekleşmediği mahallinde yapılan keşif, uygulama, dinlenen bilirkişi ve tanık sözleri ile dosyaya sunulan uzman bilirkişiler raporlarıyla belirlendiğine göre davalı ...’ın diğer temyiz itirazları yerinde değildir. Ancak, kesinleşmiş orman tahdit hattı dışında kalan taşınmazın "çamlık ve meşelik" nitelikli yerlerden olduğu halde "orman" niteliği ile Hazine adına tesciline karar verilmesi isabetsiz ise de; bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden, kararın hüküm kısmının 1.bendinin 2.satırında yer alan "orman" sözcüğünün hükümden çıkarılarak yerine "çamlık ve meşelik" sözcüklerinin yazılmasına ve hükmün düzeltilmiş bu şekliyle ONANMASINA, 12.05.2008 gününde oybirliğiyle karar verildi.
