@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2008/3846 E. , 2008/7238 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tespite itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Köy Tüzelkişiliği tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Çekişmeli ... Köyü 148 ada 53 parsel sayılı 2100 m2 yüzölçümündeki taşınmaz ile 149 ada 39 parsel sayılı 1600 m2 yüzölçümündeki taşınmaz tapuda orman vasfı ile Hazine adına kayıtlıdır. Davacı Köy Tüzelkişiliği ... Köyü 148 ada 53 ve 149 ada 39 parsel sayılı taşınmazlar üzerine ... Köyü Tüzelkişiliği tarafından 1978 yılında 700 adet ... fidanı dikilerek bakılıp büyütüldüğünü ve her iki taşınmazında beyanlar hanesine ... Köyü Tüzelkişiliğinin kullanımında olduğunun şerh verildiğini, davalı köy tüzelkişiliği tarafından kavaklar üzerinde hak iddia edildiğini davalı ... Tüzelkişiliğinin hak sahipliği iddiasının men'ine karar verilmesi talebi ile dava açmıştır. Mahkemece dava konusu taşınmazların orman vasfı ile Hazine adına tespit ve tescil edilen yerlerden olduğu ve orman içindeki ağaçlara ilişkin mülkiyet, zilyetlik ya da hak sahipliğinin hukuken mümkün olmadığı gibi ormanların işgalinin de 6831 Sayılı Yasaya göre suç oluşturacağı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı köy tüzelkişiliği tarafından temyiz edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, ormanların mülkiyeti Hazineye, intifa ... Orman Yönetimine ait olup, ormanlar üzerinde hak sahipliği söz konusu olamayacağına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 12.05.2008 günü oybirliği ile karar verildi.
