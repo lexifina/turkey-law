@@ -1,0 +1,21 @@
+(Kapatılan)21. Hukuk Dairesi 2008/3760 E. , 2008/7659 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen 39.011.08 YTL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi taraf vekillerince istenilmesi ve davalı vekilincede duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 13.5.2008 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı vekili Avukat ... ile karşı taraf vekili ... geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü, ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere, temyizin kapsamına ve temyiz nedenlerine göre davacının tüm, davalının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava 16.01.2004 tarihinde meydana gelen iş kazası sonucunda sağ el 3 ve 4. parmaklarının kısmen kesilmesi ile % 9,20 oranında sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece davacının maddi tazminat isteminin kısmen kabulüne, manevi tazminat isteminin ise kabulüne karar verilmişse de manevi tazminatın takdirinde yanılgıya düşüldüğü, manevi tazminatın fazla takdir edildiği anlaşılmaktadır.
+Olayın oluş şekline, müterafik kusur oranlarına, davacının duyduğu elem ve ızdırabın derecesine, tarafların sosyal ve ekonomik durumuna, 22.06.1966 gün 1966/7-7 sayılı İçtihadı Birleştirme Kararı’nın içeriğine ve öngördüğü koşulların somut olayda gerçekleşme biçimine ve hak ve nesafet kurallarına göre davacı yararına 10.000,00-YTL manevi tazminat yerine 20.000,00-YTL manevi tazminata hükmedilmesi isabetsiz olduğu gibi, davacıdaki sürekli iş göremezlik oranına göre kurumun gelir bağlaması söz konusu olmadığı halde, maddi tazminatın kısmen reddi nedeniyle davalı yararına avukatlık ücreti takdir edilmemesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının tümüyle silinerek yerine;
+“1- 19.011,08-YTL maddi tazminat ile takdiren 10.000,00-YTL manevi tazminat olmak üzere toplam 29.011,08-YTL tazminatın 16.01.2004 olay tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazla maddi ve manevi tazminat talebinin reddine,
+2-Alınması gereken 1.566,98-YTL ilam harcından peşin alınan 615,30-YTL’ nin indirimi ile kalan 981,68-YTL ilam harcının davalıdan tahsili ile Hazine’ye gelir kaydına,
+3-Davacı tarafından başvurma ve peşin harç olmak üzere yatırılan toplam 637,60-YTL harç giderinin davalıdan tahsili ile davacıya verilmesine,
+4-Reddedilen ve kabul edilen miktarlar nazara alınarak, davacı tarafça yapılan yargılama giderinden takdiren 350,00-YTL’ nin davalıdan alınarak davacıya verilmesine, kalan kısmın davacı üzerinde bırakılmasına,
+5- Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre, avukat ile temsil edilen davacı yararına hüküm altına alınan maddi tazminat miktarı üzerinden 2.101,11-YTL, manevi tazminat miktarı üzerinden 1.200,00-YTL avukatlık ücretinin davalıdan alınarak davacıya verilmesine,
+6- Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre, avukat ile temsil edilen davalı yararına, reddedilen maddi tazminat miktarı üzerinden 710,12-YTL reddedilen manevi tazminat miktarı üzerinden 1.200,00-YTL avukatlık ücretinin davacıdan alınarak davalıya verilmesine,” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, davalı yararına takdir edilen 550.00 YTL duruşma Avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz edenlere yükletilmesine, 13.05.2008 gününde oybirliği ile karar verildi.
