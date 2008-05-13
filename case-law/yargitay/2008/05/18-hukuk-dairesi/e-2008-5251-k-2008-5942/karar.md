@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/5251 E. , 2008/5942 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... vd. aralarındaki kamulaştırma bedelinin mahkemece tespiti ve taşınmaz malın idare adına tescili davasına dair Silifke 2.Asliye Hukuk Mahkemesinden verilen 03.07.2007 günlü ve 2004/289-2007/228 sayılı hükmün bozulması hakkında Dairece verilen 19.02.2008 günlü ve 2007/11424-2008/1667 sayılı ilama karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Düzeltilmesi istenilen Yargıtay ilamında benimsenen mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen nedenler aşağıda gösterilen husus hariç olmak üzere HUMK'nun 440. maddesindeki yazılı hallere uymadığından REDDİNE,
+Ancak;
+Dairemize ait 19.02.2008 gün 2007/11424-2008/1667 sayılı bozma ilamının Yargıtay kararı bölümündeki ikinci paragrafın 3. satırında yer alan "... Köyünde kaim 3777" ibaresi yerine "... Köyünde kaim 553" olarak yazılması gerekirken, yazılmamış olduğu bu kez yapılan incelemeden anlaşıldığından davalı vekilinin karar düzeltme isteminin kabulüne, yukarıda tarih ve sayısı yazılı Dairemizin bozma kararında değinilen "... Köyünde kaim 3777"nin metinden çıkartılarak yerine "... Köyünde kaim 553" ibaresinin yazılması suretiyle kararın düzeltilmesine, karar da yer alan diğer hususların aynen muhafazasına, 13.05.2008 gününde oybirliğiyle karar verildi.
