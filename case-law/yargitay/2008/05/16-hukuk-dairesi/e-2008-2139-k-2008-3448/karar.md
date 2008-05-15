@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/2139 E. , 2008/3448 K.
+
+"İçtihat Metni"MAHKEMESİ:Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 112 ada 7, 113 ada 39, 49, 114 ada 2, 5, 13 ve 115 ada 8 parsel sayılı 36330.72, 52.369.70, 70.338,86, 11872.07, 5715.27, 205796.61, ve 96718.42 metrekare yüzölçümündeki taşınmazlar hali arazi ve ham toprak niteliğindeki yerlerden olmaları nedeniyle davalı Hazine adına tesbit edilmiştir. Davacı . Köyü muhtarı .z ve ihtiyar heyeti üyeleri yasal süresi içinde taşınmazların köylerinin kadim merası olduğu iddialarına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli parsellerin mera niteliği ile sınırlandırılmasına, meraların aidiyeti konusunda dava dilekçesinin görev yönünden reddine ve mahkemenin görevsizliğine, karar kesinleştiğinden ve talep halinde dosyanın yetkili ve görevli . Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.5.2008 gününde oybirliği ile karar verildi.
