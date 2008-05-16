@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/11415 E. , 2008/5432 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av...gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketin yönetiminin 8.4.2006 tarihinde değiştiğini, eski yöneticilerin şirketi zarara uğratmak ve menfaat temin etmek için görevden ayrıldıktan sonra 30.6.2006 tarihli bir çeki keşide ederek dava dışı ...’e verdiklerini ve çekin ciro yoluyla davalıya intikal ettiğini, davalının meşru hamil olmadığını iddia ederek borçlu olmadıklarının tespitini talep ve dava etmiştir.
+Davalı savunmasında dava konusu çekin ciro yolu ile meşru hamili olduklarını, davacı şirketin yöneticileri arasındaki ihtilafın kendilerini ilgilendirmediğini beyan ederek davanın reddini istemiştir.
+Mahkemece, dava konusu çekin lehdarına 23.11.2005 tarihli protokol kapsamında verildiği ve ondan da davalıya ciro yolu ile intikal ettiği ve davalının meşru hamil olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle dava konusu çekin şirket yöneticilerince imzalanıp 23.11.2005 tarihli protokole göre lehdarına verildiğinin ve davalının meşru hamil olduğunun kabulü ile yazılı şekilde karar verilmesinde bir usulsüzlük bulunmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 16.05.2008 gününde oybirliğiyle karar verildi.
