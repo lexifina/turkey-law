@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/5333 E. , 2008/7008 K.
+
+"İçtihat Metni"... vekili avukat .... ile Tedaş (Göksu) EDM Müd. vekili avukat ... aralarındaki dava hakkında Kahta Asliye Hukuk Mahkemesinden verilen 16.3.2007 gün ve 131-61 sayılı hükmün taraflar avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+K A R A R
+1-Temyiz eden davacı tarafından peşin temyiz harcının alındığına dair dosyada herhangi bir bilgi ve belgeye rastlanmadığından, Dairemizin 28.1.2008 gün ve 2007/9673 esas ve 2008/928 karar sayılı ilamı ile temyiz harcının yatırılması gereğinden bahisle dosyanın mahalline geri çevrilmesine karar verilmişti. Mahkemece anılan konuda herhangi bir işlem yapılmadan dosyanın iade edildiği anlaşıldığından, bu kez karar gereğinin yerine getirilmesinde titizlik gösterilerek 26.1.1985 günlü 1984/5 esas ve 1985/1 sayılı Y.İ.B. kararı uyarınca temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmemiş olduğundan harca tabi olmasına rağmen harç alınmadan temyiz defterine kayıt edilen temyiz dilekçesi hakkında HUMK.nun 434/3 maddesi uyarınca işlem yapılmak üzere yeninden dosyanın mahalline GERİ ÇEVRİLMESİ gerekmiştir.
+SONUÇ: Açıklandığı şekilde işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE ve ondan sonra temyiz incelemesi yapılmak üzere dosyanın Yargıtaya iade edilmesine, 21.5.2008 gününde oybirliğiyle karar verildi.
