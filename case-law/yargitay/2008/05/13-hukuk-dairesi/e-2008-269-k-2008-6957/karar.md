@@ -1,0 +1,6 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/269 E. , 2008/6957 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-Tedaş Müessese Müd. vekili avukat ... 2-.... 3-..... 3-.... 4-... aralarındaki dava hakkında ... 1.Asliye Hukuk Mahkemesinden verilen 3.7.2007 gün ve 149-689 sayılı hükmün davacı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+K A R A R
+Davacı, menfi tespit davasına ilişkin dava dilekçesinde, abonelik sözleşmesi gereğince borcun icra takibine konu olduğunu ve borç miktarının da 8.863.52 YTL olduğunu belirtmiştir. Davalı-karşı davacı tarafından açılarak bu dosya ile birleştirilen ... 2.Asliye Hukuk Mahkemesine ait olan 2005/660 esas sayılı itirazın iptali davasına konu olan ... 2.İcra müdürlüğüne aat 2005/1121 esas sayılı icra takip dosayasında ise takip miktarı 8.018.205.002 Tl olduğu gibi, takip tarihi de (1.4.2005), menfi tespit davasının açılma tarihinden (28.2.2005) sonradır. Birleştirilen menfi tespit ve itirazın iptali davalarının dayanağı bulunan icra takiplerinin farklı olduğu anlaşılmakla, incelenmesine gerek görülen, menfi tespit davasına ilişkin dava dilekçesinde belirtilmiş olan (esas numarası belirtilmeyen) icra takip dosyasının eklenerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.5.2008 gününde oybirliğiyle karar verildi.
