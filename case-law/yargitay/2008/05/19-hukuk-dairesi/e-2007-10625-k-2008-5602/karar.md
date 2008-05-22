@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/10625 E. , 2008/5602 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalıdan olan alacağının tahsili için icra takibine girişildiğini borca ve faize itiraz edildiğini, işlemiş faize itirazını kabulle, takipte istenen 213.10 YTL işlemiş faiz talebinden feragat ettiklerini, davalının 3.000.00 YTL tutarlı çek ödemesini takibe konu faturalara karşılık yapmadığını, davalının icra dosyasına yaptığı 710.00 YTL ödemenin mahsubundan sonra davalının 2.850.15 YTL borcu kaldığını belirterek, itirazının iptaline, takibin devamına, %40’tan az olmamak üzere tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, takibe konu borcun çek ve icra dosyasına yapılan ödeme ile sona erdiğini, borçları bulunmadığını bildirerek davanın reddi ile tazminata karar verilmesini istemiştir.
+Mahkemece iddia, savunma, icra dosyası, bilirkişi raporu toplanan delillere göre davanın kısmen kabulüne, davalının itirazının 1.728.32 YTL asıl alacak yönünden ve bu tutara takip tarihinden itibaren %12 ve değişken oranlarda faiz işletilmek suretiyle iptaline, takibin devamına, hükmolunan tutarın %40’ı oranında icra inkar tazminatının davalıdan alınıp, davacıya verilmesine, reddedilen 1.121.83 YTL’nin %40’ı oranında tazminatın davacıdan alınıp, davalıya verilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 22.05.2008 gününde oybirliğiyle karar verildi.
