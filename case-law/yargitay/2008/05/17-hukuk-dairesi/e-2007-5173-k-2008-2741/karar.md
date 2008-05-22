@@ -1,0 +1,22 @@
+(Kapatılan)17. Hukuk Dairesi 2007/5173 E. , 2008/2741 K.
+
+"İçtihat Metni"
+
+-Y A R G I T A Y İ L A M I –
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkiline kasko sigortalı ... plaka sayılı aracın, davalılardan ...’ün maliki ve sürücüsü olduğu,... Sigorta A.Ş.’nin trafik sigortalısı ... plaka sayılı aracın çarpması sonucu hasarlandığını belirtip, fazlaya ilişkin haklarını saklı tutarak, 2.473.328.000 TL tazminatın 03.10.2002 tarihinden itibaren işleyecek reeskont faizi ile birlikte, davalı ... şirketinin sorumluluğu poliçe limiti sınırlı olmak üzere davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
+Birleştirilen davada, davacı vekili müvekkiline kasko sigortalı ... plaka sayılı aracın,davalılardan ...’un maliki, ...Sigorta A.Ş.’nin trafik sigortalısı ... plaka sayılı aracın çarpması sonucu hasarlandığını belirtip, fazlaya ilişkin haklarını saklı tutarak 2.473.328.000 TL. tazminatın 03.10.2002 tarihinden itibaren işleyecek avans faizi ile birlikte davalı ... şirketinin
+sorumluluğu poliçe limiti ile sınırlı olmak üzere davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
+Davalı ..., olaya neden olan 66 FD 706 plaka sayılı aracı kaza gününden önce 25.02.2002 tarihinde noter sözleşmesi ile sattığını bildirmiştir.
+Davalı Müflis ...Sigorta A.Ş. davacının iddiasını ispat etmesi halinde sorumluluklarının poliçedeki teminat miktarı ile sınırlı olduğunu belirtip, zamanaşımı konusununda dikkate alınması gerektiğini bildirmiştir.
+Birleştirlen davada davalı ... vekili, kusura, hasara ve faize itiraz edip, kaza tespit tutanağının olay yerinde düzenlenmediğini bildirerek davanın reddini savunmuştur.
+Mahkemece, toplanan delillere, Yargıtay bozma ilamına ve benimsenen bilirkişi raporuna göre, davanın kısmen kabulü ile 2.176,00 YTL. tazminatın 03.10.2002 ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte birleşen dosya davalısı ...’tan tahsiline, tahsilde tekerrür olmamak üzere 2.176,00 YTL tazminattan poliçe limiti olan 1.200,00 YTL.sinden davalı Müflis Kapital Sigorta A.Ş.’nin iflas masasına kayıt ve kabulüne, davanın ... yönünden reddine karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+1.Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalı ... vekilinin aşağıdaki bentin dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2.Davanın kısmen reddine karar verildiğine göre reddedilen miktar üzerinden davayı vekil aracılığı ile takip eden davalı ... yararına Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca vekalet ücreti takdir edilmesi gerekirken bu konuda bir karar verilmemesi ve birleştirme kararından önce yapılan yargılama giderlerinden birleştirilen dava davalısı ...’un sorumlu tutulması doğru değil bozma nedeni ise de bu yanılgıların giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, HUMK'nun 438. maddesi gereğince hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hüküm fıkrasının 4.bendindeki “verilmesine” sözcüğünden sonra gelmek üzere “davalı ... kendisini vekil ile temsil ettirmiş olmakla red edilen miktar üzerinden Avukatlık Asgari Ücret Tarifesinin 12. maddesine göre hesaplanan 450.00.YTL ücreti vekaletin davacıdan alınarak davalı ...’a verilmesine,” tümcesinin yazılmasına, hüküm fıkrasının sonundaki 5.bendinin ise hükümden çıkarılması ile yerine “ Mahkememiz dosyasında temyiz öncesi yapılan 191,75 YTL. yargılama giderinin davacı üzerinde bırakılmasına, temyiz sonrası yapılan 144,00 YTL yargılama gideri ve birleşen dosyada yapılan 57,10 YTL. yargılama gideri olmak üzere toplam 201,10 YTL. yargılama giderinin kabul ve red oranına göre 177,62 YTL.’sinin davalı ...’tan alınarak davacı tarafa verilmesine ” bendinin yazılarak hükmün düzeltilmiş bu şekliyle ONANMASINA, ve aşağıda dökümü yazılı 87.50.-YTL kalan onama harcın temyiz eden davalı ...'tan alınmasına 22.5.2008 gününde oybirliğiyle karar verildi.
