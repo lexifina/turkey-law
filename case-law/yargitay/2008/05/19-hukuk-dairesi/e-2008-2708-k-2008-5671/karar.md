@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2008/2708 E. , 2008/5671 K.
+
+"İçtihat Metni"Davacı ... Tur.İşlt.A.Ş vek.Av... ile davalı ... Tur.Tic.Ltd.Şti vek.Av.... .... aralarındaki ceza-i şart ve manevi tazminat davası hakkında Tahkim Kurulunca verilen 01.12.2005 gün ve 2007/110-111 sayılı kararın taraf vekillerince temyiz edilmesi ve dosyanın ... 1.Asliye Hukuk Mahkemesince Dairemize gönderilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Davacı vekili, taraflar arasında Kontenjan Sözleşmesi akdedildiğini, davalı şirketin anılan sözleşme hükümlerine riayet etmemesi nedeniyle müvekkilinin zarara uğradığını belirterek 150.000 USD maddi, 10.000 USD manevi tazminat,... zarar ile otel fiyat farklarından kaynaklanan 9.257.04 YTL fiyat farkı zararının dava tarihinden itibaren işleyecek reeskont faiziyle davalıdan tahsilini tahkim kurulundan talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Tahkim kurulunca kısmen benimsenen rapor doğrultusunda davacının 150.000 USD cezai şart isteminin reddine, 5.000 USD manevi tazminatın dava tarihindeki kur üzerinden kabulü ile yasal faiziyle ...zararın dava tarihinden itibaren bankalarca USD’ye uygulanan en yüksek banka faiziyle birlikte fiili tahsil tarihindeki kur üzerinden 9.257.04 YTL zararın dava tarihinden itibaren reeskont faiziyle birlikte davalıdan tahsiline karar verilmiş, anılan bu kararın ... 1.Asliye Hukuk Mahkemesince taraflara tebliğ edilmesi üzerine taraf vekillerince temyiz edilmiştir.
+HUMK.nun 533.maddesinde sayılan temyiz sebeplerinden herhangi birinin somut olayda bulunmamasına göre, tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıdak yazılı onama harcının temyiz edenlerden alınmasına, 23.05.2008 gününde oybirliğiyle karar verildi.
