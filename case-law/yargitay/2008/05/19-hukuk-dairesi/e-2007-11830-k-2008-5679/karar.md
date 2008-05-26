@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/11830 E. , 2008/5679 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av. ... ile davalı vek.Av. ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili işletmenin ... Belgesi sahibi olduğunu ve 2634 sayılı Yasa uyarınca en düşük tarife üzerinden elektrik tüketim bedeli ödediğini, ancak davalının uygulamaya tek yanlı olarak son verdiğini ve kendilerinden fazla bedel tahsil ettiğini iddia ederek, fazla tahsil olunan bedelin istirdadını talep ve dava etmiştir.
+Davalı savunmasında, şirketin özelleştirme kapsamına alındığını ve yönetim kurulu kararı ile düşük tarife uygulamasından vazgeçildiğini, davacının talebinin yersiz olduğunu ve Turizm Bölge Müdürlüğüne yöneltilmesi gerektiğini beyan ederek davanın reddini istemiştir.
+Mahkemece, davacının 2634 sayılı Yasa uyarınca tükettiği elektrik enerjisi için en düşük tarifeden ödeme yapması bu nedenle davalının yaptığı fazla tahsilatı iade etmesi gerektiği gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle 2634 sayılı Yasanın 16.maddesi gözetilerek yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 550.00.YTL duruşma vekalet ücretinin, davalıdan alınarak, davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 26.05.2008 gününde oybirliğiyle karar verildi.
