@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/1222 E. , 2008/7327 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, ... komisyoncusu olduğunu, 28.06.2006 tarihinde davalı ile tellallık sözleşmesi imzaladıklarını, davalının taşınmazı almaktan vazgeçtiğini, sözleşme gereği ödemesi gereken ücretini ödemediğini, icra takibine de haksız olarak itiraz ettiğini iddia ederek itirazın iptaline karar verilmesini istemiştir.
+Davalı, davacının hizmet vermediğini, tapuda devir işleminin yapılmadığını bu nedenle ücrete hak kazanmadığını savunarak davanın reddine ve kötüniyet tazminatına hükmedilmesini dilemişlerdir.
+Mahkemece davanın reddine, asıl alacak miktarının %40’ı oranında tazminatın davacıdan alınarak davalıya verilmesine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının sair temyiz itirazlarının reddi gerekir.
+2-İ.İ.K.nun 67/2.maddesi uyarınca alacakla aleyhine icra inkar tazminatına hükmedilebilmesi için icra takibinin haksız olmasının yanı sıra kötüniyetli olması da şarttır. Bir başka deyişle kötüniyetli olmayan veya kötüniyetli olduğu ispat edilemeyen alacaklı aleyhine icra inkar tazminatına hükmedilemez. Dava konusu olay değerlendirildiğinde kötüniyetli olduğu ispatlanamayan davacı aleyhine icra inkar tazminatına hükmedilmesi doğru değildir. Mahkemece bu yön göz ardı edilerek davacı aleyhine icra inkar tazminatına hükmedilmiş olması usul ve yasaya aykırıdır. Bozmayı gerektirir. Ne var ki yukarıda belirtilen bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden usulün 438/7.maddesi gereğince hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle; davacının diğer temyiz itirazlarının reddine, 2.bentte açıklanan nedenlerle temyiz olunan kararın hüküm fıkrasının 2. paragrafındaki kötüniyet tazminatına ilişkin sözlerin hükümden tamamen çıkartılarak yerine “yasal şartları oluşmadığından davalının kötüniyet tazminatı talebinin reddine” sözlerinin yazılmasına, hükmün bu değiştirilmiş ve düzeltilmiş bu şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde iadesine, 27.5.2008 gününde oybirliğiyle karar verildi.
