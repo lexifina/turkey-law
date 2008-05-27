@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/3120 E. , 2008/3718 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : ... 1. İcra Mahkemesi
+
+Sanıklar ... , ... , ..., ... ... haklarında gerçeğe aykırı beyanda bulunmak ve İİK'nun 89/4. maddesi uyarınca tazminata mahkum edilmeleri istemiyle açılan davada sanıkların beraatine, tazminat isteminin reddine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığı tarafından dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak,
+GEREĞİ GÖRÜŞÜLDÜ:
+Temyiz isteminin sadece İİK'nun 89/4.maddesi uyarınca talep edilen tazminat isteminin reddine yönelik bulunması, 2797 sayılı Yargıtay Yasası'nın 14.maddesi ve Yargıtay Başkanlar Kurulu kararı gereğince bu tür davalara bakmakla Yargıtay Yüksek 12.Hukuk Dairesinin görevli bulunmasına göre, dosyanın Yargıtay 12.Hukuk Dairesi Başkanlığına gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 27.5.2008 gününde oybirliğiyle karar verildi.
