@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2008/4402 E. , 2008/7928 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davacı gerçek kişi vekili ve davalı Hazine tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için Yargıtay’ca incelenmesine gerek görülen;
+1- Çekişmeli taşınmazların bulunduğu yerde ... Köyü ve ... Köyü idari sınırları içinde ayrı ayrı 3116 Sayılı Yasa hükümlerine göre yapıldığı anlaşılan orman kadastrosuna, 1744 Sayılı Yasa döneminde yapılan aplikasyon ve 1744 Sayılı Yasa ile değişik 2. madde uygulamasına, 1987 yılından sonra 3302 Sayılı Yasa hükümlerine göre yapılan aplikasyon ve 2/B madde uygulamalarına ilişkin görevlendirme, işe başlama, çalışma (özellikle iki köyün haritalarının kenarlaştırılmasına ilişkin) tutanakları ile çekişmeli taşınmazların bulunduğu yere ilişkin her çalışmanın sonunda düzenlenen, çekişmeli yeri ilgili orman sınır noktaları ile birlikte gösteren renklendirilmiş orman kadastro haritaları(her iki köyün ayrı ayrı ve her çalışma sonunda düzenlenenler ayrı ayrı olmak üzere üzerlerine tarihleri yazılarak) Orman Kadastro Komisyonları ve Orman Yönetiminden getirtilmelidir (dosyadaki bir kısım haritalar arazi kadastro ekiplerince yapılan aplikasyona ilişkin olduğu gözetilmelidir).
+2- Daha sonra dosya yeminleri tahtında önceki Orman bilirkişi ve Harita Mühendisi bilirkişiye verilerek, ... Köyü ve ... Köyü idari sınırları içinde ayrı ayrı 3116 Sayılı Yasa hükümlerine göre yapıldığı anlaşılan orman kadastrosuna, 1744 Sayılı Yasa döneminde yapılan aplikasyon ve 1744 Sayılı Yasa ile değişik 2. madde uygulamasına, 1987 yılından sonra 3302 Sayılı Yasa hükümlerine göre yapılan aplikasyon ve 2/B madde uygulamalarına ilişkin getirtilen haritalar ayrı ayrı ve birlikte ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 10 ya da 15 adet orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazların ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınıp dosyaya konulması,
+Ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın Yerel Mahkemeye Gönderilmesine 29/05/2008 gününde oybirliği ile karar verildi.
