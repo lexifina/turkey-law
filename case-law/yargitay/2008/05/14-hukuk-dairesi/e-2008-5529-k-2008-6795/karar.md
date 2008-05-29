@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2008/5529 E. , 2008/6795 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+K A R A R
+Davacılar, zilyetlik hukuki nedenine dayanarak açtıkları dava sonucunda başkaları adına yolsuz biçimde tapuya bağlanan taşınmazın tapularının iptali ile kendileri adına tescilini sağlamışlar ve bu davanın devamı sırasında yolsuz tescil durumunda olan kayıt sırasında bir kısım paydaşların ... 'e satış vaadi suretiyle yapılan temlikine dayalı ...'in açtığı ayrı bir dava ile de, onların paylarının iptaline karar verilmiştir. Eldeki davada, davacı taraf kendisine "Yargılamanın Yenilenmesi" sıfatını vererek az yukarıda sözü edilen ikinci davanın davacısı ... 'i hasım göstermek suretiyle onun tarafından alınan ilamın hukuki sonuçtan yoksun bulunduğunun tespitine karar verilmesini istemektedir.
+Görüldüğü üzere; özeti yukarıya aktarılan maddi vakıalar ve yargılamalar sonucu verilen ilamlar 112 parsel numaralı taşınmazın belirli bir bölümü bakımından çifte tapu durumu doğurur şekilde sonuç hasıl etmekte olup; davacının davadaki amacı; önceki ilamın ve ona bağlı olan tapunun Hukuku Sıhhate haiz olduğunun kabulü ile ikinci ve sonraki olan davalı ... yararına oluşturulan ilamın hükümden düşürülmesi istemine ilişkindir. Bu haliyle dava, hasmına yöneltilmiş, mükerrer tapunun zilyetlik hukuki nedenine bağlı olarak oluşturulan ilk ilam karşısında hukuki sonuç doğurmayacağı olgusunun tespiti istemine ilişkindir.
+Açıklanan nedenlerle dayanılan hukuki sebep bakımından hükme yöneltilen temyiz itirazlarının incelenmesi görevi Yüksek 8.Hukuk Dairesine aittir. Bu nedenle dosyanın adı geçen Daire Başkanlığına gönderilmesine, 29.05.2008 tarihinde oybirliği ile karar verildi.
