@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/5264 E. , 2008/5782 K.
+
+"İçtihat Metni"
+Mahkemesi :Sulh Hukuk Mahkemesi
+
+- K A R A R -
+
+Uyuşmazlığın şirketler hukukundan kaynaklanmış bulunmasına göre kararın temyiz incelemesi Dairemizin görevi dışındadır.
+
+SONUÇ : Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yüksek 11.Hukuk Dairesi Başkanlığına gönderilmesine, 29.05.2008 gününde oybirliğiyle karar verildi.
