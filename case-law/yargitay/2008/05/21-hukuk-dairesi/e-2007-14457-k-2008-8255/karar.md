@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2007/14457 E. , 2008/8255 K.
+
+"İçtihat Metni"
+Mahkemesi : Antalya 2.İş Mahkemesi
+Tarih : 1.3.2007
+No : 325-82
+
+Davacı davalı işveren nezdinde 17.5.2002-15.1.2004 tarihleri arası çalıştığının tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılardan kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalı Kurum un aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddi gerekir.
+2-Davacı, davalıya ait otel işletmesi işyerinde 17.05.2002-15.01.2004 tarihleri arasında geçen ve SSK’na eksik bildirilen çalışmalarının tesbitini istemiştir.
+Mahkemece, davanın kabulüne, dava konusu dönemde sürekli çalıştığından davacının eksik bildirilen günlerin tesbitine karar verilmiş ise de bu sonuca eksik araştırma ve inceleme ile varılmıştır.
+Gerçekten, davacının, işyerindeki çalışmaları işe giriş bildirgelerine, aylık ve üç aylık bordrolara dayanılarak Kuruma kısmi olarak bildirilmiş ve bildirime uygun olarak da primleri ödenmiştir. Öte yandan işe giriş bildirgesi ve bordrolar davacı çalışmalarının işyerinde kesintili geçtiğinin karinesidir. Karinenin tersinin ise eşdeğerdeki belgelerle kanıtlanması gerektiği söz götürmez. Bu gibi durumlarda çalışma olgusunu ortaya koyabilecek inandırıcı ve yeterli kanıtlar aranmalı, kamu düzenine dayalı bu tür davalarda hakim, görevi gereği doğrudan soruşturmayı genişleterek sigortalılık koşullarının oluşup oluşmadığını belirlemelidir. Bu yön, Yargıtay Hukuk Genel Kurulu’nun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555, 5.2.2003 gün 2003/21-35-64, 15.10.2003 gün 2003/21-634-572, 3.11.2004 gün 2004/21-480-579 ve 2004/21-479-578, 10.11.2004 gün 2004/21-538 ve 1.12.2004 gün 2004/21-629 sayılı kararlarında da vurgulanmıştır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. maddesinde, bu tür hizmet tesbiti davasının kanıtlanması yönünden özel bir yöntem öngörülmemiştir. Kimi ayrık durumlar dışında, resmi belge veya yazılı delillerin bulunması, sigortalı sayılması gereken sürelerin saptanmasında güçlü delil olmaları itibariyle sonuca etkili olur. Ne var ki bu tür kanıtlar salt bu nedene dayanarak istemin reddine neden olmaz; aksi durumun ispatı olanaklıdır. Somut bilgilere dayanması inandırıcı olmaları koşuluyla, Kuruma bildirilen dönem bordro tanıkları ve komşu işyerinin kayıtlı çalışanları gibi kişilerin bilgileri ve bunları destekleyen diğer kanıtlarla dahi sonuca gitmek mümkündür.
+Somut olayda; davacının davalı işyerinde 17.05.2002 tarihinden 2003 yılı sonu arasındaki dönemde çalışmaları kısmi ve kesintili olarak bildirilmiştir. Dinlenen tanıkları N. E., D.D.A.2003/3 döneminde çalışmış olup, tüm dava konusu dönemde çalışan bordro tanığı değildir.Dosyaya ibraz edilen ücret bordrolarında davacının imzası bulunmadığından toplanan deliler hüküm vermeye yeterli değildir.
+Mahkemece yapılacak iş, öncelikle davacının tesbitini istediği ve eksik incelemeye konu olan 17.05.2002-15.01.2004 tarihleri arası döneminde işverenin kayıtlarına geçmiş bu dönemin tamamında çalışan bordro tanıkları dinlenerek, bulunamadığında bu dönemler için iş ilişkisini bilen veya bilmesi gereken, işverenler tarafından Kuruma bildirilen komşu işyerleri çalışanları veya işverenleri gibi kişilerin bilgilerine başvurmak çalışma ile ilgili açık ve yeterli bilgileri almak ve tüm deliller toplanmak, sonra bir arada değerlendirmek sonucuna göre bir karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ve yetersiz bilirkişi raporu ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 29.05.2008 gününde oybirliğiyle karar verildi.
