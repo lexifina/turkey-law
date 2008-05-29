@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/5040 E. , 2008/5792 K.
+
+"İçtihat Metni"
+Mahkemesi :Sulh Hukuk Mahkemesi
+
+- K A R A R -
+
+Uyuşmazlığın işyerinde abone olunmadan kaçak elektrik kullanımından kaynaklanmasına göre kararın temyiz incelemesi Dairemizin görevi dışındadır.
+
+SONUÇ : Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yüksek 7.Hukuk Dairesi Başkanlığına gönderilmesine, 29.05.2008 gününde oybirliğiyle karar verildi.
