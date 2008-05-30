@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2008/5299 E. , 2008/8033 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davalı tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Yerel mahkemece; Dairemizin 13.04.2007 gün 2007/3347-5017 sayılı eksik iadeye ilişkin Yargıtay ilamının gerekleri yerine getirilmeden dosyanın dizi pusulasına bağlanarak gönderildiği; ayrıca 3307 ada 1, 2, 3, 4, 5, 6 ve 7 parsel sayılı taşınmazların kadastro tespit tutanak suretleri ile bu parsellere kadastro sırasında uygulanan tapu kayıtlarını ilk oluşumundan itibaren tüm gittileri ile birlikte istediğimiz halde ... 1.Bölge Tapu Sicil Müdürlüğünce Dairenin kararı yanlış anlaşılarak 3307 ada 1, 2, 3, 4, 5, 6 ve 7 parsel sayılı taşınmazların kadastro tespit tutanaklarının asıllarının gönderildiği anlaşılmaktadır.
+Dava ekonomisi, yargılamanın seriliği ilkelerine uygun olarak temyiz işlemlerinin yapılabilmesi için Yargıtay ilamlarının azami ölçüde titizlikle, özenle, dikkatle okunarak gereklerinin en kısa zamanda yerine getirilmesi gerekli olup, aksi taktirde ilgililer hakkında görevi ihmal savıyla suç duyurusunda bulunulacaktır.
+1) Öncelikle 3307 ada 1, 2, 3, 4, 5, 6 ve 7 parsel sayılı taşınmazların kadastro tespit tutanaklarının fotokopileri çektirilip dosya arasına konularak, bu parsellerin tutanak asılları tapu sicil müdürlüğüne iade edilmeli daha sonra çekişmeli taşınmazın geldisi olan 3307 ada 1 parsel sayılı taşınmaza kadastro sırasında uygulanan Mart 1978 tarih 2 sıra numaralı tapu kaydının geldisi bulunduğundan ilk oluşumundan itibaren tüm gittileri ile birlikte (tapu kayıtlarının tapu kütüğünün sayfa fotokopisi olmayacak),
+2) 3307 ada 2 parsel sayılı taşınmaza kadastro sırasında uygulanan Mart 1983 tarih 2 sıra nolu tapu kaydının, 3307 ada 3 parsel sayılı taşınmaza kadastro sırasında uygulanan Mayıs 1969 tarih 59, Mayıs 1977 tarih 1 ve Nisan 1982 tarih 2 sıra nolu tapu kayıtlarının, 3307 ada 4 parsel sayılı taşınmaza kadastro sırasında uygulanan Haziran 1964 tarih 87 ve Ekim 1971 tarih 4 sıra numaralı tapu kayıtlarının, 3307 ada 5 parsele kadastro sırasında uygulanan Aralık 1978 tarih 2 sıra nolu tapu kaydının, 3307 ada 6 parsele kadastro sırasında uygulanan Ekim 1978 tarih 1 sıra nolu tapu kaydının ilk oluşumundan itibaren tüm gittileri ile birlikte (tapu kayıtlarının tapu kütüğünün sayfa fotokopisi olmayacak) Tapu Sicil Müdürlüğünden getirtilerek,
+dosya içine konulması; Ayrıca, dava dosyasının H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın Yerel Mahkemeye Gönderilmesine 30.05.2008 günü oybirliğiyle karar verildi.
