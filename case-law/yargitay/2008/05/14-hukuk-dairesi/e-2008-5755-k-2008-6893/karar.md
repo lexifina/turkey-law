@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/5755 E. , 2008/6893 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 05.03.2007 gününde verilen dilekçe ile isim tashihi istenmesi üzerine yapılan duruşma sonunda; görevsizlik nedeniyle reddine dair verilen 25.04.2007 günlü hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yerel mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğu gibi özellikle davanın açıldığı 05.03.2007 tarihinde 6.000 YTL değer gösterilerek Asliye Hukuk Hakimliğine hitaben dilekçe düzenlendiği başvuru tarihi itibariyle davacı tarafından mahkemenin sıfatı bakımından herhangi bir yanılgıya düşülmediği, ne var ki Yazı İşleri Müdürlüğünce davanın Asliye Hukuk Mahkemesi yerine Sulh Hukuk Mahkemesi esasına işlenerek bu mahkemece duruşma açılıp yargılamanın sürdürüldüğü anlaşılmaktadır. Yargılama yerinde diğer bir söylemle mahkeme sıfatında yanılgıyı davacı yaratmadığına göre görevsizlik kararı verilmesi sırasında vekille temsil edilen davalı idare yararına ücreti vekalet takdiri hak ve adalet ilkesiyle bağdaşmayacağından Hazine vekilinin yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, Harçlar Kanununun 13/J maddesi gereğince Hazineden harç alınmasına yer olmadığına, 30.05.2008 tarihinde oybirliği ile karar verildi.
