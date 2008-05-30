@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2008/2988 E. , 2008/5971 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki ayıplı malın değiştirilmesi davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalılardan ... Oto Tic.A.Ş vek.Av. ... ve ... ... Tic.A.Ş vek.Av.... ... gelmiş, ihbar olunan ... San.A.Ş adına kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+1-Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine ve özellikle davalılardan ... Oto Tic.San.A.Ş (... A.Ş) hakkında açılan davanın husumetten reddedilmesinde bir isabetsizlik bulunmadığından davacı vekilinin davalı ... A.Ş’ye yönelik temyiz itirazlarının reddi gerekmiştir.
+2-Somut olayda davalı ... Oto Tic.A.Ş’nin satıcı, ihbar olunan ...nin de ... veren, ... süresinin de 2 yıl olduğu ve davanın ... süresi içinde açıldığı konularında uyuşmazlık yoktur.
+Dava ayıplı olduğu ileri sürülen aracın yenisi ile değiştirilmesi istemine ilişkindir. Satıcı davalının ... veren ile birlikte ayıptan ötürü alıcıya karşı sorumlu olacağı kuşkusuzdur. BK.nun 194-207 madde hükümleri ile ... belgesi hükümleri dikkate alındığında satıcı yönünden davanın zamanaşımına uğradığından söz edilemez.
+Mahkemece yapılacak ... bilirkişi raporu ve ek rapor birlikte değerlendirilerek işin esasına girilip uygun sonuç dairesinde bir karar vermekten ibaret iken, davalı satıcı hakkındaki davanın yazılı gerekçe ile reddedilmesinde isabet görülmemiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... A.Ş'ye yönelik temyiz itirazlarının reddine,(2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 550.00.YTL duruşma vekalet ücretinin, davalılardan alınarak, davacıya ödenmesine, peşin harcın istek halinde iadesine,30.05.2008 gününde oybirliğiyle karar verildi.
