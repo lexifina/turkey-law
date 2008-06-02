@@ -1,0 +1,23 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/1975 E. , 2008/7568 K.
+
+"İçtihat Metni" T.C.
+YARGITAY
+13. Hukuk Dairesi
+
+...
+...
+
+MAHKEMESİ : Midyat Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+TARİHİ : 07/12/2007
+...
+...
+...
+
+Taraflar arasındaki ayıplı mal davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle ...,... ’ye ait Ticaret Firması olmasına ve karar başlığında ... yazılmamasının maddi hataya dayalı olup bu hususun mahallinde her zaman düzeltilebilmesinin mümkün olduğuna göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 2.6.2008 gününde oybirliğiyle karar verildi.
+...
+
+...
