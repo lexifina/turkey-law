@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/4633 E. , 2008/3838 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacıların dayanağını oluşturan 9.2.1935 tarih ve 1095 sıra numaralı tapu kaydının iktisap sebebi sütununda “İskan tevzi defterinin 183 sıra numarasındaki kaydına göre ve miktarı muteber olmak şartıyla tescil edildiği” yazılı bulunduğundan, dosyada mevcut bulunan tapu kaydının fotokopisi de eklenerek, tapu kaydının iktisabına dayanak teşkil eden ... ... ve karısı ... ve oğlu ... adına kayıtlı iskan tevzi defterinin 183 sıradaki iskan kaydının yeniden Tapu Kadastro Genel Müdürlüğü, Mahalli Tapu Sicil Müdürlüğü ve Başbakanlık Devlet Arşivleri Genel Müdürlüğünden ayrı ayrı istenerek iskan kaydının dosyasına konulması,
+2-Dava konusu 3351 sayılı parselin bulunduğu yere ilişkin idarece yapılıp kesinleşmiş kıyı kenar çizgisi bulunup bulunmadığı araştırılarak varsa kıyı kenar çizgisine ilişkin haritaların kesinleşmesine (ilgilisine tebliğine) dair ve tüm diğer belgelerle birlikte dairesinden getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yeniden Mahkemesine GERİ ÇEVRİLMESİNE, 2.6.2008 gününde oybirliği ile karar verildi.
