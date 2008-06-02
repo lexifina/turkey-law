@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/4754 E. , 2008/3847 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 237 ada 1 ve 238 ada 1 parsel sayılı 30.31 ve 68.29 metrekare yüzölçümündeki taşınmazlar, malikinin kim olduğunun bilinememesi nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı tarafın sair temyiz itirazlarının reddine; Ancak kadastro hakimi, doğru, gerçeğe uygun, infaz sırasında tereddüt uyandırmayacak şekilde açık sicil oluşturmakla yükümlüdür. Sicil oluşturulurken taşınmazların kimler adına hangi hisseler oranında tescil edileceğinin kararın hüküm fıkrasında açıkça belirtilmesi gerekir. Mahkemece sadece davacının davasının reddine karar verilerek taşınmazların kim adına tescil edildiğine dair sicil oluşturulmaması isabetsiz, temyiz itirazları bu nedenle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, 2.6.2008 gününde oybirliği ile karar verildi.
