@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/5737 E. , 2008/8110 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Tural tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 141 ada 1 ve 142 ada 3 parsel sayılı sırasıyla 1334.64 m2 ve 5054.14 m2 yüzölçümündeki taşınmazlar, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazların orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu parsellerin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... Tural tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce 04.04.2002 tarihinde yapılıp kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli 141 ada 1 parsel sayılı taşınmaza komşu 141 ada 2 ve 3 parsel sayılı taşınmazların hükmen orman niteliği ile Hazine adına tesciline karar verildiği, 141 ada 3 parsele ilişkin temyiz edilmeksizin, 141 ada 2 parsele yönelik hükmün Yargıtay 20. Hukuk Dairesinin 2007/5520 - 16259 sayılı kararı ile onanarak kesinleştiği; çekişmeli 141 ada 1 parsel sayılı taşınmazın uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada 6831 Sayılı Yasanın 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu, çekişmeli 143 ada 3 parsel sayılı taşınmazın ise yeşil orman alanları içinde kalan ve orman sayılan yerlerden olduğu saptandığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, davalının yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 02/06/2008 günü oybirliği ile karar verildi.
