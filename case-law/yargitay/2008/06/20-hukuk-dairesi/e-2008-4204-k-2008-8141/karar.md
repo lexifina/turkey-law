@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/4204 E. , 2008/8141 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 136 ada 9 ve 62 parsel sayılı 23738.60 m2 ve 1192.79 m2 yüzölçümündeki taşınmazlar, Eylül 1994 tarih 1 nolu tapu kaydı ile samanhane, bahçe ve tarla niteliğiyle kazandırıcı zamanaşımı zilyetliği nedeniyle 9 parsel ...,62 parsel ... adına tesbit edilmiştir. Davacı ... Yönetimi, 136 ada 9 parsel nolu taşınmazın orman olduğu, davacı ... ise 62 parselin bir kısmının kendine ait olduğu, bu kısmın 62 parselden çıkarılarak 9 parsele ilavesi suretiyle düzeltilmesi iddiasıyla dava açmışlardır. Mahkemece, ...'nın davasının feragat nedeniyle reddine ve dava konusu 136 ada 62 nolu parselin tespit gibi ... adına tapuya tesciline, Orman Yönetiminin davasının kısmen kabulüne, 136 ada 9 parselin 27/06/2001 tarihli krokide (B)=8623.24 m2'lik kısmının orman niteliğiyle Hazine adına, (A)=15115.36 m2'lik kısmının tespit gibi davalı ... adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi ve davalı ... tarafından 136 ada 9 paresle yönelik olarak temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılan, kısmen orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 02/06/2008 gününde oybirliği ile karar verildi.
