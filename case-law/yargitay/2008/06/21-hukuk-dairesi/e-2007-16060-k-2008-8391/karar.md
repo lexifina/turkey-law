@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2007/16060 E. , 2008/8391 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Sincan 1. Asliye Hukuk (İş) Mahkemesi
+TARİHİ : 09/05/2007
+NUMARASI : 2006/243-2007/231
+
+Davacı, davalı işveren nezdinde Mayıs 2002, Eylül 2004 tarihleri arasında çalıştığının tespiti ile işçilik alacaklarının tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava, davacının davalı işverene ait işyerinde Mayıs 2002 tarihinden iş aktine son verildiği Eylül 2004 tarihleri arasında kesintisiz geçen ve kuruma bildirilmeyen çalışmalarının tesbiti istemine ilişkindir.
+Mahkemece, istemin kabulüne karar verilmiş ise de; varılan bu sonuç eksik incelemeye dayalı olup usul ve yasaya aykırıdır.
+Dosyadaki kayıt ve belgelerden; davalı işveren tarafından davacıya ait işe giriş bildirgesi, dönem bordrosu ve ücret ödeme bordrosunun düzenlenip davalı Kuruma verilip verilmediğinin araştırılmadığı, işyerinin 17.3.2005 tarihinde 506 sayılı Yasa kapsamına alındığı, hizmet döküm cetvelinin de dosya arasında bulunmadığı anlaşılmaktadır.
+Somut olayda uyuşmazlık, fiili çalışma olgusunun yöntemince kanıtlanmış olup olmadığı, mahkemece bu yönde yapılan inceleme ve araştırmanın hükme yeterli bulunup bulunmadığı noktasında toplanmaktadır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa’nın 79/10.maddesinde bu tür hizmet tesbiti davalarının kanıtlanması yönünden özel bir yöntem öngörülmemiştir. Kimi ayrık durumlar dışında resmi belge ve yazılı delillerin bulunması sigortalı sayılması gereken sürelerin saptanmasında güçlü delil olmaları itibariyle sonuca etkili olurlar. Ne var ki bu tür kanıtların bulunmaması halinde somut bilgilere dayanması inandırıcı olmaları koşuluyla bordro tanıkları veya iş ilişkisini bilen komşu işyeri çalışanları gibi kişilerin bilgileri ve bunlara destekleyen diğer tanıklarla dahi sonuca gitmek mümkündür. Bu yön, Yargıtay Hukuk Genel Kurulu’nun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555, 5.2.2003 gün 2003/21-35-64, 15.10.2003 gün 2003/21-634-572, 3.11.2004 gün 2004/21-480-579 ve 2004/21-479-578, 10.11.2004 gün 2004/21-538 ve 1.12.2004 gün 2004/21-629 sayılı kararlarında da vurgulanmıştır.
+Somut olaya gelince; mahkemece açıklanan şekilde fiili çalışmanın varlığının yöntemince araştırılmadan sonuca gidildiği ortadadır. Gerçekten ifadesi hükme dayanak alınan tanıkların davacıyla birlikte bu işyerinde çalışan, kayıtlara geçmiş kişilerden olup olmadıkları belli olmadığından, tanık sözleri çalışma olgusu yönünden somut olgulara dayanmamakta soyut düzeyde kalmaktadır. Giderek, tanık sözlerinin inandırıcı güç ve nitelikte olduğu söylenemez.
+Yapılacak iş; öncelikle davacı ile davalı işverenin Kurumda bulunan sicil dosyalarını celbetmek, davalı işveren tarafından düzenlenmiş işe giriş bildirgesi, dönem ve ücret ödeme bordrolarını araştırmak, varsa davacı ile aynı işyerinde çalışan kayıtlı tanık beyanlarına başvurmak, kayıtlı tanık bulunamaz ise, zabıta marifetiyle tespit edilecek, işyerine o tarihte komşu olan diğer işverenler ile bu işyerlerinde çalıştığı tespit edilen kayıtlı komşu işyeri çalışanlarının bu kayıtları celbedilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak, çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde 506 sayılı Yasanın 2, 6, 9 ve 79/10. maddeleri gereğince kanıtladıktan sonra sonucuna göre karar vermekten ibarettir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 02.06.2008 gününde oybirliğiyle karar verildi.
