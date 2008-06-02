@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/6472 E. , 2008/6936 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 16.11.1999 ve 17.11.1999 gününde verilen dilekçe ile tapu kayıtlarına vakıf şerhi konulması istenmesi üzerine bozma ilamına uyularak yapılan duruşma sonunda; 115 ada 2 sayılı parselde davalı ... aleyhine açılan davanın reddine, birleşen 1999/746 Esas, 2000/326 sayılı dosyada 118 ada 5 parselde 2/3 hisse maliki davalı ... ... aleyhine açılan davanın reddine, birleşen 1999/730 Esas, 2000/306 sayılı dosyada 116 ada 9 parselde 3/8 hisse maliki davalı ... ve 3/8 hisse maliki ... aleyhine açılan davanın reddine, birleşen 1999/844 Esas, 2000/363 sayılı dosyada 169 ada 5 parselde davalılar "... Altıparmak mirasçıları" aleyhine açılan davanın reddine, birleşen 1999/744 Esas, 2000/305 sayılı dosyada 117 ada 11 parselde 1/2 hisse maliki davalı ... Atan aleyhine açılan davanın reddinedair verilen 18.05.2006 günlü hükmün Yargıtayca incelenmesi davacı ... İdaresi vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yerel mahkemece uyulan Dairemiz bozma ilamı doğrultusunda hüküm kurulmuş olmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 5737 sayılı ... Kanununun 77. maddesi uyarınca ... her türlü harçtan muaf olduğundan yatırılan harcın iadesine, 02.06.2008 tarihinde oybirliği ile karar verildi.
