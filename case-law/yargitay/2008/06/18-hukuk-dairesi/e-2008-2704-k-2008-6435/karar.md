@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/2704 E. , 2008/6435 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Dosyada, mahkeme kararı ile temyiz dilekçesinin davalılardan ..., ..., ...,..., ...,...,..., ... ve ... oğlu ... ... ile ... oğlu ... ...'a tebliğ edildiğine dair bir belgeye veya kayda rastlanmamıştır.
+Mahkeme kararı ile temyiz dilekçesi adı geçenlere tebliğ edilmiş ise, tebliğ belgelerinin dosyasına konulması veya kayıtlara dayanılarak tebliğ tarihlerinin bildirilmesi ve tebligat işlemleri yapılmamışsa bu noksanlığın giderilmesi ile temyiz ve cevap sürelerinin beklenmesinden,
+2-Davalılardan ...'e mahkeme kararı ve temyiz dilekçesinin tebliği için çıkartılan tebliğ belgesi muhatabın vefatı nedeniyle iade edilmesi üzerine Tebligat Yasasının 35. maddesine göre tebliğ edilmiş ise de, ölü olduğu belirtilen kişiye 35. maddeye göre yapılan bu tebliğ geçersiz olup, bu nedenle sözü edilen davalının ölü olup olmadığının nüfus müdürlüğünden sorularak ölü ise mirasçılık belgesinin ilgilisinden temini ile mahkeme kararı ve temyiz dilekçesinin mirasçılarına, tersi durumda kendisine yöntemince tebliğ edilip temyiz ve cevap süreleri beklendikten,
+3-Mahkeme kararı ve temyiz dilekçesi davalılardan ... ...'na dava dilekçesinin yöntemince tebliğ edildiği adrese tebliğe çıkartılmış, muhatabın adreste tanınmadığından iadesi üzerine başka bir adreste Tebligat Yasasının 35. maddesine göre tebliğ edilmiştir.
+Tebligat Yasasının 35. maddesi hükmü uyarınca muhataba tebligat yapılabilmesi daha önce aynı adreste yöntemince tebligat yapılmış olması koşuluna bağlı olup bu koşul gerçekleşmemiş olduğundan mahkeme kararı ile temyiz dilekçesinin tebliğ işlemleri de geçerli değildir. Bu nedenle adı geçen davalıya mahkeme kararı ile temyiz dilekçesinin yöntemince tebliğinin yapılması sağlanıp temyiz ve cevap sürelerinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 2.6.2008 gününde oybirliğiyle karar verildi.
