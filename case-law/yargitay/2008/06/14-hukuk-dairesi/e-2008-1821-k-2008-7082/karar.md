@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/1821 E. , 2008/7082 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 24.01.2007 gününde verilen dilekçe ile kişisel hakka ve muvazaa iddiasına dayalı tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 06.11.2007 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 03.06.2008 günü için yapılan tebligat üzerine temyiz eden davacı ... vekili Av.... ile karşı taraftan ... ... vekili Av.... ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan deliller ve tüm dosya içeriği ile özellikle, Borçlar Kanunu’nun 163. maddesi uyarınca alacağın temliki işleminin yazılı yapılması gerektiğine, davacının sözlü sözleşmeyle yaptığını iddia ettiği ödemelerin istirdatı için ayrıca dava açma ... bulunduğuna göre bütün temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA, 550.00 YTL. Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalı ...’a verilmesine, 4077 sayılı Kanun gereğince Tüketici Mahkemeleri harçtan muaf olduğundan, harç alınmasına yer olmadığına, 03.06.2008 tarihinde oybirliği ile karar verildi.
