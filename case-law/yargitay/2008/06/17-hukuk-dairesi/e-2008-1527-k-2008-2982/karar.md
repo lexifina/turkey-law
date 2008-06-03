@@ -1,0 +1,11 @@
+(Kapatılan)17. Hukuk Dairesi 2008/1527 E. , 2008/2982 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 6.375.00YTL’sı hasar bedelinin sigortalıya ödendiğini belirterek, trafik sigortasından ödenen 5.000YTL’nin mahsubu ile kalan 1.325.00YTL’sı tazminatın ödeme tarihinden işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
+Davalı ... vekili davanın reddini savunmuştur.
+Diğer davalı duruşmalara katılmamış, savunma yapmamıştır.
+Mahkemece davalının kusur oranına isabet eden miktara göre 5.000YTL trafik sigortasından ödeme yapıldığı, davacının alacağı kalmadığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, ve aşağıda dökümü yazılı 14.00.-YTL peşin harcın onama harcından mahsubuna 3.6.2008 gününde oybirliğiyle karar verildi.
