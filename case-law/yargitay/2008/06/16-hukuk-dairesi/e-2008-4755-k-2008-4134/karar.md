@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/4755 E. , 2008/4134 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 1016, 1017, 1018, 1020, 1021, 1022 ve 1023 parsel sayılı 9005.10, 1016.26, 1037.26, 1101.11, 2532.99, 1131.65, 1638.76, metrekare yüzölçümündeki taşınmazlar tapu kaydı miktar fazlası olmaları nedeniyle Harman yeri vasfı ile orta malı olarak sınırlandırılmışlardır. Davacı ..., ... ve ..., yasal süresi içinde tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli parsellerden 101 ada 1016 sayılı parselin davacı ... ..., 101 ada 1017, 1020 ve 1023 sayılı parsellerin davacı ..., 101 ada 1018 ve 1021 sayılı parsellerin davacı ..., 101 ada 1022 sayılı parselin ise davacı ... ile davaya dahil edilen ... ... ve müşterekleri adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 03.06.2008 gününde oybirliği ile karar verildi.
