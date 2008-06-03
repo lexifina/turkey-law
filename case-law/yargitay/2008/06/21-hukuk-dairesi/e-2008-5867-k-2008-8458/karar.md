@@ -1,0 +1,16 @@
+(Kapatılan)21. Hukuk Dairesi 2008/5867 E. , 2008/8458 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu malüliyetinden doğan maddi tazminatın ödetilmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerle gerçekleşen 13.618.90 YTL maddi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi taraf vekillerince istenilmesi ve davacı vekilince de duruşma talep edilmesi üzerine dosya incelenek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 3.6.2008 salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı adına avukat ... ile karşı taraf vekili Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü, ve aşağıdaki karar tesbit edildi. K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere, temyizin kapsamı ve temyiz nedenlerine göre davalının tüm, davacının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava 04.03.2004 tarihinde meydana gelen iş kazası sonucu % 7,10 oranında sürekli iş göremezliğe uğrayan sigortalının maddi tazminat istemine ilişkindir.
+Mahkemece davacının hesaplanan zararından Borçlar Kanununun 43.maddesi gereğince % 10 oranında indirim yapılmak suretiyle maddi tazminat isteminin kısmen kabulüne karar verilmiş ve bu karar süresinde taraf vekillerince temyiz edilmiştir.
+Tarafların hal ve mevkiine, kusur oranlarına, olayın oluşuna ve olay tarihinden itibaren yürütülecek yasal faiz ile birlikte hükmedilen tazminat miktarına göre; olayda, Borçlar Kanununun 43. maddesinin öngördüğü koşulların oluşmadığı gözetilmeksizin anılan maddeye dayanılarak tazminattan indirim yapılması isabetsizdir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının tümüyle silinerek yerine;
+“1- 15.132,12-YTL maddi tazminatın olay tarihi olan tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin maddi tazminat talebinin reddine,
+2-Alınması gereken 817,13-YTL ilam harcından peşin alınan 204,30-YTL’nin indirimi ile kalan 612,83-YTL ilam harcının davalıdan tahsili ile Hazine’ye gelir kaydına,
+3-Davacı tarafından başvurma ve peşin harç olmak üzere yatırılan toplam 625,93-YTL harcın davalıdan tahsili ile davacıya verilmesine,
+4- Davacı tarafça yapılan 737,80-YTL yargılama giderinin davalıdan alınarak davacıya verilmesine
+5-Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre, avukat ile temsil edilen davacı yararına hüküm altına alınan maddi tazminat miktarı üzerinden 1.813,21-YTL, avukatlık ücretinin davalıdan alınarak davacıya verilmesine,” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, davacı yararına takdir edilen 550.00YTL duruşma avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz edenlere yükletilmesine,03.06.2008 gününde oybirliği ile karar verildi.
