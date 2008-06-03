@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/3376 E. , 2008/4173 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 3. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanıklar ..., ... ’in beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden,Yargıtay C.Başsavcılığı tarafından dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+Dosya kapsamına göre; suç tarihi olan 10.12.2004 itibariyle sanıklara isnat olunan gerçeğe aykırı beyanda bulunma suçu için İcra ve İflas Kanunu’nun 338/1. maddesinde bir aydan altı aya kadar hafif hapis cezasının öngörülmüş olması nedeniyle sanıkların lehine olan 765 TCK’nun 102/5 ve 104/2. maddeleri uyarınca üç yıllık zamanaşımı süresine tabidir. Hal böyle olunca; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar borçlu sanıkların lehine olan 765 sayılı TCK.nun 102/5 ve 104/2. maddelerinde gösterilen zamanaşımı süresinin dolduğu anlaşılmakla, hükmün İİK.nun 366. maddesi gereğince BOZULMASINA, 1412 sayılı CMUK.nun 322/1. ve 765 sayılı TCK.nun 102/5, 104/2. maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 03.06.2008 gününde oybirliğiyle karar verildi.
