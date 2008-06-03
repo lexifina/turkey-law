@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/3672 E. , 2008/6560 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde eğitim ve öğretim giderinden kaynaklanan 20.642.588.000 TL.nin sarf tarihinden faiziyle tahsili, ıslah dilekçesiyle ilaveten 8.10.1997 tarihi itibariyle oluşan kur farkının ve 8.10.1997 ile 23.7.1998 tarihleri arasında işleyecek faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, davalılardan ...'ın Fen-Edebiyat Fakültesinde araştırma görevlisi iken 2547 Sayılı Yasanın 33. maddesi uyarınca lisansüstü eğitim için Almanya'ya gittiğini, ancak süresi içerisinde eğitimini tamamlayamaması nedeniyle ilişiğinin kesildiğini, davalıya eğitimi boyunca yapılan masrafların iki katının 20.642.588.000 TL olduğunu, yapılan bu masrafların sarf tarihlerinden itibaren yasal faiziyle tahsilini istemiş, ıslah dilekçesiyle de ayrıca 8.10.1997 tarihi itibariyle oluşacak kur farkını ve 8.10.1997 ile 23.7.1998 tarihleri arasında işleyecek yasal faizin de davalılardan tahsilini istemiştir.
+Dava, zorunlu hizmet karşılığı olan kurum alacağının tahsili istemine ilişkin olup, taraflar arasındaki uyuşmazlığın 8.7.2006 günlü Resmi Gazetede yayımlanarak yürürlüğe girmiş bulunan 5535 Sayılı "Bazı Kamu Alacaklarının Tahsil ve Terkinine İlişkin Yasa"nın 2. maddesiyle 2547 Sayılı Yüksek Öğretim Yasasına eklenen Geçici 53. madde hükmü çerçevesinde değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmek üzere mahkeme kararının bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 3.6.2008 gününde oybirliğiyle karar verildi.
