@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/63 E. , 2008/6081 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili tarafından dava dışı .....’e yaptırılacak poşet çanta işi için 1.500.00 YTL tutarında çek verildiğini, ancak bu kişinin verilen işi yapmadığı halde çeki davalıya ciro ettiğini, davalı tarafından da müvekkili aleyhine icra takibine geçildiğini, bu takip nedeniyle davalıya 500.00 YTL ödeme yapıldığını belirterek, anılan takip dosyası dayanağı çekten dolayı davalıya borçlu olmadıklarının tespitine, ödene tutarın istirdadına karar verilmesini, talep ve dava etmiş, 30.1.2007 tarihli dilekçe ile çekle ilgili ödenen 2.035.YTL’nin faiziyle istirdadını istemiştir.
+Davalı vekili, müvekkilinin takibe konu çeki ciro yoluyla devir aldığını, çek bedeli ödenmeyince çekin takibe konulduğunu belirterek, davanın reddini savunmuştur.
+Mahkemece kötüniyeti ispatlanmadığı sürece davacı tarafından ileri sürülen hususların 3.kişi durumundaki davalıya karşı ileri sürülemeyeceği, ancak takip dayanağı çekin ibraz şeklinin herhangi bir tarih taşımadığından TTK.nun 708 ve 720/2.maddesi uyarınca geçerli bir ibrazdan söz edilemeyen dayanak belgenin kambiyo senedi vasfında olmadığı, alacağın ciro ile davalıya intikalinden ve davalının alacaklı olduğundan söz edilemeyeceği gerekçesiyle davanın kabulüne,takibe konu 31.5.2006 tarih ve 1.500.00 YTL miktarlı çek nedeniyle davacının davalıya borçlu olmadığının tespitine ve istirdat talebinin kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 03.06.2008 gününde oybirliğiyle karar verildi.
