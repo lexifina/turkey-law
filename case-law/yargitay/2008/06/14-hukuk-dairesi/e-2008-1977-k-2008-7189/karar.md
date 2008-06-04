@@ -1,0 +1,12 @@
+(Kapatılan)14. Hukuk Dairesi 2008/1977 E. , 2008/7189 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 01.11.2005 gününde verilen dilekçe ile tapu iptali ve pay tescili istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 30.11.2007 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 03.06.2008 günü için yapılan tebligat üzerine temyiz eden davacı ve vekili Av. ... ile karşı taraf davalı ve vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Dava, inanç ilişkisine dayalı tapu iptali ve tescil istemine ilişkindir.
+Mahkemece, dava reddedilmiş, hükmü davacı temyiz etmiştir.
+İnanç sözleşmesi, inananla inanılan arasında yapılan onların hak ve borçlarını belirleyen, inançlı işlemin sona erme sebeplerini ve devredilen hakkın inanılan tarafından kullanılma, yönetilme ve inanana iade şartlarını içeren borçlandırıcı bir işlemdir.
+5.2.1947 tarih 20/6 sayılı İçtihadı Birleştirme Kararında belirtildiği gibi; inanç sözleşmesi, inanılana bir hakkın kullanılmasında davranışlarını, inananın tespit ettiği amaca uydurmak borcunu yükler. Diğer bir anlatımla; inanan inanılan namına yapılacak bir işlemden sonra, taşınmazın mülkiyetini ona (inanana) geçirme yükümlülüğü altına girmiştir. Bu yükümlülüğün yerine getirilmemesi halinde bunun dava yoluyla hükmen yerine getirilmesi istenebilir. İnanç sözleşmesi anılan İçtihadı Birleştirme Kararı uyarınca ancak, yazılı delil ile kanıtlanabilir. Bu yazılı delil, tarafların getirecekleri ve onların imzalarını taşıyan bir belge olmalıdır.
+Somut uyuşmazlıkta, yanlar arasındaki inanç ilişkisini düzenleyen yazılı delil olmadığından, davanın reddedilmiş olması sonuç olarak doğrudur.
+Yapılan yargılamaya, toplanan deliller ve tüm dosya içeriğine göre davacının bütün temyiz itirazlarının reddiyle sonuç olarak usul ve yasaya uygun hükmün gerekçesinin HUMK.nun 438/son maddesince değiştirilerek düzeltilmesine ve GEREKÇESİ DÜZELTİLMİŞ BU ŞEKLİYLE ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına 550,00 YTL duruşma vekalet ücretinin davacıdan alınıp davalıya verilmesine, 04.06.2008 gününde oybirliği ile karar verildi.
