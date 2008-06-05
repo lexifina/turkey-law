@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/4573 E. , 2008/8401 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 126 ada 1,3,4,7 ve 8 parsel sayılı taşınmazlar, avlululu ahşap ev, tarla ve ham ... niteliği ile tesbit edilmiştir. Davacı ... Yönetimi, taşınmazların orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne, kısmen reddine ve dava konusu 126 ada 1, 3 ve 8 parsel sayılı taşınmazların tümünün, 4 ve 7 parsel sayılı taşınmazların orman ve ... bilirkişilerin müşterek raporlarında (A) ile işaretli kısımlarının orman niteliği ile Hazine adına, 4/B harfi ile gösterilen sarıya ... 3458.45 m2'lik alanın ... adına, 7/B harfi ile gösterilen 1828.87 m2'lik alanın ... ... adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi ve davalı Hazine tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada temyize konu 1, 3 ve 8 sayılı parsellerin tamamı ile 4 ve 7 parsellerin krokide (A) harfi ile işaretli kısımlarının orman sayılan yer olduğu, (B) harfi ile işaretli kısımların orman sayılmayan yerlerden olması nedeniyle, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 05/06/2008 gününde oybirliği ile karar verildi.
