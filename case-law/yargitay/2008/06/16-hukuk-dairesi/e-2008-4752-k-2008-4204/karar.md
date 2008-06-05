@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/4752 E. , 2008/4204 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 103 ada 134, 135, 136, 140 ve 142 parsel sayılı 5721,11, 26795,63 ve 35837,79, 32645,36 ve 16326,99 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malikhaneleri açık bırakılmak suretiyle tesbit edilmiştir. Davacılar tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsellerin tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda; davanın kabulüne ve çekişmeli parsellerin .... mirasçıları adına tesciline, 103 ada 142 parsel sayılı taşınmazın beyanlar hanesine, üzerinde bulunan iki katlı kargir evin ... tarafından yaptırıldığının şerh düşülmesine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 05.06.2008 gününde oybirliği ile karar verildi.
