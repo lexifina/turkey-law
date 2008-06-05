@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/4038 E. , 2008/4203 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 105 ada 19 ve 126 ada 1 parsel sayılı 1516.24 ve 2840.67 metrekare yüzölçümündeki taşınmazlardan 19 parsel okul, lojman ve uygulama bahçesi, 1 sayılı parsel su deposu ve arsa olması nedeniyle davalı ... adına tesbit edilmiştir. Davacı Hazine, yasal süresi içinde davalı lehine iktisap koşullarının oluşmadığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, kısmen reddine ve çekişmeli 105 ada 19 sayılı parselin ve 126 ada 1 sayılı parselin fen bilirkişisinin 10.9.2007 tarihli rapor ve krokisinde taralı olarak gösterilen 48 metrekarelik bölümünün tesbit gibi davalı adına, 126 ada 1 sayılı parselin aynı raporda belirtilen 2800,67 metrekarelik kalan kısmının ise hali arazi vasfıyla Hazine adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 05.06.2008 gününde oybirliği ile karar verildi.
