@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2008/5603 E. , 2008/6143 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+- K A R A R -
+
+Uyuşmazlığın kasko sigorta sözleşmesinden kaynaklanmasına göre, kararın temyiz incelemesi Dairemizin görevi dışındadır.
+
+SONUÇ : Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yüksek 17.Hukuk Dairesi Başkanlığına gönderilmesine, 05.06.2008 gününde oybirliğiyle karar verildi.
