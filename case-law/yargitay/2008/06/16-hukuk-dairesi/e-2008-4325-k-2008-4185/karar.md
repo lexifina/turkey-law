@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2008/4325 E. , 2008/4185 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı Abdülhamit Köksal’a ait nüfus kaydının getirtilerek dosya içerisine konulması,
+2- Dava konusu 679 parsel sayılı taşınmazı tüm komşu taşınmazları ile birlikte gösteren daha geniş sınırlı kadastro pafta örneğinin getirtilerek dosya içerisine konulması,
+3- Dava konusu 679 parsel sayılı taşınmaza komşu 342, 537, 660, 661, 662, 663, 671, 672, 673, 675, 676, 677, 680, 681, 682, 683, 795 parsel sayılı taşınmazlar ve getirtilecek geniş sınırlı kadastro pafta örneği ile belirlenecek diğer komşu taşınmazlara ait onaylı tutanak fotokopilerinin, varsa tesislerinden itibaren tüm tedavülleriyle dayanakları kayıtların ve tespitleri kesinleşmişse tespit sonrası oluşmuş tapu sicil veya orta malları sicil kayıtlarının getirtilerek dosya içerisine konulması,
+4- Davacı adına tescile karar verilen ve 18.05.1989 tarihli uzman bilirkişi raporunda “A” ve “B” harfleri ile gösterilen taşınmazları tüm komşu taşınmazlarıyla birlikte gösteren geniş sınırlı kadastro pafta örneğinin getirtilerek dosya içerisine konulması,
+5- Davacı adına tescile karar verilen ve 18.05.1989 tarihli uzman bilirkişi raporunda “A” ve “B” harfleri ile gösterilen taşınmazlara komşu 339 parsel sayılı taşınmaz ile getirtilecek geniş sınırlı pafta örneğiyle parsel numaraları belirlenerek “A” harfi ile gösterilen taşınmaza güney, batı ve kuzeybatı yönlerden komşu taşınmazlara ait onaylı tutanak fotokopilerinin, varsa tesislerinden itibaren tüm tedavülleriyle dayanakları kayıtların ve tespitleri kesinleşmişse tespit sonrası oluşmuş tapu sicil veya orta malları sicil kayıtlarının getirtilerek dosya içine konulması,
+6- Dava konusu taşınmazlara komşu 337, 338, 340 ve 341 parsel sayılı taşınmazların tespit dayanağını oluşturan tapu ve vergi kayıtlarının tesislerinden itibaren tüm tedavülleriyle getirtilerek dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 05.06.2008 gününde oybirliğiyle karar verildi.
