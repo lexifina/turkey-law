@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/130 E. , 2008/6228 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vek.Av. ... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, davacıların keşidecisi davalının lehdarı bulunduğu 15.05.2005 tanzim, 01.06.2005 vadeli iki adet malen düzenlenen 15.000.00 YTL’ lik iki bononun teminat olarak verildiği ve arkalarında da teminat senedidir ibarelerinin yazılı olduğu, bu yazının kesilerek bononun icra takibine konu edildiği bu nedenle bonolarla borçlu olunmadığının tespiti istemine ilişkin menfi tespit davasıdır.
+Davalı vekili, davacıların bononun teminat olarak verildiğini kanıtlamak durumunda olduklarını müvekkilinin tacir olmadığını ve defter tutmadığını belirterek davanın reddini ve tazminata hükmedilmesini istemiştir.
+Mahkemece yapılan yargılama ve Adli Tıp Kurumundan alınan rapor sonucu davacıdan teminat iddiasını yazılı delille kanıtlayamadığı, yemin de teklif etmediği, bu nedenle kanıtlanamayan davanın reddine, icra takibi ihtiyati tedbir kararı ile durdurulduğundan %40 tazminatın davacılardan alınarak davalıya verilmesine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 550.00.YTL duruşma vekalet ücretinin, davacıdan alınarak, davalıya ödenmesine, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, 05.06.2008 gününde oybirliğiyle karar verildi.
