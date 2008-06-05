@@ -1,0 +1,14 @@
+21. Hukuk Dairesi 2007/15736 E. , 2008/8702 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Rize 1. Asliye Hukuk (İş)Mahkemesi
+TARİHİ : 31/05/2007
+NUMARASI : 2006/699-2007/295
+
+Davacı, 19.6.1980 tarihinde bir gün çalıştığının tespiti ile aksine Kurum işleminin iptaline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava, nitelikçe, davacının davalı işyerinde geçen ve Kuruma kayıt ve tescil edilmeyen hizmetlerinin tesbiti istemine ilişkindir. Bu yönüyle, uyuşmazlığın Sosyal Sigortalar Kanunundan kaynaklandığı açıktır. Öte yandan, Sosyal Sigortalar Kanununda, yetki ile ilgili bir düzenlemenin mevcut olmadığı da ortadadır. Hal böyle olunca, uyuşmazlığın 5521 Sayılı Yasanın 15.maddesinin yollamada bulunduğu Hukuk Usulü Muhakemeleri Kanunun 9.ve 17. maddeleri gereğince çözümlenmesi gerektiği söz götürmez. Yukarıda sözü geçen 9.maddeye göre, kurum merkezinin bulunduğu Ankara İş Mahkemesinde dava açabileceği gibi, 17.maddeye göre de, işyerinin bulunduğu Trabzon'da da dava açılabilir. Somut olayda, davaya konu uyuşmazlık Trabzon İl Müdürlüğü işleminden kaynaklanmaktadır. Tüzel kişilere karşı açılacak davalarda genel yetkili mahkeme, tüzel kişilerin yerleşim yerinin, yani merkezinin bulunduğu yer mahkemesi olmakla birlikte, şube işlemleri nedeniyle açılacak dava, taraf olarak bağlı bulunulan merkez davalı gösterilerek, şubenin bulunduğu yerde de açılabilir. “Kurum adına işlem yapmaya yetkili bulunmak” şubenin tanımından ortaya çıkan bir sonuç olup, şubenin bulunduğu yer mahkemesinin yetkili olmasında tek başına yeterli değildir. Şubenin bulunduğu yer yetkisi, o şubenin yapmış olduğu işlemlerden, davacıya ait işlemlerin yürütülmesinden doğan uyuşmazlıklarda geçerli bulunmaktadır. Davaya konu Kurum işlemi Trabzon İl Müdürlüğünce yapılmıştır. Davalı Kurumun Rize’de de şubesinin bulunmasına karşın, uyuşmazlığa konu Kurum işleminin bu şube muamelesinden kaynaklanmamış olması karşısında, o yer iş mahkemesi yetkili kabul edilemez. Yargıtay Hukuk Genel Kurulunun 16.04.2008 gün ve 2008/10-29 Esas,2008/334 Karar sayılı ilamı da bu yöndedir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın dava dilekçesinin yetki yönünden reddine, dava dosyasının istek halinde Trabzon İş Mahkemesi'ne gönderilmesine karar verilmesi gerekirken işin esasına girilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, 05.06.2008 gününde oybirliğiyle karar verildi.
