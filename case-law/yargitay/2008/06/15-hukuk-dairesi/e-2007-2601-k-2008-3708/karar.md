@@ -1,0 +1,18 @@
+(Kapatılan)15. Hukuk Dairesi 2007/2601 E. , 2008/3708 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hüküm taraf vekillerince temyiz edilmiş, davalı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat Sevilay Demirsu .... Davalı vekili gelmedi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okundu sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, tazminat istemi ile açılmış, mahkemece davanın kısmen kabulüne karar verilmiş, karar taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle davalı yüklenici tarafından inşaat ruhsatı alınmadan taşınmaz üzerindeki eski binanın yıkılmasında davalı yüklenici kusurlu görüldüğünden davacı arsa sahibinin tüm, davalı yüklenicinin aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddi gerekmiştir.
+2-Taraflar arasındaki ... 1. Noterliği’nin 20.06.2000 tarihli düzenleme şeklinde inşaat sözleşmesinde dava konusu parsel üzerine 15 daireli bina yapılması, 5 dairenin anahtar teslimi olarak davacı arsa sahibine teslim edilmesi, inşaat süresinin Anıtlar Kurulu kararından itibaren 12 ay olması kararlaştırılmıştır. Bu sözleşmede davacı arsa sahibinin oturacağı evin kiralarının, davalı yüklenici tarafından ödeneceğine dair bir düzenleme bulunmamaktadır. Dosya içerisinde bulunan ... 1. Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu’nun 24.09.2003 günlü kararından taşınmaz üzerine inşaat yapılabileceği, ancak sözleşmede kararlaştırıldığı şekilde 15 daireli bir bina yapılmasının mümkün olmadığı anlaşılmaktadır. Davalı yüklenici davacı arsa sahibinin Kültür ve Tabiat Varlıklarını Koruma
+Kurulu kararı uyarınca daha az daireli bir bina yapılmasını kabul etmediğini savunmuştur. Davacı arsa sahibi de davalı yüklenicinin sözleşmede kararlaştırılan şekilde inşaatın yapılacağı konusunda kendisini oyaladığını iddia etmektedir. Kültür ve Tabiat Varlıklarını Koruma Kurulu’nun 24.09.2003 günlü kararı uyarınca sözleşmenin ifası imkânsız hale gelmiştir. Bu imkânsızlık objektif imkânsızlıktır. Daha az daireli inşaat yapılması konusunda da tarafların iradeleri birleşmemiştir. Sözleşmede kararlaştırılan sayıda daire bulunan bir bina yapılamaması davalı yüklenicinin kusurundan kaynaklanmadığından, davacı menfi zararının tanzimini isteyemez. Ayrıca yukarıda da belirtildiği gibi davacının dava konusu yaptığı ve mahkemece de karar altına alınan davacının kiraladığı evin kira bedelinin yüklenici tarafından ödenmesine ilişkin sözleşmede bir düzenleme de bulunmamaktadır.
+Bu durumda mahkemece davacının ödenen kira paralarına ilişkin isteminin de reddine karar verilmesi gerekirken, bu istemin kabul edilmesi doğru olmamıştır.
+Yapılacak ...; taşınmaz üzerindeki eski binanın yıkılmasından dolayı bilirkişilerce belirlenen 4.338,00 YTL tazminatın karar altına alınmasından, fazla istemlerin ise reddine karar verilmesinden ibarettir.
+Kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davacının tüm, davalının sair temyiz itirazlarının reddine, 2. bent uyarınca kararın davalı yararına BOZULMASINA, duruşmada vekille temsil olunmayan davalı yararına vekâlet ücreti takdirine yer olmadığına aşağıda yazılı bakiye 0,90 YTL temyiz ilam harcının temyiz eden davacıdan alınmasına, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 05.06.2008 gününde
