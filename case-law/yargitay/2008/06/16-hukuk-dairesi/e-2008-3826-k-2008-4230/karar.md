@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/3826 E. , 2008/4230 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı Hazinenin dayanağı olan Mayıs 1932 tarih 214 numaralı tapu kaydının tesisinden itibaren tüm tedavüllerinin mahalli Tapu Sicil Müdürlüğü ile Tapu ve Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından celbi ile dosya içerisine konulması,
+2- ...’a ait kök tapu kayıtları olan Ağustos 314 tarih 122 numaralı ve K.Evvel 329 tarih 33 numaralı tapu kayıtlarının ve Hazinenin dayanağı Mayıs 1932 tarih 214 numaralı tapu kayıtlarının Kadastro sırasında revizyon görüp görmediği, revizyon görmüş ise tespitin kesinleşip kesinleşmediğinin araştırılarak revizyon gördükleri parsellere ait onaylı tutanak örneklerinin ve mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin,
+3- Yukarı ... veya Aşağı ... arazisi içinde kalan taşınmazlara ilişkin Hazine tarafından Mayıs 1932 tarih 214 numaralı tapu kaydına dayanılarak açılan ve derdest bulunan dava dosyası olup olmadığının araştırılarak; var ise davaya konu parsellere ait onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin celbi ve dosyasına konulması, dava açılmamış ise, bu yönün belgelendirilmesi bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 06.06.2008 gününde oybirliğiyle karar verildi.
