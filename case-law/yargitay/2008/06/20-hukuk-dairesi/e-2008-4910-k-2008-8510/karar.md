@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/4910 E. , 2008/8510 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 21.11.2005 gün ve 2005/10188-13788 sayılı bozma kararında özetle: "Hükme dayanak alınan ... bilirkişi krokisinde taşınmazın doğusunda ... gösterildiği halde, orman bilirkişi raporunda ayrı ... taşınmazın batısında gösterilmiş, bu durumda iki rapor arasındaki sınırlar yön itibariyle birbiri ile çakışmaktadır. Kararın eki olan krokinin infaza elverişli olması gerekir. Taşınmazın ... ve çayın aktif yatağında kalıp kalmadığı, arada kot farkı bulunup bulunmadağı, bu haliyle imar ve ihyaya konu yerlerden olup olmadığının belirlenmesi için jeoloji mühendisi bilirkişi taşınmazın başında dinlenilmeli ve oluşacak sonuca göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne, ... Köyünde bulunan 26.12.2007 tarihli krokide (A)=1127.13 m2'lik taşınmazın 19/30 hissesinin tarla niteliği ile davacı ... adına, 11/30 hissesinin tarla niteliği ile Hazine adına karar verilmiş, hüküm davalı Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yaasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu ve genel arazi kadastrosu yapılmamıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına yükletilmesine 09/06/2008 gününde oybirliği ile karar verildi.
