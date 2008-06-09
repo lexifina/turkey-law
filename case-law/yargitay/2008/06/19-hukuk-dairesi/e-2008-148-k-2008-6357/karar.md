@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/148 E. , 2008/6357 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı, davalı vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av. ..... ile davalılardan ... İnş. AŞ. vek.Av. .... gelmiş, diğer davalı taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçelerinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı şirketlere satılan malzeme bedelinin ödenmediğini alacağın tahsili için yapılan icra takibine itiraz edildiğini iddia ederek itirazın iptalini talep ve dava etmiş, 10.04.2006 tarihli dilekçesiyle davaya alacak davası olarak devamını istemiştir.
+Davalılar savunmalarında, borcun ödendiğini takibin haksız ve kötü niyetli olduğunu beyan ederek davanın reddini istemişlerdir.
+Mahkemece, taraflar arasında düzenlenen satış sözleşmesinin H/4.maddesine göre davacının ödemelerin gecikmesi halinde vade farkı talep edebileceğinin düzenlendiği gerekçesiyle, düzenlenen bilirkişi raporuna göre davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle, davalıların temerrütlerinin icra takibi ile oluştuğu ve sözleşmede vade farkı ödenmesine yönelik hüküm bulunduğu gözetilerek yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamasına göre taraf vekillerinin temyiz itirazlarının reddiyle hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalılardan ... İnş. AŞ. yararına takdir edilen 550.00.YTL duruşma vekalet ücretinin, davacıdan alınarak, davalılardan ... İnş. AŞ.' ye ödenmesine, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, 09.06.2008 gününde oybirliğiyle karar verildi.
