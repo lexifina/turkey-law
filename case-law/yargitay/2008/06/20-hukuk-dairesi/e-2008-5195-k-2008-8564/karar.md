@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/5195 E. , 2008/8564 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar dava dilekçesinde sınırını bildirdiği ... Köyü ... mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşamı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemişler, Orman Yönetimi davaya müdahil olmuştur. Mahkemece davacıların davasının reddine, müdahil Orman Yönetiminin davasının kabulüne, ... bilirkişi krokisinde (A) ile gösterilen 25750 m2 yüzölçümündeki taşınmazın orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce orman kadastrosu yapılmamıştır. Genel arazi kadastrosu işlemi 15.04.1959 tarihinde yapılmış ve kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın çalılık yerlerden olması nedeniyle tesbit harici bırakıldığı, taşınmaza bitişik yada yakın komşu parsellerin yapılan keşifleri sırasında davaya konu yerlerin çalılık ve taşlık olarak gösterildiği, komşu taşınmazların keşif tarihlerinden bu davanın açıldığı tarihe kadar dahi zilyetlikle taşınmaz edinme koşullarının davacı yararına oluşmadığı, esasen dava konusu taşınmazın belirlenen niteliğine göre kazandırıcı zamanaşımı yoluyla edinilebilecek yerlerden de olmadığı belirlenerek yazılı olduğu gibi hüküm kurulmasında isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 09/06/2008 gününde oybirliği ile karar verildi.
