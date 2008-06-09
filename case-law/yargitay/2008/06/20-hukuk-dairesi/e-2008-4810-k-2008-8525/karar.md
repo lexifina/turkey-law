@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2008/4810 E. , 2008/8525 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 101 ada 1 parsel sayılı 5713875,47 m2 yüzölçümündeki taşınmaz, orman niteliği ile Hazine adına tespit edilmiştir. Davacı ... ..., 101 ada 1 parsel içinde kalan ve sınırları gösterilen yaklaşık 10 dönüm yüzölçümlü taşınmaza yönelik olarak kazandırıcı zamanaşımı zilyetliği iddiası ile dava açmıştır. Mahkemece davanın feragat nedeniyle reddine, çekişmeli 101 ada 1 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm davacı tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın reddi yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; davalı Hazine ve Orman Yönetimi lehine 3402 Sayılı Yasanın 31. madde ilkeleri gözönünde alınmadan 500.00.-’... YTL vekalet ücreti verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasında yer alan “500.00.-‘... YTL vekalet ücretinin” cümlesi kaldırılarak; bunun yerine, “150.00.-‘şer YTL vekalet ücretinin” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 09/06/2008 gününde oybirliği ile karar verildi.
