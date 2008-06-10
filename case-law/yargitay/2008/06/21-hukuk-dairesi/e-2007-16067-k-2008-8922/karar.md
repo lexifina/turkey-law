@@ -1,0 +1,21 @@
+21. Hukuk Dairesi 2007/16067 E. , 2008/8922 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Hani Asliye Hukuk Mahkemesi
+TARİHİ : 21/12/2006
+NUMARASI : 2005/37-2006/128
+
+Davacı, davalı işveren nezdinde 20.2.2004-2.4.2004 tarihleri arası çalıştığının tesbiti ile işçilik alacaklarının tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılar vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere ve özellikle temyiz edenin sıfatına göre davalı S.G.K vekilinin .. nolu davalı H.Belediye Başkanlığı vekilinin 2 nolu bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2-Dava, davacının davalı işveren Belediye Başkanlığına ait işyerinde 20.02.2004-02.04.2004 tarihleri arasında geçen ve Kuruma bildirilmeyen 42 günlük çalışmasının tespiti ile bir kısım işçilik alacaklarının davalı işverenden tahsili istemine ilişkindir.
+Mahkemece hizmet tespiti davasının reddine, işçilik alacakları davasının kısmen kabulüne karar verilmiştir.
+Dosyadaki kayıt ve belgelerden; davalı işverene ait ... sigorta nolu işyerinden davacının 3.7.2001, 22.4.2003 ve 19.2.2004 tarihlerinde işe başladığına dair işe giriş bildirgelerinin verildiği, davalı işyerinden 2001/2.dönem ile 28.12.2001 tarihleri arasında 175 gün, 22.4.2003-31.12.2003 tarihleri arasında 250 gün, 20.2.2004-2.4.2004 tarihleri arasında 43 gün bildirimin olduğu, işyerinin 1.4.1994 tarihinde 506 sayılı Yasa kapsamına alındığı, işverence tutulan 2.4.2004 tarihli tutanakta davacının da aralarında bulunduğu 18 işçinin 29.3.2004-2.4.2004 tarihleri arasında işe gelmediğinin belirlendiği anlaşılmaktadır.
+Mahkemece verilen davacının hizmet tespitine ilişkin talebinin reddine ilişkin hüküm yerindedir. Ancak hükme esas alınan işçilik alacaklarına ilişkin bilirkişi raporunda, davacının mevsimlik işçi veya geçici işçi statüsünde olup olmadığı tartışılıp belirlenmeden ve davacı işçi ile davalı işveren Belediye Başkanlığı arasında geçerli T.İ.S olup olmadığı var ise getirtilip incelenmeden, yine 2004/827 esas sayılı dosya arasında bulunan ücret bordrolarındaki veriler esas alınmak suretiyle hesaplama yapıldığı görülmektedir. Bilindiği gibi yıllık ücretli izin alacağı yönünden işin mevsimlik veya geçici iş olması önem arzetmektedir. Niteliklerinden ötürü bir yıldan az süren mevsim veya kampanya işlerinde çalışanlar yıllık ücretli izin hakkından istifade edemez. Yine Toplu İş Sözleşmesinde her sezon bir kıdem yılı olarak kabul edilen mevsimlik işlerde işçiye ödenecek kıdem tazminatına esas alınacak ücretin, bir sezonda aldığı ücret ve bu ücrete yansıması gereken sosyal yardımlar toplamı 365’e bölünmek suretiyle tespit edileceği belli olduğundan işin mevsimlik veya geçici olduğunun açıkça belirlenmesi gerekmektedir.
+Hal böyle olunca hesap raporunun hükme dayanak alınacak nitelikte olduğundan söz edilemez.
+Yapılacak iş; davacı ile davalı işveren Belediye Başkanlığı arasında ferdi veya toplu iş sözleşmesinin olup olmadığını araştırmak varsa getirtmek, davacının geçici veya mevsimlik işçi olup olmadığını açıkça belirlemek, davacının yıllık ücretli izin alacağına hak kazanıp kazanmadığını, T.İ.S var ise davacının T.İ.S.'ne taraf sendikaya üye olup olmadığı, dayanışma aidatı ödeyerek T.İ.S.'den yararlanıp yararlanmadığı, T.İ.S.'den istifade edebiliyorsa T.İ.S'deki mevsimlik veya geçici işçilere ilişkin hükümler gözetilerek ve mahkemenin 2004/827 Esas nolu dosyasında bulunan davacının en son ücret bordrosu da getirtilerek işçilik alacaklarına ilişkin hesap yaptırılarak sonucuna göre karar vermektir.
+3- Davalı S.G.K Başkanlığı hizmet tespit davasının tarafı olup bu dava reddedildiğine göre davalı Kurum yararına avukatlık ücretine hükmedilmemiş olmasıda isabetsizdir.
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde ilgiliye iadesine, 10.06.2008 gününde oybirliğiyle karar verildi.
