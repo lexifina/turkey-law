@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2008/3404 E. , 2008/4292 K.
+
+"İçtihat Metni"MAHKEMESİ : FOÇA İCRA MAHKEMESİ
+
+Taahhüdü ihlal etmek eylemi ile hükmen teslim edilen taşınmaza yeniden tecavüz etmek suçundan borçlu sanık ... hakkında açılan davada taahhüdü ihlal etmek eyleminden hakkında açılan davada şikayet hakkının düşürülmesine, hükmen teslim edilen yere yeniden tecavüz etmek suçundan ise beraatine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının tetkiksiz iade, onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak,
+GEREĞİ GÖRÜŞÜLDÜ:
+Taahhüdü ihlal eyleminden dolayı borçlu hakkında kurulan hükme yönelik temyiz incelemesi sonucunda;
+Yargıtay Ceza Genel Kurulu'nun 25.04.2006 gün, 2006/123 esas ve 2006/127 sayılı kararında da işaret olunduğu üzere, 1 Haziran 2005 tarihinde yürürlüğe giren 5358 sayılı Yasa’nın 21. maddesi ile değiştirilen İİK'nun 353. maddesi uyarınca müeyyidesi disiplin ve tazyik hapsi olarak belirlenen eylemlerden dolayı yapılacak yargılama sonucu verilecek tüm kararların niteliğine bakılmaksızın tefhim ve tebliğ tarihinden itibaren 7 gün içerisinde yargı çevresinin bulunduğu Ağır Ceza Mahkemesine itiraz edilebileceği açıkça hükme bağlandığı gözetilmeden temyiz yoluna başvurulması isabetsizdir. Taahhüdü ihlal eylemine yönelik temyiz isteminin reddiyle, İİK'nun 353/1 ve devamı maddeleri gereğince itiraz merciince karar verilmek üzere dosyanın incelenmeksizin istem gibi mahalli mahkemesine İADESİNE,
+Hükmen teslim edilen taşınmazı yeniden tecavüz etmek suçundan dolayı sanık hakkında kurulan hükme ilişkin temyiz incelemesi sonucunda ise;
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK.’nun 366. maddesi uyarınca istem gibi ONANMASINA, 10.6.2008 gününde oybirliğiyle karar verildi.
