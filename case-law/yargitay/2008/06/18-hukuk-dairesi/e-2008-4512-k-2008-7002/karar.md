@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/4512 E. , 2008/7002 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... vd. aralarındaki tespit ve tescil davasına dair Karakoçan Asliye Hukuk Mahkemesinden verilen 11.6.2007 günlü ve 2006/161-2007/140 sayılı hükmün bozulması hakkında Dairece verilen 4.2.2008 günlü ve 2007/10571-2008/846 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Düzeltilmesi istenilen Yargıtay ilamında açıklanan gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK.nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE, takdiren 160,00 YTL para cezasının düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 10.06.2008 gününde oybirliğiyle karar verildi.
