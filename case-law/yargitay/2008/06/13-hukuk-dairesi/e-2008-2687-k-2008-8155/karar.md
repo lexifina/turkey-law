@@ -1,0 +1,9 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/2687 E. , 2008/8155 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1- ... Arsa Ofisi Koll. Şti. (...,... Ort.) 2-...Arsa Ofisi Ltd. Şti. vekili avukat ... 3-...Arsa Ofisi Koll. Şti.( ...,... Ortaklığı) 4-...Arsa Ofisi Koll. Şti. (...,... Ortaklığı 5-... inş. Ltd. Şti. aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden(Tüketici Mahkemesi Sıfatıyla) verilen 22.10.2007 gün ve 1396-382 sayılı hükmün taraflarca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+
+Mahkemenin, ... Cumhuriyet Başsavcılığına yazdığı 20.2.2008 tarih ve 1999/1396 2007/382 sayılı yazısı ile adli müzaharet kararı verilen dava dosyasının temyiz incelemesi yapılmak üzere dairemize gönderilmesi istenilmiş ise de temyize cevap dilekçesi ile hükmü temyiz eden davalılardan ...Arsa Ofisi Kollektif Şirketi ile ...Arsa Ofisi Villa İnş. Taah. Turizm Ltd. Şti için verilmiş bir adli müzaharet kararına rastlanılmadığı gibi bu davalılar yönünden 22.10.2007 günlü oturumda bu yöndeki talebin reddedildiği anlaşılmaktadır. Adı geçen davalılar hakkında verilmiş bir adli müzaharet kararı verilmiş ise eklenerek gönderilmesi, yok ise bu hususun tevsikinden sonra adı geçen davalılardan 26.1.1985 günlü 1984/5 esas ve 1985/1 sayılı Y.İ.B.K uyarınca temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödendiği belgelendirilmemiş olduğundan HUMK 434/3 maddesi gereğince işlem yapılmak üzere dosyanın mahalline geri çevrilmesi gerekir.
+2-Adı geçen davalılar yönünden verilmiş bir adli müzaharet kararını bulunması veya süresi içerisinde istenilen harcı ikmal etmeleri durumunda karşı temyiz dilekçelerinin davacı tarafa tebliğinden ve cevap süresi beklenildikten sonra dosyanın iadesi gerekir.
+SONUÇ:Yukarıda birinci ve ikinci bentte belirlenen eksikliklerin giderilmesinden sonra iadesi için dosyanın mahalline GERİ ÇEVRİLMESİNE,
+11.6.2008 gününde oybirliğiyle karar verildi.
