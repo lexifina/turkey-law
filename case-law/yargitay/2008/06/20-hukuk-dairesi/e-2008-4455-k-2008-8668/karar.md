@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/4455 E. , 2008/8668 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R 1964
+yılında yapılan kadastro sırasında ... ... Mahallesinde bulunan 1612 parsal sayılı 19 hektar 1.125 m2 yüzölçümündeki taşınmaz, Ağustos 1959 tarih 72 sıra nolu tapu kaydı uygulanarak orman fidanlığı ve tesisleri niteliği ile ... adına tespit ve tescil edilmiştir. Daha sonra 2399 parsel ile dava dışı parsellere ifraz edilmiştir. 2399 parsel sayılı 6.569,57 m2 yüzölçümündeki taşınmaz tarla niteliği ile Hazine adına tapuda kayıtlıdır. Davacı ... Yönetimi, 2399 parsel sayılı taşınmazın, orman sayılan yerlerden olduğu, orman sınırları içine alınması ve orman niteliği ile Hazine adına tescil edilmesi istemiyle dava açmıştır. Mahkemece, davanın kısmen kabulüne, orman ve ... bilirkişi tarafından ortak düzenlenen krokili raporda A ile işaretlenen 5.742,65 m2 yüzölçümlü bölümünün orman sınırlama haritası içine alınmasına karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna itiraz ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 31.10.2005 tarihinde ilan edilerek kesinleşmeyen orman kadastrosu ve 3302 Sayılı Yasanın 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına11.06.2008 gününde oybirliği ile karar verildi.
