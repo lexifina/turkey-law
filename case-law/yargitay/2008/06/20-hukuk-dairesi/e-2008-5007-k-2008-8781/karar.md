@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/5007 E. , 2008/8781 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı gerçek kişiler tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 30.04.2007 tarih 3509-5447 sayılı bozma kararında özetle: "Yapılan araştırma ve incelemenin yetersiz olduğu, bu nedenle üç orman mühendisi bilirkişi ve ... bilirkişi marifetiyle keşif yapılıp memleket haritası, amenajman planı ve ... fotoğraflarının uygulanması, taşınmazın öncesinin bu belgelerde ne gözüktüğünün tespit edilmesi, taşınmazın üzerinde bulunan ... ağaçlarının yaşları ile aşılı olup olmadıkları, aşılı ise, aşı yaşlarının belirlenmesi, ... ağaçları deliceden aşılanması ise, taşınmazın eğimi ile 6831 Sayılı Yasanın 1/j maddesi gözönünde bulundurularak sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu ... Köyü 168 ada 3 parsel sayılı 1281 m2 yüzölçümündeki taşınmazın orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı gerçek kişiler tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+Mahkeme hükmü davalılara 12/02/2008 tarihinde tebliğ edilmiş, temyiz dilekçesi ise, H.Y.U.Y.nın 432. maddesinde öngörülen 15 günlük yasal süre geçirildikten sonra davalılar tarafından 28/02/2008 tarihinde verilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 Sayılı İnançları Birleştirme Kararı uyarınca, Yargıtayca da bu yolda karar verilebileceğinden, süresinden sonra yapılan temyiz isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı gerçek kişilerin temyiz dilekçesinin süre yönünden REDDİNE, istek halinde peşin harcın temyiz edenlere geri verilmesine 12/06/2008 gününde oybirliği ile karar verildi.
