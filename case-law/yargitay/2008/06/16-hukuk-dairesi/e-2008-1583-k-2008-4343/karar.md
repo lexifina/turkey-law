@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1583 E. , 2008/4343 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 109 ada 35, 41, 76, 82, 83 ve 85 parsel sayılı 37038, 8308, 38845, 25476, 11233 ve 7000 metrekare yüzölçümündeki taşınmazlar tapu ve vergi kaydı bulunmaması ve ileride ekonomik yarar sağlanabilecek yerlerden olması nedeniyle ham toprak vasfı ile Hazine adına tesbit edilmiştir. Davacı ... ... ..., yasal süresi içinde tapu kaydı, vergi kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak 82 sayılı parsel hariç tüm parsellere, davacı ... 109 ada 35 ve 82 sayılı parsellere irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davacı ...’nun davasının kabulüne 109 ada 35 ve 82 parsel sayılı taşınmazların adına tesciline, davacı ... ... ...’nun davasının kısmen kabulüne, kısmen reddine ve çekişmeli 109 ada 41, 76, 83 ve 85 sayılı parsellerin adına tesciline, 35 sayılı parsele yönelik davasının reddine karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 12.06.2008 gününde oybirliği ile karar verildi.
