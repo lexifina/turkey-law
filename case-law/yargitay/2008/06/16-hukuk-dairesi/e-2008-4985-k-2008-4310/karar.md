@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/4985 E. , 2008/4310 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 363 ada 29 parsel sayılı 26289,33 metrekare yüzölçümündeki taşınmaz ifraz, haricen satın alma, tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve 22.06.2004 tarihinde tescil edilmiştir. Davacı ..., 29.09.2004 tarihli dava dilekçesi ile çekişmeli taşınmazı 24.000 metrekare olarak 24.09.1997 tarih 11 numaralı tapu kaydında davalıya sattığını, taşınmazın 26289 metrekare olarak tespit edildiğini, satmadığı 2289 metrekarelik kısma ait tapunun iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın kabulüne ve çekişmeli 363 ada 29 parsel sayılı taşınmazın 2289/26289.33 hissesinin davacı ..., 24000/26289.33 hissesinin ... adına tesciline karar verilmiş; hüküm, davalılardan ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 12.06.2008 gününde oybirliği ile karar verildi.
