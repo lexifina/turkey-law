@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/4336 E. , 2008/8762 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki fenni hataların düzeltilmesi çalışmasına itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı Hazine ... Güzel ve arkadaşları 05.05.2005 tarihli dilekçesiyle, ... Beldesi ... Mahallesi (Köyü) Hastane mevkii 242 sayılı parselden müfrez 1277 sayılı parselin tapuda kendi kayıtlı olduğu, orman ile ilgisi olmadığı halde, 111 numaralı Orman Kadastro Komisyonunca 4999 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 9/son maddesi gereğince yapılan ve 31.03.2005 ila 30.04.2005 tarihlerinde ilan edilen fenni hataların düzeltilmesi çalışmasında, kısmen orman sınırları içinde bırakıldığını, bu işlemin iptalini ve taşınmazın orman sınırları dışında gösterilmesini istemişlerdir. Mahkemece davanın REDDİNE karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 6831 Sayılı Yasanın 9/Son maddesi gereğince yapılan fenni hataların düzeltilmesi çalışmasına itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1977 ila 1982 yıllarında orman kadastrosu ve 1744 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2. madde uygulaması yapılıp, ekip çalışması 17.08.1982, itirazların incelenmesiyle komisyon çalışmaları da 17.06.1983 tarihinde ilan edilmiş, 1990 yılında yapılan aplikasyon, sınırlandırılmamış ormanların kadastrosu ve 3302 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2/B madde uygulaması 04.06.1991 tarihinde ilan edilmiştir. Yörede 2005 yılında 4999 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 9/son maddesi gereğince fenni hataların düzeltilmesi çalışması yapılmış, 31.03.2005 ila 30.04.2005 tarihlerinde ilan edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 12.06.2008 gününde oybirliği ile karar verildi.
