@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/5122 E. , 2008/8803 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali tescil ve elatmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ile davalılardan Hazine ve ... Balkan tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 15.11.2005 gün ve 9312-13648 sayılı bozma kararında özetle; "Çekişmeli iptali istenen taşınmazın hakem kararı ile 1560 ve 320 m2 bölümlerinin orman tahdidi içinde kaldığı belirlendiği ve bağımsız iki ayrı bölüm olduğu halde 1880 m2 bölüme ait tapunun iptal edilmesi yerinde olmadığı gibi, taşınmazın halen gerçek kişi tarafından zeytinlik haline getirilip kullanıldığının tesbit edilmesine rağmen elatmanın önlenmesine karar verilmemiş olmasının yerinde olmadığı" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kısmen kabulüne, hakem sıfatı ile verilip kesinleşen 2001/493 Esas sayılı dava dosyasındaki rapor esas alınarak ... Köyü 173 ada 8 parsel sayılı taşınmazın (B) ile gösterilen 1560 ve 320 m2'lik bölümlerin tapusunun iptaline ve orman niteliği ile Hazine adına tesciline, bu bölümlere davalıların elatmasının önlenmesine karar verilmiş, hüküm davacı ... ve davalılardan Hazine ve ... Balkan tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptali tescil ve elatmanın önlenmesi niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1972 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1976 yılında yapılıp dava tarihinde kesinleşen aplikasyon ve 2. madde uygulaması vardır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının ... ve gerçek kişiye yükletilmesine, Hazineden harç alınmasına yer olmadığına 12/06/2008 gününde oybirliği ile karar verildi.
