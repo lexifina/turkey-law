@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/12277 E. , 2008/6557 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekili ile davalılar tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili banka ile davalılardan ....arasında akdedilen kredi sözleşmesinde diğer davalıların da kefil olarak yer aldıklarını, kredi borcunun ödenmemesi üzerine aleyhlerine girişilen takibe davalıların itirazları sonucu takibin durduğunu belirterek, itirazların iptali, takibin devamı ve %40 oranında icra inkar tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar davaya cevap vermemişlerdir.
+Mahkemece, benimsenen bilirkişi raporu doğrultusunda davanın kısmen kabulüyle itirazın iptaline, takibin asıl borçlu .... yönünden 5.507.78 YTL asıl alacak 12.787.24 YTL işlemiş faiz olmak üzere toplam 18.295.03 YTL üzerinden devamına, asıl alacak 5.507.78 YTL’ ye takip tarihinden itibaren % 105 oranında temerrüt faizi işletilmesine, asıl alacağın %40’ ı oranında 2.203.11 YTL icra inkar tazminatının davalıdan tahsiline kefil olan davalılar yönünden ise 3.500 YTL asıl alacak, 8.532.12 YTL işlemiş faiz olmak üzere toplam 12.032.12 YTL üzerinden takibin devamına, asıl alacak olan 3.500 YTL’ ye takip tarihinden itibaren %105 oranında temerrüt faizi işletilmek suretiyle takibin devamına, asıl alacağın %40’ ı oranında 1.400 YTL icra inkar tazminatının bu davalılardan tahsiline karar verilmiş, hüküm davacı vekili ile davalılar tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekili ile davalıların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden davalılardan alınmasına, 13.06.2008 gününde oybirliğiyle karar verildi.
