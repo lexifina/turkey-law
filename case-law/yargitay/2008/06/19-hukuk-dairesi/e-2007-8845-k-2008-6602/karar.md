@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2007/8845 E. , 2008/6602 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av ... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı şirkete elektrostatik boya makinası satıldığını, bedelin ödenmesi için keşide olunan ihtarnameye uyulmadığını, alacağın tahsili için başlatılan icra takibine itiraz edildiğini iddia ederek itirazın iptalini talep ve dava etmiştir.
+Davalı savunmasında, akdi ilişkisinin dava dışı ... A.Ş ile davacı arasında olduğunu kendilerinin satıma aracılık ettiklerini, ayrıca satım konusu makinanın ayıplı olduğunu ve alıcı şirket tarafından çalışmadığı için iade olunduğunu beyan ederek davanın reddini istemiştir.
+Mahkemece davalının komisyoncu olduğunu akdi ilişkinin taraf olmadığı yolundaki savunmasını kanıtlayamadığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle alım-satım akdinin taraflar arasında olduğu ve makinanın ayıplı olduğu savunmasının kanıtlanamadığı gözetilerek yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamasına göre davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA,vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 550.00.YTL duruşma vekalet ücretinin, davalıdan alınarak, davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 16.06.2008 gününde oybirliğiyle karar verildi.
