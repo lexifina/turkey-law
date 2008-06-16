@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/5043 E. , 2008/4398 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 9.7.2007 tarihli geri çevirme kararı ile istenilen ve komşu parsellere uygulanan vergi kayıtları Mahkemece dairesinden getirtilmiş ise de; gelen kayıtların istenen kayıtlar olmadığı ... Kuyusu Mevkisine ait kayıtlar olduğu anlaşılmakla,
+... Mevkisine ait 20 ar yüzölçümlü Köselerli kızı ... adına kayıtlı 1936 tarih ve 253 tahrir numaralı; 60 ar yüzölçümlü ... oğlu ... adına kayıtlı 1936 tarih ve 254 tahrir numaralı; 60 ar yüzölçümlü ... ... adına kayıtlı 1936 tarih ve 260 tahrir numaralı; 20 ar yüzölçümlü Molla ... vereseleri adına kayıtlı 1936 tarih ve 261 tahrir numaralı; 20 ar yüzölçümlü ... ... ... adına kayıtlı 1936 tarih ve 263 tahrir numaralı vergi kayıtları ile Sorkun Köyünün ... Alanı Mevkisine ait 540, 562, 564 ve 867 tahrir numaralı vergi kayıtlarının yukarıda belirtildiği gibi mahalle, mevki, malik ve yüzölçümleri de açıkça müzekkereye yazılarak Özel İdare Müdürlüğü ile Başbakanlık Devlet Arşivleri Genel Müdürlüğünden getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yeniden Mahkemesine GERİ ÇEVRİLMESİNE, 16.6.2008 gününde oybirliği ile karar verildi.
