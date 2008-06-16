@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2007/16849 E. , 2008/9289 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Malatya İş Mahkemesi
+TARİHİ : 05/06/2007
+NUMARASI : 2006/750-2007/229
+
+Davacı, davalı kuruma 5335 sayılı Yasa nedeniyle kesilen yaşlılık aylıklarının hakediş tarihinden itibaren tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava, davalı Kurum’a 5335 sayılı yasa nedeni ile 01.01.2005 tarihinden itibaren kesile yaşlılık aylıkları nedeni ile toplam 10,724,00 YTL alacağın hak ediliş tarihinden itibaren yasal faizi ile birlikte tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş ise de, bu sonuca değildir.
+Uyuşmazlığın yasal dayanağı 5335 sayılı yasanın 30/2 maddesidir. Anılan maddede, herhangi bir sosyal güvenlik kurumundan emeklilik veya yaşlılık aylığı alanlar bu aylıkları kesilmeksizin; genel bütçeye dahil daireler, katma bütçeli idareler, döner sermayeler, fonlar, belediyeler, il özel idareleri, belediyeler ve il özel idareleri tarafından kurulan birlik ve işletmeler, sosyal güvenlik kurumları, bütçeden yardım alan kuruluşlar ile özel kanunla kurulmuş diğer kamu kurum, kurul, üst kurul ve kuruluşları, kamu iktisadi teşebbüsleri ve bunların bağlı ortaklıkları ile müessese ve işletmelerinde ve sermayesinin %50'sinden fazlası kamuya ait olan diğer ortaklıklarda herhangi bir kadro, pozisyon veya görevde çalıştırılamayacağı ve görev yapamayacağı hükmü öngörülmüştür.5335 sayılı yasanın 30 maddesi 27.04.2005 tarihinde resmi gazetede yayımlanarak yürürlüğe girmiştir.
+Davacıya, serbest Avukat olarak 01.01.1998 tarihinde davalı kurumdan yaşlılık aylığı bağlandığı, Yakınca Belediye Başkanlığı ile davacı arasında 01.01.2005 tarihinden itibaren bir yıl süre ile aylık 600,00YTL ücret karşılığında 31.12.2004 tarihli Avukatlık sözleşmesi imzalandığı, sözleşmenin 2006 yılında geçerli olmak üzere bir yıl uzatıldığı daha sonra davacının isteği üzerine 31.06.2006 tarihinden itibaren sözleşmenin feshedildiği, davalı kurum tarafından bağlanan yaşlılık aylığının 01.01.2005 tarihinden itibaren iptal edilerek yersiz ödenen aylıklar nedeni ile davacıdan 7.434,00 YTL tahsil edildiği ayrıca 01.07.2006 tarihinden itibaren yeniden bağlanan yaşlılık aylıkları nedeni ile birikmiş alacağından 2.740,63 YTL nin de mahsup edildiği dosyadaki kayıt ve belgelerden anlaşılmaktadır.
+Uyuşmazlık davacının 5335 sayılı yasanın 30/2 maddesindeki düzenleme nedeni ile Sözleşmeli Avukat olarak Belediyelerde çalışıp çalışamayacağı noktasında toplanmaktadır.
+Davacının Yakınca Belediye Başkanlığı ile aylık ücret karşılığında belirli süreli Avukatlık sözleşmesi yaptığı anlaşıldığından anılan yasa hükmü gereği, yaşlılık aylığı almakta olan davacının Belediyelerde sözleşmeli olarak çalışması mümkün değildir. Bu nedenle davacının 5335 sayılı yasanın 30 maddesinin yürürlüğe girdiği 27.04.2005 ile sözleşmenin sona erdirildiği 31.06.2006 tarihleri arasındaki süre yönünden yaşlılık aylıklarının iptali ile yersiz ödenen ve kurumca daha sonra tahsil edilen yaşlılık aylıklarının faizi ile birlikte ödenmesine ilişkin verilen hüküm doğru değildir.
+Yapılacak iş konusunda uzman bilirkişi aracılığı ile 3535 sayılı yasanın 30 maddesinin yürürlükte olmadığı 01.01.2005 ile 27.04.2005 tarihleri arasındaki süreye ait ödenmeyen yaşlılık aylıkları ile ilgili alacak miktarını tespit ettirip sonucuna göre karar vermekten ibarettir
+Mahkemece bu maddi ve hukuki olgular gözetilmeden Belediye Başkanlığı ile davacı arasındaki sözleşme ile 5335 sayılı yasanın yorumunda yanılgıya düşülerek yazılı şekilde karar verilmesi usul ve yasaya aykırıdır
+O halde, davalı Kurum’un bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 16.06.2008 gününde oybirliğiyle karar verildi.
