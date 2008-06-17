@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2008/11981 E. , 2008/12766 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya 4. İcra Hukuk Mahkemesi
+TARİHİ : 11/04/2008
+NUMARASI : 2008/540-2008/383
+DAVACI : ASTEPE YAPI DENETİM LTD.ŞTİ.
+DAVALI :
