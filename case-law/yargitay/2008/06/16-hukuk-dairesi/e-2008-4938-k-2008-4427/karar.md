@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/4938 E. , 2008/4427 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Çekişmeli taşınmazlara komşu 103 ada 49, 50, 51, 52, 54, 55 58, 59, 66, 82, 83, 85, 87, 92, 93, 94, 96, 97, 98, 111,165,168,172,174,175,104 ada 19,22, 25, 46, 71, 73, 74, 106 ada 23, 24, 26, 28, 30, 107 ada 14, 23, 25, 30, 32, 36, 47, 49, 51, 52, 57, 108 ada 7, 8, 10, 11, 12, 18, 21, 24, 25, 109 ada 7, 9, 12, 13, 17, 27, 29, 30, 31, 32, 51, 54, 56, 57, 58, 61, 63, 67, 70, 80, 95, 98, 99, 100, 101, 102, 108, 148, 150, 152, 154, 167, 169, 170, 177, 205, 206, 208, 209, 228, 251, 252, 253, 254, 259, 262, 111 ada 20, 29, 32, 34, 35, 36, 58, 68, 69, 72, 112 ada 48, 49, 50, 81, 8, 83, 84, 163, 138, ada 2, 3, 4, 142 ada 1, ve 3 parsel sayılı taşınmazların onaylı tutanak örneklerinin ve dayanakları olan kayıt ve belgelerin tesislerinden itibaren tüm tedavülleri ile birlikte celbi ile dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 17.6.2008 gününde oybirliğiyle karar verildi.
