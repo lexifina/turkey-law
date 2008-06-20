@@ -1,0 +1,13 @@
+(Kapatılan)15. Hukuk Dairesi 2007/5019 E. , 2008/4137 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü
+- K A R A R -
+
+Dava, arsa payı karşılığı inşaat yapım sözleşmesi uyarınca cezai şart ve gecikme tazminatı alacağının tahsili istemine ilişkindir. Mahkemece davanın kısmen kabulüne dair verilen karar davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle 31.03.2005 olan dava tarihinin karar başlığında 31.03.2006 olarak yazılmış olması maddi hataya dayalı olup mahallinde her zaman düzeltilmesinin mümkün bulunmasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
+2- Eser sözleşmesinden kaynaklanan alacaklarda temerrüt faizi uygulanabilmesi için alacağın muaccel olması yeterli olmayıp, alacaklının yöntemine uygun ihtarı ile borçlunun temerrüde düşürülmesi zorunludur (BK.madde 101). Somut olayda dava ve ıslah tarihlerinden önce temerrüt ihtarı olmadığından talep edilen cezai şart ile gecikme tazminatı alacaklarına dava ile ıslah tarihlerinden itibaren faiz yürütülmesi gerekirken bu husus gözden kaçılarak ve gecikme tazminatı her ay ödenmesi kararlaştırılan kira bedeli gibi değerlendirilerek kararda belirtilen tarihlerden faiz uygulanmasına karar verilmesi doğru olmamıştır. Hüküm bu sebeple bozulması gerekmekte ise de, düşülen bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, (2.) bent gereğince kabulü ile mahkeme kararının hüküm kısmı 1. bendi birinci satırında alacağın kelimesinden sonra gelen “24.08.2003” tarihinin karardan çıkartılarak yerine ”31.03.2005 dava” tarih ve kelimesinin, 2. bent yedinci satırında alacağının kelimesinden sonra gelen “kira alacağının her ay için tahakkuk eden miktarın, müteakip ayın 24’ü faiz başlangıç tarihi kabul edilmek suretiyle” kelimelerinin karar metininden çıkartılarak yerine “gecikme tazminatının 3.150,00 YTL 'sinin 31.03.2005 dava, 8.850,00 YTL'sini 09.12.2005 ıslah tarihlerinden itibaren” kelime rakam ve tarihlerinin yazılmasına ve kararın değiştirilen bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 545,60 YTL temyiz ilam harcının temyiz eden davalıdan alınmasına, 20.06.2008 gününde oybirliğiyle karar verildi.
