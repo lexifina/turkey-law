@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/501 E. , 2008/6901 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı, davalı vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı vek.Av.....'nın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, davalıya satılan kömür bedelinden bakiye alacağın tahsili için yapılan icra takibine yönelik itirazın iptali ve tazminat istemine ilişkindir.
+Davalı vekili, davacıdan alınan kömürün bedelinin ödendiğini belirterek davanın reddini istemiştir.
+Mahkemece yapılan yargılama ve alınan bilirkişi raporu sonucu alınan kömür miktarı konusunda taraflar arasında uyuşmazlık bulunmadığını, uyuşmazlığın ne kadar ödeme yapıldığı noktasında toplandığını, davalının satın aldığı kömür nedeniyle bakiye 7.110.37 YTL borcu kaldığını bu miktar üzerinden itirazın iptaline %40 icra inkar tazminatının davalıdan tahsiline, fazla istemin reddine karar verilmiş, hüküm taraf vekilleri tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davacı vekilinin 4.000.00 YTL’lik çeki tahsil ettiğini 19.6.2007 tarihli celsede kabul etmiş olmasına, alacağın miktarı gözetildiğinde tanık beyanı ile alacağın kanıtlanamayacak olmasına, yapılan inceleme ve araştırmanın hüküm kurmaya yeterli bulunmasına göre taraf vekillerinin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, vekilleri Yargıtay duruşmasında hazır bulunan taraflar yararına takdir edilen 550.00.YTL duruşma vekalet ücretinin, birbirlerinden alınarak, yekdiğerine ödenmesine, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, 20.06.2008 gününde oybirliğiyle karar verildi.
