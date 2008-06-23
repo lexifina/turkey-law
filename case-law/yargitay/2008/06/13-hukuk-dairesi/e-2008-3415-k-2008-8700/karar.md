@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/3415 E. , 2008/8700 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, telefon abonesi olan davalının fatura bedellerini ödemediğini, alacağın tahsili için başlatılan icra takibine de itiraz ettiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, tüketici mahkemesi sıfatıyla yapılan yargılama sonunda davanın reddine karar verilmiş hüküm davalı tarafından inkar tazminatı verilmesi gerektiğinden bahisle temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+2008/3415-8700
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilebilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Yasada açıklandığı üzere tüketici bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek ya da tüzel kişidir. Somut uyuşmazlıkta ise abonelik sözleşmesinin sözleşmeye konu olan telefonun davalıya ait işyerinde kullanılmak üzere ticari amaçlarla yapıldığı anlaşıldığından davalı anılan yasada tanımlanan tüketici tanımına uymamaktadır. Bu nedenle olayda 4077 Sayılı Kanun hükümlerinin uygulanması mümkün olmadığı gibi eldeki davaya bakma görevi de Tüketici mahkemesinin değil, Asliye Hukuk Mahkemesinindir. O halde mahkemece Asliye Hukuk mahkemesi sıfatıyla ve genel hükümler çerçevesinde yargılama yapılması gerekirken tüketici mahkemesi sıfatıyla karar verilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, (2) nolu bent gereğince davalının diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde iadesine, 23.6.2008 gününde oybirliğiyle karar verildi.
