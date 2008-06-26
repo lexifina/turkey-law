@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/5085 E. , 2008/7710 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, anataşınmazın çatısına monte edilen güneş enerji sistemlerinin kaldırılması istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacılar vekili dava dilekçesinde, davalıların çatıya kurdukları güneş enerji ısıtma sisteminin su sızdırmasından dolayı binanın rutubet aldığı ve çatıya ilave yük bindirdiği gerekçesiyle bu sistemlerin kaldırılmasını istemiştir.
+Yargıtay’ın yerleşmiş uygulamalarına göre; projede yer almasa bile tüm kat maliklerinin onayının alınmasına gerek görülmeksizin anataşınmazın ortak yerlerinde güneş enerjisi sisteminin kurulmasına belli koşullarla izin verilmektedir. Bu koşullar; sistemin tekniğine uygun olarak inşa ve monte edilmiş olması, zarar verici durumların giderilmesi için her türlü önlemin alınmış bulunması, bu tesisin bağlı olduğu bağımsız bölüme özgülenen arsa payına tekabül eden orandan fazlasını kapsamaması, anayapıdaki tüm bağımsız bölümler için çatıda aynı tesisin kurulması durumunda herbirine yeterli alanın bulunması ve bu tesislerin hiçbir şekilde anayapıya (yapının taşıyıcı sistemlerine ve bağımsız bölümlere) zarar vermemesi gerekir.
+Somut olayda, bilirkişinin yerinde yaptığı inceleme sonucu düzenlenen raporda, dava konusu edilen güneş enerji sistemlerinin anayapının ortak yerlerinden olan terasta tekniğine uygun biçimde kurulduğu, bağlı olduğu bağımsız bölüme özgülenen arsa payı oranını aşmadığı, kolektörlerin ön ayak basarlarının uygun hale getirilmesi ile sistemin kullanabilirliğinde bir sakınca olmadığı belirtilmiş; ancak, bu yerde tüm bağımsız bölüm maliklerinin aynı tesisi kurması için hepsine yetecek alanın bulunup bulunmadığı ve böyle bir tesisi anayapıdaki tüm bağımsız bölüm maliklerinin kurmuş olması durumunda yapının taşıyıcı sistemlerine zarar verip vermediği konusunda herhangi bir inceleme ve açıklama yapılmamıştır.
+Bu durumda mahkemece, anayapıdaki bütün bağımsız bölümlerin herbirisi için yeterli alanın bulunup bulunmadığı ve böyle bir tesisi tüm bağımsız bölüm maliklerinin kurması halinde binanın taşıyıcı sisteminin (statiğinin) zarar görüp görmeyeceği hususu bilirkişiye mahallinde yeniden incelettirilip ek rapor alınmalı ve buna göre tüm koşulların gerçekleştiğinin anlaşılması durumunda bilirkişinin raporunda önlem olarak öngörülen kolektörlerin ön ayak basarlarının uygun hale getirilmesi için davalılara uygun bir süre tanınması gerektiği dikkate alınmadan eksik incelemeyle karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 26.06.2008 gününde oybirliğiyle karar verildi.
