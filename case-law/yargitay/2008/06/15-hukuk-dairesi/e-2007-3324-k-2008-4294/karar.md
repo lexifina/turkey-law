@@ -1,0 +1,16 @@
+(Kapatılan)15. Hukuk Dairesi 2007/3324 E. , 2008/4294 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hüküm taraf vekillerince temyiz edilmiş, davacılar vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat ... ile davalı vekili avukat .... Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan iş bedeli alacağının temlik alacaklılarınca tahsili istemine ilişkindir. Mahkemece, davanın reddine dair verilen karar taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı BOTAŞ vekilinin tüm, davacılar vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davalı iş sahibi 21.10.2004 tarihli protokol gereğince, işi gerçekleştirebilmek için yüklenici nam ve hesabına ödemeler yaptığını, bu ödemelerin hakedişlerden tenzili gerektiğini, protokol gereği yapılan ödemeler düşüldüğünde yüklenici adına hakediş doğmadığını ve temliklerin konusuz kaldığını da ileri sürmüştür. Dava dosyasındaki, dava dilekçesi sureti ve beyanlardan davalı iş sahibi tarafından dava dışı yüklenici ... İnş.Tur.End.Ür.San. ve Tic.A.Ş. İflas İdaresi aleyhine fazla ödemeyle ilgili alacak kaydı talebinin reddedilmesi nedeniyle 3.405.518,50 YTL.lik sıra cetveline itiraz ve kayıt kabul davası açıldığı, bu davanın halen derdest olduğu yine yüklenici ile davalı arasında sözleşmedeki tahkim şartına dayanılarak hakemde alacak davası açıldığı ve bu davanın da görülmekte olduğu anlaşılmaktadır.
+BK’nın 167. maddesi hükmünce, borçlu temlik edene karşı haiz olduğu def’i ve itirazlarını, temellük edene karşı da ileri sürebilir. Davalı BK’nın 81.maddesinden kaynaklanan haklarını da aynı madde uyarınca temlik alanlara karşı da ileri sürebilir.
+Bu durumda asıl yüklenici ile davalı iş sahibi arasındaki hakem mahkemesi ve Kadıköy Asliye 3. Ticaret Mahkemesi’nin 2006/602 Esas sayılı dava dosyalarında dava konusu ile ilgili kesin hesap çıkartılarak alacak-borç ilişkisi belirleneceğinden, mahkemece bu davaların sonuçlanıp kesinleşmesi beklenerek temlik tarihi itibariyle davalının def’i ve itirazlarında haklı olup olmadığı da değerlendirilmek suretiyle davanın sonuçlandırılması gerekirken eksik inceleme sonucu yazılı gerekçeyle davanın reddi doğru olmamış, kararın bozulması uygun bulunmuştur.
+SONUÇ:Yukarıda (1.) bentte yazılı nedenlerle davalının tüm, davacıların diğer temyiz itirazlarının reddine, (2.) bent uyarınca kabulü ile hükmün davacılar yararına BOZULMASINA, 550,00 YTL duruşma vekâlet ücretinin davalıdan alınarak Yargıtay duruşmasında vekille temsil olunan davacılara verilmesine, aşağıda yazılı bakiye 0,90 YTL temyiz ilam harcının temyiz eden davalıdan alınmasına, ödedikleri temyiz peşin harcının istek halinde temyiz eden davacılara geri verilmesine, 26.06.2008 gününde oybirliğiyle karar verildi.
