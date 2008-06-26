@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/5124 E. , 2008/4664 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 102 ada 298 parsel sayılı 18855,50 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazın öncesinin taşlık, kayalık, çalılık ve makilik olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, kısmen reddine ve çekişmeli parselin fen bilirkişisinin 25.5.2006 havale tarihli rapor ve krokisinde (B) harfi ile gösterilen 7280,39 metrekarelik kısmın taşlık, çalılık, kayalık vasfı ile Hazine adına, (A) harfi ile gösterilen 7870,27 ve (C) harfi ile gösterilen 3704,84 metrekarelik kısımların davalı ... adına tesciline karar verilmiş; hüküm, davacı Hazine vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.06.2008 gününde oybirliği ile karar verildi.
