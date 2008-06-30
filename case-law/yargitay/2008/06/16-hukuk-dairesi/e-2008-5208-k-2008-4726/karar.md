@@ -1,0 +1,29 @@
+16. Hukuk Dairesi 2008/5208 E., 2008/4726 K.
+
+ANAYASA MAHKEMESİ'NİN İPTAL HÜKMÜ
+
+İNFAZIN DURDURULMASI
+
+MAL BEYANINDA BULUNMAMAK
+
+2004 S. İCRA VE İFLAS KANUNU [ Madde 337 ]
+
+"İçtihat Metni"
+
+Mal beyanında bulunmamak eyleminden borçlu Galip'in 2004 sayılı İİK'nın 337. maddesi gereğince 10 gün disiplin hapsi ile cezalandırılmasına ilişkin, (Denizli Üçüncü İcra Mahkemesi)'nin 28.11.2007 tarihli ve 2007/123-739 sayılı karanna yönelik itiraz üzerine. Anayasa Mahkemesi'nin 28.02.2008 tarihli ve 2006/71 esas, 2008/69 sayılı kararı ile anılan maddenin 1. fıkrasının iptaline karar verildiği ve kararın Resmi Gazete'de yayımlanmasından bir yıl sonra yürürlüğe gireceği gerekçesiyle sanığın hukuki durumu yeniden değerlendirilmek üzere dava dosyasının mahkemesine iadesine dair, (Denizli Birinci Ağır Ceza Mahkemesi)'nin 13.03.2008 tarihli ve 2008/162 değişik İş sayılı kararını kapsayan dosya incelendi.
+
+Tebliğname ile;
+
+Sanığa verilen cezaya esas 2004 sayılı İİK'nın 337/1. maddesinin Anayasa Mahkemesi'nin 28.02.2008 tarihli ve 2006/71 esas, 2008/69 sayılı kararı ile iptal edildiği ve iptal hükmünün, kararın Resmi Gazete'de yayımlanmasından başlayarak bir yıl sonra yürürlüğe gireceği cihetle, İcra Ceza Mahkemesinin karar tarihi itibarıyla yürürlükte bulunan mevzuat gereğince kurduğu bir hüküm söz konusu olup, mahkumiyet kararının kesinleşmesini müteakiben, sanığın mağduriyetine sebep verilmemesi bakımından, iptal hük-mü yürürlüğe girinceye kadar mahkemesince her zaman infazın durdurulmasına karar verilebileceği, ayrıca iptal hükmünün yürürlüğe girdiği tarihten sonra da sanığın hukuki durumunun yeniden değerlendirilebileceği gözetilmeksizin, itirazın esası hakkında karar vermek yerine yazılı gerekçe ile dosyanın mahkemesine iadesine karar verilmesinde isabet görülmemekle, kararın 5271 sayılı CMK'nın 309. maddesi uyannca bozulması lüzumu. Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 13.05.2008 gün ve 27705 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığı'nın 06.06.2008 gün ve K.Y.B.2008/116152 sayılı tebliğnamesiyle istenilmiş olmakla,
+
+Gereği görüşüldü:
+
+Borçlunun cezalandırılmasına esas teşkil eden mal beyanında bulun-mamak eylemine ilişkin İcra ve İflas Kanunu'nun 5358 sayılı Yasa'nın 7. maddesi ile değişik 337. maddesinin birinci fıkrası. Anayasa Mahkemesi'nin 28.02.2008 tarih, 2006/71 esas ve 2008/69 sayılı kararı ile iptal edilmiş ve aynı kararla iptal hükmünün, kararın Resmi Gazete'de yayımlanmasından başlayarak bir yıl sonra yürürlüğe gireceği hüküm altına alınmıştır. Nitekim gerekçeli karar da 16 Nisan 2008 tarihli Resmi Gazete'de yayımlanmıştır. Kararda, "İcra ve İflas Kanunu'nun 5358 sayılı Yasa ile değişik 337. maddesinin birinci fıkrasının iptaline karar verilmesinin doğuracağı hukuksal boşluk, kamu yararını ihlal edici nitelikte olduğundan gerekli düzenlemelerin yapılması amacıyla iptal kararının Resmi Gazete'de yayımlanmasından başlayarak bir yıl sonra yürürlüğe girmesi uygun görülmüştür." şeklindeki ifade ile de iptal hükmünün yürürlüğünün erteleme gerekçesi açıklanmıştır.
+
+16 Nisan 2008 tarihli Resmi Gazete'de yayımlanan gerekçeli kararda, özetle, "...İcra ve İflas Kanunu'nun 337. maddesinin birinci fıkrasında ve 76. maddesinde borçlunun özgürlüğünü bağlayıcı ceza ile cezalandırılmasını ge-rektiren eylem, mal beyanında bulunmama eylemidir. Hukuk devleti ve ceza hukuku ilkeleri gereği kişi, aynı eylem nedeniyle birden fazla yargılanmaz ve cezalandırılmaz. İtiraz konusu kural uyarınca, müddeti içinde mazereti ol-maksızın İcra Dairesine gelmeyen veya yazılı olarak mal beyanında bulunmayan kimse, disiplin cezası ile cezalandırılmasının yanı sıra, İcra ve İflas Kanunu'nun 76. maddesine göre de mal beyanında bulunmama eylemi nedeniyle tazyik hapsi cezası ile cezalandınlabilecektir. Böyle bir olasılığın varlığı İcra ve İflas Kanunu'nun 337. maddesinde öngörülen disiplin hapsi cezasını, Anayasa'nın hukuk devleti ilkesinin düzenlendiği 2. maddesine aykırı hale getirmektedir. Bu nedenle, 337. maddesinin birinci fıkrası, Anayasa'nın 2. maddesine aykırıdır. İptali gerekir." şeklindeki ifade ile iptal gerekçesi açık-lanmıştır.
+
+Gerekçeli karardaki, "...337. maddesinin birinci fıkrasının iptaline karar verilmesinin doğuracağı hukuksal boşluk, kamu yararını ihlal edici nitelikte olduğundan..." seklindeki ifadeden de anlaşılacağı üzere, anılan eylem hakkında gerekli düzenleme yapılıncaya kadar hukuksal boşluk önlenmek istenmiştir. Hal böyle olunca, İcra ve İflas Kanunu'nun 5358 sayılı Yasa ile değişik 337. maddesinin birinci fıkrasının 16 Nisan 2009 tarihine kadar yürürlükte olduğunun kabulü gerekir. Ancak, 16 Nisan 2009 tarihinde iptal edilecek bir hükümden dolayı maddede öngörülen on gün disiplin hapsi cezasının infazı suretiyle kişilerin özgürlüklerinin kısıtlanması da hukuk devleti ilkeleriyle bağdaşmayacaktır.
+
+İcra Mahkemesince karar tarihi itibariyle yürürlükte bulunan İcra ve İflas Kanunu'nun 337. maddesinin birinci fıkrasına göre verilmiş bir hüküm söz konusu olup, mahkumiyet kararının kesinleşmesinden sonra, borçlunun mağduriyetine sebebiyet verilmemesi bakımından, iptal hükmü yürürlüğe girinceye ya da daha lehe olan düzenleme yapılıncaya kadar, mahkemesince her zaman infazın durdurulmasına karar verilebileceği, ayrıca iptal hükmünün yürürlüğe girdikten veya daha lehe olan düzenleme yapıldıktan sonra da borçlunun hukuki durumunun yeniden değerlendirilebileceği gözetilmeden, itirazın esası hakkında karar verilmesi yerine yazılı gerekçe ile mahkemesine iadesine karar verilmesi isabetsizdir.
+
+Açıklanan nedenlerle Yargıtay C.Başsavcılığımın kanun yararına bozma istemine atfen düzenlendiği tebliğname yerinde görüldüğünden, Denizli Birinci Ağır Ceza Mahkemesi'nin 13.03.2008 gün ve 2008/162 değişik iş sayılı kararının (BOZULMASINA), sair işlemlerin mahallinde yapılmasına, dosyanın mahalli mahkemesine gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 30.06.2008 gününde oybirliğiyle karar verildi.
