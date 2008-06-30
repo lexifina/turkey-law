@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2008/1668 E. , 2008/7179 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı, davalılardan .....Otomotiv Şti. vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av. .... ile davalılardan ..... Otomotiv Ser. San. AŞ. vek.Av. .... gelmiş, diğer davalı tarafından kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçelerinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı ... AŞ. tarafından ithal edilen ve diğer davalı yanca satışa çıkarılan aracı 17.10.2003 tarihinde satın aldıklarını,ancak aracın süreklilik gösterecek şekilde arıza yaptığını ve imalatının hatalı olduğunu, aracın değişimi için keşide olunan ihtarnameye cevap verilmediğini, iddia ederek, aracın ayıp olan yenisi ile aynen değişimini talep ve dava etmiştir.
+Davalı ... AŞ. savunmasında, araçta üretim hatası olmadığını ileri sürülen arızaların kullanıcı hatasından kaynaklandığını ve garanti kapsamı içinde bakımı yapılarak giderildiğini beyan ederek davanın reddini istemiştir.
+Davalı ... Ltd.Şti. savunmasında aracın arızalarının periyodik bakımlarda belirlenerek giderildiğini ve halen kullanılmakta olduğunu beyan ederek davanın reddini istemiştir.
+Mahkemece, araçta meydana geldiği ileri sürülen arızaların servis bakımı ile giderildiği ve bu arızaların imalat hatasından kaynaklanmadığının bilirkişi raporu ile tespit edildiği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı ve davalılardan Yağcı Ltd.Şti. vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle yeterli incelemeyi içeren ve denetime elverişli uzman bilirkişi kurulu raporunun hükme esas alınmasında ve davanın aynı hukuki ilişkiden kaynaklandığı gözetilerek davalılar yararına tek vekalet ücreti takdirinde bir usulsüzlük bulunmamasına göre davacının ve davalı ... Ltd.Şti.’ nin temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, 30.06.2008 gününde oybirliğiyle karar verildi.
