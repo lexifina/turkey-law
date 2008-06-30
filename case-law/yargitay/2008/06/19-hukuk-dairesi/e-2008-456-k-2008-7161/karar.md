@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/456 E. , 2008/7161 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davacı kurumun .... ve .... nolu abonesi olduğunu, aboneliğin bulundukları işyerlerini 1994 yılında terk ettiğini, buraları kiraya verdiğini, söz konusu yerlerin üçüncü kişiler tarafından kiralandığı için elektrik tüketiminin de bu kişiler tarafından yapıldığını hatta bu kişilerden .... ve.....’nin borçları kabul ettiğini, .....’nün borç için senet verdiğini, durumun davalı kayıtlarında mevcut olduğunu, elektriğin usulsüz kullanıldığının yapılan mahkeme tespitleriyle belirlendiğini, müvekkilinin elektrik verilmesi konusundaki talebinin 19.769.82.YTL borcun ödenmedikçe yerine getirilemeyeceği bildirilerek reddedildiğini, davalı kurumun, söz konusu borcun tahsili cihetine gitmeyerek ve yetkisine rağmen elektriği kesmeyerek kusurlu olduğunu belirterek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının aboneliklerinin devam ettiğini davacı aleyhine girişilen takip dosyalarında elektrik kesme tutanaklarının bulunduğunu bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere göre, davacının elektriğin kesilmediği yolundaki iddialarının yerinde olmadığı,tüketilen enerji bedelinden abonenin de sorumlu olduğu gerekçeleriyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 30.06 .2008 gününde oybirliğiyle karar verildi.
