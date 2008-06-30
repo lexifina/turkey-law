@@ -1,0 +1,5 @@
+(Kapatılan)16. Hukuk Dairesi 2008/2891 E. , 2008/4780 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Asliye 25. Hukuk Mahkemesi
+
+Dava, taraflar arasında kooperatif hisse devrine ilişkin yapılan sözleşmeye dayalı alacağa yönelik başlatılan icra takibine itirazın iptali istemine ilişkindir. Somut olayda davalı, yüklenici ... İnşaat Ltd. Şti’den olan alacağına karşılık devraldığı hisseyi davacıya devretmiş, bu devir sözleşmesinde, hisseye ilişkin kooperatiften istenebilecek her türlü ödemeden dava dışı ... İnşaat Ltd. Şti.nin sorumlu olacağı öngörülmüştür. Bu sözleşmeye dayalı olarak hisseyi devralan davacı da kooperatife ödemek zorunda kaldığı parayı davalıdan tahsil etmek istemektedir. Kooperatif davada taraf değildir. Bu açıklamalar ışığında, davada kooperatif hukukuna ilişkin bir uyuşmazlık söz konusu olmayıp, taraflar arasındaki dava, sözleşme ilişkisine dayalı bir davadır. Bu itibarla, kararın temyizen incelenmesi görevi 2797 sayılı Yargıtay Kanunu'nun l4. maddesi uyarınca 13. Hukuk Dairesine aittir. Bu nedenle dosyanın Yargıtay Yüksek 13. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 30.6.2008 gününde oybirliğiyle karar verildi.
