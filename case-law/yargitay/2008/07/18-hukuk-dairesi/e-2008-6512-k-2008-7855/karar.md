@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/6512 E. , 2008/7855 K.
+
+"İçtihat Metni"Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Mahkemenin ilk kararında tespit edilip idarece davalı adına bankaya yatırılan bedel ile bozmadan sonra saptanıp hüküm altına alınan bedel arasındaki fark hesaplanıp, davalı tarafça varsa bankadan çekilmesine kadar işlemiş olan mevduat faizi ile birlikte davacıya ödenmesine karar verilmesi gerekirken, mahkemece “fazla yatırılan kamulaştırma bedelinin davacıya iadesine” denilmesi suretiyle iade edilecek bedelin belirtilmemiş olması doğru değil ise de, bu eksikliğin giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün 3. fıkrasında yazılı olan ibarenin “Davacı idarece fazla yatırılmış olan 5.359,92 YTL’nin davalı tarafça varsa bankadan çekilmesine kadar işlemiş olan mevduat faizi ile birlikte davacı idareye ödenmesine” şeklinde değiştirilmesine, hükmün düzeltilmiş bu hali ile ONANMASINA, 01.07.2008 gününde oybirliğiyle karar verildi.
