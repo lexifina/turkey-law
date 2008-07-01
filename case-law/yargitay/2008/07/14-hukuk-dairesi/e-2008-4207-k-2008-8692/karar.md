@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/4207 E. , 2008/8692 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Davacı vekili tarafından, davalılar aleyhine 19.03.2004 gününde verilen dilekçe ile kişisel hakka dayalı tapu iptali ve tescil olmadığı takdirde tazminat istenmesi üzerine bozmaya uyularak yapılan muhakeme sonunda; tapu iptal ve tescil isteğinin reddine tazminat isteğinin kısmen kabulüne dair verilen 18.09.2007 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 01.07.2008 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraftan davalı ... ve vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 550,00 YTL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalı ...'ya verilmesine, 4077 Sayılı Kanuna göre Tüketici harçtan muaf olduğundan harç alınmasına yer olmadığına, 01.07.2008 tarihinde oybirliği ile karar verildi.
