@@ -1,0 +1,15 @@
+21. Hukuk Dairesi 2008/9313 E. , 2008/10205 K.
+
+"İçtihat Metni"
+Mahkemesi : Bursa 5.İş Mahkemesi
+Tarih : 06.03.2008
+No : 1632-200
+
+Davacı, iş kazası sonucu malüliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen 31.219.00 YTL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalı vekilince istenilmesi ve duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 01.07.2008 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı vekili Avukat U.C. geldi. Karşı taraf adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+Davacı 09.06.2006 tarihinde meydana gelen iş kazası sonucu % 8.63 oranında meslekte kazanma gücünü kaybettiğinden bahisle maddi ve manevi zararlarının giderilmesini istemiştir.
+Mahkemece U. Üniversitesi Tıp Fakültesi Adli Tıp Ana Bilim Başkanlığı tarafından düzenlenen ve %8,63 oranında davacının meslekte kazanma gücünü kaybetmiş olduğuna ilişkin rapor esas alınarak, maddi tazminat isteminin kabulüne, manevi tazminat isteminin ise kısmen kabulüne karar verilmişse de eksik araştırma ile sonuca gidildiği anlaşılmaktadır.
+Dava, nitelikçe Sosyal Sigortalar Kurumu tarafından karşılanmayan zararın giderilmesi istemine ilişkindir. Bu nedenle bu tür uyuşmazlıklarda, öncelikle zararlandırıcı sigorta olayının iş kazası niteliğinde olup olmadığı, sigortalının meslekte kazanma güç kayıp oranı ve bu orana göre, Kurum tarafından bağlanan peşin sermaye değerinin, hiçbir kuşku ve duraksamaya yer yermeksizin araştırılıp saptanması gerektiği söz götürmez. Oysa mahkemece, açıklanan doğrultuda inceleme ve araştırma yapılmadığı ortadadır.
+Yapılacak iş, davanın niteliği göz önünde tutularak davacıya olayın iş kazası olup olmadığının, iş kazası sonucu sayılması halinde, meslekte kazanma güç kayıp oranın saptanması ve buna bağlı olarak Kurumdan gelir bağlanması için Sosyal Güvenlik Kurumuna başvuruda bulunması giderek kurum aleyhine dava açması için önel verilmek ve verilen önelin sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın, prosedüre uygun biçimde olayın iş kazası sonucu meydana geldiği ve meslekte kazanma güç kayıp oranı belirlenmeksizin, yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, davalı yararına takdir edilen 550.00 YTL. duruşma Avukatlık parasının karşı tarafa yükletilmesine, 01.07.2008 gününde oybirliğiyle karar verildi.
