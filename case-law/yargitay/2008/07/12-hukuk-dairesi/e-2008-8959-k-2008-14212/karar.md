@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2008/8959 E. , 2008/14212 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 7. İcra Hukuk Mahkemesi
+TARİHİ : 05/02/2008
+NUMARASI : 2007/730-2008/108
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Tebliğ tarihinin düzeltilmesi isteminde bulunan ... Elektronik Ltd. Şti. hakkında alacaklı tarafından başlatılan genel haciz yolu ile icra takibi nedeniyle için adı geçenin ticaret sicilindeki adresine gönderilen örnek 47 ödeme emrinin Tebligat Kanunun 21. maddesine göre tebliğ edildiği, borçlu vekili tarafından Tebligat Tüzüğünün 28. maddesinin uygulanmadığı gerekçe gösterilerek Tebligat Kanunun 21. maddeye göre yapılan tebligatın usulsüzlüğünden söz edilerek tebliğ tarihinin öğrenme tarihi olan 26.7.2007 olarak düzeltilmesi isteminde bulunulduğu ve mahkemece bu istemin 7201 Sayılı Kanunun 32. maddesi de gözetilerek kabul edildiği anlaşılmaktadır.
+Hükmü şahıslar adına ve adı geçenin ticaret sicilinde yazılı adresine gönderilen tebligatların 7201 Sayılı Kanunun 21. maddesine göre yapılmış olması halinde tebliğ memurunun tüzüğün 28. maddesindeki koşulları araştırması gerekli değildir. Zira muhatabın adreste bulunmaması halinde bunun nedeninin araştırılması ve tevziat saatinden sonra adrese dönüp dönmeyeceğinin tespit edilmesi gerçek kişiler yönünden zorunlu olup hükmü şahısların sıfatı ve niteliği itibarı ile böyle bir araştırmanın yapılmamış olması, tebligatın usulsüzlüğün sonucunu doğurmaz. Mahkemece de bu durum kabul edildiği halde; bunun aksine gerekçe ile “tebliğ sırasında şirketin temsilcisi bulunmadığı veya evrakı alamayacak durumda bulunduğu tebliğ tutanağında belirtilmek suretiyle 7201 Sayılı Yasanın 21. maddesine göre tebligat yapılabileceği ancak Tebligat Tüzüğünün 28. maddesi uygulanmak sureti ile adreste bulunmama nedenlerinin tutanakla tespit edilmediğinden bahisle” borçlu şirket yönünden talebin kabul edilmesi isabetsizdir.
+SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA), 03/07/2008 gününde oybirliğiyle karar verildi.
