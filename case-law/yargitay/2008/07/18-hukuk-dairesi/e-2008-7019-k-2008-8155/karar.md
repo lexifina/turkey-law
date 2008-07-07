@@ -1,0 +1,20 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/7019 E. , 2008/8155 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın üzerine kurulan irtifak hakkının idare adına tescili istenilmiştir. Mahkemece taşınmaz malın bedelinin tespitine ve irtifak hakkının tapuya tesciline dair verilen karar davaya katılan davalı Hazine tarafından temyiz edilmiş, mahkemece Hazinenin temyiz isteminin miktar yönünden reddine karar verilmiş, bu kez Hazine bu ret kararına karşı temyiz yoluna başvurmuştur.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava, 2942 Sayılı Kamulaştırma Yasasının 4650 Sayılı Yasa ile değişik 19. maddesi hükmü uyarınca tapuda kayıtlı olmayan taşınmazın kamulaştırma bedelinin tespiti ile üzerinde kurulan irtifak hakkının kamulaştırmayı yapan idare adına tescili istemine ilişkin olup; HUMK’un 427. maddesinin 2. fıkrasında belirtilen taşınır mal veya alacak davası niteliğinde bulunmadığı gözetilmeden, mahkemece davaya katılan Hazinenin temyiz itirazlarının tespit edilen kamulaştırma bedelinin miktarına bakılarak reddine karar verilmiş olması usul ve yasaya aykırıdır. Bu nedenle mahkemenin, Hazinenin temyiz dilekçesinin reddine ilişkin 18.08.2006 gün 2005/333-2006/354 Müt. sayılı kararının kaldırılmasına karar verildikten sonra Hazinenin dava ile ilgili temyiz itirazları yönünden yapılan inceleme sonunda:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla gerektirici yasal nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Dava, irtifak kamulaştırılması yapılan dava konusu taşınmazın kamulaştırma bedelinin tespiti ile irtifak geçen kısımda davacı adına irtifak hakkı tesisi ve tapuya tescili istemine ilişkindir.
+Mahkeme kararından sonra dosya içerisine getirtilen zilyed ... ...'ya ait nüfus kaydına göre, bu davalının yargılama sırasında 18.05.2006 tarihinde öldüğü anlaşılmaktadır. Kamulaştırma Yasasının 14. maddesinin beşinci fıkrasında; idare tarafından bu yasa hükümlerine göre tespit olunan malike karşı açılan davanın görülmesi sırasında zilyedin daha önce öldüğünün anlaşılması durumunda mirasçıların davaya dahil edilmek suretiyle yargılamaya devam edileceği öngörülmektedir. Hakkında dava açılan zilyedin yargılama sırasında öldüğü saptanmakla mirasçılarının yöntemince davaya dahil edilip taraf teşkili sağlandıktan sonra hüküm kurulması gerekirken ölü kişi hakkındaki yargılamanın bitirilip davanın kabulü şeklinde hüküm kurulması,
+2-Davanın dayanağını oluşturan 2942 Sayılı Yasanın 4650 Sayılı Yasa ile Değişik 19. maddesi hükmü uyarınca dava konusu taşınmazın durumunun bildirilmesi ve ayrıca öngörülen ilanın yapılması üzerine Hazinenin davaya herhangi bir itirazı ve katılma istemi olmadığına göre, Mahkemece Hazinenin davalı sıfatı ile davaya katılmasına karar verilmiş olması ve dolayısıyla da yargılama sonunda aleyhine vekalet ücretine hükmedilmesi,
+3-2942 Sayılı Kamulaştırma Yasasının 4650 Sayılı Yasa ile değişik 19.maddesi tapuda kayıtlı olmayan taşınmaz malın kamulaştırmayı yapan idare adına tescilini düzenlemekte olup, irtifak hakkı tesisi ile ilgili bir hüküm içermemekte ise de anılan yasa mülkiyet kamulaştırması hakkında olduğu kadar, kamulaştırma yoluyla irtifak hakkı kurulmasına ilişkin hükümleri de kapsamaktadır. İrtifak hakkının tapuya tescil edilebilmesi için de taşınmazın tapuda kayıtlı olması zorunludur. Dava konusu taşınmaz tapuda kayıtlı bulunmadığına göre, irtifak hakkı tesisine karar verilmesi ile yetinilmesi gerekirken, tescile de hükmedilmiş olması,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 07.07.2008 gününde oybirliğiyle karar verildi.
