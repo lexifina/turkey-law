@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/6722 E. , 2008/8099 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde müşterek mülkiyetin kat mülkiyeti kurularak giderilmesi ve bağımsız bölümlerin tescili istenilmiştir. Mahkemece davanın kat irtifakı kurulmak suretiyle kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir. Davacı vekilinin temyiz incelemesinin duruşmalı olarak yapılması istemi pul yokluğundan reddedildikten sonra dosya tapu kayıt bilgilerindeki eksiklikten dolayı geri çevrilmiş ve eksiklik tamamlanmıştır.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, ... Tatil Sitesi adıyla inşa edilmiş bulunan altı bloklu anataşınmaz üzerindeki ortaklığın 634 Sayılı Kat Mülkiyeti Yasasının 10. ve 12. maddeleri uyarınca kat mülkiyeti kurulması suretiyle tapuya tescile karar verilmesini istemiş, mahkemece anataşınmazdaki bağımsız bölümlerin kat irtifakı kurulmak suretiyle tesciline karar verilmiştir.
+Dosya içindeki bilgi ve belgelerden, özellikle tapu kaydı içeriğinden; dava konusu anataşınmazın üzerinde kat irtifakı kurulu olduğu ancak sitenin projesine uygun şekilde inşa edilmediği anlaşılmaktadır. 634 Sayılı Kat Mülkiyeti Yasasının 10. maddesinin son fıkrasına göre kat mülkiyetine konu olmaya elverişli bir taşınmaz mal üzerindeki ortaklığın giderilmesi davalarında, ortak maliklerden biri paylaşmanın kat mülkiyeti kurulması ve bağımsız bölümlerin tahsisi suretiyle yapılmasını isterse hakim, o taşınmazın mülkiyetinin 12. maddede yazılı belgelere dayanılarak kat mülkiyetine çevrilmesine ve paylar denkleştirilmek suretiyle bağımsız bölümlerin ortaklara ayrı ayrı tahsisine karar verebilir. Yasanın 12. maddesinde de istemin ne şekilde yapılacağı, hangi belgelerin aranacağı açıkça gösterilmiştir. Yargıtay'ın kararlılık kazanmış uygulamalarına göre kat irtifakı kurulmuş taşınmaz mallarla ilgili olarak 634 Sayılı Yasanın 10. maddesinin son fıkrası hükmüne dayanılarak kat mülkiyeti kurulması istenilemez. Aynı Yasanın 7. maddesinin birinci fıkrası da kat mülkiyetine veya kat irtifakına tabi olan taşınmazlarda ortaklığın giderilmesinin istenemeyeceği açıkça hüküm altına alınmıştır. Dava konusu anataşınmaz üzerindeki sözkonusu anlaşmazlığın 634 Sayılı Yasanın 10 ve 12. maddeleri uygulanması suretiyle çözüme kavuşturulması öncelikle kurulmuş bulunan kat irtifakının sona erdirilmesiyle mümkündür.
+Tüm bu hususlar dikkate alınarak mahkemece davanın reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 7.7.2008 gününde oybirliğiyle karar verildi.
