@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/6359 E. , 2008/10096 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVA KONUSU : ...
+
+Taraflar arasındaki kadastro tesbitine itiraz davasından dolayı Yerel Mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 13/03/2008 gün ve 2008/229-2008/3928 sayılı ilamıyla onanmasına karar verilmiş, süresi içinde davalı Hazine tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Dava konusu taşınmazın değeri H.Y.U.Y.nın 440/III-I. Maddesinde belirlenen miktardan az olduğundan karar düzeltme isteği incelenemez.
+SONUÇ: Yukarıda açıklanan nedenlerle; karar düzeltme isteğini içeren dilekçenin REDDİNE 08/07/2008 günü oybirliği ile karar verildi.
