@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/4548 E. , 2008/9024 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 15.03.2004, 25.11.2004, 29.08.2005 gününde verilen dilekçeler ile temliken tescil, tazminat birleştirilen davada ise elatmanın önlenmesi ve kal istenmesi üzerine yapılan muhakeme sonunda; temliken tescil ve tazminat isteminin reddine, birleştirilen karşı davanın kabulüne dair verilen 12.09.2006 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı-davalılar ... vd. vekili tarafından istenilmekle, tayin olunan 07.02.2008 günü için yapılan tebligat üzerine temyiz eden gelmedi. Karşı taraf davalı-davacı vekili ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 550,00 YTL Yargıtay duruşma vekalet ücretinin davacı-davalı ... ve ...'tan alınarak davalı-davacı ...'na verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 08.07.2008 tarihinde oybirliği ile karar verildi.
