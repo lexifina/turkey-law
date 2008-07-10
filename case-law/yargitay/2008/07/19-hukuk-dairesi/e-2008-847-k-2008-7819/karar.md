@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/847 E. , 2008/7819 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne, yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında 10.5.2000 tarihinde yapılan anlaşma gereği kilogram fiyatı 131.500 TL’den olmak üzere 13.880 Kg malzemenin davalıya teslim edildiğini, malzemelerin satıldığı zaman parasının ödeneceği hususunda anlaşmaya varıldığı halde ve davalının malzemeleri sattığının öğrenilmesine rağmen bedelinin ödenmediğini, keşide edilen ihtarnameden de sonuç alınamadığını belirterek, fazlaya dair talep ve dava hakları saklı kalmak koşuluyla 1.852.22 YTL’nin dava tarihinden işleyecek ticari faizi ile tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Mahkemece iddia, savunma, sunulan belge ve deliller, tüm dosya kapsamından taraflar arasında levha demir sacın satılması olmadığı takdirde iadesi şartıyla anlaşma yapılıp, davacının 13.880 Kg malzemeyi davalı şirket yetkilisine teslim ettiği, davalının mal teslim etmediği gibi anlaşma gereğince satış yaptıysa mal bedelini de ödemediği, davacının bedel istediği ancak davalının satış yapmadıysa malı aynen iade edebileceği gerekçesiyle davanın kabulüne, davacı tarafından davalıya verilen 13.882 Kg satışa konu malın (levha saç) mümkün olduğu takdirde aynen iadesine, davalıya verilecek süre içinde aynen iade mümkün olmadığı takdirde 1.852.22 YTL mal bedelinin dava tarihinden işleyecek değişen oranlı avans faizi ile davalılardan alınıp, davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 10.07.2008 gününde oybirliğiyle karar verildi.
