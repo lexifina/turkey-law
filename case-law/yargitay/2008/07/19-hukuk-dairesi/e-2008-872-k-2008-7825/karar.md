@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2008/872 E. , 2008/7825 K.
+
+"İçtihat Metni"Davacı 1-... Gıda Temizlik ... Tekstil Tıbbi ve Medikal Malzeme San. ve Tic. Ltd. Şti. 2-... vek. Av. ... ile davalı ... Gıda Mad. San. ve Tic. A.Ş. vek. Av. ... aralarındaki ipoteğin fekki davası hakkında Kadıköy 2. Asliye Ticaret Mahkemesinden verilen 03/10/2007 gün ve 2006/633-2007/666 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+Mahkemece, HUMK.’nun 434. maddesi gereğince dosya sevk avansını (40.00 YTL) muhtıranın tebliğ tarihinden itibaren 7 günlük kesin süre içinde yatırılması, aksi halde temyiz talebinden vazgeçmiş sayılacağına ilişkin tebligat hükmü temyiz eden davalı vekiline 20.11.2007 tarihinde tebliğ edilmiş, davalı vekili muhtırada bahsi geçen bedeli 7 günlük süreden sonra 11.12.2007 tarihinde yatırmıştır. HUMK.’nun 434/3. maddesine göre verilen süre içinde giderleri yatırılmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilebileceği gibi, 01.06.1990 gün ve 3/4 Sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtayca da bu yolda karar verilebileceğinden, süresinden sonra yatırılan gider nedeniyle hükmün temyiz edilmemiş sayılmasına (temyiz isteminin reddine) karar vermek gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin REDDİNE, peşin harcın istek halinde iadesine, 10.07.2008 gününde oybirliğiyle karar verildi.
