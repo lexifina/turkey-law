@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2008/5083 E. , 2008/10325 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVALILAR : ... VD.
+
+Taraflar arasındaki fenni hataların düzeltilmesi çalışmasına itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... 09.05.2007 tarihli dilekçesiyle, ... Köyü ... mevkiinde bulunan 17 sayılı parselin tapuda kendi adına kayıtlı olduğunu, bu taşınmazın ... ile ilgisi olmadığı halde, 111 numaralı ... Kadastro Komisyonunca 4999 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 9/son maddesi gereğince yapılan ve 07.04.2005 ila 07.05.2005 tarihlerinde ilan edilen fenni hataların düzeltilmesi çalışmasında ... sınırları içinde bırakıldığını, bu işlemin iptalini istemiştir. Mahkemece davanın REDDİNE karar verilmiş hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 6831 Sayılı Yasanın 9/son maddesi gereğince yapılan fenni hataların düzeltilmesi çalışmasına itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden sonra 976 yılında yapılıp (ekip çalışması) 01.11.1976 tarihinde (komisyon çalışması da 24.08.1981 tarihinde) ilan edilen ... kadastrosu ve 1744 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2. madde uygulaması, 1986 yılında yapılıp 22.10.1987 tarihinde ilan edilen aplikasyon, sınırlandırması yapılmamış ormanların kadastrosu ve 3302 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2/B madde uygulaması mevcuttur. Yörede 2005 yılında 4999 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 9/son maddesi gereğince Fenni hataların düzeltilmesi çalışması yapılmış, 07.04.2005 ila 07.05.2005 tarihlerinde ilan edilmiştir. ... Beldesinde daha önce sınırlandırması yapılmış ormanların kadastrosu ve mahkeme kararıyla ... sınırları içine alınan taşınmazlarda 3302 Sayılı Yasa ile değişik 6831 SY 2/B madde uygulamasına 28.03.2005 tarihinde başlanmış, çalışmalar 06.04.2005 tarihinde bitirilmiş, 27.06.2005 tarihinde sonuçlandırılmış, 26.04.2006 tarihinde ilan edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 10/07/2008 gününde oybirliği ile karar verildi.
