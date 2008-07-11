@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/700 E. , 2008/7838 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, kaçak elektrik kullanmadığı halde davalı şirket tarafından kaçak elektrik kullanıldığı iddiasıyla tahakkuk yaptığını iddia ederek 8.473.600.000 TL kaçak elektrik borcunun olmadığının tespitini talep ve dava etmiştir.
+Davalı vekili cevabında, müvekkili kuruluşun elemanları tarafından düzenlenen tutanakla mevzuat gereği muayeneye alınan sayacın, mühürleriyle oynanmış olduğunun tespit edildiğini savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma, toplanan delillere, bilirkişi asıl ve ek rapora göre davacı şirketin 02.04.2001 tarihinde kira sözleşmesi ile kiracı olarak işyerinde 04.04.2001 tarihinde vergi açılışı yaparak ... ’ ın abonesi olduğu 3171490 tesisatı kullandığı 05.11.2003 tarihinde kullanım süresi 10 yılı geçen elektrik sayacının davalı şirket çalışanları tarafından sökülerek yeni sayaç takıldığı, sayacın ölçüler mühürlerinin oynanmış olduğu ve açıldığı tespit edilerek, 08.01.2004’ te 8.473.600.000 TL’ lik ceza kesildiği, açılışın yapıldığı 02.04.2001 tarihinden, 22.10.2003 tarihine kadar geçen 933 gün harcandığı kabul edilen enerji bedeli 5.855.763.100 TL’ den davacının sorumlu olması gerektiği, davacının 2.617.236.900 TL davalıya borçlu bulunmadığı gerekçesi ile davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekililerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davacıdan alınmasına, 11.07.2008 gününde oybirliğiyle karar verildi.
