@@ -1,0 +1,8 @@
+(Kapatılan)15. Hukuk Dairesi 2008/1955 E. , 2008/4807 K.
+
+"İçtihat Metni"
+Davacı ... Batıkent Konut Yapı Kooperatifi ile davalılar 1-... 2-... 3-... 4-... 5-... 6-... 7-... 8-... 9- ... 10-... 11-... 12-... 13-... 14-... İnş.San. ve Tic.A.Ş. ile Feri Müdahil ... ile dahili davalı ... arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 20.07.2005 gün ve 2003/72-2005/247 sayılı hükmü bozan Dairemizin 06.12.2007 gün ve 2007/4949-2007/7853 sayılı ilamı aleyhinde davalı ... İnş.San. ve Tic.A.Ş., feri müdahil ..., davalılar ..., ... ..., ..., ..., ..., ..., ..., ... vekillerince tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezasının karar düzeltme isteyen davalı ... İnş.San. ve Tic.A.Ş ve feri müdahil ...'e, 170,00 YTL para cezasının karar düzeltme isteyen davalılar ..., ... , ...'a, 170,00 YTL para cezasının karar düzeltme isteyen davalı ...'ya, 170,00 YTL para cezasının karar düzeltme isteyen davalılar ..., ...'e 170,00 YTL para cezasının karar düzeltme isteyen davalılar ..., ...’na yükletilmesine, fazla alınan karar düzeltme harcının istek halinde davalı ... İnş.San. ve Tic.A.Ş., feri müdahil ..., davalılar ..., ... , ..., ..., ..., ..., ..., ...'a geri verilmesine,15.07.2008 gününde oybirliğiyle karar verildi.
