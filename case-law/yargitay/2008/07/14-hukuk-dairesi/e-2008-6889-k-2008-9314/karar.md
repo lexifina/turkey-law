@@ -1,0 +1,15 @@
+(Kapatılan)14. Hukuk Dairesi 2008/6889 E. , 2008/9314 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 27.02.2007 gününde verilen dilekçe ile kişisel hakka dayalı tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 26.10.2007 günlü hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, dava dışı ... Konut Yapı Kooperatifi ile arsa malikleri arasında düzenlenen arsa payı devri karşılığı inşaat yapım sözleşmesi uyarınca inşa edilen binadaki D Blok 4. Kat 11 numaralı bağımsız bölümün çekilen kura sonucu kendisine teslim edildiğini, kullanımında olduğunu, buna rağmen arsa maliklerinden davalı ... adına tescil edildiğini ve davalının da mülkiyet iddiası ile ferağ vermekten kaçındığını belirterek tapu kaydının iptali ile adına tescili isteğinde bulunmuştur.
+Davalı, söz konusu bağımsız bölümün yüklenici Kooperatif ile sözleşme gereğince adına tescil edildiğini belirterek davanın reddini savunmuştur.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmü, davacı temyiz etmiştir.
+Dava, kooperatif üyeliğinden kaynaklanan kişisel hakka dayalı tapu iptali ve tescil isteğine ilişkindir.
+Dosya kapsamına göre; dava dışı yüklenici ile arsa malikleri ... ile dava dışı arsa maliki ... ve ... arasında 13.06.1995 tarihinde arsa payı devri karşılığı inşaat yapım sözleşmesi düzenlenmiş olup, sözleşmeye göre 4 daire arsa maliklerine ait olup bu daireler inşaat tamamlandıktan sonra belirlenecektir. Yine aynı sözleşmeye göre arsa maliklerinden... ve ... birer daire alacaklardır.
+Davalı binanın tamamlanmadığı, eksik bırakıldığı hususunda bir beyanda bulunmamıştır. Gelen tapu kayıt içeriğine göre, kat irtifakı 27.04.1999’da kurulmuş olup, D Blok 11 numaralı bağımsız bölüm ile ... adına kayıtlı olan 10 numaralı bağımsız bölüm 09.06.2006 tarihinde tahsise istinaden ..., aynı blok 9 numaralı bağımsız bölüm ise ... adına tescil edilmiştir. 03.09.2001’de noter huzurunda çekilen kurada ise, D Blok 11 numaralı bağımsız bölüm davacı ...’ya isabet etmiştir.
+Gerçekten sözleşme ile arsa sahiplerine bırakılan bağımsız bölümlerin seçimi onlara bırakılmıştır. Ancak, gelen kayıtlara göre, davalı sözleşmeye göre bir adet daireye hak kazandığı halde tapuda adına 10 ve 11 numaralı bağımsız bölümler tescil edilmiştir. Mahkemece, bu tescillerin dayanağı 08.03.2006 tarihli satış ve 09.06.2006 tarihli tahsise ilişkin belgelerde getirtilip, davalı adına sözleşme kapsamı dışında oluşan tescil ile davacının hukuki durumunun birlikte değerlendirilerek karar verilmesi gerekirken eksik inceleme ve araştırma sonucu yazılı şekilde hüküm kurulması doğru olmadığından karar bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının yatırana geri verilmesine, 15.07.2008 tarihinde oybirliği ile karar verildi.
