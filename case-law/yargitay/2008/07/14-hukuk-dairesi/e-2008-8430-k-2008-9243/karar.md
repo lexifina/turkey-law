@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/8430 E. , 2008/9243 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 11.01.2007 ve 23.02.2005 gününde verilen dilekçeler ile tapulu taşınmaza müdahalenin önlenmesi ve kal, birleştirilen 2005/577 sayılı dosyada davalılar vekili tarafından davacılar aleyhine 09.11.2005 tarihinde temliken tescil istenmesi üzerine yapılan duruşma sonunda; birleştirilen 2005/577 sayılı dosyada temliken tescil davasının reddine, birleşen 2006/239 sayılı Sulh Hukuk dosyasında müdahalenin önlenmesi davasının kabulüne, asıl dosyada Asliye Hukuk Mahkemesinin 2007/12 Esas sayılı davasında zeytin ağaçlarının depo edilen asgari levazım bedelinin davalılara ödenmesine, zeytin ağaçlarının davacılara aidiyetine dair verilen 27.11.2007 günlü hükmün Yargıtayca incelenmesi davalılar ve birleşen 2005/577 sayılı temliken tescil davasının davacıları ... ve ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, 15.07.2008 tarihinde oybirliği ile karar verildi.
