@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/9646 E. , 2008/10643 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki tespite itiraz davasından dolayı Yerel Mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 20.11.2007 gün ve 2007/15768-14851 sayılı ilamıyla onanma-bozma kararı verilmiş, süresi içinde Hazine vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+
+K A R A R
+
+Karar düzeltme dilekçesinde değinilen hususlar temyiz aşamasında da ileri sürülmüştür.
+Dairemiz kararı bu konulara cevap teşkil edecek nitelikte olduğu gibi, usul ve yasaya da uygundur.
+SONUÇ: Yukarıda açıklanan nedenlerle ve H.Y.U.Y.nın 440. maddesinde yazılı hallerden hiçbirine uymayan karar düzeltme isteğinin REDDİNE, aynı yasanın 442. maddesi uyarınca takdiren 170.00.- YTL. para cezasının düzeltme isteyenden alınmasına 17.07.2008 gününde oybirliği ile karar verildi.
