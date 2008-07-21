@@ -1,0 +1,19 @@
+(Kapatılan)15. Hukuk Dairesi 2008/2245 E. , 2008/4999 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Asliye Hukuk Hakimliği
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı ve davalı kooperatif Başkanı ... tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, BK.nun 355 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanan munzam zarar alacak istemine ilişkindir.
+Yerel mahkemede görülen davanın yapılan yargılaması sonucunda davanın kısmen kabulüne karar verilmiş hüküm davacı ile davalı kooperatif tarafından temyiz olunmuştur.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının tüm, davalı kooperatifin sair temyiz itirazlarının reddi gerekmiştir.
+2-Borçlar Yasasının 105. maddesi uyarınca alacaklının uğradığı zarar geçmiş günler faizinden fazla olduğu takdirde borçlu kendisine hiçbir kusur isnat edilemeyeceğini kanıtlamadıkça bu zararı dahi ödemekle mükelleftir.
+Yasa koyucu para borcunun geç ödenmesi halinde bir zararın mevcut olduğunu kural olarak benimsemiştir. Bu zararın karşılanması iki bölümde düşünülmüştür. Birinci bölüm, kanıtlanmadan tahsili talep edilecek zarar miktarıdır ki bu temerrüt faizidir. Diğer bir deyişle temerrüt faizi miktarınca alacaklının zarara uğradığı yasal bir karine olarak kabul edilmiştir. Bunun dışında davacının herhangi bir karineden istifade etmek olanağı yasal olarak mevcut değildir.
+Davacı temerrüt faizini aşan bir zararının mevcut olduğunu kanıtlamamıştır. Yüksek enflasyon, dolar kurundaki artış, serbest piyasadaki faiz oranlarının yüksek oluşu davacıyı ispat yükünden kurtarmaz. Zira davacı para alacağını zamanında alması halinde ne şekilde kullanacağını ispat etmemiştir. Ayrıca alacaklı, uğradığı zararın kendisine ödenen temerrüt faizinden fazla olduğunu kanıtlamak zorundadır. Soyut, enflasyonun ya da bankalarda
+mevduat için ödenen faizin, temerrüt faizinden yüksek oranda olması munzam zararın gerçekleştiği ve kanıtlandığı anlamına gelmez. Burada davacının kanıtlaması gereken husus enflasyon ve mevduat faizinin yüksekliği gibi yerel olgular değil, kendisinin şahsen ve somut olarak geç ödemeden dolayı zarar gördüğü keyfiyetidir. Örneğin, alacağını tahsil edememekten ötürü, başkasına olan borcunu ödemek için daha yüksek oranda faizle borç aldığını, alacaklı olduğu parayı zamanında alsa idi yabancı para ile ödemek durumunda olduğu borcunu, geçen süre içinde gerçekleşen bu fark nedeniyle daha yüksek kurdan ödemek zorunda kaldığını kanıtlamak durumundadır.
+Dava dilekçesinde ileri sürüldüğü gibi enflasyon ve bayındırlık birim fiyatlarındaki artış, paranın satın alma gücü gibi faktörler genel, afaki ve doğrudan davacının zararını ifade etmeyen ekonomik konjonktürel olgular olup, BK.nun 105. maddesinde sözü edilen munzam zararın tazminini gerektirmez. Somut olayda faiz oranları döviz kur artışları Tüfe, Tefe oranları dikkate alınarak hazırlanan bilirkişi raporuna dayanılarak davanın kısmen kabulüne karar verilmesi de isabetli olmamıştır. Tüm bu nedenlerle davacı zararın varlığını açıklanan olgular ışığında ortaya koyup kanıtlayamadığından yerel mahkemece davanın reddine karar verilmesi gerekirken kabulü yönünde hüküm kurulması yerinde görülmediğinden karar bozulmalıdır.
+Kaldı ki hükme dayanak yapılan bilirkişi raporunda hesaplanan faiz miktarı munzam zarar olacağından fazla bulunmuştur. Bu durumda faizi aşan bir zararın varlığından sözedilemez.
+SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davacının tüm, davalı kooperatifin sair temyiz itirazlarının reddine, 2. bent uyarınca kararın temyiz eden davalı kooperatif yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya, fazla alınan temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 21.07.2008 gününde oybirliğiyle karar verildi.
