@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2008/8526 E. , 2008/8308 K.
+
+"İçtihat Metni"
+Davacı Citibank AŞ. vek.Av. ... ile davalı ... arasında görülen dava hakkında İstanbul 6.Sulh Hukuk Mahkemesinden verilen 05.04.5007 gün ve 370/306 sayılı hükmün onanmasına ilişkin Dairemizin 22.04.2008 gün ve 10139/4268 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+HUMK.nun 440/III-2.maddesi uyarınca Sulh Hukuk Mahkemelerinden verilen kararların aynı kanunun 8.nci maddesinde belirtilen istisnaları dışında kalanlarının onanmasına veya bozulmasına ilişkin Yargıtay kararlarına karşı karar düzeltme yoluna başvurulamayacağından karar düzeltme isteminin reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 12.09.2008 gününde oybirliğiyle karar verildi.
