@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2008/6971 E. , 2008/11059 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman ve kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, 09.05.2007 tarihli dilekçe ile açtığı davada ... Köyünde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasa hükümlerine göre yapılan çalışmalarda 147 ada 1 parsel sayılı taşınmazın orman olarak sınırlandırılarak Hazine adına tespitinin yapılıp 10.04.2007 tarihinde kısmi ilan edilerek kesinleştiğini, 147 ada 27 sayılı parselin bu orman parseline bitişik ve orman sayılan yerlerden olduğu halde orman sınırları dışında bırakıldığını ileri sürerek orman kadastrosunun iptali ile orman niteliğinde Hazine adına tescilini istemiş, yapılan kadastro çalışmalarında dava konusu 147 ada 27 parsel 8433,66 m2 yüzölçümündeki taşınmaz, bahçe niteliği ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tespit edilmiştir. Mahkemece, bu dosyada dava konusu edilen 147 ada 27 parsel sayılı taşınmazla ilgili davanın kabulü ile orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalılardan ... tarafından temyiz edilmiştir.
+Dava, orman ve kadastro tesbitine itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 15/09/2008 gününde oybirliği ile karar verildi.
