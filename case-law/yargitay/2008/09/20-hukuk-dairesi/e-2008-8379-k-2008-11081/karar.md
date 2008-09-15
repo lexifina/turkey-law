@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/8379 E. , 2008/11081 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+5304 Sayılı Yasa ile değişik 3402 Sayılı Yasa hükümlerine göre yapılan çalışmalarda ... köyü 1101 ada 1 parsel sayılı taşınmaz orman niteliği ile Hazine adına tesbit edilmiştir. Davacı ..., 05.04.2007 tarihli dilekçesi ile 4 dekar civarında içeresinde çeşitli türde meyve ve kavak ağaçları bulunan taşınmazın orman olarak tesbit edildiğini açıklayarak tesbitin iptali ile adına tesbit ve tapuya tesciline karar verilmesi talebiyle dava açmıştır. Mahkemece tesbit tutanağının kesinleştiğinden söz edilerek davaya bakma görevinin genel mahkemenin görev alanına girdiği açıklanıp mahkemenin görevsizliğine karar verilmiş, hüküm davalı ... Yönetimi tarafından temyiz edilmiştir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı yasanın 5304 sayılı yasa ile değişik 4.maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına ve kararın dayandığı gerekçeye göre davacı dilekçesinde ...de yapılan kadastro çalışmasında dava konusu taşınmazın 101 ada1 sayılı orman parselinin içinde kaldığını belirterek, tespitin iptali ile adına tesciline karar verilmesini talep etmiştir.Mahkemenin 2007 /1 esas sayılı dosyasında askı ilan süresi içinde 101 ada 1 parsel hakkında dava açıldığına göre tutanak kesinleşmemiştir.Sonradan açılan davalar, 3402 sayılı Yasanın 26/D maddesi gereğince davaya katılma olarak kabul edilerek,dosyalar birleştirilip yargılamaya devam edilerek uyuşmazlığın esasının çözümlenmesi gerekirken,bu yön gözardı edilerek yazılı şekilde hüküm tesisi doğru değildir.
+SONUÇ:Yukarıda açıklanan nedenlerle;davalı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer yönlerin şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine 15.09.2008 günü oybirliği ile karar verildi.
