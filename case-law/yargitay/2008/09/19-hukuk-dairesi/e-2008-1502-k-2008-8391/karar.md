@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2008/1502 E. , 2008/8391 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+Tarih :6.9.2007
+No :348-496
+Taraflar arasındaki menfi tespit-istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin kiraladığı işyerine elektrik aboneliği tesisi için davalıya müracaat ettiğini, ancak işyerinin açılacağı gün elektriklerin önceki abonenin borçları nedeniyle kesilmesi üzerine müvekkilinin bu zor durumdan kurtulmak amacıyla kendinden önceki kiracıya ait borcun 24.000 YTL’lik kısmını ödediğini, ayrıca kalan borcu da yedi taksitte ödeyeceğini taahhüt ettiğini, bu ödeme ve taahhütten sonra müvekkiline abonelik verildiğini, ilk taksitin ödenmemesi üzerine elektriğin kesildiğini, müvekkilinin önceki abonenin borçlarından sorumlu tutulamayacağını, müvekkilinin zor ve tehdit altında ödeme ve taahhüt yapma zorunda bırakıldığını belirterek müvekkilince davalı kuruma verilen taahhüdün geçersizliğine, önceki aboneye ait borçtan ödenen 24.000 YTL’nin faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, bu konuda davacı yanca daha önce açılan davanın feragat nedeniyle reddedildiğini, bu itibarla kesin hüküm oluştuğunu, davacının kendi isteğiyle ve ihtirazi kayıtsız olarak ödeme yaparak taahhütte bulunduğunu, davacı şirketin önceki şirketin borçlarını üstlendiğini bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece toplanan delillere göre, daha önceden Muş Asliye Hukuk Mahkemesinde görülen 2007/262 Esas, 320 Karar sayılı davasının, tarafların konusu ve dava nedenleri aynı olan iş bu dava bakımından kesin hüküm oluşturduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 15.09.2008 gününde oybirliğiyle karar verildi.
