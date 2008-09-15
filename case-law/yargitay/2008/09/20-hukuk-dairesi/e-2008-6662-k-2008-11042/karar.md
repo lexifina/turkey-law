@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/6662 E. , 2008/11042 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+1966 yılında yapılan kadastro sırasında, ... Köyü 3272 parsel sayılı 17.938m2 yüzölçümündeki taşınmaz Nisan 1954 tarih 231 sıra nolu tapu kaydı uygulanarak tarla niteliği ile ... adına tespit ve tescil edilmiş, paylaşım yoluyla davalılardan ...’e geçmiştir.
+Davacı Hazine, çekişmeli taşınmazın öncesinin orman olduğu ve 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkartıldığından tapu kaydının iptali ile Hazine adına tescili istemiyle dava açmıştır. Mahkemece, davanın ... yönünden çekişmeli taşınmazın kesinleşen tahdit haritası dışında kaldığı, diğer davalılar yönünden ise pasif husumet ehliyeti yokluğu gerekçesi ile reddine dava konusu taşınmazın kayıt maliki üzerinde bırakılmasına karar verilmiş, hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+Dava, kesinleşen orman sınırı içinde iken nitelik kaybı nedeniyle Hazine adına orman rejimi dışına çıkartılan taşınmazın tapu kaydının iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 3116 Sayılı Yasaya göre 1939 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. 3302 Sayılı Yasaya göre 29/03/2005 tarihinde ilanı yapılıp dava tarihi itibariyle kesinleşen 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada orman tahdidi dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 15/08/2008 gününde oybirliği ile karar verildi.
