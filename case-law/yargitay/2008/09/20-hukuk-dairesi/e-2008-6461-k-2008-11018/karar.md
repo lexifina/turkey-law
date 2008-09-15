@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/6461 E. , 2008/11018 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+1979 yılında yapılan kadastro sırasında, ... Köyü 192 ve 194 parsel sayılı sırasıyla 12.400 m2, 4.300 m2 yüzölçümündeki taşınmazlar, vergi kaydı uygulanarak tarla niteliği ile davalıların miras bırakanı ... ... adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazların bir bölümünün kesinleşen orman tahdit haritası içinde kaldığı iddiası ile dava açmıştır. Hazine, aynı yöndeki istemle davaya katılmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazların tapu kaydının iptal edilerek (A) ile işaretlenen bölümlerinin kayıt maliki üzerinde bırakılmasına, 192 parselin (B) ve (C), 194 parselin (B) ile işaretlenen kesimlerinin orman niteliği ile Hazine adına tapuya tescillerine karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 3116 Sayılı Yasaya göre 1939 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1744 Sayılı Yasaya göre 26/03/1982 tarihinde ilanı yapılıp dava tarihinde kesinleşen aplikasyon ve 2 madde uygulaması ile 3302 Sayılı Yasaya göre 21/04/2003 tarihinde ilanı yapılıp dava tarihi itibariyle kesinleşen 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından kesinleşmiş tahdit haritasına dayalı olarak yöntemince yapılan uygulama ve araştırma sonucu çekişmeli taşınmazların tahdit içinde kalan bölümleri belirlenerek, bu bölümlerin tapu kaydının iptaline karar verilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 15/09/2008 günü oybirliği ile karar verildi.
