@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/3885 E. , 2008/10596 K.
+
+"İçtihat Metni"...-... aralarındaki alacak davası hakkında ... 2.Tüketici Mahkemesinden verilen 4.5.2005 gün ve 785-2352 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+Davacı, kredi kartı borcundan dolayı yapılan icra takibine itirazın iptalini istemiş. Mahkemece davanın reddine dair verilen karar davacı tarafça temyiz edilmiştir. Uyuşmazlık konusu asıl alacak miktarı 290.427.398 TL'dir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL’ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davalı tarafından temyiz edilen bölüm karar tarihi itibariyle 1.000.000.000 TL yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427 maddesinin 2.fıkrası gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan temyiz harcının istek halinde iadesine, 15.9.2008 gününde oybirliğiyle karar verildi.
