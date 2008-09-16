@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/7623 E. , 2008/11101 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 127 ada 1 parsel sayılı taşınmaz orman niteliği ile hazine adına tespit edilmiştir. Davacı ... davaya konu taşınmazın orman ile ilgisinin bulunmadığını,taşınmaza malik sıfatıyla zilyet olduğunu ileri sürerek, tespitin iptali adına tescili istemiyle dava açmıştır. Mahkemece davanın REDDİNE, ... Köyü 127 ada 1 parsel sayılı 1.1388,67 m2 yüzölçümündeki taşınmazın tespit gibi orman niteliği ile hazine adına tapuya TESCİLİNE karar verilmiş, hüküm davacı Orman Yönetimi tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1946 yılında yapılıp kesinleşen orman tahdidi bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından eski tarihli resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman alanında yer aldığı, fiilen de dava konusu taşınmazın üzerinde meşe ve çam ağaçları bulunduğu ve % 60 - 70 oranında meyilli olduğu doğu ve kuzey yönlerinden orman ile komşu olduğu, boş bırakıldığı (boz), yer yer orman çalılıklarının yetişme imkanı bulduğu, içinde 10 - 15 yaşlarında 8 - 10 adet meşe ağacı bulunduğu, bu hali ile kazandırıcı zamanaşımı zilyetliği yoluyla kazanmaya elverişli taşınmaz niteliğinde olmadığından davacı kişi yararına 3402 Sayılı Yasanın 14. maddesinde yazılı şartların oluşmadığı belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 16/09/2008 gününde oybirliği ile karar verildi.
