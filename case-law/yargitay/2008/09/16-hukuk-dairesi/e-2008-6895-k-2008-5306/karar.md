@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6895 E. , 2008/5306 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 192 ve 103 ada 26 parsel sayılı 24015.06 ve 6291.40 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir. Davacı ... vekili, yasal süresi içerisinde tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın görevsizlik nedeniyle reddine ve karar kesinleştiğinde dosyanın görevli Lice Sulh Hukuk Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Askı ilan süresi geçtikten sonra davanın açıldığı kabul edilmek suretiyle Mahkemece görevsizlik kararı verilmiş ise de; yapılan değerlendirme yasaya aykırı bulunmaktadır. 3402 sayılı Kadastro Kanunu'nun 11/1. maddesinde, askı ilan süresi otuz gün olarak kabul edilmiş, Hukuk Usulü Muhakemeleri Kanunu'nun 161.maddesinde ise "gün olarak tayin edilen sürelerin hesabında tefhim ve tebliğ edildiği günün hesaba katılmayacağı" hükmü yer almış bulunmaktadır. Somut olayda çekişmeli taşınmazın tutanağı 18.3.2008 tarihinde askıya çıkarılmış olup, 30 günlük askı süresi 17.4.2008 tarihinde dolmaktadır. Dava tarihi 17.4.2008'dir. Askı ilanının 30. gününde dava açılmış olmakla Kadastro Mahkemesinin görevi devam etmektedir. Kadastro tutanağının kesinleşme şerhi ile ilgili bölümünde askı ilan süresinin 16.4.2008 tarihinde bittiğinin yazılı olması mahkemenin görevini ortadan kaldıramayacağına göre işin esası incelenmek suretiyle bir karar verilmesi gerekir. Davacı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 16.09.2008 gününde oybirliğiyle karar verildi.
