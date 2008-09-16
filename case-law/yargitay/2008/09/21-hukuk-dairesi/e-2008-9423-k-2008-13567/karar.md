@@ -1,0 +1,13 @@
+(Kapatılan)21. Hukuk Dairesi 2008/9423 E. , 2008/13567 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Davacı, iş kazası sonucu malüliyetinden doğan manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle gerçekleşen 50.000.00YTL manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalı vekilince istenilmesi ve duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 16.09.2008 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı vekilleri Avukat ..... ve Avukat...... ile karşı taraf vekili Avukat ..... geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre, davalının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava 28.11.2001 tarihinde meydana gelen iş kazası sonucu % 39,20 oranında sürekli iş göremezliğe uğrayan sigortalının manevi zararının giderilmesi istemine ilişkindir.
+Mahkemece davacının manevi tazminat isteminin kısmen kabulüne karar verilmiş ve bu karar süresinde davalı tarafından temyiz edilmiştir.
+Mahkemece manevi tazminatın takdirinde bir isabetsizlik söz konusu değildir. Ancak manevi tazminat talebinin kısmen kabulüne karar verildiğine göre reddolunan kısım üzerinden vekille temsil edilen davalı yararına avukatlık ücretine karar verilmek gerekirken, bu konuda olumlu yada olumsuz bir karar verilmemiş olması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının 4. bendinden sonra gelmek üzere,
+“5- Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre, avukat ile temsil edilen davalı yararına reddedilen manevi tazminat miktarı üzerinden 2.300,00-YTL avukatlık ücretinin davacıdan alınarak davalıya verilmesine,” rakam ve sözcüklerinin ilave edilmesine ve hükmün bu düzeltilmiş şekli ile ONANMASINA, davalı yararına takdir edilen 550.00 YTL. duruşma Avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 16.9.2008 gününde oybirliğiyle karar verildi.
