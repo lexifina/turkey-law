@@ -1,0 +1,8 @@
+(Kapatılan)20. Hukuk Dairesi 2008/10213 E. , 2008/11406 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasından dolayı Yerel Mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 01.05.2008 gün ve 2008/2412-6663 sayılı ilamıyla onanmasına karar verilmiş, süresi içinde davacı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+K A R A R
+Dairemiz kararı karar düzeltme dilekçesinde değinilen hususlara cevap teşkil edecek nitelikte olduğu gibi usul ve yasaya uygun bulunduğundan davacı gerçek kişinin esasa ilişkin karar düzeltme isteminin reddi gerekmiştir. Ancak, kendilerini avukatla temsil ettiren davalı Yönetimler yararına harcı ödenen dava değerine ve karar tarihinde yürürlükte bulunan avukatlık ücret tarifesine göre 450.00.- YTL.'şer vekalet ücretine karar verilmesi gerekirken, harcı tamamlanmamış dava değeri üzerinden avukatlık ücretine karar verilmesi doğru değilse de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, Dairenin onama kararı kaldırılarak yerel mahkeme kararının aşağıdaki gibi düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, Dairenin 01.05.2008 gün ve 2008/2412-6663 sayılı onama kararının kaldırılmasına, yerel mahkemenin 03.10.2007 tarihli kararının hüküm fıkrasının üçüncü bendinde yer alan "3738,88.- YTL ücreti vekaletin" cümlesinin çıkartılarak yerine "450,00.- YTL. vekalet ücretinin" cümlesi yazılması suretiyle hükmün düzeltilmesine ve H.Y.U.Y.nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA 18.09.2008 günü oybirliği ile karar verildi.
