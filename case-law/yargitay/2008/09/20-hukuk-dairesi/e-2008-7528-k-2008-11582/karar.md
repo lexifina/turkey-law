@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2008/7528 E. , 2008/11582 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 155 ada 22 parsel sayılı taşınmaz 1937 tarih 629 yazım numaralı vergi kaydının kapsamında kaldığı mera niteliğinde bulunduğu ancak taşınmazın sınırında bulunan 103 ada 1 sayılı orman parseli hakkında Kadastro Mahkemesinde 2007/357 esas sayılı dava bulunduğundan söz edilerek 3402 Sayılı Yasanın 5. maddesi uyarınca tespiti yapılmıştır.
+103 ada 1 parsel sayılı taşınmaz senetsiz ve belgesizden orman niteliği ile tespit edilmiş, kadastro komisyonunca taşınmazın (A) ile işaretlenen 3.625,43 m2 yüzölçümlü kesiminin 1937 tarih 629 yazım numaralı vergi kaydının kapsamında kaldığı ve mera niteliğinde olduğu gerekçesi ile tahdit dışına çıkarılmasına 103 ada 1 parselin 888 Hektar 7.828,07 m2 yüzölçümlü olarak orman niteliği ile Hazine adına tespitine karar verilmiştir.
+Davacı ... Yönetimi; 103 ada 1 parsel sayılı taşınmazın orman sınırları dışına çıkarılan bölümünün (155 ada 22 parselin) orman sayılan yerlerden olduğu iddiası ile kadastro mahkemesinde 2007/357 esas sayılı davayı açmıştır.
+Hazine; 1937 tarih 300 yazım numaralı vergi kaydına tutunarak 103 ada 1 parsel sayılı taşınmazın 1.000 m2 yüzölçümlü bölümünün mera olduğu iddiası ile dava açmıştır.
+Mahkemece, çekişmeli taşınmazların tutanak asılları ile kadastro mahkemesine açılan ve aktarılan dava dosyaları birleştirildikten sonra orman yönetiminin davanın reddine, Hazine tarafından açılan davanın kısmen kabulüne, 155 ada 22 parsel sayılı taşınmazın tespitteki gibi tesciline, 103 ada 1 parselin ... bilirkişi tarafından düzenlenen krokili raporda (A) ile işaretlenen 375,09 m2 yüzölçümlü bölümünün 103 ada 1 parselden ifraz edilerek 178 ada 1 sayılı mera parseline ilave edilmesine ve 178 ada 1 parselin bu haliyle mera niteliği ile sınırlandırılmasına, 103 ada 1 parselin geriye kalan bölümünün orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm Orman Yönetimi ve Hazine tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi uyarınca yapılan orman kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 22/08/2008 gününde oybirliği ile karar verildi.
