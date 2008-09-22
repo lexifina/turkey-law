@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2008/7684 E. , 2008/11584 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişi, davalılar Orman Yönetimi ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 103 ada 1 parsel sayılı 16.463,04 m2 yüzölçümündeki taşınmaz, senetsiz ve belgesizden orman niteliği ile Hazine adına tespit edilmiştir.
+162 ada 6 parsel sayılı taşınmaz senetsiz ve belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ...’un zilyetliğinde bulunduğu ancak taşınmazın sınırında bulunan 103 ada 1 parsel hakkında Kadastro Mahkemesinde 2007/147 esas sayılı dava bulunduğundan söz edilerek 3402 Sayılı Yasanın 5. maddesi uyarınca tespiti yapılmıştır.
+Davacı ...; kazandırıcı zamanaşımı zilyetliğine tutunarak 103 ada 1 parsel sayılı taşınmazın adına tapuya tescili istemiyle Kadastro Mahkemesinde 2007/147 esas sayılı davayı açmıştır. Mahkemece , taşınmazların tutanak asılları ile kadastro mahkemesine açılan ve aktarılan dava dosyaları birleştirildikten sonra davanın kısmen kabulüne, 103 ada 1 parselin kadastro tespitinin iptal edilerek fen bilirkişi ... tarafından düzenlenen 14.2.2008 tarihli krokili raporda “a” ile işaretlenen 389,26 m2 yüzölçümündeki bölümünün 162 ada 6 parsel sayılı taşınmaza eklenerek 162 ada 6 parselin 847,94 m2 yüzölçümlü olarak tespit maliki adına tapuya tesciline, 103 ada 1 parselin ise “a” ile işaretlenen yer çıkarıldıktan sonra geriye kalan bölümünün orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı gerçek kişi , davalılar Orman Yönetimi ve Hazine tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi uyarınca yapılıp 11.05.2007 - 11.06.2007 tarihleri arasında ilan edilen orman kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine ve gerçek kişiye ayrı ayrı yükletilmesine, Hazineden harç alınmasına yer olmadığına 22/09/2008 gününde oybirliği ile karar verildi.
