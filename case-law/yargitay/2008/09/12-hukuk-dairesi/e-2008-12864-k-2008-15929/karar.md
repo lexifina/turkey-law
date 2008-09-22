@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2008/12864 E. , 2008/15929 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya 2. İcra Mahkemesi
+TARİHİ : 17/01/2008
+NUMARASI : 2008/39-2008/29
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 14.4.2008 tarih, 4998/7647 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Borçlu ... Turizm İnşaat Ticaret Ltd.Şti. tarafından Kemer Asliye Hukuk Mahkemesine (Ticaret mahkemesi sıfatıyla) başvuruda bulunarak iflasın ertelenmesi talep edilmiş, dava sonuçlanıncaya kadar da şirket faaliyetlerinin devamının sağlanması yönünde ihtiyati tedbir talebinde bulunulmuştur. Kemer Asliye Hukuk Mahkemesinin 2007/703 esas sayılı 6.11.2007 tarihli ara kararıyla,"borçlu şirket hakkında yapılan icra takipleri, yapılacak icra takipleri, ihtiyati haciz ve tedbir uygulamasının ihtiyati tedbir yoluyla durdurulmasına.." karar verilmiştir. Mahkemenin bu kararı İİK.nun 179/a maddesi kapsamında yapılan değerlendirme sonucunda verilen tedbir kararı olup, aynı kanunun 179/B maddesinde belirtilen "erteleme kararı" üzerine erteleme kararının etkilerini içeren bu madde ile sonuçları bağdaşmaz. Bu durumda Kemer Asliye Hukuk Mahkemesince "ihtiyati tedbir yoluyla açılmış ve açılacak takiplerin durdurulmasına" karar verildiğinden tedbir kararından sonra açılan bu takibin ve konulan hacizlerin durdurulmasına karar verilmek gerekirken takibin ve haciz işlemlerinin iptaline karar verilmesi doğru olmayıp, alacaklı vekilinin temyiz itirazlarının kabulü ile bu sebeple mahkeme kararının bozulması gerekirken mahkeme kararının onandığı anlaşılmakla alacaklı vekilinin karar düzeltme talebinin kabulü gerekmiştir.
+SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kabulüyle, Dairemizin 14.4.2008 tarih, 2008/4998-7647 sayılı onama kararının kaldırılarak, mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA), 22.09.2008 gününde oybirliğiyle karar verildi.
