@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/9042 E. , 2008/11461 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 01.05.2006 gün ve 2006/2685-5999 sayılı bozma kararında özetle; "Yukarıda açıklanan yöntemle yapılacak araştırma sonucu, taşınmazların orman sayılan yerlerden olmadığı belirlendiği takdirde, bu kez, zilyetlik yolu ile kazanma koşullarının araştırılması gerekir. Bu cümleden olarak, yapılacak keşifte tarım uzman bilirkişi olarak ziraat mühendisine inceleme yaptırılıp, zilyetlikle kazanılabilecek kültür arazisi olup olmadığı belirlenip, bu yolda rapor alınmalı; komşu parsellerin tutanak ve dayanakları getirtilip uygulanmalı; bu taşınmazı sınır olarak nasıl nitelendirdikleri araştırılmalı; varsa, zilyetlik tanıkları taşınmaz başında dinlenmeli; zilyetliğin ne zaman başladığı, kaç yıl, ne şekilde devam ettiği sorulup, kesin tarih ve olgulara dayalı, açık yanıtlar alınıp; tesbit tarihine kadar gerçek kişiler yararına zilyetlikle kazanma koşullarının oluşup oluşmadığının belirlenmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne, 8049,02 m2'lik taşınmazın davacı ... adına tapuya tesciline karar verilmiş, hüküm Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 22/09/2008 gününde oybirliği ile karar verildi.
