@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2008/7720 E. , 2008/11419 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 195 ada 8, 194 ada 1, 192 ada 21, 192 ada 19, 171 ada 11 ve 108 ada 18 parsel sayılı sırasıyla 1381.42 m2, 852.07 m2, 1451.61 m2, 2900 m2, 5814.38 m2 ve 7486.27 m2 yüzölçümündeki taşınmazlar, tarla niteliği ile belgesizden ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı ..., taşınmazların ortak mirasçılarından kaldığından miras hissesi oranında adına tescili, Hazine ise 108 ada 18 parselin taşlık ve gevenlik yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, gerçek kişinin davasının feragat nedeniyle reddine, Hazinenin davasının esastan reddine ve dava konusu parsellerin tesbit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davacı Hazine vekili tarafından 108 ada 18 parsele yönelik olarak temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davalı yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 22/09/2008 gününde oybirliği ile karar verildi.
