@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/7403 E. , 2008/11576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki elatmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar ... ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar ... ve ...; ... köyü 1 parsel sayılı taşınmazın tapulu olduğu halde üzerinde bulunan evlerinin orman yönetimi tarafından yıkılmak istendiği, yıkımın durdurulması ve orman yönetimin el atmasının önlenmesi istemiyle dava açmışlardır. 1 parsel sayılı 11.400 m2 yüzölçümündeki taşınmaz davacıların miras bırakanı ... adına tapuda kayıtlıdır. ... Sulh Ceza Mahkemesinin 1993/191-1995/214 sayılı dosyasında, dava konusu evin 1 parsel sınırları dışında ancak orman sınırları içinde kaldığı, evi ...’ın yaptığı belirlenerek orman yasasına muhalefetten cezalandırıldığı ve kararın Yargıtay 3. Ceza Dairesince onanarak 20.4.1995 tarihinde kesinleştiği anlaşılmaktadır. Mahkemece, davaya konu evin 1 parsel sayılı taşınmaz dışında kaldığı, bilirkişi kurulu tarafından düzenlenen krokili raporda evin (A) ile işaretlenen 60,50 m2 yüzölçümlü bölümünün orman tahdit haritası içinde kaldığı, (B) ile işaretlenen 62,02 m2 yüzölçümlü kesiminin de yolda kaldığı, orman ve yolun zilyetlikle kazanılamayacağı gerekçesi ile davanın reddine karar verilmiş, hüküm davacılar ... ve ... tarafından temyiz edilmiştir.
+Dava , el atmanın önlenmesi niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 1942 yılında 3116 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman kadastrosu, daha sonra 1977 ve 1991 yıllarında 1744 ve 3302 Sayılı Yasa hükümlerine yapılan aplikasyon ve orman rejimi dışına çıkarma işlemleri vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 22/09/2008 gününde oybirliği ile karar verildi.
