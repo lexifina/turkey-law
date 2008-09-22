@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/7934 E. , 2008/11583 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman sınırlamasına itiraz ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar ... ve arkadaşları ; kazandırıcı zamanaşımı zilyetliğine tutunarak ... Köyünde bulunan dava dilekçesinde sınırlarını belirttikleri taşınmazların orman sayılmayan yerlerden olduğu, orman sınırlamasının iptali ve adlarına tapuya tescili istemiyle dava açmışlardır. Taşınmaz başında yapılan keşif sonucu çekişmeli taşınmazların 176 ada 2 sayılı orman parseli içinde kaldığı belirlenmiştir. Mahkemece, dava konusu taşınmazların 1940 yapılında yapılıp kesinleşen orman tahdit haritası içinde kaldığı, daha sonra 1744 Sayılı Yasanın 2. maddesi uyarına hazine adına orman rejimi dışına çıkarıldığı, nitelik kaybı sebebiyle orman rejimi dışına çıkarılan yerlerin kanunlar uyarınca devlete kalan taşınmazlar olduğu, 3402 Sayılı Yasanın 18. maddesi uyarınca devlete kalan taşınmaz malların tapuda kayıtlı olsun veya olmasın kazandırıcı zamanaşımı zilyetliği yoluyla edinilemeyeceği gerekçesi ile davanın reddine, ... bilirkişi tarafından düzenlenen krokili raporda gösterilen ve 176 ada 2 parsel içinde kalan dava konu taşınmazların orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
+Dava, orman sınırlamasına itiraz ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 3116 Sayılı Yasa hükümlerine göre yapılıp 14.07.1940 tarihinde ilan edilerek kesinleşen orman kadastrosu daha sonra 1744 Sayılı Yasa hükümlerine göre yapılıp 15.10.1982 tarihinde ilan edilerek kesinleşen aplikasyon ve 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 22/09/2008 gününde oybirliği ile karar verildi.
