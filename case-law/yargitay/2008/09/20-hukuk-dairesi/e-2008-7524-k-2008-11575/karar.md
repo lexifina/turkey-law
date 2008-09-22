@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/7524 E. , 2008/11575 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 111 ada 101 parsel sayılı 9.346,15 m2 yüzölçümündeki taşınmaz, Ağustos 2002 tarih 1 sıra nolu tapu kaydı uygulanarak kargir dükkan, durak ve tarlası niteliği ile davalılar ... ve ortakları adlarına tespit edilmiştir. Davacı ... Yönetimi; çekişmeli taşınmazın orman sayılan yerlerden olduğu iddiası ile dava açmıştır. Mahkemece, çekişmeli yer hakkında ... ve ortakları tarafından açılan Orman Yönetiminin de taraf olduğu tescil davası sonucu ... Asliye 2. Hukuk Mahkemesinin 25.5.2000 gün 1998/67-2000/221 sayılı kararı ile taşınmazın ... ve arkadaşları adlarına tapuya tesciline karar verildiği, kararın Yargıtay 8. Hukuk Dairesince onanarak 11.05.2001 tarihinde kesinleştiği, sözü edilen dosyanın H.Y.U.Y.’nın 237. maddesi uyarınca kesin hüküm oluşturduğu gerekçesi ile davanın reddine , dava konusu taşınmazın tespit gibi davalı kişiler adlarına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi uyarınca yapılan orman kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, ... Asliye 2. Hukuk Mahkemesinin 25.05.2000 gün 1998/67-2000/221 sayılı kararının temyize konu dosya yönünden H.Y.U.Y.’nın 237. maddesi uyarınca kesin hüküm oluşturduğuna, kesin hükmün davanın taraflarını, akdi ve ırsi ardılları ile tüm kurum ve kuruluşları bağlayacağına göre yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 22/09/2008 günü oybirliğiyle karar verildi.
