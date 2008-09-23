@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/7791 E. , 2008/11668 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 104 ada 75, 102 ada 9, 141 ada 5 ve 152 ada 5 parsel sayılı taşınmazlar, belgesizden tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tesbit edilmiştir. Davacı Orman Yönetimi, taşınmazların orman olduğu iddiasıyla, Belediye Başkanlığı ise 152 ada 5 parselin mera olduğu iddiasıyla dava açmışlardır. Mahkemece, Orman Yönetiminin davasının kısmen kabulüne, Belediye Başkanlığının davasının reddine ve dava konusu 102 ada 9 ve 152 ada 5 parsellerin tamamı ile 104 ada 75 parselde (A)=1273 m2 ve 141 ada 5 parselde (A)=4989 m2 bölümlerinin orman niteliği ile Hazine adına, 104 ada 75 parselde (B)=2148 m2, 141 ada 5 parselde (B)=2939 m2 bölümlerinin tesbit gibi tesciline karar verilmiş, hüküm davacı Orman Yönetimi tarafından 104 ada 75 ve 141 ada 5 parsellerin (B) bölümüne yönelik olarak, Belediye Başkanlığı tarafından ise, 152 ada 5 parsele yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada temyize konu 102 ada 9 ve 152 ada 5 parsellerin orman sayılan, 104 ada 75 ve 141 ada 5 parsellerin ise kısmen orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 23/09/2008 gününde oybirliği ile karar verildi.
