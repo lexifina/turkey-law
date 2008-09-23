@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2008/3744 E. , 2008/5552 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki asıl ve birleşen davanın davacısı ... vekili tarafından istenmiş olmakla duruşma için tayin edilen gunde taraf vekilleri yapılan tebligata rağmen gelmediklerinden incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Asıl dava şahsi hakka dayalı cebri tescil, birleşen arsa sahibi tarafından açılan dava kat karşılığı inşaat yapım sözleşmesi ve ek sözleşmenin feshi yine yükleniciden bağımsız bölüm satın alan 3. kişi tarafından açılan 2001/395 Esas sayılı dava şahsi hakka dayalı cebri tescil, olmadığı takdirde tazminat istemine ilişkin olup mahkemece asıl davanın reddine, birleşen 2001/424 Esas sayılı dosyadaki davanın kabulüne dair verilen karar asıl ve birleşen 2001/395 Esas sayılı dosya davacısı vekilince temyiz edilmiştir.
+Yükleniciden bağımsız bölüm satın alan ... tarafından yüklenici ..., arsa sahibi ... ve 3.şahıs Kadir aleyhine Kumluca Asliye Hukuk Mahkemesinin 2001/395 Esasına kayden açılan davada 3 nolu bağımsız bölümün şahsi hakka ve muvazaaya dayalı olarak Kadir adına olan tapu kaydının iptali ve davacı adına tescili, bunun mümkün olmaması halinde bedelinin davalılardan tahsili talep edilmiştir. İş bu dava 04.04.2002 tarihli kararla HUMK’nun 45. maddesi uyarınca fiili ve hukuki irtibat nedeniyle asıl dava dosyasıyla birleştirilmiş ve yargılama sürecinde tefrik kararı verilmemiştir.
+Birleştirilmiş olsa dahi müstakil dava niteliğini muhafaza ettiğinden açılıp birleşen bu dava hakkında olumlu ya da olumsuz bir karar vermesi gerekirken tarafların karar başlığında gösterilmemesi ve bu dava ile ilgili herhangi bir hüküm kurulmaması usul ve yasaya aykırı olduğundan kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle asıl ve birleşen 2001/395 Esas sayılı dosya davacısı ...’nın temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, Yargıtay duruşmasında vekille temsil olunmayan davacı yararına vekalet ücreti takdirine yer olmadığına, ödediği temyiz peşin harcının istek halinde temyiz eden asıl ve birleşen davanın davacısı ...’ya geri verilmesine, 23.09.2008 gününde oybirliğiyle karar verildi.
