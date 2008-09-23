@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/2595 E. , 2008/5613 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında, kooperatif üyeliğine dayalı tapu iptali ve tescili ile haciz ve takyidatların kaldırılması istemine ilişkin dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı vekili, müvekkilinin ortağı olduğu davalı kooperatifin kooperatif yönetimi tarafından muvazaalı olarak borçlanılmak suretiyle taşınmazlar üzerine haciz koydurulduğunu ve müvekkili adına tahsisli bağımsız bölümün tapusunun verilmediğini ileri sürerek, 2. Blok 10.Kat. 20 numaralı bağımsız bölümün davalı adına olan tüm takyidatlardan arındırılarak tapusunun iptali ile müvekkili adına tescilini talep ve dava etmiştir. Davalı vekili, davacının kooperatife karşı tüm sorumluluklarını yerine getirdiğini savunmuştur. Mahkemece, dava konusu taşınmazın kooperatif adına kayıtlı olup davalının davayı kabul ettiği, ancak taşınmaz üzerinde bulunan hacizlerin kaldırılması istenilmiş ise de haciz koyduranların hasım gösterilmediği, inşaatların devam ettiği, bu nedenle alacaklıların haciz koyma yetkisi bulunduğu gerekçesiyle, davanın kısmen kabulü ile C Blok 6. Kat 12 nolu bağımsız bölümün kooperatif adına olan kaydının iptali ve davacı adına tesciline, hacizlerin kaldırılması talebinin ise reddine karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.00 YTL. onama ilam harcının teyiz eden taraftan alınmasına, 23.09.2008 gününde oybirliği ile karar verildi.
