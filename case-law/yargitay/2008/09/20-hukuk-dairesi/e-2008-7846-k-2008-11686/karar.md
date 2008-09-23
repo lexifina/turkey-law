@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/7846 E. , 2008/11686 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, kadastro sırasında ... Köyü 133 ada 1, 2, 3, 7 ve 134 ada 1 ve 2 parsellerin orman olduğu halde, 5304 Sayılı Yasa hükümlerine göre yapılan orman kadastrosu sırasında orman sınırı dışında bırakıldığını bildirerek, sınırlamanın iptalini istemiştir. Mahkemece davanın kısmen kabulüne 14.07.2007 tarihli krokide 133 ada 1-2 parselin tamamı ile 133/3 A (109.25 m2), 133/7 A (161.32 m2), 134/1 A (1262.23 m2), 134/2 A (1120 m2) bölümlerinin orman niteliği ile Hazine adına tesciline, 133/3 B (239,15 m2), 133/7 B (1237.27 m2), 134/1-B (267.33 m2), 134/2 B (1255.88 m2) bölümlerine yönelik davanın reddine, sırasıyla ..., ..., ..., ... adlarına tapuya tesciline, Hazine ve köy tüzelkişiliği hakkında açılan davanın reddine karar verilmiş, hüküm Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna itirazdır.
+Çekişmeli taşınmazın bulunduğu, yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış ve 20.12.2006 tarihinde kısmi ilana çıkarılmış olup, daha önce 6831 Sayılı Yasaya göre yapılmış bir orman kadastrosu bulunmamaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 23.09.2008 gününde oybirliği ile karar verildi
