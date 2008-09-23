@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/6096 E. , 2008/10601 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı/davalı vekili tarafından, davalılar/davacılar aleyhine 07.09.2006 gününde verilen dilekçe ile elatmanın önlenmesi, kal ve eski hale getirme, birleştirilen dosyada davacılar vekili tarafından verilen 10.05.2007 tarihli dilekçe ile de tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne, birleşen davanın reddine dair verilen 26.02.2008 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalılar/davacılar vekili tarafından istenilmekle, tayin olunan 23.09.2008 günü için yapılan tebligat üzerine temyiz eden davalılar/davacılar vekili Av.... ile karşı taraftan Fedaş vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 550.00 YTL. Yargıtay duruşma vekalet ücretinin davalı/davacılardan alınarak davacı/davalı ...'a verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 23.09.2008 tarihinde oybirliği ile karar verildi.
