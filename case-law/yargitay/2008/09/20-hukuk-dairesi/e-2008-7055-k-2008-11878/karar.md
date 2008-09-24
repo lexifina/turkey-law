@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/7055 E. , 2008/11878 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyündeki sınırlarını bildirdiği taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece ...'nın davasının reddine, karşı davacı Hazinenin davasının kabulüne, 01.04.2007 günlü fen memuru bilirkişi raporunda (A) harfi ile gösterilen 5615 m2 yüzölçümündeki taşınmazın orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm ... ve Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu ile bu güne kadar genel arazi kadastrosu yapılmamıştır. Genel arazi kadastrosu işlemi 1957 yılında yapılmıştır.
+İncelenen dosya kapsamına, yapılan keşif ve alınan bilirkişi raporuna göre dava konusu (A) harfli taşınmazın orman niteliği ile Hazine adına tesciline karar verilmiş olmasında bir isabetsizlik bulunmadığı anlaşılmakla, davacı ...'nın tüm, davalı Hazinenin hükmün esasına ilişkin temyiz istemleri yerinde görülmemiştir.
+Davalı Hazinenin sair temyiz itirazlarına gelince; çekişmeli taşınmaz alınan her iki fen bilirkişi raporunda A=6515 m2 yüzölçümünde olduğu belirtilmiş olmasına rağmen, hükümde maddi hataya dayalı olarak (A) harfli yerin 5615 m2 olarak tesciline karar verilmiş olması yerinde değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hükümde (A) harfi ile işaretli bölümün 6515 m2 olarak düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 24.09.2008 günü oybirliği ile karar verildi.
