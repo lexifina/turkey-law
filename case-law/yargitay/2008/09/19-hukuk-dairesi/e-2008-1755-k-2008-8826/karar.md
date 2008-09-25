@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2008/1755 E. , 2008/8826 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+Tarih : 04/06/2007
+Nosu : 2002/478-2007/366
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili Av. Hüseyin Çakmak gelmiş, davalılar tarafından kimse gelmemiş olduğundan onların yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, Marmarabank A.Ş.’den kredi alan davalının kredi borcunu ödemediğini, alacağın tahsili amacıyla başlatılan takibe itiraz edildiğini, itirazın haksız olduğunu, davalılar tarafından verilen çeklerin bir kısmının tahsilinin mümkün olmadığını, tahsil edilenlerin borçtan mahsup edildiğini ileri sürerek davalıların itirazının iptali ile takibin devamına, % 40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalılar vekili cevabında, davacı bankaya kredilere karşılık 14.914.919.287 TL’lik çek verildiğini, çeklerin akıbeti konusunda müvekkillerine cevap verilmediğini, tahsilatlar sonucunda borcun ortadan kalktığını, bankanın hata, kusur ve ihmali varsa bundan doğan zararın borçtan mahsup edilmesi gerektiğini belirterek davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve toplanan delillere göre davalıların takibe itirazlarının haksız olduğu gerekçesiyle davalıların itirazın iptali ile takibin devamına, alacağın % 40’ ı tazminatın davalılardan tahsiline karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle ayrıntılı ve gerekçeli bilirkişi raporunun hükme esas alınarak yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 550.00.YTL duruşma vekalet ücretinin, davalılardan alınarak, davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 25.09.2008 gününde oybirliğiyle karar verildi.
