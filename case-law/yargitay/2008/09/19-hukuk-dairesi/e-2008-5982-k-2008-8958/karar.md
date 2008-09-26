@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/5982 E. , 2008/8958 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+Tarih : 13/02/2008
+Nosu : 517/62
+Taraflar arasındaki birleşen itirazın iptali davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın davalı Muvafakat Bayramoğlu yönünden konusuz kaldığından, diğer davalılar yönünden de kararın kesinleştiğinden hüküm verilmesine yer olmadığına yönelik olarak verilen hükmün davalılardan Muvafakat Bayramoğlu vekilince duruşmalı davacı vekilince duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av. Funda Pehlivan gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı Muvafakat Bayramoğlu vekilinin temyiz itirazlarının reddi gerekmiştir.
+2-Davacı TMSF vekilinin katılma yolu ile yaptığı temyiz incelemesine gelince; davacı TMSF 5411 Sayılı Bankacılık Kanunu’ nun 140.maddesi gereğince harçtan muaftır. Buna rağmen davacının 12.20 YTL temyiz harcı ile sorumlu olduğu doğru olmayıp hükmün bozulması gerekmekte ise de bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirdiğinden hükmün HUMK’ 438/7.maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenle davalı Muvafakat Bayramoğlu vekilinin temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hüküm fıkrasının 4 nolu bendinde yer alan "62.20 YTL" rakamının karardan çıkartılarak yerine "56.00 YTL" rakamlarının yazılmasına ve hükmün düzeltilmiş bu haliyle ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı TMSF yararına takdir edilen 550.00.YTL duruşma vekalet ücretinin, davalı Muvafakat Bayramoğlu' ndan alınarak, anılan davacıya ödenmesine, 26.09.2008 gününde oybirliğiyle karar verildi.
