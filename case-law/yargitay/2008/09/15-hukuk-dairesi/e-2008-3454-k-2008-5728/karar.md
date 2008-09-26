@@ -1,0 +1,13 @@
+(Kapatılan)15. Hukuk Dairesi 2008/3454 E. , 2008/5728 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eserin ayıplı yapılmasından kaynaklanan alacak istemine ilişkin olup, mahkemece davanın zamanaşımı nedeniyle reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Dava BK’nın 355 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmış olup, davacı iş sahibi, davalı ise yüklenicidir. Dava konusu alacak eser sözleşmesinin uygulanmasından doğduğundan zamanaşımı süresi BK’nın 126. maddesi hükmünce belirlenir. BK’nın 126/son maddesi hükmü gereğince, eser sözleşmesinden kaynaklanan uyuşmazlıklarda, zamanaşımı süresi 5 yıldır. Yüklenici tarafından imal edilen “Lisa fırça makinası” davacıya 23.04.2004 tarihinde teslim edilmiştir. Yanlar arasında akdedilen sözleşmede davalı yüklenici imalât hatalarına karşı iş sahibine 1 yıllık garanti süresi tanımıştır. Sözleşmede öngörülen 1 yıllık garanti süresi 23.04.2005 tarihinde sona ermiştir. Davacı iş sahibi garanti süresi sona ermeden 20.04.2005 tarihinde keşide ettiği...7. Noterliği’nin 9526 yevmiye nolu ihtarnamesi ile ayıp ihbarında bulunmuştur. Garanti süresinin bitiminden itibaren davanın açıldığı 03.02.2006 tarihine kadar 5 yıllık zamanaşımı süresi dolmamıştır. Bu durumda taraflar arasındaki uyuşmazlık “eser sözleşmesinden” kaynaklandığı halde, hatalı nitelendirme sonucu “ticari satım” sözleşmesinin varlığı kabul edilip, satış akdine ilişkin BK’nın 207 ve TTK’nın 25/3-4 maddelerinden sözedilerek davanın zamanaşımı nedeniyle reddine karar verilmesi doğru olmamıştır.
+O halde mahkemece yapılacak iş; garanti süresi içinde çıkan ayıbın imalât ve işçilikten mi, yoksa savunmada ileri sürüldüğü gibi kullanım hatasından mı ileri geldiği hususunda delillerin toplanması bu konuda, davacı iş sahibinin davadan önce yaptırdığı delil tesbiti sonucu alınan tesbit bilirkişi raporuyla, mahkemece alınan bilirkişi raporu arasındaki çelişkiyi de giderici şekilde konusunda uzman teknik bilirkişiden Yargıtay denetimine elverişli, açıklayıcı rapor alınması ve fırça makinasındaki ayıbın imalâttan ileri geldiğinin anlaşılması halinde, davacının talep ettiği alacak yönünden yaptırılacak inceleme sonucuna uygun bir karar verilmesinden ibarettir.
+Kararın açıklanan nedenlerle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 26.09.2008 gününde oybirliğiyle karar verildi.
