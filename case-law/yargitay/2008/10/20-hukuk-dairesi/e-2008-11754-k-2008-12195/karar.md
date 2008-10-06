@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2008/11754 E. , 2008/12195 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, ... Köyü Ocak 1967 - 149 nolu tapuda davalı adına kayıtlı taşınmazın, yörede 2002 yılında yapılan ve 08/08/2002 tarihinde ilanı yapılıp kesinleşen orman kadastro sınırları içinde kaldığını ileri sürerek tapu kaydının iptali ve orman niteliği ile Hazine adına tescilini istemiştir. Mahkemece davanın kısmen kabulüne, dava konusu taşınmazın 16/09/2005 tarihli krokide (A) harfi ile gösterilen 189.82 m2 ve (B) harfi ile gösterilen 1266.29 m2'lik kısımların tapusunun iptali ile orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından (C) bölümüne yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosu sınırları içinde kalan tapu kaydının iptal ve tesciline ilişkindir.
+Mahkemece verilen karar usul ve yasaya aykırıdır. Şöyle ki; çekişmeli taşınmazın bulunduğu yerde davanın devamı sırasında genel arazi kadastrosu yapıldığı ve taşınmazın krokide (C) harfi ile işaretli bölümüne kadastro tutanağı düzenlendiği anlaşılmaktadır. 3402 Sayılı Yasanın 26/4. maddesi hükmüne göre “kadastro mahkemesinin yetkisi (görevi) her taşınmaz mal hakkında kadastro tutanağı düzenlendiği günde başlar.” yine aynı yasanın 27/1. maddesine göre “Mahalli hukuk mahkemelerinde görülmekte olan kadastro ile ilgili ve henüz kesinleşmemiş bulunan taşınmazlara ilişkin davalar hakkında o taşınmaz için kadastro tutanağı düzenlendiği tarihte bu mahkemelerin görevi sona erer ve davalara ait dosyalar mahkemesine resen devrolunur.” hükümleri getirilmiştir. Görev kamu düzenine ilişkin olup, temyiz edenlerin sıfatına bakılmaksızın yargılamanın her aşamasında gözetilmelidir. Bu sebeple, mahkemece yapılacak iş, çekişmeli taşınmazın (C) harfi ile işaretli bölümüne kadastro tutanağı düzenlendiğinden, bu bölüme ilişkin davaya bakma görevinin Kadastro Mahkemesine ait olduğu düşünülerek görevsizlik kararı vermekten ibarettir.
+SONUÇ : Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde yatırana iadesine 06/10/2008 günü oybirliği ile karar verildi.
