@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/3350 E. , 2008/5767 K.
+
+"İçtihat Metni"Davacı-k.davalılar 1-..., 2-... ile davalı-k.davacı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 13.03.2007 gün ve 2006/120-2007/92 sayılı hükmü onayan Dairemizin 14.02.2008 gün ve 2007/5200-2008/925 sayılı ilamı aleyhinde davacı-k.davalılar ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 3.310.835.000 TL.nin tahsili talep edilmiş, 1.428,83 YTL.ye hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2008 tarihinden itibaren miktar ve değeri 7.600,00 YTL.den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından davacı-k.davalı ...'in karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davacı-k.davalı ...’ya geri verilmesine, 06.10.2008 gününde oybirliğiyle karar verildi.
