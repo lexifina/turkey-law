@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2008/7700 E. , 2008/12105 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü 120 ada 91 parsel sayılı 1221.91 m2 yüzölçümündeki taşınmaz, bağ niteliği ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilip kesinleşmiştir. Davacı Hazine, taşınmazın kesinleşen orman kadastrosu sırasında orman sınırları dışına çıkarılıp, 2/B parseli olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu parselin davacı Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 10.08.1989 tarihinde yapılıp kesinleşen orman kadastrosu ve 2/B uyguulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, dava konusu taşınmazın, toprağının orman toprağı niteliğinde olduğu ve zilyetlikle kazanılacak yerlerden olmadığı gözetilerek mahkemece Hazinenin davasının kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak, hüküm yerinde taşınmazın 2/B madde gereğince Hazine adına tapuya kayıt ve tesciline ve tapu kaydının beyanlar hanesine "taşınmazın 6831 Sayılı Yasanın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır." şerhi verilmemesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasının 1. bendinin hükümden çıkartılarak bunun yerine (1- Adıyaman İli, ... İlçesi, ... Beldesi 120 ada 91 parsel sayılı taşınmazın davalı adına olan tapu kaydının iptali ile 6831 Sayılı Yasanın 2/B maddesi gereğince Hazine adına tapuya kayıt ve tesciline, tapu kaydının beyanlar hanesine "taşınmazın 6831 Sayılı Yasanın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılmıştır" şerhi verilmesine), cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının hükmü temyiz eden davalıya yükletilmesine 06/10/2008 gününde oybirliği ile karar verilmiştir.
