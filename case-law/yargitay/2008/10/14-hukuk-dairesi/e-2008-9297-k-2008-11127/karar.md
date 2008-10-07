@@ -1,0 +1,11 @@
+(Kapatılan)14. Hukuk Dairesi 2008/9297 E. , 2008/11127 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 08.09.2005 gününde verilen dilekçe ile tapu kaydındaki şerhin terkini istenmesi üzerine yapılan duruşma sonunda; davalı ... aleyhine açılan davanın husumet yönünden reddine, diğer davalılar yönünden kabulüne dair verilen 01.04.2008 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı maliki olduğu 6799 ada 2 parsel sayılı taşınmazın tapu kaydının beyanlar hanesine yazılan “ Bu parseldeki ev ...’e aittir “ ve “ . oğlu ... zilyetliğindedir” belirtmelerinin silinmesini istemiştir.Davalı ... davayı kabul etmiş, diğer davalı ... mirasçısı ... davanın reddini savunmuştur.Mahkemece, 3402 sayılı Yasanın 12. maddesinde düzenlenen 10 yıllık hak düşürücü sürenin dolduğu gerekçesi ile davanın reddine karar verilmiştir.
+Hükmü, davacı temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre davacının aşağıdaki bendin kapsamı dışındaki sair temyiz itirazları yerinde görülmemiş ve reddi gerekmiştir.
+2- HUMK.nun 92. ve devamı maddelerinde düzenlenen davayı kabul, iki taraftan birinin, diğerinin talep sonucuna muvafakat etmesidir.
+Kural olarak; tarafların dava konusu üzerinde tasarruf yetkileri bulunduğundan, yani medeni usul hukukunda taraflarca tasarruf ilkesi uygulandığından, davanın açılmasından sonra hüküm kesinleşinceye kadar davanın kabulü mümkündür. Yine belirtmek gerekir ki kabul karşı tarafın rızasına bağlı değildir. Etkisini onun yapanın tek yönlü irade beyanı ile doğurur.Davalı ...’in kabul beyanı nazara alınarak lehine tapu kaydına yazılan “ Bu parseldeki ev ...’e aittir” belirtmesinin silinmesine karar verilmesi gerekirken davanın tümü ile reddi doğru değildir.Karar bu nedenle bozulmalıdır.SONUÇ Yukarıda ( 1 ) bentte yazılan nedenlerle davacının sair temyiz itirazlarının reddine ( 2 ) bentte yazılan nedenlerle hükmün BOZULMASINA, istek halinde peşin yatırılan temyiz harcının yatırana iadesine, 07.10.2008 tarihinde oy birliği ile karar verildi.
