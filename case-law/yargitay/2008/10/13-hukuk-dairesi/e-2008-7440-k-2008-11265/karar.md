@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/7440 E. , 2008/11265 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... Turizm İşlt. A.Ş. vekili avukat ... 2-... Turizm Otelcilik Tic. A.Ş vekili avukat ..., İhbar Olunan ... Turistik Tes. A.Ş vekili avukat ... aralarındaki dava hakkında ... Tüketici Mahkemesinden verilen 21.6.2007 tarih ve 723-575 sayılı hükmün Dairenin 13.3.2008 tarih ve 14191-3667 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davacılar ve davalı ... Turizm İşl. A.Ş avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+1-Mahkeme kararı davalılardan ... Turizm İşletmeleri A.Ş tarafından temyiz edilmeyerek bu davalı yönünden kesinleşmiştir. Dairemiz bozma ilamının sonuç kısmında hükmün davalılar yararına bozulduğunun yazılmış olmasının sonuca etkisi yoktur. Kesinleşen kararlara karşı karar düzeltme yoluna başvurulamayacağından adı geçen davalının karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+2-Davacıların karar düzeltme taleplerinin incelenmesinde; temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin reddine karar verilmiştir.
+SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davalılardan ... Turizm A.Ş’nin dilekçesinin REDDİNE, ikinci bentte açıklanan nedenlerle de davacıların karar düzeltme istemlerinin REDDİNE, 7.10.2008 gününde oybirliğiyle karar verildi.
