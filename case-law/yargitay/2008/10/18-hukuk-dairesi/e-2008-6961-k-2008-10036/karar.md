@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/6961 E. , 2008/10036 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde 2.062,55 YTL. eğitim ve öğretim masrafının davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili ile davalı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davada davacı, 926 Sayılı Yasanın 112.maddesine dayanarak yükümlülük süresinin eksik kalan kısmıyla orantılı olarak tazminat istemiş, mahkemece davalıya eğitim ve öğretim süresince yapılan masrafların güncelleştirilmiş tutarına hükmedilmiştir.
+Davanın yasal dayanağını oluşturan 926 Sayılı Türk Silahlı Kuvvetleri Personel Yasasının 112.maddesine 4917 sayılı Yasanın 5.maddesi ile eklenen ek fıkrada Türk Silahlı Kuvvetlerinden her ne şekilde olursa olsun zorunlu hizmet yükümlülüğünü tamamlamadan ayrılan veya ilişiği kesilenlerin askeri öğrenci, subay ve astsubay nasbedildikten sonra kendilerine yapılan öğrenim, eğitim ve yetiştirme masraflarını yükümlülük sürelerinin eksik kalan kısmı ile orantılı olarak yasal faizi ile birlikte tazminat olarak ödeyecekleri öngörülmüş olup bu masrafların güncelleştirilip günün para değerine uyarlanacağına ilişkin bir hükme yer verilmemiştir. Bu durum karşısında, yükümlünün hangi tarihlerde eğitim gördüğü saptanarak bu süre içinde yapılan gerçek harcamalarla ilgili listeler alakalı kurumlardan getirtilip; anılan yasa maddesi de dikkate alınarak davalının borçlu olduğu miktar bilirkişiye tespit etttirildikten sonra hüküm kurulması gerekirken, mahkemece yazılı şekilde karar verilmiş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 07.10.2008 gününde oybirliğiyle karar verildi.
