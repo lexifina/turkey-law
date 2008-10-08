@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2008/14024 E. , 2008/10683 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza
+Karar Tarihi :
+
+Taksirle ölüme neden olmak suçundan şüpheli ... hakkında yapılan soruşturma evresi sonucunda, Antalya Cumhuriyet Başsavcılığınca düzenlenen 19.11.2007 tarihli ve 2007/61241 soruşturma, 2007/33757 sayılı kovuşturmaya yer olmadığına dair karara yönelik itirazın reddine ilişkin, mercii Manavgat Ağır Ceza Mahkemesinin 14.3.2008 tarihli ve 2008/600 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, maktulün kullanmakta olduğu motosiklet ile gelerek, kırmızı ışıkta bekleyen şüpheliye ait otobüse arkadan çarpmak suretiyle ölmesi şeklinde belirlenen olayda, sıfat ve unvanı tespit edilemeyen bilirkişinin verdiği raporuna göre, şüphelinin olayda kusuru bulunmadığından bahisle kovuşturmaya yer olmadığına dair karar verilmiş ise de, delillerin takdir ve değerlendirilmesinin mahkemesine ait olduğu gözetilmeden, itirazın kabülü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK.nun 309.maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 19.6.2008 gün ve 35052 sayılı kanun yararına bozma talebine atfen, Yargıtay C.Başsavcılığının 16.7.2008 gün ve 2008/138653 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Manavgat Ağır Ceza Mahkemesinin 14.3.2008 tarih ve 2008/600 değişik iş sayılı kararının CMK.nun 309.maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay C.Başsavcılığına TEVDİİNE 8.10.2008 gününde oybirliğiyle karar verildi.
