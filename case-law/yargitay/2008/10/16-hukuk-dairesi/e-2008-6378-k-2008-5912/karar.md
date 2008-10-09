@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6378 E. , 2008/5912 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 290 ada 2 parsel sayılı 18475,92 metrekare yüzölçümündeki taşınmaz 290 ada 1 parsel sayılı taşınmaza uygulanan tapu kaydının miktar fazlası olması ve "hali arazi" niteliği ile; 292 ada 2 parsel sayılı 808,86 metrekare yüzölçümündeki taşınmaz 292 ada 1 parsel sayılı taşınmaza uygulanan tapu kaydının miktar fazlası olması ve üzerinde zilyetlikle edinme koşullarının oluşmaması nedeniyle; 293 ada 2 parsel sayılı 710,92 metrekare yüzölçümündeki taşınmaz 293 ada 1 parsel sayılı taşınmaza uygulanan tapu kaydının miktar fazlası olması nedeniyle Hazine adına tespit edilmiştir. Davacı ... vekili ... , yasal süresi içinde çekişmeli taşınmazların davacı adına tespit edilmiş 290 ada 1, 292 ada 1 ve 293 ada 1 parsel sayılı taşınmazlarla bir bütün olarak davacı adına tespiti gerektiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davacının davasının reddi ile 290 ada 2 parsel sayılı taşınmazın uzman bilirkişiler raporunda (2-1) ve (2-3) rakamları ile gösterilen kısımlarının orman niteliğiyle Hazine adına, 292 ada 2 parselin uzman bilirkişiler raporunda (2) rakamı ile gösterilen kısmı ile 292 ada 2 ve 293 ada 2 parsel sayılı taşınmazların tespit gibi Hazine adına tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 9.10.2008 gününde oybirliği ile karar verildi.
