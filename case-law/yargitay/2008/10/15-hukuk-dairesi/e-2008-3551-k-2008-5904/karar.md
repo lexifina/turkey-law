@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/3551 E. , 2008/5904 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... dahili davalı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 04.04.2006 gün ve 2001/704-2006/111 sayılı hükmü onayan Dairemizin 26.12.2007 gün ve 2006/4829-2007/8244 sayılı ilamı aleyhinde davalı ve dahili davalı vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezasının karar düzeltme isteyen davalıya, 170,00 YTL para cezasının karar düzeltme isteyen dahili davalıya yükletilmesine, fazla alınan karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalı ve dahili davalı ...'ya geri verilmesine, 09.10.2008 gününde oybirliğiyle karar verildi.
