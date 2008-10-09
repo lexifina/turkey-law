@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/4268 E. , 2008/5894 K.
+
+"İçtihat Metni"Davacı-k.davalı SS ... Hizmet Konut Yapı Kooperatifi ile davalı-k.davacı ... İnş. Ltd. Şti. arasında çıkan anlaşmazlığın çözülmesi için seçilen ..., ... ve Mehmet ...’dan oluşan Hakem kurulu tarafından verilen 08.01.2008 tarih ve 2008/54 sayılı bozmaya uyularak verilen kararın duruşmalı olarak temyizen tetkiki davalı-k.davacı ... İnş. Ltd. Şti. tarafından istenmiş ve dosya ... Asliye Ticaret Mahkemesince 05.06.2008 tarihli yazı ile gönderilmiş olmakla duruşma için tayin edilen günde davacı-k.davalı vekili Av. ... ve davalı-k.davacı Vek.Av. ... Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kerre dosyadaki kağıtlar okunduktan sonra gereği konuşulup düşünüldü:
+- K A R A R -
+İncelemesine gerek görüldüğünden; ... Asliye ... Ticaret Mahkemesinin 2006/803 E. 2006/912 K. sayılı dava dosyasının birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 09.10.2006 gününde oybirliğiyle karar verildi.
