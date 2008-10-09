@@ -1,0 +1,13 @@
+(Kapatılan)16. Hukuk Dairesi 2007/4279 E. , 2008/5910 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1 – Tespit malikleri ... oğlu ... ( ...), ... kızı ... , ... oğulları ... ve ... , ... kızı ... , ... oğlu ... , ... oğlu ... , ... kızı ... , ... oğlu ... , ... oğulları ..., ve ... , ... oğlu ... İlten ile payları komisyonca iptal edilen ... oğlu ... , ... ve ... oğlu ... ile komisyonca kendilerine pay verilen ... oğlu ..., ... oğlu ... , ... oğlu ... , ... , ... oğlu ... , ... ... , ... oğlu ... ... ve ... oğlu ... ile itirazları komisyonca reddedilen ... oğlu ... ’a ait sağ iseler nüfus kayıtlarının, ölü iseler veraset ilamlarına esas nüfus kayıtlarının getirtilerek dosya içine konulması;
+2- Dava konusu 179, 187, 194 ve 200 parsel sayılı taşınmazlarla ilgili komisyon kararlarının itirazları reddedilen ... oğlu ... , ... oğlu ... ’un belirlenecek bütün mirasçıları ile ... ’in oğlu ... dışında belirlenecek bütün mirasçılarına usulen tebliği sağlanarak dava açma sürelerinin beklenilmesi ve bu kişiler tarafından dava konusu taşınmazlar hakkında dava açılması halinde durumun usulen belgelendirilmesi;
+3 – Gerekçeli karar başlığında davacı olarak gösterilen Hazine ve ... dışında kalan kişiler ile ... veya mirasçıları tarafından dava konusu taşınmazlar hakkında herhangi bir dava açılıp açılmadığı araştırılarak açılmışsa ilgili dava dosyalarının getirtilerek dosya içine konulması;
+4 – Dava konusu taşınmazlara komşu olan ... köyü 166, 168, 169, 173, 178, 181, 184, 188, 189, 190, 191, 192, 195, 196, 197, 471, 472, 473, 474, 475, 476, 477, ve 481 parsel sayılı taşınmazlar ile ... köyü 45 parsel sayılı taşınmazla ilgili tespitlerin kesinleşip kesinleşmediği merciinden sorularak; kesinleşmişlerse tespit sonrası oluşmuş tapu veya orta malları sicil kayıtları ile varsa kesinleşmelerine esas onaylı ilam örneklerinin getirtilerek dosya içine konulması,
+5- 20.1.2003 tarihli temyiz dilekçesinde davalı sıfati ile imzası bulunan ... , ... , ... , ... , ve ... ait nüfus kayıtlarının getirtilerek dosya içine konulması ;
+6 – Gerekçeli kararın tespit maliki ... kızı ... ’in belirlenecek tüm mirasçıları ile komisyonca kendilerine pay verilen ... oğlu ... , ... oğlu ... , ..., oğlu ... , ... oğlu ... , ... oğlu ... , ... oğlu ... ... ve ... oğlu ... veya ölü iseler belirlenecek mirasçılarına usulen tebliğleri sağlanarak, tebliğ belgelerinin dosyasına konulması; bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE 9.10.2008 gününde oybirliği ile karar verildi.
