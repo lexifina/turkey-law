@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/3483 E. , 2008/5917 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... dahili davalılar 1-... 2-... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 19.10.2006 gün ve 2005/92-2006/358 sayılı hükmü bozan Dairemizin 20.03.2008 gün ve 2006/7794-2008/1788 sayılı ilamı aleyhinde davalı ve dahili davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezasının karar düzeltme isteyen davalı ...’ne, 170,00 YTL para cezasının karar düzeltme isteyen dahili davalı ...’ya, 170,00 YTL para cezasının karar düzeltme isteyen dahili davalı ...’ya yükletilmesine,fazla alınan temyiz peşin harcının istek halinde temyiz eden davalı ve dahili davalılara geri verilmesine, 10.10.2008 gününde oybirliğiyle karar verildi.
