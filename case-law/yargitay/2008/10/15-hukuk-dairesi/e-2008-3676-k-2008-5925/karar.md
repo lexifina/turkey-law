@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/3676 E. , 2008/5925 K.
+
+"İçtihat Metni"Davacı ... San. ve Tic.Ltd.Şti. ile davalı ... arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 31.10.2006 gün ve 2002/886-2006/787 sayılı hükmü bozan Dairemizin 13.02.2008 gün ve 2007/1426-869 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 12.305 DM (7.322,55) YTL.nin tahsili talep edilmiş, 5.459 DM (3.248,58) YTL.ye hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2008 tarihinden itibaren miktar ve değeri 7.600,00 YTL.den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davalıya geri verilmesine, 10.10.2008 gününde oybirliğiyle karar verildi.
