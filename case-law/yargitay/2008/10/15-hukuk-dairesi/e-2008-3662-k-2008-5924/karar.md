@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/3662 E. , 2008/5924 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Birleşen 2003/615 Esas sayılı davada davacı-k.davalılar 1-..., 2-... davalı-k.davacı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 06.04.2006 gün ve 2005/128-2006/110 sayılı hükmü onayan Dairemizin 31.01.2008 gün ve 2006/6929-2008/561 sayılı ilamı aleyhinde davacı-k.davalı ... ve davalı-k.davacı ... vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında davacı-k.davalı ... ve davalı-k.davacı ...’ın HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezasının karar düzeltme isteyen davacı-k.davalı ... ve 170,00 YTL para cezasının karar düzeltme isteyen davalı-k.davacı ...’e yükletilmesine, 10.10.2008 gününde oybirliğiyle karar verildi.
