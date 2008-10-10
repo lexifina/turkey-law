@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/2342 E. , 2008/9348 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki karşılıklı alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı esas davanın reddine karşı davanın kabulüne yönelik olarak verilen hükmün davacı-karşı davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere ... kağıdı gönderilmişti. Belli günde davacı-karşı davalı vek.Av. ... ... ile davalı-karşı davacı vek.Av. ... ' ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirket tarafından davalıya satılan dolu tüplere ait 47 adet boş tüpün iade olunmadığını iddia ederek, tüplerin aynen iadesi veya 19.231 YTL bedelinin tahsilini talep ve dava etmiştir.
+Davalı savunmasında, davacıdan tüp satın alınmadığını, satışı yapılan gazında bedelinin ödendiğini beyan ederek davanın reddini, karşı davası ile 382 YTL tüp bedelinin tahsilini istemiştir.
+Mahkemece, davacının iade edilmemesi nedeniyle bedelini talep ettiği tüpleri davalıya teslim ettiğini kanıtlayamadığı gerekçesiyle asıl davanın reddine, karşı davanın kabulüne karar verilmiş, hüküm davacı-karşı davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davacının, tüplerin davalıya iade edilmek üzere teslim olunduğunu kanıtlayamadığının kabulü ile yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamasına göre davacı-karşı davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı-karşı davacı yararına takdir edilen 550.00.YTL duruşma vekalet ücretinin, davacı-karşı davalıdan alınarak, davalı-karşı davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 10.10.2008 gününde oybirliğiyle karar verildi.
