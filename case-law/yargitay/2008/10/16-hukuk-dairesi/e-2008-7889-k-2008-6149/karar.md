@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/7889 E. , 2008/6149 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : KADIKÖY 2. İCRA MAHKEMESİ
+
+İcra Ceza dosyalarının Yerel C.Savcılığınca, Yargıtay C.Başsavcılığına gönderilmesi zorunludur. Bu nedenle dosyanın Yargıtay C.Başsavcılığına GÖNDERİLMESİNE, 13.10.2008 gününde oybirliği ile karar verildi.
