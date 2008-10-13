@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/9364 E. , 2008/10331 K.
+
+"İçtihat Metni"MAHKEMESİ Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik 30. maddesi uyarınca devir olunan taşınmazın bedelinin tespiti ile taşınmaz malın davacı idare adına tescili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava, 2942 Sayılı Kamulaştırma Yasasının 4650 Sayılı Yasa ile değişik 30. maddesi uyarınca . Belediyesine ait taşınmaz malın ... Genel Müdürlüğüne devri istemine ilişkin olup tarafların devirde anlaşmalarına karşın bedelde uzlaşamadıkları anlaşılmıştır. Anılan Yasanın 30. maddesinin üçüncü fıkrasına göre taraflar bedelde anlaşamadıkları takdirde; alıcı idare devirde anlaşma tarihinden veya Danıştay kararının tebliği tarihinden itibaren 30 gün içinde 10. maddede yazılı usule göre mahkemeye başvurarak kamulaştırma bedelinin tespitini ister. Somut olayda alıcı idare 3.12.2007 tarihinde diğer tarafta devirde anlaşmış olmalarına karşın 30 günlük yasal süre içinde bu davayı açmamış, 30 günlük yasal süre geçtikten sonra 03.01.2008 günü mahkemeye başvurmuştur. Mahkemece bu husus gözönünde bulundurularak davanın hak düşürücü sürenin geçmesi nedeniyle reddine karar verilmesi gerekirken yerinde olmayan başka bir gerekçe ile reddi doğru değil ise de sonucu itibariyle doğru olan kararın gerekçesi değiştirilmek suretiyle ve bu gerekçeyle ONANMASINA, 13.10.2008 gününde oybirliğiyle karar verildi.
