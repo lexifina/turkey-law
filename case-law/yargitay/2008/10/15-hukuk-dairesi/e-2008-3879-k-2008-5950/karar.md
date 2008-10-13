@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/3879 E. , 2008/5950 K.
+
+"İçtihat Metni"Davacı-k.davalı ... ile davalı-k.davacı ... Mirasçıları 1-... 2-... Birleşen 2001/710 Esas sayılı davada davacı ... ile davalılar ... Mirasçıları 1-... 2-... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 14.03.2006 gün ve 2001/495-2006/131 sayılı hükmü onayan Dairemizin 21.02.2008 gün ve 2006/6373-2008/1066 sayılı ilamı aleyhinde birleşen dava davacısı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezasının karar düzeltme isteyen birleşen dava davacısı ...’ya yükletilmesine, 13.10.2008 gününde oybirliğiyle karar verildi.
