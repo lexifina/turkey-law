@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2008/10474 E. , 2008/11495 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Davacı tarafından, davalı aleyhine 07.05.2007 gününde verilen dilekçe ile geçit hakkı istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 06.06.2008 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Dava Türk Medeni Kanununun 747. maddesine dayalı olarak açılmış geçit hakkı kurulması istemine ilişkindir. Mahkemece istem hüküm altına alınmış, karar davalı idare vekili tarafından temyiz edilmiştir.
+Geçit hakkı verilmesine ilişkin davalarda bu hak taşınmaz leh ve aleyhine kurulacağından geçidin geçit ihtiyacı olan ve yükümlü taşınmaz parselleri karar yerinde gösterilerek kurulması ve kurulan geçit hakkının da Türk Medeni Kanununun 748/3. maddesi gereğince tapu siciline kaydedilmesi gerekir.Bu ilkeler uygulanmadan mahkemece kurulan hükmün infaz olanağı yoktur.Mahkemece geçit hakkının tapu siciline kaydı yönünde hüküm kurulmamış olduğundan kararın bozulması gerekir ise de yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün HUMK.nun 438/VII maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda açıklanan nedenlerle mahkeme hükmünün birinci bendinden sonra " Kurulan geçit hakkının Medeni Kanunun 748/3. maddesi uyarınca Tapu Siciline kaydına " cümlesinin ayrı bir bent olarak yazılmasına ve hükmün DEĞİŞTİRİLMİŞ BU ŞEKLİ İLE DÜZELTİLEREK ONANMASINA, 13.10.2008 gününde oybirliği ile karar verildi
