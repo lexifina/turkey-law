@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/3796 E. , 2008/5976 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... 4-... Mirasçıları a-... b-... c-... d-... e-... f-... g-... h-... ile davalı ...’ne izafeten Orman İşletme Müdürlüğü arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 23.01.2007 gün ve 2003/584-2007/20 sayılı hükmü onayan Dairemizin 14.03.2008 gün ve 2007/2057-2008/1620 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre davalı ... İdaresi’nin HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 13.10.2008 gününde oybirliğiyle karar verildi.
