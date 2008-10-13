@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/8222 E. , 2008/11593 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... İnş. Ltd. Şti. vekili avukat ... aralarındaki dava hakkında ... Tüketici Mahkemesinden verilen 2.10.2007 gün ve 2401-1161 sayılı hükmün Dairemizin 14.4.2008 tarih ve 15659-5342 sayılı ilamıyla düzeltilerek onanmasına karar verilmişti. Süresi içinde davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Temyiz ilamında belirtilen gerektirici nedenler karşısında ve özellikle mahkeme kararının “Hüküm” başlıklı bölümünün vekalet ücreti ile ilgili (8) no’lu bendinin ikinci satırında bulunan (..takdir edilen 5200 YTL) söz ve rakamlarından sonra, (..vekalet ücreti) sözlerinin yazılması gerekirken, (..harcın) sözcüğünün yazılmasının maddi hataya ilişkin olup, her zaman düzeltilmesinin mümkün bulunmasına göre usulün 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan davalının karar düzeltme isteğinin REDDİNE 13.10.2008 gününde oybirliğiyle karar verildi.
