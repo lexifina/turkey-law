@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2007/1961 E. , 2008/10842 K.
+
+"İçtihat Metni" Hükümlü ...'un 5237 sayılı TCK.nun lehe hükümlerinden yararlanma konusunda vaki talep üzerine yapılan inceleme sonunda; yeniden bir karar verilmesine yer olmadığına önceki ilamın aynen infazına dair (ÇANKIRI) Ağır Ceza Mahkemesinden verilen 20.1.2006 gün ve 48 esas, 77 karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 12.3.2007 günü daireye gönderilmekle incelendi:
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+6136 sayılı Yasaya aykırılık suçundan hüküm kurulurken, 5252 sayılı Yasanın 9/3. madde ve fıkrasındaki "lehe olan hüküm, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak, ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle belirlenir" hükmü uyarınca, tekerrürün, 5237 sayılı TCK.nda artırım nedeni olarak düzenlenmediği ve aynı Yasanın 7/3. madde ve fıkrası uyarınca sanık hakkında mükerrirlere özgü infaz rejiminin de uygulanamayacağı; yine, 5237 sayılı TCK.nun 50. ve 51. maddelerinin, 647 sayılı Yasanın 4 ve 6. maddelerine göre lehe seçenek yaptırımlar ve erteleme koşulları taşıdığı, ikisinin birlikte uygulanma olanağı yoksa da bunlardan birinin uygulanmasının mümkün olabileceği gözetilerek, duruşma açılarak 765 sayılı TCK. ile 647 sayılı Yasanın ilgili hükümlerinin olaya uygulanması, bundan sonra 5237 sayılı TCK.na göre de uygulamanın gösterilmesi ve her iki uygulama sonuçlarının birbirleriyle karşılaştırılması suretiyle lehe Yasa saptanarak hüküm kurulması gerekirken, böyle bir karşılaştırma, değerlendirme ve belirleme yapılmaksızın evrak üzerinden hüküm kurulması,
+Bozmayı gerektirmiş hükümlünün temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi (BOZULMASINA), 13.10.2008 gününde oybirliğiyle karar verildi.
