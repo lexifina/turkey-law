@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/1149 E. , 2008/9446 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili banka ile davalılar arasında otomotiv ürünleri kredi sözleşmesi ve rehin sözleşmesi imzaladığını, davalı ...’ in sözleşmeye müteselsil kefil sıfatı ile taraf olduğunu, kredi borcunun ödenmemesi üzerine icra takibine girişildiğini, takip esnasında rehinli aracın satışının yapıldığını, üçüncü kişiler tarafından açılan ihalenin feshi davası sonucunda kesinleşen satışı neticesinde 12.121.38 YTL tahsil edildiğini, bakiye alacak ile bakiye alacak bildirimi arasında işleyen faiz ve fer’ilerinin tahsil edilemediğini, icra takibine geçildiğini, davalıların itirazları üzerine takibin durduğunu belirterek, itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davacının rehin alacağının tamamının ödendiğini, davacının bildirdiği tutar üzerinden alacağın hiçbir çekince ... sürmeksizin tahsil ettiğini, bakiye alacağın kalmadığını bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, davalıların icra takibine vaki itirazlarının 1.430.95 YTL asıl alacak, 23.31 YTL işlemiş faiz, 1.17 YTL BSMV olmak üzere iptaline, takibin devamına, fazlaya ilişkin istemin reddine, % 40 icra inkar tazminatının davalılardan tahsiline karar verilmiş, hüküm davalılar vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 14.10.2008 gününde oybirliğiyle karar verildi.
