@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/11859 E. , 2008/12981 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki mera tahsis kararının iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Çekişmeli ... ... Köyü 633 parsel sayılı taşınmaz, yörede 1965 yılında yapılan genel arazi kadastrosu sırasında 365 700 m2 miktar ve mera niteliği ile sınırlandırılmıştır. Daha sonra yörede Balıkesir İli Mera Komisyon Başkanlığınca mera tesbit ve tahditleri yapılmış; çekişmeli yer mera olarak tahsis edilmiş, Orman Yönetiminin bu yerin orman sayılan yerlerden olduğu yolunda komisyona yapmış olduğu itiraz, özel sicilinde mera olarak kayıtlı bulunan yerin 4342 Sayılı Mera Yasasının 14. maddesine göre tahsis amacı değişikliği yapılmadan ya da mahkeme kararı ile meralık vasfı kaldırılmadan orman olarak sınırlandırılamayacağı gerekçesi ile reddedilmiştir. Komisyon kararının 10.12.2003 tarihinde tebliği üzerine Orman Yönetimince 07.01.2004 tarihinde 30 günlük yasal süre içinde komisyon kararının iptali ve taşınmazın orman niteliği ile Hazine adına tescili istemi ile temyize konu dava açılmıştır. Mahkemece davanın kısmen kabulüne, 633 sayılı parselin bilirkişi krokisinde (A) harfi ile gösterilen 102532.98 m2'lik kısmı ile ilgili mera tahsis komisyonu kararının iptaline, bu kısmın orman niteliği ile Hazine adına tescili ile özel sicildeki kaydının silinmesine karar verilmiş, bu karar davacı ... ile davalı Hazine tarafından temyiz edilmiştir.
+Çekişmeli taşınmazın bulunduğu yörede orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılan kısmen orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 14/10/2008 gününde oybirliği ile karar verildi
