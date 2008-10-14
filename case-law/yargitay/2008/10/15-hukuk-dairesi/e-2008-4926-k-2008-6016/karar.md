@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2008/4926 E. , 2008/6016 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava eser sözleşmesinden kaynaklanan iş bedeli karşılığı verilen bonolardan dolayı borçlu bulunmadığının tesbiti ve senet iptâli istemlerine ilişkindir. Mahkemece davanın reddine, davacının İİK’nın 72/IV. maddesi uyarınca inkâr tazminatı ile sorumlu tutulmasına dair verilen karar davacı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-İİK’nın 72/IV. maddesi uyarınca alacaklının inkâr (kötüniyet) tazminatı ile sorumlu tutulabilmesi için İİK’nın 72/2-3 maddelerine göre ihtiyati tedbir yoluyla icra takibinin durdurulmasına ya da icra veznesindeki paranın alacaklıya verilmesinin önlenmesine karar verilmiş olması gerekir. Somut olayda az yukarıda belirtilen şekilde alınmış ve uygulanmış ihtiyati tedbir kararı bulunmadığından kötüniyet tazminatı koşulları oluşmamıştır. Hükmün bu sebeple bozulması gerekir. Nevar ki düşülen bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/VII. maddesi gereğince kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda (1.) bentte yazılı nedenlerle davacının diğer temyiz itirazlarının reddine, (2.) bent uyarınca kabulü ile mahkeme kararının hüküm kısmı 2. fıkrasının tamamının karardan çıkartılmasına, yerine “koşulları oluşmadığından davalının icra inkâr tazminatı isteminin reddine” cümlesinin yazılmasına, kararın değiştirilen bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 0,90 YTL temyiz ilam harcının temyiz eden davacıdan alınmasına, 14.10.2008 gününde oybirliğiyle karar verildi.
