@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/11763 E. , 2008/11804 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... vekili avukat ... aralarındaki menfi tesbit davası hakkında ... Asliye Hukuk Hakimliğinden verilen 7.12.2004 gün ve 469-402 sayılı hükmün davacı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... gelmiş, davalı adına gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunanın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+İncelenmesine gerek görülen ve daha önce istenilen Asliye Ceza Mahkemesi dosyasında görevsizlik kararı verilerek Ağır Ceza Mahkemesine gönderildiğij anlaşılmış ise de gönderilen Ağır Ceza Mahkemesi dosyalarında verilen karar dosyo içerisinde bulunmamaktadır. bu nedenle ... Ağır Ceza Mahkemesinin 2003/703 Esas ve 2006/253 Esas sayılı dava dosyalarının mahkeme gerekçeli kararları ve kesinleşmelerine dair belgelerde eklenerek gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, 14.10.2008 gününde oybirliğiyle karar verildi.
