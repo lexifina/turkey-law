@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/5265 E. , 2008/6156 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında, kooperatif üyeliğine dayalı tapu iptali ve tescil ile tahliye istemlerine ilişkin dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen ... Konut Yapı Kooperatifi vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davacı vekili, davalının kooperatiften ihraç edildiğini, ancak üyeliğe bağlı olarak kendisine verilen daireyi boşaltmadığını ileri sürerek, tapu kaydının iptali ile kooperatif adına tescilini ve taşınmazdan tahliyesini talep ve dava etmiştir. Davalı vekili, müvekkilinin kooperatiften daire satın aldığını, ödediği bedelin daire bedelini fazlasıyla karşılayacağını, müvekkilinin borçlu olup olmadığının tespit edilmesi gerektiğini savunarak, davanın reddini istemiştir. Mahkemece, davalının kooperatif üyesi olduğu, borçları nedeniyle ihraç edildiği ve dairenin kooperatife iadesinin gerektiği belirtilerek davanın kabulüne karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 550.00 YTL. vekalet ücretinin temyiz eden davalı taraftan alınarak kendisini vekille temsil ettiren davacı tarafa ödenmesine, 14.00 YTL. onama ilam harcının temyiz eden taraftan alınmasına,14.10.2008 gününde oybirliği ile karar verildi.
