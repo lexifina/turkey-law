@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/4802 E. , 2008/11869 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, dava dışı 3.şahıs adına alınan kredi kartı üyelik sözleşmesini kefil olarak imzaladığını, asıl borçlunun borcunu ödememesi nedeniyle icra takibine maruz kaldığını belirterek borçlu olmadığının tespitini istemiştir
+Davalı,davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş, hüküm davacı ve davalı tarafından temyiz edilmiştir.
+1- 4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 2. maddesinde "Bu kanun, birinci maddede belirtilen amaçlarla mal ve hizmet piyasaların da tüketicinin taraflardan birini oluşturdugu her türlü tüketici işlemini kapsar" hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, gorüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri kapsamında tüketiciye mal sunan gercek veya tüzel kisilerı kapsar. Tuketici ise mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan ... yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı icerisinden yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta taraflar arasındaki ilişkinin 4077 sayılı yasanın 10/A maddesi kapsamında kaldığı anlaşılmaktadır.
+4077 sayılı yasanın 23. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin korunması hakkındaki kanun kapsamında kaldıgına göre davaya bakmaya tüketici mahkemesi görevlidir. Gorevle ilgili düzenlemeler kamu duzenine iliskın olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Bu durumda mahkemece görevsizlik kararı verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırıdır.
+2-Bozma nedenine göre, davacı ve davalının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda açıklanan 1.bent gereğince temyiz olunan kararın davacı yararına BOZULMASINA, 2.bent gereğince tarafların diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde davalıya iadesine, 15.10.2008 gününde oybirliğiyle karar verildi.
