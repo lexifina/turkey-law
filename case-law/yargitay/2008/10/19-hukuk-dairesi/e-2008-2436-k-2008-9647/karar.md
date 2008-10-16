@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/2436 E. , 2008/9647 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere ... kağıdı gönderilmişti. Belli günde davalı vek.Av. ... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında matbaa makinası alım satımı için anlaşma yapıldığını, davalının hesabına 10.000 Euro havale gönderildiğini, davalının makinanın teslimini yapmadığını, havale edilen parayı iade etmediğini, paranın tahsili amacıyla başlatılan takibe itiraz ettiğini, itirazının haksız olduğunu ... sürerek davalının itirazının iptali ile takibin devamına, %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, cevabında davacının makinayı görüp beğenerek aldığını, havale gönderdikten sonra makinanın alımından caydığını, bu durumda kaporanın iadesinin talep edilemeyeceğini belirterek davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre davacı şirketin davalının hesabına 10.000 Euro havale ettiği, havalenin makine alımı için yapıldığının belirtildiği, davalının makinayı teslim etmediği gerekçesiyle davalının itirazının iptali ile takibin devamına, alacağın %40’ ı 8.509.20 YTL inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle havalenin matbaa makinası alımı için gönderildiğine, davalının makinayı teslim ettiğini kanıtlayamadığına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 16.10.2008 gününde oybirliğiyle karar verildi.
