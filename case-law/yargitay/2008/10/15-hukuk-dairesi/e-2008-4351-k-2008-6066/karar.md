@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/4351 E. , 2008/6066 K.
+
+"İçtihat Metni"Davacı ....Taah.Tic.ve San.Ltd.Şti. ile davalı ..., Birleşen 2003/790 esas sayılı davada davacı ....Taah.Tic.ve San.Ltd.Şti. ile davalı ..., Birleşen 2003/331 esas sayılı davada davacı ....Taah.Tic.ve San.Ltd.Şti. ile davalı ... Birleşen 2003/700 esas sayılı davada davacı ....Taah.Tic.ve San.Ltd.Şti. ile davalı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 22.11.2006 gün ve 2003/298-2006/503 sayılı hükmü onayan Dairemizin 17.04.2008 gün ve 2008/4351-6066 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezasının karar düzeltme isteyen davacıya, 170,00 YTL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 16.10.2008 gününde oybirliğiyle karar verildi.
