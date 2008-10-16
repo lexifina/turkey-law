@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/4062 E. , 2008/6050 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... 3-... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 09.04.2008 tarih ve 2008/143-168 numaralı hükmün duruşmalı olarak temyizen tetkiki davalılar vekillerince istenmiş olmakla duruşma için tayin edilen günde davacı vekili ile davalı ... vekili gelmedi. Davalılar ... ve ... vekili avukat ... Hazır bulunan davalılar avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Yanlar arasındaki 07.12.1995 tarihli gayrimenkul satış vaadi ve daire karşılığı inşaat sözleşmesine konu olan ... İli, ... İlçesi, 1. Bölge ... mevkiinde kain tapunun 18 pafta, 336 ada ve 423 parsel numarasında kayıtlı taşınmaza ait tapu kaydının ilk tesisinden itibaren tüm tedavülleriyle birlikte eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 16.10.2008 gününde oybirliğiyle karar verildi.
