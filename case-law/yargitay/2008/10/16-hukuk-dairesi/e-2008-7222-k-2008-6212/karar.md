@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/7222 E. , 2008/6212 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+6.6.2008 gün ve 26898 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 5766 sayılı Kanun’un 11.maddesi ile 492 sayılı Harçlar Kanunu’nda değişiklik yapılmıştır. Buna göre 6.6.2008 tarihinden itibaren Yargıtay’a yapılacak temyiz başvurularından ayrıca 60.00 YTL temyiz başvuru harcı alınması zorunluluğu getirilmiş ve yapılan incelemede iş bu harcın kararı temyiz eden ilgilisinden alınmadığı anlaşılmıştır. Alınmayan temyiz başvuru harcının ilgilisinden tahsili gerektiğinde Hukuk Usulü Muhakemeleri Kanunu’nun 434/3. maddesi gereğince işlem yapılmak üzere dosyanın yerel Mahkemesine GERİ ÇEVRİLMESİNE, 16.10.2008 gününde oybirliğiyle karar verildi.
