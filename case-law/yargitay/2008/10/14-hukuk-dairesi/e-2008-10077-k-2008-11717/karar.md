@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2008/10077 E. , 2008/11717 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı mahal mahkemesinden verilen hüküm davacı vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+_K A R A R_
+
+Dava ve ıslah dilekçesi davalı ... ... .«Kervensaray Oteli ...» adresine tebliğ edilmiştir. Hükmün ise aynı adrese tebliğ için çıkartıldığı ancak adres değişikliğinin saptanması üzerine tebliğin 7201 sayılı Tebligat Kanununun 21. maddesi uyarınca yapıldığı görülmektedir. Yasanın 35. maddesi hükmünce kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse adresini değiştirirse yenisini hemen tebliğ yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır. Adresini değiştiren kimse yenisini bildirmediği veya yeni adresi tebliğ memurunca da tespit edilemediği takdirde tebliğ eski adrese yapılır. Eldeki davada, mahkeme hükmü tebliğ için davalının eski adresine gönderilmiş ancak tebliğ memuru davalının yeni adresini saptamış ve tebliğ için ilam «Çelik Apartmanı Tofaş Bayii ...» adresine gönderilmiştir. Buraya kadar yapılan işlemde tebligat yasa ve tüzüğüne aykırı bir durum yoktur. Ancak; muhatap yeni adresinde bulunamamıştır. Bu durumda tebliğin nasıl yapılacağı yasanın 21. ve Tebligat Tüzüğünün 28. maddelerinde gösterilmiştir. Hüküm anılan yasa kuralına uygun tebliğ edilmediğinden, mahkeme kararı davalıya yöntemine uygun tebliğ edilmek ve dosya temyiz incelemesi yeniden gönderilmek üzere MAHALLİNE GERİ ÇEVRİLMESİNE, 16.10.2008 gününde oybirliği ile karar verildi.
