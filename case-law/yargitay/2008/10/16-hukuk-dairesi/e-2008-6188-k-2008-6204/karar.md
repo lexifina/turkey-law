@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6188 E. , 2008/6204 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 715, 716, 717, 718 ve 719 parsel sayılı 23.500, 86.000, 1.375, 6125 ve 30.000 metrekare yüzölçümündeki taşınmazlar dava dışı 713 ve 714 parsel sayılı taşınmazlara uygulanan tapu kaydının miktar fazlası olmaları nedeniyle davalı Hazine adına tespit edilmiştir. İtirazları kadastro komisyonunca reddedilen davacılar ... ile ... vekili irsen intikal, vergi kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak 715 parsel sayılı taşınmazın davacılar adına tescili istemiyle; itirazları kadastro komisyonunca reddedilen davacılar ... ve müşterekleri vekili irsen intikal, tapu kaydı, vergi kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak 716, 717, 718 ve 719 parsel sayılı taşınmazların davacılar adına tescili istemiyle ayrı ayrı dava açmışlardır. ... Köyü Tüzel Kişiliği temsilcisi çekişmeli taşınmazların mera olduğu iddiasına dayanarak davalara katılmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda; davacıların davalarının reddine, ... Köyü Tüzel Kişiliğinin davasının kabulüne, dava konusu 715, 716, 717, 718 ve 719 parsel sayılı taşınmazların mera olarak sınırlandırılmalarına ve özel siciline kaydına karar verilmiş; hüküm, davalı Hazine vekili ile davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 16.10.2008 gününde oybirliği ile karar verildi.
