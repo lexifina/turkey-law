@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/9507 E. , 2008/10429 K.
+
+"İçtihat Metni"MAHKEMESİ:Sulh Hukuk Mahkemesi
+
+Asıl ve bu dava ile birleşen dava dilekçelerinde, davalıların bağımsız bölümlerinin balkonlarını kapattıkları ve pencerelerde değişiklik yaptıkları ileri sürülerek değişikliklerin eski hale getirilmesi istenilmiştir. Mahkemece davacılar ..., ..., .-...'in davadan feragat etmeleri nedeniyle davalarının reddine, . ., ., . aleyhine açılan davaların atiye bırakılmasına, diğer davalılar hakkındaki davaların kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davalılardan . tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı geldi. Aleyhine temyiz olunan davacı adına gelen olmadı. Dosya eksiklik nedeniyle geri çevrilmiş bu kez iade edilmekle dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairenin geri çevirme kararı üzerine dosyaya getirtilen mirasçılık belgesinden yargılama sırasında vekille temsil edilen davacılardan ...'un 27.3.2005 tarihinde öldüğü ve., ... . ile .'un kaldığı anlaşılmıştır.
+Adı geçen mirasçıların davacılar vekili Av....'e vekalet verip vermedikleri araştırılarak varsa vekaletnamelerin dosyaya konulmasından, vekaletnamelerin sağlanamaması halinde gerekçeli karar ile davalıların temyiz dilekçeleri tebliğ edilerek temyiz ve cevap sürelerinin beklenmesinden sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.10.2008 gününde oybirliğiyle karar verildi.
