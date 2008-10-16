@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2008/11203 E. , 2008/11769 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar, arasındaki meni müdahale ve kal davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 06.03.2008 gün ve 2008/1693-2816 sayılı ilamiyle onanmasına karar verilmişti. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+HUMK.nun 440/III-2. maddesine göre, istisnaları hariç olmak üzere, Sulh Hukuk Mahkemesi kararları karar düzeltmeye tabi değildir. Bu dava da, yasanın öngördüğü, istisnalardan olmadığına göre, karar düzeltme istemi incelenemez.
+SONUÇ: Yukarıda açıklanan nedenlerle, karar düzeltme isteğini içeren dilekçenin REDDİNE, gereksiz yatırılan harcın istek halinde yatırana iadesine, 16.10.2008 tarihinde oybirliği ile karar verildi.
