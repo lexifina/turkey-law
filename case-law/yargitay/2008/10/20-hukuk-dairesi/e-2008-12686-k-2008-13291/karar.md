@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/12686 E. , 2008/13291 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasından dolayı Yerel Mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 15.04.2008 gün ve 2008/3760-5846 sayılı ilamıyla düzeltilerek onanmasına karar verilmiş, süresi içinde davalılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Dairemiz kararı, karar düzeltme dilekçesinde değinilen hususlara cevap teşkil edecek nitelikte olduğu gibi, usul ve yasaya da uygun bulunduğundan davalı gerçek kişilerin esasa ilişkin karar düzeltme istemlerinin reddi gerekmiştir. Ancak, mahkeme kararında Daire düzelterek onama kararında, duruşmada kendilerini vekille temsil ettiren davalı gerçek kişiler yararına vekalet ücreti takdir edilmemesi ve geriye kalan yargılama giderinin Orman Yönetimi üzerinde bırakılmaması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, Orman Yönetiminin karar düzeltme isteminde bulunmadığı da gözetilerek Dairenin düzeltilerek onama kararına ilişkin sonuç bölümünün 2. bendinin aynen muhafazası ile sözü edilen hususun ilave edilmek suretiyle düzeltilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle ve H.Y.U.Y.nın 440. maddesinde yazılı hallerden hiçbirine uymayan esasa ilişkin karar düzeltme isteğinin REDDİNE, Dairenin 15.04.2008 gün ve 2008/3760-5864 sayılı düzeltilerek onanmasına ilişkin sonuç hükmünün 2. bendinin aynen muhafazası ile bu bentte yazılı "davacı Yönetime verilmesine" cümlesinden sonra gelmek üzere " ve duruşmada kendisini vekille temsil ettiren davalılar yararına Avukatlık Asgari Ücret Tarifesine göre belirlenen 610.00.- YTL vekalet ücretinin davacı ... Yönetiminden alınarak davalı gerçek kişilere verilmesine ve geriye kalan yargılama giderlerinın de Orman Yönetimi üzerinde bırakılmasına" cümlesinin ilave edilmesi suretiyle düzeltilmesine, aşağıda yazılı onama harcının karar düzeltme isteyenlere yükletilmesine 17.10.2008 günü oybirliği ile karar verildi.
