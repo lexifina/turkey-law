@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/4764 E. , 2008/6105 K.
+
+"İçtihat Metni"Davacı ... İnş. Kızakları San.Tic.Ltd.Şti. ile davalı ... adına ... Muhakemat Müdürlüğü arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 10.02.2004 gün ve 2003/156-2004/145 sayılı hükmü bozan Dairemizin 10.04.2008 gün ve 2007/6814-2008/2342 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 21.1.1982 Sayılı Kanunla değiştirilen 492 Sayılı Harçlar Kanununun 13. maddesine eklenen (J) bendi gereğince davalıdan harç alınmasına yer olmadığına 17.10.2008 gününde oybirliğiyle karar verildi.
