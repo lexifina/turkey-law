@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/3239 E. , 2008/6128 K.
+
+"İçtihat Metni"Davacı ... dahili davacılar 1- ... 2- ... 3- ... Mirasçıları a- ... b- ... c- ... 4-... ile davalı ... dahili davalılar 1-... 2- ... 3- ... 4- ... 5- ... 6- ... 7- ... 8- ... 9- ... 10-... 11- ... 12- ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 12.06.2007 gün ve 2005/189-2007/268 sayılı hükmü onayan Dairemizin 28.01.2008 gün ve 2007/5814-2008/470 sayılı ilamı aleyhinde dahili davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezasının karar düzeltme isteyen dahili davalılara yükletilmesine, 17.10.2008 gününde oybirliğiyle karar verildi.
