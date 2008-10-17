@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/4257 E. , 2008/6101 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... 4-... 5-... 6-... 7-... 8-... 9-... 10-..., Müdahil davacı ... ile davalılar 1-... İnş. ve Tic.A.Ş. 2-... 3-... Vergi Dairesi Müdürlüğü 4-... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 18.02.2006 gün ve 2001/761-2006/505 sayılı hükmü bozan Dairemizin 09.04.2008 gün ve 2007/2473-2008/2313 sayılı ilamı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında davalı ...’nün HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezasının karar düzeltme isteyen davalı ...’ne yükletilmesine, ... Kurumu 4958 sayılı Kanunun 23. maddesi uyarınca harçtan muaf olduğundan davalıdan harç alınmasına yer olmadığına, 17.10.2008 gününde oybirliğiyle karar verildi.
