@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2007/6697 E. , 2008/6154 K.
+
+"İçtihat Metni"Davacı ... İnş. Taah. Turizm Tic. ve San. Ltd. Şti. ile davalılar 1-... Motor Sporları Dünyası Turizm İnş. Ltd. Şti., 2-..., 3-..., 4-..., 5-..., 6-... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 27.03.2007 gün ve 2005/713-2007/156 sayılı hükmün duruşmalı olarak temyizen tetkiki davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat ... Davalı ... Motor Sporları Dünyası Turizm İnş. Ltd. Şti vekili gelmedi. Diğer davalılar vekili avukat ... Hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kerre dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü;
+- K A R A R -
+Davacı şirket vekilleri tarafından verilen 22.06.2007 günlü temyiz dilekçesinde şirketin vekili olan Av. ... ve Av. ...’in isimleri yazılı olduğu halde dilekçede imzaları bulunmadığından eksik olan imzaların ikmali ve dosyanın temyiz incelemesi için yeniden Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 20.10.2008 gününde oybirliğiyle karar verildi.
