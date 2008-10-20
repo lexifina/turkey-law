@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2008/9072 E. , 2008/13406 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki elatmanın önlenmesi ve kal davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava konusu ... Köyü 104 ada 62 parsel sayılı 4106,07 m2 yüzölçümündeki taşınmaz, hükmen orman niteliği ile Hazine adına tescil edilmiştir. Davacı Hazine, taşınmaz üzerindeki beyanlar hanesindeki şerhin iptalini, müdahalenin önlenmesine ve binaların kal'ine karar verilmesi için dava açmıştır. Mahkemece davanın kabulüne ve dava konusu parsele yapılan müdahalenin menine, üzerinde bulunan 111,46 m2 yüzölçümüne sahip ev ve 21,90 m2'lik ahırın kal'ine karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava, elatmanın önlenmesi ve kal istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı içinde bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın Gümüşhane Kadastro Mahkemesinin 2002/19 Esas 2003/25 Karar sayılı ilam ile orman sayılan yerlerden olduğu ve taraflar yönünden H.Y.U.Y.'nın 237. maddesi uyarınca kesin hüküm oluşturduğunun anlaşılmasına göre, Hazinenin davasının kabulüne ve davalı taşınmaz üzerine ev ve ahır yapmak suretiyle oluşan elatmalarının önlenmesine ve üzerindeki ev ve ahırdan oluşan yapıların kal'ine karar verilmesinde bir isabetsizlik yoktur. Ancak; orman olan bir yerde, tapuda muhdesat şerhi konulamayacağından Hazinenin istemi tapunun beyanlar hanesindeki şerhin iptaline yönelik bulunduğundan bu hususun hüküm yerinde belirtilmemiş olması ve bu yanılgının giderilmesi hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün şerhin iptaline ilişkin bölümünün düzeltilmek suretiyle onanması uygun görülmüştür. Bu nedenle; hüküm fıkrasının 2 numaralı bendinden sonra gelmek üzere, tapu kaydının beyanlar hanesinde 13.02.2004 tarih 77 yevmiye numarası ile konulan "Bu parsel üzerindeki iki katlı kargir ev ve ahır ...'a aittir." şerhinin iptaliyle kaldırılmasına, hükmün H.Y.U.Y.'nın 438/7. maddesi uyarınca düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasınan yer olmadığına 20/10/2008 gününde oybirliği ile karar verildi.
