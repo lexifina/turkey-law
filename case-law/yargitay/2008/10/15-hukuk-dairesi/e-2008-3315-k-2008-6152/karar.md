@@ -1,0 +1,9 @@
+(Kapatılan)15. Hukuk Dairesi 2008/3315 E. , 2008/6152 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+1-Dosyadaki yazılara, mahkemece uyulan bozma ilamı gereğince inceleme yapılıp hüküm verilmiş olmasına delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı-k.davalı belediyenin tüm temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
+2-Davalı ve karşı davacı yüklenicinin temyizine gelince; Dairemizin 10.07.2006 tarihli bozma kararından önce verilen mahkeme kararında yüklenicinin 14 nolu hakediş alacağı hüküm altına alınmış ve bu alacağa ihtarla oluşan temerrüt nazara alınarak 28.07.1995 tarihinden itibaren reeskont faizi yürütülmüştür. Bu hüküm bozma kararının kapsamı dışında kalmak suretiyle kesinleştiğinden son olarak verilen kararda yüklenicinin 14 nolu hakediş alacağı olarak belirlenen alacağına faiz yürütülmemiş olması doğru görülmemiş karar bu yönden bozmayı gerektirmiştir. Nevar ki bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden HUMK.’nın 438/VII.maddesi uyarınca hükmün düzeltilerek onanması uygun görülmüştür.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenle davacı-k.davalı belediyenin tüm temyiz itirazlarının reddine, 2. bent uyarınca yerel mahkeme kararının hüküm fıkrası 4. bendine “hüküm altına alınan miktara 28.07.1995 temerrüt tarihinden itibaren değişen oranlar da gözetilerek reeskont faiz yürütülmesine” kelime dizelerinin yazılmasına kararın değiştirilmiş bu şekli ile DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalı-k.davacı ...'ye geri verilmesine, aşağıda yazılı bakiye 853,80 YTL temyiz ilam harcının temyiz eden davacı-k.davalı ... Başkanlığından alınmasına, 20.10.2008 gününde oybirliğiyle karar verildi.
