@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/8047 E. , 2008/6432 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 350 ada 58 ve 60 parsel sayılı 675,17 ve 205,55 metrekare yüzölçümündeki taşınmazlar sit alanında kalmaları nedeniyle Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 350 ada 58 parselin davacı ... adına tesciline ve 1. derece doğal sit alanında kaldığının tapu kütüğünün beyanlar hanesinde gösterilmesine, 350 ada 60 parselin ise tespit gibi tesciline karar verilmiş; hüküm, davacı ... ve davalı Hazine vekilleri tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.10.2008 gününde oybirliği ile karar verildi.
