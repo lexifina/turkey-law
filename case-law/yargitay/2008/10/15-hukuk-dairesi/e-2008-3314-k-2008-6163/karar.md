@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/3314 E. , 2008/6163 K.
+
+"İçtihat Metni"Davacı ... Mühendislik İnş. ve Tic.Ltd.Şti. ile davalı ... Doğal ve Komp.Tes.İşl.San. ve Tic.A.Ş. (Yeni ünvanı ... Yalıtım ve İnş.Malz.San. ve Tic.A.Ş.) arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 16.12.2005 gün ve 2005/91-677 sayılı hükmü bozan Dairemizin 31.12.2007 gün ve 2006/4722-2007/8397 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezasının karar düzeltme isteyen davacıya, 170,00 YTL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 20.10.2008 gününde oybirliğiyle karar verildi.
