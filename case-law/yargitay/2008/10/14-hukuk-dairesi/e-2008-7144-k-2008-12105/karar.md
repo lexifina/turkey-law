@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/7144 E. , 2008/12105 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 31.05.1988 gününde verilen dilekçe ile tapu iptali ve mera olarak sınırlandırma, birleşen davalarda davacılar tarafından verilen 18.04.1998 tarihli dilekçeler ile de muarazanın önlenmesi istenmesi üzerine yapılan muhakeme sonunda; davanın reddine, birleşen dosyalarda açılan davaların kabulüne dair verilen 23.12.1999 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı/davalı ... Tüzel Kişiliği vekili tarafından istenilmekle, tayin olunan 21.10.2008 günü için yapılan tebligat üzerine temyiz eden davacı/davalı vekili Av.... ile karşı taraftan bir kısım davalılar-davacılar vekili Av. ... ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. ... karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 550,00 YTL Yargıtay duruşma vekalet ücretinin davacı ... Köyünden alınarak (Av. ... ... müvekkillerine) bir kısım davalılara verilmesine, 21.10.2008 tarihinde oybirliği ile karar verildi.
