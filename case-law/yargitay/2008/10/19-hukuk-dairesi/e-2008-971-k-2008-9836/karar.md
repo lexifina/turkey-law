@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2008/971 E. , 2008/9836 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı ... vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin aracının davalı ... tarafından haczettirildiğini, müvekkilinin aracın satışını iptal ettirip araçtan sökülen parçaları tespit ettirdiğini, aracı daha sonra yediemin olarak teslim alan müvekkilinin sökülen parçaların bedelini tahsil için yaptığı icra takibinin davalının haksız itirazı nedeniyle durduğunu ... sürerek itirazın iptaline, % 40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili müvekkilinin araçtan parça sökmediğini beyan ederek davanın reddini savunmuştur.
+Davalı ... vekili müvekkilinin aracı yediemin olarak teslim alıp eksiksiz olarak iade ettiğini beyan ederek davanın reddini savunmuştur.
+Mahkemece benimsenen bilirkişi raporu doğrultusunda davacının 6 adet cant ve lastiğin değişimi ile ilgili talebinin yerinde olduğu gerekçesiyle davalı ... hakkındaki davanın kısmen kabulüne, 1.600.00 YTL alacak yönünden davalının itirazının iptaline, asıl alacağa takip tarihinden itibaren yıllık %60 ve değişen oranlarda yasal faiz uygulanmasına, diğer davalı hakkındaki davanın HUMK.’nun 409. maddesi gereğince açılmamış sayılmasına karar verilmiş, hüküm davalı ... vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle taraflar arasında görülen ve kesinleşen Bünyan İcra Tetkik Mercii Hakimliği’nin 1999/ 1, 1999/2 sayılı kararının içeriğine ve 19.01.2000 tarihli 2 adet haciz tutanağında “…noksansız…” ve “…noksansız olarak…” ibarelerinin sonradan ilave edildiğinin ... 2. Ağır Ceza Mahkemesi’nin 2001/184 Esas, 2002/123 Karar sayılı ilamından anlaşılmasına göre, davalı ... vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 21.10.2008 gününde oybirliğiyle karar verildi.
