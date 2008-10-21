@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6773 E. , 2008/6473 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... Köyü Tüzel Kişiliğini temsilen Köy Muhtarı ... ve Hazine vekili Avukat ... ile aleyhine temyiz istenilen ... ve arkadaşları vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içinde, hakkında hüküm kurulan ... Köyü 487 sayılı parsel ile ... Mahallesi 162 ada 2 ve 3 parsel sayılı taşınmazlara ilişkin kadastro tutanak asılları ve ekleri bulunmamaktadır. 162 ada 2 ve 3 parsel sayılı taşınmazlara ait kadastro tutanak suretlerinde ise bu parsellerin mahkemenin 1997/ 91 ve 92 esas numaralarında davalı olduğu açıklaması bulunmaktadır. Diğer taraftan 487 parsel sayılı taşınmaza ait tutanak fotokopisinden tesbite karşı itirazlar olduğu görülmekte ise de buna ilişkin komisyon kararları dosya içinde yer almadığı gibi tutanağın kesinleşip kesinleşmediği de anlaşılamamaktadır. Sözü edilen kadastro tutanak asılları ile eklerinin ve başka dosyalarda davalı iseler ilgili dava dosyalarının bulundukları yerlerden getirtilerek dosya içine konulması, kesinleştirilip kesinleştirilmediklerinin tesbit edilmesi, bundan sonra temyiz incelenmesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 21.10.2008 gününde oybirliğiyle karar verildi.
