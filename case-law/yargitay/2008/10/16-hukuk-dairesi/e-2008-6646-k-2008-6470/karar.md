@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6646 E. , 2008/6470 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen Hazine vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 124 ada 91 parsel sayılı 5.954,60 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı Hazine, yasal süresi içinde çekişmeli taşınmazın çalılık ve meşelik vasfında olduğu ve zilyetlikle mülk edinme koşullarının oluşmadığı iddiasına dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli taşınmazın ham toprak ve meşelik vasfıyla Hazine adına tesciline, taşınmaz üzerinde bulunan meyve ağaçlarının davalı ... tarafından dikildiğinin kütüğün beyanlar hanesinde gösterilmesine karar verilmiş; karar, davalı vekili ve Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davalı yararına 3402 sayılı Kadastro Kanunu'nun 14 ve 17. maddesinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleşmediğinin mahallinde yapılan keşif, uygulama, çekişmeli taşınmaza ait fotoğraf ve uzman bilirkişi raporları ile saptanmasına, kararın hüküm fıkrasında sözü edilen muhdesatın tesbit gününden önce mevcut olduğunun anlaşılmasına göre, davacı Hazine vekili ile davalı vekilinin yerinde olmayan tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.10.2008 gününde oybirliği ile karar verildi.
