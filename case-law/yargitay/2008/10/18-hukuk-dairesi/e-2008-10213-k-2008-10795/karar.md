@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/10213 E. , 2008/10795 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, duruşmalı olarak yapılması ise davalılar vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalı ...Av.... ile davacı ...... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosya eksiklik nedeniyle geri çevrilmiş bu kez iade edilmekle dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Mahkemece yaptırılan bilirkişi incelemesi sonucu düzenlenen rapor hüküm kurmaya yeterli değildir.
+Şöyle ki;
+Geri çevirme kararı üzerine dosyaya getirtilen ... Belediye Başkanlığının 18.08.2008 günlü yazısından dava konusu parselin belediye sınırları ve yoğun meskun alan içerisinde bulunduğu, kamulaştırılan taşınmazın yer aldığı mahallenin belediye ve diğer alt yapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon ve aydınlatma hizmetlerinden) tamamen yararlandığı ve imar planı dışında olduğu anlaşılmaktadır.
+Bakanlar Kurulunun Yargıtay'ca da kısmen benimsenen 28.2.1983 gün ve 1983/6122 sayılı kararı uyarınca, imar planında yer almayan bir taşınmazın arsa sayılabilmesi için belediye veya mücavir alan sınırları içinde olmakla beraber, belediye hizmetlerinden (belediyece meskun olduğu için veya meskun hale getirileceği için sunulan yol, su, elektrik, ulaşım, çöp toplama, aydınlatma vd.) yararlanan ve meskun yerler arasında bulunması gerekir. Dosyada bulunan bilgi ve belgelerden özellikle Belediye Başkanlığının 18.8.2008 günlü yazısı içeriğinden dava konusu taşınmazın belediye sınırları içerisinde olduğu, çevresinin meskun halde bulunduğu ve belediye hizmetlerinden yararlandığı belirlenmiş olması ve Bakanlar Kurulu Kararnamesi gözetildiğinde taşınmazın arsa olduğunun kabulü ile bu niteliğine göre kamulaştırma bedelinin saptanması gerekirken bilirkişi kurulunun tarım arazisi niteliğini esas alan raporlarına itibarla hüküm kurulmuş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davacı ve davalı yararına takdir edilen 550,00 YTL. vekalet ücretinin davacıdan alınarak davalı tarafa, davalıdan alınarak davacı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 21.10.2008 gününde oybirliğiyle karar verildi.
