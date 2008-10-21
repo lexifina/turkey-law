@@ -1,0 +1,17 @@
+(Kapatılan)20. Hukuk Dairesi 2008/5488 E. , 2008/13493 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Yörede 2005 yılında yapılan kadastro çalışmaları sırasında ... Köyü 161 ada 354 parsel sayılı 853.36m2 yüzölçümündeki taşınmaz tarla niteliğinde belgesizden, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı gerçek kişi adına tespit edilmiştir. Davacı Oman Yönetimi, taşınmazın kesinleşen orman kadastro sınırları içinde kaldığı iddiası ve tespitin iptali ile orman niteliğinde Hazine adına tescili istemi ile dava açmıştır. Mahkemece davanın kabulüne, tespitin iptali ile çekişmeli parselin bilirkişi krokisinde (A) harfi ile gösterilen 846.95 m2'lik bölümünün bitişiğindeki Kuzardı Devlet Ormanı ile birleştirilmek suretiyle tek parsel halinde orman niteliğinde Hazine; (B) harfi ile gösterilen 6.41 m2'lik bölümünün tespit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... ve davalı gerçek kişi tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1978 yılında yapılıp 14/06/1979 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 1744 Sayılı Yasa ile değişik 2. madde uygulaması bulunmaktadır.
+1- İncelenen dosya kapsamına, kararın dayandığı gerekçeye, çekişmeli taşınmazın uzman orman bilirkişi kurulu tarafından kesinleşmiş orman tahdit harita ve tutanakları ile bu haritanın düzenlenmesine esas hava fotoğrafı ile memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada bir bölümünün orman tahdidi içinde kalan yerlerden olduğunun anlaşılmasına göre yazılı biçimde hüküm kurulmasında bir isabetsizlik yoktur. Bu nedenle Orman Yönetiminin temyiz itirazları yerinde görülmemiştir.
+2- Davalı gerçek kişinin temyiz itirazlarına gelince; davalı tarafın kabul beyanı davayı sonuçlandıran, H.Y.U.Y.’nın 94/2. maddesinde anlamını bulan kabul niteliğinde değildir. Ancak dava kadastro tespitine itiraz davası olduğundan ve aynı köyde aynı iddia ile açılmış benzer nitelikte pek çok dava bulunduğu anlaşıldığından avukatlık ücretinin 3402 Sayılı Yasanın 31/3. maddesinde düzenlenen “Avukat veya dava vekili ile takip edilen davalarda vekalet ücreti; davanın önemi, vekilin sarf ettiği emek, tarafların davada iyi niyetle hareket edip etmediği, hak ve eşitlik kuralları gözönünde tutularak maktuan takdir ve tayin olunur." hükmü gereğince belirlenmesi gerekirken, bu yön üzerinde durulmadan hüküm yerinde “450.00.- YTL vekalet ücreti” takdir edilmiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür.
+Bu sebeple, hüküm fıkrasında yer alan “450.00.- YTL vekalet ücreti” sözcükleri kaldırılarak; bunun yerine, “200.00.- YTL vekalet ücreti” sözcüklerinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA karar vermek gerekmiştir.
+SONUÇ:
+1- Yukarıda 1. bentte açıklanan nedenlerle; Orman Yönetiminin temyiz itirazlarının reddine,
+2- Yukarıda 2. bentte açıklanan nedenlerle; davalı gerçek kişinin temyizi yönünden kararın düzeltilerek ONANMASINA; aşağıda yazılı onama harcının temyiz edene yükletilmesine 21/10/2008 günü oybirliğiyle karar verildi.
