@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/6284 E. , 2008/6259 K.
+
+"İçtihat Metni"Davacılar 1-..., 2-..., 3-... ile davalı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 12.02.2008 gün ve 2007/628-2008/24 sayılı hükmü onayan Dairemizin 15.07.2008 gün ve 2008/2795-2008/4820 sayılı ilamı aleyhinde davacılar ... ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 2.838,34 YTL.nin tahsili talep edilmiş, dava reddedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2008 tarihinden itibaren miktar ve değeri 7.600,00 YTL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının istek halinde karar düzeltme isteyen davacılar ... ve ...’a geri verilmesine, 23.10.2008 gününde oybirliğiyle karar verildi.
