@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/6286 E. , 2008/6260 K.
+
+"İçtihat Metni"Davacı ... İdaresi Genel Sekreterliği’ne izafeten ... Valiliği ile davalılar 1-... 2-... 3-... 4-... 5-... 6-... İnş.Ltd.Şti. arasındaki davadan dolayı ... Sulh Hukuk Hakimliğince verilen 14.12.2007 gün ve 2005/1114-2007/1934 sayılı hükmü onayan Dairemizin 22.07.2008 gün ve 2008/1423-5057 sayılı ilamı aleyhinde davalı ... İnş.Ltd.Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 3.509,85 YTL.nin tahsili talep edilmiş, 1.101,00 YTL.ye hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2008 tarihinden itibaren miktar ve değeri 7.600,00 YTL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, 23.10.2008 gününde oybirliğiyle karar verildi.
