@@ -1,0 +1,6 @@
+(Kapatılan)15. Hukuk Dairesi 2008/6323 E. , 2008/6271 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 18.10.2006 gün ve 2005/289-2006/362 sayılı hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Taraflar arasında eser sözleşmesi ilişkisi bulunmamaktadır. Davacı ile davalı ... arsa sahibi olup, dava dışı yüklenici ile yaptıkları daire karşılığı inşaat sözleşmesi sonucu kendilerine düşen bağımsız bölümlerin taksiminde uyuşmazlığa düşmüşlerdir. Ayrıca bu bağımsız bölümlerden bir adedine konulan eşyaların iadesi mümkün olmadığı takdirde bedelinin tahsili dava konusu yapılmıştır. Bu durumda karşı davanın konusunu oluşturan tapu iptâli tescil istemi nedeniyle her iki dosyanın temyiz incelemesini yapmak görevi Dairemize ait olmayıp, Yargıtay Yüksek 1. Hukuk Dairesine ait bulunmaktadır. Ancak anılan Daire tarafından da gönderme kararı verildiğinden, temyiz incelemesini yapmakla görevli dairenin belirlenmesi için dosyanın Yargıtay Yüksek Birinci Başkanlığı’na gönderilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz incelemesi yapmakla görevli Yüksek Dairenin belirlenmesi için dosyanın Yargıtay Yüksek Birinci Başkanlığına GÖNDERİLMESİNE, 23.10.2008 gününde oybirliğiyle karar verildi.
