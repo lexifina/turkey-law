@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/6419 E. , 2008/6248 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... İnş.Turz.Ltd.Şti. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 20.02.2007 gün ve 2006/115-2007/33 sayılı hükmü onayan Dairemizin 10.06.2008 gün ve 2007/4792-2008/3821 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 10.124,72 YTL.nin tahsili talep edilmiş, talep aynen kabul edilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2008 tarihinden itibaren miktar ve değeri 7.600,00 YTL.den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından faizin başlangıç tarihne göre yapılan düzeltme yukarıda belirtilen miktarın altnda kaldığından karar düzeltme dilekçesinin REDDİNE, 23.10.2008 gününde oybirliğiyle karar verildi.
