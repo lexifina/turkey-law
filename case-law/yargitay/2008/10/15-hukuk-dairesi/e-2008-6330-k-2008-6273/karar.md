@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/6330 E. , 2008/6273 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... ile davalı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 22.05.2007 gün ve 2004/219-2007/161 sayılı hükmü onayan Dairemizin 02.06.2008 gün ve 2007/4448-2008/3584 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davacılar ... ile ... vekili Avukat ... tarafından mahkemesine verilen 28.07.2008 ve 06.08.2008 tarihli dilekçelerde davadan feragat edildiği bildirilmiştir. Feragat dilekçelerinin altında kimlik kontrolü yapıldığı yazılmış ise de onaylayanların isim ve ünvanlarına yer verilmeden kime ait olduğu anlaşılamayan iki adet imzanın bulunduğu görülmüştür. Bu haliyle imzaların sıhhati belli olmadığından Avukat ...’ın kimlik kontrolü yapılarak dilekçeler hakkındaki beyanı da alındıktan ve kimlik kontrol tevsikinin mahkeme hakimliğince yapıldıktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 23.10.2008 gününde oybirliğiyle karar verildi.
