@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2008/2892 E. , 2008/6303 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan takibe itirazın iptâli ve takibin devamı istemine ilişkindir. Mahkemece davanın kısmen kabulüne dair verilen karar davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle kabul edilen asıl alacak için takip tarihinden %25 oranını geçmemek üzere değişen oranlarda avans faizi uygulanacağının tabiî bulunmasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-İİK’nın 67/II. maddesi hükmünce itirazın iptâli davalarında icra inkâr tazminatına hükmedilebilmesi için borçlunun itirazının haksız ve alacağın likit olması zorunludur. Eldeki davada işlemiş faiz istemi reddedildiği gibi dava konusu işin kısmen eksik yapıldığı anlaşıldığından davalı borçlu itirazında tamamen haksız sayılmaz. Bu sebeple koşulları oluşmayan icra inkâr tazminatı isteminin reddi gerekirken kabulü doğru olmamıştır. Hüküm bu sebeple bozulmalıdır. Nevar ki düşülen bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/VII. maddesi gereğince kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda (1.) bentte yazılı nedenlerle davalının diğer temyiz itirazlarının reddine, (2.) bent uyarınca kabulü ile mahkeme kararının hüküm kısmı 1-c bendinin tamamının karar metninden çıkartılmasına, yerine “koşulları oluşmayan icra inkâr tazminatı isteminin reddine” cümlesinin yazılmasına ve kararın değiştirilen bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 191,10 YTL temyiz ilam harcının temyiz eden davalıdan alınmasına, 24.10.2008 gününde oybirliğiyle karar verildi.
