@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6699 E. , 2008/6737 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Alanya İcra Mahkemesi
+
+Yedieminlik görevini suistimal sucundan sanık ...'ın, 2004 sayılı İcra ve İflas Kanunu'nun 336. maddesi gereğince 2 ay hapis cezası ile cezalandırılmasına dair, Alanya İcra Mahkemesinin 29/11/2007 tarihli ve 2007/957-3185 sayılı kararını kapsayan dosya incelendi.
+2004 sayılı İcra ve İflas Kanunu'nun 336/a maddesinde düzenlenen yedieminlik görevini suistimal suçunun 01/06/2005 tarih ve 25832 mükerrer sayılı Resmi Gazete'de yayımlanan 31/05/2005 tarihli ve 5358 sayılı Kanun'un 23. maddesi ile yürürlükten kaldırıldığı, aynı eylemin 5237 sayılı Türk Ceza Kanunu'nun 289. maddesinde düzenlenerek müeyyide altına alındığı ve bu suça bakma görevinin Sulh Ceza Mahkemesine ait olduğu cihetle, suçun işlendiği 03/03/2007 tarihinde İcra Ceza Mahkemesinin görevli olmadığı gözetilmeden, görevsizlik kararı verilmesi yerine yazılı şekilde hüküm kurulmasında isabet görülmemekle anılan kararın 5271 sayılı Ceza Muhakemesi Kanunu'nun 309.maddesi uyarınca bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 19.06.2008 gün ve 35053 sayılı kanun yararına bozma istemine atfen,Yargıtay C.Başsavcılığının 16.07.2008 gün ve 2008/138651 sayılı tebliğnamesiyle istenilmiş olmakla,
+GEREĞİ GÖRÜŞÜLDÜ:
+01.06.2005 tarih ve 25832 mükerrer sayılı Resmi Gazete’de yayımlanan 31.05.2005 tarihli ve 5258 sayılı Kanun’un 23.maddesi ile 2004 sayılı İcra ve İflas Kanunu’nun 336/a maddesinde düzenlenen yedieminlik görevini suistimal suçu yürürlükten kaldırılmış, aynı eylem 5237 sayılı TCK’nun 289.maddesinde düzenlenerek müeyyide altına alınmış, ayrıca bu suça ilişkin davalara bakma görevi de Sulh Ceza Mahkemelerine verilmiştir. Suç tarihi olan 03.03.2007 tarihi itibarıyla İcra Mahkemesinin bu suça ilişkin davalara bakma görevi olmadığı görevsizlik kararı verilmesi gerektiği gözetilmeksizin sanığın cezalandırılmasına karar verilmesi isabetsizdir.
+Açıklanan nedenlerle Yargıtay C.Başsavcılığının kanun yararına bozma istemine atfen düzenlediği tebliğname yerinde görülmekle, Alanya İcra Mahkemesinin 29.11.2007 tarih ve 2007/957-3185 sayılı kararının BOZULMASINA, sair işlemlerin mahallinde ifasına, dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.10.2008 gününde oybirliğiyle karar verildi.
