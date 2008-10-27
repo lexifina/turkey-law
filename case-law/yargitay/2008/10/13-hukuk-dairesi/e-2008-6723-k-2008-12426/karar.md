@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/6723 E. , 2008/12426 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... Mamülleri San. ve Tic. Ltd. Şti. aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 27.12.2007 ... ve 392-651 sayılı hükmün davalı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+27.12.2007 günlü ilam temyiz eden davalı tarafa 6.2.2008 tarihinde tebliğ edilmiş ve temyiz dilekçesi 25.2.2008 tarihinde verilmiştir.
+3156 sayılı Yasanın 20.maddesiyle değiştirilen HUMK.nun 432/1.maddesi uyarınca yasanın yürürlüğü girdiği 6.4.1985 tarihinden itibaren verilen kararlarda temyiz süresi 15 gündür. Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 1.6.1990 ... ve esasa 1989/3, karar 1990/4 sayılı İçtihadı Birleştirme Kararı uyarınca, temyiz süresi geçtikten sonra verilen temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan temyiz harcının istek halinde iadesine, 27.10.2008 gününde oybirliğiyle karar verildi.
