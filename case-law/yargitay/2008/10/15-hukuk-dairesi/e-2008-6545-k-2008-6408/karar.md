@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/6545 E. , 2008/6408 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 14.04.2008 gün ve 360-125 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Taraflar arasındaki uyuşmazlık satım akdinden kaynaklanmıştır. Davacı satış ilişkisi nedeniyle doğan alacağının, davalının kendisinden olan alacağından takas edilmesi suretiyle borçlu bulunmadığının tespitini ve takas sonucu kalan alacağının tahsilini talep ve dava etmiştir. Davalının alacağı eser sözleşmesinden kaynaklanmış ise de bu konudaki ihtilaf mahkemece halledilmiş ve kesinleşmiş olup, davada çözümü gereken husus davacının satım akdinden kaynaklanan alacağının miktarındadır. Bu nedenle hükme yönelik temyiz itirazları Yüksek 13. Hukuk Dairesince incelenmelidir. Ne var ki aynı Dairece de görevsizlik kararı verildiğinden oluşan selbî görev uyuşmazlığının giderilmesi için dosyanın Yüksek Birinci Başkanlığı’na GÖNDERİLMESİNE, 28.10.2008 gününde oybirliğiyle karar verildi.
