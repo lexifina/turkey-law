@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/11280 E. , 2008/12681 K.
+
+"İçtihat Metni"... Mim. Müh. İnş. Dış. Tic. Ltd. Şti. vekili avukat ... ile ... Kaplıca Birliği vekili ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 25.4.2007 ... ve 107-51 sayılı hükmün davacı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+İncelenmesine gerek görülen ... Asliye Hukuk Mahkemesi’nin 2007/198 esas sayılı dosyasının kesinleşmiş aslının eklenerek gönderilmesi için, Daire’mizin 14.4.2008 ... ve 2007/15651 esas sayılı ilamı ile dosyanın geri çevrilmesine karar verilmişti. Mahkemece anılan dosyanın derdest olduğunun bildirilmesi ile yetinilmiş, karar gereği yerine getirilmemiştir. Bu kez karar gereğinin yerine getirilmesinde titizlik gösterilerek, anılan dosyanın kesinleştikten sonra aslının ve ayrıca ... İcra Müdürlüğü’nün 2005/31 takip sayılı dosyası ile ... Sulh Hukuk Mahkemesi’nin 2005/134 esas sayılı dosyanın eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 30.10.2008 gününde oybirliğiyle karar verildi.
