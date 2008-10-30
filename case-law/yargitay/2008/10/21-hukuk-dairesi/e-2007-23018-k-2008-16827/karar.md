@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2007/23018 E. , 2008/16827 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Sungurlu Asliye Hukuk (İş)Mahkemesi
+TARİHİ : 25/01/2007
+NUMARASI : 2004/689-2007/22
+
+Davacı, davalı işveren nezdinde 3.11.2001-6.8.2004 tarihleri arası çalıştığının tespiti ile işçilik alacaklarının tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davacı ile davalılardan Kurum ve M.A. vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Davacı, davalıya ait hafriyat işyerinde kepçe operatörü olarak 03.11.2000-06.08.2004 tarihleri arasında geçen ve SGK’na bildirilmeyen çalışmalarının tesbitini istemiştir.
+Mahkemece, istemin reddine karar verilmiş ise de, bu sonuca eksik araştırma ve incelemeye dayalı olarak varılmıştır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. maddesinde, bu tür hizmet tesbit davasının kanıtlanması yönünden özel bir yöntem öngörülmemiştir. Kimi ayrık durumlar dışında, resmi belge veya yazılı delillerin bulunması, sigortalı sayılması gereken sürelerin saptanmasında güçlü delil olmaları itibariyle sonuca etkili olur. Ne varki bu tür kanıtlar salt bu nedene dayanarak istemin reddine neden olmaz; aksi durumun ispatı olanaklıdır. Somut bilgilere dayanması inandırıcı olmaları koşuluyla, Kuruma bildirilen dönem bordro tanıkları ve komşu işyerinin kayıtlı çalışanları gibi kişilerin bilgileri ve bunları destekleyen diğer kanıtlarla dahi sonuca gitmek mümkündür.
+Mahkemenin bu tür davaların kişilerin sosyal güvenliğine ilişkin olması ve kamu düzenini ilgilendirdiğini göz önünde tutarak gerektiğinde; doğrudan soruşturmayı genişletmek suretiyle ve olabildiğince delilleri toplaması gerekmektedir. Bu yön, Yargıtay Hukuk Genel Kurulu’nun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555, 5.2.2003 gün 2003/21-35-64, 15.10.2003 gün 2003/21-634-572, 3.11.2004 gün 2004/21-480-579 ve 2004/21-479-578, 10.11.2004 gün 2004/21-538 ve 1.12.2004 gün 2004/21-629 sayılı kararlarında da vurgulanmıştır.
+Somut olayda; davacının davalı işyerinde 13.11.2003-30.06.2004 tarihleri arasındaki çalışmaları tam olarak bildirilmiştir. Dinlenen tanıklar, davacının uyuşmazlık konusu dönemde çalıştığını doğrulamışlar ise de, bu tanıkların davacının çalışmalarını yakından bilebileceklerini belgeleyen kayıtları getirtilmemiştir.
+Yapılacak iş; Bu işyerinden çalışma tarihinde Kuruma işyerinden dönem bordrosu verilmiş ise çalışma tarihini kapsayan tarihte işyerinde çalıştığı bordrolar ile tespit edilen, bordrolarda kayıtlı işyeri çalışanlarını, bordro verilmemiş ise gerektiğinde zabıta marifetiyle tespit edilecek işyerine o tarihte komşu olan diğer işyerlerinde çalışma tarihinde çalıştığı tespit edilen kayıtlı komşu işyeri çalışanlarının; çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak, işyerindeki ve davalılara ait işyerlerinde gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde 506 sayılı Yasanın 2, 6, 9 ve 79/10. maddeleri gereğince kanıtladıktan sonra sonucuna göre karar vermekten ibarettir.
+Kabul şekline göre de, 5502 sayılı Sosyal Güvenlik Kurumu Kanunu'nun 36.maddesi gereğince Kurum tarafından açılan ve Kurum'un taraf olduğu davalar harçtan bağışık olduğundan Mahkemece SGK’na harç yükletilmeside hatalı olmuştur.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın yanlış değerlendirme ve eksik inceleme ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, tarafların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davacının ve davalı işverenin işçilik alacaklarına ilişkin temyiz itirazlarının incelenmesine şimdilik yer olmadığına, temyiz harcının istek halinde davacı ile davalılardan M. A.'ye iadesine, 30.10.2008 gününde oybirliğiyle karar verildi.
