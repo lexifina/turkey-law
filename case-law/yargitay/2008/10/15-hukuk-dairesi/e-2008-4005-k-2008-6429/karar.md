@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/4005 E. , 2008/6429 K.
+
+"İçtihat Metni"Davacı ... İnş. San. Tic. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 08.03.2007 gün ve 2007/4-101 sayılı hükmü onayan Dairemizin 20.03.2008 gün ve 2007/7326-2008/1790 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 20.03.2008 gün ve 2007/7326 E., 2008/1790 K. sayılı onama ilâmı aleyhine davacı vekili tarafından karar düzeltme talebinde bulunulmuşsa da, dosya kapsamında, onama ilâmının davacı vekiline tebliğ edildiğini gösteren herhangi bir bilgi ve belgeye rastlanmadığından, yukarıda belirtilen onama ilâmının davacı vekiline varsa tebliğ belgesinin araştırılarak temini ile dosyaya konulması, yoksa ilgili idaresinden sorularak onama ilamının davacı vekiline tebliğ tarihinin belirlenmesi ve birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 30.10.2008 gününde oybirliğiyle karar verildi.
