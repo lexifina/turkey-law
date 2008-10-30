@@ -1,0 +1,20 @@
+(Kapatılan)21. Hukuk Dairesi 2007/22348 E. , 2008/16738 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Davacı davalılardan işverene ait işyerinde 1.2.2003-18.6.2004 tarihleri arasında geçen ve kuruma bildirilmeyen çalışmalarının tesbitiyle işçilik alacaklarının tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılar vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, 01.02.2003-18.06.2004 tarihleri arasında davalıya ait işyerinde hizmet akdine dayalı olarak geçen ve Kuruma kayıt ve tescil edilmeyen çalışmaların tesbiti ile işçilik alacağı istemine ilişkindir.
+Mahkemece, tanık sözlerine dayanılarak davacının 01.02.2003-18.06.2007 tarihleri arasında davalılardan Başsel Atlı Tarım Ürünleri Gıda San. Tic. Ltd. Şti.’ne ait işyerinde çalıştığının tesbiti ile kararda yazılı işçilik alacaklarının aynı davalıdan tahsiline karar verilmiştir.
+Oysa, ifadesi hükme dayanak alınan tanıklar davacıyla birlikte çalışan ve kayıtlara geçmiş kişiler olmadığı gibi, aynı çevrede benzer işi yapan başka işverenlerin çalıştırdığı ve bordrolara geçmiş kimseler de değildir. Bu bakımdan tanık sözleri çalışma olgusu yönünden somut olgulara dayanmamakta soyut düzeyde kalmaktadır. Giderek, tanık sözlerinin inandırıcı güç ve nitelikte olduğu söylenemez. Öte yandan, tesbiti istenilen süreler çok öncelere ilişkin bulunduğundan tanıkların bu sürelerle ilgili bilgileri bu güne değin eksiksiz olarak hafızalarında korumaları da hayatın olağan akışına ve yaşam deneyimlerine uygun düşmez.
+Yasal dayanağı 506 sayılı Yasa’nın 79/10. maddesi olan bu tür hizmet tespitine yönelik davaların, kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi icap ettiği Dairemizin giderek Yargıtay’ın içtihadı gereğidir.
+Yapılacak iş, davanın nitelikçe kişilerin sosyal güvenliğine ilişkin olması nedeniyle mahkemece, doğrudan soruşturma genişletilmek sureti ile, davacı ile aynı tarihte birlikte çalışan ve Sosyal Sigortalar Kurumu’na verilen dönem bordrolarında kayıtlı tanıklar belirlenerek, bu tanıkların bilgilerine başvurmak ve gerektiğinde, davacının tesbitini istediği 01.02.2003-18.06.2004 tarihleri arasında çalıştığını iddia ettiği işyerine komşu olan işyerlerini belediye, emniyet veya jandarma vasıtasıyla saptamak, saptanan bu işyerlerinin kayıtlarına geçmiş kişileri, başka bir anlatımla, ...’da, Sosyal Sigortalar Kurumu’nda veya diğer sosyal güvenlik kuruluşlarında kayıtları olan komşu işyeri veya benzer işi yapan işyeri sahiplerinin veya çalışanlarının bilgilerine başvurulmak ve olabildiğince delilleri toplayıp, bunları birlikte değerlendirerek sonucuna göre karar vermektir. Bu yön, Yargıtay Hukuk Genel Kurulu’nun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555, 5.2.2003 gün 2003/21-35-64, 15.10.2003 gün 2003/21-634-572, 3.11.2004 gün 2004/21-480-579 ve 2004/21-479-578, 10.11.2004 gün 2004/21-538 ve 1.12.2004 gün 2004/21-629 sayılı kararlarında da vurgulanmıştır.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+Kabule göre de, davacının 01.02.2003-18.06.2004 tarihleri arasında davalılardan Başsel Atlı Tarım Ürünleri Gıda San. Tic. Ltd. Şti.’ne ait işyerinde çalıştığının tesbiti yerine, maddi hata sonucu 01.02.2003-18.06.2007 tarihleri arasında çalıştığının tesbitine karar verilmesi de isabetsizdir.
+O halde, davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre işçilik alacaklarına ilişkin hükme yönelik temyiz itirazlarının incelenmesine şimdilik yer olmadığına, temyiz harcının istek halinde ilgiliye iadesine, 30.10.2008 gününde oybirliğiyle karar verildi.
