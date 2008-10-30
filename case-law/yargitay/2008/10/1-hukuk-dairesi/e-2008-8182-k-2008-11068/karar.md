@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2008/8182 E. , 2008/11068 K.
+
+"İçtihat Metni"
+MAHKEMESİ : GEBZE 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 04/12/2007
+NUMARASI : 2007/80-2007/460
+
+Taraflar arasındaki davadan dolayı Gebze 1.Asliye Hukuk Hakimliğinden verilen 4.12.2007 gün ve 80-460 sayılı hükmün Bozulmasına ilişkin olan 15.5.2008 gün ve 4316-6279 sayılı kararın düzeltilmesi süresinde davacı tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü: Karar düzeltme dilekçesinde yazılı nedenler HUMK’nun 440. maddesinde gösterilen dört halden hiçbirine uymamaktadır. Bu nedenle karar düzeltme isteğinin REDDİNE, davacıdan usulün 442/3. maddesi ve 4421 Sayılı Yasa gereğince takdiren 170.00.-YTL. para cezası ile 28.90.-YTL. red harcının alınarak Hazineye gelir kaydına, 30.10.2008 tarihinde oybirliğiyle karar verildi.
