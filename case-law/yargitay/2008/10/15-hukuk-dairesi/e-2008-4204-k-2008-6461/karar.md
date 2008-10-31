@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/4204 E. , 2008/6461 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... 4-... 5-... 6-... ile davalı SS ... Konut Üretim Yapı Kooperatifi Birliği arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 20.04.2006 gün ve 2005/93-2006/282 sayılı hükmü onayan Dairemizin 29.02.2008 gün ve 2006/6701-2008/1264 sayılı ilamı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle imar düzenlemesinin yapılış ve inşaat ruhsatının alınış tarihlerine, daha önce açılan sözleşmenin feshi ile tapu iptâli ve tescil davası nedeniyle yüklenicinin inşaata devam etmesinin beklenemeyeceğine göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezasının karar düzeltme isteyen davacılara yükletilmesine, 31.10.2008 gününde oybirliğiyle karar verildi.
