@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/4331 E. , 2008/6454 K.
+
+"İçtihat Metni"Davacı Türkiye ... Bankası A.Ş. ile davalı ... Müh. Ltd. Şti. arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 01.03.2007 gün ve 2005/89-2007/58 sayılı hükmü onayan Dairemizin 07.04.2008 gün ve 2007/3057-2008/2223 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 170,00 YTL para cezasının karar düzeltme isteyen davacıya yükletilmesine, 19.10.2005 gün 5411 sayılı Bankacılık Kanunu’nun 140. maddesi gereğince davacı harçtan muaf olduğundan harç alınmasına yer olmadığına, 31.10.2008 gününde oybirliğiyle karar verildi.
