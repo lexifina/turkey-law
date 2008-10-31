@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/7175 E. , 2008/12728 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 11.6.2007 ... ve 139-225 sayılı hükmün taraflar avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Dairemizce incelenmesine gerek görülen dava konusu araçla ilgili hazırlık soruşturması evrakı, dava açılmışsa ceza dosyasının gönderilmesi istemişse de, araçla ilgili olmayan 2007/35563 sayılı hazırlık soruşturmasının devam ettiğini bildirilmekle, bu kez ... Cumhuriyet Başsavcılığının 27.3.2007 tarih 2006/719-2007/207 sayılı yetkisizlik kararıyla ..., 16.1.2007 tarih 2006/11949-2007/28 sayılı yetkisizlik kararlarıyla ... Cumhuriyet Başsavcılığına gönderilen hazırlık soruşturması evrakının, dava açılmışsa açılan dava dosyalarının ilgili yerlerden istenerek dosyaya eklenerek temyiz incelenmesi yapılmak üzere Dairemezi gönderilmesi için dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 31.10.2008 gününde oybirliğiyle karar verildi.
