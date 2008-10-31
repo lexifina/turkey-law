@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/6766 E. , 2008/6511 K.
+
+"İçtihat Metni"Davacı ... ile davalı SS ... Konut Yapı Kooperatifi arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 07.12.2006 gün ve 2002/732-2006/456 sayılı hükmü onayan Dairemizin 01.07.2008 gün ve 2007/5006-2008/4415 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 3.642.784.458 TL.nın tahsili için yapılan icra takibine itirazın iptâli ve %40 icra inkâr tazminatının tahsili talep edilmiş, dava reddedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2008 tarihinden itibaren miktar ve değeri 7.600,00 YTL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme ve temyiz başvurma harcının istek halinde karar düzeltme isteyen davacıya geri verilmesine 31.10.2008 gününde oybirliğiyle karar verildi.
