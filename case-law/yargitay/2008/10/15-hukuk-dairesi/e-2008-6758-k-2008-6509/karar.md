@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/6758 E. , 2008/6509 K.
+
+"İçtihat Metni"Davacı ... Örme Tekstil San. ve Tic. Ltd. Şti. ile davalı ... Tekstil San. ve Tic. A.Ş. arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 07.02.2007 gün ve 2004/118-2007/18 sayılı hükmü onayan Dairemizin 16.05.2008 gün ve 2008/41-2008/3278 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada malın iadesi mümkün olmadığından bedeli olan 5.084,20 YTL’nin tahsili talep edilmiş, dava reddedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2008 tarihinden itibaren miktar ve değeri 7.600,00 YTL.dan az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme ve Yargıtay başvurma harcının istek halinde davacıya geri verilmesine, 31.10.2008 gününde oybirliğiyle karar verildi.
