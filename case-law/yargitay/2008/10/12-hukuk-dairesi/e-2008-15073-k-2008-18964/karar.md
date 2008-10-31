@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2008/15073 E. , 2008/18964 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya 3. İcra Mahkemesi
+TARİHİ : 19/02/2008
+NUMARASI : 2007/114-2008/100
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 09.05.2008 tarih, 7345-9934 sayılı daire ilamının müddeti içinde tashihen tetkiki davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK. nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442. maddeleri uyarınca (REDDİNE), takdiren 170,00 YTL para cezası karar düzeltme isteyenden alınarak hazineye gelir yazılmasına, 28,90 YTL ilam harcı tam yatırıldığından başkaca harç alınmasına mahal olmadığına 31.10.2008 gününde oybirliğiyle karar verildi.
