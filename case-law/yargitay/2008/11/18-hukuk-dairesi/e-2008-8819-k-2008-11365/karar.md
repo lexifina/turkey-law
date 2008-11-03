@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/8819 E. , 2008/11365 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde galle fazlasına müstahak vakıf evladı olduklarının tespiti istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraflarca temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Temyiz eden ... Genel Müdürlüğü yönünden;
+5737 sayılı Vakıflar Kanununun "muafiyet ve istisnalar" başlığını taşıyan 77. maddesinde "Genel Müdürlüğe ve mazbut vakıflara ait taşınmazlar devlet malı imtiyazından yararlanır. Tüm iş ve işlemleri, her türlü vergi, resim, harç ve katılım payından istisnadır." hükmü yer almaktadır. Temyiz harcı Vakıflar Genel Müdürlüğüne ilişkin bir iş ve işlemle ilgili olmayıp yargı işiyle ilgilidir ve anılan yasa maddesinde Vakıflar Genel Müdürlüğünün yargı harcından bağışık ve istisna tutulduğuna ilişkin açık bir hüküm de yer almamaktadır.
+Temyiz eden taraftan harç alınmışsa buna ait belgenin dosyasına konulması ve dosyanın temyiz incelemesi yapılmak üzere gönderilmesi, temyiz harcı alınmamışsa HUMK'nun 2494 sayılı Kanun ile değiştirilen 434 ncü maddesinin 3. fıkrası hükmü uyarınca gerekli tebligat yapılarak harcın süresinde tamamlanması üzerine dosyanın iadesi, aksi halde aynı fıkra hükmüne göre mahkeme kararının temyiz edilmemiş sayılmasına karar verilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE,
+2-Temyiz eden davacılar ve davalı vakıf mütevellisi yönünden;
+06.06.2008 tarihinde yürürlüğe giren 5766 sayılı Amme Alacaklarının Tahsili Usulü Hakkında ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Yasanın 11. maddesinin (d) bendinde Yargıtay'a yapılacak temyiz başvurularında 60 YTL temyiz harcı alınmasına karşın, ayrıca alınması gereken (14,00) YTL. temyiz harcının alındığına dair herhangi bir belge dosyada bulunmamaktadır. Temyiz harcının, temyiz eden davacılar ve davalı vakıf mütevellisinden alınıp alınmadığının araştırılması, alınmışsa bu belgenin dosyasına konulmasından sonra dosyanın gönderilmesi, sözü edilen temyiz harcı alınmamışsa HUMK.nun 2494 sayılı Yasa ile değiştirilen 434. maddesinin üçüncü fıkrası hükmü uyarınca gerekli tebligat yapılarak borcun süresinde tamamlanması ve belgenin dosyaya konulmasından,
+Sonra temyiz incelemesi yapılmak üzere iadesi, aksi takdirde aynı fıkra hükmüne göre mahkeme kararının temyiz edilmiş sayılmasına karar verilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 03.11.2008 gününde oybirliğiyle karar verildi.
