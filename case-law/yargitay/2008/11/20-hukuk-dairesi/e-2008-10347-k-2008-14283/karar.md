@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/10347 E. , 2008/14283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : HAZİNE-HACIOFLAZLAR KTK.
+
+Taraflar arasındaki mera tespit komisyonu kararına itiraz ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında Hacıoflazlar Köyü 809, 910, 914 ve 916 parsel sayılı sırasıyla 38968.50 m2, 8500 m2, 3375 m2 ve 23300 m2 yüzölçümündeki taşınmazlar, mera niteliğiyle belgesizden sınırlandırılarak özel siciline kaydı yapılmıştır. Davacı ..., bu taşınmazlar hakkında alınan mera tespit komisyon kararının iptali ile taşınmazların orman niteilği ile Hazine adına tapuya tescili iddiasıyla dava açmıştır. Mahkemece, 809 parsel hakkındaki davanın kabulüne, orman niteliğiyle Hazine adına tapuya tesciline, diğer parseller hakkında açılan davanın reddine karar verilmiş, hüküm davacı ... ve davalı Hazine tarafından temyiz edilmiştir.
+Dava, mera tespit komisyonu kararına itiraz ve tescile ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; orman niteliği ile tesciline karar verilen 809 parselin arazi kadastrosu sırasında tespiti mera olarak kesinleştiğinden ve tapu kaydı bulunmadığından, kararda tapu kaydının iptaline karar verilmesi doğru değil ise de; bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 2. paragrafında yer alan “809 parsel nolu tapu kaydının tapusunun iptali ile” kelimelerinin kaldırılarak, bunun yerine “809 parsel hakkında verilen mera tespit komisyonu kararının ve özel sicilindeki kaydının iptali ile” kelimeleri yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 03/11/2008 günü oybirliğiyle karar verildi.
