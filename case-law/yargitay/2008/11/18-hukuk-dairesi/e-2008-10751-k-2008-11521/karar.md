@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/10751 E. , 2008/11521 K.
+
+"İçtihat Metni"Davacı ... Lisesi Kültür ve Eğitim Vakfı ile davalı ... aralarındaki vakıf senedinde yapılan değişikliğin tescili davasına dair ... Asliye Hukuk Mahkemesinden verilen 14.06.2007 günlü ve 2004/73-2007/203 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 17.03.2008 günlü ve 2008/1914- 2008/3047 sayılı ilama karşı davacı tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairemizin düzelterek onama ilamına karşı karar düzeltme aşamasında davacı ... Lisesi Kültür ve Eğitim Vakfını temsilen ...'nun 13.06.2008 günlü dilekçe ile davadan feragat ettiği dairenin geri çevirme kararı üzerine dosyaya konulan ve ... noterliğinin 24.09.2008 gün ve 31930 yevmiye sayısı ile onaylanan 02.06.2008 günlü karar içeriğinden davadan feragata vakıf genel sekreteri ...'nun yetkili olduğu anlaşılmaktadır. Bu durum karşısında karar düzeltme isteğinin kabulü ile Dairenin 17.03.2008 gün 2008/1914-3047 sayılı düzelterek onama kararının kaldırılmasına; davadan feragat nedeniyle gereken kararın verilmesi için mahkeme kararının BOZULMASINA, 03.11.2008 gününde oybirliğiyle karar verildi.
