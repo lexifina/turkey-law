@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/11002 E. , 2008/11423 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde 350.000.000 TL tazminatın davalılardan tahsili ve zarar verici durumun ortadan kaldırılması istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalılardan ..., ... ve ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Dosya daha önce bazı davalılara gerekçeli kararın Tebligat Yasası hükümlerine uygun olarak tebliğ edilmesi için geri çevrilmişse de gereği tam olarak yerine getirilmemiştir.
+Şöyle ki;
+Tebligat Yasasının 21. ve Tüzüğün 28’inci maddesi hükmü uyarınca yapılacak tebliğlerde, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmazsa, tebliğ memurunun adreste bulunmama sebebini, anılan tüzük maddesinde gösterilen bilmesi muhtemel kişilerden soruşturup beyanlarını tebliğ tutanağına yazıp altını imzalatması, imzadan çekinmeleri halinde de bu durumu yazarak imzalaması gerekir. Bu soruşturmada, muhatap ve onun yerine tebliğ yapılabilecek kimseler, o adreste bulundukları halde tebliğin yapılacağı sırada orada mevcut olmadıklarının saptanması durumunda, Tüzüğün 30 uncu maddesine göre tebliğ memuru, tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti veya meclis azasından birine veyahut zabıta amir veya memuruna imza karşılığında teslim edip, usulünce düzenlenen ihbarnameyi, gösterilen adresteki kapıya yapıştıracak ve durumu muhatabına duyurmasını mümkünse en yakın komşularından birine, varsa yönetici veya kapıcıya da ismini ve imzasını alarak bildirecektir.
+Somut olayda davalılardan ... ve ... adına mahkeme kararı Tebligat Yasasının 21. maddesi gereğince yapılmışsa da, komşunun imzası alınmamıştır. Bu durum karşısında Yasa ve Tüzüğün yukarıda açıklanan emredici kural ve koşullarına uyulmamış olması nedeni ile davalılar adına yapılan tebligatlar geçersizdir.
+Buna göre mahkemece, yukarıda açıklanan esaslar gözönünde tutularak mahkeme kararının davalıya usulüne uygun olarak tebliğ edilip temyiz süresi de beklendikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 03.11.2008 gününde oybirliğiyle karar verildi.
