@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/6307 E. , 2008/12938 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... 2.Asliye Hukuk Mahkemesinden verilen 15.11.2006 gün ve 199-459 sayılı hükmün Dairemizin 14.2.2008 tarih ve 2007/12901-2008/2108 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davalı. avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+K A R A R
+
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. Maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442 maddesi hükmünce 170 (yüzyetmış) YTL para cezasının karar düzeltme isteyene yükletilmesine, 3.11.2008 gününde oybirliğiyle karar verildi.
