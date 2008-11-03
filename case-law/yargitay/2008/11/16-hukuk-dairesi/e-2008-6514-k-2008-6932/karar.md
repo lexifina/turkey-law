@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6514 E. , 2008/6932 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 2. İcra Mahkemesi
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ... hakkında açılan davada müştekinin şikayet hakkının düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya, Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak;
+GEREĞİ DÜŞÜNÜLDÜ:
+Borçlu şirket hakkında 16.10.2005 tarihinde başlatılan icra takibinde takip hukukuna ilişkin bir kısım işlemler yapılmasına karşın, borçlunun ticaret sicilinde kayıtlı olduğu adresinde haciz işlemi yapılmamıştır. Bir başka anlatımla borçlunun ticareti terk edip etmediği belirlenmemiştir. Bu durumda yargılamaya devamla fiili durumun araştırılarak sanığın yöneticiliğini yaptığı şirketin ticareti gerçekten terk edip etmediği yönünde zabıta araştırması yaptırılarak ve kayıtlı olduğu Vergi Dairesi Müdürlüğünden mükellefliğinin devam edip etmediği sorularak sonucuna göre şikayetin süresinde yapılıp yapılmadığı yapıldığı sonucuna varılması halinde ise sanığın hukuki durumunun takdir edilmesi gerekirken, eksik araştırma ile yazılı şekilde İİK’nun 347.maddesi gereğince şikayet hakkının düşürülmesine karar verilmesi isabetsiz olup temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 3.11.2008 gününde oybirliği ile karar verildi.
