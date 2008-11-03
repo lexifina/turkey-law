@@ -1,0 +1,20 @@
+(Kapatılan)20. Hukuk Dairesi 2008/9580 E. , 2008/14225 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVALILAR : ... GAZİTEPE VD.
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 137 ada 1 parsel sayılı 3273.95 m2 yüzölçümündeki taşınmaz, 29.10.1967 tarih 13 nolu tapu kaydı ile ... Gazitepe ve arkadaşları adlarına tesbit edilmiştir. Davacı Hazine ve Orman Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu parselin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Mahkemece yapılan inceleme ve araştırma hüküm kurmaya yeterli değildir. Mahkemece mahallinde yapılan 1. keşif sonucu orman bilirkişi Volkan Aksoy tarafından düzenlenen 18.9 2005 tarihli raporda çekişmeli taşınmazın 1964 yılında yapılan ve kesinleşen orman tahdidine göre orman tahdit sınırları dışında ziraat alanı olduğu, 2. keşif sonucu orman bilirkişi ... tarafından düzenlenen 21.6 2006 tarihli raporda çekişmeli taşınmazın 1964 yılında yapılan ve kesinleşen orman tahdidine göre orman tahdit sınırları içinde orman sayılan yerlerden olduğu bildirilmiştir. Her iki rapor birbiri ile çelişkili olup çelişkili raporlara dayanılar hüküm kurulamaz.
+Mahkemece öncelikle çekişmeli taşınmazın bulunduğu yörede 1964 yılında yapıldığı bildirilen orman kadastrosuna ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneği, Asliye Hukuk mahkemesinin 1964/438-1489 sayılı dava dosyası, çekişmeli parselin bulunduğu yeri gösterir orijinalinden çekilmiş kadastro paftasının fotokopisi getirtilmelidir.
+Kural olarak, 4785 Sayılı Yasa gözetilmek suretiyle orman tahdidi yapılıp, kesinleşmişse; bir yerin orman olup olmadığı kesinleşmiş tahdit haritasının orman mühendisi aracılığıyla yerine uygulanması yoluyla çözümlenir.
+Mahkemece yeniden yapılacak inceleme ve keşifte bu konuda uzman serbest orman mühendisleri arasından seçilecek bir orman mühendisi ve bir ... elemanı aracılığıyla kesinleşmiş tahdit haritası ve tapulama paftası ölçekleri denkleştirilerek sağlıklı bir biçimde zemine uygulanıp, değişik açı ve uzaklıklarda olan en az 4 ya da 5 orman tahdit sınır (OTS) noktasını gösterecek biçimde çekişmeli taşınmazın tahdit hattına göre konumu duraksamaya yer vermeyecek biçimde saptanmalı; bilirkişilere tahdit hattı ile irtibatlı müşterek kroki düzenlettirilmeli ve tapulama paftası uygulattırılmalı; taşınmazın konumu uzman ve ... ehli bilirkişilere düzenlettirilecek tahdit hattı ile irtibatlı krokide gösterilmeli; çekişmeli taşınmazın bulunduğu yerde idare tarafından 3621 Sayılı Yasa ile onu değiştiren 3830 Sayılı Yasa uyarınca belirlenmiş kıyı kenar çizgisi belirlenmiş olup bu harita mahallinde uygulanmalı ve çekişmeli taşınmazın kıyı kenar hattına göre konumu duraksamaya yer vermeyecek biçimde saptanmalı; bilirkişilere kıyı kenar hattı ile irtibatlı müşterek kroki düzenlettirilmeli ve tapulama paftası
+
+-2-
+2008/9580-142225
+
+uygulattırılmalıdır. Ayrıca mahalli bilirkişiler eliyle dayanak tapu kaydı ve tescil krokisi mahallinde uygulanmalı bilirkişilere tescil krokisi ile irtibatlı müşterek kroki düzenlettirilmeli, tescil krokisinin dava konusu taşınmazı kapsayıp kapsamadığı kesin olarak belirlenmeli ve oluşacak sonuca göre bir karar verilmelidir. Açıklanan hususlar gözetilmeksizin, eksik inceleme ve çelişen bilirkişi raporlarına dayanılarak hüküm kurulması usul ve yasaya aykırıdır.
+Sonuç : Yukarıda açıklanan nedenlerle davalı ...’nin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde yatırana iadesine 03/11/2008 günü oybirliği ile karar verildi.
