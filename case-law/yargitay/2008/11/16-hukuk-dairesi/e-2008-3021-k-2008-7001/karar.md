@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/3021 E. , 2008/7001 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında, sona eren üyelik sırasında kooperatife ödenen aidat bedellerinin iadesine yönelik olarak başlatılan icra takibine yapılan itirazın iptali istemine ilişkin dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı vekili, müvekkilinin davalı kooperatifin üyeliğinden istifa ettiğini, ödemiş olduğu aidat bedellerinin iadesi için icra takibi başlattığını, ancak 2.130-YTL asıl alacak ve 1.928,35-YTL faizi toplamı 4.058,35-YTL için başlatılan takibe itiraz edildiğini ileri sürerek, takibe itirazın iptali ile icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir. Davalı vekili, davacının alacağının muaccel olmadığını, 25.4.2004 tarihli genel kurulda erteleme kararı alındığını, faiz talep edilemeyeceğini savunmuştur. Mahkemece, alınan bilirkişi raporu doğrultusunda, davacının istifasından sonra 2002 yılında erteleme kararı alınmadığı, daha sonra 2004 yılında alınan erteleme kararının da davacıyı bağlamayacağı gerekçeleriyle, davanın kısmen kabulüne, 2.120,15-YTL asıl alacak ve 1.928,35-YTL işlemiş faizi üzerinden itirazın iptaline, asıl alacağa yasal faiz uygulanmasına, fazla istemin reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.00.YTL. onama ilam harcının temyiz eden taraftan alınmasına,
+04.11.2008 gününde oybirliği ile karar verildi.
