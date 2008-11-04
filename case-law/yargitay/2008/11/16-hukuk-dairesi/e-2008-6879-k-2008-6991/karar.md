@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6879 E. , 2008/6991 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Tavzih talebinde bulunan ... ve müşterekleri vekili, temyiz incelemesinden geçerek kesinleşen Kaş Kadastro Mahkemesinin 14.2.1991 tarih, 1988/716 esas, 1991/57 karar sayılı ilamının hüküm fıkrasında, 281 parsel sayılı taşınmazın (A) harfi ile gösterilen 2307 metrekarelik bölümünün tavzih talebinde bulunan ... mirasçıları adlarına tesciline karar verildiğini, kadastro tutanağında 281 parselin miktarının 3.010 metrekare yazmasına karşılık, tescil için başvurulduğunda, bilgisayar ortamında yapılan değerlendirme sonucunda 281 parselin yüzölçümünün 3380.87 metrekare olduğunun anlaşıldığını 281 parsel sayılı taşınmazın yüzölçümünün 3380.87 metrekare olarak düzeltilerek, hükmün tavzihine karar verilmesini istemişlerdir. Mahkemece duruşma açılarak yapılan yargılama sonunda, dava konusu talebin tavzih yolu ile düzeltilebilecek hususlardan olmadığı anlaşıldığından reddine karar verilmiş; hüküm, tavzih isteyen ... ve müşterekleri vekilince temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 4.11.2008 gününde oybirliği ile karar verildi.
