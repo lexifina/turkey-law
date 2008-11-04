@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/5314 E. , 2008/12966 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, 15.10.2001 tarihinde imzalanan abone sözleşmesi ile abone olan davalı belediyenin, su kullanımı nedeniyle tahakkuk eden bedelleri ödemediğini, bu alacaklarının tahsilini sağlamak amaca ile başlattıkları icra takibine de davalının haksız olarak itiraz ettiğini ileri sürerek, itirazın iptaline karar verilmesini istemiştir.
+Davalı, davacının su satım ruhsatı bulunmadığını savunarak davanın reddine karar verilmesini dilemiştir.
+Mahkemece, davanın kısmen kabulüne; 11.584,70 YTL asıl alacak ve 5.565 YTL faiz alacağı yönünden itirazın iptali ile takibin devamın karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan ... veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan ... yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır. Yine anılan yasanın 3/d maddesinde,
+2008/5314-12966
+“hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyet” olarak tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Yasada açıklandığı üzere Tüketici “bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan, veya yararlanan ... ya da tüzel kişidir. Somut uyuşmazlıkta davalı (alıcı) ...'nın 4077 sayılı yasa kapsamında tüketici olmadığı anlaşılmaktadır. O halde genel hükümler çerçevesinde yargılama yapılması gerekirken, tüketici mahkemesi sıfatıyla davaya bakılarak işin esası hakkında karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: 1 nolu bentte gösterilen nedenlerle temyiz olunan hükmün BOZULMASINA, 2 nolu bentte gösterilen nedenle davalının sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde iadesine, 4.11.2008 gününde oybirliğiyle karar verildi.
