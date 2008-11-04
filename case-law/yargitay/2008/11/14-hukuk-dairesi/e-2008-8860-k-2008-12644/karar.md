@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/8860 E. , 2008/12644 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ...-... Madencilik Ltd. Şti. vekili tarafından, davalı ... Madencilik Ltd. Şti. aleyhine 01.08.2005 gününde verilen dilekçe ile sözleşmenin iptali ve elatmanın önlenmesi karşı davacı ... Madencilik Ltd. Şti vekili tarafından verilen 04.08.2005 günlü dilekçe ile de elatmanın önlenmesi istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne, karşı davanın reddine dair verilen 23.01.2007 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı/k.davacı ... Madencilik Ltd. Şti. vekili tarafından istenilmekle, tayin olunan 04.11.2008 günü için yapılan tebligat üzerine temyiz eden davalı/k.davacı ... Mad. Ltd. Şti vekili Av. ... ... geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. ... karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Heyetçe incelenmesine gerek görülen, davacının dilekçesinde belirtmiş olduğu 08.01.2004 tarihli ihtarname veya örneği ile ilgili olarak ilgilisinden bilgi alınarak merciinden temin edilip evrak arasına konulduktan sonra yeniden gönderilmek üzere dosyanın yerel MAHKEMESİNE GERİ ÇEVRİLMESİNE, 04.11.2008 gününde oybirliği ile karar verildi.
