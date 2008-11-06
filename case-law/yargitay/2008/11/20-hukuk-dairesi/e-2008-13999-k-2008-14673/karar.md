@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2008/13999 E. , 2008/14673 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 135 ada 135 parsel sayılı 4939.07 m2 yüzölçümündeki taşınmaz, ... niteliği ile belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle... adına tesbit edilmiştir. Davacı ... Yönetimi, çekişmeli taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın husumetten reddine ve dava konusu parselin ... Kuturoğlu adına tapuya tesciline karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmıştır.
+Davacı ... Yönetimi dava dilekçesinde, ... Köyü 135 ada 135 parsel sayılı taşınmazın orman sayılan yerlerden olduğu iddiası ile ... aleyhine dava açmıştır. Ancak mahkemece çekişmeli taşınmazın dava dışı ... Kuturoğlu adına tesbit edilmesi nedeni ile davanın husumetten reddine karar verilmiş ise de kurulan hüküm doğru değildir. Zira, davacı ... Yönetimi temyiz dilekçesinde çekişmeli taşınmazın 135 ada 35 parsel olduğunu belirtmiş olup, Dairemizin 18.09.2008 tarih 2008/7359-11317 sayılı iade kararı üzerine dosyaya gönderilen 135 ada 35 parsele ilişkin Kadastro tesbit tutanaklarının davalı ... adına tesbit edildiği anlaşılmaktadır. Bu durumda, husumetin doğru kişiye yöneltildiği, ancak maddi hataya dayalı olarak parsel numarasının yanlış yazıldığı anlaşılmaktadır. Yargıtay HGK’nun 24.12.1997 tarih 1997/17-846-1085 sayılı kararında kabul edildiği gibi davalı taşınmaz ile ilgili olarak ortada maddi hata bulunmaktadır ve mahkemece yapılacak iş çekişmeli taşınmazla ilgili olarak uyuşmazlığın esastan incelenerek ihtilafın çözümlenmesi, davalı olmadığı anlaşılan 135 ada 135 parselin ise kadastro tesbit tutanaklarının kesinleştirilmek üzere Kadastro Müdürlüğüne gönderilmesidir.
+SONUÇ:Yukarıda açıklanan nedenler ile davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma sebebine göre diğer yönlerin bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde yatırana iadesine 06/11/2008 günü oybirliği ile karar verildi.
