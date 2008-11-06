@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6186 E. , 2008/7022 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 103 ada 14 parsel sayılı 8360,08 metrekare yüzölçümündeki taşınmaz ... ve ... ’in üzerinde hak iddiasında bulunduğu, ancak iddia sahipleri lehine zilyetlikle mülk edinme şartlarının oluşmadığı açıklanarak ve tarla niteliği ile; 150 ada 2 parsel sayılı 1531.97 metrekare yüzölçümündeki taşınmaz ...’ın üzerinde hak iddiasında bulunduğu, ancak iddia sahibi lehine zilyetlikle mülk edinme şartlarının oluşmadığı açıklanarak ve ham toprak niteliği ile davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde tapu kaydı, vergi kaydı, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve dava konusu 103 ada 14 ve 150 ada 2 parsel sayılı taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 06.11.2008 gününde oybirliği ile karar verildi.
