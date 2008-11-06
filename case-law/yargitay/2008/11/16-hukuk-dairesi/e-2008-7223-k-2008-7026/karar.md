@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/7223 E. , 2008/7026 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli taşınmaza komşu olan 125 ada 2 parsel sayılı taşınmazla ilgili tespitin kesinleşip kesinleşmediği araştırılarak, kesinleşmiş ise kadastro sonrası oluşmuş tapu kaydının getirtilerek dosya içine konulması,
+2- Tespitin dayanağını oluşturan bazı tapu kayıtlarının ait olduğu Sergen Köyü Kadastro çalışma alanında kalan taşınmazlarla, çekişmeli 125 ada 1 parsel sayılı taşınmazı birlikte gösteren geniş sınırlı pafta örneğinin getirtilerek dosya içine konulması, pafta örneği üzerine Kazandere ve Perde Poro Mevkilerinin işaret ettirilmesi,
+3- Tespitin dayanağını oluşturan 26.05.1934 tarih 159, 4.01.1960 tarih 4, 06.01.1960 tarih 3 ve 28.09.1966 tarih 70 numaralı tapu kayıtlarının tesislerinden itibaren (tesislerine esas tüm iskan ve tevzi belgeleri ile varsa haritalarının onaylı örnekleriyle) tüm tedavül ve revizyonlarını gösterir şekilde (tapu kütüklerinden fotokopi çekilmeden ve usulen ayrıca tüm bilgileri içerir şekilde çıkarılarak) getirtilerek dosya içine konulması,
+4- Tespitin dayanağını oluşturan tapu kayıtlarının hudutlarında isimleri geçen "...", “...” ve "...” adlı kişiler adına iskan ve tevzi belgeleri ile tapu kayıtlarının oluşup oluşmadığı araştırılarak, bulunabilecek kayıtların getirtilerek dosya içerisine konulması, bu kişiler adına varsa tapu kayıtlarının revizyon görüp görmediği de araştırılarak, revizyon görmüş kayıtların revizyon gördükleri taşınmazlara ait onaylı tutanak örnekleri ile tespit sonrası oluşmuş tapu kayıtları getirtilerek dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 06.11.2008 gününde oybirliğiyle karar verildi.
