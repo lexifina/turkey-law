@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/7313 E. , 2008/7054 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dava konusu taşınmaza geniş çevresi ile komşu, bulunan 138 ada 1, 2, 3, 4, 5, 6, 7, 8 sayılı parseller 140 ada 2, 3, 4, 6, 7, 8, 9, 10, 11 sayılı parseller, güneydoğusunda yoldan sonra gelen 143 ada 1 sayılı mera parseli ile 143 ada 2, 3, 4 sayılı parseller ve kuzeyde yoldan sonra gelen 101 ada 58, 59, 60, 61, 62, 63, 64, 65, 70 ve 73 sayılı parsellerin onaylı tesbit tutanak suretleri ile varsa tesbite dayanak teşkil eden kayıtlarının tesisinden itibaren tüm tedavülleri ile birlikte getirtilmesi, bu parsellerin tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler dava dosyası inceleme zabıtlarının, davaların sonuçlanmış olması halinde kesinleşme şerhini taşıyan mahkeme ilamlarının onaylı örneklerinin aynı parsellerin belirtmelik kayıtları, dağıtım cetvelleri ve belirtmelik ile ilgili tüm belgelerinin getirtilip dosyaya konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 06.11.2008 gününde oybirliğiyle karar verildi.
