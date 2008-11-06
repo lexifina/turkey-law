@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/8426 E. , 2008/7080 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 125 ada 120 parsel sayılı 1738,50 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeni ile davacı adına, 125 ada 119 parsel sayılı 1078,46 metrekare yüzölçümündeki taşınmaz ise aynı nedenle davalı adına tespit edilmiştir. Davacı ..., yasal süresi içinde kendi taşınmazı içinde kalan su kaynağının davalıya ait taşınmaz içinde ölçüldüğü iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne, çekişmeli 125 ada 119 parsel sayılı taşınmazın bilirkişi raporuna ekli krokide (A) harfi ile gösterilen 37,38 metrekarelik bölümünün 120 parsel sayılı taşınmaza ilavesine, kalan kısmın davalı adına kayıtlı bırakılmasına, beyanlar hanesinde yazılı şerhin silinmesi talebinin reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 6.11.2008 gününde oybirliği ile karar verildi.
