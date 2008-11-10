@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/4922 E. , 2008/7147 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 519 ada 6 parsel sayılı 748.71 metrekare yüzölçümündeki taşınmaz vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal, tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın ... mirasçıları adına tescili istemi ile dava açmıştır. Yargılama sırasında ..., murisi ... ’den dolayı miras hissesi bulunduğu iddiasına dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda; davacının davasının kısmen kabulüne, katılanın davasının reddine, çekişme konusu 519 ada 6 sayılı parselin 240 hisse itibariyle 219 hissesinin ... mirasçıları adına miras hisseleri oranında 21 hissenin ... mirasçıları adına miras hissesi oranında tesciline, taşınmaz üzerindeki evin ...’e ait olduğunun kütüğün beyanlar hanesinde gösterilmesine karar verilmiş; hüküm müdahil davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 10.11.2008 gününde oybirliği ile karar verildi.
