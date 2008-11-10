@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/6918 E. , 2008/11718 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde davalının yönetici olduğu dönemde ödenmeyen SSK prim borçları ve su paraları nedeniyle oluşan 5.750 YTL.lik zararın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, davalı ...'un yöneticilik yaptığı dönemde 2004 yılı Şubat-Aralık, 2005 Ocak-Şubat dönemine ait aidatları düzenli olarak topladığı halde bu döneme ait olan SSK prim borçlarını ve ...'ya olan su borçlarını ödememesi nedeniyle kat maliklerinin 3.959 YTL SSK prim borcu ile gecikme faizleri, 1.791 YTL su borcu ile bunun faizi ödemelerine neden olduğunu ileri sürerek bu miktar alacağın tahsilini istemiş, mahkemece davalının yeni yönetici seçilmesine ilişkin kat malikleri kurulu kararı bulunmadığından bilirkişi raporu doğrultusunda davanın reddine karar verilmiştir.
+Dosya içindeki bilgi ve belgelerden, özellikle 11.1.2004 günü alınan ve kat malikleri karar defterine yazılmış bulunan karar içeriğinden; 26 bağımsız bölümden oluşan anataşınmazın 23 kat maliki ile alınan kararda yönetimin yeni yönetici ...'a devredildiği anlaşılmaktadır.
+634 Sayılı Kat Mülkiyeti Yasasının 34. maddesinin dördüncü fıkrasına göre yönetici, kat maliklerinin hem sayı hem de arsa payı bakımından çoğunluğu tarafından atanır. Yasanın bu buyurucu hükmü dikkate alındığında anataşınmaza, yukarıda değinilen tarihte yapılan kat malikleri kurulu toplantısında yasal yönetici seçildiğinden mahkemece davalı yöneticinin sözü edilen borçları yatırmamakta herhangi bir kusuru bulunup bulunmadığının araştırılması bakımından işin esasına girilerek toplanacak delillere ve oluşacak sonuç doğrultusunda karar verilmesi gerekirken yazılı gerekçe ile davanın reddi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 10.11.2008 gününde oybirliğiyle karar verildi.
