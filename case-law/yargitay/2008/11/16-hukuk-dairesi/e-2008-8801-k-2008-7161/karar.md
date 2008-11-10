@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/8801 E. , 2008/7161 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 601, 975, 976, 977 ve 978 parsel sayılı 6950, 9100, 14000, 19300 ve 3900 metrekare yüzölçümündeki taşınmazlar, Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan tapu iptali ve tescil davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsellerin tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda; davanın kabulüne, çekişme konusu 975 sayılı parselin miras hisseleri oranında davacı ... mirasçıları adına 601 sayılı parselin hisseleri oranında davalı .... mirasçıları adına 976, 977 ve 978 sayılı parsellerin ise tapu kaydındaki hisselerine göre .... şen mirasçıları adına tesciline karar verilmiş; hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 10.11.2008 gününde oybirliği ile karar verildi.
