@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/8931 E. , 2008/7136 K.
+
+"İçtihat Metni"MAHKEMESİ : ESKİŞEHİR 1. İCRA MAHKEMESİ
+
+İİK’nun 331.maddesine muhalefet etmek suçundan sanıklar ... ve ... haklarında açılan davada sanıkların 331/1, TCK'nun 51/B maddeleri gereği 8 ay hapis ve 3000,00 YTL. adli para cezası ile cezalandırılmasına ve ertelemeye dair karar verilmiş, hüküm yasal süresi içerisinde sanıklar vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-ortadan kaldırma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suç, İİK’nun 331.maddesinde düzenlenmiştir. Yasa’da bu suç için öngörülen cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar borçlu sanıkların lehine olan 765 sayılı TCK’nun 102/4. ve 104/2.maddelerinde öngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı süresinin dolduğu anlaşılmakla sair yönleri incelenmeksizin hükmün İİK’nun 366.maddesi gereğince BOZULMASINA, 1412 sayılı CMUK’un 322/1 ve 765 sayılı TCK’nun 102/4. ve 104/2.maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 10.11.2008 gününde oybirliğiyle kabul edildi.
