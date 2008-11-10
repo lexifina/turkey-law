@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2008/16316 E. , 2008/19508 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Diyarbakır 1. İcra Hukuk Mahkemesi
+TARİHİ : 12/02/2008
+NUMARASI : 2006/330-2008/38
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü : 5766 Sayılı Kanunla Değişik 492 Sayılı Harçlar Kanununa ekli yargı harçları ile ilgili 1 sayılı tarifenin A bendine ilave edilen IV numaralı bölüm uyarınca temyiz başvurularında harca tabi davalarda daha önce alınmakta olan matbu temyiz harcına ilaveten 60.000 YTL temyiz başvurusu harcının alınması zorunlu olduğu ve başvurunun da 6.6.2008 tarihinden sonra olmasına rağmen temyiz başvuru harcı alınmadığı anlaşılmış ise de bu hususun mahallinde giderilmesi mümkün bulunduğundan dosyanın bu hususta işlem yapılmak üzere geri çevrilmesine gerek olmadığına oy birliği ile karar verilip alacaklı vekilinin temyiz itirazlarının incelenmesine geçildi;
+İİK'nun 4949 sayılı Kanun'la değişik 170/son maddesinde, borçlunun itirazının kabulüne karar verilmesi halinde, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde alacaklının senede dayanan takip konusu alacağın %20'sinden aşağı olmamak üzere tazminata ve alacağın %10'u oranında para cezasına mahkum edileceği yazılıdır.
+Olayımızda alacaklı, ikinci sıradaki ciranta olup, senedi takibe koymada ne şekilde kötü niyetli ve ağır kusuru olduğu saptanmadan tazminatla sorumlu tutulması isabetsiz ve hükmün bu nedenle bozulması gerekmekte ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile Diyarbakır İcra Mahkemesi'nin 12.02.2008 tarih ve 2006/330 Esas 2008/38 Karar sayılı kararının hüküm bölümünün 3.satırında yer alan "alacağın %20'si oranında icra-inkar tazminatının davalıdan alınarak, davacıya verilmesine" sözcükleri ile 4.nolu paragrafın tümden karar metninden çıkarılmasına, mahkeme kararının düzeltilmiş bu şekliyle İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), 60 YTL temyiz başvuru harcının mahallinde temyiz edenden tahsiline, 10.11.2008 gününde oybirliğiyle karar verildi.
