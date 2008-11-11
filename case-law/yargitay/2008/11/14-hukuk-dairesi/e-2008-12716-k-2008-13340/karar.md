@@ -1,0 +1,14 @@
+(Kapatılan)14. Hukuk Dairesi 2008/12716 E. , 2008/13340 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 08.12.2000 gününde verilen dilekçe ile tapu iptali tescil, birleşen dosyada davacı ... tarafından verilen 04.05.2000 ve 21.01.2000 günlü dilekçeler ile elatmanın önlenmesi, tazminat ve sözleşmenin feshi istenmesi üzerine yapılan muhakeme sonunda; davanın reddine, tazminat isteminin kısmen kabulüne, elatmanın önlenmesi ve sözleşmenin feshi davalarının feragat nedeniyle reddine dair verilen28.01.2004 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... vekili tarafından istenilmekle, tayin olunan 06.03.2007 günü duruşma yapıldıktan sonra görülen eksiklik nedeniyle dosya yerel mahkemesine geri çevrilmiştir. Anılan eksikliğin giderilmesinden sonra dosya yeniden Dairemize gönderilmiş olmakla Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Dava, davalı yükleniciden kazanılan kişisel hakka dayalı mülkiyet aktarımı istemine ilişkindir.
+Davalı, mahkemenin görevli olmadığını savunmuştur.
+Mahkemece dava kabul edilmiştir.
+Hükmü davalı temyiz etmiştir.
+4822 sayılı Kanununla değişik 4077 sayılı Tüketicinin Korunması Hakkındaki Kanununun 3.maddesinin ( c) bendi ile konut ve tatil amaçlı taşınmaz mallar da Tüketicinin Korunması Kanunun kapsamına alınmıştır. Dava konusu taşınmaz konut niteliğindedir. Anılan yasanın (e) bendindeki tanıma göre tüketici, bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek veya tüzel kişiyi, (f)
+bendindeki tanıma göre de satıcı, kamu tüzel kişileri dahil olmak üzere ticari veya mesleki faaliyetler kapsamındaki tüketiciye mal sunan gerçek veya tüzel kişileri ifade eder. 4077 sayılı Tüketicinin Korunması Hakkındaki Kanununun 23.maddesi hükmüne göre de, bu kanun uygulaması ile ilgili çıkacak her türlü itilaflara Tüketici Mahkemelerinde bakılması gerekir.
+Somut olayda da; davacı tüketici yüklenicinin temlikine dayalı olarak tapu iptali ve tescil isteğinde bulunduğundan o yerde ayrı bir tüketici Mahkemesi varsa davanın tüketici mahkemesinde görülmesi, aksi halde davaya tüketici mahkemesi sıfatıyla bakılması yasadan kaynaklanan zorunluluktur. Çekişme konusu bağımsız bölümün tapuda davalı yüklenici adına kayıtlı olması hukuksal durumu değiştirmeyeceğinden mahkemece kamu düzeninden olan görev hususu re’sen gözetilerek yukarıda yazılı olduğu şekilde işlem yapılması yerine çekişmenin esasının incelenip hükme bağlanması doğru olmamış, bozmayı gerektirmiştir.
+SONUÇ:Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, 550.00 YTL Yargıtay duruşma vekalet ücretinin davalılardan alınarak davacıya verilmesine, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, 11.11.2008 tarihinde oybirliği ile karar verildi.
