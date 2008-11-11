@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/7540 E. , 2008/7177 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında kooperatif üyeliğine dayalı tazminat istemine ilişkin dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vs. vekili Avukat ... Sirkecioğlu ile aleyhine temyiz istenilen SS. ... Koop. vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+6.6.2008 gün ve 26898 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 5766 sayılı Kanun’un 11.maddesi ile 492 sayılı Harçlar Kanunu’nda değişiklik yapılmıştır. Buna göre 6.6.2008 tarihinden itibaren Yargıtay’a yapılacak temyiz başvurularından ayrıca 60.00 YTL olarak belirlenen başvuru harcı alınacaktır. Yapılan incelemede yasanın öngördüğü harcın ilgilisinden alınmadığı anlaşıldığından, bu eksiklik giderilmek ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu’nun 434/3. maddesi gereğince işlem yapılmak üzere dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 11.11.2008 gününde oybirliği ile karar verildi.
