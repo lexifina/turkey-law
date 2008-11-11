@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2008/9372 E. , 2008/13337 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 24.07.2002 gününde verilen dilekçe ile komisyon kararının iptali ve tescil, birleşen davada davacı ... Konut ... Kooperatifi tarafından verilen 19.12.2002 günlü dilekçe ile mer'a komisyon kararının iptali, birleşen davada davacı ... Köyü Tüzel Kişiliği (... Belediye Başkanlığı) tarafından açılan dava ile de mer'aya elatmanın önlenmesi istenmesi üzerine yapılan muhakeme sonunda; davacı ... ve ...-Konut ... Kooperatifi tarafından açılan davanın reddine, davalı ... Köyü tarafından açılan davanın kabulüne dair verilen 26.06.2007 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... vekili, duruşmasız olarak davacı ... Konut ... Kooperatifi tarafından istenilmekle, tayin olunan 27.05.2008 günü duruşma yapıldıktan sonra görülen eksiklik nedeniyle dosyanın yerel mahkemesine geri çevrilmesine karar verilmiştir. Anılan eksikliğin giderilmesinden sonra dosya yeniden Dairemize gönderilmiş olmakla, dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 550.00 YTL. Yargıtay duruşma vekalet ücretinin davacılardan alınarak davalı ... Belediye Başkanlığına verilmesine, Harçlar Kanununun 13/J
+maddesi gereğince Hazine'den harç alınmasına yer olmadığına, aşağıda yazılı onama harcının temyiz eden davalı tarafa yükletilmesine, 11.11.2008 tarihinde oybirliği ile karar verildi.
