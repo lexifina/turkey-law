@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2008/16228 E. , 2008/19966 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gönen(Balıkesir) İcra Hukuk Mahkemesi
+TARİHİ : 07/12/2007
+NUMARASI : 2002/57-2007/105
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasına mutazammın 26.05.2008 tarih, 8286/10537 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+İİK.nun 4949 Sayılı Yasa ile değişik 170/4. maddesi yasanın yürürlüğe girmesinden sonra 30.07.2003 tarihinde yapılacak itirazlarda uygulanır. Borçlular 05.08.2002 tarihinde takibe itiraz ettiğine göre somut olayda değişiklikten önceki hükümler geçerlidir. Bu durumda, takip lehtar tarafından keşideci mirasçıları hakkında yapıldığına ve borçluların imzaya itirazları kabul edildiğine göre alacaklının kötü niyeti sabit olduğu için adı geçenin para cezası ile sorumlu tutulması yasaya uygundur. Ancak anılan maddede öngörülmediği halde alacaklının tazminat ile de sorumlu tutulması mümkün değildir. Bu nedenle Dairemizin 26.05.2008 tarih ve 2008/8286 – 10537 E.K. sayılı kararında mahkeme kararının borçlular yararına inkar tazminatına hükmedilmemesi nedeniyle bozulması maddi hataya dayalı bulunduğundan alacaklı vekilinin karar düzeltme istemi yerinde görülmüştür. Ayrıca mahkemece itiraz ve şikayet üzerine verilen kararlardan haklı çıkan taraf lehine Avukat Asgari Ücret Tarifesinin 2. kısım 2. bölüm 2. maddesi gereğince avukatlık ücretinin maktu olarak tayin edilmesi gerekirken nisbi olarak hesaplanması yasaya aykırıdır. Alacaklı vekilinin bu husustaki karar düzeltme istemi de yerinde görülmüştür.
+SONUÇ : Alacaklı vekilinin karar tashihi istemlerinin kabulü ile Dairemizin 26.05.2008 tarih ve 2008/8286-10537 sayılı bozma ilamının kaldırılarak İİK.nun 170/3. maddesi gereğince takibin durdurulması yerine iptaline karar verilmesi borçlular yararına maktu vekalet ücreti nisbi vekalet ücratine hükmedilmesi nedeniyle alacaklı yararına İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 13.11.2008 gününde oybirliğiyle karar verildi.
