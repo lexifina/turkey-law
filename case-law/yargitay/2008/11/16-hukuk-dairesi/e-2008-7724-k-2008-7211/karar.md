@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2008/7724 E. , 2008/7211 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli taşınmazı tüm yönlerden komşu taşınmazlarla birlikte gösteren daha geniş sınırlı (bitişik yollardan sonra gelen taşınmazlar da dahil olmak üzere) kadastro pafta örneğinin getirtilerek dosya içine konulması;
+2- Çekişmeli taşınmazın dosya içine getirtilecek geniş sınırlı pafta örneğine göre belirlenecek tüm yönlerden komşu olan bütün taşınmazlara ait onaylı tutanak örneklerinin, varsa tesislerinden itibaren tüm tedavül ve revizyonlarıyla dayanakları kayıtlarının ve tespitleri kesinleşmişse kadastro sonrası oluşmuş tapu kayıtlarının getirtilerek dosya içine konulması;
+3- Tarafların dayanağını oluşturan Şubat 1297 Y.tarih 37 numaralı tapu kaydının tedavüllerinden olan Nisan 1950 tarih 47 numaralı tapu kaydının tüm gittileriyle getirtilerek dosya içine konulması;
+4- Tarafların dayanağını oluşturan Şubat 1297 Y. tarih 37 numaralı tapu kaydı ile tedavülleri olan Nisan 1950 tarih 47, Mart 1966 tarih 10, Mart 1966 tarih 24 ve Nisan 1968 tarih 35 numaralı kadastro sırasında herhangi bir taşınmaza uygulanıp uygulanmadığı Tapu Sicil ve Kadastro Müdürlüklerinden sorularak; uygulanmışlarsa uygulandıkları taşınmazlara ait onaylı tutanak örneklerinin ve tespitleri kesinleşmişse kadastro sonrası oluşmuş tapu kayıtlarının getirtilerek dosya içine konulması;
+5- Refahiye İlçesi Söğütlü Köyünde, davalılar ... evlatları ..., ... ve ... ile davacının murisi ... ve çocukları ..., ..., ..., ... , ..., ... ve ... adına kadastro sırasında tespiti yapılmış tüm taşınmazlara ait onaylı tutanak örnekleri ile kadastro sanrası oluşmuş tapu kayıtlarının getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 13.11.2008 gününde oybirliğiyle karar verildi.
