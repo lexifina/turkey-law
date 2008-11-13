@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Hukuk Daireleri Başkanlar Kurulu",
+  "chamber_as_listed": "Hukuk Daireleri Başkanlar Kurulu",
+  "esas_no": "2008/877",
+  "karar_no": "2008/877",
+  "decision_date": "2008-11-13",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=458423800",
+  "source_id": "458423800",
+  "source_sha256": "1772b2c8945e6294634b33b8e53b80cfa78affbecc4d6958bab63cf417cf073c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:458423800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
