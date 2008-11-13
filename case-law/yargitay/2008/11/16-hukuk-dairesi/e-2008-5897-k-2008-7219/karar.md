@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/5897 E. , 2008/7219 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 105 ada 322 ve 116 ada 8 parsel sayılı 16008.32 ve 20858.09 metrekare yüzölçümündeki taşınmazlardan, irsen intikal, taksim, ve kazandırıcı zamanaşımı zilyetliği nedeniyle 105 ada 322 sayılı parsel davalı ... adına, 116 ada 8 sayılı parsel eşit paylarla ... ve ... adlarına tespit edilmiştir. Davacı ..., yasal süresi içinde satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak 105 ada 322 sayılı parselin 2/3 payı ile 116 ada 8 sayılı parselin tamamının adına tescili isteği ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli 105 ada 322 sayılı parselin tespit gibi tamamının 116 ada 8 sayılı parselin fen bilirkişisinin 09.11.2007 havale tarihli rapor ve ekindeki krokide (A) harfi ile gösterilen 6939,81 metrekarelik bölümünün davalı ... adına, (B) harfi ile gösterilen 13918,99 metrekarelik bölümünün davacı ... adına tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 13.11.2008 gününde oybirliği ile karar verildi.
