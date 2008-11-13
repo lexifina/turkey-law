@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/8439 E. , 2008/7249 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Orman mühendisi bilirkişi tarafından sunulan raporda çekişmeli 202 ada 1 parsel sayılı taşınmazın bulunduğu köyde orman kadastrosunun yapılarak kesinleştiği belirtilmiş ancak dosya içerisinde orman kadastro tutanakları ile haritasına rastlanmamıştır. Çekişmeli taşınmazın bulunduğu mevkiye ait orman kadastro tutanakları, işe başlama ve bitirme tutanakları, askı ilan tutanakları ile orman tahdit haritasının bulunduğu yerden getirilerek dosyasına konulması, çekişmeli 202 ada 1 parsel sayılı taşınmaza kadastro tespiti sırasında uygulanan 11.01.1977 tarih ve 8 sıra numaralı tapu kaydının oluşumuna dayanak olan Ayvacık Sulh Hukuk Mahkemesinin 13.12.1951 tarih ve 616/242 karar sayılı dava dosyasının, bulunamadığı takdirde kesinleşmiş karar örneğini ve varsa harita örneğinin celbi ile dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 13.11.2008 gününde oybirliğiyle karar verildi.
