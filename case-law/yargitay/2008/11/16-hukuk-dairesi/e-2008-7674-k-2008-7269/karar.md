@@ -1,0 +1,12 @@
+(Kapatılan)16. Hukuk Dairesi 2008/7674 E. , 2008/7269 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Ümran Çiftliğinin haritası olup olmadığı araştırılarak var ise celbine,
+2- ... ait davaların olup olmadığının Tapu Sicil Müdürlüğü ve Yenişehir Adliyesi Mahkemelerinden araştırılarak bulunması halinde bu davalara ait dosyaların veya onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin,
+3- Çekişmeli taşınmazın bulunduğu ... Köyüne veya ... ait en eski tarihli askeri haritanın,
+4- Çekişmeli taşınmazın bulunduğu ... Köyünde Toprak Tevzii Komisyonunca çalışma yapılıp yapılmadığının araştırılarak var ise bu çalışmalar sonucu düzenlenen belirtmelik tutanakları, tablendikatif ve tevzii paftasının,
+5- Şubat 1321 tarih 4, 5, 6, 8, 9, 10, 12, 13, 14, 15, 16, 17, 22 ve 23 no lu, Şubat 1315 tarih 6, Mayıs 1318 tarih 6, Ağustos 315 tarih 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 17 no lu, T.Sani 315 tarih 8, 9, 10, 11 no lu tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin mahalli Tapu Sicil Müdürlüğü ile Tapu ve Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından celbine,
+6- Şubat 1321 tarih 4, 5, 6, 8, 9, 10, 12, 13, 14, 15, 16, 17, 22 ve 23 no lu tapu kayıtlarının Kadastro sırasında revizyon görüp görmediği, revizyon görmüş ise bu parseller hakkında tespitlerin kesinleşip kesinleşmediğinin araştırılarak revizyon gördükleri parsellere ait onaylı tutanak örneklerinin ve mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin,
+7- Çekişmeli taşınmazlara komşu olan taşınmazlara ait K.sani 1939 tarih 152 no lu, Ağustos 1939 Tarih 3 no lu, Ağustos 321 tarih 126 ve 132 no lu, Ağustos 1933 tarih 36 no lu, Şubat 1315 tarih 8 no lu, Ağustos 1933 tarih 61 no lu, 9.8.1933 tarih 45 no lu, T.evvel 1317 tarih 45 no lu, 21.3.1955 tarih 61 no lu, Haziran 329 tarih 15 nolu, T.sani 1934 tarih 14 no lu, Mayıs 1933 tarih 69 no lu, 27.1.1965 tarih 59 no lu tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin mahalli Tapu Sicil Müdürlüğü ile Tapu ve Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından celbi ile dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 14.11.2008 gününde oybirliğiyle karar verildi.
