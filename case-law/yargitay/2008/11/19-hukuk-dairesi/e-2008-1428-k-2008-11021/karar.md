@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/1428 E. , 2008/11021 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, faturaya dayalı alacaklarının tahsili için giriştikleri icra takibine davalının haksız olarak itiraz ettiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
+Davalı vekili cevabında, müvekkilinin 2000 yılından beri davacı şirketten mal aldığını, 2004 yılı sonlarına doğru mal alımını durdurduğunu, bu durumdan rahatsız olan davacının, bedeli ödenmiş iki adet faturayı takibe koyduğunu, müvekkilinin davacıya hiçbir borcu bulunmadığını savunarak davanın reddi ile lehlerine tazminata hükmolunmasını istemiştir.
+Mahkemece iddia, savunma, toplanan delillere ve bilirkişi raporuna göre davacı tarafça tutulan defter ve kayıtlarda 1.520.00 YTL bedelli faturanın peşin satış olarak kaydedildiği, davalının bu borç tutarı için itirazının haklı olduğu takibe konu 31.07.2003 tarihli 4.637.750.000.TL bedelli faturanın ise davacı kayıtlarında veresiye satış olarak göründüğü, borcun tahsil edilip edilmediği hususunun davacı taraf kayıtlarından anlaşılamadığı, bu fatura bedelinin ödendiğinin davalı tarafça ispat edilemediği, davalının hatırlatılan yemin teklif hakkını kullanmadığı, takiple temerrüde düştüğü gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 14.11.2008 gününde oybirliğiyle karar verildi.
