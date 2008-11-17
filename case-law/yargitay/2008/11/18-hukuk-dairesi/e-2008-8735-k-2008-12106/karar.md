@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/8735 E. , 2008/12106 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde taşınmaz mal ortaklığının giderilmesi istenilmiştir. Mahkemece satış yoluyla ortaklığın giderilmesine karar verilmiş, hüküm davacı ve bir kısım davalılar vekilleri tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Dairenin 13.3.2008 tarihli geri çevirme kararından sonra davalılar ... ve ...'a gerekçeli kararın ve temyiz dilekçesinin tebliğe çıkarıldığı, ... adına çıkarılan tebligatta "adresteki üvey annesi ...''e, ... adına çıkarılan tebligatta da "adresteki ...'a" tebliğ edildiği anlaşılmaktadır. Tebligat Yasasının 16. maddesine göre kendisine tebliğ yapılacak şahıs adresinde bulunmazsa tebliğ kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır. Bu yasa hükmüne göre davalı ... ile üvey annesi ... ve davalı ... ile ...'ın aynı konutta oturdukları tebligat mazbatalarına yazılmadığı için yapılan tebligatlar usulüne uygun değildir. Bu nedenle gerekçeli kararın ve temyiz dilekçesinin davalı ... ve ...'a Tebligat Yasası ve Tüzüğü hükümlerine uygun olarak yöntemince tebliğ edilerek temyiz ve cevap sürelerinin beklenmesi ve bu hususun yerine getirildiğinin de bizzat hakimlikçe denetlenmesinden sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 17.11.2008 gününde oybirliğiyle karar verildi.
