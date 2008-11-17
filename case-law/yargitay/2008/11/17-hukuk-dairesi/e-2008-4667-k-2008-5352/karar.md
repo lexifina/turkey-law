@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2008/4667 E. , 2008/5352 K.
+
+"İçtihat Metni"
+
+... A.Ş. ile ....Ar.San. ve Tic.Ltd.Şti., ... ... Sigorta AŞ. aralarındaki dava hakkında, Beyoğlu 2.Asliye Ticaret Mahkemesi’nden verilen 24.12.2007 ... ve 2006/329 Esas, 2007/493 Karar sayılı hükmün, Dairenin 24.06.2008 ... ve 2008/1525 Esas, 2008/3492 Karar sayılı kararı ile bozulmasına karar verilmişti. Süresi içinde davalı ... ... Sigorta A.Ş. vekilince kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere, Üçüncü Şahıslara Karşı Mali Mesuliyet Sigortası Genel Şartlarının 1/b maddesinde “Üçüncü şahıslara ait mallarda ... ve hasar (maddi zarar ve ziyanlar) husule gelmesi sebebiyle, poliçede gösterilen sıfat, faaliyet ve hukuki münasebetlerinden dolayı, kendisine karşı, üçüncü şahıslar tarafından ileri sürülecek zarar ve ziyan taleplerinin neticelerine karşı, Türkiye Cumhuriyetinin hukuki mes'uliyete müteallik mevzuatı hükümleri dairesinde ve işbu poliçede tesbit olunan meblağlara kadar temin eder.” hükmü uyarınca, hasarın poliçe kapsamında kalmasına göre, HUMK.’nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 170.00.-YTL para cezasının davalı ... ... Sigorta AŞ'den alınarak Hazineye gelir kaydettirilmesine ve peşin harcın tashihi karar harcına mahsubuna 17.11.2008 tarihinde oybirliğiyle karar verildi.
