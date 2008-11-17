@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/5569 E. , 2008/7283 K.
+
+"İçtihat Metni"MAHKEMESİ : HAYRABOLU İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ...’ın İİK’nun 338.maddesi gereğince 3 ay hapis cezasıyla cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığı’nın bozma istemli tebliğnamesi ile dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Borçlu sanığın İİK’nun 74. maddesinde düzenlenen unsurları taşır nitelikteki 15.10.2007 tarihli mal beyanı dilekçesinde bildirdiği 59 AV 870 plaka sayılı aracın bildirimde bulunulduğu şekilde traktör olmadığı gibi borçlu adına da kayıtlı olmadığı Trafik Tescil Müdürlüğünün 02.01.2008 tarihli yazısı ile bildirilmekle birlikte, borçlunun beş yıldan beri traktörü kullandığını ısrarla savunması karşısında, kendisine ait olduğunu ve beş yıldan beri kullandığını beyan ettiği traktörün ruhsatı temin edilerek, plakasının mal bildirimine uygun olduğunun anlaşılması halinde tereddütün Trafik Tescil Müdürlüğünden sorularak giderilmesi suretiyle sanığın suç işleme kastı belirlenmeden eksik inceleme ile cezalandırılmasına karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görüldüğünden hükmün istem gibi BOZULMASINA, 17.11.2008 gününde oybirliğiyle karar verildi.
