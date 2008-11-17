@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6492 E. , 2008/7281 K.
+
+"İçtihat Metni"MAHKEMESİ : SARIYER İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanıklar ... ve ... haklarında açılan davada sanıkların cezalandırılmalarına yer olmadığına ve İİK’nun 89/4.maddesi uyarınca ...’den talep edilen tazminatın reddine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden,Yargıtay C.Başsavcılığı’nın düzeltilerek onama istemli tebliğnamesi ile dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Gerçeğe aykırı beyanda bulunmak suçuna yönelik olarak kurulan hükme yönelik temyiz incelemesi soncunda;
+İİK’nun 89.maddesi gereğince gönderilen 1.haciz ihbarnamesine ... adına 25.12.2006 tarihinde vekili aracılığıyla itiraz edildiğinin anlaşılması karşısında, vekilin beyanında sanıklar ... ve ... sorumlu tutulamayacağından sanıkların beraati yerine, genel hükümlere göre yargılama yapılmayan İİK’nunda yazılı suçlardan dolayı “sanıkların cezalandırılmalarına yer olmadığına” kararı verilmesi, yasaya aykırı olduğundan, hükmün 5320 sayılı Yasa’nın 8/1.maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321.maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Yasa’nın 322.maddesi gereğince, hükmün “sanıkların ayrı ayrı beraatlerine” denilmek suretiyle cezalandırılma talebi ile ilgili olarak verilen hükmün istem gibi düzeltilerek ONANMASINA,
+Tazminata yönelik olarak kurulan hükmün temyiz incelemesi sonucunda ise;
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK.’nun 366. maddesi uyarınca istem gibi ONANMASINA, 17.11.2008 gününde oybirliğiyle karar verildi.
