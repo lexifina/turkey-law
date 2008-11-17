@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/3304 E. , 2008/7311 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 2175 parsel sayılı 26.250 metrekare yüzölçümündeki taşınmaz tapu kaydı, vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... ve müşterekleri adına tespit edilmiştir. İtirazı Kadastro Komisyonunda reddedilen davacı ... ayrı tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Yargılama sırasında dava, davacılar tarafından Hazine’ye ihbar edilmiş; ... Alcan ise tapu kaydına dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda, davacıların davalarının reddine çekişmeli parselin tespit gibi tesciline, tespitten sonra yapılan satış ve tedavüllerin tescil sırasında Tapu Sicil Müdürlüğünce nazara alınmasına karar verilmiş; hüküm, davacı ve müdahil vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve dava konusu taşınmazın davacının tapu kaydı kapsamında kalmayıp, tespit dayanağı tapu kaydının kapsamında kaldığı ve davalı tarafın kullanımında olduğu mahallinde yapılan keşif ve uygulama ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.11.2008 gününde oybirliğiyle karar verildi.
