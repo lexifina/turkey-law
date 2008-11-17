@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/3305 E. , 2008/7312 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 1690 parsel sayılı 332.50 metrekare yözölçümündeki taşınmaz hisse tapu kayıtları, vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... ve müşterekleri adına tespit edilmiştir. İtirazı Kadastro Komisyonunda reddedilen davacı ... ve arkadaşları aynı kökten gelen ayrı tapu kayıtları ile kazandırıcı zamanaşımı zilyetliğine dayanarak ayrı ayrı dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine; çekişmeli parselin tespit gibi tesciline, karar verilmiş; hüküm, davacılar ... , ... , ..., ... mirasçıları, ... mirasçıları, ... mirasçıları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve dava konusu taşınmazın davacı tarafın tapu kaydı kapsamında kalmadığı, aynı zamanda tespit dayanağı olan davalı tarafın tapu kaydı kapsamında kaldığı ve davalı tarafın zilyedliğinde olduğu mahallinde yapılan keşif ve uygulama ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.11.2008 gününde oybirliği ile karar verildi.
