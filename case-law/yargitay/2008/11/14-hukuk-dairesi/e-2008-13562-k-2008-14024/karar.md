@@ -1,0 +1,17 @@
+(Kapatılan)14. Hukuk Dairesi 2008/13562 E. , 2008/14024 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 15.02.2006 gününde verilen dilekçe ile tapu kayıtlarında vakıf şerhinin terkini istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 14.05.2008 günlü hükmün Yargıtayca incelenmesi davalı ... İdaresi vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, 307, 308, 309 ve 312 parsel sayılı taşınmazlar kaydında bulunan “Sultan Süleyman Han” vakıf şerhinin terkini istemiyle açılmıştır.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, dava kabul edilmiştir.
+Hükmü, davalı temyiz etmiştir.
+Dosyada yer alan bilgi ve belgelerden, çekişme konusu taşınmazlar revizyon kayıtları ile tapu kayıtlarına “Sultan Süleyman Han” vakfının işlendiği, kısaca taşınmazların vakıfname kapsamında kaldığı anlaşılmaktadır.
+27.02.2008 tarihinde yürürlüğe giren 5737 sayılı ... Kanununun 18.maddesi hükmü gereğince; miri arazilerden mukataalı hayrata tahsis edilmeyenler ile aşar ve rüsumu vakfedilen taşınmazlar dışındaki icareteyn ve mukataalı vakıf şerhi bulunan gerçek ve tüzel kişilerin mülkiyetinde veya tasarrufundaki taşınmazlar taviz bedeline tabidir. Yasanın 3.maddesinde yapılan tanıma göre de, mukataalı vakıf; zemini vakfa üzerindeki ... ve ağaçlar tasarruf edene ait olan ve kirası yıllık olarak alınan vakıf taşınmazlarını, icareteynli vakıf ise; değerine yakın peşin ücret ve ayrıca yıllık kira alınmak suretiyle süresiz olarak kiralanan vakıf taşınmazlarını ifade eder. Hal böyle olunca somut uyuşmazlığın çözümü için, kayda işlenen vakfın mukataalı veya icareteynli vakıflardan olup olmadığının veya miri arazilerde mukataalı hayrata tahsis edilmeyen ile aşar ve rüsumu vakfedilen taşınmazlardan bulunup bulunmadığının yöntemince araştırılması gerekir.
+Vakfiye kapsamındaki her taşınmazın coğrafi konumu ve hukuki durumu ayrı olacağından bu taşınmazların kadim köy, kasaba ya da şehir içindeki mülk topraklar içinde olup olmadığının keşfen incelenmesi, taşınmazın konumunun düzenlenecek paftada kadim köy ve kasaba ya da şehirlere göre haritasında işaret edilmesi, vakfın niteliği hakkında bu belirlemeden sonra görüş bildirilmesi zorunludur.
+Bütün bunlardan anlaşılacağı üzere vakıf türünün belirlenmesi ve belirlenen vakıf türüne göre çekişmeli taşınmazda vakfın bir hakkının kalıp kalmadığının, taviz bedeli ödenip ödenmeyeceğinin vakıf şerhinin doğrudan kaldırılması gerekip gerekmediğinin hiçbir kuşkuya yer bırakmadan saptanması bu tür davalarda önem kazanmaktadır.
+Hal böyle olunca vakıflara ait tapu kaydı ilk tesisinden itibaren getirtilmeli, vakıf durumunu gösterir kayıtlar ve dayanılan diğer belgeler merciinden istenmeli, ... Genel Müdürlüğünden kayda işaret edilmiş vakfın türü hakkında bilgi alınmalı ve HUMK’nun 275. maddesi uyarınca yukarıdan beri sayılan ilkeleri kapsar biçimde bilirkişi görüşüne başvurularak sonucuna uygun bir hüküm kurulmalıdır. Mahkemece yetersiz keşif uygulaması ve bilirkişilerin isabetli olmayan görüşleri ile hüküm tesisi yerinde olmadığından kararın bozulması gerekmiştir.
+Kabule göre de; karar gerekçesinde davanın reddi yazılmış iken hüküm fıkrasında karar gerekçesine aykırı biçimde davanın kabulüne dair hüküm kurulması da doğru görülmemiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, 17.11.2008 tarihinde oybirliğiyle karar verildi.
