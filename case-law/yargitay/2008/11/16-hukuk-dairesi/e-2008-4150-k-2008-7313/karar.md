@@ -1,0 +1,16 @@
+(Kapatılan)16. Hukuk Dairesi 2008/4150 E. , 2008/7313 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı ... mirasçısı ... ’e mahkeme kararının tebliği Tebligat Kanunu’na uygun bulunmadığından davacı ... ’e hükmün usulüne uygun olarak tebliğ edilmesi ve temyiz süresinin beklenilmesi,
+2- Dosyada mevcut nüfus kayıt örneğine göre davacı (... oğlu) ...'nın 22.4.1995 tarihinde öldüğü anlaşılmaktadır. Ölümle vekalet ilişkisi son bulacağından, adı geçenin verasete esas olacak şekilde vukuatlı nüfus kayıt örneği celp edilerek belirlenecek mirasçıları tarafından temyiz eden vekil Av. ...’e verilmiş vekaletnameleri olup olmadığının belirlenmesi, vekaletnameler varsa dosyaya konulması, yoksa mahkeme kararının belirlenen mirasçılara usulüne uygun biçimde tebliği, temyiz sürelerinin beklenilmesi,
+3- Davacı (... oğlu) ... karar tarihinden önce ölmüş olmasına rağmen tüm mirasçıları karar başlığında gösterilmediği gibi, mirasçılarından (oğlu) ... dahi, karardan önce 1998 yılında ölmüş olup ölümle vekalet ilişkisi son bulacağından, ... ’un tüm mirasçılarını gösterir vukuatlı nüfus kayıt örneği Nüfus Müdürlüğünden getirtilmek suretiyle, belirlenecek mirasçılarının temyiz eden vekil Av....’e verdikleri vekaletnameler varsa dosyaya konulması, vekilin bu şekilde belirlenecek mirasçılardan alınmış vekaletnamelerinin bulunmadığının anlaşılması halinde hükmün, ... ’un tüm mirasçılarına usulüne uygun şekilde tebliği ile temyiz sürelerinin beklenilmesi,
+4- Davacı ... oğlu ... ’nın tüm mirasçılarını gösterir vukuatlı nüfus aile tablosunun getirtilerek, mirasçıların temyiz eden vekil Av. ...’e verdikleri vekaletnameler varsa dosyaya konulması, aksi halde Mahkeme kararının tebligat yapılmayan mirasçıları varsa usulüne uygun tebliği ile temyiz süresinin beklenilmesi,
+5- Davacı ..., ..., ... , ... ve ...(...)’ün Av. ... ve verdiği vekaletnameler dosyada bulunmadığından, vekaletnamelerin dosyaya konulması, vekaletnamelerinin bulunmaması halinde hükmün adı geçenlere usulune uygun tebliği ile temyiz süresinin beklenilmesi,
+6- Tapu kayıt maliklerinden ... oğlu ... , ... oğlu ... ve ... ’ün ölüm tarihlerini gösterir nüfus aile kayıt tablosunun Nüfus Müdürlüğü’nden celbi ile dosyaya konulması,
+7- Davacının dayanağını oluşturan 24.9.1943 tarih ve harita no 370 olan tapu kaydının Tapu Sicil Müdürlüğü’nden celbi ile dosyaya konulması,
+8- Davacı... ’in nüfus aile kayıt tablosunun Nüfus Müdürlüğü’nden celbi ile dosyaya konulması,
+9- Firuz Köyünün 127 sayılı parselinin Kadastro tespit tutanağı sureti ile kadastro tespiti sonucu oluşan tapu kaydının dairesinden celbi ile dosyaya konulması,
+10- Dava konusu taşınmaza komşu 1703, 1705, 2173, 2175 ve 2176 sayılı parsellerin kadastro tespitleri kesinleşmiş ise kadastro tespiti ile oluşan tapu kayıtlarının tespitleri hükmen kesinleşmiş olanlar var ise kesinleşme şerhli ve tasdikli Mahkeme ilam örneklerinin çıkartılarak dosyaya konulması,
+11- Kadastro Mahkemesinin 1990/6 esas ve 2008/8 karar sayılı ilamı kesinleşmiş ise dava dosyasının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 17.11.2008 gününde oybirliğiyle karar verildi.
