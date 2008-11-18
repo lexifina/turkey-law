@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/7469 E. , 2008/7342 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen Hazine vekili Avukat ... geldi. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Temyiz incelemesi sırasında komşu taşınmazlara ilişkin olarak kadastro tesbiti yapılıp yapılmadığının ve çekişmeli taşınmaz hakkında başkaca dava bulunup bulunmadığının belirlenmesine gerek görülmüştür. Bu nedenle, çekişmeli taşınmazın çevresinde bulunan taşınmazların kadastro tesbitlerinin yapılıp yapılmadığının araştırılarak kadastro tesbitleri yapılmış ise çekişmeli parsele komşu taşınmazlara ait kadastro tutanak suretleri ile dayanağı belgelerin bulundukları yerlerden getirtilerek dosya içine konulması, çekişmeli 104 ada 1 parsel sayılı taşınmaz hakkında başka davalar bulunup bulunmadığı tetkik edilerek varsa bu dava dosyalarının da dosyaya eklenmesi, bundan sonra temyizen incelenmek üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 18.11.2008 gününde oybirliğiyle karar verildi.
