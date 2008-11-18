@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/9273 E. , 2008/14133 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 31.08.2006 gününde verilen dilekçe ile elatmanın önlenmesi, kal ve ecrimisil, 21.09.2006 tarihli karşı dava dilekçesi ile temliken tescil istenmesi üzerine yapılan muhakeme sonunda; elatmanın önlenmesi ve kal isteminin kabulüne, ecrimisil isteminin feragat nedeniyle reddine, temliken tescil istemli karşı davanın reddine dair verilen 05.02.2008 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı-karşı davacılar vekili tarafından istenilmekle, tayin olunan 18.11.2008 günü için yapılan tebligat üzerine temyiz eden davalı-karşı davacı vekili Av.... ile karşı taraftan davacı-karşı davalı Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. ... karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 550.00 YTL. Yargıtay duruşma vekalet ücretinin davalı-karşı davacıdan alınarak davacı-karşı davalıya verilmesine, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, 18.11.2008 tarihinde oybirliği ile karar verildi.
