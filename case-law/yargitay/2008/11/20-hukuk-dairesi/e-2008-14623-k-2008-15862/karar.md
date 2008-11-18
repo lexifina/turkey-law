@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/14623 E. , 2008/15862 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR : ... VE ARK.
+DAVALILAR : ... - ...
+
+K A R A R
+
+Dosya kapsamına, sav ve savunmaya, mahkemece saptanan hukuki niteliğe göre uyuşmazlık, gerçek kişiler ile Limited Şirketi arasındaki yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat isteminden kaynaklanmaktadır. 2797 Sayılı Yargıtay Yasasının 14. maddesi ve Başkanlar Kurulu kararı uyarınca temyiz incelemesi Yargıtay Yüksek 4. Hukuk Dairesine ait olup, Dairemizin görevi dışındadır.
+SONUÇ: Yukarıda açıklanan nedenlerle; dosyanın görevli Yargıtay Yüksek 4. Hukuk Dairesi Başkanlığına gönderilmesine 18/11/2008 gününde oybirliği ile karar verildi.
