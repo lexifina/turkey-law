@@ -1,0 +1,6 @@
+(Kapatılan)14. Hukuk Dairesi 2008/10470 E. , 2008/14132 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 18.09.2006 gününde verilen dilekçe ile yargılamanın iadesi, kademeli istek ise sebepsiz zenginleşme nedenine dayalı tazminat ve temliken tescil istenmesi üzerine yapılan muhakeme sonunda; bozma ilamına uyularak, yargılamanın iadesi isteminin reddine dair verilen 06.06.2008 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacılar vekili tarafından istenilmekle, tayin olunan 18.11.2008 günü için yapılan tebligat üzerine temyiz eden davacılar vekili Av. ... geldi. Karşı taraf gelmedi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. ... karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü: _K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 18.11.2008 tarihinde oybirliği ile karar verildi.
