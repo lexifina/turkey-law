@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/3839 E. , 2008/7345 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içinde, davalıların tutunduğu tapu kaydı ve tüm komşu parsellere ait kadastro tutanakları ile dayanağı belgeler bulunmamaktadır. Davalıların tutunduğu ve Şubat 1288 tarih Cilt 8, Sayfa 1 numaralı tapu kaydının tüm tesis ve tedavülleri ile birlikte Mahalli Tapu Sicil Müdürlüğü ile Tapu ve Kadastro Genel Müdürlüğü Tapu Arşiv Daire Başkanlığı’ndan ayrı ayrı istenerek dosya içine konulması, bu tapu kaydının kadastro sırasında başka parsellere revizyon görüp görmediğinin mahalli Tapu Sicil Müdürlüğü ile Kadastro Müdürlüğü’nden sorulması, çekişmeli taşınmaza komşu 106 ada 89, 90, 92, 93, 94, 100, 99, 98, 127 ada 4, 5, 6 ve 7 parsel sayılı taşınmazlara ait kadastro tutanak suretleri ile tesbit dayanağı belgelerin tüm tesis ve tedavülleri ile birlikte bulundukları yerlerden getirtilerek dosya içine konulması, bundan sonra temyiz incelenmesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 18.11.2008 gününde oybirliğiyle karar verildi.
