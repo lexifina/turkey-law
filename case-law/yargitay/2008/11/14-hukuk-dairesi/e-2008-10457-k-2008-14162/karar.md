@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/10457 E. , 2008/14162 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 08.11.2006 gününde verilen dilekçe ile tapu iptali tescil, olmadığı takdirde tazminat ve yaptığı faydalı masraflar karşılığının istenmesi üzerine yapılan muhakeme sonunda; davanın kısmen kabul ve kısmen reddine dair verilen 10.04.2008 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ... ve diğer davalılar vekilince istenilmekle, tayin olunan 18.11.2008 günü için yapılan tebligat üzerine temyiz eden davalılar vekilleri Av.... ve Av.... ile karşı taraftan davacı vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. ... karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+06.06.2008 günlü ve 26898 mükerrer sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 5766 sayılı Kanunun 11. maddesi ile 492 sayılı Harçlar Kanununda değişiklik yapılmıştır. Buna göre 06.06.2008 tarihinden itibaren Yargıtaya yapılacak temyiz başvurularından 60 YTL olarak belirlenen başvuru harcı alınacaktır. Yapılan incelemede yasanın öngördüğü harcın ilgilisinden alınmadığı anlaşıldığından bu eksiklik giderilmek üzere dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 18.11.2008 tarihinde oybirliği ile karar verildi.
