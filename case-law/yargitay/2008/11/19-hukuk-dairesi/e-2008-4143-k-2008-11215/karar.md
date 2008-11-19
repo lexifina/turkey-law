@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2008/4143 E. , 2008/11215 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere ... kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ... ... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, davalının davacıdan aldığı mal bedeline karşılık davacıya verilen 10.08.2005, 20.08.2005 ve 30.08.2005 tarihli üç adet toplam 30.000.00 YTL’lik çeklerin tahsili için yapılan icra takibine yönelik itirazın iptali istemine ilişkindir.
+Davalı vekili, davacıya verilen üç adet şahsi çekin yine davacıya ciro edilen 27.08.2005 tarihli 30.000.00 YTL’lik müşteri çeki ile ödendiğini belirterek davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonucu takip konusu çeklerin bedelsiz kaldığı, çeklerin süresinde bankaya ibraz edilmediği gerekçesiyle davanın reddine, % 40 kötüniyet tazminatının davacıdan alınarak davalıya ödenmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davalı takip konusu çeklerin karşılığının 27.08.2005 tarihli müşteri çeki ile ödendiğini savunmuştur. Bu durumda mahkemece 27.08.2005 tarihli çekin bedelinin ödenip ödenmediği, ödenmişse kime ödendiği, davacıdan başkasına ödenmişse ciro silsilesinin araştırılarak uygun sonuç dairesinde bir karar verilmesi gerekirken nitekim mahkemece alınan bilirkişi raporunda da bu yöne değinilmesine rağmen eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmediğinden hükmün bozulması gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre davacı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 550.00.YTL duruşma vekalet ücretinin, davalıdan alınarak, davacıya ödenmesine, peşin harcın istek halinde iadesine, 19.11.2008 gününde oybirliğiyle karar verildi.
