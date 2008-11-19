@@ -1,0 +1,16 @@
+(Kapatılan)20. Hukuk Dairesi 2008/10344 E. , 2008/15998 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davalı ... Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Yargıtayca temyiz incelemesi yapılabilmesi için ;
+1) 18.11. 2003 tarihinde yürürlüğe giren 4999 Sayılı Yasanın 6. maddesi ile değiştirilen 6831 Sayılı Yasanın 11. maddesinde yapılan değişiklikle orman sınırlamasına itiraz davalarının her türlü harç ve resimden muaf olduğuna dair fıkra yürürlükten kaldırılmış olduğundan,Orman kadastrosuna itiraz davaları harca tabi olup dosyada davalı ... yönetiminden temyiz harcının alındığını gösteren kayıt ve belge bulunmamaktadır. Bu nedenle, H.Y.U.Y.nın 434. maddesi uyarınca işlem yapılması gerekip; ancak, harç ödendiği takdirde temyiz incelemesi yapılabilir.
+2) ... Köyü 101 ada 4507 parsel sayılı taşınmaz hakkında kadastro tespit tutanağı düzenlenmiş ise tutanak aslının , bu parsel hakkında başka dosyalarda dava var ise tüm dava dosyalarının da bulundukları yerlerden getirtilerek,
+3) Çekişmeli taşınmazı ve komşularını gösterir orijinal kadastro paftasının kadastro müdürlüğünden istenerek ,
+4) 3 nolu cevap geldiğinde çekişmeli taşınmazlara komşu olan parsellerin kadastro tespit tutanakları ve varsa dayanak belgeleri bulundukları yerlerden getirtilerek ,
+5) 2 ve 3 nolu cevaplar geldiğinde 101 ada 4507 parsel sayılı taşınmazın eldeki dosyada ve diğer dosyalarda dava edilen tüm bölümlerini orijinal kadastro paftası üzerinde gösterir şekilde ... bilirkişiden ek rapor alınarak dosya arasına konulması,
+Ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın Yerel Mahkemeye Gönderilmesine 18/11/2008 gününde oybirliği ile karar verildi.
