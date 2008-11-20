@@ -1,0 +1,17 @@
+(Kapatılan)14. Hukuk Dairesi 2008/12284 E. , 2008/14362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 28.11.2007 gününde verilen dilekçe ile beyanlar hanesindeki belirtmenin terkini istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 21.07.2008 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, 3045 ada 30 parsel sayılı taşınmazın kaydında yer alan “bu arsa üzerindeki ev Şehmus ve Adile Yaşlı’ya aittir” belirtmesinin terkini istemiyle açılmıştır.
+Davalı Adile mirasçıları davayı kabul etmiştir.
+Mahkemece, dava kabul edilmiştir.
+Hükmü, davalılardan ... temyiz etmiştir.
+22.12.1995 tarihli ve 1/3 sayılı Yargıtay İçtihadı Birleştirme Kararında vurgulandığı üzere, Eşya Hukukunda “muhdesat” kavramında bir arazi üzerinde arz malikinden başkasına veya bir paydaşa ait ... ve tesisler ile bağ ve bahçe şeklinde dikilen ağaçları anlamak gerekir. Muhdesat, sahibine arazi mülkiyetinden ayrı bağımsız bir mülkiyet veya sınırlı bir ayni hak sağlamaz. Muhdesat sahibinin hakkı sadece şahsi bir haktır. Bu hakkın hukuki mahiyeti ve nasıl kullanılacağı Türk Medeni Kanununun 722, 724. ve 729. maddelerinde açıklanmıştır.
+Bir kişi lehine muhdesatın tespitine ve bunun kütüğün beyanlar hanesine yazılmasına 3402 Sayılı Kadastro Kanununun 19/2 maddesi imkan sağlamaktadır. Gerçekten, anılan hüküm uyarınca; “Taşınmaz mal üzerinde malikinden başka bir kimseye veya paydaşlarından birine ait muhdesat mevcut
+ise bunun sahibi, cinsi, ihdas tarihi ve iktisap sebebi belirtilerek tutanağın ve kütüğün beyanlar hanesinde gösterilir.” Bu tür bir hakkın zemin üzerindeki binanın veya ağaçların yok olması gibi bazı nedenlerle ortadan kalkacağı kuşkusuzdur. Diğer taraftan, Türk Medeni Kanununun 1012. maddesi hükmü gereğince de, kaydın terkini kütükte hak sahibi görünen bütün ilgililerin rızasına bağlı olarak yapılabilir.
+Türk Medeni Kanununun 1026. maddesi uyarınca terkin işlemi yapacak merci ise ilgili tapu sicil müdürlüğüdür. Bunun için tapuya başvurulması, hakkın yok olduğu ve sona erdiği belirtilerek terkin talebinde bulunulması, kadastro müdürlüğü elamanlarının zemine giderek hakkın sona erip ermediğini saptaması, bundan sonra da değişiklik beyannamesi düzenlenerek tapuya gönderilmesi gerekir. Terkin işleminden sonra adresi kayıtlarda belirli ise muhtesat sahibine Türk Medeni Kanununun 1019. maddesi gereğince duyuruda bulunulur. Dava ise ancak bu tebliğden itibaren 30 gün içinde hak sahibi tarafından terkin işleminin iptali istemiyle açılabilir. Değinilen bütün bu işlemlerin yapılacağı yer ... olduğundan, doğrudan mahkemeden terkin istemiyle dava açılamaz.
+Mahkemece, açıklanan bu hususlar ve HUMK’nun 7. maddesi hükmü gözetilerek idari makamın görevine giren bir ... kendisine arz olunduğundan davanın yargı yeri nedeniyle reddi yerine istem hüküm altına alındığından karar bozulmalıdır.
+Kabule göre de; bu tür davaların belirtmeden kaynaklanan hak sahibine yöneltilmesi ile yetinilmesi gerekir. Davada, tapu sicil müdürlüğüne ayrıca husumet düşmez. ... hakkındaki davanın husumet noktasında reddi gerektiğinin göz ardı edilmesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, 20.11.2008 tarihinde oybirliği ile karar verildi.
