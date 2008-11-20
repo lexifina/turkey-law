@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/7444 E. , 2008/14383 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 24.05.2006 gününde verilen dilekçe ile tapu kaydında yolsuz terkin edilen intifa hakkının yeniden yazılması ve sonradan tesis edilen intifa hakkının terkini istenmesi üzerine yapılan muhakeme sonunda; davanın ... yönünden reddine, diğer davalılar aleyhine açılan davanın kabulüne dair verilen 05.12.2007 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalılar ... Petrol A.Ş. ve R.... ... vekili tarafından istenilmekle, tayin olunan 18.11.2008 günü için yapılan tebligat üzerine temyiz eden davalı ... Petrol A.Ş. vekili Av.... ile karşı taraftan davalı ... vekili Av.... ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 550.00 YTL. Yargıtay duruşma vekalet ücretinin temyiz eden taraftan alınarak davalı ... Müdürlüğüne verilmesine, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, 20.11.2008 tarihinde oybirliği ile karar verildi.
