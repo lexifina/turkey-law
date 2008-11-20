@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/13164 E. , 2008/14344 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 09.11.2006 gününde verilen dilekçe ile tapu iptali, tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 01.11.2007 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğu gibi özellikle davalılardan Fahri adına tapu tesis edilirken bu taşınmazın davacı ...'ya iade edileceği ileri sürülmüş olup, davacının bu iddiası resmi senet karşısında dinlenemez ise de, iddia bu biçimi ile inançlı işleme dayandırılmış olmakla, 05.02.1947 tarihli ve 20/6 sayılı İçtihadı Birleştirme Kararı gereği iddianın yazılı delil ile ya da en azından delil başlangıcı sayılacak bir belgeyi güçlendirir tanık ifadeleri ile kanıtlanması gerekir. Davada böyle bir delile dayanılmadığına ve teklif edilen yeminin de eda edilmiş bulunmasına göre davanın reddi yerinde olup, davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 20.11.2008 tarihinde oybirliği ile karar verildi.
