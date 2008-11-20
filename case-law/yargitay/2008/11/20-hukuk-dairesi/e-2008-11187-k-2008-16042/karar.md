@@ -1,0 +1,43 @@
+(Kapatılan)20. Hukuk Dairesi 2008/11187 E. , 2008/16042 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVACILAR : ... VE ARK.
+DAVALILAR : HAZİNE-ORMAN YÖNETİMİ-...
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 177 ada 91 parsel sayılı taşınmaz, kesinleşen orman kadastro sınırları içinde kaldığından ada ve parsel numarası verilerek tapu kütüğüne olduğu gibi aktarılmıştır. Davacılar, çekişmeli taşınmaz içerisinde kendilerine ait ve zilyetliklerinde bulunan bölümler olduğu iddiasıyla dava açmışlardır. Mahkemece, Orman Yönetimine yönelik davanın esastan, Hazine ve köy tüzelkişiliğine yönelik davanın ise husumet yönünden reddine karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+... Köyünde 26 nolu orman kadastro komisyonu tarafından yapılarak 17.6.1994 tarihinde ilan edilerek kesinleşen orman kadastro çalışması bulunmaktadır.
+... Köyünde ise 34 nolu orman kadastro komsyonu tarafından yapılan ve 22.12.1999 tarihinde ilan edilerek kesinleşen orman kadastro çalışması bulunmaktadır.
+6831 Sayılı Yasanın 8. maddesinde: "Orman kadastrosunun ve bu Kanunun 2 nci maddesi gereğince orman sınırları dışına çıkarma işlemlerinin yapılacağı il ve ilçeler ... Orman ve Köyişleri Bakanlığınca belirlenir.
+Kadastro çalışmalarının yapılacağı yerler en az bir ay önce radyo ve diğer yayın araçları ilan olunur.
+Orman kadastrosu ve sınırları dışına çıkarma işlerine ait arazi çalışmalarının başlama tarihi ise, orman kadastro komisyonu tarafından en az 15 gün önceden çalışılacak belde ve köylerde bunlara bitişik belde ve köylerin uygun yerlerine asılarak ilan edilir.
+İlan işlemlerine ait usul ve esaslar yönetmelikte düzenlenir."
+Aynı Yasanın 10. maddesinde: "Sınırlaması ve Kanunun 2 nci maddesine göre, orman sınırları dışına çıkarma işlemleri bitirilen köy ve beldelere ait düzenlenen kadastro dosyaları Orman Genel Müdürlüğüne gönderilir. Orman Genel Müdürlüğünce bulunan şekli ve hukuki noksanlıklar komisyonlarca düzeltildikten sonra Orman Genel Müdürlüğünce ilgili valiliklere gönderilir. Kadastro işlemleri Valinin onayı ile yürürlüğe girer. Kadastro tutanak suretleri haritaları ile birlikte orman kadastro komisyonlarınca ilgili köy ve beldelerin uygun yerlerine asılmak suretiyle ilan edilir. Ayrıca, tutanak suretleri Maliye ve Gümrük Bakanlığı ile Orman Genel Müdürlüğü'nün mahalli kuruluşlarına intikal ettirilir.
+Asılma tarihi; beldelerde belediye encümenlerinin, köylerde ihtiyar heyetlerinin tasdik edecekleri belgelerle tevsik olunur. Bu belgeler komisyon dosyalarında saklanır.
+
+-2- 2008/11187 - 16042
+
+Kadastrosu tamamlanan ormanlara ait haritalar komisyon başkanınca tasdik olunur." hükümleri bulunmaktadır.
+Orman kadastrosunun yapıldığı tarihte ve dava tarihinde yürürlükte bulunan Orman Kadastrosu ve 2/B Madde Uygulamasına İlişkin Yönetmeliğin 15. maddesi: "Orman Kadastrosunun ve 2/B madde uygulamasının yapılacağı, ilgili ilçelerde, ormanda çalışmaya başlamadan en az bir ay önce radyo ile belediye yayın araçları veya belediye ilan tahtasında askı suretiyle ilan olunur.
+Bir devrelik arazi çalışmalarında bir ilçe içindeki ormanların sınırlaması tamamlanmamış ise ertesi yıl için aynı ilçede sınırlamanın devam edeceği hususunu bildiren ilanın yapılmasına lüzum yoktur.
+İlanın yapıldığı radyo ve yayın bülteninin bir nüshası ilgili orman bölge müdürlüğüne ve komisyon başkanlığına gönderilir.
+Orman kadastrosunun yapılacağı il ve ilçeler ilgili Valiliklere yazıyla bildirilir."
+Yine Aynı Yönetmeliğin 16. maddesi "Orman kadastrosu ve 2/B madde uygulamasının başlama tarihi, komisyon başkanlığı tarafından tayin ve tesbit edilerek çalışılacak belde ve köylerle bunlara bitişik belde ve köylerde en az 15 gün önce bu belde ve köylerin uygun yerlerine asılacak ilan kağıdıyla duyulur. Durum bir tutanakla tespit edilir. Ayrıca, ilgili orman işletme müdürlüğü ile Maliye ve Gümrük Bakanlığının mahalli birimine çalışmaya başlamadan en az 15 gün önce yazıyla bildirilir.
+Bu ilanda; komisyonun hangi köy ve beldede çalışacağı, ormanların içinde ve bitişiğindeki taşınmazların sahiplerinin veya kanuni mümessillerinin veya vekillerinin sınırlama sırasında hazır bulunmaları, hazır bulunmadıkları takdirde orman kadastrosu ve 2/B madde uygulaması işlerine gıyaplarında devam edileceği açıklanır.
+İlan işlerine ait belgeler dosyasında saklanır.
+Kadastro ve 2/B madde uygulaması yapılacak ormanların bitişiğinde ve içinde taşınmazları olanların orman sınırlarının tespiti sırasında kendileri veya kanuni mümessilleri veya vekilleri hazır bulunur. Faydalandıkları ve işgal ettikleri taşınmazların sınırlarını ve her nevi belgelerini gösterir.
+Yerinde yapılan ilana rağmen ilgililerin bulunmamaları orman kadastro ve 2/B madde uygulama çalışmalarını durdurmaz.
+Sınırlama işinin herhangi bir sebeple aksaması veya komisyonun büro çalışmalarına geçişi veya bu işin ertesi yıla kalması halinde çalışmalara öncelikle buralardan başlanır. Başlamagünü ilgililere duyurulmak üzere aynı belediye başkanlıklarına veya köy muhtarlıklarına ilgili orman işletme müdürlüğü ve Maliye ve Gümrük Bakanlığının mahalli birimine yazılı olarak bildirilir. Yazıların tebellüğ şerhi bulunan ikinci nüshası dosyasında saklanır."
+Aynı Yönetmeliğin 42. maddesi: "Komisyon başkanlıklarınca çalışma proğramında belirtilen köy ve beldelere ait mülki sınırlar, sadece orman kadastro çalışmaları için geçirilmiş olacağından mülki sınırlar, özel kanunlara göre teessüs etmiş resmi kayıt ve kararlara, bunlar yoksa bilirkişi beyanlarına göre orman kadastro çalışmaları sırasında komisyonlarca arazide belirtilerek ilgili harita ve ... fotoğraflarına işlenir.
+Bu şekilde ortaya çıkan hudutları, sadece orman kadastrosu ile ilgili muamelelere müteallik ve münhasır olup, mülki sınırların tashih ve tadilini icap ettirmez.
+Komisyonların çalışma alanları arasındaki sınırlar, aralarında boşluk ve bindirme olmayacak şekilde her iki komisyon başkanının yapacakları kenarlaşma ile sağlanır." şeklindedir.
+Somut olayda; ... ve ... Köyleri içinde bulunan ormanlarda yapılan orman kadastrosu, aplikasyon çalışmalarının orman kadastro komisyonunca 6831 Sayılı Yasanın 8. maddesinde ve Orman Kadastro Yönetmeliğinin 15 ve 16. maddesinde belirtilen tüm ilanların, yasa ve yönetmeliğe uygun olarak yapıldığı ve dava konusu taşınmazın ... köyünde yapılan kepeztepe devlet Ormanı sınırları içerisine alınarak, orman kadastrosunun ilan edildiği ve kesinleştiği anlaşılmaktadır. Bu kadastro çalışmalarında her iki köye ilişkin orman
+
+-3- 2008/11187 - 16042
+
+tahdit haritalarının kenarlaştırıldığı, tahdit haritalarının birbirine sınır oldukları ancak üst üste çakışma olmadığı anlaşılmaktadır.
+Orman kadastrosuna itiraz davalarının, 6831 Sayılı Yasanın 11/1. maddesi hükmüne göre 6 aylık askı ilan süresi içinde kadastro mahkemelerinde, bu sürenin geçmesi halinde yine aynı maddenin son cümlesi uyarınca, tapulu taşınmazlar yönünden 10 yıllık hak düşürücü süre içinde genel mahkemelerde dava açılabileceği, bu 10 yıllık dava açma süresinin hak düşürücü süre olduğu, bu sürenin geçirilmesinden sonra, hangi nedenle olursa olsun orman kadastrosunun iptali için dava açılamayacağı yasa hükmü gereğidir. Olayda davacılar herhangi bir mülkiyet belgesine dayanmadıkları gibi, 11.maddede öngörülen 6 aylık askı ilan süresi de geçmiş ve orman kadastro çalışması kesinleşmiştir. Davacılar, 3402 Sayılı Yasa gereğince yapılan genel kadastro çalışmasının askı ilan süresi içinde bu davayı açmışlardır. Çekişmeli taşınmazın bulunduğu ... Köyünde yapılan genel kadastro çalışmasında taşınmaz kesinleşen orman kadastro sınırları içinde kalması nedeni ile ada ve parsel numarası verilerek (177 ada 91 parsel olarak) 3402 sayılı yasanın 22/son maddesi gereğince tapu kütüğüne olduğu gibi aktarılmıştır. Yapılan bu işlem ... bir orman kadastro işlemi olmayıp, (yörede kesinleşen orman kadastro çalışması karşısında) davacılara dava açma ... vermez. Kaldı ki, çekişmeli taşınmazların bulunduğu yer bir yönden kepeztepe devlet ormanı, bir taraftan çakıllıca devlet orman olmak üzere tüm yönlerden kesinleşen orman niteliğindeki taşınmazlar ile çevrili olup 6831 Sayılı Yasanın 17/2. maddesi gereğince orman içi açıklık konumundadır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacıların temyiz itirazlarının kabulü ile hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 20/11/2008 günü oybirliği ile karar verildi.
