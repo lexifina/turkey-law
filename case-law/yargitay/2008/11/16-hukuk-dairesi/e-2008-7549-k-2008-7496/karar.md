@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/7549 E. , 2008/7496 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacılar vekili 15.02.2007 tarihli dava dilekçesiyle temyize konu 116 ada 36, 37, 39 ve 41 parsel sayılı 23, 21, 10560 ve 422 metrekare yüzölçümündeki taşınmazların Kadastro Komisyonu kararına karşı açılan dava üzerine, Ayaş Asliye Hukuk Mahkemesi’nin 1961/162 esas, 1965/26 sayılı kararı ile davacıların murisi ... adına tesciline karar verildiğini ve ilgili kararın Yargıtay tarafından onandığını, ancak 1972 yılında Ayaş Hükümet Konağı’nda çıkan yangın sonucu mahkeme dosyasının yandığını ve çekişmeli taşınmazların malikhanelerinin boş kaldığını belirterek çekişme konusu parsellerin davacılar adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli parsellerin davacılar adına tescillerine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.11.2008 gününde oybirliği ile karar verildi.
