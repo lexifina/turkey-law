@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/11811 E. , 2008/16390 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 25.12.2007 gün ve 2007/14095-16837 sayılı bozma kararında özetle; "Temyize konu dosyada gerekse de aynı gün dairede temyiz incelemesi yapılan ve 130 ada 1 parselin değişik kesimlerinde yer alan taşınmazlar için açılan, Mahkemenin 2006/8 Dairenin 2007/14093 - Mahkemenin 2006/7- Dairenin 2007/14094 - Mahkemenin 2006/4 Dairenin 2007/14095 - Mahkemenin 2006/3, Dairenin 2007/14096 sayılı dava dosyalarında davacıların dayandığı vergi kayıtları 20 Ar - 80 Ar gibi ... yüzölçümlü kayıtlar olup, tümünün sınırı orman okumaktadır. Gerçekten çekişmeli taşınmazların çevresi tesbiti itirazsız kesinleşen 130 ada 1 numaralı orman parseli ile çevrilidir. Bu durumda, vergi kayıtlarının miktarları ile geçerli olacağı ve kayıt miktar fazlasının orman niteliğinde olması nedeniyle kazanılamaycağı bir yana kayıt kapsamındaki yerler de 6831 Sayılı Yasanın 17/1. maddesi anlamında orman içi açıklık niteliğinde olduğu" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın reddine ve dava konusu parselin tesbit gibi orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı içinde bırakılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 24/11/2008 gününde oybirliği ile karar verildi.
