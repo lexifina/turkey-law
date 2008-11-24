@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/11431 E. , 2008/16363 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi, 30/04/2007 tarihli dilekçe ile açtığı davada, ... Köyünde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasa hükümlerine göre yapılan çalışmada 101 ada 1 parsel sayılı taşınmazın Yarendede Devlet Ormanı olarak tespit edilip, 23/03/2007 ila 24/04/2007 tarihlerinde kısmi ilana çıkartıldığını, orman parseli kenarında bulunan ve dava dilekçesine ekli krokide 7 rakamı ile gösterilen alanın 101 ada 1 sayılı orman parseline birleştirilerek, orman niteliği ile Hazine adına tescilini istemiş, kadastro çalışmalarında dava konusu taşınmazla ilgili kadastro tespit tutanağı düzenlenmiş, mahkemece, taşınmaz üzerinde zilyet olan gerçek kişi davaya dahil edilerek, dava konusu ... ... Köyü 176 ada 8 parsel sayılı taşınmazla ilgili açılan davanın kabulü ile ... bilirkişisi krokili raporunda (A) ile gösterilen 3262 m2 bölümün orman niteliği ile gerekirse ... bir parsel numarası verilerek, komşu orman niteliğindeki 115 ada 1 parsele eklenerek Hazine adına, krokide (B) ile gösterilen 10.094,24 m2 bölümünün tarla niteliğiyle ... adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılan, kısmen de orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 24/11/2008 gününde oybirliği ile karar verildi.
