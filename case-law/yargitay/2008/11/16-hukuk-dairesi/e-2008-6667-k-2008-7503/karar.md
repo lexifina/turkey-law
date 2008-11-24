@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6667 E. , 2008/7503 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 119 ada 5 parsel sayılı taşınmaz Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek yüzölçümü ve sınırı davalı bırakılarak davalı ... adına tesbit edilmiştir. Davacı ... tarafından davalı ... ve Ümmüye Sezgin aleyhine Sulh Hukuk Mahkemesinde açılan kadim yola müdahalenin meni davası davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda; davanın reddine, 119 ada 5 sayılı parselin teknik bilirkişi rapor ve krokisinde A+B+kırmızı renkle boyalı olarak gösterilen, (1243.05 m2+ 144.26 m2+ 166.39 m2) toplam 1553.70 metrekare yüzölçümüyle davalı ... adına tesciline, fen bilirkişisinin 11.3.2008 tarihli rapor ve krokisinin kararın eki sayılmasına karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.11.2008 gününde oybirliği ile karar verildi.
