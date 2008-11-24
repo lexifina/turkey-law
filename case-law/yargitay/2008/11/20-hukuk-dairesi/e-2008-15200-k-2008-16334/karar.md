@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/15200 E. , 2008/16334 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 151 ada 1 parsel sayılı 8919.63 m2 yüzölçümündeki taşınmaz, fındıklık niteliği ile belgesizden, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı ..., taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne, çekişmeli parselin tespitinin iptaline, (A)=6672.24 m2 bölümünün orman niteliği ile Hazine adına, (B)=8919.29 m2 bölümünün tesbit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından (B) bölümüne yönelik temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 1744 Sayılı Yasa ile değişik 6831 Sayılı Yasaya göre yapılarak 03.08.1978 tarihinde ilan edilmiş, Orman Yönetiminin ve köylülerin itirazı sonucu henüz kesinlik kazanmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; yerel mahkemenin yargılamayı sonuçlandırdığı son oturumda kısmen kabulüne şeklinde karar oluşturulduğu, daha sonra gerekçeli kararda ise ... bilirkişi tarafından hesaplanan taşınmazın (B) bölümünün yüzölçümü hükümde yanlış yazılarak maddi hata yapılmıştır. Bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün birinci paragrafında yer alan (B) harfi ile gösterilen 8919.29 m2 miktarındaki kısmın” kelimelerinin hükümden çıkartılarak, bunun yerine (B) harfi ile gösterilen 2247,05 m2 miktarındaki kısmın” kelimelerinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 24/11/2008 günü oybirliğiyle karar verildi.
