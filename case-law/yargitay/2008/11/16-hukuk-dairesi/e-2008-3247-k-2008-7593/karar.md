@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/3247 E. , 2008/7593 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında, kooperatif üyeliğine dayalı tapu iptali ve tescili ile haciz ve ipoteklerin kaldırılması istemlerine ilişkin dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, ancak kura çekiminden sonra kooperatifin borçları nedeniyle taşınmazlar üzerine haciz konulduğunu ileri sürerek, müvekkili adına tahsisli bağımsız bölümün davalı kooperatif adına olan tapu kaydının iptali ile müvekkili adına tescilini ve ayrıca üzerindeki haciz ve ipoteklerin kaldırılmasını talep ve dava etmiştir. Davalı vekili, davacının sabit fiyatla daire aldığı iddiasına dayandığını, dayandığı sözleşmenin geçersiz olduğunu, kendisine ihtar gönderilmesine rağmen ödeme yapmadığını ve yargılama sırasında da ihraç edildiğini savunmuştur. Mahkemece, davacının kooperatife borçlu olduğu, ayrıca dava sırasında kooperatif üyeliğinin sona erdiği, bu durumda tapunun davacı adına tescilinin istenilemeyeceği gerekçeleriyle, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.00.YTL. onama ilam harcının temyiz eden taraftan alınmasına,
+25.11.2008 gününde oybirliği ile karar verildi.
