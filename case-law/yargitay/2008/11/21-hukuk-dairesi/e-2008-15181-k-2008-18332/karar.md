@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2008/15181 E. , 2008/18332 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle, davalı İl Yapı İnş. San.Tic.Ltd.Şti. aleyhine açılan dava atiye terk edildiğinden hakkında karar verilmesine yer olmadığına, 34.083.60YTL maddi tazminatın yasal faiziyle birlikte dahili davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davacı ile dahili davalı vekillerince istenilmesi ve duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 25.11.2008 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü dahili davalı vekili Avukat ......geldi. Karşı taraf ile davalı adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, temyizin kapsamına ve temyiz nedenlerine ve özellikle davalı yararına oluşan usulü kazanılmış hak nedeniyle bozmadan önceki miktarı geçmemek üzere maddi tazminat alacağı karar altına alındığından ücrete yönelik davalı itirazının bu davada sonuca etkisinin bulunmadığının anlaşılmasına göre tarafların tüm temyiz itirazlarının reddiyle sonucu itibariyle doğru olan hükmün ONANMASINA, fazla alınan temyiz harcının istek halinde davacıya iadesine, 60.00 YTL temyiz başvurma harcının temyiz edenlere yükletilmesine, aşağıda yazılı temyiz harcının temyiz edenlerden dahili davalıya yükletilmesine, 25.11.2008 gününde oybirliğiyle karar verildi.
