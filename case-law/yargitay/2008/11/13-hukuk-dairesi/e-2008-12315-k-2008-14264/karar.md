@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/12315 E. , 2008/14264 K.
+
+"İçtihat Metni"
+... vekili avukat ... ile ...... Bölge Müdürlüğü vekili avukat ... aralarındaki dava hakkında ... 3. Asliye Hukuk Mahkemesinden verilen 5.4.2007 tarih ve 905-73 sayılı hükmün Dairenin 5.5.2008 tarih ve 2436-6153 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 440/III-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6.000.000.000 TL’ye çıkarılmıştır. Yine 5236 sayılı kanun hükmü uyarınca parasal sınırın yeniden değerlendirme oranına göre belirleneceği belirtilmiştir. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 ... ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyiz incelemesi sonucunda Yargıtay daireleri tarafından verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir.Bu durumda 1.1.2008 tarihinden sonra verilen ve 7.600.000.000 TL den az olan hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Karar düzeltme isteği dairemizin 5.5.2008 günlü bozma kararına ilişkin olduğuna göre davacının tarafın karar düzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle karar düzeltme dilekçesinin REDDİNE, 27.11.2008 gününde oybirliğiyle karar verildi.
