@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2008/4612 E. , 2008/5561 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkiline kasko sigortalı ... plakalı aracın, davalının maliki ve sürücüsü olduğu ... plakalı araca çarpması sonucu hasarlandığını belirterek, sigortalıya ödenen 12.309,00 YTL tazminatın 01.03.2006 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı vekili, hasara, kusura ve faize itiraz ederek davanın reddini savunmuştur.
+Mahkemece, toplanan delillere ve benimsenen bilirkişi raporuna göre davanın kısmen kabulüyle, 8.647,16 YTL tazminatın 01.03.2006 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporlarında belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle, usul ve kanuna uygun bulunan
+hükmün ONANMASINA, ve aşağıda dökümü yazılı 300.25.-YTL kalan onama harcının temyiz eden davalı ...'ten alınmasına 27.11.2008 gününde oybirliğiyle karar verildi.
