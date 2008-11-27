@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/14721 E. , 2008/16824 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili ve davalı gerçek kişi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... İlçesi, ... Köyü 107 ada 7 ve 14 parsel sayılı sırasıyla 6083,09 m2 ve 5435,36 m2 yüzölçümündeki taşınmazlar, Ekim 1977 tarih 2 numaralı tapu kaydı ile fındık bahçesi niteliğinde kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazların orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davacı ... Yönetiminin davasının kısmen kabulüne ve dava konusu 14 sayılı parselin tamamı ile 7 sayılı parselin (A) ile gösterilen 4858,67 m2 yüzölçümündeki bölümünün orman niteliği ile Hazine, (B) ile gösterilen 1224,42 m2 yüzölçümündeki bölümünün tesbit gibi davalı gerçek kişi adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi vekili ve davalı gerçek kişi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların, uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılan, kısmen de orman sayılmayan yerlerden olduğu anlaşıldığına, dayanak tapu kaydının dava konusu taşınmazların orman olan bölümüne uymadığı, aksi düşünülse bile 4785 Sayılı Yasa karşısında hukuku değerinin bulunmadığı gözetilerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 27/11/2008 gününde oybirliği ile karar verildi.
