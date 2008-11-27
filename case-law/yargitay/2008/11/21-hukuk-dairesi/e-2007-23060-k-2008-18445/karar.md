@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2007/23060 E. , 2008/18445 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kartal 3. İş Mahkemesi
+TARİHİ : 13/09/2007
+NUMARASI : 2006/392-2007/745
+
+Davacı, davalılardan işverene ait işyerinde 5.10.1997 - 15.3.2000 ile 17.5.2005 - 30.6.2006 tarihleri arasında sürekli olarak çalıştığının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılar vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+1-Dosyadaki yazılara toplanan delillere hükmün dayandığı kanuni gerektirici nedenlere göre, davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2-Davacı, davalıya ait işyerinde 05.10.1997-15.03.2000 ile 17.05.2005-30.06.2006 tarihleri arasında hizmet akdine dayalı olarak sürekli çalıştığının tesbitini istemiştir.
+Mahkemece davanın kısmen kabulüne, 17.05.2005-30.06.2006 tarihleri arasında hizmet akdine dayalı olarak sürekli çalıştığının tesbitine karar verilmesi doğru olmamıştır.
+Davanın yasal dayanağını oluşturan 506 sayılı yasanın 79. maddesi olup bu tip hizmet tesbiti davaları için özel bir ispat yöntemi öngörmemiş ise de davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir. Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olusu her türlü delille ispat kazanabilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+Somut olaya gelince; mahkemece açıklanan şekilde fiili çalışmanın varlığının yöntemince araştırılmadan sonuca gidildiği ortadadır. Her ne kadar davalı bordro tanıkları davacının nizalı dönemde çalışmadığını söylemişlerse de davacı tanıklarından eski bordro tanığı Tuncay Kırcı davacının çalıştığını söylemiş, keza diğer davacı tanığı da davacı çalışmasını doğrulamıştır.Bu durumda soruşturma genişletilerek komşu işyeri bordro kayıtlarına geçen bordro tanıklarının ifadelerine başvurup ,dinlenecek tanıkların iddiayı doğrulamaları halinde davalı tanıklarının aksi beyanları ile mübayenet giderilerek oluşacak sonuca göre tüm deliller bir arada değerlendirilip bir karar verilmesi gerekir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 27.11.2008 gününde oybirliğiyle karar verildi.
