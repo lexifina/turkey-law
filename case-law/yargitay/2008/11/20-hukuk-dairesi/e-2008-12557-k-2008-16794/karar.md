@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2008/12557 E. , 2008/16794 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili ile davalı gerçek kişi vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... İlçesi, ... Köyü 109 ada 15 parsel sayılı 18896,22 m2 yüzölçümündeki taşınmaz, 106 yazım numaralı vergi kaydı ile, 109 ada 30 parsel sayılı 3640,85 m2 yüzölçümündeki taşınmaz ise belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazların orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davacı ... Yönetiminin davasının kısmen kabulüne ve dava konusu 30 sayılı parselin tamamı ile 15 sayılı parselin (A) ile gösterilen 894,02 m2 yüzölçümündeki bölümünün orman niteliği ile Hazine, (B) ile gösterilen 10102,20 m2 yüzölçümündeki bölümünün tesbit gibi davalı gerçek kişi adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi vekili ile davalı gerçek kişi vekilleri tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada 30 sayılı parselin tamamen, 15 sayılı parselin ise kısmen orman sayılan, kısmen de orman sayılmayan yerlerden olduğu anlaşıldığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 27/11/2008 gününde oybirliği ile karar verildi.
