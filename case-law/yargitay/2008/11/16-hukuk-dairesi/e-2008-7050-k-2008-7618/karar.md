@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/7050 E. , 2008/7618 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 185 ada 34, 250 ada 86 ve 292 ada 93 parsel sayılı 26997.44, 14737.58 ve 15296.78 metrekare yüzölçümündeki taşınmazlar, toprak tevzi komisyonu çalışmaları sonunda oluşmuş tapu kayıtları nedeniyle davalı Hazine adına tespit edilmiş; "...'nin işgalinde" olduğu tutanakların beyanlar hanesinde gösterilmiştir. Davacı ... vekili, yasal süresi içinde irsen intikal, satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazların adına tescili istemiyle ayrı ayrı dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda; davanın kabulüne ve çekişmeli taşınmazların davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve Hazine tapusunun oluşturulduğu tarihe kadar 3402 sayılı Kadastro Kanunu'nun 46/1 ve 14. maddelerinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği mahkemece yapılan keşif, uygulama, bilirkişi ve tanık sözleri ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.11.2008 gününde oybirliği ile karar verildi.
