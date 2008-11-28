@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/5020 E. , 2008/7644 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 103 ada 101 parsel sayılı 1.719.695,16 metrekare yüzölçümündeki taşınmaz, mera olarak sınırlandırılmak suretiyle tesbit edilmiştir. Davacı ... askı ilan süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Askı ilan süresinden sonra davacı ... ile ... ve arkadaşları tarafından Asliye Hukuk Mahkemesinde irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanılarak açılan tapu iptali ve tescil davası ... 'nin davası nedeniyle taşınmazın kadastro tespitinin kesinleşmediği belirtilerek görevsizlik kararı ile Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesince dava dosyaları birleştirilerek yapılan yargılama sonunda davanın 3402 sayılı Yasa’nın 36. maddesi uyarınca reddine karar verilmiş; hüküm, davacılar ... ve arkadaşları tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.11.2008 gününde oybirliği ile karar verildi.
