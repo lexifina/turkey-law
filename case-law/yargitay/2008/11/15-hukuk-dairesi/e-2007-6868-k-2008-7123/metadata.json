@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "15. Hukuk Dairesi",
+  "chamber_as_listed": "15. Hukuk Dairesi",
+  "esas_no": "2007/6868",
+  "karar_no": "2008/7123",
+  "decision_date": "2008-11-28",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=857707400",
+  "source_id": "857707400",
+  "source_sha256": "231aa6d1fc4c0a428645af0bd4504d2e39398917370ce3c2d5b88d6677ce3d26",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:857707400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
