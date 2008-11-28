@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6678 E. , 2008/7648 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 2, 111 ada 4, 113 ada 15, 117 ada 1 ve 144 ada 1 parsel sayılı 3.873,30, 5.583,95, 1.840,44, 1317,89 ve 8.528,28 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacılar ... ve ..., yasal süresi içinde irsen intikal ve taksim yapılmadığı iddiasına dayanarak ayrı ayrı dava açmışlardır. Mahkemece yapılan yargılama sonunda; davacıların davasının kabulüne ve çekişmeli 101 ada 2, 111 ada 4, 117 ada 1 ve 144 ada 1 sayılı parsellerin 1/3 payının davacı .... bakiye 2/3 payının davalı ... adına, 113 ada 15 sayılı parselin ise davacılar ... ve ...'nın ortak kök murisi ... mirasçıları adına payları oranında tesciline, 117 ada 1 sayılı parsel üzerindeki evin davalı ...'ya ait olduğunun beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.11.2008 gününde oybirliği ile karar verildi.
