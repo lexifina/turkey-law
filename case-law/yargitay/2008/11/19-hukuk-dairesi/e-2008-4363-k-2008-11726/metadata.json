@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "19. Hukuk Dairesi",
+  "chamber_as_listed": "19. Hukuk Dairesi",
+  "esas_no": "2008/4363",
+  "karar_no": "2008/11726",
+  "decision_date": "2008-11-28",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=890078300",
+  "source_id": "890078300",
+  "source_sha256": "a363bb98b9afa0eb2815540a7b42c39d51456fefff536a6003d553acdfbf2f18",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:890078300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
