@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/8681 E. , 2008/7663 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 176 ada 24 ve 194 ada 1 parsel sayılı 8010,53 ve 1095,93 metrekare yüzölçümündeki taşınmazların 2/8 hissesi ... oğlu ... , 1/8 hissesi ... oğlu ... , 1/8 hissesi ... oğlu ..., 1/8 hissesi ... oğlu ... , 1/8 hissesi ... kızı ... , 1/8 hissesi ..., 1/8 hissesi de ... kızı ... adına tespit edilmiştir. Davacı ... kızı ... , yasal süresi içinde kadastro tutanağına ... olarak geçen soyadının ... olarak düzeltilmesi istemiyle Tapu Sicil Müdürlüğü’nü hasım göstererek dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulü, kısmen reddi ile Tapu Sicil Müdürlüğü’ne yönelik davanın husumet yönünden reddine ve tesbit maliki ... ’ın soyadının ... olarak düzeltilmesine karar verilmiş; hüküm, davalı Tapu Sicil Müdürlüğü adına Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.11.2008 gününde oybirliği ile karar verildi.
