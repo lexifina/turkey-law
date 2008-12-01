@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9423 E. , 2008/7699 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 80, 82, 83, 84, 99, 102, 106, 113, 168, 169, 176 ve 183; 104 ada 3; 105 ada 4, 8; 106 ada 4; 110 ada 9 parsel sayılı 1525.08, 360.69, 213.16, 223.45, 126.19, 778.19, 1178.55, 687.21, 2460.55, 3155.41, 2307.75, 1269.06, 99.40, 5672.83, 2473.19, 192.14 ve 1657.53 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ...ve arkadaşları, yasal süresi içinde taşınmazların ortak muris ...’dan intikal ettiği ve taksim edilmediği iddiasına dayanarak tüm mirasçıları adına tescil istemi ile dava açmışlardır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişme konusu 101 ada 80, 82, 83, 84, 99, 102, 106, 113, 168, 169, 176 ve 183; 104 ada 3; 105 ada 4, 8; 106 ada 4; 110 ada 9 sayılı parsellerin tespit gibi tescillerine karar verilmiş; hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 01.12.2008 gününde oybirliği ile karar verildi.
