@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/7667 E. , 2008/7743 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... . İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanıklar ... ,... , ... ve ... 'ın ayrı ayrı 600'er YTL idari para cezası ile cezalandırılmalarına, tazminat talebi yönünden ise taleple bağlılık ilkesi gereğince suç tarihi itibarıyla 44.611.666.670 TL'nin davalılardan müştereken ve müteselsilen tahsiliyle davacıya verilmesine karar verilmiş; hüküm, yasal süresi içerisinde sanıklar vekili tarafından temyiz edilmiş, Dairemizin 2005/12851 esas ve 2006/4673 karar sayılı ilamıyla tazminat yönünden kurulan hükme değinilmeden sadece verilen ceza açısından idari para cezalarına karşı Ağır Ceza Mahkemesine itiraz edilmesi gerektiği gerekçesiyle temyiz isteminin reddine karar verilmesi üzerine, sanıklar tarafından verilen 1.11.2006 tarihli karar düzeltme talebinin tazminat yönünden kurulan hükme ilişkin bulunması ve mahallince doğrudan Daireye gönderilmesi gerekmesi karşısında dosyanın sehven C.Başsavcılığına gönderildiği gerekçesiyle dosya Daireye gönderilmiş,yapılan inceleme sonucunda tazminat talebi yönünden kararın bozulmasına karar verilmiş,bu sefer Dairemizin 2007/1387-2007/2477 karar sayılı ilamına yönelik olarak yapılan karar düzeltme talebi sonucu inceleme raporu ve dosyadaki belgeler okunarak;
+GEREĞİ DÜŞÜNÜLDÜ:
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442. maddesi uyarınca 170.00.YTL. para cezası ile 28.90.YTL. red harcının karar düzeltme isteminde bulunanlardan alınmasına, 01.12.2008 gününde oybirliği ile karar verildi.
