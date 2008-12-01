@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/8290 E. , 2008/7736 K.
+
+"İçtihat Metni"MAHKEMESİ : ADANA 4. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanıklar ... ve ... haklarında açılan davada sanıklar hakkında ceza tertibine yer olmadığına karar verilmiş; hüküm, yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığı’nın düzeltilerek onama istemli tebliğnamesi ile dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklar hakkında yapılan yargılama sonucunda, sanıklara gönderilen Birinci Haciz İhbarnamesinin, Adana 4.İcra Mahkemesinin 2006/601-705 esas ve karar sayılı ilamı ile iptaline karar verilmesi nedeniyle isnat edilen suçun oluşmadığı anlaşılmakla, sanıkların ayrı ayrı beraatlerine karar verilmesi gerekirken, mahkemece "ceza tertibine yer olmadığına" kararı verilmesi isabetsiz olup, hükmün 5320 sayılı Yasa’nın 8/1.maddesi ile yürürlükte bulunan 1412 sayılı CMUK’nun 321.maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Yasa’nın 322.maddesi gereğince, hükmün birinci bendinin çıkarılarak, yerine "sanıkların ayrı ayrı beraatlerine" yazılması suretiyle düzeltilerek ve bu şekliyle istem gibi DÜZELTİLEREK ONANMASINA, 01.12.2008 gününde oybirliğiyle karar verildi.
