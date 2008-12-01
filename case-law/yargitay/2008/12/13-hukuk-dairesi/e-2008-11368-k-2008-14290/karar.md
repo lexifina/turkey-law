@@ -1,0 +1,6 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/11368 E. , 2008/14290 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... aralarındaki dava hakkında ... 2. Asliye Hukuk Mahkemesinden verilen 6.3.2007 tarih ve 67-54 sayılı hükmün Dairenin 16.4.2008 tarih ve 302-5450 sayılı ilamıyla dilekçenin reddine karar verilmişti. Davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Mahkemece davanın kabulüne ilişkin verilen karar davalı vekiline 22.08.2007 tarihinde tebliğ edilmiş, davalı tarafın 07.09.2007 tarihinde verdiği temyiz dilekçesi, yasal 15 günlük süre geçtiğinden bahisle Dairemizin 16.4.2008 tarih ve 2008/302-5450 sayılı kararı ile red edilmiştir. Bu defa her ne kadar davalı karar düzeltme itirazında bulunmuş ise de, davacıya adli tatilde tebliğ edilen kararın temyiz süresi adli tatilin sona ermesinden sonra dolduğu bu itibarla davalının HUMK'nun 177.maddesinde belirtilen 7 günlük süreden yararlanamayacağı anlaşıldığından davalının karar düzeltme itirazlarının reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının karar düzeltme itirazlarının REDDİNE, peşin alınan temyiz harcının istek halinde iadesine, 1.12.2008 gününde oybirliğiyle karar verildi.
