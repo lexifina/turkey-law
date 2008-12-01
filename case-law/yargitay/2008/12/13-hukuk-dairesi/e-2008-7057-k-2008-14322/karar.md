@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/7057 E. , 2008/14322 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, ...'dan zorunlu olarak göç ettiğini 1990 yılında Devlet Bakanlığının başlattığı bir proje ile kendilerine göçmen evleri yapılacağının taahhüt edildiğini, 23.9.1991 tarihinde duyurularda gösterilen banka hesabına 2.500.000 TL yatırıp davalıya başvurduğunu, ancak konutun verilmediğini ileri sürerek ödediği 2.500.000 TL'nin dava tarihinde ulaştığı değerden fazlası saklı kalmak üzere 1.100,00 YTL'nin faizi ile tahsilini, kira alacağınında hesaplanarak ödetilmesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davacının ödediği 2.500.000 TL'nin 23.9.1991 tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmiş, hüküm taraflarca temyiz edilmiştir.
+1-Davacı, ...' dan 1989 yılında göçmen olarak geldiğini, davalının 1990 yılında başlattığı proje kapsamında kendilerine konut yapmayı taahhüt ettiğini, bu taahhüt nedeniyle davalı hesabına 2.500.000 TL. para yatırdığını, konutlarının teslim edilmediğini ileri sürerek talepte bulunmuş, davalı husumet itirazında bulunarak davanın reddini dilemiştir. Dosyadaki delillerden davacı tarafından 29.9.1991 tarihinde davalının duyurusu üzerine konut sahibi olmak amacıyla davalı hesabına 2.500.000 TL para yatırdığı, davalının çıkardığı yönerge ve broşürde gösterilen konut dağıtımına ilişkin tahsisi sıra ve puanlarının yetersiz kalması ve böylece sıralarının gelmiş olmaması nedeniyle kendilerine konut tahsis edilemediği, bu icap ve kabule göre de taraflar arasındaki uyuşmazlığın taşınmaz satışından kaynaklandığı anlaşılmaktadır. Dairemizin yerleşik uygulamalarına göre geçersiz taşınmaz satımına ilişkin sözleşmelerde denkleştirici adalet ilkesi uygulanarak davacının ödediği paranın ulaşacağı alım gücünün iadesi gerekir ise de; yargılama sırasında yürürlüğe giren 5543 sayılı kanun ile bu konuda özel düzenleme yapılmıştır. Ancak anılan yasa ile ilgili olarak iptal istemi ile Anayasa Mahkemesine başvurulduğu ve yürütmeyi durdurma kararı verildiği anlaşıldığından, mahkemece bu davanın bekletici mesele yapılarak hasıl olacak sonuca göre hüküm tesisi gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nedenine göre tarafların sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, (2) numaralı bent uyarınca tarafların diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan 14,00 YTL temyiz harcının istek halinde davacıya iadesine, 3.12.2008 gününde oybirliğiyle karar verildi.
