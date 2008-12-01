@@ -1,0 +1,24 @@
+(Kapatılan)21. Hukuk Dairesi 2008/12021 E. , 2008/18579 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Davacı, tahakkuk ettirilen ek işçilik primi ve gecikme zammına ilişkin Kurum işleminin iptali ile borcu bulunmadığının karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere göre, davalı kurum’un sair temyiz itirazlarının reddine,
+2-Dava, davalı kurum tarafından tahakkuk ettirilen ek işçilik primi ve gecikme zammına ilişkin Kurum işleminin iptali ile 98.839.351.550 TL borcu bulunmadığının tespiti istemine ilişkindir.
+16.12.2005 tarihli Üyelerden ...’ın muhalif kaldığı 16.12.2005 tarihli üç kişilik bilir kişi heyeti raporuna göre yapılan işler için uygulanması gereken asgari işçilik Oranı % 7,95 kabul edilerek yapılan hesaplama sonucu, davalı Kuruma yapılması gereken işçilik bildiriminin 38.215.168.559 TL olduğu kuruma bildirilen 2.766.508.685 TL düşüldükten sonra 35.448.659.874 TL işçilik bildiriminin eksik olduğu bu eksik işçilik nedeni ile 12.584.274.255 TL prim ve 68.710.137.432 TL 31.03.2002 tarihine kadar hesaplanan gecikme zammı olmak üzere toplam 81.294.411.687 TL davacının borcu bulunduğu görüşü bildirilmiş, Muhalif üye... Tarafından düzenlenen muhalefet görüşünü içerir 15.12.2005 tarihli asıl ve 15.03.2005 tarihli Ek rapora göre yapılan işler için uygulanması gereken asgari işçilik Oranı % 6 kabul edilerek yapılan hesaplama sonucu, davalı Kuruma yapılması gereken işçilik bildiriminin 27.646.031.297 TL olduğu kuruma bildirilen 2.766.508.685 TL düşüldükten sonra 24.879.522.612 TL eksik olduğu bu eksik işçilik nedeni ile 8.832.230.527 TL prim ve 51.403.581.668 TL 30.03.2002 tarihine kadar hesaplanan gecikme zammı olmak üzere toplam 57.483.851.232 TL davacının borcu bulunduğu görüşü bildirdiği görülmektedir.
+Mahkemece 16.12.2005 tarihli üç kişilik bilirkişi heyeti raporundaki çoğunluk görüşüne göre karar verilmesi gerekirken, gerekçesi açıklanmadan muhalif üye... tarafından 15.12.2005 tarihli asıl ve 16.03.2006 tarihli ek muhalefet görüşü esas alınarak çoğunluk görüşüne aykırı olarak karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K’nun 438/7.maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle, hüküm fıkrasının tamamen silinerek yerine “1-Davanın kısmen Kabulü ile, SSK Şanlıurfa Sigorta İl Müdürlüğü’nün 04.03.2002 gün ve 04810 sayılı kararın konu eksik işçilik bildirilmesi nedeniyle davacı işverenin kuruma: 12.584,27.YTL Prim ve 68.710,13.YTL gecikme zammı olmak üzere toplam 81.294,41. YTL borcu olduğu anlaşılmakla, 1.908,29.YTL prim ve 15.636,64.YTL gecikme zammı olmak üzere toplam 17.544,93.YTL sine ilişkin işlemin iptaline, bu miktardan 10.725,80 YTL sine 30.10.2003; 6.513,82 YTL sine 30.06.2003 tarihinden itibaren yasal faizi ile
+birlikte olmak üzere toplam 17.544,93 YTL nin davalı Kurumdan istirdadına ve davacıya verilmesine, davacının fazlaya ilişkin isteğinin REDDİNE,
+2-Davalı Kurum harçtan muaf olduğundan davalı Kurumdan harç alınmasına yer olmadığına,
+3-Davacının dava açarken yatırmış olduğu 1.083,00 YTL peşin harçtan davanın kısmen reddi nedeni ile 12.20 YTL Karar ve ilam harcının düşümüyle kalan fazla harcın karar kesinleştiğinde ve istek halinde davacıya iadesine,
+4-Kabul edilen miktar üzerinden karar tarihinde yürürlükte bulunan Avukatlık Asgari ücret tarifesi uyarınca hesaplanan 1.874,49 YTL nisbi vekalet ücretinin davalıdan alınıp davacıya verilmesine,
+5-Reddedilen miktar üzerinden aynı Tarife üzerinden hesaplanan 6.557,64 YTL nisbi vekalet ücretinin davacıdan alınıp davalıya verilmesine,
+6-Davacı tarafından harcanan 6 davetiye gideri 16.000.000 TL dosya gönderme ücreti 500.000 TL, bilirkişi ücreti 1.725.000.000. TL ve temyiz posta gideri 12.000.00 TL, talimat davetiye gideri 52.500.000 TL keşif talimat masraf ve gider toplam 1.110.600.000 TL ve 300.000.000.TL EK bilirkişi ücreti toplamı olan 3.216.600.000 TL yargılama giderinden kabul ve red oranları gözetilerek 643.200.000 TL nin davalıdan alınarak davacıya verilmesine geri kalan miktarın davacı üzerinde bırakılmasına,
+7-Davalının yaptığı 12.000.000.TL temyiz posta masrafından kabul ve red oranları gözetilerek 9.600.000 TL sinin davacıdan alınarak davalıya verilmesine geri kalan miktarın davalı Kurum üzerine bırakılmasına,” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekliyle ONANMASINA, 01.12.2008 gününde oybirliğiyle karar verildi.
