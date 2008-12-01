@@ -1,0 +1,15 @@
+(Kapatılan)20. Hukuk Dairesi 2008/12261 E. , 2008/16926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ve müdahil gerçek kişiler tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacılar ve müdahil gerçek kişiler, dava dilekçelerinde sınırlarını bildirdikleri ... Köyü ... mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adlarına tescilini istemişlerdir. Orman Yönetimi davaya müdahil olmuştur. Mahkemece, davacı ve müdahil davacı gerçek kişilerin davasının reddine, ... bilirkişi krokisinde (A) ile gösterilen 75150 m2 ve (B)=2990 m2 yüzölçümündeki bölümler hakkında müdahil Orman Yönetiminin davasının kabulü ile orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ve müdahil gerçek kişiler tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır. Genel arazi kadastrosu işlemi 09.04.1960-09.05.1960 tarihleri arasında ilan edilmiş ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, çekişmeli taşınmazlara bitişik ve yakın komşu olan bir çok taşınmaz hakkında açılan tescil davalarında verilen kararların Dairece yapılan temyiz incelemesi sırasında, 1987 - 1990 yılları arasında yapılan keşiflerde dava konusu yerlerin kimsenin zilyetliğinde olmayan dağlık-taşlık ve çalılık yerler olarak gösterildiği, keşif tarihleri ve davanın açıldığı tarih gözönünde bulundurulduğunda taşınmazlar üzerinde davacı taraf zilyetliğinin kazandırıcı zamanaşımı süresinde ulaşmadığı bir yana, taşınmazların yakın tarihli amenajman haritalarında da bozuk baltalık orman olarak gözüktüğü ve bu nitelikteki taşınmazın zilyetlikle de kazanılacak yerlerden olmadığı, uzman orman bilirkişisi tarafından düzenlenen raporda, memleket haritasında ve ... fotoğraflarında biri birinin devamı olup, aynı nitelikte bulunan ve taşınmazların yüksek eğimli bölümlerinin orman
+-2-
+2008/12261 - 16926
+
+sayılan ve ormanın devamı ve orman bütünlüğü içinde kabul edilmesi gereken düşük eğimli bölümlerinin ise orman sayılmayan yerlerden olduğunun belirtilmesinin açık çelişki olduğu ve mahkemece bilirkişi raporuna bu nedenle değer verilmeyerek taşınmazın orman niteliğinde Hazine adına tesciline karar verilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 01/12/2008 gününde oybirliği ile karar verildi.
