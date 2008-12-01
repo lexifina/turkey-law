@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/15811 E. , 2008/16923 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ile müdahil Hazine ve davalı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 120 ada 6 parsel sayılı 16000 m2 yüzölçümündeki taşınmaz hakkında Orman Yönetimi tarafından kısmi ilan süresi içinde orman tespit ve sınırlandırılmasına itiraz dava açılması nedeniyle ... hanesi boş bırakılarak tesbit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmış, Hazine aynı iddia ile davaya müdahil olmuştur. Mahkemece davanın kısmen kabulüne ve dava konusu parselin (B)=12265 m2 bölümünün orman niteliği ile Hazine, (A)=3735 m2 bölümünün davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi ile müdahil Hazine ve davalı ... vekili tarafından temyiz edilmiştir.
+Dava, orman ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada (A)=3735 m2 bölümünün orman sayılmayan, (B)=12265 m2 bölümünün orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimi ve gerçek kişiye ayrı ayrı yükletilmesine, Hazineden harç alınmasına yer olmadığına 01/12/2008 gününde oybirliği ile karar verildi.
