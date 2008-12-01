@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/5411 E. , 2008/7750 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 130 ada 12 parsel sayılı 6.574.862,67 metrekare yüzölçümündeki taşınmaz mera vasfıyla sınırlandırılmıştır. Davacı ... ve arkadaşları, yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın bazı bölümlerinin adlarına tescili istemiyle dava açmışlardır. Yargılama sırasında ... ise kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda; davaların reddine, çekişmeli taşınmazın tespit gibi mera vasfıyla sınırlandırılmasına karar verilmiş; hüküm, davacılar ..., ..., ..., ..., ..., ..., ... ve müdahil ... vekili, davacılar ... ve ...vekili, davacı ..., davacı ... mirasçısı ... ile davacı taraf yararına olmak üzere davalı ... Köyü Tüzel Kişiliğini temsilen köy muhtarı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 01.12.2008 gününde oybirliği ile karar verildi.
