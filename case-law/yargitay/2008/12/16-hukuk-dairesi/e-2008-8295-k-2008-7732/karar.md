@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/8295 E. , 2008/7732 K.
+
+"İçtihat Metni"MAHKEMESİ : TRABZON İCRA MAHKEMESİ
+
+Yedieminlik görevini suistimal suçundan sanık ...’un beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+1- Sanığın üzerine atılı suç 2004 sayılı İcra ve İflas Kanunu’nun 336/a maddesinde düzenlenerek yaptırım ... alınmış iken, 1.6.2005 tarihinde Mükerrer Resmi Gazetede yayımlanarak yürürlüğe giren 5358 sayılı Yasa’nın 23. maddesiyle mülga edilmekle birlikte, yedieminlik görevini suistimal suçu aynı tarihte yürürlüğe giren 5237 sayılı TCK’nun 289. maddesinde düzenlendiği, dolayısıyla fiilin suç olmaktan çıkarılmasının söz konusu olmadığı, isnat edilen suçun yeni yasanın yürürlüğe girmesinden sonra işlendiği de dikkate alındığında, mahkemece durma kararı verilerek iddianame düzenlenmesi için dosyanın C.Başsavcılığına gönderilmesi gerekirken, davaya devamla sanığın beraatine karar verilmesi,
+2- Hükmün esasını oluşturan kısa kararı ihtiva eden duruşma tutanağının dosya içerisinde buludurulmayarak temyiz incelemesinin olanaksız kılınması yasaya aykırı olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün, istem gibi BOZULMASINA, 01.12.2008 gününde oybirliğiyle karar verildi.
