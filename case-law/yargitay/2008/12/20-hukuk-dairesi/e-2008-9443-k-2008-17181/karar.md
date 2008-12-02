@@ -1,0 +1,19 @@
+(Kapatılan)20. Hukuk Dairesi 2008/9443 E. , 2008/17181 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Köy Tüzelkişiliği vekili ile katılan davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davaya konu taşınmaz kadastro sırasında ... Köyü 101 Ada 29 Parsel sayılı taşınmaz, 3.785,35 m² yüzölçümü ile belgesiz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir. Davacı köy tüzel kişiliği ... veRutik Mevkiinde bulunan çekişmeli taşınmazın önceden ... Köyünü oluşturan dokuz aile olan ... ..., ... ..., ..., ..., ... ..., ... ..., ... ... ..., ... ve ... ... adlarına tapuda kayıtlı bulduğu ve ... Köyünün ortak malı olduğunu ileri sürerek ... Köyü tüzel kişiliği adına tescili istemiyle dava açmıştır.
+Yargılama sırasında Orman Yönetimi dava konusu parselin orman sayılan yerlerden olduğundan orman niteliği ile hazine adına tescili istemiyle 3402 Sayılı Yasanın 26/D. maddesi gereğince davaya katılmıştır.
+Mahkemece davacı ve katılan davacının davasının REDDİNE; çekişmeli taşınmazın, tespit gibi tapuya tesciline, karar verilmiş, hüküm davacı ... KÖYÜ TÜZEL KİŞİLİĞİ vekili ile katılan davacı ... YÖNETİMİ tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 sayılı yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılmayan yerlerden olduğu anlaşıldığına ve taşımazın tespit tarihinden önce 20 yılı aşkın süredir davalının gecikmesiz aralıksız ... sıfatıyla zilyetliğinde olduğu, davacı ... Köyü Tüzel Kişiliğinin dayandığı Ömerkan Nahiyesi Miştin Köyü Keferdide mevkiinde, ... tarla cinsli T.EVVEL 1316 D. Tarih 4 sayılı 80 dönüm yüzölçümlü, imar yoluyla ... Oğlu ... ,... Oğlu ...,... Oğulları ... ,...,... ve ... Oğlu ... ve ... Oğlu ... ve ... Oğlu ... Ve ... Ve ... ... adına kayıtlı, doğusu, genel yol, batısı, ... toprağı kuzeyi, Faki toprağı güneyi, ... toprağı sınırlı tapu kaydının çekişmeli parsele uymadığı
+
+-2-
+2008/9443-17181
+
+gibi, tapu kaydı maliklerinin davacı köy Tüzel Kişiliğinin miras bırakanı olmadığı ve davacı köy tüzelkişiği veya tapu maliki mirasçılarının taşınmaz üzerinde zilyetliğinin bulunmadığı, davalının zilyetliği ve tapu kaydının 1316 (1900) tarihli olması insan ömrü ile ve maliklerin ölüm tarihleri göz önünde bulundurulduğunda, dayanılan tapu kaydının 3402 Sayılı Yasanın 13/B-c. maddesi gereğince yasal değerini yitirmiş olması nedeniyle kaydın taşınmaza ait olduğu bir an için kabul edilse bile, tapu kaydına değer verilemeyeceği göz önünde bulundurularak davacı ... Köyü Tüzel Kişiliği ve katılan ... Yönetiminin davasının reddine ve çekişmeli parselin tespit gibi davalı adına tesciline karar verilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 02/12/2008 günü oybirliği ile karar verildi.
