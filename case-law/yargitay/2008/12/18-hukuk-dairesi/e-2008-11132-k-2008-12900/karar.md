@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/11132 E. , 2008/12900 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde davacıya ait bağımsız bölüm numarasının tapuda düzeltimi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Mahkemece geri çevirme kararının gereği yerine getirilmeyerek dosya iade edilmiştir. Dairenin geri çevirme kararına konu olan davalılardan ... 'e dava dilekçesinin tespit edilen adresine geçerli bir tebligat yapılmaksızın usulsüz olarak Tebligat Yasasının 35. maddesine göre tebliğ edilmesi nedeniyle gerekçeli karar tebliğinin aynı madde uyarınca yapılan tebligatı yasaya aykırı olduğundan, davalı ... Karaca adına çıkartılan dava dilekçesi, Tebligat Yasasının 21. maddesine göre tebliğ edilmiş ise de bilgi veren kapıcı imzasının tebliğ belgesinde yer almaması nedeniyle bu tebligat ve dolayısıyla buna dayalı olarak Tebligat Yasası 35. maddeye göre yapılan gerekçeli karar tebliği usulsüz olduğundan; davalı Şefika ...'ın adına çıkartılan gerekçeli karar tebligatı aynı zamanda davalı olan oğlu ... ...'a tebliğ edilmiş ise de dosyadaki adres bilgileri incelendiğinde davalı ...'ın 13, ... ...'ın ise 14 no.lu bağımsız bölümlerde ikamet ettiği, dolayısıyla aynı adreste birlikte oturmadıkları, bu nedenle yapılan tebligatın geçersiz olduğu anlaşıldığından, adı geçen her üç davalıya Tebligat Yasası ve Tüzüğün öngördüğü yöntemlere uygun olarak gerekçeli kararın tebliği ile alınacak tebliğ belgelerinin yasaya uygunluğu denetlenip dosya içerisine konulduktan sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın tekrar mahkemesine GERİ ÇEVRİLMESİNE, 04.12.2008 gününde oybirliğiyle karar verildi.
