@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2008/17982 E. , 2008/21677 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Manisa 1. İcra Mahkemesi
+TARİHİ : 12/02/2008
+NUMARASI : 2007/591-2008/64
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 15.05.2008 tarih, 7368-10262 sayılı daire ilamının müddeti içinde tashihen tetkiki şikayetçi vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun e ihale bedelinin %10'u or134/2.maddesinde ihalenin feshini isteyebilecek ilgililer sınırlı olarak sayılmıştır. Bunlar "satış isteyen alacaklı, borçlu, tapu sicilindeki ilgililer ve pey sürmek suretiyle ihaleye iştirak edenler"dir. Şikayetçi şirket, Manisa 3.İcra Müdürlüğü'nün 2004/893 esas sayılı takip dosyasının alacaklısı olup, satışı yapılan taşınmaz üzerindeki haczi, İİK'nun 106 ve 110.maddeleri gereğince düşmüş olduğundan "ilgili" sıfatı kalmamıştır. Bu durumda mahkemece hiç bir işlem yapılmaksızın başvurunun aktif husumet yokluğu nedeniyle reddine karar verilmesi gerekirken, yazılı gerekçe ile işin esasına da girilerek istemin reddi ve adı geçenin para cezası ile sorumlu tutulması isabetsiz olup, kararın bu nedenlerle bozulması gerekir ise de; ancak yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından ve sonuçta da istem reddedildiğinden mahkemece hükmedilen para cezasının karar metninden çıkartılarak kararın düzeltilerek onanması yerine doğrudan onandığı anlaşılmakla, şikayetçi vekilinin karar düzeltme istemini kabulü gerekmiştir.
+SONUÇ : Şikayetçi vekilinin karar düzeltme isteminin kısmen kabulü ile Dairemizin 15.05.2008 tarih ve 2008/7368 E, 2008/10262 K. sayılı onama kararının kaldırılmasına, Manisa İcra hukuk Mahkemesi'nin 12.02.2008 tarih ve 2007/591 E., 2008/64 K. sayılı kararının hüküm bölümünün para cezası ile ilgili 2 no'lu bendinin (İİY'nın 134/2 maddesi gereğincanındaki 90.100,00 YTL para cezasının şikayetçiden alınarak hazineye gelir kaydına) sözcüklerinin karar metninden çıkarılmasına, kararın düzeltilen bu şekli ile İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına mahal olmadığına, 04.12.2008 gününde oybirliğiyle karar verildi.
