@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/3504 E. , 2008/11981 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalı arasında 13.12.1999 tarihli Mali Müşavirlik Danışmanlık Ücret Sözleşmesi imzalandığını müvekkilinin 2000 ve 2001 yıllarına ilişkin olarak davalıdan ücret alacağı bulunduğunu bu alacağın tahsili için girişilen takibe davalının haksız olarak itiraz ettiğini belirterek itirazın iptali ile %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, taraflar arasında geçerlilik süreleri birer yıl olan Mali Müşavirlik ve Danışmanlık Sözleşmesi imzalandığı, taraflar arasındaki son sözleşmenin 2000 yılında imzalandığı ve bu sözleşmede ücretin 8.000 USD olarak belirlendiğini, ancak davacının kendisinde bulunan matbu sözleşme üzerinde de tahrifat yaparak müvekkilinden fahiş miktarda ücret talep ettiğini müvekkili şirketin 29.03.2001 tarihli sahte evrak nedeniyle davacı hakkında İstanbul C.Başsavcılığına şikayette bulunulduğunu öne sürerek davanın reddi ile %40 tazminata karar verilmesini istemiştir.
+Mahkemece yapılan yargılama sonunda, taraflar arasında danışmanlık sözleşmesi imzalandığı,davacının sözleşmede belirlenen miktarın olan 8.000 USD’nin önüne (1) rakamının ilave etmek suretiyle evrakta sahtecilik yaptığı, davacının fazla talep ettiği miktar yönünden takibinde kötüniyetli olduğu gerekçesiyle davanın kısmen kabulüyle taraflar yararına tazminata karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 04.12 .2008 gününde oybirliğiyle karar verildi.
