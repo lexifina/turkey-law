@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/2444 E. , 2008/7824 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Davanın taraflarından ..., ... , ..., ..., ...’e mahkeme kararının tebliğine ilişkin dosyada belge veya bilgi bulunmamaktadır. Adı geçenlere mahkeme kararı tebliğ edilmiş ise tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması, aksi halde kendilerine, ölü iseler mirasçılarına usulen karar tebliğ edilerek temyiz sürelerinin beklenmesi,
+1- Çekişmeli taşınmazın tespit (1969 tarihli ilk tespit) dayanağı ... Köyü 1942 tarih 129, 1943 tarih 127, Ağustos 1943 tarih 129, Temmuz 1946 tarih 44, Mart 1955 tarih 162, Mart 1964 tarih 21, Nisan 1964 tarih 80, Mayıs 1964 tarih 109 numaralı tapu kayıtlarının revizyon görüp görmedikleri de araştırılarak bu kayıtların tesisinden itibaren tüm tedavüllerinin, varsa tescil krokilerinin ve revizyon gördüğü parsellere ait kadastro tespit tutanaklarının onaylı örneklerinin,
+2- Çekişmeli taşınmaz ile Ağustos 1943 tarih 129, Temmuz 1946 tarih 44, Mart 1955 tarih 162, Mart 1964 tarih 21, Nisan 1964 tarih 80, Mayıs 1964 tarih 109 numaralı tapu kayıtlarının revizyon gördüğü taşınmazları ve bu taşınmazları dıştan çevreleyen komşu parselleri birlikte gösterir birleşik kroki ve komşu parsellere ait kadastro tespit tutanakları ile varsa dayanakları kayıt ve belgelerin bütün tesis ve tedavüllerinin celbi ile dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 05.12.2008 gününde oybirliğiyle karar verildi.
