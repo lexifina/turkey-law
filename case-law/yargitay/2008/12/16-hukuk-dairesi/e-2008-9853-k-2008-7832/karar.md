@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9853 E. , 2008/7832 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 211 ada 73 parsel sayılı 9.690,73 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle 2/3 hissesi ..., 1/3 hissesi ... adına olmak üzere tespit edilmiştir. Davacı ... , yasal süresi içerisinde satın alma nedeniyle ... yerin 2000 metrekarelik kısmının davalıya, kalan kısmın ise kendisine ait olduğu iddiası ile dava açmıştır. Yargılama sırasında ... n intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak ... taşınmazın 2000 metrekaresinin davalıya, kalan kısmın kendisine ait olduğu iddiası ile davaya katılmıştır. Mahkemece yapılan yargılama sonunda, davanın kısmen kabulüne ve çekişmeli parselin 9.11.2005 tarihli bilirkişi raporunda belirtildiği üzere 4000 metrekaresinin davalı ..., 5.690.73 metrekarelik kısmının ise davacı ... adına tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 05.12.2008 gününde oybirliği ile karar verildi.
