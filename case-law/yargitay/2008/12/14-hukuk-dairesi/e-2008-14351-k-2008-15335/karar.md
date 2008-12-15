@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/14351 E. , 2008/15335 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 16.08.2004 gününde verilen dilekçe ile T.M.K.nun 724.maddesince temliken tescil, karşı dava ile davacılar ... vd. tarafından davalı ... aleyhine 13.09.2004 günlü dilekçe ile müdahalenin meni istenmesi üzerine yapılan duruşma sonunda; 27.12.2007 günlü karar ile tescil davasının reddine, karşı davanın kabulüne dair verilen hükmün davacı-karşı davalı ... tarafından temyizi üzerine, mahkemece, temyiz eden ...'in adli yardım talebinin reddi ile temyiz masraflarını ödemediğinden HUMK.nun 434/3.maddesince temyiz talebinin reddine dair verilen 12.05.2008 günlü ek kararın Yargıtayca incelenmesi davacı-karşı davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Hükmü temyiz eden tarafa mahkeme muhtırasının tebliğ edildiği ve verilen sürede harç ve masrafların ödenmediği anlaşılmaktadır. Mahkemece bu yön saptanmak suretiyle verilen temyiz isteminin reddine ilişkin 12.05.2008 günlü ek kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 15.12.2008 tarihinde oybirliği ile karar verildi.
