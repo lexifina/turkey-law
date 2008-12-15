@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/16524 E. , 2008/17554 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Orman Yönetimi ve Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacılar vekili, 14/03/2001 tarihli dava dilekçesinde sınırlarını bildirdikleri ... Kasabası Merkez Mahallesinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, 20/05/2002 tarihli ... bilirkişi krokisinde (A) harfiyle gösterilen 1037.39 m2 yüzölçümündeki taşınmaz hakkındaki davanın kabulü ile davacı ... mirasçıları adına tapuya tesciline karar verilmiş, hüküm davalılar Orman Yönetimi ve Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 12/08/1987 tarihinde ilanı yapılıp 13/02/1988 tarihinde kesinleşen orman kadastrosu bulunmaktadır. Genel arazi kadastrosu işlemi 06/08/1956 tarihinde yapılmış ve sonuçları 07/06/1957 tarihinde ilan edilmiş ve kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişiler yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 15/12/2008 gününde oybirliği ile karar verildi.
