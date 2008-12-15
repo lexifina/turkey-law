@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/12849 E. , 2008/17482 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 13.04.22007 gün ve 2007/3098-4987 sayılı bozma kararında özetle: "orman bilirkişi raporunda çekişmeli taşınmazın orman sayılmayan yerlerden olduğu açıklanmış ise de dairemizin geri çevirme kararı üzerine mahkemece ,yöreye ait eski tarihli memleket haritası ve ... fotoğrafları getirtilmiş ve hükme dayanak yapılan raporları düzenleyen orman ve ... bilirkişiden ayrı ayrı ek rapor alınmıştır. ... ve orman bilirkişi tarafından düzenlenen ek raporda; 1959, 1974 ve 2000 tarihli memleket haritaları ile çekişmeli taşınmazın kadastro paftası ölçekleri eşitlenerek yöntemine uygun biçimde yapılan uygulama sonucunda çekişmeli taşınmazın yeşil renkli orman sayılan alanda, 2000 tarihli memleket haritasında ise açık renkli alanda gözüktüğü belirlenmiştir. Bu durumda, orman bilirkişinin hükme dayanak alınan raporunda 2000 tarihli memleket haritasını uyguladığı anlaşılmaktadır. Dava tarihinden önce kesinleşen orman kadastrosunun bulunmaması halinde yöreye ait en eski tarihli memleket haritası ve ... fotoğrafları getirtilerek orman araştırmasının yapılması" gerektiğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu parselin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 15/12/2008 gününde oybirliği ile karar verildi.
