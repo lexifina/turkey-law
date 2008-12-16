@@ -1,0 +1,18 @@
+(Kapatılan)20. Hukuk Dairesi 2008/9013 E. , 2008/17609 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil ile elatmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişiler vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Hazine, ... Köyü 126 parsel sayılı 29440 m2 yüzölçümündeki taşınmazın orman tahdit sınırları içinde iken yapılan 2/B uygulaması ile Hazine lehine orman sınırları dışına çıkarıldığını ve halen eylemli orman niteliğinde olduğunu ileri sürerek, davalı adına olan tapu kaydının iptali ile taşınmazın orman niteliğinde Hazine adına tescili ve taşınmaza davalının el atmasının önlenmesi istemiyle dava açmıştır. Mahkemece davanın reddine karar verilmiş, hüküm Hazine vekili tarafından temyiz edilmekle, Yargıtay 20.Hukuk Dairesinin “12/6/2006” gün ve “2006/6255-8207 E.K.” Sayılı bozma kararıyla “Dosyada mevcut bilirkişi raporundan taşınmazın 1939 yılında 3116 Sayılı Yasaya göre yapılan orman tahdidine göre orman sınırları içinde orman olduğu ve 1989 yılında yapılan ve kesinleşen 2/B uygulaması ile orman sınırları dışına çıkarıldığı ve taşınmazın 10-12 yıldır kullanılmadığı; üzerinde ..., kuşburnu, yabani ..., laden ve otsu bitkilerin bulunduğunun bildirildiği, 6831 Sayılı Yasanın 2/B maddesi hükmüne göre “31/12/1981 tarihinden önce bilim ve ... bakımından orman niteliğini tam olarak kaybetmiş yerlerden; tarla, bağ, bahçe, meyvelik, zeytinlik, fındıklık, fıstıklık (antep fıstığı, ... fıstığı) gibi çeşitli ... alanları veya otlak, kışlak, yaylak gibi hayvancılıkta kullanılmasında yarar olduğu tespit edilen araziler ile şehir, kasaba ve köy yapılarının toplu olarak bulunduğu yerleşim alanları, orman sınırları dışına çıkartılacağı,orman sınırları dışına çıkartılan bu yerler Devlete ait ise Hazine adına, hükmi şahsiyeti haiz amme müesseselerine ait ise bu müesseseler adına, hususi orman ise sahipleri adına orman sınırları dışına çıkartılacağı, çekişmeli taşınmazın, 1939 yılında Devlet Ormanı olarak sınırlandırılıp işlem kesinleştiğinden, önceki tapu kayıtları yasal değerini yitirdiği, devlet Ormanları, yasa gereği Hazine adına orman rejimi dışına çıkartılacağından, davacı Hazinenin davasının kabulü ile taşınmazın tapusunun iptali ile üzerinde mevcut bitki örtüsü Hazinenin davası ve 4999 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 11/5. maddesi hükmü gözönünde bulundurularak orman niteliği ile Hazine adına tapuya tesciline karar verilmesi gereğine değinilmiştir".
+Mahkemece bozmaya uyularak, davanın kabulüne ... Köyü 126 parsel sayılı taşınmazın tapu kaydının iptali ile orman olarak hazine adına tesciline karar verilmiş hüküm davacı gerçek kişiler vekili tarafından temyiz edilmiştir.
+Dava konusu ... Köyü 126 parsel sayılı 29440 m2 yüzölçümündeki taşınmaz, yörede 1961 yılında yapılan genel arazi kadastrosu sırasında Nisan 1945 tarih 160 numaralı tapu kaydına dayanılarak ... adına tespitte tescil edilmiştir.
+
+-2-
+2008/9013-17609
+
+Dava tapu iptali ve tescili ile el amanın önlenmesi niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede ilk orman tahdidi 1940 yılında 3116 Sayılı Yasaya göre yapılmış, daha sonra yapılan aplikasyon ve 2/B madde uygulaması 13.12.1989 tarihinde ilan edilerek kesinleşmiştir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 16/12/2008 gününde oybirliği ile karar verildi.
