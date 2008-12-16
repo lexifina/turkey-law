@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/12715 E. , 2008/17581 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 232 ada 60 parsel sayılı 6874,04 m2 yüzölçümündeki taşınmaz, ... 1959 tarih 27 nolu tapu kaydı ile bağ niteliğiyle kazandırıcı zamanaşımı zilyetliği nedeniyle ... Soydemir adına tesbit ve tescil edilmiş, daha sonra miras yoluyla davalılara intikal etmiştir. Davacı Hazine, taşınmazın 6831 Sayılı Yasanın 17/2. maddesi kapsamında ormaniçi açıklığı niteliğinde devletin hüküm ve tasarrufu altındaki yerlerden olduğu, tapusunun iptali ile Hazine adına tescili iddiasıyla dava açmıştır. Mahkemece davanın kabulüne ve dava konusu parselin tapusunun iptali ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 23.03.1973 tarihinde ilanı yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi beglere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada 6831 Sayılı Yasanın 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu ve 09.03.1954 tarihinde yürürlüğe giren 6333 Sayılı Yasa ile zilyetliğe dayalı tescil davalarında ilgili kamu tüzel kişisinin davada yasal hasım olacağı açıklanmış olup, davalı tarafın tutunduğu tapu kaydı senetsizden hasımsız olarak 21.08.1953 tarihinde oluştuğuna ve kesin hüküm teşkil etmeyeceğine göre, yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığından yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 16/12/2008 gününde oybirliği ile karar verildi.
