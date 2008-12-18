@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9918 E. , 2008/8055 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 476 parsel sayılı 1767.19 metrekare yüzölçümündeki taşınmaz iskan suretiyle oluşan tapu kaydı, tapu dışı, ifraz ve kazandırıcı zamanaşımı zilyetliği nedeniyle; 118 ada 33 parsel sayılı 3374.34 metrekare yüzölçümündeki taşınmaz ise iskan suretiyle oluşan tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... kızı ... ile ... evlatları ... ve ...adına tespit edilmiştir. Davacı ..., yasal süresi içinde annesi ...’e ait olan çekişmeli taşınmazlardaki payların 02.08.1988 tarihli ölünceye kadar bakma akdi gereğince adına tespiti gerektiği iddialarına dayanarak ve ...’in diğer mirasçılarını davalı göstererek dava açmıştır. Mahkemece tüm tespit maliklerinin mirasçılarına husumet yaygınlaştırılarak yapılan yargılama sonunda, davanın reddine ve çekişmeli parsellerin tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.12.2008 gününde oybirliği ile karar verildi.
