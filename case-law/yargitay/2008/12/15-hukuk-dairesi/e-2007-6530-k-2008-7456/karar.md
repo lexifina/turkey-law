@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2007/6530 E. , 2008/7456 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı ile davalılar ....San.Tic.A.Ş. ve ... Akaryakıt ve Servis İstasyonları Donatım Malz.San.Tic.Ltd.Şti. vekilleri tarafından istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, tazminat istemiyle açılmış, mahkemece ... A.Ş. ile ... Ltd.Şti. yönlerinden davanın kısmen kabulüne, ... A.Ş. hakkındaki dava atiye terkedildiğinden bu davalı yönünden karar verilmesine yer olmadığına, davalı sigorta şirketleri yönünden davanın reddine karar verilmiş, karar davacı vekiliyle davalılar ... A.Ş. ve ... Ltd.Şti. vekilleri tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı şirketin tüm, temyiz eden davalı şirketlerin aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddi gerekmiştir.
+2-Dava sözleşme ilişkisine dayanılarak açılmıştır. Davacı şirket davalı ... A.Ş. ile .. Ltd.Şti.ni dava açılmasından önce miktar gösterir, ödeme ister ihtarname göndererek BK’nın 101. maddesi uyarınca temerrüde düşürmemiştir. Adları yazılı olan davalı şirketler davanın açılmasıyla temerrüde düşürülmüşlerdir. Bu durumda, faizin dava tarihinden başlatılması gerekir. Mahkemece faizin kararda 20.10.2004, tavzih kararında ise 20.10.2000 tarihinden başlatılması doğru olmamıştır. Kararın bu yönden bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, kararın HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bendde açıklanan nedenlerle davacı şirketin tüm, temyiz eden davalı şirketlerin sair temyiz itirazlarının reddine, 2. bent uyarınca kararın hüküm fıkrası 4 nolu bendinin üçüncü satırında yer alan “20.10.2004” ve 21.06.2007 tarihli tavzih kararında yer alan “20.10.2000” tarihlerinin kararlardan çıkarılarak, yerlerine “10.08.2001 dava” rakam ve kelimesinin yazılmasına, kararın ve tavzih kararının değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 0,90 YTL temyiz ilam harcının temyiz eden davacıdan, bakiye 355,40 YTL temyiz ilam harcının temyiz eden davalılar ....San.Tic.A.Ş. ve Petromak ... ve Servis İstasyonları ....San.Tic.Ltd.Şti.nden alınmasına, 18.12.2008 gününde oybirliğiyle karar verildi.
