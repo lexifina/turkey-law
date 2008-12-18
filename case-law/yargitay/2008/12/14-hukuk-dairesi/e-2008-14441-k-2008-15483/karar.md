@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2008/14441 E. , 2008/15483 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 04.01.2002 gününde verilen dilekçe ile tapu iptal, tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 12.06.2008 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+HUMK.nun 409. maddesi uyarınca oturuma çağrılmış olan tarafların hiçbirisi gelmediği veya gelip de davayı takip etmeyeceklerini bildirdikleri takdirde dava yenilenince kadar dosyanın işlemden kaldırılmasına karar verilir. İşlemden kaldırıldığı tarihten başlanarak 3 ay içinde yenilenmeyen davalar açılmamış sayılır ve mahkemece bu hususta kendiliğinden karar verilerek kayıt kapatılır. İşlemden kaldırılmasına karar verilmiş ve sonradan yenilenmesine karar verilmiş dava ilk yenilemeden sonra bir defadan fazla takipsiz bırakılamaz. Aksi durumda yine davanın açılmamış sayılmasına karar verilir.
+Somut olayda; 15.05.2003 ve 21.10.2003 tarihlerinde dosyanın işlemden kaldırılmasına karar verilmiş ve yenilendikten sonra 09.02.2006 tarihinde de takipsiz bırakılmıştır. Görülüyor ki; işlemden kaldırılmasına karar verilerek yenilenen dava ilk yenilenmesinden sonra birden fazla takipsiz bırakılmış bulunmaktadır. Mahkemece anılan yasa hükmünün 5. fıkrasının uygulanarak davanın açılmamış sayılmasına karar verilmesi gerekirken esasla ilgili hüküm kurulması doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 18.12.2008 tarihinde oybirliği ile karar verildi.
