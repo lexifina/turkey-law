@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/12929 E. , 2008/17838 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı Hazine adına tarla niteliği ile tapuda tallıtı omar Salkımlı Köyü 292 parsel sayılı 11.000 m2 yüzölçümündeki taşınmazın 20 yıldan fazla zilyetliğinde bulunduğunu belirterek tapu kaydının iptali ile adına tesciline karar verilmesini talep etmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı gerçek kişi tarafından esasa, davalı Hazine tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava, tapu iptali ve tescil istemine ilişkindir.
+Toplanan deliller, tüm dosya kapsamından daha önce çekişmeli 292 parsele yönelik olarak Hazine tarafından açılan tapu iptali ve tescil davasında sulh hukuk mahkemesinin 06.11.1997 tarih 1992/35-211 sayılı kararı ile çekişmeli taşınmazın fundalık ve çalılık niteliğinde olduğu kabul edilerek bu niteliği ile Hazine adına tapuya tescile karar verildiği, kararın kesinleştiği ve Hazine adına tapu kaydının oluştuğu, davacı ile sulh hukuk mahkemesinin 1992/35-211 sayılı dosyasındaki “ ...”in aynı kişi olduğu, kararın davacının Bursa’daki adresine tebliğ edildiği, ayrıca uzman bilirkişilerce resmi belgelere dayalı olarak yapılan uygulama sonucunda da çekişmeli taşınmazın öncesi itibari ile orman sayılan yerlerden olduğu, bu nitelikteki yerlerin zilyetlikle kazanılamayacağı gibi zaten davacının zilyetliğinin de zaten söz konusu olmadığı anlaşılmakla, mahkemece davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının gerçek kişiye yükletilmesine, Hazinedin harç alınmasına yer olmadığına 18/12/2008 gününde oybirliği ile karar verildi.
