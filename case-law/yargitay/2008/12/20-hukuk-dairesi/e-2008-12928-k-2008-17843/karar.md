@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/12928 E. , 2008/17843 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişi ile davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili tarafından, davalılar aleyhine açılan davada Ormanlı Köyü 756 parsel sayılı 4840 m2 yüzölçümündeki orman niteliği ile Hazine adına tapuda kayıtlı olan taşınmaz ile bitişiğindeki tapulama harici bırakılan taşınmazın yörede 20 yıldan fazla zilyetliği bulunduğunu belirterek adına tescilini talep etmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı gerçek kişi tarafından esasa ilişkin olarak, davalı Hazine tarafından ise vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava, tapu iptali ve tescil davası niteliğindedir.
+Toplanan deliller, uzman bilirkişi raporları ve tüm dosya kapsamından çekişmeli (A) harfli 1948.74 m2’lik taşınmazın 756 parsel sayılı taşınmazın içinde kaldığı, bu parsele yönelik olarak Orman Yönetiminin açmış olduğu kadastro tespitine itiraz davası sonucunda kadastro mahkemesinin 1986/352-257 sayılı kararı ile çekişmeli taşınmazın orman sayılan yerlerden olduğu hususunun kabul edilerek orman niteliği ile Hazine adına tapuya tescili yolunda hüküm kurulduğu, bu ilamda (davacı gerçek kişi taraf değil ise de) çekişmeli taşınmazın orman olma olgusunun saptandığı, çekişmeli B ve B1 harfli 3545.20 m2 ve B1 harfli 811.68 m2’lik taşınmazların ise Çoruh Nehri ... yatağı olarak tescil harici bırakıldığı, tüm çekişmeli taşınmazların resmi belgelere dayalı olarak yapılan incelemede ormanlık alanda kaldığı saptanarak davanın reddine karar verilmesinde ve davanın sebebinin aynı olması nedeniyle davalılar yararına tek vekalet ücreti takdir edilmesinde isabetsizlik bulunmadığından tüm temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda yazılı onama harcının gerçek kişiye yükletilmesine, Hazineden harç alınmasına yer olmadığına 18/12/2008 gününde oybirliği ile karar verildi.
