@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1253 E. , 2008/8103 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- ... Köyünde yapılan ... Tevzii Komisyonu çalışmaları sonucu çekişmeli 1 ada 50 sayılı parselin belirtmeliğin hangi parseli olduğu belirlenerek bu parsele ilişkin belirtmelik tutanakları, tablendikatif ve tevzii paftasının
+2- Adana 4. Asliye Hukuk Mahkemesi’nin 1963/559 esas, 1964/579 karar sayılı ve 1966/338 esas, 1967/268 karar sayılı, Adana 3. Asliye Hukuk Mahkemesi’nin 1985/587 esas, 1993/1083 karar sayılı, Adana 2. Asliye Hukuk Mahkemesi’nin 1988/358 esas, 1990/544 karar sayılı dava dosyalarının,
+3- Davacılar dayanağı tapu kayıtlarının revizyon gördüğü 1 ada 1, 23, 24, 25, 26, 32, 41, 51, 57, 76, 77, 78, 79, 81, 170, 189,196, 204, 205, 206, 207 sayılı parseller ile 2 ada 3, 78, 79, 99, 124, 125, 128, 129, 130, 131, 134, 135, 136, 137, 143 ve 149 sayılı parseller, 3 ada 1, 3, 4, 5, 6, 7, 8, 9, 10, 11 ve 12 sayılı parseller, 4 ada 1 sayılı parsellere ait kadastro tutanaklarının onaylı örneklerinin ve kadastro sonucu ya da mahkeme kararı ile oluşan tapu kayıtlarının, ayrıca tapu kaydı mahkeme kararı ile oluşan parsellere ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin celbi ile dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 19.12.2008 gününde oybirliğiyle karar verildi.
