@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/8660 E. , 2008/8131 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 106 ada 24, 27, 30, 35, 37, 39, 43, 50, 53, 55, 61, 63 ve 78 parsel sayılı 1750,06, 43850,75, 2507,08, 13485,48, 2561,03, 1625,53, 2225,35, 7473,44, 17265,37, 9372,88, 1864,70, 2516,26 ve 14819,24 metrekare yüzölçümündeki taşınmazlar davalılar ..., ..., ... , ..., ... ve ... ile dava dışı ... ve ... ... adına, 106 ada 28 parsel sayılı 3659,67 metrekare yüzölçümündeki taşınmaz ise dava dışı ..., ... ve ...adına tespit edilmiştir. Davacı ..., yasal süresi içinde çekişmeli taşınmazların mera olduğu iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda; 106 ada 24, 27, 30, 35, 37, 39, 43, 50, 53, 55, 61, 63 ve 78 sayılı parsellere yönelik davanın reddine, 106 ada 28 sayılı parsele yönelik davanın ise husumet nedeniyle reddine ve çekişmeli taşınmazların tesbit gibi tescillerine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 19.12.2008 gününde oybirliği ile karar verildi.
