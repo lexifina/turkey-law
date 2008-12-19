@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2008/3811 E. , 2008/7474 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Dava, eser sözleşmesine dayalı alacağın tahsili istemiyle yapılan takibe vakî itirazın iptâline ilişkindir. Davalı reddini savunmuş, mahkemenin kabule dair kararı davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle davalı adına sözleşmeyi imzalayan ...’un daha sonra şirketten ayrıldığına dair gazete ilânının davalı tarafından yaptırıldığının anlaşılmasına göre aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları reddedilmelidir.
+2-Takip talebinde asıl alacağa 400,00 YTL işlemiş faiz de katılmak suretiyle toplam alacağın faiziyle ödenmesi istenilmiştir. Muaccel bir alacağa faiz yürütülmesi için alacak miktarı belirtilerek istenilmek suretiyle borçlunun usulen temerrüde düşürülmesi gerekir (BK’nın 101/I. md.). Davalı borçlunun takipten önce temerrüde düşürüldüğü kanıtlanamadığına göre işlemiş faiz alacağının dayanağı olmadığı gibi faize faiz yürütülecek şekilde istemde bulunulduğu gözetilmeksizin takibin aynen devamına karar verilmiş olması da BK’nın 104/son maddesine aykırı olmuştur. Kararın bu nedenlerle bozulması gerekir ise de düşülen hatanın giderilmesi yeniden yargılamaya ihtiyaç göstermediğinden hükmün HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda (1.) bendde açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, (2.) bent uyarınca hüküm bendinin ikinci fıkrasında yeralan “takibin asıl alacak tutarı 2.902,80 YTL üzerinden devamına, fazlaya ilişkin istemin reddine”, kelime dizininin yazılmasına, yine hüküm fıkrasının birinci satırına “davacının” kelimesinden sonra gelmek üzere “kısmen” kelimesinin yazılmasına ve hükmün değişik bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 133,70 YTL temyiz ilam harcının temyiz eden davalıdan alınmasına, 19.12.2008 gününde oybirliğiyle karar verildi.
