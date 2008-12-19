@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2008/5349 E. , 2008/12280 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün taraf vekillerince duruşmalı olarak temyiz edilmesi üzerine ilgililere ... kağıdı gönderilmişti. Belli günde davalı vek.Av. ... gelmiş, diğer taraftan kimse gelmemiş oduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı ile davalı arasında, 12.08.2005 tarihli danışmanlık sözleşmesi imzalandığı davalının sözleşmeyi 5.9.2005 tarihinde feshettiği konularında uyuşmazlık bulunmamaktadır.
+Dava sözleşmenin 5 ve 8.maddelerinden kaynaklanan alacağın tahsili için yapılan icra takibine yönelik itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
+Davalı vekili, davacının henüz hiçbir hizmet yapmadan sözleşmenin feshedildiğini ücreti hak etmediğini belirterek davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonucunda sözleşmenin davalı tarafından haklı sebep olmaksızın ... taraflı fesh edildiği, davacının sözleşmenin 8/3 ve 5/1 maddeleri gereği 12.508 Dolar alacak talep edebileceğinden davanın kısmen kabulü ile kısmen reddine 12.508 Dolar üzerinden itirazın iptaline 6.713.00 YTL icra inkar tazminatının davalıdan tahsiline, fazla istemin reddine karar verilmiş, hüküm taraf vekilleri tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle sözleşme hükümleri dikkate alınarak karar verilmiş olmasına ve alacak likit olup İİK' nun 67/2.maddesi uyarınca davacı lehine tazminata hükmedilmesinde bir isabetsizlik bulunmamasına göre taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 550.00.YTL duruşma vekalet ücretinin, davacıdan alınarak, davalıya ödenmesine, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 19.12.2008 gününde oybirliğiyle karar verildi.
