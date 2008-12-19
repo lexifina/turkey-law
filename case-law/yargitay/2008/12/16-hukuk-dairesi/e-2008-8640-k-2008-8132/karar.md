@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/8640 E. , 2008/8132 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 209 ada 11 parsel sayılı 239,50 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle kayalık ve çalılık niteliği ile Hazine adına, 296 ada 86 parsel sayılı 1082,70 metrekare yüzölçümündeki taşınmaz ise satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiştir. Davacı ... 'ın irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle Hazine aleyhine açtığı dava ile davacı Hazine'nin taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla ... aleyhine açtığı davanın birleştirilerek yapılan yargılaması sonunda davacı-davalı Hazine ve...ın davalarının reddine ve çekişmeli taşınmazların tesbit gibi tescillerine karar verilmiş; hüküm, davacı-davalı ... ve Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 19.12.2008 gününde oybirliği ile karar verildi.
