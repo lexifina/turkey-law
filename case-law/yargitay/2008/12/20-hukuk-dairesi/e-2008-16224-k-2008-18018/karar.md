@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/16224 E. , 2008/18018 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... Köyü 295 ada 15 parsel sayılı 2019.85 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı adına tespit edilmiştir. Davacı Hazine, taşınmazın Hazineye ait olan 19.02.2001 tarih 46 sıra da kayıtlı tapu kayıtları kapsamında kaldığı iddiası ile dava açmıştır. Mahkemece verilen kesin mehile rağmen keşif giderleri yatırılmadığından davanın reddine ve dava konusu parselin tespit gibi davalı adına tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itirazdır.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce yapılan ve 11.09.1998 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+Mahkeme tarafından davacı Hazine vekiline keşif giderlerini yatırması için verilen kesin önel H.Y.U.Y.'nın 363 ve devamı maddelerinde gösterilen şekilde usulüne uygun olarak verilmemiş ise de, Dairemizce daha önce temyiz incelemesi yapılan dava dosyalarından çekişmeli taşınmazın kesinleşen orman kadastro harita ve tutanaklarına göre köy toplu ... aarazisi içinde orman sayılmayan yer olarak orman sınırları dışında bırakıldığı, Orman Yönetiminin ... Köyünde kesinleşen orman kadastrosu ve 2/B madde uygulaması içinde kalan taşınmazların tescili konusunda Tapu Sicil Müdürlüğüne yazdığı yazıya dayanılarak çekişmeli taşınmaz ve etrafının 6831 Sayılı Yasanın 2/B madde uygulaması ile Hazine lehine orman sınırları dışına çıkarıldığı düşüncesi ile yanlışlıkla 19.02.2001 tarih 46 sırada kayıtlı tapu kaydı ile Hazine adına 2/B maddesi belirtilmek sureti ile tescillerinin yapıldığı, Hazinenin dayandığı tapu kayrdının yolsuz olarak oluştuğu anlaşıldığından, Hazinenin temyiz itirazlarının reddi ile hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 22/12/2008 gününde oybirliği ile karar verildi.
