@@ -1,0 +1,6 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/14084 E. , 2008/15276 K.
+
+"İçtihat Metni"... vekili avukat .... ile ... vekili avukat ... İhbar Edilen ... aralarındaki dava hakkında ... 3.Asliye Hukuk Mahkemesinden verilen 17.6.2007 tarih ve 356-200 sayılı hükmün Dairenin 1.4.2008 tarih ve 15414-4525 sayılı ilamiyle onanmasına karar verilmişti. Süresi içinde davacı avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+Taraflar arasındaki itirazın iptali davasının yapılması sonunda davanın reddine ilişkin verilen karar davacı tarafından temyiz edilmiş ve Dairemizce onanmıştır. Bu defa davacı vekili, hükmün duruşma istekli olarak temyiz edildiği halde bu taleplerinin dikkate alınmadığını karar düzeltme sebebi olarak ileri sürmüş olup, bu defa yeniden incelenen davacının temyiz dilekçesi ve eklerinden davacının hükmü duruşma istekli olarak temyiz ettiği ve davanın mahiyeti, müddeabihin miktarı itibarıyle temyiz incelemesinin duruşmalı olarak yapılması gerekirken Dairemizce bu hususun zuhulen gözden kaçırıldığı anlaşıldığından davacının bu yöne ilişkin karar düzeltme itirazlarının kabulü ile, Dairemizin 1.4.2008 tarih ve 2007/15414, 2008/4525 sayılı onama ilamının kaldırılmasına, duruşma günü verilmek üzere dosyanın kaleme tevdiine, 22.12.2008 gününde oybirliğiyle karar verildi.
