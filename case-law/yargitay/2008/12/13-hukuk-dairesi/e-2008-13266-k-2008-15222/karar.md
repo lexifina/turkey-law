@@ -1,0 +1,10 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/13266 E. , 2008/15222 K.
+
+"İçtihat Metni"... ... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... 5. Asliye Hukuk Mahkemesinden verilen 27.9.2007 gün ve 779-327 sayılı hükmün Dairemizin 2.7.2008 tarih ve 1680-9228 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Davacı, davalıya aracını satması için vekaletname verdiğini, davalının bu vekaletname ile aracı sattığı halde parasını vermediğini öne sürerek, şimdilik 15.000.000.000 TL'nin tahsiline karar verilmesini istemiştir.
+Davalı taraf, davanın reddini savunmuş davanın kabulüne dair Mahkeme Kararı Dairemizce bozulmuştur.
+Davalı bu kez karardüzeltme talebinde bulunmuştur.
+1-Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. Maddesinde sayılan nedenlerden hiçbirisine uygun olmayan, davalının aşağıdaki bendin kapsamı dışında kalan diğer karar düzeltme itirazlarının reddi gerekir.
+2-Davacı, dava açarken, 15.000.000.000 TL satış bedelinin satış tarihinden itibaren faizle tahsilini istemiştir. Daha sonra 16.3.2006 tarihli dilekçede talebini değiştirerek, 15.000 YTL'nin dava tarihinden itibaren faizle tahsilini istemiştir. Mahkemece bu son talep nazara alınmayarak, satış bedelinin satış tarihinden itibaren faizle tahsiline karar verilmesi, HUMK.nun 74.maddesine aykırıdır. Kararın bu nedenle de bozulması gerekirken, zuhulen bu noktaya ilişkin temyiz itirazının reddine karar verildiği, bu kez yapılan inceleme ile anlaşıldığından, davalının karar düzeltme talebinin kabulü ile, Dairemizin bozma kararına bu bozma nedeninin de eklenmesi gerekmiştir.
+SONUÇ: Birinci bentte açıklanan nedenlerle davalının diğer karar düzeltme itirazlarının reddine, ikinci bentte açıklanan nedenlerle davalının karar düzeltme talebinin kabulüne, dairemizin 2.7.2008 gün, 2008/1680-92285 sayılı Bozma Kararına (2) nolu bendinde eklenmesine ve Mahkeme Kararının bu şekilde BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, 22.12.2008 gününde oybirliğiyle karar verildi.
