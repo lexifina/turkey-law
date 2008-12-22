@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2008/19667 E. , 2008/20886 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa 1. İş Mahkemesi
+TARİHİ : 21/10/2008
+NUMARASI : 2007/357-2008/837
+
+Davacı, ilk tevkifatın yapıldığı tarihi takip eden aybaşından itibaren SSK sigortalılığı dışında tarım Bağ-Kur sigortalısı olduğunun tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere göre davalı Bağ-Kur vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Dava, davacının ilk prim kesintisinin yapıldığı tarihi takip eden ay başından itibaren SSK sigortalı süreleri dışında tarım Bağ-Kur sigortalısı olduğunun tespiti istemine ilişkindir.
+Mahkemece, davacının çakışan SSK lı çalışmaları dışlanarak 01.01.1997-25.02.2007 tarihleri arasında 2926 sayılı yasaya tabi tarım Bağ-Kur sigortalısı olduğunun tespitine karar vermiştir.
+Davanın yasal dayanağını oluşturan 2926 Sayılı yasa’nın 6 /b maddesi hükmüne göre; Diğer sosyal güvenlik kuruluşları kapsamına tabi bir işte çalışanların, çalışmaya başladıkları tarihten bir gün önce, sigortalılıkları sona ereceği öngörülmektedir. Bu nedenle Tarım Bağ-Kur Sigortası kapsamında kesintisiz tarımsal faaliyetin bulunduğunun anlaşıldığı hallerde, 506 sayılı yasa kapsamındaki kısa süreli çalışmaların 2926 sayılı yasa kapsamındaki sigortalılığı tümden sona erdirmeyeceği, 2926 sayılı yasanın 36 ve 10 maddesindeki şartların varlığı halinde 506 sayılı yasa kapsamındaki kısa süreli çalışmalar dışında kalan süreler bakımından Tarım Bağ-Kur sigortalısı olduğunun kabulünün gerekeceği; 506 sayılı yasa kapsamındaki çalışmaların uzun süreli olduğu hallerde ise, tarımsal faaliyetin kesintiye uğradığının ve 506 sayılı yasa kapsamındaki çalışmanın sona ermesinden sonra, 2926 sayılı yasa kapsamında sigortalılığın yeniden başlatılabilmesi için, doğrudan prim yatırılması veya aynı yasanın 36 maddesine göre ürün bedelinden tevkifat yapılması yoluyla yeniden kayıt ve tescil yolundaki iradenin ortaya konulması gerektiği dairemizin giderek Yargıtay’ın yerleşmiş görüşlerindendir.
+Dosyadaki kayıt ve belgelerden, davacının teslim ettiği ürün bedellerinden tevkifat yoluyla ilk Bağ-Kur prim kesintisinin 20.12.11996 tarihinde yapıldığı takip eden yıllarda 1999 ve 2003 yıllarında da kesintinin yapıldığı, Ziraat Odasına kaydının bulunmadığı, Tarım Kredi Koop ortaklığının 1987 yılında başladığı ve halen devam ettiği, ayrıca 26.05.2003-31.10.2004 tarihleri arasında kesintisiz 486 gün SSK zorunlu sigortalı olarak çalışmasının bulunduğu anlaşılmaktadır.
+Davacının 26.05.2003-31.10.2004 tarihleri arasındaki SSK.'na tabi çalışmaları makul süre sayılmayan uzun süreli çalışma olup, bu nedenle davacının uzun sürel SSK lı çalışmalarının sona erdiği 31.10.2004 tarihi itibari ile Tarım Bağ-Kur sigortalılığı sona ereceğinden, davacının 506 sayılı yasa kapsamında sigortalı çalışmalarının sona erdiği, 31.10.2004 tarihinden sonra 25.02.2007 tarihine kadar olan sürede yeniden tarımsal faaliyete başladığına dair kuruma yazılı müracaatı bulunmadığı gibi tarımsal faaliyetine esas teşkil eden prim tevkifatı ya da prim ödemesi de bulunmadığından 31.10.2004-25.02.2007 tarihleri arasındaki süre yönünden istemin reddi gerekirken yazılı şekilde hüküm kurulması doğru değildir.
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 22.12.2008 gününde oybirliğiyle karar verildi.
