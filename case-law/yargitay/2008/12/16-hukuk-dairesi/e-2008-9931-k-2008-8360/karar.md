@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9931 E. , 2008/8360 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 134 ada 58 parsel sayılı 9362.07 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davacı ... adına tespit edilmiştir. Davacı ..., hasımsız olarak ve yasal süresi içinde açtığı davada taşınmazının yüzölçümünün 14.000 metrekare olmasına rağmen, hatalı olarak eksik tespit edildiğini ileri sürerek bu hatanın giderilmesini talep etmiştir. Yargılama sırasında 134 ada 48 sayılı parselin tespit maliki olan Hazine davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ve 134 ada 58 parsel sayılı taşınmazın tespit gibi davacı adına tesciline, 134 ada 48 parsel sayılı taşınmazın kadastro tutanağının kesinleşmesi nedeni ile dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 23.12.2008 gününde oybirliği ile karar verildi.
