@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/14782 E. , 2008/18349 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 15.02.2007 gün ve 2007/16659-2008/2365 sayılı bozma kararında özetle; "Çekişmeli ... Köyü 538 ada 98 parsel hakkında davanın kısmen kabulüne, (A) bölümünün (1243 m2) orman niteliği ile Hazine adına tesciline karar verildiği, davalı ...'nın (A) bölümünü temyiz etmeyip muris ... mirasçıları adlarına tescile karar verilen (B) işaretli (31.884 m2) bölümü paya yönelik temyiz ettiği, ...'in terekesi çocukları arasında eşit paylaştırılmak suretiyle hüküm kurulmuşsa da, nüfus kayıtlarına göre murisin eşlerinden Lütfiye'nin muristen önce 1932 yılında, ...'in de annesi olan ...'nın ise muristen sonra 1995 yılında öldüğü, bu durumda ...'nın miras payı gözetilerek hüküm kurulması" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu parselin (A)=1243 m2 bölümünün orman niteliği ile Hazine adına, (B)=31.884 m2 bölümünün 5/64 payının ... ... kızı ..., 15/64 payının ... kızı ..., 20/64 payının ... oğlu ..., 12/64 payının ... oğlu ..., 4/64 payının ... kızı ..., 4/64 payının ... oğlu ..., 4/64 payının ... kızı İlkay Sakallı adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1973 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 23/12/2008 gününde oybirliği ile karar verildi.
