@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/13481 E. , 2008/18324 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 31.05.2007 gün ve 5699-7203 sayılı bozma kararında özetle; "Çekişmeli Aligedik Köyü 128 ada 2 parselin orman sayılmayan yerlerden olması nedeniyle (A)=3000 m2 bölümünün kayıt miktar fazlası olarak, (B)=4674 m2 bölümünün zilyetlik koşullarının oluşması nedeniyle ... Polat mirasçıları adlarına tesciline karar verilmişse de, 2 parsele revizyon gören 5 tahrir nolu vergi kaydının 30 Ar yüzölçümlü D:Taşlık, B:..., K:Yol, G:Maruf okuduğu, güneyde eylemli olarak 4 parsel numaralı orman parselinin bulunduğu, kaydın miktarı ile geçerli olduğu, kayıt miktarı kadarının (A) bölümünün zaten davalı adına tesbit edildiği, bu durumda, kayıt miktar fazlası olan (B) bölümünün ormandan kazanılmaya çalışıldığı, süresi ve şekli ne olursa olsun zilyetlik yolu ile kazanılamayacağından, (B) bölümü yönünden Hazinenin davasının kabulü gerektiği" açıklanmıştır. Mahkemece, bozma kararına uyulduktan sonra davanın kısmen kabulüne ve dava konusu 128 ada 2 parselin (A) bölümünün davalılar adlarına, (B) bölümünün orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 23/12/2008 gününde oybirliği ile karar verildi.
