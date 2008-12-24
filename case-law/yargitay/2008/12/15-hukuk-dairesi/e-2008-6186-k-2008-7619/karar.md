@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2008/6186 E. , 2008/7619 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... Mirasçıları a-... b-... c-... d-... 2-... 3-... 4-... 5-... 6-... 7-... 8-... arasındaki davadan dolayı Dikili Asliye Hukuk Hakimliğince verilen 16.06.2005 tarih ve 1998/132-2005/174 sayılı hükmün duruşmalı olarak temyizen tetkiki davalı ... tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili avukat ... ile davalı ... vekili avukat ..., davalı .... Diğer davalılar gelmedi. Hazır bulunan taraflar avukatları ile davalı ... dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Daire’mizin 18.07.2008 tarihli geri çevirme kararının 1. maddesine istinaden gönderilen Dikili Asliye Hukuk Mahkemesi’nin 2002/26 Esas sayılı dava dosyasının taraflarla ilgisinin bulunmadığı anlaşıldığından, dava dosyasında bulunan bilirkişi ... tarafından düzenlenen 14.06.2004 tarihli bilirkişi raporunun 5. sayfası 4-b bendinde belirtilen ve ... tarafından kooperatif aleyhine açılıp sonuçlandığı anlaşılan 2.604.170.000 TL’lik tazminat davası ile ilgili dava dosyası numarasının davacı kooperatiften sorulup tesbit edildikten sonra ilgili mahkemesinden celpedilerek birlikte gönderilmesi için dosyanın 3. kez mahalline GERİ ÇEVRİLMESİNE, 24.12.2008 gününde oybirliğiyle karar verildi.
