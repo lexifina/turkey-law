@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6364 E. , 2008/8377 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1 – Tesbit tarihi itibariyle ... İlçesi, ...Birliği, ...mevkiinde bulunan 1472 ve 1473 parsel sayılı taşınmazların kapsamında bulunduğu 5 numaralı kadastro pafta örneğinin merciinden getirtilerek dosya içine konulması;
+2- Dosya içindeki bilgi ve belgelerle çekişmeli ...Köyü ...mevkiinde bulunan 1472 ve 1473 parsel sayılı taşınmazlara hangi krokinin ait olduğu hususunda oluşan çelişki giderilemediğinden; ... Kadastro Müdürlüğünün 14.6.2007, 30.01.2008 ve 11.2.2008 tarihli müzekkereleri ekinde örnekleri gönderilen ...Köyü 1472 ve 1473 parsellere ait kadastro krokileri ile ... Kadastro Müdürlüğünün 16.10.2000, 05.02.2007 ve 23.10.2007 tarihli müzekkereleri ekinde örnekleri gönderilen ... Köyü 1472 ve 1473 parsellere ait krokilerinin neden birbirlerinden farklı olduklarının krokilerin birer örnekleri ile tespit tutanakları örnekleri yazılacak yazı ekinde gönderilmek suretiyle Kadastro Müdürlüğünden sorulması ve doğan çelişkinin neden kaynaklandığının tereddüte neden olmayacak şekilde gönderilmesinin istenmesi, çekişmeli taşınmazlara ait krokinin belirlenmesinin istenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE 25.12.2008 gününde oybirliğiyle karar verildi.
