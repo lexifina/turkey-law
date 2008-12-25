@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/8915 E. , 2008/8449 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 116 ada 240 ve 241 parsel sayılı taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek yüzölçümü sütunu boş bırakılmak suretiyle 116 ada 240 parsel sayılı taşınmaz mera olarak sınırlandırılmış, 241 parsel sayılı taşınmaz davacı adına tespit edilmiştir. Davacı tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan tapuda yazılı miktar kaydının düzeltilmesi davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parseller tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda; davanın reddine, çekişmeli 116 ada 241 parsel sayılı taşınmazın 2.616.367,17 metrekare yüzölçümü ile mera olarak sınırlandırılmasına, 116 ada 240 parsel sayılı taşınmazın yüzölçümünün 5.051.528,13 metrekare olarak tespit ve tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.12.2008 gününde oybirliği ile karar verildi.
