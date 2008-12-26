@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/15097 E. , 2008/18639 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Beldesi 140 ada 576 parsel sayılı 10043,87 m2 yüzölçümlü taşınmaz, 30.11.1989 tarih 38 sıra nolu tapu kaydına dayanılarak davalı ... adına tespit edilmiştir. Davacı Hazine, yörede 1924 yılına kadar Rumların yaşadığını, 1924 yılında yapılan mübadeleden sonra Türklerin iskanen oraya yerleştirildiğini, buraya yerleşen Türklere iskan tapusu verildiğini, çekişmeli taşınmazın iskan tapusu olmadığı için ... metruke olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne, 140 ada 576 parsel sayılı taşınmazın 18.01.2008 tarihli teknik bilirkişi rapor ve krokisinde (B) harfi ile gösterilen 5043,87 m2 yüzölçümündeki kısmın aynı vasif ile son parsel numarası verilerek Hazine adına tesciline, üzerindeki ... ağaçlarının davalıya ait olduğu şerhinin beyanlar hanesine yazılmasına, (A) harfiyle gösterilen 5000 m2'lik kısmın tespit gibi davalı adına tesciline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya gore dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde yapılmış ve 13.08.1991 tarihinde kesinleşmiş orman kadastrosu bulunmaktadır
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmaza revizyon gören tapu kaydının değişebilir sınırlı ve güney sınırının kesinleşmiş orman parseli ile çevrili olduğu, değişebilir sınır yönündeki taşınmazın zilyetlikle kazanılmaya elverişli yerlerden bulunmadığına ve 3402 Sayılı Kadastro Yasasının 20/c maddesi uyarınca kaydın miktarına değer verilerek kapsamı belirlendiğine göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 26/12/2008 gününde oybirliği ile karar verildi.
