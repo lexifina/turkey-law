@@ -1,0 +1,33 @@
+13. Hukuk Dairesi 2008/13013 E., 2008/15799 K.
+
+AVUKATLIK ÜCRETİ
+
+AZİL
+
+818 S. BORÇLAR KANUNU [ Madde 386 ]
+
+818 S. BORÇLAR KANUNU [ Madde 396 ]
+
+1136 S. AVUKATLIK KANUNU [ Madde 163 ]
+
+1136 S. AVUKATLIK KANUNU [ Madde 164 ]
+
+2942 S. KAMULAŞTIRMA KANUNU [ Madde 31 ]
+
+"İçtihat Metni"
+
+Nazmi vekili avukat Muhammet ile Duran vekili avukat Dilek aralarındaki dava hakkında (Mersin İkinci Asliye Hukuk Mahkemesi)'nden verilen 13.09.2005 gün ve 531-505 sayılı hükmün Dairemizin 06.03.2008 tarih ve 2006/9528-2008/3188 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+Davacı, davalı tarafından Karayolları Genel Müdürlüğü aleyhine açılmış olan Mersin Birinci Asliye Hukuk Mahkemesi'nin 2003/108 E. sayılı kamulaştırma bedelinin artırılmasına ilişkin davada davalıyı vekil olarak temsil ettiğini, davanın karara bağlanmasının ardından ilamın icrası için takip başlattığını, ancak davalı tarafından haksız olarak azledildiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, 15.06.2001 tarihli avukatlık ücret sözleşmesi ve icra vekillik ücreti gereğince toplam 15.671.000.000 TL vekalet ücretinin tahsili için başlatmış olduğu icra takibine yapılan itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
+
+Davalı, sözleşmenin boş olarak imzalatıldığını, kaldı ki gerek Avukatlık Kanunu'nun 164/3, gerekse Kamulaştırma Kanunu'nun 3l/d maddeleri gereğince sözleşmenin geçersiz olduğunu savunarak, davanın reddini dilemiştir.
+
+Mahkemece, başarıya göre değişme koşulunu içermediğinden sözleşmenin geçersiz olduğu kabul edilerek, vekalet hizmeti verilen kamulaştırma davasının hüküm tarihinde geçerli olan Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan 2.142.959.804 TL miktarındaki vekalet ücreti üzerinden takibin devamına, bu miktar üzerinden %40 inkar tazminatının da davalıdan tahsiline karar verilmiş; davacı tarafından temyiz edilen hüküm, Dairemizce onanmış, davacı bu kez karar düzeltme talebinde bulunmuştur.
+
+1- Temyiz ilamında belirtilen gerektirici nedenler karşısında Usulün 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmadığından, davacının aşağıdaki bendin kapsamı dışında kalan diğer karar düzeltme itirazlarının reddi gerekir.
+
+2- Taraflar arasında düzenlenen 15.06.2001 tarihli avukatlık ücret sözleşmesi ile davacının, davalının vekili sıfatıyla Mersin Birinci Asliye Hukuk Mahkemesi'nin 2003/108 E. sayılı kamulaştırma bedelinin artırılmasına ilişkin davayı takip ederek sonuçlandırmayı üstlendiği, bunun karşılığında davalı tarafından da dava miktarının %30'u üzerinden avukatlık ücretinin ödenmesinin taahhüt edildiği, davacı avukat tarafından takip edilen söz konusu davanın 18.02.2003 tarihinde 14.602.016.483 TL bedel artırımı ile sonuçlandığı, ne var ki davacının, 21.08.2002 tarihli bildirimle azledildiği, vekalet ücretinin tahsili için başlatmış olduğu icra takibine yapılan itiraz üzerine de eldeki davayı açtığı anlaşılmaktadır.
+
+Taraflar arasındaki avukatlık ücret sözleşmesi, 15.06.2001 tarihli olup, uyuşmazlığın çözümünde 1136 sayılı Avukatlık Kanunu'nun, 02.05.2001 tarihinde 4667 sayılı Yasa ile yapılan değişiklikten sonraki, ancak 13.01.2004 tarihinde 5043 sayılı Yasa ile yapılan değişiklikten önceki hükümlerinin uygulanması gereklidir. Anılan Yasa'nın 4467 sayılı Yasa ile yapılan değişiklikten sonraki 164/2. maddesinde, "Yüzde yirmibeşi aşmamak üzere, dava veya hükmolunacak şeyin değeri yahut paranın belli bir yüzdesi avukatlık ücreti olarak kararlaştırılabilir." hükmü mevcut olup, taraflar arasındaki sözleşmede "dava miktarının %30'u" oranında avukatlık ücreti belirlenmesine ilişkin kararlaştırma, yasada belirlenen %25 oranını aştığı için geçersizdir. Ne var ki, aynı Yasa'nın 163/2. maddesinde ise "Avukatlık ücret tavanını aşan sözleşmeler, bu Kanunda belirtilen tavan miktarında geçerlidir... Avukatlık sözleşmesinin bir hükmünün geçersizliği, bu sözleşmenin tümünü geçersiz kılmaz." hükmü mevcut olduğundan, yasada öngörülen %25 oranını aşan sözleşmenin, tavan miktan olan %25 oranında geçerli olduğunun kabulü ile vekalet ücretinin de bu orana göre belirlenmesi gerekir. Mahkemece, davanın kaybedilmesi halinde ödenecek ücret tutarının belirlenmediğinden bahisle, dava konusu vekalet ücret sözleşmesinin Avukatlık Kanunu'nun 164. maddesi gereğince tümüyle geçersiz olduğu kabul edilerek, ücrete konu olan davanın hüküm tarihinde geçerli olan Avukatlık Asgari Ücret Tarifesi gereğince davalı lehine hükmedilen miktar üzerinden hesaplanan vekalet ücretinin tahsiline karar verilmişse de, adı geçen Kanun'un 4467 sayılı Yasa ile yapılan değişiklikten sonraki 164. maddesinde, sözleşmenin geçerli sayılabilmesi için, değişiklikten önce mevcut olan "başarıya göre değişme koşulu" kaldırılmış olup, yapılan bu değişiklikten sonra, 02.05.2001 tarihinden sonra düzenlenen avukatlık ücret sözleşmelerinde, ücretin nispi olarak belirlenmesi durumunda, sözleşmenin geçerli sayılabilmesi için, "başarıya göre değişen ücret belirleme zorunluluğu" kalmadığından, mahkemenin aksi yöndeki kabulünde isabet bulunmamaktadır. O halde mahkemece taraflar arasındaki avukatlık ücret sözleşmesinde, "dava miktarının %30'u" olarak belirlenen vekalet ücretinin, tavan miktarı olan "dava miktarının %25'i" oranında geçerli olduğunun kabulü ile ücrete konu olan kamulaştırma bedelinin arttırılmasına ilişkin davada davalı lehine hüküm altına alınan miktarın %25'i oranında tespit edilecek vekalet ücreti ile, kararda karşı tarafa yükletilen vekalet ücretinden davalının hissesine düşen 873.137.038 TL'nin toplamı üzerinden itirazın iptaline karar verilmesi gerekirken, açıklanan hususlar gözardı edilerek Avukatlık Asgari Ücret Tari-fesi'ne göre belirlenen vekalet ücreti üzerinden yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, hükmün bu nedenle bozulması gerekirken, Dairemizce 06.03.2008 tarihli 2006/9528 E. 2008/3188 K. sayılı ilamda sehven, ücret sözleşmesinin tümüyle geçersiz olduğu, bu nedenle vekalet ücretinin de %5-%15 arasında belirlenmesi gerektiği belirtilerek kararın bozulduğu bu kez yapılan inceleme ile anlaşılmış olduğundan, davacının karar düzeltme talebinin kabulüne, Dairemize ait 06.03.2008 tarihli 2006/9528 E. 2008/3188 K. sayılı ilamın kaldırılmasına, hükmün yukarıda açıklanan değişik nedenlerle bozulmasına karar vermek gerekmiştir.
+
+Sonuç: Yukarıda 1. bentte açıklanan nedenlerle davacının diğer karar düzeltme itirazlarının reddine, 2. bentte açıklanan nedenlerle, davacının karar düzeltme talebinin kabulü ile Dairemize ait 06.03.2008 tarihli 2006/9528 E. 2008/3188 K. sayılı ilamın kaldırılmasına, hükmün açıklanan nedenlerle davacı yararına (BOZULMASINA), 29.12.2008 gününde oybirliğiyle karar verildi.
