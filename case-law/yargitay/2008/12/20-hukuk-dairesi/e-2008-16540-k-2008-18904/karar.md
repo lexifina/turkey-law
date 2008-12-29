@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/16540 E. , 2008/18904 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı gerçek kişiler tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Yörede 2005 yılında yapılan kadastro çalışmaları sırasında ... Köyü 101 ada 478 parsel sayılı 3104.52 m2 yüzölçümündeki taşınmaz, tarla niteliği ile belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı gerçek kişiler adlarına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın bir bölümünün kesinleşen orman sınırları içinde kalan Devlet Ormanı olduğu iddiası ile dava açmıştır. Mahkemece davanın kabulüne, tesbitin iptali ile çekişmeli parselin bilirkişi krokisinde (A) harfi ile gösterilen 1205.69 m2'lik bölümünün bitişiğindeki Kocadağ Devlet Ormanı ile birleştirilmek suretiyle tek parsel halinde orman niteliğinde Hazine, (B) harfi ile gösterilen 1898.83 m2'lik bölümünün tesbit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davalı gerçek kişiler tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1977 yılında seri bazda yapılıp 20/07/1979 tarihinde ilan edilerek kesinleşen orman kadastrosu ile 1744 Sayılı Yasa ile değişik 2. madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, çekişmeli taşınmazın bir bölümünün uzman orman bilirkişi kurulu tarafından kesinleşmiş orman tahdit harita ve tutanakları ile bu haritanın düzenlenmesine esas ... fotoğrafı ile memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada orman tahdidi içinde kalan yerlerden olduğu gibi davalı tarafın kabul beyanı davayı sonuçlandıran, HYUY.’nın 94/2. maddesinde anlamını bulan kabul niteliğinde bulunmadığı gözetilerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 29/12/2008 gününde oybirliği ile karar verildi.
