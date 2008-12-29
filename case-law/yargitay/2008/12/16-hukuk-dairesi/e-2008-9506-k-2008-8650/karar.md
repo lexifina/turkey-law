@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9506 E. , 2008/8650 K.
+
+"İçtihat Metni"MAHKEMESİ : ALAŞEHİR İCRA MAHKEMESİ
+
+İİK’nun 331.maddesine muhalefet etmek suçundan sanıklar ...i ve ...’in ayrı ayrı beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+12.05 2005 tarihi olarak belirlenen duruşma gününün müştekiye usulüne uygun olarak çıkarılan davetiye ile tebliğine rağmen, müştekinin duruşmaya gelmediği gibi kendisini vekil aracılığıyla da temsil ettirmediğinden, açılan davada İİK’nun 349.maddesi gereğince müştekinin şikayet hakkının düşürülmesi kararı yerine, yargılamaya devamla sanığın beraatine karar verilmesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 5320 sayılı Yasa’nın 8/1.maddesi ile yürürlükte bulunan 1412 sayılı CMUK’nun 322.maddesi uyarınca hükmün "müştekinin şikayet hakkının düşürülmesine" denilmek suretiyle düzeltilerek ONANMASINA, 29.12.2008 gününde oybirliğiyle karar verildi.
