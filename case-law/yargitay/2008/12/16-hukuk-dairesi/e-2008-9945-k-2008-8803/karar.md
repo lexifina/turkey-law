@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9945 E. , 2008/8803 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 2025 parsel sayılı 6200 metrekare yüzölçümündeki taşınmaz 20 yılı aşkın süre ile ...’ın zilyetliğinde olup 1970 yılında ölümünden sonra kullanılmaması nedeniyle davalı Hazine adına tesbit edilmiştir. İtirazı Kadastro Komisyonunda reddedilen davacı ..., irsen intikal ile kazandırıcı zamanaşımı zilyetliğine dayanarak 2025 parsel sayılı taşınmaz ve 452 ila 507 parsel sayılı taşınmazlar arasındaki tescil harici bırakılan kısmın ... mirasçıları adlarına tescili isteği ile dava açmıştır. Mahkemece yapılan yargılama sonunda; davacının 2025 sayılı parsele ilişkin davasının reddine ve çekişmeli parselin tesbit gibi davalı adına tesciline, tescil harici bırakılan kısma ilişkin davasının ise görevsizlik nedeniyle reddine ve karar kesinleştiğinde dosyanın görevli ve yetkili Zara Sulh Hukuk Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 31.12.2008 gününde oybirliği ile karar verildi.
