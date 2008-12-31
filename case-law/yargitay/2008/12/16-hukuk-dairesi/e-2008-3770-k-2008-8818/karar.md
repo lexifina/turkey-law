@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/3770 E. , 2008/8818 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında, kooperatif üyeliğinden ihraç kararının iptali istemine ilişkin dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı vekili, müvekkilinin murisi ...’ın davalı kooperatifin üyesi olduğunu, ancak ihraç edildiğini öğrendiğini, müvekkilinin bu üyelikten 19.9.2007’de haberinin olduğunu, bu nedenle ihraç kararının haksız olduğunu ileri sürerek, ihraç kararının iptali ile üyeliğinin devamına karar verilmesini talep ve dava etmiştir. Davalı kooperatif temsilcileri, murisin 2003 yılında ölümüne rağmen 4 yıl sonra başvuru yapıldığını, buna göre süresinde başvuru yapılmadığı gerekçesiyle üyelikten ihraç kararı verildiğini savunarak, davanın reddini istemiştir. Mahkemece, murisin öldüğünün 08.03.2005 tarihinde ihtarnamenin iadesi ile kooperatifçe öğrenildiği, ancak buna rağmen 24.06.2005 tarihinde muris üyenin ölümü nedeniyle ihraç kararı verildiği, bu kararın yok hükmünde olduğu, mirasçıları bağlamayacağı gerekçesiyle, davanın kabulü ile ihraç kararının iptaline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.00 YTL. onama ilam harcının temyiz eden taraftan alınmasına, 31.12.2008 gününde oybirliği ile karar verildi.
