@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/10266 E. , 2008/8822 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında, tazminat, menfi tespit ve tespit istemlerine ilişkin asıl ve birleşen dava sonucunda verilen kararın onanmasına ilişkin yukarıda belirtilen ilamın karar düzeltme yolu ile incelenmesi davacı ... ve vekili tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK’nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan diğer karar düzeltme nedenlerinin reddi gerekmiştir. Ancak, Yargıtay bozma ilamında, Yargıtay duruşması için davalı taraf yaranına vekâlet ücreti olarak 550.000-YTL’ye hükmedilmesi doğru olmamıştır. Yargıtay kararı tarihi itibarıyla yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince, davalı taraf yararına 550,00-YTL vekâlet ücretine hükmedilmesi gerekmektedir. Bu şekilde maddi hata sonucu olarak 550.000-YTL şeklinde karar verilmesi doğru olmadığından, karar düzeltme isteminin kabulü ile, Yargıtay duruşması için Yargıtay bozma ilamında geçen “550.000-YTL vekâlet ücreti” ibaresinin “550,00-YTL'nin vekâlet ücreti“ olarak düzeltilmesine, hükmün bu şekilde düzeltilerek mahkemesine GÖNDERİLMESİNE, 31.12.2008 gününde oybirliği ile karar verildi.
