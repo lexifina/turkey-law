@@ -1,0 +1,20 @@
+1. Hukuk Dairesi 2008/10920 E. , 2009/87 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ŞARKİKARAAĞAÇ ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 01/05/2008
+NUMARASI : 2007/22-2008/89
+
+Taraflar arasında görülen davada;
+Davacılar, ortak miras bırakanları F.'nın malik olduğu 6089 parsel sayılı taşınmazı, kızlarından mal kaçırmak amacıyla ve muvazaalı olarak davalı oğullarına temlik ettiğini ileri sürerek tapunun miras payları oranında iptal ve tescilini istemişlerdir.
+Davalılar, çekişmeli taşınmazın temlikinin muvazaalı olmadığını bildirip, davanın reddini savunmuşlardır.
+Mahkemece, davacıların muvazaa iddiası sabit görülmeyerek davanın reddine karar verilmiştir.
+Karar, davacılar tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi . . raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescili isteğine ilişkindir.
+Dosya içeriğinden, toplanan delillerden, tarafların ortak miras bırakanı F.'nın dava konusu 6089 parsel sayılı taşınmazı 19.9.1986 tarihli akitle ve satış suretiyle davalılara temlik ettiği anlaşılmaktadır.
+Mahkemece, davanın reddine karar verilmişse de hükme yeterli bir araştırmanın yapıldığını söyleyebilme olanağı yoktur.
+Bilindiği üzere; uygulamada ve öğretide "muris muvazaası" olarak tanımlanan muvazaa,niteliği itibariyle nisbi (mevsuf-vasıflı) muvazaa türü dür. Söz konusu Muvazaada miras bırakan gerçekten sözleşme yapmak ve tapulu taşınmazını devretmek istemektedir. Ancak mirasçısını miras hakkından yoksun bırakmak için esas amacını gizleyerek, gerçekte bağışlamak istediği tapulu taşınmazını, tapuda yaptığı resmi sözleşmede iradesini satış veya ölünceye kadar bakma sözleşmesi doğrultusunda açıklamak suretiyle devretmektedir.
+Bu durumda yerleşmiş Yargıtay İçtihatlarında ve l-4-1974 tarih 1/2 sayılı İnançları Birleştirme Kararında açıklandığı üzere görünürdeki sözleşme tarafların gerçek iradelerine uymadığından, gizli bağış sözleşmeside Medeni Kanunun 706, Borçlar Kanunun 213 ve Tapu Kanunun 26. maddelerinde öngörülen şekil koşullarından yoksun bulunduğundan, saklı pay sahibi olsun veya olmasın miras hakkı çiğnenen tüm mirasçılar dava açarak resmi sözleşmenin muvazaa nedeni ile geçersizliğinin tesbitini ve buna dayanılarak oluşturulan tapu kaydının iptalini isteyebilirler. Hemen belirtmek gerekir ki; bu tür uyuşmazlıkların sağlıklı, adil ve doğru bir çözüme ulaştırılabilmesi, davalıya yapılan temlikin gerçek yönünün diğer bir söyleyişle miras bırakanın asıl irade ve amacının duraksamaya yer bırakmayacak biçimde ortaya çıkarılmasına bağlıdır. Bir iç sorun olan ve gizlenen gerçek irade ve amacın tespiti ve aydınlığa kavuşturulması genellikle zor olduğundan bu yöndeki delillerin eksiksiz toplanılması yanında birlikte ve doğru şekilde değerlendirilmeside büyük önem taşımaktadır. Bunun içinde ülke ve yörenin gelenek ve görenekleri, toplumsal eğilimleri, olayların olağan akışı, miras bırakanın sözleşmeyi yapmakta haklı ve makul bir nedeninin bulunup bulunmadığı, davalı yanın alış gücünün olup olmadığı, satış bedeli ile sözleşme tarihindeki gerçek değer arasındaki fark, taraflar ile miras bırakan arasındaki beşeri ilişki gibi olgulardan yararlanılmasında zorunluluk vardır.
+Hal böyle olunca, yukarıda açıklanan ilkeler gözetilmek suretiyle miras bırakanın asıl irade ve amacının duraksamaya yer bırakmayacak biçimde belirlenmesi için mahallinde keşif yapılarak çekişmeli taşınmazın temlik tarihindeki gerçek değerinin mahalli bilirkişi ve uzman bilirkişiler aracılığıyla saptanması, bu konuda taraf tanıklarının dinlenerek, miras bırakan F.nın ölümünden sonra mirasçılar arasında düzenlenen 3.3.2002 tarihli belge örneğininde irdelenmesi, belirlenen olgular değerlendirilerek sonucuna göre bir karar verilmesi gerekirken, eksik soruşturma ile yetinilerek yazılı olduğu üzere hüküm kurulması doğru değildir.
+Davacıların temyiz itirazları yerindedir.Kabulüyle hükmün açıklanan nedenden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 12.1.2009 tarihinde oybirliğiyle karar verildi.
