@@ -1,0 +1,23 @@
+1. Hukuk Dairesi 2008/11085 E. , 2009/163 K.
+
+"İçtihat Metni"
+MAHKEMESİ : TURGUTLU 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 18/07/2008
+NUMARASI : 2005/346-2008/323
+
+Taraflar arasında görülen davada;
+Davacı, dava dışı A.T.un kısıtlı M.Y. ayırtım gücü ortadan kalkmış iken gayrimenkul satışı için aldığı vekelatnameyle 561 parsel sayılı taşınmazı düşük bir bedelle davalı M.Sa.ya sattığını, ehliyetsiz kişilerce yapılmış tasarrufların geçersiz olduğunu belirterek, satış vekaletnamesinin ve satışın iptali ile dava konusu taşınmazın kısıtlı M.Y. adına tapuya tesciline karar verilmesini istemiştir.
+Davalı, davacının kötüniyetli olduğunu belirterek, davanın reddini savunmuştur.
+Mahkemece, M.Y.'ın vekeletname ve akit tarihi itibariyle fiil ehliyetine haiz olduğu ve davanın kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacı tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi . . raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Dava, tapu iptal ve tescil isteğiyle açılmış olup, mahkemece davanın reddine karar verilmiştir.
+Dava dilekçesinin içeriğinden ve iddianın ileri sürülüş biçiminden davacının ehliyetsizlik ve vekaletin kötüye kullanılması hukuksal nedenine dayandığı anlaşılmaktadır.
+Mahkemece Adli Tıp Kurumu 4. İhtisas Kurulu'ndan alınan raporla vekaletin düzenlendiği 16.05.2003 ve satışın yapıldığı 06.06.2003 tarihinde davacının hukuki ehliyetinin bulunduğu belirlenmek suretiyle ehliyetsizliğe dayalı olarak açılan davanın reddedilmiş olmasında bir isabetsizlik bulunmadığından davacının bu yöne ilişkin temyiz itirazlarının reddine.
+Davacının diğer temyiz itirazlarına gelince; yukarıda da belirtildiği gibi, davacı vekaletin kötüye kullanıldığı hukuksal nedenine de dayanmıştır.
+Bilindiği gibi, Borçlar Kanununun temsil ve vekalet bağıtını düzenleyen hükümlerine göre, vekalet sözleşmesi büyük ölçüde tarafların karşılıklı güvenine dayanır. Vekilin borçlarının çoğu bu güven unsurundan, onun vekil edenin yararına ve iradesine uygun davranış yükümlülüğünden doğar.
+Borçlar Kanununda sadakat ve özen borcu, vekilin vekil edene karşı en önde gelen borcu kabul edilmiş ve 390/2 maddesinde "vekil, müvekkiline karşı vekaleti hüsnüniyetle ifa ile mükelleftir ... " hükmüne yer verilmiştir. Bu itibarla vekil, vekil edenin yararına ve iradesine uygun hareket etme, onu zararlandırıcı davranışlardan kaçınma yükümlülüğü altındadır. Sözleşmede vekaletin nasıl yerine getirileceği hakkında açık bir hüküm bulunmasa veya yapılan işlem dış temsil yetkisinin sınırları içerisinde kalsa dahi vekilin bu yükümlülüğü daima mevcuttur. Hatta malik tarafından vekilin bir taşınmazın satışında, dilediği bedelle dilediği kimseye satış yapabileceği şeklinde yetkili kılınması, satacağı kimseyi dahi belirtmesi,ona dürüstlük kuralını, sadakat ve özen borcunu gözardı etmek suretiyle, makul sayılacak ölçüler dışına çıkarak satış yapma hakkını vermez. Vekil edenin yararı ile bağdaşmayacak bir eylem veya işlem yapan vekil değinilen maddenin birinci fıkrası uyarınca sorumlu olur. Öte yandan, vekil ile sözleşme yapan kişi Medeni Kanunun 3. maddesi anlamında iyi niyetli ise yani vekilin vekalet görevini kötüye kullandığını bilmiyor veya kendisinden beklenen özeni göstermesine rağmen bilmesine olanak yoksa, vekil ile yaptığı sözleşme geçerlidir ve vekil edeni bağlar. Vekil vekalet görevini kötüye kullansa dahi bu husus vekil ile vekalet eden arasında bir iç sorun olarak kalır, vekil ile sözleşme yapan kişinin kazandığı haklara etkili olamaz.
+Nevarki, üçüncü kişi vekil ile çıkar ve işbirliği içerisinde ise veya kötü niyetli olup vekilin vekalet görevini kötüye kullandığını biliyor veya bilmesi gerekiyorsa vekil edenin sözleşme ile bağlı sayılmaması, Medeni Kanunun 2. maddesinde yazılı dürüstlük kuralının doğal bir sonucu olarak kabul edilmelidir. Söz konusu yasa maddesi buyurucu nitelik taşıdığından hakim tarafından kendiliğinden (resen) göz önünde tutulması zorunludur. Aksine düşünce kötü niyeti teşvik etmek en azından ona göz yummak olur.
+Oysa bütün çağdaş hukuk sistemlerinde kötü niyet korunmamış daima mahkum edilmiştir. Nitekim uygulama ve bilimsel görüşler bu yönde gelişmiş ve kararlılık kazanmıştır.
+Hal böyle olunca, yukarıdaki ilkeler de göz önüne alınmak suretiyle tarafların tüm delillerinin toplanması ve vekaletin kötüye kullanılması iddiası ile ilgili olarak hasıl olacak sonuca göre karar verilmesi gerekirken bu hususta hiçbir inceleme yapılmaması doğru değildir.
+Davacının, bu yöne ilişkin temyiz itirazları yerindedir. Hükmün açıklanan nedene hasren HUMK.'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 12.01.2009 tarihinde oybirliğiyle karar verildi.
