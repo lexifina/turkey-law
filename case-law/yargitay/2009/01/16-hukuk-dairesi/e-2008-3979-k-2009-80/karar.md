@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/3979 E. , 2009/80 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında, kooperatif üyeliğinden ihraç kararının iptali ile üyeliğe dayalı alacağın tahsiline ilişkin dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı vekili, asıl davada, davalı kooperatif üyesi olan müvekkilinin haksız şekilde üyelikten ihraç edildiğini ileri sürerek, davalı kooperatif yönetim kurulu ihraç kararının iptalini; birleşen davada ise davalı kooperatif genel kurul toplantılarında üyelere dağıtılmasına karar verilen kâr paylarından müvekkiline isabet eden kısımdan şimdilik 20.000.000.000-TL’nin davalıdan tahsilini talep ve dava etmiştir. Davalı vekili, asıl ve birleşen davaların reddini istemiştir. Büyükçekmece Asliye 3. Hukuk Mahkemesinin, dosyanın görevsizlik kararı ile İstanbul Deniz İhtisas Mahkemesi’ne gönderilmesine ilişkin kararı, Yargıtay 11. Hukuk Dairesince bozulmuş, bozma ilamında özetle; “yetkili ve görevli mahkemenin İstanbul Nöbetçi Asliye Ticaret Mahkemesi olduğu” belirtilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda dosyanın İstanbul Ticaret Mahkemesine gönderilmesine karar verilmiştir. Ancak dosyanın gönderildiği İstanbul Asliye 2. Ticaret Mahkemesince, HSYK’nın 16.07.2007 tarihli kararı ile Bakırköy’de Asliye Ticaret Mahkemesi kurulduğu gerekçesiyle, yetkisizlik nedeniyle dosyanın Bakırköy Asliye Ticaret Mahkemesi’ne gönderilmesine kararı verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 15.60 TL. onama ilam harcının temyiz eden taraftan alınmasına, 13.1.2009 gününde oybirliği ile karar verildi.
