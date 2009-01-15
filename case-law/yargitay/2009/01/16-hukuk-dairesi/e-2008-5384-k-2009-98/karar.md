@@ -1,0 +1,13 @@
+(Kapatılan)16. Hukuk Dairesi 2008/5384 E. , 2009/98 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1 – Temyize konu mahkeme kararının dosyaya müdahale dilekçesi ibraz ederek duruşmalara katılan ... (Gerçek), ... ..., ... ...ile birleştirilen dosyalarda davacı olarak gösterilen ... Alan’a usulen tebliğ edilerek temyiz süresince beklenilmesi,
+2 – Davacı Sinan Kostal’ın verasete esas nüfus aile kayıt tablosu getirtilerek dosyada belirlenen mirasçılarının dışında başka mirasçılarının da bulunduğunun anlaşılması halinde temyize konu mahkeme kararının kendilerine de usulen tebliğ edilip temyiz süresince beklenilmesi,
+3 – Dava konusu 55, 84 ve 85 sayılı parsellerin dayanağı olan Haziran 1339 tarih 5 Haziran 1929 tarih 15 ve Nisan 1951 tarih 13 sıra nolu tapu kayıtları ile 14, 26 ve 34 tahrir nolu vergi kayıtlarının tesisinden itibaren tüm tedavülleri ile birlikte getirtilerek dosya içerisine konulması, bu kayıtların uygulandığı dava dışı parsellerin tesbit tutanaklarının onaylı örnekleri ile kesinleşmiş iseler kadastro sonucu oluşan kayıtlarının, davalı iseler dosyalarının,
+4- Davacıların dayandığı tapu kayıtlarının revizyon gördüğü belirtilen 33, 34, 39 ve 40 sayılı parsellere ait tesbit tutanaklarının onaylı örnekleri ile kesinleşmiş iseler kadastro sonucu oluşan tapu kayıtlarının, davalı iseler dava dosyalarının,
+5- Dava konusu taşınmazlara komşu 35 ve 32 parsel sayılı taşınmazlar ile 43 sayılı parsele kuzeydeki yoldan sonra komşu olan taşınmazların ada ve parsel numaraları belirlenerek bu parsellere ait tesbit tutanaklarının onaylı örneklerinin ve varsa tesbite dayanak teşkil eden kayıtların tesisinden itibaren tüm tedavülleri ile birlikte getirtilerek dosya içerisine konulması,
+6 – Dava konusu 43 ila 53 ve dava dışı 88 sayılı parselin aynı kayda dayalı olarak tespit edildiği anlaşıldığından bu parselleri birlikte gösterir birleşik krokinin 88 sayılı parselin kadastro tespiti kesinleşmiş ise oluşan tapu kaydının getirtilerek dosyaya konulması, davalı ise dava dosyasının,
+7 – Bu dava dosyası ile birleştirilip daha sonra tefrik edilerek ayrı esaslara kaydedilen 1970/25, 26, 34, 35, 36, 53 ve 55 esas sayılı davaların hangi aşamada olduğu ve hangi taşınmazlarla ilgili bulunduğu hakkında düzenlenecek dosya inceleme tutanağının da bu dosya içine konması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 15.01.2009 gününde oybirliği ile karar verildi.
