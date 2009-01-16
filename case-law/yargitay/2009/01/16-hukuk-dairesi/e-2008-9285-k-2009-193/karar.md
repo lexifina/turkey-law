@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9285 E. , 2009/193 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Davacı adına belgesiz olarak tesbit edilip kesinleşen taşınmaz miktarının 99.786,03 metrekare olup çekişmeli parsel de eklendiğinde aynı çalışma bölgesinde belgesizden tesbit edilen taşınmaz miktarının 105.045, 92 metrekareye ulaştığı, bir kimsenin aynı kadastro çalışma alanı içinde belgesiz olarak kazandırıcı zamanaşımı zilyetliği yolu ile mülk edinebileceği toplam arazi miktarının 100 dönümü geçemeyeceği, bu nedenle davacıya tercih hakkı da kullandırılarak 100 dönümü aşan 5045, 92 metrekarelik bölümün ifraz edilip tesbit gibi Hazine adına, geri kalan 213,97 metrekarelik bölümün ise davacı adına tesciline karar verilmesi” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulü, kısmen reddine ve çekişmeli 190 ada 225 sayılı parselin fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 213,97 metrekare miktarındaki bölümünün davacı adına, geriye kalan ve fen bilirkişi rapor ve krokisinde (B) harfi ile gösterilen 5045,92 metrekare miktarındaki bölümünün davalı Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 16.01.2009 gününde oybirliği ile karar verildi.
