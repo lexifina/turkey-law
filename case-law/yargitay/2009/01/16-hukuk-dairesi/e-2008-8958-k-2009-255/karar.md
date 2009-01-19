@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/8958 E. , 2009/255 K.
+
+"İçtihat Metni"
+MAHKEMESİ : HEKİMHAN İCRA MAHKEMESİ
+
+Hükmen teslim edilen taşınmaza el atmak suçundan sanıklardan ...’ın İİK’nun 342.maddesi yollamasıyla 765 sayılı TCK’nun 309/1,647 sayılı Kanun'un 4,5 maddeleri gereği 4.500.00 YTL adli para cezası ile cezalandırılmasına ve taksitlendirilmesine, sanık ...’ın İİK’nun 342.maddesi yollamasıyla 765 sayılı TCK’nun 309/1(2 kez),72,647 sayılı Kanun'un 4,5 maddeleri gereği 9.500.00 YTL adli para cezasıyla cezalandırılmasına ve taksitlendirmeye dair, sanık ...’ın İİK’nun 342.maddesi yollamasıyla 765 sayılı TCK’nun 309/1(3 kez), 72, 647 sayılı Kanun'un 4,5 maddeleri gereği 13.500.00 YTL adli para cezası ile cezalandırılmasına karar verilmiş; hüküm, yasal süresi içerisinde sanıklar ... ve ... ile sanık ... vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığı’nın bozma istemli tebliğnamesi ile dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Hükümden sonra 08.02.2008 tarih ve 26781 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 5728 sayılı Yasa’nın 562.maddesi ile değişik 5271 sayılı CMK’nun 231.maddesinin 5.fıkrası hükmünün uygulanıp uygulanmayacağının değerlendirilmesinde yasal zorunluluk bulunması nedeniyle sair hususlar incelenmeksizin hükmün 5320 sayılı Yasa’nın 8/1.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK’nun 321.maddesi gereğince istem gibi BOZULMASINA, 19.01.2009 gününde oybirliğiyle karar verildi.
