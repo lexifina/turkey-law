@@ -1,0 +1,8 @@
+(Kapatılan)21. Hukuk Dairesi 2008/16852 E. , 2009/283 K.
+
+"İçtihat Metni"
+Davacı, ... ile davalı ... vs. aralarındaki tespit davası hakkında Uşak İş Mahkemesinden verilen 10.07.2008 gün ve 664/586 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+K A R A R
+
+Gıyabi hükmün davalı ... avukatı ile Usaş İnş. San. Tic. A.Ş. avukatınca yöntemince tebliğ edilerek temyiz süresi geçtikten sonra ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 19.01.2009 gününde oybirliğiyle karar verildi.
