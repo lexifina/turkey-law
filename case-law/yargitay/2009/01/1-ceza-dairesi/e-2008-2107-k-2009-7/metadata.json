@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "1. Ceza Dairesi",
+  "chamber_as_listed": "1. Ceza Dairesi",
+  "esas_no": "2008/2107",
+  "karar_no": "2009/7",
+  "decision_date": "2009-01-19",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=868711000",
+  "source_id": "868711000",
+  "source_sha256": "bc278f074443a9cee495c8dfc7c1be73cc23c42f392f835b79adde8e21bcfb38",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:868711000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
