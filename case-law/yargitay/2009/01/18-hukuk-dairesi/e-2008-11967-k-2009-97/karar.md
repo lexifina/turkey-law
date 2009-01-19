@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/11967 E. , 2009/97 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde vakıf senedinde yapılan değişikliğin tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm Vakıflar Genel Müdürlüğü tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı dilekçesinde vakıf senedine göre usulüne uygun mütevelli heyet toplantısında alınan karardan sonra Beşiktaş 8. Noterliğinde düzenlenen 20.07.2007 tarih 14631 yevmiye numaralı değişlik senedi ile vakıf senedinin 8/5., 9/9., 10/1., 10/2. ve 12. maddelerinin değiştirilmesini, Vakıflar Genel Müdürlüğünün 18.09.2007 tarih ve 14868 sayılı yazılarında belirttiği önerilere uyularak yeniden mütevelli heyet toplantısında karar alıp bu karara uygun olarak Beşiktaş 8. Noterliğinde düzenlendiği 17.12.2007 tarih ve 23840 yevmiye numaralı değişiklik senedi ile ilk değişiklik senedindeki 8/5 ve 9/9 maddelerini yeniden düzenleyerek ve ayrıca 9/6 maddenin de değiştirilmesini istediği ve dava kabul edildiği halde sadece 14631 yevmiye numaralı değişiklik senedinin tesciline karar verilmesi doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, hüküm fıkrasının, ikinci paragrafında bulunan “8.5, 9.9” ibarelerinin metinden çıkartılmak ve 4. satırındaki “TESCİLİNE” sözcüğünden önce gelmek üzere “8.5, 9.6, 9.9 maddelerinin değiştirilmesine dair Beşiktaş 8. Noterliğince düzenlenen 17.12.2007 tarihli 23840 yevmiye nolu vakıf senedi tadil tasarısının” sözcüklerinin eklenmek suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 19.01.2009 gününde oybirliğiyle karar verildi.
