@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9015 E. , 2009/282 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İZMİR 6. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak için mevcudunu eksiltmek suçundan sanıklar ... ve ...’nin beraatlerine beraatlerine karar verilmiş; hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suç İİK’nun 331.maddesinde düzenlenmiş olup buna göre; "Haciz yolu ile takip talebinden sonra veya bu talepten önceki iki yıl içinde borçlu; alacaklısını zarara sokmak maksadıyla, mallarını veya bunlardan bir kısmını mülkünden çıkararak, telef ederek veya kıymetten düşürerek hakiki surette yahut gizleyerek muvazaa yoluyla başkasının uhdesine geçirerek veya asıl olmayan borçlar ikrar ederek mevcudunu suni surette eksiltirse, aleyhine aciz belgesi aldığını veya alacaklı alacağını alamadığını ispat ettiği takdirde, altı aydan üç yıla kadar hapis ve bin güne kadar adli para cezası ile cezalandırılır." hükmü karşısında;
+Müşteki tarafça sanıkların işyerlerini muvazaalı olarak yanlarında işçi olarak çalışan ...’e devredildiğinin iddia edilmesi karşısında, ... hakkında açılan dava ile bu davanın birleştirilmesine karar verilip, işyerinin devredilip devredilmediği, devredildiğinin saptanması halinde ise bu devrin alacaklıları zarara uğratmak amacıyla yapılıp yapılmadığının tespiti açısından tarafların göstereceği her türlü delilin toplanıp, gösterecekleri tanıklar dinlenip sonucuna göre sanıkların hukuki durumlarının takdir edilmesi gerekirken, eksik inceleme ile beraatlerine karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 19.01.2009 gününde oybirliğiyle karar verildi.
