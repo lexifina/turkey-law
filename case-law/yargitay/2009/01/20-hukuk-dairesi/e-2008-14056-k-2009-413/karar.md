@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/14056 E. , 2009/413 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı Hazine ... Köyü 281 ada 7 parsel sayılı 340,53 m2 yüzölçümündeki taşınmazın 927/2400 hissesinin davalı adına tapuda kayıtlı olduğunu, 1473/2400 hissesinin ise Samsun 2. Asliye Hukuk Mahkemesinin 1998/56-771 E.K. Sayılı ilamı ile orman niteliği ile Hazine adına tescil edildiğini, o davada sehven ... hissesi için dava açılmadığını, taşınmazın orman niteliğinin kesin hükümle saptandığını, davalı adına olan tapu kadının iptali ile orman niteliği ile Hazine adına tescili iddiasıyla dava açmıştır. Mahkemece davanın kabulüne ve dava konusu parselin davalı adına olan tapu kaydının iptali ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava tapu iptali ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 20.02.2002 tarihinde ilanı yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, çekişmeli taşınmazın ... ... adına kayıtlı bulunan 1473/2400 hissesi, Samsun Asliye Hukuk Mahkemesinin 1998/56-771 sayılı kesinleşmiş ilamı ile orman niteliği ile tapuya tescil edilmiş ve taşınmazın orman niteliğinde olduğu kesin hükümle belirlenmiş olduğundan, o davada sehven dava açılmayan 927/2400 hisse sahibi davalı ... hissesi için açılan temyize konu dava için, anılan mahkeme kararının güçlü delil oluşturduğu gözönünde bulundurularak, yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 19.01.2008 gününde oybirliği ile karar verildi.
