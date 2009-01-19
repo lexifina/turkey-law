@@ -1,0 +1,13 @@
+(Kapatılan)14. Hukuk Dairesi 2008/14570 E. , 2009/176 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 25.5.2001 gününde verilen dilekçe ile tapuda isim ve doğum tarihi düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 26.11.2001 günlü hükmün Yargıtayca incelenmesi davalı idare vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacılar vekili 25.5.2001 tarihli dilekçesi ile davacılar murisinin maliki olduğu 4218, 1872, 1873 ve 6729 sayılı parsellerde tapuda ... oğlu ... Küçükkaragöz yazılı murisin soyadının ... oğlu ... ... şeklinde düzeltilmesini, ayrıca bu parseller ile birlikte 1287, 6023, 6530 sayılı parsellerde murisin doğum tarihinin düzeltilmesini istemiştir.
+Mahkemece davanın kabulüne karar verilmiştir.
+Davalı idare vekili kararı temyiz etmiştir.
+1-Yapılan yargılamaya toplanan delillere ve dosya içeriğine göre davalı idare vekilinin sair temyiz itirazlarının reddine,
+2-Ancak Tapu Sicil Tüzüğünün "Mülkiyet Hakkının Tescili" üst başlıklı 25. maddesinde malike ait hangi bilgilerin tapu kütüğüne yazılacağı bir bir sayılmış olup, bunların arasında malike ait doğum tarihi yer almamıştır. Bu nedenle kütüğe geçirilmesi zorunlu olanların dışında başka bir kimlik bilgisinin somut olayda doğum tarihinin kütüğe işlenmediğine göre kütükte olmayan bir bilgi hakkında olumlu bir durum tespiti de yapılamaz. Şayet kadastro tespiti sırasında bu yolda yapılan bir yanlışlığın düzeltilmesi istenilecek ise bu istemin tüzüğün 87. maddesine göre tapu sicil müdürlüğünden ./..
+istenmelidir. Mahkemelerce idari merciilerin görevli kılındığı hallerde düzeltmeye yönelik bir hüküm kurulamayacağı gibi şayet tapunun tesciline dayanak yapılan işlemde düzeltimi gerektirir bir hata yapılmışsa bu hatanın tüzüğün 87.maddesi uyarınca ilgilisinin başvurusu üzerine o maddedeki kurallar araştırılarak idarece düzeltilmelidir. Bu nedenle hüküm fıkrasında doğum tarihi ile ilgili tesis edilen karar Tapu Sicil Tüzüğünün 25. maddesine aykırı olup bu husus bozma nedeni ise de, yapılan yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden, hükmün HUMK.nun 438/VII maddesi gereğince aşağıda belirtilen şekilde düzeltilerek onanması uygun görülmüştür.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, 2. bent uyarınca hükmün 1. parağrafının 4 ve 6 satırında yer alan "doğum tarininin de 1926 olarak düzeltilmesine...." sözcüklerinin hüküm fıkrasından çıkartılması suretiyle hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, 19.1.2009 gününde oybirliği ile karar verildi.
