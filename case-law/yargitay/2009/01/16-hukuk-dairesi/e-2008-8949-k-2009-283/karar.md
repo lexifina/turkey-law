@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2008/8949 E. , 2009/283 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : KIRIKHAN İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak için mevcudunu eksiltmek suçundan sanık ... Köse’nin İİK’nun 331/4.maddesi gereği 2 yıl hapis ve 1.00.00YTL adli para cezasıyla cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak
+GEREĞİ GÖRÜŞÜLDÜ:
+1- Anayasa’nın 141.,CMK’nun 34, 230 ve 289/1-g maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık olması ve Yargıtay’ın bu işlevini yerine getirmesi için kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin,sanığın eyleminin ve suçun ne olduğunun açık olarak gerekçeye yansıtılması gerekirken bu ilkelere uyulmadan ve mahkumiyete ilişkin kabulün hangi delillere dayandığı açıklanmadan, hüküm kurulması,
+2- 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9/3.maddesinde yer alan “lehe olan hüküm, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle belirlenir” hükmü karşısında, suç tarihi itibarıyla yürürlükte bulunan 2004 sayılı İİK nun 331.maddesi ile 01.06.2005 tarihinde yürürlüğe giren 5358 sayılı Kanun'un 1. maddesiyle değişik İİK’nun 331.maddesi ve 765 sayılı Türk Ceza Kanunu ile 5237 sayılı Türk Ceza Kanunu'nun ilgili hükümleri olaya uygulanıp, leh ve aleyhteki hükümleri ayrı ayrı ele alınarak, ortaya çıkan sonuçların birbiriyle karşılaştırılması, cezanın bireyselleştirilmesine ilişkin hükümlerin de kararın gerekçe bölümünde tartışılıp sonucuna göre lehe yasanın belirlenmesi gerekirken denetime olanak vermeyecek şekilde hüküm tesisi, yasaya aykırı olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 19.01.2009 gününde oybirliğiyle karar verildi.
