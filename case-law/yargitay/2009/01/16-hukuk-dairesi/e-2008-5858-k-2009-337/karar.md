@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/5858 E. , 2009/337 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vs. vekili Avukat ... ile aleyhine temyiz istenilen Hazine vekili Avukat Gülderen ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Dairemizin 29.04.2008 tarih ve 2446-2838 sayılı geri çevirme kararı ile dava konusu 731 parsel sayılı taşınmaza ait kadastro tutanak aslının gönderilmesi istendiği halde, zaten dosya içinde bulunan örneğinin gönderilmesi ile yetinilmiş, tutanak aslının gönderilmeyiş sebebi de açıklanmamıştır. Kadastro davalarında tutanak aslının dosyada bulunması zorunludur. Bu nedenle önceki tarihli geri çevirme kararında işaret edildiği üzere dava konusu 731 parsel sayılı taşınmaza ait kadastro tutanak aslının bulunduğu yerden getirtilerek dosya içine konulması, tutanak aslının ilgili yerlerde bulunamaması halinde sebebinin araştırılması, aynı taşınmaz hakkında bir başka davanın varlığı halinde bu yönün belgelendirilmesi, tutanak aslının başka bir dava dosyasına gönderildiğinin anlaşılması halinde bu dava dosyasının da dosyaya eklenmesi, tutanak aslının bütün aramalara rağmen bulunamaması halinde yöntemine uygun şekilde yeniden ihya edilerek dosyaya konulması,
+2- Ankara 11. Sulh Ceza Mahkemesi'nin 1994/496 esas, 1995/447 karar sayılı dava dosyasının getirtilerek dosyasına konulması, bundan sonra inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.01.2009 gününde oybirliğiyle karar verildi.
