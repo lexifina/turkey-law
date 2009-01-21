@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2008/14584 E. , 2009/390 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 20.01.2006 gününde verilen dilekçe ile meraya elatmanın önlenmesi ve eski hale getirme istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 30.07.2007 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 24.....2008 günü için yapılan tebligat üzerine temyiz eden davacı ... Başkanı vekilleri Av.... ve ... ... ile karşı taraftan davalı ... Belediyesi vekili Av.... ile ... Köyü vekili Av.... ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Eksiklik nedeniyle dosyanın mahalline geri çevrilip eksiklik ikmal edildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 625.00 YTL. Yargıtay duruşma vekalet ücretinin davacıdan alınıp davalı .. Belediyesi ve .. Köyü Tüzel Kişiliğine verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 21.01.2009 tarihinde oybirliği ile karar verildi.
