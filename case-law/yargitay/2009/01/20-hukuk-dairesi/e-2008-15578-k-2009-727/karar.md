@@ -1,0 +1,17 @@
+(Kapatılan)20. Hukuk Dairesi 2008/15578 E. , 2009/727 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili, ... Köyü 1009 parsel sayılı 1440 m2 yüzölçümlü taşınmazın kesinleşen orman sınırları içinde kaldığı iddiasıyla davalılar adına kayıtlı tapunun iptalini ve Hazine adına tescilini istemiştir. Mahkemece davanın kısmen kabulü ile Harita mühendisi ... ... tarafından düzenlenen 09.06.2008 tarihli krokide (A) işaretli 294,07 m2 ve (B2) işaretli 379,33 m2 toplam 673,40 m2'lik bölümlere ilişkin tapu kaydının iptali ile bu bölümlerin orman niteliği ile Hazine adına tapuya tesciline, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman sınırı içinde kalan tapu kaydının iptali istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden sonra 11.02.2007 tarihinde kesinleşen orman kadastrosu bulunmaktadır. Genel arazi kadastrosu işlemi 1969 yılında yapılıp, 17.04.1970 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada (B1) bölümünün kesinleşen tahdit dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, bu yöne ilişkin temyiz itirazlarının REDDİNE, ne var ki; dava kısmen kabul edildiği halde davanın açılmasına davalı tarafın haksız davranışı ile sebebiyet vermediği gerekçesiyle, vekalet ücreti ve yargılama giderlerinin davalıdan alınmamasına karar verilmiş ise de bu değerlendirme doğru görülmemiştir. Şöyle ki;
+Davalının yargılama gideri ile vekalet ücretinden sorumlu tutulmaması için H.Y.U.Y.'nun 94. madde hükmüne göre davanın açılmasına sebebiyet vermemiş olması ve ilk celsede davayı kabul etmiş olması gerekir.
+Somut olayda, davalının haksız davranışı ile davanın açılmasına sebebiyet vermediği kabul edilse dahi duruşmaya gelen davalının davayı kabul etmediği, davanın reddini istemiş olmasına göre, mahkeme masraflarının kabul-ret oranına göre kısmen davalıya yükletilmesi gerektiği, yanında vekille temsil edilen Orman Yönetimi yararına Avukatlık Asgari Ücret Tarifesi uyarınca vekillik ücretinin de takdiri gerekir. Davalının, yazılı olduğu şekilde yargılama giderleri ve vekalet ücretinden sorumlu tutulmaması doğru doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasında yer alan 6. ve 7.
+
+-2- 2008/15578 - 2009/727
+
+fıkraların hükümden çıkartılarak bunun yerine, “Davacı tarafça yapılan yargılama giderlerinden kabul ve ret oranına göre 190 TL.'sinin davalıdan alınarak davacı ... Yönetimine verilmesine” ve “davacı kurum kendisini vekille temsil ettirdiğinden 500.- TL. vekalet ücretinin davalıdan alınarak davacı ... yönetimine verilmesine” cümlerinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 22.01.2009 günü oybirliğiyle karar verildi.
