@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2008/21596 E. , 2009/1406 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Borca İtiraz
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Alacaklı vekili tarafından borçlu hakkında 30.3.2007 tarihli ipotek belgesi dayanak yapılarak ipoteğin paraya çevrilmesi yolu ile adi takip başlatılmış ve adı geçene 9 örnek ödeme emri tebliğ edilmiştir. Borçlu tarafından yasal süresinde icra dairesine sunulan itiraz dilekçesinde böyle bir borç olmadığından takibin durdurulmasını istemiştir.
+İncelenen ipotek akit tablosu içeriğine göre taraflar arasında (60.000.-TL bedelle akdi faiz üzerinden bayilik ilişkisi nedeniyle) tanzim edildiği görülmektedir. Bu şekli ile belirli bir borç miktarının akitte yazılı olmadığı görülmektedir. İİK.nun 150/a maddesi uyarınca taraflar arasında bir (cari hesap veya işleyecek kredinin) teminatı olarak kurulmuş ipoteğin varlığı halinde anılan madde çerçevesinde itirazın kaldırılması isteminde bulunulabilir. Somut olayda taraflar arasında cari hesap şeklinde işleyen bir kredi ilişkisinin mevcut olup olmadığı araştırılmamıştır. Böyle bir ilişkinin bulunmadığının saptanması halinde alacaklının dayanak teminat ipoteğinden dolayı genel mahkemede dava açıp alacağını miktar olarak belirlemeden ipoteğin paraya çevrilmesi yoluyla takip yapması mümkün değildir. Cari hesap ilişkisinin mevcut olması halinde ise, itirazın kaldırılması İİK.nun 150/a-1 maddesi hükmüne göre değerlendirilecektir. Eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ :Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA), 26/01/2009 gününde oybirliğiyle karar verildi.
