@@ -1,0 +1,14 @@
+(Kapatılan)19. Hukuk Dairesi 2008/5439 E. , 2009/363 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+Tarih :
+
+Taraflar arasındaki ayıplı malın yenisi ile değiştirilmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkiline ait ... plaka sayılı ... marka ... 2,0 tipi, 2003 model aracın sürekli baş gösteren arızalar nedeniyle tahsis edildiği gaye için kullanılamadığını, davacının mağduriyetine sebep olduğunu, 9 kez çeşitli nedenlerle arızalandığını, bu arızaların 5 seferinde de sorunun motor arızasından kaynaklandığının servis tarafından bildirildiğini, arızalar sebebiyle araçtan yararlanmama halinin süreklilik arz ettiğini iddia ederek öncelikle aracın aynen yenisi ile değiştirilmesini, aracın aynen tazmini mümkün değilse, araçla aynı özelliklere sahip yeni bir otomobil arasındaki değer farkının davacı şirkete ödenmesini talep ve dava etmiştir.
+Davalı ... ... A.Ş.vekili cevabında, satımın ticari satım olup, satım tarihinden itibaren 6 ay geçmiş olmakla davanın zamanaşımına uğradığını, süresinde yapılmış bir ayıp ihbarı bulunmadığını, dava konusu araçta herhangi bir ayıp bulunmadığını savunarak davanın reddini istemiştir.
+Diğer davalı vekili, davanın reddi gerektiğini savunmuştur.
+Mahkemece iddia, savunma, toplanan delillere ve bilirkişi asıl ve ek raporuna göre, dava konusu araçta üretim hatasından kaynaklanan motor arızasının bulunduğu, bu nedenle 7 kez servise getirilmek suretiyle onarımının yapılmaya çalışılmasına rağmen halen aynı arızanın soğuk havalarda ve seyir halinde nüksettiği, aracın bu haliyle kullanılmasının ve araçtan yararlanmanın mümkün olmadığı, anılan arızanın gizli ayıp sayılabilecek ve önceden bilinemeyen arızalardan olduğu, davacının da arızayı öğrenir öğrenmez ihbar külfetini yerine getirdiği, 4077 Sayılı Yasa’nın 13. maddesinde aracın yenisiyle değiştirilmesi için gerekli unsurların dava ve olayda aynen gerçekleştiği gerekçesi ile davanın kabulüne karar verilmiş, hüküm davalı vekilleri tarafından temyiz edilmiştir.
+Davalı ... Paz.A.Ş.süresinde zamanaşımı def’inde bulunmuştur. Mahkemece zamanaşımı def’i konusunda TTK.nun 25/4. maddesi uyarınca araştırma ve inceleme yapılıp, sonucuna göre bir karar verilmesi gerekirken, bu yön üzerinde durulmaması doğru olmadığı gibi TTK.nun 25/3. maddesinde düzenlenen ayıp ihbar süreleri bakımından da araştırma ve inceleme yapılmadan, bu hususlar irdelenmeden eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+Kabule göre de, İİK.nun 24. maddesi hükmü gözetilmeden yazılı şekilde hüküm kurulması isabetsizdir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA, bozma nedenine göre öteki temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde iadesine, 23.01.2009 gününde oybirliğiyle karar verildi.
