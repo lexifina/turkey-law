@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2008/4392 E. , 2009/147 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+
+Dava ve temyize konu 108 ada 105 parsel sayılı taşınmazın kamu malı niteliğinde mera olduğu, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Gerçekten çekişmeli taşınmazın sınırlarında eylemli biçimde kamu malı niteliğinde mera bulunmaktadır. Dava konusu taşınmaz ile sınırlarını oluşturan komşu taşınmaz arasında doğal yada yapay nitelikte, ayırıcı unsur olarak bir sınır yeri tarif edilmemiştir. Öte yandan kadastro tespitine bir kayıt ve belge esas alınmamış, yargılama sırasında taraflar bir kayıt ve belgeye de dayanmamışlardır. Hal böyle olunca çekişmeli taşınmazın sınırını oluşturan komşu mera niteliği ile sınırlandırılmak suretiyle tespit edilen taşınmaza el atılarak kazanıldığının kabulü gerekir.
+Kural olarak bu nitelikteki taşınmazlar üzerinde sürdürülen zilyetlik süresi ne olursa olsun hukukça değer taşımaz. Mahkemece bu olgular dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA,peşin alınan ilam harcının mahsubu ile geriye kalan 61,60 TL ilam harcının davacı taraftan alınmasına, 23.1.2009 gününde oybirliği ile karar verildi.
