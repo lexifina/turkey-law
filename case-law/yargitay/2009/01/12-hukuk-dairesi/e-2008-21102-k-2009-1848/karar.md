@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2008/21102 E. , 2009/1848 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Alanya İcra Hukuk Mahkemesi
+TARİHİ : 04/07/2008
+NUMARASI : 2008/485-2008/376
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+1-5766 Sayılı Kanunla Değişik 492 Sayılı Harçlar Kanununa ekli yargı harçları ile ilgili 1 sayılı tarifenin A bendine ilave edilen IV numaralı bölüm uyarınca temyiz başvurularında harca tabi davalarda daha önce alınmakta olan matbu temyiz harcına ilaveten 67,20. TL temyiz başvurusu harcının alınması zorunlu olduğu ve başvurunun da 6.6.2008 tarihinden sonra olmasına rağmen temyiz başvuru harcı alınmadığı anlaşılmış ise de bu hususun mahallinde giderilmesi mümkün bulunduğundan dosyanın bu hususta işlem yapılmak üzere geri çevrilmesine gerek olmadığına oy birliği ile karar verilip temyiz itirazlarının incelenmesine geçildi;
+2-TTK.nun 692/5.maddesine göre çekin kambiyo senedi vasfını taşıyabilmesi için "keşide yeri" unsurunu ihtiva etmesi gereklidir. Tanzim yerinin ise idari birim (kent, ilçe, bucak, köy gibi) adı olarak gözetilmesi zorunlu bulunmaktadır. Takip dayanağı çekte keşide yerinin yazılmadığı görülmektedir. Bu durumda icra takibinin dayanağı belge, TTK.nun 692/5.maddesine göre keşide yeri unsurunu taşımadığı için çek vasfını taşımamaktadır. Kambiyo senedi niteliği bulunmayan bu senet ile başlatılıp kesinleşen takipte İİK.nun 71/2.maddesi gereğince takibin kesinleşmeden sonraki dönemde işleyecek zamanaşımı süresi TTK.nun 726/1.maddesine göre hesaplanamaz. Kambiyo senetlerine mahsus yol ile yapılan takibin kesinleşmesi sözü edilen hukuki durumu değiştirmeyeceğinden olayda uygulanması gereken Borçlar Kanunu'nun 125.maddesine göre 10 yıllık zamanaşımı süresi dolmadığından Mahkemece zamanaşımı itirazının reddi yerine, kabulüne karar verilmesi isabetsizdir.
+SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA), 67,20.TL. Temyiz başvurusu harcının temyiz edenden alınmasına, 29/01/2009 gününde oybirliğiyle karar verildi.
