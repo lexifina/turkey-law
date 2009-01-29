@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/15951 E. , 2009/1070 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, Domur Köyü 111 ada 27 parsel sayılı 5500,27 m2 yüzölçümlü taşınmaz tarla niteliği ile belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir. Davacı Hazine, dava konusu taşınmazın orman olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulü ile davalı taşınmazın müşterek bilirkişi rapor ve ekindeki krokide (A) harfi ile gösterilen 3926,42 m2'lik kısmın tapu kaydının iptali ile son parsel numarası verilerek orman niteliği ile hazine adına tapuya tesciline karar verilmiş, hüküm davacı Hazine ve davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya gore dava, tapu iptali ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde arazi kadastrosu yapılmış ve 23.05.2006 tarihinde kesinleşmiştir. 6831 Sayılı Kanuna gore yapılmış olan orman kadastrosu ve 2/B uygulaması 09.01.1997 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve özellikle keşif sonucu düzenlenen bilirkişi raporunda taşınmazın (A) işaretli 3926,42 m2'lik bölümünün 35 ila 80 yaşlarında eylemli orman ağaçları ile kaplı olduğu, çekişmeli taşınmazın kazandırıcı zamanaşımı zilyetliği ile davalı adına tespit ve tescil edildiği, çekişmeli taşınmazın eylemli orman olan bölümünün davalı adına tescil edilmesinin yolsuz tescil olduğu, kalan bölümün de eski ... arazisi olduğu belirlenerek orman olan bölümün ifrazen Hazine adına, kalan bölümün de davalı üzerinde bırakılmasında bir isabetsizlik görülmediğine göre, temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının gerçek kişiye yükletilmesine, Hazineden harç alınmasına yer olmadığına 29/01/2009 gününde oybirliği ile karar verildi.
