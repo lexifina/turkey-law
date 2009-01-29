@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2008/8230 E. , 2009/495 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+Tarih :
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı talebin reddine yönelik olarak verilen hükmün süresi içinde davalılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili tarafından davalılar aleyhine açılan itirazın iptali davasında mahkemece 2005/553 Karar no ile 14/10/2005 tarihinde davanın kabulüne karar verilmiş, karar tebliğe çıkarılmadan taraf vekilleri mahkemeye birlikte verdikleri, 28.03.2008 havale tarihli dilekçe ile davadan feragat edildiğini bildirip, feragat nedeni ile davanın reddine karar verilmesini istemişler, mahkemece dava dosyasının 14/10/2005 tarihinde karara bağlanıp, işten el çekildiği, işten el çekilmesinden sonra tarafların talepleri hakkında karar verilemeyeceği, bu konuda karar verilmesi için öncelikle kararın bozulması ve mahkemece yeniden el konulması gerektiği gerekçesiyle talebin reddine karar verilmiş, iş bu red kararı davalılar vekili tarafından temyiz edilmiştir.
+1-Mahkemece esas hakkında hüküm kurulup davadan el çekildikten sonra dava dosyasının kendiliğinden yeniden ele alınamayacağı yönündeki gerekçesinde isabetsizlik bulunmamakta ise de, hükümden sonra davadan feragat dilekçesi verilmesi halinde bu dilekçenin temyiz dilekçesi gibi kabul edilip, bu konuda bir karar verilmek üzere dava dosyası ile birlikte Yargıtay’a gönderilmesi gerekirken ek kararla bu yöndeki talebin reddi doğru olmadığından yerel mahkemenin 02.04.2008 gün, 2002/295 Esas, 2005/553 Karar sayılı “talebin reddine” ilişkin kararının kaldırılmasına karar vermek gerekmiştir.
+2-Asıl hüküm yönünden yapılan incelemeye gelince; davalılar vekili müşterek imzalı dilekçe ile davadan feragat ettiklerini bildirdiklerine göre feragat konusunda bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle yerel mahkemenin “talebin reddine” ilişkin 02.04.2008 tarihli kararının kaldırılmasına, (2) nolu bentte belirtilen sebeplerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 29.01.2009 gününde oybirliğiyle karar verildi.
