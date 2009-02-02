@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/17689 E. , 2009/1154 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişiler tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında Dutdibi Köyü 127 ada 16 parsel sayılı 1080.59 m2 yüzölçümündeki taşınmaz, orman niteliği ile Hazine adına tesbit edilmiştir. Davacılar, dava konusu taşınmaz üzerinde evlerinin bulunduğu ve kendi zilyetliklerinde olduğu iddiasıyla dava açmıştır. Mahkemece, davanın reddine ve dava konusu parselin tesbit gibi orman niteiliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı gerçek kişiler tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı içinde bırakılmıştır.
+İncelenen dosya kapsamına, toplanan kanıtlara, kararın dayandığı gerekçeye ve uzman orman bilirkişi raporunda taşınmazın resmi belgelere dayalı araştırma ve incelemede orman sayılan yerlerden olduğu belirlendiğine göre mahkemece davacıların davasının reddi yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak, ormanlar üzerinde kişiler yararına muhdesat şerhi verilemeyeceği ve bu hususun kamu düzeni ile ilgili olduğu gözetilerek kadastro tutanağının beyanlar hanesinde yazılı muhdesat şerhinin silinmesine karar verilmemesi doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasının 1. bendinden sonra gelmek üzere "tutanağın beyanlar hanesinde yazılı krokide (A) harfi ile gösterilen kargir iki katlı ev ... oğlu ...'ya, (B) harfi ile gösterilen kargir iki katlı ev Rüstem oğlu ... Beyaz'a, (C) harfi ile gösterilen kargir ev ... oğlu ... ...'a ait olduğuna ilişkin şerhin iptaline" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 02/02/2009 günü oybirliğiyle karar verildi.
