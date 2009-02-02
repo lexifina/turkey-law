@@ -1,0 +1,16 @@
+(Kapatılan)14. Hukuk Dairesi 2009/208 E. , 2009/1116 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 04.07.2007 gününde verilen dilekçe ile komşuluk hukukuna aykırılığın giderilmesi ve kal istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 17.09.2008 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, komşuluk hukukuna aykırı davranışın giderilmesi isteğine ilişkindir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, dava kabul edilmiştir.
+Hükmü, davalı temyiz etmiştir.
+Türk Medeni Kanununun 683. maddesi; “Bir şeye malik olan kimse, hukuk düzeninin sınırları içerisinde o şey üzerinde dilediği gibi kullanma, yararlanma ve tasarrufta bulunma yetkisine sahiptir” hükmü ile malikin mülkiyet hakkını hukuksal sınırlar içinde kullanabileceğini düzenlemiştir.
+Anılan kanunun taşınmaz mülkiyet hakkının kısıtlamalarını düzenleyen “komşu hakkı” bölümünde “kullanım biçimi” başlığı altında yer alan 737. maddesi; “Herkes, taşınmaz mülkiyetinden doğan yetkilerini kullanırken ve özellikle işletme faaliyetini sürdürürken, komşularını olumsuz şekilde etkileyecek taşkınlıktan kaçınmakla yükümlüdür. Özellikle; taşınmazın durumuna, niteliğine ve yerel adete göre komşular arasında hoş görülebilecek dereceyi aşan duman, buğu, kurum, toz, koku çıkartarak, gürültü ve sarsıntı yaparak rahatsızlık vermek yasaktır. Yerel adete uygun ve kaçınılmaz taşkınlıklardan doğan denkleştirmeye ilişkin haklar saklıdır” hükmü ile de
+malike, mülkün kullanılmasında komşuya zarar verecek taşkınlıklardan sakınma ödevi yükleyerek, yasal kısıtlamalardan birisini düzenlemiştir. Elbette komşuluk hukukundan kaynaklanacak uyuşmazlıklar yasada sayılanlardan ibaret değildir. Yasada sayılanlar örnek olmak üzere gösterilmiştir.
+Taşkınlıktan amaç ise, komşuluğun olağan hoşgörü sınırlarını aşan ve komşunun kendisi ve ailesi ile taşınmazı zararına aşırı derecede etkili olabilecek iş ve eylemlerdir. Bu eylemlerin saptanmasında, taşınmazın bulunduğu yerin kullanma amacının, niteliğinin, konuya ilişkin düzenlemelerin ve yasal boşluk bulunması halinde mahalli örf ve adetlerin göz önünde tutulması gereklidir. Bu tür uyuşmazlıkların çözümünde hakim, gerek zararı saptama, gerekse zararı giderici önlemleri bulma yönünden her somut olayın özelliğini gözetmek, tarafların yarar zarar dengelerini değerlendirmek durumundadır. Zararlandırıcı iş ve işlemlerin yasa ve yönetmeliklere uygun yapılması komşuluk hukukundan doğan komşuluk haklarını etkilemez.
+Yapılan bu saptamalara göre mahkemece, uzman kişilerden oluşturulacak kurul ile yeniden keşif yapılmalı, davalının yapmış olduğu imalatın davacıyı zararlandırıcı bir yanı olup olmadığı saptanmalı, bu saptama yapılırken yasal mevzuattan da yararlanılmalı, böylelikle oluşacak sonuç doğrultusunda bir hüküm kurulmalıdır. Değinilen bütün bu yönler üzerinde durulmaksızın istem yazılı olduğu şekilde kabul edildiğinden karar bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 02.02.2009 tarihinde oybirliği ile karar verildi.
