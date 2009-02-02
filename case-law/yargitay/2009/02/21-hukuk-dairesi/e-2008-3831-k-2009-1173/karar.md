@@ -1,0 +1,13 @@
+(Kapatılan)21. Hukuk Dairesi 2008/3831 E. , 2009/1173 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Davacı, 106.00 YTL. alacağının tahsiline karar verilmesini istemiştir.
+Mahkeme, ilamında belirtildiği şekilde isteğin kabulüne karar vermiştir. Yerel mahkeme 10.01.2008 tarihli ek kararıyla miktar itibariyle kesin nitelikte olması nedeniyle davalı vekilinin temyiz dilekçesinin reddine karar vermiş, red kararının davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Temyiz olunan karar, Hukuk Usulü Muhakemeleri Kanunu'nun değişik 427. maddesi uyarınca, kesin nitelikte olması nedeniyle, temyiz isteminin yerel mahkemece reddine ilişkindir.
+2008 yılında mahkemelerce verilecek kararların temyiz edilebilmesi için temyize konu dava değerinin 1.250,00 TL.'sını geçmesi gerekir.
+Temyiz isteminin, kararın kesinliğinden ötürü reddine ilişkin karara yöneltilen temyiz dilekçesi süresinde ise de, işin esasına ilişkin kararda hükmedilen miktar 106,00 TL. olduğundan temyizinin kabil olmadığı anlaşılmakla,davalı vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 02.02.2009 gününde oybirliğiyle karar verildi.
