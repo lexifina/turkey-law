@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2008/9652 E. , 2009/590 K.
+
+"İçtihat Metni"Davacı ...... A.Ş. vek. Av. ... ile davalı...Matbaa Mak. ve Mal. Tic. San. A.Ş. vek. Av. ...arasında görülen dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 04/07/2007 gün ve 2007/124-2007/208 sayılı hükmün bozulmasına ilişkin Dairemizin 07/03/2008 gün ve 430-2206 sayılı ilamına karşı davacı tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Mahkemece davanın kabulüne dair verilen karar davalı vekilinin temyizi üzerine 07.03.2008 günlü kararı ile bozulmuş olup, bu karara karşı davacı vekilinin karar düzeltme istemi ile yeniden yapılan inceleme sonucu, taraflar tacir olup, TTK.’nun 25/3. maddesine göre ayıp açıkça belli değilse alıcı emtiayı aldıktan sonra 8 gün içinde muayene etmeye ve ettirmeye ve muayene neticesinde, emtianın ayıplı olduğu anlaşılırsa, haklarını muhafaza için keyfiyeti bu süre içinde satıcıya bildirmekle yükümlüdür.
+Mahkemece, yukarıda açıklanan bu yön üzerinde yeterince durularak açıklanan hususta taraf delilleri toplanıp varılacak uygun sonuca göre bir karar verilmesi gerekirken ve yerel mahkeme hükmünün de bu nedenle bozulması icap ederken ilamda yazılı gerekçelerle hükmünün bozulmuş olduğu anlaşılmakla kararın bu gerekçelerle bozulması gerektiğinden davacı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 07.03.2008 gün 2008/430 Esas, 2008/2206 Karar sayılı bozma ilamının kaldırılmasına ve yerel mahkeme hükmünün açıklanan bu gerekçelerle BOZULMASINA, 02.02.2009 gününde oybirliğiyle karar verildi.
