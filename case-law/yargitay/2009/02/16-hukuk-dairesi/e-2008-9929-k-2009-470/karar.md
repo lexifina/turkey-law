@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9929 E. , 2009/470 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen Hazine vekili Avukat ... ... geldiler. Gelen tarafın yüzüne karşı duruşmaya başlandı. Tarafın sözlü açıklaması dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 148 ada 13 parsel sayılı 5.643,18 metrekare yüzölçümündeki taşınmaz, hali arazi vasfıyla Hazine adına tesbit edilmiştir. Hükmü temyiz eden davacı, yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine ve çekişmeli taşınmazın kendisi adına tesbit edilen 148 ada 14 parsel sayılı taşınmazın devamı olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine ve çekişmeli taşınmazın orman vasfı ile Hazine adına tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 625.00 TL. vekalet ücretinin davacı taraftan alınarak kendisini duruşmada vekil ile temsil ettiren davalı Hazine'ye verilmesine, 03.02.2009 gününde oybirliği ile karar verildi.
