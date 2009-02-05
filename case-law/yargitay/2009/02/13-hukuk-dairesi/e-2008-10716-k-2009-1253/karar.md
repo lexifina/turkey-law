@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/10716 E. , 2009/1253 K.
+
+"İçtihat Metni"... Bankası A.Ş. Vekili avukat ... ile ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi Sıfatıyla) verilen 15.4.2008 gün ve 388-228 sayılı hükmün davalı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Davacı, 25 YTL kredi kartı yıllık üyelik ücretinin iptaline dair Tüketici Sorunları Hakem Heyeti kararının kaldırılmasına hükmedilmesini istemiş; mahkemece 15.04.2008 gününde davanın kabulü ile Tüketici Sorunları Hakem Heyeti kararının iptaline karar verilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL’ye çıkarılmıştır. YIne 1.6.2005 tarih ve 5236 sayılı yasanın 19. maddesiyle eklenen Ek madde 4 uyarınca temyiz parasal sınırı Maliye Bakanlığınca tespit ve ilan olunan yeniden değerleme oranında arttırılıp her takvim yılı başından geçerli olacak şekilde uyarlanacağı hükme bağlanmıştır. Yeniden değerleme oranı 2008 yılı için 7.2 olarak açıklanmış olmakla bu durumda temyiz sınırı 1.250,00 YTL dir. Bu durumda davalı tarafından temyizi istenen bölüm karar tarihi itibariyle 1.250,00 YTL yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, 5.2.2009 gününde oybirliğiyle karar verildi.
