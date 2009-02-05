@@ -1,0 +1,16 @@
+(Kapatılan)20. Hukuk Dairesi 2009/812 E. , 2009/1539 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen tazminat davası sırasında davacı taraf vekili 07.02.2008 günlü dilekçesiyle reddi hakim yoluna başvurmuştur.
+Bu konuda verilen kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmiş olmakla, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili, 07.02.2008 günlü dilekçesi ile mahkeme hakimi ...hakkında tazminat davası açmaları nedeniyle aralarında husumet oluştuğunu belirterek davadan çekinmesini, mahkeme hakimince bu taleplerinin kabul edilmemesi durumunda ise, müvekkili ... ...'ın daha önceki vekili Avukat ......'ün Kadıköy 27. Noter aracılığı ile 24.12.2007 tarihinde müvekkiline gönderdiği muhtarada; mahkeme hakimi Turhan Beyhan'ın müvekkil ... ...'ın kişiliği hakkında önyargılı davranışlar sergilediğinin bildirilmesi üzerine adı geçen hakimin tarafsızlığından şüpheye düşüldüğünü belirterek reddi hakim talebinde bulunmuştur. Merci red gerekçeleri çerçevesinde istemi değerlendirerek davacının reddi hakim talebini reddetmiştir.
+Merci kararını temyiz eden davacı vekili, yargılama sırasında ileri sürmediği bir nedene dayanarak reddi istenilen Hakim Turhan Beyhan'ın da müvekkilden tazminat talep ettiği belirtilmek ve reddi hakim dilekçesindeki diğer nedenlere dayanmak suretiyle merci kararının bozulmasını istemiştir.
+Öncelikle belirtilmelidir ki; hakimin reddi sebebini bilen tarafın red isteğini en geç ilk oturumda bildirmesi gerekir. Taraf red sebebine davaya bakıldığı sırada öğrenmiş ise, en geç ondan sonraki ilk oturumda ... bir işlem uygulanmadan önce bu isteğini hemen bildirmek zorundadır. Belirtilen sürede yapılmayan red isteği dinlenemez (H.Y.U.Y. Madde 34). Ayrıca, yargılama sırasında ileri sürelmeyen nedenlerin temyiz aşamasında ileri sürülmesi de olanaksızdır.
+Kadıköy 6. Asliye Hukuk Mahkemesinde görülmekte olan tazminat davasında, ... Noterliğinden 27.02.2004 gününde verilen genel vekaletname gereğince aralarında Avukat ......'ün de bulunduğu birden fazla avukat aracılığıyla davacının temsil edildiği, vekaletnamedeki vekillerin ise hakim ve katipleri red yetkisi ile yetkilendirildiği görülmüştür.
+Vekil ile takip edilen davalarda müvekkil, vekil tarafından temsil edilir. Bu nedenle, taraf vekili yargılama aşamasındaki duruşmaları müvekkili namına ve hesabına takip eder.
+Davacı ... 'ın eski vekili ... 'ün davada vekilliği devam ederken, yargılama sırasındaki bazı işlemlerin kendilerinde hakimin tarafsızlığı hakkında şüphe uyandırdığını müvekkiline ihtaren bildirdiği halde, müvekkili ... ve hesabına katıldığı yargılama sırasında H.Y.U.Y.'nın 34. maddesinde belirtilen süre içerisinde reddi hakim talebinde bulunmadığı saptanmıştır. Vekil tarafından yasada belirtelen sürelerde yapılmayan işlemler müvekkil hakkında da sonuç doğurur. Bu nedenle, yasada belirtildiği şekilde süresinde yapılmayan hakimin reddine ilişkin talebin reddi gerekir.
+SONUÇ: Yukarıda açıklanan gerekçelerle; temyiz isteminin reddi ile sonucu itibariyle doğru olan merci kararının ONANMASINA, aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine 05/02/2009 günü oybirliği ile karar verildi.
