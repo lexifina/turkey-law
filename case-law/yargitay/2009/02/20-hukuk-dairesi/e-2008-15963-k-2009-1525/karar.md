@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2008/15963 E. , 2009/1525 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine ve orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında .... Köyü 874 parsel sayılı 679 m2 yüzölçümündeki taşınmaz senetsiz ve belgesizden tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. ... ve ... ...’ın itirazları üzerine kadastro komisyonunca yetkisizlik kararı verilerek tutanak aslı ekleriyle birlikte Kadastro Mahkemesine gönderilmiştir. ... ...; taşınmazın adına tapuya tescili istemiyle davaya katılmıştır. Mahkemece, katılan davacının davasının kabulü ile taşınmazın kadastro tespitinin iptal edilerek katılan ... ... adına tapuya tesciline karar verilmiş, hükmün ... tarafından temyizi üzerine Dairece bozulmuştur.
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 24.6.2003 gün 2003/4563-5380 sayılı bozma kararında özetle; “Dosya içeriğinden orman kadastro çalışmaları sırasında kadastro tespitinin yapılmış olduğu, eldeki davanın orman kadastrosunun kesinleşmesini önlediği, bu sebeple eski tarihli memleket haritası, ... fotoğrafları ve amenajman planı getirtilerek taşınmaz başında bir orman mühendisi ve bir ... elemanı aracılığıyla yapılacak keşifte yöntemine uygun orman araştırması yapılması , oluşacak sonuca göre karar verilmesi “gereğine değinilmiştir. Mahkemece bozma kararına uyulduktan sonra Orman Yönetiminin davasının reddine, dava konusu taşınmazın kadastro tespitinin iptal edilerek ... bilirkişi ... ... tarafından düzenlenen 15.09.2006 tarihli krokili raporda koordinatlı olarak belirlenen 494,79 m2 yüzölçümlü olarak katılan ... ... adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine ve orman kadastrosuna itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 14.02.1979 tarihinde ilanı yapılıp kadastro tespit tarihi itibariyle kesinleşmeyen orman kadastrosu ve 1744 Sayılı Yasının 2.madde uygulaması vardır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 05/02/2009 gününde oybirliği ile karar verildi.
