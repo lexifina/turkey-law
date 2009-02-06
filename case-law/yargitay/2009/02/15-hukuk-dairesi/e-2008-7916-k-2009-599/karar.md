@@ -1,0 +1,15 @@
+(Kapatılan)15. Hukuk Dairesi 2008/7916 E. , 2009/599 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, yanlar arasında yapıldığı ileri sürülen 26.06.2006 tarihli sözleşmenin, davalı tarafından tek yanlı ve haksız olarak fesih olunması sebebiyle hak edildiği iddia olunan 1.444.600,00 TL cezai şartın ve 361.150,00 TL maddi tazminatın davalıdan tahsili istemine ilişkindir.
+Mahkemece, yanlar arasındaki uyuşmazlığın 5846 sayılı Fikir ve Sanat Eserleri Kanunu hükümlerine göre çözümlenmesi gerektiğinden; uyuşmazlığın çözümünde İstanbul Fikri ve Sınai Haklar Hukuk Mahkemesinin görevli olduğu gerekçesiyle dava dilekçesinin görevsizlik nedeniyle reddine karar verilmiş ve verilen karar davacı vekilince temyiz edilmiştir.
+Davaya dayanak alınan 25.06.2006 tarihli sözleşmenin, davacı şirketi temsile yetkili kimse ile davalı vekili tarafından imzalanmış olduğu iddia olunmaktadır. Sözleşmenin konusu, (3.) maddesinde açıklanmış olup; bu madde hükmüne göre, 16.07.2006 tarihi ile 01.07.2009 tarihi arasında, taraflarca ortaklaşa belirlenecek (TV) kanalında yayınlanmak üzere; Beyaz Show veya ismi birlikte kararlaştırılacak talk show ve taraflarca ortaklaşa belirlenecek (TV) dizisinde ya da dizilerinde, yarışma programlarında davalının, sunuculuk, oyunculuk, işlerini yapması taraflarca kararlaştırılmıştır.
+Borçlar Kanununun 355. maddesi hükmü uyarınca, eser sözleşmesi öyle bir sözleşmedir ki; onunla yüklenici, iş-eser sahibinin ödemeyi üstlendiği ücret karşılığında bir eser meydana getirmeyi borçlanır. Gerek, hukuk öğretisinde ve gerekse uygulamada eserin kapsamı genişletilerek; insan emeğinin ürünü olmak ve maddi bir varlıkta kendini göstermek kaydıyla, maddi olmayan şeylerin bile eser kavramı içine gireceği kabul edilmektedir. Burada önemli olan, yüklenici sanatçının, eser sözleşmesi konusu olan şeyin “sonuç sorumluluğunu” yani sonucun ortaya çıkmasını üstlenmiş ve sanat gücünü kullanarak, bağımlı olmadan yaptığı işlerin bağımlı işlere oranla üstün olmasıdır. Yüklenicinin sonuç sorumluluğunu üstlenebileceği her şey, ister maddi varlığı bulunsun, ister bulunmasın “eser” olarak kabul edilmelidir. Özetle açıklanan bu hukuksal çerçeve dahilinde yanlar arasındaki sözleşmenin konusu ve hükümleri değerlendirildiğinde; sözleşmenin, Borçlar Kanununun 355. maddesinde tanımlanan bir “eser” sözleşmesi olduğu sonucuna varılmaktadır. Bu hukuksal sebeple mahkemece, uyuşmazlığın esasına girilerek sonuçlandırılması gerekirken; yazılı gerekçelerle, uyuşmazlığın çözümünde İstanbul Fikri ve Sınai Haklar Hukuk Mahkemesinin görevli olduğundan bahisle dava dilekçesinin görev yönünden reddine karar verilmesi doğru olmamış ve kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulüne ve kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 06.02.2009 gününde oybirliğiyle karar verildi.
