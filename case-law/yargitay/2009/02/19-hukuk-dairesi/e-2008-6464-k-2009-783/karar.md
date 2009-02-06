@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2008/6464 E. , 2009/783 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı vek.Av....ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı, davalı banka personelinin müvekkilinin Tatvan Şubesi’ndeki hesabından 205.000.00.-YTL.yi zimmetine geçirdiği, bu alacağın tahsili için yapılan icra takibine haksız olarak itiraz edildiğini belirterek itirazın iptalini ve % 40’dan az olmamak üzere tazminata hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, bankadan çekilen paralara ait tediye fişleri üzerinde davacı firma hesabından para çekmeye yetkili olan Sedat Aslan’ın imzalarının bulunduğunu, boş fişlere imza attığını, parayı çekmediğini iddia eden davacının aksini ispat etmesi gerektiğini belirterek davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonucunda davacının davalı bankanın kusuruna dayanarak ortaya çıkan zararın davalı bankadan tahsili isteminde bulunduğunu, davalı bankanın sorumluluğunun kabul edilebilmesi için davacının katkısı olmaksızın davalının işlemi sonucu davacının zararının doğmuş olması gerektiğini, para çekme dekontlarındaki imzanın davacı şirket yetkilisine ait olduğunun kabul edildiğini, davacının yetkili temsilcisinin imzası ile çekilen paraları davalıdan talep edemeyeceği gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 625.00.TL duruşma vekalet ücretinin davacıdan alınarak davalıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 06.02.2009 gününde oybirliğiyle karar verildi.
