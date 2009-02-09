@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/304 E. , 2009/1384 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... Asliye Hukuk Hakimliğinden verilen 22.1.2008 tarih ve 14-20 sayılı hükmün Dairenin 28.10.2008 tarih ve 6324-12595 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davacı avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği konuşuldu.
+KARAR
+Temyiz ilamında gösterilen gerektirici nedenlere ve özellikle mahkeme kararındaki gerekçe Dairemiz Kurulunca'da benimsenerek bu yönün ilamda belirtilmesiyle yetinilmiş bulunulmasına ve bu nedenle aynı gerekçenin yinelenmesine gerek görülmemiş olmasına göre usulün 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, ve aynı kanunun 442 maddesi hükmünce 190,40 (yüzdoksanlirakırkkuruş) TL para cezası ile aşağıda dökümü yazılı 3.40 TL. kalan harcın karar düzeltme isteyene yükletilmesine, 9.2.2009 gününde oybirliğiyle karar verildi.
