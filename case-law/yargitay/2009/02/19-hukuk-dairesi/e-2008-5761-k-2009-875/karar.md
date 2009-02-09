@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/5761 E. , 2009/875 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, 3167 sayılı Yasa7nın 4814 sayılı Yasa ile değişik 10. maddesi uyarınca karşılıksız çıkan çekler nedeniyle bankadan her bir çek yaprağı için 370 YTL ile sorumlu olduklarını, davalı bankanın ibraz edilen beş adet çek nedeniyle sorumlu olduğu tutarı ödememesi üzerine başlatılan icra takibinin davalının haksız itirazı sonucu durduğunu belirterek itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, bankanın sorumlu olduğu miktarın ödenmesi talebi ile müvekkiline başvurulmadığını, çek asılları ibraz edildiğinde derhal ödeme yapılacağı hususunu itiraz dilekçesinde ileri sürdüklerini, takibe müvekkilince sebebiyet verilmediğini bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere göre davalı bankanın ödeme yükümlülüğünün doğması için çek asıllarının davacı yanca bankaya ibrazı gerektiği, davacının ise bu usulü yerine getirmediği, ödeme yapılması için davalı bankaya sözlü başvuru yapılmasının yeterli olmadığı, başvurunun yazılı olarak ispatlanması durumunda bankanın ödeme yükümlülüğünün doğacağı, davalının çek asıllarını davalı muhatap bankaya teslim etmeyerek (teslim etmeyi de halen kabul etmeyerek) doğrudan icra takibi başlatmasının yerinde olmadığı gerekçeleriyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 09.02.2009 gününde oybirliğiyle karar verildi.
