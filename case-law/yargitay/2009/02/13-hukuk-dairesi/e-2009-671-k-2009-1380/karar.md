@@ -1,0 +1,6 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/671 E. , 2009/1380 K.
+
+"İçtihat Metni" ... vekili avukat ... ile 1-... Otomotiv Paz. A.Ş vekili avukat ..., 2-... Motorlu Araçlar Tic. Ltd. Şti vekili avukat ... Aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi sıfatıyla) verilen 9.10.2007 tarih ve 2322-1231 sayılı hükmün Dairenin 19.9.2008 tarih ve 5074-10824 sayılı ilamıyla dilekçenin reddi-onanmasına karar verilmişti. Süresi içinde davalı ... Mot. Araç. Ltd. Şti. avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Davanın kısmen kabulüne dair verilen 9.10.2007 günlü karar, temyiz eden davalı ... Limited Şirketine 26.12.2008 tarihinde tebliğ edilmiş ve temyiz dilekçesi yasal temyiz süresi geçtikten sonra 14.1.2008 tarihinde verildiğinden temyiz dilekçesinin reddine karar verilmiş, adı geçen davalı şirket bu kez karar düzeltme talebinde bulunmuştur. Süresinde verilmeyen temyiz dilekçesinin reddine ilişkin Yargıtay kararlarına karşı karar düzeltme yoluna başvurulamayacağından, karar düzeltme dilekçesinin reddine karar verilmelidir.
+SONUÇ: Yukarıda açıklanan nedenle karar düzeltme dilekçesinin REDDİNE, peşin alınan temyiz harcının istek halinde iadesine, 9.2.2009 gününde oybirliğiyle karar verildi.
