@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/10270 E. , 2009/1399 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki ayıplı mal davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı ,davalıdan 03.06.2006 gününde ... marka bir cep bilgisayarı satın aldığını, dava dışı Telekominikasyon kurumu 02.02.2007 gününde anılan bilgisayarın IMEI numarasının başkaları tarafından değiştirildiğini veya kopyalandığını bildirdiğini, bu işlemden zarar göreceğini ve cihazdan faydalanma olanağının azaldığını ileri sürerek cihazın iadesine, ödenen 1.663,58 YTL nın tahsiline karar verilmesini istemiştir.
+Davalı, cihazda üretime ve donanıma bağlı bir ayıbın bulunmadığını, ürünün yalnızca satıcısı konumunda bulunduğunu savunarak davanın reddini dilemiştir.
+Mahkemece, IMEI numarası değiştirilen ürünün ayıplı sayılacağı gerekçe gösterilerek davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dava, ayıplı mal nedeni ile bedel iadesi istemine ilişkindir. Mahkemece her ne kadar IMEI numarası değiştirilmiş ürünün ayıplı olduğu gerekçesiyle davanın kabulüne karar verilmiş ise de, ürünün IMEI numarasının klonlanmasının satış tarihinden önce mi sonra mı olduğu, davaya konu bilgisayarın üretimi sırasında IMEI numarasının klonlanmasını önleyici yönde tedbir alınıp alınmadığı, bunun mümkün olup olmadığı yönünde inceleme ve araştırma yapılmamıştır. Hal böyle olunca, konusunda uzman bilirkişi aracılığıyla yukarıda açıklanan şekilde 5392 sayılı yasa ile değişik Telsiz Kanunu, Elektronik Kimlik Bilgisini Haiz Yönetmelik, Ayıplı Malın Neden Olduğu Zararlardan Sorumluluk Hakkındaki Yönetmelik hükümleri de gözetilmek suretiyle inceleme ve araştırma yapılmalı, sonucuna göre bir karar verilmelidir. Bu yönlerin gözardı edilerek eksik inceleme ile yazılı şekilde hüküm tesis edilmiş olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Açıklanan nedenlerle temyiz olunan kararın davalı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, 10.02.2009 gününde oybirliğiyle karar verildi.
