@@ -1,0 +1,16 @@
+(Kapatılan)20. Hukuk Dairesi 2009/1063 E. , 2009/1955 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyü Köy içi mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, davanın kabulü ile Doğusu: ... Muratoğlu ve müştereklerine ait 859 parsel, Batısı: ..., Kuzeyi: ... .....r, Güneyi: ... .....’a ait taşınmaz ile çevrili, ... bilirkişi krokisinde (A) harfi ile gösterilmiş bulunan 5352.25 m2lik taşınmazın davacı gerçek kişi adına tapuya tesciline karar verilmiş, hüküm davalı Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce yapılıp kesinleşen orman kadastrosu bulunmamaktadır. Genel arazi kadastrosu işlemi 1966 yılında yapılmış, ve 04/12/1967 tarihinde kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+Dairemizin iade kararı üzerine ... Orman İşletme Müdürlüğünce dosya arasına gönderilen belgelerden çekişmeli taşınmazın yer aldığı ... Köyünde 30/05/2005 tarihinde 60 nolu orman kadastro komisyonunca 6831 Sayılı Yasaya göre orman kadastrosuna başlandığı, bu çalışmanın 07/07/2005 tarihinde sonuçlandırılarak sonuçlarının 10/08/2006 tarihinde ilan edildiği anlaşılmaktadır. Dava sırasında yapılıp, ilan edilen orman kadastrosu davanın tarafları ve dava konusu taşınmaz yönünden kesinleşmez. Eldeki tescil davası aynı zamanda orman kadastrosuna itiraz davasına dönüşmüştür.
+Kadastro Mahkemesince bakılacak dava türleri 3402 Sayılı Yasanın 26. maddesinde gösterilmektedir ve 6831 Sayılı Yasanın 11. maddesine göre bu davalar dışında, altı aylık askı süresi içinde açılan orman sınırlaması ve 2/B madde uygulamasına itiraz davaları da kadastro mahkemesinde görülüp sonuçlandırılır.
+Bu nedenlerle tescil davasında asliye hukuk mahkemesinin, orman kadastrosuna itiraz davasında ise kadastro mahkemesinin görevli olduğu kabul edilmelidir. Görev kamu düzenine ilişkin olup yargılamanın her aşamasında, temyiz aşaması da dahil olmak üzere tarafların her birince ileri sürülebileceği gibi resen de gözetilebilir.
+Mahkemece anılan yönler göz önüne alınarak; orman kadastrosuna itiraz davası, tescil davasından ayrılıp, orman kadastrosuna itiraz davası yönünden görevsizliğe karar verilerek tescil davası elde tutulup orman kadastrosuna itiraz davasının sonucunun beklenmesi gerekirken, yargılamaya devamla, yazılı olduğu biçimde karar verilmesi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; Orman Yönetiminin ve Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde Orman Yönetimine iadesine 10/02/2009 günü oybirliği ile karar verildi.
