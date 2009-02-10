@@ -1,0 +1,8 @@
+(Kapatılan)15. Hukuk Dairesi 2008/7555 E. , 2009/694 K.
+
+"İçtihat Metni"
+Davacı-k.davalı SS Yenidoğan Kent Yapı Kooperatifi Başkanlığı ile Davalı-k.davacılar 1-Delta İnş. İç ve Dış Tic. Ltd. Şti, 2-..., 3-..., 4-..., 5-..., 6-... arasındaki davadan dolayı Kayseri Asliye Ticaret Mahkemesince verilen 27.09.2006 tarih ve 2000/369-2006/342 numaralı hükmün duruşmalı olarak temyizen tetkiki davacı-k.davalı kooperatif ve davalı-k.davacılar Delta İnş. İç ve Dış Tic. Ltd. Şti ve ... vekilleri tarafından istenmiş olmakla duruşma için tayin edilen günde davacı-k.davalı vekili avukat ... ile davalılar-k.davacılar vekili avukat ..., davalı ... .... Davalılar ..., ...,...gelmedi. Hazır bulunan davacı-k.davalı ve davalı-k.davacılar ... vs. avukatları ile davalı-k.davacı ... dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dairemizin 20.10.2008 günlü geri çevirme kararında, davacı ve karşı davalı SS Yenidoğankent Konut Yapı Kooperatifi vekili tarafından verilen temyiz dilekçesinin temyiz defterine kaydının yapıldığı, ancak temyiz harcının yatırılmadığı belirtilerek, HUMK’nın 434/III. maddesi uyarınca işlem yapılması istenmiştir. Mahkemece geri çevirme kararının gereği kooperatif yönünden yerine getirilmeden dosya Dairemize yeniden gönderildiğinden, davacı karşı davalı SS Yenidoğankent Konut Yapı Kooperatifi yönünden önceki ara kararında açıklanan ve yukarıda da belirtilen şekilde işlem yapılmak üzere dosyanın yeniden mahalline GERİ ÇEVRİLMESİNE, 10.02.2009 gününde oybirliğiyle karar verildi.
