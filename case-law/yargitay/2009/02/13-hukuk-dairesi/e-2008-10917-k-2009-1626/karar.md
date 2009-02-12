@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/10917 E. , 2009/1626 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, 6.10.2004 tarihinde noter satış sözleşmesi ile davalıdan satın aldığı aracın 1.11.2004 tarihinde çalıntı diye elinden alındığını, ihtara rağmen davalının satım bedelini ödemediğini, yapılan icra takibine itiraz edildiğini ileri sürerek itirazın iptali ile inkar tazminatını talep etmiştir.
+Davalı, kendisinin de aracı noter senedi ile alıp noter senedi ile sattığını savunarak davanın reddini dilemiştir.
+Mahkemece, asıl alacak ve işlemiş faize yönelik davanın kabulüne, inkar tazminatı talebinin reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delilerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-İİK.nun 67/2 maddesi hükmünce, icra inkar tazminatına hükmedilebilmesi için borçlunun takip sırasında ödeme emrine itiraz etmesi ve alacağın likit ve belli olması, yani borçlu tarafından alacağın gerçek miktarı belli, sabit veya belirlenmek için bütün unsurlar bilinmekte veya bilinmesi gerekmekte, böylece borçlu tarafından tahkik ve tayin edilmesi mümkün nitelikte olması yeterlidir. Borçlu, yalnız başına ne kadar borçlu olduğunu tesbit edebilir durumda ise, alacağın likit ve muayyen olduğunun kabulü zorunludur.
+Açıklanan yasal kuralların ışığında, takip konusu alacak değerlendirildiğinde icra-inkar tazminatına hükmedilmesi gerekirken Mahkemece yargılama gerektiğinden bahisle bu kalem istemin reddine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir. Ne var ki yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK 438/ 7.maddesi gereğince mahkeme kararının aşağıdaki şekilde düzeltilerek onanmasına karar verilmiştir.
+SONUÇ: Yukarıda açıklanan 1.bent gereğince davacının diğer temyiz itirazlarının reddine, 2.bent gereğince temyiz olunan kararın hüküm kısmının 2 nolu bendinin tümden hükümden çıkarılarak yerine (-Asıl alacak üzerinden davacı lehine % 40 inkar tazminatının davalıdan alınmasına-) kısmının eklenmesine, hükmün bu şekilde düzeltilmesine ve düzeltilmiş ... bu şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde iadesine, 12.2.2009 gününde oybirliğiyle karar verildi.
