@@ -1,0 +1,6 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/625 E. , 2009/1691 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... Otomotiv San. Tic. A.Ş. Vekili avukat ..., 2-... Motorlu Araçlar Tic. Ltd. Şti. Vekili avukat ... aralarındaki dava hakkında ... Tüketici Mahkemesinden verilen 25.2.2008 gün ve 167-77 sayılı hükmün Dairemizin 21.11.2008 tarih ve 5365-13919 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davalılar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+1-Dairemizin bozma ilamı davalılardan ... Motorlu Araçlar Tic. Ltd. Şti.ne 18.12.2008 tarihinde tebliğ edilmiş olup, anılan davalının karara karşı yasal 15 günlük süre geçtikten sonra ve 8.1.2009 tarihinde karar düzeltme isteğinde bulunduğu anlaşıldığından karar düzeltme dilekçesinin reddine karar vermek gerekir.
+1-Davalı ... Oto. Ve San. Tic. A.Ş.nin karar düzeltme itirazlarının incelenmesinde; temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. Maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442 maddesi hükmünce 170,00 (Yüzyetmiş) TL para cezası ile 3,40 TL. kalan harcın karar düzeltme isteyenlerden davalı ... Oto'ya yükletilmesine, peşin alınan 32,30 TL harcın istek halinde davalı ... Motr. Araç. Tic. Ltd. Şti.ye iadesine, 12.2.2009 gününde oybirliğiyle karar verildi.
