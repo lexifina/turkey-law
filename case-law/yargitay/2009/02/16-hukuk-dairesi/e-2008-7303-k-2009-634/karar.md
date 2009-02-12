@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2008/7303 E. , 2009/634 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Komisyon kararı ile çekişmeli taşınmazın 309/896 hissesinin adına tesciline karar verilen Hacı ... oğlu ... mirasçılarının tümüne Dairemizin önceki geri çevirme kararı uyarınca ... adresinde birlikte oturan ...imzasına yapılan tebligatlar usul ve yasaya uygun bulunmadığından; Hoca ... oğlu ...’nun veraset ilamına esas nüfus kayıtları dosya içine getirtilerek belirlenecek tüm mirasçılarına belirlenecek adreslerinde gerekçeli kararın usulen tebliği sağlanarak tebliğ belgelerinin dosya içine konulması, temyiz sürelerinin beklenilmesi,
+2- Çekişmeli 15 parsel sayılı taşınmaza komşu olan ... ... Köyü 88 parsel sayılı taşınmazın dayanağını oluşturan Teşrini evvel 1278 tarih 174 numaralı tapu kaydının tüm tedavülleriyle getirtilerek dosya içine konulması,
+3- Çekişmeli 15 parsel sayılı taşınmaza komşu olan 11 ve 12 parsel sayılı taşınmazlara uygulanmış Eylül 1950 tarih 12, 13, 14, 15, 16, 17, 18 ve 19; 21.7.1969 tarih 62, 63 ve 64 numaralı tapu kayıtlarının getirtilerek dosya içine konulması,
+4- Çekişmeli 15 parsel sayılı taşınmaza komşu olan ... (...) Köyü 11, 12 ve 146 parsel sayılı taşınmazlar ile ... (...) Köyü 88 parsel sayılı taşınmazların tespit sonrası oluşmuş tapu kayıtlarının getirtilerek dosya içine konulması,
+5- Tespit dayanağı tapu malikleri ile üçüncü kişiler arasında, 17.11.1969 tespit gününden önce veya sonra ... (...) Köyü 87 ve 88 parsel sayılı taşınmazlar ile ... (...) Köyü 11 ve 146 parsel sayılı taşınmazlarla ilgili olarak görülüp sonuçlanmış bir dava olup olmadığı, ilgili taraflarından ve vekillerinden de sorulmak suretiyle araştırılarak; varsa ilgili dava dosyalarının getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 12.2.2009 gününde oybirliğiyle karar verildi.
