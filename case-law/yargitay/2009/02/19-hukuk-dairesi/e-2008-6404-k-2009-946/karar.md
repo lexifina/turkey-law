@@ -1,0 +1,14 @@
+(Kapatılan)19. Hukuk Dairesi 2008/6404 E. , 2009/946 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, müvekkilinin davalıya 216.000 YTL havale ettiğini, davalının havale bedeli karşılığı telefon kontürlerini müvekkiline teslim etmediğini, ihtara rağmen ödeme yapmayan davalı aleyhine başlatılan takibe itiraz ettiğini, müvekkilinin havaleyi dava dışı ...’ ın borcunu karşılamak amacıyla göndermediğini ileri sürerek 216.000 YTL’nin davalıdan tahsiline, % 40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevabında, telefon kontürlerini müvekkilinden alan ...’ın bunları davacıya sattığını, davacının da 2 kez havale gideri ödenmemesi için bedellerini müvekkili şirkete havale ettiğini, ...’ ın işyerini bırakıp kaçması üzerine bu davanın açıldığını, takibin haksız ve hukuka aykırı olduğunu belirterek davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre davacının davalıdan alacaklı olduğunu kanıtlayamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Kural olarak BK.nun 457.ve devamı maddelerinde düzenlenmiş olan havale, hukuksal nitelikçe ( tıpkı onun özel biçimlerinden biri niteliğindeki çek gibi) bir ödeme vasıtasıdır. Bir başka anlatımla, havalenin mevcut bir borcun ödenmesi amacıyla yapıldığı yolunda yasal karine mevcuttur. Bu yasal karinenin tersini ileri süren havaleci bu iddiasını kanıtlamakla yükümlüdür.
+
+Davacının davaya konu paranın mal bedeli olarak gönderildiğini iddia etmesi üzerine davalı yan, paranın alındığını ancak 3. kişinin borcu için mahsup edildiğini bildirmiştir. Bu durumda davalının ikrarı söz konusu olup, bu ikrar bağlantısız bileşik ikrar niteliğinde olduğundan ve bağlantısız bileşik ikrarda ayrı bir maddi vakıayı ileri süren tarafın ikrarın bölünebilir olması nedeniyle ispat külfetinin kendisine düşecek bulunmasına göre davalıya savunması ile ilgili delilleri sorulup hasıl olacak sonuca göre bir karar verilmek gerekirken, ispat külfetinin tayininde hataya düşülerek yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 625.00.-TL duruşma vekalet ücretinin, davalıdan alınarak, davacıya ödenmesine, peşin harcın istek halinde iadesine, 12.02.2009 gününde oybirliğiyle karar verildi.
