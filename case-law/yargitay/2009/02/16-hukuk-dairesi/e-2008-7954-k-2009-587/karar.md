@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2008/7954 E. , 2009/587 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosya önceki Yargıtay ilamında belirtilen eksiklikler giderilmeden gönderilmiştir.
+1- Dava konusu taşınmazlara ait Tablendikatif 146, 174, 582, 1010, 1330 ve 1551 parsel sayılı taşınmazların toprak tevzi belirtmelik parsel numaraları sorularak bu parsellerin belirtmelik tutanaklarının ve krokilerinin getirtilerek dosya içerisine konulması,
+2- Dava konusu taşınmazların dayanağı olan 4753 sayılı Yasa'ya göre oluşan tapu kayıtlarının tesisinden itibaren tüm tedavülleri ile birlikte sınırları da açıkça yazılı olduğu halde getirtilerek dosya içerisine konulması,
+3- 153 ada 58 parsel sayılı taşınmaza komşu 153 ada 56, 57, 59 parsel sayılı taşınmazların ve batıda ... Köyü sınırı içerisinde kalan komşu parsellerin ada ve parsel numaraları belirlenerek bu parsellere ait kadastro tespit tutanaklarının kesinleşip, kesinleşmediğini de gösterecek şekilde onaylı örnekleri ile dayanakları olan kayıtlar ve belgelerin tesislerinden itibaren tüm tedavülleri ile birlikte getirtilmesi, kadastro tespitleri kesinleşmiş olanlara ait kadastro sonucu oluşan tapu kayıtlarının da getirtilerek dosyasına konulması,
+4- 155 ada 118 sayılı parselin doğu-batı ve güney sınırlarında komşu Velibaba Köyü sınırları içerisinde kalan taşınmazların ada ve parsel numaraları belirlenerek bu taşınmazları 115 ada 118 sayılı parselle birlikte gösteren ayrıntılı krokilerinin ve kadastro tespit tutanaklarının örnekleri ile varsa dayanakları olan kayıtlar ve belgelerin tesislerinden itibaren tüm tedavülleri ile birlikte getirtilmesi, kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 12.02.2009 gününde oybirliğiyle karar verildi.
