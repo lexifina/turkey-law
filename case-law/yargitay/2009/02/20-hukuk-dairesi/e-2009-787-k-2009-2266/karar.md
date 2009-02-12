@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/787 E. , 2009/2266 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı İzzettin ... ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında .... Köyü 127 ada 4 parsel sayılı 4842,51 m2 yüzölçümlü taşınmaz, ile 127 ada 5 parsel sayılı 24507,42 m2 yüzölçümlü taşınmaz, ham ... niteliği ile Hazine adına tespit edilmiştir. Davacı İzettin ..., taşınmazların kendi mülkü olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulü ile davalı 127 ada 4 parsel sayılı taşınmaz ile 127 ada 5 parsel sayılı taşınmazın 22/07/2008 tarihli ... bilirkişi krokisinde (A) ile gösterilen 9764,80 m2 yüzölçümlü bölümünün ... ... mirasçıları adına tapuya tesciline, 127 ada 5 parselin (B) ile gösterilen 14743,07 m2 yüzölçümlü bölümünün tespit gibi Hazine adına tesciline karar verilmiş, hüküm davacı İzettin ... ve davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya gore dava, kadastro tespitine itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazlardan, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada 127 ada 4 parselin tamamı ile 5 parselin (A) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacı yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu, 5 parselin (B) bölümünün de orman sayılan yerlerden olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının gerçek kişiye yükletilmesine, Hazinden harç alınmasına yer olmadığına 12/02/2009 gününde oybirliği ile karar verildi.
