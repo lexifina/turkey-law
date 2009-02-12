@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/6838 E. , 2009/967 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere Çağrı kağıdı gönderilmişti. Belli günde taraflardan kimse gelmemiş olduğundan, incelemenin evrak üzerinde yapılmasına kara verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalıların müvekkilinin oğlu... in mirasçıları olduğunu, ...ve ailesinin geçimini davacının sağladığını ve ona iş imkanları sunduğunu, talebinde kullanılmak üzere çeşitli bonoların boş olarak düzenlenip verildiğini,... in ölümünden sonra bu bonolardan birinin davalılar tarafından doldurularak icra takibine konulduğunu ve davalılara elden borç parada verildiğini iddia ederek, bono ile borçlu olmadıklarının tespitini, 2000 TL alacağın tahsilini talep ve dava etmiştir.
+Davalılar savunmalarında, davacıdan borç almadıkları gibi, bonoya yönelik iddianın asılsız olduğunu beyan ederek davanın reddini istemişlerdir.
+Mahkemece, davacının iddiasını kanıtlayamadığı ve teklif olunan yemininde davalılarca yerine getirildiği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle takibin dayanağı belge tanzim tarihi ihtiva etmediğinden bono niteliğinde değil ise de imza davacıya ait olduğu gibi kayıtsız şartsız borç ikrarına havi olduğundan HUMK’ nun 290. maddesi gereğince aksine iddianın yazılı delil ile kanıtlanması gerektiği gözetilerek yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 12.02.2009 gününde oybirliğiyle karar verildi.
