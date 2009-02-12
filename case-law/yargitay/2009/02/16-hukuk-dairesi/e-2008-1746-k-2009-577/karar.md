@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/1746 E. , 2009/577 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan, dava sonucunda verilen hükmün Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Önceki Yargıtay ilamında belirtilen eksiklikler tamamlanmadan dosya gönderilmiştir. Kararı bir kısım müdahil davacılar adına temyiz eden Av....'in katılan davacı ... ile aynı kişi olup olmadığı belirlenerek adı geçen avukatın müdahil davacı ......ve avukatın kendisinden başka bir kişi olduğunun anlaşılması halinde ...'e ait vekaletnameleri bulunup bulunmadığı kendisinden sorularak varsa, vekaletnamelerin dosyaya konulması, vekaletnamelerin olmadığının anlaşılması halinde bu yönün belgelendirilmesi ve temyize konu mahkeme kararının adı geçenlere tebliği, temyiz sürelerinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 12.02.2009 gününde oybirliğiyle karar verildi.
