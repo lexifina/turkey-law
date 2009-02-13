@@ -1,0 +1,12 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9712 E. , 2009/721 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu.
+GEREĞİ GÖRÜŞÜLDÜ:
+Temyiz incelemesi sırasında aşağıda belirtilen eksikliklerin tamamlanmasına gerek görülmüştür. Bu nedenle;
+1- Dairemizce aynı gün temyiz incelemesi yapılan mahkemenin 2007/100 ila 191 esas sayılı dosyalarında sözü edilen 136, 151, 160, 193, 196, 201, 206 ve 208 tahrir numaralı vergi kayıtları ile davacı Hazine vekilinin ek temyiz dilekçesinde sözünü ettiği Eylül 1981 tarih 1 sıra numaralı tapu kaydının ve geldisi olan kayıtların kadastro sırasında ve 1972 yılında ... Köyü ve ... İlçesi ... Mahallesinde yapılan kadastro çalışmaları sırasında revizyon görüp görmediklerinin ilgili Kadastro ve Tapu Sicil Müdürlüklerinden sorularak belirlenmesi, varsa revizyon gördükleri taşınmazlara ait kadastro tutanak suretlerinin davalı iseler varsa dava dosyalarının dosya içine konulması,
+2- Çekişmeli parselleri çevreleyen ve ... Köyünün ilk tesis kadastrosunun 627, 721, 623, ... İlçesi ... Mahallesi ilk tesis kadastrosunun 308 ada 3, 4, 128, 5, 126, 76, 77, 78, 79, 80, 94, 97, 98, 136, 102 ve 119 parsel sayılı taşınmazlarına ait kadastro tutanak örnekleri ile dayanağı olan kayıtların tüm tesis ve tedavülleri ile birlikte getirtilerek dosya içine konulması, mahkeme kararına konu olanlar var ise ilgili dava dosyalarının getirtilmesi,
+3- Çekişmeli parsellerin yer aldığı kadastro çalışma alanının yörede yapılan ilk tesis kadastroları sırasında tespit harici mi bırakıldığı, yoksa çalışma alanı dışında mı kaldığı hususlarının Tapu Sicil ve Kadastro Müdürlüklerinden sorularak belirlenmesi ve buna ilişkin tüm belgelerin onaylı suretlerinin dosya içine konulması,
+4- Çekişmeli taşınmazların batı yönünde kalan ve Orman Kadastrosunun 39 ila 65 numaralı orman sınır noktalarına ait orman sınırlandırma tutanaklarının onaylı örneklerinin bulundukları yerlerden getirtilerek dosya içine konulması,
+5- ... Kadastro Mahkemesinin 1991/2 esas, 1993/134 karar sayılı dava dosyasının bulunduğu yerden getirtilerek dosya içine konulması, bundan sonra temyizen incelenmek üzere Dairemizin 2008/9546 ila 9713 esas numaralarını alan dosyaların birlikte gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 13.02.2009 gününde oybirliğiyle karar verildi.
