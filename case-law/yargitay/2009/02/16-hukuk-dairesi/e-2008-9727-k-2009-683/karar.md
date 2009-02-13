@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9727 E. , 2009/683 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu.
+GEREĞİ GÖRÜŞÜLDÜ:
+1. Haziran 1331 tarih 2 ve 18, Mart 336 tarih 2 ve Ocak 339 tarih 18 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin, ayrıca tapu kayıtlarının tesis ve tedavüllerindeki yüzölçümü farklılıklarının hangi nedenden kaynaklandığı da Tapu Sicil Müdürlüğü ile Tapu Arşiv Daire Başkanlığından sorularak alınacak cevabın,
+2. Davalı tarafın dayandığı Haziran 1331 tarih 2 sıra numaralı tapu kaydı ve tedavüllerinin kadastro sırasında revizyon gördüğü parsellerin kesinleşme durumlarını da gösterir şekilde kadastro tutanaklarının onaylı örneklerinin kadastro tespiti kesinleşmiş olanlara ait kadastro sonucu oluşan tapu kayıtlarının, davalı iseler; dava dosyalarının, Yargıtay incelemesinde olanlar var ise bunların parsel numaraları ile, ilgili dosyaların esas ve karar numaralarını gösterecek şekilde düzenlenecek tutanağın, temyiz incelemesi tamamlanmış olan dosyalara ait Yargıtay ilam örneklerinin,
+3. Fen bilirkişinin rapor ve krokisinde, 1, 2, 3, 4 ve 5 numarası ile gösterilen tapu kayıtlarının kapsamında kaldığı belirtilen tüm taşınmazları, komşu parsellerinin tümü ile bir arada gösterir geniş sınırlı kadastro paftasının getirtilmesi suretiyle, tapu kayıtlarının kapsamında kalan taşınmazları dıştan çevreleyen komşu parsellerin tümünün kadastro tespit tutanaklarının kesinleşme durumlarını da gösterecek şeklide onaylı örneklerinin ve dayanağı kayıtlar ve belgelerin tesislerinden itibaren tüm tedavüllerinin celbi ile dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 13.02.2009 gününde oybirliğiyle karar verildi.
