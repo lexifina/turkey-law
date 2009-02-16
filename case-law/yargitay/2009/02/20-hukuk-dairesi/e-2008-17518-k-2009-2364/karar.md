@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/17518 E. , 2009/2364 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ile müdahil Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 118 ada 158 parsel sayılı 11117,68 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın kesinleşen orman tahdit sınırları dışında bırakıldığını, ancak 4999 Sayılı Yasanın 7. Maddesi gereğince orman sayılan yerlerden olduğunu bildirerek dava açmıştır. Hazine de, taşınmazın orman sayılan yerlerden olduğu iddiası ile davaya müdahil olmuştur. Mahkemece davanın kısmen kabulüne ve dava konusu parselin (A) ile gösterilen 1278,99 m2'lik ve (B) ile gösterilen 4434,72 m2'lik kısımlarının orman niteliği ile Hazine adına, (C) ile gösterilen 4980,37 m2'lik ve (D) ile gösterilen 423,60 m2'lik kısımlarının tespit gibi davalılar adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi ile müdahil Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce yapılan ve 24.07.1981 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 1744 Sayılı Yasayla değişik 2. Madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 16/02/2009 gününde oybirliği ile karar verildi.
