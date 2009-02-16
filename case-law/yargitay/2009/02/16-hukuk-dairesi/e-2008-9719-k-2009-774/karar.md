@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9719 E. , 2009/774 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 105 ada 5 ve 7 parsel sayılı 11.856,04 ve 21.011,52 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle sırasıyla davalı ... ve ölü ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde çekişmeli taşınmazların devletin hüküm ve tasarrufu altındaki taşlık, kayalık, hali arazi niteliğindeki yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 105 ada 5 parsel sayılı taşınmazın fen bilirkişisinin rapor ve krokisinde (A) harfi ile gösterilen 3.060,94 metrekare yüzölçümündeki bölümünün son parsel numarasıyla hali arazi niteliği ile davacı Hazine adına, geri kalan bölümünün tespit gibi tesciline; 105 ada 7 parsel sayılı taşınmazın ise muris ... mirasçıları adına miras payları oranında tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 16.02.2009 gününde oybirliği ile karar verildi.
