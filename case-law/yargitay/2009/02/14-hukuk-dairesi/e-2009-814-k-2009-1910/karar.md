@@ -1,0 +1,6 @@
+(Kapatılan)14. Hukuk Dairesi 2009/814 E. , 2009/1910 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalılar aleyhine 15.11.1999 gününde verilen dilekçe ile tapu kayıtlarına vakıf şerhinin yazılması istenmesi üzerine davalar birleştirilerek ve bozma ilamına uyularak yapılan duruşma sonunda; hüküm fıkrasında belirtilen ve bozma ilamı dışında kaldığı belirtilen parseller ve davalılar yönünden davanın kabulüne, kesin olarak, birleştirilen 1999/426 esas ve 2000/141 karar sayılı dosyada davalı ... aleyhine açılan ve yine birleştirilen 1999/384 esas ve 2000/117 karar sayılı dosyada davalı ... aleyhine açılan davaların ayrı ayrı reddine dair verilen 31.7.2008 günlü hükmün Yargıtayca incelenmesi davacı ... idaresi vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yerel mahkemece uyulan Dairemiz bozma ilamı doğrultusunda hüküm kurulmuş olmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, (H.G.K. 24.12.2008 tarih 2008/18-777 E. 2008/788 K. sayılı ilamı gereğince) aşağıda yazılı onama harcının temyiz edene yükletilmesine, 16.2.2009 tarihinde oybirliği ile karar verildi.
