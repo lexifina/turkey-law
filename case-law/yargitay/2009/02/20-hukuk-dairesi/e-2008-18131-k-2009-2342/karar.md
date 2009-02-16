@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/18131 E. , 2009/2342 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı Hazine vekili, davalı adına tapuda kayıtlı ... Köyü 1725 ve 1741 parsel sayılı sırasıyla 14100 m2 ve 34300 m2 yüzölçümündeki taşınmazların 1948 yılında yapılıp kesinleşen orman kadastrosu sınırları içerisinde iken 1991 yılında 104 Nolu Orman Kadastro Komisyonunca yapılan aplikasyon ve 2/B uygulamasında P.I numaralı 2/B parseli olarak Hazine adına orman sınırları dışına çıkarıldığından tapu kayıtlarının iptali ile Hazine adına tescili istemiyle dava açmıştır. Mahkemece davanın kısmen kabulüne ve dava konusu 1725 parselin tapu kaydının iptali ile Hazine adına tapuya kayıt ve tesciline, tapu kütüğünün beyanlar hanesine "6831 Sayılı Yasanın 2/B maddesi uyarınca ... adına orman sınırları dışına çıkartılan yerdir" şerhinin işlenmesine, ... Köyü 1741 parsel yönünden açılan davanın kesin hüküm nedeniyle H.Y.U.Y.'nın 237. maddesi uyarınca reddine karar verilmiş, hüküm davacı Hazine vekili tarafından 1741 parsele yönelik olarak temyiz edilmiştir.
+Dava, tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce 3116 Sayılı Yasaya göre 20.10.1948 tarihinde yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 3302 Sayılı Yasaya göre 22.07.1991 tarihinde ilanı yapılıp dava tarihinde kesinleşen aplikasyon ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve temyize konu 1741 parsel yönünden H.Y.U.Y.'nın 237. maddesinde düzenlenen kesin hükmün koşulları dikkate alınarak hüküm kurulduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 16/02/2009 gününde oybirliği ile karar verildi.
