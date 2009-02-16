@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/12428 E. , 2009/1214 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Taşınmazın içinde bulunduğu 1/5000 ölçekli nazım imar planının tarihi, bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine mesafesi, beldenin gelişme istikametinde olup olmadığı, belediye ve diğer altyapı hizmetlerinden yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskun olup olmadığı hususlarının belediye başkanlığından sorulması,
+2-Bilirkişi kurulu tarafından münavebeye alınan buğday, kavun ve sarımsak ürünlerinin kuru koşullardaki dekar başına verim, masraf kalemlerini tek tek gösteren üretim maliyeti ve toptan satış fiyatına ilişkin 2007 yılı resmi verilerinin İl Tarım Müdürlüğünden getirtilmesi,
+Eksikliğin giderilmiş olduğunun mahkeme hakimi tarafından denetlenmesinden sonra temyiz incelemesi yapılmak üzere dosyanın iadesi için mahkemesine GERİ ÇEVRİLMESİNE, 16.02.2009 gününde oybirliğiyle karar verildi.
