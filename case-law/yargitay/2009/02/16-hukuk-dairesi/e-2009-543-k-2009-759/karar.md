@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/543 E. , 2009/759 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 4. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kasdıyla mevcudunu eksiltmek suçundan sanıklar ..., ..., ..., ... haklarında açılan davanın zamanaşımı nedeniyle düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının düzelterek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suç, İİK’nun 331.maddesinde düzenlenmiştir. Yasada bu suç için öngörülen cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar borçlu sanıkların lehine olan 765 sayılı TCK’nun 102/4, 104/2.maddelerinde öngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı süresinin dolduğunun kabul edilmesi karşısında yüklenen suçtan dolayı açılan kamu davasının 765 sayılı TCK’nun 102/4, 104/2.maddeleri uyarınca ortadan kaldırılması gerektiği gözetilmeksizin açılan kamu davasının zamanaşımı nedeniyle düşürülmesine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA,
+Ancak, bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından “düşürülmesine” kelimesi çıkarılarak yerine "ortadan kaldırılmasına" denilmek suretiyle hükmün 5320 sayılı Kanun’un 8.maddesi gereğince yürürlükte olan 1412 sayılı CMUK’un 322.maddesi gereğince istem gibi düzeltilerek ONANMASINA, 16.02.2009 gününde oybirliği ile karar verildi.
