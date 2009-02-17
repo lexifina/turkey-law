@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2009/994 E. , 2009/1166 K.
+
+"İçtihat Metni"
+Davacı ... vek. Av. ... ile davalı ... Taah. İnş. San. Ltd. Şti. Vek. Av. ... arasında görülen dava hakkında Kütahya 2. Asliye Hukuk Mahkemesinden verilen 08/11/2006 gün ve 2006/386-2006/428 sayılı hükmün onanmasına ilişkin Dairemizin 07/10/2008 gün ve 5192-9008 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Hukuk Usulü Muhakemeleri Kanunu’nun karar düzeltmeye ilişkin 440/III-1 nci maddesindeki parasal sınır 21.7.2004 tarih ve 25529 Sayılı Resmi Gazetede yayınlanarak aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile 6.000,-YTL.ye çıkarılmıştır. Buna göre 6.000,-YTL.den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Anılan kanunun 427 nci maddesinin 5 nci fıkrasına göre 6.000,-YTL.lik karar düzeltme sınırının belirlenmesinde bu maddenin 4 ncü fıkrası hükmü uygulanmak gerekir. Bu nedenlerle davalının onama ilamı ile ilgili karar düzeltme isteminin reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 17.02.2009 gününde oybirliğiyle karar verildi.
