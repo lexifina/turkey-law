@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2008/6462 E. , 2009/573 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi. Dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi, gereği görüşüldü:
+Dava niteliği ve içeriği itibariyle tacir yada (tacir sayılan) taraflar arasında haksız fiilden kaynaklanan maddi tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir. İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdirine, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA-peşin alınan ilam harcının mahsubu ile geriye kalan 1,60 TL harcın davacı taraftan alınmasına, 17.2.2009 gününde oybirliği ile karar verildi.
