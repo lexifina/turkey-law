@@ -1,0 +1,15 @@
+(Kapatılan)20. Hukuk Dairesi 2008/17599 E. , 2009/2652 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki şerhin silinmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili, ... Köyü 1498 parsel sayılı taşınmazın tapu kaydının beyanlar hanesine konulan orman ve 2/B şerhlerinin silinmesi istemiyle dava açmıştır.
+1498 parsel sayılı 4.299,05 m2 yüzölçümündeki taşınmaz, tarla niteliği ile davalı şirket adına tapuda kayıtlıdır.1498 parselin tapu kaydının beyanlar hanesine 09.11.1992 ve 23.05.1995 tarihlerinde “orman sınırları içinde kaldığı bildirilmiştir.” 23.05.1995 tarihinde ise “ 6831 Sayılı Yasanın 2/B maddesi kapsamındadır” şerhleri konulmuştur .
+Mahkemece, davacının davasının kabulüne, dava konusu taşınmazın tapu kütüğünün beyanlar hanesine konulan “orman sınırları içinde kaldığı bildirilmiştir ” ve “ 6831 Sayılı Yasanın 2/B maddesi kapsamındadır” şerhlerinin iptaline karar verilmiş, hüküm davalılar Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, taşınmazın tapu kütüğünün beyanlar hanesindeki şerhlerin silinmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 1947 yılında 3116 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman kadastrosu, 1950 yılında 5653 Sayılı Yasa hükümlerine göre yapılan makiye ayırma, 1968 yılında genel arazi kadastrosu, 21.12.1982 tarihinde ilanı yapılıp kesinleşen aplikasyon ve 1744 Sayılı Yasanın 2. madde uygulaması, 22.07.1987 tarihinde ilanı yapılıp kesinleşen 3302 Sayılı Yasanın 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi tarafından yöntemine uygun biçimde yapılan uygulama ve araştırma sonucunda çekişmeli taşınmazın 1947 yılında 3116 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman sınırlama haritası içinde kaldığı, daha sonra orman rejimi dışına çıkarıldığı belirlenmiş ise de, çekişmeli taşınmazın geldileri olan 511 ve 522 parsel sayılı taşınmazların 1950 yılında 5653 Sayılı Yasa hükümlerine göre makiye ayrıldıkları, ... tevzi komisyonunca dağıtım ve tescillerinin yapıldığı, 511 ve 522 parsel sayılı taşınmazların tamamının tevzi haritalarının kapsamında kaldıkları, 1498 parselin eğiminin % 3-5 olduğu, orman ve ... muhafaza karakteri taşımadığı, üzerinde zeytinlik bulunduğu, orman bitki örtüsü olmadığı, makiye ayrılan yerlerde özel yasalar uyarınca oluşturulan tapulara değer verileceği Y.İ.B.B.K.nın 22.03.1996 gün 1993/5-1 sayılı ve H.G.K.nun Y.K.Dnin Ekim 2002 sayısında yayınlanan 27.02.2002 gün ve 2002/1-19/97 sayılı kararı ile kabul edildiği ve taşınmazın makiye ayırmadan sonra 4753 ve
+5618 Sayılı Yasa hükümleri uyarınca tevzi edildiği anlaşıldığına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 18.01.2009 günü oybirliğiyle karar verildi.
