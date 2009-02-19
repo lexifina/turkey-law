@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2008/3640 E. , 2009/579 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi hüküm davacı tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Kadastro sırasında 117 ada 1 parsel sayılı 1664.38 m2 yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... Köyü Tüzel Kişiliği adına tespit edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddin,e 117 ada 1 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm davacı tarafından temyiz edilmiştir.
+Dava ve temyize konu 117 ada 1 parsel sayılı taşınmaz üzerinde tespit gününde davacı taraf yararına kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleşmediği, taşınmazın kültür arazisi niteliğinde bulunmadığı, davacının taşınmaz üzerinde zemini ekonomik amacına uygun olarak kullanmak koşuluyla iktisap sağlayan süreye ulaşan zilyetliğinin bulunmadığı, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, davacı taraftan 15,60 TL ilam harcı alınmasına, 19.02.2009 gününde oybirliği ile karar verildi.
