@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/10448 E. , 2009/877 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 140 ada 9 parsel sayılı 2299,23 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... ve ..., yasal süresi içinde, babalarından intikal eden 400 m2 yüzölçümlü yerin davalı adına tespit gören taşınmaz içerisinde ölçüldüğü iddiası ile dava açmışlardır. Mahkemece yapılan yargılama sonunda taşınmazın dava konusu edilen ve teknik bilirkişi tarafından düzenlenen krokide (A) ve (B) harfleri ile gösterilen bölümleri hakkındaki davanın reddine, dava konusu edilen ve yolda kaldığı anlaşılan (C) harfi ile gösterilen bölüm yönünden ise mahkemenin görevsizliğine, 140 ada 9 parsel sayılı taşınmazın ... mirasçıları adına payları oranında tesciline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 19.2.2009 gününde oybirliği ile karar verildi.
