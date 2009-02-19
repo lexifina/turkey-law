@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9714 E. , 2009/858 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 312 ada 33 ve 43 parsel sayılı 1219.33 ve 477.86 metrekare yüzölçümündeki taşınmazlar Sulh Hukuk Mahkemesinde dava konusu olmaları nedeniyle malikhaneleri açık bırakılmak suretiyle tespit edilmiştir. Davacı tarafından davalılar aleyhine Sulh Hukuk Mahkemesinde açılan elatmanın önlenmesi davaları davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyaları birleştirilerek yapılan yargılama sonunda; davanın reddine ve çekişmeli 312 ada 33 parsel sayılı taşınmazın davalı ..., çekişmeli 312 ada 43 parsel sayılı taşınmazın 1/2 hisselerle davalılar ... ve ... ... adlarına tescillerine karar verilmiş; hüküm, davacı ... vekili ile davalılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 19.2.2009 gününde oybirliği ile karar verildi.
