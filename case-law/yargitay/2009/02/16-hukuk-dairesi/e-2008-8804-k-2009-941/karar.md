@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2008/8804 E. , 2009/941 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyada bulunan veraset ilamına göre davalı ... mirasçısı ...’nin mirasçısı olduğu anlaşılan kızı ... hükmün Tebligat Kanunu’na uygun tebliği ile temyiz süresinin beklenilmesi,
+2- Davalıların dayanağını oluşturan K.Sani 1340 tarih 118 ve 119 sıra numaralı tapu kayıtlarının tesislerinden itibaren tüm tedavüllerinin varsa dayanakları haritaları ile birlikte dairesinden getirtilerek dosyasına konulması,
+3- K.Sani 1340 tarih ve 118 ve 119 sayılı tapu kayıtlarının kadastro tespiti sırasında revizyon görüp görmediği araştırılarak varsa revizyon gördüğü parsellere ait kadastro tespit tutanaklarının onaylı örneklerinin dairesinden getirtilerek dosyasına konulması,
+4- Dava konusu taşınmazlara komşu bulunan parsellere uygulandığı anlaşılan 27.4.1949 tarih ve 46 sıra numaralı, 24.9.1973 tarih ve 25, 10.12.1963 tarih ve 1, 27.4.1949 tarih ve 45 sıra numaralı tapu kayıtları ile Hanönü Mevkisinin 1937 tarih ve 227, 1937 tarih ve 232, 1937 tarih ve 240, Yassıçayır Mevkisinin 1937 tarih ve 276, 1937 tarih ve 269, 1937 tarih ve 238, 1937 tarih ve 283, 1937 tarih ve 286, 1937 tarih ve 287 tahrir numaralı vergi kayıtlarının dairesinden celp edilerek dosyasına konulması,
+5-Dava konusu taşınmazlara komşu 100 ada 16, 98 ada 7 ve 12 sayılı parsellerin kadastro tespit tutanak örnekleri ile tespit sırasında bu parsellere uygulanan kayıtların dairesinden celbi ile dosyasına konulması; ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğinin 25. maddesine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 23.02.2009 gününde oybirliğiyle karar verildi.
