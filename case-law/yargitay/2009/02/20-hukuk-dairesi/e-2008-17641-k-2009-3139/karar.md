@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/17641 E. , 2009/3139 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... Köyü 163 ada 46 parsel sayılı 4190 m2 yüzölçümündeki taşınmaz, belgesizden tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kabulüne, taşınmazın orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 27.06.1996 tarihinde ilan edilip dava tarihinde kesinleşen orman kadastrosu ve 2/B uygulaması ile 4999 Sayılı Yasaya göre yapılıp 01.08.2007 tarihinde ilan edilip kesinleşen fenni hataları düzeltme çalışması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve mahkemece eski tarihli resmi belgelere göre yapılan araştırma inceleme sonucu çekişmeli taşınmazın orman sayılan yerlerden olduğu saptanarak orman niteliğiyle Hazine adına tesciline karar verilmesinde isabetsizlik bulunmamaktadır. Ancak, aynı gün dairede temyiz incelemesi yapılan ve seri dosya niteliğinde bulunan dosyalarda davanın önemi ve değeri, vekilin sarf ettiği emek ve mesai dikkate alındığında davacı vekili lehine hesaplanan vekalet ücreti, 3402 Sayılı Kadastro Yasasının 31 ve 36/2. maddelerine aykırı olarak yüksek takdir edilmişse de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle; hüküm fıkrasının 4. bendinde yeralan ".......400. YTL vekalet ücretinin davalıdan alınarak davacıya verilmesine" sözleri yerine, "......150 YTL vekalet ücretinin davalıdan alınarak davacıya verilmesine" sözleri yazılmak suretiyle hükmün düzeltilmesine ve H.Y.U.Y.'nın 438/7. maddesi gereğince düzeltilmiş bu hali ile ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 24/02/2009 gününde oybirliği ile karar verildi.
