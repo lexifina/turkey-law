@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/10669 E. , 2009/2211 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliğine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı idarenin açtığı kışlık eğitim elbiselik kumaşı ihalesini kazandığını, davalı 30.3.2001 tarihinde gönderdiği yazısıyla sözleşmeye davet ettiğini, kendisinin de cevaben ülkedeki ekonomik çalkantı nedeniyle döviz fiyatlarının aniden yükseldiğini bildirip sözleşmenin feshini istediğini, davalının kabul etmediğini, yatırılan teminatı irad kaydedip bir yıl süre ile ihalelere katılma yasağı getirdiğini, davalıya karşı Asliye Ticaret Mahkemesinde dava açtığında kısmen kazandığını, o davada mahkemenin verilen bir yıllık ceza süresinin geçmiş olması nedeniyle ceza yasağı verilmemesine ilişkin talep yönünde karar ittihazına yer olmadığına karar verildiğini, bir yıl boyunca açılan ihalelere katılamamaktan dolayı zarara uğradığını ileri sürerek şimdilik 10.000 YTL tazminatın tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, taraflar arasında sözleşme ilişkisi henüz kurulmadan ihtilaf doğduğu, bu tür uyuşmazlıkların idari yargı yerinde çözümlenmesi gerektiği gerekçe gösterilerek dava dilekçesinin görev yönünden reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Taraflar arasındaki uyuşmazlık, davacının kazandığı ihalenin onaylanıp kesinleşmesi aşamasından sonra ihale şartnamesinin uygulanmasından kaynaklanmaktadır ve taraflar arasında özel hukuk ilişkisi kurulmuştur. Nitekim aynı konuda davacı tarafından ... Asliye Ticaret Mahkemesinin 2001/798 esas sayılı dosyası ile açılan dava Yargıtay incelemesinden geçmek suretiyle de kesinleşmiştir. Hal böyle olunca davaya bakma görevi Asliye Ticaret Mahkemesine aittir. İşin esası incelenip sonucuna göre bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi, usül ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Açıklanan nedenle temyiz olunan kararın davacı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, 24.2.2009 gününde oybirliğiyle karar verildi.
