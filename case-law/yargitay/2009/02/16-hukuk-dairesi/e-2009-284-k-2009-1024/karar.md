@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/284 E. , 2009/1024 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında, kooperatif üyeliğine dayalı tapu iptali tescil veya tazminat istemlerine ilişkin dava sonucunda verilen hükmün, duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelen tarafın yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Temyiz incelemesi sırasında dosya içerisinde, mahkeme kararının gerekçesinde dayanılan, davacının imzasını taşıyan ve kooperatife verildiği savunulan ibranamenin örneğine rastlanmadığı için, ibranamenin, renkli ve onaylı bir fotokopisinin temin edilerek dosyaya konulması istenilmiş ise de; gönderilen ibraname örneğinde onay bulunmamaktadır. İbranamenin asıl olup olmadığı da anlaşılamamaktadır. Bu nedenle, ibranamemin mahkemece onaylanmış bir örneğinin dosyaya konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 24.02.2009 gününde oybirliği ile karar verildi.
