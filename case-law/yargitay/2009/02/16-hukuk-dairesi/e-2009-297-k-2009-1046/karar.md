@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/297 E. , 2009/1046 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Önceki geri çevirme ilamında belirtilen eksiklikler tamamlanmadan dosyanın geri gönderildiği görülmüştür. Geri çevirme kararı dikkatlice incelenerek yeniden geri çevirmeye neden olmayacak biçimde davacının dayandığı 02.12.1963 tarih 3 sıra numaralı tapu kaydının ve bunun geldisi olan 19.11.1963 tarih 27 sıra numaralı tapu kaydının geldisi ve eski yazı olduğu belirtilen Mart 334 tarih 27 sıra numaralı tapu kaydının ve varsa tesisine kadar gidilerek daha eski tarihli tedavüllerinin oluşumundan itibaren tüm tedavülleri ile birlikte çevirileri de yaptırılarak Başbakanlık Tapu Arşiv Dairesi Başkanlığından ve Tapu Sicil Müdürlüğünden, getirtilmesi, bu tapu kaydının Kadastro tespiti sırasında revizyon görüp görmediği Kadastro Müdürlüğünden araştırılarak varsa revizyon gördüğü taşınmazların tespit tutanakları ile kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosyaya konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 26.02.2009 gününde oybirliğiyle karar verildi.
