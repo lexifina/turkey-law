@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/9390 E. , 2009/2476 K.
+
+"İçtihat Metni"... Kültür ve Yardımlaşma Vakfı (Tıp Merkezi İşletmeciliği) vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 21.1.2008 gün ve 463-10 sayılı hükmün davacı avukatınca duruşmalı davalı avukatınca duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... ile davalı vekili avukat ...'ın gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunanların sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+İncelenmesine gerek görülen, taraflar arasında kira alacağının tahsiline ilişkin ... İcra Müdürlüğünün 2001/14459 sayılı icra dosyası ile kiraların teminatı olarak verilen senedin tahsile konulduğu icra dosyasının ilgili icra müdürlüğünden getirtilerek dosyası ile birlikte gönderilmek üzere dosyanın GERİ ÇEVRİLMESİNE, 26.2.2009 gününde oybirliğiyle karar verildi.
