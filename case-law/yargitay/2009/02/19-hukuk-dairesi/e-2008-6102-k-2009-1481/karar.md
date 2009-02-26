@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/6102 E. , 2009/1481 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının dava dışı kayınvalidesi ...’den 64.000.000.000.TL borç para alıp karşılığında dava konusu çeki verdiğini, ancak davalının borcunu ödemediğini, dava dışı ...’inde kızı ve torununu düşünerek yasal yollara başvurmadığını daha sonra davalının eşinden boşandığını alacaklı ...’inde maddi anlamda sıkıntı çektiği için alacağını davacı ...’a devrettiğini, alacağın tahsili için girişilen takibe davalının itiraz ettiğini belirterek haksız itirazın iptali ile %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, dava ve takip konusu çekin zamanaşımına uğradığını TTK.nun 644.maddesi uyarınca cirantanın keşideciye (1) yıllık zamanaşımı süresi içinde başvurması gerektiğini olayda bu sürenin dolduğunu ayrıca davacının itirazın kaldırılmasına ilişkin olarak açtığı davanın reddedildiğini öne sürerek davanın reddi ile %40 tazminata hükmedilmesini istemiştir.
+Mahkemece yapılan yargılama sonunda, dava ve takip dayanağı çekin süresi içinde bankaya ibraz edilmediği, davacının dava konusu alacağı, ciro yolu ile değil (BK.162) maddesi uyarınca alacağın temliki yolu ile devraldığı, davalının cevap süresi içinde zamanaşımı def’ini ileri sürmemesine rağmen davacının bu duruma itiraz etmediği, alacağın BK.nun 66.maddesi uyarınca (1) yıllık zamanaşımına uğradığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 26.02.2009 gününde oybirliğiyle karar verildi.
