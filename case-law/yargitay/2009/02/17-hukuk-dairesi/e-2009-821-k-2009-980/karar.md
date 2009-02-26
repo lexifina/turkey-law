@@ -1,0 +1,15 @@
+(Kapatılan)17. Hukuk Dairesi 2009/821 E. , 2009/980 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki alacak hukukuna ilişkin davada Şişli 3. Asliye Hukuk ve Şişli 4. Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Dava, Türkiye’nin çeşitli yerlerinde davalı şirketçe sigorta edilmiş araçların karıştığı trafik kazaları nedeniyle ... tarafından verilen ambulans ve tedavi hizmetlerinin bedelinin tahsili istemine ilişkindir.
+Asliye Hukuk Mahkemesince, birden çok kaza olması nedeniyle kusur durumlarının ayrı ayrı değerlendirilmesi gerektiğinden söz edilerek, bu dosyadaki miktarın Sulh Hukuk Mahkemesinin görev alanına girdiği gerekçesiyle tefrik ve görevsizlik kararı verilmiştir.
+Sulh Hukuk Mahkemesince, toplam alacağa göre görev belirleneceğinden görevsizlik yönünden hüküm kurulmuştur.
+HUMK.’nun 1.maddesinde, “ Görev, dava olunan şeyin değerine göre belirtilmiş ise, görevli mahkemenin tesbitinde, davanın açıldığı gündeki değer esas tutulmak üzere, aşağıdaki maddeler hükümleri uygulanır.”, 3. maddesinin 1. cümlesinde de, “ Müddeabih, birden ziyade ise miktar ve kıymetlerinin mecmuu esas ittihaz olunur “ hükümleri bulunmaktadır.
+Somut olayda, davacı tarafından 29.01.2003 tarihli dava dilekçesiyle farklı kazalar nedeniyle davalı şirketten toplam 7.702.579.617 TL.’nin rücuen talep edildiği, Asliye Hukuk Mahkemesince 13.10.2005 tarihinde davaların ayrılmasına
+karar verildiği, eldeki dava dosyasında talep edilen miktarın 55,50 YTL olduğu anlaşılmaktadır. Mahkemece sonradan verilen ayırma kararının, HUMK.’nun 1. ve 3. maddelerine göre belirlenmiş göreve bir etkisi olmayacağından uyuşmazlığın, toplam alacağa göre Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda belirtilen nedenlerle; HUMK.’nun 25. ve 26. maddeleri gereğince Şişli 3. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 26.02.2009 gününde oybirliğiyle karar verildi.
