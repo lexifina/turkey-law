@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/846 E. , 2009/2561 K.
+
+"İçtihat Metni"... Ticari Ve Sınai Ürünler Paz. San. Ve Tic. A.Ş. Vekili avukat ... ile 1-..., 2-... aralarındaki alacak davası hakkında ... 5. Tüketici Mahkemesinden verilen 16.10.2008 gün ve 1162-626 sayılı hükmün davalılar avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Davacı, 124,00 YTL asıl alacağın tahsili için yaptığı icra takibine itirazın iptalini istemiş, mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL’ye çıkarılmıştır. Yine 1.6.2005 tarih ve 5236 sayılı yasanın 19. maddesiyle eklenen Ek madde 4 uyarınca temyiz parasal sınırı ... Bakanlığınca tespit ve ilan olunan yeniden değerlendirilme oranında arttırılıp her takvim yılı başından geçerli olacak şekilde uyarlanacağı hükme bağlanmıştır. Yeniden değerlendirme oranı 2008 yılı için 7.2 olarak açıklanmış olmakla bu durumda temyiz sınırı 1,250.00 YTL dir. Bu durumda davalılar tarafından temyizi istenen bölüm karar tarihi itibariyle 1.250,00 YTL yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427 maddesinin 2.fıkrası gereğince davalıların temyiz talebinde bulunma hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, 27.2.2009 gününde oybirliğiyle karar verildi.
