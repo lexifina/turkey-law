@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/10479 E. , 2009/1099 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 127 ada 91 parsel sayılı 29602,76 metrekare yüzölçümündeki taşınmaz malikinin bilinememesi nedeniyle tarla niteliği ile davalı Hazine adına tespit edilmiştir. Davacılar ..., , yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda; davanın kabulüne ve çekişmeli taşınmazın fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 12.325,84 metrekare yüzölçümündeki bölümünün davacı Oruç ... adına, (B) harfi ile gösterilen 4.249,03 metrekare yüzölçümündeki bölümünün davacı ... adına, (C) harfi ile gösterilen 8.015,34 metrekare yüzölçümündeki bölümünün davacı ... adına tesciline, (D) ile gösterilen 5012,55 metrekare miktarındaki bölümünün ise tesbit gibi tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.02.2009 gününde oybirliği ile karar verildi.
