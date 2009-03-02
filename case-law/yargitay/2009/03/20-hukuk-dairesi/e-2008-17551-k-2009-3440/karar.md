@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/17551 E. , 2009/3440 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar ... ve Orman Yönetimi ile davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ....., Köyü 111 ada 42, 112 ada 15 ve 113 ada 3 parsel sayılı sırasıyla 1496,53 m2, 868,41 m2 ve6425,36 m2 yüzölçümündeki taşınmazlar, belgesizden ham ... niteliği ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı Hazine adına tesbit edilmiştir. Davacı Orman Yönetimi, taşınmazların orman sayılan yerlerden olduğu, davacı ... ise taşınmazların kendisine ait tarla olduğu iddiasıyla dava açmışlardır. Mahkemece, Orman Yönetiminin davasının KISMEN KABULÜNE, ...'in davasının REDDİNE, çekişmeli 112 ada 15 ve 113 ada 3 sayılı parsellerin tesbitinin iptaline ve orman niteliği ile Hazine adına, 111 ada 42 parselin tesbit gibi davalı adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacılar ... ve Orman Yönetimi ile davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada 112 ada 15 ve 113 ada 3 parselin orman sayılan, 111 ada 42 parsel orman sayılmayan, ancak ziraat bilirkişi raporuna göre ... arazisi vasfında bulunmadığından 3402 Sayılı Yasanın 14. Maddesindeki şartların gerçekleşmemiş olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının davacılar Orman Yönetimi ve gerçek kişiye ayrı ayrı yükletilmesine, Hazineden harç alınmasına yer olmadığına 02/03/2009 gününde oybirliği ile karar verildi.
