@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/7604 E. , 2009/1158 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “Tarafların dayanağını teşkil eden tapu kayıtlarının yöntemince uygulanarak kapsamlarının belirlenmesi, tapu kayıtlarının çekişmeli taşınmaza uyması halinde, eski tarihli ve doğru temele dayanan tapu kaydına değer verilmesi, davalı dayanağı tapu kaydının çekişmeli taşınmaza uymaması halinde ise hangi taşınmaza ait olduğu hususunda yöntemince araştırma yapılması” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 102 ada 27 parsel sayılı taşınmazın tapu kaydının iptali ile davacılar ... ve müşterekleri adına payları oranında tesciline karar verilmiş; hüküm, davalı Sosyal Hizmetler Çocuk Esirgeme Kurumu vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açIklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA 2.03.2009 gününde oybirliği ile karar verildi.
