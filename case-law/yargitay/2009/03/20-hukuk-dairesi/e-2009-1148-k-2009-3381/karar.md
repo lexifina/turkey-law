@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/1148 E. , 2009/3381 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ile davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 143 ada 37, 40, 41, 47, 48, 70, 73, 78, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98 ve 107 parsel sayılı taşınmazlar, ham ... niteliği ile Hazine adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazların orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne ile 143 ada 37, 40, 41, 47, 48, 78, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97 ve 98 numaralı parsellerin orman vasfı ile Hazine adına, 143 ada 70, 73 ve 107 numaralı parsellerin tespit gibi Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi ile davalı Hazine tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasanın 4. maddesi gereğince orman sınırlandırılması yapılmış ve çekişmeli taşınmazlar orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli 143 ada 70, 73 ve 107 sayılı parsellerin orman sayılmayan diğer parsellerin ise orman sayılan yerlerden olduğu gibi, komşu orman parselinin devamı niteliğinde ve topraklarının orman toprağı niteliğinde olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 02/03/2009 gününde oybirliği ile karar verildi.
