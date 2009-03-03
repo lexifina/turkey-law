@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/4046 E. , 2009/1206 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında, ödenmeyen kooperatif aidat bedellerinin tahsiline yönelik icra takibine yapılan itirazın iptali istemine ilişkin dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı vekili, davalının müvekkili kooperatifin üyesi olduğunu, birikmiş aidat ve şerefiye bedeli borcuna ilişkin başlatılan icra takibinin 2.244,00-YTL'lik kısmına itiraz edildiğini ileri sürerek, itirazın iptali ile % 40’tan az olmamak üzere icra inkâr tazminatının davalıdan tahsilini talep ve dava etmiştir. Davalı, kooperatife bir borcunun bulunmadığını savunmuş, %40 kötüniyet tazminatının davacıdan tahsilini istemiştir. Mahkemece, kooperatif kayıtları ve genel kurul kararları uyarınca davalının borçlu olduğu gerekçesiyle, 100.00-YTL'si asıl borç olmak üzere toplam 2.244,00-YTL üzerinden itirazın iptaline, %40 icra inkâr tazminatının davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.60 TL. onama ilam harcının temyiz eden taraftan alınmasına, 03.03.2009 gününde oybirliği ile karar verildi.
