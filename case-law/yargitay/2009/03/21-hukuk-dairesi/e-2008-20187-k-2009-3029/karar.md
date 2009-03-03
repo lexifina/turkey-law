@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2008/20187 E. , 2009/3029 K.
+
+"İçtihat Metni"
+Mahkemesi : Bursa 2.İş Mahkemesi
+Tarih : 11.07.2008
+No : 1238-514
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle, davanın reddine ilişkin hükmün süresi içinde temyizen incelenmesi davacılar vekilince istenilmesi ve de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 03.03.2009 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacılar vekili Av.M.M.S. ile davalılardan P.Gıda San. A.Ş. vekili Av.D.B.Y. geldiler. Diğer davalı adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava 08.06.1996 tarihinde meydana gelen trafik iş kazası sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece Dairemiz bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş ve bu karar süresinde davacı avukatı tarafından temyiz edilmiştir.
+Davacı avukatının 10.06.2008 tarihli duruşmaya mazeret beyan ederek katılmadığı ve anılan duruşmada mahkemece mazeretinin kabul edilerek yeni duruşmanın 11.07 2008 tarihinde yapılmasına karar verildiği, 11.07.2008 tarihli duruşmada ise davacı avukatının duruşmadan haberdar olduğu halde katılmadığından bahisle davacı tarafın yokluğunda karar verildiği uyuşmazlık konusu değildir.
+Uyuşmazlık 11.07.2008 tarihli duruşmadan davacı avukatının haberdar olup olmadığı noktasında toplanmaktadır. Adli tebligatların 7201 sayılı Yasa'nın 1.maddesi gereğince bu yasa hükümleri dairesinde yapılması zorunludur. Dosya içerisinde davacı avukatına 11.07.2008 tarihli duruşma gününün bildirilmesine ilişkin tebligat parçası mevcut değildir.Bu duruma göre davacı tarafın yeni duruşma gününü bildiğinden söz edilemez.
+Savunma hakkı Anayasa (m.36) ile güvence altına alınmış olup, HUMK.nun 73. maddesinde de ayrıca düzenlenmiştir. Hâkim, tarafları dinlemeden veya iddia ve savunmalarını bildirmeleri için kanuna uygun biçimde davet etmeden hükmünü veremez. (HUMK mad. 73).Buna göre hâkim Anayasa ile güvence altına alınan ve HUMK'da da ayrıca düzenlenmiş bulunan iddia ve savunma haklarını kullanabilmeleri için tarafların duruşmaya çağırmak zorundadır.
+Hal böyle olunca da duruşma gününden haberi olmayan davacının yokluğunda dosyanın karara çıkarılmasının, adil yargılanma hakkının ve savunma hakkının kısıtlanması niteliğinde olduğu, giderek Anayasa’nın 36 ve HUMK’nu 73.Maddelerine aykırılık oluşturduğu açıktır.
+Mahkemece bu maddi ve hukuki olgulara aykırı biçimde ve özellikle yeni duruşma günü usulüne uygun biçimde haber verilmeden, adil yargılanma ve savunma hakkı ihlal edilmek suretiyle yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davacı avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozmanın niteliğine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, davacılar yararına takdir edilen 625.00-TL. duruşma Avukatlık parasının karşı tarafa yükletilmesine, temyiz harcının istek halinde davacıya iadesine, 03.03.2009 gününde oybirliğiyle karar verildi.
