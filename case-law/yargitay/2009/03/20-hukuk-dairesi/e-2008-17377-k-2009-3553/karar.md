@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/17377 E. , 2009/3553 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü, 108 ada 4 parsel sayılı 5048,63 m2 yüzölçümündeki taşınmaz, belgesiz zilyetlik nedeniyle davalı adına tespit edilmiştir. Davacı HAZİNE, davaya konu taşınmazın halen çalılık niteliğinde özel mülkiyete konu olamayacak yer oluğu gibi eskiden Rumların yaşadığı bölge olduğu ve iskan kaydı ile ... olunma durumu hariç, metruk yerlerin zilyetlikle kazanılamayacağını ileri sürerek, tespitin iptali ile Hazine adına tescili istemiyle dava açmış, Orman Yönetimi çekişmeli taşınmazın orman olduğu iddiasıyla davya katılmıştır.
+Mahkemece davanın KISMEN KABUL KISMEN REDDİNE, dava konusu 108 ada 4 parsel sayılı taşınmazın, 14/07/2007 tarihli krokide (B) ile gösterilen 1766,82 m2 yüzölçümündeki bölümünün orman niteliğinde hazine adına tesciline, (A) ile gösterilen 3281,82 m2 yüzölçümündeki bölümünün tespitteki niteliği ile davalı adına TESCİLİNE karar verilmiş, hüküm davacı HAZİNE vekili tarafından temyiz edilmiştir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucu düzenlenen raporda çekişmeli parselin (B) işaretli bölümünün orman sayılan ve (A) ile işaretli bölümünün orman sayılmayan yer olduğu anlaşıldığına ve (A) bölümünün ... tevzi tapu kapsamında kaldığı belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 03/03/2009 gününde oybirliği ile karar verildi.
