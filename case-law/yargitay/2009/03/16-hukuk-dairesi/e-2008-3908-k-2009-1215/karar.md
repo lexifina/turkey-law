@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/3908 E. , 2009/1215 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında 1163 sayılı Kooperatifler Kanunu'ndan kaynaklanan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Gerekçeli karara ilişkin temyiz dilekçesindeki havale tarihi 08.02.2008 ise de temyiz harcının yasal temyiz süresi geçirildikten sonra yatırıldığı anlaşılmaktadır. Düzenlenen tutanakta "UYAP sistemindeki arıza nedeniyle temyiz harcının 08.02.2008 tarihinde alınamadığı" belirtilmiştir. Dosyada bulunan ve mahkeme Yazı İşleri Müdürünün imzasını taşıyan 20.02.2008 tarihli belgede ise, kararın yasal temyiz süresi geçtikten sonra 11.02.2008 tarihinde temyiz edildiği yazılıdır. Dosyada bulunan iki ayrı tutanakta temyiz tarihinin farklı gösterilmiş olması nedeniyle, kararın süresinde temyiz edilip edilmediğinin belirlenmesi açısından, bu çelişkinin açıklanması ve giderilmesi ve harcın havale tarihinde alınamayış nedeni hakkındaki tutanağın ve tutanaktaki imzaların değerlendirilebilmesi bakımından sözü edilen tutanaklarının mahkemece onaylandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 03.03.2009 gününde oybirliği ile karar verildi.
