@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/404 E. , 2009/1255 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1) Çekişmeli 188 ada 2 ve 3 parsel sayılı taşınmazları tüm yönlerinden komşu olan taşınmazlarla birlikte gösteren (güneyindeki orman parselleri ile arada kalan taşınmazlar ve kuzeyindeki yollardan sonra gelen ve dosyada bulunan pafta örneği ve uzman fen bilirkişi raporuna göre 187, 190 ve 199 adalarda kalabilecekleri anlaşılan taşınmazlarla birlikte) daha geniş sınırlı pafta örneğinin getirtilerek dosya içine konulması,
+2) Çekişmeli 188 ada 2 ve 3 parsel sayılı taşınmazlara tüm yönlerden komşu olan bütün taşınmazlara ait (güneyindeki orman parselleri ile arada kalan taşınmazlar ile kuzeyindeki yollardan sonra gelen ve dosyada bulunan pafta örneği ve uzman fen bilirkişi raporuna göre 187 190 ve 199 adalarda kalabilecekleri anlaşılan taşınmazlara ait) onaylı tutanak örneklerinin, varsa tesislerinden itibaren tüm tedavülleriyle dayanaklarını oluşturan kayıtlarının tespitleri kesinleşmişse tespit sonrası oluşmuş kadastro tapu veya orta malları sicil kayıtlarının getirtilerek dosya içine konulması,
+3) Çekişmeli 188 ada 2 ve 3 parsel sayılı taşınmazların bulunduğu bölgede tespit günlerinden önce yapılıp kesinleşmiş orman tahdidi bulunup bulunmadığı Orman İdaresinden sorulup saptanarak; varsa orman tahdidine ilişkin tüm belgelerin onaylı örneklerinin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 05.03.2009 gününde oybirliğiyle karar verildi.
