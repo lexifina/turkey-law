@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9942 E. , 2009/1238 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 2920, 2924, 2926 ve 2941 parsel sayılı 1380, 1360, 6280 ve 3400 metrekare yüzölçümündeki taşınmazlardan 2941 sayılı parsel belgesiz olarak, diğer taşınmazlar ise tapu kayıtlarına dayanılarak kaçak ve yitik kişilerden kalan yerler olması nedeniyle davalı Hazine adına tespit edilmiştir. İtirazı Kadastro Komisyonunda reddedilen davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Yargılama sırasında ..., davacı ile birlikte kendisinin de hak sahibi olduğu iddiasına dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda çekişmeli 2920, 2924 ve 2926 sayılı parsellerin tamamı ile 2941 sayılı parselin fen bilirkişisinin 26.9.2007 tarihli rapor ve krokisinde "ekili olan alan" olarak gösterilen 2466.05 metrekarelik bölümünün davacı ... ve müdahil davacı ...'in murisi ... Yeğin'in mirasçıları adlarına miras payları oranında tesciline, 2941 sayılı parselin krokide "ekili olmayan alan" olarak gösterilen çizgi ile taralı 926.13 metrekarelik bölümünün davalı Hazine adına taşlık niteliği ile tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 05.03.2009 gününde oybirliği ile karar verildi.
