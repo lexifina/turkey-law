@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/802 E. , 2009/3675 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve müdahil Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili tarafından davalılar aleyhine ... Köyü, eski 424 parsel sayılı 34,250 m2 yüzölçümünde tarla olarak tapuda davalılar adlarına kayıtlı olan taşınmaza yönelik (yenileme ile 111 ada 39 parsel sayılı 31.735,61 m2 yüzölçümündeki) açılan 2859 Sayılı Yasa gereğince yapılan çalışmaya itiraz davası Kadastro Mahkemesinin 14.11.2005 tarih 2005/20-38 sayılı ilamı ile yenileme çalışmasında yasaya aykırılık bulunmadığı gerekçesi ile davanın reddine, tapu iptali ve tescil talebi yönünden ise, mahkemece görevsizliğe karar verilmiş, hüküm temyiz edilmeden kesinleştirilerek dosya Asliye Hukuk Mahkemesine gönderilmiştir. Asliye Hukuk Mahkemesince davanın kısmen kabulüne, 111 ada 39 parselin (A) harfli 4428,38 m2 bölümünün tapu kaydının iptaline ve orman niteliği ile Hazine adına tapuya tesciline, (B) harfli 27.307,23 m2 bölümüne yönelik davanın ise reddine karar verilmiş, hüküm davacı ... ve müdahil Hazine tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescil niteliğindedir.
+Yörede orman kadastro çalışması yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada temyize konu (B) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 05/03/2009 gününde oybirliği ile karar verildi.
