@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2009/3324 E. , 2009/4685 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Ankara 3. İcra Hukuk Mahkemesi
+TARİHİ : 30/05/2008
+NUMARASI : 2007/1368-2008/556
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizine ilişkin dilekçenin reddini mutazammın 13.11.2008 tarih, 20902-20094 sayılı daire ilamının müddeti içinde tashihen tetkiki davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK. nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442. maddeleri uyarınca (REDDİNE), takdiren 190,40 TL para cezasının karar düzeltme isteyene yükletilmesine; 492 sayılı Harçlar Kanunu'nun 13. maddesine eklenen (J) bendi gereğince harç alınmasına yer olmadığına,05.03.2009 gününde oybirliğiyle karar verildi.
