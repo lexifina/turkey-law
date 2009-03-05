@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/12427 E. , 2009/2879 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki ayıplı mal davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı 26.2.2003 tarihinde aldığı aracının kısa sürede arıza yapması ve onarılamaması nedeniyle ayıpsız misli ile değişimine karar verilmesini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacının 26.2.2003 tarihinde davalıdan satın aldığı aracın ... emirlerinin incelenmesinde sırasıyla 2.815 km de ve 25.3.2003 tarihinde sağ arka amortisör, 9.5.2003 tarihinde ve 8421 km de sağ ön amortisör, 1.7.2003 tarihinde 14595 km de ön tampon, 21.7.2003 tarihinde 15.650 km de akü değişimi yapılmıştır. Mahkemece alınan bilirkişi raporunda akü, şanzıman, ön tampon değişimi imalat hatası kapsamında değerlendirilmiş, amortisör arızaları ise kullanıma bağlı arıza olarak kabulünün gerektiği bildirilmiştir. Mahkemece bu rapor esas alınarak değişim koşullarının oluşmaması nedeniyle davanın reddine karar verilmiştir. Ancak aracın 2.vitesten boşa atması ve kapıdan ses gelmesi şikayeti ile 2.815 km de, alt takımdan ses gelmesi nedeniyle 8.421 km de amortisörleri değiştirilmiştir. Aracın km ... dikkate alındığında, davacının aracı hor kullandığına ilişkin bir delilde dosyada bulunmadığına ve oluşan diğer arızalarla birlikte tüm arızaları davalının ... kapsamında giderdiğine göre, tüm arızaların ayıplı imalattan kaynaklandığının, 4077 Sayılı Kanunun 4.maddesi ile ... Belgesi Uygulama Esaslarına dair Yönetmeliğin 14.maddesinde tarif edilen farklı arızanın dörtten fazla gerçekleştiğinin ve aracın değişmesi koşullarının oluştuğunun kabülü zorunludur. Mahkemece davanın kabulüne karar verilmesi gerekirken, aksi düşüncelerle yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ:Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, 5.3.2009 gününde oybirliğiyle karar verildi.
