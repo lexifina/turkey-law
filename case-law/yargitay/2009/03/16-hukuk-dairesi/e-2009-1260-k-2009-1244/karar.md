@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/1260 E. , 2009/1244 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dava konusu, 440 parsel sayılı 56200 metrekare yüzölçümündeki taşınmaz eşit paylarla davalılar ... ve ... adlarına tesbit ve tescil edilmiştir. Davacı ... kadastro tesbitinin dayanağı tapu kaydında 40000/45950 pay sahibi bulunan anneleri ...'ın taşınmazın tamamına malik iken davalıların hile ve şiddet sonucu 5950/40000 payın tapu kaydına sahip olduklarını, kadastro tesbiti sırasında da taşınmazın tamamını adlarına tesbit ettirdiklerini öne sürerek; kadastroca oluşan tapu kaydının miras payı oranında iptali ve adına tescili isteği ile dava açmıştır. Mahkemece yapılan yargılama sonunda 3402 sayılı Kadastro Kanunu’nun 12/3. maddesi uyarınca 10 yıllık hak düşürücü sürenin geçtiğinden söz edilerek davanın reddine karar verilmiş; hüküm, davacı ... tarafından ve vekalet ücreti yönünden davalılar ... ile ... vekilleri tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 05.03.2009 gününde oybirliği ile karar verildi.
