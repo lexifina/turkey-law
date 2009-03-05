@@ -1,0 +1,16 @@
+(Kapatılan)14. Hukuk Dairesi 2008/11710 E. , 2009/2775 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 17.01.2008 gününde verilen dilekçe ile beyanlar hanesindeki miktar fazlası kaydının terkini istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 13.05.2008 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, 4 ada 8 parsel kaydındaki “5351 m2 fazla 28.09.1956 tarih 1085 sayılı yazı ile Defterdarlık Makamına bildirilmiştir.” şeklindeki belirtmenin terkini istemi ile açılmıştır.
+Davalı Hazine, davanın reddini savunmuştur.
+Mahkemece, hak düşürücü süre geçtiğinden bahisle reddedilmiştir.
+Hükmü, davacı temyiz etmiştir.
+15.08.1950 tarihindeki kadastro işlemi sırasında 7649 m2 yüzölçümündeki zeytinli tarla vasıflı dava konusu taşınmaz, 15.02.1934 tarih 238 numaralı tapu kaydına dayanılarak gerçek kişi adına tahdit edilmiş, bu tahdit 14.06.1956 tarihinde kesinleşmiştir. Dava konusu taşınmaz ile revizyon gören tapu kaydında da aynı belirtmenin yapıldığı ve bu belirtmenin kadastro tutanağına da işaretlendiği anlaşılmaktadır. Eldeki dava, 17.01.2008 tarihinde açılmıştır.
+Burada üzerinde durulması gereken sorun, kayıt maliki olan davacının kayıttaki belirtmenin terkini için açacağı davada 3402 sayılı Kadastro Kanununun geçici 4/3. maddesinin uygulanıp uygulanmayacağının açıklığa kavuşturulmasıdır. Gerçekten dava konusu taşınmazın kadastro işlemi 2613 sayılı Kadastro ve Tapu Tahriri Kanununa göre yapılmıştır. Kadastrosu bu kanun hükümleri gözetilerek yapılmış ve tutanakları kesinleşmiş bulunan taşınmazlar için 10 yıllık hak düşürücü süre geçmiş ise tutanaklarda belirtilen haklara sınırlandırma ve tespitlere ait davanın 3402 sayılı Kadastro Kanununun yürürlüğe girdiği tarihten itibaren bir yıl içinde açılması gerekir. Eldeki uyuşmazlıkta kadastro tutanağı kesinleşmiş, 10 yıllık hak düşürücü süre geçmiş olduğundan davanın 3402 sayılı Kadastro Kanununun yürürlük tarihi olan 10.10.1987 tarihinden sonraki bir yıl içinde yani 10.10.1988 tarihine kadar açılmış bulunması zorunludur. Dava ise 17.01.2008 tarihinde açıldığından, davalı Hazine yararına olan belirtmenin kaldırılmasına ilişkin istemin dinlenme olanağı yoktur. Yargıtay Yüksek Hukuk Genel Kurulunun 18.02.2009 tarih ve 2009/14-12/79 sayılı kararı da aynı doğrultudadır.
+Diğer taraftan davacı, Hazine’ye ait tarım arazilerinin satışı hakkındaki 4070 Sayılı, tapu fazlalıklarının Hazine’ye ait olduğuna ilişkin tapu kayıtlarında şerh bulunan taşınmaz mallardaki fazlalıkların bedeli karşılığı tapu maliki veya mirasçılarına satılmasına dair 4706 ve 4706 Sayılı Kanunda değişiklik yapan 4916 Sayılı Kanun hükümlerinden yararlanmak üzere başvurulduğunu da ileri sürmemiştir. Hal böyle olunca, mahkemece re’sen gözetilmesi zorunlu hak düşürücü sürenin varlığı nedeniyle davanın reddinde usul ve yasaya aykırılık yoktur.
+Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davacının bütün temyiz itirazlarının reddiyle temyiz olunan kararın ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 05.03.2009 tarihinde oybirliği ile karar verildi.
