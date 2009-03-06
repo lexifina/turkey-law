@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2008/10356 E. , 2009/1301 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat .... ile aleyhine temyiz istenilen ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 110 ada 9 parsel sayılı 397,67 metrekare yüzölçümündeki taşınmaz irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir. Davacılar, yasal süresi içinde irsen intikal ve tapu kaydına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... vekilleri tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, çekişmeli taşınmazın davacıların tutunduğu gayrisabit hudutlu tapu kaydının miktarına göre kapsamında kaldığı kanıtlanamadığına; bir an için çekişmeli taşınmazın tapu kaydının kapsamında kaldığı kabul edilse bile, 3402 sayılı Kadastro Kanunu'nun 13/B-c maddesi uyarınca tapu kaydının davalı taraf yararına hukuki kıymetini kaybettiği anlaşıldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 625.00.TL. vekalet ücretinin temyiz eden davacıdan alınarak duruşmada kendisini vekille temsil ettiren davalı tarafa verilmesine, 06.03.2009 gününde oybirliği ile karar verildi.
