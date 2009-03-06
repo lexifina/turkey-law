@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/892 E. , 2009/1357 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 104 ada 47, 131 ve 263, 105 ada 4 ve 6, 107 ada 2, 10, 12, 24 ve 36, 108 ada 148, 181, 203, 256, 297, 303, 330, 338 ve 348, 109 ada 172, 173 ve 241 parsel sayılı, 2548,88, 405,79, 772,73, 17392,67, 2108,02, 1321,79, 1082,46, 686,84, 1542,39, 694,08, 1377,18, 2242,39, 763,09, 1209,90, 9258,84, 2476.41, 1426,81, 3656,61, 3304.30, 1823,68, 611,38 ve 3285.09 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde taşınmazların kök muris ...’den itikal ettiği ve ... mirasçıları adına tespit edilmesi gerektiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın kabulüne, çekişmeli taşınmazların kadastro tespitlerinin iptali ile ... mirasçıları adına miras payları oranında tesciline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 6.03.2009 gününde oybirliği ile karar verildi.
