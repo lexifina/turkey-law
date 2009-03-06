@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/1347 E. , 2009/1370 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Yetersiz araştırma sonucu verilen hükmün isabetsiz olduğu belirtilerek davalının çekişmeli taşınmazı kamu yararına tahsis edilmemiş köy boşluğu gibi yerlerin köy tarafından kararla satışının yapılabilmesi için 20.05.1987 tarih, 3367 sayılı Kanun'da öngörülen koşulların varlığı gerektiğinden, mahkemece bu koşulların yerine getirilmiş olup olmadığının araştırılması" gereğine değinilmiştir. Mahkemece Yargıtay bozma kararına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın kadastro tespitinin iptali ile Hazine adına tesciline, taşınmaz üzerinde bulunan ağaçların davalı ...’e ait olduğunun beyanlar hanesinde gösterilmesine karar verilmiş; hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 06.03.2009 gününde oybirliği ile karar verildi.
