@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/674 E. , 2009/1377 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1-Komşu 102 ada 58, 59, 60 sayılı parsele uygulanan vergi kayıtları tutanağın iktisap sütunundaki bilgilere göre malik, miktar ve hudut olarak dosyada bulunan kayıtlar ile uymadığı anlaşıldığından, Kümbetin başı mevkisine ait 100'ar ve 60 yüzölçümlü ... adına kayıtlı 1937 tarih 692 ve 686 tahrir numaralı, ... Öldüren mevkisinin 50'ar yüzölçümlü ... Yıldırım adına kayıtlı 1937 tarih ve 748 tahrir numaralı vergi kayıtlarının dairesinden getirtilerek dosyasına konulması,
+2- Çekişmeli taşınmaza kuzeyden komşu Çangar Köyünün 98, 55,61 ve 62 sayılı parselleri ile Gazibey Köyünün 102 ada 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 54, 57, 62, 63, 127, 128, 129, 130, 142, 171, 172, 173, 174, 177, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191 231, 233, 235, 236, 238, 250 sayılı parsellerinin kadastro tespit tutanaklarının onaylı örnekleri ile varsa dayanakları kayıtların tespitleri kesinleşmiş olanların kadastro tespiti sonucu oluşan tapu kayıtlarının, hükmen kesinleşenlerin Mahkeme ilamlarının dairesinden getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE 9.03.2009 gününde oybirliğiyle karar verildi.
