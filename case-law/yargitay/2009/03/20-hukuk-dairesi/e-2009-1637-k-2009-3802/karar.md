@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/1637 E. , 2009/3802 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine, Orman Yönetimi ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 124 ada 2 parsel sayılı 19953.28 m2 yüzölçümündeki taşınmaz, ahşap ev ve fındık bahçesi niteliğiyle tapu kaydı kapsamında ise de, askı ilan süresi içerisinde Orman Yönetimi tarafından orman tespit ve sınırlandırılmasına itiraz davası açılması nedeniyle tutanakların ... haneleri boş bırakılarak tespit edilmiş ve 3402 Sayılı Yasanın 5. maddesi uyarınca kadastro mahkemesine gönderilmiştir. Hazine davaya aynı iddia ile katılmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu parselin (A ve C) bölümlerinin 104 ada 1 nolu orman parselinin devamı olarak orman vasfıyla Hazine adına, B= 6680.79 m2 bölümünün davalı ... adına tapuya tesciline, dahili davalının talebi yönünden mahkemenin görevsizliğine karar verilmiş, hüküm Hazine, Orman Yönetimi ve davalı ... tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasanın değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada kısmen orman sayılan kısmen orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının gerçek kişi ve Orman Yönetimine ayrı ayrı yükletilmesine, Hazineden harç alınmasına yer olmadığına 09/03/2009 gününde oybirliği ile karar verildi.
