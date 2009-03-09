@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/1426 E. , 2009/3777 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki el atmanın önlenmesi ve kal davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı ... Yönetimi 16.06.2008 havale tarihli dilekçe ile ..... Kadastro Mahkemesinin 06.03.2007 tarih ve 2006/308 E., 2007/112 K. Sayılı dosyasında davalı ... adına senetsizden tespit gören 1195,72 m2 yüzölçümlü 143 ada 268 parselin 385,55 m2 bölümünün orman niteliği ile Hazine adına tesciline karar verilip, kesinleştiğini, idarece tutulan 21.04.2008 tarihli tutanaktan, davalının 385,55 m2 bölüme el attığının tespit olunup durumun kendisine bildirildiğini, bu nedenle el atmanın önlenmesine, binanın kal'i ile eski hale getirilmesine karar verilmesini istemiştir. Mahkemece davanın kabulü ile ...., İlçesi .....,Köyü ... mevkiinde bulunan 268 parselden ifraz olunan 143 ada 324 parsel sayılı taşınmaza davalının ... bilirkişisi ... Hasman'ın 17.10.2008 tarihli raporunda (a) harfiyle gösterilen 34,09 m2 yere ev yapmak ve (b) harfiyle gösterilen 54,49 m2 yere ahır, samanlık yapmak suretiyle el atıldığı tespit olunduğundan el atmanın önlenmesine, davalı yer üzerinde bulunan davalıya ait ev ve ahırın kal'ine, taşınmazın eski haline getirilmesine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava, el atmanın önlenmesi ve taşınmazın eski haline getirilmesi istemine ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli (a) ve (b) ile gösterilen bölümlerin kadastro mahkemesinin 2006/308-2007/112 sayılı kararıyla Hazine adına tapuya tescil edilen 143 ada 268 sayılı parsel içinde bulunduğuna ve yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 09.03.2009 gününde oybirliği ile karar verildi.
