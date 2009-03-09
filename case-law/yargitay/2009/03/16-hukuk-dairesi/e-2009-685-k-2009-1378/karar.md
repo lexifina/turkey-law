@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/685 E. , 2009/1378 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 119 ada 8 parsel sayılı 1874.21 metrekare yüzölçümündeki taşınmaz Devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle ham toprak vasfıyla davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde vergi kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişme konusu 119 ada 8 sayılı parselin davacı ... adına tesciline karar verilmiş; hüküm davalı Hazine ve yargılama giderleri ile vekalet ücretine yönelik olarak davacı ... vekili tarafından tarafından temyiz edilmiştir.
+1- Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre Hazinenin yerinde görülmeyen temyiz itirazlarının REDDİNE,
+2- Davacı tarafın temyiz itirazlarına gelince; çekişme konusu parselin Hazine adına tespit edildiği ve davacının davasının kabulüne karar verildiği halde davada haklı çıkan davacı yararına 3402 sayılı Kanun’un 31 ve 36/2. maddelerinde belirlenen hükümler göz önünde bulundurularak vekalet ücretine hükmedilmesi ve yargılama giderlerinin davalı Hazine’ye yükletilmesi gerekirken, yargılama giderlerinin davacı üzerinde bırakılarak, kendisini vekil ile takip eden davacı yararına vekalet ücreti hükmedilmemiş olması isabetsiz temyiz itirazları bu nedenle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, 09.03.2009 gününde oybirliğiyle karar verildi.
