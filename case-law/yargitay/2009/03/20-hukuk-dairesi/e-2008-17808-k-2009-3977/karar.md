@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2008/17808 E. , 2009/3977 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “TESCİL” davasından dolayı Yerel Mahkemece verilen yukarıda gün ve sayılı yazılı hükmün;Dairemizin “20/4/2005” gün ve “2005/432-4943 EK.” sayılı ilamıyla “ BOZULMASINA” karar verilmiş, süresi içinde “DAVACI ... VEKİLİ” tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+
+K A R A R
+Davacı vekili, dava dilekçesinde sınırlarını bildirdiği taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının müvekkili yararına oluştuğunu iddia ederek, Medeni Yasanın 713. maddesi hükmüne göre müvekkili adına tescilini istemiştir. Mahkemece davanın kısmen kabulüne,kısmen reddine karar verilmiştir Hüküm davalı Hazine ve Orman Yönetimi tarafından temyiz edilmekle dairece (Çekişmeli taşınmazın zamanaşımı zilyetliği yoluyla kazanılamayacağından, mahkemece davacı gerçek kişinin davasının reddine, kadastro harici bırakılan çekişmeli taşınmazların orman niteliği ile Hazine adına tapuya tesciline karar verilmesi gereğine) değinilerek bozulmuştur. Bu kez davacı gerçek kişi vekili kararın düzeltilmesinin istemektedir.
+Davaya konu taşınmaza komşu parselin edinme sebebi olan asliye hukuk mahkemesinin 05/06/2003 gün ve 2001/184 Esas sayılı hükmen tescil kararının dayanağı krokide eldeki davanın konusu olan taşınmazın 2002 yılında dahi kullanan kişi olmadığı için tescil harici olarak gösterildiği ve fotogrametri yöntemiyle düzenlenen ... fotoğraflarında da düzenlendiği tarih itibarıyla kullanılmayan yer olduğundan tasarruf sınırları belirlenmemiş yer olarak göründüğü, taşınmazın bu hali ile zamanaşımı zilyetliği yoluyla kazanılamayacağı anlaşıldığına göre, dairemiz kararı karar düzeltme dilekçesinde ileri sürülen konulara cevap teşkil edecek nitelikte olduğu gibi,usul ve yasaya uygundur.
+SONUÇ: Yukarıda açıklanan nedenlerle ve H.Y.U.Y.nın 440. maddesinde yazılı hallerden hiçbirine uymayan karar düzeltme isteğinin REDDİNE, peşin alınan harcın istek halinde yatırana iadesine 10/03/2009 gününde oybirliği ile karar verildi.
