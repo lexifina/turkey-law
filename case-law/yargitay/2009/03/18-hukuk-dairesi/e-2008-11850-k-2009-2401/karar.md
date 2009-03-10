@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/11850 E. , 2009/2401 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiş, davacı vekilince duruşma istenilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan ve duruşma istemi pul yokluğu nedeniyle reddedildikten sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Davayı Devlet Su İşleri Genel Müdürlüğü açtığına göre karar başlığında da adı gösterilmesi gerekirken Mal Müdürlüğünün gösterilmiş olması ve yine Devlet Su İşleri Genel Müdürlüğü 5018 sayılı Yasaya ekli I sayılı cetvelde genel bütçeye dahil kamu idareleri kapsamına alınmış olup, anılan Yasanın 45. maddesinin birinci fıkrası uyarınca genel bütçe kapsamındaki kamu idarelerinin edindiği taşınmazların Hazine adına tapu sicilinde tescil olunacağı gözetilmeden dava konusu taşınmazın doğrudan idare adına tesciline karar verilmesi de doğru değil ise de, bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, gerekçeli kararın davacı hanesindeki “Mal Müdürlüğü” sözcüklerinin hükümden çıkarılarak yerine “Devlet Su İşleri Genel Müdürlüğü” sözcüklerinin yazılmasına ve hüküm fıkrasının 1. bendinde yer alan "davacı D.S.İ.Genel Müdürlüğü" sözcükleri yerine "Maliye Hazinesi" sözcükleri yazılmak suretiyle hükmün düzeltilmesi ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edenlerden davalılara yükletilmesine, 10.03.2009 gününde oybirliğiyle karar verildi.
