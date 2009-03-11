@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/1410 E. , 2009/4002 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişiler ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ...Mahallesi 203 ada 6 parsel sayılı 300198 m2 yüzölçümündeki taşınmaz, belgesizden meşelik ve taşlık niteliğiyle Hazine adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yer olduğu iddiasıyla, gerçek kişiler ise murisleri ... ... adına kayıtlı Aralık 1952 tarih 30 nolu tapuda kayıtlı olduğu iddiasıyla dava açmışlardır. Mahkemece Orman Yönetiminin davasının kabulüne, kişilerin davasının reddine ve dava konusu parselin ormana niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı gerçek kişiler ve davalı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve gerçek kişilerin 6 parselin tesbitinin iptali amacıyla açtıkları davada yapılan araştırma inceleme sonucu davacıların dayandıkları (800 m2 tarla niteliğinde D: Hendek, B: ..., K: Sırt, G: ... olan) tapu kaydının kendi adlarına tesbit ve tescil edilen 5 parsele uyduğu belirlenerek davanın reddine, 6 numaralı parselde dava edilen yerin ise üzerindeki ... ve meşe ağaçları ile eylemli orman ve aynı zamanda 6831 Sayılı Yasanın 17/2. maddesine göre orman içi açıklık niteliğinde bulunduğu belirlenerek yönetimin davasının kabulüne karar verilmesinde isabetsizlik bulunmadığına göre, hükme yöneltilen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının gerçek kişilere yükletilmesine, Hazineden harç alınmasına yer olmadığına 11/03/2009 gününde oybirliği ile karar verildi.
