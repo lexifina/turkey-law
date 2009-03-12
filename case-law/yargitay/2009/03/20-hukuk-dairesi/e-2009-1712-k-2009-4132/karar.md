@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/1712 E. , 2009/4132 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ....., Köyü 101 ada 17 parsel sayılı 28.158,17 m2 yüzölçümündeki taşınmaz, 29.08.2001 tarih ve 5 sıra nolu tapu kaydına istinaden fındık bahçesi niteliği ile davalı adına tespit edilmiştir. Davacı Hazine, taşınmazın evveliyatının orman olduğu, zilyetlikle kazanılamayacağı iddiasıyla dava açmıştır. Mahkemece davanın reddi ile dava konusu taşınmazın tespit gibi tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 1948 yılında yapılmış, aplikasyon ve 1744 Sayılı Yasa ile değişik 2. madde uygulaması ise 1975 yılında yapılarak 19.09.1975-19.10.1976 tarihleri arasında ilan edilerek kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada orman tahdidi dışında kalan yerlerden olduğu ve çekişmeli taşınmaza revizyon gören 29.08.2001 tarih ve 5 sıra nolu tapu kaydının ......Asliye Hukuk Mahkemesinin 1999/116 Esas ve 2000/134 Karar sayılı tescil ilamı ile oluştuğuna ve Hazine de davada taraf olduğuna göre, söz konusu hükmün Hazine yönünden kesin hüküm oluşturduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 12/03/2009 gününde oybirliği ile karar verildi.
