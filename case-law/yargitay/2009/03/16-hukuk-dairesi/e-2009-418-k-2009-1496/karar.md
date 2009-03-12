@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/418 E. , 2009/1496 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 206 ada 5 parsel sayılı 9233,76 metrekare yüzölçümündeki taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazın taşlık, çalılık, tarıma elverişli olmayan yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli parselin tarıma elverişli olmayan taşlık ve kayalık niteliğindeki fen bilirkişisinin 08.05.2008 tarihli raporunda (A) harfi ile gösterilen 1457.16 m2 yüzölçümündeki bölümünün ifrazı ile 3402 sayılı kadastro Kanunu’nun 16/1-c maddesi gereğince tescil dışı bırakılmasına (B) harfi ile gösterilen 7776.60 m2’lik kısmının davacı Hazine adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 12.03.2009 gününde oybirliği ile karar verildi.
