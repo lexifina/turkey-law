@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2008/11282 E. , 2009/1851 K.
+
+"İçtihat Metni"
+Davacı ....Teks.Dış Tic.ve San.Ltd.Şti. Vek.Av.... ile davalı İş Bankası A.Ş vek.Av.... arasında görülen dava hakkında İstanbul 9. Asliye Ticaret Mahkemesinden verilen 10.05.2007 gün ve 420-269 sayılı hükmün onanmasına ilişkin Dairemizin 12.06.2008 gün ve 10594-6530 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, 03.40.-TL harç ve takdiren 170.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 16.03 .2009 gününde oybirliğiyle karar verildi.
