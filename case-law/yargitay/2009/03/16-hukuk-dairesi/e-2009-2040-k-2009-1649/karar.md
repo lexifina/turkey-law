@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/2040 E. , 2009/1649 K.
+
+"İçtihat Metni"MAHKEMESİ : ÇUMRA İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kasdiyle mevcudunu eksiltmek suçundan sanıklardan ...’ın beraatine, sanık ...’ın İİK’nun 331, 5237 sayılı TCK’nun 62/1, 50/1-a maddeleri gereğince 3.000.00 YTL ve 80.00 YTL adli para cezasıyla cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık ... ve müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma ve ortadan kaldırma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suç, İİK’nun 331.maddesinde düzenlenmiştir. Yasada bu suç için öngörülen cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar borçlu sanıkların lehine olan 765 sayılı TCK’nun 102/4, 104/2.maddelerinde öngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı süresinin dolduğu anlaşılmakla, sair yönler incelenmeksizin hükmün İİK’nun 366.maddesi gereğince BOZULMASINA,1412 sayılı CMUK’un 322/1 ve 765 sayılı TCK’nun 102/4, 104/2.maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 16.03.2009 gününde oybirliğiyle karar verildi.
