@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/2110 E. , 2009/4271 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 102 ada 8 parsel sayılı 6683.93 m2 yüzölçümündeki taşınmaz, tarla niteliği ile belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tesbit edilmiştir. Davacı Hazine, taşınmazın Devletin hüküm ve tasarrufu altındaki yerlerden olduğu ve Hazine adına tescili iddiası ile dava açmış, Orman Yönetimi ise taşınmazın orman niteliği ile tescili iddiası ile davaya katılmıştır. Mahkemece, davanın kabulüne ve dava konusu parselin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalılardan ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada orman sayılan yerlerden olduğu anlaşılarak davanın kabulüne karar verilmesinde bir isabetsizlik görülmediğinden sair temyiz itirazlarının reddi gerekmiştir. Ancak, davalılardan ... kendisini vekille temsil ettirdiği halde vekilinin adının karar başlığında gösterilmemesi H.Y.U.Y.’nın 388/2 maddesine aykırı olduğundan doğru değil ise de; bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple hükmün karar başlığına davalılardan ...’dan sonra gelmek üzere “vekili:Avukat ...” kelimelerinin yazılması suretiyle düzeltilmesine ve hükmün H.U.M.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 16/03/2009 gününde oybirliği ile karar verildi.
