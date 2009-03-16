@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2009/934 E. , 2009/1613 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Davalı ... ile ...'in ölü olduklarından bahisle karar tebligatları tebliğ edilemeden döndüğü halde, daha sonra bu kişilere Tebligat Kanunu'nun 35. maddesine göre tebligat yapılmış olması kanuna uygun bulunmadığından davalı ... kızı ... ve ... oğlu ...’in verasete esas olacak biçimde nüfus aile kayıt tabloları getirtilerek tüm mirasçılarını gösterir nüfus kayıt örnekleri celp edilerek Mahkeme kararının adı geçenlerin belirlenerek tüm mirasçılarına Tebligat Kanunu'na uygun tebliği ile temyiz süresinin beklenilmesi,
+2- T.Evvel 1321 D. tarih ve 36 sıra numaralı tapu kaydının tesisinden itibaren tüm paylarının gittilerini birbirini takip eder sıra ile gösterecek biçimde dairesinden getirtilerek dosyasına konulması,
+3- T.Evvel 1321 D.tarih 68 sıra numaralı kök tapudan geldiği anlaşılan ve davacıların dayanağını oluşturan 3.11.1966 tarih ve 2 sıra numaralı tapu kaydının tesisinden itibaren aradaki tüm tedavüllerini de iktisap sebeplerini de gösterir şekilde ve evrakı müsbiteleri ile birlikte tüm tedavüllerin iktisap sebebini de gösterir şekilde ve dairesinden getirtilerek dosyasına konulması,
+4- 3.11.1966 tarih ve 2, 1.4.1976 tarih ve 2 sıra numaralı tapu kaydının kadastro tespiti sırasında herhangi bir parsele revizyon görüp görmediği Tapu Sicil ve Kadastro Müdürlüklerinden ayrı ayrı sorularak, varsa revizyon gördüğü parsellere ait kadastro tespit tutanaklarının onaylı örneklerinin getirtilerek dosyasına konulması,
+5- T.Evvel 1321 tarih ve 68 sıra numaralı tapu kaydı maliki ... oğlu ... bin ...’in ölüm tarihinin Tapu Sicil Müdürlüğü ve Nüfus Müdürlüklerinden sorularak tespit edilmesi ve buna ilişkin olarak düzenlenecek belgenin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 16.03.2009 gününde oybirliğiyle karar verildi.
