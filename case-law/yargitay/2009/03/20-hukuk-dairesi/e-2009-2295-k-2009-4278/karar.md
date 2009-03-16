@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/2295 E. , 2009/4278 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Kadastro sırasında ...-Mahallesi 166 ada 25 parsel sayılı 726,03 m2 yüzölçümündeki taşınmaz, çalılık niteliği ile Hazine adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu parselin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi raporuna göre taşınmazın eylemli biçimde orman olduğu saptandığına göre yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, dava kadastro tespitine itiraz davası olduğundan ve aynı köyde aynı iddia ile açılmış benzer nitelikte pek çok dava bulunduğu anlaşıldığından avukatlık ücretinin 3402 Sayılı Yasanın 31/3 maddesinde düzenlenen “ Avukat veya dava vekili ile takip edilen davalarda vekalet ücreti; davanın önemi, vekilin sarf ettiği emek, tarafların davada iyi niyetle hareket ... etmediği, hak ve eşitlik kuralları göz önünde tutularak maktuan takdir ve tayin olunur. “ hükmü gereğince belirlenmesi gerekirken, bu yön üzerinde durulmadan hüküm yerinde Avukatlık Asgari Ücret Tarifesine göre “500.00.- YTL vekalet ücreti ” takdir edilmiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasında yer alan “500.00.- YTL ücreti vekaletin" cümlesi çıkartılarak bunun yerine, “200.00.- YTL vekalet ücretinin” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 16/03/2009 gününde oybirliği ile karar verildi.
