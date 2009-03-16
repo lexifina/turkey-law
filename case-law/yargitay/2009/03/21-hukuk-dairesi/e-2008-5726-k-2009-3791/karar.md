@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2008/5726 E. , 2009/3791 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Çankırı 1. Asliye Hukuk (İş) Mahkemesi
+TARİHİ : 29/01/2008
+NUMARASI : 2006/915-2008/25
+
+Davacı, davalı işveren nezdinde 1.6.1998-30.3.2006 tarihleri arasında çalıştığının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı ile davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Davacı, 1.6.1998-30.3.2006 tarihleri arasında davalı işyerinde aralıksız çalıştığının tesbitine karar verilmesini istemiş,
+Mahkemece istemin reddine karar verilmiştir.
+Davacının işyerinde geçen çalışmalarının, işe giriş bildirgeleri ve hizmet cetvelinden anlaşıldığı üzere dönem bordroları ile Kuruma kısmi olarak bildirilmiş ve bildirime uygun olarak da primleri ödenmiştir. Giriş bildirgeleri mevcut belgeler ve ekli dosya içindeki belirli süreli mevsimlik iş sözleşmeleri davacının işyerindeki çalışmalarının kesintili olduğuna karine teşkil etmektedir. Ancak davacı iş sözleşmesinin askıda bulunduğu sürelerde dahil olmak üzere işyerinde sürekli çalıştığını iddia etmektedir.
+Mahkemece davacının iddiasının gerçek olup olmadığı araştırılmaksızın ve bu yolda delilleri toplamaksızın, yetersiz bilirkişi görüşleri doğrultusunda, dosya içindeki bir kısım deliller göz ardı edilerek, sözleşmenin askıya alındığı dönemlerde ücretsiz çalışmanın hayatın olağan akışına aykırı olduğuna ilişkin soyut gerekçe ile sonuca gidilmiştir. Dosyaya ekli Yargıtay onayından geçmiş, feshin geçersizliği ve işe iade davasındaki; son dönem sözleşmenin belirsiz süreli olarak kabulünün gerektiğine ilişkin gerekçe, tanıkların sözleşmenin askıya alındığı dönemlerde çalışmanın devam ettiğine ilişkin beyanları, ekli dosya içindeki belgeler ve özellikle ücretin sigortalı sayılma yönünden koşul olmaması,çalışmanın asıl olması,sözleşmelerin sürekli yenilenmiş bulunmasına dayalı olarak yeniden işe alınma ümidiyle ücretsiz çalışmanın mümkün bulunması ve bu tür davaların sosyal güvenliğe yönelik olup olup kamu düzenine ilişkin olması dikkate alınarak çalışma olgusu yeterince araştırılmamıştır.Buna göre dava konusu süreye ilişkin dönem bordroları kurumdan getirtilerek dönem bordrolarında yer alan ve çalışmaları süreklilik gösteren çalışanların, belediyeden sorularak belediye idari birimlerinde uzun süreler çalışan görevlilerin,işyerine komşu veya yakın işyerlerinden tespit edilmiş ve kayıt belge ile belirlenmiş tanıkların beyanlarına başvurulmalı, re'sen araştırma ilkesi gereğince deliller olabildiğince toplanarak dosyadaki diğer delillerle birlikte değerlendirilmeli, Yargıtay Hukuk Genel Kurulu'nun hizmet tespitine ilişkin 2005/21-495-582, 2006/21-43-98, 2007/21-306-320, 2008/21-343-347 sayılı kararları da göz önünde bulundurulmalı, fiili çalışma olgusu hiçbir kuşku ve duraksamaya yer bırakmayacak şekilde ortaya konulmalı ve çıkacak sonuca göre bir karar verilmelidir.
+Mahkemece bu maddi ve hukuki olgular göz ardı edilerek yazılı gerekçelerle kurulan hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, tarafların bu yönü amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 16.3.2009 gününde oybirliğiyle karar verildi.
