@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/796 E. , 2009/2779 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı Vek.Av.... ile aleyhine temyiz olunan davacı Vek.A... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Mahkemenin ilk kararında tespit edilip idarece davalı adına bankaya yatırılan bedel ile bozmadan sonra saptanıp hüküm altına alınan bedel arasındaki farkın (idarece fazladan yatırılmış olan paranın) davalı tarafça bankadan çekilmesine kadar (varsa) işlemiş olan mevduat faiziyle birlikte davacı idareye ödenmesine hükmedilmesi yerine iadesi gereken para için ayrıca faiz yürütülmesine karar verilmiş olması doğru değil ise de bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararın hüküm fıkrasının 3 nolu bendinde yer alan “24.07.2006 tarihinden itibaren bu davalıdan kanuni faizi ile tahsili ile davacıya iadesine” sözcüklerinin metinden çıkartılıp yerlerine “bankadan çekilmesine kadar varsa işlemiş olan mevduat faiziyle birlikte davacıya iadesine” sözcükleri yazılarak hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, Yargıtay duruşmasında vekille temsil edilen davalı yararına takdir edilen 625,00 TL. vekalet ücretinin davacıdan alınarak davalı tarafa verilmesine, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 17.03.2009 gününde oybirliğiyle karar verildi.
