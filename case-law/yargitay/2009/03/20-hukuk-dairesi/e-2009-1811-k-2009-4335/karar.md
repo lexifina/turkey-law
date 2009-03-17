@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/1811 E. , 2009/4335 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı ... ve ..., Kadastro Mahkemesine sundukları 04.01.2007 tarihli dilekçe ile ......,Köyü Karasini mevkiindeki 193 ada 1, 177 ada 1 ve 178 ada 2 parsel sayılı taşınmazların ... Deresi yanında tespit edilen kadastral yolun kamunun kullanımında olmadığını, açılacak yol sonucu derenin tamamen kendi taşınmazları içerisine dönerek zarara sebep olacağını, yolun iptal edilerek adlarına tesciline karar verilmesini istemişlerdir. Kadastro Mahkemesinin 06.04.2007 gün 2007/1 ve 58 Esas sayılı kararıyla dava konusu edilen taşınmazlarla ilgili kadastro tutanağı düzenlenmediği, sadece kadastral paftada yol olarak bırakıldığı belirtilerek mahkemenin görevsizliğine, dosyanın yetkili ve görevli Gazipaşa Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir. Asliye Hukuk Mahkemesince davacılar tarafından tescili talep edilen yerin 2007 yılında yapılan kadastro çalışmaları sırasında paftada yol olarak bırakılan bir yer olduğu, Türk Medeni Yasasının 713/1. ve 3402 Sayılı Yasanın 14 ve 17. maddeleri gereğince tapuya tescil edilebilmesi için 20 yıl süreyle maddede yer alan koşullarda tasarruf edilmesi gerektiği, somut olayda davanın açıldığı 27.08.2007 ile 05.01.2007 tarihindeki tespit dışı bırakılma işlemleri arasındaki 20 yıllık kazandırıcı zamanaşımı süresinin dolmadığı açıklanarak davanın reddine karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tescil istemine ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 17/03/2009 gününde oybirliği ile karar verildi.
