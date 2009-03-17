@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/435 E. , 2009/2765 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+Dava dilekçesinde, tapuda mesken olarak kayıtlı bulunan bağımsız bölümün işyeri olarak kullanılmasının önlenmesi ve tahliye istenilmiştir. Mahkemece davanın reddine karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davacı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davacı vekili Av.... ile aleyhine temyiz olunanlardan davalı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+
+Davada, tapuda mesken olarak gösterilen 1 nolu bağımsız bölümün akupunktur ve mezoterapi tedavisi üzerine muayenehane (işyeri) olarak kullanıldığı bunun Yasaya ve yönetim planına aykırı olduğu ileri sürülerek dava konusu bağımsız bölümün meskene dönüştürülmesi, olmadığı takdirde kiracı davalının buradan tahliyesi istenilmiştir.
+Dosyada toplanan bilgi ve belgeler incelendiğinde, dava konusu edilen 1 nolu bağımsız bölümün tapuda mesken olarak davalı ... Şermet adına kayıtlı bulunduğu ve diğer davalı ...’a kiraya verildiği ve onun tarafından muayenehane olarak kullanıldığı anataşınmazın tapu kaydında anayapının “giriş katları ticari kullanıma ayrılacaktır” şerhinin de bu dava açılmadan önce 14.06.2007 gün 8605 yevmiye sayısı ile kaldırıldığı, bağımsız bölümün malikince davalı ...’a doktor muayenehanesi olarak kiralandığı tarihteki yönetim planında mesken nitelikli bağımsız bölümlerde doktor muayenehanesi açılmasını yasaklayan ya da tüm kat maliklerinin oybirliği ile alacakları bir kararın varlığını arayan açık bir hüküm yok iken dava açıldıktan sonra yönetim planının 9/c maddesi değiştirilerek tapu kütüğünde mesken olarak gösterilen bağımsız bölümlerde kat malikleri kurulunca oybirliği ile karar verilmedikçe muayenehane yerlerinin açılamayacağı hükme bağlandığı, bu değişikliğin 08.04.2008 gün ve 7383 yevmiye sayısı ile tapu kütüğüne de işlendiği anlaşılmaktadır.
+./..
+
+2009/435-2765 -2-
+
+Kat Mülkiyeti Yasasının 28. maddesi hükmüne göre yönetim planı ve bunda yapılan değişiklikler tüm kat malikleriyle onların ardıllarını bağlar. Mahkemece anılan Yasa hükmünün ve yönetim planı değişikliğinin görülmekte olan ve henüz kesin karara bağlanmamış bulunan eldeki bu davaya uygulanması gerektiği gözetilerek davanın kabulüne hükmedilmesi gerekirken, yerinde bulunmayan yazılı gerekçe ile davanın reddine karar verilmiş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davacı yararına takdir edilen 625,00 TL. vekalet ücretinin davalıdan alınarak davacı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edene iadesine, 17.03.2009 gününde oybirliğiyle karar verildi.
