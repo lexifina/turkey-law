@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/431 E. , 2009/1962 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki birleştirilen kayıt-kabul davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın da kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı ve davalılardan ... vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Asıl dava 2.502,77 TL teminat mektubu komisyon alacağının tahsili, birleşen dava ise 20.000,-TL gayrinakdi alacağın depo edilmesi için girişilen takiplere itirazın iptali ile bu alacakların masaya kaydı istemlerine ilişkindir.
+Davalılar vekili kısmi ödemelerin dikkate alınmadığını, kefil imzasının ...’e ait olmadığını, hesap kat ihtarnamesinin İcra ve İflas Kanunu’nun 68/b maddesine uygun bulunmadığını, davacı yanın hesapları ile müvekkiline ait ticari kayıtların uyum göstermediğini ve faiz oranın da Türk Medeni Kanunu’nun 2 nci maddesine aykırı olduğunu bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılamaya, toplanan delillere ve alınan bilirkişi raporlarına göre kefaleten atılan imzaların davalı ...’e ait olduğu, temerrüt tarihi itibariyle belirlenen alacağa usulüne uygun biçimde faiz yürületerek BSMV tahakkuk ettirildiği gerekçesiyle masaya yazılan alacaklar bakımından karar vermeye yer olmadığına, ...’in itirazlarının iptali ile takiplerin adı geçen hakkında devamına karar verilmiş; hüküm davacı banka ile davalılardan ... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere ve özellikle kefalet imzalarının davalıya aidiyeti konusunda alınan raporda tatbike medar imzaların dikkate alınmış olmasına ve komisyon alacağının banka ve sigorta muameleleri vergisi ile birlikte hesaplanmasında yasaya aykırı yön bulunmamasına göre davacı ve davalılardan ... vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA,aşağıda yazılı onama harcının temyiz edenlerden davalıdan alınmasına, 19.03.2009 gününde oybirliğiyle karar verildi.
