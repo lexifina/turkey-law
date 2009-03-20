@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/324 E. , 2009/1777 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 187 ada 26 parsel sayılı 18.358,19 metrekare yüzölçümündeki taşınmaz toprak tevzii çalışmaları sonucu oluşan tapu kaydı nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli parselin davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.03.2009 gününde oybirliği ile karar verildi.
