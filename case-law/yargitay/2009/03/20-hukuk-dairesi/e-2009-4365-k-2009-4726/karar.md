@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/4365 E. , 2009/4726 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasından dolayı Yerel Mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 29.11.2007 gün ve 2007/12464-15462 sayılı ilamıyla onama karar verilmiş, süresi içinde Hazine vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+Davalı Hazine, kesinleşen 2/B madde alanında bulunan ve krokide (A) ile gösterilen 1992,8 m2 yüzölçümündeki taşınmaza yönelik davacı gerçek kişi tarafından Medeni Yasanın 713. maddesi gereğince açılan tescil davsının reddine ve taşınmazın orman içi açıklığı niteliği ile Hazine adına tescile karar verildiğini, taşınmazın kesinleşen 2/B madde gereğince tescili gerektiği gibi, orman içi açıklık niteliği ile tescilinin olanaklı olmadığını ileri sürerek kararın düzeltilmesini istemiştir.
+Yapılan incelemede çekişmeli taşınmazın 1990 yılında ilan edilerek kesinleşen 2/B madde alanında bulunduğu gerekçesiyle, gerçek kişinin davasının reddine karar verilmesinde bir isabetsizlik bulunmamaktadır. Ancak, taşınmazın niteliği belirtilmeden ve tapu kaydının beyanlar hanesine 2/B madde şerhi konulmadan orman içi açıklığı niteliği ile Hazine adına tesciline karar verilmesi usul ve yasaya aykırı, Dairece hükmün onanması yanılgıya dayalı olup, hükmün düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, Dairenin 29.11.2007 gün ve 2007/12464-15462 sayılı onama kararının KALDIRILMASINA, yerel mahkemenin 06.02.2007 günlü kararın hüküm fıkrasının ikinci parağrafında yer alan "orman içi açıklık olarak Hazine adına tapuya tesciline" cümlesinin hükümden çıkartılarak bunun yerine "tarla niteliği ile Hazine adına tapuya kayıt ve tesciline" ve "tapunun beyanlar hanesine taşınmazın 6831 Sayılı Orman Yasasının değişik 2/B maddesi gereğince Hazine adına orman rejimi dışına çıkartılan yer olduğu şerhinin verilmesi" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesine göre düzeltilmiş şekliyle ONANMASINA 20.03.2009 günü oybirliğiyle karar verildi.
