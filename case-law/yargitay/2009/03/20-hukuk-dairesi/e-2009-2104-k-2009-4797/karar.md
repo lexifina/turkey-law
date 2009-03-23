@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/2104 E. , 2009/4797 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman sınırlandırılmasına ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı ... Yönetimi, İkipınar Köyünde 5304 Sayılı Yasayla değişik 3402 Sayılı Yasanın 4. maddesi gereğince orman sınırlandırılması yapıldığını ve 259 ada 11 ve 12 numaralı parsellerin orman sınırları dışında bırakıldığını, oysa taşınmazların orman sayılan yerlerden olduğunu bildirerek taşınmazların orman sınırları içine alınması ve orman vasfı ile Hazine adına tescili talebi ile dava açmıştır. Kadastro sırasında İkipınar Köyü 259 ada 11 parsel sayılı 4342,23 m2 yüzölçümündeki taşınmaz senetsizden kazandırıcı zamanaşımı zilyetliğine dayanılarak ... ... adına, 259 ada 12 parsel sayılı 16129,40 m2 yüzölçümündeki taşınmaz tarla niteliği Hazine adına tespit edilmiş; Orman Yönetimi tespite itiraz etmiş ve kadastro komisyonu taşınmazların orman parseli içinde kaldığı ve itirazlı olduğu anlaşıldığından itirazın kabulü ile nitelik hanesi ve ... hanesi boş bırakılarak kadastro mahkemesine gönderilmesine karar vermiştir. Mahkemece davanı kabulü ile 259 ada 11 ve 12 numaralı parsellerin orman vasfı ile Hazine adına tesciline karar verilmiş; hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava 5304 Sayılı Yasayla değişik 3402 Sayılı Yasanın 4. maddesi hükmü gereğince yapılan orman sınırlandırılmasına ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 5403 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA,Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 23/03/2009 gününde oybirliği ile karar verildi.
