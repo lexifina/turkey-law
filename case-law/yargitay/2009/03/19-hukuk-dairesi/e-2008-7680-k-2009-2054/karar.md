@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/7680 E. , 2009/2054 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı, davacı vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av...... ile davalı vek.Av.... ve Av......'un gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirket ile davalı şirket arasındaki ticari ilişkide 15.11.2004 tarihli mutabakat tutanağına göre davalının 80.588.50.USD borçlu olduğunu kabul etmesine rağmen ödemede bulunmadığını, alacağın tahsili için başlatılan icra takibine itiraz edildiğini iddia ederek itirazın iptalini talep ve dava etmiştir.
+Davalı savunmasında, takip ve davanın yetkisiz yerde açıldığını ve 15.11.2004 tarihli belgenin borç ikrarı niteliğinde olmadığını beyan ederek davanın reddini istemiştir.
+Mahkemece, taraflar arasında düzenlenen 15.11.2004 tarihli belgeye göre davalının 80.588.50 USD borçlu olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle 15.11.2004 tarihli belgenin davalının yetkilisine ait imzayı taşımasına ve icra takibindeki talep gözetilerek temerrüt faizine hükmedilmiş olmasında bir usulsüzlük bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan taraflar yararına takdir edilen 625.00.-TL. duruşma vekalet ücretinin birbirlerinden alınarak yekdiğerine ödenmesine, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 23.3..2009 gününde oybirliğiyle karar verildi.
