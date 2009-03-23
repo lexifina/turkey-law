@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/2601 E. , 2009/4864 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalılardan ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında,....., Köyü 187 ada 13, 14 ve 15 parsel sayılı sırasıyla 455,69 m2, 1026,94 m2 ve 2487,83 m2 yüzölçümündeki taşınmazlar, ev ve arsası niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle belgesizden davalılar adlarına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazların orman sayılan yerlerden iddiasıyla dava açmıştır. Mahkemece, 15 sayılı parsele yönelik davanın kabulüne, 13 ve 14 sayılı parsellere yönelik davanın reddine, çekişmeli 15 sayılı parselin tesbitinin iptaline ve orman niteliğiyle Hazine adına, 13 ve 14 sayılı parsellerin tesbit gibi davalılar adlarına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından 13 ve 14 sayılı parsellere yönelik, davalılarlardan ... tarafından ise, 15 sayılı parsele yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 1947 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazların orman tahdidi dışında kaldığı, ancak resmi belgelere dayalı olarak yapılan inceleme ve araştırmada ise, 13 ve 14 sayılı parsellerin orman sayılmayan, 15 sayılı parselin orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 23/03/2009 gününde oybirliği ile karar verildi.
