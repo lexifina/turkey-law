@@ -1,0 +1,8 @@
+(Kapatılan)15. Hukuk Dairesi 2008/5911 E. , 2009/1662 K.
+
+"İçtihat Metni"Davacılar 1-..., 2-..., 3-..., 4-..., 5-..., 6-... ile davalı ... Konut Yapı Kooperatifi (... Konut Yapı Kooperatifi), Müdahiller 1-..., 2-..., 3-..., 4-..., 5-..., 6-..., 7-..., 8-..., 9-..., 10-..., 11-..., 12-..., 13-..., 14-..., 15-..., 16-... arasındaki davadan dolayı Eyüp 2. Asliye Hukuk Hakimliğince verilen 16.12.2005 gün ve 2004/396-2005/507 sayılı hükmü onayan Dairemizin 29.01.2007 gün ve 2006/5138-2007/391 sayılı ilamı aleyhinde davalı kooperatif vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davalı kooperatif temsilcisi tarafından verilen 28.07.2008 tarihli dilekçeyle karar düzeltme yolu ile Dairemizin önceki onama kararının ortadan kaldırılması ve temyiz sebepleri doğrultusunda mahkeme kararının bozulması talep edilmiştir. Daha önce mahkemece verilen 16.12.2005 günlü karar Dairemizin 29.01.2007 günlü ilâmı ile onanmış, davalı kooperatif ile müdahiller vekilinin karar düzeltme istemleri de 18.07.2007 günlü ilâmla red edilerek karar kesinleşmiştir. HUMK’nın 442/I. maddesi hükmü gereğince aynı ilâm aleyhine bir defadan ziyade karar düzeltme talebi mesmu olmadığından davalı kooperatif temsilcisinin 28.07.2008 günlü dilekçe ile vuku bulan karar düzeltme isteğinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı kooperatif temsilcisinin karar düzeltme isteminin HUMK’nın 442/I. maddesi gereğince REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalı kooperatife geri verilmesine, 23.03.2009 gününde oybirliğiyle karar verildi.
