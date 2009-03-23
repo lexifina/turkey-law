@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/2793 E. , 2009/4870 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 28/04/2005 gün ve 2005/926-5589 sayılı bozma kararında özetle; "Çekişmeli ... Köyü 115 ada 6 parselin dört tarafının 15 nolu kesinleşen orman parseli ile çevrili olduğu, bu durumda 6831 Sayılı Yasanın 17/2.maddesi gereğince orman içi açıklık olduğundan orman niteliği ile tesciline karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu ... Köyü 115 ada 6 sayılı parselin tapu kaydının iptali ile orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... ve davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. Maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada, orman sayılan yerlerden olduğu anlaşılarak ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, davacı Hazinenin davası kabul edildiği ve yargılama sırasında kendisini vekille temsil ettirdiği halde lehine vekalet ücretine hükmedilmemesi doğru değil ise de; bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hükme 6. bent olarak, “6-Davacı Hazine kendisini vekille temsil ettirdiğinden, tarifeye göre 350.-YTL vekalet ücretinin davalıdan alınıp davacı Hazineye verilmesine” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının gerçek kişiye yükletilmesine, Hazineden harç alınmasına yer olmadığına 23/03/2009 günü oybirliğiyle karar verildi.
