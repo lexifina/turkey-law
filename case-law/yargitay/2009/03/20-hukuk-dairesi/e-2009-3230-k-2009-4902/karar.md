@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/3230 E. , 2009/4902 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı gerçek kişi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Yörede 2005 yılında yapılan kadastro çalışmaları sırasında ... Köyü 161 ada 981 parsel sayılı 5976.42 m2 yüzölçümündeki taşınmaz, tarla niteliğinde belgesizden, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı gerçek kişi adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın kesinleşen orman kadastro sınırları içinde kaldığı iddiası ve tespitin iptali ile orman niteliğinde Hazine adına tescili istemi ile dava açmıştır. Mahkemece davanın kabulüne, tespitin iptali ile çekişmeli parselin bilirkişi krokisinde (A) harfi ile gösterilen 1232.86 m2'lik bölümünün bitişiğindeki Kuzardı Devlet Ormanı ile birleştirilmek suretiyle tek parsel halinde orman niteliğinde Hazine; (B) harfi ile gösterilen 4743.56 m2’lik bölümünün tespit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi ve davalı gerçek kişi tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1978 yılında yapılıp 14/06/1979 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 1744 Sayılı Yasa ile değişik 2. madde uygulaması bulunmaktadır
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, çekişmeli taşınmazın uzman orman bilirkişi kurulu tarafından kesinleşmiş orman tahdit harita ve tutanakları ile bu haritanın düzenlenmesine esas ... fotoğrafı ile memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada kısmen orman tahdidi içinde, kısmen dışında kalan yerlerden olduğu gibi davalı tarafın kabul beyanı davayı sonuçlandıran, HYUY.’nın 94/2 maddesinde anlamını bulan kabul niteliğinde bulunmadığı gözetilerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre Hazinenin temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 24/03/2009 gününde oybirliği ile karar verildi.
