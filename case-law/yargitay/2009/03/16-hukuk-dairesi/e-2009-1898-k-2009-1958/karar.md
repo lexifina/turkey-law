@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/1898 E. , 2009/1958 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "çekişmeli taşınmazları kenardan çevreleyen tüm parsellerin onaylı tutanak suretleriyle dayanağı olan kayıtların ve davacı tarafın dayandığı tapu kaydının tüm tedavülleri ile getirtilerek yöntemince zemine uygulanması, yerel bilirkişi ve tanıklardan taşınmazların geçmişte ne durumda bulunduğu, kime ait olduğu, kimden nasıl intikal ettiği, öncesinin taşınmazı davacı kuruma bağışladığı ileri sürülen kişiye ait olup olmadığı ve onun tarafından kullanılıp kullanılmadığı hususlarının etraflıca sorulup maddi olaylara dayalı olarak açıklattırılması ve bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda; davanın reddine karar verilmiş hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA 26.03.2009 gününde oybirliği ile karar verildi.
