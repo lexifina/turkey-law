@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/2266 E. , 2009/4125 K.
+
+"İçtihat Metni"... ile ... Belediye Başkanlığı Su ve Kanalizasyon Müdürlüğü vekili avukat ... aralarındaki alacak davası hakkında ... 1. Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi Sıfatıyla) verilen 23.1.2008 gün ve 358-9 sayılı hükmün davacı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+Davacı, davalıdan gelen faturalarda sabit gelir adı altında alınan 5 YTL ve tamir ücreti adı altında alınan 3 YTL nin haksız ve hukuka aykırı olarak alındığından bahisle alınan paranın kendisine iadesine yönelik talebinin reddine dair verilen hakem heyeti kararının iptaline hükmedilmesini istemiş; mahkemece 23.01.2008 gününde davanın reddine karar verilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL’ye çıkarılmıştır.Yine 1.6.2005 tarih ve 5236 sayılı yasanın 19. maddesiyle eklenen Ek madde 4 uyarınca temyiz parasal sınırı ... Bakanlığınca tespit ve ilan olunan yeniden değerleme oranında arttırılıp her takvim yılı başından geçerli olacak şekilde uyarlanacağı hükme bağlanmıştır.Yeniden değerleme oranı 2008 yılı için 7.2 olarak açıklanmış olmakla bu durumda temyiz sınırı 1.250,00 YTL dir.Bu durumda davacı tarafından temyizi istenen bölüm karar tarihi itibariyle 1.250,00 YTL yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince davacının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan temyiz harcının istek halinde iadesine, 26.3.2009 gününde oybirliğiyle karar verildi.
