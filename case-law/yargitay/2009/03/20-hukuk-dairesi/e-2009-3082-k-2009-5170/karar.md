@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/3082 E. , 2009/5170 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 131 ada 9 ve 132 ada 22 parsel sayılı sırasıyla 64400.93 m2 ve 164457.25 m2 yüzölçümlü taşınmazlar, fidanlık niteliği ile belgesizden Hazine adına tespit edilmiştir. Davacı ... Yönetimi, Milli Emlak Müdürlüğünün 09.05.2002 gün ve 16411 sayılı yazısı ile taşınmazların ağaçlandırma yapılmak üzere Orman Genel Müdürlüğüne tahsis edildiğini, bu nedenle orman niteliği ile tespit edilmesi gerektiği iddiasıyla, davacı ... ise, davalı parseller içinde yaklaşık 30 dönümün kendi zilyetliğinde olduğu iddiasıyla ayrı ayrı dava açmışlardır. Mahkemece, davalar birleştirilerek yapılan yargılama sonucunda davacı ...'in davasının reddine, Orman YÖnetiminin davasının kabulü ilc dava konusu taşınmazların kadastro tespitlerinin iptali ve orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 1981 yılında 6831 Sayılı Yasa gereğince orman kadastrosu ve 1744 Sayılı Yasa ile değişik 2. Madde uygulaması yapılmış, 10.08.1982 tarihinde ilan edilerek kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların ağaçlandırılma yapılmak üzere 178 sayılı kanun hükmündeki kararnamenin 13/d maddesi gereğince Orman Bakanlığına (Orman Genel Müdürlüğü) tahsis edildiği ve tahsisle birlikte orman niteliğini kazandığı anlaşıldığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 26/03/2009 gününde oybirliği ile karar verildi.
