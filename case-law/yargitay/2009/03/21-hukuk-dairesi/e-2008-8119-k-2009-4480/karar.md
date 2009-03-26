@@ -1,0 +1,11 @@
+(Kapatılan)21. Hukuk Dairesi 2008/8119 E. , 2009/4480 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı kararın temyizen tetkiki taraf vekillerince istenmiş, mahkemece ilamında belirtildiği şekilde isteğin reddine karar verilmiştir. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere göre, davacı 3.Kişinin tüm, davalı alacaklının aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddine.
+2-Uyuşmazlık 3. kişinin İİK'nun 96 ve devamı maddelerine dayalı olarak açılan istihkak davasına ilişkindir.
+İstihkak davaları; karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 11. maddesinin 4. fıkrası son cümlesi gereğince nispi avukatlık ücretine tabidir. Davacı 3.Kişinin davası reddedildiğine göre alacak miktarı ile haczedilen malların değerinden hangisi az ise, onun üzerinden davalı alacaklı yararına nispi avukatlık ücretine hükmedilmesi gerekirken, maktu avukatlık ücretine hükmedilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne varki bu yanlışlığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K 438/7 maddesi uyarınca hükmün düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının 3. bendi silinerek, yerine “takip konusu alacak miktarından daha az olan hacizli malların değeri (15.000,00.-YTL ) üzerinden 1.800,00.-YTL nispi avukatlık ücretinin davacıdan alınarak davalı alacaklıya verilmesine” rakam ve sözcüklerinin yazılmasına, hükmün değiştirilen ve düzeltilen bu şekli ile ONANMASINA, aşağıda yazılı temyiz harcının temyiz edenlere yükletilmesine, 26.03.3009 gününde oybirliğiyle karar verildi.
