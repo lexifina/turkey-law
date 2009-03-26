@@ -1,0 +1,6 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/2905 E. , 2009/4059 K.
+
+"İçtihat Metni".. ile ... aralarındaki dava hakkında ... 2.Asliye Hukuk Mahkemesinden verilen 23.10.2007 tarih ve 348-446 sayılı hükmün Dairenin 28.1.2009 tarih ve 2008/12994-2009/729 sayılı ilamıyla düzeltilerek onanmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Taraflar arasında görülen dava sonucu verilen hükmün tarafların temyiz üzerine kararın faiz başlangıcı yönünden kararın davacı lehine düzeltilerek onandığı, ancak karar düzeltme gerekçesinde dava tarihi 6.10.2004 olarak düzeltilmesine karar verildiği halde sonuç kısmında maddi hata sonucu tarihlerin yanlış yazılmış olduğu anlaşıldığından davacının tavzih isteminin kabulü ile bu maddi hatanın düzeltilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, dairemizin 28.1.2009 tarih ve 2008/12994 esas, 2009/729 karar sayılı ilamının sonuç kısmında 5. satırında yer alan (25.9.2006) ve 6.satırdaki (6.10.2005) tarihleri ilamdan çıkartılarak yerlerine sırasıyla (6.10.2005) ve (6.10.2004) tarihlerinin yazılmasına, maddi hatanın bu şekilde düzeltilmesine, 26.3.2009 gününde oybirliğiyle karar verildi.
