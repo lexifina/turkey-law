@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/990 E. , 2009/1970 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 154 ada 20 parsel sayılı 15624,98 metrekare yüzölçümündeki taşınmaz, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... mirasçıları adına, 154 ada 21 parsel sayılı 9.786.68 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal, paylaşma ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazların annesi ... ile teyzeleri ..., ... ve ... mirasçıları adına tescili istemi ile dava açmıştır. Yargılama sırasında ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacı ...'ın davasının kabulüne, katılanın davasının reddine, çekişmeli parsellerin payları oranında davacı Murisi ... ile davacının teyzeleri ..., ... ve ... mirasçıları adına payları oranında tesciline karar verilmiş; hüküm, davalılar ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.03.2009 gününde oybirliği ile karar verildi.
