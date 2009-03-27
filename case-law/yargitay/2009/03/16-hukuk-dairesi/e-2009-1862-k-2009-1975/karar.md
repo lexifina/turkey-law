@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/1862 E. , 2009/1975 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 201 ada 13 ve 20; 202 ada 4, 11, 32, 52, 80, 94, 98, 99, 148 ve 203 ada 1 parsel sayılı 1.712,43, 6.32,80, 1.256,77, 674,67, 911.06, 18.822,96, 758.37, 46.899,88, 7.360,76, 12.017,44, 3.270,74 ve 3.919,05 metrekare yüzölçümündeki taşınmazlar, irsen intikal, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle paylı olarak davalı ... ile dava dışı arkadaşları adına tespit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak davalı ...’nun payının iptali ve adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli parsellerin tespit gibi tescillerine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davalı tarafça ... oğlu ...’nun miras payının satın alındığını kanıtladığına ve davacının annesi Hatice’den intikal edecek miras payını davaya konu etmediğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.03.2009 gününde oybirliği ile karar verildi.
