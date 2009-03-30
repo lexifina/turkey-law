@@ -1,0 +1,19 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/12074 E. , 2009/3418 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde davalının yöneticilik yaptığı dönemde kat malikleri kurulu kararı olmadan yetkisiz olarak çöp atma ve istinat duvarı için harcadığı 1.200 YTL ve 1.000 USD ile %10 gecikme tazminatının tahsili için yapılan icra takibine itirazın iptali istenilmiştir. Mahkemece davanın kısmen kabulüne, icra takibinin 1.120 YTL çöp atma ücreti ile hafriyat ve beton masrafı ve 1.000 USD (ödeme günündeki TL karşılığı olarak) hafriyat ücreti alacağı üzerinden devamına, gecikme tazminatı talebinin yerinde olmadığından reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, eski yönetici olan davalının, dava konusu anataşınmazın kat maliklerinin onayını almaksızın yönetim hesabından para harcamak suretiyle binanın çöp atma, hafriyat ve duvar yapımı işi için para harcadığını, bu nedenle aleyhine icra takibine başlanıldığını, itirazı sonucu takibin durduğunu ileri sürerek davalının itirazının iptalini, takibin devamını, icra inkar tazminatına hükmedilmesini istemiş, mahkemece davanın kısmen kabulüne karar verilmiştir.
+Dosya içindeki bilgi ve belgelerden; davacı yeni yönetici ile davalı eski yöneticinin kat maliki oldukları, davalının yönetimin kasasından çöp atma ücreti, hafriyat ve beton işi için 1.120 YTL ile 1.000 USD harcama yaptığı, anataşınmazın kat malikleri kurulunun 19.4.2002 günlü toplantısında "kalorifer dairesinin boşaltılması, toprak atılması, duvar örülmesi, çatı onarımı ile ilgili olarak araştırma yapmak, yapılacak işleri tespit etmek ve bu işlere uygun fiyat teklifleri alıp genel kurulda kat maliklerini bilgilendirmek üzere davalı ...'ın görevlendirildiği", 21.6.2003 günlü kat malikleri kurulu toplantısında davalının ana binanın yöneticisi olarak seçildiği, aynı toplantıda bina iç kısmının boyanması, alt katta bulunan deponun temizlenerek badana yapılması işlerinin karara bağlandığı, 4.9.2003 günlü toplantıda da, bahçe yan duvarının yerindeki toprağın kaldırılması işinin karar alınmadan yapıldığına işaret olunarak yaptırılan bu işlerle depodaki eski eşyaların atılması ve yan toprak kaymalarının önlenmesi için davalının yaptığı harcamanın uygun olduğuna karar verildiği anlaşılmaktadır.
+./..
+
+-2-
+
+2008/12074-2009/3418
+
+634 Sayılı Kat Mülkiyeti Yasasının 19. maddesinin birinci fıkrasına göre kat malikleri anataşınmazın bakımına ve mimari durumu ile güzelliğini ve sağlamlığını titizlikle korumaya mecburdurlar. Öte yandan aynı Yasanın yöneticinin görevlerini gösteren 35. maddesinin birinci fıkrasının (b) bendinde de anataşınmazın gayesine uygun olarak kullanılması, korunması, bakım ve onarım için gereken tedbirlerin yönetici tarafından alınması öngörülmüştür.
+Tüm bu açıklamalardan anlaşılacağı üzere anataşınmazın kalorifer dairesinin boşaltılması, toprak atılması, yan duvar yerindeki toprağın kaymasını önlemek için duvar örülmesi ve bunlarla ilgili olarak depoların temizlenmesi gibi işlerin yapılması ve masrafının yönetimin kasasından karşılanması, yasa hükmü gereği olup yöneticinin görevleri arasında bulunmaktadır. Mahkemece açıklanan konularla ilgili olarak yönetici tarafından gereksiz bir şekilde ödeme yapılıp yapılmadığı araştırılarak varsa bunun tahsiline, aksi halde davanın reddine karar verilmesi gerekirken yapılan harcamalarla ilgili olarak kat malikleri kurulunca alınmış bir karar bulunmadığı gerekçesiyle davanın kısmen kabulü yolunda hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 30.03.2009 gününde oybirliğiyle karar verildi.
