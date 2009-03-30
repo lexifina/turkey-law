@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/3269 E. , 2009/5315 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Beldesi, Asarla Mahallesi 390 ada 1 parsel orman niteliğiyle 18338.03 m2 olarak Hazine adına, 390 ada 7 sayılı parsel yüzölçümü boş bırakılarak senetsizden tarla niteliğiyle davalı ... ... adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu, 390 ada 1 parsel orman olarak Hazine adına tesbiti yapılan parselin sınırlarının daraltıldığı iddiasıyla dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu 390 ada 7 parselin 390 ada 1 nolu orman parseline ilavesi ile 22210.27 m2 olarak Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli temyize konu 390 ada 7 sayılı parselin orman sayılan yerlerden olduğu anlaşıldığına ve yörede orman kadastrosunun 5304 Sayılı Yasayla değişik 3402 Sayılı Yasanın 4.maddesine göre yapılmış olduğu ve dava orman olarak Hazine adına tespiti yapılan orman parseline kısmi ilan süresi içerisinde komşu parsellerin tutanağı düzenlenmeden açılması nedeniyle Hazineye husumet yöneltilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 30/03/2009 gününde oybirliği ile karar verildi.
