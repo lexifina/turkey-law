@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/1035 E. , 2009/2053 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı dayanağı vergi kaydı kapsamında kalan 478, 479 ve 482 parsel sayılı taşınmazlarla ilgili olarak davacılar tarafından zilyetliğin tespiti ya da tazminat istemine dayalı olarak dava açılıp açılmadığının yöntemince araştırılması; açılmış ise dava dosyalarının, dava dosyaları bulunamadığı takdirde mahkeme kararlarının onaylı örneklerinin celbi ile dosyasına konulması,
+2- Kadastro sırasında; davacılar 1957 doğumlu, ... oğlu ... , 1942 doğumlu, ... oğlu ... , 1933 doğumlu, ... oğlu ... , 1937 doğumlu, ... oğlu ... ve 1959 doğumlu, ... oğlu ... adlarına çekişmeli taşınmazın bulunduğu kadastro çalışma alanı içerisinde belgesiz olarak taşınmaz tespit edilip edilmediğinin Kadastro, Tapu Sicil ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorulması varsa bu şekilde tespit gören taşınmazların kadastro tespitlerinin kesinleme durumunu gösterir biçimde onaylı tutanak örneklerinin ve tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının celbi ile dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 31.03.2009 gününde oybirliğiyle karar verildi.
