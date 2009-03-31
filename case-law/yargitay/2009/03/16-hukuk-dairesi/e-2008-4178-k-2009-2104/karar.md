@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/4178 E. , 2009/2104 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında, kooperatif üyeliğinden ihraç kararının iptali istemine ilişkin dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı vekili, müvekkilinin davalı kooperatifin üyeliğinden haksız olarak ihraç edildiğini ileri sürerek, ihraç kararının iptalini talep ve dava etmiştir. Davalı kooperatif vekili, ihraç kararının usul ve yasaya uygun olduğunu savunmuştur. Mahkemece, davacıya gönderilen ikinci ihtarnamenin usulüne uygun olmaması nedeniyle temerrüt oluşmadığı ve bu ihtara uyulmaması nedeniyle verilen ihraç kararının usul ve yasaya aykırı olduğu gerekçesiyle, davanın kabulüne ihraç kararının iptaline karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Mahkemece, yukarıda yazılı gerekçe ile dava reddedilmiş ise de; davacıya gönderilen ikinci ihtarnamenin 30 gün çeken Kasım ayında tebliğ edilmiş olması nedeniyle, ihtarnamede "bir ay" yerine "30 gün" süre verilmiş olması sonuca etkili olmadığından, davanın bu gerekçe ile kabulü yerinde değilse de, ihtarnamelere konu edilen, aidat borcunun faizi hakkındaki genel kurul kararının iptal edilmiş olduğu gözardı edilerek ihtarnamelerde gerekenden daha fazla meblağ istenmiş olması nedeniyle geçersiz olan ihtarnamelere dayanılarak verilen ihraç kararının iptaline karar verilmesi sonucu itibarıyla doğru olduğundan, kararın açıklanan bu değişik gerekçeyle ONANMASINA, 15.60.TL. onama ilam harcının temyiz eden taraftan alınmasına,
+31.03.2009 gününde oybirliği ile karar verildi.
