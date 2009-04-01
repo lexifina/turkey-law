@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2009/1500 E. , 2009/1908 K.
+
+"İçtihat Metni"Davacı ... Valiliği (İl Özel İdare Müdürlüğü’ne izafeten) ile davalılar ... İnş.Tur.Tic.Ltd.Şti. vs. arasındaki davadan dolayı ... 20. Asliye Hukuk Hakimliğince verilen 23.10.2007 gün ve 2005/112-2007/392 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmiş eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahkeme kararında ... 3. Ağır Ceza Mahkemesi’nin ilgili dosyasının 2005/179 E. sayılı olduğu belirtildiğinden, Daire’mizin 05.02.2009 günlü geri çevirme kararı ile 2005/179 E. sayılı dosyanın gönderilmesi istenmiştir. Geri çevirme kararı üzerine Daire’mize gönderilen 2005/179 E. sayılı dosyanın incelenmesinden taraflarla ve konuyla ilgili olmadığı, ilgili dosyanın ... 3. Ağır Ceza Mahkemesi’nin 2005/139 E. sayılı dava dosyası olduğu anlaşıldığından, dosya içerisinde bulunan 2005/179 E. sayılı dava dosyasının fotokopisinin dosyadan çıkarılarak, incelenmesine gerek görüldüğünden ... 3. Ağır Ceza Mahkemesi’nin 2005/139 E. sayılı dosyasının karara çıkmışsa karar örneğinin ve dosyada alınan bilirkişi raporu örneklerinin, dosya karara çıkmamışsa iddianame örneği ile dosyadaki bilirkişi raporları örneklerinin gönderilmesi, ayrıca sözkonusu dosya karara çıkmışsa kararın kesinleşip kesinleşmediğinin araştırılıp bildirilmesi için dosyanın yeniden mahalline GERİ ÇEVRİLMESİNE, 01.04.2009 gününde oybirliğiyle karar verildi.
