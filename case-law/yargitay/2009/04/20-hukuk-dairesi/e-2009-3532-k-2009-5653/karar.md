@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2009/3532 E. , 2009/5653 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davacı tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Yargıtayca temyiz incelemesi yapılabilmesi için;
+Aynı gün Dairemizde temyiz incelemesi yapılan ... İlçesi ... Mahallesine ilişkin orman kadastro çalışması ve 2/B madde uygulamasına itiraz dosyalarında bazı çekişmeli taşınmazların 1982 yılında yapılan kısmi arazi kadastro çalışmaları ile çalışma alanı içinde kaldıkları ve tapu kayıtlarının oluştuğu, bazı taşınmazların ise kadastro çalışması yapılmayan alanda bulundukları, bir kısım taşınmazların kadastro çapında dereye hudut olmalarına rağmen uzman orman bilirkişileri tarafından eski tarihli resmi belgelerde dereye hudut olarak işaretlemedikleri ve bu hali ile bilirkişi raporlarının denetlenemediği anlaşılmakla;
+Kadastro Mahkemesinin 2006/448-54, 2006/464-65, 2006/466-47, 2006/465-46, 2006/462-50, 2006/456-67, 2006/460-66, 2006/445-62, 2006/461-55, 2006/451-59, 2006/458-57, 2006/455-51 (Dairemizin sırasıyla 2009/3525 E., 2009/3538 E., 2009/3531 E., 2009/3540 E., 2009/3530 E., 2009/3532 E., 2009/3537 E., 2009/3528 E, 2009/3542 E., 2009/3541 E., 2009/3539 E., 2009/3536 E. sayılı) dava dosyalarının uzman orman ve ... bilirkişilere verilerek keşif sırasında uygulandığı bildirilen orijinal renkli memleket haritasının ölçeğinin kadastro paftası ölceğine, kadastro paftasının ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında çevrildikten sonra, kadastro paftası düzenlenmemiş olan yerlerde ise dava konusu taşınmazın 23.06.2005 gün ve 9070 sayılı Bakanlar Kurulu kararı ile yürürlüğe konulan ... (Büyük Ölçekli Haritalar ve Harita Bilgileri Üretim Yönetmeliği) hükümlerine göre koordinatlı olarak düzenlenecek haritası 1/5000 ve 1/25.000 ölçeklerin de eşitlenerek düzenlenecek harita yakın ve komşu taşınmazları da içine alacak şekilde birbiri üzerine aplike edilmek suretiyle çekişmeli taşınmazların tamamının konumu, ... fotoğrafı ve orjinal renkli memleket haritasında üzerinde 1/5000 ve 1/10000 ölçekli olarak gösterir biçimde uzman bilirkişiden ayrıntılı ve bilimsel verileri içeren rapor alınıp dosya arasına konulması,
+Ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın Yerel Mahkemeye Gönderilmesine 02/04/009 gününde oybirliği ile karar verildi.
