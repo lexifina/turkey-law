@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2009/3237 E. , 2009/4876 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Karaman İş Mahkemesi
+TARİHİ : 14/01/2009
+NUMARASI : 2008/27-2009/1
+
+Davacı, l.l0.l985- l9.3.l999 tarihleri arası bağkur sigortalısı olduğunun tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dava, davacının 01.10.1985-19.03.1999 tarihleri arasında 506 sayılı Yasa’ya tabi çalışmaları dışında 2926 sayılı Yasa’ya tabi sigortalı olduğunun tespiti istemine ilişkindir.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+Gerçekten Tarım Bağ-Kur sigortası kapsamında kesintisiz tarımsal faaliyetin bulunduğunun anlaşıldığı hallerde, 506 sayılı Yasa kapsamındaki kısa süreli çalışmaların 2926 sayılı Yasa kapsamındaki sigortalılığı tümden sona erdirmeyeceği, 2926 sayılı Yasa’nın 36 ve 10.maddesindeki şartların da gerçekleşmesi halinde 506 sayılı Yasa kapsamındaki kısa süreli çalışmalar dışında kalan süreler bakımından Tarım Bağ-Kur sigortalısı olunduğunun kabulünün gerekeceği, 506 sayılı Yasa kapsamındaki çalışmaların uzun süreli olduğu hallerde ise, tarımsal faaliyetin kesintiye uğradığının ve SSK’lı çalışmanın sona ermesinden sonra, 2926 sayılı Yasa kapsamında sigortalılığın yeniden başlatılabilmesi için, talepte bulunulması, doğrudan prim yatırılması veya aynı yasanın 36.maddesine göre ürün bedelinden tevkifat yapılması yoluyla yeniden kayıt ve tescil yolundaki iradenin ortaya konulması gerektiği dairemizin giderek Yargıtay’ın yerleşmiş görüşlerindendir.
+Dosyadaki kayıt ve belgelerden, davacının 2926 Salı yasanın 10. maddesinde sayılan kurum ve kuruluşlardan bir bölümünde kaydının bulunmadığı doğrudur.Ancak davacının 21.09.1985 tarihli giriş bildirgesine göre muhtar beyanı esas alınarak 01.10.1985 tarihinden itibaren 2926 sayılı Yasa kapsamında sigortalı olarak resen tescil edildiği, zabıta araştırmasına göre 1999-2000 yılına kadar çiftçilik yaptığı,50-55 dönüm kadar tarlasının olduğu,sürekli köyde ikamet ettiği, adına kayıtlı tarla ve bahçesinin bulunduğu,10.05.1999 tarihli İB formu ile 19.03.1999 tarihinde tarımsal faaliyetine son verdiğini bildirdiği, öte yandan 02.04.1984 tarihinden itibaren 05.11.1992 tarihine kadar çakışan 506 sayılı Yasa kapsamındaki zorunlu sigortalı çalışmalarının kısa süreli olduğu dosya içerisindeki bilgi ve belgelerden açıkça anlaşılmaktadır. Hal böyle olunca da kısa süreli SSK’lı çalışma Kurum tarafından resen tescil edilen davacının tarım Bağ-Kur statüsünü ortadan kaldırmayacağından, davacının talep gibi 01.10.1985 tarihi ile tarımsal faaliyetinin sona erdiği 19.03.1999 tarihleri arasında, kısa süreli SSK’lı çalışmaları dışlanmak suretiyle 2926 sayılı Yasa kapsamında sigortalı olduğunun kabulü gerekirken istemin tümden reddine karar verilmesi usul ve yasaya aykırıdır.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 02.04.2009 gününde oybirliğiyle karar verildi.
