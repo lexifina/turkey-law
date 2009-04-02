@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2006/5275 E. , 2009/3693 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Beraat
+
+İddianame ve gerekçeli karar başlığında suç tarihinin 30.05.2001 olarak mahallinde düzeltilmesi mümkün görünmüştür.
+Sanığın çevrenin korunması yönünden kontrol altına tutulan madde ve atıklara ilişkin Dış Ticarette Standardizasyon(2001/3) tebliği uyarınca zift maddesi ithaline ilişkin Çevre Bakanlığına düzenleyerek verdiği ve bakanlıkça uygun görülen kontrol belgesinin suç tarihinde yürürlükte bulunan 765 sayılı TCK nun 355. maddesindeki şehadetnamede sahtecilik, taahhütnamelerin ise özel belgede sahtecilik suçunu oluşturacağı cihetle;5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen anılan belgelere ilişkin sahtecilik suçunun işlendiği tarihte yürürlükte bulunan ve lehe olan 765 Sayılı TCK. nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 Sayılı CMUK.nun 321 maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2 maddeleri gereğince ORTADAN KALDIRILMASINA, 02.04.2009 gününde oybirliğiyle karar verildi.
