@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/1800 E. , 2009/2210 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : POLATLI İCRA MAHKEMESİ
+
+İcra Mahkemesince verilen karar doğrudan Dairemize gönderilmiş ise de, kararın temyizen incelenebilmesi için Yargıtay C.Başsavcılığınca tebliğname düzenlenmesi gerekli olup, bu sürecin tamamlanabilmesi için dosyanın Yargıtay C.Başsavcılığına GÖNDERİLMESİNE, 03.04.2009 gününde oybirliği ile karar verildi.
