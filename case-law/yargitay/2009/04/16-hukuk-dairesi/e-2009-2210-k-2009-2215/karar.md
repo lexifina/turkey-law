@@ -1,0 +1,15 @@
+(Kapatılan)16. Hukuk Dairesi 2009/2210 E. , 2009/2215 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 104 ada 16 parsel sayılı 11.324,61 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazın mütegayyip eşhastan Hazine'ye kalan yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli parselin tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Mahkemece çekişmeli taşınmazın tarım arazisi niteliğinde bulunduğu, kamu yararına tahsis edilen, devletin hüküm ve tasarrufu altında bulunan veya yasalar gereğince devlete intikal eden yerlerle ilgisinin olmadığı, davalı yararına zilyetlikle mülk edinme şartlarının gerçekleştiği kabul edilmek suretiyle hüküm kurulmuş ise de; yapılan araştırma, inceleme ve uygulama karar için yeterli bulunmamaktadır. Mahkemece, çekişmeli taşınmaz ile doğusunda, batısında ve kuzeyinde bulunan 33 parsel sayılı mera arasında ayırıcı unsur bulunup bulunmadığı araştırılmamış, taşınmazın niteliği ile ilgili olarak usulüne uygun mera araştırması yapılmamış, 3 kişilik, uzman ziraat mühendislerinden oluşan bilirkişi kurulundan ayrıntılı ve gerekçeli rapor alınmamıştır. Sağlıklı sonuca varılabilmesi için, çekişmeli taşınmaza komşu parsellerin onaylı tutanak suretleriyle dayanağı olan belgeler getirtilip dosya ikmal edildikten sonra mahallinde yaşlı, tarafsız, yöreyi iyi bilen, davada yararı bulunmayan komşu köylerde ikamet eden şahıslar arasından seçilecek yerel bilirkişilerle, aynı yönteme göre tesbit edilecek taraf tanıkları ve ziraatçi bilirkişi kurulu huzuruyla keşif icra edilmeli, çekişmeli taşınmazın doğusunda, batısında ve kuzeyinde bulunan 33 parsel sayılı mera parselinin tespitinin kesinleşip kesinleşmediği de göz önüne alınmalıdır. Keşif sırasında bilirkişi ve tanıklardan taşınmazın ilk maliki, intikali ve tasarrufu hususlarında maddi olaylara dayalı ayrıntılı bilgi alınmalı, taşınmazın öncesinin mera, yaylak veya kışlak olup olmadığı sorulup, saptanmalı bilirkişi ve tanık sözleri komşu parsel tutanak ve dayanakları ile denetlenmeli, yargılama boyunca dinlenen bilirkişi ve tanık beyanları arasındaki çelişki yüzleştirme yapılmak suretiyle giderilmeye çalışılmalı, teknik bilirkişiye keşfi takibe imkan verir kroki düzenlettirilmeli, 3 kişilik uzman ziraat mühendislerinden oluşan bilirkişi kurulundan taşınmazın niteliği ve mera ile arasında ayırıcı unsur bulunup bulunmadığı ile ilgili ayrıntılı ve gerekçeli rapor alınmalı, bundan sonra tüm deliller
+
+./..
+
+2009/2210-2215 Sh:2
+
+birlikte değerlendirilerek sonucuna göre karar verilmelidir. Temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulüyle hükmün BOZULMASINA, 03.04.2009 gününde oybirliğiyle karar verildi.
