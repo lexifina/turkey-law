@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/8417 E. , 2009/2735 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ile davalı vek. Av. ...'un gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalı arasında imzalanan 01.05.2001 tarihli protokole göre davalının asgari alım taahhüdünde bulunduğunu, 2003 ve 2004 yıllarına ait taahhüdün ihlal edildiğini bu nedenle protokolün 8. maddesine göre zararlarını karşılaması gerektiğini iddia ederek fazlaya dair hakları saklı kalmak kaydıyla 50.000 USD zararın tahsilini talep ve dava etmiştir.
+Davalı savunmasında, 01.05.2001 tarihli protokolün intifa hakkı tesisisin gerçekleşmemiş olması nedeniyle geçersiz hale geldiğini ve davacının geçersiz akde dayalı olarak tazminat talep edemeyeceğini beyan ederek davanın reddini istemiştir.
+Mahkemece, davalının 01.05.2001 tarihli protokol ile üstlendiği edimini yerine getiremediği gerekçesiyle benimsenen bilirkişi raporuna göre davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle 01.5.2001 tarihli protokolün asgari alım taahhüdüne ilişkin hükümleri ile 8. maddesi gözetilerek yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 625.00.-TL duruşma vekalet ücretinin, davalıdan alınarak, davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 06.04.2009 gününde oybirliğiyle karar verildi.
