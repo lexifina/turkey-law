@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/8608 E. , 2009/2737 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av. ... ile davalı vek.Av. ...'in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalının ortak işlettiği...plakalı araçtaki hisselerinin davalıya devir edildiğini ve devir bedelinin ödenmemesi halinde işleme konulmak üzere yazılı belge alındığını ve ödemenin gerçekleşmemesi üzerine alacağın tahsili için icra takibi yapıldığını ve takibe itiraz edildiğini iddia ederek itirazın iptalini talep ve dava etmiştir.
+Davalı savunmasında, ... plakalı aracın malikinin davacı olmadığını, bedeli asıl malike ödeyerek aracı devir aldıklarını, davacı elindeki belgenin teminat olarak verildiğini, borçları kalmadığı için geçersiz hale geldiğini beyan ederek davanın reddini istemiştir.
+Mahkemece, imzası inkar edilmeyen borç ikrarına ilişkin belgeye göre davalının ödeme savunmasını kanıtlayamadığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davalının borcunu ödediği yolundaki savunmasını kanıtlayamadığı gözetilerek yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamasına göre davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 625.00.-TL duruşma vekalet ücretinin, davalıdan alınarak, davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 06.04.2009 gününde oybirliğiyle karar verildi.
