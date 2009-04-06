@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/4262 E. , 2009/5821 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine ve orman sınırlandırılmasına itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+... Köyünde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi gereğince yapılan orman sınırlandırması sırasında 102 ada 1 parsel sayılı taşınmaz ... Köyü Devlet ormanı niteliği ile 3968068,59 m2 yüzölçümü ile Hazine adına tespit edilmiştir. Davacı, 24.12.1998 tarih 1 sırada adına tapuda kayıtlı olan taşınmazın, yörede 5304 Sayılı Yasa uyarınca yapılan orman sınırlandırması sırasında 102 ada 1 parsel numarası ile orman olarak Hazine adına tespit edilen taşınmaz içinde kaldığını bu yerin ormanla ilgisinin bulunmadığını tapulu yeri olduğunu bildirerek tespite itiraz etmiştir. Mahkemece davanın reddine, taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine ve orman sınırlandırmasına itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 5403 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın reddi yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; 102 ada 1 numaralı parselin tespit tutanağı itirazlı olduğu halde sadece dava konusu olan kısmın tespit gibi orman vasfı ile Hazine adına tesciline karar verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasının 2. bendinin tamamen kaldırılarak; bunun yerine, “çekişmeli 102 ada 1 numaralı parselin orman vasfı ile Hazine adına tapuya tesciline” cümlesinin yazılması suretiyle hükmün düzeltilmesine ve H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 06/04/2009 günü oybirliği ile karar verildi.
