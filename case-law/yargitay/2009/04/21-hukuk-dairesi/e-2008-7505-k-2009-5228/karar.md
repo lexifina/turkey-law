@@ -1,0 +1,18 @@
+(Kapatılan)21. Hukuk Dairesi 2008/7505 E. , 2009/5228 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Davacı,çalışma gücünün en az % 40 oranında kaybetmiş olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davacının 193 sayılı Gelir Vergisi Kanunu’nun 4842 sayılı Kanun ile değişik 31/2. maddesi uyarınca sakatlık indiriminden faydalanması amacıyla doğuştan ve sürekli şekilde çalışma gücünü % 30 dan fazla ve en az % 40 oranında kaybetmiş olduğunun tesbiti istemine ilişkindir.
+Mahkemece, istemin kabulüne karar verilmiştir.
+Davanın yasal dayanağı 9.4.2003 tarih ve 4842 sayılı Kanunu’nun 3. maddesi ile değişik 193 sayılı Gelir Vergisi Kanunu’nun 31/2. maddesidir. Anılan maddede “Çalışma gücünün asgarî % 80'ini kaybetmiş bulunan hizmet erbabı birinci derece sakat, asgarî % 60'ını kaybetmiş bulunan hizmet erbabı ikinci derece sakat, asgarî % 40'ını kaybetmiş bulunan hizmet erbabının ise üçüncü derece sakat sayılacağı ve aşağıda sakatlık dereceleri itibariyle belirlenen aylık tutarların, hizmet erbabının ücretinden indirileceği, sakatlık indiriminin; - Birinci derece sakatlar için 440.000.000 lira (670.00 TL), - İkinci derece sakatlar için 220.000.000 lira (330.00 TL), - Üçüncü derece sakatlar için 110.000.000 lira (160.00 TL) olacağı, sakatlık derecelerinin tespit şekli ile uygulamaya ilişkin esas ve usullerin Maliye, Sağlık ve Çalışma ve Sosyal Güvenlik bakanlıklarınca bu konuda müştereken hazırlanacak bir yönetmelik ile belirleneceği bildirilmiştir.Anılan madde ve sakatlık indiriminden yararlanacak Hizmet Erbabının sakatlık Derecelerinin Tespit Şekli ve Uygulanması Hakkındaki Yönetmelik gereğince, sakatlık indiriminden yararlanmak isteyen hizmet erbabının sakatlık derecelerinin tespitinin Maliye Bakanlığınca yapılması gerektiği, Özürlülük Ölçütü, Sınıflandırılması ve Özürlülere verilecek Sağlık Kurulu Raporları Hakkındaki Yönetmeliğin 15. Maddesinde 193 sayılı Gelir Vergisi Kanunu hükümlerine göre, sakatlık indirimine esas olmak üzere düzenlenen raporlarda, raporu düzenleyen sağlık kuruluşu tarafından işverenin bulunduğu yerdeki İl Defterdarlığına gönderilen Özürlü Sağlık Kurulu Raporu'nun esas alınacağı bildirilmiştir.
+506 sayılı Yasa'nın 134. Maddesinde bu Kanunun uygulanmasından doğan uzlaşmazlıkların, yetkili iş mahkemelerinde veya bu davalara bakmakla görevli mahkemelerde görüleceği bildirilmiştir. Somut olayda uyuşmazlık Gelir Vergisi Kanunundan kaynaklanmaktadır.Bölge İdare Mahkemeleri, İdare Mahkemeleri ve Vergi Mahkemelerinin Kuruluşu ve Görevleri Hakkındaki Kanun'un 6. maddesine göre, Maliye Bakanlığı'nın sakatlık derecesinin tespiti ile ilgili işlemlere karşı açılacak davalarda vergi mahkemeleri görevlidir. Dava, vergi mahkemesinde Maliye Bakanlığına karşı açılmalıdır.
+Mahkemece davaya bakmakla adli yargı yeri değil idari yargı yeri görevli olduğundan dava dilekçesinin yargı yolu bakımından reddine karar verilmesi gerekirken işin esasının incelenerek yazılı şekilde karar verilmesi isabetsiz olup bozmayı gerektirir.
+O halde davalı SGK vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davalı Kurumun öteki itirazlarının incelenmesine yer olmadığına, 07.04.2009 gününde oybirliğiyle karar verildi.
