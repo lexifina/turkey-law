@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/7060 E. , 2009/2822 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, araç kiralama sözleşmesinden kaynaklanan alacağın tahsili için girişilen icra takibine yönelik kısmi itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
+Davalı vekili, itirazın asıl alacağın cüzi bir kısmı ile işlemiş faize ilişkin olduğunu, müvekkili takipten önce temerrüde düşürülmediği için işlemiş faiz istenemeyeceğini, kiralanan araçların plakalarına yansıtılan trafik cezalarından müvekkilinin haberdar edilmeden icra dosyasına bu yönde hiçbir açıklama konmadan bunların da cari hesaba eklenerek takibe girişilmesi nedeniyle kısmi itirazda bulunulduğunu belirterek davanın reddi gerektiğini savunmuştur.
+Mahkemece davacının takip dosyasında borcun sebebi olarak 10.06.2004 ve 16.04.2004 ve 16.04.2004 tarihli faturalara dayandığı, dava konusu alacağın ise başka fatura ve trafik para cezası makbuzlarına ilişkin bulunduğu, davanın itirazın iptali davası olduğu ve davacının takip talebinde bildirdiği borcun sebebiyle bağlı bulunduğu ve davalının itirazında haklı olduğu gerekçeleriyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere ve özellikle itirazın iptali davasının konusunun takibe konu edilen faturalara dayalı araç bedelinin kısmi itiraza konu edilen bölümü olup, davalının itiraz ettiği bu miktar borcunun kira bedeline ilişkin bulunmadığına dair bilirkişi görüşünün oluşa ve dosya içeriğine uygun görülmesine göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 07.04.2009 gününde oybirliğiyle karar verildi.
