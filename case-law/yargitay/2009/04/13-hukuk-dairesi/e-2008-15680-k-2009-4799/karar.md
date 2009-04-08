@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/15680 E. , 2009/4799 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kiralananı göstermeye izin davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacılar, maliki olduğu taşımazı 1.1.2003 tarihli ve 1 yıl süreli kira sözleşmesi ile davalıya kiraladığını, mecuru satmak istediklerini, davalının taşınmazı almak isteyen müşterilere göstermediğini belirterek, mahkemece uygun görülecek gün ve saatlerde müşterilere gösterilmesine izin verilmesine karar verilmesini istemiştir.
+Davalı, davaya cevap vermemiş, duruşmaya katılmamıştır .
+Mahkemece, davanın kabulüne, mecurun 3 ay süre ile Salı ve Perşembe günleri saat 10.00-12.00 ila 14.00-17.00 saatleri arasında davacıların satın almak isteyen samimi müşterilerine kiralananın davalı tarafça göstermesi için izin verilmesine karar verilmiş hüküm davalı tarafça temyiz edilmiştir.
+Uyuşmazlık, davalıya kiralanan ancak daha sonra satılmak istenen mecurun müşterilere gösterilmesi konusunda çıkan muarazanın meni talebinden kaynaklanmaktadır.
+Anayasamızca teminat altına alınan özel hayatın gizliliği ve korunması ilkesi gereğince, kişinin konut dokunulmazlığı vardır. Kanunun açıkça gösterdiği hallerde usulüne göre verilmiş hakim kararı olmadıkça; Milli güvenlik veya kamu düzeni bakımından gecikmede sakınca bulunan hallerde de, kanunla yetkili kılınan merciin emri bulunmadıkça konuta girilemez. Ancak konut dokunulmazlığına sahip kişinin bu hakkını kullanması mutlak olmadığından yasal koşulların oluşması halinde bu hak sınırlandırılabilir. Somut 2008/15680-2009/4799
+uyuşmazlıkta olduğu gibi kiralayanlar mecuru satmak istediğinde kiracının mecuru satın almak isteyen kişilere gösterilmesine izin verilmesi gerekir. Bu husus tarafların ve mahkemenin de kabulündedir. Ne var ki herkes hakkını objektif iyiniyet kuralları içinde kullanmalıdır. Mahkemece, mecurun 3 ay süre ile Salı ve Perşembe günleri saat 10.00-12.00 ila 14.00-17.00 saatleri arasında davacıların satın almak isteyen samimi müşterilerine kiralananın davalı tarafça göstermesi için izin verilmiştir. Karar bu haliyle davacıya tanınan hakkın kötüye kullanılmasına müsait olduğundan yeni uyuşmalıkların doğmasına engel olmak için verilen izne süre sınırlaması getirilmesi gerekir. Mahkemece, mahallinde keşif ve bilirkişi incelemesi yapılarak, ekonomik koşullar, taşınmazın bulunduğu yer, taşınmazın nitelikleri, davalının işyerini avukatlık bürosu olarak da kullandığı, davalının ... ve beşeri ilişkileri de araştırılarak ne kadar sürede satılabileceği tespit edilerek, mecurun gösterimine bu süre ile sınırlı olarak ve davalının ... ve beşeri ilişkileri de göz önüne alınarak izin verilmesi gerekirken bu konuda araştırma yapılmadan yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle, temyiz edilen kararın davalı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, 8.4.2009 gününde oybirliğiyle karar verildi.
