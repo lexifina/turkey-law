@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/1130 E. , 2009/1131 K.
+
+"İçtihat Metni"
+Dava tapu kaydı niteliğinde bulunmayan vakfiye defterlerine dayalı tapu iptali ve tescil ile taşınmaz üzerindeki binanın kal’i veya yıkımı halinde fahiş zarar doğacak ise Türk Medeni Kanununun (yeni) 723. eski 649. maddesine göre tazminat karşılığı temliki isteğine ilişkin olup tapu iptali ve tescile ilişkin mahkemece verilen karar taraflarca temyiz edilmediğinden kesinleşmiş, temyiz isteği taşınmaz üzerinde yer alan yapı için tesbit edilen tazminata yönelik olduğundan temyiz itirazını inceleme görevi Yargıtay Yüksek 1.Hukuk Dairesi Başkanlığına aittir. Ancak daireler arasında olumsuz görev uyuşmazlığı çıktığından dosyanın Hukuk Daireleri Başkanlar Kuruluna SUNULMASINA, 09.04.2009 gününde oybirliği ile karar verildi.
