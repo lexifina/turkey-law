@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2009/1915 E. , 2009/2423 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVALILAR :
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1953 yılında 5602 sayılı Yasa uyarınca yapılan kadastro sırasında 1130 parsel sayılı 16750 m2 yüzölçümündeki taşınmaz irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle Cindi oğlu ... adına tespit edilmiştir. Hazine ile Veli Yıldırım ve diğerlerinin tespite itiraz suretiyle açtıkları dava sonucunda Erciş Tapulama Mahkemesinin 12.11.1964 tarihli kararı ile tutanağın Tapulama Komisyonuna devrine karar verilmiş ve Tapulama Komisyonunun 8.8.1994 tarihli kararı ile tüm itirazlarının reddine karar verilmiştir. Komisyon kararı 21.6.1995 tarihinde itirazcılardan Hazineye tebliğ edilmiştir. Ayrıca, Komisyon kararı 3402 sayılı Kadastro Kanunu’nun 5304 sayılı Yasa ile değişik geçici 5. maddesi uyarınca 03.07.2006-03.08.2006 tarihleri arasında askı ilanına alınmıştır. Askı ilan süresi içinde davacı ... vekili 1030 parsel sayılı taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu, davalı taraf yararına edinme koşullarının oluşmadığı iddialarına dayanarak dava açmış; 07.3.2007 tarihli ıslah dilekçesi parsel numarasının 1130 parsel olarak ıslahı istemiyle dilekçe vermiştir. Mahkemece yapılan yargılama sonunda komisyon kararının Hazineye tebliğ tarihinden itibaren 30 günlük yasal süre geçirildikten sonra dava açılmış olması nedeniyle dava dilekçesinin görev yönünden reddine, karar kesinleştiğinde dava dosyasının Erciş Asliye Hukuk Mahkemesine, tutanak ve eklerinin Erciş Tapu Sicil Müdürlüğüne gönderilmesine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 09.04.2009 gününde oybirliği ile karar verildi.
