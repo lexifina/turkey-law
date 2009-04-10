@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2008/2175 E. , 2009/2077 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Taraflar arasındaki uyuşmazlık 26.03.2004 tarihli ... Belediyesi Yollarında Asfalt Yama ve Asfalt Yol Yapımı” işine ait sözleşmeden kaynaklanmıştır. Davacı yüklenici, davalı ise iş sahibidir. Temyize konu davada 16.12.2004 tarihli faturaya dayalı olarak yapılan icra takibine vâki itirazın iptâli istenmiştir. Aynı gün incelemesi yapılan Daire’mizin 2008/2177 E. sayılı dosyasındaki davada ise 02.09.2004 tarihli faturaya dayalı olarak, 2008/2176 sayılı dosyamızda ise 02.11.2004 tarihli faturaya dayanılarak icra takiplerinin yapıldığı ve itiraz edilmesi üzerine eldeki davaların açıldığı anlaşılmaktadır. Her üç davadaki icra takipleri aynı sözleşmeden kaynaklanmış olup taraflar da aynıdır. Sözleşmeye konu işin geçici kabulünün yapıldığı belirtilmekle beraber işin kesin kabulünün ve hesabının çıkarılmadığı görülmektedir. Her üç davada verilecek kararların birbirini etkileyeceği ve birlikte görülmesinin sağlıklı sonuca ulaştıracağı tabiîdir. Bu nedenle HUMK’nın 45/I. maddesi uyarınca eldeki dava dosyasının Büyükçekmece 1. Asliye Hukuk Mahkemesi’nin 2005/118 Esas ve 2007/1098 K. sayılı karar, yine aynı mahkemenin 2005/119 Esas ve 2007/1141 Karar sayılı dosyaları ile birleştirilmesi, işin kesin hesabının çıkartılarak oluşacak sonuca göre karara bağlanması gerekir. Mahkemece bu hususlar üzerinde durulmadan yazılı şekilde hüküm tesisi doğru olmamış, kararın bozulması uygun görülmüştür.
+SONUÇ:Yukarıda açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA, bozma nedenine göre davalının diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 10.04.2009 gününde oybirliğiyle karar verildi.
