@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/4503 E. , 2009/6360 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 102 ada 19 parsel sayılı 6383.17 m2 yüzölçümündeki taşınmaz, ham ... niteliği ile belgesizden davalı adına tesbit edilmiştir. Davacı ... Yönetimi taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın reddine, çekişmeli parselin tesbit gibi davalı adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4.maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına göre; mahkemece yaptırılan keşifte görev alan orman bilirkişinin hükme dayanak alınan raporunda, davalı taşınmazın eğiminin %40 olduğu, üzerinde dağınık meşe ve gürgen ağaçlarının olduğu, orman sayılan yerlerden olmadığı bildirilmiştir. Ziraat bilirkişi raporunda ise taşınmazın terk edilmiş boş arazi niteliğinde ve üzerinde dağınık halde meşe ve gürgen ağaçları olduğu, toprağının hiçbir zaman işlenmediği, eğiminin yüksek olması nedeniyle ... muhafaza karakteri taşıdığı bildirilmiştir. 6831 Sayılı Yasanın 1/j maddesi, orman ve ... muhafaza karakteri taşımayan yerlerin orman sayılmayacağının öngörmüştür. Bilimsel ve teknik olarak arazi eğiminin % 12’den fazla olması halinde o arazi kesimi erozyonla karşı karşıya kalacağından, ... muhafaza karakteri taşıdığı kabul edilmesi gerekir. Hal böyle olunca; taşınmazın saptanan bulgulara göre 6831 Sayılı yasanın 1/j maddesi kapsamı dışında olup, arazilerin genel yapısı itibarıyla batısındaki ormanın devamı niteliğinde ve halen de üzerindeki bitki örtüsü itibarıyla eylemli orman olduğu düşünülerek, davanın kabulüne karar vermek gerekirken, delillerin değerlendirilmesinde yanılgıya düşülerek davanın reddine karar verilmesi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde yatırana iadesine 13.04.2009 günü oybirliği ile karar verildi.
