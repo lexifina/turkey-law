@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2009/2003 E. , 2009/2573 K.
+
+"İçtihat Metni"MAHKEMESİ : ERDEMLİ İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ...’ın İİK’nun 338. maddesi gereğince 3 ay hapis cezasıyla cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak
+GEREĞİ GÖRÜŞLÜDÜ:
+İİK’nun 74. maddesindeki “Mal beyanı, borçlunun gerek kendisinde ve gerek üçüncü şahıslar yedinde bulunan mal ve alacak ve haklarında borcuna yetecek miktarın nevi ve mahiyet ve vasıflarını ve her türlü kazanç ve gelirlerini ve yaşayış tarzına göre geçim membalarını ve buna nazaran borcunu ne suretle ödeyebileceğini yazı ile veya şifahen icra dairesine bildirmesidir.” Şeklindeki düzenleme dikkate alındığında, sanığın 29.08.2006 tarihli mal bildiriminde borcun ne şekilde ödeneceğini belirtmemesi nedeniyle İİK’nun 74. maddesinde düzenlenen şartları taşır nitelikte mal beyanı olarak kabulü mümkün bulunmadığından isnat edilen suçun oluşmadığı anlaşılmakla, beraati yerine cezalandırılmasına karar verilmesi,
+Kabule göre de;
+Nüfus kayıt örneğine göre sanığın 10.11.1966 doğumlu olduğu anlaşılması karşısında, mal bildiriminde bildirmediği iddia edilen 138 ve 41 parsel sayılı taşınmazların 1957 yılında yapılan tapulama çalışmaları sonucunda, 8/360 oranında hissedar olduğu 143 ada 11 parselin ise 30.11.1994 tarihinde hükmen ... oğlu ... adına tescil edildiğinin anlaşılması karşısında; 138 ve 41 parsel sayılı taşınmazların maliki konusunda gerekirse zabıta araştırması da yaptırılmak suretiyle, 143 ada 11 parselin ise hükmen tescil edildiği anlaşılmakla, hüküm dosyasının getirtilerek taşınmazların gerçek malikleri belirlenmeden eksik araştırma ile cezalandırılmasına karar verilmesi,
+İsabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün kısmen istem gibi BOZULMASINA, 13.04.2009 gününde oybirliğiyle karar verildi.
