@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/3686 E. , 2009/6262 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi 11.09.2008 tarihli dava dilekçesi ile Amasya ili ... ilçeye bağlı ... Köyünde 123 nolu Orman Kadastro Komisyonu tarafından yapılan orman kadastrosu ve 2/B uygulama çalışmalarının 15.08.2007 tarihinde kesinleştiğini,dava konusu 1299 parsel sayılı taşınmazın tapuda davalılar murisi ... ... adına kayıtlı olduğunu, taşınmazın kesinleşen orman tahdit sınırları içerisinde kaldığını belirterek taşınmazın iyi niyetli 3. kişilere devir ve temliki ile üzerinde ayni hak tesisini önlemek için karar kesinleşinceye kadar tapu kaydına ihtiyati tedbir konulmasını,tapu kaydının iptali ile el atmanın önlenmesine ve orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmesi istemiyle dava açmıştır.Mahkemece davanın kabulü ile Amasya Merkez ... Köyü ... mevkii Cilt 14 Sayfa 1299 cinsi tarla olan 3900 m2 yüzölçümündeki ... oğlu ... ... adına kayıtlı 1299 parsel sayılı taşınmaz tapusunun iptali ile orman vasfıyla Hazine adına kayıt ve tesciline, tapu kaydına konulan ihtiyati tedbir şerhinin karar kesinleşinceye kadar devamı ile iptal edilen kısma yönelik el atmanın önlenmesine karar verilmiş, hüküm davalılar ... ve ... tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmaza el atmanın önlenmesi ve tapu kaydının iptali ile tescil istemine ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada orman tahdidi içinde kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 13.04.2009 gününde oybirliği ile karar verildi
