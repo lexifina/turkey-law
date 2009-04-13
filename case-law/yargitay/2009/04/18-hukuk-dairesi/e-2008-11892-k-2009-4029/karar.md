@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/11892 E. , 2009/4029 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde işyerine çevrilen meskenin eski haline getirilmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Hükmün, temyiz kabiliyeti olmadığı mahkemece saptanmıştır. Bu nedenle temyiz isteminin reddi ile yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 13.04.2009 gününde oybirliğiyle karar verildi.
