@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/5904 E. , 2009/6427 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasından dolayı Yerel Mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 27/10/2008 gün ve 2008/10893-13954 sayılı ilamıyla onama karar verilmiş, süresi içinde davacı Hazine vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Dairemizin kararı karar düzeltme dilekçesinde değinilen hususlara cevap teşkil edecek nitelikte olduğu gibi usul ve yasaya uygun bulunduğundan davacı Hazinenin esasa ilişkin karar düzeltme isteminin reddi gerekmiştir. Ancak, Hazine dava konusu taşınmazın kesinleşen 2/B madde alanında bulunan bölümünün tapusunun iptali ile Hazine adına tescilini istediği halde, mahkemece tapu kaydının iptaline karar verilmesinden 2/B madde alanında kalan bölümünün Hazine adına tesciline karar verildiği, her ne kadar tescil iptali de kapsıyorsa da, mahkemece tapu kaydının iptal edilmeden tescile karar verilmesi kararın infazı sırasında duraksama yaratacağından ve bu hususun da hükmün bozulmasına ve yeniden yargılama yapılmasını gerektirmediğinden, Dairenin onaması kaldırılarak yerel mahkeme kararının aşağıdaki gibi düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, Dairenin 27/10/2008 tarih ve 2008/10893-13954 sayılı onama kararının kaldırılmasına, Yerel Mahkemenin 19/07/2007 günlü kararının hüküm fıkrasının 1. bendinde yer alan "2879 nolu parselin bilirkişi raporunda (A) harfi ile gösterilen 6154.04 m2'lik kısmının Hazine adına tapuya kayıt ve tesciline" cümlesinin çıkartılarak yerine "davalı adına tapuda kayıtlı olan 2879 sayılı parselin bilirkişi raporunda (A) harfi ile gösterilen 6154.04 m2 yüzölçümündeki bölümüne ilişkin tapu kaydının iptali ile bu bölümün Hazine adına tapuya kayıt ve tesciline" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, 14/04/2009 gününde oybirliği ile karar verildi.
