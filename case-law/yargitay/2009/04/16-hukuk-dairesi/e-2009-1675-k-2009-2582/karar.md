@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/1675 E. , 2009/2582 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 118 ada 33 ve 138 parsel sayılı 13127.17 ve 1578833.40 metrekare yüzölçümündeki taşınmazlardan 118 ada 33 parsel sayılı taşınmaz mezarlık niteliği ile davalı ... adına 118 ada 138 parsel sayılı taşınmaz ise mera olarak sınırlandırılmak sureti ile tespit edilmiştir. Davacı ..., yasal süresi içinde; çekişmeli taşınmazların bir bölümüne yönelik olarak kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli 118 ada 33 parsel sayılı taşınmazın 10.11.2008 tarihli fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen bölümünün davacı adına, kalan bölümünün tespit gibi davalı adına; çekişmeli 118 ada 138 parsel sayılı taşınmazın 10.11.2008 tarihli fen bilirkişi rapor ve krokisinde (A) ve (B) harfleri ile gösterilen bölümlerinin davacı adına tesciline, kalan bölümünün ise mera olarak sınırlandırılmasına ve özel siciline yazılmasına karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.04.2009 gününde oybirliği ile karar verildi.
