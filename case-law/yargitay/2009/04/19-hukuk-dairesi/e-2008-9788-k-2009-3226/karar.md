@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/9788 E. , 2009/3226 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ipoteğin fekki davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı ...ve...'ın davalarının açılmamış sayılmasına, ...'ın davasının reddine yönelik olarak verilen hükmün davacılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı ... gelmiş, diğer taraftan kimse gelmemiş oludğundan onun yokluğunda duruşmaya başlanarak hazır bulunan asil'in sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar, davalı banka tarafından ipoteğin paraya çevrilmesi yoluyla takibe geçildiğini, asıl borçlunun ... Tic. A.Ş. olduğunu, bu şirketin de bankaya olan borçlarını ödediğini, davacıların davalı bankaya borçları bulunmadığını ileri sürerek ipoteklerin kaldırılmasına karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevabında, ipotek akit tablosunun kayıtsız şartsız borç ikrarını içermesi nedeniyle borçlulara icra emri gönderildiğini, ileri sürülen iddianın hukuki dayanağı bulunmadığını belirterek davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre takip tarihi itibariyle bankanın alacağının devam ettiği, davacılar ... ve...’ın davalarını takip etmediği gerekçesiyle davacılar ... ve... hakkındaki davanın açılmamış sayılmasına, ...’ın davasının reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davacı tarafından yapılan ödemelerle ilgili listenin dava dışı ... A.Ş. ile ilgili bulunmasına, davacıların bankanın tüm alacağının takip tarihi itibariyle ödendiğini kanıtlayamamış olmasına göre davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 16.04.2009 gününde oybirliğiyle karar verildi.
