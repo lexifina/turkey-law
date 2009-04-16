@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2008/6351 E. , 2009/1262 K.
+
+"İçtihat Metni"
+Dava paya yönelik olarak açılmış haksız fiilden kaynaklanan ecrimisil istemine ilişkindir. Davalı taraf taşınmaz üzerindeki binanın 5.kat ve teras katının ortak miras bırakan tarafından yapıldığını ve kendisine bağışlandığını öne sürerek bu katların mülkiyetinin kendisine ait olduğunun tespiti istemiyle birleşen davayı açmış, mahkemece asıl davanın kısmen kabulüne, birleşen davanın kabulüne karar verilmiş, hüküm taraflarca temyiz edilmiştir.
+Davalının birleşen davaya konu ettiği muhtesatın mülkiyetinin tespiti isteminin asıl dava olan ecrimisil davasında karar verilebilmesi için öncelikle mahkemece ön sorun olarak inceleneceği, davalının bu konunun tespiti için ayrıca dava açmakta hukuki yararının bulunmayacağı gözetildiğinde verilen hükmün temyiz incelemesini yapma görevi asıl davaya bakmakla görevli olan Yargıtay 3.Hukuk Dairesine aittir. Ne varki anılan dairece de gönderme kararı verildiğinden görev uyuşmazlığının çözümlenmesi için dosyanın Yüksek Yargıtay Başkanlar Kuruluna SUNULMASINA, 16.04.2009 gününde oybirliğiyle karar verildi.
