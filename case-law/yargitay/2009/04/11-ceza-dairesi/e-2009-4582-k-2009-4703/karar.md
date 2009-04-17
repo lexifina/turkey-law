@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2009/4582 E. , 2009/4703 K.
+
+"İçtihat Metni"
+Resmi evrakta sahtecilik suçlarından hükümlü ...'in yapılan yargılaması sonunda: Mahkümiyetine dair BURSA 4. Ağır Ceza Mahkemesinden verilen 25.12.2003 gün ve 1998/679 Esas, 2003/478 Karar sayılı kesinleşmiş hükmün, 5237 Sayılı Yasanın 01.06.2005 tarihinde yürürlüğe girmesini müteakip yeniden değerlendirilmesi sonucu aynı mahkemece duruşma yapılarak verilen 13.07.2006 gün ve 2006/151 Esas, 2006/273 sayılı kararın süresi içinde Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığının bozma isteyen 24.02.2005 tarihli tebliğnamesi ile daireye gönderilmekle incelenerek gereği görüşüldü:
+5237 sayılı TCK.nun 7/2. maddesi gözetilerek; 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik CMK.nun 231. maddesi uyarınca "hükmün açıklanmasının geri bırakılmasının" takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, hükümlü müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 17.04.2009 gününde oybirliğiyle karar verildi.
