@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/4349 E. , 2009/6730 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü, ... Mevkii 108 ada 277 parsel sayılı 12205,64 m² yüzölçümündeki taşınmaz, 21.12.1989 tarihli 10 sıra nolu tapu kaydıyla zeytinlik niteliğiyle davalı adına tespit edilmiştir. Davacı Hazine vekili dava dilekçesiyle; taşınmaz sınırlarının sabit olmadığını, iskanen verilen tapu kayıtları hariç tüm bölgenin ... metruke arazisi olduğunu,bu tür yerlerin imar, ihya ve zilyetlikle kazanılamayacağını bu nedenle yapılan tespitin iptaliyle tapu kayıt miktar fazlasının Hazine adına tesciline karar verilmesini talep etmiştir. Mahkemece; davanın kabulüne ve dava konusu parselin krokide (B) ile işaretli 10137,64 m²’lik kısmının parselden ifrazı ile 108 adaya ait en son parsel numarası ile aynı vasıfla Hazine adına tesciline, bu kısım üzerinde bulunan 150 – 200 yaş civarında 335 adet ... ağacının davalıya ait olduğunun 3402 Sayılı Yasanın 19/2 maddesi uyarınca tapu kütüğünün beyanlar hanesinde gösterilmesine, krokide (A) ile işaretli 2068,00 m²’lik kısmın ise yeniden tespit gibi aynı vasıfla davalı adına tesciline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1993 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve tesbite esas alınan tapu kaydının sınırı orman okuyup, eylemli olarak o yönde orman bulunduğu, ormanların kazandırıcı zamanaşımı zilyetliği ile mülk edinilemeyeceği, her ne kadar taşınmaz orman sınırı dışında bırakılmışsa da kayıt fazlası olup Hazine adına tescil edilen bölümün Hazine tarafından her zaman Orman Yönetimine tahsis edilebileceği dikkate alınarak davanın kabulünde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 20/04/2009 gününde oybirliği ile karar verildi.
