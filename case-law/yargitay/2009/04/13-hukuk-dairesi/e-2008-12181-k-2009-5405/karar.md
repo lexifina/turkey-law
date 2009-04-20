@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/12181 E. , 2009/5405 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat Yıldız Eroğlu gelmiş, davalı tarafından gelen olmadığından yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalıdan bir daire satın aldığını, kendisinden şerefiye bedeli ve maliyet artışı adı altında fazladan ücret talep edildiğini, bu isteğin yasal dayanağının bulunmadığını ileri sürerek, davalıya toplam 4.510.696.146 TL borçlu olmadığının tespitine karar verilmesini istemiş,
+Davalı, davanın reddini savunmuştur.
+Mahkemece, feragat nedeniyle davanın reddine, 420.855.691 TL vekalet ücretinin davacıdan tahsili ile davalı tarafa verilmesine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Bakanlar Kurulunun Toplu Konut İdaresince satılan konutlarda maliyet artışı yansıtılan konut alıcılarının taksitlerinin ve borç bakiyelerinin 2005 yılının birinci altı aylık dönem başlangıcına kadar sabitlenmesine ilişkin 2002/4702 sayılı kararnamesine ek 28.8.2002 günlü kararnamesinde özetle, ilgililerin bu kararnamenin yürürlüğe girdiği tarihten itibaren 3 ay içerisinde müracaat etmeleri ve bu konuda dava açmış olanların davadan feragat etmeleri şartıyla borç bakiyesi ve taksit tutarlarının 2005 yılının birinci altı aylık dönem başlangıcına kadar sabitleneceği 2008/12181-2009/5405
+hükmü getirilmiştir. Davacı, bahsedilen kararnameden faydalanmak maksadı ile 24.9.2003 tarihli dilekçe ile davadan feragat ettiğini bildirmiş, mahkemece de feragat nedeniyle davanın reddine karar verilmiştir. Dava konusu ihtilafı çözmek için çıkarılan kararnameden faydalanmak amacıyla açılan davalardan feragat edilmesi şartı öngörüldüğünden, bu amaçla feragat eden davacının, davalı tarafa vekalet ücreti ödemekle sorumlu tutulmaması gerekirken yazılı şekilde davacı aleyhine ücreti vekalete hükmedilmesi usul ve yasaya aykırı olup, bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK.’nun 438/7. maddesi gereğidir.
+SONUÇ:Yukarıda açıklanan nedenlerle mahkeme kararının “Hüküm” başlıklı bölümünün 2.pragrafında bulunan (...davalı lehine takdir edilen 420.855.691 TL nisbi vekalet ücretinin davacıdan alınıp davalıya ödenmesine) sözlerinin karardan çıkarılarak, yerine (Davalı yararına ücreti vekalet takdirine yer olmadığına) sözlerinin yazılmasına, kararın düzeltilmiş bu şekliyle ONANMASINA, 625.00 TL duruşma avukatlık parasının davalıdan alınarak davacıya ödenmesine, 20.4.2009 gününde oybirliğiyle karar verildi.
