@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/5479 E. , 2009/6741 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ve davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü, ... Mevkii 143 ada 147 parsel sayılı 4466,92 m² yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı nedeniyle tarla niteliğiyle davalı adına tespit edilmiştir. Davacı Hazine Vekili dava dilekçesiyle; taşınmazların Devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu, bu tür yerlerin imar, ihya ve zilyetlikle kazanılamayacağını bu nedenle yapılan tespitin iptaliyle parselin Hazine adına tesciline karar verilmesini talep etmiştir. Mahkemece; davanın kısmen kabulüne ve dava konusu parselin krokide (B) ile işaretli 466,92 m²’lik kısmının parselden ifrazı ile 143 adaya ait en son parsel numarası ile aynı vasıfla Hazine adına tesciline, krokide (A) ile işaretli 4000,00 m²’lik kısmın ise yeniden tespit gibi aynı vasıfla davalı adına tesciline, karar verilmiş, hüküm davacı Hazine ve davalı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz davasıdır.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 2007 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve vergi kaydı lehe olduğ gibi aleyhe de delil oluşturacağı, davalıların dayandığı vergi kaydının taşınmaza uyduğunun kabul edildiği, vergi kaydının sınırlarında orman ve ham ... olarak tespiti yapılan 144 ve 148 nolu parseller olduğu bu nedenle vergi kayıt miktarına bağlı kalınarak 147 sayılı parselin (A) ile işaretli bölümünün davalı adına tesciline karar verilmesinde ve dava kısmen kabul edildiğinden yargılama giderlerinin buna göre hesaplanmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz gerçek kişilere yükletilmesine, Hazineden harç alınmasına yer olmadığına 20.04.2009 gününde oybirliği ile karar verildi.
