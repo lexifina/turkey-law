@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2009/6024 E. , 2009/6807 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki zilyetliğin tespiti, tapuya tescil ve kamulaştırma bedelinin ödenmesi davasından dolayı Yerel Mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 18/12/2008 gün ve 2008/12941-17837 sayılı ilamıyla onama kararı verilmiş, süresi içinde davacı ... ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+Dairemiz kararı, karar düzeltme dilekçesinde değinilen hususlara cevap teşkil edecek nitelikte olduğu gibi, usul ve yasaya da uygun bulunduğundan davacı gerçek kişinin esasa ilişkin karar düzeltme isteminin reddi gerekmiştir. Ancak, dava koşulu gerçekleşmemesi nedeniyle dava reddedildiğine göre, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret tarifesinin 7/2.maddesi gözetilerek aynı tarifenin ikinci kısmının ikinci bölümüne göre 500.00.-YTL. vekalet ücreti takdiri gerekirken üçüncü kısımda yazılı miktara göre, vekalet ücreti takdir edilmesi doğru değilse de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, Dairemizin onama kararı kaldırılarak yerel mahkeme kararının aşağıdaki gibi düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; Dairenin 18/12/2008 tarih ve 2008/12941-17837 sayılı onama kararının kaldırılmasına, yerel mahkemenin 19/03/2008 günlü kararının 4.bendinde yer alan "2490.60.- YTL vekalet ücretinin" cümlesinin çıkartılarak yerine "500.00.- YTL. vekalet ücretinin" cümlesi yazılması suretiyle hükmün düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7.maddesine göre düzeltilmiş bu şekliyle ONANMASINA, aynı yasanın 442. maddesi uyarınca takdiren 170.00.- TL. para cezası ile Harçlar Yasası uyarınca 32.30.- TL. red harcının düzeltme isteyenden alınmasına 20/04/2009 gününde oybirliği ile karar verildi.
