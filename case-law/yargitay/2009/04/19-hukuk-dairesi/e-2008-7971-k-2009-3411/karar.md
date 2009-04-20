@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/7971 E. , 2009/3411 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin noterlikte düzenlenen vekaletnamedeki yetkiye dayanarak oğlu ...ş’a ait ... plakalı ticari minibüs plakasının ½ hissesini ...’a satma konusunda sözleşme imzaladığını, davalının bu alım-satım sırasında aracılık yaptığını ve komisyon bedeli olarak kendisine arkasında “minibüse ilişkindir, olmadığı takdirde ödeme yapılmayacaktır” ibaresi yazılı senet verildiğini, daha sonra tarafların sözleşmeyi feshettiğini, buna rağmen davalının senedi takibe koyduğunu belirterek müvekkilinin davalıya borçlu olmadığının tesptine, senedin iptaline ve %40 oranında tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, takibe konu senedin kambiyo senedi vasfında olduğunu, bir an için senedin şarta bağlı olduğu kabul edilse bile senede konu şart olan hisse satışının 10.10.2006 tarihinde gerçekleştiğini, devirlerin yapıldığını, 05.02.2007 tarihine kadar hissesinin ...’ın tasarrufunda kaldığını, akakbinde tekrar ...’a 230.000 YTL bedelle satıldığını bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere göre, davaya konu minibüsün ... ve ... adını kayıtlı olduğu ve araç kaydının bu haliyle aynı şahıslar adına devam ettiği gerekçesiyle davanın kabulüne, davacının takibe konu senet nedeniyle davalıya borçlu olmadığının tespitine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 20.04.2009 gününde oybirliğiyle karar verildi.
