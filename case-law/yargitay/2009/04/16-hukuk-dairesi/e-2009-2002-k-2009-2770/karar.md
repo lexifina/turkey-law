@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/2002 E. , 2009/2770 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : Düzce İcra Mahkemesi
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ...'nin beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak,
+GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına 28.08.2007 tarihli mal bildiriminde bulunanın borçlunun vekili olması karşısında, vekilin beyanından dolayı asil sorumlu tutulamayacağına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK 366. maddesi uyarınca istem gibi ONANMASINA 20.04.2009 gününde oybirliği ile karar verildi.
