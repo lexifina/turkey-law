@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/3091 E. , 2009/3457 K.
+
+"İçtihat Metni"
+Davacı ... vek.Av. ... ile davalı T.... arasında görülen dava hakkında Yerköy Asliye Hukuk Mahkemesinden verilen 12.09.2007 gün ve 116/274 sayılı hükmün onanmasına ilişkin Dairemizin 15.09.2008 gün ve 1631/8374 sayılı ilamına karşı davalı vekili ... tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Mahkemece, davanın kabulüne dair verilen karar, davalı vekilinin temyizi üzerine Dairemizin 15.09.2008 tarihli kararı ile onanmış olup, bu karara karşı davalı banka vekilinin karar düzeltme istemi ile yeniden yapılan inceleme sonucu;
+Davalı bankanın dosya içerisinde mevcut 11.09.2007 günlü yazısından, ödemelerin borçluların bankaya olan kredi borcuna yönelik kısmi ödemeler olduğu, ödemelerin mahsubu ile bakiye 6.790.00 YTL daha alacağın kaldığının bildirildiği anlaşılmaktadır.
+Dava konusu ipoteğin bankadan kullandırılan kredinin teminatı ve banka nezdinde doğmuş ve doğacak bütün borçların teminatı için tesis edildiği dosya içeriği ile sabittir.
+Hal böyle olunca anılan banka yazısı ve ipotek akit tablosu da gözetilerek davalı bankanın davacıdan halen bir alacağı olup olmadığı yönünde araştırma ve inceleme yapılıp, bu yönde taraf delilleri toplandıktan sonra gerekli görüldüğünde bilirkişi kurulundan bu hususta rapor alınıp, varılacak uygun sonuç dairesinde karar verilmesi ve eksik incelemeye dayalı olarak verilen hükmün bu gerekçelerle bozulması gerekirken ilamda yazılı nedenlerle onanmış olduğu anlaşıldığından davalı banka vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı banka vekilinin karar düzeltme isteminin kabulü ile Dairemizin 15.09.2008 gün, 2008/1631-8374 Esas, Karar sayılı onama kararının kaldırılmasına ve yerel mahkeme hükmünün BOZULMASINA, evvelce alınan onama harcı ile peşin alınan karar düzeltme harcının istek halinde iadesine, 21.04.2009 gününde oybirliğiyle karar verildi.
