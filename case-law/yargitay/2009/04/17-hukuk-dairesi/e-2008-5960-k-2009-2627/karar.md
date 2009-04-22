@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2008/5960 E. , 2009/2627 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili dava dilekçesinde, müvekkili şirkete kasko sigortalı aracın pert olması nedeniyle araç malikine 12.710 YTL, rehin alacaklısı VDF'ye 19.290YTL olmak üzere toplam 32.000YTL araç bedelinin ödendiğini, davalı sürücünün olayda 6/8 oranında kusurlu bulunduğunu, aracın sovtaj değeri 2.888YTL'nin mahsubu ile kalan 29.112YTL den davalı tarafın kusuruna isabet eden 21.834YTL hasar bedelinden davalı aracının trafik sigortasına ödenen 5.750YTL'nin indirilmesi sonucu bulunan bakiye 16.084YTL tazminatın, fazlaya ilişkin hakları saklı kalmak üzere ödeme tarihinden işleyecek reeskont faizi ile davalılardan tahsilini talep etmiştir.
+Davalı ... vekili kaza tesbit tutanağının, kusuru, hasarı kabul etmediğini, müvekkilinin yeşil ışık yanarken geçtiğini belirterek, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulü ile 13.771,50YTL tazminatın 26.06.2006 ödeme tarihinden işleyecek ticari faiziyle davalılardan tahsiline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, hükme esas alınan bilirkişi raporunda davalı tarafın olayda tam kusurlu bulunduğu, aracın olay tarihindeki 2. el piyasa değerinin 27.000YTL, sovtaj bedelinin 2.888YTL olduğu tesbit edilmiş ise de davacı vekilinin dava dilekçesinde, açıkça; kusur yönünden, fazlaya ilişkin hakları saklı tutmadan 6/8 kusur oranına göre dava açmasına göre, hükmedilecek tazminat miktarının hesabında; aracın hasar
+../...
+tarihindeki 2.el piyasa değerinden, sovtaj bedeli düşürülüp davalı tarafın kusur oranına (6/8) isabet eden meblağ belirlendikten sonra, davalı aracının trafik sigortasından alınan 5.750YTL'nin mahsubu ile 12.334YTL tazminata hükmedilmesi gerekirken, yanlış hesap yöntemi sonucu sigorta ödemesinin mahsubundan sonra kusur oranına göre indirim yapılarak fazla tazminata karar verilmesi doğru değil ise de temyiz edenin sıfatı nedeniyle bozma sebebi yapılmamıştır. Davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı fazla alınan 140.40 TL peşin harcın istek halinde temyiz eden davacıya iadesine 22.4.2009 tarihinde oybirliğiyle karar verildi.
