@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/20949 E. , 2009/4775 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : ...: Şikayet yokluğundan düşürülme, ...: Beraat
+
+İzmir Cumhuriyet Başsavcılığının 25.06.2004 havale tarihli ve 8400/1211/1080 sayılı iddianamesi ile, katılan ... Başkanlığının isteğe bağlı sigortalısı olan sanık ...’nun dosyasında yapılan inceleme sonunda, adı geçen sanık ile bu sanığın muhasebecisi olan diğer sanık ...’in, fikir ve eylem birliği içinde hareket ederek, 2003 yılı 7. ayına ait 138.000.000 liralık prim borcunu ödemiş gibi gösteren makbuzu sahte olarak düzenleyip dosya içine koymak suretiyle, 765 sayılı TCK.nun 504/7. maddesinde öngörülen katılan kamu kurum zararına dolandırıcılık suçunu işlediklerinin belirtilmesi karşısında; dava konusu edilen bu suçla ilgili deliller toplanıp sonucuna göre sanıkların hukuki durumlarının değerlendirilmesi gerektiği gözetilmeden, sanık ... yönünden iddianame dışına çıkılarak dava konusu yapılmayan, sanık ...’ya karşı “güveni kötüye kullanmak” suçundan adı geçen sanığın mahkumiyetine hükmolunmak suretiyle, Suç tarihinde yürürlükte bulunan 1412 sayılı CMUK. nun 150 ve 257 ile hüküm tarihinde yürürlükte olan 5271 sayılı CMUK. nun 225. maddelerine aykırı davranılıp yazılı şekilde hükümler kurulması,
+Yasaya aykırı, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 27.04.2009 gününde oybirliği ile karar verildi.
