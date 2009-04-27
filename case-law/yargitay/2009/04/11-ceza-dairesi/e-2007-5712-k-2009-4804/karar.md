@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2007/5712 E. , 2009/4804 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle emniyeti suistimal
+HÜKÜM : Beraat
+
+5237 Sayılı Türk Ceza Kanununun 7 ve 5349 sayılı kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen "hizmet nedeniyle emniyeti suistimal" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu sanık ... yönünden, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK.nun 102/4 maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 16.10.2003, diğer sanık ... yönünden ise 765 sayılı TCK.nun 102/4 ve 104/2.maddelerinde öngörülen dava zamanaşımı, suçun işlendiği 25.09.2001 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen dava zamanaşımları nedeniyle, sanık ... yönünden 765 sayılı TCK.nun 102/4, sanık ... yönünden ise aynı yasanın 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 27.04.2009 gününde oybirliği ile karar verildi.
