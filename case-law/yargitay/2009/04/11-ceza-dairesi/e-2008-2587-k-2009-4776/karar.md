@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/2587 E. , 2009/4776 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik, dolandırıcılık
+HÜKÜM : Sanığın, sahtecilik suçundan, 765 s. TCK.nun 332/2, 333/2, 59, 81/2. maddeleri gereği 7 ay 23 gün hapis ve 91 YTL adli para cezası, dolandırıcılık suçundan 5237 s. TCK. nun 157/1, 62, 52/2-4. maddeleri gereği 10 ay hapis ve 2.000,00 YTL adli para cezası ile cezalandırılmasına ve taksitlendirmeye dair
+
+Sanığın çalıntı bir aracın motor ve şasi numaralarını, hurdaya çıkartılmış ve aslen ...adına kayıtlı başka bir aracın motor ve şasi numaraları ile değiştirip, Kasapoğlu Koll. Şti. adına ... plaka sayı ile tescil edilmiş gibi hazırladığı, Düzce Trafik Tescil Şube Müdürlüğü’nün maddi varlıklarından olan sahte motorlu araç trafik tescil belgesi ve sahte plakalar ile haricen mağdur ...’e satmak suretiyle dolandırıcılık ve sahtecilik suçlarını işlediğinin iddia olunması karşısında; dolandırıcılık eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK. nun 504/3 ve sonradan yürürlüğe giren 5237 sayılı TCK.nun 158/1-d maddelerinde öngörülen “nitelikli dolandırıcılık” suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, kazanılmış hakların saklı tutulmasına, 27.04.2009 gününde oybirliği ile karar verildi.
