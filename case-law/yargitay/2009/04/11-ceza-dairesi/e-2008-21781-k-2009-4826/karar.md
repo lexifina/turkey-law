@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/21781 E. , 2009/4826 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka ve kredi kurumlarını dolandırmak
+HÜKÜM : TCK 102/4 maddeleri gereğince; Kamu Davasının Ortadan Kaldırılmasına.
+
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen dolandırıcılık suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 maddesinde öngörülen dava zamanaşımının, suçun işlendiği tarihten iddianamenin düzenlendiği 14.12.2007 tarihine kadar gerçekleştiğinin gerekçeleri mahkemece dosya içeriğine uygun olarak gösterilmiş ise de; kamu davasının 765 Sayılı TCK.nun 102/4 maddesi gereğince ortadan kaldırılmasına karar verilmesi gerekirken, yazılı şekilde 5271 Sayılı CMK.nun 223/8 maddesi uyarınca düşürülmesine karar verilmesi yasaya aykırı ise de yeniden yargılama yapılmasının gerektirmeyen bu hususun 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak düzeltilmesi mümkün olduğundan, hüküm fıkrasındaki “CMK 223/8 maddesi gereğince düşürülmesine” ibaresinin karardan çıkarılarak yerine “kamu davasının ortadan kaldırılmasına” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.04.2009 gününde oybirliğiyle karar verildi.
