@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2008/17869 E. , 2009/6832 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tesbitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılardan ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 112 ada 1 parsel sayılı taşınmaz, orman niteliği ile Hazine adına tesbit edilmiştir. Davacılar, taşınmaz içinde yerleri olduğu iddiasıyla ayrı ayrı açtıkları davalar birleştirilmiştir. Mahkemece davacıların davasının feragat nedeniyle reddine ve dava konusu parselin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacılardan ... tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve davacıların feragatı nedeniyle davanın reddi yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır.
+Nevar ki; dava, kadastro tespitine itiraz davası olup, avukatlık ücretinin 3402 Sayılı Yasanın 31/3. maddesinde düzenlenen "Avukat veya dava vekili ile takip edilen davalarda vekalet ücreti, davanın önemi, vekilin sarf ettiği emek, tarafların davada iyi niyetle hareket ... etmediği, hak ve eşitlik kuralları gözönünde tutularak maktuan takdir ve tayin olunur" hükmü gereğince belirlenmesi gerekirken, bu yön üzerinde durulmadan hüküm yerinde Avukatlık Asgari Ücret Tarifesi hükümleri gereğince "500.00.- YTL. vekalet ücreti" takdir edilmiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasının son parağrafında yer alan "Avukatlık Asgari Ücret Tarifesi hükümleri gereğince 500.00.- YTL. vekalet ücretinin" cümlesi kaldırılarak; bunun yerine, "200.00.- YTL. vekalet ücreti" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 27/04/2009 günü oybirliğiyle karar verildi.
