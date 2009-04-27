@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/9856 E. , 2009/3632 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı, davacı vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan kimse gelmemiş olduğundan incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalı şirket arasında reklam yeri hizmet sözleşmesi imzaladığını, davalıya ait reklamların sözleşmede belirlenen yerlerde ve şekilde yer aldığını, davalının hizmet bedelini ödememesi üzerine alacağın tahsili için başlatılan icra takibine itiraz ettiğini iddia ederek itirazın iptalini talep ve dava etmiştir.
+Davalı savunmasında, hizmetin sözleşmeye uygun ve zamanında verilmediğini bu nedenle davacının ücret talep edemeyeceğini beyan ederek davanın reddini istemiştir.
+Mahkemece taraflar arasındaki sözleşmeye konu yerlerde reklamların asıldığı sadece 1 bölgede belirlenen süreden eksik olarak asılı bulunduğu, bu bölge için ücretten yapılan indirim sonrası davacının 40.931 TL alacaklı olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle 20.09.2004 ve 09.11.2004 tarihli tutanaklar ile reklamların sözleşmede öngörülen yerlerde asılı olunduğunun anlaşılmasına, Kurukapı Maliye Merkezinde asılı bulunan reklamlar için 44 günlük ücret takdir edilmiş bulunmasında bir usulsüzlük bulunmamasına göre taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 27.04 .2009 gününde oybirliğiyle karar verildi.
