@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "15. Hukuk Dairesi",
+  "chamber_as_listed": "15. Hukuk Dairesi",
+  "esas_no": "2008/2512",
+  "karar_no": "2009/2462",
+  "decision_date": "2009-04-28",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=854465500",
+  "source_id": "854465500",
+  "source_sha256": "18460b40bd9170c2fe7f59e3fa9828ac6c7e8a0709d87e55e82c506902c53f7a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:854465500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
