@@ -1,0 +1,10 @@
+(Kapatılan)21. Hukuk Dairesi 2008/15933 E. , 2009/6043 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... aralarındaki tazminat davası hakkında Gelibolu Asliye Hukuk Mahkemesinden verilen 12.12.2007 gün ve 421/321 sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+K A R A R
+
+Yargıtay 21. Hukuk Dairesinin İş Bölümü alanı, özel Kanunlarda başkaca hüküm bulunmadığı taktirde “Yargıtay Kanunu”nun 14’ncü maddesiyle sınırlıdır.Anılan madde hükmünde ise,Dairemizin hasren 506 ve 1479 sayılı Yasalardan doğan uyuşmazlıklara ilişkin olarak İş Mahkemelerinden verilen hüküm ve kararları inceleyeceği öngörülmüştür.
+İnceleme konusu dava, her ne kadar iş kazasından kaynaklanan maddi tazminat davası ise de; davanın Asliye Hukuk Mahkemesi’ne açılıp bu mahkemece karar verilmiş olmasına göre belirgin şekilde 14’ncü maddenin kapsamı dışında bulunmakla ve niteliği bakımından Yargıtay 13. Hukuk Dairesinin iş bölümü alanı içine girmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerden ötürü dava dosyasının Yargıtay 13. Hukuk Dairesi’ne GÖNDERİLMESİNE, 28.04.2009 gününde oybirliğiyle karar verildi.
