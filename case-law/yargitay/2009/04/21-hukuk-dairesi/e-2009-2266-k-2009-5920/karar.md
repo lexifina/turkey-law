@@ -1,0 +1,25 @@
+(Kapatılan)21. Hukuk Dairesi 2009/2266 E. , 2009/5920 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen 40.000.00TL manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi taraf vekillerince istenilmesi ve davacı vekilince de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 28.04.2009 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı vekili Avukat ......ile karşı taraf vekili Avukat .....geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre, davalının tüm, davacının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava 04.10.2005 tarihinde meydana gelen iş kazasında % 42,00 oranında sürekli iş göremezliğe uğrayan sigortalının manevi zararının giderilmesi istemine ilişkindir.
+Mahkemece davacının manevi tazminat isteminin kısmen kabulüne karar verilmişse de manevi tazminatın takdirinde yanılgıya düşüldüğü, manevi tazminatın noksan takdir edildiği anlaşılmaktadır.
+Davacının sol el 1,2,3,4 parmaklarının parçalanmasıyla sonuçlanan iş kazasında % 42,00 oranında sürekli iş göremezliğe uğradığı, olayda işverenin %75, kazalının ise % 25 oranında kusurlu olduğu dosya içeriğinden anlaşılmaktadır.
+B.K'nun 47. Maddesinde hakimin bedensel bütünlüğün bozulması halinde olayın özelliklerini göz önünde tutularak zarar görene adalete uygun bir miktar paranın manevi tazminat olarak ödenmesine karar vereceği öngörülmüştür. Bedensel bütünlük eş deyişle vücut bütünlüğü kavramının fizik bütünlük yanında ruhsal bütünlüğü ve sağlığı da kapsadığı tartışmasızdır. Olayın özelliklerinin neler olduğu 22.6.1966, 7/7 sayılı İçtihadı Birleştirme Kararında açıklanmıştır. Bunlar her olayda değişebilir. Bu nedenle hakiminin kararında bu özellikleri objektif ölçülere göre göstermesi gerekir.
+Manevi tazminatın tutarını belirleme görevi hakimin takdirine bırakılmış ise de hükmedilen tutarın uğranılan manevi zararla orantılı, duyulan üzüntüyü hafifletici olması gerekir.
+Hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları tarafların sosyal ve ekonomik durumları paranın satın alma gücü, tarafların kusur durumu olayın ağırlığı davacının sürekli iş göremezlik oranı, işçinin yaşı, olay tarihi gibi özellikleri göz önünde tutması, bunun yanında olayın işverenin sağlığı ve güvenliği önlemlerini yeterince alınmamasından kaynaklandığı da gözetilerek gelişen hukuktaki yaklaşıma da uygun olarak tatmin duygusu yanında caydırıcılık uyandıran oranda manevi tazminat takdir edilmesi gerektiği açıkça ortadadır. ( HGK 23.6.2004, 13/291–370)
+Bu ilkeler gözetildiğinde davacı yararına 50.000,00-TL manevi tazminata hükmedilmesi gerekirken 40.000,00-TL’sine hükmedilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının tümüyle silinerek yerine;
+“1-Davacının manevi tazminat isteminin kısmen kabulü ile takdiren 50.000,00-TL manevi tazminatın olay tarihi olan 04.10.2005 tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazla manevi tazminat talebinin reddine,
+2-Alınması gereken 2700,00-TL ilam harcından peşin alınan 2.025-TL harcın indirilmesi ile kalan 675,00-TL ilam harcının davalıdan tahsili ile Hazine’ye gelir kaydına,
+3-Davacı tarafından başvurma ve peşin harç olmak üzere yatırılan toplam 2.038,10-TL harç giderinin davalıdan tahsili ile davacıya verilmesine,
+4-Reddedilen ve kabul edilen miktarlar nazara alınarak, davacı tarafça yapılan 513,70-TL yargılama giderinden takdiren 175,00-TL’nin davalıdan alınarak davacıya verilmesine, kalan kısmın davacı üzerinde bırakılmasına,
+5-Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre, avukat ile temsil edilen davacı yararına hüküm altına alınan manevi tazminat miktarı üzerinden 5.400,00-TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine,
+6- Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre, avukat ile temsil edilen davalı yararına reddedilen manevi tazminat miktarı üzerinden 5.400,00-TL avukatlık ücretinin davacıdan alınarak davalıya verilmesine,” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, Davacı yararına takdir edilen 625.00 TL. duruşma Avukatlık parasının karşı tarafa yükletilmesine, 67.20-TL temyiz başvuru harcı yatırılmış olduğu anlaşılmakla, aşağıda yazılı temyiz harcının temyiz edenlerden davalıya yükletilmesine, 28.04.2009 gününde oybirliği ile karar verildi.
