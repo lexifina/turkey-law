@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/5454 E. , 2009/5024 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 Sayılı TCK.nun 503/ilk ve 522. mad.ce 4 ay H.C. ve 26 YTL A.P.C.
+
+Adli para cezasının 765 sayılı TCK.nun 19.maddesine göre belirlenecek miktardan az olamayacağının gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, sanık ... hakkında kurulan hükme yönelik bir temyizin bulunmaması ve 19.12.2006 tarihinde yürürlüğe giren 5560 sayılı Yasanın 21. maddesi ile değişik CMK. nun 150/3. maddesi uyarınca alt sınırı beş yıldan fazla hapis cezasını gerektiren suçlardan dolayı müdafii görevlendirebileceğinin anlaşılması karşısında tebliğnamedeki bozma düşüncelerine iştirak edilmemiştir.
+Suçtan önce kasıtlı bir başka suçtan mahkumiyeti bulunması nedeniyle hakkında 5728 sayılı Yasayla değişik CMK. nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 29.04.2009 gününde oybirliğiyle karar verildi.
