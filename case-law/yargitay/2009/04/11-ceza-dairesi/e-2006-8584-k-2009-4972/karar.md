@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2006/8584 E. , 2009/4972 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 SK 503/1, 522, 81/1-3 m. uyarınca 1yıl 1 gün hapis ve 115 YTL apc.
+
+Daha önce kasıtlı bir suçtan mahkumiyeti bulunması nedeniyle 5728 Sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulanma olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı ve artırıcı sebebin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı TCK. nun 7 ve 5252 Sayılı Kanunun 9/3.maddeleri uyarınca; uygulanması gereken 765 ve 5237 sayılı TCK. nun hükümleri olaya uygulanarak ortaya çıkan sonuçları denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenip sonucuna göre hüküm kurulmuş ve verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin delil bulunmadığına, fazla ceza verildiğine ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Hükmolunan sonuç para cezasının ödenmemesi halinde gecikme zammı uygulanacağına dair 5275 Sayılı Yasada bir hüküm bulunmadığı gözetilmeden anılan Yasanın 122. maddesiyle yürürlükten kaldırılan 647 Sayılı Yasanın 5. maddesi uyarınca gecikme zammına hükmolunması,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki 6183 Sayılı Amme Alacaklarının Tahsili Usulü Hakkındaki Kanunun 51. maddesi uyarınca gecikme zammı uygulanmasına ilişkin kısmın çıkartılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.04.2009 gününde oybirliği ile karar verildi.
