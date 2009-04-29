@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/14779 E. , 2009/4937 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : ...:1999 yılındaki eylemleri için Ortadan Kaldırma-2000 yılındaki eylemleri için Beraat kararına ilişkin.,
+...: 1999 yılındaki eylemleri için Ortadan Kaldırma-2000 yılındaki eylemleri için Beraat kararına ilişkin, 1999 yılındaki eylemi için 765 s.y.TCK'nın 504/7,522,59/2,CMK 231/5 mad.ge. 1 yıl 8 ay hapis ve 2.963 YTL adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına ilişkin,
+
+Sanık ...’ın “hükmün açıklanmasının geri bırakılmasının kabulüne” dair karara karşı yaptığı itiraz sonucu Mardin 1. Ağır Ceza Mahkemesinin 4.6.2008 gün ve 2008/193 D. İş sayılı itirazın reddine yönelen ve sanık ...’ın kendisinin veya katılan vekilinin bu sanık yönünden temyizi bulunmadığı anlaşılmakla inceleme katılan vekilinin sanıklar ... ve ... haklarındaki beraat ve ortadan kaldırma kararlarına ilişkin temyiz itirazlarına hasren yapılmıştır.
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanık ...’a yüklenen 1999 yılında işlenen dolandırıcılık suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 15.11.2000 tarihinden hüküm tarihine kadar gerçekleştiği, 2000 yılında işlendiği iddia olunan dolandırıcılık suçunda ise sanıklar ... ve ... hakkında ise atılı suçun yasal unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 29.04.2009 gününde oybirliği ile karar verildi.
