@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2008/15727 E. , 2009/4951 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, Sahtecilik
+HÜKÜM : Sanığın 5237 S.Y. nın 204/1 ve 53. maddelerine göre 2 yıl 6 ay hapis cezası ile cezalandırılmasına
+Dolandırıcılık suçundan beraat
+
+I-Resmi belgede sahtecilik suçundan sanığın mahkümiyetine ilişkin hükme yönelik müdafiinin temyiz itirazlarının incelenmesinde;
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebep bulunmadığı takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Dolandırıcılık suçundan sanığın beraatine ilişkin hükme yönelik O Yer C. Savcısının temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; yüklenen dolandırıcılık suçunun tabi olduğu suç tarihinde yürürlükte bulunan ve sanığın lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 12.04.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve C.Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı yasanın 8/1 yollamasıyla 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı yasanın 102/4.maddesi uyarınca ORTADAN KALDIRILMASINA, 29.04.2009 gününde oybirliğiyle karar verildi.
