@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/881 E. , 2009/4940 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık ve resmi belgede sahtecilik
+HÜKÜM : a-5237 Syl.Yasa Md.158/1-d-son,52,53 gereğince 4 yıl hapis,40000 Ytl adli para cezası,güvenlik tedbiri.
+b-5237 Syl.Yasa Md.204/1-3,43/1,53 gereğince 5 yıl 7 ay 15 gün hapis cezası,güvenlik tedbiri.
+
+Oluşa uygun kabule göre sanığın dolandırıcılık suçunu kamu kurumu niteliğinde olan Nüfus Müdürlüğü ile Trafik Tescil Şubesinin maddi varlıkları olan nüfus cüzdanı ve trafik tescil belgelerinin kullanılması suretiyle işlediği, hükme esas belgeler diğer sanıklarla ilgili aynı mahkemenin 28.11.2007 gün ve 2007/99-354 esas-karar sayılı dosyasının Dairemizce temyiz incelemesi sırasında incelenip 11.02.2009 gün ve 2008/19751 Esas 2009/803 Karar sayılı ilamında belirtildiği üzere denetlenerek onama kararı verildiğinin anlaşılması karşısında tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, yüklenen "dolandırıcılık" ve "resmi belgede sahtecilik" suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfının tayin, cezayı arttırıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçları denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık ve müdafiinin delillerin yetersiz olduğuna ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 29.04.2009 gününde oybirliği ile karar verildi.
