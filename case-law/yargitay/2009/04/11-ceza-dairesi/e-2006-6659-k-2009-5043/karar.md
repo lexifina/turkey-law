@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2006/6659 E. , 2009/5043 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nun 204/1-3,62,53. md gereğince 2 yıl 6 ay hp.
+
+Sanıklar müdafiinin vaki duruşmalı inceleme isteminin hükmolunan cezasının süresine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK nun 318 maddesi uyarınca oybirliğiyle reddine karar verilerek yapılan incelemede gereği görüşüldü:
+Hükmolunan cezanın miktarı nedeniyle sanıklar hakkında 5728 sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulanma olanağı bulunmadığından yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, 5237 sayılı Yasa hükümlerinin sanıklar lehine olduğunu kabul eden mahkemenin kararında bir isabetsizlik görülmemiş olmakla, sanıklar müdafiinin suçun unsurlarının oluşmadığına ve yeterli delil bulunmadığına ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+5237 Sayılı Yasanın 53. maddesinin 3. fıkrasına aykırı olarak 1. fıkrasının © bendinde yer alan kendi alt soyu üzerindeki haklardan koşullu salıverilme tarihi yerine cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına karar verilmesi,
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasında yer alan 5237 sayılı TCK. nun 53. maddesinin uygulanmasına ilişkin bölümün çıkartılarak yerine “sanıkların 5237 sayılı TCK. nun 53. maddenin 3. fıkrası uyarınca 1. fıkrasının © bendinde yer alan kendi alt soyu üzerindeki haklardan koşullu salıverilme tarihine, 1. fıkrada yazılı diğer haklardan cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan kararın DÜZELTİLEREK ONANMASINA, 30.04.2009 gününde oybirliğiyle karar verildi.
