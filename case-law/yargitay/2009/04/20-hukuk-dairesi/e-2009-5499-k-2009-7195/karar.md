@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/5499 E. , 2009/7195 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü, ... Mevkii 105 ada 17 parsel sayılı 12516,09 m² yüzölçümündeki taşınmaz belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğiyle davalılar adına tespit edilmiştir. Davacı Hazine Vekili dava dilekçesiyle; taşınmazın sınırında orman bulunduğunu, iskanen verilen tapu kayıtları hariç tüm bölgenin ... metruke arazisi olduğunu, bu tür yerlerin imar, ihya ve zilyetlikle kazanılamayacağını bu nedenle yapılan tespitin iptaliyle taşınmazın Hazine adına tesciline karar verilmesini talep etmiştir. Mahkemece; davanın kısmen kabulüne ve dava konusu parselin krokide B ile işaretli 638,34 m²’lik kısmının parselden ifrazı ile 105 adaya ait en son parsel numarası ile aynı vasıfla Hazine adına tesciline, krokide (A) ile işaretli 11877,75 m²’lik kısmın ise yeniden tespit gibi aynı vasıfla davalılar adına tesciline karar verilmiş hüküm davacı Hazine tarafından (A) bölümüne yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz davasıdır.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 2007 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada temyize konu çekişmeli taşınmazın (A) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 30/04/2009 gününde oybirliği ile karar verildi.
