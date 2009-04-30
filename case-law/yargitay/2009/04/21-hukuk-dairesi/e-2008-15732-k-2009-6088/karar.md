@@ -1,0 +1,23 @@
+(Kapatılan)21. Hukuk Dairesi 2008/15732 E. , 2009/6088 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı,iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalının vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici nedenlere göre davalının kusura ilişkin bilirkişi raporuna yönelik temyiz itirazlarının reddi gerekmiştir.
+2-Uyuşmazlık iş kazası nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+Mahkemece maddi tazminat davasının feragat nedeniyle reddine manevi tazminat isteminin aynen kabulüne karar verilmiştir.
+Sosyal Güvenlik Kurumu tarafından karşılanmayan zararın ödetilmesine ilişkin davalarda (tazminat davaları) öncelikle haksız zenginleşmeyi ve mükerrer ödemeyi önlemek için Kurum tarafından sigortalıya bağlanan gelirin peşin sermaye değerinin tazminattan düşülmesi gerektiği Yargıtay’ın oturmuş ve yerleşmiş görüşlerindendir. Diğer yandan, sigortalıya bağlanacak gelir ve hükmedilecek tazminatın miktarını doğrudan etkilemesi nedeniyle, işçide oluşan meslekte güç kayıp oranının hiçbir kuşku ve duraksamaya yer vermeksizin kesin olarak saptanması gerekir.
+Davanın yasal dayanağı 5510 sayılı Yasa’nın 95. maddesinde iş kazası veya meslek hastalığı sonucu tespit edilen meslekte kazanma gücünün kaybına veya meslekte kazanma gücünün kaybı derecelerine ilişkin usûlüne uygun düzenlenmiş sağlık kurulu raporları ve diğer belgelere istinaden Kurumca verilen karara ilgililerin itirazı halinde, durum Sosyal Sigorta Yüksek Sağlık Kurulunca karara bağlanacağı bu maddenin uygulanmasına ilişkin usul ve esaslar, Sağlık Bakanlığı ile Kurumun birlikte çıkaracağı yönetmelikle düzenleneceği bildirilmiştir.
+Bu yasal düzenleme gereğince düzenlenen Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşleri Yönetmeliğinin Geçici 1. maddesinde; Bu Yönetmeliğin yürürlüğe girdiği tarihten önce çalışma gücü kaybı, iş kazası, meslek hastalığı, vazife malullüğü, harp malullüğü sonucu meslekte kazanma gücü kaybı ile erken yaşlanma durumlarının tespiti talebinde bulunan sigortalılar ve hak sahipleri için, yürürlükten kaldırılan ilgili sosyal güvenlik mevzuatının 5510 sayılı Yasa’ya aykırı olmayan hükümlerinin uygulanacağı, 5. maddesinde sigortalı ve hak sahiplerinin çalışma gücü oranlarının a) Sağlık Bakanlığı eğitim ve araştırma hastaneleri, b) Devlet Üniversitesi, c) Türk Silahlı Kuvvetlerine bağlı asker hastaneleri, ç) sigortalıların ikamet ettikleri illerde (a), (b), (c) bentlerinde belirtilen hastanelerin bulunmaması durumunda Sağlık Bakanlığı tam teşekküllü hastanelerin yetkili olduğu, bildirilmiş, Sosyal Sigorta İşlemleri Yönetmeliğinin 56. maddesinde ise Kurum Sağlık Kurulunca verilen karara karşı yapılan itirazların Yüksek Sağlık Kurulunca inceleneceği bildirilmiştir.
+Kural olarak Yüksek Sağlık Kurulunca verilen karar Sosyal Güvenlik Kurumunu bağlayıcı nitelikte ise de diğer ilgililer yönünden bir bağlayıcılığı olmadığından Yüksek Sağlık Kurulu Kararına itiraz edilmesi halinde inceleme Adli Tıp Kurumu aracılığıyla yaptırılmalıdır. Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 28.06.1976 günlü, 1976/6-4 sayılı Kararı da bu yöndedir.
+Somut olaya gelince; davacının sondaj takım dizisini sökerken anahtarın ve borunun sol dizine çarpması sonucu sol diz menisküs yırtığı oluştuğu ve bu nedenle sol dizde fleksiyonun 125 dereceye indiği, Sosyal Güvenlik Kurumunca beden güç kayıp oranının %12.2 olarak belirlendiği bu rapora davalı tarafça itiraz edildiği anlaşılmaktadır.
+SGK Maluliyet Daire Başkanlığı'nca sürekli İş Göremezlik Derecesi Tespit Kararında "iyileşmenin tam" olduğu belirtildiği halde sürekli iş göremezlik oranının %12.2olarak belirlenmesi birbiriyle çelişmektedir.
+Yapılacak iş; önce YSK.'dan giderek Adli Tıp Kurumundan rapor almak bu rapor ile diğer sağlık kurumlarınca verilen raporların çelişmesi halinde bu çelişkinin Adli Tıp Genel Kurumdan alınacak raporla gidermek ve çıkacak sonuca göre karar vermektir.
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA,temyiz harcının istek halinde davalıya iadesine 30.04.2009 gününde oybirliğiyle karar verildi.
