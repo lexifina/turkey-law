@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/6040 E. , 2009/7403 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine, Orman Yönetimi ve D.S.İ.Genel Müdürlüğü tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 26.09.2005 gün ve 9462-10910 sayılı bozma kararında özetle: "Önceki bozmaya uyulmasına rağmen gereklerinin tam olarak yerine getirilmediği, bu nedenle dava konusu taşınmazın yakınında bulunan parsellerin tutanak ve dayanakları getirtilip yapılacak keşifte üç uzman orman mühendisi bilirkişi marifetiyle memleket haritası, amenajman planı ve ... fotoğrafı uygulanması, taşınmazın orman sayılan yerlerden olup olmadığının belirlenmesi, mera olup olmadığı yönünde araştırma yapılıp sonucuna göre karar verilmesi"gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kısmen kabulüne, 04.07.2008 tarihli ... bilirkişi raporunda belirtilen Yukarıçatak Köyündeki (A) harfi ile gösterilen 7603 m2 ve (C) ile gösterilen 2724 m2 yüzölçümündeki taşınmazların baraj alanı kot altında kalması nedeniyle davacıya ait olduğunun tespitine, B=8124 ve D=40996 m2 bölümlerinin ... ... arazisi olarak davacı ... adına tapuya tesciline karar verilmiş, hüküm davalı Hazine, Orman Yönetimi ve D.S.İ.Genel Müdürlüğü tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi uyarınca tapusuz taşınmazın tescili niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır. Taşınmazın bulunduğu yerde genel arazi kadastrosu 1976 yılında yapılmış ve sonuçları 01.04.1976 -03.05.1976 tarihleri arasında ilan edilip kesinleşmiştir. Kesinleşme tarihi ile davanın açıldığı tarih arasında 20 yıllık süre geçmiştir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazine ve D.S.İ. Genel Müdürlüğünden harç alınmasına yer olmadığına 04/05/2009 gününde oybirliği ile karar verildi.
