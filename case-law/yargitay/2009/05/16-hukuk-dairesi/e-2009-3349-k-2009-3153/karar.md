@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3349 E. , 2009/3153 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 104 ada 2 parsel sayılı 1.170,78 metrekare yüzölçümündeki taşınmaz satın alma ve tapu kaydı nedeniyle davalılar ... ve ... adına, 115 ada 8 ve 10 parsel sayılı 29.259,16 ve 2.393,44 metrekare yüzölçümündeki taşınmazlar devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle Hazine adına tespit edilmiştir. 104 ada 3 parsel sayılı taşınmazın tespit maliki olan davacı ... yasal süresi içinde satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli 104 ada 2 parsel içindeki yıkık merek yerinin ve çekişmeli 115 ada 8 ve 10 parsel sayılı taşınmazların adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.05.2009 gününde oybirliği ile karar verildi.
