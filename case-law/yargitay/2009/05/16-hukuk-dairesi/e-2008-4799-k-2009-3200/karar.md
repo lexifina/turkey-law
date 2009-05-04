@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2008/4799 E. , 2009/3200 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında, kooperatif kredi borcu hakkında menfi tespit istemine ilişkin asıl ve birleşen 7 dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi istenilmekle; üç davacının temyiz isteklerinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+HUMK’nun 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre, miktar veya değeri 1.250.000.000.TL. (1.250,00-YTL)yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar, 01.01.2008 hüküm tarihi itibariyle kesindir. Temyiz istemlerine konu kararda, mahkemece davanın kısmen kabulüne, kısmen reddine, davacı ...'nın 691,00-YTL, davacı ...'ın 386,00-YTL ve davacı ...'ın da 121,00-YTL miktarında borçlarının bulunduğu, fazlasına ilişkin olarak da borçlu olmadıklarının tespitine karar verilmiştir. Yukarıda anılan madde hükmüne göre belirtilen ve davacıların temyizlerine konu olan miktarların temyiz sınırının altında kalması nedeniyle kesin nitelikte bulunan hükme yönelik bulunan davacıların temyiz istemlerinin HUMK.nun 432/4. maddesi hükmü uyarınca ayrı ayrı REDDİNE, 04.05.2009 tarihinde, oybirliğiyle karar verildi.
