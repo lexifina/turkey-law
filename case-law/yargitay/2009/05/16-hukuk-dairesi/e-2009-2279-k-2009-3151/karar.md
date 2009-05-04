@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/2279 E. , 2009/3151 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 177 ada 25 parsel sayılı 443,15 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde, adına tespit gören 177 ada 26 parsel sayılı taşınmazın yüzölçümünün, bu parsele revizyon gören tapu kaydı miktarına göre eksik olduğunu ileri sürerek, eksikliğin çekişmeli 177 ada 25 parsel sayılı taşınmazda kaldığı iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın fen bilirkişinin rapor ve krokisinde (A) harfi ile gösterilen 41,50 metrekare yüzölçümündeki bölümünün 177 ada 26 parsel sayılı taşınmaza eklenmek suretiyle davacı Hazine adına, 177 ada 25 parsel sayılı taşınmazın 401,65 m2 yüzölçümü ile davalı ... adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından yargılama gideri ve vekalet ücreti yönünden temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.05.2009 gününde oybirliği ile karar verildi.
