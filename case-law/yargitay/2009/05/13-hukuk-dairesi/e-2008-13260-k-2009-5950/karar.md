@@ -1,0 +1,43 @@
+13. Hukuk Dairesi 2008/13260 E., 2009/5950 K.
+
+AVUKATLIK MESLEK KURALLARI
+
+AZİL
+
+HAPİS HAKKI
+
+İSPAT YÜKÜ
+
+VEKALET ÜCRETİ
+
+818 S. BORÇLAR KANUNU [ Madde 386 ]
+
+1136 S. AVUKATLIK KANUNU [ Madde 166 ]
+
+1136 S. AVUKATLIK KANUNU [ Madde 173 ]
+
+1136 S. AVUKATLIK KANUNU [ Madde 34 ]
+
+"İçtihat Metni"
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda, ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün, davalı avukatınca duruşmalı, davacı avukatınca duruşmasız olarak temyiz edilmesi üzerine, temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+Davacı şirket, davalı avukatın şirketin vekili sıfatıyla üçüncü kişiden olan ipotek alacaklarının tahsili için İstanbul Dokuzuncu İcra Müdürlüğü'nün 1996/7243 E. sayılı takip dosyası üzerinden takip başlattığını, icra dosyasına üçüncü kişi tarafından çeşitli tarihlerde olmak üzere toplam 17.000,00 Dolar karşılığının yatırılmış olmasına ve bu paraların davalı tarafından da çekilmiş olmasına rağmen, şirkete ödenmediğini, ödenmeyen bedelin tahsili için başlatmış oldukları icra takibine de itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
+
+Davalı, davacı şirketin 100'e yakın işinde vekil olarak görev yaptığını, takip etmiş olduğu dava ve işlere ilişkin masraf ve vekalet ücretlerinin ödenmediğini, sözü geçen icra dosyasından tahsil etmiş olduğu bedelin bir kısmını davacı şirketin temsilcisine ödediğini, diğer kısmını ise, gerek bu dosyadan, gerekse diğer dosyalardan hak etmiş olduğu avukatlık ücretlerine mahsup ettiğini, kaldı ki alacağın da zamanaşımına uğradığını, davanın kabulü halinde ise, 1994-1999 yılları arasında davacı şirket ve davacı şirket temsilcileri adına yürütmüş olduğu dava ve takipler nedeniyle hak etmiş olduğu vekalet ücretlerinin de alacaktan mahsubunun gerektiğini savunarak, davanın reddini dilemiştir.
+
+Mahkemece, hükme esas alınan 28.01.2008 havale tarihli bilirkişi raporu gereğince davanın kısmen kabulüne, 14.663,16 Dolar karşılığı 22.320,00 YTL'lik asıl alacağa takip tarihinden itibaren faiz yürütülmek suretiyle takibin devamına, bu miktardan davalının takas ve mahsup talebinde bulunduğu ve bilirkişi tarafından hesaplanan 719,44 YTL ücret ve masraf alacağının, talep tarihinden tahsil tarihine kadar işleyecek yasal faizi ile birlikte mahsup edilmesine, takas ve mahsup yapıldıktan sonra bakiye kalan 21.600,56 YTL'lik kısım üzerinden hesaplanan %40 oranındaki inkar tazminatına tekabül eden 8.640,22 YTL inkar tazminatının da davalıdan tahsiline karar verilmiş, hüküm, taraflarca temyiz edilmiştir.
+
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerek-tirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalının temyiz itirazlarının reddi gerekir.
+
+2-Davacının temyiz itirazlarının incelenmesine gelince;
+
+Yukarıda da kısaca özetlendiği gibi, davacı şirket, vekil sıfatıyla şirket adına takip etmiş olduğu İstanbul Dokuzuncu İcra Müdürlüğü'ne ait olan 1996/7243 E. sayılı dosyadan davalının tahsil ettiği halde ödemediği 17.000,00 Dolar alacağın tahsili istemiyle başlatılan takibe vaki itirazın iptalini istemiş, davalı ise, sözü edilen icra dosyasından takip konusu alacağı tahsil ettiğini kabul etmekle birlikte, alacağın bir kısmını şirket temsilcisine ödediğini, kalan kısmını ise, ücret ve masraf alacaklarına mahsup ettiğini belirterek, borçlu olmadığını savunmuş, davanın kabul edilmesi halinde ise, vekalet ücreti ve yapılan masraflardan doğan alacağının, dava konusu alacaktan takas ve mahsubunu talep etmiştir. Davalı, vekil olarak tahsil ettiği dava konusu alacağı, ücret ve masraf alacaklarına mahsuben yedinde tuttuğunu, hukuki tanımıyla Avukatlık Kanunu'nun 166. maddesi gereğince "hapis hakkı"nı kullandığını savunduğuna göre, davada öncelikle hapis hakkının, nasıl ve hangi şartlarda kullanılması gerektiği üzerinde durularak, daha sonra ise, somut olay itibariyle bu hakkın, kanunun öngördüğü amaca uygun şekilde ve gereği gibi kullanılıp kullanılmadığı incelenmelidir.
+
+Hemen belirtmek gerekir ki, Avukatlık Kanunu'nun 166. maddesinde tanımlanan hapis hakkı, sadece vekalet ücreti alacakları ve yapılan giderler oranında kullanılabilir. Avukatın, müvekkili nam ve hesabına tahsil etmiş olduğu alacak ve değerlerden, ücret ve masraf alacağından fazla bir miktarını "hapis hakkı" adı altında elinde tutması, bu hakkın yasaya konuluş amacına aykırı olduğu gibi, avukatlık meslek kurallarına da aykırıdır. Aynı şekilde hapis hakkını kullanan avukatın, müvekkilin nam ve hesabına tahsil ettiği alacakları geciktirmeksizin iş sahibine bildirmesi, hangi işten dolayı ve ne miktarda ücret ve masraf alacağı olduğunu açıklaması ve konu ile ilgili karşı tarafı bilgilendirdikten ve gerektiği durumlarda yapılacak hesaplaşmadan sonra, alacağı oranında hapis hakkını kullanması gereklidir. Esasen bu durum, avukatın müvekkiline hesap verme yükümlülüğünün de tabii bir sonucudur. Nitekim, Avukatlık Kanunu'nun 34. maddesinde, "Avukatlar, yüklendikleri görevleri, bu görevin kutsallığına yakışır bir şekilde özen, doğruluk ve onur içinde yerine getirmek ve avukatlık unvanının gerektirdiği saygı ve güvene uygun biçimde davranmak ve Türkiye Barolar Birliği'nce belirlenen meslek kurallarına uymakla yükümlüdürler." hükmü, Türkiye Barolar Birliği Meslek Kuralları'nın 43. maddesinde de, "Müvekkil adına alınan paralar ve başkaca değerler geciktirilmeksizin müvekkile duyurulur ve verilir." hükmü bulunmaktadır.
+
+Hapis hakkı ile ilgili bu açıklamalardan sonra dava konusu olaya bakılacak olursa; davalı avukatın, müvekkili olan davacı şirketin vekili sıfatıyla İstanbul Dokuzuncu İcra Müdürlüğü'nün 1996/7243 E. sayılı takip dosyası üzerinden 17.000 Dolar alacağı, müvekkili nam ve hesabına tahsil ettiği halde, yedinde tuttuğu anlaşılmakta olup, davalı, yargılama sırasında savunduğu gibi, tahsilatın bir kısmını şirket temsilcisine ödediğini ispat edemediği gibi, tahsilatla ilgili müvekkilini haberdar ettiğini de kanıtlayamamıştır. Kaldı ki, davalı avukatın, tahsilat sırasında muaccel olan bir miktar vekalet ücreti alacağı bulunduğu kabul edilmiş olsa dahi, alacağından çok daha fazla bir miktarı alıkoyduğu da görülmektedir. O halde, dava konusu olayda hapis hakkının, Avukatlık Kanunu ve meslek kuralları hükümlerine göre, usulüne uygun olarak ve gerektiği gibi kullanılmadığı açıktır. Tahsil etmiş olduğu 17.000 Dolarlık miktarı müvekkiline iade etmeyen davalı avukatın, tahsilatı tesadüfen öğrenmesinden sonra iş sahibi davacı şirket tarafından 31.01.2001 tarihli ihtarla azledilmiş olması da, haklı azil niteliğinde olup, avukat bu durumda, sadece azil tarihi itibariyle tamamlanmış işlere ilişkin vekalet ücretlerinin ödetilmesini isteyebileceğinden, mahkemece azil tarihi itibariyle tamamlanmış işlere ilişkin dava ve takiplerin açıldığı tarihler itibariyle geçerli olan Avukatlık Asgari Ücret Tarifelerine göre vekalet ücretinin tespit ve tahsiline karar verilmesi gerekirken, açıklanan hususlar gözardı edilerek ve tüm takip ve davalar nedeniyle 1999 yılına ilişkin Avukatlık Asgari Ücret Tarifesî'ne göre ücret hesabının yapılmış olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+
+3- Avukatlık Kanunu'nun 173/2. maddesinde, "Avukata tevdi edilen işin yapılması veya yapıldıktan sonra sonucunun alınması için gerekli bütün vergi, resim, harç ve giderler, iş sahibinin sorumluluğu altında olup, avukat tarafından ilk istekle avukata veya gerektiği yere ödenir. Bu harcamaların avukat tarafından yapılabilmesi için yeteri kadar avansın iş sahibi tarafından verilmiş olması gerekir." hükmü mevcut olup, bu hüküm gereğince, işin görülmesi için gerekli olan tüm masrafların iş sahibi tarafından işin başında avukata ödenmiş olduğu karine olarak kabul edilmeli, bunun aksini ileri süren, başka bir ifade ile müvekkilinden masraflar için avans almadığını iddia eden avukatın da, bu iddiasını ispat etmekle yükümlü olduğu kabul edilmelidir. Dava konusu olayda davalı avukat, "masrafların işin başında alınmadığı" konusundaki bu ispat yükümlülüğünü yerine getirmediğinden, takip ve davalara ilişkin masrafların işin başında avukata verildiğinin kabul edilmesi gerekirken, mahkemece bilirkişi tarafından hesap edilen masrafların da davacı alacağından mahsubuna karar verilmiş olması, ayrıca usul ve yasaya aykırı olup, bozmayı gerektirir.
+
+S o n u ç: 1. bent gereğince davalının temyiz itirazlarının reddine, temyiz edilen hükmün, 2. ve 3. bentlerde açıklanan nedenlerle temyiz eden davacı yararına (BOZULMASINA), peşin alınan temyiz harcının istek halinde davacıya iadesine, 04.05.2009 gününde oybirliğiyle karar verildi.
