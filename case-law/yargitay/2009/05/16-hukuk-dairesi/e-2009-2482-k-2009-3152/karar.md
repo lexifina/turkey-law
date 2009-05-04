@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/2482 E. , 2009/3152 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 159 ada 19 ve 20 parsel sayılı 27.402,05 ve 25.584,08 metrekare yüzölçümündeki taşınmazlar irsen intikal, paylaşma ve kazandırıcı zamanaşımı zilyetliği nedeniyle Ramazan Atlı adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde çekişmeli taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, fen bilirkişinin rapor ve krokisinde çekişmeli 159 ada 19 parsel sayılı taşınmazın (C) harfi, 159 ada 20 parsel sayılı taşınmazın (A) ve (B) harfleri ile gösterilen bölümlerin davalılar Ramazan Atlı mirasçıları ... ve müşterekleri adına miras payları oranında tesciline, geri kalan bölümlerin ise Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.05.2009 gününde oybirliği ile karar verildi.
