@@ -1,0 +1,26 @@
+(Kapatılan)20. Hukuk Dairesi 2009/4852 E. , 2009/7541 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davaya konu ... İlçesi, ... Köyü Işıkevi mevkiinde, 102 ada 13 parsel sayılı taşınmaz 11561,17 m2 yüzölçümü ve tarla niteliği ile 276 sayılı vergi kaydı ile zaman aşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir.
+Davacı ... YÖNETİMİ, çekişmeli taşınmazın orman niteliğinde ve kesinleşen orman kadastrosunda orman sınırı içindeki yerlerden olduğunu ileri sürerek tespitin iptali ile orman niteliğinde Hazine adına tescili istemiyle dava açmıştır.
+Mahkemece davanın KISMEN KABUL KISMEN REDDİ ile, ... İlçesi, ... Köyü Işıkevi mevkiinde bulunan 102 ada 13 parsel sayılı taşınmazın kadastro tutanağının iptali ile ... Bilirkişisi ... ’ın 10/06/2008 tarihli raporunda (B) ile gösterilen bölümün tarla olarak Hazine adına, (A) ile gösterilen bölümün, ... adına TESCİLİNE karar verilmiş, hüküm davacı ... YÖNETİMİ vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1949 yılında 3116 Sayılı Yasaya göre yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1975 yılında yapılıp 02/11/1978 tarihinde ilan edilerek kesinleşen ilk orman kadastrosunun aplikasyonu ile 6831 Sayılı Yasanın 1744 Sayılı Yasa ile değişik 2. madde uygulaması, yine 1989 yılında yapılıp 23/03/1990 tarihinde ilan edilerek kesinleşen, henüz sınırlandırması yapılmamış ormanların kadastrosu ile 6831 Sayılı Yasanın 3302 Sayılı Yasa ile değişik 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi tarafından kesinleşen orman kadastrosu ve resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada, çekişmeli ... İlçesi, ... Köyü Işıkevi mevkiinde bulunan 102 Ada 13 Parsel sayılı taşınmazın ... Bilirkişisi ... ’ın 10/06/2008 tarihli raporunda (A) ile gösterilen bölümünün orman sayılmayan yerlerden olduğu anlaşıldığından yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, çekişmeli taşınmazın ... Bilirkişisi ... ’ın 10/06/2008 tarihli raporunda (B) ile gösterilen bölümünün kesinleşen orman kadastrosu dışında olmakla birlikte eski tarihli resmi belgelerde orman olarak görünen yerlerden olduğu, eylemli olarak ise yüksek eğimli maki ve orman bitki örtüsü ile kaplı olduğunun saptandığı, 15.07.2004 günlü Resmi Gazetede yayınlanan Orman Kadastrosunun Uygulanması Hakkındaki Yönetmeliğinde yer alan (...4785 Sayılı Kanunla Devletleştirilmiş ormanlar ile yukarıda belirtilen (b), (d), (e), (f), (g), (ı) ve (j)
+-2-
+2009/4852 - 7541
+
+bentlerine göre orman rejimine girmiş olan sahaların herhangi bir şekilde komisyonlarca sınırlama dışı bırakılmış veya orman sayılmamış olması bu yerlerin orman olma vasfını ortadan kaldırmaz.
+Bu gibi yerlerin orman sınırları dışında kaldığı tespit edildiğinde orman sınırları içine alınarak haritasına işlenir. Arazide orman sınırları buna göre düzeltilir. Tutanak defterinin sırası gelmiş sayfasında da durum etraflıca izah edilir.
+Devletleştirilmiş ormanlar; sahiplerince 4785 Sayılı Kanunun 5'inci ve 5658 Sayılı Kanunun geçici 1'inci maddesinde tayin edilen müddet içerisinde gerekli başvurular yapılmış ve aynı Kanunun 3 ve 4'üncü maddelerine göre de işlemleri tamamlanmış veya tamamlanmak üzere bulunan ormanlardır.
+Devletleştirilmeye tabi ormanlar; gerek 4785, gerekse 5658 Sayılı kanunlarca öngörülen müddet içerisinde gerekli başvurular yapılmamış, yapılsa bile diğer gerekleri yerine getirilmemiş ve sonuçta kanun hükmü ile Devletleştirilmiş ormanlardır.
+Bir ormanın Devletleştirmeye tabi ormanlardan olduğunun kabul edilmesi;
+1) Bu ormanın 4785 Sayılı Kanunun yürürlük tarihi olan 13/07/1945 günü itibariyle mevcut olması,
+2) 4785 Sayılı Kanunun 2'nci maddesinde gösterilen istisnalara dahil bulunmaması,
+3) İktisabının haklı bir sebebe dayanması, tesis edildiği tarihteki mevzuata uygun bulunması, tapunun mevkii, alanı, hudutları ve vasfı itibariyle iddia edilen araziye uygun bulunması, şartlarının gerçekleşmiş olmasına bağlıdır.) hükümleri uyarınca orman niteliği ile Hazine adına tesciline karar verilmesi gerektiği gözetilmeksizin, tarla niteliğinde Hazine adına tesciline karar verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür.
+Bu sebeple; hüküm fıkrasının birinci bendi tamamen hükümden çıkarılarak yerine;
+(1-Davanın KISMEN KABUL KISMEN REDDİ ile, ... ilçesi ... Köyü Işıkevi mevkiinde bulunan 102 ada 13 parsel sayılı taşınmazın kadastro tutanağının iptali ile, ... Bilirkişisi ... ’ın 10/06/2008 tarihli raporunda (B) ile gösterilen bölümün ORMAN niteliğinde Hazine adına, (A) ile gösterilen bölümün, ... adına TESCİLİNE) cümlesi eklenmek suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 05/05/2009 günü oybirliğiyle karar verildi.
