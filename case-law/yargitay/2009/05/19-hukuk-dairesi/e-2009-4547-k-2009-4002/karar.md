@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/4547 E. , 2009/4002 K.
+
+"İçtihat Metni"
+Mahkemesi :Ticaret Mahkemesi
+
+- K A R A R -
+
+Uyuşmazlığın istisna akdinden kaynaklanmasına göre kararın temyiz incelemesi Dairemizin görevi dışındadır.
+
+SONUÇ : Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yüksek 15.Hukuk Dairesi Başkanlığına gönderilmesine, 05.05.2009 gününde oybirliğiyle karar verildi.
