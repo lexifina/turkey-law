@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2009/3136 E. , 2009/4010 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı 1-... 2-... arasında görülen dava hakkında Kastamonu 1. Asliye Hukuk Mahkemesinden verilen 28/02/2008 ... ve 5-93 sayılı hükmün onanmasına ilişkin Dairemizin 22/12/2008 ... ve 7875-12349 sayılı ilamına karşı davalılardan ... vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, takdiren 170.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 05.05.2009 gününde oybirliğiyle karar verildi.
