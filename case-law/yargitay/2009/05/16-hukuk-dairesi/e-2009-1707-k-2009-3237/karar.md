@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/1707 E. , 2009/3237 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 105 ada 212 ve 216 parsel sayılı 9745.31 ve 3604.73 metrekare yüzölçümündeki taşınmazlar, tapu kaydı, vergi kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adına tespit edilmiştir. Davacı ..., yasal süresi içinde çekişmeli taşınmazların içinde yolu bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli 105 ada 212 sayılı parsel sayılı taşınmazın krokide (A) harfi ile ve çekişmeli 105 ada 212 sayılı parsel sayılı taşınmazın (B) harfi ile gösterilen bölümlerinin paftasında yol olarak gösterilmesine, 105 ada 212 sayılı parselin geriye kalan kısmının davalı ... adına, 105 ada 216 sayılı parselin geriye kalan kısmının ise davalı ... adına tesciline karar verilmiş; hüküm, davalılar ..., ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 06.05.2009 gününde oybirliği ile karar verildi.
