@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/4142 E. , 2009/4061 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Dava davacı yanca satın alınan ancak davalı yanca fiilen kullanımına devam edilen taşınmazdan doğan ecrimisil alacağının, iflas sonrası geçen dönem için iflas alacağı sayılmasının yasaya aykırılığı; birleşen dava ise tahliyeye kadar geçen ilave ecrimisil alacağı ile oluşan hasar, eksiklik karşılığı ile tesbit giderlerinin masa alacağı olarak kaydedilmemesinin yasaya aykırılığı iddialarına dayalı sıra cetveline itiraz davasıdır.
+Mahkemece yapılan yargılamaya ve toplanan delillere göre asıl davada 20.11.1998-25.09.2003 dönemi 85.603,97 TL. alacağı dördüncü sırada iflas alacağı olarak gösteren ek sıra cetvelinin iptaline, 22.09.2000-25.09.2003 arası 70.837,29 TL. ecrimisil alacağının masa alacağı olarak kaydına, iflasa kadar işleyen 14.766,67 TL. alacağın dördüncü sırada iflas alacağı olarak korunmasına, masa alacaklarına yasal faiz işletilmesine; 6.600,-TL.nin 20.11.1998’den, 8.166,-TL.nin ise 22.09.2000 (iflas) tarihinden itibaren yasal faiz işletilmek üzere iflas alacağı olarak değerlendirilmesine; birleşen davada 25.09.2003-18.12.2003 arası ecrimisil alacağı olan 7.732,02 TL.nin iflas alacağı olarak gösterilmesine ilişkin işlemin iptaline, bunun masa alacağı olarak kaydına ve faiz işletilmesine, 2.960,-TL hasar ve eksiklik tutarı ile 508,65 tesbit masrafına ilişkin talep ile ticari faiz isteminin yerinde görülmeyerek reddine karar verilmiş; hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 6.5..2009 gününde oybirliğiyle karar verildi.
