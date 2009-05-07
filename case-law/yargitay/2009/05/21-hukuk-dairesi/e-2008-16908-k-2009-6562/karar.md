@@ -1,0 +1,29 @@
+(Kapatılan)21. Hukuk Dairesi 2008/16908 E. , 2009/6562 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Hüküm, İş Mahkemesinden verilmiştir. 5521 sayılı İş Mahkemeleri Kanununun 8.maddesi hükmüne göre ise İş Mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyiz olunması gerekir.
+Olayda hüküm25.12.2007 tarihinde temyiz eden davalı vekilinin yüzüne karşı tefhim edilmiş temyiz ise 3.1.2008 tarihinde vukubulmuştur. Şu duruma göre davada 8 günlük temyiz süresi geçmiştir.
+O halde, 1.6.l990 Tarih ve l989/3 E. 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme kararı da gözönünde tutularak davalı vekilinin temyiz dilekçesinin süre aşımı yönünden reddi cihetine gitmek gerekmiştir.
+2-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere ve temyiz nedenlerine göre, davacıların aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+3-Dava iş kazası sonucu ölen sigortalının hak sahiplerinin maddi ve manevi zararlarının giderilmesi istemine ilişkindir
+Mahkemece davacı çocuklar ... ve ...’nın maddi tazminat istemlerinin reddine, davacı eş ...’nın maddi tazminat isteminin kabulü ile tüm davacıların manevi tazminat istemlerinin kısmen kabulüne karar verilmiştir
+Davacının murisi olan sigortalı...’nın öldüğü iş kazasında sigortalının %20 davalı işverenin %80 oranında kusurlu olduğu dosya içeriğinden anlaşılmaktadır.
+Borçlar Kanunu’nun 47. maddesi hükmüne göre hakimin özel halleri göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 26.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı’nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Manevi tazminatın tutarını belirleme görevi hakimin takdirine bırakılmış ise de hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları tarafların sosyal ve ekonomik durumları paranın satın alma gücü, tarafların kusur durumu olayın ağırlığı olay tarihi gibi özellikleri göz önünde tutması, bunun yanında olayın işverenin sağlığı ve güvenliği önlemlerini yeterince alınmamasından kaynaklandığı da gözetilerek gelişen hukuktaki yaklaşıma da uygun olarak tatmin duygusu yanında caydırıcılık uyandıran oranda manevi tazminat takdir edilmesi gerektiği açıkça ortadadır. ( HGK 23.6.2004, 13/291-370)
+Bu ilkeler gözetildiğinde davacı eş ... yararına 13.000,00 TL manevi tazminata hükmedilmesi gerekirken 10.000,00 TL’sına hükmedilmesi ayrıca davacı tarafından ıslah edilen miktar için 910.78 TL. Nispi harç yatırıldığı halde mahkemece verilen kararda yatırılan bu ıslah harcının nazara alınmaması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı davacıların temyiz nedenlerine göre davalı yararına doğan kazanılmış hak ilkesi gözetilerek, düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının tümüyle silinerek yerine,
+“ 1- Davacı çocuklar ... ve ...’nın maddi zararlarI SGK tarafından bağlanan gelirlerin tüm peşin sermaye değeri ile karşılandığından maddi tazminat istemlerinin reddine
+2-Davacı eş ...’nın maddi tazminat isteminin kabulü ile 56.613,43 TL maddi tazminatın 5.2.2003 ölüm tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine
+3-Davacıların manevi tazminat istemlerinin kısmen kabulü ile eş ... için 13.000,00-TL, çocuklar ...ve ... için ayrı ayrı 10.000,00 TL manevi tazminatın 5.2.2003 ölüm tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine, fazla talebin reddine
+4-Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre,hüküm altına alınan miktar üzerinden 8.269,07 TL avukatlık ücretinin davalıdan alınarak davacılara,reddedilen manevi tazminat miktarı üzerinden 2.605,00 TL avukatlık ücretinin davacılardan alınarak davalıya verilmesine,
+5-Davacı tarafından yapılan toplam 644,34-TL yargılama giderinden ret ve kabul oranına göre takdiren 587.00 TL nın davalıdan alınarak davacılara verilmesine, kalanın davacılar üzerine bırakılmasına
+6-Alınması gereken 4.839,12-TL karar ve ilam harcından peşin alınan 1.522,78-TL nispi harcın düşülmesiyle kalan 3.316,34 -TL nisbi harcın davalıdan alınarak Hazineye gelir kaydına; davacılar tarafından peşin yatırılan 1522,78-TL nisbi harç ile 7,90 -TL başvuru harcı olmak üzere toplam 1.530,68-TL harc giderinin davalıdan alınarak davacılara verilmesine” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, davalı vekilinin temyiz dilekçesinin süreaşımı yönünden reddine, fazla alınan temyiz harcının istek halinde davacıya iadesine, aşağıda yazılı temyiz harcının temyiz edenlerden davalıya yükletilmesine, 7.5.2009 gününde oybirliğiyle karar verildi.
