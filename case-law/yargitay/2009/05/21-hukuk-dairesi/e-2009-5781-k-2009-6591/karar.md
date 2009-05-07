@@ -1,0 +1,10 @@
+(Kapatılan)21. Hukuk Dairesi 2009/5781 E. , 2009/6591 K.
+
+"İçtihat Metni"
+Davacı ... vekili Avukat ... ile davallar 1-TC Başbakanlık (...) vekili Avukat ..., 2-..., 3-Hanifi ..., 4-..., 5-Derefakılı Köyü Muhtarlığı, 6-..., 7-... aralarındaki tazminat davası hakkında Ankara 5. İş Mahkemesinden verilen 25.12.2007 gün ve 119-784 sayılı kararın Düzeltilerek Onanmasına ilişkin Dairemizin 25.12.2008 gün ve 13364-21303 sayılı ilamına karşı davacı vekili tarafından süresi içinde maddi hatanın düzeltilmesi yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+K A R A R
+
+İstek, nitelikçe maddi hatanın düzeltilmesi istemine ilişkindir.
+İş mahkemelerinden verilen kararlar ve buna bağlı Yargıtay ilamına karşı karar düzeltme yolu bulunmamaktadır. Ne var ki, Yargıtay onama ve bozma kararlarında maddi yanılgı bulunması halinde usuli kazanılmış haktan söz edilemeyeceği, giderek maddi yanılgının düzeltilmesi gerektiği Yargıtay'ın oturmuş ve yerleşmiş içtihatlarındandır.
+Yapılan inceleme sonucu, Dairemizin 25.12.2008 gün ve 2008/13364 Esas, 2008/21303 Karar sayılı düzelterek onama ilamının 6.bendinde davacı vekilince olay tarihinden itibaren yasal faiziyle birlikte talep edildiği halde, 40.000,00.- YTL bakıcı giderine hükmedilirken, olay tarihi olan 18.05.2000 tarihinden yürütülecek yasal faiziyle birlikte hükmedilmediği anlaşılmış ve bu açık maddi hatanın düzeltilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; Dairemizin 25.12.2008 gün ve 2008/13364 Esas, 2008/21303 Karar sayılı düzelterek onama ilamının 6.bendi silinerek, yerine “6-Bakiye 40.000.00 YTL. bakıcı gideri zararının 18.05.2000 olay tarihinden itibaren yürütülecek yasal faizi ile birlikte davalı ... dışındaki diğer davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, fazlaya ilişkin hakkın saklı tutulmasına, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 4.300.00 YTL. avukatlık ücretinin davalı ... dışındaki davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine,” rakam ve sözcüklerinin yazılmasına ve Dairemizin kararının bu şekilde DÜZELTİLMESİNE, 07.05.2009 gününde oybirliğiyle karar verildi.
