@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/222 E. , 2009/3303 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 138, 202, 204, 213, 244, 273, 275, 289, 327, 358, 371, 395, 436, 442, 446, 457, 458, 467 ve 483 parsel sayılı 25.848,56, 36.939.87, 17.046.98, 11.470.70, 10.406,72, 22.809,95, 17.344.21 4.471.27, 7.312.19, 414.92, 26.740.96, 36.622.74, 68.004.19, 34.424.34, 11,142.15, 16.937.28, 27.871.75, 8.551.19 ve 12.627,36 metrekare yüzölçümlü taşınmazlardan, 101 ada 436 ve 458 sayılı parseller tapu kaydı, diğerleri irsen intikal, taksim ve mirasçılar arası pay satışı nedeniyle davalı ... adına tesbit edilmiştir. Davacı ..., yasal süresi içinde vergi kaydı, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazların adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli parsellerin tespit gibi tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 08.05.2009 gününde oybirliği ile karar verildi.
