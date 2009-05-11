@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2009/2513 E. , 2009/10265 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Antalya 2. İcra Mahkemesi
+TARİHİ : 07/07/2008
+NUMARASI : 2008/288-2008/615
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz itirazlarının reddiyle bozma gereğine ve usule uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 14.00. TL onama harcın mahsubuna, bakiye 1.60 TL nin temyiz edenden alınmasına, 11.05.2009 gününde oybirliğiyle karar verildi.
