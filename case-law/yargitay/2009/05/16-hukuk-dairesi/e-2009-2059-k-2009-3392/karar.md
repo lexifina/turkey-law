@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/2059 E. , 2009/3392 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 11. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanıklar ... ve ... haklarında açılan davanın TCK’nun 108. maddesi gereğince düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesi ile, dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanık ... hakkında yürütülen takipte taşınmaz mal taksiminin yapıldığına ilişkin Kırıkkale Tapu Sicil Müdürlüğünün taşınmazlar hakkındaki yazısının 29.04.2004 tarihinde dosyaya girmesi, müşteki vekilinin ise 01.06.2004 tarihli şikayet dilekçesinde taşınmazların devrini Tapu Sicil Müdürlüğünün yazısından önce Kırıkkale 4. İcra Müdürlüğünün 2004/103 T. sayılı dosyası üzerinden 12.03.2004 tarihinde yapılan haciz sırasında öğrendiğini beyan etmesi karşısında, şikayet ve öğrenme tarihleri dikkate alındığında şikayetin 765 sayılı TCK’nun 108. maddesinde düzenlenen süreler içerisinde yapıldığının kabulü gerekir. Hal böyle olunca davanın düşürülmesine karar verilmesi isabetsiz olduğundan hükmün istem gibi BOZULMASINA, 11.05.2009 gününde oybirliğiyle karar verildi.
