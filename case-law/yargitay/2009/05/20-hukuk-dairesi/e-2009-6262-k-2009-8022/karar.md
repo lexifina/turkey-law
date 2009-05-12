@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/6262 E. , 2009/8022 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki elatmanın önlenmesi ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, 21.11.2005 günlü dilekçesinde, ... Köyü ... ve ... mevkilerindeki taşınmazları için davalıların elatmasının önlenmesini istimiştir.
+Mahkemece, dava konusu edilen taşınmazlar hakkında kadastro tutanağı düzenlendiği gerekçesiyle 3402 Sayılı Yasanın 26/son ve 27/1. maddeleri gereğince GÖREVSİZLİĞE, dosyanın Kadastro Mahkemesine gönderilmesine karar verilmiş, hüküm davalı ... Yönetimi ve Hazine vekili tarafından vekalet ücreti verilmesi gerektiği yönünden temyiz edilmiştir.
+Dava, taşınmaza elatmanın önlenmesi olarak açılmış, kadastro tespitine itiraza dönüşmüştür.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve 3402 Sayılı Yasanın 26/son maddesine göre Kadastro Mahkemesinin görevi her taşınmaz mal hakkında kadastro tutanağı düzenlendiği günde başlar, aynı yasanın 27/1. maddesine göre ise, Mahalli Hukuk Mahkemelerinde görülmekte olan kadastro ile ilgili davalara ait dosyalar Kadastro Mahkemesine resen devrolunur hükümleri yer aldığı, Avukatlık Asgari Ücret Tarifesinin 7/son maddesine göre; kanunlar gereği, gönderme, ... mahkemeler kurulması nedeniyle görevsizlik veya yetkisizlik kararı verilmesi durumunda Avukatlık Ücretine hükmedilemeyeceği yasa hükümleri ve bu konudaki Yargıtay Hukuk Genel Kurulunun 04.10.2006 gün ve 2006/8-597-2006/623 sayılı kararı da gözönünde bulundurularak resen devronulan dosya nedeniyle davalılar yararına vekalet ücreti verilmemesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 12/05/2009 gününde oybirliği ile karar verildi.
