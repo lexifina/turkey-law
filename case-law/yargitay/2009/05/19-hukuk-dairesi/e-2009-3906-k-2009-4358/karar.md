@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/3906 E. , 2009/4358 K.
+
+"İçtihat Metni"Davacı ... vek.Av.... ile davalı ... Aslantürk vek.Av.... arasında görülen dava hakkında Bandırma 2.Asliye Hukuk Mahkemesinden verilen 13.11.2007 ... ve 273/296 sayılı hükmün bozulmasına ilişkin Dairemizin 03.12.2008 ... ve 4655/12007 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Mahkemece, davanın kısmen kabulüne dair verilen karar davacı ve davalı vekilinin temyizi üzerine Dairemizin 03.12.2008 günlü kararı ile bozulmuş olup, davalı vekilinin karar düzeltme istemi ile yeniden yapılan inceleme sonucu;
+1- Yargıtay ilamında belirtilen gerektirici sebeplere göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer karar düzeltme istemlerinin reddi gerekmiştir.
+2-Aleyhine temyiz olunan taraf hükmü süresinde temyiz etmemiş olsa bile, diğer tarafın temyiz dilekçesinin kendisine tebliğinden itibaren on ... içinde vereceği cevap dilekçesinde hükme ilişkin itirazlarını bildirerek temyiz isteğinde bulunabilir. (HUMK.433/II. C.2)
+Davalının temyiz dilekçesi davacıya 06.03.2008 tarihinde tebliğ edilmiş olmasına karşın davacının temyiz dilekçesine verdiği cevap ve temyiz itirazlarını içerir dilekçesinin on günlük süre geçtikten sonra 18.03.2008 tarihinde temyiz defterine kaydedilip harçlandırıldığı anlaşılmaktadır.
+Bu durumda davacı vekilinin katılma yoluyla yapmış olduğu temyiz isteminin süre yönünden reddi ile mahkemece verilen hükmün onanması gerekirken ilamda yazılı nedenlerle bozulmuş olduğu anlaşılmakla davalı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin diğer karar düzeltme istemlerinin reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin karar düzeltme isteminin kabulü ile, Dairemizin 03.12.2008 ... 2008/4655-12007 sayılı bozma kararının kaldırılmasına, yerel mahkeme hükmünün ONANMASINA, peşin harcın istek halinde iadesine, 12.05.2009 gününde oybirliğiyle karar verildi.
