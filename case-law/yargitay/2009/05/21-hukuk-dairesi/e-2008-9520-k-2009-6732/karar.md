@@ -1,0 +1,20 @@
+(Kapatılan)21. Hukuk Dairesi 2008/9520 E. , 2009/6732 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalı işveren nezdinde 1999-2004 tarihleri arası çalıştığının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalılardan Sosyal Güvenlik Kurumu ve ... vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+Dava, davacının davalı işverenlere ait işyerinde 1999-2004 yılları arasında geçen çalışmalarının tesbiti ile işçilik alacaklarının davalı işverenlerden tahsili istemine ilişkindir.
+Mahkemece, istemin kabulüne karar verilmiş ise de; varılan bu sonuç eksik incelemeye dayalı olup usul ve yasaya aykırıdır.
+Davalı, işverenler tarafından davacıya ait işe giriş bildirgesi davalı Kuruma verilmemiş, iş yerlerinin Kurumda tescillerinin bulunmadığı anlaşılmış, davacının başka işyerlerinden 1996 yılında 21 gün, 1997 yılında 29 gün, 2003 yılında 5 gün çalışması bildirilmiştir.
+Somut olayda uyuşmazlık, fiili çalışma olgusunun yöntemince kanıtlanmış olup olmadığı, mahkemece bu yönde yapılan inceleme ve araştırmanın hükme yeterli bulunup bulunmadığı noktasında toplanmaktadır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa’nın 79/10.maddesinde bu tür hizmet tesbiti davalarının kanıtlanması yönünden özel bir yöntem öngörülmemiştir. Kimi ayrık durumlar dışında resmi belge ve yazılı delillerin bulunması sigortalı sayılması gereken sürelerin saptanmasında güçlü delil olmaları itibariyle sonuca etkili olurlar. Ne var ki bu tür kanıtların bulunmaması halinde somut bilgilere dayanması inandırıcı olmaları koşuluyla bordro tanıkları veya iş ilişkisini bilen komşu işyeri çalışanları gibi kişilerin bilgileri ve bunlara destekleyen diğer tanıklarla dahi sonuca gitmek mümkündür.
+Somut olaya gelince; mahkemece açıklanan şekilde fiili çalışmanın varlığının yöntemince araştırılmadan sonuca gidildiği ortadadır. Gerçekten ifadesi hükme dayanak alınan tanıklar davalı işverenlerin kayıtlı çalışanları olmadıkları, gibi aynı dönemde benzer fırıncılık işiyle uğraşan kayıtlı komşu iş yeri sahibi veya çalışanları da olmamaları nedeniyle, tanık sözleri çalışma olgusu yönünden somut olgulara dayanmamakta soyut düzeyde kalmaktadır. Giderek, tanık sözlerinin inandırıcı güç ve nitelikte olduğu söylenemez.
+Yapılacak iş; davacıdan davalıların iş yeri adreslerini tebligata yarar şekilde açıklattırmak, zabıta marifetiyle tespit edilecek, işyerine o tarihte komşu olan, kayıtlı iş yeri sahiplerini ve adreslerini açık ve net olarak belirleyip, Belediyeden ve Vergi Dairesinden bu iş yerlerinin kayıtlarını getirip komşu ve yakınlıklarını tespit etmek, sonrasında bu işyerlerinde çalıştığı tespit edilen kayıtlı komşu işyeri çalışanlarının kayıtları SGK’dan getirtilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak, çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde 506 sayılı Yasanın 2, 6, 9 ve 79/8. maddeleri gereğince kanıtladıktan sonra sonucuna göre karar vermekten ibarettir.
+İşçilik alacakları talebine gelince, davacının 506 sayılı Yasa kapsamında zorunlu sigortalı çalışmaları tespit edilip varılacak sonuca göre, işçilik alacaklarının hesaplanması ve kararı davalı ...'ın temyiz etmemesi nedeniyle bu davalı yönünden verilen alacak davasına ilişkin hükmün kesinleştiğide gözetilerek sonuca gidilmesi gerekmektedir.
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum ve davalı ... vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davalı ...'un işçilik alacaklarına yönelik temyiz itirazlarının incelenmesine şimdilik yer olmadığına, temyiz harcının istek halinde ...'a iadesine, 12.05.2009 gününde oybirliğiyle karar verildi.
