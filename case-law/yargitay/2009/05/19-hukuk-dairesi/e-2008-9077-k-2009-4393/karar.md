@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2008/9077 E. , 2009/4393 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Davacı vekili, karşılıksız çıkan çeklerin banka tarafından garanti edilen tutarının tahsili amacıyla yapılan takibin vaki itiraz nedeniyle durduğunu belirterek itirazın iptaline, takibin devamına, davalının % 40 oranında inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
+Davalı vekili, davacının çek aslını ibraz ederek talepte bulunabileceğini, icra dairesine ödeme yapılması durumunda çekin aslının icra dairesinden alınmasının mümkün olmadığını belirterek davanın reddini talep etmiştir.
+Mahkemece, iddia, savunma, toplanan kanıtlar, benimsenen bilirkişi raporu ve dosya içeriğine göre 3167 Sayılı Kanun’un 10. maddesi uyarınca bankaların karşılıksız çıkan her çek yaprağının karşılığı olarak 410.00.-YTL. ödemek zorunda olduğu belirtilerek itirazın iptaline, takibin devamına, davalının alacağın % 40’ı oranında icra inkar tazminatına mahkum edilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+3167 sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun’un 4.maddesinde 4814 sayılı Kanun ile 26.02.2003 tarihinde yapılan değişiklik sonucunda çekin karşılığının tamamen veya kısmen bulunmaması halinde bankanın ödeme yükümlülüğünün 10.maddede belirlenen sorumluluk miktarı saklı kalmak üzere çek hesabında bulunan miktarla sınırlı olduğu, 10.maddede belirlenen miktar dahil olmak üzere kısmi ödeme halinde, çekin ön ve arka yüzünün onaylı fotokopisinin ücretsiz olarak hamile verileceği, çek hamilinin bu fotokopiyle müracaat borçlularına veya kambiyo senetleri hakkındaki takip usullerine başvurabileceği gibi Cumhuriyet Savcılığı'na şikayette bulunurken dilekçesine bu fotokopiyi ekleyebileceği ve bunu icra daireleri ile mahkemelerde ispat aracı olarak kullanabileceği, mahkemece veya icra dairesinin istemi halinde çekin aslının bu mercilere gönderileceği yasal hükme bağlanmıştır.
+O hâlde mahkemece yukarıda yapılan açıklamalar çerçevesinde çek asıllarının bankaya bırakılarak kısmi ödemenin talep edilmesi halinde bankanın ödeme yükümlülüğünün bulunduğu gözetilmeden yazılı olduğu şekilde davanın kabulüne karar verilmesi nedeniyle hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı banka yararına BOZULMASINA, peşin harcın istek halinde iadesine, 13.05.2009 gününde oybirliğiyle karar verildi.
