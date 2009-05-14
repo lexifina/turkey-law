@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3022 E. , 2009/3508 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 281 ada 4 parsel sayılı 3636,26 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeni ile davacı ve davalılar adına paylı olarak tespit edilmiştir. Davacı ..., yasal süresi içinde çekişmeli taşınmazın tamamının kendisine ait olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın 216 pay kabul edilerek tespitteki hisseleri oranında davacı ve davalılar adına tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.05.2009 gününde oybirliği ile karar verildi.
