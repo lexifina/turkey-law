@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/594 E. , 2009/3481 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 514 ada 11, 521 ada 10 ve 526 ada 5 parsel sayılı 1070.99, 440.17 ve 1826.72 metrekare yüzölçümündeki taşınmazlardan irsen intikal, pay satın alma, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle; 521 ada 67 parsel sayılı 2260.45 m2 yüzölçümündeki taşınmaz vergi kaydı, ifraz, pay satın alma, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle 1/6’şar payları Alaettin ve ..., 4/6 payı ... adına olmak üzere tespit edilmiştir. Davacı ... (....) vekili, yasal süresi içinde tespit sırasında davacının hissesinin devrettiği hususunda esas alınan satış senetlerinin sahte olduğu; davacının çekişmeli taşınmazlarda miras payı oranında hakkı bulunduğu iddialarına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli parsellerin tespit gibi tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.05.2009 gününde oybirliği ile karar verildi.
