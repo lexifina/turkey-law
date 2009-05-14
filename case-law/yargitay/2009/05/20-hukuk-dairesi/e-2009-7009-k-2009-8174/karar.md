@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/7009 E. , 2009/8174 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ve davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü, ... Mevkii 146 ada 15 parsel sayılı 15656,01m² yüzölçümündeki taşınmaz, aynı yer ... Yolu Mevkii 146 ada 201 parsel 6320,24m² yüzölçümündeki taşınmaz, 204 parsel 8413,86m² yüzölçümündeki taşınmaz, 205 parsel 7916,94m² yüzölçümündeki taşınmazlar ham ... niteliğiyle davalı adına tespit edilmiştir. Davacı ..., orman iddiasıyla dava açmıştır. Mahkemece; davanın kısmen kabulüne ve dava konusu 146 ada 201 ile 205 nolu parsellerin kadastro tespitlerinin iptaliyle orman niteliğiyle Hazine adına tapuya tesciline, 146 ada 15 nolu parselin krokide (A) ile gösterilen 4945,22 m²’lik bölümünün orman niteliğiyle Hazine adına tapuya tesciline, B ile gösterilen 10710,79 m²’lik kısmının tespit gibi tesciline, dava konusu 146 ada 204 nolu parsele yönelik davanın ise reddine tespit gibi tesciline karar verilmiş, hüküm davacı ve davalı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazlardan uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada 204 nolu parsel ile 15 nolu parselin (B) bölümünün orman sayılmayan yerlerden, 201 ve 205 nolu parsellerin tamamı ile 15 nolu parselin (A) ile gösterilen 4945,22 m²lik bölümünün ise toprağının orman toprağı niteliğinde bulunduğu, eylemli biçimde orman oldukları saptandığına ve yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 14/05/2009 gününde oybirliği ile karar verildi.
