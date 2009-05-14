@@ -1,0 +1,11 @@
+(Kapatılan)14. Hukuk Dairesi 2009/5412 E. , 2009/6025 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 10.10.2005 gününde verilen dilekçe ile kullanım ve yararlanma hakkı şerhlerinin iptali ile Hazine adına yazılması istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 18.09.2008 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, taraflar arasındaki imtiyaz sözleşmesi hükümlerine dayanılarak bir kısım taşınmazlarda davalı şirket lehine konulan kullanım veya yararlanma hakkı kayıtlarının iptali ile Hazine adına tescili istemine ilişkindir.
+Davalı davanın reddini savunmuştur.
+Mahkemece dava kabul edilmiş, hüküm davacı vekili tarafından temyize getirilmiştir.
+Taraflar arasında düzenlenen 09.03.1998 tarihli imtiyaz sözleşmesi feshedilmiş ve feshin iptaline ilişkin idari yargıda görülen dava reddedilerek kesinleşmiş olduğundan davalı lehine ve dava konusu taşınmazlar üzerine konulan irtifak hakkının terkini doğrudur. Ancak üçüncü kişiler adına kayıtlı taşınmaz üzerindeki irtifak hakkının talep doğrultusunda lehdarı Hazine adına yazılması gerekir iken sadece kaldırılması ile yetinilmesi doğru değildir. Bu yön bozma nedeni ise de, yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün HUMK.nun 438/VII maddesi gereğince hdüzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle davacı temyizinin kabulü ile hükmün 2.parağrafındaki "dava konusu ... ili, ... ilçesi ... köyü 654, 619, 647, 2531 ada 6 ve 2530 ada 14 parsellerde Hazine hisseleri üzerinde ... adına kurulmuş bulunan kullanım ve yararlanma (irtifak) hakkının iptaline ve silinmesine" sözcüklerinin çıkarılarak yerine "Dava konusu ... ili ... ilçesi, ... Köyü 654,619, 647, 2531 ada 6 ve 2530 ada 14 parsellerde ... lehine kurulmuş bulunan kullanım ve yararlanma (irtifak) hakkına ilişkin kayıtların iptaline ve silinmesine, Hazine adına yazılmasına" sözcüklerinin yazılmasına, hükmün değiştirilmiş ve düzeltilmiş bu şekli ile ONANMASINA, 14.05.2009 tarihinde oybirliği ile karar verildi.
