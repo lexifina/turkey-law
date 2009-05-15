@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/305 E. , 2009/3552 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Daha önce dinlenen yerel bilirkişi ve tanıklarla birlikte davacı tanığı ... ... da hazır olduğu halde yeniden keşif yapılarak taşınmazın öncesinin kime ait olduğunun, tarafların kök murisleri ... evlatları ... ve ...'a intikal edip etmediğinin, etmiş ise aralarında taksim yapılıp yapılmadığının, kimin ne şekilde ve ne zamandan beri kullandığının olaylara dayalı olarak sorulup saptanması ve sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli taşınmazın 04.08.2008 tarihli fen bilirkişi raporunda (K) harfi ile gösterilen 3167.113 metrekare yüzölçümündeki bölümünün davacının miras bırakanı ... ... ... adına, (G) harfi ile gösterilen 3167.113 metrekare yüzölçümündeki bölümünün davalılar adına tesciline karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 15.05.2009 gününde oybirliği ile karar verildi.
