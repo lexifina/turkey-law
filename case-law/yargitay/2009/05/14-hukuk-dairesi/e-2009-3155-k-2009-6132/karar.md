@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2009/3155 E. , 2009/6132 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 11.09.2006 gününde verilen dilekçe ile müdahalenin meni, kal ve muhtesat şerhinin terkini, birleşen davada ise davacılar ... vd. tarafından 28.02.2007 günlü dilekçe ile temliken tescil istenmesi üzerine yapılan muhakeme sonunda; asıl davanın kabulüne, birleşen davanın reddine dair verilen 23.10.2008 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi birleşen dava davacıları vekili tarafından istenilmekle, tayin olunan 12.05.2009 günü için yapılan tebligat üzerine temyiz eden birleşen dava davacıları vekili Av.... ile davacı asil ... ile karşı taraftan davalı asıl dava davacısı vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. ... karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 625.00 TL Yargıtay duruşma vekalet ücretinin birleşen dava davacılarından alınarak asıl dava davacısı davalı ... müdürlüğüne verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine 15.05.2009 tarihinde oybirliği ile karar verildi.
