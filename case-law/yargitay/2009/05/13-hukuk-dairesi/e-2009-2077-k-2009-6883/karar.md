@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/2077 E. , 2009/6883 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı esas davanın kabulüne karşı davanın reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, davalı şirketin 5 adet abonelik sözleşmesinden kaynaklanan borcunu ödemediği gibi icra takibinde de 389.683.950.000 TL'lık kısma itiraz ettiğini ileri sürerek itirazın iptalini istemiştir.
+Davalı şirket davanın reddini dilemiş, birleşen davada ise, müracaatı üzerine davacı idarenin gecikme faizi oranında indirime giderek 7.4.2005 tarihli yönetim kurulu kararıyla faiz oranını %5 'e indirdiğini, ancak 22.4.2005 tarihli yönetim kurulu kararıyla faiz indirimini iptal ettiğini bunun mümkün olmadığını ileri sürerek bu husustaki muarazaanın giderilmesini, 22.4.2005 tarihli kararın iptalini istemiştir.
+Mahkemece, her iki dava dosyasının birleştirilerek yapılan yargılama sonunda asıl davanın kabulü ile davalı -karşı davacının icra takibine vaki itirazının iptaline, birleşen davanın ise reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı-karşı davacı şirketin tüm temyiz itirazlarının reddi gerekir.
+2-Davacı idarenin, kendisini vekil aracığılıyla temsil ettirdiği uyuşmazlık konusu değildir. Bu itibarla ve davada 2009/2077-6883
+kabul edildiği için davacı yararına karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücreti verilmesi gerekir. Karar tarihinde 13.12.2006 günlü 26375 sayılı Resmi Gazetede yayınlanarak yürürlüğe giren tarife uyarınca davacı yararına 389.683.950.000 TL üzerinden 22.687.36 YTL vekalet ücretine hükmedilmesi gereklidir. Mahkemenin değinilen bu yönü gözardı ederek davacı aleyhine olacak şekilde eksik vekalet ücretine hükmedilmiş olması usul ve yasaya aykırıdır. Bozma nedenidir.
+Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden usulün 436/2 maddesi uyarınca hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalının tüm temyiz itirazlarının reddine, (2) numaralı bent uyarınca mahkeme kararının hüküm bölümünün altıncı fıkrasında yer alan (20.867.36) rakamlarının karardan çıkartılarak yerine aynen (22.687.36) rakamlarının yazılmasına hükmün değiştirilmiş ve düzeltilmiş bu şekliyle ONANMASINA, aşağıda dökümü yazılı 17.20 TL. kalan harcın davalı-karşı davacıdan alınmasına, peşin alınan harcın istek halinde davacı-karşı davalıya iadesine, 18.5.2009 gününde oybirliğiyle karar verildi.
