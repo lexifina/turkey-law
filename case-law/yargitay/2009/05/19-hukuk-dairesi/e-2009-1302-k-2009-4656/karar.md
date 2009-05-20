@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/1302 E. , 2009/4656 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, tevdi mahalli olarak davalı bankanın ... şubesine yatırılan 20.000 TL’nin müvekkiline ait olduğuna dair mahkeme kararına istinaden ilamsız takip yaparak alacağın tahsilini talep etmesine rağmen, davalının haksız itirazı nedeniyle takibin durduğunu beyan ederek itirazın iptaline, takibin devamına, davalının %40’tan aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, takibe dayanak ilamın kesinleşmediğini, hesap sahiplerinden ... Tekstil Ltd.Şti. için İİK’ nun 89/1.hükmüne göre haciz ihbarnamesi gönderildiği için paranın tamamının icra dosyasına yatırıldığını, sonra haciz baki kalmak kaydıyla geri alındığını, bu nedenle paranın ödenmediğini, gerçek hak sahibinin kim olduğunun bankaca bilinemeyeceğini belirterek davanın reddini talep etmiştir.
+Mahkemece, davacının tevdi edilen paranın diğer ortakları aleyhine açtığı davayı kazandığı, ilamın para alacağına ilişkin olması nedeniyle kesinleşmeden icraya konabileceği, dava sırasında da ilamın kesinleştiği, bankanın söz konusu mahkeme kararının tarafı olmadığından verilen karara karşı kanun yoluna başvurma yetkisinin olmadığı, kararı uygulamakla görevli olduğu belirtilerek davanın kabulüne, itirazın iptaline, takibin devamına, davalının %40 oranında icra inkar tazminatına mahkum edilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 20.05.2009 gününde oybirliğiyle karar verildi.
