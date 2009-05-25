@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3357 E. , 2009/3602 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 149 ada 4 parsel sayılı 141.39 metrekare yüzölçümündeki taşınmaz irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle verasette iştirak şeklinde ..... mirasçıları adına tespit edilmiştir. Davacı ..., yasal süresi içinde köy boşluğu olan bir kısım yerin davalıların taşınmazına katıldığını ileri sürerek bu kısmın ifrazı ve köy boşluğu olarak bırakılması istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişme konusu 149 ada 4 sayılı parselin tespit gibi ... mirasçıları davalılar adına tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve taşınmazın dava konusu edilen bölümün köy boşluğu ya da köy yolu olmayıp, 20 yılı aşkın süredir davalıların malik sıfatı ile zilyetliklerinde bulunduğu mahallinde yapılan keşif, uygulama, dinlenen yerel bilirkişiler, tanık beyanları, düzenlenen teknik bilirkişi raporu ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.05.2009 gününde oybirliği ile karar verildi.
