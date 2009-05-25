@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/102 E. , 2009/3572 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 125 ada 2 parsel sayılı 6520.85 metrekare yüzölçümündeki taşınmaz beyanlar hanesinde ...’in kullanımında olduğu şerhi verilerek Ağrı Kadastro Müdürlüğü Kadastro Komisyonunun kararına istinaden meradan açıldığı ve zilyetlikle iktisabının mümkün bulunmaması nedeniyle mera vasfı ile orta malı olarak sınırlandırılmıştır. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli 125 ada 2 sayılı parselin teknik bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 1243 metrekarelik bölümünün davacı ... adına tesciline, (B) harfi ile gösterilen 5277.85 metrekarelik bölümünün ayrı parsel altında 3402 sayılı Kadastro Kanunu'nun 16/B maddesi gereğince mera vasfı ile orta malı olarak sınırlandırılmasına karar verilmiş; hüküm, davacı ... vekili tarafından taşınmazın (A) bölümü yönünden temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.05.2009 gününde oybirliği ile karar verildi.
