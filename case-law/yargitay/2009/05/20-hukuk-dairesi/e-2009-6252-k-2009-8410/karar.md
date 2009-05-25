@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/6252 E. , 2009/8410 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, ... Köyü 155 ada 2 parsel sayılı 987,94 m2 yüzölçümündeki taşınmazın tapuda davalı adına kayıtlı olduğunu, yörede 2007 yılında yapılan ve kesinleşen orman kadastrosu sınırları içinde kaldığını ve işlemin kesinleştiğini belirterek davalı adına olan tapu kaydının iptali ile orman niteliğiyle Hazine adına tescili istemiyle dava açmıştır. Mahkemece, davanın kabul nedeniyle kabulüne ve dava konusu orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, vekalet ücreti yönünden olumlu yada olumsuz bir hüküm oluşturulmamıştır. Hüküm davacı ... Yönetimi tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 20.8.1981 tarihinde ilan edilen ve kesinleşen orman kadastrosu ve 1744 Sayılı Yasa ile değişik 2. madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece Orman Yönetiminin davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; davacı ... Yönetiminin davası kabul edildiğine göre, davacı vekili lehine vekalet ücretine hükmedilmemiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasına “Avukatlık vekalet ücret tarifesi gereğince hesaplanan 275.00.- TL. vekalet ücretinin davalıdan alınarak davacı ... Yönetimine verilmesine” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onam harcının temyiz edene yükletilmesine 25/05/2009 günü oybirliği ile karar verildi.
