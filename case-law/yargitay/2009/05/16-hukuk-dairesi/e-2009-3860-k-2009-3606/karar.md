@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3860 E. , 2009/3606 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 103 ada 25 parsel sayılı 16768.77 metrekare yüzölçümündeki taşınmaz beyanlar hanesine ...’ın işgalinde olduğu şerhi verilmek ve Ağrı Kadastro Müdürlüğü Kadastro Komisyonunun kararına dayanılmak suretiyle mera niteliğinde orta malı olarak sınırlandırılmak suretiyle tespit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulü ile çekişme konusu 103 ada 25 sayılı parselin teknik bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 12104.88 metrekarelik bölümünün tarla vasfıyla davacı ... adına tapuya tesciline; (B) harfi ile gösterilen 4681.89 metrekarelik bölümünün 3402 sayılı Kadastro Kanunu'nun 16/B maddesi gereğince mera niteliği ile orta malı olarak sınırlandırılmasına karar verilmiş; hüküm davalı ... vekili tarafından taşınmazın (A) bölümü yönünden temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.05.2009 gününde oybirliği ile karar verildi.
