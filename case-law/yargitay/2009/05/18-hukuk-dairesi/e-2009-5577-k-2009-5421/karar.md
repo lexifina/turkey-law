@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/5577 E. , 2009/5421 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Dava sözleşmeden doğan alacağa ilişkindir.
+Davanın bu niteliğine göre, inceleme görevi Yargıtay 13.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 13.Hukuk Dairesine gönderilmesine, 25.05.2009 gününde oybirliğiyle karar verildi.
