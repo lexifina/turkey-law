@@ -1,0 +1,14 @@
+(Kapatılan)19. Hukuk Dairesi 2008/9132 E. , 2009/4920 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkili şirketin satıcı, davalı şirketin ise tüketici olarak imzaladığı 01.08.2003 tarihli sözleşmeyle davalının işlettiği otelin süt ve süt ürünleri ihtiyacının müvekkilince karşılandığını, ödeme yükümlülüğü yerine getirilmediği için sözleşmenin alıcısı dava dışı ... A.Ş aleyhine girişilen icra takibi neticesinde açılan itirazın iptali davası sonucunda bir kısım ödemeler yapıldığını,bakiye borç davalı şirketten talep edilmesine rağmen ödenmediğini ileri sürmüş ve şimdilik 6.000 YTL alacağın faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, iddiaya konu sözleşmede müvekkilinin tüketici sıfatının bulunduğunu, sorumluluğun söz konusu olmadığını, müvekkiline husumet yöneltilemeyeceğini, borcun muhatabının dava dışı ... A.Ş olduğunu, bu kişi hakkında itirazın iptaline karar verildiğini, asıl alacağın tahsil edildiğini belirterek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama, toplanan deliller neticesinde davalı otellerinde kullanılmak üzere alınan ürünlerin bedelinin tahsil edilememesi nedeniyle alıcı ... A.Ş aleyhine açılan itirazın iptali davası sırasında asıl alacağın ödendiği, kalan faiz ve fer’ilerine yönelik borçtan sözleşmenin 6.maddesi gereğince davalının kefil sıfatı ile sorumlu olduğu ancak davadan önce davalının temerrüdünün oluşmadığı, kefilin ancak kendi temerrüdü nedeniyle oluşan faiz miktarından sorumlu olduğu, asıl borcun davalının temerrüdünden önce ödenmiş olması karşısında davalının faiz ve fer’ilerinden sorumlu olmadığı gerekçeleriyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+
+Uyuşmazlık taraflar arasında düzenlenen 01.08.2003 tarihli sözleşmeden kaynaklanmaktadır. Sözleşmenin 1.maddesinde davacının satıcı, davalının ise alıcı olduğu belirtilmiş 6.madde de ise, davalı ... Plan A.Ş’nin kendi bünyesindeki otellere verilen mal bedeli kadar sorumlu olduğu hükme bağlanmıştır. Sözleşme altında davalının da imzası bulunmaktadır. Ancak davalının sözleşmeyi kefil olarak imzaladığına ilişkin her hangi bir açıklamaya yer verilmemiştir. O halde mahkemece davalının sözleşmenin tarafı olduğu gözetilerek uyuşmazlığın sözleşme hükümleri çerçevesinde çözümlenmesi gerekirken somut olaya uygun düşmeyen gerekçelerle yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, bozma nedenine göre öteki temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde iadesine, 26.05.2009 gününde oybirliğiyle karar verildi.
