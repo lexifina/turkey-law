@@ -1,0 +1,15 @@
+(Kapatılan)19. Hukuk Dairesi 2009/3927 E. , 2009/4944 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki iflas davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkilinin alacağının tahsili amacıyla yapılan takibe borçlunun kısmen itiraz ettiğini, itiraz edilmeyen bölümü kesinleşen takibin devamında hacze gidildiğinde, davalının adresinde malvarlığı bulunmadığı, tüm malların başka şirketlere devredildiği, adresin terk edilmiş olduğunun haciz tutanağı ile anlaşıldığı belirtilerek davalının doğrudan doğruya iflasını talep etmiştir.
+Davalı vekili, davacının iflas yoluyla takip yapmaması nedeniyle iflas davası açamayacağını, İİK.nun 177.maddesine göre iflas davası açmışsa, kanunda sayılan sebeplerden hangisine dayandığını açıkça belirterek bu durumu ispat etmesi gerektiğini, doğrudan doğruya iflas nedenlerinin bulunmadığını belirterek davanın reddini talep etmiştir.
+Mahkemece, davalının kesinleşmiş ve çekişmesiz borcunu ödemediği gibi, bu durumun geçici veya arızi bir nedene dayandığını da ispat edemediği, verilen depo emrine rağmen kesinleşmiş icra borcunun da ödenmediği, bilirkişi raporuna göre davalının ödemelerini tatil ettiğinin anlaşıldığı belirtilerek davalının iflasına karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+İcra ve İflâs Kanunu'nun 177/2 hükmü uyarınca, borçlunun ödemelerini tatil ettiğinin kabulü için borçlunun ödeme güçlüğü hâlinde bulunması nedeniyle açık veya zımni iradesiyle genel ve sürekli nitelikte borcunu ödememe durumunda olması gerekir. Vadesi gelmiş borçlarının sayı ve miktar itibarıyla genel olarak ödenmemesi ve bu durumun geçici veya arızi bir mali sıkıntıdan kaynaklanmaması hâlinde borçlunun ödemelerini tatil ettiği sonucuna ulaşılabilir.
+
+Hükme esas alınan bilirkişi raporunda, alacaklının genel haciz yoluyla yapmış olduğu takip dosyası incelenerek, borçlunun kesinleşmiş icra takibi neticesinde borcunu takip tarihinden dava tarihine kadar ödemediği, borçlu şirketin araçlarından birinin vergi dairesine borcu nedeniyle satılarak paraya çevrildiği belirtilerek borçlunun ödemelerini tatil ettiği sonucuna ulaşılmıştır. Davalı vekili ibraz ettiği defter ve kayıtlara göre müvekkilinin ödemelerini tatil etmediğini, borçlarını ödediğini, mal alışverişlerinin devam ettiğini savunmuştur. Bu durumda mahkemece, iflası istenen davalı şirketin ticaret sicili kaydının dosyaya celbi ile davalı şirketin ticari defterleri üzerinde ehil bilirkişi incelemesi yaptırılarak, borçlunun ödemelerini yukarıda açıklandığı şekilde genel ve sürekli şekilde tatil edip etmediği araştırılıp, varılacak uygun sonuç çerçevesinde bir karar verilmesi gerekirken, eksik inceleme sonucunda yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek hâlinde peşin harcın iadesine, 27.5.2009 tarihinde oybirliği ile karar verildi.
