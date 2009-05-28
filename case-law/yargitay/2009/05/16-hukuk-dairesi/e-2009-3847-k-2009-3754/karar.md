@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3847 E. , 2009/3754 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu olan 109 ada 242 parsel sayılı 14665,56 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altındaki hali arazi niteliğindeki yerlerden olması nedeniyle davalı Hazine adına tesbit edilmiştir. Davacılar ...,...,...,, yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın değişik bölümlerinin adlarına tescili istemiyle ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davaların kısmen kabulüne ve çekişmeli parselin uzman fen bilirkişi raporunda yeşil renkle taralı olarak gösterilen bölümünün davacı ..., kırmızı renkle taralı olarak gösterilen bölümünün davacı.....ve Mavi renkle taralı olarak gösterilen kısmının davacı .... geri kalan bölümünün ise “çayır” niteliği ile davalı Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.05.2009 gününde oybirliği ile karar verildi.
