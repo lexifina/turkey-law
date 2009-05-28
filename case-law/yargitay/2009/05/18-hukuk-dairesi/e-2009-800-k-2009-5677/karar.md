@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/800 E. , 2009/5677 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Dava ve ıslah dilekçesinde eğitim ve öğretim giderinden kaynaklanan 38.106,77 YTL. borcun 5.111,33 YTL'sinden sorumlu olmadığının tespiti istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, davacının davalı idarece istenen 38.106,77 YTL borcun 5.000 YTL’sinden, ıslah dilekçesiyle de 5.111,33 YTL’sinden sorumlu olmadığının tespitini istemiş; mahkemece, davanın kısmen kabulü ile davacının istenen borcun 5.103,39 YTL’sinden sorumlu olmadığının tespitine karar verilmiştir. Bu durum karşısında davada kendisini vekille temsil ettiren davalı yararın karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12. maddesi uyarınca, aynı tarifenin ikinci kısmının ikinci bölümü uyarınca maktu vekalet ücretine hükmedilmesi gerekirken hiç vekalet ücretine hükmedilmemiş olması doğru değilse de bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, gerekçeli kararın vekalet ücretine ilişkin üç numaralı bendinin sonuna “ Avukatlık Asgari Ücret Tarifesinin 12.maddesi uyarınca 500 YTL maktu vekalet ücretinin davacıdan alınıp davalı idareye verilmesine” ibarelerinin eklenmesi suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edenlerden davacı tarafa yükletilmesine, 28.05.2009 gününde oybirliğiyle karar verildi.
