@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/2989 E. , 2009/3762 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 151 ada 1 parsel sayılı 95.7524,07 metrekare yüzölçümündeki taşınmaz mera niteliği ile orta malı olarak sınırlandırılmıştır. Davacılar ...., ... ...,...,...ve ....,... ve Medeni Tali, yasal süresi içinde kendilerine ait olan ve uzun yıllardır kullandıkları yerlerin adı geçen mera parseli içinde ölçüldüğü iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davac.... tarafından açılan davanın esastan reddine, çekişmeli 151 ada 1 parsel sayılı taşınmazın tespit gibi mera olarak sınırlandırılmasına, diğer davacılar tarafından açılan davalara konu yerlerin dava konusu parsel dışında, tutanağı kesinleşmiş olan başka parseller içerisinde kaldığının anlaşıldığı gerekçesi ile mahkemenin görevsizliğine karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 29.05.2009 gününde oybirliği ile karar verildi.
