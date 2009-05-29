@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/2896 E. , 2009/3777 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 211 ada 25, 214 ada 14 ve 216 ada 16 parsel sayılı 8024,96, 877,80 ve 13770,85 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde eşinin kardeşi ... tarafından kendisine bağışlanan yerlerin davalı adına tespit edildiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 214 ada 14 parsel sayılı taşınmazın miras payları oranında davacının miras bırakanı ... mirasçıları adına 211 ada 25 ve 216 ada 16 parsel sayılı taşınmazların krokide (A) harfi ile gösterilen bölümlerinin yine payları oranında ... mirasçıları, (B) harfi ile gösterilen bölümlerinin ise davalı ... adına tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 29.05.2009 gününde oybirliği ile karar verildi.
