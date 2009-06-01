@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2009/6982 E. , 2009/8838 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+MÜDAHİL : ... TOPUZ MİRASÇILARI
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılardan ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 10.04.2007 gün ve 2007/4282-4875 sayılı bozma kararında özetle; "Çekişmeli taşınmazların tespit tutanaklarının edinme sebebi bölümünde dava konusu ve dava dışı 767, 768, 769, 782 ve 783 nolu parsellerin önceden bir bütün halinde 1937 tarih ...nolu vergi kaydı ile ... kızı ... ... adına kayıtlı olduğu yazılı olup, tüm bu parsellerin aynı vergi kaydına dayanılarak tespit gördüğü anlaşılmaktadır. Aynı vergi kaydına dayanılarak tespit gören bu parsellerden dava dışı 768 nolu parsel ile 782 nolu parsel ... ... adına tespit görmüş olup, halen tapuda aynı şekilde kayıtlıdır. Dava konusu 767, 769 ve 783 nolu parseller ile dava dışı 768 ve 782 nolu parsellere uygulanan ...nolu vergi kaydı doğusunda tepe okumaktadır ve vergi kaydı bu haliyle değişir sınırlıdır. Taşınmazların sınırında eylemli olarak orman bulunmaktadır. 3402 Sayılı Yasanın 20/C maddesi uyarınca vergi kaydı miktarı ile geçerlidir. Vergi kayıtları lehe olduğu kadar aleyhe de delil oluşturur. Çekişmeli 700 m2 yüzölçümündeki 769 nolu parselin dayanılan vergi kaydı miktarı kapsamında kaldığı, 767 ve 783 nolu parsellerin ise vergi kaydı miktar fazlası olduğu sabittir. Bu durumda, vergi kaydı miktar fazlasının hudutta bulunan eylemli ormandan açma yapılarak kazanılmaya çalışıldığının kabulü ile 767 ve 783 nolu parsellerin orman vasfı ile Hazine adına tesciline karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın reddine ve dava konusu 767 ve 783 parsellerin tapulama tutanaklarının iptali ile orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davacılardan ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır. Tespit tarihinden sonra yargılama sırasında yapılan ve çekişmeli taşınmazlar yönünden kesinleşmeyen orman kadastrosu ve 2/B uygulaması vardır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 01/06/2009 gününde oybirliği ile karar verildi.
