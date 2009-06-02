@@ -1,0 +1,18 @@
+(Kapatılan)17. Hukuk Dairesi 2009/1721 E. , 2009/3805 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili dava dilekçesinde, müvekkiline ait aracın davalı şirkete kasko sigorta poliçesi ile sigortalı olduğunu, araçta meydana gelen hasar bedelinin sigortalıya ödenmediğini belirterek, 7.952.00.YTL'sı tazminatın, 30.1.2008 tarihinden işleyecek ticari temerrüt faizi ile davalıdan tahsilini talep etmiştir.
+Davalı vekili, araçla meydana gelen hasarın yağsızlık susuzluk sonucu meydana geldiğini, teminat dışı olduğunu belirterek, davanın reddini savunmuştur.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre davanın kısmen kabulü ile 6.767.03.YTL'sı tazminatın, 15.5.2008 tarihinden işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Dava, kasko sigorta poliçesinden kaynaklanan tazminat istemine ilişkindir.
+Davacıya ait aracın seyir halinde iken aracın ön tampon ve sol alt kısmının taşa çarpması nedeniyle radyatörünün delindiği ve ön tampon, su radyatörü ve motor kısmında hasar meydana geldiği sabittir.
+Davalı ... vekili, aracın turbosunda meydana gelen hasarın aşınma ve eskimeden kaynaklandığı motor hasarının ise radyatörün suyunun eksik olması nedeniyle hararet yapması ve harareti kontrol edilmeden kullanılması nedeniyle meydana geldiğini savunmuştur.
+Kasko sigortası poliçesi genel şartlarının teminat kapsamını belirleyen A/1 maddesine göre, gerek hareket, gerekse durma halinde iken sigortalının veya aracı kullananın iradesi dışında araca ani ve harici etkiler neticesinde sabit veya hareketli bir cismin çarpması veya aracın böyle bir cisme çarpması, müsademesi, kişilerin kötü niyet veya muziplikle yaptıkları hareketler, aracın yanması, aracın çalınması veya çalınmaya teşebbüs sonucu oluşan tehlikeler sonucu oluşan maddi zararların bu tür sigortanın teminat kapsamında olduğu,B.5.7 maddesinde ise yağsızlık, susuzluk, donma bozukluk, eskime çürüme paslanma ve bakımsızlık nedeniyle meydana gelen zararların kasko sigorta poliçesi teminatı dışında kaldığı belirlenmiştir.
+Somut olayda radyatörü delinmiş aracın zorunluluk olmaksızın çalıştırılmasına devam edilmesinden kaynaklanan motordaki zarar TTK.’nun 1293. maddesi ve Kasko Sigortası Genel Şartlarının A.1. ve A.5.7. maddeleri uyarınca, kasko sigortası teminatı dışındadır. Mahkemece, aracın motor kısmındaki hasarın ilk taşa çarpma ile meydana gelip gelmediği,çarpma noktası ve zarar gören parçalara göre, uygun illiyet bağının olup olmadığı veya kazadan sonra zorunluluk olmaksızın yola devam edilmesi nedeniyle meydana gelip gelmediğinin tespiti için konusunda uzman İTÜ’den seçilecek bilirkişi heyetinden rapor alınarak, yola devam edilmesi nedeniyle zararın arttığının tespiti halinde bu nedenle oluşan zararların teminat dışı kaldığının kabulü ile bu kısım hasarlar ayrılarak sonucuna göre karar verilmesi gerekirken yazılı şekilde eksik inceleme ile karar verilmesi doğru görülmemiştir.
+SONUÇ:Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 2.6.2009 tarihinde oybirliğiyle karar verildi.
