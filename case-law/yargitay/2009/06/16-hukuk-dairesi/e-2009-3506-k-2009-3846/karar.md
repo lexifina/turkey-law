@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3506 E. , 2009/3846 K.
+
+"İçtihat Metni"MAHKEMESİ : KADIKÖY 1. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kaytiyle mevcudunu eksiltmek suçundan sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ... haklarında açılan davada müştekinin şikayet hakkının İİK'nun 349/6.maddesi gereğince düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma ortadan kaldırma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREGİ GÖRÜŞÜLDÜ
+Sanıklara isnat edilen suç, İİK'nun 331.maddesinde düzenlenmiştir. Yasada bu suç için öngörülen cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar borçlu sanıkların lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı süresinin dolduğu anlaşılmakla, sair yönleri incelenmeksizin hükmün İİK'nun 366.maddesi gereğince BOZULMASINA, 5320 sayılı Yasa’nın 8.maddesi ile yürürlükte bulunan 1412 sayılı CMUK’nun 322/1 ve 765 sayılı TCK’nun 102/4 ve 104/2.maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 02.06.2009 gününde oybirliğiyle karar verildi.
