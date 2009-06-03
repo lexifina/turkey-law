@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2009/6086 E. , 2009/6993 K.
+
+"İçtihat Metni"MAHKEMESİ:Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 02.05.2006 gününde verilen dilekçe ile tapu iptali tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 23.02.2007 günlü hükmün Yargıtayca incelenmesi davalı ... . vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, tapu kaydına dayalı tapu iptali ve tescil istemine ilişkindir.
+Davalılardan .davayı kabul etmiştir.Diğer davalı ... . davaya cevap vermemiş yargılamalara da katılmamıştır.
+Mahkemece dava kabul edilmiştir.Hükmü davalı ... .temyiz etmiştir.Çekişme konusu 13 parsel sayılı taşınmaz 49151 m2.dir. Dava 2.5.2006 tarihinde açılmıştır. Davının açıldığı tarihte sulh hukuk mahkemesinin görev sınırı mamelek hukukundan doğan değer veya miktarı 5.490.00 TL ile sınırlıdır. Her ne kadar davanın değeri dava dilekçesinde 200,00 YTL olarak gösterilmiş, yapılan keşifte bilirkişi de dava konusunun değerini dönümü 50.00 TL olarak ifade etmiş ise de hem dava dilekçesinde gösterilen değerin hem de bilirkişinin belirttiği dönümü 50.00 TL değerinin dava değeri olarak kabulü hayatın olağan akışına düşmez. Kısaca, yüzölçümü 49151 m2 olan taşınmazın davanın açıldığı 2.5.2006 tarihindeki değeri 5490.00 TL.nin üzerinde olduğundan mahkemece dava dilekçesinin görev noktasından reddi yerine çekişmenin esası incelenerek hüküm kurması doğru olmamış kararın bozulması gerekmiştir.SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BIOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin harcın istek halinde yatırana geri verilmesine, 3.6.2009 tarihinde oybirliği ile karar verildi.
