@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/1011 E. , 2009/7687 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacılar, davalıya haricen taşınmaz satıldığını tapu devri gerçekleşmeyince alınan kaporanın iade edildiğini ancak, davalının kaporanın tahsili için aleyhlerine icra takibi yaptığını ileri sürerek, davalıya borçlu olmadıklarının tespiti ile % 40 tazminata karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davacıların 8.000 YTL.borçlu olmadıklarının tespitine ve % 40 tazminatın davalıdan tahsiline, reddedile 7.000 YTL. üzerinden %40 kötüniyet tazminatının da davacılardan alınarak davalıya verilmesine karar verilmiş; hüküm, davacı ve davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacıların tüm davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-İİK.nun 72/5 maddesi hükmüne göre, borçluyu menfi tesbit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırsa, karşı tarafın talebi üzerine, alacaklının tazminatla mahkum edileceği belirtilmiştir. Davalı alacaklının düzenlenen satış belgesi ile icra takibi yapması davalının kötü niyetli olduğunu göstermez. Sadece alacaklının icra takibinde haksız olduğunu gösterir. Davalı alacaklının ayrıca kötü niyetli olduğu da ispatlanamamıştır. Bu durumda davalı alacaklının tazminattan sorumlu tutulması yasaya aykırıdır, bozma nedenidir. Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HUMK.nun 436/2 maddesi hükmü gereğidir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davacıların tüm, davalının diğer temyiz itirazlarının reddine, 2.bent gereğince temyiz olunan kararın hüküm başlıklı bölümünün 1.bendinin 4 satırındaki “8.000 YTL’nin %40 oranında icra-inkar tazminatının davalıdan tahsiline” ibarelerinin silinerek, hükümden çıkarılmasına yerine “%40 tazminat hükmedilmesine yer olmadığına” ibarelerinin yazılmasına, hükmün değiştirilmiş ve düzeltilmiş bu şekli ile ONANMASINA, peşin alınan temyiz harcının istek halinde iadesine, aşağıda dökümü yazılı 1.60 TL kalan davacılardan alınmasına, 4.6.2009 gününde oybirliğiyle karar verildi.
