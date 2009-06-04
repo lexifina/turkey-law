@@ -1,0 +1,19 @@
+(Kapatılan)19. Hukuk Dairesi 2008/11233 E. , 2009/5285 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekili ile ihbar olunan vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere ... kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ile davalı vek. Av. ... Karaaslan ve ihbar olunan vek. Av. ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Davacının davalı ... Tic. A.Ş.’den 16.08.2006 tarihinde 2007 model O km ... otomobili 152.446.00 YTL’ye satın aldığı konusunda uyuşmazlık bulunmamaktadır.
+Dava, ayıplı çıkan araç nedeni ile satım sözleşmesinin feshi, aracın iadesi ve satış bedelinin satış tarihinden itibaren faizi ile tahsili istemine ilişkindir.
+Davalı ... Tic. A.Ş. vekili, araçta ayıp ve kusur bulunmadığı, süresinde bir ayıp ihbarı da yapılmadığı, ayıbın gizlendiği yada aynı arızaların tekrarlandığı yolundaki iddianın ... dışı olduğunu, arızaların garanti kapsamında giderildiğini belirterek davanın reddini istemiştir.
+Dava ithalatçı firma ... ... A.Ş.'ye de ihbar edilmiş, ihbar edilen şirket vekili de davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonucunda davalının her arızada parça değişimi veya bakım yaparak davacıyı mevcut ayıp nedeni ile oyaladığından ve gerekse davanın açıldığında iki yıllık garanti süresi dolmadığından davalının zamanaşımı def’inin reddine, davacının B.K.’nun 202/1. maddesi hükmü doğrultusunda sözleşmeyi fesih ile ödediği parayı talep etme hakkının doğduğu, bu nedenle davanın kabulüne aracın davalı adına tescilinin sağlanıp fiilen davalıya teslim şartı ile 152.446.00 YTL alacağın temerrüt tarihi 27.02.2007 tarihinden itibaren değişen oranda avans faizi ile davalıdan alınıp davacıya verilmesine karar verilmiş, hüküm davalı vekili ile müdahil vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle garanti şartlarında da belirttiği gibi garanti süresi içinde kalmak kaydıyla bir yıl içinde aynı arızanın ikiden fazla tekrarlanmış olmasına, mahkemenin bedel indirimi yerine sözleşmenin feshi ile ödenen bedelin talep edilme koşulunun gerçekleştiğinin kabulünde bir isabetsizlik bulunmasına göre temyiz edenler vekillerinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Temyiz eden vekilinin faizin başlangıç tarihine yönelik temyizine gelince, yerel mahkeme kararında davacı adına kayıtlı aracın davalı adına tescilinin sağlanıp fiilen davalıya teslim edilmesi şartı ile davanın kabulüne karar verilmiş olmasına ve aracın da halen davacının elinde olduğu gözden kaçırılarak 23.02.2007 tarihini temerrüt tarihi olarak kabul ... bu tarihten itibaren faize hükmedilmesi doğru görülmemiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz edenler vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle hükmün davalılar yararına BOZULMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 625.00.-TL duruşma vekalet ücretinin, davacıdan alınarak, davalıya ödenmesine, peşin harcın istek halinde iadesine, 04.06.2009 gününde oyçokluğuyla karar verildi.
+
+-KARŞI OY YAZISI-
+
+Dava ayıplı mal bedelinin tahsiline ilişkindir. Olayda ayıp nedeniyle sözleşmenin feshi söz konusu olup, davacı , davadan önce davalıya sözleşmenin feshine ilişkin ihtar göndermiştir. Bu bakımdan, yerel mahkemenin temerrüt tarihini ,ihtarın tebliğ tarihine davalıya tanınan yedi günlük ek süre ekleyerek kabulünde bir isabetsizlik görülmediğinden yerel mahkeme kararının onanması gerektiği görüşünde olduğumuzdan ... çoğunluğun aksi yöndeki (2) nolu bentte yazılı görüşlerine katılamıyoruz. 04.06.2009
