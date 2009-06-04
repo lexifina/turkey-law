@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/2997 E. , 2009/3924 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 168 ada 106 parsel sayılı 30862,91 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim, pay satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle verasette iştiraken ... kızı ... ve 35 müştereği adına tespit edilmiştir. Davacı Hazine vekili, yasal süresi içinde çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki taşlık, kayalık, delicelik ve yer yer harnup ağaçları bulunan yerlerden olduğu iddialarına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli parselin 20.3.1995 tarihli uzman bilirkişi raporunda (A) harfi ile gösterilen bölümünün tespit gibi tespit malikleri adına, (B) harfi ile gösterilen bölümünün davacı Hazine adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.06.2009 gününde oybirliği ile karar verildi.
