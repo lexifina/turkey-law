@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3005 E. , 2009/3940 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+29.05.2008 tarihli bilirkişi raporunda 1937 tarih ve 44 tahrir numaralı vergi kaydının kapsamında kaldığı belirlenen taşınmazları komşuları ile bir arada gösterir şekilde geniş sınırlı kadastro paftasının getirtilmesi suretiyle, vergi kaydı kapsamındaki taşınmazların ve bu taşınmazları dıştan çevreleyen tüm komşu parsellerin (dere, yol vs. hudutlardan sonra gelenler de dahil olmak üzere) kesinleşme durumunu da gösterecek şekilde kadastro tutanaklarının onaylı örneklerinin, dayanağı olan kayıt ve belgelerin tesislerinden itibaren tüm tedavülleri ile birlikte getirtilip dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 09.06.2009 gününde oybirliğiyle karar verildi.
