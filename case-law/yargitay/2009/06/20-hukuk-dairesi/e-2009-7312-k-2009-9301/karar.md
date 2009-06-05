@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/7312 E. , 2009/9301 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ...Köyü, ... mevkii 116 ada 430 parsel sayılı 403,74 m² yüzölçümündeki taşınmaz, hali arazi niteliği ile Hazine adına tespit edilerek 16.03.1995’de kesinleşmiştir. Davacı dava dilekçesinde; dava konusu yeri o dönemde tapusuz olduğundan 28.09.1987 tarihli harici senetle satın alıp imar ihya ettiğini ve 30-40 yıldır zilyetliğinde bulundurduğunu bildirerek davalı adına olan tapunun iptali ile adına tescilini talep etmiştir. Mahkemece davanın kabulüne ve dava konusu 430 parselin tapusunun iptali ile davacı adına tapuya tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptal ve tescile ilişkindir.
+Dava konusu yerde 1988’de kesinleşen orman kadastrosuna göre çekişmeli yer orman tahdit hattı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; dava konusu 116 ada 430 parselin niteliği belirtilmeden davacı adına tapuya kayıt ve tesciline karar verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasında yer alan 1. paragraftaki “116 ada 430 parselin ... adına olan tapu kaydının iptali ile davacı ... Oğlu ... adına tapuya kayıt ve tesciline” cümlesi kaldırılarak; bunun yerine, “116 ada 430 parselin ... adına olan tapu kaydının iptali ile davacı ... Oğlu ... adına tarla niteliğiyle tapuya kayıt ve tesciline” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 05/06/2009 günü oybirliği ile karar verildi.
