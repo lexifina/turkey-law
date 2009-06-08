@@ -1,0 +1,18 @@
+(Kapatılan)21. Hukuk Dairesi 2009/600 E. , 2009/8216 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (iş) Mahkemesi
+
+Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılardan ..., ... ve Hiltem San.Tic.Ltd.Şti.vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davacıların yakınlarının işkazası sonucu öldüğü iddiasına dayalı maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece istemin kısmen kabulüne karar verilmiştir.
+Sosyal Güvenlik Kurumu tarafından karşılanmayan zararın ödetilmesine ilişkin davalarda (tazminat davaları) öncelikle zararlandırıcı sigorta olayının iş kazası niteliğinde olup olmadığı, haksız zenginleşmeyi ve mükerrer ödemeyi önlemek için Kurum tarafından hak sahiplerine bağlanan gelirin hükme en yakın tarihteki peşin sermaye değerinin hüküm tarihine en yakın tarihteki verilere göre belirlenen tazminattan düşülmesi gerektiği Yargıtay'ın oturmuş ve yerleşmiş görüşlerindendir.
+5510 sayılı Yasa’nın 13. maddesinde İş kazasının 4 ncü maddesinin birinci fıkrasının (a) bendi ile 5 nci madde kapsamında bulunan sigortalılar bakımından bunları çalıştıran işveren tarafından, o yer yetkili kolluk kuvvetlerine derhal ve Kuruma en geç kazadan sonraki üç işgünü içinde iş kazası ve meslek hastalığı bildirgesi ile doğrudan ya da taahhütlü posta ile bildirilmesinin zorunlu olduğu, iş kazasının işverenin kontrolü dışındaki yerlerde meydana gelmesi halinde bu sürenin iş kazasının öğrenildiği tarihten başlayacağı, Kuruma bildirilen olayın iş kazası sayılıp sayılmayacağı hakkında bir karara varılabilmesi için gerektiğinde, Kurumun denetim ve kontrol ile yetkilendirilen memurları tarafından veya Bakanlık İş Müfettişleri vasıtasıyla soruşturma yapılabileceği, 5510 sayılı Yasa’nın 20 nci maddesinde ise iş kazasına bağlı nedenlerden dolayı ölen sigortalının hak sahiplerine gelir bağlanacağı bildirilmiştir.
+Somut olayda iş kazası olduğu iddia olunan olayın Sosyal Güvenlik Kurumuna bildirilip bildirilmediğinin, Kurumca işkazası olarak kabul edilip edilmediğinin mahkemece araştırılmadığı anlaşılmaktadır. Kurumca hak sahiplerine gelir bağlanabilmesi için öncelikle zararlandırıcı olayın iş kazası niteliğince olup olmadığının tespiti ön sorundur. İş kazasının tespiti ile ilgili ihtilaf Sosyal Güvenlik Kurumunun hak alanının doğrudan ilgilendirmekte olup tazminat davasında kurum taraf değildir.
+Yapılacak iş; öncelikle SGK'dan olayın kuruma bildirilip bildirilmediğinin, bildirilmiş ise işkazası olarak kabul edilip edilmediğini sormak bildirilmemiş ise davacılara iş kazasını Sosyal Güvenlik Kurumuna ihbarda bulunmak, olayın Kurumca iş kazası olarak kabul edilmemesi halinde Sosyal Güvenlik Kurumuna ve hak alanını etkileyeceğinden işverenler aleyhine “iş kazasının tespiti” davası açması için önel vermek, tespit davasını bu dava için bekletici sorun yaparak çıkacak sonuca göre, olayın Kurumca iş kazası olduğunun kabul edilmesi halinde ise davacılara Kuruma müracaat ederek iş kazası sigorta kolundan ölüm geliri bağlanması için önel vermek ve çıkacak sonuca göre bir karar vermektedir.
+O halde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre öteki itirazların incelenmesine şimdilik yer olmadığına, temyiz harcının istek halinde temyiz eden davalılara iadesine, 08.06.2009 gününde oybirliğiyle karar verildi.
