@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/11217 E. , 2009/5458 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit-istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere ... kağıdı gönderilmişti. Belli günde davacılar vek.Av.... ... ile davalı şirket yetkilisi ... ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan davalı şirket yetkilisi ve davacılar avukatının sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili, müvekkillerinin davalı şirketten Nisan 2005 yılından beri inşaat malzemesi alımı yaptıklarını, alım satım ilişkisinde önceden çek ve bonolar verildiğini, davalıya 95.000 TL ödeme yapılmasına rağmen teslim alınan malın 85.000 TL tutarında olduğunu, buna rağmen davalının elinde bulunan 10.000 TL ve 22.000 TL tutarlı iki adet bonoyu icra takibine koyduğunu ve icra yolu ile 37.289 TL tahsil ettiğini iddia ederek borçlu olmadıklarının tespitini ve 37.289 TL’nin istirdadını talep ve dava etmiştir.
+Davalı savunmasında, iddianın asılsız olduğunu ve mal tesliminin yapıldığını beyan ederek davanın reddini istemiştir.
+Mahkemece, davalının mal teslimini kanıtlayamadığı gerekçesiyle davanın benimsenen bilirkişi raporuna göre kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davalı tarafın malzeme teslimini kanıtlayamadığı gözetilerek mahkemece yazılı şekilde karar verilmesinde bir isabetsizlik bulunmamasına göre davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacılar yararına takdir edilen 625.00.-TL duruşma vekalet ücretinin, davalıdan alınarak, davacılara ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 08.06.2009 gününde oybirliğiyle karar verildi.
