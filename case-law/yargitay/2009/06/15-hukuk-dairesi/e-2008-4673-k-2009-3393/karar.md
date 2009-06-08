@@ -1,0 +1,14 @@
+(Kapatılan)15. Hukuk Dairesi 2008/4673 E. , 2009/3393 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hüküm taraf vekillerince temyiz edilmiş, davacı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı ... İnş.Tic. ve San.A.Ş. temsilcisi Müslüm Yılmaz .... Davalılar vekili gelmedi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı temsilcisi Müslüm Yılmaz dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, kesin hesap alacağının tahsili istemine ilişkindir. Mahkemece davanın kısmen kabulüne dair verilen karar taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı şirket yetkilisinin tüm, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-492 Sayılı Harçlar Kanunu’nun 13/j maddesinde genel bütçeye dahil idarelerin bu Kanunun 1 ve 3 sayılı tarifelerine giren bütün işlemleri harçtan muaf tutulmuştur. Davalı... Genel Müdürlüğü 22.12.2005 tarihli ve 5436 sayılı Yasa’nın 12. maddesi ile değiştirilen 1 sayılı cetvelde 40. sırada genel bütçe kapsamındaki kamu idareleri arasına alındığından tüm yargı harçlarından muaftır. Bu sebeple, davalı idareden harç alınmaması gerekirken, harçla sorumlu tutulması doğru olmamıştır. Hükmün bu yönden bozulması gerekmekte ise de; düşülen bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/VII. maddesi gereğince kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda (1.) bendde yazılı nedenlerle davacının tüm, davalının diğer temyiz itirazlarının reddine, (2.) bent uyarınca kabulüyle mahkeme kararının hüküm kısmı ikinci bendinin tamamının karardan çıkartılarak yerine “Harçlar Yasası’nın 13/j maddesine göre davalı idare harçtan muaf olduğundan harç alınmasına yer olmadığına” cümlesinin yazılmasına, yine kararın altıncı bendinin tamamının karar metninden çıkartılarak yerine “davacı tarafından yatırılan 6,07 TL peşin harcın karar kesinleştikten sonra istek halinde davacıya verilmesine” cümlesinin yazılmasına, kararın değiştirilen bu şekli ile DÜZELTİLEREK ONANMASINA, Yargıtay duruşmasında vekille temsil olunmayan davalı yararına vekâlet ücreti takdirine yer olmadığına, aşağıda yazılı bakiye 8,80 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 22.12.2005 gün ve 5436 sayılı Kanunla değişik 5018 sayılı Kanun uyarınca davalı idare genel bütçeye dahil kuruluşlardan olduğundan harç alınmasına yer olmadığına, 08.06.2009 gününde oybirliğiyle karar verildi.
