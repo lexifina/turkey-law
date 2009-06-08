@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/2342 E. , 2009/4022 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Tespit dayanağı Mayıs 1325 tarih 11 nolu, Mayıs 1325 tarih 13 nolu, Mayıs 1325 tarih 14 nolu tapu kayıtlarının iktisap sebeplerini de gösterir şekilde tesisinden itibaren tüm tedavüllerinin (birbirini okur ve okunaklı şekilde), tapu kaydının oluşumuna ilişkin belgelerin, varsa haritalarının celbi ile dosyasına konulması, ayrıca kadastro sırasında revizyon görüp görmedikleri araştırılarak, varsa revizyon gördükleri parsellerin tespitlerinin kesinleşip kesinleşmediğini de gösterecek şekilde kadastro tutanaklarının onaylı örneklerinin,
+2- Davacı dayanağı Haziran 1943 tarih 2 nolu tapu kaydının, iktisap sebebini de gösterir şekilde tesisinden itibaren tüm tedavüllerinin (birbirini okur ve okunaklı şekilde), tapu kaydının oluşumuna ilişkin belgelerin, varsa haritasının celbi ile dosyasına konulması, ayrıca kadastro sırasında revizyon görüp görmediğinin varsa revizyon gördüğü parsellere ait tespitlerin kesinleşip kesinleşmediğinin araştırılarak, bu parsellere ait onaylı tutanak örneklerinin,
+3- Selendi Asliye Hukuk Mahkemesi'nin 1983/69 esas, 1987/137 karar sayılı dava dosyalarının celbi ile dosyasına konulmasına ve bu noksanlıklar tamamlandıktan sonra temyiz incelenmesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.06.2009 gününde oybirliğiyle karar verildi.
