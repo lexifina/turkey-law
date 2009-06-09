@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/2744 E. , 2009/6247 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde Kamulaştırma Yasasının 17. maddesi gereğince tescil istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde ..., ..., ... ve ...ş’ı hasım göstererek dava konusu ... köyü 3238 parselle ilgili kamulaştırma işlemlerinin kesinleştiğini ileri sürerek 2942 sayılı Kamulaştırma Yasasının 17. maddesi gereğince 1260 m2’lik kısmında irtifak hakkı tesis ve tescili istemiş; yargılama esnasında tapu maliklerinden ... davaya dahil edilmiştir. Mahkemece diğer davalılara kamulaştırma evrakı usulüne uygun olarak tebliğ edilmiş ise de, dahili davalı ... ’ın tapuda iştirak halinde malik olduğu, iştirak halindeki maliklerin mülkiyet bakımından taşınmazın tamamında mülkiyet hakkı bulunduğu, davanın kabulü halinde kararın infazının mümkün bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+2942 sayılı Kamulaştırma Yasasının 14. maddesi gereğince kamulaştırılan taşınmazın paydaşları arasında zorunlu dava arkadaşlığı bulunmamaktadır. Bu durumda mahkemece adlarına dava açılan paydaşlar açısından anılan Yasanın 17. maddesindeki şartların oluşup oluşmadığı araştırılarak oluşacak sonuç doğrultusunda hisseleri oranında karar verilmesi gerekirken, yerinde olmayan gerekçe ile davanın reddine karar verilmiş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 09.06.2009 gününde oybirliğiyle karar verildi.
