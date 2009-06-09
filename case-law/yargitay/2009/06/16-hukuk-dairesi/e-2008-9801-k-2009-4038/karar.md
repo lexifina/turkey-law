@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/9801 E. , 2009/4038 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında, kooperatif üyeliğinden ihraç hakkındaki genel kurul kararının iptali istemine ilişkin dava sonucunda verilen hükmün, Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden SS. ... Konut Yapı Kooperatifi vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelen tarafın yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davacı vekili, davalı kooperatifin üyeliğinden haksız olarak ihraç edildiğini ileri sürerek, bu kararın iptalini talep ve dava etmiştir. Davalı kooperatif vekili, davanın hak düşürücü sürede açılmadığını ve ihraç kararının yerinde olduğunu savunmuştur. Mahkemece, davacıya gönderilen ihtarnamelerin ve buna göre ihraç kararının usulüne uygun olmadığı gerekçesiyle, davanın kabulüne, ihraç kararının iptaline karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.60 TL. onama ilam harcının temyiz eden taraftan alınmasına, 09.06.2009 gününde oybirliği ile karar verildi.
