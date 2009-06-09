@@ -1,0 +1,6 @@
+(Kapatılan)14. Hukuk Dairesi 2009/3973 E. , 2009/7169 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalılar aleyhine 18.06.2007 gününde verilen dilekçe ile hasılat kira sözleşmesinden kaynaklanan işletilmeyen döneme ilişkin fazla ödenen kira parasının istirdatı istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 14.10.2008 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ... Tur. Otelcilik ve Tic. A.Ş ile duruşmasız temyizi davalı ... Tur. İnşat. Yaz. ve Tic. A.Ş tarafından istenilmekle, tayin olunan 09.06.2009 günü için yapılan tebligat üzerine temyiz eden davalı ... A.Ş vekili Av. ... ile davalı Galeri A.Ş vekili Av. ... geldi. Karşı taraf gelmedi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. ... karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 09.06.2008 tarihinde oybirliği ile karar verildi.
