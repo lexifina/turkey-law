@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/2910 E. , 2009/4071 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vs. vekili Avukat ... ve ... vs. vekili Avukat ... ile aleyhine temyiz istenilen Hazine vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davacı Akçatekir Belediye Başkanlığı davada kendisini vekille temsil ettirdiği halde gerekçeli karar asile tebliğ edilmiştir. 7201 sayılı Tebligat Kanunun 11. maddesi uyarınca, vekil vasıtasıyla takip edilen işlerde tebligatın vekile yapılması zorunludur. Dosya içinde davacı idare vekillerine hükmün tebliğine ilişkin bilgi ve belge bulunmamaktadır. Vekile tebligat yapılmış ise buna ilişkin belgelerin dosya içinde konulması, yapılmamış ise yöntemince vekile tebligat yapılarak temyiz süresinin beklenmesi, bundan sonra temyizen incelenmek üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09.06.2009 gününde oybirliğiyle karar verildi.
