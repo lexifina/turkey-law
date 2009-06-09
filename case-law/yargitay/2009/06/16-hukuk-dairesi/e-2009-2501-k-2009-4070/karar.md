@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/2501 E. , 2009/4070 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen Hazine vekili Avukat ... geldi. Gelen tarafın yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 130 ada 139 parsel sayılı 15.929,70 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı Hazine, yasal süresi içinde çekişmeli taşınmazın çalılık ve meşelik vasfında olduğu, zilyetlikle mülk edinme koşullarının oluşmadığı iddialarına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli taşınmazın çalılık ve meşelik vasfıyla ... adına tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 625.00 TL. vekalet ücretinin davalı taraftan alınarak, kendisini duruşmada vekil ile temsil ettiren davacı Hazineye verilmesine 09.06.2009 gününde oybirliği ile karar verildi.
