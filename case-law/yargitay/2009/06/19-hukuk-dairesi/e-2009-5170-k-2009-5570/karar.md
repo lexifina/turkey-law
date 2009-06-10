@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/5170 E. , 2009/5570 K.
+
+"İçtihat Metni"Mahkemesi :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalılardan ... vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili üçüncü bir kişiye ait taşınmazın satışından sonra düzenlenen sıra cetvelinin hatalı olduğunu, takip giderlerinin önce ödenmesi gerekirken bunun gözden kaçırıldığını, davalılardan ... ve ...’nın icra takibine girişmediklerini, taşınmazın müşterek borçluya değil, üçüncü bir kişiye ait olduğunu ve tasarrufun iptali davası açtıkları için taşınmaz üzerine haciz koydurduklarını, takiplerinin ilama dayalı olması nedeniyle İcra ve İflas Kanunu’nun 100 üncü maddesi uyarınca ... tarafından girişilen takipten önceki tarihi almaları gerektiğini ileri sürerek sıra cetvelinin iptaline karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili, müvekkilinin alacağının ilama dayalı olduğunu, borçluya karşı tasarrufun iptali davası açtıklarını ve aciz vesikası aldıklarını, davacının alacağının işçi alacağı olmayıp, iş kazasına dayalı tazminat alacağı olduğunu bildirerek davanın reddi gerektiğini savunmuştur.
+İcra Mahkemesince davacının alacağının 03.03.2000 tarihinde açılan dava sonunda alınmış ilama dayalı olduğu ve haczinin 14.12.2006 günü konulduğu; davalının alacağının ise 24.09.2001 tarihinde açılan dava sonunda alınmış ilama dayalı olduğu ve haczinin 17.10.2007 günü konulduğu, diğer davalıların ise icra takibine girişmedikleri gerekçesiyle sıra cetvelinin iptaline karar verilmiş; hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nun 366.maddesi uyarınca ONANMASINA, 10.06.2009 gününde oybirliğiyle karar verildi.
