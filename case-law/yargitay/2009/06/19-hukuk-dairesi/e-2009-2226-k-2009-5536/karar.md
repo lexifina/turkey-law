@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/2226 E. , 2009/5536 K.
+
+"İçtihat Metni"
+Davacı ... Ev Gereçleri Tic. San. A.Ş. vek. Av. ... tarafından ...olarak açılan ve müdahilleri 1-T.C. ... Bankası A.Ş. vek. Av. ... Cıngallıoğlu 2-... Bankası A.Ş. Vek. Av. ... 3-Vergi Dairesi olan dava hakkında Kayseri Asliye Ticaret Mahkemesinden verilen 07/05/2008 ... ve 2008/32-2008/194 sayılı hükmün onanmasına ilişkin Dairemizin 06.11.2008 ... ve 7541-10644 sayılı ilamına karşı müdahillerden T.C. ... Bankası A.Ş. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, 1947 yılında aile işletmesi olarak kurulan firmanın 1996 yılında anonim şirkete dönüştüğünü, dayanıklı tüketim malları, ev, araç ve gereçleri ile züccaciye satışı yapan 1.250.000 TL sermayeli bir şirket olduğunu, şirket ana merkezi önündeki ... süreli inşaat nedeniyle diğer esnaflar gibi işinin etkilendiğini, 2007 yılında yüklü bir stok maliyetine girdiğini ve ekonomik krizin etkisiyle düşük kar marjıyla satışlar yapmak zorunda kaldığını, şirket imkanlarını ... Mobilya Ltd. Şti.’ne kullandırılması ve bu şirkete kefil olunması nedeniyle borca batık hale geldiğini, ekli iyileştirme projesi ile mali güçlükten çıkabileceğini belirterek iflasın 1 yıl süreyle ertelenmesine karar verilmesini talep ve dava etmiştir.
+Mahkemece, erteleme talebinde bulunan şirketin borca batık durumda olduğu, mali durumunu iyileştirme ümidinin bulunduğu, projenin ciddi ve inandırıcı olduğu, ürün tedariki ve işletme sermayesi sorununun bulunmadığı gerekçesiyle iflasın bir yıl süreyle ertelenmesine karar verilmiş, hüküm ... Bankası, ... Bankası A.Ş. ve Vergi Dairesi tarafından temyiz edilmiştir.
+Dairemizin onama kararı üzerine ... Bankası vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, 10.06.2009 gününde oybirliğiyle karar verildi.
