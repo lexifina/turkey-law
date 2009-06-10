@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/7642 E. , 2009/9585 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki aplikasyonun iptali davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, davacının ... olduğu Şubat 1983 tarih 30 numaralı tapu kapsamında kalan...Merkez, ... mevkiinde bulunan taşınmazın 1949 yılında kesinleşen orman kadastro sınırları dışında olduğu halde, 1986 yılında yapılan orman kadastrosu sırasında hatalı aplikasyon nedeniyle orman sınırı içinde gösterildiğini bildirerek aplikasyon işleminin iptalini istemiştir. Mahkemece, tapuda paydaş olan ... ... tarafından açılan, davacının da müdahil olduğu Kadastro Mahkemesinin 1996/14 sayılı dosyasında, çekişmeli taşınmazın eylemli orman olduğu belirlenerek davanın reddine karar verildiği ve hükmün 20. Hukuk Dairesinin 2005/12246 sayılı dosyasıyla onandığı belirlenerek davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapuya dayalı olarak açılan aplikasyonun iptali istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 1949 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1986 yılında yapılıp 22.10.1987 tarihinde ilan edilen aplikasyon ve 2896 Sayılı Yasa ile değişik 7. Maddesi gereğince herhangi bir nedenle sınırlaması yapılmamış ormanlarda orman kadastrosu ve 2/B uygulaması vardır. Genel arazi kadastrosu işlemi 1990 yılında kesinleşmiş, dayanılan tapu kaydı herhangi bir parsele revizyon görmemiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve özellikle keşif sonucu düzenlenen bilirkişi raporunda, taşınmazın eylemli biçimde orman olduğu saptandığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 10/06/2009 gününde oybirliği ile karar verildi.
