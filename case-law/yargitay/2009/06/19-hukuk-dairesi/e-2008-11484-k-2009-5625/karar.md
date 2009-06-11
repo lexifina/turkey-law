@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/11484 E. , 2009/5625 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere ... kağıdı gönderilmişti. Belli günde davacılar vek. Av. ... ... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili, müvekkili Sim-Pet Ltd. Şti.’nin Bingöl Belediyesi’nin 2005 yılında açtığı şehrin temizliği ihalesini aldığını, işe ortak olmak isteyen davalının davacı şirket yetkilisi ... ...’u sıkıştırarak bir adet bono aldığını, bonoda iki imza bulunmasını fırsat ... davalının sahte kaşe yaptırarak şirketi borçlu gösterdiğini, senedin adi ortaklık ilişkisinin teminatı olduğunu, taraflar arasında borç doğuracak bir ilişki bulunmadığını ileri sürerek müvekkillerinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevabında, temizlik ihalesi ile ilgili sözleşmede senedin teminat senedi olduğuna ilişkin bir ibare yer almadığını, senedin davacıya verilen borç paranın karşılığı olarak düzenlendiğini, zorla senet imzalatılmadığını belirterek davanın reddini istemiştir.
+Mahkemece senedin teminat olarak verildiğini davacının ispat edemediği, tehdit ve baskı sonucu düzenlendiğine ilişkin delil sunulmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna ... bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 11.06.2009 gününde oybirliğiyle karar verildi.
