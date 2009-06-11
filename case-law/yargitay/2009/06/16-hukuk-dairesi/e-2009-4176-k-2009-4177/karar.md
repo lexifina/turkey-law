@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4176 E. , 2009/4177 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 127 ada 6 parsel sayılı 5804,60 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına, 487 ada 1 parsel sayılı 6060,85 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeniyle Hazine adına tespit edilmiştir. Davacı, ... yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine ve paylaşmaya dayanarak taşınmazların adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda 487 ada 1 sayılı parsel ile ilgili davanın dava dosyasından ayrılarak ayrı bir esasa kaydına, 127 ada 6 sayılı parsel hakkındaki davanın kabulüne, 6 parsel sayılı taşınmazın tespitinin iptali ile davacı adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Temyize konu olan 127 ada 6 parsel sayılı taşınmaz davalı ... adına tespit edilmiş olup ... tarafından davalı aleyhine açılan davada Hazine taraf olmadığı gibi Hazine adına tespit edilen taşınmaza yönelik dava yönünden temyizi kabil bir karar da verilmemiştir. Davalı Hazine’nin temyize konu 127 ada 6 parsel yönünden taraf sıfatı bulunmadığından temyiz inceleme isteminin REDDİNE, 11.06.2009 gününde oybirliği ile karar verildi.
