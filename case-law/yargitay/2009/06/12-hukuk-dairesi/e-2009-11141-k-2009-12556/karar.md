@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2009/11141 E. , 2009/12556 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İzmir 7. İcra Hukuk Mahkemesi
+TARİHİ : 03/12/2008
+NUMARASI : 2008/1054-2008/1330
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+T.T.K.’nun 688/6.maddesi gereğince senette tanzim yerinin yazılı olması gereklidir. Aynı kanunun 689/son maddesine göre ise, tanzim edildiği yer gösterilmeyen bir bononun, tanzim edenin ad ve soyadı yanında yazılı olan yerde tanzim edilmiş sayılacağı hükme bağlanmıştır. Tanzim yeri olarak idari birim adı (kent, ilçe, bucak, köy gibi) yazılması yeterli olup ayrıca adres gösterilmesi zorunlu bulunmamaktadır. Senette bulunması zorunlu olan tanzim yeri ve tanzim edenin adresi senet keşidecisi için geçerli olup, T.T.K.’nun 614.maddesi hükmüne göre, kimin için taahhüt altına girmiş ise tıpkı onun gibi senetteki borçtan sorumlu olan avalistlerin adreslerinin senette yazılı olması hali yukarıda açıklanan zorunluluğu gidermez.Somut olayda, takip dayanağı bonolarda TTK.nun 688/6. maddesi uyarınca tanzim yeri bulunmadığı gibi, aynı kanunun 689/son maddesine uygun biçimde bonoları tanzim eden borçluların ad ve soyadı yanında yazılı bir idari birim adının bulunmadığı anlaşılmaktadır. Bu durumda, tanzim yeri belirlenmeyen bu belgeler T.T.K.’nun 688/6.maddesi gereğince kambiyo senedi vasfında bulunmamaktadır. Hukuk Genel Kurulu’nun 02.10.1996 gün ve 1996/12-5 sayılı kararı ile de benimsendiği üzere İİK.nun 170/a-2. maddesi gereğince bu husus icra mahkemesince res’en nazara alınarak takibin iptaline karar verilmesi gerekirken bu hususun göz ardı edilerek şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 11.06.2009 gününde oybirliğiyle karar verildi.
