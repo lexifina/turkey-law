@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4252 E. , 2009/4245 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 21, 29, 106; 107 ada 6, 70, 90; 109 ada 2 parsel sayılı 2287.55, 3724.81, 1479.41, 8064.99, 1871.09, 345.48 ve 4619.06 metrekare yüzölçümündeki taşınmazlar irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle verasette iştirak şeklinde ..., ... ve ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu ayrıca zilyetlikle mülk edinme şartlarının gerçekleşmediği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişme konusu 101 ada 21, 29, 106; 107 ada 6, 70, 90 ve 109 ada 2 sayılı parsellerin tespit maliki Halime’nin payı mirasçıları olan diğer tespit maliklerine verilerek 1/2 hissesinin ..., 1/2 hissesinin ... adına tesciline karar verilmiş; hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.06.2009 gününde oybirliği ile karar verildi.
