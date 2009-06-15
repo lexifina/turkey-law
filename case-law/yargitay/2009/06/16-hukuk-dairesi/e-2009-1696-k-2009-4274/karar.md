@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/1696 E. , 2009/4274 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosyanın incelenmesi sonucunda, geri çevirme kararı gereklerinin eksiksiz olarak yerine getirilmediği görülmüştür.
+1- Davacı taraf dayanağı olan K.Evvel 1932 tarih kaydının geldi kaydı olan Eylül 1299 tarih 10 nolu tapu kaydının tesisinden itibaren tüm tedavüllerinin Tapu Kadastro Genel Müdürlüğü Tapu Arşiv Dairesi Başkanlığından getirtilerek dosyasına konulması,
+2- Davacı taraf dayanağı olan K.Evvel 1932 tarih 6 no lu tapu kaydının geldi kaydı olan Eylül 1299 tarih 10 nolu tapu kaydı ve tedavüllerinin Kadastro sırasında revizyon görüp görmediği, revizyon görmüş ise tespitin kesinleşip kesinleşmediği araştırılarak varsa revizyon gördükleri parsellere ait onaylı tutanak örneklerinin ve mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile, Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin,
+3- Çekişmeli taşınmazlara komşu 119 ada 2, 3 sayılı parseller ile, çekişmeli taşınmazın güney komşusu olan, 123 adada yer alan taşınmaza ait parsel numarası belirlenerek bu taşınmazın ve çekişmeli taşınmazın batı komşusu olan 120 adada yer alan taşınmaza ait parsel numarası belirlenerek bu taşınmazın kadastro tespitlerinin kesinleşip kesinleşmediği belirtilecek şekilde tutanaklarının onaylı örneği ile varsa dayanakları kayıt ve belgelerin celbi ile dosyasına konulması, bundan böyle geri çevirme kararı gereklerinin eksiksiz olarak yerine getirilmesi hususunda gereken özenin gösterilmesi ve temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın GERİ ÇEVRİLMESİNE, 15.06.2009 gününde oybirliğiyle karar verildi.
