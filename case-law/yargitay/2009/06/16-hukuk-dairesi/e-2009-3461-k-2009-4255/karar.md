@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3461 E. , 2009/4255 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 10. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ...’ın İİK’nun 338/1, 5237 sayılı TCK’nun 51/1-b maddeleri gereğince 3 ay hapis cezasıyla cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+İİK’nun 74.maddesindeki "Mal beyanı, borçlunun gerek kendisinde ve gerek üçüncü şahıslar yedinde bulunan mal ve alacak ve haklarında borcuna yetecek miktarın nevi ve mahiyet ve vasıflarını ve her türlü kazanç ve gelirlerini ve yaşayış tarzına göre geçim membalarını ve buna nazaran borcunu ne suretle ödeyebileceğini yazı ile veya şifahen icra dairesine bildirmesidir." şeklindeki düzenleme dikkate alındığında, sanığın 08.11.2007 tarihli mal bildiriminde borcu ne şekilde ödeyeceğini belirtmemesi nedeniyle mal bildirimi geçersizdir. Hal böyle olunca isnat edilen suçun oluşmadığı gözetilmeksizin sanığın beraati yerine cezalandırılmasına karar verilmesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 15.06.2009 gününde oybirliğiyle karar verildi.
