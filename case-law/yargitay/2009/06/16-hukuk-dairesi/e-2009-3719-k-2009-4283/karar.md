@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3719 E. , 2009/4283 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 113 ada 3 ve 116 ada 5 parsel sayılı 168.63 ve 277,97 metrekare yüzölçümündeki taşınmazlardan, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle 113 ada 3 sayılı parsel davalı ..., 116 ada 5 sayılı parsel davalı ... adına tesbit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal ve taksim yapılmadığı iddiasına dayanarak taşınmazların 1/2 payının adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli 113 ada 3 sayılı parselin 1/2 payının davalı ... ve kalan 1/2 payının davacı ... murisi Abdullah mirasçıları adına, 116 ada 5 sayılı parselin 1/2 payının davalı Dünyamil ve kalan 1/2 payının davacı ... murisi ... mirasçıları adına payları oranında tesciline karar verilmiş; hüküm, davacı ... vekili tarafından yargılama giderleri yönünden temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.06.2009 gününde oybirliği ile karar verildi.
