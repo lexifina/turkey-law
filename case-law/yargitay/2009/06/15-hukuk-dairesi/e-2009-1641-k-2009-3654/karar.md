@@ -1,0 +1,15 @@
+(Kapatılan)15. Hukuk Dairesi 2009/1641 E. , 2009/3654 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Sulh Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan takibe itirazın iptâli ve takibin devamı istemine ilişkindir. Mahkemece davanın kısmen kabulüne dair verilen karar davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle icra takibinin 1.980,00 TL alacağa 05.03.2007 takip tarihinden itibaren %27 oranını aşmamak koşuluyla değişen oranlarda avans faizi uygulanarak yürütüleceğinin tabii bulunmasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davacı, iş bedelinden 2.000,00 TL’sini tahsil ettiği halde bu miktarı düşmeksizin alacağın tamamı üzerinden icra takibinde bulunmuş ve yapılan ödemeyi kabul edip bu kısımdan vazgeçmesi nedeniyle davanın 2.000,00 TL’lik bölümü reddedilmiştir. Davacı, bu kısımla ilgili icra takibinde haksız olduğu gibi, kötü niyetli de olduğundan İİK’nın 67/II. maddesi gereğince kötü niyet tazminatı ile sorumlu tutulması gerekirken talep edilmesine rağmen bu konuda herhangi bir karar verilmemiş olması doğru olmadığı gibi, tahsilat makbuzlarına göre 181,20 TL keşif masrafı davalı yanca yapıldığı halde davacının yaptığı yargılama giderlerine dahil edilip paylaştırılmaması da usul ve yasaya aykırı bulunmuştur. Hükmün bu sebeplerle bozulması gerekmekte ise de, yapılan bu hataların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
+
+SONUÇ: Yukarıda (1.) bendde yazılı nedenlerle davalının diğer temyiz itirazlarının reddine, (2.) bent uyarınca kabulü ile mahkeme kararının hüküm kısmı 2. madde ikinci satırında reddine kelimesinden sonra gelmek üzere “İİK’nın 67/II. maddesi gereğince 800,00 YTL kötü niyet tazminatının davacıdan alınarak davalıya verilmesine” cümlesinin yazılmasına, 6. madde ikinci satırındaki “gideri” kelimesinden sonra gelen “181,20 YTL keşif avansının” rakam ve kelimelerinin karardan çıkarılmasına, aynı satırda toplam kelimesinden sonra gelen “257,20” ve üçüncü satırında “hesaplanan” kelimesinden sonra gelen “195,70” rakamlarının karar metninden çıkarılarak yerlerine sırasıyla “76,00” ve “32,00” rakamlarının yazılmasına ve 7. madde olarak “davalı tarafından keşif avansı olarak yatırılıp harcınan 181,20 YTL yargılama giderinden davanın reddolunan kısmı üzerinden hesaplanan 105,20 YTL’sinin davacıdan alınarak, davalıya verilmesine, kalan yargılama giderinin davalı üzerinde bırakılmasına” cümlesinin ilave edilmesine kararın değiştirilen ve ilave edilen bu şekli ile DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 84,50 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 16.06.2009 gününde oybirliğiyle karar verildi.
