@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/8361 E. , 2009/9995 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, 06.05.2005 günlü dilekçesinde ... Köyü 359 sayılı parselin orman sınırı içinde kalan bölümünün tapusunun iptalini ve orman niteliği ile Hazine adına tesciline karar verilmesini istemiştir.
+Mahkemece davanın kısmen kabulüne, 359 parselin (A) ile işaretli 2025 m2 bölümünün tapusunun iptali ve orman niteliği ile Hazine adına tesciline, (B) harfli orman sınırı dışında kalan bölümünün tapu maliki davalı ... üzerinde bırakılmasına karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, kesinleşen tahdide göre açılan tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 24.04.2003 tarihinde ilan edilip kesinleşen 6831 Sayılı Yasaya uygun yapılan orman kadastrosu vardır. Genel arazi kadastrosu 1969 yılında yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın uzman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada (A) harfli bölümün orman tahdidi içinde, (B) harfli bölümün orman tahdidi dışında kalan yerlerden olduğu belirlenerek hüküm kurulmuş olmasında bir isabetsizlik bulunmamaktadır. Nevar ki; dava, ... Köyü 359 parsel için açılmış olup, tüm araştırmalar ... Köyü 359 parsel hakkında yapılmış olmasına rağmen hükmün 1. maddesinde ... Köyü yerine ... Köyü yazılmış olması yerinde değil ise de, maddi hataya dayandığı anlaşılan bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hükmün 1. maddesindeki "... Köyü" sözcükleri hükümden çıkartılarak; bunun yerine, "... Köyü" yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. Maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 16/06/2009 günü oybirliği ile karar verildi.
