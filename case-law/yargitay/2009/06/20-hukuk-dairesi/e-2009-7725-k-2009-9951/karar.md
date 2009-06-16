@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/7725 E. , 2009/9951 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi bir kısım davalılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... İlçesi...Köyü 179 ada 103 parsel sayılı 16738m2 yüzölçümündeki taşınmaz ... ve ...; 108 parsel sayılı 2914.18 m2 yüzölçümündeki taşınmaz, ...; 109 parsel sayılı 3461.71 m2 yüzölçümündeki taşınmaz ..., ... ve ...; 110 parsel sayılı 5290.71 m2 yüzölçümündeki taşınmaz ... ... ve ...; 111 parsel sayılı 5353.08 m2 yüzölçümündeki taşınmaz ...; 127 parsel sayılı 6311.87m2 yüzölçümündeki taşınmaz, ...; 134 parsel sayılı 4028.55 m2 yüzölçümündeki taşınmaz, ... ve ...; 135 parsel sayılı 2350.90 m2 yüzölçümündeki taşınmaz, ... ve ...; 137 parsel sayılı 4464.12 m2 yüzölçümündeki taşınmaz, ... ve ...; 138 parsel sayılı 4335.30 m2 yüzölçümündeki taşınmaz, ... ... ve ...; 140 parsel sayılı 4073.94 m2 yüzölçümündeki taşınmaz, ...; 141 parsel sayılı 5925.52 m2 yüzölçümündeki taşınmaz, ... ve ...; 143 parsel sayılı 3732.91 m2 yüzölçümündeki taşınmaz, ..., ... ve ...; 144 parsel sayılı 1241.42 m2 yüzölçümündeki taşınmaz, ...; 160 parsel sayılı 2332.77 m2 yüzölçümündeki taşınmaz, ... ... ... ve ...; 161 parsel sayılı 687.48 m2 yüzölçümündeki taşınmaz, ...; 162 parsel sayılı 647.30 m2 yüzölçümündeki taşınmaz, ..., ... ve ...; 163 parsel sayılı 1340.34 m2 yüzölçümündeki taşınmaz, ... ve 166 parsel sayılı 855.34 m2 yüzölçümündeki taşınmaz, ... ... ... ve ... adlarına bahçe niteliğinde belgesizden kazandırıcı zaman aşımı zilyetliği nedeniyle tespit edilmiş; Orman Yönetimi çekişmeli yerlerin orman sayılan yerlerden oldukları iddiası ile dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonucunda
+
+Orman Yönetiminin davalarının kabulü ile çekişmeli taşınmazların tamamının orman niteliğinde Hazine adına tescillerine karar verilmiş; bu karar bir kısım davalılar vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve özellikle keşif sonucu düzenlenen bilirkişi raporunda, taşınmazların eylemli biçimde orman olduğu saptandığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 16.06.2009 gününde oybirliği ile karar verildi.
