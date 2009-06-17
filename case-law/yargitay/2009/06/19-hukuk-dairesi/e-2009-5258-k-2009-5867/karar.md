@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2009/5258 E. , 2009/5867 K.
+
+"İçtihat Metni"Mahkemesi :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili dava dışı borçlu şirketin, üçüncü kişi ... Türk AŞ.ndeki alacaklarının dağıtımı için düzenlenen sıra cetvelinde üst sıraya alınan davalı ... Med. Paz. .... İlet. Hizm. Tic. Ltd. Şti.nin haczinin 12.09.2007 tarihinde olmasına rağmen, alacağın daha sonraki tarihte doğduğunu, oysa müvekkilinin haczinin alacağın doğduğu 28.12.2007 günü konulduğunu, bu tarihte kendi hacizlerinden başka haciz bulunmadığını, ileride doğacak alacağa haciz konulamayacağını ileri sürerek sıra cetvelinin iptaline karar verilmesini talep ve dava etmiştir.
+İcra Mahkemesince aralarında süregelen iş ilişkisi bulunması halinde takip borçlusunun üçüncü kişiden alacaklı olması kuvvetle muhtemel bulunduğundan, davalı yanca yapılan müstakbel alacak haczinin geçerli sayılacağı; uygulanan ihtiyati hacizler arasında ilk önce kesin hacze dönüşenin davalının haczi olduğu ve sıra cetvelinin düzenlenmesinde birinci haciz ihbarnamesinin tebliğ tarihinin dikkate alınmasında hukuka aykırı bir yön bulunmadığı gerekçesiyle şikâyetin reddine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan İcra Mahkemesi kararının İİK’nun 366.maddesi uyarınca ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 17.06.2009 gününde oybirliğiyle karar verildi.
