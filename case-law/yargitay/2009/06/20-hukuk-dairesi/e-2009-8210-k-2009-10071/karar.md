@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/8210 E. , 2009/10071 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+1983 yılında yapılan kadastro sırasında İlemin Köyü 646 ve 647 parsel sayılı sırasıyla 7.375 m2 ve11.125 m2 yüzölçümündeki taşınmazlar, 210/2 yazım numaralı vergi kaydı uygulanarak zeytinlik ve tarla niteliği ile ... ... adına tespit edilmiş, itirazsız kesinleşmiştir..Davacı ..., çekişmeli 646 ve 647 parsel sayılı taşınmazları tespit maliklerinden satın aldığı, orman sayılmayan yerlerden oldukları, orman sınırları dışına çıkarılması istemiyle dava açmıştır. Mahkemece, dava konusu taşınmazların 19.11.1975 tarihinde ilan edilerek kesinleşen orman tahdit haritası içinde kaldığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yörede 1744 sayılı yasa hükümlerine göre yapılıp 19.11.1975 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2. madde uygulaması , daha sonra 3302 Sayılı Yasa hükümlerine göre yapılıp 22.01.2008 tarihinde ilan edilerek kesinleşen aplikasyon ve 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada 19.11.1975 tarihinde ilan edilerek kesinleşen orman tahdit haritası içinde kalan yerlerden olduğu, davacı tarafından 6831 sayılı yasanın 11. maddesinde düzenlenen hak düşürücü süreler içinde dava açılmadığından tahdidin kesinleştiği, 22.1.2008 tarihinde ilan edilen aplikasyon çalışmaları sırasında da ilk tahdit haritasına uyulduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 17/06/2009 gününde oybirliği ile karar verildi.
