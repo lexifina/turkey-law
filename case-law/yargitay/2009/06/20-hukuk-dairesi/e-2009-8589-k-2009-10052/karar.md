@@ -1,0 +1,19 @@
+(Kapatılan)20. Hukuk Dairesi 2009/8589 E. , 2009/10052 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVALILAR : ..... VD.
+KATILAN DAVACI : HAZİNE
+
+Taraflar arasındaki tapu iptali tescil ve elatmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+1979 yılında yapılan kadastro sırasında ... Köyü 168 parsel sayılı 20.000 m2 yüzölçümündeki taşınmaz, senetsiz ve belgesizden tarla niteliği ile ..... adına tespit ve tescil edilmiş, paylaşım yoluyla davalılara geçmiştir. Davacı ..., çekişmeli taşınmazın bir bölümünün kesinleşen orman tahdit haritası içinde kaldığından tahdit içinde kalan kesiminin tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tescili, davalı kişinin el atmasının önlenmesi istemiyle dava açmıştır. Hazine, aynı yöndeki istemle davaya katılmıştır. Mahkemece, Orman Yönetiminin davasının reddine, Hazinenin davasının kısmen kabulüne, dava konusu taşınmazın tapu kaydının iptal edilerek (A) ile işaretlenen bölümünün kayıt maliki üzerinde bırakılmasına, (B) ile işaretlenen kesimin 2/B niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm Orman Yönetimi ve Hazine tarafından temyiz edilmiştir.
+Dava, kesinleşen orman sınırı içinde kalan taşınmazın tapu kaydının iptali tescil ve elatmanın önlenmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 3116 Sayılı Yasaya göre 1939 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1744 Sayılı Yasaya göre 26/03/1982 tarihinde ilanı yapılıp dava tarihinde kesinleşen aplikasyon ve 2 madde uygulaması ile 3302 Sayılı Yasaya göre 21/04/2003 tarihinde ilanı yapılıp dava tarihi itibariyle kesinleşen 2/B madde uygulaması bulunmaktadır.
+1-Orman Yönetiminin temyiz itirazları yönünden;
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi kurulu tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada (B) ile işaretlenen bölümünün 1939 yılında yapılıp kesinleşen 3116 tahdit haritası içinde iken 21.4.2003 tarihinde ilan edilip kesinleşen aplikasyon ve 2/B madde uygulaması sırasında Hazine adına orman rejimi dışına çıkarıldığı anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi gerekmiştir.
+2- Katılan davacı Hazinenin temyiz itirazlarına gelince;
+Orman Yönetiminin çekişmeli taşınmazın bir bölümünün kesinleşen tahdit içinde kaldığından tahdit içinde kalan kesiminin tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tescili ve davalının elatmasının önlenmesi istemiyle dava açtığı, Hazine de aynı yöndeki istemle davaya katıldığı ve çekişmeli taşınmazın (B) ile işaretlenen kesiminin kesinleşen 2/B haritası içinde kaldığı belirlendiği halde mahkemece el atmanın önlenmesi istemi hakkında olumlu veya olumsuz bir karar verilmemiştir. Temyize konu dosyada ve Hazine tarafından açılıp kesinleşen Seyitgazi Asliye Hukuk Mahkemesinin 2004/132 Esas -2005/90 karar sayılı dosyasında uzman orman bilirkişileri tarafından kesinleşmiş tahdit haritası ile 2/B haritasına dayalı olarak yöntemince yapılan uygulama ve araştırma sonucu taşınmazın (B) ile işaretlenen bölümünün 2/B alanı içinde kaldığı belirlenerek, bu kesimin tapu kaydının iptaline karar verildiğinden Hazinenin diğer temyiz itirazlarının reddi ile hükmün el atmanın önlenmesi istemi yönünden bozulmasına karar verilmiştir.
+SONUÇ: 1) Yukarıda 1.bentte açıklanan nedenlerle davacı ... Yönetiminin temyiz itirazlarının REDDİNE,
+2) Yukarıda 2. bentte açıklanan nedenlerle katılan davacı hazinenin diğer temyiz itirazlarının reddi ile hükmün elatmanın önlenmesi istemi yönünden BOZULMASINA, 17.06.2009 günü oybirliğiyle karar verildi.
