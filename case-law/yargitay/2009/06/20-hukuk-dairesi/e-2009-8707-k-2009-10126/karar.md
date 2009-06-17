@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2009/8707 E. , 2009/10126 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali-tescil ve elatmanın önlenmesi davasından dolayı Yerel Mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 02/03/2009 gün ve 2009/1771-336 sayılı ilamıyla düzeltilerek onanmasına karar verilmiş, süresi içinde davacı Hazine vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+
+Dairemiz kararı, karar düzeltme dilekçesinde değinilen hususlara cevap teşkil edecek nitelikte olduğu gibi, usul ve yasaya da uygun bulunduğundan davacı Hazinenin esasa ilişkin karar düzeltme isteminin reddi gerekmiştir. Ancak, Hazine tarafından yapılan yargılama giderinin 1447.84.- YTL. olduğu ve davanın kabul ve red oranına göre 360.00.-YTL. yerine yargılama giderinin 1.280.00.-YTL. olarak kabulü ile 80.00.-YTL. olarak davalılardan alınmasına karar verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, Dairenin düzeltilerek onama kararının kaldırılmasına ve yerel mahkeme kararının düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; Dairenin 02.03.2009 tarih ve 2009/1771-3326 sayılı düzeltilerek onama kararının KALDIRILMASINA, yerel mahkemenin 02.07.2008 günlü kararının hüküm fıkrasının 6. bendinin hükümden çıkarılarak bunun yerine 6. bent olarak "Davacı tarafından yapılan toplam 1447,84.- YTL. yargılama giderinden davanın kabul ve red oranına göre hesaplanan 360.00.-YTL'nin davalılardan alınarak davacıya verilmesine" cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA 17/06/2009 gününde oybirliği ile karar verildi.
