@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3536 E. , 2009/4408 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 210 ada 362 parsel sayılı 256940,46 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altındaki yerlerden olduğundan bahisle davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Müdahil ..., dava konusu taşınmazın bir kısmının kendisine ait olduğu iddiası ile kazandırıcı zamanaşımı zilyetliğine dayanarak davaya müdahale etmiştir. Mahkemece yapılan yargılama sonunda davaların kabulüne, çekişmeli taşınmazın kadastro tespitinin iptali ile 24.04.2008 tarihli bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 9739.24 metrekarelik bölümünün davacı, (B) harfi ile gösterilen 1647,66 metrekarelik bölümünün müdahil davacı adına, kalan bölümünün ise davalı Hazine adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.06.2009 gününde oybirliği ile karar verildi.
