@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4117 E. , 2009/4435 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 151 ada 9 parsel sayılı 33651,33 metrekare yüzölçümündeki taşınmaz, tapu kaydına dayanılarak davalılar ..., ..., ..., ..., ..., ... ve ... adlarına paylı olarak, 151 ada 11 parsel sayılı 7404,51 metrekare yüzölçümündeki taşınmaz tapu kaydına dayanarak davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde Hazine adına tapuda kayıtlı olup 151 ada 10 parsel olarak tespit edilen taşınmazın yüzölçümünün eksik ölçüldüğü iddiasına dayanarak dava açmıştır. Mahkemece, yapılan yargılama sonunda 151 ada 9 parsel yönünden, açılan davanın reddine, 151 ada 11 parsel yönünden açılan davanın kabulü ile; çekişmeli taşınmazın kadastro tespitinin iptaline, 26.09.2008 tarihli bilirkişi rapor ve krokisinde (A) harfi ile gösterilen bölümün 151 ada 10 sayılı parsele ilave edilmek sureti ile Hazine adına, kalan bölümün davalı adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.06.2009 gününde oybirliği ile karar verildi.
