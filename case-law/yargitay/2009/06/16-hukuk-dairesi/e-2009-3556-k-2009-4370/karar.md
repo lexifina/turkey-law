@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3556 E. , 2009/4370 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 103 ada 9, 107 ada 130, 110 ada 4 ve 117 ada 88 parsel sayılı 193.57, 4500.88, 374.50 ve 324.20 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... adına tespit edilmiştir. Davacı Hazine vekili yasal süresi içinde çekişmeli taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu, davalı yararına edinme koşullarının oluşmadığı iddialarına dayanarak dava açmıştır. Yargılama sırasında ... çekişmeli 117 ada 88 parsel sayılı taşınmazın kendisine ait olduğu iddiasına dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda Hazinenin davasının reddine, müdahilin davasının kabulüne; çekişmeli 117 ada 88 parsel sayılı taşınmazın müdahil ... adına, 103 ada 9, 107 ada 130 ve 110 ada 4 parsel sayılı taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.06.2009 gününde oybirliği ile karar verildi.
