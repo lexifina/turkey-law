@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2009/8276 E. , 2009/10295 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davacı ... Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için, Yargıtay’ca incelenmesine gerek görülen bir kısım belge ve dosyalar istendiği halde, Daire kararı gereği yerine getirilmemiştir. Temyiz incelemesinin ve dolayısıyla yargılamanın geciktirilmemesi için, istenen belge dosyaların titizlikle getirtilip dosyasına eklenmesi gerekmektedir. Bu cümleden; bu kez incelenmesine gerek görülen;
+1- Çekişmeli Kapu ... Köyünde 1953 yılında yapıldı anlaşılan genel arazi kadastrosunda çekişmeli 333 sayılı parselin bulunduğu alanın ne gibi işlem gördüğü, tapulama harici bırakılmışsa ne olarak bırakıldığı sorulup, taşınmazın bulunduğu yeri gösterir genel arazi kadastro paftasının,
+2- Çekişmeli 333 sayılı parselin tapuya tescil edildikten sonra genel kadastroda düzenlenen paftasına kayıt edilip edilmediği sorularak, çekişmeli parseli diğer kadastro parseli ile birlikte gösteren ve genel kadastroda fotogometri yöntemiyle düzenlenen 1/5000 ölçekli paftasının,
+3- Çekişmeli taşınmazın tesciline ilişkin Sulh Ceza Mahkemesinin 25.02.1959 gün ve 1958/109-24 sayılı dosya aslının (Sulh Ceza Mahkemesi tescil kararı veremeyeceğinden mahkeme ismi yanlış olabilir, mahkemesi ya Sulh Hukuk Mahkemesi yada Asliye Hukuk Mahkemesi olabilir)ve bu karar suretinde sözü edilen çekişmeli taşınmazın orman kadastrosu sınırları dışında bırakılmasına ilişkin Asliye Hukuk Mahkemesinin 11.03.1958 gün ve 92 karar sayılı dosya aslının yada dosya aslı bulunamayacak olursa nedenleri açıklanarak kesinleştirilmiş mahkeme kararları onaylı suretleri ile var ise eki olan bilirkişi krokilerinin getirtilerek dosyasına eklenmesi (dosyaya getirtilen Tapu Sicil Müdürlüğünün tescil dosyasında sadece karar ve ekli ... bilirkişi rapor v krokisi suretlerinin bulunduğu görülmüştür),
+4- Dava dosyası keşfe katılan ... bilirkişi ve orman bilirkişiye yöntemince yeminleri hatırlatılıp verilerek, çekişmeli parselin genel kadastroda düzenlenen paftasındaki yerini komşu kadastro parselleri ve orman sınır hattı ile birlikte ölçeğine uygun olarak gösteren krokisinin düzenlettirilip dosyasına eklenmesi,
+Ayrıca, dava dosyasının H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın Yerel Mahkemeye Gönderilmesine 18/06/2009 günü oybirliği ile karar verildi.
