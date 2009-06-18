@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4118 E. , 2009/4436 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 115 ada 18 ve 19 parsel sayılı 66742,01 ve 58198,34 metrekare yüzölçümündeki taşınmazlar, devletin hüküm ve tasarrufu altında bulunan yerlerden olmaları nedeniyle davalı Hazine adına tespit edilmiştir. Davacılar ... ve ..., yasal süresi içinde tapu kaydına dayanılarak adlarına tespit edilen 5 ve 6 sayılı parsellerin tapu kayıt miktarından eksik ölçüldüğü, eksik bölümün Hazine adına tespit edilen taşınmazlar içerisinde kaldığı iddiasına dayanarak dava açmışlardır. Mahkemece, yapılan yargılama sonunda davaların kabulüne, çekişmeli taşınmazların kadastro tespitlerinin iptali ile 115 ada 18 parsel sayılı taşınmazın davacı ..., 115 ada 19 parsel sayılı taşınmazın ... mirasçıları adına miras payları oranında tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.06.2009 gününde oybirliği ile karar verildi.
