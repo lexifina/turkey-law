@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/3600 E. , 2009/8367 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, ihtiyaç kredisi borçlusu davalı ... ile kefili olan annesi ...'ın 3 aylık kredi taksitini ihtara rağmen ödemediklerini, yapılan icra takibine itiraz edildiğini ileri sürerek itirazın iptali ile inkar tazminatını talep etmiştir.
+Davalı ..., kredi kartı borcunu ödeyemeyince banka tarafından bir kefil istenip borcun taksitlendirileceğinin bildirildiğini,annesini kefilolarak getirdiğini, kredi kartlarını bankaya teslim edip hesabı kapattığını, kredi çektiğini bilmediğini savunarak davanın reddini dilemiştir.
+Mahkemece, mükerrer takip yapıldığına dayanılarak davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davalının 2 adet kredi kartı borcunu ödeyemeyince banka tarafından kredi kartı borcunun kapatılması için destek kredisi verildiği, verilen paranın kredi kartı borcu için yapılan icra dosyasına aktarıldığı, cüzi bir kısmının açık kalması nedeniyle bu takibin derdest göründüğü, bu arada kredi kartı borcunun ödenmesi için verilen kredi taksitlerinin ihtara rağmen 2007/ 8-9 ve ıo. aylarının ödenmediğini, yapılan icra takibine itiraz edilmesi üzerine eldeki davanın açıldığı tüm dosya kapsamı ile sabittir. Davalının kredi kartı borçlarını ödememesi nedeniyle aleyhine yapılan takip ile bu borcu kapatabilmesi için aldığı kredi taksitlerinin ödenmemesi nedeniyle yapılan takip ayrı ayrı takipler olup mükerrer takip yapıldığından söz edilmesine imkan yoktur.Hal böyle olunca mahkemece davacının iddiaları ve davalının savunmalarının değerlendirilmesi suretiyle ve 4822 sayılı yasa ile değişik 4077 sayılı yasanın 10 maddesi uyarınca asıl borçluya başvurmadan kefilden borcun ifasının istenemeyeceği de gözetilerek sonucuna göre hüküm kurulması gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozma sebebidir.
+SONUÇ:, Yukarıda açıklanan nedenlerden dolayı temyiz edilen hükmün davacı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, 18.6.2009 gününde oybirliğiyle karar verildi.
