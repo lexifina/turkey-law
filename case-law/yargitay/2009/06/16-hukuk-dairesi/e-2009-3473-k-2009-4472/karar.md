@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3473 E. , 2009/4472 K.
+
+"İçtihat Metni"MAHKEMESİ : ISPARTA İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...’ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının düzelterek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suç 2001 yılında işlenmiş olup, şikayetin yapıldığı 14.02.2007 tarihi itibarıyla İİK’nun 347.maddesinde öngörülen üç aylık ve her halde bir yıllık hak düşürücü şikayet sürelerinin geçtiği, bu nedenle müştekinin şikayet hakkının düşürülmesi yerine sanığın beraatine karar verilmesi isabetsiz olduğundan hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılama yapılmasını gerektirmediğinden hüküm fıkrasından “Sanığın üzerine atılı suçun unsurlarının oluşmadığı anlaşıldığından sanığın beraatine” kısmının çıkarılarak, yerine "İİK’nun 347.maddesinde öngörülen 3 aylık şikayet süresi geçtikten sonra şikayette bulunulduğu anlaşılmakla, müştekinin şikayet hakkının düşürülmesine" yazılmak suretiyle hükmün 5320 sayılı Kanun’un 8.maddesi gereğince yürürlükte olan 1412 sayılı CMUK’un 322.maddesi uyarınca istem gibi düzeltilerek ONANMASINA, 22.06.2009 gününde oybirliği ile karar verildi.
