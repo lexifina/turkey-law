@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4748 E. , 2009/4523 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 337 ada 42 ve 44 parsel sayılı 1.948,32 ve 3.355,46 metrekare, yüzölçümündeki taşınmazlar devletin hüküm ve tasarrufu altındaki yerlerden olması, 337 ada 43 parsel sayılı 2.917,28 metrekare yüzölçümündeki taşınmaz ise sit alanı içerisinde kalması nedeniyle davalı Hazine adına tespit edilmiştir. Davacı, yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli 337 ada 43 sayılı parselin davacı adına tesciline, taşınmazın 1.derece doğal sit alanında kaldığının beyanlar hanesinde gösterilmesine, 337 ada 42 ve 44 sayılı parsellere ilişkin davanın reddi ile bu taşınmazların tespit gibi davalı Hazine adına tesciline karar verilmiş; hüküm, davacı ... ve davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 22.06.2009 gününde oybirliği ile karar verildi.
