@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2009/4626 E. , 2009/4496 K.
+
+"İçtihat Metni"...ile ... arasındaki dava hakkında, Ankara 21.Asliye Hukuk Mahkemesi’nden verilen 18.03.2008 gün ve 2007/265 Esas, 2008/73 Karar sayılı hükmün, Daire’nin 17.03.2009 gün ve 2008/3056 Esas, 2009/1494 Karar sayılı kararı ile onanmasına karar verilmişti. Süresi içinde taraf vekillerince kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, asıl davada 4.750.01 YTL asıl alacak ve işlemiş faiz yönünden, birleştirilen davada ise 418.54 YTL asıl alacak ve işlemiş faiz yönünden istemde bulunmuş; mahkemece, asıl davada 4.750.01 YTL asıl alacak ve 1.678.33 YTL işlemiş faiz toplamı 6.428.34 YTL’na, birleştirilen davada 418.54 YTL asıl alacak ve 37.08 YTL işlemiş faiz toplamı 456.62 YTL’na hükmedilmiştir.
+21.7.2004 tarihli Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile HUMK.nun 427/5, 440/III-1. maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2009 tarihinden itibaren 8.510.00. YTL’na çıkarılmıştır. Mahkeme hükmü anılan tarihten sonra incelenmekle, davacı vekilinin reddedilen kısma ilişkin, davalı vekilinin ise kabul edilen kısma ilişkin karar düzeltme dilekçelerinin REDDİNE, peşin alınan harcın istek halide karar düzeltme isteyen davalıya geri verilmesine 22.6.2009 tarihinde oybirliğiyle karar verildi.
