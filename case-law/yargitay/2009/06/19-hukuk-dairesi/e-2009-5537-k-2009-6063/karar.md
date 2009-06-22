@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2009/5537 E. , 2009/6063 K.
+
+"İçtihat Metni"
+Davacı ... vek.Av.... ile davalı ... vek.Av.... arasında görülen dava hakkında İzmir 3. Asliye Ticaret Mahkemesinden verilen 06.12.2007 ... ve 461-745 sayılı hükmün onanmasına ilişkin Dairemizin 27.02.2009 ... ve 7357-1565 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, takdiren 170.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 22.06.2009 gününde oybirliğiyle karar verildi.
