@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3448 E. , 2009/4469 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 9. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanıklar ..., ..., ..., ... ve ...’nin ayrı ayrı beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma talepli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suçun oluşabilmesi için tacirin fiili olarak ticareti terk etmesi ve bu durumu onbeş günlük süre içerisinde kayıtlı olduğu ticaret siciline bildirmemesi gerekmektedir. Fiili durumun araştırılarak, borçlu şirketin yetkili temsilcileri de belirlenmek suretiyle, şirketin ticareti gerçekten terk edip etmediği yönünde zabıta araştırması yaptırılarak ve Vergi Dairesi Müdürlüğünden mükellefliğinin devam edip etmediği sorularak sonucuna göre sanıkların hukuki durumlarının takdir edilmesi gerekirken eksik inceleme ve farklı gerekçe ile sanıkların beraatlerine karar verilmesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 22.06.2009 gününde oybirliğiyle karar verildi.
