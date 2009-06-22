@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4482 E. , 2009/4485 K.
+
+"İçtihat Metni"MAHKEMESİ : DENİZLİ 1. İCRA MAHKEMESİ
+
+Alacaklılarını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanıklar ... ve ...’in ayrı ayrı İİK’nun 331.maddesi gereğince 6 ay hapis cezasıyla cezalandırılmalarına karar verilmiş, hüküm yasal süresi içerisinde sanıklar vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma ve ortadan kaldırma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suç, İİK’nun 331.maddesinde düzenlenmiştir. Yasada bu suç için öngörülen cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar borçlu sanıkların lehine olan 765 sayılı TCK’nun 102/4 ve 104/2.maddelerinde öngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı süresinin dolduğu anlaşılmakla, sair yönleri incelenmeksizin hükmün İİK’nun 366.maddesi gereğince BOZULMASINA, 5320 sayılı Yasa’nın 8.maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 322/1 ve 765 sayılı TCK’nun 102/4. ve 104/2.maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 22.06.2009 gününde oybirliğiyle karar verildi.
