@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2009/4736 E. , 2009/4553 K.
+
+"İçtihat Metni"Davacı vekilinin 1.558.58.YTL'nin davalılardan tahsili amacıyla açtığı dava hakkında İzmir Sulh Hukuk Mahkemesinin 28.11.2007 gün ve 2005/1516-2007/131 sayılı kararı ile davanın kabulü ile 1.558.58.YTL'nin davalılardan tahsiline dair verilen karar davalı ... Aş: vekilinin temyiz istemi üzerine Dairenin 2.2.2009 gün ve 2009/4-2009/332 karar sayılı kararı ile düzeltilerek onanmasına karar verilmişti. Süresi içinde davacı tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+07.10.2004 tarih, 25606 sayılı Resmi Gazetede yayınlanan ve 01.06.2005 tarihinde yürürlüğe giren 5236 sayılı Kanun ile HUMK'nun 427/5-440/III l.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2009 tarihinden itibaren 8.510,00 YTL.' sına çıkarılmıştır. Mahkeme hükmü anılan tarihten sonra incelenmekle davacı vekilinin karar düzeltme isteminin reddine karar vermek gerekmiş; ancak, sigorta şirketi yönünden dava tarihinden itibaren faiz uygulanması için hükmün düzeltilerek onanmasına dair verilen kararda "ve 5.08.2005 dava tarihinden işleyecek" yazılması gerekirken 5.5.2008 dava tarihinden yazılması maddi hata niteliğinde bulunduğundan ilamın sonuç bölümünde yazılı 'faiz başlangıcının "5.8.2005 dava tarihinden işleyecek" şeklinde düzeltilmesine, karar düzeltme peşin harcının istek halinde geri verilmesine 23.6.2009 tarihinde oybirliği ile karar verildi.
