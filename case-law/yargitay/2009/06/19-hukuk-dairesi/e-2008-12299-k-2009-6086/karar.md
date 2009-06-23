@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/12299 E. , 2009/6086 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davacı vekilince duruşmasız, davalı vekilince de duruşmalı olarak temyiz edilmesi üzerine ilgililere ... kağıdı gönderilmişti. Belli günde davacı vekili Av. M. ... ... ile davalı vek. Av. ... ...'nin gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, faturaya dayalı mal bedelinin ödenmemesi nedeni ile yapılan takibe vaki itirazın iptali istemine ilişkindir.
+Davalı vekili, davacı tarafından gönderilen bir kısım malların ayıplı olduğunu, ayıplı malların bedelinin tenkis edilmesi sonucunda davacı şirkete borçlarının kalmadığını belirterek davanın reddi gerektiğini savunmuştur.
+Mahkemece toplanan deliller, alınan bilirkişi raporu ve tüm dosya kapsamına göre takip ve fatura konusu malların davalıya teslim edildiğini, davalının yasal sürede ayıp ihbarında bunmadığı ve mal bedelinin de ödenmediği gerekçesiyle davanın kısmen kabulüne, davalının icra takibine yaptığı 17.280.06 YTL’ye yönelik itirazının iptaline,takibin bu miktar üzerinden yasal faizi ile devamına, fazlaya yönelik istemin reddine, 6.912.02 YTL inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan taraflar yararına takdir edilen 625.00.-TL duruşma vekalet ücretinin, birbirlerinden alınarak, yekdiğerine ödenmesine, aşağıda yazılı onama harcının temyiz edenlerden davalıdan alınmasına, davacının fazla yatırdığı peşin harcının istek halinde iadesine, 23.06.2009 gününde oybirliğiyle karar verildi.
