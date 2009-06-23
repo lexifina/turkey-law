@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/6667 E. , 2009/8711 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı belediyenin kendi bünyesinde oluşturduğu Toplumsal Dayanışma Merkezi (TODEM) aracılığı ile ...'da oturan ve ekonomik durumu yerinde olmadığı için dersaneye gidemeyen öğrenciler arasında kendi kriterlerine göre yarışma düzenlediğini, sınavda başarılı olan bir kısım öğrencileri dersanelerine gönderdiğini, kendilerinin de projeye destek kapsamında en uygun şartlarda eğitim hizmeti vermeyi taahhüt ettiklerini, asgari fiyat belirlediklerini, çeşitli toplantı ve ihtarlarına rağmen davalının 1.819.751,44 YTL olan borcunu ödemediğini, şimdilik 250.000 YTL'nin tahsili amacı ile davalıya karşı takip başlattıklarını, davalının itiraz ettiğini ileri sürerek itirazın iptaline %40 tazminatın tahsiline karar verilmesini istemiştir.
+Davalı, başlatılan kampanyaya davacının hiçbir ücret talep etmeksizin gönüllü olarak katılıp hizmet verdiğini, aralarında sözleşme kurulmadığını, ihale açılmaksızın böyle bir işin yapılmasının mümkün olmadığını savunarak davanın reddini dilemiştir.
+Mahkemece, 619 öğrenciye karşılıksız olarak hizmet verilmeksizin hayatın olağan akışına ters düşeceği gerekçe gösterilmek ve bilirkişi raporu esas alınmak suretiyle davanın 247.800 YTL üzerinden kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, bu davasında davalının başlattığı kampanya doğrultusunda gönderilen öğrencilere belirlediği asgari fiyat üzerinden hizmet verdiğini, hizmet bedelinin ödenmediğini ileri sürerek talepte bulunmuş, davalı ise sözleşme ilişkisini inkar etmiştir. Bu durumda sözleşme ilişkisinin varlığı ve gönderilen öğrencilere ne miktar üzerinden ücret ödeneceğinin ispatı davacıya aittir. Davacı, bu yöndeki iddialarını ispat edemediği gibi davalıya gönderdiği 8.3.2006 tarihli yazısında ve tarihsiz "Teşekkür" başlıklı yazısında gönderilen dar gelirli öğrencilere ücretsiz ve gönüllü olarak hizmet verdiğini, bu tür projeleri hiçbir ücret talep etmeksizin sürdürmek arzusu içerisinde olduğunu beyan etmiştir. Bu beyanları kendisini bağlar. Hal böyle olunca davalının bu beyanları karşısında davanın reddine karar verilmesi gerekirken, yazılı gerekçe ile kabulü usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Açıklanan nedenle temyiz olunan kararın davalı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, 23.6.2009 gününde oybirliğiyle karar verildi.
