@@ -1,0 +1,21 @@
+(Kapatılan)14. Hukuk Dairesi 2009/4619 E. , 2009/7850 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 16.02.2006 gününde verilen dilekçe ile gayrimenkul satış vaadi sözleşmesine dayalı tapu iptali ve tescil, birleşen davada ise davacı ... tarafından gayrimenkul satış vaadi sözleşmelerinin iptali istenmesi üzerine yapılan muhakeme sonunda; asıl davanın ispat edilemediğinden reddine, birleşen davanın kabulüne dair verilen 02.12.2008 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı/birleşen dava davalısı ... ile duruşmasız temyizi davalı/davacı ... tarafından istenilmekle, tayin olunan 23.06.2009 günü için yapılan tebligat üzerine temyiz eden davacı/davalı vekili Av.... ile karşı taraftan davalı/Davacı ... vekili Av.... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. ... karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, 10.10.2005 tarihli biçimine uygun düzenlenmiş taşınmaz satış vaadi sözleşmesine dayalı tapu iptali ve tescil istemine ilişkindir.
+Davalılardan ..., taşınmaza hükmen mirasbırakanı Salih Arifoğlu’nun malik olduğunu, davada dayanılan sözleşmenin muvazaalı düzenlendiğini, davanın reddini savunmuştur.
+Diğer davalılar, savunmada bulunmamışlardır.
+Birleşen davada davalı ve davacı ..., satış vaadi sözleşmesinin muvazaalı yapıldığını, 07.06.2001 ve 10.10.2005 günlü satış vaadi sözleşmelerinin iptalini istemiştir.
+Mahkemece, asıl dava reddedilmiş, birleşen dava kabul edilerek dava konusu sözleşmelerine iptaline karar verilmiştir.
+Hükmü, davacı ve birleşen davanın davalısı ... ile davalı ve davacı ... temyiz etmiştir.
+1-Gerçekten, kaynağını Türk Medeni Kanununun 22. maddesinden alan taşınmaz satış vaadi sözleşmeleri iki tarafa borç yükleyen sözleşme türlerinden olup, mülkiyeti devir borcu yüklenen satıcı edimini yerine getirmezse edimin hükmen yerine getirilmesi vaat alacaklısı tarafından açılan davada istenebilir.
+Kural olarak, taşınmaz satış vaadi sözleşmelerinin satış amacı ile değil muvazaalı olarak yapıldığının savunulması her zaman olanaklıdır. Kısaca ifade etmek gerekirse; muvazaa, irade ile beyan arasında kasten yaratılmış aykırılıktır. Böyle bir savunma ileri sürülmüşse, mahkemenin dayanılan sözleşmedeki tarafların gerçek ve müşterek amaçlarını Borçlar Kanununun 18. maddesi hükmünden yararlanarak açıklığa kavuşturması gerekir.Zira, bu gibi durumlarda taşınmaz satış vaadi sözleşmesinin ivazlı (bedel karşılığı) yapıldığı değil, bağış amaçlı veya mirasçıların bazılarından mal kaçırmak amacı ile yapıldığı kabul edilir. Böyle olunca da uyuşmazlıkta 01.04.1974 tarihli ve 1/2 sayılı Yargıtay İçtihadı Birleştirme Kararı uygulama yeri bulur.
+Bu durumda birleşen davada sözleşmedeki gerçek amacın mirasçılardan mal kaçırmak olduğu ve sözleşmenin muvazaa ile illiyetli bulunduğu ve sözleşmelerin iptali birleşen davada talep edildiğinden mahkemece gerçek amacın belirlenebilmesi için satış vaadi sözleşmesi yapılmak üzere davalı ...’a vekaletnamenin verildiği 23.01.2001 tarihindeki murisin yaşı, fiziki ve genel ... durumu, aile koşulları ve ilişkileri, elinde bulunan mal varlığının miktarı, temlik edilen malın tüm mal varlığına oranı, murisin temlikle elde edilecek satış bedeline ihtiyaç durumu ve bu bedelin makul kalacak bir sınırda olup olmadığı araştırılmalı, birleşen davadaki istem hakkında sonucuna uygun bir hüküm kurulmalıdır.
+Yukarıda değinilen hususlar gözardı edilerek yasaya uygun düşmeyen ve uygulamada yeri olmayan bazı düşünceler ile eksik inceleme ve araştırma sonucu yazılı olduğu şekilde hüküm kurulması doğru görülmediğinden karar bozulmalıdır.
+2-Yukarıdaki bozma nedenine göre birleşen davanın davacısı ...’ın avukatlık ücretine yönelik temyiz itirazlarının şimdilik incelenmesi gerekmemiştir.
+ONUÇ: Temyiz olunan kararın yukarıda (1). bentte açıklanan nedenle BOZULMASINA, (2). bent gereğince birleşen davanın davacısı Şükriy
+...’ın temyiz itirazlarının incelenmesine şimdilik yer olmadığına, 625.00TL. Yargıtay duruşma vekalet ücretinin davalılardan alınarak asıl davanın davacısı ...’e verilmesine, peşin yatırılan temyiz harcının istek halinde yatıranlara iadesine, 23.06.2009 tarihinde oybirliğiyle karar verildi.
