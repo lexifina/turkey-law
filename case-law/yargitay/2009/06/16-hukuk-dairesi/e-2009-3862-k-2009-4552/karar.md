@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3862 E. , 2009/4552 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava dilekçesi ekinde bulunan “Toprak İskan Müdürlüğü” başlıklı ve 15 adet taşınmazla ilgili olduğu anlaşılan belge fotokopisinde sayılan taşınmazların iskanen ...’e dağıtılıp dağıtılmadığı bu taşınmazlar hakkında tapu kayıtları oluşup oluşmadığı, tapu kayıtları varsa kadastro sırasında revizyon görüp görmediklerinin araştırılması, ilgili birimlerden alınacak cevapların ve varsa tesis ve tedavülleri ile birlikte getirtilecek tapu kayıtlarının,
+2- Yukarıda sözü edilen belgedeki listenin 10. sırasında yer alan Köyönü mevkili taşınmaza ilişkin tapu kaydı mevcut olupta, bu tapu kaydı kadastro sırasında revizyon görmüş ise revizyon gördüğü taşınmazlara ait kadastro tutanak örneklerinin dosya içine konulması ve tespitlerin kesinleşip kesinleşmediğinin bir tutanakla belirlenmesi,
+3- Taşlıçay Asliye Hukuk Mahkemesi’nin 1957/45 esas 1960/29 karar sayılı, yine aynı mahkemenin 1982/70 esas sayılı dava dosyalarının bulunduğu yerlerden getirtilerek dosya içine konulması,
+4- 66 numaralı Toprak Tevzi Komisyonu’nun çalışmaları sonucu oluşturulan ve çekişmeli taşınmazların çevresinde yer alan 16 ada 3, 4, 5, 6 ve 26 parsel sayılı toprak tevzi parsellerine ait belirtmelik tutanak ve ekleri ile bu belirtmelik tutanaklarında sözü edilen vergi kaydı ile tapu kayıtlarının tesis ve tedavülleri ile birlikte bulundukları yerlerden getirtilerek dosya içine konulması, eksiklikler tamamlandıktan sonra incelenmek üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 23.06.2009 gününde oybirliğiyle karar verildi.
