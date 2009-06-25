@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/9525 E. , 2009/6255 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında imzalanan 22.07.2005 tarihli hizmet sözleşmesi uyarınca müvekkili şirket tarafından Atatürk Havalimanı ... Dış Hatlar Terminal binasında verilecek yiyecek ve içecek hizmetinden davalı şirket personelinin de yararlanması hususunda mutabakata varıldığını ve müvekkili tarafından edimlerin yerine getirilmesine rağmen davalının sadece 4.000 YTL tutarında ödemede bulunduğunu, bakiye borcun ödenmemesi üzerine girişilen takibe karşı davalının verdiği itiraz dilekçesinde asıl alacağı kabul ..., işlemiş faize ve faiz oranına itiraz ettiğini, itirazın haksız olduğunu öne sürerek iptali ile % 40 tazminata hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, davacının sözleşme uyarınca müvekkilinden fahiş oranda faiz talep ettiğini faize ilişkin sözleşme maddesinin B.K.’nun 19/2. ve 20/1. maddeleri uyarınca geçersiz olduğunu öne sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda taraflar arasında 22.07.2005 tarihli hizmet sözleşmesi başlığı altında sözleşme imzalandığı ve davacı tarafından yüklenilen edimin yerine getirildiği, davalının sözleşmenin 4. maddesinin geçersiz olduğuna ilişkin savunmanın yerinde olmadığı gerekçesi ile davanın kısmen kabulü ile davacı yararına % 40 tazminata karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 26.05.2009 gününde oybirliğiyle karar verildi.
