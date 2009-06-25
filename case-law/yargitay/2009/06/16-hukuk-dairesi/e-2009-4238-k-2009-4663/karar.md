@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2009/4238 E. , 2009/4663 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 102 ada 34 parsel sayılı 17385.80 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... kızı ... adına; 109 ada 61 ve 72 parsel sayılı 12520.07 m2 ve 18359,88 yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... adına, 109 ada 62 ve 73 parsel sayılı 18823.92 m2 ve 19847.13 m2 yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... adına; 109 ada 76 ve 77 parsel sayılı 2237.96 ve 3189.27 m2 yüzölçümündeki taşınmazlar satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda tanınan kesin sürede keşif giderini yatırmayan davacının davasının reddine, çekişmeli taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.06.2009 gününde oybirliği ile karar verildi.
