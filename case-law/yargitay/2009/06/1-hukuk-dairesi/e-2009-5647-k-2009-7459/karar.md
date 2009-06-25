@@ -1,0 +1,26 @@
+1. Hukuk Dairesi 2009/5647 E. , 2009/7459 K.
+
+"İçtihat Metni"
+MAHKEMESİ : SİLİFKE 1. ASLİYE HUKUK MAHKEMESİ,
+TARİHİ : 30/12/2008
+NUMARASI : 2004/947-2008/549
+
+Taraflar arasında görülen davada;
+Davacı, davalılar adına kayıtlı bulunan . parsel sayılı taşınmazın kıyı kenar çizgisi kapsamında kaldığını ileri sürüp tapu kaydının iptaline, elatmanın önlenmesine ve yapıların yıkımına karar verilmesini istemiştir.
+Davalılar, davanın zaman aşımı süresi içinde açılmadığını, dava konusu taşınmazın kıyı ile ilgisi bulunmadığını belirtip davanın reddini savunmuşlardır.
+Mahkemece, çekişme konusu taşınmazın bir bölümünün kıyı kenar çizgisi içinde bulunduğu, taşınmazın bu bölümünde yapı olmadığı gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Karar, davacı tarafından süresinde temyiz edilmiş olmakla, Tetkik Hakimi raporu okundu. Düşüncesi alındı. Dosya incelendi. Gereği görüşülüp, düşünüldü.
+Dava, çekişmeli taşınmazın kıyı kenar çizgisine göre kıyıda kaldığı iddiasına dayalı tapu iptali, sicilin terkini, elatmanın önlenmesi ve yıkım isteğine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş, hüküm yalnız davacı hazine tarafından temyiz edilmiştir.
+Dosya içeriğine ve toplanan delillere göre; çekişme konusu taşınmazın kadastro tespitinin 16.08.1966 tarihinde kesinleştiği, davanın ise 21.09.2004 tarihinde açıldığı anlaşılmaktadır.
+Her nekadar, çekişmeli taşınmazın kıyı kenar çizgisi içinde kalan bölümünün devletin hüküm ve tasarrufu altında ve kamu malı niteliğinde özel mülkiyete konu olamayacak (Anayasanın 43, 3402 Sayılı kadastro Yasasının 16/C maddesi gereğince ) yerlerden olduğu keşfen saptanmış ise de; 25.2.2009 tarihinde kabul edilip 14.3.2009 tarihinde yürürlüğe giren 5841 Sayılı Yasanın 2. Maddesi ile 3402 Sayılı Yasanın 12. maddesinin 3. fıkrasına eklenen " bu hüküm iddia ve taşınmazın niteliğine yahut Devlet ve diğer kamu tüzel kişileri dahil tarafların sıfatına bakılmaksızın uygulanır" ve 3. maddesi ile eklenen geçici 10. maddesinin " bu kanunun 12. maddesinin 3. fıkrası hükmü devletin hüküm ve tasarrufu altında olduğu iddası ile yürürlük tarihinden önce açılmış ve henüz kesin hükme bağlanmamış olan davalarda dahi uygulanır" şeklindeki hükmü gözetildiğinde kadastro tespitinin kesinleştiği tarih olan 16.08.1966 tarihi ile davanın açıldığı tarih arasında 3402 Sayılı Yasanın 12. maddesinde sözü edilen 10 yıllık hak düşürücü sürenin geçmiş olduğu sabittir. Temyiz etmemenin 5841 sayılı yasanın, yeni getirdiği yasal olanaktan yararlanmaya engel olamayacağı; yeni yasanın usulü kazanılmış hakkın istisnasını teşkil edeceği; eldeki davanın kesin hükme bağlanmamış olduğu gözetildiğinde kararın davalı tarafından temyiz edilmemiş olması sonuca etkili görülmemiştir.
+Hal böyle olunca; yukarıda belirtilen yasal düzenlemeler karşısında davanın hak düşürücü süreden dolayı reddine karar verilmesi için karar bozulmalıdır.
+Öyleyse, davacının temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nedenden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, 25.6.2009 tarihinde oyçokluğuyla karar verildi.
+
+-KARŞI OY YAZISI-
+
+Dava, çekişmeli taşınmazın bir bölümünün kıyıda kaldığı iddiasına dayalı kütükten sicil kaydının terkini isteğine ilişkin olup, mahkemenin davanın kısmen kabulüne dair kararın davacı Hazine tarafından temyiz edildiği, davalının bir temyiz itirazının bulunmadığı dosya kapsamıyla sabittir.
+Mahkemece, hüküm kurulurken isabetle davanın ret ve kabul edilen bölümlerine göre yargılama giderleri oranlanmak ve kabul edilen bölüm bakımından davada vekille temsil edilen davacı için avukatlık ücreti belirlenmek ve kabul edilen bölüme ilişkin harçda hüküm altına alınmak suretiyle karar tesis edilmiş, davacı hazinece karar sadece hakkında ret kararı verilen bölüme hasren temyiz edilmiş olup, diğer kabul kapsamına alınan bölüme ilişkin bir temyiz itirazı varit değildir.
+O halde, temyiz edilmeyen bölüm yönünden kurulan hüküm kesinleşmiştir. Bir başka ifadeyle anılan bölüm bakımından elde var sayılan derdest bir dava kalmamıştır. Buna göre, bu bölümle ilgili olarak kesin hükmün oluşmadığı söylenemez ve kabul edilemez.
+Hemen belirtilmelidir ki, kural olarak sonradan yürürlüğe giren yasa hükümlerinin ve İçtihadı Birleştirme Kararlarının kesin hüküm halini almamış eldeki davalara da kazanılmış hak ilkesi (müktesep hak) gözetilmeksizin 28.6.1960 tarih 21/9 Sayılı İçtihadı Birleştirme Kararı gereğince uygulanacağı ve kazanılmış hakkın istisnasını teşkil ettiği tartışmasızdır. Esasen, bu kural çoğunluğunda kabulündedir. Oysa, sonradan yürürlüğe konulan yasa düzenlemeleri ile çıkan İçtihadı Birleştirme Kararının kesin hükümleri ortadan kaldırmayacağı ve kesin hüküm halini almış olaylarda uygulanamayacağı açıktır.
+Öyleyse, 14.03.2009 tarihinde yürürlüğe giren 5841 Sayılı Yasa hükümlerinin davası devam eden sadece temyiz edilen bölüme hasren uygulanmasının gerekeceği, kesin hüküm halini alan bölümün yasa kapsamında kalmadığı ve yasanın kesin hükmü bertaraf edemeyeceği sebebiyle bu bölüm yönünden tatbikinin olanaksız bulunduğu görüşüyle kabul kapsamına alınan bölüm hakkında da sonradan çıkan yasanın tatbiki ile bu bölüm bakımından da bozma kararı yapılmasına ilişkin sayın çoğunluk görüşüne iştirak edilmemiştir.25.06.2009
