@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3745 E. , 2009/4729 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 515, 516, 517, 518, 519, 520, 521, 522, 562, 725 ve 736 parsel sayılı 74500, 2450, 1682, 1568, 1650, 1590, 2335, 9200, 62300, 7400 ve 9200 metrekare yüzölçümündeki taşınmazlar tapu kaydı, kazandırıcı zamanaşımı zilyetliği ve hibe nedeniyle davalılar ..., ... ve ... adlarına tespit edilmiştir. İtirazı Kadastro Komisyonunda reddedilen davacılar ... ve ...., irsen intikal nedeniyle dava açmışlardır. Mahkemece yapılan yargılama sonunda, davanın kısmen kabulü ile 562 sayılı parselin ..., ... ve ... adına, çekişmeli diğer parsellerin tespit gibi tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Hukuk Usulü Muhakemeleri Kanunu'nun 427 ve devamı maddeleri ile 3402 sayılı Kadastro Kanunu'nun 32. Maddesi hükümleri uyarınca hükmü temyiz etme yetkisi sadece davanın taraflarına aittir. Hükmü temyiz eden davalı Hazine bu dosyadan tefrik edilen 580 ve 734 sayılı mera parselleri nedeni ile davalı olup, temyiz incelemesine konu kararda bu parsellere ilişkin hüküm kurulmamıştır. Hazine'nin çekişmeli taşınmazlara ilişkin davada ise taraf sıfatı bulunmamaktadır. Bu nedenle davalı Hazine'nin temyiz inceleme isteminin REDDİNE, 26.06.2009 gününde oybirilği ile karar verildi.
