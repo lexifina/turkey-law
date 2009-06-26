@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3814 E. , 2009/4716 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 156 ada 6 parsel sayılı 4233.54 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle arsa niteliği ile davalı ... Köyü Tüzel Kişiliği adına tespit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak ... Köyü Tüzel Kişiliği ve Hazineyi hasım göstermek suretiyle dava açmıştır. Mahkemece yapılan yargılama sonunda Hazine hakkındaki davanın husumet nedeniyle reddine, Köy Tüzel Kişiliği hakkındaki davanın kısmen kabulüne ve çekişmeli taşınmazın fen bilirkişi raporunda (A) harfi ile gösterilen 1960.45 metrekare yüzölçümündeki bölümünün davacı adına, (B) harfi ile gösterilen 2273.09 metrekare yüzölçümündeki bölümünün tespit gibi tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.06.2009 gününde oybirliğiyle karar verildi.
