@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/9260 E. , 2009/10916 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Bölge Müdürlüğü tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı Hazine, 06.04.2004 günlü dilekçesinde ...Köyü 148 ada 162 sayılı parselin devletin hüküm ve tasarrufu altında özel mülke konu olamayacak... Yaylası kapsamında ... olduğu iddiası ile davalı Vakıf adına oluşan tapunun iptalini istemiş, yargılama sırasında Orman Yönetimi 25.12.2007 günlü harçlı dilekçesiyle davaya müdahil olmuştur. mahkemece Hazinenin davasının reddine, müdahil Orman Yönetiminin davasının kabulüne, taşınmazın tapusunun iptaline, orman niteliği ile Hazine adına tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı içinde bırakılmıştır. Aynı tarihte yapılan genel arazi kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmaz uzman orman bilirkişi tarafından yöntemine uygun biçimde düzenlenen raporda orman sınırı içinde kaldığı gibi öncesi itibariyle de memleket haritası, amenajman planı ve ... fotoğrafında orman sayılan yerlerden olduğu ve özel mülke konu olamayacağı belirlenerek yazılı olduğu şekilde kurulan hükümde bir isabetsizlik bulanmamaktadır.
+Ne var ki; Orman Yönetimi yargılama sırasında dilekçe verip davaya müdahale ettiğine ve müdahilliğinin mahkemece kabul edilmiş olmasına göre , H.Y.U.Y.'nın 388. maddesi hükmü gözardı edilerek müdahil davacı ... Yönetiminin karar başlığında gösterilmemiş olması yerinde değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, müdahil davacı ... Yönetiminin karar başlığında müdahil davacı olarak gösterilmesi suretiyle karar başlığının düzeltilmesine ve kararın H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, 5018 Sayılı Yasa gereğince harç alınmasına yer olmadığına 29/06/2009 günü oybirliğiyle karar verildi.
