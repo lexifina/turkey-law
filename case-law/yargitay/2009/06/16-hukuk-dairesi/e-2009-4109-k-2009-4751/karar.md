@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4109 E. , 2009/4751 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 112 ada 17 ve 18 parsel sayılı 751.12, 632.36 metrekare yüzölçümündeki taşınmazlar beyanlar hanesinde ... ve ...’ın ölü olduğu şerhi verilerek irsen intikal, Asliye Hukuk Mahkemesi ilamı ve kazandırıcı zamanaşımı zilyetliği nedeniyle verasette iştirak şeklinde ... mirasçıları ... ve arkadaşları adına tespit edilmiştir. Davacı ..., yasal süresi içinde taşınmazların ortak kök muris ...’nın sağlığında, ev yapması için babası ...'ya verdiğini,18 sayılı parsel üzerindeki evin babası tarafından yapıldığını ileri sürerek, taşınmazların ... mirasçıları adına tescil istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın 3402 sayılı Yasa'nın 36/1.maddesi gereğince reddine ve çekişme konusu 112 ada 17 ve 18 sayılı parsellerin tespit gibi tescillerine karar verilmiş hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 29.06.2009 gününde oybirliği ile karar verildi.
