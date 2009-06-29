@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2008/16078 E. , 2009/8872 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki ayıplı malın yenisi ile değiştirilmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, müdürlüğünü yaptığı ... Tarım Ürünleri Limited Şirketi adına, davalı şirketten cep telefonu satın aldığını, ne var ki bir yıl kullandıktan sonra telefonun görüşmeye kapandığını ileri sürerek, ayıplı malın yenisi ile değiştirilmesine, mümkün olmadığı takdirde ise bedelinin tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne, telefonun yenisi ile değiştirilmesine, mümkün olmadığı takdirde bedeli olan 1.600,00 YTL'nin fatura tarihi olan 2.5.2007 tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde "Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar" hükmüne yer verilmiştir. Yasanın 3.maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise "bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder." şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilebilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gereklidir. Somut olayda davacı, dava konusu telefonu "... Tarım Ürünleri Limited Şirketi" adına satın aldığını belirttiği gibi, fatura da şirket adına düzenlenmiştir. Bu durumda dava konusu telefonun mesleki ve ticari amaçlarla satın alınıp kullanıldığı anlaşıldığından, davacı anılan yasada tanımlanan "tüketici" tanımına uymamaktadır. Bu nedenle olayda 4077 sayılı kanun hükümlerinin uygulanması mümkün olmadığından davaya tüketici mahkemesi sıfatıyla bakılmış olması usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nedenine göre tarafların sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: 1. bent gereğince temyiz edilen kararın BOZULMASINA, 2. bent gereğince diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde iadesine, 29.6.2009 gününde oybirliğiyle karar verildi.
