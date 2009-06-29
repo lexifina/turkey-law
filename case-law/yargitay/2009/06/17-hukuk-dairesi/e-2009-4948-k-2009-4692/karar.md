@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2009/4948 E. , 2009/4692 K.
+
+"İçtihat Metni"... ile ..., ... San. Tic. Ltd. Şti,... Sigorta A.Ş, ... İsviçre Sigorta A.Ş,... arasındaki dava hakkında Emirdağ Asliye Hukuk Mahkemesinden verilen 20.3.2008 gün ve 2007/405 E,2008/11 K sayılı hükmün Dairenin 10.02.2009 gün ve 2008/3356-2009/516 sayılı kararı ile bozulmasına karar verilmişti. Süresi içinde davalı ... ve ... San. Tic.Ltd.Şti vekili ve davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre HYUY’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 170.00.-YTL para cezasının davalı ... San. Tic. Ltd. ŞTi. ve davacıdan ayrı ayrı alınarak Hazineye gelir kaydettirilmesine ve peşin harcın karar düzeltme harcına mahsubuna, aşağıda yazılı 32.30.-TL tashihi karar düzeltme harcının davacıdan alınmasına 29.6.2009 tarihinde oybirliğiyle karar verildi.
