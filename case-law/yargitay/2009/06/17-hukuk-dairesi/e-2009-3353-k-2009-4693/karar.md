@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2009/3353 E. , 2009/4693 K.
+
+"İçtihat Metni"... ile ..., ... ve ... Sigorta A.Ş. arasındaki dava hakkında Ankara 14 Asliye Hukuk Mahkemesinden verilen 25.12.2007 gün ve 2002/926 Esas, 2007/515 Karar sayılı hüküm dairenin 13.06.2008 gün ve 2008/1190-3259 sayılı kararı ile bozulmasına karar verilmişti. Süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere, Beyoğlu Mahkemelerine ait 26.02.2008 tarihli sayman mutemet alındısının temyiz harcına değil bakiye harca ait oluşuna, davalı ...Sigorta AŞ’ye ait temyiz dilekçesinin 1.sayfasının arkasındaki mahkeme yazı işleri müdürü havalesinden temyizin 06.03.2008 tarihinde temyiz defterine kaydedilmiş bulunmasına göre HYUY’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 170.00.-YTL para cezasının davalıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 3.40.-YTL kalan red harcının karar düzeltme isteyen davalı Şeker Sigorta AŞ'den alınmasına 29.6.2009 tarihinde oybirliğiyle karar verildi.
