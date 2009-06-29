@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/6553 E. , 2009/8923 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı dava dilekçesinin görev yönünden reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalıya BMW, 520 D marka beyaz renkli araç sipariş ettiğini, 7.500-Euro kaparo ödediğini, ekonomik krize girmesi nedeniyle siparişi feshettiğini, kaparo bedelini istediği halde iade edilmediğini ileri sürerek, sipariş formunun iptali ile 7.500-Euro kaparo bedelinin davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, taraflar arasındaki ilişkinin eser(istisna) sözleşmesi olduğu gerekçesiyle dava dilekçesinin görev yönünden reddine, talep halinde dosyanın Nöbetçi Asliye Ticaret Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı;kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut olayda, taraflar arasındaki hukuki ilişkinin trafiğe kayıtlı bulunmayan sıfır araç satışından kaynaklandığı, uyuşmazlığın 4077 sayılı yasa kapsamında kaldığı ve Tüketici Mahkemesinin görevli olduğu anlaşılmaktadır. Sipariş formunda, aracın markasının, modelinin ve renginin tayin edilmesi hukuki ilişkinin niteliğini eser sözleşmesine dönüştürmez.
+4077 sayılı yasanın 23. maddesi bu Kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. O halde Mahkemece, işin esasına girilerek hasıl olacak sonuca göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre davacının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Davacı tarafça temyiz olunan kararın (1) nolu bentte açıklanan nedenle BOZULMASINA, (2) nolu bentte açıklanan nedenle davacının diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz edene iadesine, 29.6.2009 gününde oybirliğiyle karar verildi.
