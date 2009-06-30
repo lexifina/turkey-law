@@ -1,0 +1,19 @@
+1. Hukuk Dairesi 2009/4153 E. , 2009/7599 K.
+
+"İçtihat Metni"
+MAHKEMESİ : MERZİFON ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 27/03/2008
+NUMARASI : 2004/337-2008/122
+
+Taraflar arasında görülen davada;
+Davacılar, miras bırakanları F. P. 'nın mirasçılarından mal kaçırmak amacıyla ve muvazaalı olarak saklı paylarını bertaraf etmek maksadıyla 793 ada 21 parseldeki dükkan ve ev vasıflı bağımsız bölümlerini düşük bir bedelle davalıya sattığını, satış tarihinde murisin 82 yaşında olup yapılanlar anlama ve kavrama kabiliyeti bulunmadığını ileri sürüp satış işleminin iptalini istemişlerdir.
+Davalı, işlemin gerçek satış olduğunu, taşınmaz üzerindeki binayı kendisinin yaptırdığını, alım gücü bulunduğunu, satış işleminden 8 gün önce bir taşınmazını 3.kişiye satarak davalı yeri satın aldığını bildirip davanın reddini savunmuştur.
+Mahkemece, işlemin danışıklı olduğu gerekçesiyle davanın kabulüne karar verilmiştir. Karar, davacı ve davalı vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 30.6.2009 Salı günü saat 9.35'de daireye gelmeleri için taraf vekillerine tebligat yapıldığı halde gelmedikleri anlaşıldı, incelemenin dosya üzerinde yapılmasına, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra Tetkik Hakimi raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü:
+
+Dava, muris muvaazası hukuksal nedenine dayalı iptal isteğine ilişkindir.
+Mahkemece, davacıların davasının kabulü ile çekişme konusu 793 ada .parsel üzerinde bulunan .ve . numaralı bağımsız bölümlerde davalıya ait tam, aynı ada ve parselde yer alan 2 numaralı bağımsız bölümde ise davalının 1/2 payının tapu kaydının davacıların payları oranında iptali ile miras payları oranında davacılar adına tapuya tesciline karar verilmiştir.
+Oysa dava dilekçesinde sadece iptal istenilmiş, tescile yer verilmediği halde,davacı vekili 13.4.2005 tarihli cevaba cevap dilekçesinde tescil isteğinde bulunmuş, mahkemece bu istek nazara alınarak iptal ve tescile karar verilmiştir.
+Ne varki, tescil yönünden usulüne uygun bir dava açılmaksızın böyle bir istemin dava olarak kabul edilmek suretiyle neticeye gidilmesinin yasal olduğu söylenemez.
+Hemen belirtmek gerekir ki; tapu kaydına (zilyetliğe) dayanılarak açılan bir iptal davasında, ayrıca tescil isteğinde bulunulmamış olması iptal davasının reddi için başlı başına bir sebep teşkil etmez.Bu durumda mahkemece iptal isteminin tescili kapsamadığı gözetilerek davacıya, ayrıca tescil davası açması için olanak tanımak ve dava açılması halinde her iki dava birleştirilerek karara bağlanmalıdır.Başka bir anlatımla sadece iptal davasının kabulüne ve tapunun iptaline karar verilmesi,tapulu bir taşınmazın sicil dışı (kayıtsız) kalması sonucunu doğrur ki, böyle bir uygulama, devletin bütün taşınmazların hukuki ve geometrik durumlarını belirleyerek sicile bağlama yolunda benimsediği dolu pafta sistemi dolu pafta sistemi genel ilkesi ile bağdaşmaz.Davacı iptal değil, sadece tescil isteğinde bulunmuş ise Yargıtay'ın yerleşmiş ve kurallaşmış uygulamalarına göre, tescil isteği tapu sicilinde mevcut eski kaydın iptali isteğini de kapsadığı gözetilerek davacının ayrıca kaydının iptalini de dava etmesine gerek yoktur.( Y.H.G.K. 11.11.1983 Tarih, 981/8 -80 Esas,1983/1162 Sayılı Kararı)
+Hal böyle olunca, davacıya tescil yönünden de, dava açılması için olanak tanınması, dava açıldığı takdirde eldeki davayla birleştirilmesi, ondan sonra bir hüküm kurulması gerekirken, yazılı olduğu üzere karar verilmiş olması doğru değildir.
+Davalının temyiz itirazı bu yönden yerindedir.Kabulü ile hükmün açıklanan neden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, bozma nedenine göre sair hususların incelenmesine şimdilik yer olmadığına, alınan peşin harcın temyiz edene geri verilmesine, 30.6.2009 tarihinde oybirliğiyle karar verildi.
