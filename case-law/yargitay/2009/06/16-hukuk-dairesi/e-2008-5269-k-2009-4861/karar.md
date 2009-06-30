@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/5269 E. , 2009/4861 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında, kooperatif üyeliğine dayalı tahsis edilen konuttan tahliye istemine ilişkin dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREGİ GÖRÜŞÜLDÜ:
+Davacı vekili, davalının müvekkili kooperatiften ihraç edildiğini, ancak kendisine verilen daireyi boşaltmadığını ileri sürerek, davalının kooperatife ait taşınmazdan tahliyesini talep ve dava etmiştir. Davalı, geçirdiği iş kazası nedeniyle kooperatife borçlarını ödeyemediğini, ancak tekrar üye olmak için başvuracağını ve gidecek bir yerinin olmadığını savunarak, davanın reddini istemiştir. Mahkemece, 2000 yılında davalının borçları nedeniyle üyelikten ihraç edildiği, ihraç kararının kesinleştiği ve dairenin kooperatife iadesi gerektiği gerekçesiyle, davanın kabulüne; davalının müdahalesinin önlenmesi ve konuttan tahliyesine karar verilmiş; hüküm davalı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.60. TL. onama ilam harcının temyiz eden taraftan alınmasına, 30.06.2009 gününde oybirliği ile karar verildi.
