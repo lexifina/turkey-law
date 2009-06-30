@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3663 E. , 2009/4839 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 492 ada 68, 73 ve 91 parsel sayılı 4600.33, 4933.45 ve 7790.64 metrekare yüzölçümündeki taşınmazlar, ham toprak niteliği nedeniyle davalı ... adına tespit edilmiştir. Davacılar .... ve ... , yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli 492 ada 73 parsel sayılı taşınmazın tamamı ile 492 ada 91 parsel sayılı taşınmazın 25.6.2007 tarihli fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen bölümün ifrazından sonra geriye kalan bölümünün eşit paylarla davacılar adına tesciline, 492 ada 91 parsel sayılı taşınmazın aynı rapor ve krokide (A) harfi ile gösterilen bölümü ile 492 ada 68 parsel sayılı taşınmazın tamamının davalı ... adına tesciline karar verilmiş; hüküm davacı ... ve müşterekleri vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 30.06.2009 gününde oybirliği ile karar verildi.
