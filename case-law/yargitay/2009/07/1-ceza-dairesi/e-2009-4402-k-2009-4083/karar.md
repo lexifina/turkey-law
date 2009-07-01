@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/4402 E. , 2009/4083 K.
+
+"İçtihat Metni"
+TEBLİĞNAME : 1-B/2009/74032
+
+Adam öldürmek suçundan ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 81,29,62,53. maddeleri gereğince hükümlülüğüne dair (...) Ağır Ceza Mahkemesinden verilen 04/03/2004 gün ve 207/31 sayılı karar re'sen temyize tabi olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında, 765 sayılı Türk Ceza Kanunun, 448 51/1, 59, 31. ve 33. maddeleri uyarınca kurulup Yargıtay 1.Ceza Dairesinin 17.02.2005 tarihli kararıyla onanmak suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 sayılı Türk Ceza Kanunu’nun 7/2. maddesinin ve 5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 9. maddesi gereğince yeniden ele alınıp,lehe olan yasanın belirlenmesi sonucu bozmadan sonra kurulan hükümde isabetsizlik görülmemiş olduğundan, re’sen temyize tabi hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 01/07/2009 gününde oybirliği ile karar verildi.
