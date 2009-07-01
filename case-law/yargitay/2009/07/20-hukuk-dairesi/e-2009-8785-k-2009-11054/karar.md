@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/8785 E. , 2009/11054 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan ... ve arkadaşları tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, Kabaceviz Köyü 287 parsel sayılı 53.354 m2 yüzölçümündeki taşınmaz, 1937 tarih 93 yazım numaralı vergi kaydı uygulanarak ... niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle paylı olarak davalılar ... ve ortakları adlarına tespit edilmiştir. Davacı Hazine, çekişmeli taşınmazın orman sayılan yerlerden olduğu iddiası ile dava açmıştır. Mahkemece davanın reddine karar verilmiş, hükmün davacı Hazine tarafından temyizi üzerine Yargıtay 7. Hukuk Dairesince bozulmuştur.
+Hükmüne uyulan Yargıtay 7. Hukuk Dairesinin 01.04.2005 gün 2005/587-956 sayılı bozma kararında özetle "Dosyada çekişmeli taşınmazın bulunduğu yörede yapılan orman kadastrosuna ilişkin harita ve belgeler bulunmadığından hükme dayanak yapılan orman raporunun denetlenmediği, bu sebeple orman kadastrosuna ilişkin tüm belgeler orman yönetiminden getirtilerek, kesinleşen orman kadastrosu varsa tahdit belgelerinin uygulanarak, kesinleşen orman kadastrosu yoksa 6831 sayılı yasanın 1. maddesi uyarınca yöntemine uygun şekilde orman araştırması yapılması, taşınmazın orman sayılmayan yerlerden olduğunu tespiti halinde zilyetlik yoluyla taşınmaz edinme koşullarının araştırılarak oluşacak sonuca göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma kararına uyularak davanın kabulüne, dava konusu taşınmazın kadastro tespitinin iptal edilerek orman niteliği ile Hazine adına tapuya tesciline karar verilmiş , hüküm davalılardan ... ve arkadaşları tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1966 yılında yapılan genel arazi kadastrosu, 3302 Sayılı Yasa hükümlerine göre yapılıp 09.02.1993 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması vardır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 01.07.2009 gününde oybirliği ile karar verildi.
