@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2008/10325 E. , 2009/6552 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+Tarih :25.03.2008
+No :516-131
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkiline ait sayaç üzerinde inceleme yapan davalı ... görevlilerinin kaçak elektrik kullanıldığından bahisle tutanak düzenlediklerini, müvekkilinin borçlu olmadığı 13.277.77 YTL’yi davalıya ödediğini Cumhuriyet Başsavcılığınca yapılan inceleme sonucu kovuşturmama kararı verilmesi üzerine müvekkilinin hiçbir haklı gerekçeye dayanılmamasına rağmen ödemek zorunda kaldığı meblağın tahsili için icra takibine giriştiğini, haksız olarak takibe itiraz edildiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
+Davalı vekili cevabında, davacı aboneye ait yerde yapılan kontrolde, ...’a kaydı olmayan sayaçla elektrik tüketimi yapıldığı tespit edilerek yönetmelik gereği tahakkuk yapıldığını ve davacının taksitler halinde borcunu ödediğini, bu arada hakkında yapılan suç duyurusunda kovuşturmaya yer olmadığına dair karar çıkınca, bu karara dayanılarak dava açıldığını, kovuşturmama kararının veya ceza davası sonunda verilmiş beraat kararının hukuk davası açısından bağlayıcılığı bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma,toplanan delillere ve bilirkişi raporlarına göre davacının davalı ...’a borçlu olmadığı gerekçesiyle davasının kabulüne, davalı ...’ın icra takibine yapmış olduğu itirazın iptaline, takibin 13.277.77 YTL üzerinden devamına,davalı kurum kötüniyetli olmadığından davacının icra inkar tazminatı talebinin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 01.07.2009 gününde oybirliğiyle karar verildi.
