@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/8765 E. , 2009/11016 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... Köyü 139 ada 2 parsel sayılı 3143 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğiyle davalı adına tespit edilmiş, davacı Hazine ve Orman Yönetimi taşınmazın kesinleşen orman sınırları içinde kaldığı, kesinleşen orman sınırı içinde kalmasa dahi, fiilen orman örtüsü ile kaplı orman sayılan yer olduğu iddiasıyla dava açmıştır. Mahkemece, Hazine yönünden davanın kısmen kabulüne, Orman Yönetiminin davasının reddine, 06.04.2008 tarihli raporda (B)=1092 m2 bölümünün orman niteliği ile Hazine, (A)=2051 m2 bölümün davalı adına tapuya tesciline karar verilmiş, hüküm Hazine ve Orman Yönetimi tarafından (A) bölüme yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce seir bazda yapılan ve 27.08.1966 tarihinde ilan edilip kesinleşen orman kadastrosu ile 21.11.1985 tarihinde ilan edilip dava tarihinde kesinleşen aplikasyon ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın temyize konu (A) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 01.07.2009 gününde oybirliği ile karar verildi.
