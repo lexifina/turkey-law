@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/9113 E. , 2009/11130 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü, ... ... Mevkii 159 ada 19 parsel sayılı 5122,77 m² yüzölçümündeki, 20 parsel sayılı 3968,35 m² yüzölçümündeki, 28 parsel sayılı 4426,07 m² yüzölçümündeki, 29 parsel sayılı 5626,30 m² yüzölçümündeki taşınmazlar 17.06.1981 tarihli 54 sıra nolu tapu kaydıyla zeytinlik ve bağ niteliğiyle sırasıyla davalılar ..., ..., ... ve ... adına tespit edilmişlerdir. Davacı Hazine Vekili dava dilekçesiyle; taşınmazların Devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu,bu tür yerlerin imar, ihya ve zilyetlikle kazanılamayacağını bu nedenle, yapılan tespitlerin iptaliyle parsellerin tapu kayıt miktar fazlasının Hazine adına tesciline karar verilmesini talep etmiştir. Mahkemece; davanın reddine ve dava konusu parsellerin yeniden tespit gibi aynı vasıfla davalılar adına tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz davasıdır.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasayla değişik 4. maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın orman bilirkişi tarafından kesinleşmiş orman tahdit haritası, ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada orman tahdidi dışında kalan ve orman sayılmayan yerlerden olduğu ve taşınmazın davalıların dayandığı ve kadastro tespitine esas alınan tapu kaydı kapsamında kaldığı belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince davacı Hazineden harç alınmasına yer olmadığına 02.07.2009 gününde oybirliği ile karar verildi.
