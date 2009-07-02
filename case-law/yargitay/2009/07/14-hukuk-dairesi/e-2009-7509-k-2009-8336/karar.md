@@ -1,0 +1,15 @@
+(Kapatılan)14. Hukuk Dairesi 2009/7509 E. , 2009/8336 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 22.06.2007 gününde verilen dilekçe ile kira sözleşmesinin temdit edildiğinin tapuya şerhi istenmesi üzerine yapılan duruşma sonunda; mahkemenin görevsizliğine dair verilen 28.06.2007 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, 375 parsel sayılı taşınmazın davalıdan kiralandığını, 05.02.1986 tarihli kira sözleşmesinin 23.05.1986 tarihinde tapuya şerh verildiğini, sözleşmenin (H) bendi uyarınca 20 yıl süreli sözleşmenin iki kez 10'ar yıl temdit olanağı bulunduğunu, sözleşmeyi temdit ettiklerini davalı yana bildirmelerine rağmen bu hususun tapuya şerh verilmediğini ileri sürerek kira sözleşmesinin 10 yıl için yeniden tapuya şerhini talep etmiştir.
+Davalılar, davanın reddini savunmuşlar, mahkemece 1086 sayılı HUMK.nun 8/II-1 maddesi gereğince "kira sözleşmesine dayanan her türlü tahliye, akdin feshi ve tespit davaları ve bunlarla birlikte açılmış kira alacağı ve tazminat davalarının sulh hukuk mahkemesinde bakılacağı" belirtilerek görevsizlik kararı verilmiş, hükmü davacı temyiz etmiştir.
+Dava, kira sözleşmesinin tapu kaydına şerhi isteğine ilişkindir.
+Hukuk Usulü Muhakemeleri Kanunun 30.04.1973 tarih ve 1711 sayılı Kanunla değiştirilen 8/II, b, 1. maddesi ile “kira sözleşmesine dayanan her türlü tahliye, akdin feshi yahut tespit davalarına, bu davalarla birlikte açılmış kira alacağı ve tazminat davalarına ve bunlara karşılık olarak açılan davalara" bakmaya sulh hukuk mahkemeleri yetkili kılınmıştır. Davadaki istem kira sözleşmesinin tapuya şerhine ilişkin olup HUMK.nun 8/II-1 maddesi kapsamında kalan bir istem yoktur.
+Borçlar Kanununun 255. ve bunun paralelinde olan 277. maddesi gereğince bir taşınmaz kira sözleşmesinin tapu siciline şerh verilmesi hususunda iki taraf sözleşme yapabilir. Bu sözleşme kira sözleşmesinden bağımsız bir sözleşme olup, kira sözleşmesi içinde veya ondan ayrı olarak düzenlenebilir.
+Türk Medeni Kanununun 1009. maddesi düzenlemesi ile de tapu kütüğüne şerh edilebilecek kişisel haklar arasında kira sözleşmesinden kaynaklanan kiracılık hakkı da sayılmıştır. Taraflar arasındaki 05.02.1986 tarihli kira sözleşmesinin (H) bendinde sözleşmenin tapuya şerh verileceğine ilişkin düzenleme getirilmiştir. Davacı da bu hükme dayanarak tapuya sözleşmenin (B) bendinde kendisine tanınan temdit hakkını kullanarak sözleşmenin yeniden 10 yıl süre ile tapuya şerhini istediğine göre mahkemece işin esasına girilerek taraf delilleri toplandıktan sonra bir karar verilmesi gerekirken yazılı nedenlerle görevsizlik kararı verilmesi doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle temyiz olunan hükmün BOZULMASINA, bozma nedenine göre diğer hususların şimdilik incelenmesine yer olmadığına, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, 02.07.2009 tarihinde oybirliği ile karar verildi.
