@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2008/10468 E. , 2009/6632 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+Tarih :25.03.2008
+No :35-179
+Taraflar arasındaki ayıplı malın yenisi ile değiştirilmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davacı vekili ile davalılardan Teknosa A.Ş vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketin işlemlerini yapmak için davalı Fujitsu Siemens Ltd.Şti.’nin ürettiği diz üstü bilgisayarı diğer davalı Teknosa İç ve Dış Tic.A.Ş’den satın aldığını ancak malın ayıplı çıktığını ileri sürerek dizüstü bilgisayarın aynen değiştirilmesine, bunun mümkün olmadığı takdirde 14.10.2005 satış tarihinden itibaren 1.854.63 YTL satış bedelinin davalılardan faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı Fujitsu –Siemens Ltd.Şti. vekili davacının muayene ve ihbar külfetinin zamanında yerine getirmediğini,yetkili servis tarafından bilgisayardaki arızaların giderildiğini, arızaların bilgisayardan yararlanmayı engellediği yönünde bir durum bulunmadığını beyan ederek davanın reddini savunmuştur.
+Davalı Teknosa A.Ş vekili davacının bilgisayarı 14.10.2005 tarihinde satın aldığını,davayı ise ürünün satın alındığı tarihten 2 yıl geçtikten sonra 10.01.2007’de açtığını, TTK.nun 25.maddesinde belirtilen 6 aylık dava açma süresinin dolduğunu, davacının süresinde ayıp ihbarında bulunmadığını beyan ederek davanın reddini savunmuştur.
+Mahkemece benimsenen bilirkişi raporu doğrultusunda bilgisayardaki arızanın üretim hatasından kaynaklandığı, garanti kapsamında kaldığı, ancak tamiratların yarar sağlamayıp bilgisayardan beklenen faydanın elde edilemeyeceği, bu nedenle aynısı ile değiştirilmesi gerektiği kabul edilerek dava konusu bilgisayarın ayıplı olması nedeniyle davalı firma tarafından aynısıyla değiştirilerek davacıya verilmesine karar verilmiş, hüküm davacı ve davalılardan Teknosa A.Ş vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekili ile davalılardan Teknosa A.Ş vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harrçlarının temyiz edenlerden alınmasına, 02.07.2009 gününde oybirliğiyle karar verildi.
