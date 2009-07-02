@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4007 E. , 2009/4887 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 311 ada 12 parsel sayılı 2834 metrekare yüzölçümündeki taşınmaz, tapu kaydı nedeniyle ... kızı ... adına tespit ve ...'un da taraf olduğu dava sonunda hükmen 24.04.2006 tarihinde tescil edilmiştir. Davacı ... 08.06.2006 tarihli dilekçesi ile kesinleşen bu karara karşı yargılamanın yenilenmesi isteminde bulunmuştur. Mahkemece takibin reddine ilişkin olarak verilen karar da Yargıtay denetiminden geçerek kesinleşmiştir. Davacı ..., bundan sonra 03.03.2008 tarihli dava dilekçesiyle Asliye Hukuk Mahkemesinde ... mirasçıları aleyhine tapu kaydına dayanarak tapu iptali ve tescil davası açmış olup bu dava da reddedilerek karar Yargıtay denetiminden geçmek suretiyle kesinleşmiştir. Bu kez davacı ..., 18.02.2009 tarihli dava dilekçesi ile ... mirasçıları ... ve müşterekleri aleyhine aynı nedene dayanarak yeniden tapu iptali ve tescil davası açmıştır. Mahkemece yapılan yargılama sonunda kesin hüküm nedeniyle reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 02.07.2009 gününde oybirliği ile karar verildi.
