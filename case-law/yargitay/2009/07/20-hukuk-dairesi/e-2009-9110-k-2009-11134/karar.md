@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/9110 E. , 2009/11134 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü, ... Mevkii 108 ada 458 parsel sayılı 5293,58 m² yüzölçümündeki taşınmaz 27.04.1981 tarihli 43 sıra nolu tapu kaydıyla zeytinlik niteliğiyle davalılar adına tespit edilmiştir. Davacı Hazine Vekili dava dilekçesiyle; taşınmaz sınırlarının sabit olmadığını,iskanen verilen tapu kayıtları hariç tüm bölgenin ... metruke arazisi olduğunu,bu tür yerlerin imar, ihya ve zilyetlikle kazanılamayacağını bu nedenle yapılan tespitin iptaliyle tapu kayıt miktar fazlasının Hazine adına tesciline karar verilmesini talep etmiştir. Mahkemece; davanın kabulüne ve dava konusu parselin krokide B ile işaretli 3456,24 m²’ lik kısmının parselden ifrazı ile 108 adaya ait en son parsel numarası ile aynı vasıfla Hazine adına tesciline, bu kısım üzerinde bulunan 100 - 150 yaş civarında 90 adet ... ağacının davalılara ait olduğunun 3402 sayılı yasanın 19/2 maddesi uyarınca tapu kütüğünün beyanlar hanesinde gösterilmesine, krokide (A) ile işaretli 1837,34 m²’lik kısmın ise yeniden tespit gibi aynı vasıfla davalılar adına tesciline karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz davasıdır.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1993 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve parselin tespitine esas alınan tapu kaydının açık yön bırakmadan parseli kapsamadığı, doğu ve güneyinde metruk kişiler okuduğu ve bu yönde eylemli orman bulunduğu, orman sınırının açık kaldığı gözönünde bulundurularak tapu kaydı miktar fazlası yönünden davanın kabulüne karar verilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 02.07.2009 gününde oybirliği ile karar verildi.
