@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/3676 E. , 2009/9238 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki ayıplı mal davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, 15.8.2005 tarihinde ... Otomotiv limited şirketinden satın aldığı araç ile 13.3.2007 tarihinde başka bir araca arkadan çarpmak suretiyle kaza yaptığını, aracın ön taraftan darbe aldığını ancak hava yastıklarının açılmaması nedeniyle başından ağır yaralandığını, aracın bu yönden ayıplı olduğunu ileri sürerek fazlasını saklı tutarak aracın iadesi ile 25.450,00 YTL araç bedelinin faizi ile tahsiline karar verilmesini istemiştir.
+Davalılar, hava yastığının açılması için darbenin belli bir eğim ve şiddette olmasının gerektiğini, açılma eşiğine ulaşılması halinde hava yastığının açılacağını, aracın ayıplı olmadığını savunarak davanın reddini dilemişlerdir.
+Mahkemece, bilirkişi raporuna ve araçta üretim hatasının olmadığına dayanılarak davanın reddine karar verilmiş; hüküm davacı tarafça temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacının davaya konu aracı 15.8.2005 tarihinde satın aldığı,13.3.2007 tarihinde kazanın olduğu dosya içeriğindeki bilgi ve belgeler ile sabittir. Hükme esas alınan bilirkişi heyeti tarafından, aracın önden gelen darbeyi belli bir eğim ve şiddette alması halinde hava yastığının açılacağına, hava yastığının arızalı olması halinde ikaz ışığının yanması
+2009/3676-9238
+gerektiğine, böyle bir ikaz ışığı yanmadığına göre hava yastığında arızanın olmadığına dayanılarak üretim hatasının olmadığına dair rapor düzenlendiği görülmüştür. Dosyadaki kaza raporu, kaza sonrası çekilen resimler de göz önüne alınarak ve araç üzerinde inceleme yapılmak sureti ile hava yastığı arızasının ikaz ışığı yanması dışında da gerçekleşebileceği ihtimali gözetilerek kaza sırasında hava yastığının açılmamasının üretim hatasından kaynaklanıp kaynaklanmadığı konusunda davacı itirazlarını karşılayacak şekilde mahkemece yeniden araç üzerinde üniversiteden seçilecek akademisyenlerden oluşan bilirkişi heyetinden taraf ve yargı denetimine elverişli rapor aldırılarak sonucuna göre hüküm kurulması gerekirken yetersiz bilirkişi raporuna dayanılarak yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Yukarda 1.bentte açıklanan nenlerle davacının sair temyiz itirazlarının reddine, 2.bent gereğince temyi edilen hükmün davacı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, 2.7.2009 gününde oybirliğiyle karar verildi.
