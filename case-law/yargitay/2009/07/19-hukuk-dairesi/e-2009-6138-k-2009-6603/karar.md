@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/6138 E. , 2009/6603 K.
+
+"İçtihat Metni"
+Davacı ... Türkiye Turizm Yat.ve Dış Tic.Bankası vek.Av...., davalı ... Hediyelik Eşya Tic.A.Ş.vek.Av.... ile ihbar edilen ... Finans Kurumu A.Ş.vek.Av.... Beyazıt arasında görülen dava hakkında İstanbul 5. Asliye Ticaret Mahkemesinden verilen 21.05.2008 gün ve 520-351 sayılı hükmün onanmasına ilişkin Dairemizin 26.03.2009 gün ve 941-2291 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+1-Yargıtay ilamında belirtilen gerektirici sebeplere göre, davacının aşağıdaki bendin kapsamı dışında kalan diğer karar düzeltme taleplerinin reddi gerekmiştir.
+2-a) Dava 10.991.731.77.-DM. üzerinden kabul edilmiş olup, (1) nolu hüküm fıkrasında 10.997.731.77.-DM.üzerinden takibin devamına karar verilmesi isabetsiz olup, hükmün bu nedenle bozulması gerekirken onandığı anlaşıldığından bu yöne ilişkin karar düzeltme isteminin yerinde görülerek hüküm fıkrasının (1) nolu bendinin HUMK.nun 438/7. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+b)Davanın reddedilen bölümü üzerinde davalı yararına 4.879.01.-TL:na hükmedilmesi gerekirken, 4.879.016.-TL.na hükmedilmesi maddi hataya dayalı bir yanlışlık olduğundan davacının bu yöne ilişkin karar düzeltme talebi de yerinde görülerek hükmün (6) nolu (kararda -4- olarak belirtilmiş) bendinin düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacının diğer karar düzeltme isteminin reddine, Dairemizin 26.03.2009 tarih ve 941/2291 sayılı onama ilamanın kaldırılarak yukarıda (2/a) nolu bentte açıklanan nedenlerle hüküm fıkrasının (1) nolu bendinde yer alan “10.997.731.77”rakamlarının çıkarılarak, yerine (10.991.731.77"rakamlarının yazılarak, yukarıda (2/b) nolu bentte açıklanan nedenle (6) nolu (kararda -4- olarak belirtilmiş) benddeki “4.879.016” rakamlarının çıkartılarak yerine “4.879.01”rakamlarının yazılarak hükmün düzeltilmiş bu şekliyle ONANMASINA, 02.07.2009 gününde oybirliğiyle karar verildi.
