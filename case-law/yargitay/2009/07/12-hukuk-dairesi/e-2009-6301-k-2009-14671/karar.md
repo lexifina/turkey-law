@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2009/6301 E. , 2009/14671 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gaziosmanpaşa İcra Hukuk Mahkemesi
+TARİHİ : 05/01/2009
+NUMARASI : 2009/7-2009/5
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Adi ortaklığın tüzel kişiliği olmadığından aktif ve pasif dava ehliyeti yoktur. Bu nedenledir ki takibin veya davanın bütün ortaklara açılması zorunludur.
+Borçlar Kanunu'nun 525. ve 533.maddeleri gereği kendisine yönetim hakkı tanınan ortağın ortaklığı ve diğer ortakları temsil yetkisi vardır. Temsil yetkisi zımmen icazet, temsil belgesi, adi ortaklık sözleşmesi veya ortaklık kararı ile verilebilir. Temsilci olduğu belirlenmeyen ortağa çıkarılan tek bir tebligatla takibe devam edilmesi doğru değildir.
+Somut olayda, alacaklı tarafından borçlu Ü...Yapı İnş. Taah. Gıda San. ve Tic. Ltd. Şti.- A..İnş. Ltd. Şti. Adi Ortaklığı hakkında kambiyo senetlerine mahsus haciz yolu ile takibe başlandığı ve örnek 10 nolu ödeme emrinin de Ü.Y. İnş. Taah. Gıda San. ve Tic. Ltd. Şti.- A..İnş. Ltd. Şti. Adi Ortaklığı adına tebliğe çıkarıldığı anlaşılmaktadır. Takipte adi ortaklık adına tek bir ödeme emri çıkarılmış olup, adi ortaklığı oluşturan şahıslar adına ayrı ayrı çıkarılmış ve tebliğ edilmiş bir ödeme emri yoktur. Bu durumda adi ortaklığı oluşturan şahısların her biri yönünden ayrı takip yapıldığının kabulü mümkün değildir. Borçlar Kanunu'nun 520.maddesine göre adi ortaklığın hükmi şahsiyeti bulunmadığından taraf ehliyeti yoktur. Bu nedenle icra takibinde adi ortakların ayrı ayrı gösterilmesi ve ayrı ayrı ödeme emri tebliği gerekmekte olup, taraf ehliyeti olmayan adi ortaklık adına tek bir ödeme emri tebliğe çıkarılıp takip yapılması usulsüzdür. Borçlar Kanunu'nun 520.maddesine göre adi ortaklığın hükmi şahsiyeti bulunmadığından taraf ehliyeti yoktur. Taraf ehliyeti kamu düzeninden olup, mahkemece gözönüne alınmalıdır. Öte yandan yasanın emredici kuralından kaynaklanan ve bir hakkın yerine getirilmesi ile ilgili bulunan bu husus hakkında İİK.nun 16/2.maddesi gereğince süresiz şikayet hakkı vardır. Dolayısıyla yukarıda belirtildiği şekilde adi ortaklık adına çıkarılan ödeme emrinin geçerliliği yoktur. O halde mahkemece, takibin iptali yerine yazılı gerekçe ile itirazın reddi isabetsizdir.
+SONUÇ :Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA), 02/07/2009 gününde oybirliğiyle karar verildi
