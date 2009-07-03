@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3815 E. , 2009/4905 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 121 ada 11 parsel sayılı 50464,74 metrekare yüzölçümündeki taşınmaz tapu ve vergi kaydına dayanılarak ölü ... ... oğlu Derviş ... adına tespit edilmiş, Kadastro Komisyonuna ... oğlu ... ... tarafından vergi kaydına ve kesinleşen mahkeme ilamına dayanılarak yapılan itiraz üzerine kadastro tespitinin iptali ile taşınmazın ölü ... ... adına tespitine karar verilmiştir. Davacılar ... ... ve ... ..., yasal süresi içinde, irsen intikal ve hibe nedenlerine dayanarak dava açmışlardır. Müdahil ... taşınmazın kök muris ... ...’dan intikal ettiği iddiasına dayanarak miras payının adına tescili talebi ile davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacılar ve müdahil davacının davalarının kısmen kabulüne, çekişmeli taşınmazın kadastro tespitinin iptali ile 01.05.2007 tarihli bilirkişi rapor ve krokisinde (C) harfi ile gösterilen bölümü 16 pay kabul edilerek 2/16 payın müdahil ..., 7/16'şar payın davacılar ... ve ... adlarına, geri kalan bölümün 1/2'şer pay itibari ile davacılar ... ... ve ... ... adlarına tesciline karar verilmiş; hüküm, davalılar ... ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 03.07.2009 gününde oybirliği ile karar verildi.
