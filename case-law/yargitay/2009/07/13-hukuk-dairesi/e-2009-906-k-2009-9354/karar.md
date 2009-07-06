@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/906 E. , 2009/9354 K.
+
+"İçtihat Metni".. İşeri vekili avukat ... ile 1....Ltd. Şti. 2-... aralarındaki dava hakkında İzmir 6. Asliye Hukuk Mahkemesinden verilen 23.10.2008 gün ve 297-430 sayılı hükmün davalılar avukatınca duruşmalı davacı avukatıncada duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalılardan ... ve vekili avukat ... gelmiş davacı adına gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunanların sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+İncelenmesine gerek görülen İzmir 5.Asliye Ticaret Mahkemesinin 2005/444 Esas 2007/90 K, İzmir 2.Asliye Ticaret Mahkemesinin 2005/672 Esas ve İzmir 4.Asliye Ticaret Mahkemesinin 2005/665 Esas sayılı dava dosyalarının eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 6.7.2009 gününde oybirliğiyle karar verildi.
