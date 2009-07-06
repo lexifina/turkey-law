@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2009/7136 E. , 2009/14815 K.
+
+"İçtihat Metni"
+MAHKEMESİ: Şabanözü İcra Hukuk Mahkemesi
+TARİHİ: 08/01/2009
+NUMARASI: 2009/1-2009/1
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+5510 Sayılı Kanunun 93. maddesi gereğince, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), harç alınmasına yer olmadığına, 06.07.2009 gününde oybirliğiyle karar verildi.
