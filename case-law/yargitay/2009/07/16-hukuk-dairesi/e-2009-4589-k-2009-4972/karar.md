@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4589 E. , 2009/4972 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 112 ada 43 parsel sayılı 12453.76 metrekare yüzölçümündeki taşınmaz, irsen intikal, tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle tapu maliki ... evlatları ..., ..., ... ve ... ... adına bunlardan ölü olanların mirasçıları adına hisseleri oranında tespit edilmiştir. Davacı ..., yasal süresi içinde tapu kaydına dayanarak ... ve ...'un taşınmazdaki paylarını diğer tespit malikleri ... ... ve ... ...'ye sattıkları iddiası ile paylarının iptali ve ... ... ile, ... ... mirasçıları adına tescili istemi dava açmışlardır. Yargılama sırasında davalı ... ... mirasçıları, taşınmazın ortak murisleri ... ...'ye ait iken 1915 yılında ... Gümrükçü'ye satıldığı, ondan da murisleri ...'in satın aldığı iddiasına dayanarak taşınmazın ... ... mirasçıları adına tescil istemi ile davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davacının davasının reddine, müdahil davacıların taleplerinin kabulüne ve çekişmeli 112 ada 43 parselin mirasçılarından Bakiye ...'nin payını devretmiş olması nedeniyle ... ...'nin diğer mirasçıları adına hisseleri oranında tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 06.07.2009 gününde oybirliği ile karar verildi.
