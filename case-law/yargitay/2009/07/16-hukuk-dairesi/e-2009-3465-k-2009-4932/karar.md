@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3465 E. , 2009/4932 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 1. İCRA MAHKEMESİ
+
+Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticarî işletmenin borçlarını kısmen veya tamamen ödememek suçundan sanık ... ...’nun beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak
+GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına, sanığa isnat edilen suç İİK’nun 333/a maddesinde, “Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticarî işletmenin borçlarını kısmen veya tamamen ödemeyerek alacaklıları zarara soktukları takdirde, bu işlem ve eylemlerin başka bir suç oluşturmaması halinde, alacaklının şikayeti üzerine, altı aydan iki yıla kadar hapis ve beşbin güne kadar adli para cezası ile cezalandırılır” şeklindeki düzenleme dikkate alındığında, sadece borcun ödenmemesi nedeniyle isnat edilen suçun oluşmayacağı, suçun oluşumuna yönelik somut herhangi bir olay sunulmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK 366. maddesi uyarınca istem gibi ONANMASINA, 06.07.2009 gününde oybirliği ile karar verildi.
