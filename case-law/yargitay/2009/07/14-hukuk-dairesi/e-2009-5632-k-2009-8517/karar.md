@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2009/5632 E. , 2009/8517 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 23.08.2006 gününde verilen dilekçe ile ölünceye kadar bakım aktine dayalı tapu iptali ve tescil karşı davada ise ölünceye kadar bakım akdinin iptali istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne, karşı davanın reddine dair verilen 05.11.2008 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı karşı davacılar vekili tarafından istenilmekle, tayin olunan 07.07.2009 günü için yapılan tebligat üzerine temyiz eden davalı-davacılar ... ve vd. vekilleri Av. ... ile karşı taraftan davacı-davalılar ... vd. vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 625.00 YTL Yargıtay duruşma vekalet ücretinin davalı-karşı davacılardan alınarak davacı karşı davalılara verilmesine, 07.07.2009 tarihinde oybirliği ile karar verildi.
