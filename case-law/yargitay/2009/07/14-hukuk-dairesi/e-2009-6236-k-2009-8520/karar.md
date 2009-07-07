@@ -1,0 +1,6 @@
+(Kapatılan)14. Hukuk Dairesi 2009/6236 E. , 2009/8520 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Davacı vekili tarafından, davalılar aleyhine 11.12.2007 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 21.12.2008 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı vekilleri tarafından istenilmekle, tayin olunan 07.07.2009 günü için yapılan tebligat üzerine temyiz eden davalı .... vekili Av. Sami Bağlasun ile karşı taraftan davacı ... Yazıcı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 625.00 TL Yargıtay vekalet ücretinin davalılardan alınıp davacıya verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 07.07.2009 tarihinde oybirliği ile karar verildi.
