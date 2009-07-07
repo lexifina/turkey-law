@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2009/5635 E. , 2009/8548 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Davacı vekili tarafından, davalılar aleyhine 20.01.2004 gününde verilen dilekçe ile tapu iptali ve tescil olmazsa satış bedelinin tahsili, birleşen davada davacı ... tarafından davalı ...aleyhine elatmanın önlenmesi istenmesi üzerine yapılan muhakeme sonunda; asıl davada tapu iptal ve tescil isteminin kabulüne, birleşen davanın reddine dair verilen 16.10.2008 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı/birleşen dava davacısı ... tarafından istenilmekle, tayin olunan 07.07.2009 günü için yapılan tebligat üzerine temyiz eden gelmedi. Karşı taraf davacı/davalı vekili Av. .... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yerel mahkemece, Dairemiz bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 625 YTL vekalet ücretinin davalı/davacı ...'dan alınarak davacı/davalı ...'na verilmesine, 07.07.2009 tarihinde oybirliği ile karar verildi.
