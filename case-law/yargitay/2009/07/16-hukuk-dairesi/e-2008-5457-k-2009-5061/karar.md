@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/5457 E. , 2009/5061 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında, sona ... üyelik sırasında kooperatife ödenen aidat bedellerinin iadesi istemine ilişkin dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Davacı vekili, davalı kooperatiften istifa etmiş olmasına rağmen, ödediği aidat bedellerinin müvekkiline iade edilmediğini ileri sürerek, ödenmiş olan 4.400.000.000-TL (4.400,00-YTL)'nin temerrüt faiziyle davalı kooperatiften tahsilini talep ve dava etmiştir. Davalı kooperatif vekili, yetki itirazında bulunmuş ve davanın reddini istemiştir. Mahkemece, davacının 4.400,00-YTL aidat ödemesinin bulunduğu ve bu paraya 12.09.2001 tarihinden başlanarak yasal faiziyle birlikte davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre diğer temyiz itirazları yerinde değildir. Ancak, dava kooperatif üyeliğinden istifa eden davacının ödediği aidat bedellerinin iadesi istemine ilişkin olup, davalı kooperatifçe, son oturumda dosyaya sunulan dilekçede davacının kendilerini ibra ettiği savunularak bu hususta davacıya yemin ettirilmesi talebinde bulunulmuştur. Ancak mahkemece bu talep değerlendirilmeyerek yazılı şekilde hüküm kurulmuş olması isabetsiz olup, temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz eden tarafa iadesine, 07.07.2009 gününde oybirliğiyle karar verildi.
