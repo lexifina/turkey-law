@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3227 E. , 2009/4999 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... .... Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu.
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında, kazandırıcı zamanaşımı zilyetliği nedeniyle 105 ada 3 parsel sayılı 15.452,28 metrekare yüzölçümündeki taşınmaz, ..., 105 ada 4 parsel sayılı 18.638,51 metrekare yüzölçümündeki taşınmaz ise, ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillere, yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davacı tarafça taşınmaz üzerinde üstün ... ve iktisabı sağlar zilyetliğinin bulunduğu kanıtlanamamasına ve davada Hazine taraf olmadığından davalı taraf yararına zilyetlikle mülk edinme koşullarının oluşup oluşmadığı hususunun araştırılması bu davanın konusu bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 07.07.2009 gününde oybirliği ile karar verildi.
