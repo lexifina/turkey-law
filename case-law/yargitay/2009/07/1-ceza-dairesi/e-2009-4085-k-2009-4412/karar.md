@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/4085 E. , 2009/4412 K.
+
+"İçtihat Metni"
+Adam öldürmek suçundan ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1-d,29,62 maddeleri gereğince hükümlülüğüne dair (...) Ağır Ceza Mahkemesinden verilen 19/10/2008 gün ve 157/169 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında, 765 sayılı Türk Ceza Kanunun, 449,51/1, 59/2, 31. ve 33. maddeleri uyarınca kurulup Yargıtay 1.Ceza Dairesinin 19.03.2003 tarihli kararıyla onanmak suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 sayılı Türk Ceza Kanunu’nun 7/2. maddesinin ve 5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 9. maddesi gereğince yeniden ele alınıp, lehe olan yasanın belirlenmesi sonucu bozmadan sonra kurulan hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, hükümlü müdafiinin kararının yasaya ve içtihatlara aykırı olduğuna, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+CMUK’nun 322. maddesindeki yetkiye dayanılarak,
+Uyarlama yargılaması niteliği itibariyle hükümlünün lehine olan yasanın belirlenmesine yönelik olup, hükümlünün aleyhine yargılama giderine hükmedilemeyeceğinin gözetilmemesi yasaya aykırı ise de, ancak, bu husus yeniden yargılamayı gerektirmediğinden; uyarlama yargılamasına ilişkin “24,00 YTL yargılama giderinin sanıktan tahsiline” ilişkin kısmının hüküm fıkrasından çıkartılmasına, karar verilmek suretiyle (DÜZELTİLEN), re’sen de temyize tabi hükmün tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 08.07.2009 gününde oybirliği ile karar verildi.
