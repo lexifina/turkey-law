@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/1171 E. , 2009/4417 K.
+
+"İçtihat Metni"
+Adam öldürmek, hakaret ve izinsiz silah taşımak suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak uyarlama yapılmasına yer olmadığına dair (...) Birinci Ağır Ceza Mahkemesinden verilen 1/03/2008 gün ve 409/199 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1-)Hükümlü hakkında hakaret suçundan kurulan hükmün açıklanmasının geri bırakılmasına ilişkin hüküm temyiz yasa yoluna tabi olmayıp, CMK.nun 231/12.maddesine göre itiraz yasa yoluna tabi olduğundan, hükümlü müdafiinin bu suça yönelen temyiz isteğinin C.M.U.K. ’nun 317. maddesi uyarınca reddine karar verilmiştir.
+2-)Hükümlü hakkında kasten insan öldürmek ve 6136 sayılı kanuna muhalefet suçlarından kurulan hükümlere yönelen hükümlü müdafiinin temyiz istemiyle ilgili olarak yapılan incelemede;
+Hükümlü ... hakkında, 765 sayılı Türk Ceza Kanunun, 448, 52,79,31,33. ve 6136 sayılı kanunun 13/1. maddeleri uyarınca kurulup Yargıtay 1.Ceza Dairesinin 11.06.2002 tarihli kararıyla onanmak suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 sayılı Türk Ceza Kanunu’nun 7/2. maddesinin ve 5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 9.maddesi gereğince yeniden ele alınıp, lehe olan yasanın belirlenmesi sonucu bozmadan sonra kurulan hükümlerde isabetsizlik görülmemiş olduğundan, hükümlü müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle,kasten insan öldürmek suçundan re’sen de temyize tabi hükümlerin tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 08/07/2009 gününde oybirliği ile karar verildi.
