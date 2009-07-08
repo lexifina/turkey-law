@@ -1,0 +1,15 @@
+(Kapatılan)20. Hukuk Dairesi 2009/9741 E. , 2009/11437 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davacı ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1) Çekişmeli ... Köyü 112 ada 13 parsele komşu olan 112 ada 12 parselin tesbitine esas alınan Şubat 1973 tarih 30 ve Eylül 1985 tarih 7 numaralı tapu kaydının müsbite evrakı içinde bulunan tescil kararı ve krokisinin,
+2) Akçakoca Sulh Hukuk Mahkemesinin 05.11.1986 gün ve 149-260 sayılı kararına ait dava dosyasının,
+3) ... Köyü 112 ada 14 parselin tesbitine esas alınan Şubat 1987 tarih 6 nolu tapu kaydının müsbite evrakı içinde bulunan tescil kararı ve krokisinin,
+4) ... Köyü 112 ada 10 ve 11 parsellerin kadastro tesbit tutanak ve dayanağı kayıt ve belgelerin bulunduğu yerden getirtilerek,
+bu dosya içine konulması; ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın Yerel Mahkemeye Gönderilmesine 08/07/2009 gününde oybirliği ile karar verildi.
