@@ -1,0 +1,5 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3271 E. , 2009/5083 K.
+
+"İçtihat Metni"MAHKEMESİ : ARSİN ASLİYE HUKUK MAHKEMESİ
+
+Temyize konu 204 ada 5 sayılı parselin 1/2 payı davacılar, 1/2 payı da Hakkı oğlu Hikmet Serim adına tespit edilmiş, intikal ve pay satışları ile Hikmet Serim payı davalıya intikal etmiştir. Davacılar 126/720’şer paya sahip oldukları 6.10.1989 tarih 4 ve 5 numaralı tapu kayıtlarından gelen hisselerinin fiili kullanım durumu ve taksime göre 204 ada 5 sayılı parsele ait olduğunu, bu nedenle 204 ada 5 sayılı parseldeki davalı payının iptali ve adlarına tescil istemiyle dava açmıştır. İhtilaf davacıların pay tapularının kapsam ya da pay miktarına ilişkin olmayıp, davalı tarafın katılmadığı harici taksimin geçerli olmadığına ilişkindir. Hal böyle olunca hükmün temyizen incelenmesi görevi 1. Hukuk Dairesine aittir. Bu nedenlerle dosyanın Yargıtay Yüksek 1. Hukuk Dairesi Başkanlığına gönderilmesine karar vermek gerekirken anılan Dairece de görevsizlik kararı verildiğinden dosyaya bakacak daireyi belirlemek üzere dosyanın Yargıtay Hukuk Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 09.07.2009 gününde oybirliğiyle karar verildi.
