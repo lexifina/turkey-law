@@ -1,0 +1,8 @@
+Hukuk Daireleri Başkanlar Kurulu 2009/504 E. , 2009/542 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Kadıköy 5.Sulh Hukuk Mahkemesinden verilen, tarafları, tarih ve numarası yukarıda yazılı hükmün incelenmesi sırasında Yargıtay 19.Hukuk Dairesinin 29.04.2009 gün, 2008/6273-3840 sayılı, 3.Hukuk Dairesinin 26.05.2008 gün, 2008/6503-9267 sayılı kararlarıyla meydana gelen görev uyuşmazlığının giderilmesi istenilmekle, 2797 sayılı Yasa uyarınca toplanan Başkanlar Kurulu’nca dairelerin görevsizlik kararlarıyla dava dosyası incelenerek gereği görüşüldü:
+Dava, işyeri satım sözleşmesinden kaynaklanan tazminat istemine ilişkin olup, sulh hukuk mahkemesince karar verilmiştir.
+Uyuşmazlığın bu niteliği ve tarafların sıfatı itibariyle hükmün temyiz inceleme görevi 3.Hukuk Dairesine aittir.
+SONUÇ: 3.Hukuk Dairesinin görevsizlik kararının KALDIRILMASINA, dosyanın bu Daireye gönderilmesine, 09.07.2009 gününde oybirliğiyle karar verildi.
