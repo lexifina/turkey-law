@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/91 E. , 2009/5120 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 120 ada 2 parsel sayılı 1060 metrekare yüzölçümündeki taşınmaz vergi kaydı, kazandırıcı zamanaşımı zilyetliği ve bağışlama nedeniyle cami ve bahçesi niteliği ile davalı ... Tüzel Kişiliği adına tespit edilmiştir. Davacı ..., yasal süresi içinde vergi kaydı, kazandırıcı zamanaşımı zilyetliği ve irsen intikal nedeniyle kendisi ve müşterekleri adına tespit edilen 120 ada 1 sayılı parselin devamı olduğu iddiasıyla 2 sayılı parselin bir bölümünün 1 sayılı parsel malikleri adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli taşınmazın fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 280.36 metrekare yüzölçümündeki bölümünün tespit gibi tesciline, (B) harfi ile gösterilen 779,64 metrekare yüzölçümündeki bölümünün tamamı 8 pay kabul edilerek 1 payının davacı ... adına, 7 payının davalı Köy Tüzel Kişiliği adına tesciline, üzerindeki ağaçların davacıya ait olduğunun beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davacı vekili ve davalı Köy Tüzel Kişiliği vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 10.07.2009 gününde oybirliği ile karar verildi.
