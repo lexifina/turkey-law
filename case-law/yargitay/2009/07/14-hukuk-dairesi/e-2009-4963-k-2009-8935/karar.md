@@ -1,0 +1,6 @@
+(Kapatılan)14. Hukuk Dairesi 2009/4963 E. , 2009/8935 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalılar aleyhine 07.11.2003 gününde verilen dilekçe ile ipoteğin fekki istenmesi üzerine yapılan muhakeme sonunda; davanın ... hakkındaki dava ... bırakıldığından bu davalı hakkında karar verilmesine yer olmadığına, diğer davalılar hakkındaki davanın kabulüne dair verilen 25.09.2008 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ... vekili, temyizen incelenmesi davalı idare vekili tarafından istenilmekle, tayin olunan 14.07.2009 günü için yapılan tebligat üzerine temyiz eden davalı ... ile vekili Av. ... ve Hazine vekili ... geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 14.07.2008 tarihinde oybirliği ile karar verildi.
