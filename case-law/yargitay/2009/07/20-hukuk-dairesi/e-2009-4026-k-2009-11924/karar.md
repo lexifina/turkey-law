@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/4026 E. , 2009/11924 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davalılardan ..., ... ve ... vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+
+Yargıtayca incelenmesine gerek görülen;
+Hükmün tebliğine ilişkin tebligat parçaları incelendiğinde, davalılardan ... oğlu ... ...’a, ... kızı ...'e (...), ... kızı ...’e (...), ... oğlu ... mirasçıları olan ..., ... ..., ... ve ... ...'e gerekçeli karar ve temyiz dilekçelerinin Tebligat Yasasına uygun şekilde tebliğ edilmediği anlaşılmaktadır. Şöyle ki; mahkemece, “……..zabıta araştırmasında adresleri tespit edilemeyen ... mirasçıları, ... mirasçıları, ... (...), ...’e ve tebligat yapılamayan diğer davalılara kararın ilanen tebliğ edilmesine” cümleleri yazılarak ilanen tebligat yapılmış olup ... ve ... mirasçılarının ve tebligat yapılamayan diğer davalıların isim ve soy isimleri açıkça yazılmadan ayrıca adresleri tespit edilemeyen davalıların tebligata yarar açık adresleri vergi dairesi, tapu sicil, seçim ve nüfus müdürlüklerinden sorulmadan zabıta araştırması dayanak alınarak Tebligat Yasası ve Tüzüğüne aykırı olarak yukarıda anlatılan şekilde ilanen tebligat yapılmıştır. Açıklanan nedenlerle; ilanen tebligat geçersiz olup mahkemece, ... kızı ...’e (...), ... oğlu ... ..., ... kızı ... (...), ... oğlu ... mirasçıları olan ..., ... ..., ... ve ... ...‘in tebligata yarar açık adresleri Nüfus Müdürlüğünden, İlçe Seçim Müdürlüğünden, Tapu Sicil Müdürlüğünden, Vergi Dairesi Müdürlüğünden ve erkek davalıların ayrıca Askerlik Şubesi Müdürlüğünden adresleri sorulmalı, tespit edilecek adreslerine gerekçeli karar ve Orman Yönetiminin temyiz dilekçesi 7201 Sayılı Tebligat Yasasına uygun şekilde tebliğ edilip, temyiz için gerekli süre beklenmelidir.
+Ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın Yerel Mahkemeye Gönderilmesine 15/07/2009 gününde oybirliği ile karar verildi.
