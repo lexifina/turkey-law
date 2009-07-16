@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2009/890 E. , 2009/7228 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi(Tic.Mah.sıfatıyla)
+Tarih : 21/02/2008
+Nosu : 362/27
+Taraflar arasındaki sözleşmenin feshi-iade-alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı ....vek.Av.Hilal Öztel ve diğer davalılar vek.Av.... Yum'un gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, Finansal Kiralama Sözleşmesinin feshi ile ödenen kira bedelinin tahsili ve ödenmesi gereken kira bedellerinin ödenmemesi için tedbir kararı verilmesi istemine ilişkin olup, davacının ikametgahı mahkemesinde açılmıştır.
+Davalı ... şirketi ile diğer davalılar vekili süresinde verdikleri cevap dilekçesinde yetki itirazında bulunmuştur ve davanın davalılar için ortak yetkili mahkeme olan İstanbul Mahkemelerinde görülmesi gerektiğini belirtmişlerdir. Ayrıca Finansal Kiralama Sözleşmesinin 53.maddesinde de sözleşmeden doğacak her türlü uyuşmazlığın hal merciinin İstanbul Mahkemesi ve İcra Daireleri olduğu kararlaştırılmıştır.
+Davacı sözleşmenin feshi ile ödediği kira parasının istirdadını istemiş olup, ödediği para davacının talebine göre davalıların malvarlığında sebepsiz bir artma niteliğindedir. Bu nedenle olayda BK’nu 73/1 ve HUMK’nun 10.madde hükümleri uygulanmaz. Öte yandan sözleşmedeki İstanbul Mahkemelerinin yetkili olacağı da kararlaştırıldığından davalıların yetki itirazının kabulü ile yetkisizlik kararı verilmesi gerekirken yazılı gerekçeyle yetki itirazının reddi ve esas hakkında hüküm kurulması doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin yetkiye yönelik temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine yer olmadığına, vekili Yargıtay duruşmasında hazır bulunan davalılar yararına takdir edilen 625.00.-TL duruşma vekalet ücretinin, davacıdan alınarak, davalılara ödenmesine, peşin harçların istek halinde iadesine, 16.07.2009 gününde oybirliğiyle karar verildi.
