@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3984 E. , 2009/5167 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 109 ada 3 parsel sayılı 1449.29 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ..., ..., ..., ... ve ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde kendisi ve davalılar adına kazandırıcı zamanaşımı zilyetliği nedeniyle tespit edilen 6.36 metrekare yüzölçümündeki 109 ada 4 sayılı parselin bir bölümünün çekişmeli 109 ada 3 sayılı parsel içinde kaldığı iddiasıyla kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli 109 ada 3 sayılı parselin 20.08.2008 tarihli fen bilirkişi raporunda (A) harfi ile gösterilen 90.43 metrekare yüzölçümündeki bölümü ile 109 ada 4 sayılı parselin birleştirilerek toplam 96.79 metrekare yüzölçümü ile tespitteki hisseleri oranında davacı ... ve davalılar adına tesciline, 109 ada 3 sayılı parselin geri kalan 1358.86 yüzölçümündeki bölümünün tespitteki hisseleri oranında davalılar adına tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.07.2009 gününde oybirliği ile karar verildi.
