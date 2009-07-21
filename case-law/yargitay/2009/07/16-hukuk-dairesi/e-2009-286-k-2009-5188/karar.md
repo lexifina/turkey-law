@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/286 E. , 2009/5188 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında, kooperatif üyeliğinden ihraç hakkındaki genel kurul kararının iptali istemine ilişkin dava sonucunda verilen hükmün, Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... ile aleyhine temyiz istenilen ... Kooperatifi vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu.
+GEREĞİ GÖRÜŞÜLDÜ:
+Davacı, davalı kooperatifin üyeliğinden haksız olarak ihraç edildiğini ileri sürerek, ihraç kararının iptalini talep ve dava etmiştir. Davalı kooperatif vekili, davacının iki adet üyeliğinin bulunduğunu, aidat borçlarını ödemediğini, gönderilen ihtarların usulüne uygun olduğunu, bu nedenle ihraç kararının yerinde olduğunu savunarak, davanın reddini istemiştir. Mahkemece, davacının ihtarnamelere rağmen kooperatife olan borcunu ödemediği, bu nedenle ihraç kararının yerinde olduğu gerekçesiyle, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 625.00 TL. vekalet ücretinin davacıdan alınarak duruşmada kendisini vekille temsil ettiren davalı tarafa verilmesine, 15.60 TL. onama ilam harcının temyiz eden taraftan alınmasına, 21.07.2009 gününde oybirliği ile karar verildi.
