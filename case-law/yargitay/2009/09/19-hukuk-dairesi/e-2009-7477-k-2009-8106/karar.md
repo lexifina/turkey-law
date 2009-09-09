@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2009/7477 E. , 2009/8106 K.
+
+"İçtihat Metni"Davacı ... İç ve Dış Tic. A.Ş. vek. Av. ... ile davalı ... Ulus. Yapım Yayım Reklam A.Ş. vek. Av. ... arasında görülen dava hakkında ... Sulh Hukuk Mahkemesinden verilen 05.06.2007 gün ve 162-687 sayılı hükmün düzeltilerek onanmasına ilişkin Dairemizin 03.11.2008 gün ve 3615-10452 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı 4.671.60 YTL'lik alacak için itirazın iptali isteminde bulunmuş, mahkemece 05.06.2007 gününde davanın reddine ve kötüniyet tazminatına karar verilmiştir.
+HUMK.nun değişik 440/III-1.maddesindeki karar düzeltme ile ilgili parasal sınır 21.7.2004 tarih, 25529 Sayılı Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile 6.000.000.000.-TL.ye çıkarılmıştır. Buna göre 6.000.000.000.-TL.den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. HUMK.nun 427.maddesinin 5.fıkrasına göre 6.000.000.000.-TL.lık karar düzeltme sınırının belirlenmesinde bu maddenin 4.fıkrası hükmü uygulanmak gerekir. Bu nedenlerle 4.671.60 TL'ye yönelik düzelterek onama kararı ile ilgili davalı vekilinin karar düzeltme isteminin reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 09.09.2009 gününde oybirliğiyle karar verildi.
