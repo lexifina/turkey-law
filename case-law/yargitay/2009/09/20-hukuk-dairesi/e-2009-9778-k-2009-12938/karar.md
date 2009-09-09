@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/9778 E. , 2009/12938 K.
+
+"İçtihat Metni"
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Orman Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı Hazine ... Sulh Hukuk Mahkemesinin 2005/319 esas sayılı dava dosyasına konu olan ve kadastro sırasında tespit harici bırakılan 450,50 m2 yüzölçümündeki taşınmazın adına tescili talebi ile dava açmıştır. Mahkemece davanın kabulü ile (A) ile gösterilen 423,52 m2 yüzölçümündeki taşınmazın Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Orman Yönetimi vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava tapusuz olan taşınmazın tescili talebine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 2000 yılında 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış ve genel arazi kadastrosu ile birlikte ilan edilmiş, çekişmeli taşınmazlar orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece Hazinenin davasının kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; 6831 Sayılı Yasanın 17/2. maddesi ve yönetmeliğin 26/A ve J bentleri gereğince zilyetlikle kazanılması mümkün olmayan ve orman vasfı ile hazine adına tescil edilmesi gereken yerlerden olduğu saptanan taşınmazın bu niteliğiyle Hazine adına tesciline karar verilmesi gerekirken, hüküm yerinde “tarla niteliği ile” denilmiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasında yer alan “tarla niteliğiyle” cümlesi kaldırılarak; bunun yerine, “orman vasfı ile” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 09/09/2009 günü oybirliği ile karar verildi.
