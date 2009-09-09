@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2009/2669 E. , 2009/4549 K.
+
+"İçtihat Metni"
+
+Davacı-k.davalı Admarin Denizcilik San. ve Tic. Ltd. Şti. ile davalı-k.davacı RMK Marine Gemi Yapım San. Deniz Taş. İşl. A.Ş. arasında çıkan anlaşmazlığın çözülmesi için seçilen..., ... ve ...’dan oluşan Hakem kurulu tarafından verilen 14.04.2008 tarih ve 2008/392 sayılı kararın duruşmalı olarak temyizen tetkiki taraf vekillerince istenmiş ve dosya İstanbul 7. Asliye Ticaret Mahkemesince 17.10.2008 tarihli yazı ile gönderilmiş olmakla duruşma için tayin edilen günde davacı-k.davalı vekili avukat ....... ile davalı-k.davacı vekili avukat ....... Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay İçtihadı Birleştirme hukuk Genel Kurulunun 28.1.1994 günlü ve Esas: 1993/4, Karar:1994/1 Sayılı İçtihadı Birleştirme Kararında taraflar tahkim sözleşmesi veya şartında hakemlerin, uyuşmazlığı maddi hukuk kurallarına göre çözümlenmelerini öngördükleri takdirde, buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmiştir. Taraflar arasındaki hakem şartında, uyuşmazlığın maddi hukuk kurallarına göre çözümleneceğine dair herhangi bir hüküm bulunmamaktadır. Bu nedenle temyiz konusu karar HUMK.nun 533. maddesinde sayılan nedenlerle bozulabilir.
+Dosyadaki bilgilere, toplanan delillere sözleşme ve yasa hükümlerine, hakemlerce yapılan yargılama sonucunda verilen kararda bir isabetsizlik bulunmamasına ve özellikle Hakem Heyetince Daire'mizin 01.03.2006 gün ve 2006/6961 E. 2007/1311 K. sayılı bozma ilâmına uyularak karar verilmiş olmasına göre tarafların yerinde görülmeyen tüm temyiz itirazlarının reddiyle; usul, yasa ve sözleşmeye uygun bulunan hakem kararının ONANMASINA, 625,00’şer TL duruşma vekâlet ücretinin taraflardan karşılıklı olarak alınarak Yargıtay duruşmasında vekille temsil olunan taraflara verilmesine, aşağıda yazılı bakiye 17.042,70 TL temyiz ilam harcının temyiz eden davalı-k.davacı RMK Marine Gemi
+Yapım San. Deniz Taş. İşl. A.Ş’den, bakiye 9.245,50 TL temyiz ilam harcının temyiz eden davacı-k.davalı Admarin Denizcilik San. ve Tic. Ltd. Şti’den alınmasına, 09.09.2009 gününde oybirliğiyle karar verildi.
