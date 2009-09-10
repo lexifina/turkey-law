@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/10371 E. , 2009/13049 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, .... Köyü 116 ada 2 parsel sayılı 6200,17 m2 yüzölçümlü taşınmaz 1937 tarih 107 sayılı vergi kaydı ile tarla niteliği ile davalı adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. ... Gençaslan ve müşterekleri, taşınmazın ... mirasbırakanları ... 'a ait olduğu iddiasıyla davaya katılmışlardır. Mahkemece, Orman Yönetiminin davasının kısmen kabulüne, kadastro tesepitinin iptaline, taşınmazın 10.10.2008 tarihli ... bilirkişi raporunda (A) ile gösterilen 2445,21 m2'lik kısmının aynı ada son parsel numarası verilmek suretiyle orman niteliğiyle Hazine adına tapuya tesciline, müdahillerin davasının kısmen kabulü ile aynı tarihli bilirkişi raporunda (B) ile gösterilen 3754,96 m2'lik kısmın aynı ada aynı parsel numarası verilerek ... Gençaslan mirasçıları adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne gore orman sınırlandırması yapılmış, taşınmaz orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın temyize konu (B) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 10/09/2009 gününde oybirliği ile karar verildi.
