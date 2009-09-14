@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/1045 E. , 2009/6978 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVALILAR : ...,...,...,...
+...
+DAHİLİ DAVALILAR: ...,...,...
+...,...,...
+
+Dava dilekçesinde, kapıcı dairesinin kiraya verilmesine yönelik kat malikleri kurul kararının iptali ve kapıcı dairesine davalı ...'ın müdahalesinin men'i istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı... tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Davalılar ...,...,... ve ...'a gerekçeli kararın tebliği Tebligat Yasasının 21. maddesi ve Tüzüğün 28. maddesi hükümlerine uygun değildir. Mahkemece gerekçeli kararın adı geçen davalılara usulünce tebliğ edilerek temyiz sürelerinin beklenmesinden sonra iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 14.09.2009 gününde oybirliğiyle karar verildi.
