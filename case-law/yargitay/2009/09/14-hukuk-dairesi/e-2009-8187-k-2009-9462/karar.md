@@ -1,0 +1,12 @@
+(Kapatılan)14. Hukuk Dairesi 2009/8187 E. , 2009/9462 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 27.06.2007 gününde verilen dilekçe ile tapuda isim düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın açılmamış sayılmasına dair verilen 08.11.2007 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, tapu kaydında yanlış yazılan kimlik bilgilerinin düzeltilmesi istemine ilişkindir.
+Mahkemece davanın açılmamış sayılmasına karar verilmiş, hükmü davalı vekili temyiz etmiştir.
+Davanın görevsizlik, yetkisizlik nedeniyle reddine veya davanın nakline ya da açılmamış sayılmasına karar verildiğinde, yargılama giderleri ve yargılama giderlerinden olan vekalet ücretine dair istemlerin de görevsizlik ve yetkisizlik kararı veren mahkemece hüküm altına alınması zorunludur. (25.4.1945 tarihli ve 1944/7-1945/9 sayılı Yargıtay İçtihadı Birleştirme Kararı, HUMK.m.423,426, Avukatlık Asgari Ücret Tarifesi m.7)
+Vekalet ücretinin hangi esaslara göre belirleneceği de yine, 4667 sayılı Avukatlık Kanununda değişiklik yapılmasına dair Kanunun 81/son maddesi, Avukatlık Asgari Ücret Tarifesinin 7.maddesi ve 21.6.1966 tarihli ve 1966/9-9 sayılı Yargıtay İçtihadı Birleştirme Kararında gösterilmiştir.
+Somut olayda da; mahkemece H.U.M.K.nun 409/5.maddesi gereğince davanın açılmamış sayılmasına karar verilmiş, hükmü davalı vekili temyize getirmiştir.H.U.M.K.nun 409/5. maddesi gereğince davanın açılmamış sayılmasına karar verildiğine göre, duruşmalarda kendisini vekille temsil ettiren davalı lehine Avukatlık Asgari Ücret Tarifesinin 7.maddesi gereğince vekalet ücreti takdir ve tayini gerekirken bu hususta bir karar verilmemesi doğru görülmediğinden hükmün bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün HUMK. nun 438/VII. maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda açıklanan nedenle davalı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasına“ Kendisini vekille temsil ettiren davalı yararına Avukatlık Asgari Ücret Tarifesi gereği 250 YTL vekalet ücretinin davacıdan alınarak davalıya verilmesine” sözlerinin eklenmesine, hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 14.9.2009 gününde oybirliği ile karar verildi.
