@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2008/12157 E. , 2009/8242 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin aleyhine girişilen icra takibinin dayanağı olan senede konu temel borç ilişkisinin hiç doğmadığını müvekkilinin oğlu ... ’in tefeci olan davalı ...’e borçlandığını, bu davalının müvekkiline hile baskı ve zorlamalarla takip konusu senedi boş bir halde iken imzalattırdığını, daha sonra senede lehdar ismi olarak davalı ... ’nin isminin yazıldığını, müvekkilinin oğlunun davalı ...’e 60 milyar borcunun bulunduğunu, takibe konu senedin geçersiz olduğunu ileri sürerek icra takibinin iptaline karar verilmesini talep ve dava etmiştir.
+Davalı ... , alacağının imzası ikrar edilmiş bonoya dayandığını, davacının iddiasına konu iradeyi fesada uğratan ihalenin bir yıl içinde ileri sürülmesinin gerektiğini bu davanın çok sonra açıldığını, davanın yersiz olduğunu savunmuştur.
+Diğer davalı duruşmalara katılmadığı gibi cevap dilekçesi de vermemiştir.
+Mahkemece yapılan yargılama, toplanan deliller neticesinde hile, ikrah, tehdit nedeniyle borçlu bulunulmadığının tespiti istemiyle ancak sözleşmenin düzenlendiği tarihten itibaren bir yıl içinde davanın açılabileceğini, söz konusu bu davanın bu süre geçtikten sonra açıldığı kaldı ki dinlenen davacı tanıklarının da bu konuda bilgilerinin bulunmadığı, davacı tarafın dosyaya yazılı bir belge ibraz etmediği gibi yemin teklif hakkını da kullanmadığı, tefecilik suçu ile ilgili ceza dosyasının sonucunun beklenmesine gerek olmadığı çünkü davalılar tefecilikten mahkumiyet alsalar bile bunun senedin hükmünü ortadan kaldırmayacağı gerekçeleriyle ispatlanamayan davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 15.09.2009 gününde oybirliğiyle karar verildi.
