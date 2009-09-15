@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/12199 E. , 2009/8251 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak-istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalıdan aldığı ilaç bedellerine karşılıklı olarak 27.06.2001 tarihli 6.976.650.000.TL’lik çeki verdiğini ayrıca aynı borç nedeniyle 15.03.2001tanzim tarihli ve değişik vadeli bonolar verdiğini, taraflar arasında ihtilaf çıkınca davalının bonoları icra takibine konu ettiğini, müvekkilinin bonolar karşılığında çek verilmesi nedeniyle senetlerin karşılıksız kaldığını iddia etse de takibi durduramadığı için borcun tamamını ödediğini, bundan sonra söz konusu çek nedeniyle menfi tesbit davası açıldığını, bu arada davalının çeki de tahsil ettiğini, menfi tespit davasında verilen red kararının kesinleştiğini, müvekkilinin aynı borcu iki defa ödemek zorunda kaldığını ileri sürerek 6.976.00 YTL’nin haksız tahsil edildiği tarihten itibaren yasal faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama, toplanan deliller neticesinde davacının dava konusu çek ile ilgili olarak Adana 6.Asliye Hukuk Mahkemesinin 2003/107 E.2003/1067 K.sayılı dosyasında açmış olduğu menfi tespit davasının reddine ilişkin hükmün Yargıtay’dan geçerek kesinleştiği bunun üzerine davacının söz konusu çek bedelini ödediği, kesin hüküm bulunmasına rağmen aynı çekin ödeme nedeniyle davalı şirketten istirdadının talep edilemeyeceği gerekçeleriyle davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı tarafından yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 15.09.2009 gününde oybirliğiyle karar verildi.
