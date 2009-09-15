@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2009/6884 E. , 2009/8225 K.
+
+"İçtihat Metni"Davacı ... Tekstil Kon. San. ve Tic. Ltd. Şti. vek. Av. ... ile alacaklılar 1-... Kiralama A.Ş. vek. Av. ... 2-T. ... Bankası A.Ş. vek. Av. ... 3-... Tekstil San. ve Tic. A.Ş. vek. Av. ... 4-... vek. Av. ... 5-... San. A.Ş. vek. Av. ... 6-... Tekstil A.Ş. vek. Av. ... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 15/07/2008 gün ve 2006/332-2008/413 sayılı hükmün onanmasına ilişkin Dairemizin 02.04.2009 gün ve 12487-2599 sayılı ilamına karşı müdahil T. ... Bankası vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, takdiren 170.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 15.09.2009 gününde oybirliğiyle karar verildi.
