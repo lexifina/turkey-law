@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2008/12183 E. , 2009/8246 K.
+
+"İçtihat Metni"Davacı ... Telekomünikasyon Bil. Nak. İth. İhr. San. ve Tic. Ltd. Şti. vek. Av. ... ile davalı ... Bil. İşl. Elek. Özel Güv. İnş. Tur. San. Tic. Ltd. Şti. vek. Av. ... aralarındaki itirazın iptali davası hakkında ... Asliye Ticaret Mahkemesinden verilen 15.05.2008 gün ve 633-278 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Mahkeme hükmü temyiz eden davalı vekiline, 15.09.2008 tarihinde tebliğ edilmiş, temyiz süresinin son günü olan 30.09.2008 tarihi Ramazan Bayramına rastladığından temyiz süresi bayramdan sonraki ilk iş günü olan 03.10.2008 Cuma günü mesai saati bitiminde sona erdiği halde temyiz dilekçesi H.U.M.K.nun 432.maddesinde öngörülen 15 günlük yasal süre geçirildikten sonra 06.10.2008 tarihinde temyiz defterine kaydedilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 Sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtayca da bu yolda karar verilebileceğinden, süresinden sonra yapılan temyiz isteminin reddi gerekmiştir.
+SONUÇ . Yukarıda açıklanan nedenlerle davalı vekilinin temyiz isteminin süre yönünden REDDİNE, peşin harcın istek halinde iadesine, 15.09.2009 gününde oybirliğiyle karar verildi.
