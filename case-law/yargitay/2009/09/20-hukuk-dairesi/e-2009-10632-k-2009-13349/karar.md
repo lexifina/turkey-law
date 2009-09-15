@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/10632 E. , 2009/13349 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan Hazine vekili ve Köy Tüzelkişiliği vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, dava dilekçesinde sınırlarını bildirdiği ...Köyünde bulunan 83 parsel sayılı aşınmazın bitişiğindeki kadastro sırasında tespit harici bırakılan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, davanın H.Y.U.Y.'nın 40/5 maddesi uyarınca AÇILMAMIŞ SAYILMASINA karar verilmiş, hüküm davalılardan Hazine vekili ile Köy Tüzelkişiliği vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, mahkemece davanın AÇILMAMIŞ SAYILMASI yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ne var ki; yargılama sırasında avukat ile temsil olunan davalılar Hazine ile Köy Tüzelkişiliği lehine avukatlık ücreti taktir edilmemesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür.
+Bu sebeple; yerel mahkemenin 18/04/2006 tarihli kararının hüküm fıkrasının 3. bendine “400’... TL avukatlık ücretinin davacıdan alınarak HAZİNE ile ŞUAYİPLİ KÖYÜ Tüzel Kişiliğine ayrı ayrı verilmesine” kelimelerinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının Köy Tüzelkişiliğine yükletilmesine, Hazineden harç alınmasına yer olmadığına 15/09/2009 gününde oybirliği ile karar verildi.
