@@ -1,0 +1,14 @@
+(Kapatılan)14. Hukuk Dairesi 2009/8459 E. , 2009/9558 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 17.04.2007 gününde verilen dilekçe ile geçit hakkı istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 17.11.2008 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_K A R A R_
+Dava, Türk Medeni Kanununun 747. maddesine dayalı geçit hakkı istemiyle açılmıştır.
+Mahkemece, davanın kabulü üzerine hüküm, davalı ... mirasçısı ... tarafından temyiz edilmiştir.
+Dava ehliyeti davada taraf olma ehliyetidir. Hukuk Usulü Muhakemeleri Kanunu, taraf ehliyetini tanımlamamış, 38. maddesiyle Türk Medeni Kanununa yollamada bulunmakla yetinmiştir. Türk Medeni Kanunu ise, davada taraf olma ehliyetini, medeni haklardan yararlanma ehliyetinin bir parçası saymış 8, 28, 47 ve 48. maddeleriyle bu yönde hükümler getirerek, medeni haklardan yararlanma ehliyeti bulunan her gerçek ve tüzel kişinin davada taraf olma yeteneğini taşıdığını, her gerçek kişinin sağ doğmak koşuluyla ana rahmine düştüğü andan itibaren taraf ehliyetini kazanacağını ve yaşadığı sürece taraf ehliyetinin devam edeceğini belirtmiştir.
+Öte yandan Türk Medeni Kanununun 28. maddesinde, gerçek kişinin ölümüyle medeni haklardan yararlanma ehliyeti ve buna bağlı olarak da taraf ehliyetinin sona ereceği belirtilmiştir. Dava tarihinden önce ölüm nedeniyle şahsiyeti son bulan kişinin taraf ehliyetini yitireceği kuşkusuzdur. Bu itibarla, gerek Türk Medeni Kanunu gerekse Hukuk Usulü Muhakemeleri Kanunu, dava açıldığı zaman hayatta bulunan kişiler yönünden düzenleyici hükümler koymuş, ölen kişiler hakkında açılacak davalar yasalarımızda yer almamıştır. Nitekim 04.05.1978 tarihli ve 1978/4-5 sayılı Yargıtay İçtihadı Birleştirme Kararında da dava tarihinden önce ölen kişinin taraf ehliyetini yitireceği, aleyhine dava açılamayacağı, dava tarihinde şahsiyeti sona ermiş kimsenin mirasçılarına halefiyet kuralı uygulanamayacağından davaya dahil edilmek veya dava ıslah edilmek suretiyle davaya devam edilemeyeceği vurgulanmış, bu doğrultudaki içtihatlar kararlılık kazanmıştır.
+Somut olayda; mahkemece, üzerinden geçit kurulmasına karar verilen 10 sayılı parsel ... adına kayıtlı bulunmaktadır. Adı geçen bu kişi dava dilekçesinde davalı safında gösterilmiş ise de, dosyada mevcut nüfus kayıt tablosuna göre 08.05.1985 tarihinde ölmüştür.
+Buna göre; kayıt maliki ...’in davadan önce öldüğü gözden kaçırılarak istemin yazılı olduğu şekilde hükme bağlanması doğru olmadığından karar bozulmalıdır
+SONUÇ : Yukarıda açıklanan nedenle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 15.9.2009 gününde oybirliği ile karar verildi.
