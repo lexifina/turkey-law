@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/12278 E. , 2009/8359 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının müvekkili banka nezdinde kullandığı, gayrinakdi kredilerden keşide ettiği (2) adet çekin karşılıksız çıkması üzerine, müvekkili tarafından 3167 sayılı kanun uyarınca ödemeler yapıldığını, bu nedenle müvekkilinin davacıdan alacaklı olduğunu, ayrıca davalının elinde de bir kısım çeklerin kaldığını, bu çeklere ilişkin komisyon bedeli nedeni ile de davalının borcu olduğunu, çekilen ihtarnameden sonuç alınamadığı için takibe geçildiğini, ancak davalının itirazı sonucu takibin durduğunu belirterek itirazın iptali ile % 40 tazminata hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, davacı bankanın talep ettiği miktarın fahiş olduğunu, ayrıca ödemediği çeklere ilişkin de bir alacağı bulunmadığını öne sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda, davalının davacı banka nezdinde bulunan hesabından keşide ettiği, (2) adet çekin karşılıksız çıkması üzerine 3167 sayılı kanunun 10. maddesi uyarınca davacı bankaca çek hamillerine ödeme yapıldığı, bu nedenle davacının çek keşidecisi davalıdan alacaklı olduğu, halen davalı elinde bulunan (7) adet çek bedelinin karşılıksız çıkması ihtimaline binaen, davacı bankanın bu çeklere yönelik depo talebinin ise yerinde olmadığı gerekçesi ile davanın kısmen kabulüne karar verilmiş, hüküm davacı banka vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 16.09.2009 gününde oybirliğiyle karar verildi.
