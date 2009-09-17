@@ -1,0 +1,18 @@
+(Kapatılan)17. Hukuk Dairesi 2009/6223 E. , 2009/5551 K.
+
+"İçtihat Metni"Mahkemesi :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki istihkak davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı alacaklı tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili dava dilekçesi ile, İstanbul 1.İcra Müdürlüğünün 2007/1640 Esas sayılı dosyasından borçlu Reşit Arslan’ın borcundan dolayı davacı 3.kişinin işyerindeki malların 16.05.2007 tarihinde haczedildiğini belirterek, İİK”nun 96 ve devamı maddelerine dayalı olarak istihkak davasının kabulü ile anılan haczin kaldırılmasını istemişlerdir.
+Davalı alacaklı vekili, ödeme emrinin borçluya haciz adresinde tebliğ edildiğini, haciz mahallinde borçluya ait kartvizit ve kasa fişi bulunduğu, kapıda borçlunun ticari ünvanının olduğunu ve İİK’nun 44 ve BK’nun 179.madde koşullarına uygun işyeri devri olmadığından davanın reddi gerektiğini savunmuştur.
+Borçlu şirket temsilcisi, duruşmada hacizli malların davacıya ait olduğunu beyan etmiştir.
+Mahkemece, davacı 3.kişinin, borç kaynağı 31.01.2007 tarihli çekteki borcun doğumundan önce 26.12.2006 tarihinde işyerini borçludan devir aldığından devir aldığı şahsın borçlarından sorumlu olamayacağından bahisle davanın kabulüne karar verilmiş; hüküm, davalı alacaklı vekili tarafından temyiz edilmiştir
+Uyuşmazlık 3.kişinin İİK’nun 96 ve devamı maddelerine dayalı olarak açtığı istihkak davasına ilişkindir.
+Dava konusu taşınır mallar, 16.05.2007 tarihinde, borçluya ödeme emrinin tebliğ edildiği, borçluya ait kasa fişi, kartvizit ve ünvanının bulunduğu adreste ve borçlu işçisinin huzurunda haczedilmiştir. İİK’nun 97/a maddesinde öngörülen mülkiyet karinesi borçlu dolayısı ile davalı alacaklı yararınadır. Bu yasal karinenin aksinin davacı 3.kişi tarafından kesin ve güçlü delillerle ispatlanması gerekmektedir.
+Dosyadaki bilgi ve belgelere göre, borç kaynağı çek 31.01.2007 tarihi olmakla birlikte, çekin arkasında “Bursa Ticaret Mahkemesinin 14.12.2006 tarihli kararına istinaden işlem yapılamadığı “şerhi bulunduğundan çekin bu tarihten önce tedavüle çıktığı yani borcun 14.12.2006 tarihinden önce doğmuş olduğu anlaşılmaktadır. Davacı 3.kişi işyerini bu tarihten sonra 26.12.2006 tarihinde borçludan devir almıştır. Borçlu ile davacı arasındaki ilişki ticari işletme devri niteliğinde bulunduğundan İİK’nun 44. ve BK’nun 179.maddelerinin uygulanması gerektiği açıkça ortadadır. Anılan maddelerde öngörülen koşulların yerine getirildiği iddia ve ispat edilmemiştir. Gerçekten borçlunun devri kayıtlı olduğu ticaret siciline bildirerek ilan ettiği ve mal beyanı verdiğine ilişkin dosyada hiçbir kanıt yoktur. Bu durumda, devir alacaklının haklarını etkilemeyeceği gibi, devralan davacıda B.K’nun 179.maddesi gereği işletmenin borçlarından sorumludur.
+Öte yandan, borçlunun 26.12.2006 tarihinde işyerini devretmesini rağmen 16.05.2007 tarihli haciz sırasında borçluya ait belgelerin haciz mahallinde bulunması,işyeri girişinde halen borçlu unvanının olması ve ödeme ermininin aynı adreste devirden sonra işçisine tebliğ edilmiş olması olguları, alacaklılardan mal kaçırma amacına yönelik danışıklı işyeri devri niteliğinde olup alacaklının haklarını etkilemeyeceği açıktır.
+Mahkemece bu maddi ve hukuku olgular dikkate alınmadan davanın reddi yerine yazılı şekilde kabulüne karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı alacaklı vekilinin temyiz itirazları kabul edilerek kararın BOZULMASINA peşin alınan harcın istek halinde temyiz eden davalı alacaklıya geri verilmesine 17.09.2009 günü oybirliğiyle karar verilmiştir.
