@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2009/8907 E. , 2009/8437 K.
+
+"İçtihat Metni"Davacı ... vek.Av.... ile davalı ... TAŞ.vek.Av.... arasında görülen dava hakkında ... Asliye Hukuk Mahkemesinden verilen 16.12.2008 gün ve 85/178 sayılı hükmün bozulmasına ilişkin Dairemizin 09/04/2009 gün ve 1051/2921 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+HUMK.nun değişik 440/III-1.maddesindeki karar düzeltme ile ilgili parasal sınır 21.7.2004 tarih, 25529 Sayılı Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile 6.000.000.000.-TL.ye çıkarılmıştır. Buna göre 6.000.000.000.-TL.den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. HUMK.nun 427.maddesinin 5.fıkrasına göre 6.000.000.000.-TL.lık karar düzeltme sınırının belirlenmesinde bu maddenin 4.fıkrası hükmü uygulanmak gerekir. Bu nedenlerle davacının takibe konu alacağın tamamından sorumlu olmadığına yönelik menfi tespit hükmün 5.218.67 YTL'lik bölümüne ilişkin bozma ilamıyla ilgili karar düzeltme isteminin reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, 17.09.2009 gününde oybirliğiyle karar verildi.
