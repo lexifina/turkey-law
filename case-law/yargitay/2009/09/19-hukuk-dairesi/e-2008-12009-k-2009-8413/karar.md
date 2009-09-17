@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/12009 E. , 2009/8413 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki çek iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı şirket vekili, müvekkili şirketin davalı şirketten boya ve inşaat malzemeleri aldığını, müvekkili şirket temsilcisi ile davalının ... bölgesi yetkili satış müdürü arasında yapılan Hesap Kesim Sözleşmesi ile davalıya iade edilecek mal bedellerine karşılık ayrıca çekler verildiğini, ancak davalının keşide tarihi sözleşme tarihinden sonra olan toplam 43.000.00.-YTL.bedelli çekleri iade etmesi gerekirken etmediğini ileri sürerek çeklerin iptaline, icra takiplerinden dolayı müvekkilinin davalıya toplam 49.534.48.-YTL.borçlu olmadığının tespitine, % 40 kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının hesap kesim sözleşmesi olduğunu iddia ettiği belgenin müvekkili şirketin yetkili temsilcisi tarafından imzalanmadığını, belgede imzası bulunan ...’nun müvekkilinin satış temsilcisi olduğunu, davacının icra takiplerine konu çek bedellerini ödemediğini beyan ederek davanın reddini savunmuştur.
+Mahkemece benimsenen bilirkişi raporu doğrultusunda çekin bir ödeme vasıtası olup, peşin ödeme yerine geçtiği, B.K.nun 182. maddesine göre hilafına adet veya mukavele mevcut değilse satıcı ile alıcının borçlarını aynı zamanda ifa ile mükellef oldukları, davalı alacaklının edimini ifa ettiği, davacının ise edimini ifa ettiğini ispatlayamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA,fazla yatırılan peşin harcın istek halinde iadesine, 17.09.2009 gününde oybirliğiyle karar verildi.
