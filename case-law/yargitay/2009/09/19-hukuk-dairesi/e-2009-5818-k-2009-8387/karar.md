@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2009/5818 E. , 2009/8387 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davacı vekilince duruşmasız davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı vek.Av....'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+1-Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalının temyiz itirazlarının reddi gerekmiştir.
+2- Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine ve özellikle davacının fazlaya ilişkin talebinin reddedilmemiş bulunmasına, alacak yerine tazminat ibaresinin kullanılmasının sonuca etkili bir eksiklik şeklinde kabul edilmeyecek olmasına göre, davacının temyiz itirazlarının reddi gerekmiştir.
+SONUÇ : Yukarıda (1)ve(2) nolu bentte açıklanan nedenlerle tarafların temyiz itirazlarının reddiyle hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan taraflar yararına takdir edilen 625.00.-TL. duruşma vekalet ücretinin yek diğerinden alınarak, yek diğerine ödenmesine, aşağıda yazılı onama harcının temyiz eden davalıdan alınmasına, 17.09.2009 gününde oybirliğiyle karar verildi.
