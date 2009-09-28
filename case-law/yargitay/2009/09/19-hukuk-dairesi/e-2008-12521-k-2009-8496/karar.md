@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/12521 E. , 2009/8496 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı şirketten 18.04.2005 tarihinde alınan aracın 21.01.2007 tarihinde seyir halindeyken stop ettiğini, yetkili servise teslim edildiğini, 30 işgünü içinde onarımın tamamlanmadığını, ayıbın gizli ayıp niteliğinde olduğunu ileri sürerek sözleşmenin feshi ve semenin faiziyle iadesini istemiş, devamında gizli ayıp iddiasının kanıtlanamaması halinde, onarım için gereken 30 iş günü süresinin davalı şirketçe aşılması nedeniyle dava konusu aracın bedelinin ödendiği tarihten itibaren işleyecek avans faiziyle birlikte iadesini talep ve dava etmiştir.
+Davalı vekili, davanın 6 aylık zamanaşımı süresi içinde açılmadığını ve aracın 30 iş günü içinde arızasının tamir edildiğini belirterek, davacının oranım hakkını kullandığından bedelin iadesinin istenemeyeceğini beyanla davanın reddi gerektiğini savunmuştur.
+Mahkemece, benimsenen bilirkişi raporu ve kanaate göre davacının aracı aldıktan sonra ayıp ortaya çıktığında derhal onarım amacıyla götürüldüğünden davalının zamanaşımı iddiasının yerinde olmadığı, davacının B.K.'nun 202. maddesine göre tamir hakkını seçerek, aracı tamir ettirdiğinden sadece ayıba bağlı zararları isteyebileceği, dava dilekçesinde bu yönde talebi olmadığı, garanti sözleşmesinin 3. maddesinde 30 günlük tamirat süresinin aşılması halinde yaptırımın ne olacağına ilişkin düzenleme bulunmadığı gerekçeleriyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 28.09.2009 gününde oybirliğiyle karar verildi.
