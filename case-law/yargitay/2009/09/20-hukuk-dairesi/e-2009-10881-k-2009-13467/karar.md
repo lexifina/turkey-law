@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/10881 E. , 2009/13467 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 171 ada 15 parsel sayılı 1121949,58 m2 yüzölçümündeki taşınmaz, 2/B madde kapsamında kalan yerlerden olması nedeniyle fındıklık niteliği ile Hazine adına tespit ve tescil edildiğinden 3402 Sayılı yasanın 22/son maddesi gereğince tapu kütüğüne olduğu gibi aktarılmıştır. Davacı ..., taşınmaz içindeki 4200 m2'lik bölümün tarla ve fındıklık olarak zilyet ettiği iddiasıyla dava açmıştır. Mahkemece davanın reddine karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1744 ve 2896 Sayılı Yasa ile değişik 6831 Sayılı yasaya göre 09.01.1986 tarihinde ilanı yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın 1744 Sayılı Yasa hükümlerine göre orman sınırları içine alınıp daha sonra 2896 Sayılı Yasa hükümlerine göre nitelik kaybı nedeniyle 6831 Sayılı Yasanın 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkartılarak işlemin kesinleştiği, eski tarihli memleket haritası ve ... fotoğraflarında da taşınmazın yüksek eğimli, orman toprağı niteliğinde orman sayılan yerlerden olup, bu tür yerlerin zilyetlikle kazanılamayacağı, taşınmazın orman sınırı dışına çıkartılan yer olması nedeniyle Hazine adına, 171 ada 15 nolu parsel olarak 10.11.2005 tarihinde teşkil edildiği, tescil edilen taşınmazın bir bölümünün dava edildiği saptanarak davanın reddine karar verilmesinde bir isabetsizlik bulunmadığınan anlaşılmasına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 28/09/2009 gününde oybirliği ile karar verildi.
