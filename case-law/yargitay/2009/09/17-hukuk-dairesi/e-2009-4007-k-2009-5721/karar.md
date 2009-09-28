@@ -1,0 +1,15 @@
+(Kapatılan)17. Hukuk Dairesi 2009/4007 E. , 2009/5721 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili dava dilekçesiyle, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü, aynı davalılar aleyhine açtıkları Kemer AHM nun 2001/513 E – 2006/551 K sayılı dosyası ile maddi ve manevi tazminat davaların sonuçlandığını, bu dosyanın bilirkişi raporunda hesap edilen bakiye 5.456,42 YTL (davacı ... için 3.073,88 YTL, ... için 2.382,55 YTL) destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalı ... vekili cevap dilekçesiyle, ek davanın zamanaşımına uğradığını belirterek davanın reddini savunmuştur.
+Davalı ... vekili cevap dilekçesiyle, davanın reddini savunmuştur.
+Davalı ... ‘ya usulüne uygun tebligat yapılmasına rağmen davaya cevap vermemiştir.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kabulü ile, davacı ... için 3.073,88 YTL, ... için 2.382,55 YTL maddi tazminatın davalılar ..., Uzay Platform San. Tic. Ltd. Şti. ve Bayındır Sigorta A.Ş.’den kaza tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen tahsili ile davacı tarafa verilmesine karar verilmiş; hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+2918 sayılı Karayolları Trafik Kanunun 99/1 maddesi ile Zorunlu Mali Mesuliyet Sigortasının Genel Şartlarının B-2 maddelerinde sigortacının zarar giderim yükümlülüğü, zararın
+ihbarı ve gerekli belgelerin sigortacıya bildirildiği tarihten itibaren 8 iş günü içinde zorunlu mali sorumluluk sigortasının poliçe limiti dahilinde tazminatı ödemekle yükümlü olup, bu sürenin sonunda ödeme yapılmadığı takdirde temerrüt gerçekleşeceği öngörülmüştür. O halde, davalı ... şirketine davacılar tarafından dava tarihinden önce yapılmış bir ihbar bulunup bulunmadığının tespiti ile yukarıda açıklanan ilkeler doğrultusunda temerrüt tarihinin belirlenmesi, ihbar bulunmadığı taktirde dava tarihinde temerrüde düşürülmüş olduğunun kabulü gerekirken, yazılı olduğu şekilde davalı ... şirketinin kaza tarihinden itibaren işleyecek yasal faizden sorumlu tutulması doğru değil bozma nedeni ise de; bu yanılgıların giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün HUMK’nun 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 1. bendinin sonuna “davalı ... şirketinden dava tarihi 14/11/2006 tarihinden itibaren işleyecek yasal faizden sorumlu olmasına ” tümcesinin eklenmesine ve hükmün düzeltilmiş bu şekliyle ONANMASINA ve peşin alınan harcın istek halinde temyiz eden davalı sigortaya geri verilmesine 28.9.2009 gününde oybirliğiyle karar verildi.
