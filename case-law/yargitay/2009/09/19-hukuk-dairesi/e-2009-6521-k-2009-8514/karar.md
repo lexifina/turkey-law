@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2009/6521 E. , 2009/8514 K.
+
+"İçtihat Metni"Davacı ... vek.Av.... ile davalı ... vek.Av.... aralarındaki menfi tespit davası hakkında ... Sulh Hukuk Mahkemesinden verilen 07.12.2006 gün ve 440-2320 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Önceki geri çevirme kararımız ile ... İcra Müdürlüğü’nün 2006/63 talimat sayılı dosyası içindeki bilgilerden hareketle ... İcra Müdürlüğü’nün 2005/9940 Sayılı takip dosyası istenmiş ve anılan dosya gönderilmiş ise de yapılan incelemede o dosyanın dava konusu edilen 28.02.2006 vadeli 1.500.-YTL.miktarlı senetle ilgisinin bulunmadığı anlaşılmış olmakla bu kez dava konusu edilen yukarıda vade ve miktarı yazılı tarafları ... ve ... olan senede ilişkin icra takip dosyasının tespiti ile takibe konu edilen senetle birlikte saptanacak o dosyanın, dosyamız içerisine konulduktan sonra yeniden gönderilmek üzere dosyanın mahkemesine ÇEVRİLMESİNE, 28.09.2009 gününde oybirliğiyle karar verildi.
