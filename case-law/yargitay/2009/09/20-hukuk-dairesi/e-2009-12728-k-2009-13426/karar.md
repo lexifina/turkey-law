@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/12728 E. , 2009/13426 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 105 ada 1 parsel sayılı 83214,94 m2 yüzölçümündeki taşınmaz orman vasfı ile Hazine adına tespit edilmiştir. (Ulaştırma Bakanlığı) ...-... il yolu kamulaştırma alanı kapsamında kalan ve gerçek kişilerin zilyetliğinde bulunan taşınmazların kamulaştırma sırasında ormanla ilgisinin bulunmadığının bildirildiği ve kamulaştırılarak kamulaştırma bedelinin hak sahiplerine ödendiğini, davalı idarenin kamulaştırma planını dikkate almadan 105 ada 1 parsel içinde kalan alanların orman vasfı ile Hazine adına tespitini yaptığını, bu kısımların tespitinin iptali ile davacı kurum adına tapuya tescilini ve hukukça korunan zilyetliği olduğunu ileri sürerek kamulaştırma aşamasında hak ileri süren kişilerin davaya dahil edilmesi talebi ile dava açmıştır. Mahkemece davanın reddine, 105 ada 1 numaralı parselin tespit gibi orman vasfı ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Çekişmeli taşınmazın bulunduğu yörede orman kadastrosu 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. Maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı içinde bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 5018 Sayılı Yasa gereğince harç alınmasına yer olmadığına 28/09/2009 gününde oybirliği ile karar verildi.
