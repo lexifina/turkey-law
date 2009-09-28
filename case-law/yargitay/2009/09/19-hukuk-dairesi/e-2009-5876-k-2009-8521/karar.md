@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2009/5876 E. , 2009/8521 K.
+
+"İçtihat Metni"Davacı ... San.ve Tic.A.Ş vek.Av.... ile davalı ... Otom.İth.ve Dağ.A.Ş vek.Av.... aralarındaki ayıplı malın değiştirilmesi tazminat davası hakkında ... Asliye Ticaret Mahkemesinden verilen 30.12.2008 gün ve 173-767 sayılı hükmün davalı vekili tarafından duruşmalı temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Hüküm davalı vekili Av.... tarafından temyiz edilmiş ise de, davalı vekili olarak dilekçe veren Av.... 15.09.2009 tarihli dilekçesiyle temyizden feragat ettiğini bildirmiştir.Ancak, dosyada Av.... tarafından Av....'e tevkil yetkisi veren bir yetki belgesi var ise de anılan belgenin tasdiksiz bir fotokopi olduğu anlaşılmıştır. Ayrıca, feragat dilekçesini imzalayan kişi yönünden kimlik tespiti ve imza onaylamasının yapılmadığı görülmüştür. Bu durumda mahkemece, anılan eksikliklerin giderilmesinden sonra yeniden gönderilmek üzere dosyanın ÇEVRİLMESİNE, 28.09.2009 gününde oybirliğiyle karar verildi.
