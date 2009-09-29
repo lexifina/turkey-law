@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2009/6962 E. , 2009/8529 K.
+
+"İçtihat Metni"Davacı ... vek.Av.... ile davalı 1-... 2-... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 07.02.2008 gün ve 561-12 sayılı hükmün bozulmasına ilişkin Dairemizin 26.03.2009 gün ve 6770-2318 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Mahkemece davanın kısmen kabulüne dair verilen karar davacı vekilinin temyizi üzerine Dairemizin 26.03.2009 günlü kararı ile bozulmuş olup, bu karara karşı davacı vekilinin karar düzeltme istemi ile yeniden yapılan inceleme sonucu;
+Dava konusu uyuşmazlık Banka Kredi Kartı Sözleşmesinden kaynaklanmaktadır.
+Bozma kararından sonra 07.07.2009 tarih ve 27281 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5915 sayılı "Banka Kartları ve Kredi Kartları Kanunun'da Değişiklik Yapılması Hakkında Kanunun 2.maddesi uyarınca 5464 Sayılı Yasaya eklenen Geçici 5.madde hükmüyle banka kredi kartı borcu bulunan kart hamillerine,borcun yeniden yapılandırılması ve takside bağlanması suretiyle tasfiyesi konusunda bir takım olanaklar sağlanmıştır.
+Bu durumda mahkemece, banka kredi kartı hamilinin anılan yasa hükmünden yararlanmak üzere süresinde başvuruda bulunup,bulunmadığı, başvuruda bulunmuş ise geciçi 5.madde de öngörülen koşulları yerine getirip getirmediği hususunda araştırma, inceleme ve değerlendirme yapılarak varılacak uygun sonuç dairesinde bir karar verilmek üzere de hükmün bozulması gerekmiştir.
+SONUÇ:Yerel mahkeme hükmünün Dairemizin 26.03.2009 gün, 2008/6770 Esas, 2009/2318 Karar sayılı bozma ilamında gösterilen nedenler ve yukarıda açıklanan nedenle de BOZULMASINA, peşin harcın istek halinde iadesine, 29.09.2009 gününde oybirliğiyle karar verildi.
