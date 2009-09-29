@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2009/7207 E. , 2009/8548 K.
+
+"İçtihat Metni"Davacı 1-... Bankası AŞ.vek.Av.... 2-... Tekstil ve Konf.Ür.San.ve Tic.Ltd.Şti. 3-... vek.Av.... ile davalı Vergi Dairesi Başkanlığı ... Vergi Dairesi Müd.vek.Av.... arasında görülen dava hakkında ... İcra Hukuk Mahkemesinden verilen 12.09.2008 gün ve 256/659 sayılı hükmün onanmasına ilişkin Dairemizin 15/04/2009 gün ve 3269/3137sayılı ilamına karşı davacılar vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, İcra Mahkemesi kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre İİK.nun 366.maddesi ve HUMK’nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, takdiren 170.00.'ar -TL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, fazla yatırılan peşin harcın istek halinde iadesine, 29.09.2009 gününde oybirliğiyle karar verildi.
