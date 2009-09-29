@@ -1,0 +1,11 @@
+(Kapatılan)17. Hukuk Dairesi 2009/3909 E. , 2009/5806 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 29.9.2009 Salı günü davacı T.Genel Sigorta A.Ş vekili Av. ... ... ile davalı ... vekili Av. ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra dosya incelendi, gereği düşünüldü.
+-K A R A R-
+
+Davacı vekili dava dilekçesinde, davacı şirkete Zorunlu Mali Sorumluluk Sigorta Poliçesi ile sigortalı aracın karıştığı kaza sonucunda ölen ... mirasçılarına destekten yoksun kalma tazminatı ödendiğini, davalı sigortalı araç sürücüsünün sürücü belgesi olmadan ve alkollü olarak kaza yapmış olması nedeniyle rücu hakkının doğduğunu belirterek, 50.000.00.YTL'sı tazminatın, ödeme tarihinden işleyecek avans faizi ile davalıdan tahsilini talep etmiştir.
+Davalı vekili, müvekkilinin alkollü olmadığını, kazanın alkolün etkisi ile meydana gelmediğini, diğer sürücünün de kusuru bulunduğunu, davalının sürücü belgesi olsa dahi kazayı engelleyemeceğini belirterek, davanın reddini savunmuştur.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre, davalı sigortalının sürücü belgesi bulunmadığı halde araç kullandığı ve kazaya neden olduğu Zorunlu Malik Sorumluluk Sigortası Genel Şartlarının 4-c maddesi gereğince davacı ... şirketinin sigortalısına rücu edebileceği gerekçesi ile davanın kabulü ile, 50.000.00.YTL'sı tazminatın 27.10.2005 ödeme tarihinden işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, 625.00.TL vekalet ücretinin davalıdan alınarak duruşmada vekille temsil olunan davacıya verilmesine ve aşağıda dökümü yazılı 2.025.00.-TL kalan onama harcının temyiz eden davalıdan alınmasına 29.9.2009 gününde oybirliğiyle karar verildi.
