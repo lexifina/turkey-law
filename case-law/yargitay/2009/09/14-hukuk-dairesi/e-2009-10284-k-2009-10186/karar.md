@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2009/10284 E. , 2009/10186 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı temsilcisi tarafından, davalılar aleyhine 18.01.2006 gününde verilen dilekçe ile tapu iptali ve yayla olarak sınırlandırma istenmesi üzerine bozmaya uyularak yapılan duruşma sonunda; davanın reddine dair verilen 17.10.2008 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriği ile hükmüne uyulan bozma kararı doğrultusunda işlem yapılmış olmasına, özellikle hüküm fıkrasında “davanın reddine” denilmiş ise de karar gerekçesinde açıklandığı üzere bundan anlaşılması gerekenin; 4342 sayılı Mera Kanununun geçici 3.maddesinin ikinci fıkrasındaki “Birinci fıkrada nitelikleri belirtilen taşınmazlardan Hazine adına tescil edilmesi gerekirken gerçek ya da özel hukuk tüzel kişileri adına tescil edilmiş taşınmazlara ilişkin Hazinece açılan davalardan, taşınmazların emlak ve rayiç bedellerinin toplamının yarısı üzerinden hesaplanacak bedelin ilgililerce Hazineye ödenmesi kaydıyla vazgeçilir” hükmü gereğince davacının davasından yasa uyarınca vazgeçmiş sayılma olmasına göre bütün temyiz itirazlarının reddiyle hükmün ONANMASINA, Harçlar Kanununun 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına, 30.09.2009 gününde oybirliği ile karar verildi.
