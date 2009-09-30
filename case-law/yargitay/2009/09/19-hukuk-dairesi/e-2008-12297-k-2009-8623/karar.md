@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/12297 E. , 2009/8623 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin eşi dava dışı ...’in hissedarı olduğu (4) adet taşınmazdaki hisselerini dava dışı ... Gübre Ltd.Şti.ne sattığını, bedelin bir kısmını peşin alıp bakiye kısım için ise dava dışı şirketin bono verdiğini, satıma konu taşınmazdaki ortaklığın giderilmesi için Sulh Hukuk Mahkemesinde ortaklığın giderilmesi davası açıldığı ve dava sonunda ortaklığın açık artırma sonucu giderilmesine karar verildiği, taşınmazdaki diğer paydaşların hissesine karşılık müvekkili tarafından muris ... mirasçıları adına davalıya dava konusu 21.12.2006 tarih, 12.82000.-YTL. bedelli senedin verildiğini ve ihalenin dava dışı şirket üzerine kaldığını, ancak bu şirketin müvekkiline olan bakiye borcunu ödemediğini ve müvekkilinin alacağını tahsil edemediğini, davalının da dava konusu bono nedeni ile müvekkilinden alacağı bulunmadığını bu nedenle dava açma zarureti doğduğunu belirterek müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin bonoya dayalı olarak davacıdan alacaklı olduğunu, davacının iddiasını yazılı delille ispat etmesi gerektiğini öne sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda davacının mücerret borç ikrarına havi belgelerden olan bonoya karşı iddiasını yazılı delille ispat edemediği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 30.9.2009 gününde oybirliğiyle karar verildi.
