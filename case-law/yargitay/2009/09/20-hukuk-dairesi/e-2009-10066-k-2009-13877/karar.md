@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/10066 E. , 2009/13877 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki KADASTRO TESPİTİNE İTİRAZ davasının yapılan yargılaması sonunda kurulan 20/03/2008 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davacı ... VE ARKADAŞLARI tarafından istenilmekle, tayin olunan 29/09/2009 günü için yapılan tebligat üzerine,duruşmalı temyiz eden davacı ... geldi davacı ..., ... ile karşı taraftan katılan ... YÖNETİMİ vekili Avukat ... ... geldi,başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra, gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Daha sonra dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+KARAR
+Yargıtayca inceleme yapılabilmesi için
+1) Dava konusu ...KÖYÜ 151 ada 888 parsel sayılı taşınmaza komşu 857, 858, 887, 248, 141, 856, 1160, 1162 parsel sayılı taşınmazlara ait kadastro tespit tutanağı ile varsa dayanağı kayıtlarının,tutanakları kesinleşmiş ise tapu kayıtlarının iktisap nedeni ve tarihi yazılı olarak,tapu kaydı kadastro tespitine itiraz davası sonucunda hükmen oluşmuş ise hüküm dosyaları ile birlikte dosya içinde yer alması,
+2) Dava konusu ... KÖYÜ 151 ada 888 parsel sayılı taşınmazı çevreleyen orman parseline ait kadastro tespit tutanağı ile tutanağı kesinleşmiş ise tapu kaydının iktisap nedeni ve tarihi yazılı olarak,tapu kaydı kadastro tespitine itiraz davası var ise dava dosyasının sonuçlanmış ise hüküm dosyası ile birlikte dosya içinde yer alması,
+3) Dava konusu ... KÖYÜ 151 ada 888 parsel sayılı taşınmaz ile bu parselin tüm etrafını çeviren 1162 parsel sayılı taşınmazın tamamının görülebildiği kadastro paftasının kadastro müdürlüğünden getirilerek dosya içinde yer alması,
+4) Haziran 2004 tarih 1 sayılı tapu kaydının ilk oluşumundan itibaren tüm gittileri ile birlikte getirtilerek, kadastro sırasında revizyon görüp görmediği ,revizyon görmüş ise ,hangi parselleri revizyon gördüğü bu parsellerden tutanakları kesinleşen var ise edinme nedeni ve tarihi yazılı olarak tapu kayıtları tapu sicil ve kadastro müdürlüğünden sorulup getirtilerek dosyaya eklenmesi,
+Ayrıca, dava dosyasının H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için, dosyanın Yerel Mahkemeye Gönderilmesine 30/09/2009 günü oybirliğiyle karar verildi.
