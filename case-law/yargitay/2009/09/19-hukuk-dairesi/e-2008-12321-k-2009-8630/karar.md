@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/12321 E. , 2009/8630 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince hernekadar duruşmalı olarak temyiz edilmişse de miktar itibariyle duruşma isteminin reddi ile incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalı arasında ticari ilişki olduğunu ve bu ticari ilişkinin 6.10.2006 tarihinde sona erdiğini ve taraflar arasında aynı tarihli düzenlenen tutanak uyarınca müvekkiline bir takım senetler iade edildiğini ve borcun kalmadığının yazıldığını ancak buna rağmen davalının 31.7.2006 tarihli dava konusu bonoyu müvekkiline iade etmeyip takibe koyduğunu bu nedenle dava açma zarureti doğduğunu belirterek müvekkilinin davalıya senetten dolayı borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının öne sürdüğü 6.10.2006 tarihli tutanağın ibraname olmayıp ödenmeyen ve bu nedenle de protesto olan senetlerin iadesine ilişkin teslim tesellüm tutanağı olduğunu, protesto olan senetler yerine davacının başka senetler verdiği için bu senetlerin iade edildiğini öne sürerek davanın reddini savunmuştur.
+Mahkemece yapılan yargılama sonunda davacının davasını yazılı delille ispat edemediği ayrıca davacının icra dosyasındaki 2.2.2007 tarihli tutanakta borcu kabul ettiğini ifade ettiği, davacının buna rağmen davalı tarafa yemin teklif ettiği ve davalı tarafça yeminin usulen yerine getirildiği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 30.9.2009 gününde oybirliğiyle karar verildi.
