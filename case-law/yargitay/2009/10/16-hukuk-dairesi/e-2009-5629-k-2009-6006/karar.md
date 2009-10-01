@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/5629 E. , 2009/6006 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 202 ada 20 parsel sayılı 69201.21 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altındaki ham toprak nitelikli yerlerden olması nedeniyle Hazine adına tespit edilmiştir. Davacı ... oğlu ..., yasal süresi içerisinde hibe ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın yaklaşık 200 m2 bölümünün adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, 202 ada 20 parsel sayılı taşınmazın kadastro tespitinin iptali ile, taşınmazın kadastro fen bilirkişisinin 28/10/2008 tarihli raporunda kırmızı taralı olarak (A) harfi ile gösterilen 78,10 metrekare yüzölçümündeki bölümünün ... oğlu 1969 doğumlu ... adına tapuya kayıt ve tesciline, bu kısım çıktıktan sonra geri kalan 69123,11 metrekare yüzölçümündeki bölümünün ise Maliye Hazinesi adına tapuya kayıt ve tesciline karar verilmiş; hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Hükmü temyiz eden davalı Hazine vekiline gerekçeli kararın tebliğ edildiği 08.05.2009 tarihi ile 28.05.2009 temyiz tarihi arasında Hukuk Usulü Muhakemeleri Kanunu’nun 432/1.maddesinde öngörülen 15 günlük temyiz süresinin geçtiği anlaşılmaktadır. Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu’nun 01.06.1990 tarih 1989/3 esas, 1990/4 sayılı kararı ve Hukuk Usulü Muhakemeleri Kanunu’nun 432/4.maddesi uyarınca Hazine vekilinin temyiz isteminin süre yönünden REDDİNE, 01.10.2009 gününde oybirliğiyle karar verildi.
