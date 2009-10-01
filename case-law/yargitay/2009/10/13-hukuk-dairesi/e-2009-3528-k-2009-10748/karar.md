@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/3528 E. , 2009/10748 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın ... yönünden kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı ... ile 06.03.2007 tarihli Domates Yetiştirme ve Alım Sözleşmesi yaptıklarını,diğer davalıların sözleşmenin kefili olduğunu, davalının sözleşme gereği 50.000 kg domates teslim etmeyi taahhüt etmesine rağmen 3.260kg.teslim ettiğini, bu nedenle piyasadan yüksek fiyatla domates satın aldıklarını ileri sürerek sözleşmeye aykırı davranış nedeniyle 4.206,60 YTL cezai şart,5.851,85 YTL uğranılan zarar karşılığı tazminat miktarı olmak üzere toplam 10.058,45YTL alacağın yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
+Davalılar, davanın reddini dilemişlerdir.
+Mahkemece, davalılar ... ve ... hakkındaki davanın reddine,davalı ... hakkındaki davanın kısmen kabulü ile BK 161/3 maddesine göre taktiren %60 oranında indirim yapılmak suretiyle belirlenen 1.682,64YTL cezai şart ve 2.991,36YTL tazminat olmak üzere toplam 4.674YTL’nin dava tarihinden itibaren yasal faiziyle birlikte adı geçen davalıdan alınarak davacıya verilmesine karar verilmiş;hüküm,taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının temyiz itirazlarının reddi gerekir.
+2-Davacı, davalının Domates Yetiştirme ve Alım Sözleşmesine aykırı davranarak yetiştirdiği domatesleri 3.şahıslara sattığı,kendisinin sözleşmede öngörülen fiyatlardan daha yüksek bedelle domates satın aldığı için uğradığı zarar ve ceza-i şartın tahsili istemiyle bu davayı açmıştır.B.K. 159 maddesi gereğince şart olunan ceza miktarından daha fazla zarara duçar olan alacaklı,borçlunun bir kusuru olduğunu ispat etmedikçe fazlasını isteyemez.Bu yasal düzenleme gözetilmeksizin ceza-i şart ve zarara birlikte hükmedilmesi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davacının temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle kararın davalı ... yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde davalılara iadesine, 1.10.2009 gününde oybirliğiyle karar verildi.
