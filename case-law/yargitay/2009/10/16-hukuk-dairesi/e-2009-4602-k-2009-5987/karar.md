@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4602 E. , 2009/5987 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 984 ada 2 parsel sayılı 49352,87 metrekare yüzölçümündeki ve 984 ada 6 parsel sayılı 8195.74 metrekare yüzölçümündeki taşınmazlar, toprak tevzi komisyonunca taşlık olarak belirtilip Hazine adına tapuya bağlanmamış yerlerden oldukları muhtar ve bilirkişi beyanlarına göre 60 yılı aşkın zamandır 2 sayılı parsel ... ve ...'ın, 6 sayılı parsel ise... ve ...'ın zilyet ve tasarrufunda olmakla birlikte zilyetlikle iktisabı mümkün olmayan yerlerden oldukları açıklanarak Hazine adına tespit edilmiştir. Davacılar ... ve ..., yasal süresi içinde irsen intikal, vergi kaydı, bağış ve kazandırıcı zamanaşımı zilyetliğine dayanarak 984 ada 2 parsel sayılı taşınmazın adlarına tescili istemiyle; davacılar ...ve ..., yasal süresi içinde irsen intikal, vergi kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak 984 ada 6 parsel sayılı taşınmazın adlarına tescili istemiyle ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın reddine ve çekişmeli 984 ada 2 ve 6 parsel sayılı taşınmazların tespit gibi Hazine adına tesciline karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 01.10.2009 gününde oybirliği ile karar verildi.
