@@ -1,0 +1,19 @@
+(Kapatılan)21. Hukuk Dairesi 2008/12601 E. , 2009/11847 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı,davalı işveren nezdinde askerlik süresi hariç 28.2.1996-3.7.2004 tarihleri arası çalıştığının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davacı ile davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere göre, davalı SGK’nun tüm, davacının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddi gerekir.
+2- Davacı, davalıya ait mobilya atölyesinde işçi olarak, 22.02.1999-22.08.2000 tarihleri arasındaki askerlik süresi hariç, 28.02.1996-03.07.2004 tarihleri arasında geçen ve SGK’na bildirilmeyen çalışmalarının tesbitini istemiştir.
+Mahkemece, davacının askerlik dönüşü 1 ay sonra işe başlaması nedeniyle çalışma kesintiye uğradığından askerlik öncesi döneme ait talebin hak düşürücü süreden reddine, 22.09.2000-03.07.2004 tarihleri arasında geçen ve SGK’na bildirilmeyen çalışmalarının tesbitine, davalı ... dışındaki davalılar hakkındaki davaların ise reddine karar verilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. maddesinde, bu tür hizmet tesbit davasının kanıtlanması yönünden özel bir yöntem öngörülmemiştir. Kimi ayrık durumlar dışında, resmi belge veya yazılı delillerin bulunması, sigortalı sayılması gereken sürelerin saptanmasında güçlü delil olmaları itibariyle sonuca etkili olur. Ne var ki bu tür kanıtlar salt bu nedene dayanarak istemin reddine neden olmaz; aksi durumun ispatı olanaklıdır. Somut bilgilere dayanması inandırıcı olmaları koşuluyla, Kuruma bildirilen dönem bordro tanıkları ve komşu işyerinin kayıtlı çalışanları gibi kişilerin bilgileri ve bunları destekleyen diğer kanıtlarla dahi sonuca gitmek mümkündür.
+Mahkemenin bu tür davaların kişilerin sosyal güvenliğine ilişkin olması ve kamu düzenini ilgilendirdiğini göz önünde tutarak gerektiğinde; doğrudan soruşturmayı genişletmek suretiyle ve olabildiğince delilleri toplaması gerekmektedir. Bu yön, Yargıtay Hukuk Genel Kurulu’nun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555, 5.2.2003 gün 2003/21-35-64, 15.10.2003 gün 2003/21-634-572, 3.11.2004 gün 2004/21-480-579 ve 2004/21-479-578, 10.11.2004 gün 2004/21-538 ve 1.12.2004 gün 2004/21-629 sayılı kararlarında da vurgulanmıştır.
+Somut olayda; davacının davalı işyerinden SSK’na bildirilen çalışması yoktur. Dinlenen tanıklar davacının davalıya ait ötölyede askerlik süresi hariç, askerlik döneminden 1 hafta önce ve askerlik dönüşü 1 ay sonra başlamak kaydıyla aralıksız çalıştığını doğrulamıştır. Askerlik süresi içerisinde aynı işveren emrinde çalışmak koşuluyla hizmet akdi askıya alınmış sayılır. Bir sigortalının askere gitmeden önce çalıştığı işyerine askerliğe müteakip girmesi durumunda hizmet akdi mecburi hizmet nedeniyle kesilmiş olduğundan artık hak düşürücü sürenin geçtiğinden sözedilemez. Davacının askerlikten bir hafta önce işten ayrılıp askerlik dönüşü 1 ay gibi makul sayılabilecek bir süre sonra işe başlamış olması, tespiti istenen ihtilaflı dönemde başka işyerinde çalışmamış olması nedeniyle hizmet akdinin askıya alınmış olmasına engel olmaz.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın yanlış değerlendirme ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA,temyiz harcının istek halinde davacıya iadesine 01.10.2009 gününde oybirliğiyle karar verildi.
