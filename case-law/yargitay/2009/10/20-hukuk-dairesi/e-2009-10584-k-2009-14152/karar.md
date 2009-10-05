@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/10584 E. , 2009/14152 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, kadastro sırasında ... Köyünde yapılan orman kadastrosu sırasında dava dilekçesi ekindeki krokide işaretli taşınmazların orman sayılan yerden olduğu ve bitişik orman parseline ilave edilerek orman niteliği ile Hazine adına tescili iddiasıyla 5304 Sayılı Yasa ile değişik 3402 Sayılı yasanın 4. Maddesi gereğince sınırlandırılıp ilan edilen taşınmazın askı ilan süresi içinde Hazineyi hasım göstererek dava açmıştır. Davanın devamı sırasında taşınmaza tutanak düzenlendiğinden, tespit malikleri de davaya dahil edilerek davaya devam edilmiş, dava Başalan Köyü 309 ada 1 parsel sayılı 2406.96 m2 yüzölçümündeki Nisan 1954 tarih 118 nolu tapu revizyon görerek, davalıların kullanımında olduğu belirtilerek, bu dava nedeniyle malik hanesi açık bırakılan taşınmazın tespitine itiraza dönüşmüştür. Mahkemece açılan davanın kabulüne 309 ada 1 sayılı parselin krokide (A)=1730.74 m2'lik bölümünün orman sınırı içine alınarak, 106 ada 1 nolu orman parseli yüzölçümüne dahil edilerek orman niteliği ile Hazine adına, (B)=676.22 m2'lik kısmın 309 ada 2 parsele ilave edilerek Vahide Altun ve arkadaşları adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi ve davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın temyize konu (B) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 05/10/2009 gününde oybirliği ile karar verildi.
