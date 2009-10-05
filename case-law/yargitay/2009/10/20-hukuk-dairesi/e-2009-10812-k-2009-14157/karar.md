@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/10812 E. , 2009/14157 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan Yalçın, Mehmet ve ... ile ..., ..., ..., ... ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 216 ada 1 parsel sayılı 22292,03 m2 yüzölçümündeki taşınmaz, tarla niteliği ile belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tesbit edilmiştir. Davacı Hazine, taşınmazın ham toprak ve çalılık niteliğinde Hazine ait olduğu olduğu iddiasıyla dava açmıştır. Mahkemece davanın kabulüne ve dava konusu parselin tespitinin iptali ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalılardan Yalçın, Mehmet ve ... ile ..., ..., ..., ... ve ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece Hazinenin davasının kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak, dört tarafı 101 ada 1 nolu orman parseli ile çevrili 6831 Sayılı Yasanın 17/2. maddesi kapsamında ormaniçi açıklığı olduğu saptanan taşınmazın orman niteliği ile Hazine adına tesciline karar verilmesi gerekirken, nitelik belirtmeden tescile karar verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün birinci bendinde yer alan "Hazine adına..." kelimelerinden sonra gelmek üzere "...orman niteliği ile" kelimelerinin eklenmesi suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 05/10/2009 günü oybirliğiyle karar verildi.
