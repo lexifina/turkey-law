@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2009/6398 E. , 2009/8859 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı 1-... vek. Av. ... 2-... 3-... aralarındaki alacak davası hakkında Keskin Asliye Hukuk Mahkemesinden verilen 21/01/2008 gün ve 2005/309-2008/11 sayılı hükmün davalılar Hacı ... ve ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+27.04.2008 tarihli geri çevirme kararında “Hükmü temyiz eden davalılar ... ve ...’un temyiz harcını yatırmadıkları anlaşıldığından, temyiz harcının yatırılması yönünden HUMK.’nun 434/3. maddesi uyarınca işlem yapılarak sonucuna göre yeniden gönderilmek üzere dosyanın mahkemesine çevrilmesine” denilmiştir.
+Geri çevirme kararımızda temyiz harcından bahsedilmiştir. Davanın kabul ediliş şekline göre, temyiz harcının nispi harca tabii olduğu dikkate alınmadan ve bu davalıların temyiz ettikleri tarih itibariyle henüz temyiz yoluna başvurma harcı ile ilgili kanunun yürürlükte olmadığı gözetilmeksizin geri çevirme üzerine sadece 11.06.2009 tarihinde 67.20 YTL temyiz yoluna başvurma harcının yatırılmış olması işlemin eksik yapıldığını göstermektedir.
+Mahkemece önceki geri çevirme kararında belirtildiği üzere, hükmü temyiz eden davalılar Mahir ve ...’tan nispi temyiz harcının, yatırılmış olan temyiz başvuru harcından tenzili ile tamamlatılması gerektiği anlaşıldığından, bu noksanlığın tamamlanması için bir kez daha HUMK.’nun 434/3. maddesi uyarınca işlem yapılarak sonucuna göre yeniden gönderilmek üzere dosyanın mahkemesine ÇEVRİLMESİNE, 05.10.2009 gününde oybirliğiyle karar verildi.
