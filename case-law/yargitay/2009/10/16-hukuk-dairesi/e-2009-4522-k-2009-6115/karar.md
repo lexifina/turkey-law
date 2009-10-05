@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4522 E. , 2009/6115 K.
+
+"İçtihat Metni"
+MAHKEMESİ : HAVSA İCRA MAHKEMESİ
+
+Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticari işletmenin borçlarını kısmen veya tamamen ödememesi suçundan sanıklar ..., ... ve ... haklarında açılan davada şikayetin süresinde yapılmaması nedeniyle İİK’nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine, karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklar hakkında Havsa İcra Müdürlüğünün 2006/767 esas sayılı dosyası ile icra takibi başlatıldığı, icra emrinin 20.10.2006 tarihinde borçlulara tebliğ edildiği, müştekinin ise 28.11.2006 tarihinde Cumhuriyet Savcılığına şikayette bulunduğunun anlaşılması karşısında, şikayet dilekçesinin yanlış mercie verilmesi müştekinin şikayet hakkını ortadan kaldırmayacağından, şikayetin süresinde yapıldığı kabul edilerek yargılamaya devamla sanıklar hakkında olumlu veya olumsuz bir karar verilmesi gerekirken, şikayetin süresinde yapılmadığından bahisle İİK’nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine karar verilmesi isabetsizdir. Temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 05.10.2009 gününde oybirliğiyle karar verildi.
