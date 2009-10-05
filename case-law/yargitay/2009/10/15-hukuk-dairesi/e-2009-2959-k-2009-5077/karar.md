@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2009/2959 E. , 2009/5077 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Dava eser sözleşmesine dayalı kalan alacağın tahsili istemiyle yapılan takibe vâki itirazın iptâline ilişkindir. Mahkemece davanın reddine karar verilmiş, karar davacı tarafından temyiz edilmiştir.
+Taraflar arasında iş bedelinden kalan 3.660,00 TL ücretin ödenmediği konusunda uyuşmazlık yoktur. Uyuşmazlık, imalâtın ayıplı olduğu konusundadır. Kural olarak davalı eseri teslim aldıktan sonra makul sürede varsa ayıplarını yükleniciye bildirmek zorundadır. Sonradan ortaya çıkan ayıp bulunduğu takdirde bunların da çıkar çıkmaz derhal bildirilmesi gerekir (BK.359.md.). Aksi durumda, yüklenici her türlü sorumluluktan kurtulur (BK.362.md.). Somut olayda yüklenici davacı 31.08.2006 tarihli taahhütnamesiyle 31.12.2005 ile 31.12.2006 tarihleri arasında ortaya çıkacak arızaları gidermeyi taahhüt etmiş ise de davalı iş sahibi garanti süresinde herhangi bir şekilde ayıp ihbarında bulunmadan ve ayıbın varlığını da ayrıca tespit ettirmeden sonradan düzenlediği 16.07.2007 tarihli iade faturasıyla yaptırdığı tamirat bedelini davacıya bildirmiştir. Bu haliyle garanti süresi içinde ayıp ihbarında bulunulmasına gerek yok ise de ayıbın varlığı davalı iş sahibince usulen kanıtlanamamıştır. Nitekim hükme dayanan bilirkişi raporunda da sonradan tamir yapılması nedeniyle ayıbın saptanamadığı belirtilerek, ayıp konusunda tespitte bulunulmamıştır. O halde, tüm bu nedenlerle davanın kabulüne karar verilmesi gerekirken yazılı gerekçeyle reddi doğru olmamış, kararın bozulması uygun bulunmuştur.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 05.10.2009 gününde oybirliğiyle karar verildi.
