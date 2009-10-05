@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/4625 E. , 2009/10927 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı şirket, davalı kurum ile temizlik sözleşmesi imzaladıklarını, ihalenin yapıldığı tarihte mevcut olan asgari ücretin ve prime esas alt sınırın artırılmasından dolayı işçi başına ödenmesi gereken prim tutarından daha fazla prim ödemek zorunda kaldıklarını, bu nedenle zarara uğradıklarını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, 10.056.280.069 TL'nin resekont faizi ile birlikte ödetilmesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne, 8.743,57 YTL'nin dava tarihinden itibaren reeskont faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2-Davalı ..., 4904 sayılı yasanın 23. maddesi gereğince, harçtan muaftır. Dava, davalı aleyhine kabul edildiğine göre, başlangıçta davacıdan alınan peşin harcın talep halinde davacıya iadesine, karar ve ilam harcı alınmasına yer olmadığına karar verilmesi gerekirken, yazılı şekilde peşin harcın mahsubu ile bakiye 336,35 YTL harcın davalıdan tahsiline karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir. Ne varki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK.nun 438/7. maddesi gereğidir.
+SONUÇ: Birinci bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, ikinci bentte yazılı nedenlerle temyiz olunan kararın “Hüküm” başlıklı kısmının 2. bendinde bulunan, “Peşin alınan harçtan mahsup ile bakiye 336,35 YTL karar harcının davalıdan tahsiline” sözlerinin karardan çıkartılarak yerine “Davalı harçtan muaf olduğundan harç alınmasına yer olmadığına, davacı tarafından başlangıçta yatırılan peşin harcın talep halinde davacıya iadesine” sözlerinin yazılmasına, kararın düzeltilmiş bu şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde iadesine, 5.10.2009 gününde oybirliğiyle karar verildi.
