@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2009/2766 E. , 2009/6045 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili dava dilekçesinde, davacı şirkete zorunlu mali sorumluluk sigorta poliçesi ile sigortalı aracın karıştığı kaza sırasında araçta yolcu olarak bulunan ...'in öldüğünü mirasçılarına destekten yoksun kalma tazminatı ödendiğini, sigortalı araç sürücüsünün alkollü olarak kaza yapmış olması nedeniyle rücu hakkının doğduğunu, ölenin mirasçılarına ödenen 33.942.00.YTL'nin tahsili için yapılan icra takibine davalıların itiraz ettiğini belirterek itirazın iptaline, takibin devamına karar verilmesini talep etmiştir.
+Davalı ..., alkolün etkisi ile kaza yapmadığını, ölen ...'in mirasçıları tarafından feragatname verildiğini davanın reddini savunmuş, diğer davalı duruşmalara katılmamış, savunma yapmamıştır.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre, kazanın münhasıran alkolün etkisi ile meydana geldiği, davacının üçüncü şahsa ödediği tazminatı sigortalısından rücuen talep edebileceği ve davalı ...'un sigorta sözleşmesinin tarafı olmadığından husumet yöneltilemeyeceği gerekçesi ile davalı ... hakkında açılan davanın reddine, davalı ... hakkında açılan davanın kabulü ile Ankara 14.İcra Müdürlüğünün 2006/8236 Esas sayılı dosyası ile yapılan 33.942.00.YTL asıl, 1.548.30.YTL işlemiş faiz yönünden itirazın iptaline, takibin devamına karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ...'in yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.419.06.-TL kalan onama harcının temyiz eden davalı ...'ten alınmasına 6.10.2009 gününde oybirliğiyle karar verildi.
