@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/5475 E. , 2009/6211 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında, kooperatif üyeliğinden ihraç kararının iptali istemine ilişkin davada verilen hükmün, Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı vekili, müvekkilinin davalı kooperatifin üyeliğinden haksız olarak ihraç edildiğini ileri sürerek, ihraç kararının iptalini talep ve dava etmiştir. Davalı vekili, ihraç kararının usulüne uygun olduğunu savunarak, davanın reddini istemiştir. Mahkemece, ihtarnamelerin ve buna göre ihraç kararının usulüne uygun olduğu gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Dava, kooperatif üyeliğinden ihraç kararının iptali istemine ilişkin olup, mahkemece yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir. Ancak, davacıya gönderilen ve 27.02.2006 tarihinde düzenlenen birinci ihtarnamede 31.01.2006 tarihi itibarıyla davacının borç durumu bildirilmiş ve borcunun ödenmesi istenmiştir. Oysa kooperatif ana sözleşmesinin 14/2. maddesinde, parasal yükümlülüklerini 30 gün geciktiren ortaklara ihtarname gönderilmesi gerektiği öngörüldüğünden, mahkemece, anasözleşme ve genel kurul kararları da dikkate alınarak, davacıdan istenen borçların muaccel aidatlara ilişkin olup olmadığı hususunun araştırılması ve sonucuna göre hüküm kurulması gerekirken, eksik incelemeye dayalı olarak, yazılı şekilde hüküm kurulması isabetsiz temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz eden tarafa iadesine, 06.10.2009 gününde oybirliğiyle karar verildi.
