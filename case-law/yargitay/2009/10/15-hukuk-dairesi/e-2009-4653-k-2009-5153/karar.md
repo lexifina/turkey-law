@@ -1,0 +1,8 @@
+(Kapatılan)15. Hukuk Dairesi 2009/4653 E. , 2009/5153 K.
+
+"İçtihat Metni"Davacı ... ... ile davalılar 1-... İnş.Taah.Tic.Ltd.Şti. 2-Yentaş İnş.Teks.Top.Mah.Plas.İth.İhr.San. ve Tic.Ltd.Şti., Müdahil ... İnş. ve Tic.Ltd.Şti. arasındaki davadan dolayı ... 4. Asliye Hukuk Hakimliğince verilen 25.11.2008 gün ve 2008/49-2008/414 sayılı hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahkeme kararı davalılardan ... İnşaat Taahhüt Tic.Ltd.Şti. ile davalılar yanında müdahil olan ... İnşaat Ticaret Limited Şirketi tarafından temyiz edilmiş ise de, vekilleri Avukat ... 10.09.2009 tarihli dilekçesiyle temyiz isteminden vazgeçtiğini beyan ettiğinden ... 10. Noterliği’nce düzenlenen 15.01.2008 gün ve 1084 yevmiye nolu vekâletnamesi ile ... 4. Noterliği’nce düzenlenen 27.02.2004 gün ve 5860 yevmiye nolu vekâletnamelerinde temyizden feragate yetkisi olduğu da anlaşıldığından ancak, mahkeme kararının diğer davalı ... İnşaat Teks.Top.Mah.Plas.İth.İhr.San. ve Tic.Ltd.Şti.ne tebliğine dair bilgi ve belgeye dosyada rastlanılmadığından;
+Mahkeme kararının davalı ... İnş.Ltd.Şti.ne tebliği ile temyiz süresi de beklenildikten sonra temyiz edildiği takdirde dosyanın Dairemize gönderilmesi, temyiz edilmez ise yukarıda adı geçen davalı ile müdahilin temyiz istemlerinden feragat istekleri hakkında mahkemesince de karar verilebileceği gözetilerek eksik hususların ikmâli için dosyanın yeniden mahalline GERİ ÇEVRİLMESİNE, 06.10.2009 gününde oybirliğiyle karar verildi.
