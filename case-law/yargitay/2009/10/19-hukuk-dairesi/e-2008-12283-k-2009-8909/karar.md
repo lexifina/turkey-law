@@ -1,0 +1,20 @@
+(Kapatılan)19. Hukuk Dairesi 2008/12283 E. , 2009/8909 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının her çek yaprağı için ödemekle yükümlü olduğu tutarların tahsili amacıyla yapılan takibe itiraz ettiğini belirterek, itirazın iptaline, takibin devamına, davalının alacağın %40’ından az olmamak üzere icra inkar tazminatına mahkum edilmesini talep etmiştir.
+Davalı vekili, hamilin kısmi ödemeyi kabul etmediğini, çeklerin takasa ibraz edilip müvekkili bankaya ibraz edilmediğini, fiziken ibraz edilmeyen çeklerin asıllarının müvekkil banka tarafından alınıp, onaylı örneklerinin verilemeyeceğini, çeklerle ilgili ödemeden men talimatı verildiğini belirterek davanın reddini savunmuştur.
+Mahkemece, 3167 sayılı Yasa’nın 10.maddesi uyarınca, karşılıksız çıkan her çek yaprağından dolayı muhatap bankanın 300 TL ödemekle yükümlü olduğu, bu miktarın ibraz sırasında ödenmemiş olmasının daha sonra istenmesine engel olmayacağı, hesaptaki mevcut bakiyeyi talep ve kabul etmeyen davacının davasında kısmen haklı olduğu belirtilerek 2.050 TL üzerinden itirazın iptaline, inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+3167 sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun’un 4.maddesinde 4814 sayılı Kanun ile 26.02.2003 tarihinde yapılan değişiklik sonucunda çekin karşılığının tamamen veya kısmen bulunmaması halinde bankanın ödeme yükümlülüğünün 10.maddede belirlenen sorumluluk miktarı saklı kalmak üzere çek hesabında bulunan miktarla sınırlı olduğu, 10.maddede belirlenen miktar dahil olmak üzere kısmi ödeme halinde, çekin ön ve arka yüzünün onaylı fotokopisinin ücretsiz olarak hamile verileceği, çek hamilinin bu fotokopiyle müracaat borçlularına veya kambiyo senetleri hakkındaki takip usullerine başvurabileceği gibi
+Cumhuriyet Savcılığı'na şikayette bulunurken dilekçesine bu fotokopiyi ekleyebileceği ve bunu icra daireleri ile mahkemelerde ispat aracı olarak kullanabileceği, mahkemece veya icra dairesinin istemi halinde çekin aslının bu mercilere gönderileceği yasal hükme bağlanmıştır.
+O hâlde mahkemece yukarıda yapılan açıklamalar çerçevesinde çek asıllarının bankaya bırakılarak kısmi ödemenin talep edilmesi halinde bankanın ödeme yükümlülüğünün bulunduğu gözetilmeden yazılı olduğu şekilde davanın kabulüne karar verilmesi nedeniyle hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı banka yararına BOZULMASINA, peşin harcın istek halinde iadesine, 06.10.2009 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+3167 sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun’un 10.maddesine göre, muhatap banka süresinde ibraz edilen çekin karşılığının bulunmaması halinde her çek yaprağı için öngörülen miktarı ödemekle yükümlü bulunmaktadır.
+Davacı ,davalı bankanın ödemekle yükümlü olduğu bedeli ödemediğinden aleyhine takip yaptığını , takibe itiraz edilmesi üzerine eldeki itirazın iptali davasını açtığını belirtmiştir.
+Davalı banka kendisine tazminat için usulüne uygun bir başvuru yapılıp çek aslının verilmediğini savunmuştur.
+TMK.nun 6. maddesine göre ve halin olağan akışı da gözetilerek, davacının çek tazminatı için bankaya usulüne uygun bir müracaatının bulunmadığının ve ayrıca ibraz sırasında bu tazminatı istemediğinin ispat yükü davalı bankada bulunmaktadır. Kaldı ki davalı banka takip üzerine dahi, çekin tasdikli suretinin verilmesi karşılığında çek aslını istemeyerek yükümlü olduğu parayı ödemek imkanına sahipken, bu yola başvurmayıp itiraz yolunu seçmesi de doğruluk kuralları ile bağdaşmaz.
+Yukarıda açıklanan nedenlerle, yerel mahkeme kararının onanması gerektiği görüşünde olduğumuzdan, saygın çoğunluğun bozma yönündeki görüşüne katılamıyoruz.
