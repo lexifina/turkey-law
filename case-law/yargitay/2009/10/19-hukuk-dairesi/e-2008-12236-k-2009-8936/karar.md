@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/12236 E. , 2009/8936 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki karşılıklı menfi tespit- itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı esas davanın reddine, karşı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davacı- karşı davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Asıl davada ..., gıda toptancılığı yapan davalıdan bakkal dükkanı için mal aldığını, ancak bedelini ödediğini ileri sürerek aleyhine girişilen icra takipleri nedeniyle borçlu olmadığının, tespitine, % 40 tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Birleşen davada ... vekili, Ödemiş 1. İcra Müdürlüğü’nün 2004/2858 sayılı icra dosyasına yapılan itirazın haksız olduğunu ileri sürerek itirazın iptali ile % 40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Mahkemece yapılan yargılama, toplanan deliller neticesinde, ödeme iddiası ile borçlu olmadığını ileri süren davacı ... davasını ispat edemediğinden menfi tespit davasının reddine, Ödemiş 1. İcra Müdürlüğünün 2004/2859 sayılı icra dosyası için paranın alacaklıya ödenmemesi yönünde ihtiyati tedbir kararı verildiğinden asıl alacağın % 40’ı oranındaki icra inkar tazminatının davacı ...’den alınarak, davalı ...’e verilmesine, birleşen itirazın iptali davasının kabulüne, Ödemiş 1. İcra Müdürlüğünün 2004/2858 sayılı takip dosyasında borçlu ...’in itirazının iptali ile takibin devamına, asıl alacağın % 40’ı oranındaki icra inkar tazminatının davalı (asıl davanın davacısı) ...’den alınarak birleşen davanın davacısı ...’e verilmesine karar verilmiş, hüküm asıl davanın (menfi tespit davasının) davacısı ... vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı-karşı davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 06.10.2009 gününde oybirliğiyle karar verildi.
