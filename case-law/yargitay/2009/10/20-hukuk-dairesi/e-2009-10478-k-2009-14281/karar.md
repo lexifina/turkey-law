@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/10478 E. , 2009/14281 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine ve orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... İlçesi ... Köyü 116 ada 6 ve 10 parsel sayılı sırasıyla 4.833,14 m2 - 2.703,85 m2 yüzölçümündeki taşınmazlar, Şubat 936 tarih 236 sıra nolu tapu kaydı uygulanarak 116 ada 6 parsel fındık bahçesi, 116 ada 10 parsel ise ağaçlık ve çalılık niteliği ile davalı ... adına tespit edilmiştir. Davacı ... Yönetimi; çekişmeli taşınmazların orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne, dava konusu taşınmazların kadastro tespitlerinin iptal edilerek 116 ada 10 parselin tamamının, 116 ada 6 parselin ... bilirkişi tarafından düzenlenen ek krokili raporda (A) ile işaretlenen bölümünün orman niteliği ile Hazine adına, (B) ile işaretlenen kesiminin tespit gibi tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi ve davalı ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine ve orman kadastrosuna itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada 116 ada 10 parselin tamamının, 116 ada 6 parselin ... bilirkişi tarafından düzenlenen ek krokili raporda (A) ile işaretlenen bölümünün orman sayılan, (B) ile işaretlenen kesiminin orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 07/10/2009 günü oybirliği ile karar verildi.
