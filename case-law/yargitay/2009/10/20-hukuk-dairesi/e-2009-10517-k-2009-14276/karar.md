@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/10517 E. , 2009/14276 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine ve orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... İlçesi ... Köyü 103 ada 59 parsel sayılı 4.686,73 m2 yüzölçümündeki taşınmaz, 1938 tarih 175 yazım numaralı ve Temmuz 1952 tarih 56 sıra nolu tapu kaydı uygulanarak fındık bahçesi niteliği ile davalı ... adına tespit edilmiştir. Davacı ... Yönetimi; çekişmeli taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın kadastro tespitinin iptal edilerek orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava, kadastro tespitine ve orman kadastrosuna itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına, dayanak tapu kaydının sınırları ve miktarı itibariyle de davalı yeri kapsamadığına, kaldı ki 4785 Sayılı Yasa karşısında tapu kaydının hukuki değer taşımayacağına, tapu ve zilyetlikle ormandan ... kazanma olanağı sağlayan 3402 Sayılı Yasanın 45. maddesinin ilgili fıkraları, Anayasa Mahkemesinin 01.06.1988 ... ve 31/13 E.K.; 14.03.1989 ... ve 35/13 E.K. ve 13.06.1989 ... ve 7/25 E.K. sayılı kararları ile iptal edilmiş olduğuna, diğer fıkraları da 3.3.2005 tarihinde yürürlüğe giren 5304 Sayılı Yasa ile yürürlükten kaldırıldığından bu yollarla ormandan yer kazanılamayacağına, öncesi orman olan bir yerin üzerindeki orman bitki örtüsü yok edilmiş olsa dahi, salt orman toprağının orman sayılan yer olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 07/10/2009 gününde oybirliği ile karar verildi.
