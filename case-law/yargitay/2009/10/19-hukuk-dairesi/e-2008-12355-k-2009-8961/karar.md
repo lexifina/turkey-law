@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/12355 E. , 2009/8961 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin adi ortaklık şeklinde, inşaat sektöründe faaliyet gösterdiğini ve yaptığı işlerde kullanmak üzere davalı şirketten bir takım inşaat malzemeleri satın alıp bedelini havale, nakit, çek ve senet keşide etmek suretiyle ödediğini müvekkilinin (7) adet fatura karşılığı toplam tutarı 123.711.12 YTL olan mal alımına rağmen davalıya fazla ödeme yaptığının anlaşıldığını fazla ödenen alacağın şimdilik 6.000 YTL’sının faizi ile davalıdan tahsiline talep ve dava etmiştir.
+Davalı vekili, davacının müvekkilinden (7) adet fatura karşılığı mal alıp, bedelini ödediğini ayrıca davacı...’ın dava dışı ... şirketi yöneticisi olarak keşide ettiği çek bedelini de ödediğini ve bu surette tüm borcun kapatıldığını fazla ödemenin söz konusu olmadığını öne sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda, davacı adi ortaklık ile davalı şirket arasında mal satımına ilişkin ticari alışveriş olduğu, satılan mal bedelinin (7) adet fatura karşılığı 123.711.12 YTL olduğu, 28.03.2007 tarihli ödeme belgesi ile tüm borcun kapatıldığı ve tarafların ibralaştıkları, davalı tarafından ibraz edilen 04.04.2007 tarihli ibranamenin ise adi ortaklık borcuna ilişkin olduğu hususunun ispat edilemediği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 07.10.2009 gününde oybirliğiyle karar verildi.
