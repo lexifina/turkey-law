@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/2499 E. , 2009/9005 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketin ürettiği malların davalı şirket aracılığıyla yurt dışına ihraç edildiğini, tarafların aralarında yaptıkları şifahi anlaşma ve süregelen uygulamalar gereği müvekkilinin bu çerçevede tek muhatabının davalı olacağı, faturaları ona kesecek ve bedellerini de davalı şirketten tahsil edeceğini, davaya konu faturalarda belirtilen mallarında aynı şekilde davacı tarafından üretilip, davalı şirket aracılığıyla yurtdışına satıldığını, ancak müvekkilince düzenlenip, davalı şirkete elden teslim edilen fatura bedellerinin ödenmediğini, alacağın tahsili için girişilen icra takibine de haksız olarak itiraz edildiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
+Davalı vekili cevabında, tarafların yaklaşık bir yıldır davacı tarafın ürettiği malları müvekkili firmanın ihraç ettiğini, davacının davaya konu ettiği fatura bedellerinin müvekkili tarafından ödendiğini, müvekkili aleyhine haksız olarak icra takibi yapıldığını savunarak davanın reddi ile lehlerine tazminata hükmolunmasını istemiştir.
+Mahkemece iddia, savunma, toplanan delillere ve bilirkişi raporlarına göre davalının ödeme yaptığını ispat edemediği, davacının talebinde haklı olduğu, alacağın likit bulunduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 07.10.2009 gününde oybirliğiyle karar verildi.
