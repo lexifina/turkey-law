@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4609 E. , 2009/6305 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- ... Mahallesinde çalışma yapan Toprak Tevzi Komisyonunun 1807 (dağıtımın 1807, 1807/a ve 3028 parselleri) ve 1813 belirtmelik parsellerinin dağıtım haritalarının getirtilerek dosya içine konulması,
+2- 881 ada 52 ve 105; 881 ada 34, 35, 36, 42, 86 ve 86 parsel sayılı taşınmazların kadastro tespitlerinin kesinleşip kesinleşmediği araştırılarak, kadastro tespitleri kesinleşmiş taşınmazlara ait kadastro tapu kayıtlarının ve varsa kesinleşmelerine esas ilam örneklerinin kadastro tespitleri kesinleşmemiş taşınmazlara ait dava dosyalarının getirtilerek dosya içine konulması,
+3- Çekişmeli 881 ada 53 parsel sayılı taşınmazı batısındaki yoldan sonra gelen komşu ..... Köyü sınırları içinde kalan taşınmazlarla birlikte gösteren birleşik pafta örneğinin getirtilerek dosya içine konulması, getirtilecek pafta örneğine göre ada ve parsel numaraları belirlenecek bitişik yoldan sonra gelen komşu köy sınırları içinde kalan taşınmazlara ait onaylı kadastro tutanağı örneklerinin varsa tesislerinden itibaren tüm tedavülleri ile tespitlerinin dayanaklarını oluşturan kayıtlarının, kadastro tespitleri kesinleşmişse kadastro tapu kayıtlarının getirtilerek dosya içine konulması,
+4- Çekişmeli 881 ada 41 parsel sayılı taşınmaza komşu olan 881 ada 32 33, 40, 44, 81, 83, 87, 88 ve 91 parsel sayılı taşınmazlara ait onaylı tutanak örneklerinin varsa kadastro tespitlerinin dayanaklarını oluşturan kayıtlarının kadastro tespitleri kesinleşmişse kadastro tapu kayıtlarının getirtilerek dosya içine konulması,
+5- Çekişmeli 881 ada 53 parsel sayılı taşınmaza komşu olan 881 ada 55, 56, 98 ve 102 parsel sayılı taşınmazlara ait onaylı tutanak örneklerinin, varsa kadastro tespitlerinin dayanaklarını oluşturan kayıtlarının kadastro tespitleri kesinleşmişse kadastro tapu kayıtlarının getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.10.2009 gününde oybirliğiyle karar verildi.
