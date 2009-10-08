@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/11015 E. , 2009/14356 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan Temuttin, Zeynep, Fuat ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında, ... Köyü, Kıranlar Mevkii 118 ada 103 parsel sayılı 2604,45 m² yüzölçümündeki taşınmaz, 25.02.1957 tarihli 119 sıra nolu tapu kaydıyla zeytinlik niteliğiyle davalılar adlarına tespit edilmiştir. Davacı Hazine vekili, dava dilekçesiyle; taşınmaz sınırlarının sabit olmadığını, iskanen verilen tapu kayıtları hariç tüm bölgenin emvali metruke arazisi olduğunu, bu tür yerlerin imar, ihya ve zilyetlikle kazanılamayacağını bu nedenle yapılan tespitin iptaliyle tapu kayıt miktar fazlasının Hazine adına tesciline karar verilmesini talep etmiştir. Mahkemece davanın kabulüne ve dava konusu parselin krokide (B) ile işaretli 766,45 m²'lik kısmının parselden ifrazı ile 118 adaya ait en son parsel numarası ile aynı vasıfla Hazine adına tesciline, bu kısım üzerinde bulunan 100 yaş civarında 25 adet zeytin ağacının davalıya ait olduğunun 3402 Sayılı Yasanın 19/2 maddesi uyarınca tapu kütüğünün beyanlar hanesinde gösterilmesine, krokide (A) ile işaretli 1838,00 m²'lik kısmın ise yeniden tespit gibi aynı vasıfla davalılar adına tesciline karar verilmiş, hüküm davalılar ... ve ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz davasıdır.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1990 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve parselin tespitine esas alınan tapu kaydının açık yön bırakmadan parseli kapsamadığı, orman sınırının açık kaldığı, kuzey hududunda eylemli olarak orman bulunduğu, tapu miktar fazlasının öncesinin orman olduğunun kabulü gerektiği, orman kadastrosunun kesinleştiği tarih ile arazi kadastrosunun yapıldığı tarih arasında kazandırıcı zamanaşımı süresinin dolmadığı gözönünde bulundurularak tapu kaydı miktar fazlası yönünden davanın kabulüne karar verilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 08/10/2009 gününde oybirliği ile karar verildi.
