@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/10957 E. , 2009/14358 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü, ... Dede Mevkii 159 ada 30 parsel sayılı 7423,18 m² yüzölçümündeki taşınmaz 03.08.1967 tarihli 4 sıra nolu tapu kaydıyla meyve bahçesi niteliğiyle davalı ... adına, 31 parsel sayılı 7547,17 m² yüzölçümündeki taşınmaz aynı tapu kaydıyla meyve bahçesi niteliğiyle davalı ... adına, 32 parsel sayılı 2465,58 m² yüzölçümündeki taşınmaz aynı tapu kaydıyla zeytinlik niteliğiyle davalı ... adına, 33 parsel sayılı 8896,11 m² yüzölçümündeki taşınmaz aynı tapu kaydıyla zeytinlik niteliğiyle davalı ... adına ve 34 parsel sayılı 3535,24 m² yüzölçümündeki taşınmaz aynı tapu kaydıyla zeytinlik niteliğiyle davalı ... adına tespit edilmişlerdir. Davacı Hazine vekili dava dilekçesiyle; taşınmaz sınırlarının sabit olmadığını, iskanen verilen tapu kayıtları hariç tüm bölgenin emvali metruke arazisi olduğunu,bu tür yerlerin imar, ihya ve zilyetlikle kazanılamayacağını bu nedenle yapılan tespitin iptaliyle tapu kayıt miktar fazlasının Hazine adına tesciline karar verilmesini talep etmiştir. Mahkemece; davanın reddine ve dava konusu parsellerin yeniden tespit gibi aynı vasıfla davalılar adına tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz davasıdır.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasayla değişik 4. maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişiler yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 08/10/2009 gününde oybirliği ile karar verildi.
