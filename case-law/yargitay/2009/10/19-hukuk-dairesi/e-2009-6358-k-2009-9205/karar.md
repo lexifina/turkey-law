@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2009/6358 E. , 2009/9205 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı dava dilekçesinin yetki yönünden reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, davalı şirket ile eşarp alım- satım ilişkisi nedeniyle davalıya verilen çeklere karşılık aynı miktarda mal alamadığını, verdiği çek bedelinden 18.459. YTL fazlalık bulunduğu, bu miktardan müvekkilinin borçlu olmadığını ileri sürerek, üç adet çekten dolayı borçlu bulunmadığının tespiti ile çeklerin iptalini talep ve dava etmiştir.
+Davalı vekili, yetki ilk itirazı ve görev itirazında bulunmuş, İstanbul Asliye Ticaret Mahkemelerinin yetkili ve görevli olduğunu belirtmiş, esas yönünden de davanın reddini istemiştir.
+Mahkemece, İİK.’nun 72. maddesi gereği, dava dilekçesinin yetki yönünden reddine, karar kesinleştiğinde ve talep halinde dosyanın yetkili ve görevli İstanbul Nöbetçi Asliye Ticaret Mahkemesine gönderilmesine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dava, üç adet çekten dolayı borçlu bulunulmadığının tespiti istemine ilişkindir. Davadan önce girişilmiş bir icra takibi bulunmadığından uyuşmazlık HUMK.’nun 9. ve devamı maddelerinde düzenlenmiş olan yetki kurallarının uygulanması gerekir. Dava konusu çeklerden ikisinin keşide yerleri Erzurum olduğuna göre, davanın açıldığı Erzurum Mahkemesinin de yetkili olduğunun kabulü gerekir. Diğer çekte keşide yeri Erzurum değilse de, davacı ifa yerinin Erzurum olduğunu iddia ederek HUMK.’nun 10. maddesi hükmüne dayanmıştır. Yetki itirazı hadise şeklinde incelendiğinden davacının üçüncü çek ile ilgili bu iddiası yönünden hadise şeklinde inceleme yapılıp yetkili mahkemenin belirlenmesi ve varılacak uygun sonuç dairesinde bir karar verilmesi gerekirken, belirtilen yönler gözetilmeksizin eksik inceleme ve somut olaya uygun düşmeyen gerekçelerle yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 12.10.2009 gününde oybirliğiyle karar verildi.
