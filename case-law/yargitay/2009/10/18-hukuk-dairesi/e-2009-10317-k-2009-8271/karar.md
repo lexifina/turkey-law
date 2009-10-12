@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/10317 E. , 2009/8271 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, taşınmazın projesine uygun eski hale getirilmesi istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı ... vd. vekili ile ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Tebligat Kanununun 21. ve Tüzüğün 28’inci maddesi hükmü uyarınca yapılacak tebliğlerde, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmazsa, tebliğ memurunun adreste bulunmama sebebini, anılan Tüzük maddesinde gösterilen bilmesi muhtemel kişilerden soruşturup beyanlarını tebliğ tutanağına yazıp altını imzalatması, imzadan çekinmeleri halinde de bu durumu yazarak imzalaması gerekir. Bu soruşturmada, muhatap ve onun yerine tebliğ yapılabilecek kimseler, o adreste bulundukları halde tebliğin yapılacağı sırada orada mevcut olmadıklarının saptanması durumunda, Tüzüğün 30 uncu maddesine göre tebliğ memuru, tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti veya meclis azasından birine veyahut zabıta amir veya memuruna imza karşılığında teslim edip, usulünce düzenlenen ihbarnameyi, gösterilen adresteki kapıya yapıştıracak ve durumu muhatabına duyurmasını mümkünse en yakın komşularından birine, varsa yönetici veya kapıcıya da ismini ve imzasını alarak bildirecektir.
+Somut olayda davalı ..., ... ve ... vekili Avukat ... ...’ya mahkeme kararı Tebligat Yasasının 21. maddesi gereğince yapılmışsa da, tebligat mazbatasında muhatabın adreslerinde bulunmama nedeni tespit edilmemiş, komşunun ismi yazılmadığı gibi imzası da alınmamıştır. Bu durum karşısında Yasa ve Tüzüğün yukarıda açıklanan emredici kural ve koşullarına uyulmamış olması nedeni ile davalı adına yapılan tebligatın geçerli olduğundan bahsedilemez.
+Buna göre mahkemece, yukarıda açıklanan esaslar gözönünde tutularak mahkeme kararının usulüne uygun olarak tebliğ edilip temyiz süresi de beklendikten,
+2-Mahkeme kararının davalı ...’ye tebliğ edildiğine dair dosyada bir belge bulunmamaktadır. Adı geçen davalı adına tebligat yapılmış ise temini ile, yapılmamışsa tebliği sağlanarak temyiz süresi de beklendikten
+Sonra inceleme yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 12.10.2009 gününde oybirliğiyle karar verildi.
