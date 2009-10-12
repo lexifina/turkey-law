@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/12180 E. , 2009/11293 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki Tüketici Sorunları Hakem Heyeti Kararına karşı itiraz davasının yapılan yargılaması sonucunda itirazın süreden reddine dair verilen hüküm Yargıtay Cumhuriyet Başsavcılığınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, çamaşır makinesinde aşırı ısınma nedeniyle oluşan sorunun giderilmesi için davalı servise müracaat ettiğini, arızanın ücretsiz giderilmesi gerekirken kendisinden 260.00 YTL parça bedeli ve ücret alındığını, haksız alınan bedelin iadesi için Söke İlçesi Tüketici Sorunları Hakem Heyetine müracaat ettiğini ancak servisin hizmet kusuru olmadığı gerekçesiyle talebinin reddedildiğini, belirterek Söke Tüketici Sorunları Hakem Heyeti Kararının iptali ile 260.000 YTl'nin davalıdan tahsilini istemiştir.
+Davalı, alınan parça bedeli ve hizmet bedelinin yasaya uygun olduğunu, hizmet kusurlarının olmadığını savunarak davanın reddini dilemiştir.
+Mahkemece, Tüketici Sorunları Hakem Heyeti Kararına karşı açılan davanın yasal sürede olmadığı gerekçesiyle davanın reddine kesin olarak karar verilmiştir.
+Yargıtay Cumhuriyet Başsavcılığınca, Tüketici Sorunları Hakem Heyeti Kararına karşı yasal sürede itiraz edildiğinden hükmün kanun yararına bozulmasını istenilmiştir.
+4077 sayılı Tüketicinin Korunması Hakkında Kanunun 22/5 maddesi gereğince; 2008 yılında değeri 827.05 YTL altında bulunan ve Tüketicinin Korunması Hakkında Kanun kapsamında kalan uyuşmazlıklarda Tüketici Sorunları Hakem Heyetine başvuru zorunludur. Bu uyuşmazlıklarda heyetin vereceği karar tarafları bağlar. Taraflar bu kararlara karşı on beş gün içinde Tüketici Mahkemesine itiraz edebilir. Tüketici Sorunları Hakem Heyeti kararına karşı yapılan itiraz üzerine Tüketici Mahkemesinin vereceğı karar kesindir.
+2009/12180-11293
+Somut uyuşmazlıkta, davacı ayıplı hizmet nedeniyle oluşan zararı 260.00 YTL'nin tahsili için Soma ilçesi Tüketici Sorunları hakem Heyetine başvurması, üzerine 2008/152 esas ve 18.8.2008 tarihli kararla hizmet kusuru olmadığı gerekçesiyle talebin reddine karar verilmiştir. Bu karar şikayetçi ...'a 27.8.2008 tarihinde tebliğ edilmiştir. Davacı 10.9.2008 tarihinde Söke Tüketici Mahkemesinde; Tüketici Sorunları Hakem Heyeti kararın karşı itirazda bulunmuştur. İtiraz 4077 Sayılı Tüketicinin Korunması Hakkında kanun 22/5 maddesinde öngörülen 15 günlük yasal süre içinde yapılmıştır. Bu durumda mahkemece işin esası incelenip sonucuna uygun bir karar verilmesi gerekirken itiraz süresinde yapılmadğı gerekçesiyle talebin reddi yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığının HUMK 427/6 maddesi gereğince talep ettiği Kanun Yararına Bozma isteğinin kabulü ile hükmün sonucuna etkili olmamak üzere BOZULMASINA, 12.10.2009 gününde oybirliğiyle karar verildi.
