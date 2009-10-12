@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/3521 E. , 2009/6391 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 266 ada 126 parsel sayılı 14239.31 metrekare yüzölçümündeki taşınmaz Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malikhanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından ...... ve arkadaşları aleyhine açılan, Asliye Hukuk Mahkemesinin mesaha tashihine dair kesinleşen kararının, yargılamanın iadesi yolu ile kaldırılmasına ilişkin davası sonunda Midyat Asliye Hukuk Mahkemesinin 2008/49 esas, 2008/52 karar ve 14.2.2008 tarihli ilamı ile davacının davasının feragat nedeniyle reddine, dava konusu taşınmaz hakkında kadastro tespit tutanağı düzenlenmesi ve Kadastro Mahkemesinde dava bulunması nedeniyle dosyanın Kadastro Mahkemesine devrine karar verilmiştir. Kadastro tespit tarihinden önce davacı Hazine tarafından taşınmaz hakkında davalı ... aleyhine Asliye Hukuk Mahkemesinde açılan meni müdahale ve tescil davası da davaya konu olan parsel hakkında kadastro tutanağı düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyaları birleştirilerek yapılan yargılama sonunda davanın reddine ve çekişme konusu 266 ada 126 sayılı parselin 1/2 payının ..., 1/2 payının da veraset ilamındaki paylar oranında ... ... mirasçıları adına tesciline karar verilmiş; hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 12.10.2009 gününde oybirliği ile karar verildi.
