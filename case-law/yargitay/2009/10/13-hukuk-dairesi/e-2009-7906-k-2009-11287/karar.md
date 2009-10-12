@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/7906 E. , 2009/11287 K.
+
+"İçtihat Metni"
+... vekili avukat ... ile T.Vakıflar Bankası T.A.O vekili avukat ... aralarındaki dava hakkında ... 1.Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi Sıfatıyla) verilen 14.7.2008 tarih ve 210-526 sayılı hükmün Dairenin 13.4.2009 tarih ve 14842-4882 sayılı ilamıyla düzeltilerek onanmasına karar verilmişti. Süresi içinde davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+1-Dosyadaki yazılara mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK'nun 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan ve aşağıdaki bendin dışında kalan davalının sair karar düzeltme isteğinin reddine karar vermek gerekmiştir.
+2-Davalı tarafça temyiz edilen hükmün, inkar tazminatı yönünden davalı lehine düzeltilerek onandığı, ancak Dairemize ait ilamda, “Davacının inkar tazminatı talebinin reddine” yerine maddi hata sonucu “Davalının inkar tazminatı talebinin reddine” karar verildiğinin yazıldığı anlaşıldığından, davalı vekilinin bu yöne ilişkin talebinin kabulü ile maddi hatanın düzeltilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair karar düzeltme itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle Dairemizin 13.04.2009 tarih ve 2008/14842-2009/4882 sayılı ilamının "SONUÇ" kısmında yer alan " (Davalının inkar tazminatı talebinin reddine) " sözlerinin karardan çıkarılmasına, yerine, " (Davacının inkar tazminatı talebinin reddine) " sözlerinin yazılmasına, maddi hatanın bu şekilde düzeltilmesine, 12.10.2009 gününde oybirliğiyle karar verildi.
