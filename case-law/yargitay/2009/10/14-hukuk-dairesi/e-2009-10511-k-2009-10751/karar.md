@@ -1,0 +1,12 @@
+(Kapatılan)14. Hukuk Dairesi 2009/10511 E. , 2009/10751 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 11.03.2009 gününde verilen dilekçe ile tapuda kayıt düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 07.05.2009 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava tapu kaydında yanlış yazılan kimlik bilgilerinin düzeltilmesi istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hükmü davalı vekili temyiz etmiştir.
+Taşınmazların, kadastro tespiti ya da tapuya tescili sırasında mülkiyet veya diğer hak sahiplerinin isim, soy isim, baba adı, doğum tarihleri gibi kimlik bilgilerinin kayda eksik ya da hatalı işlenmesi, kayıt düzeltme davalarının kaynağını oluşturur. Bu nedenle de bu tür davalarla kimlik bilgileri düzeltilirken, taşınmaz malikinin değişmemesi, diğer bir anlatımla mülkiyet aktarımına neden olunmaması gerekir. Kayıt düzeltme davalarında, mahkemece sağlıklı bir inceleme yapılmalı, kayıt maliki ile ismi düzeltilecek kişinin aynı kişi olduğu kuşkuya yer vermeyecek şekilde saptanmalıdır.
+Mahkemece yapılan araştırma ve inceleme hüküm kurmaya yeterli değildir. Dava konusu taşınmazların tapulama tutanaklarında tapu maliki “... oğlu ...” in kardeşinin çocukları olan ... ve ... ve müştereklerinin taşınmaza zilyet oldukları belirtilmiştir. Mahkemece tapulama tutanağındaki bu bilginin davacının murisine ait nüfus kayıtları ile örtüşüp örtüşmediği incelenmemiş, ayrıca Nüfus Müdürlüğünden, kayıtta geçen kişi ile aynı kimlik bilgilerine sahip bir başka kişinin kaydının bulunup bulunmadığı sorulmamıştır. Kaydı düzeltilecek kişinin nüfus kaydı, tapu ve dayanakları ile bağlantı oluşturacak şekilde incelenmeli, gerekirse kök kayıtlar da istenmelidir.
+Yukarıda açıklanan hususlar çerçevesinde gerekli inceleme ve araştırma yapılarak tapu ve nüfus bilgileri arasında bağlantı ve tutarlılık sağlandığında davanın kabulü yoluna gidilmelidir. Mahkemece eksik inceleme ve araştırmaya dayalı olarak hüküm kurulması doğru görülmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile usul ve yasaya aykırı hükmün BOZULMASINA, 12.10.2009 tarihinde oybirliği ile karar verildi.
