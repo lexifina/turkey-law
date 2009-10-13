@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/11743 E. , 2009/14585 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Yörede 2004 yılında yapılan genel arazi kadastrosu sırasında ... Köyü 101 ada 388 parsel sayılı 6992.82 m2 ve 392 parsel sayılı 3477.14 m2 yüzölçümündeki taşınmazlar, tarla niteliği ile Haziran 1933 tarih, 560 sıra numaralı tapu kaydına dayanılarak davalılar adına tespit edilmiştir. Hazine, taşınmaza uygulanan tapu kaydının değişir sınırlı olduğu, bu nedenle miktarı ile geçerli sayılması gerektiği; evveliyatı orman olan, ormandan ve meradan kazanılan yerlerin zilyetlik ve zamanaşımı yolu ile edinilemeyeceğini ileri sürerek, tapu kaydı miktar fazlasının Hazine adına tescilini istemiştir. Mahkemece davanın reddi ile taşınmazın tespit gibi davalılar adına tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Çekişmeli taşınmazın bulunduğu yörede ilk kez 1969 yılında Kiremithane serisi içinde yapılarak 1970 yılında kesinleşen orman kadastrosu bulunmaktadır. Daha sonra, ... Köyü mülki sınırları içinde bulunan ormanların 3402 Sayılı Kadastro Kanunu uygulamalarına esas olmak üzere 6831 Sayılı Yasaya göre orman sınırlarının tespiti ile 1969 yılında yapılan sınırlamanın aplikasyonu ve 3302 Sayılı Yasa ile değişik 2/B madde uygulaması yapılmış, bu çalışma temyize konu davanın varlığı nedeniyle kesinleşmemiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın orman sayılmayan ve hem eylemli durumda, hem de tapu kaydı sınırları itibariyla ormana sınır olmayan yerlerden olduğu belirlenerek hüküm kurulduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 13/10/2009 gününde oybirliği ile karar verildi.
