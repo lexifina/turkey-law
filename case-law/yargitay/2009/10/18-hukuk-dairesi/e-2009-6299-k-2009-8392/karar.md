@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/6299 E. , 2009/8392 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalılar vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalılar vekili Av.... geldi. Davacı adına gelen olmadı. Gelen vekilin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Birinci bilirkişi kurulunca somut emsal olarak alınan 94 parsel numaralı taşınmazın satış tarihi olan 13.07.2001, ikinci bilirkişi kurulunca somut emsal olarak alınan 4 parsel numaralı taşınmazın yine satış tarihi olan 20.04.2005 tarihi itibarıyla ve dava konusu taşınmazın değerlendirme tarihi olan 21.10.2005 tarihi itibarıyla İmar Kanunu hükümleri çerçevesinde imar düzenlemesi görüp görmediklerinin, görmüşlerse uygulanan düzenleme ortaklık payı oranının Tapu Sicil Müdürlüğü ve Belediye İmar Müdürlüğünden,
+2-Bilirkişi kurullarınca somut emsal olarak alınan 94 ve 4 parsel numaralı taşınmazlarla dava konusu taşınmazın 2005 yılı itibarıyla cadde ve sokak bazında Belediye Başkanlığı’nca belirlenen emlak vergisine esas asgari beyan değerlerinin Belediye Başkanlığından,
+Sorularak alınacak yazı cevaplarının dosya içerisine getirtilmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 13.10.2009 gününde oybirliğiyle karar verildi.
