@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2008/6005 E. , 2009/5341 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Dava, davalının personeli için yemek yapımı konusunda imzalanan 16.02.2004 tarihli sözleşmeden kaynaklanmıştır. Davacı yüklenici sözleşme ve eki şartnamelerde yer verilen miktardan daha fazla yemek hazırladığı halde bedelinin ödenmediğini ileri sürerek açtığı dava ve birleşen davası ile toplam 144.138,20 TL’nin tahsilini istemiş, mahkemece davanın kısmen kabulüne dair verilen karar taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle davacının kararlaştırılandan daha fazla yemek yaptığının anlaşılmasına ve sözleşmenin 13. maddesinde fazla yemek yapımı halinde bedelinin ödeneceğinin kararlaştırılmasına göre davalının tüm, davacının ise aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Mahkemece davacı tarafından davalıya gönderilen 10.05.2004 tarihli ihtarnameden sonra verilen fazla yemek bedeline hükmedilmiş, öncesine ilişkin talep ise reddedilmiştir. Oysa mahkemece dayanılan 10.05.2004 tarihli ihtarnamede 07.03.2004 tarihi ile 30.04.2004 tarihi arasındaki süre için zarar miktarı açıklanmış ve ihtarnamenin sonuç bölümünde de mevcut ve muhtemel zarar nedeniyle dava açma hakkının saklı tutulduğu belirtilmiştir. Bu nedenle mahkemece ihtarname tarihinden önceki dönem için istenen miktar gerektiğinde bilirkişiden alınacak ek raporla saptanıp, davacı alacağına katılarak hükmedilmelidir. Bu döneme ilişkin istemin yazılı gerekçeyle reddi doğru olmamış, kararın bu nedenle bozulması uygun bulunmuştur.
+SONUÇ:Yukarıda (1.) bendde yazılı nedenlerle davalının tüm, davacının sair temyiz itirazlarının reddine, (2.) bent uyarınca temyiz itirazlarının kabulüyle hükmün davacı yararına BOZULMASINA, aşağıda yazılı bakiye 53,20 TL Yargıtay başvurma harcının temyiz eden davacıdan, bakiye 449,80 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 14.10.2009 gününde oybirliğiyle karar verildi.
