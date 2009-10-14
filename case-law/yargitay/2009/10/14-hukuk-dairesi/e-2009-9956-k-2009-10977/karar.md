@@ -1,0 +1,11 @@
+(Kapatılan)14. Hukuk Dairesi 2009/9956 E. , 2009/10977 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar, arasındaki intifa hakkına dayalı elatmanın önlenmesi ve kal davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; temyizi üzerine davalı vekilinin kendisine verilen kesin süre içerisinde gerekli giderleri yatırmadığından Dairemizin 09.04.2009 gün ve 2009/3502-4499 sayılı ilamiyle HUMK'nun 432/4 maddesi gereğince temyiz isteminin reddine karar verilmişti. Süresi içinde davalı .... San. A.Ş tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+İntifa hakkına dayalı elatmanın önlenmesi davasında verilen hükmün davalı tarafından temyizi üzerine Dairemizce;
+"İntifa hakkına elatmanın önlenmesi davasında davanın kabulüne dair verilen hüküm davalı tarafından süresinde temyiz edilmiş, ancak temyiz giderlerinin eksik yatırılması nedeniyle HUMK.nun 434/son maddesi gereğince yatırılması gereken giderlerin dökümü de yapılarak davetiyenin tebliğinden itibaren 10 gün içerisinde giderlerin yatırılması hususunda davalı vekiline tebligat çıkartılmış ve verilen sürenin kesin olduğu da tebligatta ayrıca açıklanmıştır. Davalı vekili tebligatı 23.09.2008, tarihinde almış, giderleri ise 08.10.2008 tarihinde yatırmıştır.
+Davalı vekili, HUMK.nun 434/son maddesi uyarınca kendisine verilen kesin süre içerisinde giderleri yatırmadığı için temyiz isteminden vazgeçmiş sayılacağından HUMK.nun 432/4 maddesi gereğince temyiz isteminin reddine karar vermek gerekmiştir" denilerek temyiz istemi reddedilmiştir. Davalı bu kez, süresinde temyiz isteminde bulunduğunu belirterek karar düzeltme isteminde bulunmuştur.
+Gerçekten de, davacının temyiz başvurusunu süresinde yaptığı hususunda çekişme yoktur. Ancak, davacı temyiz giderlerini eksik yatırdığından HUMK.nun 434/son maddesi gereği kendisine çıkarılan muhtıra gereğini süresinde yerine getirmemiştir. Karar düzeltme isteminde bulunurken giderleri zamanında yatırdığına dair herhangi bir belge de sunulmadığından dosya içerisindeki belgelere göre karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle davalı vekilinin karar düzeltme isteminin REDDİNE, red harcının istek halinde yatırana iadesine, 14.10.2009 tarihinde oybirliği ile karar verildi.
