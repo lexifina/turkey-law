@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/4968 E. , 2009/11564 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı şirketten 16.03.2004 tarihinde KİA marka otomobil satın aldığını, satın aldığı tarihten itibaren sürekli olarak araçta arızalar meydana geldiğini, servislerin bu arızaların üretim hatasından kaynaklandığını söylemelerine rağmen bir çözüm bulamadıklarını, Tüketici Hakem Heyeti Başkanlığınca 08.05.2007 tarih ve 224 sayılı kararı ile arızalı aracın aynı model bir araç ile değiştirilmesine karar verildiğini, aracın ayıplı olduğunu ileri sürerek, aracın alınıp yerine 2006 model başka bir aracın iadesine veya değeri olan 22.600,00 YTL’nin dava tarihinden yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davacı tarafından ileri sürülen hususların gerçeği yansıtmadığını, davacının aracına gerekli teknik destek sağlandığını ve arızaların giderildiğini, aracın değiştirilmesine gerek olup olmadığının yargılama neticesinde ortaya çıkacağını savunarak davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile arızalı araç 2006 model kia marka aracın yenisi ile değiştirilmesine yada bedeli olan 22.600,00 YTL. nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-4822 Sayılı yasa ile değişik 4077 sayılı TKHK.nun 4/2 maddesi gereğince malın ayıplı çıkması halinde tüketici, bedel iadesini de içeren sözleşmeden dönme, malın ayıpsız misliyle değiştirilmesi veya ayıp oranında indirimi ya da ücretsiz onarım isteme haklarına sahiptir. Tüketici, bu seçimlik haklarından birini kullanabilecektir. Aynı şekilde tüketici bu haklarından birini kullandığını belirterek dava açabilecektir. Davacı dava dilekçesinde öncelikle aracın değiştirilmesini, mümkün olmazsa bedel iadesini talep etmiştir. Mahkemece, davacıya hangi seçimlik hakkı kullandığı sorularak, sonucuna göre karar verilmesi gerekirken, yazılı şeklide terditli karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Birinci bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, 24.10.2009 gününde oybirliğiyle karar verildi.
