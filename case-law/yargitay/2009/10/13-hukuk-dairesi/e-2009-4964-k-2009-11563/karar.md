@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/4964 E. , 2009/11563 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalının abone olduğunu, tesisatın kurulduğu mahalde elektrik kullanıldığını ve tahakkuk ettirilen elektrik bedelinin ödenmediğini, icra takibinde bulunulduğunu,ancak davalının borcunun tamamına itiraz ettiğini,ileri sürerek itirazının iptaline, %40 icra inkar tazminatına karar verilmesini istemiştir.
+Davalı,abone olduğu taşınmazdan aboneliği iptal ettirmeden 1995 senesinde taşındığını,faturada belirtilen miktar enerjiyi kendisinin tüketmediğini,ayrıca davacının elektriği kesmemesinden dolayı kusurunun bulunduğunu savunarak davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş, hüküm; davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekir.
+2-Davalının 1.9.1988 yılında elektrik abone olduğu, aboneliğin bulunduğu evden taşınmasına rağmen aboneliğini iptal ettirmediği tüm dosya kapsamı ile tartışmasızdır. Davalı dava konusu borcun ait olduğu aboneliğin bulunduğu evden hangi tarihte kesin olarak taşındığını ispat edememiş ise de, kural olarak abonelik 2009/4964-11563
+sözleşmesi iptal edilmediği sürece, kim tarafından kullanılırsa kullanılsın tüketilen elektrik bedelinden idareye karşı abone olarak davalı sorumludur. Dava konusu alacak ilki 5.4.2001 son ödeme tarihli ve en sonuda 30.9.2001 son ödeme tarihli olan 20 adet fatura karşılığıdır. Yani 20 adet fatura bedeli ödenmemiştir. Faturaların düzenlendiği tarihte yürürlükte olan Elektrik Tarifeleri yönetmeliğinin 50/a maddesinde göre, fatura bedeli ödenmediğinde muayyen bir süre sonunda aboneliğin elektriğinin kesilmesi gerekir. Yönetmeliğin bu açık hükmüne aykırı davranmakla davacı idare zararın artmasına kendi müterafik kusuru ile yol açmıştır. Öyle olunca B.K 98. maddesi yollaması ile 44. maddesi hükmüne göre meydana gelen zarardan indirim yapılmalıdır. Öncelikle faturalar ödenmediği için, yönetmelik hükümlerine göre abonelik elektriğinin kesilmesi gerekli tarih belirlenip, bu tarihe kadar ki sarfiyatın tamamından davalı abonenin sorumlu olduğu kabul edilmeli, daha sonraki süreye ilişkin fatura bedellerinden de yine davalı abone sorumlu tutulmalı ancak davacıda zararın artmasında müterafik kusurlu olduğundan BK. 44. maddesi hükmüne göre uygun bir indirim yapılmalıdır. Mahkemece, açıklanan hususlar nazara alınmadan yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ:1.bent gereği davalının diğer temyiz itirazlarının reddine, 2. bent gereği kararın temyiz eden davalı yararına BOZULMASINA, 14.10.2009 gününde oybirliğiyle karar verildi.
