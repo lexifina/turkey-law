@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/11359 E. , 2009/14713 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü, Dağ Tarla Mevkii 101 ada 23 parsel sayılı 16405,38 m² yüzölçümündeki taşınmaz, 1937 tarihli 361 tahrir nolu vergi kaydıyla tarla niteliğiyle davalı adına tespit edilmiştir. Davacı Hazine vekili dava dilekçesiyle; taşınmazlara uygulanan vergi kaydının sınırında orman bulunduğunu, gayrisabit hudutlu olduklarını belirterek yapılan tespitin iptaliyle vergi kayıt miktar fazlasının Hazine adına tesciline karar verilmesini talep etmiştir. Mahkemece; davanın kabulüne ve dava konusu 23 parselin krokide (B) ile işaretli 9405,38 m²’lik kısmının parselden ifrazı ile 101 adaya ait en son parsel numarası ile aynı vasıfla Hazine adına tesciline, krokide (A) ile işaretli 7000,00 m²’lik kısmın ise yeniden tespit gibi aynı vasıfla davalı adına tesciline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasayla değişik 4 maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve tespitin dayanağı vergi kaydı orman sınırlı olup o yönde eylemli olarak orman bulunduğu, 3402 Sayılı Yasanın 20/c maddesine göre bu tür kayıtların yüzölçümlerine değer verilerek kapsamı belirleneceği gibi, memleket haritasında da kayıt miktar fazlasının bitişikteki devlet ormanının devamı niteliğinde yeşil renge boyalı orman olarak göründüğü, bu tür yerlerin zilyetlikle kazanılamayacağı, kayıt fazlasının Hazine tarafından Orman Yönetimine orman olarak her zaman tahsis edilebileceği gibi herhangi bir nedenle sınırlama dışında kalmış orman olması nedeniyle 4999 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 7. maddesi gereğince orman sınırı içine de alınabileceği gözönünde bulundurularak hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 14/10/2009 gününde oybirliği ile karar verildi.
