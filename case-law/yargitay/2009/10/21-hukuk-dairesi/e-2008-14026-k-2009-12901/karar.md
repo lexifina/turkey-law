@@ -1,0 +1,17 @@
+(Kapatılan)21. Hukuk Dairesi 2008/14026 E. , 2009/12901 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, yaşlılık aylığından kesilen Sosyal Güvenlik Destek Primi kesilmesine ilişkin işlemin iptaline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici nedenlere göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine.
+2-Dava, davacıya 9.basamaktan bağlanan yaşlılık aylığının 8. basamağa düşürülmesine ve ödenen maaş farklarının geri istenmesine dair kurum işleminin ve davacının kendi adına, bağımsız ticari faaliyetini devam ettirdiğinden bahisle davalı Kurumca yaşlılık aylığından Sosyal Güvenlik Destek primi kesilmesine ilişkin işleminin iptali istemine ilişkindir.
+Mahkemece davanın kısmen kabulü ile, davacının aylık bağlama basamağının 8. basamağa indirilmesine yönelik Kurum işleminin yasal olduğuna, davacının basamak farkından kaynaklanan maaş farkı nedeniyle Kuruma borçlu olmadığının,basamak farkı nedeniyle Kurum tarafından davacının maaşından yapılan kesintilerin iadesi gerektiğinin tesbitine,davacının yaşlılık aylığından yapılan Sosyal Güvenlik Destek Primi kesintisine yönelik işlemin iptali ile yapılan kesintilerin davacıya iadesi gerektiğinin tesbitine karar verilmiş ise de, Sosyal Güvenlik Destek Primi kesintisine yönelik işlemin iptali istemi yönünden bu sonuca eksik araştırma ve inceleme ile varılmıştır.
+Davacıya 1.2.1992 tarihinde yaşlılık aylığı bağlandığı vergi kaydının sosyal güvenlik destek primi kesintisine ilişkin 1479 sayılı Kanunun Ek. 20.maddesinin yürürlüğe girdiği tarih olan 1.10.1999 tarihinden önce, 01.12.1992 tarihinde sona erdiği, Esnaf Odası kaydının 30.11.1999 tarihine kadar, Esnaf ve Sanatkarlar Sicil Memurluğu kaydının ise 18.04.2006 tarihine kadar devam ettiği anlaşılmaktadır. 1479 sayılı Kanun'un 24. maddesi gereğince zorunlu ... sigortalılık statüsünün oluşması için Esnaf Odası ve Esnaf ve Sanatkarlar Sicil Memurluğu kaydının bulunması yeterlidir. Bu nedenle 1479 sayılı Kanunun Ek. 20.maddesinin yürürlük tarihi olan 1.10.1999 tarihinden sonraki dönemde oda ve sicil kaydının gerçeği yansıtıp yansıtmadığının araştırılması gerekirken, soyut tanık beyanlarına dayanılarak davanın kabulüne karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Yapılacak iş, 1479 sayılı Kanunun Ek. 20.maddesinin yürürlük tarihinden sonra davacının kendi nam ve hesabına fiili ve gerçek çalışmasının olup olmadığının tesbiti için gerekirse belediye zabıtası ve Emniyet Müdürlüğü aracılığıyla araştırma yaptırmak, komşu işyeri kayıtlarına geçmiş tanık beyanlarına başvurmak, ilgili odadan üyelik aidatlarının hangi tarihe kadar yatırıldığına ilişkin bilgi ve belgeler getirtilmek, oda seçimlerine katılıp katılmadığını, katılmış ise hazirun cetvellerinde isminin ve imzasının bulunup bulunmadığını sormak ve tüm deliller birlikte değerlendirilerek sonuca ulaşmaktan ibarettir.
+O halde, davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 15.10.2009 gününde oybirliğiyle karar verildi.
