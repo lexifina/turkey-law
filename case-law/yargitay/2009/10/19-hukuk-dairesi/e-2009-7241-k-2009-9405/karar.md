@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/7241 E. , 2009/9405 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Davacı tarafından hasımsız olarak açılan iflasın ertelenmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, çelik konstrüksiyon imalat sektöründe faaliyette bulunan müvekkili şirketin 2005 yılında kurulduğunu, müvekkili şirketler ...A.Ş. arasında imzalanan anlaşma uyarınca Bulgaristan’da ve Katar’da bulunan termik santral imalatı işi için yatırım yaparak borçlanan şirketin Katar’da bulunan termik santrali işinin iptali sonucunda borçlarını ödeyemez hale geldiğini, borca batık durumda bulunan şirketin iyileştirme projesinde öngörülen tedbirlerle mali durumunu düzeltebileceğini, Antalya’da yapılacak alışveriş merkezi ve stadyum projesi ile ilgili olarak... Ltd. Şti. ile sözleşme imzaladığını, ayrıca ... Metal Ltd. Şti. ile MDS Ret Ltd. Şti. ile çelik imalatı ve montaj işleriyle ilgili sözleşmeler yapıldığını, firmanın üretim kapasitesi yaptığı işlerin boyutları ve elde edilecek kazançlarla borçlarını kısa sürede ödeyebilecek duruma geleceğini ileri sürerek iflasın 1 yıl süreyle ertelenmesine karar verilmesini talep ve dava etmiştir.
+Mahkemece iflasın ertelenmesi talebinde bulunan şirketin borca batık durumda olduğu, iyileştirme projesinin ciddi ve inandırıcı bulunmadığı, bilirkişi kurulunun ek raporlarında iyileştirme tedbirlerinin yeterli olmadığının belirtildiği gerekçesiyle iflasın ertelenmesi talebinin reddi ile davacı şirketin iflasına karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 15.10.2009 gününde oybirliğiyle karar verildi.
