@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/4860 E. , 2009/11605 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı tarafından ... mescidi 1995 adına kayıtlı aboneliğin kendisi ile hiçbir ilgisinin olmamasına rağmen bina sahibi dava dışı ...ile birlikte kendisi aleyhine icra takibi yapıldığını, itiraz ettiğini ileri sürerek icra takibine konu 57.251,91 YTL den borçlu olmadığının tespitini istemiştir.
+Davalı, davacının tüketimden sorumlu olduğunu savunarak davanın reddini dilemiştir.
+Mahkemece, davacının aboneliğinin olmadığına ve itirazla takibin durduğuna, davacı tarafından dosyaya sunulan belgeye göre icra takibinde Bedaş’ın davacı hakkında işlem yapılmayacağını bildirmiş olduğuna ve duran takip nedeniyle davacının bu davada hukuki yararının bulunmadığına dayanılarak davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davalının davacı aleyhine dava dışı abone şehit ... Cami 1995, bina sahibi ... ve davacı aleyhine 57.251,91 YTL üzerinden icra takibi yaptığı, davacının dava konusu abonelik ve kullanılan elektrikle ilgisinin olmadığı dosya içeriği ve Müftülük yazıları ile sabittir. Davacı tarafından dosyaya fotokopisi sunulan 2008/9174 sayılı takip dosyasındaki 15.7.2008 tarihli davalı tarafından yapılan bildirimde dernek üyesi olması sebebi ile davacının takipte adının geçtiği ve bu şahıs hakkında takibin devamına yönelik işlem yapılmayacağının bildirildiği görülmüş ve davacı aleyhine yapılan icra takibi itiraz üzerine durmuş ise de; davalının bu dava kapsamında davacıyı sorumlu tutmadığına ilişkin bir beyanı yoktur. Hal böyle olunca davacının eldeki davayı açmakta hukuki yararı vardır. Mahkemece davanın kabulüne karar verilmesi gerekirken yazılı gerekçeyle reddi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINApeşin alınan temyiz harcının istek halinde iadesine, 15.10.2009 gününde oybirliğiyle karar verildi.
