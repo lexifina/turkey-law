@@ -1,0 +1,18 @@
+(Kapatılan)17. Hukuk Dairesi 2009/3738 E. , 2009/6443 K.
+
+"İçtihat Metni"
+Mahkemesi :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki istihkak davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı üçüncü kişi tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili dava dilekçesi ile, Ankara 4. İcra Müdürlüğünün 2008/16427 Esas sayılı dosyasından, borçlunun önceden haciz adresinde faaliyette bulunduğu iddiası ile davacıya ait işyerinde bulanan mermer kesme makinesinin 8.11.2008 tarihinde haczedildiğini, İİK”nun 96 ve devamı maddelerine dayalı olarak açılan istihkak davasının kabulü ile söz konusu haczin kaldırılmasını talep etmiştir
+Davalı alacaklı vekili, borçlunun borçlarını ödeme güçlüğü çektiği dönemde işyerini danışıklı olarak aynı işyerinde farklı isimle faaliyetine devam ettiği, işyerindeki demirbaşların göstermelik bedelle davacıya fatura edildiğini belirterek,davanın reddi gerektiğini savunmuştur.
+Mahkemece, haciz adresinin önceden borçlu işyeri, davacının ise borçlunun eski çalışanı olduğunun, işyeri devrinin İİK’nun 44.madde koşullarına uygun yapılmadığı gibi İİK’nun 280 maddesine göre borçlunun alacaklılarını ızrara kastı ile işyerini devrettiği davacının da bu kastı bildiğinden devrin alacaklı açısından geçersiz olduğundan bahisle davanın reddine ve alacaklı yararına haczedilen malın değeri üzerinden %40 oranında tazminatın davacıdan tahsiline karar verilmiş; hüküm, davacı 3.kişi vekili tarafından temyiz edilmiştir.
+Dava 3.kişinin İİK”nun 96 ve devamı maddelerine dayalı olarak açtığı istihkak davasına ilişkindir.
+1. Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı 3.kişi vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2. İİK.’nun 97/3. maddesine göre “Takibin talikine karar verilirse, haksız çıktığı takdirde alacaklının muhtemel zararına (İİK.Md.97/13) karşı davacıdan 36. maddede gösterilen teminat alınır.” hükmü öngörülmüştür.Anılan madde gereğince mahkemece teminat alınarak takibin ertelenmesi kararı verilmişse, haczedilen mal veya hakka ilişkin takip işlemleri ertelenmiş sayılır. Ancak takip işlemlerinin ertelenmiş sayılması için, İİK.’nun 97/3. maddesi uyarınca alacaklının muhtemel zararı karşılığı 36. maddede gösterilen teminatın alınması zorunludur. İcra Mahkemesince takibin ertelenmesine karar vermiş olmasına karşın 3.kişiden teminat alınmasını kararlaştırmamış veya karar altına almış olsa bile bu teminat 3.kişi tarafından yatırılmamışsa, İcra Müdürlüğü takibe devam eder. Çünkü böyle bir durumda istihkak davası yüzünden alacağın tahsilinin geciktiğinden söz edilemez.
+Somut olayda, mahkemece takibin ertelenmesine karar verilmemiş olduğundan davacının %40 tazminatla sorumlu tutulmasına ilişkin İİK.’nun 97/13. maddesi koşulları alacaklı yararına oluşmamıştır. Bu nedenle davacının tazminatla sorumlu tutulması doğru değildir.
+Ne var ki bu yanılgının giderilmesi yeniden yargılamayı gerektirir nitelikte görülmediğinden HUMK 438/7. maddesi gereğince hükmün düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenle davacı 3.kişi vekilinin yerinde görülmeyen diğer temyiz itirazlarının reddine, 2.nolu bette açıklanan nedenlerle hüküm fıkrasının 2.bendinde yer alan “Mahcuz malların %40’ı olan 1.800TL tazminatın davacıdan alınarak davalıya verilmesine “sözcüklerinin çıkartılmasına,hükmün düzeltilmiş bu şekli ile ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacı 3.kişiye geri verilmesine 15.10.2009 gününde oybirliğiyle karar verildi.
