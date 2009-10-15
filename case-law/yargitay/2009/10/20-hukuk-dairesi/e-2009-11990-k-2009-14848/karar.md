@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/11990 E. , 2009/14848 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 21.02.2008 ... ve 2007/18019-549 sayılı bozma kararında özetle; hükme dayanak yapılan uzman bilirkişi kurulu raporuyla, eksik ikmali sırasında aynı bilirkişi kurulundan alınan ek raporda ve ekli krokisinde çekişmeli parselin orman sayılan yerinin farklı olduğu, başka deyişle çeliştiği, bu nedenle önceki bilirkişiler dışında üç uzman bilirkişi ve bir ... elemanı bilirkişi vasıtasıyla yeniden yapılacak keşifte en eski tarihli memleket haritası, amenajman planı ve ... fotoğrafları uygulanarak, çekişmeli parselin bu belgelerde ne şekilde nitelendirildiğinin saptanması,çekişmeli taşınmazın 3116, 4785 ve 5658 sayılı yasalar karşısındaki durumunun saptanması, eski tarihli memleket haritası ve kadastro krokisi çakıştırılarak çekişmeli parselin eski tarihli memleket haritasında ne şekilde göründüğünü anlatan kroki düzenlettirilmesi, taşımazın fotoğraflarının çekilmesi ve oluşacak sonucu göre, kararı Orman Yönetiminin temyiz ettiği, davalı gerçek kişinin temyiz etmediğinin gözetilerek bir karar verilmesi" gereğine değinilerek bozulmuştur. Mahkemece bozmaya uyulduktan sonra, davanın KISMEN KABULÜNE, çekişmeli Sinanpaşa İlçesi, ... Köyü 101 ada 72 sayılı parselin 08.06.2009 tarihli bilirkişi krokisinde (A) ile gösterilen 1412 m2 bölümünün tesbitinin iptaline ve orman niteliğiyle Hazine adına tapuya tesciline, (B) ile gösterilen 388 m2 bölümün ise tesbit gibi davalı adına tesciline karar verilmiş, hüküm Orman Yönetimi tarafından (B) ile gösterilen bölüme ilişkin olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış taşınmaz kısmen orman sınırları içinde kısmen orman sınırları dışında bırakılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 15/10/2009 gününde oybirliği ile karar verildi.
