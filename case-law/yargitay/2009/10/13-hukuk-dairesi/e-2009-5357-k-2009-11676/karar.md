@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/5357 E. , 2009/11676 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı müteahhitten 21.9.1992 tarihinde satın almış olduğu dairenin 17.8.1999 tarihinde meydana gelen depremde yıkıldığını, maddi ve manevi zarara uğradığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, 10.000,00 YTL maddi, 3.000,00 YTL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne, 3.228,75 YTL maddi tazminatın olay tarihinden itibaren yasal faizi ile birlikte tahsiline, manevi tazminat talebinin ise reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-4822 sayılı Kanun ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun 1. maddesinde, bu kanunun amacının kamu yararına uygun olarak tüketicinin ... ve güvenliği ile ekonomik çıkarlarını koruyucu, aydınlatıcı, eğitici, zararlarını tazmin edici, çevresel tehlikelerden korunmasını sağlayıcı önlemler almak ve tüketicilerin kendilerini koruyucu girişimlerini özendirmek ve bu konudaki politikaların oluşturulmasında gönüllü örgütlenmeleri teşvik etmeye ilişkin hususları düzenlemek olduğu, 2. maddesinde bu kanunun 1. maddesinde belirtilen amaçla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsadığı belirtilmiş, 3. maddesinde ise alışverişe konu olan mesken amaçlı taşınmaz mallar da bu kanunun kapsamına alınmıştır. Adı geçen kanunun 23. maddesinde de bu kanunun uygulanmasıyla ilgili olarak çıkacak her türlü ihtilafa tüketici mahkemelerinde bakılacağı belirtilmiştir. Yapılan bu değişiklik mahkemenin görevine ilişkin usuli bir değişikliktir. Anılan yasada usule ilişkin bu hükmün uygulanabileceği zaman yönünden bir geçiş hükmüne yer verilmediğine göre, bu değişikliğin henüz sonuçlanmamış olan tüm davalarda uygulanması gereklidir. Bu durumda davalı müteahhitten konut satın alan davacı yönünden uyuşmazlık Tüketici Yasası kapsamında olup, davaya bakmakla da Tüketici mahkemesi görevli olduğundan mahkemece görevsizlik kararı verilmesi gerekirken, yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: 1. bentde açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, 2. bent gereğince bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan temyiz harcının istek halinde iadesine, 19.10.2009 gününde oybirliğiyle karar verildi.
