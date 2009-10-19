@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/5478 E. , 2009/6937 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Afyonkarahisar 1. İcra Mahkemesi
+
+İİK’nun 332.maddesine muhalefet etmek suçundan sanık ...’un beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak
+GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat olunan suç İİK’nun 332.maddesinde "Haciz yolu ile takip talebinden sonra veya bu talepten önceki iki yıl içinde borçlu, adet üzere tecviz edilemeyecek bir hiffetle hareket ederek veya haddinden ziyade masraflar yaparak yahut cüretli talih oyunlarına veya basiretsizce spekülasyonlara girişerek yahut işlerinde ağır ihmallerde bulunarak aczine kendi fiili ile sebebiyet verir yahut vaziyetinin fenalığını bildiği halde o gibi hareketlerle bu fenalığı ağırlaştırırsa, aleyhine aciz belgesi istihsal edildiği veya alacaklı alacağını istifa edemediğini ispat ettiği takdirde, onbeş günden altı aya kadar hapis cezasıyla cezalandırılır." şeklinde düzenlendiği dikkate alındığında, sanık hakkında devam eden ve esas numaraları 2.4.2007 tarihli Emniyet Müdürlüğü yazısında belirtilen diğer icra takip dosyaları getirtilip incelenerek, sanığın sosyal yaşantısı ve geliri ile orantılı harcama yapıp yapmadığı konusunda usulüne uygun araştırma yapıldıktan sonra sonucuna göre sanığın hukuki durumunun tayini gerekirken eksik inceleme ile karar verilmesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 26.10.2009 gününde oybirliği ile karar verildi.
