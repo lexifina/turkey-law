@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/7808 E. , 2009/8679 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından duruşmalı olarak temyiz edilmiş, duruşma istemi pul yokluğu nedeniyle reddedilmiştir.
+Y A R G I T A Y K A R A R I
+Dava dilekçesi, davalılardan 1949 Doğumlu ..., 1942 doğumlu ... ve 1952 doğumlu ...’ya aynı çatı altında çalıştığını beyan eden eczacı ... Dokumacı’ nın işçisi Tahsin Kurtar imzasına tebliğ edilmiş olduğundan yöntemine uygun değildir.Geri çevirme kararı üzerine aynı adrese Tebligat Yasasının 35. maddesi uyarınca gerekçeli karar ve davacı vekilinin temyiz dilekçesi tebliğ edilmiştir.Tebligat Yasasının 35. maddesine göre tebligat yapılabilmesi, muhataba daha önce aynı adreste yasaya uygun bir tebligat yapılmış olması koşuluna bağlı olup bu koşul gerçekleşmemiş olduğundan mahkeme kararı ile temyiz dilekçesinin tebliğ işlemi geçerli değildir.Bu nedenle adı geçen davalıların tebligata yarar açık adresi ilgili kurumlardan ve zabıta vasıtasıyla sıkı bir şekilde araştırılıp Tebligat Yasası ve ilgili Tüzük hükümlerine uygun bir şekilde mahkeme kararı ile temyiz dilekçesinin tebliğinin yapılması sağlanıp temyiz ve cevap sürelerinin beklenmesinden Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 19.10.2009 gününde oybirliğiyle karar verildi.
