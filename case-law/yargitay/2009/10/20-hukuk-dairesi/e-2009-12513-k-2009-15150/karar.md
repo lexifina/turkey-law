@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/12513 E. , 2009/15150 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında Bölünmez Köyü 108 ada 1 parsel sayılı 159516 m2 yüzölçümündeki taşınmaz, belgesizden ham ... niteliği ile Hazine adına tesbit edilmiştir. Davacı, orman iddiasıyla dava açmıştır. Mahkemece, davanın 3402 Sayılı Yasanın 28. maddesine göre açılmamış sayılmasına ve dava konusu parselin tespit gibi davalı adına tapuya tesciline karar verilmiş, hüküm Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Mahkemece, davacı ... Yönetimine 3402 Sayılı Yasanın 28/2. maddesi gereğince ilk duruşmaya kadar dava sebep ve delillerinin dilekçe veya ilk oturuma gelmek suretiyle bildirmesi, aksi takdirde davanın açılmamış sayılacağı ihtarını taşıyan tebligat yapıldığı halde, dava sebep ve delilleri bildirilmediği gibi ilk oturuma da gelmediği gerekçesiyle davanın açılmamış sayılmasına karar verilmişse de davacı ... Yönetimi, dava dilekçesinde dava konusu taşınmazın ... fotoğrafları ve memleket haritasında orman sayılan yer olduğunu açıklayarak dava sebebini bildirdiği ve dayandığı delillerin de tespit tutanağı, memleket haritası, amenajman planı, keşif, bilirkişi incelemesi ve her türlü delil olduğunu bildirmiş ve taşınmazın orman sayılan yer olduğu iddiası ile tespitin iptali ile orman niteliğiyle Hazine adına tescilini istemiş olduğuna göre, 3402 Sayılı Yasanın 28/2. maddesi hükmüne göre dava sebep ve delillerin bildirildiğinin kabulü gerekir. Somut olayda 3402 Sayılı Yasanın 28/2. maddesinin uygulanma olanağı bulunmadığı gözetilerek, dava konusu taşınmazın niteliğinin belirlenmesinde ve davanın çözümünde gerekli olan eski tarihli ... fotoğrafları, memleket haritası ve amenajman planı bulunduğu yerden getirtilerek işin esasına girilip sonucuna göre karar verilmesi gerekirken yasa hükmü yanlış yorumlanarak davanın açılmamış sayılmasına karar verilmesi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde yatırana iadesine 19/10/2009 günü oybirliği ile karar verildi.
