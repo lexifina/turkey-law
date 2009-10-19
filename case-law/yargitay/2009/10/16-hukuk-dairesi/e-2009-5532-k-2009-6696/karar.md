@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/5532 E. , 2009/6696 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İZMİR 4. İCRA MAHKEMESİ
+
+Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticari işletmenin borçlarını kısmen veya tamamen ödememesi suçundan sanık ...’in beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suç İİK’nun 333/a maddesinde “Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticari işletmenin borçlarını kısmen veya tamamen ödemeyerek alacaklıları zarara soktukları takdirde, bu işlem ve eylemlerin başka bir suç oluşturmaması hâlinde, alacaklının şikâyeti üzerine, altı aydan iki yıla kadar hapis ve beş bin güne kadar adli para cezası ile cezalandırılır." şeklinde düzenlendiği dikkate alındığında atılı suçun oluşabilmesi için, sanığın borcu ödeyebilecek ekonomik güce sahip olması ve alacaklıları zarara sokmak kastiyle ticari işletmenin borçlarını kısmen veya tamamen ödememesi gerekmektedir. Mahkemece, suçun oluşumu için zorunlu olmayan aciz belgesinin alınmadığı gerekçesiyle sanığın beraatine karar verilmesi isabetsiz ise de; sanığın üzerine atılı suçu işlediğine dair cezalandırılmasına yeterli ve inandırıcı delil bulunmadığı anlaşıldığından, gerekçesi yanlış fakat sonucu doğru olan hükmün istem gibi ONANMASINA, 19.10.2009 gününde oybirliğiyle karar verildi.
