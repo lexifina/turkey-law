@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/5477 E. , 2009/6673 K.
+
+"İçtihat Metni"
+MAHKEMESİ : BAKIRKÖY 2. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanıklar ... ve ...’in beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak ,
+GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına sanıklara isnat edilen suç, İİK’nun 331.maddesinde, "Haciz yolu ile takip talebinden sonra veya bu talepten önceki iki yıl içinde borçlu; alacaklısını zarara sokmak maksadıyla, mallarını veya bunlardan bir kısmını mülkünden çıkararak, telef ederek veya kıymetten düşürerek hakiki surette yahut gizleyerek muvazaa yoluyla başkasının uhdesine geçirerek veya asıl olmayan borçlar ikrar ederek mevcudunu suni surette eksiltirse, aleyhine aciz belgesi aldığını veya alacaklı alacağını alamadığını ispat ettiği takdirde, altı aydan üç yıla kadar hapis ve bin güne kadar adli para cezası ile cezalandırılır." şeklinde düzenlendiği dikkate alındığında sanıklar hakkında devam eden Bakırköy 4.İcra Müdürlüğünün 2005/3984 sayılı takip dosyasında müşteki tarafın alacağın tahsiline yönelik işlemleri tamamlamadığı böylece alacağını alamadığını ispatlayamadığına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK 366. maddesi uyarınca ONANMASINA, 19.10.2009 gününde oybirliği ile karar verildi.
