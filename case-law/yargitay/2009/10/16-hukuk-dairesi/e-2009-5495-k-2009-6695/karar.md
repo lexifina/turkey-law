@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2009/5495 E. , 2009/6695 K.
+
+"İçtihat Metni"
+MAHKEMESİ : SİLİFKE İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ...’ın İİK’nun 338.maddesi gereğince 3 ay hapis cezasıyla cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+2004 İcra ve İflas Kanunu’nun “Beyanın muhteviyatı” başlıklı 74.maddesindeki “Mal beyanı, borçlunun gerek kendisinde ve gerek üçüncü şahıslar yedinde bulunan mal ve alacak ve haklarında borcuna yetecek miktarın nev'i ve mahiyet ve vasıflarını ve her türlü kazanç ve gelirlerini ve yaşayış tarzına göre geçim membalarını ve buna nazaran borcunu ne suretle ödeyebileceğini yazı ile veya şifahen icra dairesine bildirmesidir.” şeklindeki düzenleme dikkate alındığında, sanığın 17.7.2007 tarihli mal bildiriminin, borcun ne şekilde ödeneceğini içermediğinden İİK’nun 74.maddesinde düzenlenen şartları taşır nitelikte mal beyanı olarak kabulü mümkün bulunmadığından isnat edilen suçun oluşmadığı gözetilmeksizin, sanığın beraati yerine cezalandırılmasına karar verilmesi,
+Kabule göre de;
+Anayasa’nın 141.,CMK’nun 34, 230 ve 289/1-g maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık olması ve Yargıtay’ın bu işlevini yerine getirmesi için kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin, sanığın eyleminin ve suçun ne olduğunun açık olarak gerekçeye yansıtılması gerekirken bu ilkelere uyulmadan ve mahkumiyete ilişkin kabulün hangi delillere dayandığı açıklanmadan, iddia ve suça konu takip dosyasının özetinden ibaret anlatımla yetinilerek gerekçeden yoksun olarak hüküm kurulması,
+İsabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 19.10.2009 gününde oybirliğiyle karar verildi.
