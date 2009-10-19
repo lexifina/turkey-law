@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/5248 E. , 2009/6713 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Davalı dayanağı olan iskan tapusunun haritasının olup olmadığının araştırılması varsa getirtilmesi, mahallinde yeniden keşif yapılarak tarafların dayandığı tapu kayıtları ve haritaları uygulanıp kapsamlarının belirlenmesi, davalı dayanağı tapu kaydının taşınmazın bir bölümünü kapsadığının belirlenmesi halinde kaydın gayri sabit hudutlu olması nedeniyle miktarı ile geçerli olduğu nazara alınarak kayıt miktar fazlası üzerinde zilyetlikle iktisap şartlarının oluşup oluşmadığının araştırılması, davalıya ait tapu kaydı miktar fazlası bölüm, Hazine’ye ait tapu kaydı kapsamında kalıyor ise davalı tarafın zilyetliğinin ancak iskan tarihinden sonra başlayabileceğinin nazara alınıp Hazine tapusunun tesisine kadar zilyetlikle iktisap süresinin dolmadığının gözetilmesi tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyularak yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli taşınmazın kadastro tespitinin iptali ile fen bilirkişi krokisinde (A) harfi ile gösterilen bölümün davalı adına, (C) harfi ile gösterilen bölümün davacı Hazine adına tesciline karar verilmiş; hüküm, davacı Hazine vekili ve davalı tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 19.10.2009 gününde oybirliği ile karar verildi.
