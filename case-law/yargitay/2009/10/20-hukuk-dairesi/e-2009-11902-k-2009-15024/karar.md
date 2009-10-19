@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/11902 E. , 2009/15024 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ile ... ve arkadaşları tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, kadastro sırasında ... Köyü’nde yapılan orman kadastrosu sırasında dava dilekçesi ekindeki krokide işaretli taşınmazların orman sayılan yerlerden olduğu ve bitişik orman parseline ilave edilerek orman niteliği ile hazine adına tescili iddiasıyla 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi gereğince sınırlandırılıp ilan edilen taşınmazın askı ilan süresi içinde Hazineyi hasım göstererek dava açmıştır. Davanın devamı sırasında taşınmaza tutanak düzenlendiğinden, tespit malikleri de davaya dahil edilerek davaya devam edilmiş; dava, ... Köyü 194 ada 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 ve 12 parsel sayılı taşınmazların tespitine itiraza dönüşmüştür. Mahkemece açılan davanın KABULÜNE, dava konusu parsellerin orman niteliğinde Hazine adına tapuya tesciline karar verilmiş, hüküm davalılar Hazine ile ... ve arkadaşları tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların 6831 Sayılı Yasanın 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu ve bu tür yerlerin 15.07.2004 günlü Resmi Gazetede yayınlanan Orman Kadastro Yönetmeliğinin 26. maddesi gereğince orman olarak sınırlandırılmasının zorunlu olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının gerçek kişilere yükletilmesine, Hazineden harç alınmasına yer olmadığına 19/10/2009 gününde oybirliği ile karar verildi.
