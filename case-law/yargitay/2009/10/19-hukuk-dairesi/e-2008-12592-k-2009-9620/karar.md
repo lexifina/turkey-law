@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2008/12592 E. , 2009/9620 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptila davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı konusu kalmayan dava hakkında karar verilmesine yer olmadığına yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, kredi kartı üyelik sözleşmesinden kaynaklanan borcun tahsili amacıyla başlatılan icra takibine yönelik itirazın iptali istemine ilişkindir.
+Davalı vekili, müvekkilinin 4822 sayılı yasa hükümleri doğrultusunda davacı bankaya başvurarak borcun taksitlendirildiğini ve ödenmeye başlandığını, ilk taksitin de hiçbir ihtirazı kayıt konulmaksızın, tahsil edildiğini, buna rağmen 14.03.2003 tarihinden önce ödenmeyerek temerrüt aşamasına gelen ve icra takibine konu edilen kredi kartı borçları ile ilgili hükümden kurtulmak için gerek hesabın kat edilmesi, gerekse diğer işlemleri geciktiren ve bu işlemleri 14.03.2003 tarihinden sonra yapan bankanın iyiniyetli olmadığını, ödemelerin dikkate alınmadan dava açıldığını, faiz oranın da fahiş olduğunu belirterek, davanın reddi gerektiğini savunmuştur.
+Mahkemece, dosya kapsamı tüm belge ve kanıtlara göre itirazın iptali davasının 4822 sayılı yasanın geçici 1.maddesi doğrultusunda davalının borç miktarının tespiti için bankaya başvurması ile tespit davasına dönüştüğü, bankanın hesabın katı işlemini geciktirerek 21.04.2003 tarihinde kat etmesinin MK.nun 2.maddesine aykırı olduğunu, yapılan ödemelerle borcun tamamen bittiği gibi davalının fazla ödemesinin de bulunduğu gerekçesiyle davanın konusu kalmadığından karar verilmesine yer olmadığına karar verilmiş, karar davacı banka vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA,aşağıda yazılı onama harcının temyiz edenden alınmasına, 20.10.2009 gününde oybirliğiyle karar verildi.
