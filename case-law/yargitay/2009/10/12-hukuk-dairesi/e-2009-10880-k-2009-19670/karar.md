@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2009/10880 E. , 2009/19670 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Denizli 2. İcra Hukuk Mahkemesi
+TARİHİ : 03/03/2009
+NUMARASI : 2008/285-2009/160
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+İİK.nun 114.maddesinin ikinci fıkrasının birinci cümlesine göre ihalenin şekli, artırmanın tarzı, yer ve günü ve gazeteyle yapılıp yapılmayacağı, icra memurluğunca alakadarların menfaatine en muvafık geleni nazarı dikkate alınarak tayin olunur. Aynı fıkranın 4949 Sayılı Kanunla değişik ikinci cümlesi ise aynen "İlanın yurt düzeyinde yayımlanan bir gazete ile yapılmasına karar verilmesi halinde bu ilan, satış talebi tarihinde trajı ellibinin üzerinde olan ve yurt düzeyinde dağıtımı yapılan gazetelerden biri ile yapılır." yasal düzenlemesini içermektedir.
+Satış kararında "İlanın yurt düzeyinde yayımlanan ve satış talebi tarihinde trajı ellibinin üzerinde olan herhangi bir gazetede ilanın yapılması için Basın İlan Kurumuna gönderilmesine" karar verilmiştir. Satış ilanı ... Gazete adlı yerel nitelikteki bir gazetede yayımlanmıştır. Basın İlan Kurumunun icra mahkemesine hitaben yazdığı yazıda ... Gazete'nin satış talebi tarihi itibariyle günlük fiili net satış ortalamasının 56975 adet olduğu ve bu miktarın İİK.nun 114/2 fıkrasında öngörülen trajı ellibinin üzerinde olan gazete niteliğinde bulunduğu anlaşılmaktadır. İhale tarihleri ayrıca yerel belediyelerde ilan edilmiş olup, taşınmazların tarla niteliğinde olması ve değerleri dikkate alındığında yapılan gazete ilanlarının yeterli ve kanuna uygun olduğu görülmektedir. İhalenin usul ve yasaya uygun olarak yapıldığından ihalenin feshine ilişkin şikayetin icra mahkemesince reddi gerekirken ...Gazetenin Türkiye'nin her yerinde okunan ve toplumun geniş kesimlerine hitap eden özellik taşımaması ve ihaleye sadece alacaklının katılması gerekçe gösterilerek ihalenin feshi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA), 20.10.2009 gününde oybirliğiyle karar verildi.
