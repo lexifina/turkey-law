@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/3905 E. , 2009/11797 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı müteahhit şirketin inşaatını yaptığı binadan harici sözleşme ile daire satın alıp üzerine düşen edilmeri yerine getirdiğini, dairenin zamanında teslim edilmediği gibi binadada eksi işler olduğunu belirterek geç teslimden dolayı 4.800 YTL ile binadaki eksik işlerden payına düşecek olan 2000 YTL olmak üzere 6.800 YTL'nin tahsili istemiştir.
+Davalı edimlerini yerine getirdiğini, yol, su ve kanalisazyon çalışması nedeniyle geçikme olduğunu savunarak davanın reddini dilemiştir.
+Mahkemece davanın kısmen kabulü ile 980.00 YTL eksik işler bedelinin davalıdan tahsiline, fazla isteğin reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-4822 sayılı kanun ile değişik 4077 sayılı TKHK’nun 3. maddesinde kanunun uygulanmasıyla ilgili tanımlar yapılıp, bu arada “Alışverişe konu olan taşınır eşyayı konut ve tatil amaçlı taşınmaz malları...” mal, “Bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi” tüketici, “Kamu tüzel kişileri de dahil olmak üzere, ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri” satıcı olarak tanımlamıştır. Aynı yasanın 23. maddesinin 1.fıkrasında ise, “Bu kanunun uygulanmasıyla ilgili olarak çıkacak her türlü ihtilaflara tüketici mahkemelerinde bakılır” hükmüyle kanunun uygulanmasından doğacak ihtilaflara bakacak görevli mahkeme belirtilmiştir. Somut olay değerlendirildiğinde davacı tüketici ile, müteahhit olduğu anlaşılan davalı satıcı şirket arasında konut satımından kaynaklanan bir uyuşmazlık bulunduğu anlaşılmaktadır. Bu durumda davaya bakmaya Tüketici Mahkemesi görevlidir. Mahkemece görevsizlik kararı verilmesi gerekirken davanın esasına girilerek hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre tarafların diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle, temyiz olunan kararın BOZULMASINA, (2) numaralı bent uyarınca tarafların diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde taraflara iadesine, 20.10.2009 gününde oybirliğiyle karar verildi.
