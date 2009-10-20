@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/5192 E. , 2009/6787 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Çekişmeli 490 parsel sayılı taşınmaz yönünden davacı Hazinenin davasının mülkiyete ilişkin olmayıp şerh ve sınırlı ayni haklara ilişkin olduğu, çekişmeli 491 parsel sayılı taşınmaz açısından ise; mülkiyete ve sınırlı ayni hakların kaldırılmasına yönelik olduğu, kararın gerekçesi ile hüküm fıkrasının uyumlu olmadığı, belirtilerek hükümde 491 parsel sayılı taşınmazın parsel numarasının yanlış gösterilmiş olmasının isabetsiz olduğuna" değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda çekişmeli 490 parsel sayılı taşınmazın Hazine adına tesciline, beyanlar hanesine BEDAŞ Genel Müdürlüğünün irtifak hakkı bulunduğuna dair şerh verilmesine, davalıların taşınmazı kullandıklarına dair şerhin kaldırılmasına, çekişmeli 491 parsel sayılı taşınmazın ise Hazine adına tesciline, beyanlar hanesine BEDAŞ ve İSKİ Genel Müdürlüğünün irtifak hakkı bulunduğuna dair şerh verilmesine karar verilmiş; hüküm, davacı Hazine vekili ile davalı ... ... mirasçıları tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 20.10.2009 gününde oybirliği ile karar verildi.
