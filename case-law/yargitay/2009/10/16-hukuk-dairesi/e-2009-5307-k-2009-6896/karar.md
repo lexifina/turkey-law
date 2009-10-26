@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/5307 E. , 2009/6896 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 126 ada 15 ve 119 ada 7 parsel sayılı 2061.23 ve 3688.51 metrekare yüzölçümündeki taşınmazlardan 126 ada 15 sayılı parsel kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına, 119 ada 7 sayılı parsel ise tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde adına tespit edilen 126 ada 13 sayılı parsele uygulanan tapu kaydına göre tapu kapsamında kalan bir kısım yerinin 126 ada 15 ve 119 ada 7 sayılı parsellerde tespit edildiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve 126 ada 13 sayılı parsel davacı adına tespit edildiği ve bu parsele karşı açılmış dava bulunmadığından tutanağın olağan usullere göre kesinleştirilmesi için Kadastro Müdürlüğüne gönderilmesine, 126 ada 15 sayılı parselin tespit gibi davalı ... adına, 119 ada 7 sayılı parselin tespit gibi davalı ... adına tesciline karar verilmiş; hüküm davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.10.2009 gününde oybirliği ile karar verildi.
