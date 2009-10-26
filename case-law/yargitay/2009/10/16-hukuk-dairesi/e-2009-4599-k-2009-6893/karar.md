@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4599 E. , 2009/6893 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosyanın incelenmesinde; 22.2.2008 tarihli celsede niza konusu 111 ada 21 ve 24 sayılı parseller hakkındaki davanın tefrik edilerek yargılamanın 2008/5 esas üzerinden yürütüldüğü, bu dosyanın davacısının Orman İdaresi olduğu ve yargılama sonunda 19.9.2008 tarihinde tekrar temyiz konusu dosya ile birleştirildiği ve bu tarihten sonraki duruşmalara Orman İdaresi temsilcisinin girdiği ancak karar başlığında gösterilmediği gibi bu dosya ile birleştirilen 2008/5 esas sayılı dava dosyası içinde davacı Pazar Orman İşletme Müdürlüğünün dava dilekçesinin bulunmadığı anlaşılmaktadır. Bu nedenle 2008/5 esas sayılı dava dosyası ile Orman İdaresi tarafından çekişme konusu parsellere karşı açılmış bir dava bulunup bulunmadığı ve temyize konu ilama ait 2005/127 esas sayılı dava dosyası ile birleştirilen 2008/5 esas sayılı dosyanın tarafları ve davaya konu parsel numaraları araştırılarak, durumun tutanak ile belirlenmesi, 2008/1, 2, 3 ve 4 esas sayılı dava dosyalarında olabileceği de değerlendirilemek suretiyle Orman İdaresinin dava dilekçesi araştırılıp, bulunarak dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 26.10.2009 gününde oybirliğiyle karar verildi.
