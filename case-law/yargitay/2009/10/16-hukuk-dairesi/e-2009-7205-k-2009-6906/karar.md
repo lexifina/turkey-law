@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7205 E. , 2009/6906 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 104 ada 5, 103 ada 5, 102 ada 3, 156 ada 10, 156 ada 11 ve 134 ada 52 parsel sayılı 51708.86, 4249.44, 17140.22, 15297.47, 32468.22 ve 7075.29 metrekare yüzölçümündeki taşınmazlardan 134 ada 52 sayılı parsel köy halkının kadimden beri mera olarak kullanması ve toprak tevzi komisyonunca sınırlandırılması nedeniyle mera vasfı ile orta malı olarak sınırlandırılmış, diğer parseller 4753 sayılı Yasa ile oluşan tapu kaydı nedeniyle davalı Hazine adına tespit edilmiş 104 ada 5 sayılı parselin ...ve ...’ün, 156 ada 10 sayılı parselin ...’ün, 156 ada 11 sayılı parselin ...’ün işgalinde olduğu tutanaklarının beyanlar hanesinde gösterilmiştir. Davacı ... ve ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda çekişme konusu 102 ada 3 ve 103 ada 5 sayılı parseller hakkındaki davanın feragat nedeniyle, diğer parsellere ilişkin davanın da esastan reddi ile; 134 ada 52 sayılı parselin mera niteliği ile orta malı olarak sınırlandırılmasına, 156 ada 10, 11, 102 ada 3, 104 ada 5 sayılı parsellerin tespit gibi tesciline karar verilmiş; hüküm davacılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.10.2009 gününde oybirliği ile karar verildi.
