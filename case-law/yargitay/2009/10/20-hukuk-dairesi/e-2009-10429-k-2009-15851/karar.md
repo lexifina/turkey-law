@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/10429 E. , 2009/15851 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı kişi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ...; ırsen intikal ve kazandırıcı zamanaşımı zilyetliğine tutunarak İlemin Köyünde bulunan dava dilekçesinde sınırlarını belirttiği taşınmazının orman kadastro çalışmaları sırasında 6831 Sayılı Yasanın 2/B madde uygulaması ile orman sınırları dışına çıkarıldığı, daha sonra bu işlemin iptal edilerek yeniden orman sınırları içine alındığı , iptal işleminin kaldırılarak taşınmazın 6831 Sayılı Yasanın 1. ve 2/B maddeleri uyarınca orman sınırları dışına çıkarılması ve adına tapuya tescili istemiyle dava açmıştır.Mahkemece dava konusu taşınmazın yörede 1974 yılında yapılıp 1975 yılında kesinleşen orman sınırlama haritası içinde kaldığı, 6831 Sayılı Yasanın 2/B madde uygulaması ile orman rejimi dışına çıkarılan yerlerin Hazine adına çıkarılacağından kişilerin 2/B madde uygulaması istemine ilişkin dava açmakta hukuki yararları bulunmadığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı kişi tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna itiraz ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 1975-1976 yılları arasında 1744 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman kadastrosu ve 2. madde uygulaması, daha sonra 3302 sayılı yasa hükümlerine göre yapılıp 22.01.2008 tarihinde ilan edilerek kesinleşmeyen sınırlaması yapılmamış yerlerde orman kadastrosu, aplikasyon ve 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi tarafından orman tahdit ve orman rejimi dışına çıkarma haritalarına dayalı olarak yapılan uygulama ve incelemede çekişmeli taşınmazın 1975 yılında yapılıp 1976 yılında ilan edilerek kesinleşen orman sınırlama haritası içinde kaldığı belirlendiğine, öncesi devlet ormanı olan bir yerin 6831 Sayılı Yasanın 2/B uygulaması ile ancak Hazine adına çıkarılabileceğine, yasadan kaynaklanan bu zorunluluk nedeniyle gerçek kişinin bu gibi yerlerin orman sınırları dışına çıkartılmasını talep etmekte hukuki yararı bulunmadığına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 27/10/2009 günü oybirliği ile karar verildi.
