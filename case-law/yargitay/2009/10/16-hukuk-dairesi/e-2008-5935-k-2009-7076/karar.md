@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/5935 E. , 2009/7076 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında, kooperatif üyeliğine dayalı tapu iptali ve tescili istemine ilişkin dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı vekili, müvekkilinin davalı kooperatifin üyesi iken üyelikten ayrıldığını, üyelikten ayrılmadan önce adına tahsisi yapılan, dairenin müvekkiline verilmediğini ileri sürerek, müvekkili adına tahsisli bağımsız bölümün tapu kaydının iptali ile müvekkili adına tescilini, bu olmaz ise daire bedeli olarak 43,500,00-YTL'nin temerrüt faiziyle davalıdan tahsilini talep ve dava etmiştir. Davalı kooperatif vekili, davacının kooperatif üyeliğinden kendi isteğiyle istifa ettiğini ve iddialarının gerçeği yansıtmadığını savunmuştur. Diğer davalılar vekili davanın reddini istemiştir. Mahkemece, davacının kooperatif üyeğilinden istifa etmiş olduğu, kendisine karşı açılan tazminat davasına karşı açtığı dava ile yapmış olduğu ödemeleri kooperatiften talep etmiş olmasına göre daire ya da bedelini isteyemeceği gerekçeleriyle, davanın reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.60 TL. onama ilam harcının temyiz eden taraftan alınmasına, 27.10.2009 gününde oybirliği ile karar verildi.
