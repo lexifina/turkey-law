@@ -1,0 +1,9 @@
+(Kapatılan)21. Hukuk Dairesi 2009/13083 E. , 2009/13752 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, davalılardan Kisan-Constransimeks Adi ortaklığının kusuru olmadığından hakkında açılan davanın husumet nedeniyle reddine, 96.773,71 TL maddi ve manevi tazminatın yasal faiziyle birlikte diğer davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalılardan ....İşl.İnş. A.Ş, ... İnş.Dış Tic. Ltd. Şti. vekillerince istenilmesi ve davalılardan ....İşl.İnş. A.Ş vekilince de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 09.06.2009 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ....İşl.İnş. A.Ş.vekili Avukat ... ile karşı taraf vekili Avukat Kemal Tüccar geldiler. Diğer davalılar adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek bırakılan günde Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalılar vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 67.20-TL temyiz başvuru harcını temyiz eden davalılarca yatırılmış olduğu anlaşılmakla, fazla alınan temyiz harcının istek halinde temyiz eden davalılara iadesine, davacılar yararına takdir edilen 625.00 TL. duruşma Avukatlık parasının karşı tarafa yükletilmesine, 27.10.2009 gününde oybirliğiyle karar verildi.
