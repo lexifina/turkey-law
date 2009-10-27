@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2009/12174 E. , 2009/20560 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bucak İcra Hukuk Mahkemesi
+TARİHİ : 08/01/2009
+NUMARASI : 2008/75-2009/11
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Borçlu ....hakkında 24.07.2006 tarihinde bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibi yapıldığı ve takip kesinleştikten sonra borçlunun 02.07.2008 tarihinde vefat ettiği anlaşılmaktadır. Bu durumda borçlu takipten sonra öldüğünden İİK. nun 53. maddesi gereğince alacaklının tereke aleyhine veya mirasçıların aleyhine takibin devamını istemesi gerekir. Eğer mirasçılar hakkında takibin devamını isterse reddi miras için Medeni Kanun gereğince tayin edilen 3 aylık süre içerisinde takibin geri bırakılması icabeder. Alacaklı terekeye karşı takibe devam etmek isterse bundan sonraki işlemlerin tereke mümessillerine tebliği icabeder. Ancak bu durumda üç aylık mirasın reddi süresi beklenmez.
+Somut olayda alacaklı vekilinin takibi mirasçılara yöneltildiği anlaşılmaktadır. İİK. nun 53. maddesi gereğince mirasçılar hakkındaki takip, ilk takibin devamından ibaret bulunduğu için mirasçılara ödeme emri çıkarılmasına gerek yoktur. Takibin kendilerine karşı devam ettirilmesi yönündeki alacaklı isteminin tebliği ile yetinilmesi yeterlidir. Buna rağmen ödeme emri çıkarılması halinde, mirasçılar murisin ölümünden önceki ve kesinleşmiş işlemlere karşı murisin itiraz hakkı bulunmadığı sürece itiraz edemezler. Mirasçıların itirazı, mirasçı olunmadığı, mirasın reddedildiği, imhal, itfa, zamanaşımına (İİK’nun 71. maddesi) benzer itirazlar olabilir.
+Somut olayda mirasçı sıfatı ile kendisine takip yöneltilen borçlu .......'ın murisi .......'a yapılan ödeme emri tebliğ işleminin usulsüzlüğünü ileri sürerek, tebliğ işleminin ve hacizlerin iptali talebi icra mahkemesine başvurduğu anlaşılmaktadır.
+Ödeme emri tebliğ işleminin usulsüzlüğünü ancak tebliğ işleminin muhatabı olan kişi şikayet konusu yapabilir. Bu nedenle mirasçı .... murisi .....'a yapılan ödeme emri tebliğ işleminin usulsüzlüğünü ileri süremeyeceğinden mahkemece şikayetin açıklanan nedenle reddi yerine yazılı gerekçe ile reddi isabetsiz ise de sonuçta istem reddedildiğinden sonucu doğru kararın onanması yoluna gidilmiştir.
+SONUÇ : Borçlu vekilinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), 15,60 TL onama harcı temyiz edenden alındığından başkaca harç alınmasına mahal olmadığına, 27.10.2009 gününde oybirliğiyle karar verildi.
