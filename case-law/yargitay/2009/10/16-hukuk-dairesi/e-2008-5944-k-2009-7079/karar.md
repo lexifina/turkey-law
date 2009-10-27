@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2008/5944 E. , 2009/7079 K.
+
+"İçtihat Metni"
+MAHKEMESİ : EDİRNE ASLİYE 2. HUKUK MAHKEMESİ
+
+Taraflar arasında, sona eren üyelik sırasında kooperatife ödenen aidat bedellerinin iadesi istemine ilişkin dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacılar vekili, müvekkillerinin davalı kooperatiften ihraç edildiğini, kooperatife yaptığı ödemelerin müvekkillerine iade edilmediğini ileri sürerek, ıslahla birlikte 16.750,00-YTL'nin temerrüt faiziyle davalıdan tahsilini talep ve dava etmiştir. Davalılar vekili, ihraç edilen üyelerin ödemelerinin iadesinin 2 yıl ertelendiğini, ayrıca temerrüde düşürülmediklerini ve müvekkillerinden ...’a husumet yöneltilemeyeceğini savunmuştur. Mahkemece, davalı ... bakımından davalı sıfatı bulunmadığından davanın reddine, davalı kooperatif bakımından ise ihraç edilen toplam yedi üyenin ödemelerinin iadesinin kooperatifin durumunu tehlikeye düşürmeyeceği için ertelemenin bağlayıcı olmadığı gerekçeleriyle, davanın kısmen kabulüne, 16.525,60-YTL'nin 18.02.2004 tarihinden itibaren yasal faiziyle davalı kooperatiften tahsiline karar verilmiş, hüküm davalılar vekilince temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.60 TL. onama ilam harcının temyiz eden taraftan alınmasına, 27.10.2009 gününde oybirliği ile karar verildi.
