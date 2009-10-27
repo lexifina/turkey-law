@@ -1,0 +1,8 @@
+(Kapatılan)21. Hukuk Dairesi 2008/15798 E. , 2009/13731 K.
+
+"İçtihat Metni"
+Davacı ......davalı ... Gömlek Triko İç Çamaşır İç ve Dış Tic.Şti. Aralarındaki istihkak davası hakkında Devrek İcra Hukuk Mahkemesinden verilen 10.3.2008 gün ve 134-39 sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+K A R A R
+
+Gıyabi hükmün davalı alacaklı vekiline yöntemince tebliğ edilerek temyiz süresi geçtikten sonra ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.10.2009 gününde oybirliğiyle karar verildi.
