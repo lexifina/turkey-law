@@ -1,0 +1,26 @@
+8. Daire 2009/2916 E. , 2009/6193 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+SEKİZİNCİ DAİRE
+Esas No: 2009/2916
+Karar No: 2009/6193
+
+Temyiz İsteminde Bulunan : …
+Karşı Taraf : …
+Vekilleri : …
+İstemin Özeti : Davacının, … Üniversitesi Tıp Fakültesi Mikrobiyoloji Anabilim Dalında ilan edilen … kadrosuna atanmak istemiyle yaptığı başvurunun reddine ilişkin Rektörlüğün 26.11.2007 gün ve … sayılı işleminin iptali istemiyle açılan davada; 2547 sayılı Yasanın 23. maddesi uyarınca yetkili Rektörlük makamınca objektif ilkelere dayalı olarak takdir yetkisi çerçevesinde tesis edilen dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davayı reddeden …. İdare Mahkemesinin … gün ve E:…, K:… sayılı kararının; eksik incelemeye dayalı olarak verildiği öne sürülerek, 2577 sayılı Yasanın 49. maddesi uyarınca temyizen incelenerek bozulması istemidir.
+Savunmanın Özeti : İstemin reddinin gerektiği savunulmaktadır.
+Danıştay Tetkik Hakimi … Düşüncesi : İstemin kabulü ile Mahkeme kararının bozulması gerektiği düşünülmektedir.
+Danıştay Savcısı … Düşüncesi : Davacının … Üniversitesi Tıp Fakültesi Mikrobiyoloji Anabilim Dalı … kadrosuna atanmak için yaptığı başvurunun reddine ilişkin işlemin iptali istemiyle açılan davayı reddeden idare mahkemesi kararının temyizen incelenerek bozulması istenilmektedir.
+2547 sayılı Yasanın 23. maddesinde, bir üniversite biriminde açık bulunulan yardımcı doçentliğin isteklilerin başvurması için Rektörlükçe ilan edileceği, fakültelerde ve fakültelere bağlı kuruluşlarda, dekanın, rektörlüğe bağlı enstitü ve yüksekokullarda müdürlerin, biri o birimin yöneticisi, biride o üniversite dışından olmak üzere üç profesör veya doçent saptayarak, bunlardan adayların her biri hakkında yazılı görüş isteyecekleri kuralı yer almasına karşın, dava konusu olayda yönetmelik hükmüne aykırı olarak ilgili üniversite dışından seçilen üç jüri üyesinin verdikleri olumsuz raporları dikkate alınarak, Fakülte Yönetim Kurulunca davacının … kadrosuna atanmasının uygun görülmemesi üzerine tesis edilen dava konusu işlemde hukuka uyarlık görülmediğinden, davanın reddi yolunda verilen idare mahkemesi kararında isabet görülmemiştir.
+Açıklanan nedenle mahkeme kararının bozulması gerekeceği düşünülmektedir.
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay Sekizinci Dairesince işin gereği görüşüldü :
+Uyuşmazlık, Davacının, … Üniversitesi Tıp Fakültesi Mikrobiyoloji Anabilim Dalında ilan edilen … kadrosuna atanmak istemiyle yaptığı başvurunun reddine ilişkin Rektörlüğün 26.11.2007 gün ve … sayılı işleminin iptali isteminden kaynaklanmaktadır.
+2547 sayılı Yükseköğretim Kanununun 23. maddesinin (a) bendinde; " Bir Üniversite biriminde açık bulunan yardımcı doçentlik, isteklilerin başvurması için rektörlükçe ilan edilir. Fakültelerde ve fakültelere bağlı kuruluşlarda dekan, rektörlüğe bağlı enstitü ve yüksekokullarda müdürler; biri o birimin yöneticisi, biri de o üniversite dışında olmak üzere üç profesör veya doçent tespit ederek bunlardan adayların her biri hakkında yazılı mütalaa isterler. Dekan veya ilgili müdür kendi yönetim kurullarının görüşünü de aldıktan sonra önerilerini rektöre sunar. Atama, rektör tarafından yapılır." hükmü yer almaktadır.
+Bir İdari işlemin tesisinde hangi şekle uyulacağının Anayasa, yasa , tüzük veya yönetmelikçe belirlenmiş olması durumunda işlemin bu şekle uygun olarak tesis edilmesi İdare yönünden zorunluluk taşır. Bu nedenle, 2577 sayılı İdari Yargılama Usulü Kanunun 2. maddesi, İdari işlemlerin, yasa veya diğer düzenleyici tasarruflarla öngörülen şekle uyulmadan tesis edilmeleri halini bu işlemlerin iptalini gerektiren nedenlerden biri olarak saymış bulunmaktadır.
+Dava dosyasının incelenmesinden; … Eğitim ve Araştırma Hastanesinde … olarak görev yapan davacının, 19.09.2007 tarihinde ilan edilen … Üniversitesi Tıp Fakültesi Mikrobiyoloji Anabilim Dalı 4. derece … kadrosuna atanma istemiyle başvurması üzerine anılan başvuruyu değerlendirmek ve aday hakkında yazılı görüş vermek üzere, … Tıp Fakültesi Mikrobiyoloji ve Klinik Mikrobiyoloji Anabilim Dalı öğretim üyesi …, … Üniversitesi Tıp Fakültesi Mikrobiyoloji Anabilim Dalı öğretim üyesi … ile aynı üniversitenin aynı anabilim dalında öğretim üyesi olan … jüri üyesi olarak tespit edildiği; adı geçen jüri üyelerinin tamamının davacı hakkında olumsuz görüş bildirmesi ve jüri üyelerinin olumsuz görüş ve raporları dikkate alınarak davacının atamasının yapılmaması üzerine bakılmakta olan davanın açıldığı anlaşılmaktadır.
+Olayda; davalı Üniversite tarafından, davacı hakkında değerlendirmede bulunmak üzere seçilmiş olan üç kişilik jüri üyeleri arasında, 2547 sayılı Yasanın 23. maddesinde açıkça belirtilmesine karşın, … Üniversitesi Tıp Fakültesi Mikrobiyoloji Anabilim Dalı birim … olmadığı, anlaşılmıştır.
+Bu durumda; 2547 sayılı Yasanın 23. maddesine aykırı olarak oluşturulan, aralarında yardımcı doçentlik kadrosunun ilan edildiği birim yöneticisinin yer almadığı jüri üyelerince hazırlanan raporlar dikkate alınarak tesis edilen dava konusu işlemde ve bu işlemin iptali istemiyle açılan davayı reddeden İdare Mahkemesi kararında hukuki isabet görülmemiştir.
+Açıklanan nedenlerle … Mahkemesi kararının bozulmasına, yeniden bir karar verilmek üzere dosyanın anılan Mahkemeye gönderilmesine 30.10.2009 gününde oybirliği ile karar verildi.
