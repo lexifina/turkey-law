@@ -1,0 +1,14 @@
+(Kapatılan)15. Hukuk Dairesi 2008/7210 E. , 2009/5825 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hüküm davacı vekili ile davalı ... ve ... vekili tarafından temyiz edilmiş davacı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekilleri Avukat..... Avukat ... .... Davalılar vekili gelmedi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan tapu iptâli tescil ve tazminat istemine ilişkindir. Mahkemenin davalı ... aleyhine verdiği karar davacı ve davalılar... vekilleri tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı ve davalı ...’nun tüm, davalı ...’nun aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-BK’nın 101. maddesi uyarınca temerrüt faizine hükmedilebilmesi için dava tarihinden önce usulüne uygun olarak keşide edilen ihtarname ile borçlunun temerrüde düşürülmesi gerekir. Açılan davada dava tarihinden önce BK’nın 101. maddesi uyarınca ihtarname gönderildiği kanıtlanamadığından dava açıldığı sırada istenilen 30.800,00 TL için dava tarihi olan 05.07.2002 tarihinden fazla kısım için ıslah tarihi olan 15.01.2008 tarihinde temerrüt gerçekleşmiştir. Hükmedilen alacağın tümüne dava tarihinden itibaren faiz uygulanması doğru olmamış, mahkeme kararının bozulması gerekmiştir. Ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden mahkeme kararının HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda (1.) bendde açıklanan nedenlerle davacının ve davalı ...’nun tüm, davalı ...’nun sair temyiz itirazlarının reddine, (2.) bendde açıklanan nedenlerle ...’nun temyiz itirazlarının kabulü ile mahkeme kararının hüküm kısmında 3. maddede yer alan “dava tarihinden itibaren işleyecek faizi” kelimelerinin hükümden çıkarılmasına, yerine “30.800,00 TL için dava tarihi olan 05.07.2002, 279.694,79 TL için ıslah tarihi olan 15.01.2008 tarihinden itibaren yasal faiz uygulanarak” kelimelerinin yazılmasına, kararın düzeltilmiş bu şekli ile DÜZELTİLEREK ONANMASINA, 625,00 TL duruşma vekâlet ücretinin davalılar Raif ve Neriman’dan alınarak Yargıtay duruşmasında vekille temsil olunan davacı ...’a verilmesine, 12.597,80 TL bakiye temyiz ilâm harcının 15,60 TL’sinin ...’ndan, kalanının davalı ...'ndan alınmasına, fazla alınan temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 02.11.2009 gününde oybirliğiyle karar verildi.
