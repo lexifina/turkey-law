@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4569 E. , 2009/7212 K.
+
+"İçtihat Metni"MAHKEMESİ : GAZİOSMANPAŞA İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ...’nın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli tebliğnamesiyle dosya daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+İİK’nun “Beyanın Muhteviyatı” başlıklı 74.maddesindeki, “Mal beyanı, borçlunun gerek kendisinde ve gerek üçüncü şahıslar yedinde bulunan mal ve alacak ve haklarında borcuna yetecek miktarın nevi ve mahiyet ve vasıflarını ve her türlü kazanç ve gelirlerini ve yaşayış tarzına göre geçim membalarını ve buna nazaran borcunu ne suretle ödeyebileceğini yazı ile veya şifahen icra dairesine bildirmesidir.”şeklindeki düzenleme dikkate alındığında, sanığın 8.11.2007 tarihli mal bildiriminin borcun ne şekilde ödeneceğini içermemesi nedeniyle İİK’nun 74.maddesinde düzenlenen şartları taşır nitelikte mal beyanı olarak kabulü mümkün bulunmadığından sanığın beraatine karar verilmesi gerekirken taahhüdü ihlal eylemine yönelik gerekçelerle sanığın beraatine karar vermesi isabetsiz ise de gerekçesi yanlış fakat sonucu itibariyle doğru olan hükmün istem gibi ONANMASINA, 02.11.2009 gününde oybirliğiyle karar verildi.
