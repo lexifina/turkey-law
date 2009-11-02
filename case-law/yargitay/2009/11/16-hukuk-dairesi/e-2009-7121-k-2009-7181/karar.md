@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7121 E. , 2009/7181 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle "Çekişmeli taşınmazların 3270 ve 3272 sayılı parsellere uygulanan kaydın miktar fazlası olarak tespit edilmiş olmasına rağmen 3270 ve 3272 sayılı parseller ile dava konusu parselleri dıştan çevreleyen tüm komşu parsellerin tutanak suretleri ve dayanağı kayıtları getirtilmek suretiyle dava konusu taşınmazı ne olarak sınır gösterdikleri belirlenmeksizin ve kayıt miktar fazlası olan arazinin zilyetlikle iktisaba elverişli olup olmadığı araştırılmaksızın eksik inceleme ile hüküm kurulmuş olmasının isabetsiz olduğuna" değinilmiştir. Mahkemece bozma kararına uyularak yapılan yargılama sonunda davacı ...’ın davasının reddine, müdahil davacı ...’ın davasının kabulüne ve çekişme konusu 3271 ve 3273 sayılı parsellerin ... mirasçıları adına payları oranında tesciline karar verilmiş; hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 02.11.2009 gününde oybirliği ile karar verildi.
