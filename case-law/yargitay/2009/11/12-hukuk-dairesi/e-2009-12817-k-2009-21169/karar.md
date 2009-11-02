@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2009/12817 E. , 2009/21169 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Konya 4. İcra Hukuk Mahkemesi
+TARİHİ : 29/04/2009
+NUMARASI : 2009/584-2009/541
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu hazine vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+06.06.2008 tarihinde yürürlüğe giren 04.06.2008 tarih ve 5766 sayılı Kanunun 11/ç maddesiyle, 492 sayılı Harçlar Kanununun 123/son maddesi yeniden düzenlenmiş ve son fıkrada yer alan “harca tabi tutulmaz” ibaresi, “bu Kanun’da yazılı harçlardan müstesnadır” şeklinde değiştirilmiştir. İstisna ve muafiyet kavramları vergi hukukunda ayrı ayrı düzenlenmiş olup; istisna bir işleme, muafiyet ise şahsa ilişkindir. Maddede açıkça müstesna ifadesi kullanılmış olması karşısında, yapılan bu son değişiklikle, bankalar, yurt dışı kredi kuruluşları ve uluslararası kurumlarca kullandırılacak kredilerin temini ve bunların teminatları ile geri ödenmelerine ilişkin işlemler, alacaklı-borçlu ayrımı yapılmaksızın 492 sayılı Harçlar Kanununda yer alan yargı harçlarından da müstesna tutulmuştur. Nitekim maddenin gerekçesinde bu değişiklik “492 sayılı Harçlar Kanununun 123.maddesinde kredilere ilişkin istisna hükmünün yargı harçlarını da kapsamı içine aldığı hususu açıklığa kavuşturularak uygulamadaki tereddütlerin giderilmesi amaçlanmaktadır” şeklinde ifade edilmiştir. Diğer taraftan bu durum Yüksek Danıştay 9.Dairesi’nin bu yöndeki yerleşmiş birçok kararı ile de kabul edilmiş bulunmaktadır (Danıştay 9.Dairesi 20.10.2008 T. 2006/4958 E, 2008/4769 K, 15.10.2008 T. 2007/3486 E, 2008/4610 K., 15.10.2008 T. 2005/3203 E, 2008/4591 K, 15.10.2008 T. 2006/84 E, 2008/4597 K.).
+Açıklanan ve yeni oluşan bu durum karşısında, bankalar, yurtdışı kredi kuruluşları ve uluslararası kurumlarca kullandırılacak kredilerin temini ve bunların teminatları ile geri ödenmelerine ilişkin olarak icra dairelerinde yapılacak işlemlerin, 492 sayılı Harçlar Kanununda yazılı harçlardan ve aynı Kanun’da yer alması nedeniyle de tahsil harcından müstesna olduğunun kabulü gerekir.
+Somut olayda ise şikayetçi banka tarafından, bonoya dayalı olarak kambiyo senetlerine mahsus yol ile icra takibi yapıldığı anlaşıldığından yukarıda belirtilen yasa hükmünün uygulama yeri yoktur.
+Açıklanan nedenle mahkemece istemin reddi yerine yazılı gerekçe ile kabulüne karar verilmesi isabetsizdir.
+SONUÇ :Borçlu hazine vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA), 02/11/2009 gününde oybirliğiyle karar verildi.
