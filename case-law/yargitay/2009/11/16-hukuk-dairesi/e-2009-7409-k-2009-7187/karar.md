@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7409 E. , 2009/7187 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 144 ada 2 sayılı 7544.10 metrekare yüzölçümündeki taşınmaz, irsen ve taksimen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiş iken itiraz üzerine Kadastro Komisyonu tutanağı ile kuzey kısmından (A) harfi ile gösterilen 3977.49 metrekarelik kısmı kesilerek 144 ada 68 sayılı parsel altında ham toprak vasfıyla Hazine adına, 3566.61 metrekarelik bölümü de 144 ada 2 sayılı parsel altında tespit gibi davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazın ham toprak ve taşlık niteliğinde Devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişme konusu 144 ada 2 sayılı parselin ham toprak vasfıyla Hazine adına tesciline karar verilmiş; hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 02.11.2009 gününde oybirliği ile karar verildi.
