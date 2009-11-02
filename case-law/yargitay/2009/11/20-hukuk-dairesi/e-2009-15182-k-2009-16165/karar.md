@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/15182 E. , 2009/16165 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 101 ada 1232 parsel sayılı 264 Hektar 8133 m2 yüzölçümündeki taşınmaz, Köprüdere Devlet Ormanı adı altında Hazine adına tesbit edilmiştir. Davacı gerçek kişiler, kendileri adına tespit gören 101 ada 946 sayılı parselin dayanağını oluşturan Eylül 2001 tarih 1 numaralı tapu kaydının 7352 m2 miktarlı olup, 946 sayılı parselde adlarına 2666 m2 yer tespit edildiği, tapu kaydının eksik kalan kısmının 101 ada 1232 sayılı orman parseli içinde bırakıldığı iddiasıyla dava açmışlardır. Mahkemece, davanın kısmen kabulüne ve dava konusu parselin fen bilirkişi krokisinde (A) harfi ile gösterilen 1489,68 m2'lik bölümünün 1/4 pay ..., 3/4 pay ... adına, parselin geriye kalan 264 Hektar 6643,32 m2'sinin tespit gibi orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 16.03.1970 tarihinde ilan edilerek kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 3402 Sayılı Yasanın 4. maddesine göre yapılıp dava tarihinde kesinleşmeyen aplikasyon ve 2/B uygulaması vardır.
+
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın kısmen orman tahdit sınırları dışında kalan yerlerden olduğu ve dayanılan tapu kaydı kapsamında kaldığı anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 02/11/2009 gününde oybirliği ile karar verildi.
