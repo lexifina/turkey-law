@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6006 E. , 2009/7329 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında, kooperatif üyeliğine dayalı aidat borcunun tahsiline yönelik icra takibine yapılan itirazın iptali istemine ilişkin dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı vekili, davalının üyelik devralmak suretiyle müvekkili kooperatifin üyesi olduğunu, birikmiş aidat borcunu ödemediğini, tahsili için başlatılan icra takibine itiraz ettiğini ileri sürerek, itirazın iptali ile icra inkâr tazminatının davalılardan tahsilini talep ve dava etmiştir. Davalı, davanın reddini istemiştir. Mahkemece, davalının üye olduktan sonraki döneme ait yükümlülüklerini yerine getirmediği, bu nedenle borçlu olduğu gerekçesiyle, davanın kabulüne, 11.300,00-YTL asıl alacak ve 4.335,00-YTL işlemiş faiz üzerinden itirazın iptali ile takibin devamına, asıl alacağa aylık % 5 oranında temerrüt faizi uygulanmasına, icra inkâr tazminatının tahsiline karar verilmiş; hüküm, davalı vekilince temyiz etmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.60. TL. onama ilam harcının temyiz eden taraftan alınmasına, 03.11.2009 gününde oybirliği ile karar verildi.
