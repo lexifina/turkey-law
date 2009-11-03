@@ -1,0 +1,16 @@
+(Kapatılan)20. Hukuk Dairesi 2009/14646 E. , 2009/16186 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... YÖNETİMİ, ... Köyü 1498 parsel sayılı taşınmazın, kesinleşen orman kadastrosunda orman sınırı içinde kaldığını ileri sürerek tapu kaydının iptali ile orman niteliğinde hazine adına tescili istemiyle dava açmıştır.
+Mahkemece davanın KABULÜNE, dava konusu taşınmazın ... Bilirkişisi ... 27.04.2009 tarihli raporunda (B) ile gösterilen 1032 m2 yüzölçümündeki bölümünün orman niteliğinde Hazine adına TESCİLİNE, (A) ile gösterilen 5568 m2 yüzölçümündeki bölümünün davalı adına TESCİLİNE karar verilmiş, hüküm davacı ... YÖNETİMİ vekili ile katılan davacı ... vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosuna dayalı tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce yapılıp ilan edilerek 20/10/1997 tarihinde kesinleşen orman kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada kısmen orman sınırı dışında kısmen de orman sınırı içinde kalan yerlerden olduğunun anlaşıldığına, mahkemece kabul edilen miktar üzerinden Avukatlık Asgari Ücret Tarifesi hükümlerine uygun biçimde davacı ... Yönetimi lehine avukatlık ücreti takdir edildiğine, Hazinenin davaya,davacı ... Yönetimi yanında feri olarak katıldığına, fer'i katılanın lehine katıldığı tarafla birlikte hareket ederek davayı ancak bulunduğu noktadan itibaren takip edeceği ve hükmün de lehine katılma isteminde bulunulan taraf hakkında verileceğinden, fer’i katılan hakkında ayrıca avukatlık ücreti takdir edilemeyeceğine, yine fer’i katılanın hükmü lehine katıldığı tarafla birlikte temyiz edebileceğine ve lehine davaya katıldığı taraftan farklı dava sebeplerine dayanamayacağına göre yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır.
+Ne var ki, çekişmeli taşınmazın tapu sicilinde zaten kayıtlı olduğu gözetilmeksizin, dava konusu parselin orman olmadığı saptanan ve teknik bilirkişi raporunda (A) ile gösterilen bölümünün mükerrer tescile yol açacak biçimde davalı adına tesciline karar verilmiş olması, doğru görülmemiştir.
+Ancak, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda açıklanan sebeple, hüküm fıkrasının birinci bendinin (b) paragrafının tümüyle hükümden çıkarılarak yerine (... bilirkişi raporunda aynı parselin (A) ile gösterilen bölümünün tapu maliki üzerinde bırakılmasına) cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz eden Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 03.11.2009 günü oybirliğiyle karar verildi.
