@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6012 E. , 2009/7331 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında, kooperatif eski yöneticilerinin neden oldukları zararların tazminine ilişkin asıl ve birleşen tazminat davaları sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacılar vekili, asıl ve birleşen davada, müvekkillerinin denetçi oldukları kooperatifin eski yöneticisi olan davalıların kooperatifi zarara uğrattıklarını ileri sürerek, 345.938,05 ABD Doları zararın ödeme tarihindeki Türk Lirası karşılığının veya bunun kabul edilmemesi halinde karşılığı olan 1.027.221.040 TL'nin temerrüt faiziyle davalılardan tahsilini talep ve dava etmiştir. Davalılar ve bir kısım vekilleri özetle davanın reddini istemişlerdir. Mahkemece, davalıların hatalı işlemlerle zarara neden olduklarının ispat edilemediği gerekçesiyle, davanın reddine karar verilmiş; hüküm davalılardan ... mirasçıları vekilince temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.60. TL. onama ilam harcının temyiz eden taraftan alınmasına, 03.11.2009 gününde oybirliği ile karar verildi.
