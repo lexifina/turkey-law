@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2009/7929 E. , 2009/10118 K.
+
+"İçtihat Metni"Mahkemesi :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Şikâyet eden vekili Adana 11. İcra Müdürlüğünün 2007/4944 E. sayılı dosyasında düzenlenen 14.3.2008 tarihli sıra cetvelinde, müvekkilinin 2007/5976 E. sayılı takip dosyasından konan haczinin daha önce olmasına rağmen paranın garameten paylaştırılmasının hatalı olduğunu belirterek sıra cetvelinin iptalini talep etmiştir.
+Şikâyet edilen vekili, şikayetin reddini savunmuştur.
+Mahkemece, şikâyet edilenin ihtiyati haciz tarihinin önce olması nedeniyle ilk hacze kendiliğinden iştirak edebileceği, şikâyet edenin haczinin garameye giren hacizlerden sonra gerçekleştiğini belirterek şikâyetin reddine karar vermiş, hüküm şikâyet eden vekili tarafından temyiz edilmiştir.
+Bir sıra cetveli için muhtelif alacaklılar tarafından farklı tarihlerde, farklı alacaklılara husumet yöneltilerek şikâyette bulunulmuş olsa bile tüm şikâyetlerin birlikte incelenerek varılacak uygun sonuç çerçevesinde tek bir kararla sonuçlandırılması, birbiriyle çelişik hükümlerin engellenmesi açısından ve bir dosyada verilen kararın diğer dosyanın sonucunu etkileme olasılığından kaynaklanan bir zorunluluktur. Somut olayda şikâyet eden, aynı sıra cetveline ilişkin 4 farklı icra dosyasından olan alacağının her biri için dört farklı şikayette bulunmuş, bu şikâyetler aynı mahkemenin 2008/322 E, 2009/486 K; 2008/324 E, 2009/489 K; 2008/323 E, 2009/487 K; 2008/321 E, 2009/488 K Sayılı dosyalarında incelenerek ayrı ayrı hükme bağlanmıştır. Bu durumda tarafları dahi aynı olan, aynı sıra cetveline ilişkin dosyaların birleştirilmesi gerekirken, ayrı ayrı görülmesi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle şikâyet eden vekilinin temyiz itirazlarının kabulüyle kararın BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek hâlinde iadesine, 4.11.2009 günü oybirliği ile karar verildi.
