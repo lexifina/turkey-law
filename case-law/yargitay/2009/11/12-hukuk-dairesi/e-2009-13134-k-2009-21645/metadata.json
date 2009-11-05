@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "12. Hukuk Dairesi",
+  "chamber_as_listed": "12. Hukuk Dairesi",
+  "esas_no": "2009/13134",
+  "karar_no": "2009/21645",
+  "decision_date": "2009-11-05",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=68038300",
+  "source_id": "68038300",
+  "source_sha256": "2120c6fb274842fddae6c1bb4741c14416b3521ea16862d893bdc5a7e6ed43b9",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:68038300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
