@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/3359 E. , 2009/10208 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın feragat nedeniyle reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı, müdahil vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalılardan ... vek.Av.... ile diğer davalı (Müdahil) ... Elektrik AŞ.vek.Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçelerinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacılar vekili, müvekkilinin 5 adet çekten dolayı davalıya borçlu olmadığını ileri sürerek menfi tespit davası açmış, mahkemece davadan 20.11.2008 tarihli dilekçe ile feragat edildiği gerekçesiyle davanın reddine karar verilmiş, hüküm davalı ve müdahil vekilleri tarafından temyiz edilmiştir.
+1-Müdahil ... Elektrik AŞ.vekili hükmü temyiz etmişse de müdahilin hükmü tek başına temyiz etme yetkisi bulunmadığından temyiz isteminin reddi gerekmiştir.
+2-Davacı borçlunun açtığı menfi tespit davasında tedbir kararı alınmış ve infaz edilmiştir. Menfi tespit davasının reddi halinde tedbir nedeniyle alacağına geç kavuşan davalı alacaklı lehine kural olarak tazminata hükmedilmelidir. Ancak somut olayda davacı borçlunun talebi üzerine davalının başlattığı takip iptal edilmiştir. İcra mahkemesi kararıyla takibin iptaline karar verildiğine göre iptal edilen takibin durdurulması nedeniyle davalı alacaklının alacağına geç kavuşmasından söz edilemez. Mahkemece davalı alacaklı lehine tazminata hükmedilmemesi bu nedenle isabetli olduğundan davalı vekilinin temyiz itirazlarının reddiyle hükmün onanması gerekmiştir.
+SONUÇ.Yukarıda (1) nolu bentte açıklanan nedenlerle müdahilin temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün ONANMASINA, 05.11.2009 gününde oybirliğiyle karar verildi.
