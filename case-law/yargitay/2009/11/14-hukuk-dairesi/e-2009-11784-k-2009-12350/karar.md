@@ -1,0 +1,9 @@
+(Kapatılan)14. Hukuk Dairesi 2009/11784 E. , 2009/12350 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 31.10.2005 gününde verilen dilekçe ile tapu iptali ve yayla olarak sınırlandırma istenmesi üzerine bozmaya uyularak yapılan duruşma sonunda; davanın reddine dair verilen 26.11.2008 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_K A R A R_
+
+Yerel mahkemece uyulan Dairemiz bozma ilamı doğrultusunda hüküm kurulmuş olmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, Harçlar Kanunun 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına, 06.11.2008 tarihinde oybirliği ile karar verildi.
