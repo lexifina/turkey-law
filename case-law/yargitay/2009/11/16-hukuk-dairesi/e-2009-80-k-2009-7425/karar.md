@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/80 E. , 2009/7425 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Burcalı Köyü 101 ada 26 sayılı parselin tespitine esas 13.10.2004 tarih ve 15 sıra nolu, 104 ada 56 sayılı parselin tespitine esas 26.10.2004 tarih ve 20 sıra nolu, 105 ada 34 sayılı parselin tespitine esas 26.10.2004 tarih ve 17 sıra nolu, 104 ada 41 sayılı parselin tespitine esas 13.10.2004 tarih ve 14 sıra nolu, 106 ada 101 sayılı parselin tespitine esas 24.10.2004 tarih ve 18 sıra nolu, 106 ada 104 sayılı parselin tespitine esas 26.01.2004 tarih ve 21 sıra nolu, 106 ada 76 sayılı parselin tespitine esas 26.10.2004 tarih ve 19 sıra nolu,104 ada 120 sayılı parselin tespitine esas 13.10.2004 tarih ve 3 sıra nolu, 107 ada 4 sayılı parselin tespitine esas 13.10.2004 tarih ve 13 sıra nolu, 107 ada 6 sayılı parselin tespitine esas 13.10.2004 tarih ve 4 sıra nolu, 105 ada 27 sayılı parselin tespitine esas 13.10.2004 tarih ve 10, 11 ve 12 sıra nolu, 106 ada 28 sayılı parselin tespitine esas 24.10.1995 tarih ve 4 sıra nolu, 105 ada 18 sayılı parselin tespitine esas 24.10.1995 tarih ve 5 sıra nolu tapu kayıtlarının edinme sebeplerini gösterir şekilde tesislerinden itibaren tüm tedavülleriyle Tapu Sicil Müdürlüğü’nden getirtilerek dosyasına konulması,
+2- Davacı ... dayanağı 17.04.1971 tarih ve 45 sıra nolu tapu kaydının tesciline esas Arpaçay Asliye Hukuk Mahkemesi’nin 1986/184 esas, 1970/84 karar sayılı dosyasının merciinden getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesi’ne GERİ ÇEVRİLMESİNE, ....11.2009 gününde oybirliğiyle karar verildi.
