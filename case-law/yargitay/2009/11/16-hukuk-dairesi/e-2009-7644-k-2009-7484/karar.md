@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7644 E. , 2009/7484 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 200 ve 205; 110 ada 30, 114 ada 2 parsel sayılı 5437,91, 435,83, 7265,09 ve 82,31 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ..., 110 ada 26 parsel sayılı ve 5513,13 metrekare yüzöçümündeki taşınmaz ise, kazandırıcı zamanaşımı zilyetliği nedeni ile davalılar ... ve ... adlarına tespit edilmiştir. Davacı Hazine, yasal süresi içerisinde zilyetlikle iktisap koşullarının oluşmaması nedeni ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tescillerine karar verilmiş, hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+1- Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı Hazine vekilinin çekişmeli 101 ada 200 ve 205; 110 ada 30 ve 114 ada 2 parsel sayılı taşınmazlara yönelik yerinde bulunmayan temyiz itirazlarının reddi ile bu taşınmazlarla ilgili hükmün ONANMASINA,
+2- Davacı Hazine vekilinin 110 ada 26 parsel sayılı taşınmaza yönelik temyizine gelince; dosya içeriğine, kararın dayandığı delillerle, yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı Hazine vekilinin sair temyiz itirazları yerinde değildir. Ancak, 110 ada 26 parsel sayılı taşınmazın hüküm kısmında 101 ada 26 parsel olarak belirtilmesi isabetsiz olup bozma nedeni ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının 3.satırındaki "101 ada 26 parsel" sözcüklerinin hükümden çıkarılmasına, yerine "110 ada 26 parsel" sözcüklerinin eklenmesi suretiyle hükmün düzeltilmiş bu şekli ile ONANMASINA, 06.11.2009 gününde oybirliğiyle karar verildi.
