@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/6042 E. , 2009/7452 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... 5. İCRA MAHKEMESİ
+
+İcra mahkemesince verilen karar doğrudan Dairemize gönderilmiş ise de, kararın temyizen incelenebilmesi için Yargıtay C.Başsavcılığınca tebliğname düzenlenmesi gerekli olup, bu sürecin tamamlanabilmesi için dosyanın Yargıtay C.Başsavcılığına GÖNDERİLMESİNE, ....11.2009 gününde oybirliği ile karar verildi.
