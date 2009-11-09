@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/15125 E. , 2009/16452 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... Köyü 109 ada 3 ve 4, 111 ada 18, 19, 23, 29 ve 37 parsel sayılı taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tespit edilmiştir. Davacı ... Yönetimi, taşınmazların kesinleşen orman tahdit sınırları içinde kaldığı iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne ve dava konusu 3, 4, 23 ve 29 sayılı parsellerin tamamı ile 111 ada 18 sayılı parselin (A)=752,75 m2, 111 ada 19 sayılı parselin (A)=2117,26 m2, 37 sayılı parselin (A)=1636,60 m2 ve (B1)=14,75 m2 bölümlerinin orman niteliği ile Hazine adına, 18 sayılı parselin (B)=6721,80 m2, 19 sayılı parselin (B)=6837,21 m2 ve 37 sayılı parselin (B)=1674,84 m2 bölümlerinin tespit gibi davalılar adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi ve davalılar vekili tarafından temyiz edilmiştir.
+Dava, kadasatro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tespit tarihinde önce 1744 Sayılı Yasaya göre 23.05.1983 tarihinde ilanı yapılıp kesinleşen orman kadastrosu ve 2. madde uygulaması ile 2896 Sayılı Yasaya göre 23.10.1985 tarihinde yapılıp kesinleşen aplikasyon ve 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli 3, 4, 23 ve 29 sayılı parsellerin orman tahdidi dışında, diğer parsellerin kısmen orman tahdidi içinde kısmen orman tahdidi dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 09.11.2009 gününde oybirliği ile karar verildi.
