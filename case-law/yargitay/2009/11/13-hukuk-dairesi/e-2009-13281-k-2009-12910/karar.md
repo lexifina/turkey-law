@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/13281 E. , 2009/12910 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, 12.9.1998 tarihinde evlendiği davalı ile, Sultanbeyli Asliye Hukuk Mahkemesinin “Aile Mahkemesi” sıfatıyla verdiği karar ile 6.6.2006 tarihinde boşandıklarını, evlilik birliği içinde 25.12.2001 tarihinde satın almış olduğu taşınmazın, yarı hissesini aynı tarihte davalıya bağışlamışsa da, Borçlar Kanununun 244. maddesinde belirtilen bağıştan rücu koşullarının gerçekleştiğini ileri sürerek, taşınmazın yarı hissesinin bedeli olan 35.000 YTL’nin dava tarihinden itibaren faiziyle birlikte ödetilmesine karar verilmesini istemiştir.
+Davalı, davanın zamanaşımı, kabul edilmediği takdirde ise esastan reddini dilemiştir.
+Mahkemece, davanın hak düşürücü süre nedeniyle reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+4787 sayılı “Aile Mahkemelerinin Kuruluş, Görev ve Yargılama Usullerine Dair Yasa” nın değişik 4. maddesine göre Aile Mahkemelerinin görevleri üç bent halinde olmak üzere; 1. bentte, 4721 sayılı Türk Medeni Kanunun üçüncü kısmı (vesayet ) hariç olmak üzere ikinci kitabı ile 4722 sayılı “Türk Medeni Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun”a göre aile hukukundan doğan dava ve işler, 2.bentte, 2675 sayılı “Milletlerarası Özel Hukuk ve Usul Hukuku Hakkındaki Kanun”a göre aile hukukuna ilişkin yabancı mahkeme kararlarının tanıma ve tenfizi, 3.bentte ise, kanunlarla verilen diğer görevler olarak açıklanmıştır.
+Eldeki dava ise, evlilik birliği içinde davalıya bağışlanan taşınmazın ½ hisse bedelinin, bağıştan rücu nedeniyle ödetilmesi istemine ilişkin olup, Aile 2009/13281-12910
+Mahkemelerinin Kuruluş, Görev ve Yargılama Usullerine Dair 4787 sayılı Kanununun 4. maddesinde yer alan aile hukukundan kaynaklanan dava ve işlerden değildir. Somut olayda, Borçlar Kanununun 244. maddesinde düzenlenen bağıştan rücu koşullarının gerçekleşip gerçekleşmediği konusundaki uyuşmazlık, Borçlar Kanunu hükümlerine göre çözümleneceğine göre, davada görevli mahkeme de Aile Mahkemesi değil, genel mahkemelerdir. Görev kamu düzenine ilişkin olup, hakim tarafından yargılamanın her aşamasında res'en göz önünde bulundurulmalıdır. O halde, mahkemece görevsizlik kararı verilmesi gerekirken, işin esası incelenerek, yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre, davacının diğer temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, (2) nolu bent gereğince diğer temyiz itirazlarının incelenmesine yer olmadığına, 9.11.2009 gününde oybirliğiyle karar verildi.
