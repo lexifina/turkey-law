@@ -1,0 +1,11 @@
+(Kapatılan)21. Hukuk Dairesi 2008/16313 E. , 2009/14392 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı kararın temyizen tetkiki davalı (Alacaklı) vekili tarafından istenmiş, mahkemece ilamında belirtildiği şekilde isteğin kabulüne karar verilmiştir. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı kanuni gerektirici nedenlere göre, davalı alacaklı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2-Davacı, 3. kişinin noter satış senedi ile haciz tarihinden önce satın aldığı araç üzerine konulan haczin kaldırılmasına ilişkin mahkemece verilen karar doğru ise de; istihkak davalarında alacak miktarı ile haczedilen malların değerinden hangisi az ise onun üzerinden hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre nispi avukatlık ücreti ile, Harçlar Kanunu gereğince %54 oranında karar ve ilam harcı alınması gerekirken borç miktarı olan 12.528.00-TL üzerinden değil de, daha fazla olan araç bedeli üzerinden avukatlık ücreti ve harç tayinine karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, HUMK 438/7. maddesi gereğince alacak bedeli üzerinden hesaplanan 676.51-TL karar ve ilam harcı ile, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan 1.503.36-TL avukatlık ücretinin davalılardan tahsiline karar verilerek hüküm düzeltilerek onanmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle hüküm fıkrasının 2. bendinde yer alan; "858.60-YTL" ve 3. bendinde yer alan "2.420.00-YTL" rakam ve sözcüklerinin silinerek yerlerine sırası ile "676.51-TL" ve "1.503.36-TL" rakam rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekliyle ONANMASINA, 60.00-TL temyiz başvuru harcı yatırılmış olduğu anlaşılmakla, aşağıda yazılı temyiz harcının temyiz eden davalı (Alacaklıya) yükletilmesine, 9.11.2009 gününde oybirliğiyle karar verildi.
