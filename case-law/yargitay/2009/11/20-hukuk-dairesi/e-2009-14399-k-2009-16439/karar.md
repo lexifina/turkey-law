@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/14399 E. , 2009/16439 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Yörede 1978 yılında yapılan genel arazi kadastrosu sırasında Büyük Sümbüller Köyü 290 parsel sayılı 38000 m2 yüzölçümündeki taşınmaz, mera niteliği ile sınırlandırılmıştır. Davacı ... Yönetimi, çekişmeli taşınmazın orman sınırları içinde orman sayılan yerlerden olduğunu, bu nedenle mera kaydının iptali ile orman niteliği ile Hazine adına tescili ve davalının elatmasının önlenmesi talebi ile dava açmıştır. Mahkemece davanın kısmen kabulü ile mera kaydının iptaline, 290 parselin orman vasfı ile hazine adına tesciline; elatmanın önlenmesi talebinin reddine, mülkiyet sahibi Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, peşin yatırılan harcın talep halinde davacıya iadesine, mülkiyet sahibi Hazine doğrudan davaya karşı koymadığından yargılama giderlerinin davacı üzerinde bırakılmasına ve davacı yararına vekalet ücreti taktirine yer olmadığına; davanın red edilen bölümüne göre Avukatlık Ücret tarife uyarınca hesaplanan 575,00.-TL maktu ücretin davacıdan alınarak davalı Hazineye verilmesine karar verilmiş; hüküm davacı ... Yönetimi vekili tarafından elatmanın önlenmesi talebinin reddi ile yargılama gideri ve vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptali tescil davası niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 19.03.2004 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2/B uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, çekişmeli taşınmazın yörede 1978 yılında yapılan genel arazi kadastrosu sırasında mera vasfı ile sınırlandırıldığı, davalı Hazine ve Köy Tüzelkişiliğinin yasal anlamda çekişmeli taşınmaza elatmasının bulunmadığı anlaşıldığına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine 09/11/2009 günü oybirliği ile karar verildi.
