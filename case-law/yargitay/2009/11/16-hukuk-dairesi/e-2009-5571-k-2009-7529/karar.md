@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/5571 E. , 2009/7529 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ŞİŞLİ 1. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda suçundan sanık ...’ın İİK’nun 338.,TCK’nun 53.maddesi gereğince 3 ... hapis cezasıyla cezalandırılmasına ve belli hakları kullanmaktan yoksun bırakılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık vekili tarafından temyiz edildiğinden,Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+İcra ve İflas Kanunu’nun “Beyanın muhteviyatı” başlıklı 74.maddesindeki; “Mal beyanı, borçlunun gerek kendisinde ve gerek üçüncü şahıslar yedinde bulunan mal ve alacak ve haklarında borcuna yetecek miktarın nevi ve mahiyet ve vasıflarını ve her türlü kazanç ve gelirlerini ve yaşayış tarzına göre geçim membalarını ve buna nazaran borcunu ne suretle ödeyebileceğini yazı ile veya şifahen icra dairesine bildirmesidir.” şeklindeki düzenleme dikkate alındığında, sanığın 7.6.2007 tarihli mal bildiriminde ... tarzına göre geçim kaynak ve olanaklarını belirtmemesi nedeniyle mal beyanının, İİK’nun 74.maddesinde düzenlenen şartları taşır nitelikte olduğunun kabulünün mümkün bulunmadığı gözetilmeksizin sanığın beraati yerine cezalandırılmasına karar verilmesi, isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 09.11.2009 gününde oybirliğiyle karar verildi.
