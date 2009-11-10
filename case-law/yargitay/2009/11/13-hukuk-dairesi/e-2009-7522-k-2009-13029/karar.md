@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/7522 E. , 2009/13029 K.
+
+"İçtihat Metni"... A.Ş vekili avukat ... aralarındaki dava hakkında İzmir 1.Tüketici Mahkemesinden verilen 17.3.2009 gün ve 61-128 sayılı hükmün davalı karşı davacı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+K A R A R
+
+Temyiz eden davalı tarafından peşin temyiz harcının alındığına dair dosyada herhangi bir bilgi ve belgeye rastlanmamıştır. 26.1.1985 günlü 1984/5 esas ve 1985/1 sayılı Y.İ.B kararı uyarınca temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmemiş olduğundan harca tabi olmasına rağmen harç alınmadan temyiz defterine kayıt edilen temyiz dilekçesi hakkında HUMK.nun 434/3.maddesi uyarınca işlem yapılması gerekir.
+SONUÇ: Anılan usul hükmü uyarınca işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.11.2009 gününde oybirliğiyle karar verildi.
