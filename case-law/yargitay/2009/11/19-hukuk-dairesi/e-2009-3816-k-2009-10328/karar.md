@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/3816 E. , 2009/10328 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı davalılar vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalılar vek.Av....'un gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacı vekili, taraflar arasında imzalanan 27.06.1999 tarihli protokol hükümlerinin ihlal edildiğini, bu ihlal nedeniyle fazlaya ilişkin haklar saklı tutularak 10.000.00 DM alacak için icra takibine başlandığını, icra takibine haksız olarak itiraz edildiğini belirterek itirazın iptaline, takibin devamına, %40’tan az olmamak üzere icra inkar tazminatına hükmedilmesini, ayrıca kısmen icra takibine konu edilen alacağın tamamının takip sonrası ne kadar kaldığının ileride açılacak bakiye alacak ile ilgili takip ve davalar bakımından tüm alacağın tespitini talep ve dava etmiştir.
+Davalılar vekili, davacının aktif dava ehliyeti bulunmadığından reddi gerektiğini savunarak davanın esastan da reddini istemiştir.
+Mahkemece, toplanan tüm delillere ve hükme esas alınan bilirkişi raporlarına göre davacının davalı taraftan talep edebileceği alacağı bulunmadığı, bu konudaki iddiasını ispatlayamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan taraflar yararına takdir edilen 625.00.-TL. duruşma vekalet ücretinin yek diğerinden alınarak bir diğerine ödenmesine, 10.11.2009 gününde oybirliğiyle karar verildi.
