@@ -1,0 +1,21 @@
+18. Hukuk Dairesi 2009/11574 E., 2009/9945 K.
+
+SUBAYLARIN VE ASTSUBAYLARIN YÜKÜMLÜLÜĞÜ
+
+926 S. TÜRK SİLAHLI KUVVETLERİ PERSONEL KANUNU [ Madde 112 ]
+
+1086 S. HUKUK USULÜ MUHAKEMELERİ KANUNU(MÜLGA) [ Madde 428 ]
+
+"İçtihat Metni"
+
+Dava dilekçesinde 3801,67 YTL. eğitim masrafının 14.06.2005 tarihinden itibaren işleyecek faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+926 Sayılı Türk Silahlı Kuvvetleri Personel Kanununun 112. maddesine 03.07.2003 tarihinde 4917 sayılı Yasa ile eklenen 5.maddesinde "Türk Silahlı Kuvvetleri'nden her ne şekilde olursa olsun mecburî hizmet yükümlülüğünü tamamlamadan ayrılan veya ilişiği kesilen subay ve astsubaylar (Türk Silahlı Kuvvetleri'nde görev yapamaz şeklinde sağlık raporu alanlar ile vazife malûlü olarak Türk Silahlı Kuvvetleri'nden ayrılanlar hariç), her yıl kuvvet komutanlıkları, Jandarma Genel Komutanlığı ve Sahil Güvenlik Komutanlığı tarafından belirlenen; askerî öğrenci, subay ve astsubay naspedildikten sonra kendilerine yapılan öğrenim, eğitim ve yetiştirme masraflarını, yükümlülük sürelerinin eksik kalan kısmı ile orantılı olarak kanunî faizi ile birlikte tazminat olarak öderler. Öğrenim, eğitim ve yetiştirme masraflarının hangi unsurlardan oluşacağı ve tahsiline ilişkin usul ve esaslar; Millî Savunma, İçişleri ve Maliye Bakanlıkları tarafından müştereken yürürlüğe konulacak yönetmelikte belirlenir" denilmektedir. Yasanın uygulanmasını gösteren ve 17.12.2005 tarihinde yürürlüğe giren Türk Silahlı Kuvvetleri Personelinin Öğrenim, Eğitim ve Yetiştirme Masraflarının Tespitine Dair Yönetmelik'in 5. maddesinde ise, Türk Silahlı Kuvvetlerinde görev yapamaz şeklinde sağlık raporu alanlar ile vazife malulü olarak ayrılanlar hariç olmak üzere her ne şekilde olursa olsun mecburi hizmet yükümlülüğünü tamamlamadan ayrılan veya ilişiği kesilen subay ve astsubaylar ile ilgili maliyet hesabında; Öğrencilik dönemine ait 3 Eylül 1985 tarihli ve 18857 sayılı Resmî Gazete'de yayımlanan Askerî Okullara Alınan Öğrenciler ile Silahlı Kuvvetler Hesabına Fakülte ve Yüksek Okullarda Okuyan Öğrenciler İçin Yüklenme Senedi Düzenlenmesine ve Bu Okullardan Çeşitli Sebeplerle Ayrılacak Öğrencilere veya Kefillerine Ödettirilecek Tazminata Dair Yönetmelik hükümleri uygulanarak yapılacak hesaplamada; yiyecek, giyim-kuşam, öğrenci harçlıkları, kitap-kırtasiye, vize-diploma-sınav ve benzeri harçlar, öğretim ve eğitimin gerektirdiği ulaşım giderleri, ilaç-tedavi giderleri, barındırma, askerî liseler hazırlık sınıfları yabancı dil eğitimleri, atış, personel ve amortisman giderleri ile görmüş olduğu kurs masraflarının dikkate alınacağı açıklanmış; aynı yönetmeliğin 6. maddesinin (b) fıkrasında masrafların yapıldığı yıl esas alınarak, ayrıldığı ve ilişiğinin kesildiği tarihe kadar kanuni faizi hesaplanarak tazminat hesabı yapılacağı belirtilmiştir.
+
+Somut olayda; davalı 30.08.2001 tarihinde astsubay naspedilerek Türk Silahlı Kuvvetlerinde göreve başlamış ve 30.12.2005 tarihinde ise Türk Silahlı Kuvvetlerinden çıkarılmış, 926 Sayılı Yasanın 112. maddesi gereğince eksik hizmet süresi ile orantılı olarak adına hesaplanan masrafları ise ödememiştir. Bu durumda; davalı astsubay naspedilmekle öğrenciliği dönemine ilişkin olarak verdiği yüklenme senedi hükümleri sona ereceğinden, borcunun 926 Sayılı Yasanın 112. maddesi ve ilgili yönetmelik hükümlerine göre tespiti gerekir. Bu durumda; mahkemece davalının yukarıda belirtilen yasa ve ilgili yönetmelik hükümleri uyarınca öğrencilik dönemine ilişkin olarak adına yapılan masrafların tamamından sorumlu tutulması gerekirken, yüklenme senedinde bulunmadığı gerekçesiyle personel, amortisman, sağlık ve atış giderlerinin hesaplamaya dahil edilmemesi ve böylece eksik tazminat hesaplanması doğru görülmemiştir.
+
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 10.11.2009 gününde oybirliğiyle karar verildi.
