@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2009/4698 E. , 2009/7492 K.
+
+"İçtihat Metni"...
+-Y A R G I T A Y İ L A M I –
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR :1-..., 2- ...
+3- ..., 4- ...
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılardan ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Hükmüne uyulan Yargıtay bozma ilamında özetle; Tediye kabiliyetini kısmen veya tamamen yitiren borçlunun kötü niyetle Ve basiretsiz olarak yaptığı ve mevcudunu azaltmaya yönelik tasarruflarına bilerek veya bilmesi gereken şartlar altında katılan üçüncü şahsın iyi niyet iddiasının dinlenemeyeceğinden İİK.nun 280/1 maddesi uyarınca davanın kabulü yerine yazılı olduğu üzere reddine karar verilmiş olmasının doğru olmadığı gereğine değinilmiştir. Mahkemece bozmaya uyulduktan sonra davanın kabulü ile yapılan tasarrufun takipteki alacak ve ferileri ile sınırlı olarak iptaline karar verilmiş; hüküm, davalılardan ... vekili tarafından temyiz edilmiştir.
+...
