@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/6884 E. , 2009/13137 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın görev yönünden reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalıların ... Yapı Kooperatifinin başkanı ve muhasibi olduklarını, dava dışı kooperatifin inşaa ettiği 3 nolu daireyi satın aldığını ancak tapu devrinin verilmediğini ileri sürerek, daire bedeli ve cezai şarttan şimdilik 7.000 YTL.nin avans faizi ile ödetilmesini istemiştir.
+Davalılar, davanın reddini dilemiştir.
+Mahkemece, davacının dava konusu taşınmazı konut olarak satın aldığından dava dilekçesinin görev yönünden redine, talep halinde dosyanın görevli Ankara Tüketici Mahkemesi'ne gönderilmesine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar.
+Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+2009/6884-13137
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta, davalılar satış sözleşmesinde dava dışı ... kooperatifinin başkan ve muhasibi olarak 4077 sayılı yasa kapsamında kalan satıcı vasfında değildir. Hal böyle olunca, taraflar arasındaki ilişkinin 4077 sayılı yasa kapsamında kalmadığı anlaşılmaktadır. Bu nedenle ve dava olunan miktara göre davaya bakmaya Asliye Hukuk Mahkemesi görevli olup, Tüketici Mahkemesi'nin görevli olduğundan bahisle görevsizlik kararı verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz olunan kararın davacı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, 12.11.2009 gününde oybirliğiyle karar verildi.
