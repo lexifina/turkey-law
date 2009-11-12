@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2009/7019 E. , 2009/7414 K.
+
+"İçtihat Metni"...
+
+-Y A R G I T A Y İ L A M I –
+
+MAHKEMESİ :Üsküdar Asliye 4.Hukuk Mahkemesi
+DAVALILAR :1- ...
+...
+...
+-K A R A R-
+
+Davanın esasına etkili olacağı anlaşıldığından,aynı olaya ilişkin olan Gemlik Asliye Hukuk Mahkemesinin 2004/31 Esas,2004/1169 Esas ve 2004/1171 Esas sayılı dava dosyalarının aslının ya da tasdikli,okunaklı suretlerinin bulundukları yerden getirtilerek dosya içerisine konulması ve ayrıca; Gemlik Asliye Hukuk Mahkemesinin 2004/1274 Esas,2009/204 Karar sayılı dosyasının da neticesinin belirlenerek ilgili evrakın dosya içerisine konulması, ondan sonra temyiz incelemesi yapılmak üzere geri gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 12.11.2009 tarihinde oybirliğiyle karar verildi.
