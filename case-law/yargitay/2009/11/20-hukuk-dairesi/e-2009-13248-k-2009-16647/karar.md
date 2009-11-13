@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/13248 E. , 2009/16647 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 2006/5065-8872 sayılı 19.06.2006 günlü bozma kararında özetle: “hükme esas alınan bilirkişi raporları ile tahdit haritasındaki hat arasında açı, eğim, yön ve uzaklık bakımından çelişki olduğu, bu nedenle yeniden yapılacak keşifle çekişmeli taşınmazın tahdit hattına göre konumunun duraksamaya yer vermeyecek biçimde saptanması” gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davacı ... Yönetiminin davasının kısmen kabulüne ve dava konusu 151 ada 92 parselin tespitinin iptali ile 02.06.2009 tarihli krokide (B) ile gösterilen 234,90 m²'lik kısmın orman niteliği ile Hazine adına tapuya kayıt ve tesciline, (A) ile gösterilen 3774,41 m²'lik kısmın tespit gibi tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından reddedilen kısım yönünden temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1969 yılında yapılıp kesinleşen orman kadastrosu ile 2003 yılında 3402 Sayılı Yasanın 4. maddesine göre yapılan aplikasyon ve 2/B uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın tamamı orman tahdidi dışında kalan yerlerden olsa da, (B) ile gösterilen bölümünün % 60 - 80 eğimli, üzerinde meşe ağaçları bulunan eylemli orman olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 13.11.2009 gününde oybirliği ile karar verildi.
