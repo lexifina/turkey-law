@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/10599 E. , 2009/16672 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne, duruşma isteminin değerden reddine karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacılar vekili, ... Beldesi, ... mevkiinde bulunan yaklaşık 700 m2 taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adlarına tescilini istemişlerdir. Mahkemece, taşınmazın orman kadastro sınırları dışında bırakıldığı, 1986 yılı ile davanın açıldığı tarih arasında 20 yıllık zilyetlik süresi geçmediğinden davanın reddine ve Hazine adına tesciline karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 03.04.1986 tarihinde ilan edilerek kesinleşen orman kadastrosu bulunmaktadır. Genel arazi kadastrosu işlemi ise 31.12.1954 tarihinde yapılmış ve kesinleşmiştir. Çekişmeli taşınmazın orman olarak tespit harici bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın bulunduğu ... Köyünde daha önce seri bazda orman kadastrosu yapıldığı yarım kalan ekip çalışmalarından sonra 1986 yılında 2896 Sayılı Yasa hükümlerine göre orman kadastrosu yapılıp ilan edildiği, 1992 yılında da orman kadastro komisyonu tarafından yapılmakta olan uygulamaların iptal edildiğinin 11 nolu orman kadastro komisyonunun 21.11.1992 tarihli çalışma tutanağında açıklandığı, çekişmeli taşınmazın yörede yapılan arazi kadastrosunda orman olarak tapulama harici bırakıldığı, mahkemece bu gerekçeyle ve zilyetlik koşullarının oluşmaması nedeniyle davanın reddiyle Hazine adına tescile karar verilmesinde isabetsizlik bulunmadığına göre davacıların temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 13/11/2009 gününde oybirliği ile karar verildi.
