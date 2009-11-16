@@ -1,0 +1,16 @@
+(Kapatılan)21. Hukuk Dairesi 2008/17326 E. , 2009/14858 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı,...'dan almakta olduğu yaşlılık aylığı üzerine konulan haczin kaldırılmasına karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davacının ...'dan almakta olduğu yaşlılık aylığına SGK tarafından konulan haczin kaldırılması istemine ilişkindir.
+Mahkemece, istemin kabulü ile 2008/128 Esas sayılı İcra takip dosyası üzerinden davacının ... emekli maaşına konulan haczin kaldırılmasına karar verilmiş ise de eksik araştırmaya dayalı olarak verilen karar doğru olmamıştır.
+Dosyadaki kayıt ve belgelerden, Sosyal Güvenlik Kurumu Başkanlığı Trabzon Sigorta İl Müdürlüğü'nün 2008/128 Esas sayılı takip dosyası ile davacı hakkında Tunç Atölyesi iş yeri nedeni ile 1999/10.11.12 2000/1,2,3,4,5,6,7,8,9,10,11,12, 2001/1,2,3,4,5, ve 6 aylarına ait prim borcu nedeni ile 6183 sayılı Yasa uyarınca 31.01.2008 tarihinde icra takibi yapıldığı, Ziraat Bankası Akçaabat Şubesine gönderilen 21.04.2008 tarihli haciz bildirim yazısı ile davacının Kuruma olan 11.000,00 YTL borcu nedeni ile davacının bankada bulunan mal hak ve alacaklarına haciz konulduğu bildirilmiş, Ziraat Bankası Akçaabat Şubesince verilen 30.04.2008 tarihli yazı ile davacının şubede bulunan 46334946-5001 nolu hesaptan ... maaşı almakta olduğu ve (0) bakiyeli 28397958-5001 nolu mevduat hesabı bulunduğunu tüm hesaplarına ... maaşı dahil haciz şerhi konulduğu bildirilmiş, Trabzon Sosyal Güvenlik Kurumu İl Müdürlüğü'nün 02.06.2008 tarihli yazısında ise Trabzon Akçaabat Ziraat Bankası Şubesine 21.04.2008 tarihinde haciz bildirisi gönderilerek banka şubesinde bulunan hesaplara haciz şerhi konulmasının istendiğini ancak davacının 27.05.2008 tarihli itiraz dilekçesi nedeni ile davacının ... maaşına haciz konulması için Kurum tarafından ilgili kurumlara herhangi bir yazı ve belge gönderilmediğinin tespit edildiğinin yazılı olduğu anlaşılmaktadır.
+Davacının ... emekli maaşına Sosyal Güvenlik Kurumu Trabzon İl müdürlüğünün 2008/128 Esas sayılı takip dosyası ile haciz konulup konulmadığı 02.06.2008 tarihli Kurum yazısına göre anlaşılamadığından, Kurumdan 2008/128 Esas sayılı takip dosyası üzerinden davacının ... emekli maaşına haciz konulup konulmadığı Ziraat Bankası Akcaabat Şubesinden ise davacının ... emekli maaş hesabı olan 46334946-5001 nolu hesaba Sosyal Güvenlik Kurumu Trabzon Sigorta İl Müdürlüğü'nün 2008/28 Esas sayılı dosyası üzerinden haciz bulunup bulunmadığı var ise bu hesaptan kesinti yapılarak 2008/128 Esas sayılı takip dosyasına gönderilen miktarın sorulması ve 5510 sayılı Yasanın 93. maddesi ile yapılan değişiklikte dikkate alınarak sonucuna göre karar verilmesi gerekirken mahkemece eksik araştırmaya dayalı yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir
+O halde, davalı kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 16.11.2009 gününde oybirliğiyle karar verildi.
