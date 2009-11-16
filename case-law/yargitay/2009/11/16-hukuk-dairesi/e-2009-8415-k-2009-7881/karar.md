@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/8415 E. , 2009/7881 K.
+
+"İçtihat Metni"
+MAHKEMESİ : BOLU 1. İCRA MAHKEMESİ
+
+Alacaklılarını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanıklar ..., ..., ... ve ...’ın ayrı ayrı beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden,Yargıtay C.Başsavcılığının bozma-ortadan kaldırma istemli tebliğnamesiyle dosya daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suç, İİK’nun 331.maddesinde altı aydan üç yıla kadar hapis cezası ile yaptırım altına alınmıştır. Yasada bu suç için öngörülen cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar borçlu sanıkların lehine olan 765 sayılı TCK’nun 102/4.maddesinde öngörülen 5 yıllık asli zamanaşımı süresine tabidir. Sanıklar ... ve ...’ın sorgularının yapıldığı 25.3.2003, sanık ...’in sorgusunun yapıldığı 5.5.2003, sanık ... İnceyan’ın sorgusunun yapıldığı 29.4.2003 tarihlerinden inceleme tarihine kadar zamanaşımını kesen başkaca bir işlem yapılmadığı ve 5 yıllık asli zamanaşımı süresinin dolduğu anlaşılmakla, sair yönleri incelenmeksizin hükmün İİK’nun 366.maddesi gereğince BOZULMASINA, 1412 sayılı CMUK’nun 322/1. ve 765 sayılı TCK’nun 102/4.maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 16.11.2009 gününde oybirliğiyle karar verildi.
