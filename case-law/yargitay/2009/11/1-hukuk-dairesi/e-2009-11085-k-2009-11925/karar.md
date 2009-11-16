@@ -1,0 +1,15 @@
+1. Hukuk Dairesi 2009/11085 E. , 2009/11925 K.
+
+"İçtihat Metni"
+MAHKEMESİ : KARTAL 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 23/12/2008
+NUMARASI : 2006/395-2008/480
+
+Taraflar arasında görülen davada;
+Davacı, davalılardan H.T..’ın kendisinden 60.000.-YTL borç para aldığını ve borcun ödenmemesi nedeniyle davalı aleyhine icra takibinde bulunarak takip sonucu alacağını tahsil edemediğinden aciz belgesi verildiğini, davalıların müşterek murisi H..’ın oğlu olan H.. hakkındaki davanın aleyhe biteceğini bildiğinden 630 ada 86 nolu parseldeki kat irtifakı kurulu dairelerindeki paylarını davalılar A., Ö.. ve M..’e, 630 ada 87 nolu parseldeki payını da davalı A..’a muvazaalı olarak devrettiğini, anılan muvazaalı devirlerden sonra H..’ın vefat ettiğini ileri sürerek, tasarrufun iptaline olmazsa muvazaa nedeniyle davalı H..’in payına tekabül eden hissenin iptali ile H.. adına tescilini istemiş, yargılama sırasında ıslah ile tasarrufun iptaline ilişkin davayı takip etmediğini, ancak öncelikle muris muvazaası nedeniyle iptal ve tescile olmazsa tenkise karar verilmesini istemiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, davanın tenkis isteği yönünden kabulüne karar verilmiştir.
+Karar, davacı ve davalılar vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü. Davacı, 01.08.2006 tarihli dilekçesi ile davalılar murisi H..'ın davalılardan H..'in borcu nedeniyle ve alacaklılarından mal kaçırmak amacıyla çekişmeli taşınmazlardaki paylarını davalı Hüsamettin dışındaki diğer davalılara devrettiğini ileri sürerek tasarrufun iptali ve muvazaa nedenine dayanarak tapu iptal ve tescil isteğinde bulunmuş, 10.06.2007 tarihli dilekçede ise, tasarrufun iptali isteğini takipsiz bıraktığını belirterek, muvazaa nedeniyle tapu iptal ve tescil; olmazsa tenkis isteminde bulunduğunu açıklamıştır.
+Bilindiği üzere, HUMK'nun 87/son maddesi Anayasa Mahkemesince iptal edilerek müddeabihin arttırılması yasağı kaldırılmış olmakla birlikte, daha önce dava konusu edilmeyen bir hususun ıslah yolu ile de olsa yeniden dava konusu yapılmasına yasal olanak yoktur.
+Öte yandan, davada kamilen ıslah yoluna gidilmemiş, bu anlamda herhangi bir işlem yapılmamış, dilekçe de harçlandırılmamıştır. Bu durumda yöntemine uygun yapılmış kamilen ıslahtan da söz edilemez. O halde tenkis isteğinin değerlendirilmesi ve bu konuda hüküm kurulması isabetsizdir.
+Hal böyle olunca, davacının davalı mirasçı olan H..'den olan alacağı ile sınırlı olmak üzere miras bırakan H.. tarafından yapılan temlikin muvazaalı olup olmadığı yönünden taraf delillerinin eksiksiz olarak toplanması, değerlendirilmesi ve hasıl olacak sonuca göre bir karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı olduğu üzere hüküm kurulmuş olması doğru değildir. Tarafların temyiz itirazları yerindedir.Kabulü ile hükmün açıklanan nedenlerden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 16.11.2009 tarihinde oybirliğiyle karar verildi.
