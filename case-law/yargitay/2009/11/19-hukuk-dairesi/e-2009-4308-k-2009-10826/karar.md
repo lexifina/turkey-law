@@ -1,0 +1,15 @@
+(Kapatılan)19. Hukuk Dairesi 2009/4308 E. , 2009/10826 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vek. Av. ... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, taraflar arasındaki ticari ilişkide davalının davacıya olan borcunu ödemediğini, girişilen icra takibine itiraz ettiğini belirterek, itirazın iptaline, takibin devamına, % 40’tan az olmamak üzere tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, yetkili mahkemenin davalının ikametgahı yeri olan Gediz Mahkemesi olduğunu ileri sürerek yetki itirazında bulunduğu gibi akdi ilişkiyi inkarla davanın reddi ile tazminata karar verilmesini istemiştir.
+Mahkemece, yetki itirazının reddine, dosya kapsamından borca yapılan itirazın haksız olduğu gerekçesiyle davanın kabulüne, davalının itirazının iptali ile takibin devamına, asıl alacak üzerinden % 40 oranında icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Davalı- borçlu icra takibine konu borca ve icra dairesinin yetkisine itirazla yetkili icra müdürlüğünün ikametgahı yeri olan Gediz İcra Müdürlüğü olduğunu bildirmiş, açılan itirazın iptali davasında da süresinde verdiği dilekçesinde akdi ilişkiyi inkarla birlikte mahkemenin yetkisiz olduğunu, yetkili mahkemenin Gediz Mahkemeleri olduğunu ileri sürmüştür.
+Mahkemece yetki itirazının reddi ile davanın kabulüne karar verilmiştir.
+Davalı – borçlunun hem icra dairesinin hem de borca itirazı halinde İİK.’nun 50. maddesi uyarınca öncelikle icra dairesinin yetkisine yönelik itiraz incelenir. HUMK.’nundaki yetki hükümleri İİK.’nun 50. maddesi uyarınca ilamsız icradaki yetki hakkında da uygulanır.
+Davalı yan akdi ilişkiyi inkarla borca itiraz ettiğine göre artık yetkili icra müdürlüğünün belirlenmesi yönünden B.K.’nun 73. maddesi hükmüne dayanılamaz, yetkili icra müdürlüğü HUMK.’nun 9. maddesi gereğince belirlenir.
+Bu durumda mahkemece yetkili icra müdürlüğünün davalı- borçlunun ikametgahının bulunduğu Gediz İcra Müdürlüğü olduğu ve ancak yetkili yerde yapılmış bir icra takibi olmadığı gözetilerek davanın reddi gerekirken kabulüne karar verilmesi doğru değildir.
+SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair yönlerin incelenmesine yer olmadığına, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 625.00.-TL. duruşma vekalet ücretinin davacıdan alınarak davalıya ödenmesine, peşin harcın istek halinde iadesine, 17.11.2009 gününde oybirliğiyle karar verildi.
