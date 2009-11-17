@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/6978 E. , 2009/7921 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 178 ada 40 parsel sayılı 22.302,31 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... Tüzel Kişiliği adına tespit edilmiştir. Davacı ..., yasal süresi içinde Zeyrek Köyü Tüzel Kişiliği ve Hazineyi hasım göstermek suretiyle kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli 178 ada 40 parsel sayılı taşınmazın fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen bölümünün davacı adına tesciline, aynı rapor ve krokide (B) harfi ile gösterilen bölümünün çayır olarak sınırlandırılıp özel siciline yazılmasına karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Çekişmeli taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... Tüzel Kişiliği adına tespit görmüştür. Davacı, kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. 3402 sayılı Kadastro Kanunu’nun 11. maddesi uyarınca askı ilan süresi içinde açılan kadastro tespitine itiraz davalarında, davalı kadastro tutanağında adı yazılı olan tespit malikidir. Somut olayda hükmü temyiz eden davalı Hazinenin, temyize konu taşınmazın tespit maliki olmadığı anlaşıldığından Hazine hakkında açılan davanın husumet yokluğu nedeniyle reddine karar vermek gerekirken yazılı olduğu şekilde hüküm kurulmuş olması isabetsiz olup, temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 17.11.2009 gününde oybirliğiyle karar verildi.
