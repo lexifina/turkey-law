@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2009/9232 E. , 2009/10875 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile müdahiller 1- Akbank A.Ş. 2-Ak Finansal Kiralama A.Ş. vek. Av. ... 3-Yapı Kredi Bank A.Ş. vek. Av. ... 4-İş Bankası A.Ş. 5-... Akaryakıt A.Ş. vek. Av. ... 6-Kuveyt Türk Katılım Bankası A.Ş. vek. Av. ... 7-City Bank A.Ş. vek. Av... 8-TC. Ziraat Bankası vek. Av. ... 9-... Finans A.Ş. vek. Av. ... 10-... vek. Av. ... 11-... vek. Av. ... 12-Garanti Finansal Kiralama A.Ş. vek. Av. ... aralarındaki konkordatonun tasdiki davası hakkında Konya 1. Asliye Ticaret Mahkemesinden verilen 01/07/2009 gün ve 2008/354-2009/324 sayılı hükmün müdahillerden Yapı Kredi Bank, ZIraat Bank, Ak Finansal Kiralama ve ... Akaryakıt A.Ş. vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+
+İİK.’nun 299. maddesine göre konkordato hakkında verilen kararlar tefhiminden itibaren 10 gün içinde temyiz edilebilir. Hükümde açıkça tefhimden söz edildiği için karar verildiği celsede hazır bulunsun, bulunmasın borçlu ve alacaklılar yönünden temyiz süresi tefhim tarihinde başlar. Karar 01.07.2009 tarihinde tefhim edilmiş olup, Yapı Kredi Bankası A.Ş.’nin 03.08.2009, Ziraat Bankası’nın 06.08.2009, Ak Finansal Kiralama A.Ş.’nin 07.08.2009 ve ... Otomotiv A.Ş.’nin 24.08.2009 tarihli temyiz istemleri süresinde olmadığından reddi gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle alacaklıların temyiz istemlerinin REDDİNE, peşin harçlarının istek halinde iadesine, 18.11.2009 gününde oybirliğiyle karar verildi.
