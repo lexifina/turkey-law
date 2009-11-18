@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/6581 E. , 2009/13431 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+Davacı, davalının belediye için muhtelif yolların asfaltlanması için mıcır temini ve nakliye işini yaptığını, yapmış olduğu bu iş için belediyenin kendisine 2.000,00 YTL, asıl 9.100,61 YTL işlemiş faizi olmak üzere toplam 11.100,61 YTL borcu olduğunu bildirdiğini ve icra takibi başlattığını, belediyenin yaptırmış olduğu işler nedeni ile davalıya borçlarına karşılık bedelsiz olarak taşınmazlar verildiğini, davalının da bu taşınmazları alacağına karşılık olarak aldığını ve belediyeden hiçbir alacağının kalmadığını ileri sürerek, borçlu olmadığının tespiti ile davalı aleyhine % 40 tazminata hükmedilmesini istemiştir.
+Davalı, belediyenin yaptırmış olduğu işlerin karşılığı olarak bedelsiz taşınmazlar verdiğinin dayanaksız iddialar olduğunu, verildiği iddia edilen taşınmazları 1997 senesinde bedelinin davacıya ödenerek alındığını savunarak, davanın reddine % 40 tan aşağı olmamak üzere tazminata hükmedilmesine karar verilmesini talep etmiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının sair temyiz itirazlarının reddi gerekir.
+2-Davalı, davacı hakkında başlattığı icra takibi ile 2.000.00 YTl asıl alacak miktarı ile 9.100,61 YTL işlemiş 2009/6581-13431
+faiz alacağı toplamının tahsilini talep etmiştir.Mahkemece bilirkişi raporu esas alınarak işlemiş faiz miktarı fatura tarihinden takip tarihine kadarki süre esas alınarak 8.138.61 YTL faiz üzerinden takibin devamına karar verilmiştir.Yani davacının temerrüde düşme tarihi olarak fatura tarihi doğrultusunda faizin belirlendiği anlaşılmıştır. BK.nun 101.maddesi hükmü uyarınca muaccel bir borcun borçlusu alacaklının ihtarı ile mütemerrit olur. Dava konusu olayda davalının davacıyı temerrüde düşüren ihtarı yoktur. Fatura tebliği borçluyu temerrüde düşürmez. Davacının icra takibi ile temerrüde düştüğünün kabulü gerekir. Öyle olunca davacı hakkında işlemiş faiz alacağı yönünden temerrüdün takip tarihi esas alınarak hesaplanması ve sonucuna göre karar verilmesi gerekirken,aksine düşüncelerle yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ:Yukarıda 1.bentte açıklanan nedenle davacının sair temyiz itirazlarının reddine,2.bentte açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 18.11.2009 gününde oybirliğiyle karar verildi
