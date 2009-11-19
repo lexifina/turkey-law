@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/13948 E. , 2009/17117 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR : HAZİNE- ORMAN YÖNETİMİ
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili, ... Köyü 270 parsel sayılı 33700 m2 yüzölçümlü taşınmazın kesinleşen orman sınırları içinde kaldığı iddiasıyla davalı adına kayıtlı tapunun iptalini ve orman niteliği ile Hazine adına tescilini istemiştir. Davacı Hazine ise taşınmazın kesinleşen 2/B uygulaması ile Hazine adına orman sınırları dışına çıkarıldığı iddiasıyla dava açmıştır. Mahkemece ayrı ayrı açılan davaların H.Y.U.Y.’nin 45.maddesi gereğince birleştirilerek yapılan yargılama sonucunda Orman Yönetiminin davasının kısmen kabulü ile Harita mühendisi tarafından düzenlenen 19.01.2009 tarihli krokide (A1) işaretli 9981,09 m2, (A3) işaretli 136,88 m2, (B2) işaretli 6059,75 m2, ve (B6) işaretli 62,91 m2 toplam 16240,63 m2'lik bölümlere ilişkin tapu kaydının iptali ile bu bölümlerin orman niteliği ile Hazine adına tapuya tesciline, davacı Hazinenin davasının kısmen kabulü ile (A2) işaretli 2244,73 m2, (B3) işaretli 2485,23 m2 ve (B5) işaretli 160,29 m2, toplam 4890,25 m2'lik bölümlere ilişkin tapu kaydının iptali ile 2/B niteliğiyle Hazine adına tapuya tesciline, fazlaya ilişkin taleplerin reddine karar verilmiş, hüküm davacı ... Yönetimi ve davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman sınırı içinde kalan tapu kaydının iptali istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden sonra 25.10.2003 tarihinde kesinleşen orman kadastrosu bulunmaktadır. Genel arazi kadastrosu işlemi 1964 yılında yapılıp, 17.04.1970 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın kesinleşmiş orman tahdidi dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 19/11/2009 gününde oybirliği ile karar verildi.
