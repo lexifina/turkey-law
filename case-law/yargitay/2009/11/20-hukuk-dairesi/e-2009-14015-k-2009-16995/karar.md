@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/14015 E. , 2009/16995 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında Kaymakoba Köyü, ... Tarla Mevkii 101 ada 12 parsel sayılı 21012,56 m² yüzölçümündeki taşınmaz, 1937 tarihli 365 tahrir nolu vergi kaydıyla tarla niteliğiyle davalı adına tespit edilmiştir. Davacı Hazine vekili dava dilekçesiyle, taşınmaza uygulanan vergi kaydının sınırında orman bulunduğunu, gayri sabit hudutlu olduğunu belirterek yapılan tespitin iptaliyle vergi kayıt miktar fazlasının Hazine adına tesciline karar verilmesini talep etmiştir. Mahkemece, davanın kabulüne ve dava konusu 12 parselin krokide (B) ile işaretli 15012,56 m² kısmının parselden ifrazı ile 101 adaya ait en son parsel numarası ile aynı vasıfla Hazine adına tesciline, krokide (A) ile işaretli 6000,00 m² kısmın ise yeniden tespit gibi aynı vasıfla davalılar adına tesciline karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz davasıdır.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasayla değişik 4. maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve tespitin dayanağı vergi kaydı orman sınırlı olup o yönde eylemli orman bulunduğu, 3402 Sayılı Yasanın 20/c maddesine göre bu tür kayıtların yüzölçümlerine değer verilerek kapsamının belirleneceği, kayıt fazlasının Hazine tarafından Orman Yönetimine orman olarak her zaman tahsis edilebileceği gibi herhangi bir nedenle sınırlama dışında kalmış orman olması nedeniyle 4999 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 7. maddesi gereğince orman sınırı içine de alınabileceği gözönünde bulundurularak hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 19.11.2009 gününde oybirliği ile karar verildi.
