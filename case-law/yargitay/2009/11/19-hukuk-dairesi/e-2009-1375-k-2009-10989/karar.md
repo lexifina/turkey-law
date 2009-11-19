@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/1375 E. , 2009/10989 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalıya borç para verip karşılığında 03.09.2006 keşide tarihli 55.000 YTL bedelli çeki aldığını, çeke dayalı olarak yapılan icra takibinin davalının haksız itirazı nedeniyle durduğunu ileri sürerek itirazın iptaline, %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının müvekkilinden makine alıp bedelini ödediğini, taraflar arasında bunun dışında ticari ilişki bulunmadığını, davacının müvekkili şirketin çalışanı ile birlikte hareket edip müvekkilini zarara uğrattığını beyan ederek davanın reddini savunmuş, %40 tazminata karar verilmesini talep etmiştir.
+Mahkemece davacının TTK’nun 644.maddesine dayandığını belirtmesi karşısında ispat yükünün davalıda olduğu, davalının çek nedeniyle sebepsiz zenginleşmediğini yazılı delille veya yemin deliliyle kanıtlayamadığı gibi çekin davacıya teminat olarak verildiği konusunda da iddiasını ispatlayacak şekilde delil sunamadığı gerekçesiyle davanın kısmen kabulüne, davalının icra dosyasına yönelik itirazının 55.000 YTL ilk kısmının iptali ile bu kısma takip tarihinden %9 oranını geçmemek üzere değişen oranlarda yasal faiz uygulanmak koşuluyla takibin devamına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 19.11.2009 gününde oybirliğiyle karar verildi.
