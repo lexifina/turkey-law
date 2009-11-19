@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/7833 E. , 2009/10963 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki kayıt-kabul davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+Davacı şirket vekili müvekkili ile davalılar arasında satıma dayalı ticari ilişki bulunduğunu, müvekkili tarafından temin edilen malların davalılara satılıp gösterdikleri adreslere teslim edildiğini, şirket ortaklarının aynı kişiler olduğunu; davalı şirketlerin yetkililerinin fatura ve irsaliyeleri ... Prefabrike Çelik Konstrüksiyon İnş. San. Tic. Ltd. Şti. adına kesilmesini istediklerini; ancak bu şirketin konkordato teklif ettiğini, diğer davalı ... İnş. San. ve Tic. Ltd. Şti.nin KDV alacaklarının müvekkili şirketin borcundan mahsubu için vergi dairesine dilekçe verdiğini iddia ederek alacağın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Mahkemece yapılan yargılamaya, toplanan delillere ve alınan bilirkişi raporuna göre davacı ile davalılardan ... Prefabrike Çelik Konstrüksiyon İnş. San. Tic. Ltd. Şti.nin 2002 yılı öncesinden beri ticari ilişki içinde bulunduğu, diğer davalının davacıdan mal almadığı, davacının da bu yöndeki iddiasını ispatlayamadığı; davacının talebinden fazla bir tutarın davalı Müflis ... Prefabrike Çelik Konstrüksiyon İnş. San. Tic. Ltd. Şti.nin iflas masasına kaydedildiği gerekçesiyle adı geçen bakımından 20.363,86 TL.nin masaya kaydına, diğer davalı ... İnş. San. ve Tic. Ltd. Şti. hakkındaki davanın reddine karar verilmiş; hüküm davacı şirket vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı şirket vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 19.11.2009 gününde oybirliğiyle karar verildi.
