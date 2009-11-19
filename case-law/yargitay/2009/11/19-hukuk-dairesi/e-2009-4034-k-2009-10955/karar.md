@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2009/4034 E. , 2009/10955 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+Davacı vekili, müvekkilinin davalıya araç satın alma karşılığında ödediği bedele mukabil teminat bonosu aldığını, davalının aracın devrini müvekkiline vermediğini, bu nedenle teminat bonosunun tahsili amacıyla yapılan takibin vaki itiraz üzerine durduğunu belirterek, itirazın iptaline, takibin devamına, davalının alacağın % 40’ından aşağı olmamak kaydıyla icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
+Davalı asil, kendisine çıkarılan davetiyeye rağmen duruşmaya gelmemiş ve yanıt da vermemiştir.
+Mahkemece davacının davalı-borçludan alacağa konu 27 B 8838 plakalı araç karşılığında 16.000 TL’yi nakit olarak verdiği, buna mukabil aracın devrini temin maksadıyla 16.000 TL bedelli teminat bonosu aldığı, bu hususun senedin arkasına devredildiği, trafik kayıtlarına göre aracın başka bir şahıs adına kayıtlı olması nedeniyle davalı- borçlunun aracın devri borcunu yerine getirmediğinin anlaşıldığı belirtilerek davanın kabulüne, itirazın iptaline, davalının % 40 oranında icra inkar tazminatına mahkum edilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 625.00.-TL. duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 19.11.2009 gününde oybirliğiyle karar verildi.
