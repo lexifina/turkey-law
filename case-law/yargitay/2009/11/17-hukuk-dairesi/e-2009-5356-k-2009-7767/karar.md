@@ -1,0 +1,23 @@
+(Kapatılan)17. Hukuk Dairesi 2009/5356 E. , 2009/7767 K.
+
+"İçtihat Metni"...
+-Y A R G I T A Y İ L A M I –
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR :1-... 2-...
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün, süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili dava dilekçesinde, müvekkili şirkete kasko sigortalı araçta meydana gelen 9.191 YTL hasar bedelinin sigortalıya ödendiğini belirterek, davalı tarafın kusur oranına isabet eden 6.893.25 YTL'nin, ödeme tarihinden işleyecek reeskont faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
+Davalı ... vekili davanın reddini istemiş; davalı ... duruşmalara katılmadığı gibi davaya yazılı olarak cevap vermemiştir.
+Mahkemece, davanın kısmen kabulü ile 6.847,50YTL tazminatın, ödeme tarihinden işleyecek reeskont faizi ile davalılardan tahsiline karar verilmiş; hüküm, davalılar vekili olduğunu bildiren Avukat ... tarafından temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalılar vekilinin yerinde görülmeyen
+../...
+
+-2-
+2009/5386
+2009/7767
+tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 277.76 TL kalan onama harcının temyiz eden davalılardan alınmasına 19.11.2009 gününde oybirliğiyle karar verildi.
+
+...
