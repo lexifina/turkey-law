@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/6235 E. , 2009/8048 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 109 ada 1 parsel sayılı 1125,10 metrekare yüzölçümündeki taşınmaz irsen intikal, satış ve kazandırıcı zamanaşımı zilyedliği, 109 ada 3 parsel sayılı 189,05 metrekare yüzölçümündeki taşınmaz satış ve kazandırıcı zamanaşımı zilyedliği, 131 ada 6 parsel sayılı 14957,72 metrekare yüzölçümündeki taşınmaz vergi kaydı, satış, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyedliği, 155 ada 1 parsel sayılı 71,89 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyedliği nedeni ile davalı ... adına, 109 ada 2 parsel sayılı 1069,68 metrekare yüzölçümündeki taşınmaz ise irsen intikal, satış ve kazandırıcı zamanaşımı zilyedliği nedeni ile davalı ... adına tespit edilmiştir. Davacı ..., yasal süresi içerisinde irsen intikal, taksim ve kazandırıcı zamanaşımı zilyedliğine dayanarak, çekişmeli taşınmazların miras payı oranında adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların kadastro tespitlerinin iptali ile ... ... ... mirasçıları olan davacı ... ile davalılar ... ve Muaamer ... adlarına eşit paylarla tesciline karar verilmiş, hüküm davalılar ... ve Muaammer ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.11.2009 gününde oybirliği ile karar verildi.
