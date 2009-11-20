@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/6778 E. , 2009/8053 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 185 ada 27 ve 28 parsel sayılı taşınmazlar Sulh Hukuk Mahkemesinde dava konusu olduklarından söz edilerek yüzölçümü ve ... haneleri açık bırakılmak suretiyle tesbit edilmiş ve kadastro Mahkemesine gönderilmiştir. Davacı ... tarafından davalı ... aleyhine Sulh Hukuk Mahkemesinde açılan elatmanın önlenmesi davası, çekişmeli taşınmaz hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Yargılama aşamasında Hazine kanuni hasım olduğu iddiası ile davaya katılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyaları birleştirilerek yapılan yargılama sonunda davanın kabulüne, çekişmeli 185 ada 27 parsel sayılı taşınmazın 13067,875 metrekare yüzölçümü ile davacı ... adına, çekişmeli 185 ada 28 parsel sayılı taşınmazın 22138,204 metrekare yüzölçümü ile davalı ... adına tesciline, çekişmeli taşınmazlar arasındaki sınırın fen bilirkişilerinin ....01.2009 tarihli raporlarında “kadastro anında ölçülen sınır” denilerek siyah renkle gösterilen sınır olarak tespitine, davalının, fen bilirkişileri raporunda kırmızı renkle gösterilen ... duvar ile siyah renk ile gösterilen sınır arasındaki 32,86 metrekarelik taşınmaza yönelik müdahalesinin önlenmesine karar verilmiş; hüküm, müdahil Hazine vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.11.2009 gününde oybirliği ile karar verildi.
