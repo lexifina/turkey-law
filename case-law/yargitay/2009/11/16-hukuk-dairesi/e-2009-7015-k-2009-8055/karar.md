@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7015 E. , 2009/8055 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 1071 ada 16 parsel sayılı 8534,33 metrekare yüzölçümündeki taşınmaz vergi kaydı, bağış ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalılar ... ve müşterekleri adına eşit paylarla tespit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+Mahkemece, çekişmeli 1071 ada 16 parsel sayılı taşınmazın 15.000 metrekaresinin vergi kaydı kapsamında kaldığı, 81157,17 metrekarelik bölümünün ise kazandırıcı zamanaşımı zilyetliği yoluyla edinildiği kabul edilmek suretiyle hüküm kurulmuş ise de; verilen karar dosya kapsamı ile uygun düşmemektedir. Çekişmeli 1071 ada 16 parsel sayılı taşınmazın 8534,33 metrekare olan yüzölçümü yanlışlıkla 96157,17 metrekare olarak yazılarak tesciline karar verilmiştir. Kadastro hakimi infazda tereddüt yaratmayacak şekilde doğru sicil oluşturmakla yükümlüdür. Mahkemece, dava konusu olmayan 1071 ada 15 parsel sayılı taşınmazın yüzölçümü olan 96157,17 metrekare esas alınmak suretiyle 1071 ada 16 parsel sayılı taşınmazın tespit gibi tesciline karar verilerek infazda tereddüt oluşturulması isabetsiz, davacı Hazine vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulüyle hükmün BOZULMASINA, 20.11.2009 gününde oybirliğiyle karar verildi.
