@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2009/1547 E. , 2009/11054 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, davalı ... tarafından müvekkili aleyhine icra takibi yapıldığını, takibe dayanak senetten dolayı davacının bir borcu bulunmadığını, davalı ...’nun zorla müvekkiline 5.000.-YTL.ve 2.150.-YTL.bedelli iki adet senet imzalattığını, davalılarla müvekkili arasında hiçbir alışveriş olmadığını, davalı ...’un kötü niyetli olarak müvekkilinin iradesi fesada uğratılarak elde edilen senede dayanarak icra takibi başlattığını iddia ederek müvekkilinin borçlu olmadığının tespiti ile davalıların tazminata mahkum edilmelerini talep ve dava etmiştir.
+Davalı ... vekili cevabında, davaya konu senedin müvekkiline ciro yolu ile geçtiğini, iyiniyetli hamil olduğunu, senet keşidecisinin lehdar ile arasındaki ilişkiler sebebiyle ileri sürebileceği def’ileri iyiniyetli hamile karşı ileri sürülemeyeceğini savunarak davanın reddi ile lehlerine tazminata hükmolunmasını istemiştir.
+Davalı ..., davacıdan araba alıp, kendisine toplam 7.150.00.-YTL.ödediğini, daha sonra davacının aracın devrini vermekten vazgeçtiğini, 2.150.00.-YTL.sini iade edip, bakiye 5.000.00.-YTL.için takibe konu senedi verdiğini, diğer davalı ile yaptığı alışveriş nedeniyle senedi davalı ...’a verdiğini savunarak davanın reddini istemiştir.
+Mahkemece davacının iddiasını yazılı delille kanıtlayamadığı, hatırlatılan yemin teklif hakkını da davacı tarafın kullanmadığı, alınan ve uygulanan ihtiyati tedbir kararı ile davalının alacağının tahsilinin geciktirilmesi nedeniyle davalı lehine tazminata hükmedilmesi gerektiği gerekçesi ile davanın reddine, asıl alacak üzerinden hesaplanan 2.000.00.-YTL. tazminatın davacıdan alınarak davalıya verilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 23.11.2009 gününde oybirliğiyle karar verildi.
