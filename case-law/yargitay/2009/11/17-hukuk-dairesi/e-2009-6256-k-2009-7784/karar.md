@@ -1,0 +1,19 @@
+(Kapatılan)17. Hukuk Dairesi 2009/6256 E. , 2009/7784 K.
+
+"İçtihat Metni"...
+
+-Y A R G I T A Y İ L A M I –
+
+MAHKEMESİ : İzmir Asliye 8. Hukuk Mahkemesi
+DAVALILAR : 1)...
+2)...
+3)...
+BİRLEŞEN DAVA :
+MAHKEMESİ :İzmir 6.Asliye Hukuk Mahkemesi
+TARİH :2007/338
+DAVALILAR :1)...
+2)...
+
+-K A R A R-
+
+Dava konusu işletmenin davalılar ...,... ’a devrine ilişkin olarak devir tarihini de gösteren tüm belgelerin bulundukları yerlerden celbi ile dosya arasına konulması ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 23/11/2009 tarihinde oybirliği ile karar verildi.
