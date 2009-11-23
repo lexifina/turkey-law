@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/14861 E. , 2009/17337 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, Eskidere Köyü 101 ada 76 parsel sayılı 5032,61 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kabulüne, 101 ada 76 parsel sayılı taşınmazın orman niteliği ile Hazine adına tesciline, tespit maliki ölü olup davaya dahil edilen mirasçıları davanın açılmasına sebebiyet vermediklerinden hak ve nesafet kuralları dikkate alınarak yargılama giderlerinin davacı üzerinde bırakılmasına karar verilmiş, hüküm davacı ... Yönetimi tarafından yargılama giderlerine yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; davacı ... Yönetiminin davasının kabulü ile çekişmeli 101 ada 76 parsel sayılı taşınmazın orman vasfı ile Hazine adına tesciline karar verildiği halde yargılama giderlerinin davacı üzerinde bırakılmasına karar verilmiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasının 5. bendinin tamamen kaldırılarak; bunun yerine, “davacı ... Yönetimi tarafından yapılan 285,40.- TL. yargılama giderinin davalılardan tahsili ile davacı ... Yönetimine verilmesine” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 23/11/2009 günü oybirliği ile karar verildi.
