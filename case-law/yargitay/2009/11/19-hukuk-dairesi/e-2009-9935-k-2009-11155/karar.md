@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2009/9935 E. , 2009/11155 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı dava dilekçesinin yetki yönünden reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereğI konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, müvekkilinin yetkili hamili olduğu 15.02.2009 keşide tarihli çeki tahsil için davalı banka şubesine ibraz ettiğini, ancak davalı bankaca aynı çekin bir başka şahıs tarafından tahsil edildiği, hangi çekin sahte olduğunun tespiti için çekin aslının teslim edilmesi gerektiğinin belirtilip müvekkiline çekin fotokopisinin verildiğini, müvekkilinin daha sonra bankaya gittiğinde gerçek çekin müvekkilinin ibraz ettiği çek olduğunun tespit edildiğini, yanlışlıkla ödeme yapılan şahıstan paranın geri alındıktan sonra müvekkiline çek bedelinin ödeneceğinin bildirildiğini, bu cevap üzerine çekin tahsili için takibe geçildiğini, davalının itirazı sonucu takibin durduğunu belirterek itirazın iptali ile % 40 tazminata hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, HUMK.’nun 17. maddesi uyarınca davaya bakma yetkisinin İstanbul Mahkemesine ait olduğunu, ayrıca davanın esastanda haksız olduğunu öne sürerek reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda dava ve takip dayanağı çekin davalı bankanın Maslak/ İstanbul Şubesine ait olması nedeni ile HUMK.’nun 17. maddesi uyarınca dava dilekçesinin yetki yönünden reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+HUMK.’nun 17. maddesi “Hakiki veya hükmi bir şahsın muhtelif mahallerde şubeleri bulunduğu takdirde o şubenin muamelesinden dolayı iflas davası müstesna olmak üzere o şubenin bulunduğu mahalde dahi dava ikame olunabilir.” hükmünü içermektedir.
+Dava konusu çekin keşide yeri ve muhatap banka şubesi İstanbul olmasına rağmen, çek tahsil için davalı bankanın ... Şubesine ibraz edilmiştir. Başka bir anlatımla çekle ilgili işlemin yapıldığı yer ...’dir. Hal böyle olunca mahkemece HUMK.'nun 17. maddesi uyarınca ... Mahkemeleri’nir de davaya bakma yetkisi olduğu gözetilmeden aksi düşüncelerle yazılı şekilde hüküm kurulmasında isabet görülmemiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 24.11.2009 gününde oybirliğiyle karar verildi.
