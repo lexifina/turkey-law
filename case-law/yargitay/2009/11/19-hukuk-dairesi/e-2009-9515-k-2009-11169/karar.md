@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2009/9515 E. , 2009/11169 K.
+
+"İçtihat Metni"Davacı-davalı 1-Yapı ve Kredi Bankası A.Ş. vek. Av. ... 2-... Yapısal Araştırma Merkezi İnş. San. Ltd. Şti. vek. Av. ... ile davalı- davacı ... arasında görülen dava hakkında Kadıköy 2. Asliye Ticaret Mahkemesinden verilen 31.10.2007 gün ve 417-738 sayılı hükmün bozulmasına ilişkin Dairemizin 13.05.2009 gün ve 8056-4451 sayılı ilamına karşı davacı- davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Taraflar arasındaki kredi kartı taahhütnamesinden kaynaklanan 6.587.32 YTL’ye ilişkin karşılıklı itirazın iptali- menfi tespit davasının yapılan yargılaması sonunda, mahkemece 31.10.2007 gününde borçlunun itirazının iptali ile takibin 4.386.03 YTL üzerinden devamına, menfi tespit davasının reddine karar verilmiştir.
+HUMK.nun değişik 440/III-1.maddesindeki karar düzeltme ile ilgili parasal sınır 21.7.2004 tarih, 25529 Sayılı Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile 7.090.00.-YTL.ye çıkarılmıştır. Buna göre 7.090.00.-YTL.den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. HUMK.nun 427.maddesinin 5.fıkrasına göre 7.090.00.-YTL.lık karar düzeltme sınırının belirlenmesinde bu maddenin 4.fıkrası hükmü uygulanmak gerekir. Bu nedenlerle davacı- birleşen dosyada davalı vekilinin bozma ilamı ile ilgili karar düzeltme isteminin reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 24.11.2009 gününde oybirliğiyle karar verildi.
