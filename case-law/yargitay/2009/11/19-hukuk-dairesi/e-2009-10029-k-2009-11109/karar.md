@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2009/10029 E. , 2009/11109 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki ihtiyati hacze itirazın incelenmesi sonunda ilamda yazılı nedenlerden dolayı dava dilekçesinin reddine yönelik olarak verilen kararın süresi içinde ihtiyati haciz isteyen vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+İhtiyati haciz isteyen vekili, müvekkilinin borçlusu ... Kimya Dış Ticaret Ltd.şti. tarafından müvekkiline ciro edilen senette İş Bankasının avalist olduğunu, ... Beyaz Eşya A.Ş’nin de asıl borçlu olduğunu belirterek ihtiyati haciz isteminde bulunmuş, talep uygun görülerek mahkemece ihtiyati haciz kararı verilmiştir.
+İhtiyati hacze itiraz eden İş Bankası vekili, poliçenin ödenmemesi konusunda ihtiyati tedbir kararı bulunduğunu, tedbir kararına aykırı olarak poliçe bedelini ödemesinin suç oluşturduğunu, Denizbank’ın tedbir kararına yaptığı itirazın reddedildiğini, ... Beyaz Eşya San. ve Tic.A.Ş’nin açtığı menfi tespit davasında poliçe bedelinin Vakıflar Bankasına depo edilmesi nedeniyle poliçenin bedelsiz kaldığını belirterek ihtiyati haczin kaldırılmasını talep etmiştir.
+İhtiyati haciz kararına itiraz eden ... Beyaz Eşya A.Ş vekili açılan menfi tespit davasının tarafının Denizbank A.Ş olduğunu, bu konuda poliçe bedelinin tamamının depo edilerek tedbir kararı verildiğini belirterek, ihtiyati haczin kaldırılmasını talep etmiştir.
+Mahkemece, poliçe keşidecisinin Denizbank A.Ş’ye menfi tespit davası açtığı, bu nedenle itirazın davanın açıldığı mahkemece değerlendirilmesi gerektiği belirtilerek dosyanın İstanbul 13.Asliye Ticaret Mahkemesine gönderilmesine karar verilmiş, hüküm ihtiyati haciz isteyen vekili tarafından temyiz edilmiştir.
+İcra ve İflâs Kanunu'nun 265,I hükmü uyarınca, “Borçlu kendisi dinlenmeden verilen ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi halde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir.” Anılan kanun hükmündeki mahkeme ihtiyati haciz kararını veren mahkeme olup, menfi tespit davasına bakan mahkemenin alacağın esasını inceleyen mahkeme olarak nitelendirilmesi suretiyle yazılı şekilde görevsizlik kararı verilmesi usul ve yasaya aykırıdır.
+SONUÇ :Yukarıda açıklanan nedenle ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek hâlinde iadesine, 24.11.2009 gününde oybirliğiyle karar verildi.
