@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/7939 E. , 2009/13821 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Hakem Sıfatıyla)
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, davalının kendilerine ait sulama kanallarından elektrikli su pompası ile temin ettiği suyu saat ücreti karşılığı çiftçilere satmasından kaynaklanan sulama ücretini 2000 yılından beri ödemediğini,alacağın tahsili amacıyla yaptıkları takibe de davalının itiraz ettiğini ileri sürerek,takibe vaki itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davaya 3533 sayılı yasa gereği hakem sıfatı ile bakılıp davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Kural olarak 3533 sayılı yasa hükümlerine göre verilen hakem kararları itirazı kabil olup, itiraz üzerine verilen kararlarda kesindir. Ancak hakemin yetki ve görevi dışında vermiş olduğu kararlar, kamu düzenini ihlal edecek mahiyette ise bu hususlar temyiz edilebileceği gibi, Yargıtay’ ca da resen gözetilmelidir. Somut uyuşmazlıkta böyle bir yetki aşımı olup olmadığının incelenmesi gerekir. 3533 sayılı Mecburi Tahkim Kanunun 1. maddesi gereğince umumi, mülhak ve hususi bütçelerle idare edilen daireler ve belediyelerle sermayesinin tamamı devlete veya belediyeye veya hususi idarelere ait olan daire ve müesseseler arasında çıkan ihtilaflardan Adliye Mahkemelerinin Vazifesi dahilinde bulunanlar 3533 sayılı Mecburi Tahkim Kanununda yazılı 2009/7939-13821
+tahkim usulüne göre halledilir. Bu uyuşmazlığa 3533 sayılı yasa hükümlerine göre bakılabilmesi için davanın her iki tarafının da yasanın 1. maddesinde sayılan kamu kurumundan olması gerekir.(HGK 19.9.1995 gün, 1995/6841-7614)
+Taraflardan birisi yasada belirtilen kamu kuruluş değilse, davaya mecburi Hakem Sıfatı ile bakılamaz. Davacı ...; özel hukuk hükümlerine göre yönetilen tüzel kişiliğini haiz bir kuruluştur. Bu nedenle, davacının 3533 sayılı yasada belirtilen ve zorunlu tahkime tabi kuruluşlardan sayılmayacağı anlaşıldığından taraflar arasındaki uyuşmazlığın genel hükümlere göre mahkemelerce incelenip sonuçlandırılması gerekir. Göreve ilişkin konularda usuli müktesep hak kuralının uygulanmayacağı gözetildiğinde davaya mecburi hakem sıfatı ile yetki aşımı yapılarak karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre, bu aşamada davacının diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda 1. bentte gösterilen nedenlerle hükmün BOZULMASINA, 2.bentte gösterilen nedenlerle davacının diğer temyiz itirazlarının incelenmesine gerek olmadığına,peşin alınan harcın istek halinde iadesine, 25.11.2009 gününde oybirliğiyle karar verildi.
