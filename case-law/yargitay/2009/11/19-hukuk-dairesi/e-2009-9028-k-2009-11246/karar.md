@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2009/9028 E. , 2009/11246 K.
+
+"İçtihat Metni"Davacı ... Dağ. San. Tic. A.Ş. vek. Av. ... ile davalı ... Bilgisayar ve Ölçüm Sist. A.Ş. vek. Av. ... aralarındaki davası hakkında İstanbul 1. Asliye Ticaret Mahkemesinden verilen 03/10/2005 gün ve 1999/536-2005/566 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Dairemizin 09.04.2009 tarihli geri çevirme kararında heyetçe incelenmesine gerek görülen 18.12.1997 keşide tarihli 371.000.000.000 TL bedelli çek ile aynı keşide tarihli 408.777.149.549 TL bedelli çekin arkalı önlü onaylı fotokopilerinin ve İstanbul 1. İcra Müdürlüğü’nün 1997/9973 sayılı takip dosyasının tamamı ile yine İstanbul 1. İcra Müdürlüğü’nün 1997/10036 sayılı takip dosyasının takip talebini içeren kısmının aslının veya onaylı fotokopilerinin birlikte gönderilmesi için dosyanın mahkemesine geri çevrilmesine karar verilmiş, mahkemece yalnızca İstanbul 1. İcra Müdürlüğü’nün 1997/9973 sayılı takip dosyası dosya ile birlikte gönderilmiş, geri çevirme kararında belirtilen diğer hususlar yerine getirilmemiştir.
+Bu durumda mahkemece önceki geri çevirme kararımızın gereğinin yerine getirilmesi konusunda titizlik gösterilmesi, Yargıtay kararlarının gereği gibi yerine getirilmemesi halinde ilgililer hakkında yasal işlem yapılacağının bilinmesi ve ilk geri çevirme kararında istenen çeklerin asılları veya onaylı örneklerinin ve İstanbul 1. İcra Müdürlüğünün 1997/10036 sayılı takip dosyasının takip tarihini içeren kısmının aslının veya onaylı örneklerinin eklenerek birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 25.11.2009 gününde oybirliğiyle karar verildi.
