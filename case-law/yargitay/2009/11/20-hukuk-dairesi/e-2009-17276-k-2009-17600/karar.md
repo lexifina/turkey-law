@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/17276 E. , 2009/17600 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu kaydının iptali ve tescili, el atmanın önlenmesi ve tapudaki şerhin silinmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Hazine, 03.03.2008 tarihli dilekçesiyle Ekincik köyü ... mevkii 29 sayılı parselin 193,85 m2 yüzölçümündeki bölümünün kesinleşmiş orman kadastro sınırları içindeyken yine kesinleşmiş 2/B madde uygulamasıyla Hazine adına orman sınırları dışına çıkarıldığını, tapu kaydının iptalini ve Hazine adına tapuya tescilini istemiştir. mahkemece dava edilen bölümün değeri nedeniyle davada Sulh Hukuk Mahkemesinin görevli olduğu gerekçesiyle görevsizliğe ve karar kesinleştiğinde istek halinde dosyanın görevli Sulh Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosu sınırları içinde kalan tapu kaydının iptal ve tesciline, el atmanın önlenmesine, tapudaki davalılar yararına olun şerhlerin silinmesine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 11 Numaralı orman tahdit komisyonunca 1942 yılında 3116 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman kadastrosu ve 1993 yılında 3302 Sayılı Yasa hükümlerine göre yapılıp 10.11.1993 tarihinde ilan edilerek 11.05.1994 tarihinde kesinleşen, aplikasyon ile daha önce sınırlaması yapılmamış ormanlarda 4785 Sayılı Yasa hükümleri gözetilerek orman kadastrosu ve 2/B madde uygulaması vardır. 1980 yılında 1744 sayılı yasa hükümlerine göre yapılan aplikasyon ve 6831 Sayılı Yasanın 2. madde uygulaması bitirilememiştir.
+İncelenen dosya kapsamına kararın dayandığı gerekçeye ve yapılan keşifte alınan yerel bilirkişi beyanı ile Ekincik köyü 212 sayılı parselin çekişmeli 193,85 m2 bölümünün değerine göre, H.Y.U.Y nın 8. maddesi gereğince davaya bakmaya Sulh Hukuk Mahkemesinin görevli olduğu belirlenerek görevsizliğe karar verilmesinde isabetsizlik bulunmadığına göre, Hazinenin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 25.11.2009 günü oybirliği ile karar verildi.
