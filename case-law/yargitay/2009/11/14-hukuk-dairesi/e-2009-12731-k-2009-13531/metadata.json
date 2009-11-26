@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "14. Hukuk Dairesi",
+  "chamber_as_listed": "14. Hukuk Dairesi",
+  "esas_no": "2009/12731",
+  "karar_no": "2009/13531",
+  "decision_date": "2009-11-26",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=850501900",
+  "source_id": "850501900",
+  "source_sha256": "9f8e1959cef651ddda364f729803e4d668c9255dec6780f3d909ef3050d251f8",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:850501900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
