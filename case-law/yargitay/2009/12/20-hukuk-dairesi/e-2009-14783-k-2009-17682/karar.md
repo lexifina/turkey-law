@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/14783 E. , 2009/17682 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında Paşalar Köyü 154 ada 1 parsel sayılı 1458 hektar 4562,55 m2 yüzölçümlü taşınmaz, orman niteliğiyle Hazine adına tespit edilmiştir. Davacı, üç parça taşınmazının orman parseli içinde tespit edildiğini belirterek zilyetlik iddiasıyla dava açmıştır. Mahkemece, davanın reddi ile dava konusu taşınmazın tespit gibi tesciline karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne gore orman sınırlandırması yapılmış, taşınmaz orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve eski tarihli harita ve fotoğrafların uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporuyla çekişmeli parselin öncesi itibariyle orman olduğu, 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4/3 maddesi hükmüne göre yapılan orman kadastrosunda da orman sınırları içinde bırakıldığı ve davacı yaranına kazandırıcı zamanaşımı zilyetliği ile kazanma koşullarının oluşmadığ belirlenerek davanın reddi yolunda hüküm kurulmasında isabetsizlik yoktur. Ancak; tutanak aslının dosyaya getirtilmesi ve Kadastro Mahkemesinin doğru sicil oluşturma görevi gereğince, taşınmazın tesbit gibi orman niteliğiyle Hazine adına tapuya tesciline karar verilmesi gerekirken, kadastro tesbit tutanağı aslı getirtilmeden hüküm kurulması doğru değilse de, çekişmeli parselin kadastro tesbit tutanağı aslının davalı olarak Mahkemenin 2007/20 Esasına kayıtlı dava dosyasına gönderildiği anlaşıldığından, bu husus bozma nedeni yapılmamış, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasına, “Kararın kesinleşmesinden sonra dosyanın, çekişmeli 154 ada 1 sayılı parselle ilgili Mahkemenin 2007/20 esasında kayıtlı dava dosyası içine konulmasına” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 01.12.2009 günü oybirliğiyle karar verildi.
