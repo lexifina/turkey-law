@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "18. Hukuk Dairesi",
+  "chamber_as_listed": "18. Hukuk Dairesi",
+  "esas_no": "2009/7835",
+  "karar_no": "2009/11068",
+  "decision_date": "2009-12-01",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=873996500",
+  "source_id": "873996500",
+  "source_sha256": "f2f360c8d22d1d80bab77051a7b255e02f61822c0be0a6b0a0806b3ea2c5da8b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:873996500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
