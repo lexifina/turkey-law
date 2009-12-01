@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7175 E. , 2009/8187 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 1028 ada 3, 1096 ada 6, 1102 ada 2 parsel sayılı 31685.20, 9943.06 ve 10000.63 metrekare yüzölçümündeki taşınmazlardan 1028 ada 3 parsel sayılı taşınmaz tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle, 1096 ada 6 ve 1102 ada 2 parsel sayılı taşınmazlar ise kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adına tesbit edilmiştir. Davacı Hazine temsilcisi, yasal süresi içinde 1028 ada 3 parsel sayılı taşınmaz yönünden tapu kaydına, 1096 ada 6 ve 1102 ada 2 parsel sayılı taşınmazlar yönünden devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 1028 ada 3, 1096 ada 6, 1102 ada 2 parsel sayılı taşınmazların davalılar adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 1.12.2009 gününde oybirliği ile karar verildi.
