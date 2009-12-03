@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/2111 E. , 2009/5576 K.
+
+"İçtihat Metni"
+Dava konusu 142 ada 66 parsel sayılı taşınmazın tespitine esas alınanan ve davalı tarafında dayanağı olan Haziran 1927 tarih 29 nolu tapu kaydının dava konusu taşınmazdan başka ayrıca aynı ada 61, 62, 63, 64, 65, 67 ve 68 parsel sayılı taşınmazlara da uygulandığı anlaşıldığından, söz konusu taşınmazların tespit tutanak örnekleri ile varsa dayanakları kayıtların, davalı iseler dava dosyalarının getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmemeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 03.12.2009 gününde oybirliği ile karar verildi.
