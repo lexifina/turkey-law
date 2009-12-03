@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/12052 E. , 2009/11120 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde çatı yapım giderinden payına düşen 1.750 TL.nin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, anataşınmazın ortak yerlerinden olan terastan sızan suların davacının bağımsız bölümüne verdiği zararın giderilmesi için yaptırdığı çatının bedelinin arsa payı oranında davalıdan tahsilini istemiş, mahkemece davanın kabulüne karar verilmiştir.
+634 sayılı Kat Mülkiyeti Yasasının 19.maddesinin ikinci fıkrası hükmüne göre kat maliklerinden biri bütün kat maliklerinin beşte dördünün rızası olmadıkça anataşınmazın ortak yerlerinde inşaat, onarım, tesis ve değişiklikler yapamaz. Dosya içindeki bilgi ve belgelerden, anataşınmazın onaylı projesinde anayapının üstünün çatısız açık teras olduğu anlaşılmaktadır. Kat Mülkiyeti Yasasının 19.maddesinin birinci fıkrası hükmüne göre kat maliklerinden her biri anataşınmazın mimari durumunu titizlikle korumakla yükümlü olduğu gibi, yukarıda değinilen ikinci fıkra uyarınca da kat malikinin bütün kat maliklerinin beşte dördünün rızası olmadıkça ortak yerlerde değişiklik yapamayacağı cihetle; davacının, anılan yasa maddesinin buyurucu hükmüne aykırı olarak ortak terasın üstüne yaptırdığı çatının giderlerini diğer kat maliklerinden isteme hakkı yoktur. Bu durumda mahkemece, yasal dayanaktan yoksun olan davacının isteminin reddi gerekirken davanın kabulü yolunda hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 03.12.2009 gününde oybirliğiyle karar verildi.
