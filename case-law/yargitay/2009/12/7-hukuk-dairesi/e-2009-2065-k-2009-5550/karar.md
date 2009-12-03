@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/2065 E. , 2009/5550 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Yerel mahkemece oluşturulan karar tarihine göre HUMK.un 3156 sayılı Kanunla değişik 432/1. maddesi hükmünce temyiz yoluna başvurma süresi 15 gündür. Hükmü temyiz eden davalı hazine temsilcisine hükmün tebliğ edildiği, 18.04.2008 günü ile temyiz dilekçesinin mahkemeye verildiği, 05.06.2008 günü arasında yasada öngörülen 15 günlük süre geçmiştir. Bu itibarla davalı hazinenin, HUMK.un 432/4. bendine göre temyiz isteminin mahkemece süre yönünden reddine karar verilmesinde bir isabetsizlik bulunmamaktadır. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 03.12.2009 gününde oybirliği ile karar verildi.
