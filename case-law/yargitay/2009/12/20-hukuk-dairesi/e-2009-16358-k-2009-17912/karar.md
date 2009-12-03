@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/16358 E. , 2009/17912 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 140 ada 9 parsel sayılı 5967,76 m2 yüzölçümündeki taşınmaz, tarla niteliğiyle belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazın orman olduğu iddiasıyla dava açmış, müdahil ... taşınmazın kendisine ait olduğu iddiasıyla davaya katılmıştır. Mahkemece, Orman Yönetiminin davasının kabulüne, müdahilin davasının reddine ve dava konusu parselin 144 ada 1 nolu orman parseli ile birleştirilerek orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1941 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 22.07.1980 tarihinde kesinleşen aplikasyon ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi tarafından 4785 Sayılı Yasanın yürürlüğe girmesinden önce 1941 yılında 3116 Sayılı Yasaya göre yapılarak kesinleşen orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın kısmen orman tahdidi içinde kısmen orman tahdidi dışında kaldığı, orman tahdidi dışında kalan bölümünün de eylemli nitelikte orman olduğu gözönünde bulundurularak Orman Yönetiminin davasının kabulüne karar verilmesine ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 03/12/2009 gününde oybirliği ile karar verildi.
