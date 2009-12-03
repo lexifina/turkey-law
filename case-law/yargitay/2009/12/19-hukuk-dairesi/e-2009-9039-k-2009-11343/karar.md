@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2009/9039 E. , 2009/11343 K.
+
+"İçtihat Metni"
+Davacı ... Teks. San. ve Tic.A.Ş. Vek.Av.... tarafından hasımsız olarak açılan iflasın ertelenmesi ile müdahiller: 1- ... Tekstil Konf. San.ve Tic.Ltd.Şti. vek.Av.... ... 2-Burgaz Bursa Şehiriçi Doğalgaz Dağ. Tic.ve Taah.A.Ş. vek.Av.... 3- ... S.A. Vek.Av.... 4-Akbank T.A.Ş. vek.Av.... 5-Yapı ve Kredi Bankası A.Ş. Vek.Av. ... 6- ... Kimya San. ve Tic.Ltd.Şti. Vek.Av.... 7- ...Teks.San.Tic.Ltd.Şti. 8- ... Teks. .San. Tic.Ltd.Şti. 9-... San. Tic.Ltd.Şti. 10- ... Tekstil San. Tic.Ltd.Şti. vek.Av.... 11- ... Teks. ...San. Ve Tic.Ltd.Şti. vek.Av.... 12-Şeker Finansal Kiralama A.Ş. vek.Av.... 13- ... Tekstil San.ve Tic.A.Ş. vek.Av.... 14-Tekstil Bankası A.Ş. vek.Av. ... 15- ... Tekstil San. ve Tic.Ltd.Şti. vek.Av.... 16- ... Petrol Turizm Tic.A.Ş. vek.Av.... 17- ...Tekstil Kimya Ltd.Şti. vek.Av.... 18-... Güç Sistemleri San. ve Tic.A.Ş. vek.Av.... 19- ... Tekstil San. Tic.Ltd.Şti. vek.Av.... 20-Vakıf Finansal Kiralama A.Ş. vek.Av.... 21- ... Genel Endüstri San. ve Tic.A.Ş. vek.Av.... 22- ... Kimyevi Maddaler A.Ş. vek.Av.... 23- ... A.Ş. vek.Av.... arasında görülen dava hakkında İstanbul 10.Asliye Ticaret Mahkemesinden verilen 26.12.2008 gün ve 572-737 sayılı hükmün onanmasına ilişkin Dairemizin 18.6.2009 gün ve 5257-5940 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, takdiren 170.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 3.12.2009 gününde oybirliğiyle karar verildi.
+
+...
