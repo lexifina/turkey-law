@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/4240 E. , 2009/5630 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi. Dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Kadastro sırasında dava konusu 105 ada 52 parsel sayılı taşınmaz, kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar adına tespit edilmiştir. Davacı hazine, hak kazanma koşullarının gerçekleşmediğini ileri sürerek dava açmıştır. Mahkemece davanın reddine, taşınmazın davalılar adına tapuya tesciline karar verilmiş; hüküm, davacı hazine tarafından temyiz edilmiştir.
+Dava konusu 105 ada 52 parsel sayılı taşınmaz üzerinde davalı taraf yararına 3402 Sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece toplanan ve doğru olarak değerlendirilen delillerle saptanmıştır. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Harçlar Kanununun l3/j maddesi hükmünce hazineden ilam harcı alınmasına yer olmadığına, 04.12.2009 gününde oybirliğiyle karar verildi.
