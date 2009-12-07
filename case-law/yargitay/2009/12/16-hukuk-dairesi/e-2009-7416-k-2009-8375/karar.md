@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7416 E. , 2009/8375 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- T.Sani 90 tarih 1/9- 22, 244-250, 252, 253, 257 ve 286 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin tüm oluşum belgeleri ve varsa haritaları ile birlikte dairesinden getirtilerek dosyasına konulması,
+2- Hazinenin dayanağını oluşturan 8.11.1963 tarih ve 416 sıra numaralı tapu kaydı ile belirtmelik tutanağında uygulanan T.sani 90 tarih 1/9-22, 244-250, 252, 253, 257 ve 286 sıra numaralı tapu kayıtlarının kadastro tespiti sırasında revizyon görüp görmediği araştırılarak varsa revizyon gördüğü taşınmazların kadastro tespit tutanaklarının onaylı örneklerinin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, dava sonucu kesinleşmiş ise kesinleşme şerhini içerir ilam örneklerinin, her iki tapu kaydının uygulandığı taşınmazları ve komşu taşınmazlarını birlikte gösteren geniş sınırlı birleşik kadastro pafta örneği ile her iki tapu kaydının uygulandığı taşınmazlar bir bütün olarak kabul edildiğinde bu taşınmazları dıştan çevreleyen tüm komşu taşınmazlara ait onaylı tutanak örnekleri ve varsa kadastro tespitlerinin dayanağını oluşturan kayıtlar getirtilerek dosyasına konulması,
+3- Fen bilirkişi rapor ve krokisine göre davacı Hazinenin dayanağını oluşturan 08.11.1963 tarih 416 sıra numaralı tapu kaydı kapsamında kalan ve krokisinde P.120 olarak etrafı kırmızı kalem ile çevrili bölüm içinde gösterilen tüm parseller ile bu parselleri dıştan çevreleyen tüm taşınmazlara ait onaylı tutanak örnekleri ile varsa dayanak kayıtlarının, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosyasına konulması,
+4- Toprak Tevzi Komisyonunun 47 sayılı belirtmelik parselinden ifrazen oluşan 108 ila 138 sayılı parsellere ait dağıtım cetvelleri ile dağıtım haritasının ve oluşmuş ise tapu kayıtlarının dairesinden getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 07.12.2009 gününde oybirliğiyle karar verildi.
