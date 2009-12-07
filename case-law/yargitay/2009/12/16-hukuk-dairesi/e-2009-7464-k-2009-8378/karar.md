@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7464 E. , 2009/8378 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Ağostos 308 tarih ve 3/19-3, 4, ve 5 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin tüm oluşum belgeleri ve varsa haritalarının,
+2- Hazinenin dayanağının oluşturan 8.11.1963 tarih ve 402 sıra numaralı tapu kaydı ile belirtlmelik tutanağında uygulanan Ağustos 308 tarih 3/19-3, 4, ve 5 sıra numaralı tapu kayıtlarının kadastro tespiti sırasında revizyon görüp görmediği araştırılarak varsa revizyon gördüğü taşınmazların kadastro tespit tutanaklarının onaylı örneklerinin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, dava sonucu kesinleşmiş ise kesinleşme şerhini içerir ilam örneklerinin, her iki tapu kaydının uygulandığı taşınmazları ve komşu taşınmazlarını birlikte gösteren geniş sınırlı birleşik kadastro pafta örneği ile her iki tapu kaydının uygulandığı taşınmazlar bir bütün olarak kabulü edildiğinde bu taşınmazları dıştan çevreleyen tüm komşu taşınmazlara ait onaylı tutanak örnekleri ve varsa kadastro tespitlerinin dayanağını oluşturan kayıtların,
+3- Dosyaya ibraz edilen fen bilirkişi rapor ve krokisinde komisyonun 83 sayılı parselinin kapsadığı alanda kaldığı belirlenen 1,2,3,4, ve 5 sayılı parseller ile 84 sayılı parselin kapsamında kalan 1, 2, 3, 4, ve 5 sayılı parsellerin ada numaraları tespit edilerek bu taşınmazların kadastro tespit tutanaklarının onaylı örnekleri ile varsa dayanaklarını oluşturan kayıtların; tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, hükmen kesinleşenler varsa kesinleşme şerhi içeren ilam örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 07.12.2009 gününde oybirliğiyle karar verildi.
