@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7469 E. , 2009/8383 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyaya ibraz edilen bilirkişi krokisine göre davacı Hazinenin dayanağını oluşturan 17.10.1963 tarih ve 124 sıra numaralı tapu kaydının kapsamında kaldığı kabul edilen 143 ada 2, 3, 4, 5; 157 ada 1 ila 22 ; 158 ada 1 ila 9 sayılı parseller ile bu taşınmazları dıştan çevreleyen tüm taşınmazlara ait onaylı tutanak örnekleri ile varsa tesisinden itibaren tüm tedavülleri ile birlikte dayanak belgelerin, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının onaylı örneklerinin getirtilerek dosyasına konulması,
+2- Kadastro tespiti sırasında uygulanan 23.5.2000 tarih 7 ( geldisi 29.12.1950 tarih 4 ) sıra numaralı ve belirtmelik tutanağında uygulanan 29.12.1950 tarih 3 sıra numaralı tapu kaydının tesisinden itibaren tüm tedavüllerinin oluşum belgeleri ve varsa haritası ile birlikte dairesinden getirtilerek dosyasına konulması,
+3-Davacı Hazinenin dayanağını oluşturan 17.10.1963 tarih 124 sıra numaralı tapu kaydı ile davalıların dayanağını oluşturan 23.5.2000 tarih 7 sıra numaralı tapu kaydı ile belirtmelik tutanağında uygulanan 29.12.1950 tarih 3 sıra numaralı tapu kayıtlarının uygulandıkları (revizyon gördükleri) tüm taşınmazlara ait onaylı tutanak örneklerinin, kadastro tespitleri kesinleşmiş ise tapu kayıtlarının ve her üç tapu kaydının uygulandığı taşınmazları ve komşu taşınmazlarını birlikte gösteren geniş sınırlı birleşik kadastro pafta örneği ile, tapu kayıtlarının uygulandığı taşınmazları bir bütün olarak kabul edildiğinde bu taşınmazları dıştan çevreleyen tüm komşu taşınmazlara ait onaylı tutanak örnekleri ve varsa dayanağını oluşturan kayıtlar getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 07.12.2009 gününde oybirliğiyle karar verildi.
