@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7417 E. , 2009/8376 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyaya ibraz edilen bilirkişi krokisine göre davacı Hazinenin dayanağını oluşturan 17.10.1963 tarih ve 132 sıra numaralı tapu kaydının kapsamında kaldığı belirtilen 139 ada 5, 9, 19 ila 30, 32 ila 42 sayılı parseller ile bu taşınmazları dıştan çevreleyen tüm taşınmazlara ait onaylı tutanak örnekleri ile, varsa tesisinden itibaren tüm tedavülleri ile birlikte dayanak belgelerin, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının onaylı örneklerinin getirtilmesi,
+2- Kadastro tespiti sırasında uygulanan 23.5.2000 tarih 7 (geldisi 29.12.1950 tarih 4) sıra numaralı ve belirtmelik tutanağında uygulanan 29.12.1950 tarih 3 sıra numaralı tapu kaydının tesisinden itibaren tüm tedavüllerinin oluşum belgeleri ve varsa haritası ile birlikte dairesinden getirtilmesi,
+3- Davacı Hazinenin dayanağını oluşturan 17.10.1963 tarih 132 sıra numaralı tapu kaydı ile davalıların dayanağını oluşturan 23.5.2000 tarih 7 sıra numaralı tapu kaydı ile belirtmelik tutanağında uygulanan 29.12.1950 tarih 3 sıra numaralı tapu kaydı ve tüm tedavüllerinin uygulandıkları (revizyon gördükleri) tüm taşınmazlara ait onaylı tutanak örneklerinin, kadastro tespitleri kesinleşmiş ise tapu kayıtlarının ve her üç tapu kaydının uygulandığı taşınmazları ve komşu taşınmazlarını birlikte gösteren geniş sınırlı birleşik kadastro pafta örneği ile tapu kayıtlarının uygulandığı taşınmazları bir bütün olarak kabül edildiğinde bu taşınmazları dıştan çevreleyen tüm komşu taşınmazlara ait onaylı tutanak örnekleri ve varsa dayanağını oluşturan kayıtların getirtilmesi,
+4- Aralık 1950 tarih ve 3 sıra numaralı tapu kaydının Toprak Tevzi çalışmaları sırasında uygulandığı taşınmazlara ait belirtmelik tutanakları ile tüm eklerinin onaylı örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 07.12.2009 gününde oybirliğiyle karar verildi.
