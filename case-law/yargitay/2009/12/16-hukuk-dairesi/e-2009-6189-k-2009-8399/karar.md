@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/6189 E. , 2009/8399 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Çekişmeli taşınmazların tespit dayanakları olan 11.04.1939 tarih 276, 11.04.1939 tarih 277, 11.04.1939 tarih 578, 01.10.2002 tarih 1, 01.10.2002 tarih 2, 01.10.2002 tarih 3, 03.06.2002 tarih 4, 03.06.2002 tarih 5, 03.06.2002 tarih 6 numaralı tapu kayıtlarının birbirini okuyacak şekilde tesisinden itibaren tüm tedavülleri ile varsa haritalarının ve Kadastro sırasında revizyon görüp görmediği, revizyon görmüş ise revizyon gördüğü parsellere ait tespitlerin kesinleşip kesinleşmediğinin araştırılarak revizyon gördükleri parsellere ait onaylı tutanak örneklerinin ve mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin celbi ile dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 07.12.2009 gününde oybirliğiyle karar verildi.
