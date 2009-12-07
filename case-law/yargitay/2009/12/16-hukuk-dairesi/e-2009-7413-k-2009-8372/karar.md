@@ -1,0 +1,12 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7413 E. , 2009/8372 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Toprak Tevzi Komisyonunun 10 numaralı parseline ve çekişmeli taşınmazların bulunduğu bölgeye ait olan davacı Hazinenin dayandığı 17.10.1963 tarih ve 135 sıra numaralı tapu kaydının dayanağı olan belirtmelik tutanakları ile tüm eklerinin, özellikle dağıtım haritalarının (uzman fen bilirkişiler raporuna göre Toprak Tevzi Komisyonunun (29/N) ve (29/O) numaralı paftalarının) onaylı örneklerinin,
+2- Kadastro tespiti sırasında çekişmeli taşınmazlara uygulanan ve davalıların dayanağını oluşturan 07.03.1951 tarih ve 2 sıra numaralı tapu kaydının tüm oluşum belgeleri ile varsa krokisinin onaylı örneklerinin,
+3- Bilirkişi krokisine göre davacı Hazinenin dayanağını oluşturan 17.10.1963 tarih ve 135 sıra numaralı tapu kaydının kapsamında kaldığı kabul edilen 168 ada 1 ila 43, 65 ila 68, 76, 77 ve 81 parsel sayılı taşınmazlar ile bu taşınmazları dıştan çevreleyen tüm taşınmazlara ait onaylı tutanak örnekleri ile varsa tesislerinden itibaren tüm tedavülleri ile birlikte dayanak belgelerinin, tutanaklar kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının onaylı örneklerinin,
+4- Kadastro tespiti sırasında davacı Hazinenin dayanağını oluşturan 17.10.1963 tarih ve 135 sıra numaralı tapu kaydı ile davalıların dayanağını oluşturan 07.03.1951 tarih ve 2 sıra numaralı tapu kaydı ve tüm tedavüllerinin revizyon gördüğü tüm taşınmazlara ait onaylı tutanak örneklerinin, kadastro tespitleri kesinleşmiş ise tapu kayıtlarının ve her iki tapu kaydının uygulandığı taşınmazları ve komşu taşınmazlarını birlikte gösteren geniş sınırlı birleşik kadastro pafta örneği ile her iki tapunun uygulandığı taşınmazlar bir bütün olarak kabul edildiğinde bu taşınmazları dıştan çevreleyen tüm komşu taşınmazlara ait onaylı tutanak örnekleri ve varsa kadastro tespitlerinin dayanağını oluşturan kayıtların,
+5- Davalıların dayanağını oluşturan 07.03.1951 tarih ve 2 sıra numaralı tapu kaydının Toprak Tevzi Komisyonu çalışmaları sırasında uygulanmış olduğu taşınmazlara ait belirtmelik tutanakları ile tüm eklerinin onaylı örneklerinin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 07.12.2009 gününde oybirliğiyle karar verildi.
