@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/6604 E. , 2009/5752 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 10.07.2009 gün ve 2009/2-3079 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... tarafından istenilmekle, tetkik hakiminin raporu ve dosyadaki belgeler okundu. Gereği görüşüldü:
+Hukuk Usulü Muhakemeleri Kanunun 3l56 sayılı Kanunla değişik 442/2. maddesi hükmünce karar düzeltme yoluna başvurma süresi l5 gündür. Kadastro davaları adli tatile tabi olmadığından bu tür davalarda temyiz süresi adli tatil nedeniyle uzamamaktadır. Karar düzeltme isteyene ilamın tebliğ edildiği 04.08.2009 günü ile karar düzeltme dilekçesinin mahkemeye verildiği 07.09.2009 günü arasında yasada öngörülen l5 günlük süre geçmiştir. Bu itibarla karar düzeltme isteyen davacı ...'ın süre yönünden karar düzeltme isteminin REDDİNE, peşin alınan 32,30 TL. red harcının istem halinde davacı ...'a iadesine, 07.12.2009 gününde oybirliği ile karar verildi.
