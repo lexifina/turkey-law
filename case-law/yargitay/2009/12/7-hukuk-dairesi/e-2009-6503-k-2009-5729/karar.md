@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/6503 E. , 2009/5729 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün davacının temyiz itirazlarının REDDİNE ve davalı yararına BOZULMASINA ilişkin olarak daireden verilen 26.06.2009 gün ve 2009/2688-2734 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... tarafından istenilmekle, tetkik hakiminin raporu ve dosyadaki belgeler okundu. Gereği görüşüldü:
+Davacı taraf davaya konu muhdesatı 1974 yılında tespitten önce eski ahşap evi yıkarak yeniden kendisinin yaptığını, ortak miras bırakanın yapmadığını öne sürerek karar düzeltme istemiş ise de; tespitin kesinleştiği tarih ile davanın açıldığı tarih arasında 3402 Sayılı Kadastro Kanununun 12/3.maddesinde de yazılı 10 yıllık hak düşürücü süre geçtiğinden öne sürülen bu olgu sonuca etkili değildir.
+Karar düzeltme nedeni olarak ileri sürülen diğer yönler de daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan Hukuk Usulü Muhakemeleri Kanununun 440.maddesi hükmüne uymayan karar düzeltme isteğinin REDDİNE, aynı kanunun 442.maddesi hükmünce 170 TL. para cezasının karar düzeltme isteğinde bulunan davacı ...'dan alınmasına, red harcı peşin alındığından yeniden harç alınmasına yer olmadığına, 07.12.2009 gününde oybirliği ile karar verildi.
