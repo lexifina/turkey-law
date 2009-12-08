@@ -1,0 +1,10 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/6347 E. , 2009/14253 K.
+
+"İçtihat Metni"
+... vekili avukat ... ile 1-... vekili avukat ... 2-... 3-... 4-... 5-... 6-... 7-... Önem 8-... 9-... 10-... 11-... aralarındaki dava hakkında Karamürsel Asliye Hukuk Mahkemesinden verilen 5.12.2007 gün ve 158-406 sayılı hükmün davalı ... avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+K A R A R
+Davalı ...'e dava dilekçesinin gösterilen adreste tebliğ edilememesi üzerine bildirilen 2. adresi olan ... içi 1. Sokak No: 62/16 ...-Tekirdağ adresinde tebliğ edildiği ve ancak mahkeme ilamının davalı ...'e yukarıda belirtilen 1. adreste tebliğ edilmek istendiği, davalı ...'nın adreste bulunmaması nedeniyle Tebligat Kanununun 35. maddesi uygulanmak suretiyle tebliğ edildiği anlaşılmaktadır. Diğer davalılar ... ve ...'a da mahkeme kararının Tebligat Kanununun 35. maddesi uygulanarak tebliğ edildiğide sabittir. Öte yandan mahkeme kararının davalı ...'a tebliğ edildiğine dair dosyada bilgi ve belge bulunmamaktadır.
+Davalı ...'e dava dilekçesinin Bağlar İçi 1. Sokak ...-... adresinde tebliğ edilmesine rağmen mahkeme ilamının ... Mah. ... Sok. No: 9. ...-... adresinde tebliğ edilmek istenmesi ve ancak bulunamayınca herhangi bir adres araştırması yapılmaksızın Tebligat Kanununun 35. maddesi uyarınca tebliğ edilmesi doğru değildir. Öte yandan davalılar ... ve ...'ın da adreslerinin tesbiti için herhangi bir adres araştırması yapılmaksızın Tebligat Kanununun 35. maddesi uygulanarak tebliğ edilmeside Tebligat Kanunu ve Tüzüğüne aykırıdır.
+Bu itibarla davalılar ..., ..., ...'a mahkeme kararının usulüne uygun tebliğinin sağlanması ve ayrıca davalı ...'a mahkeme kararı tebliğ edilmiş ise buna ilişkin belgenin eklenmesi, yok ise mahkeme kararının davalı ...'a tebliğinin sağlanarak buna ilişkin belgelerin eklenerek birlikte gönderilmesi için dosyanan mahalli mahkemesine geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan şekilde işlem yapılması için dosyanın mahalline GERİ ÇEVRİLMESİNE, 8.12.2009 gününde oybirliğiyle karar verildi.
