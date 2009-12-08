@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2009/11105 E. , 2009/13671 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 01.11.2007 gününde verilen dilekçe ile müdahalenin men'i ve kal, karşı davada ise davacı ... tarafından davalılar ... vd. aleyhine 15.01.2008 tarihli dilekçe ile temliken tescil istenmesi üzerine yapılan muhakeme sonunda; asıl davanın kabulüne, karşı davanın reddine dair verilen 08.06.2009 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı-karşı davacı ... vekili tarafından istenilmekle, tayin olunan 08.12.2009 günü için yapılan tebligat üzerine temyiz eden davalı-k.davacı vekili Av.... ile karşı taraftan davacılar-k.davalılar vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 625.00 TL Yargıtay duruşma vekalet ücretinin davalı-k.davacı ...'den alınarak davacılara verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine 08.12.2009 tarihinde oybirliği ile karar verildi.
