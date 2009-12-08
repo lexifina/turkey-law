@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/6751 E. , 2009/8744 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 113 ada 58 parsel sayılı 10539,64 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... kızı ... adına, 113 ada 244 parsel sayılı 412,82 metrekare yüzölçümündeki taşınmaz tapu kaydı nedeni ile davacı ... adına, 155 ada 15 parsel sayılı 932,74 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliği ve 113 ada 58 ve 155 ada 15 parsel sayılı taşınmazları annesi ...'ten satın aldığı, 113 ada 244 parsel sayılı taşınmazın ise tapu kayıt miktarından eksik ölçüldüğü iddiasına dayanarak, davacı ... irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak 113 ada 58 parsel sayılı taşınmazın kendisine ait olduğu iddiası ile dava açmışlardır. Mahkemece, dava dosyaları birleştirilerek yapılan yargılama sonunda davacı ... tarafından açılan davanın reddine, davacı ... tarafından açılan davanın kabulüne, 113 ada 58 parsel sayılı taşınmazın kadastro tespitinin iptali ile davacı ... adına 113 ada 244 ve 155 ada 15 parsel sayılı taşınmazların ise tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.12.2009 gününde oybirliği ile karar verildi.
