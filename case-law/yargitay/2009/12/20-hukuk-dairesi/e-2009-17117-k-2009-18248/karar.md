@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2009/17117 E. , 2009/18248 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan yargılaması sonunda; kurulan 07/05/2009 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalı ... ve arkadaşları vekili tarafından istenilmekle, tayin olunan 12/08/2009 günü için yapılan tebligat üzerine, duruşmalı temyiz eden ... ve arkadaşları vekili Av. ... ile karşı taraftan Hazine vekili Av. ... ... geldiler, başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra, gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) ... Köyü 180 sayılı parselin davanın devamı sırasında imar uyglamasına tabi tutulduğu anlaşıldığından, aslı 3772 m2 iken, imar uygulaması sonucu 1692 ada 6 sayılı parselin 2554,88 m2 olarak eski malikleri adına tescil edildiği gözlenmiş olup, geri kalan bölümünün yol, yeşil alan veya başka bir parsele ifrazen tescil edilip edilmediğinin, özellikle 180 nolu kadastro (ifraz) parseli içinde 1692 ada 4 ve 5 sayılı parsellerin kaç m2 bölümlerinin kaldığı hususunun Tapu Sicil ve Kadastro Müdürlüklerinden sorularak,
+2) ... Köyü 49 nolu parselin tapu kaydının ilk oluştuğu günden itibaren tüm değişiklikleri ile birlikte Tapu Sicil Müdürlüğünden getirtilerek,
+3) 50 nolu kadastro parselinin ifrazından oluşan 180 nolu parselin imar uygulaması sonucu tapu kütüğündeki sayfasının kapatılıp kapatılmadığı sorularak, 180 nolu parselin tapu kaydının tüm değişiklikleri ile birlikte Tapu Sicil Müdürlüğünden istenerek,
+4) ... Köyünde (Mavromoloz) Devlet Ormanına Ait 1938 yılında yapılan orman kadastrosuna ilişkin 202'den 214'e kadar orman sınır hattı ile ilgili 1938 tarihli orman kadastro tutanak defterinin fotokopi örneklerinin Orman Yönetiminden getirtilerek dosyaya eklenmesi, keza aynı hatların 1744, 2896 ve 3302 Sayılı Yasalar döneminde yapılan aplikasyona ilişkin tutanak ve haritaların ve bu yörede 4999 Sayılı Yasaya göre çalışma yapılmışsa, o çalışmaya ilişkin tutanak ve haritaların da Orman Yönetiminden istenerek,
+dosyaya eklenmesi; ayrıca, dava dosyasının H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın Yerel Mahkemeye Gönderilmesine 08/12/2009 günü oybirliği ile karar verildi.
