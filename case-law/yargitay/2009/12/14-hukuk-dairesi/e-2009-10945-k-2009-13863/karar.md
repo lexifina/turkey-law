@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2009/10945 E. , 2009/13863 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 01.08.2007 gününde verilen dilekçe ile gayrimenkul satış vaadi sözleşmesine dayalı tapu iptali tescil, olmadığı takdirde tazminat istenmesi üzerine yapılan muhakeme sonunda; tescil talebinin reddine, tazminatın davalılardan ... , ..., ... ve ... bakımından kısmen kabul, kısmen reddine dair verilen 25.02.2009 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili ile temyizen incelenmesi davalı Kooperatif vekili tarafından istenilmekle, tayin olunan 08.12.2009 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av.... ile karşı taraftan davalılar vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra sözlü açıklamalar dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 625.00 TL. duruşma vekalet ücretinin davacıdan alınarak davalılara verilmesine, aşağıda yazılı onama harcının temyiz eden taraflara yükletilmesine, 09.12.2009 tarihinde oybirliği ile karar verildi.
