@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2009/4025 E. , 2009/8220 K.
+
+"İçtihat Metni"
+
+Davacı ... AŞ ile davalı ... Ua Nak. ve Tic. Ltd. Şti. aralarındaki dava hakkında Kadıköy 3.Asliye Ticaret Mahkemesinden verilen 22.5.2007 gün ve 2006/274 2007/294 sayılı hükmün Dairenin 10.6.2008 gün ve 2008/645-3148 sayılı Kararı ile bozulmasına karar verilmişti. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Yargıtay ilamında belirtilen gerektirici sebeplere, maddi hata sonucu davalı şirketten onama harcı alınmasına karar verilmiş olmasına göre, Dairenin 10.6.2008 gün 2008/645-3148 sayılı bozma ilamında yazılı "peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine ve aşağıda dökümü yazılı 154.03.-YTL kalan onama harcının temyiz eden davalı ...Ulus.Nak.Tic.Ltd.Şti.'nden alınmasına" tümcelerinin bozma ilamından çıkartılarak yerine "peşin alınan harçların istek halinde temyiz eden davacı ve davalı tarafa verilmesine" tümcelerinin yazılmak suretiyle maddi hatanın giderilmesine, davalı vekilinin Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE ve aynı Yasanın 442. maddesi uyarınca 170.00.-YTL para cezasının davalıdan alınarak Hazineye gelir kaydettirilmesine, aşağıda dökümü yazılı 3.40.-YTL kalan red harcının karar düzeltme isteyen davalıdan alınmasına 10.12.2009 gününde oybirliğiyle karar verildi.
