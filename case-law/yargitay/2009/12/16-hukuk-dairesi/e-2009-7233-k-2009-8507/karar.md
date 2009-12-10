@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7233 E. , 2009/8507 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- 169 ada 1, 2, 11, 12, 13, 14, 15 ve 16; 130 ada 1 ve 2 parsel sayılı taşınmazlar ile 284 ada 1 parsel sayılı taşınmazların kadastro tespit tutanaklarının onaylı örneklerinin, varsa tespite dayanak teşkil eden kayıt ve belgelerin tesisinden itibaren getirtilmesi, bu parseller ve 169 ada 3, 4, 5, 8, 9 ve 10 parsel sayılı taşınmazların kadastro tespit tutanakları kesinleşmiş ise, kadastro sonucu oluşan tapu kayıtlarının, davalı iseler dava dosyalarının, dava sonucu kesinleşmiş iseler kesinleşme şerhini içeren ilam örneklerinin,
+2- Tespit maliki davalı ... mirasçıları adına senetsizden zilyetliğe dayalı olarak tescil edilen taşınmaz bulunup bulunmadığının Adliye Yazı İşleri Müdürlüğü, Kadastro ve Tapu Sicil Müdürlüklerinden ayrı ayrı sorularak varsa, bu biçimde tespit edilen taşınmazların kadastro tespitlerinin kesinleşme durumlarını da gösterir biçimde tespit tutanaklarının onaylı örneklerinin, kesinleşmiş olanların kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 10.12.2009 gününde oybirliğiyle karar verildi.
