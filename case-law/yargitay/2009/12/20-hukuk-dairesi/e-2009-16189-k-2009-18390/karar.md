@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/16189 E. , 2009/18390 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı dava dilekçesiyle; ... ... Beldesinde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasa hükümlerine göre yapılan çalışmalarda orman alanlarının kısmi ilana çıkartıldığını, zilyetliğinde bulunan yaklaşık 12 000 m²’lik yer ile satın aldığı yaklaşık 30 000 m²’lik taşınmazların 101 ada 1 nolu 4198 hektar 7221,64 m² yüzölçümüyle tespit edilen orman parseli içerisinde bırakıldığını belirterek yapılan tespitin iptaliyle taşınmazların adına tescilini istemiştir. Mahkemece; satın almış olduğunu belirttiği taşınmazlar hakkında açılan davanın feragat nedeniyle reddine, zilyetlikle kaldığını belirttiği taşınmaz yönünden açılan davanın ise esastan reddine ve dava konusu 101 ada 1 parselin tespit gibi tapuya tesciline karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kısmi ilan süresi içerisinde açılan orman kadastrosuna itiraz davasıdır.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasayla değişik 4. maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın 6831 Sayılı Yasanın 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu ve bu tür yerlerin 15.07.2004 günlü Resmi Gazetede yayınlanan Orman Kadastro Yönetmeliğinin 26. maddesi gereğince orman olarak sınırlandırılmasının zorunlu olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 10/12/2009 gününde oybirliği ile karar verildi.
