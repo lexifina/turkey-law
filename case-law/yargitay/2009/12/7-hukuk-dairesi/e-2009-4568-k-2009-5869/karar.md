@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/4568 E. , 2009/5869 K.
+
+"İçtihat Metni"
+1-Dava konusu 122 ada 1 parsel sayılı taşınmaza komşu 124 ada 12, 14 ve 29, 119 ada 5, 6 ve 8 parsel sayılı taşınmazlar ile dava konusu taşınmazın güneyinde bulunan ....,Köyü (......Köyü)'nde komşu bulunan taşınmazların parsel numaraları da belirlenerek onaylı tutanak örneği ve dayanağı belgelerin Tapu Sicil Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden,
+2-Davacı adına belgesizden tespit edilen 109 ada 1, 119 ada 8, 121 ada 2, 138 ada 4, 148 ada 14 ve 23, 156 ada 11 parsel sayılı taşınmazların onaylı tutanak örnekleri ve dayanağı belgeler Tapu Sicil Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmemeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 10.12.2009 gününde oybirliği ile karar verildi.
