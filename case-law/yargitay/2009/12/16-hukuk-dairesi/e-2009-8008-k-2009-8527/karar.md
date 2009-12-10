@@ -1,0 +1,12 @@
+(Kapatılan)16. Hukuk Dairesi 2009/8008 E. , 2009/8527 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 113 ada 19, 20, 21 ve 22 parsel sayılı taşınmazların bulunduğu bölgede çalışma yapan 53 numaralı toprak komisyonunca düzenlenen 47 numaralı belirtme parselinin ifrazı ile oluşan 108 ila 138 numaralı dağıtım parselleri ve komşularını gösterir şekilde düzenlenmiş dağıtım haritasının ve dağıtım cetvelinin getirtilmesi,
+2- Çekişmeli 113 ada 19, 20, 21 ve 22 parsel sayılı taşınmazlara komşu olan 113 ada 14, 15, 16, 17, 18, 23, 24, 25 ve 26 parsel sayılı taşınmazlarla ilgili kadastro tespitlerinin kesinleşip kesinleşmediği araştırılarak kesinleşmiş taşınmazların sonucu oluşan tapu kayıtlarının getirtilmesi,
+3- 47 numaralı belirtmelik parseline uyduğu belirtilen T.Sani 90 tarih 1/9-22, 244-250 ve 252 sıra numaralı tapu kayıtlarının tesislerinden itibaren tüm tedavülleriyle tüm oluşum belgeleri ve varsa haritaları ile birlikte getirtilmesi,
+4- Hazinenin dayanağını oluşturan 08.11.1963 tarih ve 418 sıra numaralı tapu kaydı ile belirtmelik tutanağında uygulanan T.Sani 90 tarih 1/9-22, 244-250 ve 252 sıra numaralı tapu kayıtlarının kadastro tespiti sırasında herhangi bir taşınmaza uygulanıp uygulanmadığı Tapu Sicil ve Kadastro Müdürlüklerinden sorulup saptanarak; varsa uygulandıkları taşınmazların kadastro tespit tutanaklarının onaylı örneklerinin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, davalı iseler düzenlenecek dosya inceleme tutanaklarının, dava sonucu kesinleşmiş ise kesinleşme şerhini içerir ilam örneklerinin; aynı tapu kayıtlarının uygulandıkları taşınmazları ve komşu taşınmazları ile çekişmeli taşınmazları birlikte gösteren geniş sınırlı birleşik kadastro pafta örneğinin getirtilmesi,
+5- Fen bilirkişi rapor ve krokisine göre davacı Hazinenin dayanağını oluşturan 08.11.1963 tarih 418 sıra numaralı tapu kaydı kapsamında kalan ve krokisinde P.133 olarak etrafı kırmızı kalem ile çevrili bölüm içinde gösterilen tüm parseller ile bu parselleri dıştan çevreleyen tüm taşınmazlara ait onaylı tutanak örnekleri ile varsa dayanak kayıtlarının, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 10.12.2009 gününde oybirliğiyle karar verildi.
