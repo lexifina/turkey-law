@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/5567 E. , 2009/11760 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde dairesinde meydana gelen hasarın tüm kat maliklerinden tahsili için hakimin müdahalesi ile hasarın giderilmesi için yetki verilmesi istenilmiştir. Mahkemece davanın husumetten reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, apartmanın ortak yeri olan çatıdan sızan suların bağımsız bölümüne zarar verdiğini, çatının tamir edilmesine rağmen bağımsız bölümünde oluşan zararın giderilmediğini ileri sürerek, çatı akıntısından meydana gelen hasarın giderilmesi ve tüm kat maliklerinden tazmini için hakimin müdahalesi ile hasarın giderilmesi için taraflarına yetki verilmesini istemiş, mahkemece davanın apartman yöneticisine karşı açıldığı, oysa tüm kat maliklerine karşı açılması gerektiğini kabul ederek davanın husumetten reddine karar vermiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava ortak yer çatıdan kaynaklanan hasarın giderilmesi istemine ilişkindir. Dosyadaki bilgi ve belgelere özellikle tapu kaydına göre davalı yönetici ana taşınmazda bağımsız bölüm malikidir. Bu durumda, mahkemece usul ekonomisi de dikkate alınarak ana taşınmazdaki diğer bağımsız bölüm malikleri de davaya dahil edilerek taraf teşkili sağlanmalı, davacı bağımsız bölümündeki hasarın nedenleri ve miktarı alınacak bilirkişi raporu ile tespit edilmeli ve davacının arsa payı da dikkate alınarak zararın arsa payları oranında kat maliklerinden tazminine karar verilmesi gerekirken, yerinde olmayan gerekçe ile davanın reddine karar verilmiş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 14.12.2009 gününde oybirliğiyle karar verildi.
