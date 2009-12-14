@@ -1,0 +1,18 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/11914 E. , 2009/14568 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalılar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalılar vekili avukat ... ile davacı vekili avukat ...'in gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı ..., davalı ... Limited Şirketinden otoyol iveco marka ... satın aldığını, imalat hatası olan aracı birçok kez yetkili servise götürdüğünü, diğer davalının ise ithalatçı firma olduğunu ileri sürerek, aracın değiştirilmesine, bu mümkün olmazsa ödediği 28.300.000.000 TL.nin tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, aracın değiştirilmesine karar verilmiş; hüküm, davalı tarafça temyiz edilmiştir.
+1-Davacı, davalı taraftan satın aldığı araçta imalat hatası bulunduğunu belirterek aracın değiştirilmesi veya ödediği bedelin iadesi talepli bu davayı açmıştır.
+4822 sayılı Yasa ile değişik 4077 sayılı TKHK.nun Amaç başlıklı 1.maddesinde yasanın amacı açıklandıktan sonra, kapsam başlıklı 2.maddesinde “Bu Kanun birinci maddesinde belirtilen amaçlar ile mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici
+2009/11914-14568
+işlemini kapsar” Hükmüne yer verilmiştir. Yasanın 3.maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder, Satıcı; kamu tüzel kişileri de dahil olmak üzere, ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar, Tüketici ise, bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder, şeklinde tanımlanmıştır. Bir hukuki işlemin 4077 sayılı Yasa kapsamında kaldığının kabul edilmesi için, yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta davacı ..., dava konusu aracı mesleki amaçlar ile satın aldığı için, Yasanın 3.maddesinde belirtilen “tüketici” tanımına girmemektedir. Şu halde bu davaya bakmaya, genel mahkemeler görevlidir. Nitekim Mahkemece 16.9.2005 tarihli duruşmada, davaya Asliye Hukuk Mahkemesi sıfatı ile genel hükümler çerçevesinde bakılmasına karar verildiği halde, gerekçeli karar başlığına Tüketici Mahkemesi sıfatı ile bakıldığının yazılması, maddi hataya müstenit olduğundan, bu husus bozma sebebi sayılmamıştır. Ancak genel mahkeme olarak bakıldığı halde, Borçlar Kanunu hükümlerinin uygulanması gerekirken, 4822 Sayılı Yasa ile değişik 4077 sayılı TKHK.nun uygulanması, usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre, davalı tarafın diğer temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Birinci bentte açıklanan nedenlerle temyiz edilen kararın davalılar yararına BOZULMASINA, ikinci bentte açıklanan nedenlerle davalıların diğer temyiz itirazlarının incelenmesine yer olmadığına, 625.00 TL duruşma avukatlık parasının davacıdan alınarak davalılara ödenmesine, peşin alınan 14.00 TL temyiz harcının istek halinde iadesine, 14.12.2009 gününde oybirliğiyle karar verildi.
