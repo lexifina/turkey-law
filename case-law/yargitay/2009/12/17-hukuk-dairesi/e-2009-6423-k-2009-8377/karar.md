@@ -1,0 +1,22 @@
+(Kapatılan)17. Hukuk Dairesi 2009/6423 E. , 2009/8377 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İzmir Asliye 5. Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili dava dilekçesinde, davalı borçlu ... aleyhine icra takibi yapıldığını, borcu karşılayacak mal bulunmadığını ileri sürerek dava konusu 2 adet taşınmazda bulunan hissesini annesi davalı ...’e satışına onun tarafından da diğer davalılara devrine ilişkin tasarrufların iptaline karar verilmesini istemiştir.
+Davalılar Mehmet ve Baki vekilleri davanın reddini savunmuşlardır.
+Diğer davalılar usulüne uygun davetiye tebliğine rağmen duruşmalara gelmemiş ve davaya cevap vermemişlerdir.
+Mahkemece, tasarrufların borcun doğum tarihinden önce yapılmış olduğu gerekçesi ile davanın reddine karar verilmiş hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava İİK’nın 277 vd. maddelerine dayalı tasarrufun iptali istemine ilişkindir.
+İcra ve İflas Kanununun 277 ve izleyen maddelerinde düzenlenen tasarrufun iptali davalarında amaç, borçlunun aciz ya da iflasından önce yaptığı ve aslında geçerli olan bazı tasarrufların geçersiz ya da "iyiniyet kurallarına aykırılık" nedeniyle alacaklıya karşı sonuçsuz kalmasını ve dolayısıyla o mal üzerinden cebri icraya devamla alacağın tahsilini sağlamaktır.
+Davacı, iptal davası sabit olduğu takdirde, tasarruf konusu mal üzerinde cebri icra yolu ile hakkını almak yetkisini elde eder ve tasarruf konusu taşınmaz mal ise, davalı üçüncü şahıs üzerindeki kaydın düzeltilmesine gerek olmadan o taşınmazın haciz ve satışını isteyebilir (İİK.md.283/1). Bu yasal nedenle iptal davası, alacaklıya alacağını tahsil olanağını sağlayan, nisbi nitelikte yasadan doğan bir dava olup; tasarrufa konu malların aynı ile ilgili değildir.
+İcra ve İflas Kanununu 282. maddesi gereğince iptal davaları borçlu ve borçlu ile hukuki muamelede bulunan veya borçlu tarafından kendilerine ödeme yapılan kimseler ile bunların mirasçıları aleyhine açılır. Ayrıca, kötüniyetli üçüncü şahıslar hakkında da iptal davası açılabilir.
+Borçlunun aciz ya da iflasından önce yaptığı iptale tabi tasarrufları, üç grup altında ve İİK.nun 278, 279 ve 280. maddelerinde düzenlenmiştir. Ancak, bu maddelerde iptal edilebilecek bütün tasarruflar, sınırlı olarak sayılmış değildir. Kanun, iptale tabi bazı tasarruflar için genel bir tanımlama yaparak hangi tasarrufların iptale tabi olduğu hususunun tayinini hakimin takdirine bırakmıştır (İİK.md.281). Bu yasal nedenle de, davacı tarafından İİK.nun 278, 279 ve 280.maddelerden birine dayanılmış olsa dahi, mahkeme bununla bağlı olmayıp, diğer maddelerden birine göre iptal kararı verebilir (Y.H.G.K.25.11.1987 Tarih, 1987/15-380 Esas ve 1987/872 Karar sayılı ilamı) Genellikle, borçlunun iptal edilebilecek tasarrufları, alacaklılarından mal kaçırılmasına yönelik olarak yapılan ivazsız veya aciz halinde yapılan tasarruflar ile alacaklılarına zarar verme kastıyla yapılan tasarruflardır.
+Ayrıca İİK 277 ve devamı maddelerine dayanılarak açılmış tasarrufun iptali davalarının dinlenebilmesi için borcun, iptali istenen tasarruftan önce doğması dava önkoşulu olup mahkemece res'en araştırılmalıdır. Dava koşulu gerçekleşmediği takdirde işin esası hakkında hüküm kurulamaz.
+Mahkemece tasarrufların borcun doğumundan önce yapılmış olduğu gerekçesiyle davanın reddine karar verilmiş ise de, davacı tarafça İzmir 15. İcra Müdürlüğünün 2005/2816 Esas sayılı takip dosyasına sunulan faturalardan, alacaklı şirket ile ...., Dingil Sanayi ve Ticaret-...Varisleri-... arasında mevcut bir ticari ilişkinin bulunduğu anlaşılmaktadır. Bu durumda mahkemece temel borç ilişkinin ne zaman başladığı konusunda davacıdan delilleri istenmeli, gerektiğinde ticari defterleri üzerinde bilirkişi incelemesi yaptırılmalı, toplanan ve toplanacak deliller birlikte değerlendirilerek hasıl olacak sonuca göre bir karar verilmelidir. Eksik inceleme ile yazılı şekilde davanın reddine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile usul ve yasaya aykırı bulunan hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 14.12.2009 tarihinde oybirliği ile karar verildi.
