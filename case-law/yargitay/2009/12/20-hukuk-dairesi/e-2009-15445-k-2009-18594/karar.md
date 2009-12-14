@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/15445 E. , 2009/18594 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Genel Müdürlüğü vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... İlçesi ... Köyü 101 ada 228 parsel sayılı 18306,50 m2 yüzölçümündeki taşınmaz, tapu kaydı ile kazandırıcı zamanaşımı zilyetliği nedeniyle ... ... adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın kesinleşen orman tahdit sınırları içerisinde kaldığı ve orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu parselin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... Genel Müdürlüğü vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1744 Sayılı Yasaya göre 20.10.1978 tarihinde ilanı yapılıp kesinleşen orman kadastrosu ve 2. madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından kesinleşen orman kadastro haritasının eski tarihli ... fotoğrafları ve memleket haritası ile desteklenen inceleme, araştırma ve uygulanması sonucu çekişmeli taşınmazın tamamının orman sayılan yerlerden olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 14/12/2009 gününde oybirliği ile karar verildi.
