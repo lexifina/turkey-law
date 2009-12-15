@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2008/6482 E. , 2009/8648 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında, kooperatif üyeliğine dayalı tazminat istemine ilişkin dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı kooperatif vekili, müvekkilinin üyesi olan davalının, kooperatife bulunan toplam 19.600,00-YTL borcunun tahsili için başlatılan icra takibine kısmen itiraz ettiğini ileri sürerek, itirazın iptali ile icra inkâr tazminatının davalıdan tahsilini talep ve dava etmiştir. Davalı vekili, işbölümü itirazında bulunmuş, davanın reddini istemiştir. Mahkemece, işbölümü itirazının kabulüne, mahkemenin görevsizliğine, görevli mahkemenin İstanbul Asliye Ticaret Mahkemesi olduğuna karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Temyize konu karar, esas itibarıyla işbölümü itirazı sonucu mahkemece verilen bir gönderme kararı olup, 24.4.1967 ... ve 12/3 sayılı Yargıtay İçtihadı Birleştirme Kararında da belirtildiği gibi, TTK’nun 5/3. son cümlesi ve HUMK'nun 428/son maddesi hükümlerine göre, anılan hükümler gereğince işbölümü nedeniyle verilen gönderme kararları tek başına temyiz edilemeyeceğinden, HUMK'nun 432/4. maddesi hükmü uyarınca davalı vekilinin temyiz inceleme isteminin REDDİNE, 15.12.2009 tarihinde, oybirliğiyle karar verildi.
