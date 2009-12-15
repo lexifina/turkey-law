@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/7713 E. , 2009/14919 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki sözleşmenin uyarlanması davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı ile 08.08.2008 tarihinde yapılan sözleşme ile 60 ... vadeli aylık 132.623,07 Japon Yeni geri ödemeli 6.960.000,00 Japon Yeni konut kredisi kullandığını, krediyi kullandığı tarihte normal seyrinde olan Japon yeni’nin dünya genelinde ortaya çıkan finansal kriz nedeniyle aşırı artış gösterdiğini ve karşılıklı edimler arasında mevcut dengenin bozulduğunu, ödemenin katlanılamaz hale geldiğini bu nedenle sözleşmeye göre aylık taksitler halinde yapacağı ödemenin sözleşme tarihindeki kur üzerinden Türk Lirasına çevrilerek bu miktar üzerinden Türk Lirasına uyarlanmasını talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece davanın reddine karar verilmiş,hüküm davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Davacı, 08.08.2008 tarihli sözleşmede Japon Yeni üzerinden belirlenen aylık 132.623,07 Japon Yeni taksit ödemelerinin, sözleşme tarihindeki kur üzerinden Türk Lirasına çevrilerek uyarlanmasını talep etmiş olup, mahkemece davanın reddine karar verildiğine göre davalı lehine, karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesi gereğince dava değeri üzerinden nispi vekalet ücretine hükmedilmesi gerekir. Dava değeri, davacı tarafından dava tarihi itibariyle ödenmesi gereken kalan 57 aylık taksit ödeme tutarı toplamı olan 7.559.514,99 Japon Yeni toplam
+kredi bedelinin sözleşme tarihi ve dava tarihi arasındaki kur farkı olan 44.646,5 YTL’dir. Mahkemece davalı yararına bu miktar üzerinden karar tarihindeki Avukatlık Asgari Ücret Tarifesine göre hesaplanan 4.864,00 YTL nispi vekalet ücretine hükmedilmesi gerekirken, 10.138,00 TL vekalet ücretine hükmedilmiş olması usul ve yasaya aykırı olup bozma nedenidir. Ne var ki yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK 436/2. maddesi uyarınca kararın aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz edilen kararın “Hüküm” başlıklı bölümünün 4. paragrafında bulunan ( 10.138,00TL) rakamlarının karardan çıkarılarak yerine (4.864,00) rakamlarının yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde iadesine, 15.12.2009 gününde oybirliğiyle karar verildi.
+...
