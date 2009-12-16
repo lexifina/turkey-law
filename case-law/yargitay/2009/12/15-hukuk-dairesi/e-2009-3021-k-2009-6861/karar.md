@@ -1,0 +1,8 @@
+(Kapatılan)15. Hukuk Dairesi 2009/3021 E. , 2009/6861 K.
+
+"İçtihat Metni"
+Davacı-k.davalı ... Turz.İnş.Tic.San.Ltd.Şti. ile davalı-k.davacılar 1-... 2-... 3-... 4-... arasındaki davadan dolayı İzmir 8. Asliye Hukuk Hakimliğince verilen 01.07.2008 gün ve 2005/425-2008/256 sayılı hükmü bozan Dairemizin 23.02.2009 gün ve 2008/6263-2009/977 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle davacı yüklenici şirketin iş bedeli bulunurken kendisine bırakılan 1 numaralı parsel üzerine yaptığı imalâtın da hesaba dahil edilmiş olması nedeniyle arsa sahiplerinin yaptıkları ödeme miktarı bulunurken de 1 parsel üzerine yapılan imalât değerinin de hesaplamaya dahil edilmesinde bir isabetsizlik bulunmamasına, bozma ilâmı gereğince 3 parsel üzerine yapılan ve daha sonra belediye tarafından yıkılan inşaatın bedelinin yüklenici şirket alacağına dahil edilmeyecek olması nedeniyle 3 parsel üzerine yapılan imalâtın yasal hale getirilme bedeli olan 7.406,30 TL’nin de yüklenici alacağından ayrıca düşülemeyeceğinin tabiî bulunmasına göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 195,00 TL para cezasının karar düzeltme isteyen davacı-k.davalıya, 195,00 TL para cezasının karar düzeltme isteyen davalı-k.davacılara yükletilmesine, 16.12.2009 gününde oybirliğiyle karar verildi.
