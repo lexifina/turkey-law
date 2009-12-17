@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7102 E. , 2009/8746 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 854 ada 5, 856 ada 7, 861 ada 2, 865 ada 5 ve 12 parsel sayılı 19807,25, 25743,91, 12358,31, 16315,59 ve 9084,47 metrekare yüz ölçümündeki taşınmazlar, tapu kaydına dayanılarak davalı Hazine adına, 860 ada 1 ve 866 ada 16 parsel sayılı 1769,68 ve 19744,35 metrekare yüzölçümündeki taşınmazlar Hazine adına tapu kaydının oluştuğu tarihe kadar kazandırıcı zamanaşımı zilyetliğinin gerçekleşmediği gerekçesi ile davalılar ... ve müşterekleri adına tespit edilmiştir. Davacılar ... ve ..., yasal süresi içinde, kazandırıcı zamanaşımı zilyetliğine, davacı Hazine ise tapu kaydına dayanarak dava açmışlardır. Mahkemece, davalar birleştirilerek yapılan yargılama sonunda davacı Hazine tarafından açılan davanın reddine, 860 ada 1 ve 866 ada 16 parsel sayılı taşınmazların tespit gibi tesciline, davacılar ... ve ... tarafından açılan davanın kısmen kabulüne 854 ada 5 parsel taşınmazın teknik bilirkişi tarafından düzenlenen krokide (B) harfi ile gösterilen bölümün ... mirasçıları adına, (A) harfi ile gösterilen bölümün davalı Hazine adına, diğer parsellerin ise ... mirasçıları adına miras payları oranında tesciline karar verilmiş; hüküm, davacı-davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.12.2008 gününde oybirliği ile karar verildi.
