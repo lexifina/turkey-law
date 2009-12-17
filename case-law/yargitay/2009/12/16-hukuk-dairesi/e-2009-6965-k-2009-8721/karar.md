@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/6965 E. , 2009/8721 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 45, 226 ve 523 parsel sayılı 15734.41, 35620.25 ve 31725.16 m2 yüzölçümündeki taşınmazlar, vergi kayıtları, hibe, pay satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle eşit paylarla ... oğulları ... ve ... adına; 101 ada 512, 109 ada 76, 99, 147 ve 111 ada 1 parsel sayılı 11752.15, 3831.89, 6600.58, 3209.66 ve 843.77 m2 yüzölçümündeki taşınmazlar vergi kayıtları, hibe pay satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... ... adına; 101 ada 300, 323, 412 ve 134 ada 1 parsel sayılı 38126.55, 4911.99, 3628.56 ve 2853.44 m2 yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... ... adına; 118 ada 2 parsel sayılı 3476.06 m2 yüzölçümündeki taşınmaz, vergi kaydı, irsen intikal, hibe, pay satın alma ve kazandırıcı zamanaşamı zilyetliği nedeniyle eşit paylarla ... oğlu ... ve ... oğlu ... ... adlarına tespit edilmiştir. Davacılar ... ve ... ile ..., yasal süresi içinde çekişmeli taşınmazların ... oğlu ... mirasçıları adına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli parsellerin tespit gibi tesciline karar verilmiş; hüküm, davacılar ... ve ... ile ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.12.2009 gününde oybirliği ile karar verildi.
