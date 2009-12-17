@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/5037 E. , 2009/6106 K.
+
+"İçtihat Metni"
+1-Davalı tarafın tutunduğu 6.10.1954 tarih 272 ve 7.10.1954 tarih 287 sayılı tapu kayıtlarının iktisap bölümünde belirtilen Yüksekova Asliye Hukuk Mahkemesinin 3.12.1952 tarih 1952/42-63 E.K. sayılı dava dosyasının, dosya bulunamadığı takdirde onaylı karar sureti ve dayanağı haritanın Tapu Sicil Müdürlüğünden, aynı tapu kayıtlarının geldisi olarak gösterilen Şubat 1325 tarih 9-45 sayılı tapu kaydının ise tüm tedavülleri ile birlikte Tapu Kadastro Genel Müdürlüğünden,
+2-Tespite esas alınan 8.11.1963 tarih 219 sayılı tapu kaydı ve dayanağı belgeler ile haritasının (toprak tevzi çalışmaları sırasında 101 ve 102 parsel olarak belirlenen haritaların) Tapu Sicil Müdürlüğünden,
+3-Belirtmelik tutanağında gösterilen 1937 tarih 21, 22, 23 ve 24 tahrir sayılı vergi kayıtlarının Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmemeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.12.2009 gününde oybirliği ile karar verildi.
