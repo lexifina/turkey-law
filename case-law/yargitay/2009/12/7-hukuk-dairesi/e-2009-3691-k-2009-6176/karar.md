@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/3691 E. , 2009/6176 K.
+
+"İçtihat Metni"
+Davalılar ... ve ...'ın vekili Av. ...'ın vekaletnamesi dosyada bulunmamaktadır. Vekaletnamesi varsa aslının yada onaylı örneğinin harçlandırılmış şekilde getirtilerek dosyaya konulması, ayrıca davalı ...'ın vekili olduğu anlaşılan Av. ...tarafından Av....'ın yetkilendirilmesine ilişkin belgesi de varsa dosyaya konulması, yetki belgesi bulunmaması halinde bu hususun tutanak ile tespit edilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmemeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.12.2009 gününde oybirliği ile karar verildi.
