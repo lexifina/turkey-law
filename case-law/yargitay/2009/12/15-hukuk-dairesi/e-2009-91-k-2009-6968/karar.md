@@ -1,0 +1,13 @@
+(Kapatılan)15. Hukuk Dairesi 2009/91 E. , 2009/6968 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine vâki itirazın iptâli istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar, taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin bütün temyiz itirazlarının reddi gerekmiştir.
+2-Davacı vekilinin temyiz itirazlarına gelince;
+İİK’nın 67/II. maddesi uyarınca alacaklının takibinde haksız ve kötüniyetli olması ve talep edilmesi halinde, borçlu lehine kötüniyet tazminatına hükmedilebilir. Madde hükmünden anlaşılacağı üzere, kötüniyet tazminatına hükmedilebilmesi için, alacaklının takibinde haksız olması yeterli bulunmayıp aynı zamanda kötüniyetli olduğunun da kanıtlanması gerekmektedir. Somut olayda, mahkemece itirazın iptâli davasına konu edilen miktar ile hükmedilen miktar arasındaki fark üzerinden %40 kötüniyet tazminatına hükmedilmişse de, arada oluşan farkı talebinde davacı alacaklı haksız olmakla beraber aynı kısmın tümü için kötüniyetli olduğunun kanıtlandığından bahsedilemez. Gerçekten de, icra takibinden önce alacaklıya 5.000,00 TL ödeme yapıldığı halde, bu bedel tahsil edilmemiş gibi icra takibine geçilmiş olmakla, alacaklı sadece bu miktar yönünden kötüniyetli kabul edilebilir. Şu halde, mahkemece kötüniyetli olarak takibe konu yapıldığı saptanan 5.000,00 TL’nin %40’ı olan, 2.000,00 TL kötüniyet tazminatına hükmedilmesi yerine, yazılı şekilde karar verilmesi doğru olmamış, bozmayı gerektirmiştir. Nevar ki, düşülen yanılgının giderilmesi, yeniden yargılamayı gerektirmediğinden, hükmün HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda (1.) bendde açıklanan nedenlerle, davalı vekilinin bütün temyiz itirazlarının reddine, (2.) bent uyarınca davacı vekilinin temyiz itirazlarının kabulü ile, mahkeme kararının hüküm fıkrasının 2. bendinin hükümden tamamen çıkartılmasına, yerine “2.000,00 TL kötüniyet tazminatının, davacıdan alınarak davalıya verilmesine” cümlesinin yazılmasına, hükmün değiştirilen bu yeni şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 7,20 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, fazla alınan temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 21.12.2009 gününde oybirliğiyle karar verildi.
