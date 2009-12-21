@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/16969 E. , 2009/19168 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 04.11.2008 gün ve 2008/9290 - 2008/14387 sayılı bozma kararında özetle: "Çekişmeli taşınmaz orman niteliği ile Hazine adına tesbitli olup, öncelikle yasal hasım konumunda olan Hazine'nin davaya dahili ile taraf teşkilinin sağlanması, aynı parsele ilişkin başka davalar varsa birleştirilmesi, kadastro tespitine itiraz dosyasında davanın reddi ile yetinilmeyip usule uygun doğru sicil oluşturulması" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın reddine, dava konusu Kızılseki Köyü 101 ada 1 sayılı 37.664.939 m2 yüzölçümündeki taşınmazın tespit gibi orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı içinde bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve hükmüne uyulan bozma kararı gereğince uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın temyize konu A (2961 m2) ve B (5291 m2) bölümlerinin 6831 Sayılı Yasanın 17/2. maddesi uyarınca orman içi açıklık niteliğinde orman sayılan yerlerden olduğu ve bu tür yerlerin 15.07.2004 günlü Resmi Gazetede yayınlanan Orman Kadastro Yönetmeliğinin 26. maddesi gereğince orman olarak sınırlandırılmasının zorunlu olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 21/12/2009 gününde oybirliği ile karar verildi.
