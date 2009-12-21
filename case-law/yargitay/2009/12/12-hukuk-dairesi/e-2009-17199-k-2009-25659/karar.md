@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2009/17199 E. , 2009/25659 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bakırköy 5. İcra Hukuk Mahkemesi
+TARİHİ : 06/03/2009
+NUMARASI : 2009/363-2009/280
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Mahkemece hükme dayanak yapılan Bakırköy 3.Asliye Ticaret Mahkemesi'nin 20.01.2009 tarih ve 2008/1057 D.iş sayılı ihtiyati tedbir kararının hüküm bölümünde " ...6183 Sayılı Kanun ile yapılan takipler de dahil olmak üzere hangi nedene dayanırsa dayansın davacılar hakkında her türlü ihtiyati haciz - ihtiyati tedbir ve muhafaza işlemleri dahil tüm takip işlemlerinin yapılmasının ihtiyati tedbir yoluyla durdurulmasına, yapılmış olan takiplerin bugünkü mevcut durumları aynen korunarak olduğu yerde durdurulmasına" şeklinde karar verildiği görülmüştür. Her ne kadar alacaklı tarafından açılan takip, bu tedbir kararından sonra 02.02.2009 tarihinde başlatılmış ise de, mahkemece açılmış ve açılacak takiplerin durdurulmasına karar verildiğinden ve icra hakimi de mahkemenin vermiş olduğu bu kararı yorumlayamayacağından, tedbir tarihi ile aynı gün açılan bu takibin durdurulmasına karar vermek gerekirken, ihtiyati tedbir kararında belirtilmediği ve borçlu şirket hakkında da iflasın ertelenmesine karar verilmediği halde, İİK.nun 179/b maddesi dikkate alınarak ve ayrıca talep de aşılarak takibin iptaline karar verilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kısmen kabulü ile Bakırköy 5.İcra Mahkemesi'nin 06.03.2009 tarih, 2009/363 E, 2009/280 K. sayılı kararının hüküm kısmında yer alan "takibin iptaline" sözcüklerinin silinerek yerine "takibin durdurulmasına" sözcüklerinin yazılmasına, kararın düzeltilen bu şekliyle İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına mahal olmadığına, 21.12.2009 gününde oybirliğiyle karar verildi.
