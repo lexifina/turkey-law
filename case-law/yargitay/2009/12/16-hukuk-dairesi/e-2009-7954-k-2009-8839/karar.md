@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7954 E. , 2009/8839 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 2. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanıklar ... ve ... hakkında açılan davanın suç tarihinden itibaren TCK'nun 102/6 ve 105/2.maddelerinde düzenlenen sürelerin geçmesi gözetilerek zamanaşımı nedeniyle ortadan kaldırılmasına karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden,Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suç, İİK’nun 331.maddesinde altı aydan üç yıla kadar hapis cezasıyla yaptırım altına alınmıştır. Yasada bu suç için öngörülen cezanın türü ve üst sınırına göre; davanın sanıkların lehine olan 765 sayılı TCK’nun 102/4 ve 104/2.maddelerinde öngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı sürelerine tabi olup, suç tarihinin 30/6/2004 olduğu dikkate alındığında henüz bu sürelerin geçmediği gözetilmeksizin TCK'nun 102/6 ve 105/2.maddelerinde düzenlenen sürelerin geçtiğinden bahisle zamanaşımı nedeniyle ortadan kaldırılmasına karar verilmesi isabetsiz olduğundan temyiz itirazları yerinde görülmekle hükmün istem gibi BOZULMASINA, 21.12.2009 gününde oybirliğiyle karar verildi.
