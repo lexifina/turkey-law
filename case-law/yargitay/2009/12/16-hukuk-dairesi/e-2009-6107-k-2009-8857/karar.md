@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/6107 E. , 2009/8857 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 103 ada 42 parsel sayılı 2.071,72 m2, 103 ada 94 parsel sayılı 2.785,35 m2, 126 ada 5 parsel sayılı 1.896,90 m2, 127 ada 17 parsel sayılı 1.145,42 m2, 127 ada 53 parsel sayılı 1.388,55 m2, 127 ada 74 parsel sayılı 4.000 m2, 132 ada 24 parsel sayılı 5.041,93 m2, 132 ada 49 parsel sayılı 2.138,01 m2, 132 ada 59 parsel sayılı 3.568,54 m2, 138 ada 127 parsel sayılı 2.014,13 m2, 138 ada 129 parsel sayılı 112,14 m2, 138 ada 132 parsel sayılı 1.330,61 m2, 138 ada 134 parsel sayılı 919,89 m2 ve 138 ada 136 parsel sayılı 1.718,35 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malikhaneleri açık bırakılmak suretiyle tesbit edilmiştir. Davacılar ..., Yüksel ve ... tarafından davalı Hazine ve Kıyıcak Köyü Tüzel Kişiliği aleyhine Asliye Hukuk Mahkemesinde açılan tescil davası, davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesince çekişmeli parsel tutanakları ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davanın kabulüne ve çekişmeli parsellerin muris ... mirasçıları adına payları oranında tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.12.2009 gününde oybirliği ile karar verildi.
