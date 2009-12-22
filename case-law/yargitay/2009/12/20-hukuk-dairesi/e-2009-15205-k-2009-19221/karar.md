@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/15205 E. , 2009/19221 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 117 ada 89 parsel sayılı 6789 m2 yüzölçümündeki taşınmaz, belgesizden fındıklık niteliğinde kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın öncesi itibariyle orman olduğu ve zilyetlikle kazanılacak yerlerden olmadığı iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne, dava konusu taşınmazın (A)=67 m2 bölümünün orman niteliği ile Hazine adına, kalan bölümün davalılar adına tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 3116 Sayılı Yasaya göre 1948 yılında seri bazda yapılıp kesinleşen orman kadastro çalışmaları ile 1975 yılında 1744 Sayılı Yasaya göre yapılıp dava tarihinde kesinleşen aplikasyon ve 2. madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın kısmen tahdit dışında olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 22.12.2009 gününde oybirliği ile karar verildi.
