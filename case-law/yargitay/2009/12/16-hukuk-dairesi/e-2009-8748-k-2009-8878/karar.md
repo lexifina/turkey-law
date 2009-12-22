@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2009/8748 E. , 2009/8878 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen ... ve saatte temyiz eden ... vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelen tarafın yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1) Temyiz incelemesi sırasında, dava konusu dosyanın birleşip yeniden tefrik edildiği 1975/22 esas sayılı dava dosyasının incelenmesine gerek görülmüştür. Bu nedenle anılan dava dosyasının bulunduğu yerden getirtilerek dosya içine konulması,
+2) 1975/22 esas sayılı dosyadan ayrılan ya da davacıları ve dava sebebi aynı olan çok sayıda dosya bulunduğu anlaşılmakla söz konusu dosyaların esas numaralarını, dava konusu parsel numaralarını ve aşamasını gösterir bir tutanak hazırlanarak dosya içine konulması, temyiz incelemesi tamamlanan dosyalar var ise bunlara ilişkin mahkeme kararları ile Yargıtay Kararlarının onaylı örneklerinin sözü edilen tutanağa eklenmesi,
+Bundan sonra, temyiz incelemesi için Dairemize gönderilen ancak eksikleri tamamlanmak üzere mahalline geri çevrilen Dairemizin 2009/7706 (Mahkemenizin 2006/10 esas 2008/14 karar), 2009/7364 esas (Mahkemenizin 2006/14 esas 2008/20 karar), 2009/7671 esas (Mahkemenizin 2000/3 esas 2008/1 karar), 2009/7686 esas (Mahkemenizin 2006/35 esas 2008/37 karar.), 2009/7220 esas (Mahkemenizin 2006/32 esas 2008/34 karar), 2009/7972 esas (Mahkemenizin 2006/19 esas 2008/7 karar), 2009/7973 esas (Mahkemenizin 2006/12 esas 2008/4 karar), 2009/8107 esas (2006/6 esas 2008/2 karar), 2009/8108 esas (2006/34 esas 2008/36 karar), 2009/8375 esas (Mahkemenizin 2006/7 esas 2008/16 karar) ve 2009/8748 esas (Mahkemenizin 2006/8 esas 2008/17 karar) sayılı dosyalarının temyizen incelenmek üzere birlikte gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 22.12.2009 gününde oybirliğiyle karar verildi.
