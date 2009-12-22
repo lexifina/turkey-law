@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/6248 E. , 2009/6328 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay’ca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 15.12.2009 günü belirlenen saatte aleyhine temyiz istenilen ...Dövme San ve Tic.A.Ş. vekili Av.... geldi. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Tetkik Hakiminin raporu okundu. Dosyadaki belgeler incelendi. Tetkik Hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, hükmüne uyulan bozma kararı çerçevesinde işlem yapılmasına, hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulmasına göre davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile daire bozma kararı gereğine uygun bulunan hükmün ONANMASINA, temyiz harcı peşin alındığından yeniden alınmasına yer olmadığına,
+Yargıtay duruşmasında kendisini vekille temsil ettiren davacı taraf yararına takdir ve tespit olunan 625,00 TL vekalet ücretinin davalı taraftan alınarak davacı tarafa verilmesine, 22.12.2009 gününde oybirliği ile karar verildi.
