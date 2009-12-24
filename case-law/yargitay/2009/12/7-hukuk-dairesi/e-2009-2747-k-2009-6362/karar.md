@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/2747 E. , 2009/6362 K.
+
+"İçtihat Metni"1-Davacı ... mirasçıları ...’a aleyhlerindeki mahkeme hükmünün 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun şekilde tebliği, temyiz süresinin beklenmesi,
+2-Davacının tutunduğu tapu kaydının dayanağı 4.7.1979 tarih ve 3 sayılı tapu kaydının geldisi olan K.Sani 318 tarih ve 112 sayılı tapu kaydı ile tüm tedavüllerinin birlikte Tapu Kadastro Genel Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 24.12.2009 gününde oybirliğiyle karar verildi.
