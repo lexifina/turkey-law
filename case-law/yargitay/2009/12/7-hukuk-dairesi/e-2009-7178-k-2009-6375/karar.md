@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7178 E. , 2009/6375 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava, taşınmaz üzerinde bulunan muhdesatın aidiyetinin tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere taşınmazın ortaklığının giderilmesi istemiyle açılmış derdest bir dava mevcut olmamasına, taşınmaz veya üzerindeki muhdesatın kamulaştırma işlemine tabi tutulduğuna ilişkin herhangi bir iddiası, delil ve belge de bulunmamasına, 3402 sayılı Kadastro Kanununun 19.maddesindeki ayrık hal hariç 743 sayılı Türk Medeni Kanununun yürürlük gününden sonra meydana getirilmiş muhdesatların tapu kütüğünün beyanlar hanesinde gösterilmesine veya şerhine yasal olanak bulunmamasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davacı ...’nun yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 24.12.2009 gününde oybirliği ile karar verildi.
