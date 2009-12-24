@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/19181 E. , 2009/19383 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü, Köy ... Mevkii 173 ada 30 parsel sayılı 81766,99 m² yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle incirlik niteliğiyle davalı ... adına tespit edilmiştir. Davacı Hazine, dava konusu taşınmazda davalının zilyetliği bulunmadığı gibi, taşınmazın imar ve ihya edilmediği, doğal ... yapısının çalılık ve meşelik olduğu, birleşen dosya davacısı ise taşınmazın murislerinden kalan yer olduğu iddiasıyla dava açmışlardır. Mahkemece davanın kısmen kabulüne ve dava konusu parselin krokide (C) ile işaretli 46170,62 m²'lik kısmının meşelik ve çalılık niteliğiyle Hazine adına tapuya tesciline, (B) ile işaretli 16454,02 m²'lik bölüm ile (A) ile işaretli 19142,35 m²'lik bölüm ise tespit gibi tapuya kayıt ve tesciline karar verilmiş hüküm davacı Hazine ve davalı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1968 yılında kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın orman tahdidi dışında kalan yerlerden olduğu anlaşıldığı gibi kabul edilen (C) bölümünün ise % 70-80 eğimli, üzerinde çok sayıda yaşlı ... ağacı ve ... türü bitkiler bulunan eylemli biçimde orman olduğu saptandığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının davalı gerçek kişiye yükletilmesine, Hazineden harç alınmasına yer olmadığına 24/12/2009 günü oybirliği ile karar verildi.
