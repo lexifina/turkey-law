@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2009/10613 E. , 2009/13768 K.
+
+"İçtihat Metni"
+MAHKEMESİ : BODRUM 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 12/07/2007
+NUMARASI : 2007/40-2007/421
+
+Taraflar arasındaki davadan dolayı Bodrum 1. Asliye Hukuk Hakimliğinden verilen 12.7.2007 gün ve 40-421 sayılı hükmün onanmasına ilişkin olan 3.4.2008 gün ve 2637-4380 sayılı kararın düzeltilmesi süresinde davalılar vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+Davalar, çekişmeli taşınmazın kıyı-kenar çizgisine göre kıyıda kaldığı iddiasına dayalı tapu iptali, sicilin kütükten terkini ve elatmanın önlenmesi isteğine ilişkin olup mahkemece, asıl davanın kabulüne birleşen davanın reddine ilişkin olarak verilen karar Dairece onanmıştır.
+Dosya içeriğine ve toplanan delillere göre; çekişme konusu taşınmazın kadastro tespitinin 25.6.1970 tarihinde yapıldığı, 26.02.1971 de kesinleştiği ve davaların 30.3.1990 ve 08.02. 2001 tarihlerinde açıldığı anlaşılmaktadır.
+Her ne kadar nizalı taşınmazın kıyı-kenar çizgisine göre bir bölümü devletin hüküm ve tasarrufu altında ve kamu malı niteliğinde özel mülkiyete konu olamayacak (Anayasanın 43, 3402 Sayılı kadastro Yasasının 16/C maddesi gereğince ) yerlerden olduğu keşfen saptanmış ise de; 25.2.2009 tarihinde kabul edilip 14.3.2009 tarihinde yürürlüğe giren 5841 Sayılı Yasanın 2. maddesi ile 3402 Sayılı Yasanın 12. maddesinin 3. Fıkrasına eklenen " bu hüküm iddia ve taşınmazın niteliğine yahut Devlet ve diğer kamu tüzel kişileri dahil tarafların sıfatına bakılmaksızın uygulanır" ve 3. Maddesi ile eklenen geçici Maddesinin " bu kanunun 12. maddesinin 3. fıkrası hükmü devletin hüküm ve tasarrufu altında olduğu iddiası ile yürürlük tarihinden önce açılmış ve henüz kesin hükme bağlanmamış olan davalarda dahi uygulanır" şeklindeki hükmü gözetildiğinde kadastro tespitinin kesinleştiği tarih olan 26.02.1971 ile davaların açıldığı tarih arasında 3402 Sayılı Yasanın 12. Maddesinde sözü edilen 10 yıllık hak düşürücü sürenin geçmiş olduğu sabittir.
+Hal böyle olunca, yukarıda belirtilen yasal düzenlemeler karşısında davaların hak düşürücü süreden dolayı reddine karar verilmesi gerekirken, yazılı olduğu üzere hüküm kurulmuş olması doğru değildir.
+Anılan bu husus karar düzeltme isteği sonucu yapılan inceleme ile anlaşıldığından, karar düzeltme isteğinin HUMK.'nun 440.maddesi gereğince kabulüyle Dairenin 03.04.2008 tarih ve 2008/2637 Esas, 2008/4380 Karar sayılı onama kararının açıklanan nedenlerden dolayı ortadan kaldırılmasına, yerel mahkemenin 12.07.2007 tarih 40–421 sayılı kararının açıklanan nedenden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, alınan peşin hacrın temyiz edene geri verilmesine, 24.12.2009 tarihinde oybirliğiyle karar verildi.
