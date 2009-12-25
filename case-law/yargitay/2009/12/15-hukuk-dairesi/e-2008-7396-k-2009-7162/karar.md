@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2008/7396 E. , 2009/7162 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eksik işlerin giderilme bedeli ile gecikme tazminatının tahsili, yüklenici şirket tarafından açılan birleşen dava ise iş bedelinin ödenmeyen kısmının tahsili istemleriyle açılmış, mahkemece iş sahibi şirket tarafından açılan davanın reddine, yüklenici şirket tarafından açılan birleşen davanın kısmen kabulüne karar verilmiş, karar taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yüklenici şirketin tüm, davacı ve birleşen davanın davalısı iş sahibi şirketin aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddi gerekmiştir.
+2-Dava tarihinden önceki bir tarih itibari ile faizin karar altına alınabilmesi için karşı tarafın miktar bildirir ve ödeme ister ihtarname ile temerrüde düşürülmüş olması gerekir. Yüklenici şirket tarafından iş sahibi şirkete gönderilen .... Noterliğinin 12.07.2006 tarihli ihtarnamesi miktar içermediğinden iş sahibi şirketi temerrüde düşürücü nitelikte değildir. Bu nedenle birleşen dava yönünden faizin birleşen dava tarihi olan 20.09.2006 tarihinden başlatılması gerekirken, temerrüde esas alınamayacak ihtarnamenin tebliği tarihinden başlatılması doğru olmamıştır. Kararın bu nedenle bozulması gerekirse de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, HUMK’nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bendde açıklanan nedenlerle yüklenici şirketin tüm, iş sahibi şirketin sair temyiz itirazlarının reddine, 2. bent uyarınca kararın hüküm fıkrası 2 numaralı bendinin ikinci ve üçüncü satırlarında yer alan “fesih tarihinin tebliğ tarihi olan 21.07.2006” tarih ve kelimelerinin karardan çıkarılmasına, yerine “20.09.2006 birleşen dava” tarih ve kelimesinin yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 338,60 TL temyiz ilam harcının temyiz eden davacı-k.davalı ... Turz. İnş. Taah. Tic. A.Ş.’den alınmasına, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalı-k.davacı ... Müh. İnş. Malz. Doğalgaz ve Taah. San. Tic. Ltd. Şti.’ye geri verilmesine, 25.12.2009 gününde oybirliğiyle karar verildi.
