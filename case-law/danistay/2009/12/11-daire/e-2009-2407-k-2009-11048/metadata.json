@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "11. Daire",
+  "chamber_as_listed": "11. Daire",
+  "esas_no": "2009/2407",
+  "karar_no": "2009/11048",
+  "decision_date": "2009-12-25",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=18437600",
+  "source_id": "18437600",
+  "source_sha256": "8b7f75f75583af81d8e46a2016ab3a40b1ac24f3c808f0f16ce4d4b5d0dda0dd",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:18437600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
