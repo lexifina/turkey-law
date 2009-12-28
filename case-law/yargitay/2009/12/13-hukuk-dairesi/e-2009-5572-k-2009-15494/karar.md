@@ -1,0 +1,9 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/5572 E. , 2009/15494 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili avukat ... ile davacılar vekili avukat ...'nin gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Davacılar murisinin davalı şirkette uzun zamandır şoför olarak çalıştığı, Türkiye’den Irak‘a mal taşıdığı, 10.07.2005 tarihinde Irakta uğradığı saldırı sonucu ölmesi nedeniyle tazminat istemi ile eldeki dava açılmıştır. Bu durumda davacılar murisi ile davalı şirket arasındaki ilişki hizmet sözleşmesine dayandığı ileri sürülmüştür. Bu gibi hizmet sözleşmelerinden doğan uyuşmazlıklara ilişkin davalara bakmaya 4857 ve 552l sayılı Kanunların 1.maddeleri hükmü gereğince ... Mahkemeleri görevlidir. Mahkemece bu yönler gözönünde tutularak ayrı bir ... mahkemesi varsa dava dilekçesinin görev yönünden reddine, yoksa ara kararı verilerek davaya ... mahkemesi sıfatıyla bakılması gerekir. O halde, Asliye Hukuk Mahkemesi sıfatıyla verilmiş bulunan karar bozulmalıdır. Bozma nedenine göre davalının öne sürdüğü temyiz nedenlerinin şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenle BOZULMASINA, 625,00 TL duruşma avukatlık parasının davacıdan alınarak davalıya ödenmesine, peşin alınan 1.178.00 TL temyiz harcının istek halinde iadesine, 28.12.2010 gününde oybirliğiyle karar verildi.
