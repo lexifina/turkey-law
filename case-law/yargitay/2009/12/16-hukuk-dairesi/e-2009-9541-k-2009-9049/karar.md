@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/9541 E. , 2009/9049 K.
+
+"İçtihat Metni"MAHKEMESİ : ELAZIĞ 2. İCRA MAHKEMESİ
+
+İİK’nun 331. maddesine muhalefet etmek suçundan sanık ... hakkında açılan davada müştekinin şikayet hakkının İİK’nun 347. maddesi gereğince düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-ortadan kaldırma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suç, İİK’nun 331. maddesinde altı aydan üç yıla kadar hapis cezasıyla yaptırım altına alınmıştır. Yasada bu suç için öngörülen cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar borçlu sanık lehine olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı süresinin dolduğu anlaşılmakla, sair yönleri incelenmeksizin hükmün İİK’nun 366. maddesi gereğince istem gibi BOZULMASINA, 1412 sayılı CMUK’un 322/1 ve 765 sayılı TCK’nun 102/4 ve 104/2. maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 28.12.2009 gününde oybirliğiyle karar verildi.
