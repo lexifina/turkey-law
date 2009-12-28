@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/6705 E. , 2009/12795 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ile davalı adına kayıtlı olan taşınmazın tapu kaydının iptaline ve maliye hazinesi adına tesciline karar verilmesi istenilmiştir. Mahkemenin davanın kabulü ile taşınmaz malın bedelinin tespitine ve tapu kaydının iptali ile maliye hazinesi adına tapuya tesciline dair verilen kararı davalı vekili tarafından temyiz edilmiş, mahkemece davalı vekilinin temyiz isteminin miktar yönünden reddine karar verilmiş, bu kez davalı vekili bu ret kararına karşı temyiz yoluna başvurmuştur.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava, 2942 Sayılı Kamulaştırma Yasasının 4650 Sayılı Yasa ile değişik 10. maddesi hükmü uyarınca taşınmazın kamulaştırma bedelinin tespiti ve davalının adına kayıtlı tapu kaydının iptali ile maliye hazinesi adına tescili istemine ilişkin olup; HUMK’un 427. maddesinin 2. fıkrasında belirtilen taşınır mal veya alacak davası niteliğinde bulunmadığı gözetilmeden, mahkemece davalı vekilinin temyiz itirazlarının tespit edilen kamulaştırma bedelinin miktarına bakılarak reddine karar verilmiş olması usul ve yasaya aykırıdır. Bu nedenle mahkemenin, davalı vekilinin temyiz dilekçesinin reddine ilişkin 02.03.2009 gün ve 2008/55-2008/73 ek kararın kaldırılmasına karar verildikten sonra davalı vekilinin dava ile ilgili temyiz itirazları yönünden yapılan inceleme sonunda:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla gerektirici yasal nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Yargıtay uygulamalarına göre dikkate alınması gereken özel bir neden veya yanlış bulunmadığı takdirde ciddi istatistikî bilgilere dayandığı bilinen İlçe Tarım Müdürlüğü ortalama verilerinin (dekar başına verim, üretim gideri ve toptan satış fiyatı) değerlendirmeye esas alınması gerekir. Şu kadar ki, üretim giderlerinin içerisine tarla kirası, masrafların faiz karşılığı, genel idari giderleri, bilinmeyen masraflar, idarecilik payı ve sermaye faizi gibi masraflar dahil edilmemelidir.
+Somut olayda ise, bilirkişi raporunda, resmi veri listesine ekli ayrıntılı masraf çizelgesi içerisinde yer alan bağ (üzüm) ürününün üretim giderlerini oluşturan unsurlar arasında yer alan bilinmeyen masraflar, idarecilik payı ve sermaye faizi gibi harcamalar düşülmeden hesaplama yapılmıştır. Böylece, üretim giderlerini yüksek almak suretiyle taşınmazın net gelirini düşük bulan bilirkişi kurulu raporunun hükme esas alınması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 28.12.2009 gününde oybirliğiyle karar verildi.
