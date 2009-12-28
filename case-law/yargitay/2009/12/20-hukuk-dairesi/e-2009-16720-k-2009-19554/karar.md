@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/16720 E. , 2009/19554 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü 102 ada 3 parsel sayılı 2831.69 m2 yüzölçümündeki taşınmaz, meşelik niteliği ile Hazine adına tespit edilmiştir. Orman Yönetimi parselin tamamının devlet ormanı olduğu iddiasıyla dava açmıştır. Mahkemece davanın kabulüne çekişmeli taşınmazın orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, temyize konu davanın varlığı nedeniyle kesinleşmemiştir.
+İncelenen dosya kapsamı, kararın dayandığı gerekçe ve özellikle keşif sonucu düzenlenen bilirkişi raporunda, taşınmazın eylemli biçimde orman olduğu, her ne kadar resmi belgelerde açık alanda ise de 18/11/2003 tarihinde yürürlüğe giren 4999 Sayılı Yasanın 3. maddesindeki “Devlet ormanları ile evvelce sınırlaması yapılmış olup da herhangi bir nedenle orman sınırları dışında kalmış ormanların, hükmi şahsiyeti haiz amme müesseselerine ait ormanların, hususi ormanların, orman kadastrosu ve bu ormanların içinde ve bitişiğinde bulunan her çeşit taşınmaz malların ormanlarla müşterek sınırlarının tayini ve tespiti ile 2 nci madde uygulamaları ile ilgili olarak kadastrosu kesinleşmiş yerlerde tespit edilen fenni hataların düzeltilmesi işleri orman kadastro komisyonları tarafından yapılır. “hükmü ile aynı yasanın 6. maddesindeki “ fiilen orman olduğu Orman Genel Müdürlüğünce tespit edilen yerler, talep üzerine Maliye Bakanlığınca Orman Genel Müdürlüğüne tahsis edilir. Tahsisi yapılan bu yerler Hazine adına tapuya orman vasfıyla tescil edilir.” hükümleri gereğince her zaman işlem yapılabileceği gibi gözetilerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 28/12/2009 gününde oybirliği ile karar verildi.
