@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/11585 E. , 2009/15531 K.
+
+"İçtihat Metni"
+
+... vekili avukat ... ile T.... Bankası A.Ş. vekili avukat ... aralarındaki dava hakkında ... Tüketici Mahkemesinden verilen 30.5.2008 tarih ve 175-308 sayılı hükmün Dairenin 11.5.2009 tarih ve 16144-6339 sayılı ilamıyla düzeltilerek onanmasına karar verilmişti. Süresi içinde davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+... 4. Tüketici Mahkemesinin 30.5.2008 tarih ve 2007/175 esas 2008/308 karar sayılı dosyası ve bu dosya ya ait dairemizdeki takrir notları birlikte incelenmiştir. Yapılan incelemede ... 4. Tüketici Mahkemesinin 2007/175 esas 2008/308 karar sayılı ve 30.5.2008 tarihli kararın vekalet ücreti yönünden düzeltilerek onanmasına ilişkin dairemizin 11.5.2009 gün ve 2008/16144 esas 2009/6339 karar sayılı ve 24.2.2009 tarihli kararında dairemiz ilamının yazılışı sırasında, bakiye harcın yanlış yazıldığı anlaşılmıştır. Maddi hataya dayanan bu yanlışlığın HUMK nun 80. maddesi hükmüne göre her zaman düzeltilmesi mümkün olduğundan, dairemizin 2008/16144 esas 2009/6339 karar sayılı 11.5.2009 tarihli ilamında tahsilene karar verilen bakiye harç miktarı olan “ 452.80 ” rakamının ilamdan çıkartılarak yerine “ 60.00 rakamının yazılmasına, dairemiz ilamındaki maddi hatanın bu şekilde düzeltilmesine, peşin alınan harcın istek halinde iadesine, 29.12.2009 gününde oybirliğiyle karar verildi.
