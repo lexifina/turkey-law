@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2009/7393 E. , 2010/11 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... A.Ş. arasındaki davadan dolayı ...2. Sulh Hukuk Hakimliğince verilen 29.07.2009 gün ve 2009/875-1508 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yanlar arasındaki uyuşmazlık genel temizlik ve ziraat hizmetleri sözleşmesi ilişkisinden kaynaklanmış olup, Borçlar Kanunu'nun 355 ve devamı maddelerinde düzenlenen eser sözleşmesi ilişkisi bulunmamaktadır. Davada da, davacı yüklenicinin işçisine ödediği kıdem, ihbar tazminatı ve yıllık izin ücretinin davalı idareden rücuen tahsili talep edilmektedir. İhtilâfın belirlenen bu niteliğine göre kararın temyizen incelenmesi görevi Yargıtay Yüksek 3. Hukuk Dairesine aittir. Ancak anılan Dairece de görevsizlik kararı verildiğinden, görevli dairenin belirlenmesi için dosyanın Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi gerekmiştir.SONUÇ: Yukarıda açıklanan nedenlerle görev uyuşmazlığının halli için dosyanın Yargıtay Yüksek Birinci Başkanlığı'na GÖNDERİLMESİNE, 07.01.2010 gününde oybirliğiyle karar verildi.
