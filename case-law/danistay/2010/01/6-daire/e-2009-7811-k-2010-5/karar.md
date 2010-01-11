@@ -1,0 +1,32 @@
+6. Daire 2009/7811 E. , 2010/5 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No: 2009/7811
+Karar No: 2010/5
+
+Kararın Düzeltilmesini İsteyen (Davacı) : ... Belediye Başkanlığı
+Vekili: Av....
+Karşı Taraf (Davalı) : ... Büyükşehir Belediye Başkanlığı
+Vekili: Av....
+İstemin Özeti : Danıştay Altıncı Dairesince verilen 10.02.2009 günlü, E:2008/10147, K:2009/1086 sayılı kararın; 2577 sayılı İdari Yargılama Usulü Kanununun 54.maddesi uyarınca düzeltilmesi istemidir.
+Savunmanın Özeti : Savunma verilmemiştir.
+Danıştay Tetkik Hakimi ...'ın Düşüncesi : Kararın düzeltilmesi isteminin kabulü ile mahkeme kararının bozulması gerektiği düşünülmektedir.
+Danıştay Savcısı ...'ın Düşüncesi : Kararın düzeltilmesi dilekçesinde ileri sürülen nedenler, 2577 sayılı İdari Yargılama Usulü Kanununun 54 üncü maddesinde yazılı nedenlerden hiçbirisine uymadığından, istemin reddi gerekeceği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+2577 sayılı Yasanın 54. maddesinin 1. fıkrasının (c) bendine göre karar düzeltme istemi yerinde görüldüğünden Dairemizin 10.02.2009 günlü, E:2008/10147, K:2009/1086 sayılı kararı kaldırılarak işin esası incelendi:
+Dava, ... İli, ... İlçesi, ... Beldesi, Merkez Mahallesi, ... pafta, ... ada, ... parsel sayılı taşınmazda inşaat yapılması için verilen ... günlü ... sayılı yapı ruhsatının iptaline ilişkin 12.04.2007 günlü, 3893 sayılı işlemin iptali istemiyle açılmış; İdare Mahkemesince, dosyanın incelenmesinden, uyuşmazlık konusu yapı ruhsatının dayanağı olan nazım ve uygulama imar planlarının ... İdare Mahkemesinin ... günlü, E: ... K:... sayılı kararıyla iptal edildiği, bu planlara dayalı olarak verilen yapı ruhsatının iptal edilmesi gerektiği hususunun 10.10.2006 günlü, 3389 sayılı, 05.12.2006 günlü, 3782 sayılı ve 12.02.2007 günlü, 4960 sayılı yazılar ile davacı ... İlk Kademe Belediye Başkanlığı'na bildirilldiği, bu uyarıların dikkate alınmaması üzerine ...16 sayılı Kanunun 11. maddesinin 2.fıkrası uyarınca ... Büyükşehir Belediye Başkanlığı'na tanınan imar denetim yetkisi uyarınca yapı ruhsatının iptaline karar verildiği anlaşıldığından, dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiş; bu karar davacı idare vekili tarafından temyiz edilmiştir.
+2577 sayılı İdari Yargılam Usulü Kanunu'nun 28.maddesinin 4001 sayılı Yasanın 13.maddesi ile değişik birinci fıkrasında: "Danıştay, bölge idare mahkemeleri, idare ve vergi mahkemelerinin esasa ve yürütmenin durdurulmasına ilişkin kararlarının icaplarına göre idare,gecikmeksizin işlem tesis etmeye veya eylemde bulunmaya mecburdur.Bu süre hiçbir şekilde kararın idareye tebliğinden başlayarak otuz günü geçemez. Ancak,haciz veya ihtiyati haciz uygulamaları ile ilgili davalarda verilen kararlar hakkında,bu kararların kesinleşmesinden sonra idarece işlem tesis edilir" kurala bağlanmıştır.
+3194 sayılı İmar Kanunu'nun Ruhsatsız veya Ruhsat ve Eklerine Aykırı Olarak Başlanan Yapılar başlıklı 32.maddesinde ise: "Bu Kanun hükümlerine göre ruhsat alınmadan yapılabilecek yapılar hariç; ruhsat alınmadan yapıya başlandığı veya ruhsat ve eklerine aykırı yapı yapıldığı ilgili idarece tespiti, fenni mesulce tespiti ve ihbarı veya herhangi bir şekilde bu duruma muttali olunması üzerine, belediye veya valiliklerce o andaki inşaat durumu tespit edilir. Yapı mühürlenerek inşaat derhal durdurulur.
+Durdurma, yapı tatil zaptının yapı yerine asılmasıyla yapı sahibine tebliğ edilmiş sayılır. Bu tebligatın bir nüshasıda muhtara bırakılır.
+Bu tarihten itibaren en çok bir ay içinde yapı sahibi, yapısını ruhsata uygun hale getirerek veya ruhsat alarak, belediyeden veya valilikten mühürün kaldırılmasını ister.
+Ruhsata aykırılık olan yapıda, bu aykırılığın giderilmiş olduğu veya ruhsat alındığı ve yapının bu ruhsata uygunluğu, inceleme sonunda anlaşılırsa, mühür, belediye veya valilikçe kaldırılır ve inşaatın devamına izin verilir.
+Aksi takdirde, ruhsat iptal edilir, ruhsata aykırı veya ruhsatsız yapılan bina, belediye encümeni veya il idare kurulu kararını müteakip, belediye veya valilikçe yıktırılır ve masrafı yapı sahibinden tahsil edilir" kuralı yer almıştır.
+2577 sayılı Yasanın 28.maddesi uyarınca, uyuşmazlık konusu yapıların yapımına dayanak oluşturan uygulama imar planının iptali ya da yürütmesinin durdurulması kararı üzerine, davalı idarece bu kararın gereklerine göre gecikmeksizin uygulanması amacıyla, plana göre yapılmakta olan yapıların mevcut durumunun tespitine yönelik olarak 3194 sayılı Yasanın 32.maddesine göre inşai faaliyete devam edilmesinin tedbir olarak mühürlenmek suretiyle durdurulması gerekmektedir.
+Bu şekilde, uygulama imar planına karşı açılan davanın yargılama süreci içerisinde verilecek kararlar ile bu kararlar üzerine, yeniden yapılacak olan imar planında inşai faaliyeti durdurulan yapılar için öngörülen durumun, mevcut ruhsatın bu plana uygun olduğu ve inşai faaliyetin devam edilmesini engelleyen bir yönünün bulunmadığının tespiti halinde mühürlemenin sona erdirilerek inşai faaliyete, mevcut ruhsatına göre devamına izin verilmesi gerektiği, aksine bir durumun tespitinde ise, yeni yapılan imar planına aykırı olan yapı ruhsatının iptali yoluna gidileceği tabiidir.
+Dosyanın incelenmesinden, uyuşmazlık konusu taşınmazda inşaat yapılması amacıyla ... günlü ... sayılı yapı ruhsatının düzenlendiği, bu işlemin dayanağını oluşturan … günlü, … sayılı belediye meclisi kararı ile kabul edilen /5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planlarının ....İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararıyla iptal edilip Danıştay Altıncı Dairesinin 20.06.2008 günlü, E:2007/2322, K:2008/4204 sayılı kararıyla onandığı, yargı yerince verilen kararlar üzerine inşai faaliyetin durdurularak inşaatın ulaştığı seviyenin … günlü, ... sayılı yapı tatil tutanağı ile tespit edildiği anlaşılmaktadır.
+Bu durumda, yukarıda açıklanan maddi olay ile hukuki çerçeve içerisinde, uyuşmazlık konusu yerde inşai faaliyetin devamına izin verilmeyerek, yargı kararı uyarınca yeniden yapılacak imar planına göre yapının durumu değerlendirilmeden dava konusu işlemle yapı ruhsatının iptalinde hukuka uyarlık görülmemiştir.
+Açıklanan nedenlerle, ... İdare Mahkemesinin … günlü, E:… , K:… sayılı kararının BOZULMASINA, dosyanın adı geçen mahkemeye gönderilmesine 11.01.2010 gününde oybirliğiyle karar verildi.
