@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2008/8585 E. , 2010/171 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Sakarya 2.Sulh Hukuk Mahkemesi’nce verilen 18.10.2007 tarih ve 2007/683 - 2007/1540 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olup dava konusu meblağ 11.830,00 YTL’nın altında bulunduğundan HUMK’nun 3156 sayılı Kanun ile değişik 438. maddesi gereğince duruşma isteğinin reddiyle tetkikatın evrak üzerinde yapılmasına karar verilerek dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı bankadaki hesabından iradesi dışında internet bankacılığı aracılığıyla dava dışı ... isimli kişi hesabına havale yapılarak hesabın boşaltıldığını ve internet bankacılığı için gerekli güvenlik önlemleri almayan bankanın meydana gelen zarardan sorumlu olduğunu ileri sürerek, 3.100,25 TL’nın davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, internet üzerinden bankacılık işlemi yapılması için gerekli şifrelerin üçüncü kişilerin eline geçmesine sebebiyet veren davacının zararın oluşumunda kusurlu olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davalı bankanın internet bankacılığı için gerekli güvenlik önlemlerini yeterli düzeyde almayarak objektif özen yükümlülüğünü yerine getirmediğinden oluşan zarardan sorumlu olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 142,25 TL temyiz ilam harcının temyiz edenden alınmasına, 11.01.2010 tarihinde oybirliğiyle karar verildi.
