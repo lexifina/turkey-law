@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2010/60 E. , 2010/56 K.
+
+"İçtihat Metni"Davacı ... İnş.Tur.Tek.Rek. ile davalı ...Tur Org.Say.Teks.Eğt. Öğr.Hiz.San.Tic.A.Ş. arasındaki davadan dolayı ... 10. Sulh Hukuk Hakimliğince verilen 30.01.2009 gün ve 2008/1131-2009/208 sayılı hükmü onayan Dairemizin 27.10.2009 gün ve 2009/3616-2009/5688 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Davada 3.691,13 TL’nin tahsili talep edilmiş, 3.540,00 TL’ye hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2009 tarihinden itibaren miktar ve değeri 8.510,00 TL’den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davalıya geri verilmesine, 15.01.2010 gününde oybirliğiyle karar verildi.
