@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2010/78 E. , 2010/53 K.
+
+"İçtihat Metni"Davacılar 1- ...Konut Yapı Kooperatifi 2- ... Sitesi Yönetimi adına ... 3- ...( ... 4- ... 5- ... 6- ... 7- . ... 8- ... 9- ... ile davalılar 1- ...İl Müdürlüğü 2- ...Tatil Köyü Yapı Kooperatifi 3- ... 4- ... Yapı Taah.İth.İhr.San.Tic.Ltd.Şti. arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 07.02.2007 gün ve 2003/567-2007/23 sayılı hükmü onayan Dairemizin 14.07.2009 gün ve 2008/6536-2009/4376 sayılı ilamı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilamı karar düzeltme isteyen davacılara 02.09.2009 gününde tebliğ edilmiş ve karar düzeltme dilekçesinin 18.09.2009 gününde kaydedilmiş olmasına göre HUMK.nun 440. maddesindeki 15 günlük sürenin geçmiş bulunması nedeniyle dilekçenin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davacılara geri verilmesine, 15.01.2010 gününde oybirliğiyle karar verildi.
