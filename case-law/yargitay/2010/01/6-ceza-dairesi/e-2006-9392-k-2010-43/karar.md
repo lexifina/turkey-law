@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2006/9392 E. , 2010/43 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+I. Sanık ... hakkında kurulan hükmün temyiz incelemesinde:
+5237 sayılı TCK.nun 7/2 ve 5252 sayılı Yasanın 9/3. maddeleri uyarınca sanık yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkacak sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilip, anılan Yasanın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK.nun 493/1-son, 522/son, 62, 81/2-3. maddelerinde yer alan suçun öğelerinin farklı olduğu; sanığın eyleminin hırsızlık suçunun yanında, 5237 sayılı TCK.nun 116/1, 151/1, 119/1-c. maddelerine uyan konut dokunulmazlığını bozma ve mala zarar verme suçlarını da oluşturduğu gözetilerek, bu suçlarla ilgili bir uygulama yapılmaması, ayrıca 5237 sayılı TCK.nun 145. maddesindeki “malın değerinin azlığı” kavramının 765 sayılı Yasanın 522/1. maddesindeki hafif ve pek hafif ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliğinin bulunmadığı, “değerin azlığı”nın 5237 sayılı Yasaya özgü, ayrı ve yeni bir kavram olduğu, bunun daha çoğunu alabilme olanağı varken, yalnızca gereksinmesi kadar ve değer olarak da az olan şeyi alma durumunda olayın özelliği ve sanığın özgülenen kastı da değerlendirilip yasal ve yeterli gerekçeleri de gösterilerek uygulanabileceği gözetilmeden, değer az kabul edilerek aynı Yasanın 145. maddesi gereğince 1/3 oranda indirim yapılmasına karar verilmesi, karşı temyiz olmadığından bozma nedeni yapılmamış,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanık hakkında 5237 sayılı TCK.nun 7/3. maddesi dikkate alınmadan 58. madde ile yazılı şekilde uygulama yapılması,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi aracılığıyla CMUK’nun 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “TCK’nun 58. maddesinin uygulanmasına” ilişkin bölüm çıkarılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II. Sanıklar ... ve ... hakkında kurulan hükmün temyiz incelemesinde:
+Suçun niteliği, cezanın türü ve süresine göre; hükümden sonra 08.02.2008 tarih ve 26781 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5728 sayılı Kanunun Geçici madde; 1/1. fıkrası yollamasıyla aynı Kanunun 562. maddesi ile değişik 5271 sayılı CMK.nun 231/5-14. madde ve fıkraları gereği sanıkların hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ... ve ... savunmanının temyiz itirazları ve tebliğnamedeki düşünce bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle BOZULMASINA, 18/01/2010 gününde oybirliğiyle karar verildi.
