@@ -1,0 +1,6 @@
+1. Hukuk Dairesi 2010/238 E. , 2010/211 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+-KARAR-
+Dava, Devlet ormanında köy sınırı ihlal edilerek kesim yapmak sureti ile oluşan çekişmenin giderilmesi, elatmanın önlenmesi isteğine ilişkindir. Davanın açıklanan bu nitelendirmesine göre, 2797 Sayılı Yargıtay Yasasının 14.maddesi uyarınca temyiz incelemesi Yüksek 20.Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına gönderilmesine, 18.01.2010 tarihinde oybirliğiyle karar verildi.
