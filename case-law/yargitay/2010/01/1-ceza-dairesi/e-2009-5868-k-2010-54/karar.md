@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/5868 E. , 2010/54 K.
+
+"İçtihat Metni"Adam öldürmek ve izinsiz silah taşımak suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1, 62, 53, 6136 sayılı Kanunun 13/1. Maddeleri gereğince hükümlülüğüne dair (...) Üçüncü Ağır Ceza Mahkemesinden verilen 05.11.2008 gün ve 358/424 sayılı kararın Yargıtay’ca incelenmesi hükümlü vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 Sayılı TCK.nun 450/4-10, 59, 31, 33, 6136 Sayılı Kanunun 13/1, 765 Sayılı TCK nun 59. maddeleri uyarınca kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu bozmaya uyularak kurulan hükümlerde isabetsizlik görülmediğinden, hükümlü müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 18.01.2010 gününde oybirliğiyle karar verildi.
+Karara Uygundur,
