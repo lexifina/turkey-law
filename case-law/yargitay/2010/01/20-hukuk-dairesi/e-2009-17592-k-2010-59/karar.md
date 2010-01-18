@@ -1,0 +1,8 @@
+(Kapatılan)20. Hukuk Dairesi 2009/17592 E. , 2010/59 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+- K A R A R -
+
+Dava dosyası 8. Hukuk Dairesinin 06.11.2009 tarihli kararı ile dava konusu taşınmazın orman sayılan yerlerden olup olmadığı hususunda inceleme yapılarak hüküm kurulmuş olması nedeni ile dairemize gönderilmiş ise de, dava dosyasında orman araştırılmasına yönelik hiçbir işlem yapılmadığı gibi çekişmeli 811 ada 3 parsel sayılı taşınmaz 21.11.2005 tarih ve 4674 yevmiye ile idari yoldan Hazine adına tescil edilmiştir. Mahkeme kararının gerekçe kısmında gelen müzekkere cevaplarından dava konusu yerde yapılan ve kesinleşen orman kadastro tutanak ve haritalarından dava konusu yerin 6831 Sayılı Orman Kanununun 1 ve 2/B maddesine göre orman ve orman sınırı dışına çıkarılan yerlerden olmadığının anlaşıldığı yazılı ise de, dosya içinde bu şekilde bir müzekkere cevabı bulunmadığı gibi, çekişmeli taşınmazın çevresinde de orman alanları bulunmamaktadır ve taşınmaz belediye imar planı sınırları içindedir. Kısaca, dava konusu 811 ada 3 sayılı parselin Hazine adına tapuda kayıtlı olduğu, 2005 yılında idari yoldan oluşan tescil sırasında çapının düzenlendiği, Orman Yönetimi ile ilgili bir çekişme söz konusu olmadığı gibi, krokisi düzenlenmiş ve tapuya bağlanmış taşınmaz yönünden orman araştırmasını gerektiren bir husus da görülmemiştir. Bu sebeplerle; davanın temyiz incelemesi Dairemizin görevi dışında kalır.
+SONUÇ : Dairemizle Yargıtay Yüksek 8. Hukuk Dairesi arasında anlaşmazlık konusu olmuş ve her iki Daire diğerini görevli sayarak görevsizlik kararı vermiştir. Bu durumda; gerekli inceleme yapılıp görevli dairenin belirlenmesi için dosyanın Hukuk Daireleri Başkanlar Kuruluna gönderilmesine 18/01/2009 günü oybirliği ile karar verildi.
