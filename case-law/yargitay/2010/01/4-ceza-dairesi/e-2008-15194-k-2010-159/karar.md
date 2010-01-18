@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2008/15194 E. , 2010/159 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Sulh 1.Ceza Mahkemesi
+SUÇ(LAR) : Yaralama
+HÜKÜM(LER) : Hükümlülük
+TEBLİĞNAMEDEKİ İSTEK: Ret, onama
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Görevsizlik kararında açıklanan eyleme, Yargıtay Yasasının 14.maddesine ve temyizin kapsamına göre, işin incelenmesi Yüksek 2.Ceza Dairesinin görevine girdiğinden, dosyanın ilgili daireye sunulmak üzere, Yargıtay C.Başsavcılığına gönderilmesine, 18.01.2010 gününde oybirliğiyle karar verildi.
