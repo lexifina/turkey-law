@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2009/13485 E. , 2010/184 K.
+
+"İçtihat Metni"....
+
+Dava, sigortalılık başlangıcının 15.10.1980 tarihi olduğunun tespiti istemine ilişkindir.
+
+Mahkemece, bozmaya uyarak isteğin kabulüne karar verilmiştir.
+
+Hükmün, davalı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin taktirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 18.01.2010 gününde oybirliğiyle karar verildi.
+
+.....
