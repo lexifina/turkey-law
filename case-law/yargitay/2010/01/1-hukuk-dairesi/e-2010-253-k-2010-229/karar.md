@@ -1,0 +1,6 @@
+1. Hukuk Dairesi 2010/253 E. , 2010/229 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+-KARAR-
+Dava, zilyetliğe dayalı elatmanın önlenmesi isteğine ilişkin oluhp, karar Sulh Hukuk Mahkemesinden verilmiştir.Davanın açıklanan bu nitelendirmesine göre, 2797 Sayılı Yargıtay Yasasının 14.maddesi uyarınca temyiz incelemesi Yüksek 8.Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına gönderilmesine, 18.01.2010 tarihinde oybirliğiyle karar verildi.
