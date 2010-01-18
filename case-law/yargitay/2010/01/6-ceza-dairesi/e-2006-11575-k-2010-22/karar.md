@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2006/11575 E. , 2010/22 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanık hakkında 5237 sayılı TCK.nun 53. maddesi uygulanmamış ise de, mahkumiyetin kanuni sonucu olarak infaz aşamasında gözetilmesi olanaklı görülmüştür; sanığın yakınana ait işyerinin camını kırarak geceleyin içeriye girip hırsızlık suçunu işlemeye kalkıştığının anlaşılması karşısında; hakkında 5237 sayılı TCK.nun 116/2-4 ve 151/1. maddeleri gereğince işyeri dokunulmazlığını ihlal ve mala zarar verme suçlarından hüküm kurulmaması ve 5237 sayılı TCK.nun 145/1. maddesindeki “malın değerinin azlığı” kavramının, 765 sayılı TCK.nun 522/1. maddesindeki “hafif” ve “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değer azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi ve olayın özelliği, sanığın kastı da gözetilmek suretiyle, daha çoğunu alma olanağı varken değer olarak gerekiyorsa ceza vermekten vazgeçilebileceği ölçüde düşük miktarlar esas alınmak, yasal ve yeterli gerekçeleri de açıklanmak koşuluyla uygulanabileceği düşünülmeden, bu maddeye düzenleniş amacının dışında yorumlar getirilerek cezadan indirim yapılması, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanık hakkında 5237 sayılı TCK.nun 7/3. maddesi dikkate alınmadan 58. madde ile yazılı şekilde uygulama yapılması,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından ‘‘58. maddenin uygulanmasına’ ilişkin bölümün çıkartılması suretiyle, eleştiri dışında, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.01.2010 tarihinde oybirliğiyle karar verildi.
