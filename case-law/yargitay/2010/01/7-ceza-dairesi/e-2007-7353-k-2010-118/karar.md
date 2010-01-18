@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2007/7353 E. , 2010/118 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1918 sayılı kanuna muhalefet
+HÜKÜM : Sanık ...`in beraatine, diğer sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle düşürülmesine ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Suç tarihi dava konusu araçlara el konulduğu 13.04.2000 tarihi olup, sanık ... (...) hakkında 30.03.2001 günlü gıyabi tutuklama kararı, sanık ... hakkında ise 22.12.2003 tarihli iddianame ve 12.04.2005 günlü gıyabi tutuklama kararının zamanaşımı süresini kesmesi nedeniyle de hüküm tarihinde zamanaşımı süresinin dolmadığı halde, suç tarihinde yanılgıya düşülerek anılan sanıklar hakkındaki davanın 765 sayılı TCK.nun 102/4 ve 104/2.maddeleri uyarınca zamanaşımı nedeniyle ortadan kaldırılmasına karar verilmesi,
+2-Sanık ... bakımından zamanaşımı kesen son işlem olan sorgusunun yapıldığı 06.07.2000 günü itibariyle suç tarihinde yürürlükte bulunan ve lehe hükümler içeren 765 sayılı TCK.nun 102/4.maddesinde öngörülen zamanaşımı süresinin gerçekleştiği gözetilerek hakkındaki davanın zamanaşımı nedeniyle ortadan kaldırılmasına karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+3-Taşıt giriş formuyla geçici olarak yurda sokulan dava konusu otomobillerin gümrük mevzuatı dairesinde işlemleri gümrük idaresince yapıldıktan sonra yurt dışı edilmek üzere sahiplerine iadesi yerine süresinde yurt dışına çıkarılmamaları nedeniyle kaçak statüde bulundukları kabul edilerek müsaderelerine hükmedilmesi,
+Yasaya aykırı katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden, suç tarihi olan 13.04.2000 günü itibariyle temyiz inceleme gününde suç tarihinde yürürlükte bulunan ve lehe hükümler içeren 765 sayılı TCK.nun 102/4 ve 104/2.maddelerinde öngörülen zamanaşımı gerçekleşmiş bulunduğundan sanıklar haklarındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, dava konusu taşıt giriş formuyla geçici olarak yurda sokulan otomobillerin gümrük mevzuatı dairesinde işlemleri gümrük idaresince yapıldıktan sonra yurt dışı edilmek üzere sahiplerine iadesine, 18.01.2010 günü oybirliğiyle karar verildi.
