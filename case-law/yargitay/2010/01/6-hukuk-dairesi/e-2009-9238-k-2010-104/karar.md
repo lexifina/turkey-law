@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/9238 E. , 2010/104 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Sullh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi(paylı mülkiyette) davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava 5 adet taşınmazın ortaklığının giderilmesine ilişkindir:Mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+1-Dosya kapsamına toplanan delillere hükmün dayandığı gerekçelere göre dava konusu ... parsele ilişkin davalının temyiz itirazları yerinde değildir.
+2-Davalının satışına karar verilen diğer parsellere ilişkin temyizine gelince
+Dava konusu edilen ve satışına karar verilen ... ada ... nolu parsel, ... ada ... nolu parsel, ... ada ... nolu parsel ve ... ada ... nolu parsel arsa vasfında olup taşınmazların imar sonucu oluştuğu, bu bölgede 18.madde uygulamasının ... 1. İdare Mahkemesinin 2007/1488-1185 sAyılı kararı ile iptal edilmesi üzerine, bu ilam nedeni ile Belediye Encümeninin 5.12.2007 tarih ve 10/35 nolu kararı ile geri dönüşüm kararı verildiği ve gerekli çalışmaların başlatıldığı ... Belediye Başkanlığının 23.1.2008 gün ve Fen işl/23-55 sayılı yazısından anlaşılmaktadır.Bu durumda taraflara belediye encümeninin geri dönüşüm kararının infazı ile tapuda gerekli işlemlerin yapılması için süre tanınması işlemler tamamlandığında taraflar arasında paydaşlık sona ereceğinden oluşacak tapu kaydına göre karar verilmesi gerekirken bu hususun göz ardı edilerek yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Hükmün yukarıda bir nolu bentte yazılı nedenle 635 parsele ilişkin ONANMASINA 2 nolu bentte yazılı nedenle ... ade ... parsel,...ada ... parsel, ... ada ... parsel ve ... ada ... parsellere ilişkin BOZULMASINA ve onanan kısım için taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 14.00.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 18.1.2010 tarihinde oybirliğiyle karar verildi.
