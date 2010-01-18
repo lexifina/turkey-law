@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/1904 E. , 2010/57 K.
+
+"İçtihat Metni"...'i kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (OLTU) Ağır Ceza Mahkemesinden verilen 17/04/2008 gün ve 65/25 sayılı hükmün Yargıtay’ca incelenmesi sanık ile müdahiller vekili taraflarından istenilmiş, sanık duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanık hakkında duruşmalı, müdahillerin temyizleri veçhile incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1)Katılanlar vekilinin 6136 sayılı Yasaya aykırılık suçundan verilen hükmü temyize yetkisi bulunmadığından bu suça ilişkin temyiz talebinin CMUK.nun 317. maddesi uyarınca reddine karar verilmiştir.
+2)Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliklerini tayin, tahrik ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre, verilen hükümlerde isabetsizlik bulunmadığından; sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde eksik soruşturmaya, suç vasfına, haksız tahrikte indirim miktarına vesaireye, katılanlar vekilinin, haksız tahrik bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanığa verilen cezanın miktarı ve tutuklu kaldığı süre dikkate alınarak sanık müdafiinin tahliye talebinin reddine, 18/01/2010 gününde oybirliği ile karar verildi.
+18/01/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... 'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'ın yokluğunda 21/01/2010 gününde usulen ve açık olarak anlatıldı.
