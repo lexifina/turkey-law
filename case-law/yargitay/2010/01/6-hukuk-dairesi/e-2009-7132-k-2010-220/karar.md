@@ -1,0 +1,5 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/7132 E. , 2010/220 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı 15.7.1996 tarihli davasında önalım nedeniyle payın iptali ve tescil isteminde bulunmuş, 8.7.1997 tarihinde davanın kabulüne karar verilmiş ve bu karar 19.1.1999 tarihinde kesinleşmiştir. Yargılama aşamasında taşınmazın üzerine ihtiyadi tedbir konulmadığından önalıma konu pay ilk olarak 5.8.1997 tarihinde önce üçüncü kişiye satılmış, payı iktisap eden üçüncü kişi de satın aldığı bu payı önalıma konu karar kesinleştikten sonra 16.6.2000 bir başka kişiye satmıştır. Davacı bu satışların muvaazalı olduğunu belirterek tapu iptal ve tescil isteminde bulunmuştur. Önalım davasında verilen karar kesinleştikten sonra yapılan satıştan dolayı muvazaa nedeniyle tapu iptali ve tescil isteminde bulunulmaktadır. Davanın bu açıklanan niteliğine göre temyiz inceleme görevi Yargıtay 1.Hukuk Dairesi'ne aittir. Ne var ki adı geçen Dairece de görevsizlik kararı verildiğinden görev uyuşmazlığının halli için dosyanın Yargıtay Başkanlar Kurulu'na gönderilmesine, 19.1.2010 tarihinde oybirliğiyle karar verildi.
