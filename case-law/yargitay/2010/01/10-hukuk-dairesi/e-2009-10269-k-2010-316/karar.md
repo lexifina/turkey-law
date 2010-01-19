@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2009/10269 E. , 2010/316 K.
+
+"İçtihat Metni"........
+
+Davacı, Sigortalı için sağlık kurulu raporu ile kullanması uygun görülen “Ayakta Dik Pozisyonlandırma Cihazı,” bedelinin ödenmesine dair Kurum işleminin iptali ile satıcı firmaya borçlu olunan 44,642 CHF'nin, fatura ödeme tarihi olan 20.04.2006 tarihinden ibaren günlük onbinde dört vade farkı ile Kurumca fiili ödeme tarihinde geçerli olacak....... üzerinden karşılığı TL'nin davalıdan tahsiline, 506 sayılı Kanunun Ek 32/2 maddesi gereğince katkı payının yapılacak ödemeden kesilmesini istemiştir.
+Mahkemece, bozma ilamına uyularak, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece Dairemizin bozma kararı üzerine yapılan yargılama sonucunda, alınan 16.01.2009 tarihli.........raporunda; “Ayakta Dik Pozisyonlandırma Cihazı” nın ciddi ve hayati tehlike arz eden komplikasyonların hastada ortaya çıkmasına engellemeye yardımcı olarak hastanın hayatiyetinin ev sağlığının korunmasına katkı sağlayacağı gibi hastanın geri kalan kuvvet ve yeteneklerini geliştirerek iş ve kendi ihtiyaçlarını görme kabiliyetini arttırıp, fiziksel, psikolojik, sosyoekonomik ve çalışma hayatı açısından tıbbi durumunun elverdiği en yüksek kapasiteye ulaşabilmesine de katkı sağlayacağı, bu nedenle sigortalının hastalığı nedeniyle ortaya çıkabilecek komplikasyonları önleyeceği ve rehabilitasyonu açısından gerekli olduğu belirtilmiş olup, Yargıtay Hukuk Genel Kurulu’nun, 04.03.2009 tarih, 2009/10-34 Esas, 2009/104 Karar sayılı kararında da belirtildiği şekilde, sigortalı tarafından kullanılması uygun bulunan cihazın sağlığı koruma, çalışma gücünü yeniden kazandırma ve kendi ihtiyaçlarını görme kabiliyetini artırmaya katkıda bulunacağına ilişkin Mahkemenin kabulünde isabetsizlik bulunmamakla birlikte, bedelinin tahsili istenen cihaz değerinin tespiti amacıyla Ankara Ticaret Odası’na yazılan yazı yanıtında, bu konuda protokole rastlanmadığı
+./..
+-2-
+
+için, ithalatçı firmanın sunduğu belgeler üzerinden değerlendirme yapılarak sonuca varıldığı ve faturadaki fiyatın rayice uygun olduğu bilgisi yer almış ve mahkemece, fatura değeri üzerinden tahsile karar verilmiş olması isabetli bulunmamıştır.
+Mahkemece; 20.01.2009 tarihli Resmi Gazetede yayımlanan ve Tedavi Yardımına İlişkin Uygulama Tebliğinde değişiklik öngören düzenleme de gözetilerek; bedeli dava konusu edilen cihazın, davalı Kurum yönünden bağlayıcı fiyat tarifesinin bulunup bulunmadığı araştırılarak, böylesi bir fiyatın bulunmadığı sonucuna varıldığı takdirde; davalı Kurum ile protokollü firmaların protokol dâhilinde olmayan veya Kurumla protokolü olmayan firmalardan temin edilen cihazların Kurum tarafından karşılanabilecek değerinin tespiti konusundaki yöntem gereğince, .......’nın konuya ilişkin görüşü de alınmak suretiyle rayiç belirlenmesi gereği gözetilmeksizin, fatura değeri esas alınarak eksik incelemeyle sonuca varılması; usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 19.01.2010 gününde oybirliğiyle karar verildi.
+
+......
