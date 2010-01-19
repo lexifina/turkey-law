@@ -1,0 +1,13 @@
+(Kapatılan)15. Hukuk Dairesi 2009/583 E. , 2010/116 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Dava, eser sözleşmesine dayalı itirazın iptâli istemine ilişkindir. Davalı, borcun tamamını ödediğini savunmuş, buna ilişkin ödeme belgeleri sunmuştur. Mahkemece davanın kabulüne karar verilmiş, karar, davalı tarafından temyiz edilmiştir.
+Davalı tarafından dosyaya sunulan ödeme belgelerinde ... ve ... imzasına inşaatla ilgili olarak denilmek suretiyle ödemeler yapıldığı, ayrıca banka havaleleri ile yapılan ödemeler bulunduğu görülmüştür. Davacı, belgelerdeki imzaların ismi geçenlere ait olmadığı gibi bir kısım ödemelerin de dava konusu işle ilgisi olmayıp, başka işler için olduğunu savunmuştur. Mahkemece taraf defterlerine göre ödemelerin davalı defterlerinde kayıtlı olmadığı, belgelerde imzaları bulunanların şirketin yetkilisi olmadığı, bu nedenle isticvap edilmelerine de gerek bulunmadığı gerekçesiyle davanın kabulü yönünde hüküm kurulmuştur. Oysa dosyada mevcut Ticaret Sicil Gazetesi örneğinden ...’ün şirket müdürü olarak atandığı, temsil ve ilzam yetkisinin olduğu, ...’ın ise şirket ortağı bulunduğu anlaşılmaktadır. Yine davacı tarafından ödemelerin başka işe ait olduğu iddia edilmiş ise de iddiayı kanıtlayacak bilgi ve belge de dosyaya sunulmamıştır. Bu durumda, öncelikle ödeme belgelerindeki imzalar ve içerikleri konusunda ... ile ... HUMK’nın 230 ve devamı maddeleri uyarınca isticvap edilmeli, imzaların inkâr edilmesi durumunda bilirkişi incelemesi yaptırılmalı, ayrıca davacı şirketi temsile yetkileri davacı defter ve kayıtları incelettirilerek araştırılmalı, şirket adına yapmış oldukları işlem veya ödemelere icazet verilip verilmediği hususu da BK’nın 32 ve 38. maddeleri uyarınca belirlenmeli, ayrıca davacı başka ilişki nedeniyle ödeme olduğu iddiasında bulunduğundan varsa bu husustaki kanıtları sorulup değerlendirilmeli, böylece ödemelerin yapıldığı kanıtlanamadığı durumunda davalının delil listesinde yemin deliline de dayandığı gözetilerek davacıya yemin teklifine hakkı olduğu hatırlatılarak oluşan sonuca uygun karar verilmelidir.
+Yine davacının icra inkâr tazminatı istemi de yapılan inceleme sonucuna göre değerlendirilmelidir. Bu hususlar üzerinde durulmadan eksik incelemeyle hükme varılması doğru olmadığından karar bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 19.01.2010 gününde oybirliğiyle karar verildi.
