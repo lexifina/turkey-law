@@ -1,0 +1,15 @@
+(Kapatılan)20. Hukuk Dairesi 2009/17909 E. , 2010/254 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü 179 ada 5 parsel numaralı 12.595 m2 yüzölçümlü taşınmaz, belgesizden fındıklık niteliğinde kazandırıcı zamanaşımı zilyedliği nedeniyle davalı adına tespit edilmiştir. Davacı ..., taşınmazın öncesi itibarıyla orman olduğu ve zilyedlikle kazanılacak yerlerden olmadığı iddiasıyla dava açmıştır. Mahkemece davanın reddine dava konusu taşınmazın tespit gibi tesciline karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 3116 Sayılı Yasaya göre 1944 yılında 3116 Sayılı Yasaya göre yapılıp kesinleşen orman kadastro çalışmaları ile 1975 yılında 1744 Sayılı Yasaya göre yapılıp dava tarihinde kesinleşen aplikasyon ve 2. madde uygulaması vardır.
+Mahkemece çekişmeli taşınmazın kesinleşen orman kadastro sınırları dışında kaldığı 3402 Sayılı Yasanın 14-17. maddelerinde öngörülen koşulların gerçekleştiği gerekçesiyle davanın reddine karar verilmişse de; davacı ..., taşınmazların öncesinin orman olduğu ve zilyedlikle kazanılamayacak yerlerden olduğu iddiası ile dava açtığına göre, temyize konu taşınmazların kesinleşen orman kadastrosu sınırları dışında kalması yeterli olmayıp 4999 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 7. maddesi gereğince herhangi bir nedenle orman sınırları dışında bırakılmış orman niteliğinde olmaması gerekir.
+Hükme esas alınan uzman bilirkişi raporuna göre çekişmeli taşınmazın eğimi % 12'den fazla olup, eski tarihli resmi belge niteliğindeki memleket haritası ve hava fotoğraflarında bir bölümünün orman alanında kaldığı anlaşılmaktadır.
+O halde; maki cinsi ağaççıklarla kaplı, orman ve toprak muhafaza karakteri taşıyan, çevresinde bulunan aynı karakterdeki devlet ormanının devamı niteliğindeki yerlerin, 6831 Sayılı Yasanın 1. maddesinin 2. fıkrasının (J) bendi gereğince orman sayılan yerlerden olması nedeniyle , 05.07.2004 günlü Resmi Gazetede yayınlanan Orman Kadastro Yönetmeliğinin 26 (a) ve (j) ve 23/P maddesine göre de % 12 den fazma eğimli maki ve fundalık yerlerin toprak muhafaza karakteri taşıyacağı ve bu tür yerler orman rejimine girdiğinden herhangi bir nedenle orman kadastro sınırlarının dışında bırakılmış olmalarının bu yerlerin orman olma niteliğini ortadan kaldırmayacağı ve 4999 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 7/1 maddesi gereğince herhangi bir nedenle sınırlama dışında kalmış orman olmaları nedeniyle her zaman orman sınırı içine alınabilecekleri gözönünde bulundurularak ağaçlıkla kaplı bölümün yüzölçümü belirlenmeli ve bu bölüm hakkında Hazinenin davası kabul edilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle; Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 19/01/2010 günü oybirliği ile karar verildi.
