@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/17608 E. , 2010/149 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hacı ... ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyü ... mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiş, daha sonra çekişmeli yerin davada taraf olmayan kişilere ait tapulu yer kapsamında kaldığının anlaşılması üzerine dava takip edilmemiştir. Davalı Hazine tarafından takip edilen dava sonucunda mahkemece davanın reddine, noksan 2.10.- TL harcın davacı tarafça ikmaline, yargılama giderlerinin davacı üzerinde bırakılmasına, davalılardan Hazine kendisini vekille temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi üzerinden hesap ve takdir edilen 1554.00.-TL vekalet ücretinin davacıdan alınarak davalıya verilmesine karar verilmiş, hüküm davacı tarafından vekalet ücreti ve masraflar yönünden temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve davanın TMK.nun 713/1.maddesi uyarınca tapusuz taşınmazın tapuya tescili istemine ilişkin olması nedeniyle Hazinenin davada yasal hasım durumunda olduğu, nitelikleri itibariyle bu tür davalar, başarıya ulaşsa dahi yasal hasım durumunda bulunan Hazinenin avukatlık ücreti ve yargılama giderleri ile sorumlu tutulamayacağı gözetilerek hüküm kurulmuş olmasına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 19/01/2010 gününde oybirliği ile karar verildi.
