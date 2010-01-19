@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/6854 E. , 2010/153 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi. Dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi, gereği görüşüldü:
+Dava haksız fiilden kaynaklanan maddi tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir. İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdirine, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA-peşin alınan ilam harcının mahsubu ile geriye kalan 592,76 TL harcın davalı taraftan alınmasına,19.1.2010 gününde oybirliği ile karar verildi.
