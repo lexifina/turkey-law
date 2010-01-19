@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2009/24130 E. , 2010/170 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ(LAR) : Tehdit
+HÜKÜM(LER) : Hükümlülük
+TEBLİĞNAMEDEKİ İSTEK: Ret, onama
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+1-Sanık ... hakkında verilen 22.01.2004 tarihli hüküm temyiz edilmeyerek kesinleşmiş olmakla bu konuda yeniden kurulan hüküm hukuken geçersiz olduğundan, sanığın temyiz isteği hakkında bir karar verilmesine yer olmadığına,
+2- Sanık ... hakkında kurulan hükme yönelik temyize gelince,
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Suçun oluştuğu tarihe göre temyiz süreci içinde dava zamanaşımının gerçekleştiği,
+Anlaşıldığından sanık ...'ın temyiz nedenleri yerinde bulunmakla, sanık yararına olduğu anlaşılan 765 sayılı TCY.nın 102/4, 104/2 ve 5271 sayılı CYY.nın 223.maddeleri uyarınca, tebliğnameye aykırı olarak KAMU DAVASININ DÜŞÜRÜLMESİNE, 19.01.2010 tarihinde oybirliğiyle karar verildi.
