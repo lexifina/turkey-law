@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/6514 E. , 2010/110 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay’ca duruşmalı olarak incelenmesi istenilmiş ve isteğin süresinde olduğu anlaşılmış ise de duruşma masrafları yatırılmadığından duruşma isteminin reddine, dosyanın duruşmasız olarak incelenmesine karar verildi. Dosyadaki belgeler okundu. Tetkik hakiminin raporu ve açıklamaları dinlendi. Gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, hükmüne uyulan bozma kararı çerçevesinde işlem yapılmasına, hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulmasına göre davalı Türkiye Petrol Rafinerileri A.Ş. (TÜPRAŞ) Genel Müdürlüğünün yerinde görülmeyen temyiz itirazlarının reddi ile daire bozma kararı gereğine uygun bulunan hükmün ONANMASINA, peşin alınan temyiz harcının mahsubu ile geriye kalan 9.572.33 TL harcın hükmü temyiz eden davalı ... Müdürlüğünden alınmasına, 19.01.2010 gününde oybirliği ile karar verildi.
