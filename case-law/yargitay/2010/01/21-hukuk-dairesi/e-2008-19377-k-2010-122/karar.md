@@ -1,0 +1,11 @@
+(Kapatılan)21. Hukuk Dairesi 2008/19377 E. , 2010/122 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... aralarındaki istihkak davası hakkında Gemlik İcra Hukuk Mahkemesinden verilen 17.7.2008 gün ve 120/105 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R
+2004 Sayılı İcra ve İflas Kanununun 4949 sayılı Yasanın 101. maddesiyle değişik 363. maddesi hükmüne göre; Yasa'nın yürürlüğe girdiği 30.7.2003 tarihinden sonra icra mahkemelerince verilecek kararların temyiz edilebilmesi için, temyize konu dava deĞerinin 2.000,00 TL.’yi geçmesi gerekir.
+İİK'na 4949 sayılı Yasa'nın 102. maddesiyle eklenen Ek 1. madde uyarınca da; bu parasal sınır, her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların 213 sayılı Vergi Usul Kanunu’nun mükerrer 298. maddesi uyarınca Maliye Bakanlığınca her yıl tespit ve ilan edilen yeniden değerlendirme oranında artırılması suretiyle uygulanır. Bu şekilde belirlenen sınırların 10,00 TL ‘yi aşmayan kısımları dikkate alınmaz.
+17.11.2007 gün ve 26703 sayılı Resmi Gazetede ilan edilen Maliye Bakanlığı’na ait 377 sıra numaralı Vergi Usul Kanunu Genel Tebliğinde, 2007 yılı için belirlenen yeniden değerlendirme oranı % 7,2 olarak öngörülmüştür. Buna göre, 2008 yılında icra mahkemelerince istihkak davaları sonucunda verilecek kararların temyiz edilebilmesi için, temyize konu dava değerinin 3.600,00 TL.’sini geçmesi gerekir.
+Somut olayda, temyiz konusu dava değeri 3.480,00 TL’dir.
+Bu durumda hüküm kesin nitelik taşıdığından temyiz dilekçesinin reddi gerekir.
+SONUÇ: Yukarıdaki nedenlerle davalı alacaklının temyiz dilekçesinin REDDİNE, İİK’nun 363, 365/3 Eki 1. maddeleri uyarınca,temyiz harcının istek halinde davalıya iadesine 19.01.2010 gününde oybirliğiyle karar verildi.
