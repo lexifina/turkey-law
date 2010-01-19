@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2009/6659 E. , 2010/120 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan maddi tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
+Mahkemece davalı tarafın binanın yapımı sırasında tankerle su taşıyarak inşaatı tamamladığı gerekçesiyle davanın kısmen kabulüne karar verilmiş ise de varılan sonuç dosya kapsamında toplanan delillere uygun düşmemiştir.
+Toplanan delillerden davacı idare görevlilerince yapılan kontrollerde davalı tarafın inşaatı tamamlanmış olan binada kaçak su kullandığını tutanakla tespit ettikleri anlaşılmaktadır. Bina tamamlandıktan sonra kaçak su kullanımın devam etmesi binanın da kaçak su ile yapıldığına karinedir. Binanın yapımının tankerle su taşınmak suretiyle bitirildiğini kanıtlama yükü davalı taraf üzerindedir. Davalı taraf bu konuda sadece tanık dinletmiş ise de tanık anlatımı karinenin aksini kanıtlamaya yeterli olmadığı gibi buna yönelik iddiasını başka bir somut delille de ispatlayamamıştır.
+Hal böyle olunca mahkemece az yukarıda açıklanan maddi olgular dikkate alınarak bilirkişi raporunda bina yapımı ve ikamet sırasında kaçak su kullanımı nedeniyle belirlenen bedele hükmedilmesi gerekirken delillerin taktirinde yanılgıya düşülerek yazılı şekilde hüküm kurulması isabetsiz, davacı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin ödenen 82,80 TL harcın istek halinde davacı tarafa iadesine, 19.01.2010 gününde oybirliği ile karar verildi.
