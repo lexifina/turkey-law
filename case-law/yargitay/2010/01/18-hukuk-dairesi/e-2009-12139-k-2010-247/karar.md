@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/12139 E. , 2010/247 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı vekili Av.... ile davacı vekili Av... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Tapuda tarla olarak kayıtlı bulunan dava konusu taşınmaz üzerinde ceviz, elma ve şeftali ağaçları dışında ayrıca sınır ağacı niteliğinde 5 ayva, 3 erik, 2 kiraz, 1 kayısı ve 40 adet kavak ağacı bulunmaktadır. Hükme esas alınan bilirkişi raporunda taşınmazın tamamı kapama karışık meyve bahçesi olarak değerlendirilip üzerinde bulunan ayva, erik, kiraz, kayısı ve kavak ağaçlarına da ayrıca maktuen değer verilmiştir.
+Kamulaştırma Yasasının kıymet takdir esaslarını düzenleyen 11.maddesinin birinci fıkrası (f) bendi uyarınca arazilerde olduğu gibi kullanılması halinde getireceği net gelire göre değer biçilmesi gerekir. Dava konusu taşınmazın kapama karışık meyve bahçesi olarak değerlendirilmesi doğru olup, bu şekilde yapılan değerlendirme ile kamulaştırılan yerin tamamından uygun teknikle normal olarak sağlanabilecek gelir dikkate alınacağına göre taşınmazın üzerinde bulunan başka unsurların gelirinin artık zemin değerine bir katkısı söz konusu edilemez. Başka bir deyişle ceviz, elma ve şeftali ağaçları dışındaki meyveli ve meyvesiz ağaçların değeri de kapama karışık meyve bahçesi olarak bulunan bedelin kapsamında kalmaktadır.
+Bu bakımdan zemin değerinin saptanmasında dikkate alınması söz konusu olmayan ağaçların ancak idare tarafından alıkonulmuş olması halinde sadece odun değerlerinin kamulaştırma bedeline dahil edilmesi gerekirken, hatalı bilirkişi raporuna itibar edilerek hüküm kurulması doğru görülmemiştir.
+Mahkemece, bilirkişi kurulundan yukarıda sözü edilen bozma nedeni doğrultusunda ek rapor alınmalı ve oluşacak sonuca göre karar verilmelidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davacı yararına takdir edilen 750,00TL. vekalet ücretinin davalıdan alınarak davacı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 19.01.2010 gününde oybirliğiyle karar verildi.
