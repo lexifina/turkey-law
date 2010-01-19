@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/1159 E. , 2010/111 K.
+
+"İçtihat Metni"...'ün kasten öldürülmesine katılmaktan sanıklar ... ile ...'ün bozma üzerine sanık yapılan yargılanmaları sonunda: açılan kamu davasının 5237 sayılı Kanunun 73.maddesi uyarınca düşürülmesine ilişkin (KARTAL) İkinci Ağır Ceza Mahkemesinden verilen 14/04/2008 gün ve 86/183 sayılı hükmün Yargıtay’ca incelenmesi müdahiller vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Sanıkların suçlarının sübutu ile 5237 sayılı TCK.nun 86/2. maddesinde belirtilen basit yaralama suçunu oluşturduğuna dair kabulde ve takibi şikayete bağlı olan bu suçun mağduru olan maktulün şikayeti olmadan ölmesi, şahsa sıkı sıkıya bağlı olan bu hakkın başkaları tarafından kullanılamayacağı dikkate alınarak 5237 sayılı TCK.nun 73. maddesi gereğince şikayet yokluğundan davanın düşürülmesine dair verilen hükümlerde isabetsizlik görülmemiş olduğundan; katılanlar vekilinin, suç vasfına, delillerin hatalı takdir edildiğine, düşme kararının yersiz olduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 18/01/2010 gününde oybirliği ile karar verildi.
