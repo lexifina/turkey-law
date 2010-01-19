@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2009/28198 E. , 2010/220 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık-Hırsızlık malı satın almak
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilerek Yargıtay Cumhuriyet Başsavcılığının 10/12/2009 tarihli kenar yazısı ile Dairemize gönderilmekle başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+I- Sanık ... hakkında kurulan hükme yönelik temyiz incelenmesinde;
+5237 sayılı TCY’nın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCY’nın 493/1-son maddesinde yer alan suçun öğelerinin farklı olduğu, yakınana ait işyerinin kepenk kilidi kırılıp kapı açılarak içeri girilmek suretiyle hırsızlık suçunun işlendiğinin anlaşılması karşısında; eylemin hırsızlığın yanı sıra 5237 sayılı TCY’nın 116/2-4 ile 119/1-c maddelerine uyan işyeri dokunulmazlığını bozma ve 151/1. maddesinde düzenlenen mala zarar verme suçlarını da oluşturduğunun gözetilmemesi, karşı temyiz bulunmadığından; 5252 sayılı Yasanın lehe olan hükümlerin uygulanmasında usul başlıklı 9. maddenin 3. fıkrasında “Lehe olan hüküm, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak, ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle belirlenir” şeklinde lehe yasanın saptanmasında başvurulacak yöntem düzenlenmiş olup, lehe yasa tespit edilirken 5252 sayılı Yasanın 9/3 madde ve fıkrasında düzenlendiği şekilde 765 sayılı yasa ile 5237 sayılı Yasanın olaya ayrı ayrı uygulanması ve ortaya çıkan sonuçların birbirleriyle karşılaştırılması, yapılan uygulama ve karşılaştırmanın denetlenebilir ölçüyle hüküm gerekçesinde gösterilmesi gerektiği gözetilmemiş ise de; 5237 sayılı TCY hükümleri açıkça sanık lehine olduğundan bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre, sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve yasaya uygun bulunan hükmün istem gibi ONANMASINA,
+II- Sanık ... hakkında kurulan hükme yönelik temyiz incelenmesine gelince;
+Suçun niteliği, cezanın türü ve süresine göre; 8.2.2008 tarih ve 26781 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5728 sayılı Kanunun Geçici madde; 1/1. fıkrası yollamasıyla aynı Kanunun 562. maddesi ile değişik 5271 sayılı CMK’nun 231/5-14. madde ve fıkraları gereği sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle BOZULMASINA, 19.01.2010 tarihinde oybirliğiyle karar verildi.
