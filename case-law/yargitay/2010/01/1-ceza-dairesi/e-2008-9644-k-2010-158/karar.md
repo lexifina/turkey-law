@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/9644 E. , 2010/158 K.
+
+"İçtihat Metni"...'u kasten öldürmeye teşebbüsten sanıklar ... ile ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 01/04/2008 gün ve 246/87 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanıklar vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve...'in mağdur ...'yı öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin sübuta, suç vasfına, haksız tahrik nedeni ile yapılan indirimin az olduğuna vesaireye yönelen, Cumhuriyet Savcısının suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 20/01/2010 gününde oybirliği ile karar verildi.
