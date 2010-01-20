@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/1920 E. , 2010/171 K.
+
+"İçtihat Metni"...'i kasten öldürmekten ve izinsiz silah taşımaktan sanıklar ... ile ...'nun yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (KADIKÖY) İkinci Ağır Ceza Mahkemesinden verilen 20.06.2008 gün ve 125/208 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii ile müdahil vekili taraflarından istenilmiş, sanıklar müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanıklar hakkında duruşmalı, müdahilin temyizi veçhile incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıkların adam öldürme ve 6136 sayılı Yasaya Muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafiilerinin temyiz dilekçelerinde ve duruşmalı incelemede suçların sübutuna, haksız tahrik indiriminin azami hadden yapılması gerektiğine, katılan vekilinin adam öldürme suçunda tasarlama bulunduğuna ve haksız tahrik bulunmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 20.01.2010 gününde oybirliği ile karar verildi.
+
+20.01.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... .'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar ... ile ... müdafii Avukatlar .... ve ...’nun yokluklarında 21.01.2010 gününde usulen ve açık olarak anlatıldı.
