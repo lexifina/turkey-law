@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2009/12691 E. , 2010/210 K.
+
+"İçtihat Metni"Kamu kurum ve kuruşları zararına dolandırıcılık, hırsızlık ve cürüm eşyasını almak suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 2. Ağır Ceza Mahkemesiyle, ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 27.06.2001 gün ve 2001/254 E. 2001/181 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.01.2010 tarihinde oybirliğiyle karar verildi.
