@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2008/7039 E. , 2010/170 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye teşebbüsten, ...'ı da yaralamaktan sanık ...'nın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 28.07.2006 gün ve 150/275 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1- Sanık hakkında mağdur ...'ı kasten yaralama suçundan kurulan hüküm açısından;
+Toplanan deliller karar yerinde incelenip, sanığın kasten yaralama suçunun sübutu kabul eden ve suç vasfını yaralama olarak belirleyen mahkemenin kararında bir isabetsizlik görülmemiş ise de; 765 sayılı TCY.nın 102/4, 104/2 maddeleri uyarınca bu suçlarla ilgili 7 yıl 6 aylık dava zamanaşımı süresinin, suç tarihi olan 19.12.2001 tarihi dikkate alındığında 19.06.2009 tarihinde dolduğu anlaşılmakla, hükmün bu nedenle BOZULMASINA, ancak bu husus yeniden yargılama gerektirmediğinden, CYUY.nın 322. Maddesinin verdiği yetkiye dayanılarak kamu davasının ORTADAN KALDIRILMASINA,
+2- Sanık hakkında .... ve ....'yu kasten yaralama suçlarından kurulan hükümler yönünden; hüküm tarihinden sonra yürürlüğe giren 5728 sayılı Yasanın 562. Maddesi uyarınca değiştirilen 5271 sayılı CYY.nın 231. Maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasında ceza miktarının iki yıla çıkartılması, soruşturulması ve kovuşturulması şikayete bağlı olan suçlarla ilgili sınırlandırmanın da kaldırılması nedeni ile yerel mahkemece yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin tebliğnamedeki düşünce gibi (BOZULMASINA) 20.01.2010 gününde oybirliği ile karar verildi.
