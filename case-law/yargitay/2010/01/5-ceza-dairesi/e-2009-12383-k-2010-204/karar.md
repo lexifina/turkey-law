@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/12383 E. , 2010/204 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle, ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, ...'de bir tane Ağır Ceza Mahkemesi bulunmakla, ... Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran ... Ağır Ceza Mahkemesinin kararının zımni görevsizlik niteliğinde kabul edilmekle ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 19.4.1007 gün ve 2006/43 E. 2007/259 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.01.2010 tarihinde oybirliğiyle karar verildi.
