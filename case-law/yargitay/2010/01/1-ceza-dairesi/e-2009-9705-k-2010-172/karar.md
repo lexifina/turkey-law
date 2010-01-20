@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/9705 E. , 2010/172 K.
+
+"İçtihat Metni"Adam öldürmeye teşebbüs ve yaralama suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma yapılmaksızın hükmün açıklanmasının geri bırakılması talebinin reddine dair (BANDIRMA) Ağır Ceza Mahkemesinden verilen 24.04.2009 gün ve 221/1 sayılı kararın Yargıtay’ca incelenmesi hükümlü vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 5237 Sayılı TCK.nun 86/2,3-e, 29, 62, 52. maddeleri gereğince kurulup kesinleşen hükümden sonra yürürlüğe giren 5728 sayılı Yasanın 562. Maddesi ile değişik, 5271 sayılı CMK.nun 231. Maddesinin uygulanıp uygulanmayacağı ile ilgili olarak, mahkemesince dosyanın yeniden ele alınarak "CMK.nun 231. Maddesi uyarınca sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına dair verilen karar" Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 03.02.2009 gün ve 11/250-13 sayılı kararı uyarınca temyize tabi olmayıp, itiraza tabi kararlardan olduğundan ve bu hususta da merciince karar verilmesi gerektiğinden, dosyanın incelenmeksizin mahalli mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.01.2010 gününde oybirliği ile karar verildi.
