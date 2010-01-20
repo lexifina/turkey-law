@@ -1,0 +1,17 @@
+(Kapatılan)20. Hukuk Dairesi 2009/17976 E. , 2010/322 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, ... Köyü ... parsel sayılı 6200 m2 yüzölçümündeki taşınmazın, tapuda davalılar adına kayıtlı olduğunu, yörede 1949 yılında yapılan ve kesinleşen orman kadastrosu sınırları içinde kaldığını belirterek davalılar adına olan tapu kaydının iptali ile orman niteliğiyle Hazine adına tescili istemiyle dava açmıştır. Mahkemece davanın kabulüne ve dava konusu parselin tapu kaydının iptaline, orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1949 yılında 3116 Sayılı Yasa hükümlerine göre yapılan ve kesinleşen orman kadastrosunda dava konusu taşınmaz orman sınırları içinde bırakılmış, 1989 yılında yapılan ve 24.09.1989 tarihinde kesinleşen 2B ve aplikasyon işlemi sırasında da yine orman sınırları içinde gösterilmiş, 1981 yılında yapılan arazi kadastrosunda ise taşınmazın, daha önce yapılan orman kadastrosu sınırları içinde olduğu göz önünde bulundurulmadan, hata sonucu ikinci kere kadastrosu yapılarak kişiler adlarına özel mülk olarak tesbit ve yolsuz olarak tescil edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman ve fen bilirkişiler tarafından kesinleşen orman kadastrosuna ait harita ve tutanaklar ile arazi kadastrosu paftasının uygulanması sonucu dava konusu taşınmazın 1949 yılında yapılıp kesinleşen orman kadastrosu sınırları içinde kaldığı, taşınmaz daha önce yapılan orman kadastrosunun sınırları içinde olduğu halde, arazi kadastro ekiplerinin bu durumu göz önünde bulundurmadan, hata ile ikinci kere kadastrosunu yapıp yolsuz olarak sicil oluşturulmuşsa da, 766 Sayılı Yasanın 46/2 ve 3402 Sayılı Yasanın 22/1. maddeleri gereğince ikinci kadastronun yolsuz (T.M.Y.nın 1025. md.) ve bütün sonuçlarıyla hükümsüz olması nedeniyle malikine mülkiyet hakkı kazandırmayacağı ve T.M.Y.’nın 1026. (E.M.Y. 934 - İsviçre 976) maddesi gereğince sicilin hiç bir süreye bağlı kalmadan her zaman iptal edileceği, somut olayda 3402 Sayılı Yasanın 12/3. maddesi hükümlerinin uygulanma olanağının da bulunmadığı, baştan beri yolsuz tescil niteliğinde oluşturulan sicil kaydının, davalıya hiç bir zaman mülkiyet hakkı kazandırmayacağı ve başlangıcından itibaren yolsuz ve geçersiz olan tapu kaydının iptaline ilişkin mahkeme kararının yenilik doğuran (inşai) mülkiyet hakkını sona erdiren bir hüküm olmayıp, mevcut
+
+-2-
+2009/17976-2010/322
+
+durumu saptayıp hukuksallaştıran, açıklayıcı (ihzari), başka bir anlatımla; sicilin oluştuğu tarihten itibaren mülkiyet hakkının doğmadığını, sicilin yolsuz ve geçersiz olduğunu belirleyen bir hüküm olduğu, bu tür kayıtlarda T.M.Y.'nın 1023. (E.M.Y.931 - İsviçre M.Y.974) maddesindeki "iyi niyetle edinme" kuralının da uygulanamayacağı belirlenerek kaydın iptaline karar verilmesinde bir isabetsizlik bulunmadığına göre, davalıların temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 20.01.2010 günü oybirliğiyle karar verildi.
