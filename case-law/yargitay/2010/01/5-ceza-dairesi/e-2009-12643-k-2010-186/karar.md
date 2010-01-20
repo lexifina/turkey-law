@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2009/12643 E. , 2010/186 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sonunda; ... 4. Asliye Ceza Mahkemesiyle, ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve ... 4. Asliye Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre yerinde görülmeyen ... Asliye Ceza Mahkemesinin 28.11.2008 gün ve 2008/246 E. 2008/286 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.01.2010 tarihinde oybirliğiyle karar verildi.
