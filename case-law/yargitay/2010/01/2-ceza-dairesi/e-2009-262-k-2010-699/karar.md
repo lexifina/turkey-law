@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2009/262 E. , 2010/699 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret ve tehdit
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 21.1.2010 gününde oybirliğiyle karar verildi.
