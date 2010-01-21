@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2006/141 E. , 2010/279 K.
+
+"İçtihat Metni"
+Zorla kaçırmaya teşebbüs suçundan sanık ...’ın yapılan yargılanması sonunda; beraetine dair, ... 1. Ağır Ceza Mahkemesinden verilen 14.04.2005 gün ve 2003/169 Esas, 2005/85 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin aşamalardaki samimi anlatımları, tanık beyanı, mahallinde yapılan keşif ve bilirkişi raporu ile Adli Tıp .../... İhtisas Dairesi raporuna göre; sanığın, babaannesinin bahçesinde oynamakta olan 12 yaşını doldurmamış olan mağdureyi elinden tutup duvardan atlatarak yaklaşık olarak 1100 metre uzaklıktaki bir bahçeye götürüp kendisini sevdiği, kaçırmak istediğini bildiren kağıt parçalarını verdiği, mağdurenin annesi tanık...’ün sesini duyması üzerine kendi hakimiyet alanına alamadan olay yerinden ayrıldığının anlaşılması karşısında, sanığın üzerine atılı zorla kaçırmaya teşebbüs suçundan mahkümiyeti yerine yazılı şekilde beraetine karar verilmesi,
+Kanuna aykırı, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 21.01.2010 tarihinde oybirliğiyle karar verildi.
