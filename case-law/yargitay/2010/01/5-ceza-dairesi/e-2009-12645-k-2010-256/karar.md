@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/12645 E. , 2010/256 K.
+
+"İçtihat Metni"
+Suç işlemek için örgüt kurmak suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 8. Ağır Ceza Mahkemesiyle (CKM.nun 250. maddesi ile görevli), ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, suç örgütü faaliyeti çerçevesinde işlendiği iddia olunan ihaleye fesat karıştırmak suçundan açılmış davaların da bu dosya içinde birleştirilmesinin mümkün görülmesine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 8. Ağır Ceza Mahkemesinin 12.5.2009 gün ve 2009/69 E. 2009/80 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.01.2010 tarihinde oybirliğiyle karar verildi.
