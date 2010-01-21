@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2009/10983 E. , 2010/501 K.
+
+"İçtihat Metni"
+... ile davalılar; 1-... adına ........ adına ......ve İhbar Olunanlar; 1-...... aralarındaki dava hakkında......... Mahkemesinden verilen 05/06/2007 günlü ve 400/382 sayılı hükmün, temyizen incelenmesi davalılardan ...... Başkanlığı ve ... Avukatları ile diğer davalı ........ tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... vekilinin 24.6.2009 günlü temyiz dilekçesinin harcının yatırılmadığı anlaşılmaktadır.
+“Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadi Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Davada ise, yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak hükmü temyiz eden davalılardan ... vekili tarafından temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamı ödenmemiş bulunmaktadır.
+Yine, 492 sayılı Harçlar Kanunu’na ekli 1 sayılı tarifenin 04.06.2008 gün ve 5766 sayılı Kanunun 11. maddesiyle değişik “temyiz ve itiraz harçları başlıklı ek bölümü uyarınca, Yargıtay’a yapılacak temyiz başvurusu sırasında, temyiz eden taraftan, daha önce alınan temyiz karar peşin harcının yanı sıra ve buna ek olarak 67,20 TL tutarında başvuru harcının da alınması zorunludur.
+Böyle olunca , Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse davalılardan ... vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.01.2010 gününde oybirliğiyle karar verildi.
+
+......
