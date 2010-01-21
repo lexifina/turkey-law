@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2009/5222 E. , 2010/226 K.
+
+"İçtihat Metni"
+Müstehcen içerikli ... suçundan sanık ...’nın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, ... Sulh Ceza Mahkemesinden verilen 15.11.2007 gün ve 2007/237 Esas, 2007/595 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C. Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkta ele geçirilen CD'ler üzerinde yaptırılan bilirkişi incelemesi ile "CD’lerde anal ve oral seks yapıldığının" saptanması karşısında, “doğal olmayan yoldan yapılan cinsel davranışlara ilişkin görüntüleri içeren” CD'leri satışa arz eden sanığın eyleminin 5237 sayılı TCK.nun 226/4. maddesinde tanımlanan suçu oluşturabileceği ve bu konudaki delilleri tartışıp değerlendirme ve suç niteliğini belirleme görevinin üst dereceli Asliye Ceza Mahkemesine ait bulunduğu nazara alınarak CMK.nun 4. ve 5. maddeleri gereğince görevsizlik kararı verilmesi yerine duruşmaya devamla yazılı şekilde hükme varılması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321 ve 326. maddeleri uyarınca sanığın kazanılmış hakkı saklı kalmak kaydıyla BOZULMASINA, 21.01.2010 tarihinde oybirliğiyle karar verildi.
