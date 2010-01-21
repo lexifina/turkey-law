@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/3424 E. , 2010/194 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi ... ve arkadaşları tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava, mirasçılık belgesinin verilmesi istemine ilişkindir. Bir dava sonucu verilen hükmün ancak davanın tarafları ve asli müdahil yanında davaya katılan kişi ile birlikte fer’i müdahil veya davanın tarafı olmamasına rağmen kararda aleyhine hüküm oluşturulan üçüncü kişiler temyiz edebilir. Hükmü temyiz eden ... ve arkadaşlarının davanın tarafı olmadıkları, Aliağa Asliye Hukuk Mahkemesinin 2006/159 esas sayılı dava dosyasında verilen yetki uyarınca ... tarafından hasımsız olarak açılmış mirasçılık belgesi verilmesine ilişkin davaya kendilerinin de mirasçı olduklarını öne sürüp dilekçe vererek harcını da yatırıp yöntemine uygun biçimde asli müdahale talebinde de bulunmadıkları, kararda aleyhlerine bir hüküm de oluşturulmadığı anlaşılmaktadır.
+Hal böyle olunca davanın tarafı olmayan, hükmü temyizde hukuki yararı da bulunmayan ... ve arkadaşlarının temyiz inceleme istemlerinin REDDİNE, peşin ödenen 82,80 TL harcın istek halinde kendilerine iadesine, 21.01.2010 gününde oybirliği ile karar verildi.
