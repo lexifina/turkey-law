@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/13156 E. , 2010/255 K.
+
+"İçtihat Metni"
+Silahlı terör örgütü .. (PKK) propagandası yapmak suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 13. Ağır Ceza Mahkemesiyle, (CMK.nun 250. maddesi ile görevli) ... 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmasına, davaların birlikte yürütülmesinde yarar görülmesine, iddianame tarihine göre, ... 10. Ağır Ceza Mahkemesinin 2007/462 Esas sayılı dava dosyası ile, ... 13. Ağır Ceza Mahkemesinin 2008/160 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, yargılamanın ... 13. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/01/2010 tarihinde oybirliğiyle karar verildi.
