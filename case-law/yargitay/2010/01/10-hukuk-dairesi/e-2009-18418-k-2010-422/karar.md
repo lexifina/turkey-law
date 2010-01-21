@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2009/18418 E. , 2010/422 K.
+
+"İçtihat Metni"....
+
+İnceleme konusu karar, Sulh Hukuk Mahkemesince karara bağlanan hizmet tespiti isteğine ilişkin olup, dosyanın Yargıtay 3.Hukuk Dairesine GÖNDERİLMESİNE, 21/01/2010 gününde oybirliğiyle karar verildi.
+......
