@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2009/13177 E. , 2010/258 K.
+
+"İçtihat Metni"Suçu ve suçluyu övmek suçundan sanık ...'nun yargılanması sırasında; ... Sulh Ceza Mahkemesiyle, ... 3. Ağır Ceza Mahkemesi (CMK.nun 250. maddesi ile görevli) arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 20.11.2008 gün ve 2008/66 E. 2008/422 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.01.2010 tarihinde oybirliğiyle karar verildi.
