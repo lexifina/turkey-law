@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/5979 E. , 2010/165 K.
+
+"İçtihat Metni"
+Dava konusu 893 ada 3 parsel sayılı taşınmazın güneyinde bulunan ... Köyü kadastro çalışma alanı ile taşınmazın kuzeyinde bulunan Otluyazı Köyü kadastro çalısma alanı içerisinde kalan komşu parseller belirlendikten sonra bu parsellere ait tutanak örneği ve dayanağı belgelerin Tapu Sicil Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.01.2010 gününde oybirliği ile karar verildi.
