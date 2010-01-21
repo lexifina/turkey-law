@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/5147 E. , 2010/355 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... ... ile davalı vek. Av. ...'ün gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Dava, davalı ile oluşan ticari ilişki sonucu bakiye 21.699.56 YTL cari hesap alacağının tahsili için yapılan icra takibine yönelik itirazın iptali ve tazminat istemine ilişkindir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece yapılan yargılama ve alınan bilirkişi raporları sonucu davacının düzenlediği faturaların davalı defterlerinde kayıtlı olup davalının mal almadığına ilişkin bir savunması bulunmadığı ve aldığı malların bedelinin defterlerde ödenmiş gibi gözükmesine rağmen ödeme belgesi ibraz edilemediği, davalının yönelttiği yeminin davacı tarafından eda edildiği gerekçesi ile itirazın iptaline, % 40 icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davalının ödemeyi kanıtlayamamasına ve teklif edilen yeminin de davacı tarafından eda edilmiş olmasına, alacağın likit olup bu nedenle İİK.’nun 67/2. maddesi gereğince tazminata hükmedilmesinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 750.00.-TL. duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 21.01.2010 gününde oybirliğiyle karar verildi.
