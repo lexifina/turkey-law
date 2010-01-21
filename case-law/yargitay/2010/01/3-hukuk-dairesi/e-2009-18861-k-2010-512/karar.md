@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2009/18861 E. , 2010/512 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 12.956,00 lira ecrimisilin faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davada, davalının yasal ve bağıtsal bir neden olmaksızın işgali nedeniyle 01.11.2002-13.07.2005 tarihleri arasındaki dönem için toplam 12.956,00 TL ecrimisil 'in kademeli faizi ile birlikte tahsiline karar verilmesi talep ve dava edilmiş, davalı vekili davanın reddine karar verilmesini savunmuş, mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
+Ancak, mahkemece, asıl ve yardımcı taleplerin her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer, açık şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerektiği (HUMK.md.388/son) gözetilmeksizin davada hükmedilen ecrimisilin her döneme isabet eden miktarı ile yürütülecek faizin başlama tarihi belirtilmeksizin “01.11.2002 -13.07.2005 tarihleri arasındaki dönem için 12.956,00 YTL ecrimisilin 01.11.2002 tarihinden itibaren her dönem sonu tahakkuk eden bu ecrimisile dönem sonundan itibaren yasal faiz yürütülmek sureti ile tahsiline” karar verilmesi doğru değilse de; bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 1. fıkrasından “dönem sonundan itibaren” sözleri çıkartılarak yerine “465,,00 TL’ye 31.12.2002; 4.092,00 TL’ye 31.12.2003; 5.208,00 TL’ye 31.12.2004; 3.191,00 TL’ye 13.07.2005 tarihinden” sözlerinin ilave edilmesi suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 594,60 lira bakiye temyiz harcının temyiz edene yükletilmesine, 21.01.2010 tarihinde oy birliği ile karar verildi.
