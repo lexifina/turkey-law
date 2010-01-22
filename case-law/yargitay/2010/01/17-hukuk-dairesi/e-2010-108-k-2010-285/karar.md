@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2010/108 E. , 2010/285 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada ... Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) ve ... Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, tüketici hakem heyetinin kararına karşı yapılan itiraza ilişkindir.
+Somut olayda, davacı tarafından, davalıdan satın alınan mönitörün arızalı olması iddiasıyla yenisiyle değiştirilmesi için tüketici hakem heyetine yapılan başvuru reddedilmiş, bu red kararı üzerine yapılan itiraza ilişkin olarak davaya Tüketici Mahkemesi sıfatıyla bakan Asliye Hukuk Mahkemesi ile Sulh Hukuk Mahkemesi tarafından karşılıklı olarak görevsizlik kararı verilmiştir.
+4077 Sayılı Tüketicinin Korunması Hakkında Kanununun 22/5. maddesinde, “ Değeri beşyüz milyon liranın altında bulunan uyuşmazlıklarda tüketici sorunları hakem heyetlerine başvuru zorunludur. Bu uyuşmazlıklarda heyetin vereceği kararlar tarafları bağlar. Bu kararlar İcra ve İflas Kanununun ilamların yerine getirilmesi hakkındaki hükümlerine göre yerine getirilir. Taraflar bu kararlara karşı onbeş gün içinde tüketici mahkemesine itiraz edebilirler. İtiraz, tüketici sorunları hakem heyeti kararının icrasını durdurmaz. Ancak, talep edilmesi şartıyla hakim, tüketici sorunları hakem heyeti kararının icrasını tedbir yoluyla durdurabilir. Tüketici sorunları hakem heyeti kararlarına karşı yapılan itiraz üzerine tüketici mahkemesinin vereceği karar kesindir.”hükmüne yer verilmiştir. Bu durumda, tüketici hakem heyetinin kararına karşı yapılan itiraz ile ilgili uyuşmazlığın ... Asliye Hukuk Mahkemesinde (Tüketici Mahkemesi sıfatıyla) görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; HUMK.’nun 25. ve 26. maddeleri gereğince ... Asliye Hukuk Mahkemesinin (Tüketici Mahkemesi sıfatıyla) YARGI YERİ OLARAK BELİRLENMESİNE, 22.01.2010 gününde oybirliğiyle karar verildi.
