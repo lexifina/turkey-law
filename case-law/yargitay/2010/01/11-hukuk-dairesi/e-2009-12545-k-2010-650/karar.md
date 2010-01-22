@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2009/12545 E. , 2010/650 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Ankara 2. Asliye Ticaret Mahkemesi’nce verilen 24/12/2008 gün ve 2007/345-2008/679 sayılı kararı bozan Daire’nin 23.06.2009 gün ve 2009/3259 - 2009/7704 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Dava, ...ve arkadaşları tarafından düzenlenen kooperatife ait 2003, 2004, 2005, 2006 yılı genel kurul kararının iptali ile alınan tüm kararların hükümsüz ve geçersiz sayılması, tescillerinin ticaret sicilinden terkini istemine ilişkin olup, 1163 sayılı Kooperatifler Kanunu'nun 99/2 nci maddesi uyarınca, bu Yasa'ya ilişkin uyuşmazlıklarda basit yargılama usulü uygulanır. HUMK'nun 176/11 nci maddesi uyarınca basit yargılama usulüne bağlı dava ve işler adli tatilde de görülür ve tüm süreler bu arada temyiz ve karar düzeltme süreleri işlemeye devam eder.
+Somut uyuşmazlıkta da Dairemiz bozma ilamı davacı vekiline 13.08.2009 tarihinde tebliğ edilmiş olup davacılar vekilince, süresi geçirildikten sonra 07.09.2009 tarihinde karar düzeltme isteminde bulunulmaktadır. Bu durum karşısında HUMK'nun 440/1 nci maddesi uyarınca davacılar vekilinin karar düzeltme istemli dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin karar düzeltme istemli dilekçesinin REDDİNE, ödediği karar düzeltme harcın isteği halinde karar düzeltme isteyene iadesine, 22.01.2010 tarihinde oybirliğiyle karar verildi.
