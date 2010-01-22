@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/1696 E. , 2010/251 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Kadastro sırasında 124 ada 11 parsel sayılı 1215,84 m2 yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak ölü Musa Yürekli adına tespit edilmiştir. Davacı ... miras hakkına dayanarak taşınmazın belirli bölümlerine yönelik olarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 75,45 TL temyiz harcının davacı ...'den alınmasına, 22.01.2010 gününde oybirliği ile karar verildi.
