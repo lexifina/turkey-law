@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/7619 E. , 2010/283 K.
+
+"İçtihat Metni"...'i kasten öldürmeye teşebbüsten sanık ..., ...'i yaralamaktan sanık ..., geceleyin konut dokunulmazlığını bozmaktan sanık ..., izinsiz silah taşımaktan adı geçen sanıklar ... ile ...'nun bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 30/04/2009 gün ve 321/154 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Gerekçeli kararın tebliğinden sonra ayrıntılı temyiz dilekçesi vereceğini belirterek yasal süresi içinde 04.05.2009 tarihli dilekçesiyle süre tutum talebinde bulunan katılan sanık ... müdafii Av....’e gerekçeli kararın tebliğ edilmediği görülmekle, katılan sanık ... müdafii Av. ...’e usulüne uygun şekilde gerekçeli kararın tebliğ edilerek, tebligat belgesi ile verdiği takdirde ayrıntılı temyiz dilekçesi de eklendikten ve bu halde ek tebliğname de düzenlendikten sonra Dairemize iade edilmek üzere dosyanın mahalli mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 25/01/2010 gününde oybirliği ile karar verildi.
