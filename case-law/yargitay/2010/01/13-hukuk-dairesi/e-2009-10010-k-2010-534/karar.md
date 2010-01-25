@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/10010 E. , 2010/534 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı dava dilekçesinin reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı ...’a 18.749,92 YTL bilgisayar yazılım desteği verdiklerini, mevzuat gereği davalı ...'in (... Makine) yararlanıcı işletme, davalı ... Bilg. Dan.İnş. Turz. Rek. Ltd. Şti tedarikçi işletme olduğunu, Sanayi ve Ticaret Bakanlığı müfettişlerinin yaptığı teftiş sırasında davalıların parayı almak amacıyla aralarında muvazaalı olarak sözleşme yapılıp fatura düzenlendiğini tespit edildiğini, haksız ve usulsüz destek alındığını ileri sürerek 18.749,92 YTL destek bedelinin davalılardan tahsiline karar verilmesini istemiştir.
+Davalı ... yetki İtirazında bulunarak davanın reddini dilemiş, diğer davalı duruşmalara katılmadığı gibi cevapta vermemiştir.
+Mahkemece, yetkisizlik nedeniyle dava dilekçesinin reddine, kararın kesinleşmesinden sonra ve talep halinde dosyanın yetkili ve görevli ... Asliye Ticaret Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+HUMK.nun 9. maddesi gereğince bir davada genel yetkili mahkeme, davalının ikametgahının bulunduğu yer mahkemesidir. Aynı kanunun 10. maddesinde sözleşmeden doğan davalar için, sözleşmenin ifa edildiği veya davalı ya da vekilinin dava tarihinde orada bulunması kaydıyla, sözleşmenin yapıldığı yer mahkemesinin de yetkili olduğu belirtilmiştir ki bu da özel yetkiye ilişkin bir düzenlemedir. Öte yandan yine aynı kanunun 22. maddesinde
+2009/10010-2010/534
+tarafların yetki sözleşmesi yapmak suretiyle yetkili olmayan bir mahkemenin yetkisini kabul edebilecekleri belirtilmiştir. BK 73.maddesi uyarınca para alacağı aksi kararlaştırılmadıkça alacaklının ikametgahında ödenir. Para alacağına ilişkin davalarda alacaklının bulunduğu yer mahkemesi de yetkilidir. Tarafların sözleşmede yetkili mahkemeyi kararlaştırmış olmaları, HUMK.nun 9. maddesi uyarınca genel yetkili olan ve 10. maddedeki kural gereğince özel yetkili bulunan mahkemelerin yetkilerini kaldırmaz. Dolayısıyla dava, davacının seçimine göre, hem genel ve hem de özel yetkili mahkemede açılabilir. (Bkz. HGK. 5.1 1.2003, 2003/13-640-627 sayılı kararı) Somut olayda, davacı ile davalı ... arasındaki 11.11.2004 tarihli sözleşmenin 8. maddesi uyarınca ... Mahkemelerinin yetkili olduğunu kararlaştırılmıştır. Bu yetki sözleşmesi uyarınca ve HUMK. 10.maddesi uyarınca ... mahkemeleri davaya bakmaya yetkilidir.
+SONUÇ: Yukarda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacı yararına BOZULMASINA, peşin alınan 15.60 TL temyiz harcının istek halinde iadesine, 25.1.2010 gününde oybirliğiyle karar verildi.
