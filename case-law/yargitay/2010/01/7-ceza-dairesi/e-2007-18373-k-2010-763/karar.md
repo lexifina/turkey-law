@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2007/18373 E. , 2010/763 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 4389 sayılı kanuna muhalefet
+HÜKÜM : Sanığın hükümlülüğüne
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanığın suç tarihinde Cizre İlçesi Ziraat Bankasında servis yetkilisi olarak çalıştığı, müşteki adına açılan 50 USD bakiyeli döviz tevdiat hesabını bilgisayardan hesap cüzdanı çıkartıp müşteki adına düzenlediği tediye fişini ve döviz alım belgelerini imzalayıp, hesapta bulunan 50 USD`nin Türk lirası karşılığını zimmetine geçirdiğinden bahisle kamu davası açıldığı, karar tarihinde yürürlükte bulunan 5411 sayılı Bankacılık Kanununun 160/son maddesine göre "zimmet suçunun konusunu oluşturan para veya para yerine geçen evrak veya senetlerin veya diğer malların değerinin azlığı nedeniyle, verilecek ceza üçte birden yarıya kadar indirileceği" öngörüldüğü ve sanığın zimmetine geçirdiği paranın suç tarihi itibariyle değerinin az olduğu gözetildiğinde, 5411 sayılı yasanın sanık lehine olmasına karşın, bu hususun karar yerinde tartışılmaması,
+2-Hüküm tarihinde yürürlükte bulunan ve 4389 sayılı Bankalar Kanununu yürürlükten kaldıran ve 01.11.2005 tarihinde yürürlüğe giren 5411 sayılı Bankacılık Kanununun 160/4.fıkrasına göre "soruşturma başlamadan önce, zimmete geçirilen para veya para yerine geçen evrak veya senetlerin veya diğer malların aynen iade edilmesi veya uğranılan zararın tamamen tazmin edilmesi halinde, verilecek cezanın üçte ikisi indirilir" hükmü getirildiği cihetle, sanığın dava konusu zimmet miktarını 5411 sayılı yasanın yürürlüğe girmesinden önce ödediği takdirde indirim miktarının 2/3 oranında olacağından ödeme gününün kesin olarak saptanarak sonucuna göre karar verilmesinin gerekmesi;
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi gereğince BOZULMASINA, 25.01.2010 günü oybirliğiyle karar verildi.
