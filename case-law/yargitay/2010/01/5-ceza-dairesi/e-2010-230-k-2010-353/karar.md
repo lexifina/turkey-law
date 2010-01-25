@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/230 E. , 2010/353 K.
+
+"İçtihat Metni"
+Müstehcen yayın suçundan sanıklar ... ve ...'nun yapılan yargılanmaları sonunda; mahkümiyetlerine dair, ... 2. Asliye Ceza Mahkemesinden verilen 02.07.2007 gün ve 2005/704 Esas, 2007/267 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümlerden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanıklar yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25.01.2010 tarihinde oybirliğiyle karar verildi.
