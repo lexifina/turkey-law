@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/12417 E. , 2010/55 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişi hüviyet veya sıfatına ilişkin yalan beyanda bulunma
+HÜKÜM : 5237 sayılı TCY.nın 206, 62 md.leri uyarınca 2 ay 15 gün hapis cezası
+
+Sanığın adli tahkikat sırasında gerçekte var olan kişinin kimlik bilgilerini kullanmak suretiyle kimliği hakkında resmi mercilere yalan beyanda bulunmak olarak belirlenen eyleminin 01.06.2005 tarihinde yürürlüğe gire 5237 Sayılı Türk Ceza Kanunun 268/1 maddesi aracığıyla 267/1. maddesi kapsamında düzenlendiği, sanığın bildirdiği kimlik bilgilerinin gerçekte var olmayan kişiye ait olduğunun anlaşılması durumunda anılan kanunun 206/1. maddesi kapsamında değerlendirilmesi gerekeceği, bu nedenle sanığın eylemine uyan 765 Sayılı Kanunun 343/2 maddesi ile 5237 kanununun 267/1 maddesinin karşılaştırılması suretiyle lehe olan kanunun uygulanması gerekirken sanığın eylemine uymayan 5237 Sayılı TCK.nun 206 ve 62.maddelerin uygulanması aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Daha önce kasıtlı bir suçtan mahkumiyeti bulunması nedeniyle 5728 Sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın suç işlemediğine, eksik inceleme yapıldığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 25.01.2010 gününde oybirliğiyle karar verildi.
