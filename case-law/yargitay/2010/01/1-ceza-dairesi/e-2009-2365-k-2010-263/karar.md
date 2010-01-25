@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/2365 E. , 2010/263 K.
+
+"İçtihat Metni"...'u kasten öldürmekten, ... ile ...'i de yaralamaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BİTLİS) Ağır Ceza Mahkemesinden verilen 17/06/2008 gün ve 209/143 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanık hakkında duruşmalı, müdahilin temyizi veçhile incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın kasten öldürme ve yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesi ve duruşmalı incelemede suç vasfına, meşru müdafaa şartlarının varlığına, 5237 sayılı TCK.nun 27/2.maddesinin uygulanması gerektiğine, tahrik nedeni ile yapılan indirimin az olduğuna vesaireye, müdahiller Kadri ve Sevim vekillerinin tahrik bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 25/01/2010 gününde oybirliği ile karar verildi.
+
+25/01/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı....'un huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ....ın yokluğunda 28/01/2010 gününde usulen ve açık olarak anlatıldı.
