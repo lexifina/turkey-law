@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/12298 E. , 2010/410 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(İcra Hukuk)
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında tahliye istemli olarak başlatılan icra takibine borçlu itiraz etmediğinden, davacı alacaklı icra mahkemesinden kiralananın tahliyesini istemiş, mahkemece istemin kabulüne karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+Davacı alacaklı 21.9.2006 tarihli takip talebi ile 13.12.2005 tarihli kira sözleşmesine dayanarak aylık 300 USD karşılığı 440 YTL olan 2006 yılı Eylül ayı kira parasının tahsilini ve borcun ödenmemesi halinde kiralananın tahliyesini istemiştir. Davalıya ödeme emri 30.9.2006 tarihinde tebliğ edilmiş, davalının itiraz etmemesi üzerine davacı alacaklı takibin kesinleştiğinden bahisle icra mahkemesinden tahliye isteminde bulunmuştur. Davacı alacaklının icra takibinde dayandığı kira sözleşmesinde kiralayan kendi adına asaleten, ...'a vekaleten ... olup, icra takibi kiralayanlardan ... tarafından yapılmış, dava da adı geçen tarafından açılmıştır. Kiralayanın birden fazla olması halinde temerrüt nedeniyle tahliye kararı verilebilmesi için icra takibinin kiralayanlar tarafından birlikte yapılması, davanın da birlikte açılması gerekir. Aralarında zorunlu dava arkadaşlığı olan kiralayanlardan biri tarafından yapılan takibe dayanarak tahliye kararı verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ:Kararın yukarıda açıklanan nedenlerle BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 25.1.2010 tarihinde oybirliğiyle karar verildi.
