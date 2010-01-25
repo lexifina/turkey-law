@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2009/2883 E. , 2010/519 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, müvekkilinin dava konusu aboneliğinin bulunduğu işyerini 29.4.2006 tarihinde satın aldığını, su aboneliği için davalıya başvurduğunu, davalının ise bu başvuruyu reddettiğini, bilahare müvekkillerin gerekli belgeleri tamamlayarak yeniden müracaat ettiğini, ret gerekçesi olarak da müvekkilinin sorumlusu ve borçlusu olmadığı geçmiş dönem borçlarının gösterildiğini ve abonelik tesisinin bu borçların ödenmesi şartına bağlandığını, davalının söz konusu borçla ilgili olarak dava dışı kişiler hakkında ayrıca takip başlattığını, müvekkilinin abonelik tesisi için sorumlusu olmadığı, borcu ödemek zorunda bırakıldığını belirterek ödenen 1.330 YTL’nin dava tarihinden itibaren yasal faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın Tüketici Mahkemesinde görülmesi gerektiğini, dava konusu ödemenin davacının malik olduktan sonraki döneme ait borca ilişkin olduğunu, Su Nizamnamesinin 71.maddesi uyarınca davacının su bedelinden sorumluluğunun bulunduğunu, ödemenin ihtirazi kayıt konmadan yapıldığını bildirerek davanın reddini savunmuştur.
+Mahkemece, toplanan delillere göre, davacının dava konusu aboneliğin bulunduğu işyerini 25.04.2006 tarihinde satın aldığı, abonelik için yapılan başvurusunun önceki abonenin borçlarının ödenmediği gerekçesiyle reddedildiği, bunun üzerine davacının önceki abonenin borcu olan 1.330.YTL’yi ödeyerek abone olduğu, davacının suyun kesilmemesi ve kendisinin abone olması için yaptığı işlemlerin borcu üstlendiği anlamına gelmeyeceği gerekçeleriyle davanın kabulüne, 1.330 YTL’nin dava tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 25.01.2010 gününde oybirliğiyle karar verildi.
