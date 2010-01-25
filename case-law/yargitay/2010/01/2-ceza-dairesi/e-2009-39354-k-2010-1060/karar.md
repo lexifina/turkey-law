@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2009/39354 E. , 2010/1060 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklara atılı hırsızlık suçunun gerektirdiği cezanın miktar ve nev’i itibariyle tabi olduğu 765 sayılı TCK.nun 102/4.maddesine göre hesaplanan 5 yıllık zamanaşımının 04/11/2003 olan sanıkların sorgu tarihi ile inceleme tarihi arasında gerçekleştiği anlaşılmakla, hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davasının 5271 Sayılı CMK.nun 223/8.maddesi uyarınca DÜŞÜRÜLMESİNE, 25/01/2010 gününde oybirliğiyle karar verildi.
+
+Yazı İşl.Müd.ET.D
