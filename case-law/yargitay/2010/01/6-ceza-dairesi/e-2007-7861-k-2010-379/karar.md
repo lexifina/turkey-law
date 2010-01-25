@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2007/7861 E. , 2010/379 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanık hakkında, İzmir 6 Sulh Ceza Mahkemesinin 1686/1469 sayılı kararıyla hırsızlık suçundan verilen para cezasının 27.05.2004 tarihinde yerine getirilmesi nedeniyle, hükümden sonra 08.02.2008 tarih ve 26781 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren, 5728 sayılı Yasanın geçici madde: 1/1.fıkrası yollamasıyla, aynı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231/5-14. maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+Sanık hakkında, 5237 sayılı TCY.nın 53. maddesinde düzenlenen haklardan yoksun kılınma kararı verilmemiş ise de hükümlülüğün yasal sonucu olup, infaz aşamasında gözetilmesi olanaklı görüldüğünden; 5237 sayılı TCK.nun 145.maddesindeki “malın değerinin azlığı” kavramının, 765 sayılı TCK.nun 522.maddesindeki “hafif” veya “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değerin azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi , olayın özelliği ve sanığın kastı da gözetilmek suretiyle, daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerekiyorsa ceza vermekten vazgeçilebileceği ölçüdeki düşük değerler esas alınmak, yasal ve yeterli gerekçeleri de açıklanmak koşuluyla uygulanabileceği düşünülmeden, koşulları bulunmadığı halde yazılı biçimde uygulama yapılması karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve Hakimin takdirine göre, sanık ... ve savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün istem gibi ONANMASINA, 25.01.2010 tarihinde oybirliği ile karar verildi.
