@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2006/159 E. , 2010/308 K.
+
+"İçtihat Metni"
+Zorla kaçırıp alıkoyma suçundan sanıklar ... ve ...'nın yapılan yargılanmaları sonunda; sanık ...'nın atılı suçtan beraetine, sanık ...'in ise mahkümiyetine dair, ... Ağır Ceza Mahkemesinden verilen 29.12.2004 gün ve 2004/55 Esas, 2004/218 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanık ... müdafii ve katılanlar vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle sanık ... hakkında zorla kaçırıp alıkoyma suçundan verilen beraet hükmü usul ve kanuna uygun olduğundan katılanlar vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanık ... hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde ise;
+5237 sayılı Türk Ceza Kanunu'nun 7. maddesinde "zaman bakımından uygulama" 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesinde ise "lehe olan hükümlerin uygulanmasında usul" kurallarının düzenlenmesi, ayrıca 5252 sayılı Kanunun 12. maddesinde ise 765 sayılı Türk Ceza Kanunu ve bu Kanunların hükümden sonra 01.06.2005 tarihinde yürürlüğe girmiş bulunması karşısında;
+5237 sayılı Kanunun 7 ve 5252 sayılı Kanunun 9. maddeleri uyarınca sanığın hukuki durumunun 5271 sayılı Ceza Muhakemesi Kanun hükümleri, 08.02.2008 tarihinde yayımlanarak yürürlüğe giren 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile yapılan değişiklikler de nazara alınarak yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafii ve katılanlar vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25.01.2010 tarihinde oybirliğiyle karar verildi.
