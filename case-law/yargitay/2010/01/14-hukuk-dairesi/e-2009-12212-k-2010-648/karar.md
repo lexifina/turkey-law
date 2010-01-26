@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2009/12212 E. , 2010/648 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 20.12.2005 gününde verilen dilekçe ile satış vaadi sözleşmesi ve muvazaa iddiasına dayalı tapu iptali ve tescil, kademeli olarak ise tazminat istenmesi üzerine yapılan muhakeme sonunda; tapu iptali ve tescil isteminin reddine, tazminat isteminin kısmen kabulüne dair verilen 11.12.2007 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacılar vekili tarafından istenilmekle, tayin olunan 26.01.2010 günü için yapılan tebligat üzerine temyiz eden davacılar vekili Av.... ile karşı taraftan davalılar vekili Av.... ve davalı ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yerel mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğu gibi özellikle davalılardan ...'un Türk Medeni Kanununun 1023.maddesinde sözü edilen kabulü zorunlu dördüncü kişi durumunda bulunmasına göre yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 750.00 TL Yargıtay duruşma vekalet ücretinin davacılardan alınıp davalı ...'a verilmesine, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, 26.01.2010 tarihinde oybirliği ile karar verildi.
