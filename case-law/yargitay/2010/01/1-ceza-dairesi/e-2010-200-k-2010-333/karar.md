@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/200 E. , 2010/333 K.
+
+"İçtihat Metni"Kardeşi ....'ü öldürmekten ve izinsiz silah taşımaktan sanık ...'ün yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KARTAL) Birinci Ağır Ceza Mahkemesinden verilen 14/02/2007 gün ve 101/57 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-“Kardeşini öldürme” suçu yönünden,
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin, eksik incelemeye, haksız tahrik hükmünün uygulanması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, resen de temyize tabi hükmün, tebliğnamedeki düşünce gibi ONANMASINA,
+2- “6136 Sayılı Kanuna muhalefet” suçu yönünden,
+Hüküm tarihinden sonra yürürlüğe giren 5728 sayılı Kanun’un 562. maddesi uyarınca değiştirilen 5271 sayılı CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasında, ceza miktarının üst sınırının 2 yıla çıkartılması, soruşturulması ve kovuşturulması şikayete bağlı olan suçlarla ilgili sınırlandırmanın da kaldırılması nedeniyle yerel mahkemece yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu sebeple yerinde görüldüğünden, hükmün tebliğnamedeki düşünceden farklı olarak BOZULMASINA, 26/01/2010 gününde oybirliği ile karar verildi.
