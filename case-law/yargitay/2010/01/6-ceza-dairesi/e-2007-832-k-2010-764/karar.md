@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2007/832 E. , 2010/764 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Hırsızlık suçundan ceza tertibine yer olmadığını,
+
+Konut dokunulmazlığını bozma suçundan davanın düşürülmesine.
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanığın, apartmanın 4. katındaki yakınana ait evden kızına ait çantayı alıp merdivenlerden inerken çantayı merdiven boşluğuna attıktan sonra 1. katta yakınan ile karşılaştığı, ne beklediği sorusuna ...’u beklediği yanıtını verdiği sırada yakınanın kızının, çantasının yerinde olmadığını söylemesi ve yakınanın “sen mi aldın?” diye sorması üzerine “evet ben aldım ve şuraya attım” diyerek attığı yeri gösterdiği, olay yerine gelen tanık ... ile birlikte üzerini aramak istediklerinde bıçak çıkardığı, ancak yakınan ve tanık tarafından etkisiz hale getirildiği anlaşılmıştır. Gönüllü vazgeçme; failin icra hareketlerini bitirme olanağı varken pişmanlık duyarak kendiliğinden eylemine son vermesi, yani failin iradesi ile hareketlerini sonlandırması veya gönüllü vazgeçmede icra hareketlerini sürdürme yada sonucun gerçekleştirme olanağı bulunduğu halde vazgeçmede yani failin icra hareketlerini bitirmiş ancak sonuç meydana gelmeden gönüllü olarak neticenin meydana gelmesini önlediğinde uygulanabilen bir yasa yorumudur. İcra hareketlerini tamamlayan fail sonucun gerçekleşmesini önlemek için ciddi bir çaba göstermelidir. Çabaya rağmen sonuç meydana gelmişse fail sonuçtan sorumlu tutulacak, sonucu engellemesi takdiri indirim nedeni olarak kabul edilecektir. Somut olayda çantayı çalıp olay yerinden ayrılmaya çalışan sanığın yakınanı fark edip, suç konusu eşyayı sonradan almak üzere merdiven boşluğuna atması şeklinde gelişen eyleminde, 5237 sayılı TCK’nun 36. maddesinin uygulama koşulları bulunmadığı gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, 26.01.2010 tarihinde oybirliğiyle karar verildi.
