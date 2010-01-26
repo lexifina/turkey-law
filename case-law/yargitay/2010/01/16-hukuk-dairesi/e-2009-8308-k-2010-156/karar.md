@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/8308 E. , 2010/156 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 71 parsel sayılı 67.4816,64 metrekare yüzölçümündeki taşınmaz mera olarak sınırlandırılmıştır. Davacılar ... ve ..., yasal süresi içinde tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... vekili ile davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının sair temyiz itirazları yerinde değildir. Ancak, mera niteliğindeki taşınmazların mera olarak sınırlandırılarak mera özel siciline yazılmasına karar verilmesi gerekirken bu yönde hüküm kurulmaması isabetsiz olup bozma nedeni ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının 2. bendinin 2. satırındaki “tespit gibi tapuya tesciline” ibaresinin çıkartılarak “mera olarak sınırlandırılmasına ve mera özel siciline işlenmesine” kelimelerinin eklenmesine ve hükmün düzeltilmiş bu şekli ile ONANMASINA, 26.01.2010 gününde oybirliğiyle karar verildi.
