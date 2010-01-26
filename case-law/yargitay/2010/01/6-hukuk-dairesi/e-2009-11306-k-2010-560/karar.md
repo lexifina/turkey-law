@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/11306 E. , 2010/560 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu aleyhine kira alacağının tahsili amacıyla başlatılan tahliye istemli icra takibine davalı borçlunun itiraz etmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması kiralananın tahliyesi ve icra inkar tazminatı isteminde bulunmuştur. Mahkemece davanın kabulüne karar verilmesi üzerine karar davalı borçlu tarafından temyiz edilmiştir.
+1- Tarafların karşılıklı iddia ve savunmalarına , dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre temyiz eden davalı borçlunun alacağa yönelik temyiz itirazları yerinde değildir.
+2-Davalı borçlunun tahliyeye yönelik temyiz itirazlarına gelince;
+Davacı alacaklı vekili, kiralananda kiracı olan davalı borçlunun 15.6.2008-15.6.2009 dönemi kira parasını ödemediğinden söz ederek hakkında ... 4. İcra Müdürlüğü’nün 2009 / 892 sayılı dosyası icra takibi yapmış, davalı borçluya Örnek 13 ihtarlı ödeme emri 27.1.2009 tarihinde tebliğ edilmiştir. İhtarlı ödeme emrinde otuz günlük süre verilmiştir. İcra İflas Kanunu’nun 269 / 1 maddesinin göndermesi ile Borçlar Kanunu’nun 260. maddesindeki otuz günlük süre beklenmeden 17.2.2009 tarihinde icra mahkemesinden tahliye isteminde bulunulmuştur. Bu nedenle tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde tahliyeye karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ:Yukarda (1) No’lu bentte yazılı nedenlerle alacağa ilişkin hüküm kısmının ONANMASINA, yukarda (2) No’lu bentte yazılı nedenlerle davalı borçlunun temyiz itirazlarının kabulü ile kararın tahliyeye ilişkin kısmının BOZULMASINA ve onanan kısım için aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 26.1.2010 tarihinde oybirliğiyle karar verildi.
