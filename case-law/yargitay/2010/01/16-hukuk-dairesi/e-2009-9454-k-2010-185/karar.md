@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/9454 E. , 2010/185 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 05.11.2009 tarihli geri çevirme kararı ile davacının dedesi olduğu belirtilen ...’in anne, baba ve kardeşlerini de gösterecek şekilde aile nüfus kayıt tablosunun getirtilerek dosya içine konulması istenmiş ise de geri çevirme kararının gereği eksiksiz yerine getirilmemiştir. Davacının dedesi olduğu bildirilen ... ile amcaları olduğu söylenen ... ve ... arasındaki ırsi ilişkinin tespiti için adı geçen kişilerin üst soylarını gösterecek şekilde nüfus aile kayıt tablolarının dosyada bulunması gerekmektedir. Bu nedenle yukarıda adı geçen şahısların anne, baba ve kardeşlerini de gösterecek şekilde nüfus aile kayıt tablolarının getirtilerek dosya içine konulması, yargılamanın uzamasına sebebiyet vermemek açısından kararların dikkatle okunarak eksiksiz yerine getirilmesi konusunda gerekli özenin gösterilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 26.01.2010 gününde oybirliğiyle karar verildi.
