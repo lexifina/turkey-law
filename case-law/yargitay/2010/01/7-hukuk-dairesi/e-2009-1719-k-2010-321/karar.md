@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/1719 E. , 2010/321 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir.
+Davalı tarafın temyizi vekalet ücretine yöneliktir. Davadan feragat edildiğine ve mahkemece de feragat nedeniyle davanın reddine karar verildiğine, deliller de tümüyle toplandığına göre, Avukatlık Asgari Ücret Tarifesi’nin 6 ve 12.maddesi hükümleri dikkate alınarak, davalı taraf yararına müddabih değeri üzerinden nispi vekalet ücretine hükmedilmesi gerekirken, maktu vekalet ücretine hükmedilmesi isabetsiz, davalı tarafın temyiz itirazları bu nedenlerle yerinde ise de, yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden, hüküm fıkrasının 5.paragrafında yer alan “500,00 YTL maktu“ sözlerinin hüküm yerinden çıkarılmasına, yerine “7.140,76 YTL nispi“ sözlerinin yazılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, hüküm düzeltilerek onandığından ilam harcı alınmasına yer olmadığına, peşin alınan 74,00 TL harcın istek halinde davalı tarafa iadesine, 26.01.2010 gününde oybirliği ile karar verildi.
