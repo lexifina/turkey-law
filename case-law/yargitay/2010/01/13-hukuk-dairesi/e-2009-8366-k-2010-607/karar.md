@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/8366 E. , 2010/607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, 16.10.2003 tarihli adi yazılı sözleşme ile trafik kaydı dava dışı sahış adına olan otomobili davalıdan satın alıp bedeli olan 6.750.00 TL'nı davalıya ödediğini, ancak davalının aracın trafik kaydını kendisine devretmediği gibi, aracıda evinin önünden rızası dışında aldığını, davalının aldığı satış bedelinin iadesi için yaptığı icra takibine haksız olarak itiraz ettiğini ileri sürerek itirazın iptali ile icra inkar tazminatının tahsilini istemiştir.
+Davalı, davacının itirazlara rağmen aracın devrini üzerine almadığını, davacının aldığı aracı ortağı olduğu adi şirkete sermaye olarak koyduğunu ve aracın adı ortaklığın diğer ortağı olan dava dışı şahıs tarafından üçüncü şahsa satılıp trafik kaydınında devredildiğini, aracın kendisine iade edilmediğini savunarak davanın reddini dilemiştir.
+Mahkemece, sözleşmenin geçersiz olması nedeniyle davalının aldığı bedeli iade ile mükellef olduğu gerekçesiyle davanın kabulü ile itirazın iptaline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Mahkemenin kabulünde olduğu gibi taraflar arsında yapılan sözleşme 2918 sayılı Yasanın 20/d maddesi gereği resmi şekilde yapılmadığı için geçersiz olup, taraflar karşılıklı olarak aldıklarını aynı anda birbirlerine iade ile yükümlüdürler.
+2009/8366-607
+Davacı, dava konusu aracı davalıya iade ettiğinide ispatlayamamıştır. Bu itibarla mahkemece, dava konusu aracın davalıya iadesi koşuluyla itirazın iptaline karar verilmesi gerekir. Mahkemenin değinilen bu yönü gözardı ederek yazılı şekilde karar verilmiş olması usul ve yasaya aykırıdır. Bozmayı gerektirir.
+Ne varki bu yanılışlığın giderilmesi yeniden yargılama yaılmasını gerektirmediğinden usulün 438/7.maddesi gereğince hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalının diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca mahkeme kararının hüküm bölümünün birinci bendinin tümüyle karardan çıkartılarak yerine aynen (davanın kabulüne, dava konusu ... plakalı aracın davalıya iadesiyle ... 5.İcra Müdürlüğü'nün 2005/3338 esas sayılı icra takip dosyasına, vaki davalı itirazının iptaline ve takibin devamına, %40 icra inkar tazminatı olan 2.700.00 TL'nun davalıdan alınarak davacıya verilmesine söz ve rakamlarının yazılmasına, hükmün bu değiştirilmiş ve düzeltilmiş şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde iadesine, 26.1.2010 gününde oybirliğiyle karar verildi.
