@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2007/2704 E. , 2010/157 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik.
+HÜKÜM : Sanığın 5237 sayılı TCY.'nın 204/1,204/3,53/1-2. madde ve fıkraları gegrğince 3 yıl hapis cezasına ve hak yoksunluklarına ilişkin.
+
+Yapılan duruşmaya, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre 5237 sayılı TCK. nun 7. ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca 765 ve 5237 sayılı TCK. nun hükümlerinin olaya uygulanması suretiyle lehe Yasa belirlenerek sonucuna göre hüküm kurulduğundan, hükümlü müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Ceza Genel Kurulunun 07.02.2006 gün ve 11/12 sayılı kararında açıklandığı gibi, önceki kesinleşmiş hükümden sonra yürürlüğe giren 5237 sayılı Yasa ile hükümlü lehine bir düzenleme olup olmadığının yeniden değerlendirilmesi için yapılan uyarlama yargılamasındaki giderlerin yargılamaya neden olmayan hükümlüye yüklenemeyeceğinin ve infazda tereddüte neden olunmaması için infaz edilme olanağı kalmayan önceki kararda yazılı yargılama giderinin tahsiline karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 322/1. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki uyarlama yargılaması için yapılan “12 TL yargılama giderinin tahsiline” ilişkin kısmın çıkartılarak yerine “uyarlama yargılamasında yapılan yargılama giderinin hazine üzerinde bırakılmasına ve 26.11.2001 tarihli kararla alınmasına karar verilen 17, 18 lira yargılama giderinin sanıktan tahsiline” ibaresinin yazılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 27.01.2010 gününde oybirliği ile karar verildi.
