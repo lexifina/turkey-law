@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2006/164 E. , 2010/413 K.
+
+"İçtihat Metni"
+
+Sarkıntılık suçundan sanık ...'un yapılan yargılanması sonunda; eylemin alenen hayasızca vaz'u harekette bulunma suçunu oluşturduğunun kabulü ile kamu davasının ortadan kaldırılmasına dair, Bartın Sulh Ceza Mahkemesinden verilen 24.03.2005 gün ve 2003/994 Esas, 2005/89 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan sarkıntılık suçunun yasada öngörülen cezasının üst sınırı itibarıyla 765 sayılı TCK.nun 102/4. maddede belirtilen 5 yıllık asli zamanaşımı süresine tabi olduğu, sanığın sorgusunun yapıldığı 27.04.2004 tarihinden incelemenin yapıldığı güne kadar belirlenen sürenin dolduğu ve bu arada zamanaşımını kesen veya durduran sebep bulunmadığı anlaşılmakla, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Yasanın 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 27.01.2010 tarihinde oybirliğiyle karar verildi.
