@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2007/2472 E. , 2010/174 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Alenen tehdit
+HÜKÜM : Beraat
+
+İddianame,İstanbul 1 nolu Devlet Güvenlik Mahkemesi’nin 14.06.2001 gün ve 2001/87-149 Esas-Karar sayılı cürüm işlemek için teşekkül oluşturmak suçundan mahkumiyet, dolandırıcılık ve sahtecilik suçlarından verilen görevsizlik kararı ve bu hükmü inceleyen Yüksek 8. Ceza Dairesinin 06.05.2002 gün ve 2001/12511 Esas, 2002/5812 sayılı ilamı ile dolandırıcılık ve sahtecilik suçlarından hükme yönelik temyiz istemlerinin reddiyle bu hükümlerin kesinleşmiş olması ve verilen bozmaya uyularak cürüm işlemek için teşekkül oluşturmak suçundan kurulan aynı mahkemenin 03.09.2002 gün ve 2002/195-215 Esas- Karar sayılı görevsizlik kararı içeriğine ve İstanbul 6. Ağır Ceza Mahkemesi’nin beraate ilişkin kararından, hüküm fıkrasında anılan suçlarla ilgili bir karar verilmemiş olmasına, temyizin kapsamına, daha önce 8.Ceza Dairesince karar verilmiş olmasına, Ceza Daireleri Başkanlar Kurulu Kararları ve Yargıtay Kanunu’nun 14. maddesine göre temyiz inceleme görevi Yüksek 8. Ceza Dairesine ait olduğundan, Dairemizin görevsizliğine, daha önce görevsizlik kararı veren Yüksek 8. Ceza Dairesi ile Dairemizin arasında doğan görev uyuşmazlığının giderilmesi için dosyanın, Ceza Daireleri Başkanlar Kuruluna gönderilmek üzere Yargıtay C. Başsavcılığı’na TEVDİİNE, 27.01.2010 gününde oybirliğiyle karar verildi.
