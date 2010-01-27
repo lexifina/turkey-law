@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2007/6867 E. , 2010/164 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanmak
+HÜKÜM : Her iki sanık için;765 sayılı TCK.nun 230,59/2,72,647 sayılı Yasanın 4 ve 6.maddeleri uyarınca 630.'ar YTL. adli para cezası.
+
+Sanıklar tarafından düzenlenen suç tutanağında şikayetçi tarafından kesilen emvalin niteliklerinde bir değişiklik yapıldığının iddia olunmaması, ağaçların Çiletir mevkiinden kesilme olasılığının bulunması karşısında, hemen olay yerinde tutanak düzenlenmeyip iki gün sonra düzenlenmesi eyleminin görevde yetkiyi kötüyü kullanmak suçunu oluşturacağı ve bu suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle 5237 sayılı TCK.nun 7 ve 5252 sayılı Kanunun 9.maddeleri hükümleri karşısında, suç tarihinde yürürlükte bulunup sanıklar lehine olan 765 sayılı TCK. nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 03.06.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafii, katılan vekili ile C.Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK. nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 27.01.2010 gününde oybirliği ile karar verildi.
