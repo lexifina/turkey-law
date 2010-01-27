@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/2557 E. , 2010/167 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+17.05.2005 gün ve VDENR. 2005-1338/55 sayılı Vergi Tekniği Raporu'nda ihbar dilekçesi ekinde sunulduğu belirtilen, sanığın ortağı ve müdürü olduğu mükellef şirketin düzenlediği sahte faturaların 2. suretlerinin celbi, şirketin kuruluş sözleşmesi, Ticaret Sicili Memurluğuna tescil için yapılan başvuru, vergi dairesine verilen beyanname örnekleri ile tarh dosyasının ilgili yerlerden getirtilmesi, şirket adına bastırılan faturaları kimin teslim aldığı ve defter tasdiklerinin yaptıranın tespiti ile yukarıda belirtilen resmi işlemler yapılırken kullanılan bir vekaletname olup olmadığı ayrıca gerek sanığın gerekse diğer ortağı ...’ın vergi denetmenine verdikleri ifadelerinde şirketin kurulmasına neden olduklarını iddia ettikleri ..., ..., kolluktaki ifadesinde zikrettiği ..., ..., keza şirket ortağı ... ile onun vergi denetmenine verdiği 23.02.2004 tarihli ifadesinde ismini açıkladığı ... isimli kişilerin tanık sıfatıyla anlatımlarına başvurulması, ... ile ...'nın Cumhuriyet Başsavcılığına ... hakkında yaptıklarını ifade ettikleri suç duyurusunun akıbetinin araştırılıp toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken faturaların elde edilemediğinden bahisle eksik incelemeye dayalı olarak beraatine karar verilmesi,
+Yasaya aykırı katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 27.01.2010 gününde oybirliği ile karar verildi.
