@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2007/2552 E. , 2010/184 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişi Hüviyet veya Sıfatına İlişkin Yalan Beyanda Bulunma
+HÜKÜM : Sanığın 765 sayılı TCY.'nın 343/2. madde ve fıkraları gereğince 6 ay hapsine ilişkin.
+
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezaları arttırıcı ve azaltıcı sebeplerin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş daha önce kasıtlı suçtan mahkumiyeti bulunması olması nedeniyle 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK. nun 231.maddesinden yararlanamayacağı anlaşılmış ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın indirim hükümlerinin uygulanması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 27.01.2010 gününde oybirliği ile karar verildi.
