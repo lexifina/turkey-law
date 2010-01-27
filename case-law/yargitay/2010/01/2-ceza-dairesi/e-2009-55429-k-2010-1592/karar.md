@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2009/55429 E. , 2010/1592 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 29, 62. maddeleri uyarınca 15 gün hapis cezası ile cezalandırılmasına, cezasının aynı Kanun'un 51. maddesi uyarınca ertelenmesine dair TARSUS 4. Asliye Ceza Mahkemesinin 17/06/2009 tarihli ve 2007/989 esas, 2009/370 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 17.11.2009 gün ve 2009/13164/65196 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 08.12.2009 gün ve 2009/272082 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Sanık hakkında kasten yaralama suçundan, 5237 sayılı Kanun'un 86/2 maddesi uyarınca belirlenen temel 4 ay hapis cezasından aynı Kanun'un 29 maddesine göre 3/4 oranında indirim yapıldığında 1 ay hapis cezasına hükmolunduğu, cezadan anılan Kanun'un 62. maddesi gereğince 1/6 oranında indirim yapıldığında 25 gün hapis cezası yerine 15 gün hapis cezasına hükmedilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Sanığın adli sicil kaydındaki mahkumiyet hükmünün silinme koşulu oluşmuş bulunmakla, 5237 sayılı TCK.’nın 50.maddesinin 3.fıkrası uyarınca hükmolunan kısa süreli hapis cezasının, aynı maddenin birinci fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesi zorunluluğunun gözetilmediği hususu da belirlenmiş olup, bu yönden de kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 27.01.2010 tarihinde oybirliğiyle karar verildi.
