@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2008/4299 E. , 2010/887 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya münderecatına göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi (ONANMASINA), 28.1.2010 gününde oybirliğiyle karar verildi.
