@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2009/14633 E. , 2010/751 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 20.08.2009 gününde verilen dilekçe ile tapu kaydında isim düzeltme istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 28.10.2009 günlü hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Davacı, 703 parsel sayılı taşınmazın tapu kaydındaki “... oğlu ...” şeklindeki kimlik bilgilerinin “... oğlu ...” olarak düzeltilmesini istemiştir.
+Mahkemece, taşınmazın bulunduğu köyde kayıt maliki ile aynı ad ve soyadını taşıyan bir kişinin bulunduğu gerekçesi ile davanın reddine karar verilmiştir.
+Hükmü, davacı temyiz etmiştir.
+Dava, tapu kaydında hatalı yazılan kimlik bilgilerinin düzeltilmesi istemine ilişkindir. Taşınmazların, kadastro tespiti ya da tapuya tescili sırasında mülkiyet hakkı sahibinin isim, soy isim, baba adı gibi kimlik bilgilerinin kayda eksik ya da hatalı işlenmesi, kayıt düzeltme davalarının kaynağını oluşturur. Bu tür davalarda kimlik bilgileri düzeltilirken, taşınmaz malikinin değişmemesi, diğer bir anlatımla mülkiyet aktarımına neden olunmaması gerekir.
+Somut olayda, davacı murisine ait 703 parsel sayılı taşınmazın tapu kayıtlarındaki nüfus bilgilerinin, nüfus kayıtları ile uyumlu hale getirilmesini istemiştir. Kaydında düzeltme yapılması istenen 703 parsel sayılı taşınmaz ... Köyü sınırları içinde bulunmaktadır. Nüfus müdürlüğünden yapılan araştırmada ... Köyü nüfusuna kayıtlı “... oğlu, ...”e ait nüfus kaydının bulunduğu anlaşılmıştır. Görülüyor ki, tapu kayıt maliki ...’in nüfusa kayıtlı olduğu yer ile taşınmazın sınırları içinde bulunduğu köy aynı değildir. Taşınmazın bulunduğu yerde yaptırılan zabıta araştırmasında, tapu kayıt maliki ile davacının murisinin aynı kişi olduğu bildirilmiştir. Duruşmada dinlenen tanıklar da taşınmazın davacının murisine ait olduğunu belirtmişlerdir. Mahkemece, mahalli bilirkişi, tanıklar ve varsa tespit bilirkişileri de taşınmaz başında dinlenerek keşif yapılmalıdır. Ayrıca, nüfus araştırmasında kaydı bulunan ... ve ... oğlu, 1920 doğumlu, 1988 tarihinde ölü, ..., ... Köyü nüfusuna kayıtlı ...’in veraset ilamına esas aile nüfus kayıt tablosu getirtilerek, mirasçıları davacı tarafça temin edilip getirtilmesi halinde dava konusu taşınmazla mülkiyet ilişkileri sorulmalıdır. Tüm bu araştırmalar sonucunda davacının murisi ile tapu kayıt malikinin aynı kişi olduğu kanıtlanamaz ise, mülkiyet nakline neden olmamak için davanın reddi gerekir.
+Mahkemece tüm bu araştırma ve incelemeler yapılmadan eksik araştırma ve inceleme ile davanın reddine karar verilmesi doğru görülmemiş, hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde yatırana geri verilmesine, 28.01.2010 tarihinde oybirliği ile karar verildi.
