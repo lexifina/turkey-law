@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/3129 E. , 2010/376 K.
+
+"İçtihat Metni"
+Dosyaya alınan nüfus kaydına göre miras bırakan ... ...'in annesi ve davacının da annesi olduğunu ileri sürdüğü ...'nın kocası ...'in Diyarbakır ... ... köyü cilt 19, hane 3'te nüfusa kayıtlı olduğu ve bu hanede iken öldüğü anlaşılmaktadır. ...'nın nüfus kaydına esas doğum tutanakları, tescile esas dayanak belgeleri ile davacının nüfusa kayıtlı olduğu Diyarbakır ... ... cilt 19, hane 4'te annesi görülen ...'nın bu haneye geldisinin ve bu hanedeki ana, baba, kardeş kayıtlarının istenilerek dosya içine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 28.01.2010 gününde oybirliği ile karar verildi.
