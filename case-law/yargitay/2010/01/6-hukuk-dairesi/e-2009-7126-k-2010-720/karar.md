@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/7126 E. , 2010/720 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ..., ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davalılardan 1-...'ya dava dilekçesi "... Cad.No: ... D: ... .../..." adresine tebliğ edilmiş ancak hükmün aynı adresteki No:...'ye tebliğ edilemediğinden iadesi üzerine No: ...'ye Tebligat Yasası'nın 35. maddesine göre tebligat yapılmış ise de, usulüne uygun karar tebliği bulunmamaktadır.
+2-...'e "... ... Blok No: ... .../..." adresine dava dilekçesi tebliğ edilmesine rağmen adı geçene ... Cad.No: ... .../..." adresine karar tebliğ edilememesi üzerine bu adrese Tebligat Yasası'nın 35. maddesine göre tebligat yapılmış ise de, usulüne uygun karar tebliği bulunmamaktadır.
+3-...'e dava dilekçesi "... Cad. No: ... D; ... .../... adresine tebliğ edilmiş ancak hüküm aynı adresteki D: ...'e tebliğ edilemediğinden iadesi üzerine D: ...'e Tebligat Yasası'nın 35. maddesine göre tebligat yapılmış ise de, usulüne uygun karar tebliği bulunmamaktadır.
+Ayrıca davalılardan ... ile ...'nın ölmüş olduğu temyiz aşamasında ileri sürülmüştür. Adı geçen davalılara dava dilekçesi tebliğ edilen doğru adreslere yeniden hüküm tebliğ edilmeli, tebligat yapılamaz ise dava dilekçesi tebliğ edilen doğru adreslere Tebligat Yasası'nın 35. maddesi gereğince tebligat yapılması, 8 günlük temyiz süresinin beklenmesi, tebligat parçalarının evraka eklenmesi, ayrıca davalılar ... ile ...'nın nüfus kayıtlarının ilgili nüfus müdürlüklerinden temini ile ölmüş iseler ilgilisinden mirasçılık belgesinin temini ile evraka eklenmesi ve ondan sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.01.2010 tarihinde oybirliğiyle karar verildi.
