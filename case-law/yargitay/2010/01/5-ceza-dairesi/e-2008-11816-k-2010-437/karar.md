@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2008/11816 E. , 2010/437 K.
+
+"İçtihat Metni" Rüşvet vermek suçundan sanık ...'ın yapılan yargılanması sonunda; eylemi görevliye sövme niteliğinde görülerek bu suçtan mahkümiyetine dair, ... 1. Ağır Ceza Mahkemesinden verilen 17.05.2006 gün ve 2005/412 Esas, 2006/196 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesinin iade kararı ile daireye gönderilmekle incelenerek gereği düşünüldü:
+CMK.nun 219/1. maddesinin amir hükmüne aykırı olarak esaslı işlemlerin yapıldığı, C.Savcısının esas hakkındaki mütalaası ve hükmün esasını oluşturan kısa kararın yer aldığı 17.05.2006 günlü oturuma ait duruşma tutanaklarının katip tarafından imzalanmaması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerine görülmüş olduğundan esası incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28.01.2010 tarihinde oybirliği ile karar verildi.
