@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/274 E. , 2010/443 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...'in yapılan yargılanması sonunda kamu davasının TCK.nun 99. maddesi uyarınca düşürülmesine dair, Savaştepe Sulh Ceza Mahkemesinden verilen 02.11.2004 gün ve 2004/56 Esas, 2004/88 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan suçun tabi olduğu yasa maddesinde öngörülen cezanın nev’i ve üst sınırı itibariyle 765 sayılı TCK.nun 102/4 maddesinde belirtilen 5 yıllık asli zamanaşımına tabi olduğu ve zamanaşımını kesen son işlem olan sorgunun yapıldığı 07.09.2004 tarihinden, inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Yasanın 8/1. maddesi gözetilerek hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 28.01.2010 tarihinde oybirliği ile karar verildi.
