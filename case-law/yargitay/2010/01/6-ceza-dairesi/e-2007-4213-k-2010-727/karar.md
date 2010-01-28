@@ -1,0 +1,15 @@
+6. Ceza Dairesi 2007/4213 E. , 2010/727 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanığın, önceden kasıtlı suçtan hükümlülüğü bulunması nedeniyle 8.2.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nin 231. maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanamayacağının anlaşılmasıyla yapılan incelemede;
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-5252 sayılı Yasanın 9/3. maddesi uyarınca lehe yasanın belirlenmesi bakımından, 765 sayılı Türk Ceza Yasasına göre yapılacak uygulamanın tüm sonuçları ve yasal dayanaklarıyla birlikte denetime olanak sağlayacak biçimde, hükmün gerekçesinde açıklanması gerektiğinin gözetilmemesi,
+2-5252 sayılı Yasanın 9/3. maddesi uyarınca sanık yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağının ve 5237 sayılı TCY’nin 142. maddesinde tanımlanan hırsızlık suçu ile 765 sayılı TCY.nın 492/1. maddesinde yer alan suçun öğelerinin farklı olduğunun anlaşılması karşısında, gece sayılan zaman dilimi içerisinde, yakınana ait çevresi duvarlarla çevrili evin bahçesinden açıkta bırakılan suça konu eşyayı çalan sanığın eyleminin, 5237 sayılı TCY’nın 142/1-b, maddesine uyan hırsızlık suçu yanında ayrıca 116/1-4 maddesine uyan konut dokunulmazlığını bozma suçunu da oluşturduğu gözetilmeden yazılı biçimde hüküm kurulması,
+3-5237 sayılı TCY’nın 145. maddesinin 2. fıkrasındaki “malın değerinin azlığı” kavramının, 765 sayılı TCY’nın 522. maddesindeki hafif ve pek hafif ölçütleriyle, her iki maddenin de cezadan indirim olanağı sağlanmak dışında benzerliği bulunmadığı, “değerin azlığı” nın 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasakoyucunun amacı ile suçun işleniş biçimi, olayın özelliği ve sanığın kastı da gözetilmek suretiyle, daha çoğunu alma olanağı varken, değer olarak da gerekiyorsa ceza vermekten vazgeçilebileceği ölçüdeki düşük değerler esas alınmak, yasal ve yeterli gerekçeleri de açıklanmak koşuluyla uygulanabileceği düşünülmeden, somut olayda uygulanma koşulları da bulunmadığı halde, bu maddeye düzenleniş amacının dışında yorumlar getirilerek cezadan indirim yapılması,
+4-Hırsızlık suçundan özgürlüğü bağlayıcı ceza ile hükümlülüğüne karar verilen sanığın, 5237 sayılı TCY.nın 53/1. maddesinde yazılı haklardan aynı maddenin 2. ve 3. fıkralarında gösterilen sürelerde yoksun bırakılmasına karar verilmesi gerektiği gözetilmeden, yazılı biçimde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, 28.01.2010 gününde oybirliğiyle karar verildi.
