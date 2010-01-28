@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/33 E. , 2010/428 K.
+
+"İçtihat Metni"Adam öldürmek ve yağma suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma yapılmaksızın TCK.nun 82/1, 62, 149/1, 62. Maddeleri gereğince hükümlülüğüne dair (KARTAL) İkinci Ağır Ceza Mahkemesinden verilen 21.04.2009 gün ve 15/205 sayılı karar resen temyize tabi olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Kartal 2. Ağır Ceza Mahkemesinin 21.07.2005 tarihli ek kararı temyizi kabil kararlardan olup itiraz yoluna tabi olmadığından, Cumhuriyet Savcısının itirazı üzerine Kartal 2. Ağır Ceza Mahkemesi’nin 2009/15-205 esas sayılı, 21.04.2009 tarihinde verdiği karar hukuken yok hükmünde sayılmakla 21.07.2005 tarihli ek karara yönelik yapılan temyiz incelemesinde;
+765 Sayılı Türk Ceza Yasası uygulanarak verilmiş ve kesinleşmiş olan hükmün, 5237 Sayılı Türk Ceza Yasası'nın 7/2 ve 5252 Sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddesi gereğince yeniden ele alınıp, lehe olan yasanın belirlenmesi ve uygulanması sırasında; yağma suçu yönünden alt ve üst sınırlar arasında ceza takdiri ve uygulanan 5237 sayılı TCK’nun 62 ve 150/2. maddeleri nedeniyle takdir hakkının kullanılması söz konusu olduğundan, duruşmalı inceleme yapılarak hüküm kurulması gerekirken, duruşma yapılmaksızın yazılı şekilde karar verilmesi,
+Usule aykırı görüldüğünden, sair cihetleri incelenmeksizin, re’sen temyize tabi bulunan hükümlerin, tebliğnamedeki düşünce hilafına, CMUK nun 321. maddesi uyarınca (BOZULMASINA), 28.01.2010 gününde oybirliği ile karar verildi.
