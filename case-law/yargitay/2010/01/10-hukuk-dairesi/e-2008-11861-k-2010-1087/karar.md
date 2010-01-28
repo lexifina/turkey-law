@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2008/11861 E. , 2010/1087 K.
+
+"İçtihat Metni"..... adına Av.... ile ... arasındaki dava hakkında........ Mahkemesi sıfatıyla verilen 18.03.2008 günlü ve 305/128 sayılı hükmün, taraflarca temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yargıtay incelemesine konu dava dosyasında hükmü temyiz eden davalı ... tarafından nispî temyiz harcı yatırılması gerekirken, temyiz harcının eksik yatırılmış olduğu anlaşılmıştır.
+25.01.1985 günlü 1984/5-1985/1 sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu Kararı uyarınca “Temyiz isteği dilekçenin temyiz defterine kaydedildiği tarihte yapılmış sayılır. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği hâlde, süresinde ödenmediği belgelendirilmiş ise, temyiz isteğinin reddi gerekir.Şayet temyiz harcı hesap edilip kalemce istenmemişse, Hukuk Usulü Muhakemeleri Kanununun 434/3. maddesi uyarınca eksik harcın ödenmesi işlemi tamamlattırılır ve verilen sürede harç ödenmezse temyiz isteği red edilir. Red hâlinde ise, Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesi gerekir.”.
+Davada ise, yukarıda sözü edilen kanun ve içtihadı birleştirme kararı hükmüne aykırı olarak, temyiz yoluna başvuran davalı ... tarafından temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamı ödenmemiş bulunmaktadır.
+Böyle olunca, Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse anılan ret kararının hükmü temyiz eden davalıya tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan geri gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 28/01/2010 gününde oybirliğiyle karar verildi.
+
+........
