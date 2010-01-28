@@ -1,0 +1,17 @@
+8. Ceza Dairesi 2009/20674 E. , 2010/955 K.
+
+"İçtihat Metni"
+
+İhbarname No : KYB - 2009/276050
+
+6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a aykırı davranma suçundan sanık ...'ün, 6136 sayılı Kanun'un 13/1, 5237 sayılı Türk Ceza Kanunu'nun 62/1. maddeleri uyarınca 10 ay hapis ve 375 Türk lirası adli para cezası ile cezalandırılmasına, mükerrir olduğundan aynı Kanun'un 58. maddesine göre sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına dair Samsun 4. Asliye Ceza Mahkemesinin 29.6.2006 tarihli ve 2006/162 esas, 2006/347 sayılı kararını müteakip, sanığın aynı eylemi sebebiyle tekrar cezalandırılmasına ilişkin (SAMSUN) 1. Ağır Ceza Mahkemesinin 26.7.2006 tarihli ve 2006/108 esas, 2006/207 sayılı kararını kapsayan dosyası ile ilgili olarak;
+
+Sanığın, 26.12.2005 tarihinde ele geçmeyen tabanca ile suç işlemesi üzerine henüz hakkında iddianame ile dava açılıp hukuki kesinti gerçekleşmeden 12.2.2006 tarihinde ikinci kez tabanca ile suç işlediği, 26.12.2005 tarihindeki eylemi ile ilgili davanın 3.3.2006 tarihinde açıldığı, 12.2.2006 tarihindeki eylemi sebebiyle de davanın 4.4.2006 tarihinde açıldığı, sonuçta biçimselliği yanında kendi içinde temadi eden 6136 sayılı Kanun'a aykırılık suçunun iddianame ile hukuki kesintiye uğramasından sonra ikinci bir suç söz konusu olmadığı, böylece tabanca sayısı gözönüne alınarak 6136 sayılı Kanun'un 13/1. maddesi ile tek bir uygulama yapılması gerekirken yazılı biçimde iki kez cezalandırılmasında isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 23.11.2009 gün ve 66433 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığından 17.12.2009 gün ve KYB/2009-276050 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+6136 sayılı Yasaya aykırılık suçunun mütemadi suçlardan olduğu ve hukuki kesintiyi oluşturan iddianamenin düzenlendiği tarihe kadar gerçekleştirilen eylemlerin tek suç oluşturacağı, sanık hakkında 21.2.2006 tarihinde yakalanan silah nedeniyle 6136 sayılı Yasaya aykırılık suçundan 3.3.2006 tarihinde Samsun 4. Asliye Ceza Mahkemesine dava açıldığı, yargılamanın devamı sırasında 4.4.2004 tarihinde aynı silahın silahlı yağma, hürriyeti kısıtlama ve korku, kaygı veya panik yaratabilecek tarzda silahla ateş etme suçlarında kullanıldığından dolayı Samsun 1. Ağır Ceza Mahkemesine dava açıldığının anlaşılması karşısında, sanık hakkında aynı fiil nedeniyle önceden açılmış bir dava olduğu gözetilerek CMK.nun 223/7. madde ve fıkrası uyarınca davanın reddine karar verilmesi gerekirken, mükerrer cezalandırılmaya neden olacak şekilde hüküm kurulması,
+
+Yasaya aykırı ve bu nedenle, Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 23.11.2009 gün ve B.03.0.CİG.0.00.00.04 - 105 - 55 - 8024 -2009/3513/66433 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığından 17.12.2009 gün ve KYB/2009-276050 sayılı kanun yararına bozma istemini içeren ihbarname içeriği yerinde olmakla, Samsun 1. Ağır Ceza Mahkemesinin 26.07.2006 tarihli ve 2006/207 karar sayılı kararının CMK.nun 309. maddesi gereğince (BOZULMASINA), mükerrer açılan bu kamu davasının CMK.nun 223/7. maddesi uyarınca reddine, aynı kanunun 309/4-d maddesi gereğince verilen cezanın kaldırılmasına, dosyanın Adalet Bakanlığına gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına tevdiine, 28.1.2010 gününde oybirliği ile karar verildi.
