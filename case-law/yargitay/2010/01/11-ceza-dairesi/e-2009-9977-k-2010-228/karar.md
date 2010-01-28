@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/9977 E. , 2010/228 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 sayılı TCY'nın 503/1 md.si uyarınca 1 yıl hapis ve 216 YTL adli para cezası
+
+Aynı cins suçtan mükerrir olması nedeniyle 765 sayılı TCK’nın 522. maddesindeki lehe hükmünden yararlandırılmadığı anlaşılan sanık hakkında yasal koşulları oluştuğu halde tayin olunan cezanın anılan yasanın 81/2. maddesi uyarınca arttırılmaması suretiyle eksik ceza tayini isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Suç tarihinden önce kasıtlı bir suçtan dolayı mahkumiyet hükmü bulunan sanık hakkında 5728 sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulanma olanağı bulunmadığından toplanıp karar yerinde gösterilen delillere, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde eleştirilen husus dışında bir isabetsizlik görülmemiş olduğundan,sanık müdafiinin yeterli delil bulunmadığına,suçun sabit olmadığana, ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 28.01.2010 gününde oybirliğiyle karar verildi.
