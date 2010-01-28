@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/8817 E. , 2010/294 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 1066 ada 3 parsel sayılı taşınmazı komşu ... Köyü sınırları içinde kalan bitişik taşınmazlarla birlikte gösteren birleşik pafta örneğinin getirtilerek dosya içine konulması; getirtilecek birleşik pafta örneğine çekişmeli taşınmaza bitişik komşu ... Köyü sınırları içinde kalan taşınmazlara ait onaylı tutanak örneklerinin, varsa oluşum belgeleri ve tesislerinden itibaren tüm tedavülleri ile kadastro tespitlerinin dayanaklarını oluşturan kayıtlarının ve kadastro tespitleri kesinleşmişse kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosya içine konulması,
+2- Çekişmeli 1066 ada 3 parsel sayılı taşınmaza komşu olan 1092 ada 10, 11 ve 12 parsel sayılı taşınmazlara ait onaylı kadastro tutanağı örneklerinin, varsa oluşum belgeleri ve tesislerinden itibaren tüm tedavülleri ile kadastro tespitlerinin dayanaklarını oluşturan kayıtlarının ve kadastro tespitleri kesinleşmişse kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosya içine konulması,
+3- 1066 ada 6 parsel sayılı taşınmaza uygulanmış 21.05.1981 tarih 4 numaralı tapu kaydının oluşumuna esas Ahlat Asliye Hukuk Mahkemesinin 26.12.1966 tarih 1966/56-157 sayılı ilamının onaylı örneğinin getirtilerek dosya içine konulması,
+4- Çekişmeli 1066 ada 3 parsel sayılı taşınmaza komşu olan 1066 ada 1, 2, 4, 5 ve 6 parsel sayılı taşınmazlar ile 1092 ada 14 parsel sayılı taşınmazla ilgili kadastro tespitlerinin kesinleşip kesinleşmediği araştırılarak; kesinleşmiş taşınmazlara ait kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 28.01.2010 gününde oybirliğiyle karar verildi.
