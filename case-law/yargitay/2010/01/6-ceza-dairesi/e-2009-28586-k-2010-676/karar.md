@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2009/28586 E. , 2010/676 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay C.Başsavcılığının 07/12/2009 günlü kenar yazısı ile Daireye gönderilmekle başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Hükümlü ... hakkındaki kesinleşmiş 18.6.1996 günlü hükmün, 5237 sayılı Yasa hükümlerine göre uyarlanması için,duruşma açılıp 5271 sayılı CMK’nın 150 maddesi uyarınca atanan sanık savunmanı olarak duruşmaya katılan Av....’un 25.05.2006 günlü uyarlama kararını temyiz etmesi üzerine Dairemizce 27.1.2009 tarihli kararla ek kararın hükümlü ... ile savunman atanan ve savunmanları tarafından haklarındaki karar temyiz edilmeyen diğer hükümlüler ... ve ...’e tebliğine ilişkin belgelere dosya içerisinde rastlanılamadığından varsa eklenmesi, yoksa gerekli işlemin yapılmasından ve hükümlü ... savunmanının temyizini kabul edip etmediği konusunda anlatımı da saptandıktan sonra ve ayrıca hükümlüler ..., ... ve ... kararı temyiz ederse bu konuda tebliğname düzenlendikten sonra dosyanın incelenmek üzere Dairemize gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına iadesine karar verilmesinden sonra,Mahkemece tebliğat işlemlerinin yapılmasının ardından , 25.5.2006 tarihli ek kararın hükümlüler ..., ... tarafından temyiz edilmesine karşın ,bu hususta ek tebliğname düzenlenmediğinin anlaşılması karşısında: hükümlüler ..., ... 'nun temyizine ilişkin ek tebliğname düzenlendikten sonra dosyanın incelenmek üzere Dairemize gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE,28/01/2010 gününde oybirliğiyle karar verildi.
