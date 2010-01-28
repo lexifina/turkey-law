@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2007/24975 E. , 2010/689 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Zamanaşımı nedeniyle kamu davasının düşürülmesine
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanığın eylemine uyan 765 sayılı TCY.nın 493/1,522/1,55/3.maddelerine uyan suçunun gerektirdiği cezanın türü ve üst sınırına göre öngörülen zamanaşımını düzenleyen aynı Yasanın 102/3 ve 104/2. maddeleriyle, 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCY.nın aynı suça uyan 142/1-b,31/3,50.maddelerine uyan suçların gerektirdiği ceza için belirlenen zamanaşımını düzenleyen aynı Yasanın 66/2 ve 67. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu,her iki yasa hükümlerine göre hüküm tarihinde zamanaşımının dolmadığı gözetilmeden Mahkemece 5237 sayılı TCY'nın 66/e.maddesi uyarınca yazılı şekilde karar verilmiş ise de ;anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında zamanaşımı bakımından 5237 sayılı Yasa hükümlerinin sanık yararına olan 66/1. maddesinde, sanığa yüklenen ve anılan Yasanın 142/1 -b,116/2-4,151/1. maddelerine uyan suçun gerektirdiği ceza için 8 yıllık süre belirlenmesi, aynı maddenin 2. fıkrasına göre 15-18 yaş grubunda bulunan sanık için bu sürenin 2/3'nün geçmesiyle kamu davasının düşeceğinin öngörülmesi ve 67. maddesi de gözetildiğinde 7 yıl 12 aylık sürenin suç tarihi olan 23/11/2001 tarihi ile inceleme tarihine göre geçmiş bulunması,
+Bozmayı gerektirmiş, Cumhuriyet Savcısının temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 Sayılı Yasanın 8/1.maddesi aracılığıyla 1412 sayılı CMUK'nun 322.maddesinin verdiği yetkiye dayanılarak sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 28/01/2010 tarihinde oybirliğiyle karar verildi.
