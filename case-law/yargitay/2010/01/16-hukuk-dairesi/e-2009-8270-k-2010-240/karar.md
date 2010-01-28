@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/8270 E. , 2010/240 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 124 ada 1 ve 126 ada 11 parsel sayılı taşınmazları, güneylerinde ... Köyü çalışma alanı içinde kalan taşınmazlarla birlikte gösteren birleşik pafta örneğinin getirtilerek dosya içine konulması; bu pafta örneğine göre komşu ... Köyü sınırları içinde kalan komşu taşınmazların ada ve parsel numaraları belirlenerek, bu taşınmazlara ait onaylı kadastro tutanağı örneklerinin, varsa kadastro tespitlerinin dayanaklarını oluşturan kayıtlarının, kadastro tespitleri kesinleşmişse kadastroca oluşan tapu kayıtlarının,
+2- Çekişmeli 101 ada 52 parsel sayılı taşınmaza komşu olan 101 ada 50 parsel sayılı taşınmaz ile 126 ada 11 parsel sayılı taşınmaza komşu olan 126 ada 10 parsel sayılı taşınmazlara ait onaylı kadastro tutanağı örneklerinin, varsa kadastro tespitinin dayanağını oluşturan kayıtların ve kadastro tespitleri kesinleşmişse kadastro sonucu oluşan tapu kayıtlarının,
+3- Çekişmeli taşınmazlara komşu olan 101 ada 5, 9, 11, 13, 16, 18, 46, 47, 51, 53, 242, 243, 247, 272, 273 ve 279; 111 ada 6, 7, 8 ve 10; 110 ada 50; 125 ada 1 ve 2, 126 ada 9 ve 12 parsel sayılı taşınmazlarla ilgili kadastro tespitlerinin kesinleşip kesinleşmediği araştırılarak; kadastro tespitleri kesinleşmiş taşınmazlara ait kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 28.01.2010 gününde oybirliğiyle karar verildi.
