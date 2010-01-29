@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2009/8821 E. , 2010/583 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki kat karşılığı satış vaadi ve inşaat sözleşmesinin iptali ile tapu iptali ve ilişkin davada ... Asliye Hukuk ve İstanbul 3. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dava, davacı arsa sahipleri ile davalı yüklenici ... arasında yapılan düzenleme şeklinde kat karşılığı satış vaadi ve inşaat sözleşmesinin feshi ve yüklenici tarafından diğer davalılara yapılan tapuda hisse satışının iptali ile 1/2 oranında davacılar adına tescili istemine ilişkindir.
+Asliye Hukuk Mahkemesince, dava konusu uyuşmazlığın Tüketicinin Korunması Hakkında Kanun kapsamına girdiği gerekçesiyle görevsizlik kararı verilmiştir.
+Tüketici Mahkemesi ise, davacıların arsa sahibi olduklarını, Tüketicinin Korunması Hakkında Kanun’un 3. maddesinde belirtilen tüketici kavramı içinde değerlendirilmeyeceğini ve inşaat sözleşmesinin feshine ilişkin talepler yönünden de Tüketici Mahkemesinin görevli olmadığı gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla
+mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Borçlar Yasasının 355. maddesinde ise, istisna akdi bir tarafın iş sahibi, diğer tarafın yüklenici konumunda olduğu ve bedel karşılığında bir şeyin imalinin yapılmasının sağlandığı sözleşme olarak tanımlanmıştır.
+Hizmet sözleşmesi ve eser sözleşmesi birbirine çok yakın kavramlar olup; hizmette, ücret-bağımlılık ve devamlılık, eser sözleşmesinde ise, bir şeyin ücret karşılığı imali söz konusu olmaktadır.
+Davacıların davalı yüklenici ile inşaat yapım sözleşmesi konusunda anlaştıkları ve davalının inşaatı süresinde bitirmemesi iddiasıyla sözleşmenin feshi ve yüklenici tarafından diğer davalılara yapılan tapuda hisse satışının iptali ile tescil istendiği somut olayda, hizmetten ziyade eser sözleşmesinin mevcut olduğu ve eser sözleşmesinin de genel hükümler ve Borçlar Yasasının 355. maddesinde düzenlendiği anlaşıldığından, 4077 Sayılı Kanunun 3/d maddesinde düzenlenen hizmet kavramı kapsamında bulunmayan ve davacıların arsa sahibi olup, tüketici veya profesyonel satıcı konumunda bulunmadığı somut olayda uyuşmazlığın genel mahkemelerde görülerek çözümlenmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; HUMK.’nun 25. ve 26. maddeleri gereğince Küçükçekmece 2. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 29.01.2010 gününde oybirliğiyle karar verildi.
