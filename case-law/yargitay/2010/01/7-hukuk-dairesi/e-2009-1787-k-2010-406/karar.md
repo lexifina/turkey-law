@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/1787 E. , 2010/406 K.
+
+"İçtihat Metni"
+Davacı ...’ın, mahkemece yapılan zabıta araştırmasında Ekim 2003 tarihinde öldüğü bildirilmiş, nüfus kaydına göre tespit edilen eş ve çocuklarına ise karar 11.03.2003 tarihinde tebliğ edilmiş ise de davacı ...’ın ölü olup olmadığı ve ölüm tarihi kayden belirlenmemiştir.
+Öncelikle davacının ölü olup olmadığının, ölü ise ölüm tarihinin kayden belirlenerek verasete esas olacak şekilde nüfus kaydı getirtilip yada ibraz edilecek veraset ilamına göre tespit edilecek mirasçılarından mahkeme kararı tebliğ edilmeyenler varsa bu kişilere de aleyhdeki mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun şekilde tebliği ile temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.01.2010 gününde oybirliği ile karar verildi.
