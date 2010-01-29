@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/9651 E. , 2010/352 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 145 ada 41 ve 42 parsel sayılı 2414,64 ve 475,19 metrekare yüzölçümündeki taşınmazlar, devletin hüküm ve tasarrufu altında bulundukları ve zilyetlikle mülk edinme koşullarının oluşmadığı belirtilerek davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde satış ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda çekişmeli 145 ada 42 parsel sayılı taşınmaz hakkındaki davanın reddine, taşınmazın tespit gibi tesciline, çekişmeli 145 ada 41 parsel sayılı taşınmaz hakkındaki davanın kısmen kabulüne, taşınmazın kadastro tespitinin iptali ile fen bilirkişisi raporunda (A) harfi ile gösterilen 44,65 metrekare yüzölçümündeki bölümün davacı ... adına, (B) harfi ile gösterilen 2369,99 metrekare yüzölçümündeki bölümün ise tespit gibi tesciline karar verilmiş; hüküm davacı ... vekili ve davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 29.01.2010 gününde oybirliği ile karar verildi.
