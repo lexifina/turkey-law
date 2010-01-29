@@ -1,0 +1,9 @@
+9. Hukuk Dairesi 2009/18732 E. , 2010/1596 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İş Mahkemesi
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili kararı temyiz etmiş ise de 6.12.2009 havale tarihli dilekçesi ile temyiz isteminden feragat etmiş olup, dosyada mevcut vekaletnamesinde temyizden fergata yetkisinin bulunduğu anlaşıldığından HUMK'nun 432/4. Maddesi uyarınca temyiz isteminin REDDİNE, 29.01.2010 gününde oybirliği ile karar verildi.
