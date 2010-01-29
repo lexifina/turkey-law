@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/8278 E. , 2010/369 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasında kooperatif üyeliğine dayalı tazminat istemine ilişkin dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ..., vs. tarafından istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay ilamlarına karşı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesi uyarınca kararın tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabilir. Uyuşmazlık, 1163 sayılı Kooperatifler Kanunu kapsamında kooperatif üyeliğine dayalı menfi tespit istemine ilişkindir. Anılan Yasa'nın 99. maddesi gereğince dava basit yargılama yöntemine tabidir. HUMK'nın 176/11 maddesi gereğince basit yargılama yöntemine tabi davalarda süreler adli tatilde de işler. Buna göre, Yargıtay ilamı karar düzeltme isteyene 11.08.2009 tarihinde tebliğ edilmiş, karar düzeltme dilekçesi ise yasal süreden sonra 11.09.2009 tarihinde verilmiştir. Bu nedenle karar düzeltme isteminin süre yönünden REDDİNE, Hukuk Usulü Muhakemeleri Kanunu' nun 442. maddesi uyarınca 172.00 TL. para cezası ile 35.50 TL. red harcının karar düzeltme isteğinde bulunanlardan alınmasına, 29.01.2010 gününde oybirliği ile karar verildi.
