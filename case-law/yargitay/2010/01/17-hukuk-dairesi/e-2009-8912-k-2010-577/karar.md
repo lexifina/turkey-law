@@ -1,0 +1,11 @@
+(Kapatılan)17. Hukuk Dairesi 2009/8912 E. , 2010/577 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında şirket ortaklar kurulu kararının hükümsüzlüğünün tespitine ilişkin davada ... Asliye Ticaret ve ... Asliye Ticaret Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, tarafların ortak olduğu şirket ortaklar kurulu kararının hükümsüzlüğünün tespitine ilişkindir.
+... Asliye Ticaret Mahkemesince, ... Ticaret Mahkemesinin yetki alanının ... Ağır Ceza Mahkemesi ile aynı olması, ... Adliyesinde Ağır Ceza Mahkemesi kurulması ve 23.07.2008 tarihinde faaliyete başlaması ile ...’nın ... Ağır Ceza Mahkemesinin yargı çevresi dışında kalması ve genel yetki alanı olan ...Ticaret Mahkemelerinin yetki alanına girmesi nedeniyle, yetkisizlik kararı verilmiştir.
+... Asliye Ticaret Mahkemesi ise, ... Ticaret Mahkemesinin yargı çevresinin ... ve ... ( ... ) Adliyelerinin yargı alanı hariç olmak üzere ... ve ... Ağır Ceza Mahkemesi ( ... yargı çevresi hariç olmak üzere) aynı olmak üzere belirlendiğinden ve ... İlçesinin de yeni kurulan ... Ağır Ceza Mahkemesinin yargı çevresi içinde kaldığı gerekçesiyle yetkisizlikyönünde hüküm kurmuştur.
+Somut olayda, davacı tarafından ortaklar kurulu kararının hükümsüzlüğünün tespitine karar verilmesi istenmekte olup, yetkili mahkeme HUMK’nun 17. maddesi uyarınca davalı şirketin ikametgahı addolunan mahal mahkemesidir. Davalı şirketin adresinin bulunduğu ... İlçesi ... Ağır Ceza Mahkemesi yetki alanındadır. HSYK’nun 23.10.2008 gün ve 360 sayılı kararı ile ... Ticaret Mahkemesinin yargı çevresinin ... ve ... (...) Adliyelerinin yargı alanı hariç olmak üzere ... ve ... Ağır Ceza Mahkemesi (... yargı çevresi hariç olmak üzere) yargı çevresi ile aynı olarak, ...Ticaret Mahkemelerinin yargı çevresi ise ..., ... ve ... Ticaret Mahkemelerinin dışındaki yerler olarak belirlenmiştir. Bu durumda uyuşmazlığın ... Asliye Ticaret Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; HUMK.’nun 25. ve 26. maddeleri gereğince ... Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 29.01.2010 gününde oybirliğiyle karar verildi.
