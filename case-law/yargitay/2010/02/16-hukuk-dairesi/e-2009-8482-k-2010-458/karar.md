@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/8482 E. , 2010/458 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişme konusu taşınmazın dayanağını oluşturan belirtmelik tutanağında sözü edilen ... mevkisinin 10000 metrekare yüzölçümlü 1936 tarih ve 56 tahrir numaralı ve komşu parsellere uygulandığı anlaşılan ... mevkisinin 20000 metrekare yüzölçümlü 1936 tarih ve 42, 50000 metrekare yözölçümlü 1936 tarih ve 44 tahrir numaralı vergi kayıtlarının getirtilerek dosyasına konulması,
+2- ... mevkisine ait 1936 tarih ve 56 tahrir numaralı vergi kaydının kadastro tespiti sırasında komşu 101 ada 26 sayılı parsel dışında başkaca parsele revizyon görüp görmediği Kadastro Müdürlüğü ve Özel İdare Müdürlüğünden sorularak varsa revizyon gördüğü taşınmazların kadastro tespit tutanaklarının onaylı suretlerinin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosyasına konulması,
+3- Fen bilirkişi rapor ve krokisine göre Hazinenin dayanağını oluşturan 7.11.1963 tarih ve 48 sıra numaralı tapu kaydının kapsamında kalan ve krokisinde p.78 olarak etrafı kırmızı kalem ile çevrili bölüm içinde gösterilen tüm parseller ile bu parselleri dıştan çevreleyen komşu tüm taşınmazlara ait onaylı tutanak örnekleri ve varsa dayanak kayıtlarının, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01.02.2010 gününde oybirliğiyle karar verildi.
