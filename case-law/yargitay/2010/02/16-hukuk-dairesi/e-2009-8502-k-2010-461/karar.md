@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/8502 E. , 2010/461 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Teknik bilirkişilerin keşif sonucu düzenleyip dosyaya ibraz ettikleri 25.02.2009 tarihli rapora ekli krokide, Hazinenin dayandığı 8.11.1963 tarih ve 410 sıra numaralı tapu kaydı kapsamında kaldığı belirtilen 119 ada 3 sayılı parsel ile komisyonun P.28 parselini dıştan çevreleyen ve krokide P.29, P.31, P.35, P.95 ve P.96 olarak belirtilen alanda kalan tüm taşınmazların onaylı kadastro tespit tutanağı örnekleri ile varsa dayanakları kayıt ve belgelerin tesisinden itibaren tüm tedavüllerinin, bu parsellerin kadastro tespitlerinin kesinleşmiş olması halinde kadastro sonucu oluşan tapu kayıtlarının, davalı iseler Mahkemece düzenlenecek dosya inceleme tutanağının, dava sonucu kesinleşmiş iseler kesinleşme şerhini de içeren ilam örneklerinin getirtilerek dosya içerisine konulması,
+2- Belirtmelik tutanağında komşu parsellere uygulandığı anlaşılan ve belirtmelik tutanağında aynen Ekim 1954 tarih 11/58-272-287; Ekim 1954 tarih 11/63-285-301-302; 04.05.1953 tarih 10/135-1 ve 125-7 olarak belirtilen tapu kayıtları ile 1937 tarih 18, 21, 22, 23 tahrir numaralı vergi kayıtlarının dairesinden getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01.02.2010 gününde oybirliğiyle karar verildi.
