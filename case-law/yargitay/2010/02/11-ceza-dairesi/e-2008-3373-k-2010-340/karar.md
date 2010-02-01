@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/3373 E. , 2010/340 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Şİkayetçi Mustafa Kömeçoğlu'na yönelik eylemi nedeniyle: 765 sayılı TCY.nın 504/3, 522/1, 523/1, 72, 647 sayılı Yasanın 4. maddeleri gereği 2.344 YTL adli para cezası,
+
+Şikayetçi ...'ya Yönelik eylemi nedeniyle: 765 sayılı TCY.nın 504/3, 522/1, 72, 75. maddeleri gereği 2 yıl 2 ay hapis ve 5.594 YTL adli para cezası, 647 sayılı Yasanın 5. maddesi gereği adli para cezasının birer ay arayla 15 eşit taksitte ödenmesi Sanığa yüklenen suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 504/3. maddesinde öngörülen Posta, Telgraf ve Telefon İşletmesinin haberleşme araçlarının vasıta olarak kullanılması suretiyle dolandırıcılık suçunun, 5237 sayılı Yasada nitelikli hal olarak düzenlenmeyip bu suçun basit hali olarak kabul edilmesi nedeniyle 5237 sayılı TCK.nun 157, 61/1-e maddelerinin uygulanması gerektiği gözetilerek; 5252 Sayılı Kanunun 9/3. maddesi uyarınca her iki TCK.nun olaya ilişkin tümü hükümleri uygulanarak ortaya çıkan sonuçların kararın gerekçe bölümünde denetime olanak verecek şekilde somut olaya gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasanın belirlenmesi gerekirken, uygulamalı karşılaştırma yapılmadan 765 Sayılı TCK.nun lehe olduğundan bahisle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 01.02.2010 gününde oybirliği ile karar verildi.
