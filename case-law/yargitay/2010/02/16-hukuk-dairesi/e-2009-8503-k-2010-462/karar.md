@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2009/8503 E. , 2010/462 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Belirtmelik tutanağında uygulanan 6 tahrir numaralı vergi kaydının Hazine adına kayıtlı olduğu belirtildiği halde dosyaya getirtilen 1937 tarih ve 6 tahrir numaralı vergi kaydının şahıslar adına kayıtlı olduğu görülmüştür. Bu nedenle firari eşhastan metruken Hazine adına kaydedilen 1937 tarih ve 6 tahrir numaralı vergi kaydı ile Hazine adına vergiye bağlanmasına dayanak teşkil eden tüm oluşum belgelerinin getirtilerek dosyasına konulması,
+2- Yukarıda sözü edilen 1937 tarih 6 tahrir numaralı vergi kaydının kadastro tespiti sırasında revizyon görüp görmediği araştırılarak varsa revizyon gördüğü taşınmazların kadastro tespit tutanaklarının onaylı örneklerinin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosyasına konulması,
+3- Fen bilirkişi rapor ve krokisine göre Hazinenin dayanağını oluşturan 8.11.1963 tarih ve 357 sıra numaralı tapu kaydı kapsamında kalan ve krokisinde (51) olarak ve etrafı kırmızı kalem ile çevrili bölüm içinde gösterilen tüm parseller ile bu parselleri dıştan çevreleyen tüm taşınmazlara ait onaylı kadastro tespit tutanağı örnekleri ile varsa dayanağı kayıtların, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, dava sonucu kesinleşmiş iseler kesinleşme şerhi içeren ilam örneklerinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01.02.2010 gününde oybirliğiyle karar verildi.
