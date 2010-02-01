@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/8536 E. , 2010/780 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, on üç adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemce ... parsel hakkındaki davanın açılmamış sayılmasına, diğer parsellerin satış suretiyle ortaklığının giderilmesine karar verilmesi üzerine hüküm davalılardan ... tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HUMK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince;
+Dava konusu edilen taşınmazların paydaşlarından ...'un yargılama sırasında 228.6.2007 tarihinde öldüğü geride mirasçı olarak ..., ... ve ...yı bıraktığı, ...'un 22.09.2007 tarihinde öldüğü ve ..., ..., ... ve ...'ı mirasçı olarak bıraktığı dosyaya ibraz edilen mirasçılık belgelerinden anlaşılmaktadır. Bu durumda adı geçen mirasçıların davaya dahil edilmesi, kendilerine usulüne uygun dava dilekçesinin tebliğ olunması, taraf teşkilinin sağlanması ve ondan sonra işin esası hakkında bir karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru değildir. Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 1.2.2010 tarihinde oybirliğiyle karar verildi.
