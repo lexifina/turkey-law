@@ -1,0 +1,9 @@
+(Kapatılan)15. Hukuk Dairesi 2009/4412 E. , 2010/405 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, tamir için davalıya bırakılan teknenin çıkan fırtınada batması sonucunda telef olması yüzünden tekne bedelinin tahsili istemiyle açılmış, mahkemece davanın kısmen kabulüne dair verilen karar davacı vekilince temyiz edilmiştir.
+Mahkemece alınan ilk bilirkişi raporunda tekne bedeli 15.000,00 TL ikinci raporda ise; 20.000,00 TL olarak belirlenmiş, iki rapor ortalama fiyatından davacının teknenin akibetini sormadığı ve bu yüzden kusurlu olduğu kabul edilerek belirli bir indirim yapılarak sonuca varılmıştır. Oysa HUMK’nın 275. maddesi uyarınca mahkeme çözümü özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verebilir ise de, hakimin kendiliğinden bilirkişi raporlarını telif ederek sonuca varması mümkün değildir. Davadan önce alınan tespit raporunda tekne değeri 45.000,00 TL olarak belirlenmiş olup alınan son rapor iki rapor arasındaki çelişkiyi giderecek nitelikte olduğundan tekne bedeli 20.000,00 TL’nin davalıdan tahsiline karar verilmesi gerekirken, mahkemece kendi takdirine dayalı olarak bedel tespit edilmesi ve bu bedelden davacının kusuru ispatlanmadığı halde yeniden indirim cihetine gidilerek sonuca varılması doğru olmadığından karar bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA, fazla alınan temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 01.02.2010 gününde oybirliğiyle karar verildi.
