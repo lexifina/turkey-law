@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2009/529 E. , 2010/399 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hüküm taraf vekillerince temyiz edilmiş, davalılar vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat... .... Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, kapı imalâtından kaynaklanan iş bedeli alacağının tahsili istemiyle yapılan takibe vâki itirazın iptâline ilişkindir. Davalılar ortaklığın husumeti bulunmadığını, ayrıca eksik iş bulunduğunu belirterek davanın reddini savunmuş, mahkemece davanın kısmen kabulüne karar verilmiş, karar, taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının tüm, davalıların aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları reddedilmelidir.
+2-Takip talebinde yer alan 5.729,44 TL işlemiş faiz alacağının reddine karar verildiği halde reddedilen bu miktar üzerinden Avukatlık Asgari Ücret Tarifesince davalılar yararına vekâlet ücretine hükmedilmesi gerekirken bu hususta karar verilmemesi bozma nedenidir. Nevar ki düşülen bu hatanın giderilmesi yeniden yargılamaya ihtiyaç göstermediğinden hükmün HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bendde açıklanan nedenlerle davacının tüm, davalıların diğer temyiz itirazlarının reddine, 2. bent uyarınca hüküm fıkrasının 6. paragrafının devamına “...reddedilen miktar üzerinden davalılar yararına hesaplanan 687,53 TL vekâlet ücretinin davacıdan alınarak davalılara verilmesine” rakam ve kelime dizininin yazılmasına ve hükmün değişik bu şekliyle DÜZELTİLEREK ONANMASINA, Yargıtay duruşmasında
+vekille temsil olunduğundan 750,00 TL duruşma vekâlet ücretinin davacıdan alınarak davalılara verilmesine, aşağıda yazılı bakiye 17,05 TL temyiz ilam harcının temyiz eden davacıdan, bakiye 4.254,30 TL temyiz ilam harcının temyiz eden davalılardan alınmasına, 01.02.2010 gününde oybirliğiyle karar verildi.
