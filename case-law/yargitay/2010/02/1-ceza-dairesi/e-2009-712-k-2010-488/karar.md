@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/712 E. , 2010/488 K.
+
+"İçtihat Metni"
+
+İzinsiz silah taşımaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin Ağır Ceza Mahkemesinden verilen 18.06.2008 gün ve 63/98 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine kurulan hükümde düzeltme nedeni dışında isabetsizlik bulunmadığından; sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 30.05.2006 gün ve 5/147-149 sayılı kararında belirtilen nedenlerle 01.06.2005 tarihinden önce işlenen suçlarda 5237 Sayılı TCK.nun uygulanması halinde tekerrür hükmünün uygulanamayacağı ve bu nedenle 765 sayılı TCK’ya göre daha lehe olacağı hususunun gözetilmemesi yasaya aykırı ise de bu husus yeniden yargılamayı gerektirmediğinden, 6136 Sayılı Kanun’un 13/1. maddesi gereğince belirlenen 1 yıl hapis ve 440 YTL adli para cezası üzerinden 765 sayılı TCK’nun 81 ve 59. maddeleri ile yapılan uygulamanın hükümden çıkartılıp “5237 sayılı TCK’nun 62. maddesi ile 1/10 oranında indirim yapılarak “10 ay 24 gün hapis ve 396 YTL” adli para cezası ile cezalandırılmasına ve verilen cezanın yasal sonucu olarak 5237 sayılı TCK nun 53/1-2-3. maddesinin uygulanmasına” ibaresinin eklenmesine karar verilmek suretiyle CMUK.nun 322. maddesindeki yetkiye dayanılarak DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 01.02.2010 gününde oybirliği ile karar verildi.
