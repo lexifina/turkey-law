@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2008/10013 E. , 2010/1077 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İzmir Fikrî ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İzmir Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 28/04/2008 tarih ve 2007/150-2008/54 sayılı kararın Yargıtayca incelenmesi taraf vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı adına tescili yapılan 2581 nolu “aplik” ürünü ve 2582 nolu “tavan armatürü” ürünlerine ilişkin tekli endüstriyel tasarımların yenilik ve ayırt edicilik kriterlerinden yoksun olduğunu, bu ürünlerin davalı adına tasarım olarak tescillerinden önce kamuya sunulmuş ürünler olduğunu ileri sürerek, anılan endüstriyel tasarım tescil belgelerinin hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkiline ait tasarımların yeni ve özgün olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davalı adına tescilli 2001/2582 nolu tasarımın tescilinden önce piyasada satışı yapılan kamuya sunulmuş ürünlerle aynı olduğu, yenilik ve ayırt edicilik unsuru taşımadığından korumaya tabi olmayacağı gerekçesiyle davanın kısmen kabulüne, 2001/2582 nolu endüstriyel tasarım tescilinin hükümsüzlüğüne karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+1) Davanın kısmen kabulüne ilişkin karar, davacı vekili tarafından temyiz edilmiş olup, bu temyiz dilekçesinin temyiz defterine kaydedildiği belirlenmediği gibi temyiz harcının yatırıldığına dair makbuza da dosya içinde rastlanmamıştır.
+Temyiz dilekçesinin verilme usulü HUMK 434. maddesinde açıklanmış olup buna göre temyiz dilekçesinin temyiz defterine kayıt ettirilip, temyiz harcının yatırılmış olması gerekmektedir. Davacı vekili tarafından bu işlemler yapılmaksızın verilmiş temyiz dilekçesinin incelenme kabiliyeti bulunmaması nedeniyle temyiz isteminin reddine karar verilmesi gerekmiştir.
+2) Davalı vekilinin temyiz istemi yönünden yapılan incelemede ise; dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz isteminin REDDİNE, (2) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan hükmün ONANMASINA, alınmadığı anlaşılan 17.15 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz edenden alınmasına, 01.02.2010 tarihinde oybirliğiyle karar verildi.
