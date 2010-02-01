@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7999 E. , 2010/431 K.
+
+"İçtihat Metni" Dava dernek genel kurul kararının iptali istemine ilişkindir.
+Davacı taraf davasını daha önce Şişli 4.Asliye Hukuk Mahkemesinde açmış, davalı tarafın yetki itirazı üzerine 2008/393 E-2008/473 K. sayılı 04.12.2008 günlü kararla davaya bakmanın Beyoğlu Asliye Hukuk Mahkemesinin yetkisine girdiğinden bahisle yetkisizlik kararı verilmiş, hüküm temyiz edilmeksizin kesinleşmiştir.
+Dosyanın gönderildiği Beyoğlu Asliye Hukuk Mahkemesince de davaya bakmanın Şişli Asliye Hukuk Mahkemesinin yetkisine girdiği gerekçesiyle mukabil görevsizlik kararı verilmiş, bu karar da taraflara tebliğ edilerek yasal temyiz süresi içerisinde temyiz edilmediğinden kesinleşmiş, davacı taraf 05.10.2009 günlü dilekçesi ile merci tayini isteminde bulunmuştur.
+Her iki yetkisizlik kararının kesinleştiği, davacı tarafın merci tayini isteminde bulunduğu ve yerel mahkemece de dosyanın merci tayini için Yargıtay'a gönderildiği gözetildiğinde Yargıtay Kanunu ve Başkanlar Kurulu Kararı uyarınca yetki konusunda doğan uyuşmazlığın merci tayini yolu ile Yargıtay Yüksek 17.Hukuk Dairesince çözümlenmesi gerektiği kuşkusuzdur. Ne var ki, anılan dairece de gönderme kararı verildiğinden merci tayini konusunda inceleme yerinin belirlenmesi için dosyanın Yüksek Başkanlar Kurulu’na SUNULMASINA, 01.02.2010 gününde oybirliği ile karar verildi.
