@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2006/625 E. , 2010/835 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 4389 sayılı kanuna muhalefet
+HÜKÜM : Sanık ...'ın hükümlülüğüne, sanık ...'ın beraatine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükmolunan cezanın nevi ve miktarı itibariyle sanık ... müdafiinin duruşma isteğinin reddine karar verilerek yapılan incelemede;
+I.Sanık ... ... müdafii ile müdahil vekilinin adı geçen sanık hakkındaki temyiz itirazlarına yönelik yapılan incelemede;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre sanık ... ... müdafii ile müdahil vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sanık ... ... hakkındaki hükmün istem gibi ONANMASINA,
+II.Sanık ... müdafii ile müdahil vekilinin adı geçen sanık hakkındaki temyiz itirazlarına gelince;
+1.29.01.1990 gün ve 20417 mükerrer sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 399 sayılı Kanun Hükmünde Kararnamenin 3771 sayılı yasanın 3.maddesiyle yeniden düzenlenen 11/b maddesinde; KİT personelinin, teşebbüslerin ve bağlı ortaklıkların paralarına karşı işledikleri suçlardan dolayı memur sayılarak haklarında 765 sayılı TCK.nun 2 nci kitap üçüncü ve altıncı bablarındaki hükümlerin uygulanacağı kurala bağlanmış ve buna bağlı olarak Ziraat Bankası personelinin banka parasını mal edinmesinin diğer koşulların oluşması halinde zimmet suçunu oluşturacağı gözetilerek, 4389 sayılı Bankalar Yasasının 22/11.maddesi yollamasıyla anılan banka personelinin zimmet suçlarında daha ağır hükümler taşıyan 765 sayılı TCK.nun 202.maddesinin uygulanması gerekeceği kabul edilmiş ise de; 25.11.2000 tarihinde yürürlüğe giren 4603 sayılı Kanunun 1.maddesinin 5.bendinde belirtilen 399 sayılı Kanun Hükmünde Kararnamenin bankalar hakkında uygulanmayacağına dair hüküm uyarınca TCK.nun uygulanması açısından memur sayılma olanağı bulunmayan Ziraat Bankası personellerinin Türk Ceza Kanununda yazılı zimmet suçunu işleyemeyeceği, Dairemizce de benimsenen Yargıtay Yüksek Ceza Genel Kurulunun 8.2.2005 gün ve 5-146-7 sayılı kararında da belirtildiği üzere sanık hakkında 4389 sayılı Bankalar Kanununun 22/3.maddesi gereğince uygulama yapılması gerekeceği düşünülmeden uygulama yeri bulunmayan 765 sayılı TCK.nun 202.maddesi uyarınca yazılı şekilde hüküm kurulması,
+
+Yasaya aykırı ve,
+2.Hükümden sonra 1.11.2005 gün ve 25983 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5411 sayılı Bankacılık Kanununun 168.maddesinin A fıkrası ile "bu kanunun geçici maddelerindeki düzenlemeler hariç olmak üzere 18.6.1999 tarih ve 4389 sayılı Bankalar Kanunu ile ek ve değişiklikleri" yürürlükten kaldırılmış olup, 5411 sayılı Bankacılık Kanunundaki düzenlemeler ve 5237 sayılı Türk Ceza Kanununun 7.maddesi hükmü birlikte değerlendirilerek yeniden bir karar verilmesinin gerekmesi,
+Bozmayı icabettirmiş olup, sanıklar müdafiileri ile müdahil vekilinin temyiz dilekçesinde ileri sürdüğü temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı yasanın 8/1 maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, 01.02.2010 günü oybirliğiyle karar verildi.
