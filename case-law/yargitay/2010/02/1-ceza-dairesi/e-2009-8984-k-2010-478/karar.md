@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/8984 E. , 2010/478 K.
+
+"İçtihat Metni"
+Refik Övün'ü taammüden ve kangütme saikiyle öldürmeye teşebbüsten sanıklar ..., ..., ..., ..., ... ile ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin İkinci Ağır Ceza Mahkemesinden verilen 20/03/2009 gün ve 42/72 sayılı hükmün Yargıtay’ca incelenmesi sanıklar ..., ..., ... ile ... müdafiileri tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...’ın 09.11.2001 ve 06.12.2001 tarihli nitelikli öldürmeye teşebbüs, sanık ...’in 09.11.2001 tarihli nitelikli öldürmeye teşebbüs, sanık ...’ın 06.12.2001 tarihli nitelikli öldürmeye teşebbüse yardım suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliklerini tayin, cezayı azaltıcı takdire ilişen cezayı azaltıcı sebebin niteliği taktir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin kararın usul ve yasaya aykırı olduğuna vesaireye, sanık ... müdafilerinin sübuta, delillerin hatalı takdir edildiğine, sanıklar ... müdafii ile sanık ...’ın sübuta, eksik soruşturmaya, delillerin hatalı takdir edildiğine vesaireye, sanıklar ... ve Mehmet müdafiinin sübuta, delillerin hatalı takdir edildiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 01/02/2010 gününde oybirliği ile karar verildi.
