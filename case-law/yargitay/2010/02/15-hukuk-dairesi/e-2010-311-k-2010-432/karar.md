@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/311 E. , 2010/432 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-..., 2-... arasındaki davadan dolayı Uşak 1. Asliye Hukuk Hakimliğince verilen 01.05.2008 gün ve 2007/285-2008/107 sayılı hükmü onayan Dairemizin 19.10.2009 gün ve 2009/4981-2009/5459 sayılı ilamı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 10.000,00 TL.nın tahsili talep edilmiş, 5.349,96 TL.ya hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2009 tarihinden itibaren miktar ve değeri 8.510,00 TL.den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalılara geri verilmesine, 01.02.2010 gününde oybirliğiyle karar verildi.
