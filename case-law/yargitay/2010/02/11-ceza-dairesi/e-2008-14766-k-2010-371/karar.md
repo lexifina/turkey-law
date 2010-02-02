@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/14766 E. , 2010/371 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : PTT.,Banka veya kamu kurumlarını kul.dolandırıcılık
+HÜKÜM : 5237 s.y.TCK'nın 158/1-e,62,52/2,51.mad.ge.ert.1 yıl 8 ay hapis ve 3.000 YTL adli para cezasına ilişkin.
+
+Yapılan duruşmaya toplanıp karar gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin suçun oluşmadığına ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Doğrudan gelir desteği ödemesine ilişkin 2002/41 sayılı tebliğin 14.maddesi gereğince kadostro geçmemiş yerlerde ödeme yapılabilmesi için fiilen tarımsal faaliyette bulunulması zorunlu olup bu hususun yetkililer tarafından "yerinde" belirlenmesi gerektiği cihetle somut olayda yapılan hareketlerin aldatmaya yeterli olmayıp dolandırıcılık suçunun unsurları oluşmamış ise de "yenilenen 2002 yılı tespitlerinde" sahsa herhangi bir arazi kaydı yapılmadığı ilçe tarım müdürlüğünün 13.10.2006 günlü yazısıyla bildirildiğinden çiftçilikle uğraşmadığı ve adına arazi bulunmadığı dosya kapsamından anlaşılan sanığın; 200 dekar arazide tarım yapmış gibi aynı tebliğin 15.maddesine göre istenen "arazi işleme ve üretim belgesi" ve sair belgeleri düzenlettirip ilgili kuruma vermek suretiyle kullanmaktan ibaret eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 355.maddesi delaletiyle 356.maddesinde tanımlanan suça uyduğu nazara alınmadan yazılı şekilde dolandırıcılık suçundan mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 02.02.2010 gününde oybirliği ile karar verildi.
