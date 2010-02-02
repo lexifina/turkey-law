@@ -1,0 +1,4 @@
+4. Ceza Dairesi 2009/29733 E. , 2010/1212 K.
+
+"İçtihat Metni"Çevrenin taksirle kirletilmesi suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 182/1,62/1.maddeleri gereğince 1.000 Türk lirası adli para cezası ile cezalandırılmasına dair ... Sulh Ceza Mahkemesinin 27.02.2009 tarihli ve 2008/407 esas, 2009/270 sayılı kararının Adalet Bakanlığınca 09.12.2009 gün ve 283371 sayılı yazı ile yasa yararına bozulmasının istenmesi üzerine Yargıtay Cumhuriyet Başsavcılığının 18.12.2009 gün ve 283371 sayılı tebliğnamesiyle dava dosyası Daireye gönderilmekle incelendi:
+İddianamede açıklanan eyleme, Yargıtay Yasasının 14.maddesine ve temyizin kapsamına göre, işin incelenmesi Yüksek 2.Ceza Dairesinin görevine girdiğinden, dosyanın ilgili daireye sunulmak üzere, Yargıtay C.Başsavcılığına gönderilmesine, 2.2.2010 gününde oybirliğiyle karar verildi.
