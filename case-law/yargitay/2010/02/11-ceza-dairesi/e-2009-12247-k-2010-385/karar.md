@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/12247 E. , 2010/385 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 5237 s.y.TCK.nın 158/1-j, 62, 53.mad.ge 1 yıl 8 ay hapis ve 1.000 YTL adli para cezasına ilişkin
+
+Gerekçeli karar başlığında yanlış gösterilen suç tarihinin “05.11.2002” olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Suç tarihinden önce kasıtlı suçtan kesinleşmiş mahkumiyetleri bulunması nedeniyle, karar tarihinden sonra 08.02.2008 günü yürürlüğe giren 5728 sayılı Yasa ile değişik 5271 sayılı CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında, toplanan deliller karar yerinde incelenip, yüklenen “banka veya diğer kredi kurumlarınca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak maksadıyla dolandırıcılık” suçunun sübutu kabul, oluşa, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, suçun sübut bulmadığına, manevi unsurunun oluşmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün istem gibi ONANMASINA, 02.02.2010 gününde oybirliğiyle karar verildi.
