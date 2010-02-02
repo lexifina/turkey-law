@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/6546 E. , 2010/354 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanığın 5237 s. TCK. nun 157, 62, 52, 53. maddeleri gereği 1 yıl 8 ay hapis ve 20.000,00 YTL adli para cezası ile cezalandırılmasına ve belli hakları kullanmaktan yoksun bırakılmasına dair
+
+Suçun zincirleme biçimde işlendiğinin nazara alınmaması ve zarar miktarı ile 5237 sayılı Yasanın 157.maddesinde cezanın üst sınırının 5 yıla çıkarılmış olduğu ve 765 sayılı Yasa ile yapılan uygulamadaki teşdit gerekçeleri gözetilmeden yazılı şekilde uygulama yapılması aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Suçtan önce kasıtlı bir başka suçtan mahkümiyeti bulunması nedeniyle 5728 sayılı Yasayla değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, incelemenin eksik yapıldığına, suçun yasal unsurlarının oluşmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 02.02.2010 gününde oybirliği ile karar verildi.
