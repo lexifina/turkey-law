@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2009/14706 E. , 2010/701 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğeri tarafından, davalı ... ve diğerleri aleyhine 18/05/2006 gününde verilen dilekçe ile menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 15/10/2009 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacıların diğer temyiz itirazına gelince; dava, menfi tespit istemine ilişkindir. Yerel mahkemece istem reddedilmiş; karar, davacılar tarafından temyiz olunmuştur.
+Dosya içeriğinden, davacılar yararına verilen tedbir kararının uygulanmadığı ve emanete alınan paranın davalılara ödendiği anlaşıldığına göre davalılar yararına icra inkar tazminatına karar verilmemesi gerekir.
+Yerel mahkemece açıklanan yön gözetilmeyerek, davalılar yararına icra inkar tazminatına karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının icra inkar tazminatı takdirine ilişkin 2 nolu bendinin tümden silinerek yerine 2 nolu bent olarak “2-Davalılar yararına inkar tazminatı takdirine yer olmadığına,” biçimindeki tümcenin yazılmasına; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 02/02/2010 gününde oybirliğiyle karar verildi.
