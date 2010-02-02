@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "9. Hukuk Dairesi",
+  "chamber_as_listed": "9. Hukuk Dairesi",
+  "esas_no": "2008/39197",
+  "karar_no": "2010/1933",
+  "decision_date": "2010-02-02",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=574746900",
+  "source_id": "574746900",
+  "source_sha256": "322a69b43557ea8bafd7aff333909f54e3d842e8e8e90afa83ac602efabc3b85",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:574746900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
