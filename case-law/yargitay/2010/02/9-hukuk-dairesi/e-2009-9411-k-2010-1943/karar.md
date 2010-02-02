@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2009/9411 E. , 2010/1943 K.
+
+"İçtihat Metni"
+
+... adına Avukat ... ile ... A.Ş. ile adına Avukat ... aralarındaki dava hakkında İstanbul 3. İş Mahkemesinden verilen 17/07/2007 günlü ve 2005/614-2007/364 sayılı kararı Dairenin 1.12.2008 günlü ve 32123 / 32878 sayılı ilamıyla ONANMASINA, karar verilmiştir. davalı avukatınca kararın maddi hataya dayandığı gerekçesiyle ortadan kaldırılması istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Dosya içeriğine göre, Dairemizce temyiz incelemesi sonucunda verilen kararda maddi hata saptanamadığı gibi, maddi hataya dayandığı ileri sürülen hususun hukuki takdire ilişkin olduğu ve İş Mahkemeleri Kanununun 8.maddesi gereğince iş mahkemelerinin kararları ile ilgili Yargıtay kararlarına karşı karar düzeltme istenemeyeceği de dikkate alınarak dilekçesinin REDDİNE, 2.2.2010 gününde oybirliği ile karar verildi.
