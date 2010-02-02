@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/6504 E. , 2010/352 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : 765 S 508, 40, 95/2 m. uyarınca 2 ay hapis ve 216 YTL apc.
+
+765 Sayılı TCK.nun sanık lehine olduğunu kabul eden mahkemenin blok halindeki uygulaması sonucu anılan Yasanın 95/2. maddesi uyarınca adli sicil kaydındaki erteli cezanın aynen infazına ilişkin kararında bir isabetsizlik bulunmadığından tebliğnamedeki düşünceye iştirak edilmemiş, suçun işleniş şekli, kastın yoğunluğu, dosya kapsamı ve sanığın kişiliği gözetilerek alt sınırdan uzaklaşılarak ceza tayini gerektiği gözetilmeyerek yazılı şekilde hüküm kurulması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Suçtan önce kasıtlı bir başka suçtan mahkümiyeti bulunması nedeniyle 5728 sayılı Yasayla değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebep bulunmadığı takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan sanığın, suçun sabit olmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 02.02.2010 gününde oybirliği ile karar verildi.
