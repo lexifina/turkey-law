@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/831 E. , 2010/398 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Beraat
+
+Hakkında resmi belgede sahtecilik ve dolandırıcılık suçlarından dava açılıp yapılan yargılama sonucunda verilen 22.11.2001 günlü beraat hükmünün C.savcısının temyizi sonucu Yargıtay 6. Ceza Dairesi’nin 22.01.2004 gün ve 2002/21103 Esas 2004/368Karar sayılı ilamıyla mahkumiyeti yönünde bozulmasına karar verildiği ve mahkemece anılan bozma kararına uyularak yeniden yargılama yapılıp verilen 17.12.2004 tarihli mahkumiyet kararının sanık müdafiinin temyizi üzerine inceleme yapılmak üzere gönderildiği Yargıtay C.Başsavcılığı tarafından 5320 Sayılı Yasanın 8/2. maddesi uyarınca, temyiz sürecini sonlandıran, mahkemenin kararını ortadan kaldıran mahkemece uyulması zorunlu olan kendine özgü bir işlem olan iade sonucu mahkemece, yukarıda anılan 22.01.2004 günlü bozma ilamına da uyulduğu ve kanıt durumunda da herhangi bir değişiklik bulunmadığı da dikkate alınmadan, 5252 sayılı Yasanın 9/3. Maddesi bakımından; suç tarihinde yürürlükte bulunan 765 sayılı TCK. ile 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCK nun somut olaylara ilişkin ilgili tüm hükümleri ayrı ayrı uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe yasanın belirlenmesi gerekirken yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 03.02.2010 gününde oybirliğiyle karar verildi.
