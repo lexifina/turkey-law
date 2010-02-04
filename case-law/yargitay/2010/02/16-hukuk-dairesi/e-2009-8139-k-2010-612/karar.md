@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/8139 E. , 2010/612 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden ..., dava sonucunda verilen hükmün Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 170 ada 34 parsel sayılı 355.124,42 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altında bulunan hamtoprak niteliğindeki yerlerden olması nedeniyle;182 ada 81 parsel sayılı 801,79 m2 yüzölçümündeki taşınmaz su deposu ve arsası niteliği ile davalı Hazine adına tespit edilmiştir. Davacı M.Halife oğlu ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların M.Halife Tanrıverdi mirasçıları adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli parsellerin tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.02.2010 gününde oybirliği ile karar verildi.
