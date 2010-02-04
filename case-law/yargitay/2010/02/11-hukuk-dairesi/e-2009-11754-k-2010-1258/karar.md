@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2009/11754 E. , 2010/1258 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Gebze 2. Asliye Hukuk Mahkemesi’nce verilen 02.10.2007 gün ve 2000/440 - 2007/489 sayılı kararı bozan Daire’nin 25.05.2009 gün ve 2008/2154 - 2009/6270 sayılı kararı aleyhinde davalılardan Axa Oyak Sigorta A.Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkiline ait ve davalı şirketlere sigortalı bulunan işyerinde meydana gelen yangın olayı sonucu uğranılan hasar bedelinin, usulüne uygun müracaata rağmen ödenmediğini ileri sürerek, (38.360.200.000.-) TL'nın temerrüt faiziyle birlikte davalılardan müteselsilen tahsilini talep ve dava etmiştir.
+Davalılar vekilleri, ayrı ayrı davanın reddini savunmuştur.
+Mahkemece, dava konusu sigorta poliçesinin peşinat ve ilk prim taksidinin ödendiğinin ispat yükümlülüğünün davacıya ait bulunduğu, poliçenin teslim edilmesinin bu yükümlülüğün yer değiştirmesini gerektirmeyeceği, davacının ödeme iddiasının dayandığı çeklerin dava konusu poliçe ile ilgisinin olmadığı, bu çeklerin dava konusu poliçenin iptal edilip davacı borcundan düşüldükten sonra başka poliçeler nedeniyle verildiği ve o poliçe borçlarına mahsup edildiği gerekçesiyle davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizin 2008/2154 E, 2009/6270 K sayılı ilamıyla ilamda yer alan gerekçelerle davacı yararına bozulmuştur.
+Davalılardan Axa Oyak Sigorta A.Ş. vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılardan Axa Oyak Sigorta A.Ş. vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılardan Axa Oyak Sigorta A.Ş. vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 03,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca takdiren 172.00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 04.02.2010 tarihinde oybirliğiyle karar verildi.
