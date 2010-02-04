@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2009/3582 E. , 2010/860 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Belediye Başkanlığı vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 28/05/2007 gününde verilen dilekçe ile haksız eylem nedeniyle alacağın tahsilinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 27/10/2008 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının davalılardan ... mirasçılarına yönelik temyiz itirazları reddedilmelidir.
+2-Hukuk Usulü Muhakemeleri Kanunu’na 5236 sayılı yasa ile eklenen ek 4. madde gereğince HUMK’nun 427. maddesi uyarınca davanın ya da mahkemece kabul edilmeyen bölümünün 1.250,00 TL’yi geçmemesi durumunda karar kesindir. Somut olayda temyize konu olan tutar, bu düzeye ulaşmadığından davacının, davalılardan ...'e yönelik temyiz itirazları ve dilekçesi reddedilmelidir.
+SONUÇ: Temyiz olunan kararın, davalılar ... mirasçılarına yönelik temyiz itirazları bakımından yukarıda (1) nolu bentte gösterilen nedenlerle reddi ile kararın bu davalılara yönelik kısmının ONANMASINA, yukarıda (2) nolu bentte gösterilen nedenlerle davacının davalı ...'e yönelik temyiz itirazları bakımından temyiz istem ve dilekçesinin reddine ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 04/02/2010 gününde oybirliğiyle karar verildi.
