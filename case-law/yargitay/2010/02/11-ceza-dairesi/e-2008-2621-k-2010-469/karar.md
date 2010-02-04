@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/2621 E. , 2010/469 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Beraat
+
+Sanığın fiilen 165 dekar alanda tarımsal faaliyette bulunduğuna ilişkin çiftçilik belgesi düzenletip arazi işleme ve üretim belgesi ve ekindeki diğer belgeleri de ibraz ederek 2002 yılı DGD için İlce Tarım Müdürlüğü’ne başvurduğu, başvuru üzerine anılan Tespit Komisyonu görevlilerinin de katılımıyla 17.10.2002 günü yapılan tespitte sanığın işlenmiş tarım arazisi bulunmadığı belirlenip herhangi bir ödeme yapılmadığı, kadastro görmemiş yerlerde 2002/41, sayılı Tebliğin 14. maddesi uyarınca Tespit Komisyonu’nun “yerinde ve zorunlu olarak” yapmış olduğu saptamanın geçerli olup, sanığın tarımsal faaliyette bulunduğuna ilişkin ibraz ettiği belgelerin izlenen yöntem itibariyle sonuç almaya elverişli bulunmadığından dolandırıcılık suçunun unsurları oluşmamış ise de, sanığın; 165 dekar arazide tarım yapmış gibi aynı tebliğin 15.maddesine göre istenen "arazi işleme ve üretim belgesi" ve sair belgeleri düzenlettirip ilgili kuruma vermek suretiyle kullanmaktan ibaret eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 355.maddesi delaletiyle 356.maddesinde tanımlanan suça uyduğu nazara alınmadan yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 04.02.2010 gününde oybirliği ile karar verildi.
