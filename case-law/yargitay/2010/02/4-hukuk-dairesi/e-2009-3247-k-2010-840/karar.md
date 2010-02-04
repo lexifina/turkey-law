@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2009/3247 E. , 2010/840 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 26/02/2008 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 31/07/2008 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istem reddedilmiş; karar, davalı tarafından temyiz olunmuştur.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 12. maddesi uyarınca dava konusunun para veya para ile değerlendirilebilir olması durumunda avukatlık ücreti, Tarife’nin üçüncü kısmına göre nispi olarak belirlenir.
+Yerel mahkemece, davacının maddi tazminat isteminin tümden reddedildiği gözetilerek, davalı yararına yukarıda açıklanan Tarife gereğince nispi vekalet ücreti takdir edilmesi gerekirken, maktu vekalet ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk usulü Muhakemeleri Yasası’nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasının vekalet ücreti takdirine ilişkin 4 nolu bendinde yer alan “…500...” biçimindeki sayıların silinerek yerine “…10.100,00 YTL nispi…” sayıları ile sözcüğü yazılmak suretiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 04/02/2010 gününde oybirliğiyle karar verildi.
