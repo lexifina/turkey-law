@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2008/7464 E. , 2010/536 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... arasındaki davadan dolayı Tuzla Asliye Hukuk Hakimliğince verilen 27.05.2008 tarih ve 2004/1025-2008/451 sayılı hükmün duruşmalı olarak temyizen tetkiki davalılar vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili gelmedi. Davalılar vekili Avukat .... Hazır bulunan davalılar avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Tuzla Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü’nün 08.11.2006 havale tarihli yazısında Tuzla İlçesi, 2079 parsel sayılı taşınmazın işlem dosyası içerisinde bulunan belgelerin birer suretlerinin onaylanarak yazı ekinde dosyaya gönderildiği bildirildiği halde, işlem dosyasındaki belgelerin dosya içerisinde bulunmadığı anlaşıldığından, dava konusu taşınmazla ilgili Tuzla Belediyesi’nden işlem dosyasının getirtilerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 04.02.2010 gününde oybirliğiyle karar verildi.
