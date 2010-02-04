@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/1886 E. , 2010/475 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Beraat
+
+Yapılan duruşmaya toplanıp karar gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Doğrudan Gelir Desteği Ödemesi Yapılmasına ve Bu Amaçla Çiftçi Kayıt Sisteminin Oluşturulmasına İlişkin 2002 yılına ait 2002/41 sayılı tebliğin 14. maddesi uyarınca kadastro geçmemiş yerlerde ödeme yapılabilmesi için fiilen tarımsal faaliyette bulunulması zorunlu olup bu hususun yetkililer tarafından "yerinde" belirlenmesi gerektiği ve Doğrudan Gelir Desteği Projesi Tespit Komisyonu 2002 yılı Keşif Raporunu düzenleyen komisyon üyelerinin arazilerin teknik aletlerle ölçülmediğini, beyanlara göre tahmini ölçüm yapılıp rapor düzenlendiğini belirtmeleri karşısında, bu tespitlerin anılan tebliğdeki usul ve yönteme uygun olarak yerinde ölçüm ve keşif şeklinde olmadığı, bu itibarla sanığın, fazla beyanda bulunması aldatmaya yeterli olmadığı bu cihetle dolandırıcılık suçunun unsurları oluşmamış ise de sanığın; gerçeğe aykırı olarak 100 dekar arazide tarım yapmış gibi aynı Tebliğin 15.maddesine göre istenen "arazi işleme ve üretim belgesi" ve sair belgeleri düzenlettirip ilgili kuruma vermek suretiyle kullanmaktan ibaret eyleminin suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 355.maddesi delaletiyle 356.maddesinde tanımlanan suça uyduğu nazara alınmadan yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 04.02.2010 gününde oybirliği ile karar verildi.
