@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2009/18546 E. , 2010/1138 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı dava dilekçesiyle; ... Mahallesi 99 ada 8 parsel sayılı taşınmazı arazi kadastrosuyla oluşan tapusuna güvenerek satın aldığını, yörede 2001 yılında ilk kez yapılan ve 19.11.2007 tarihinde ilan edilen orman kadastrosu sırasında, öncesi tamamen tarım alanı olan çekişmeli yerin kadastro komisyonu tarafından orman sayılarak orman alanı içinde bırakıldığını, işlemin iptali ile taşınmazın adına tapuya kayıt ve tescilini istemiştir. Mahkemece; davanın reddine ve dava konusu taşınmazın orman tahdit sınırları içine alınmasına karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, altı aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın 6831 Sayılı Yasanın 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu ve bu tür yerlerin 15.07.2004 günlü Resmi Gazetede yayınlanan Orman Kadastro Yönetmeliğinin 26. maddesi gereğince orman olarak sınırlandırılmasının zorunlu olduğu, dava konusu 99 ada 8 sayılı taşınmazın dayanak 27.01.1976 tarihli 9 nolu tapu kaydının oluştuğu Çerkezköy Asliye Hukuk Mahkemesi’nin 03.12.1975 günlü tescil dosyasında orman araştırması yapılmadan karar verildiği gibi Orman Yönetimi taraf olmadığından kararın Orman Yönetimini bağlamayacağının anlaşılmasına göre, yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 04.02.2010 gününde oybirliği ile karar verildi.
