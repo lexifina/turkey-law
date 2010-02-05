@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4155 E. , 2010/647 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tespitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "05.04.2007 tarihli fen bilirkişi raporunda 1285/A ve 1286/B olarak gösterilen bölümlerde tespit gününden önce oluşturulmuş muhdesatlar bulunduğunun kadastro tespit tutanağı ve dosya içeriğindeki belgelerle sabit olduğu belirtilerek 3402 sayılı Kadastro Kanunu'nun 19/2. maddesi uyarınca taşınmazlar üzerindeki muhdesatların kütüğün beyanlar hanesinde gösterilmesine karar verilmesi" gereğine değinilmiştir. Mahkemece bozma kararına uyularak yapılan yargılama sonunda davacıların davasının reddi ile fen bilirkişi raporunda 1285/A ve 1286/B olarak gösterilen taşınmaz bölümlerinin davalı Hazine adına tesciline, 1285/A olarak gösterilen taşınmaz bölümü üzerindeki ev ve müştemilatının davacı ...'e ve 1286/B olarak gösterilen taşınmaz bölümü üzerindeki ev ve müştemilatının davacı ...'e ait olduğunun beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA 05.02.2010 gününde oybirliği ile karar verildi.
