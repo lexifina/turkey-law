@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/799 E. , 2010/626 K.
+
+"İçtihat Metni"
+Adalet Bakanlığından alınan Ceza İşleri Genel Müdürlüğü ifadeli 04.02.2010 gün ve B.03.0.CİG.0.00.00.03.104-0686-2010/1480/6562 sayılı yazı içeriğine göre haksız tahrik altında adam öldürme ve kasten nitelikli yaralama, meşru savunma kapsamında kasten adam öldürme, nitelikli yaralama ve 6136 sayılı Kanuna muhalefet etmek suçlarından sanıklar ... ve ... ... haklarında ... Ağır Ceza Mahkemesinin 2010/24 Esas sayısında kayıtlı kamu davasının CMK.nun 19/2. maddesi uyarınca kamu güvenliğinin sağlanması yönünden başka bir yer Ağır Ceza Mahkemesine nakli istemi ile evrak Yargıtay C.Başsavcılığının 04.02.2010 gün ve ND/2010/25304 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki isteği yerinde görüldüğünden kamu güvenliği nedeniyle CMK.nun 19/2. maddesi uyarınca ... Ağır Ceza Mahkemesinin 2010/24 esasında kayıtlı kamu davasının Samsun Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 05.02.2010 tarihinde oybirliğiyle karar verildi.
