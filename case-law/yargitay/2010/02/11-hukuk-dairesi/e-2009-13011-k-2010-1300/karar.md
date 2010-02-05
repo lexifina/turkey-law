@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2009/13011 E. , 2010/1300 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 1. Asliye Ticaret Mahkemesi’nce verilen 19/02/2007 gün ve 2000/32-2007/76 sayılı kararı bozan Daire’nin 28.05.2009 gün ve 2007/11326-2009/6521 sayılı kararı aleyhinde davacı ... ile diğer davacılar vekili ve davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Dava dilekçesinde fazlaya ilişkin haklar saklı tutulmamış ve her bir davacı için 4.556 TL olmak üzere toplam 50.116 TL talep edilmiştir. Davacılar arasında HUMK 43. madde kapsamında ihtiyari dava arkadaşlığı bulunmakta olup, karar düzeltme sınırı her bir dava arkadaşının talep ettiği miktara göre belirlenir ve faiz hesaba katılmaz. Temyiz inceleme tarihi itibarıyla, davacıların her birinin dava edilen ve hükmedilen dava değeri HUMK'nun 440/III-1. maddesinin değişik hükmünce öngörülen 8.510 TL'lık sınırın altında bulunduğundan, davacı ...ve diğer davacılar vekili ile davalı kooperatif vekilinin karar düzeltme istemli dilekçelerinin HUMK 442/3 madde uyarınca reddine karar vermek gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle, davacı ... 'ın ve diğer davacılar vekilinin ve davalı vekilinin karar düzeltme istemli dilekçelerinin REDDİNE, ödedikleri karar düzeltme harcın isteği halinde karar düzeltme isteyenlere iadesine, 05.02.2010 tarihinde oybirliğiyle karar verildi.
