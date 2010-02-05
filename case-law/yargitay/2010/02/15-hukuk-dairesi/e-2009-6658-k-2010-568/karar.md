@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2009/6658 E. , 2010/568 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, sözleşme dışı iş bedelinin tahsili istemiyle açılmış, mahkemece davanın kabulüne karar verilmiş, karar davalı ... vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün olmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Mahkemece verilen ve Dairemizce bozulan kararda 04.01.2006 tarihinden itibaren faiz yürütülmesine karar verilmiştir. Dairemizin 29.02.2008 günlü bozma ilâmında faiz başlangıcına ilişkin bozma bulunmamaktadır. Bu konuda davalı iş sahibi Belediye yararına kazanılmış hak oluşmuştur. Mahkemece bu durum dikkate alınmaksızın ve dava tarihinden önce davalı Belediyenin temerrüde düşürülmediği gözardı edilerek, kabul edilen miktarın 28.11.2005 tarihinden itibaren faiz yürütülmek suretiyle tahsiline karar verilmesi doğru olmamıştır. Kararın bu nedenle bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, HUMK’nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bendde açıklanan nedenlerle davalı Belediyenin sair temyiz itirazlarının reddine, 2. bent uyarınca kararın hüküm fıkrası ilk paragrafının birinci satırında yer alan “28.11.2005” tarihinin karardan çıkartılmasına, yerine “04.01.2006 dava” tarih ve kelimesinin yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 579,20 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 05.02.2010 gününde oybirliğiyle karar verildi.
