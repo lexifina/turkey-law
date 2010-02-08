@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2009/15746 E. , 2010/1669 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırma bedelinin tesbiti ve tescil davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay’ca incelenmesi davacı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+-K A R A R-
+
+Karar tarihinde yürürlükte bulunan 5219 sayılı Kanunla değişik H.U.M.K’nun 427.maddesi uyarınca, 1.400,00-TL'den az olan taşınır mal ve alacak davalarına ilişkin hükümler kesindir.
+Bu nedenle davacı idare vekilinin temyiz dilekçesinin REDDİNE, peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine ve temyiz harcının istenildiğinde iadesine, 08.02.2010 gününde oybirliğiyle karar verildi.
