@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/645 E. , 2010/613 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 342/2 ve 80.maddelerince 4 yıl 8 ay H.C. (ayrıca TCK.nun 40 ve 31.maddesi)
+
+Sanık hakkında, İstanbul 7. Ağır Ceza Mahkemesinin 15.12.2004 tarih ve 2003/122 Esas, 2004/427 Karar sayı ile verilen mahkümiyet kararının sanığın temyizi üzerine Yargıtay C. Başsavcılığınca iadesinden sonra yapılan yargılama sonucu önceki kararın ve o karara karşı yapılan temyizin geçerliliğinin kalmadığı, Dairemizin 03.03.2009 günlü kararında belirtildiği üzere; 06.12.2005 tarih ve 2003/122 Esas, 2004/427 Karar sayı ile verilen mahkümiyet hükmünde Türkiye Cumhuriyeti Anayasasının 40/2, CMK.nun 34/2 ve 232/6 maddeleri uyarınca kanun yollarına başvuru olanağının bulunması halinde süresi, mercii, usulünün gösterilmesi gerektiği cihetle, Ceza Genel Kurulu’nun 29.05.2007 gün, 114/113 sayılı kararında da belirtildiği üzere bu eksikliği gidermeye yeterli meşruhatlı davetiye ile tarafların bilgilendirilmesi, ve Tebligat Kanununun 11. maddesi uyarınca, yokluğunda verilen kararın sanık müdafiine tebliği ile belgelerinin ve temyiz edilmesi halinde dilekçelerinin de eklenerek dosyanın iadesi için mahalline dosya gönderilmişse de; sanık müdafiine Tebligat Kanunu uyarınca tebliğ yapılmadığı görülmüş olup eksikliğin giderilmesi için mahalline iade edilmek üzere Yargıtay C. Başsavcılığına TEVDİİNE 08.01.2010 gününde oybirliği ile karar verildi.
