@@ -1,0 +1,22 @@
+6. Daire 2009/4025 E. , 2010/1116 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ALTINCI DAİRE
+Esas No: 2009/4025
+Karar No: 2010/1116
+
+Temyiz İsteminde Bulunan : ... Büyükşehir Belediye Başkanlığı
+Vekili: Av....
+Karşı Taraf : ...
+Vekili: Av....
+İstemin Özeti : .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının usul ve yasaya aykırı olduğu ileri sürülerek bozulması istenilmektedir.
+Savunmanın Özeti : Temyiz edilen kararda bozma nedenlerinden hiçbirisi bulunmadığından, usul ve kanuna uygun olan kararın onanması gerektiği savunulmaktadır.
+Danıştay Tetkik Hakimi ...'ın Düşüncesi : Temyiz isteminin reddi ile mahkeme kararının onanması gerektiği düşünülmektedir.
+Danıştay Savcısı ...'nun Düşüncesi : İdare ve vergi mahkemelerince verilen kararların temyizen incelenerek bozulabilmesi için, 2577 sayılı İdari Yargılama Usulü Kanununun 49 uncu maddesinin birinci fıkrasında belirtilen nedenlerin bulunması gerekmektedir.
+Temyiz dilekçesinde öne sürülen hususlar, söz konusu maddede yazılı nedenlerden hiçbirisine uymadığından, istemin reddi ile temyiz edilen Mahkeme kararının onanmasının uygun olacağı düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Altıncı Dairesince Tetkik Hakiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
+Dava, ... İli, ... İlçesi, ... ve ... Mahallerin de bulunan davacıya ait dokuz adet taşınmazı da kapsayan alanda 5393 sayılı Belediye Kanunu'nun 73. maddesi uyarınca Kentsel Dönüşüm ve Gelişim Alanı ilan edilmesi yolunda hazırlanan 1/5000 ve 1/1000 ölçekli nazım ve uygulama imar planlarının kabulüne ilişkin büyükşehir meclisinin ... günlü, 220 sayılı kararı ile bu kararın uygulanması amacıyla büyükşehir belediye başkanlığınca tesis edilen 27.11.2007 günlü, 310 sayılı işlemin iptali istemiyle açılmış; İdare Mahkemesince, yerinde yaptırılan keşif ve bilirkişi incelemesi üzerine düzenlenen rapor ile dosyada yer alan bilgi ve belgelerin birlikte değerlendirilmesinden, planlama alanın büyük bir bölümünün III. derece doğal sit alanı içerisinde yer almasına karşın ... Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun onayı alınmadan büyükşehir belediye meclisince ... günlü, … sayılı kararı ile kabul edilen dava konusu planların 26.04.2006-26.05.2006 günleri arasında askıya çıkarılarak yürürlüğe konulduğu, uyuşmazlık konusu alanda yapılan işlemlerin Kentsel Dönüşüm kavramı ile örtüşmediği, daha önce alanda koruma amaçlı nazım ve uygulama imar planları kabul edilip onaylanan parselasyon işlemi sonucu imar parselleri ile yol ve diğer donatı alanlarının oluşturulduğu, koruma amaçlı bu planlara göre dönüşümün sağlanabileceği, ticaret alanında kalan uyuşmazlık konusu taşınmaz için mimari proje hazırlanarak alanın dönüşümünün sağlanabileceği, alanda belediyenin imar yollarını açmasına engel herhangi yasal ve mülkiyet sorununun olmadığı halde, belediye tarafından donatı alanlarında düzenleme yapılmaması nedeniyle bölgenin çöküntü görünümünde olduğu, koruma amaçlı imar planları uyarınca bölgenin yaşayacağı dönüşüme, gerek plana kararının uygulanmamasının, gerekse taşıma sahiplerinin sahip oldukları imar haklarının kullandırılmamasının engel oluşturduğu, davalı idarece tesis edilen işlemin, kentsel dönüşüm ve gelişim sınırlarının belirlenmesine yönelik olduğu ve plan değişikliği anlamına gelmediği savunulmakta ise de, yapılan işlemlerin 3194 sayılı Yasa hükümleri uyarınca plan değişikliği niteliğinde olduğundan davalının bu yöndeki iddialarına itibar edilmediği, 17,5 hektar büyüklüğündeki alanın kentsel dönüşüm ve gelişim alanı belirlenmesine dair plan değişikliği ile ilgili olarak müellif çalışması yapılmadığı ve müellif raporunun bulunmadığı, şehircilik ilkeleri ve planlama esaslarına uyarlık görülmediği, uyuşmazlığa konu büyükşehir belediye meclisi kararına dayalı olarak tesis edilen uygulama işleminin de hukuka aykırı olduğunun anlaşıldığı gerekçesiyle tesis edilen dava konusu işlemlerin iptaline karar verilmiş; bu karar davalı idare vekili tarafından temyiz edilmiştir.
+Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptali yolundaki .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinin 1. fıkrasında sayılan bozma nedenlerinden hiçbirisi bulunmadığından, bozma istemi yerinde görülmeyerek anılan mahkeme kararının ONANMASINA, dosyanın adı geçen mahkemeye gönderilmesine 08.02.2010 gününde oybirliğiyle karar verildi.
