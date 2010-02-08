@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/6199 E. , 2010/498 K.
+
+"İçtihat Metni" 1-Dava konusu 103 ada 16 parsel sayılı taşınmaza komşu 103 ada 15 ve 17 parsel sayılı taşınmazlar ile dava konusu 101 ada 54 parsel sayılı taşınmazın batısında bulunan arktan sonraki ... Köyü sınırlarında kalan parsellerin numaraları belirlenerek onaylı tutanak örneği ve varsa kayıtlarının,
+2-Dava konusu taşınmaz ve komşu taşınmazları birlikte gösterecek şekilde geniş sınırlı birleşik kadastro çap örneğinin Tapu Sicil ve Kadastro Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 08.02.2010 gününde oybirliği ile karar verildi.
