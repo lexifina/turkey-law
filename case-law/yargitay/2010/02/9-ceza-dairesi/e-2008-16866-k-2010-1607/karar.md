@@ -1,0 +1,7 @@
+9. Ceza Dairesi 2008/16866 E. , 2010/1607 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda yüklenen suç açısından sanığın taksirinin bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 08.02.2010 tarihinde oybirliğiyle karar verildi.
