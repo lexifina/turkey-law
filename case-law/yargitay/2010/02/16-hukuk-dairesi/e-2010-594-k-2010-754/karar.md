@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/594 E. , 2010/754 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 847 ada 1 ve 2, 994 ada 5 parsel sayılı 29.169,45, 10,24 ve 7.660,92 metrekare yüzölçümündeki taşınmazlardan 994 ada 5 sayılı parsel ... zilyetliğinde ise de toprak tevzii çalışmalarında dere yatağı olması nedeniyle davalı Hazine adına, 847 ada 1 ve 2 parsel sayılı taşınmazlar ise, vergi kaydı, kazandırıcı zamanaşımı zilyetliği, hibe ve satın alma nedeniyle ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak 994 ada 5 sayılı parsel hakkında Hazine ise devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak çekişmeli 847 ada 1 ve 2 sayılı parseller hakkında dava açmışlardır. Mahkemece davalar birleştirilerek yapılan yargılama sonunda davacı ...'ın davasının kabulüne, Hazine'nin davasının reddine ve çekişmeli 847 ada 1 ve 2 sayılı parseller ile 994 ada 5 sayılı parselin davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 08.02.2010 gününde oybirliği ile karar verildi.
