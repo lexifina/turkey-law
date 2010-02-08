@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2007/1826 E. , 2010/611 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka ve kredi kurumlarını dolandırmak
+HÜKÜM : 765 S.K 504/1,522/1,523/1,59/2,647 S.K 4-6.mad. uyarınca 756 YTL apc,erteleme,vekalet ücreti.
+
+1-Sanık hakkında, Akşehir Ağır Ceza Mahkemesinin 11.06.2002 gün ve 2001/94-2002/93 sayılı ilk ilamı ile “görevi kötüye kullanmak ve resmi belgede sahtecilik” suçlarından verilen red kararına yönelik bir temyiz olmadığından hükmün kesinleştiği, sanık müdafiinin dolandırıcılık suçuna ilişkin temyizi üzerine yapılan bozma üzerine yeniden deftere kayıtla sanık hakkında aynı suçlardan verilen beraat kararı hukuken geçersiz olup yok hükmünde olduğundan, temyiz hakkı kazandırmayacağı cihetle; katılan vekilinin vaki temyiz isteminin 5820 sayılı yasanın 8/1.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK nun 317. maddesi gereğince REDDİNE,
+2-Dolandırıcılık suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyizine gelince;
+5237 sayılı TCK. nun 7 ve 5252 sayılı Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen dolandırıcılık suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK. nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 12.07.1999 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK. nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 08.02.2010 gününde oybirliğiyle karar verildi.
