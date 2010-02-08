@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2009/8304 E. , 2010/715 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Tapu Sicil Müdürlüğünce 20.3.2009 tarihli müzekkere cevabı ekinde gönderilen, davacıların murisi ... ile mirasçıları ... ve ... ... adına aynı çalışma alanında senetsiz olarak tespit edilen taşınmazlarla ilgili listede yer alan taşınmazların tamamının kadastro tespit tutanaklarının onaylı örnekleri ile bu taşınmazlardan tespitleri kesinleşmiş olanlar var ise, kadastro sonucu olaşan tapu kayıtlarının onaylı örneği getirtilerek dosyasına konulması,
+2- Çekişmeli 101 ada 34 sayılı parselin dosyada bulunan kadastro pafta örneğinde taşınmaza komşu parsellerin numaraları okunaklı olmadığından 101 ada 34 sayılı parselin etrafındaki tüm komşu parselleri, parsel numaralarını da okunaklı biçimde gösterir şekilde geniş kapsamlı kadastro paftasının getirtilmesi, bu şekilde belirlenecek komşu parsellerin tümünün kadastro tespit tutanaklarının onaylı örnekleri ile varsa uygulanan kayıtların ve ile tespitleri kesinleşmiş ise kadastro sonucu oluşan tescil kayıtlarının getirtilerek dosyasına konulması,
+3- Çekişmeli parsellerin etrafında bulunan komşu 122 ada 1, 46, 56, 71, 70, 53, 54, 55, 74, 75 ve 114 ada 4, 45, 14, 43, 38 ve 42 sayılı parsellerin tespitleri kesinleşmiş ise, kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosyasına konulması,
+4- 122 ada 79, 80, 81, 71 ve 115 ada 5 sayılı parsellerin kadastro tespit tutanaklarını onaylı suretleri ile varsa uygulanan kayıtların getirtilerek dosyasına konulması,
+5- Çekişmeli 114 ada 11 sayılı parselin güneyindeki yoldan sonra gelen taşınmazın kadastro tespitinin ne şekilde yapıldığı dairesinden sorularak, varsa kadastro tespit tutanağının onaylı suretinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.02.2010 gününde oybirliğiyle karar verildi.
