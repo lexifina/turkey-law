@@ -1,0 +1,13 @@
+(Kapatılan)16. Hukuk Dairesi 2009/4523 E. , 2010/702 K.
+
+"İçtihat Metni"MAHKEMESİ :İCRA HUKUK MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanıklar ... ve ...'ın İİK'nun 338/1.maddesi gereğince ayrı ayrı 3’er ay hapis cezasıyla cezalandırılmalarına ve İİK'nun 89/4.maddesi gereğince 9.342.89TL tazminatın sanıklardan tahsiliyle müştekiye verilmesine karar verilmiş, hüküm müşteki vekili sanık ... vekili ve sanık ... tarafından temyiz edildiğinden,Yargıtay C.Başsavcılığının temyiz isteminin reddi ve bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:Sanık ... hakkında gerçeğe aykırı beyanda bulunmak suçuna yönelik kurulan hükmün temyiz incelemesi sonucunda;
+Sanığın 23.9.2008 tarihinde yüzüne karşı verilen kararda hatalı olarak belirlenen 10 günlük süreye rağmen bu süre geçtikten sonra 6.10.2008 tarihinde temyiz dilekçesi verildiği anlaşılmakla, 5320 sayılı Kanun’un 8.maddesiyle yürürlükte bulunan 1412 sayılı CMUK’nun 317.maddesi uyarınca istem gibi temyiz isteminin REDDİNE,
+Sanık ... hakkında İİK'nun 338.maddesine yönelik olarak kurulan hükme yönelik temyiz incelemesi sonucunda ise;
+İİK’nun 89/4.maddesine göre “Üçüncü şahıs, haciz ihbarnamesine müddeti içinde itiraz ederse, alacaklı, üçüncü şahsın verdiği cevabın aksini tetkik merciinde ispat ederek üçüncü şahsın 338/1. maddesi hükmüne göre cezalandırılmasını ve ayrıca tazminata mahkum edilmesini isteyebilir. Tetkik mercii, tazminat hakkındaki davayı genel hükümlere göre halleder.” hükmü karşısında haciz ihbarnamesine verilen cevabın gerçeğe aykırı olduğu iddiası nedeniyle üçüncü kişinin cezalandırılması isteği cezanın kişiselliği, prensibi de dikkate alınmak suretiyle ayrı bir yargılama usulüne tabi olup, tazminat istemi yönünden davanın genel hükümlere göre çözümlenmesi gerekmektedir. Mahkeme sıfatının tayininde öncelikle cezalandırma isteğinin gözetilmesi gerektiği gözetilmeksizin Hukuk Mahkemesi sıfatıyla yargılamaya devam edilmesi,
+Sanıklar ... ve ... haklarında tazminat istemine yönelik olarak kurulan hükmün temyiz incelemesi sonucunda;
+Sanıkların asıl borçlu ...’a olan borç miktarı kadar tazminat miktarı yerine asıl borçlu ...’ın alacaklı (müşteki) Milli Savunma Bakanlığı'na olan borç miktarı (9.342.89TL) kadar tazminata mahkum edilmeleri,
+Kabule göre de;
+Tayin edilen tazminat miktarı üzerinden müşteki lehine nispi vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+İsabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün kısmen istem gibi BOZULMASINA, 08.02.2010 gününde oybirliği ile karar verildi.
