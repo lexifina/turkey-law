@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2008/18427 E. , 2010/1204 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ......adına Av. ... arasındaki dava hakkında......verilen 03.06.2008 günlü ve 887/181 sayılı hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı ... avukatı 08.09.2008 tarihinde temyiz dilekçesi vermesine karşın, başvuru ve maktu temyiz harçlarını yatırmamıştır.
+06.06.2008 gün ve 26898 mükerrer sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 5766 sayılı Kanunun 11. maddesi ile 492 sayılı Harçlar Kanununda değişiklik yapılmıştır. Buna göre 06.06.2008 tarihinden itibaren Yargıtay’a yapılacak temyiz başvurularından 60,00 YTL. olarak belirlenen başvuru harcı alınacaktır.
+Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı “Temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması hâlinde, karar veren Hâkim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi hâlde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği hâlde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.” hükümlerini içermektedir.
+Davada ise, yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararına aykırı olarak hükmü temyiz eden davacı avukatı tarafından, temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamı ödenmemiş bulunmaktadır. Böyle olunca da, Hukuk Usulü Muhakemeleri Kanunu’nun anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse davacı avukatına tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde ise doğrudan iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.02.2010 gününde oybirliğiyle karar verildi.
+
+.......
