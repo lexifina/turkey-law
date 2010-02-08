@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/931 E. , 2010/747 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davalı, Ardeşenli Çocukları Orta ve Yüksek Tahsilde Okutma Derneğinin mahkeme kararı ile fesh edildiği ve dernek tüzüğüne göre feshi halinde derneğin tüm malları menkül ve gayri menküllerinin aynı sosyal amaç ve hizmetlerde bulunan başka bir dernek veya hayır kuruluşuna devredileceği hükmü yer aldığından davalı derneğin mallarının hangi dernek ve hayır kuruluşuna devredildiğinin Valilik ve Kaymakamlıktan sorularak devre ilişkin tüm belgelerin getirtilerek dosyasına konulması,
+2- Ardeşen Yenimahalle-Kavaklıdere Mahallesi Çifte Kavak Mahallesi ve Müftü Mahallesi Derneğine ait Dernek Tüzüğü getirtilerek ve davalı ... Çocukları Orta ve Yüksek Okulda Okutma Derneğinin feshi sonunda mallarının yukarıda sözü edilen derneğe devredilip devredilmediği araştırılarak, davalı derneğin Ardeşen Yenimahalle-Kavaklıdere Mahallesi Çifte Kavak Mahallesi ve Müftü Mahallesi Derneğine devredilmiş ise varsa devre ilişkin tüm belgelerin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.02.2010 gününde oybirliğiyle karar verildi.
