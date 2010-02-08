@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2009/1915 E. , 2010/2968 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Trafik Güvenliğini Tehlikeye Sokmak
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+5237 Sayılı TCY.nın 179/3.maddesinde belirtilen trafik güvenliğini tehlikeye sokma suçunun oluşması için, kişinin alkol yada uyuşturucu madde etkisiyle veya başka bir nedenle emniyetli bir şekilde araç sevk ve idare edemeyecek halde olmasına karşın, araç kullanması gerekir.Trafik polisi tarafından yapılan yol kontrolü sırasında durdurulan sanığın 380 promil alkollü olduğunun tespit edildiği olayda, sanığın aldığı alkolün etkisiyle emniyetli bir şekilde araç sevk ve idare edemeyecek durumda olup olmadığı hususu ise ancak bulgular yada sanığın dışa yansıyan davranışları gözetilerek belirlenebilir. Olay sırasında sanığın dışa yansıyan bir davranışı olup olmadığı tutanak tanıkları dinlenerek araştırıldıktan ve sanığın aldığı 380 promil alkolün güvenli bir şekilde araç sevk ve idare etme yeteneğini ortadan kaldırıp kaldırmayacağı konusunda Adli Tıp Kurumundan veya Üniversitelerin ilgili bölümlerinden görüş alındıktan sonra sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ve inceleme sonucu yüklenen suç soyut tehlike suçu olduğu halde, somut tehlike oluşmadığı ve başka bir trafik kuralını da ihlal etmediği biçimindeki yasal olmayan gerekçelerle ve Kumluca ... Hastanesinden alınan 04/07/2006 tarihli sanığın "emniyetli olarak araç sevk ve idaresini sağlayamayacağının" tespit edildiğine ilişkin rapora da neden itibar edilmediği kararda tartışılmaksızın yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş Üst C.Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 08/02/2010 gününde oybirliğiyle karar verildi.
