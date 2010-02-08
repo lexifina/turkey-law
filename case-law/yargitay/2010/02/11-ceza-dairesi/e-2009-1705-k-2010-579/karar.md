@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/1705 E. , 2010/579 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 213 Sayılı Yasaya Muhalefet
+HÜKÜM : Sanığın 213 Sayılı KAnunun 359/b-1 maddesi gereğince 18 ay hapis cezası ile cezalandırılmasına dair.
+
+Bozmaya uyularak toplanan deliller karar yerinde incelenip, sanığa yüklenen “2002 takvim yılında sahte fatura düzenlemek” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebebin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş, CMK.nun 231.maddesinin uygulanmama nedenleri gösterilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın bir sebebe dayanmayan ve yerinde görülmeyen temyizinin reddiyle mahkumiyet hükmünün istem gibi ONANMASINA, 08.02.2010 gününde oybirliğiyle karar verildi.
