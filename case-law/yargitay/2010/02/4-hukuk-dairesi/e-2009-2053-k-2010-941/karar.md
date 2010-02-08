@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2009/2053 E. , 2010/941 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve ...vekili Avukat A. ... tarafından, davalı .... ve diğerleri aleyhine 30/07/1998 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 15/05/2008 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince; a)dava, haksız eylem nedeniyle yaralanmadan dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalılar tarafından temyiz olunmuştur.
+Yabancı para üzerinden ödemeye karar verilen durumda, Devlet bankalarınca dövize uygulanan oran üzerinden faiz yürütülmesi gerekir.
+Yerel mahkemece açıklanan yön gözetilmeyerek, kabul edilen tazminata yasal faiz yürütülmüş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+b)Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 12. maddesi uyarınca; dava konusunun para veya para ile değerlendirilebilir olması durumunda avukatlık ücreti, Tarife’nin üçüncü kısmına göre nispi olarak belirlenir. Aynı Tarife'nin 10/2. maddesi uyarınca manevi tazminat isteğinin bir bölümünün reddedildiği durumlarda, karşı taraf yararına Tarife'nin üçüncü kısmına göre takdir olunacak ücret, davacı yararına takdir olunan ücreti geçemez.
+Davacının maddi ve manevi tazminat istemlerinin birer bölümünün reddedildiği gözetilerek, reddedilen bölümler yönünden, davada kendilerini vekilleri aracılığı ile temsil ettiren davalılar yararına, yukarıda açıklanan Tarife gereğince vekalet ücreti takdir edilmemiş olması doğru olmadığından karar bu nedenle de bozulmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda (2/a ve b) sayılı bentte gösterilen nedenlerle BOZULMASINA; öteki temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 08/02/2010 gününde oybirliğiyle karar verildi.
