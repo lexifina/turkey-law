@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/9583 E. , 2010/781 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 103 ada 80 parsel sayılı 195,61 metrekare yüzölçümündeki taşınmaz, dava dışı 103 ada 78 sayılı parsel tespitine yapılan itiraz üzerine; bu parselden ifraz edilerek tapu kaydı nedeniyle davacı Güdül Köyü Tüzel Kişiliğine ait olduğu belirtilerek ancak mülkiyet hanesinde ... Köyü Tüzel Kişiliği malik olarak gösterilmek suretiyle tespit edilmiş; üzerindeki Kuran Kursu binasının Güdül ve ... Köylerine ait olduğu tutanağın beyanlar hanesinde gösterilmiştir. Davacı Güdül Köyü Tüzel Kişiliği temsilcisi, yasal süresi içinde tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli parselin eşit paylarla davacı Güdül Köyü ve davalı ... Tüzel Kişilikleri adına tesciline karar verilmiş; hüküm, davacı Güdül Köyü Tüzel Kişiliği vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 08.02.2010 gününde oybirliği ile karar verildi.
