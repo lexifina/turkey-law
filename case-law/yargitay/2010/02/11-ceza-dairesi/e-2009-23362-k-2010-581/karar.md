@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/23362 E. , 2010/581 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına Ait Banka veya Kredi Kartının İzinsiz Kullanılması Suretiyle Yarar Sağlama
+HÜKÜM : TCK. 142/1-son, 62. mad. (2 yıl 1 ay H.C.), 245/1, 43, 62, 63, 53. mad.( 3 yıl 1 ay 15 gün H.C.)
+
+Her suçtan hükmolunan ceza süresi itibariyle yasal koşulları bulunmadığından sanık müdafiinin vaki duruşmalı inceleme talebinin 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 318. maddesi uyarınca reddine karar verilip incelenerek gereği görüşüldü:
+5237 sayılı TCK.nun 245/1. maddesinde öngörülen banka veya kredi kartlarının kötüye kullanılması suçunun, hükmün düzenleme amacı ve düzenleniş biçimi ile korunan hukuki menfaat gözetildiğinde kartları düzenleyip veren banka sayısınca suçun oluşacağı İş Bankasına ait banka ve kredi kartının birden fazla kullanılması eyleminde ise zincirleme suç hükümlerinin uygulanması gerektiği ve 3 ayrı bankaya ait kredi kartı kullanımının banka sayısınca suç oluşturacağı gözetilmeden teselsül eden tek suç kabulüyle 5237 sayılı TCK.nun 245/1,43. maddelerinin bir defa uygulanması suretiyle eksik ceza tayini karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın “hırsızlık” ve haksız olarak elde ettiği başkasına ait “banka ve kredi kartlarının kötüye kullanılması” suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezaları artırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 08.02.2010 gününde oybirliğiyle karar verildi.
