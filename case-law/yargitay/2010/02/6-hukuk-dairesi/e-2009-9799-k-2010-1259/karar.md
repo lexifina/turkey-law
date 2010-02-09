@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/9799 E. , 2010/1259 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık bir adet taşınmazda ortaklığın giderilmesi istemine ilişkindir. Mahkemece ortaklığın satış suretiyle giderilmesine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Tebligat Kanununun 20-21 ve Tüzüğün 28.maddesi gereğince muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmaz iseler tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp imzalatması, imzadan çekinmeleri halinde de bu durumu yazıp imzalaması gerekir.
+Olayımızda, Davalı ...'a gönderilen dava dilekçesi ekli duruşma gününü gösterir davetiye Tebligat Yasasının 21. Maddesine göre tebliğ edilmiş ise de, muhatabın adreste bulunmama sebebi yukarıda belirtilen ilgililerden sorularak tebligat parçasına yazılmadığı gibi haber verilen komşunun imzasının alınmadığı görülmüştür. Bu durumda dava dilekçesi ve duruşma gününe ilişkin davalı ...'a yapılan tebligat geçersizdir. Mahkemece davalı ... 'a dava dilekçesi ve duruşma gününü bildirir usulüne uygun tebligat yapıldıktan sonra işin esası hakkında bir karar verilmesi gerekirken, taraf teşkili sağlanmadan yazılı şekilde hüküm tesisi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA, sair temyiz itirazlarının bozma nedenine göre bu aşamada incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 9.2.2010 tarihinde oybirliğiyle karar verildi.
