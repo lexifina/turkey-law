@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2009/10917 E. , 2010/1250 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+Taraflar arasında görülen davada;
+Davacı, miras bırakan annesi ...'ın, 10513 ada 5 parsel sayılı taşınmazdaki payını mirasçıdan mal kaçırmak amacıyla ve muvazaalı şekilde davalı eşine temlik ettiğini ileri sürerek, miras payı oranında tapu iptali ve tescili isteğinde bulunmuştur.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, miras bırakanın davalıya yapmış olduğu pay temlikinin, mirasçıdan mal kaçırma amaçlı ve muvazaalı olduğunun belirlendiği gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 09.02.2010 Salı günü için yapılan tebligat üzerine temyiz eden ... vekili Avukat ... geldi, davetiye tebliğine rağmen temyiz edilen vekili avukat gelmedi, yokluğunda duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekilin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ...tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davalının temyiz itirazı yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 1.705.69.-TL bakiye onama harcının temyiz eden davalıdan alınmasına, 09.02.2010 tarihinde oybirliğiyle karar verildi.
