@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/6002 E. , 2010/522 K.
+
+"İçtihat Metni" Dava, yol olarak tutanağı düzenlenmeyen taşınmazın kazandırıcı zamanaşımı zilyetliğine dayanılarak tescili istemine ilişkindir.
+Davanın açıklanan bu niteliğine göre, verilen hükmün temyiz inceleme görevi 2797 sayılı Yargıtay Yasasının 14. maddesi ve ilgili Başkanlar Kurulu Kararı uyarınca Yüksek (8). Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına SUNULMASINA, 09.02.2010 gününde oybirliği ile karar verildi.
