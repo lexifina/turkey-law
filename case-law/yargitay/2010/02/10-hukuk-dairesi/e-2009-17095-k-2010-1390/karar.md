@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2009/17095 E. , 2010/1390 K.
+
+"İçtihat Metni"
+... (devredilen ....... adına..... arasındaki dava hakkında........verilen 25.08.2009 günlü ve 14/263 sayılı hükmün temyiz yolu ile incelenmesi davacı Kurum ve davalılardan..... vekilince istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya içeriğinden, davalılardan ...... vekilinin 10.11.2009 günlü temyiz dilekçesini harçlandırmadığı anlaşılmaktadır.
+Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin ödenmemiş veya eksik ödenmiş olduğunun sonradan anlaşılması durumunda, karar veren hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde ödenmesi veya eksikliğin tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak, temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde, süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.
+Davada ise, yukarıda sözü edilen kanun ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak, temyiz yoluna başvuran davalardan....... vekili tarafından temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamı ödenmemiş bulunmaktadır. Böyle olunca, Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse, davalılardan ..... vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan geri gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 09.02.2010 gününde oybirliğiyle karar verildi.
+
+......
