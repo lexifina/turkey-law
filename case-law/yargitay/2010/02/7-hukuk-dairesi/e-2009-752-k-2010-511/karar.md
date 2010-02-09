@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/752 E. , 2010/511 K.
+
+"İçtihat Metni" Davacı şirket davalılar hakkında haksız tedbir nedeni ile uğradığını öne sürdüğü zararın tazmini istemi ile dava açmış, mahkemece davalılardan ... Telekomünikasyon ve İletişim Hizmetleri Ltd.Şti hakkında açılan davanın kısmen kabulüne, diğer davalılar hakkındaki davanın reddine karar verilmiş, hüküm davacı tarafından tüm davalılar yönünden temyiz edilmiştir. Davacı şirket dosya içeriğinden davalılardan ...'nın davacı şirketin vekili olduğu, aralarında sözleşme ilişkisi bulunduğu anlaşılmaktadır.
+Davanın açıklanan bu niteliğine ve temyiz edenin sıfatına göre, verilen hükmün temyiz incelemesini yapma görevi 2797 sayılı Yargıtay Yasasının 14. maddesi ve ilgili Başkanlar Kurulu Kararı uyarınca Yüksek (13). Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına SUNULMASINA, 09.02.2010 gününde oybirliği ile karar verildi.
