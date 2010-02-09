@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/8945 E. , 2010/628 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM :5237 sayılı TCK.nın 158/1-d, 52/2-4, 53. maddeleri gereği 2 yıl 6 ay hapis ile birer ay arayla 10 eşit taksitte ödenecek olan 3.000 YTL adli para cezası ve hak yoksunluğu
+
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen “kamu kurumu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık” suçunun sübutu kabul, oluş, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş, hükmolunan ceza miktarı itibari ile 5278 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik 5271 sayılı CMK.nun 231/5-14. fıkralarından yararlanamayacağı anlaşılmış ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yüklenen suçun unsurlarının oluşmadığı, sanık hakkında lehe yasa hükümlerinin uygulanmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 09.02.2010 gününde oybirliği ile karar verildi
