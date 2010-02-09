@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/7564 E. , 2010/1656 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde çatı yapım bedeli ile davacıya ait bağımsız bölümünde oluşan hasarın tazmini istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili ile davalılardan ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davalılardan ... aleyhine hükmedilip temyize konu edilen miktar 1.250 TL.sını geçmemektedir.
+HUMK.nun 5219 Sayılı Yasa ile değişik 427. maddesinin ikinci fıkrası uyarınca miktar veya değeri 1.250 TL.yı geçmeyen kararlar kesin olduğundan miktar yönünden adı geçen davalının temyiz dilekçesinin REDDİNE, temyiz peşin harcının istek halinde temyiz edene iadesine,
+Davacı vekilinin temyizine gelince;
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 09.02.2010 gününde oybirliğiyle karar verildi.
