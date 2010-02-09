@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2009/271 E. , 2010/524 K.
+
+"İçtihat Metni" Tespite esas alınan ve davacı tarafın da tutunduğu 08.09.1937 tarih 121 sayılı tapu kayıt maliki ... oğlu ..., ... oğlu ..., karısı ..., ... oğlu ...’e ait tüm mirasçılarını gösterecek şekilde aile nüfus kayıt tablolarının ilgili Nüfus Müdürlüğü'nden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 09.02.2010 gününde oybirliği ile karar verildi.
