@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/2719 E. , 2010/687 K.
+
+"İçtihat Metni"
+
+...'u kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'ün yapılan yargılanması sonunda: Hükümlülüğüne ilişkin İkinci Ağır Ceza Mahkemesinden verilen 26/11/2008 gün ve 25/434 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında kasten çocuğu öldürmek ve 6136 sayılı kanuna muhalefet suçlarından kurulan hükümlerin incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, takdire ilişen cezayı azaltıcı sebeplerinin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede suç vasfına, eksik incelemeye, erteleme, paraya çevirme ve hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmamasına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re'sen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 09/02/2010 gününde oybirliği ile karar verildi.09/02/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... Öcalan'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ... 'ın yokluğunda 11/02/2010 gününde usulen ve açık olarak anlatıldı.
