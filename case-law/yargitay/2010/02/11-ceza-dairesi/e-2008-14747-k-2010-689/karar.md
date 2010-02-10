@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/14747 E. , 2010/689 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat.
+
+Sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen ...Saç Metal Profil San.Tic.Ltd.Şirketi hakkında vergi suç ve tekniği raporları düzenlenip suç duyurusunda bulunulduğu anlaşılmakla, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, anılan firma hakkında dava açılmış olup olmadığı araştırılıp, açıldığının tespiti halinde, dava dosyası getirtilip, incelenerek; özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi ve gerektiğinde faturaları düzenleyen ile kullananın ticari defter ve belgeleri üzerinde, bu faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin satıcıya ödendiği ve hesabına girdiğine dair ticari teamüle uygun, kanıtlama yeteneği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler ve faturayı düzenleyenin yeterli üretimi veya stoku olup olmadığı da dikkate alınarak yeniden ve karşılaştırmalı bilirkişi incelemesi yaptırılması gerekirken, bilirkişinin yetersiz raporu esas alınarak eksik soruşturmayla sanığın beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321 nci maddesi uyarınca BOZULMASINA, 10.02.2010 gününde oybirliğiyle karar verildi.
