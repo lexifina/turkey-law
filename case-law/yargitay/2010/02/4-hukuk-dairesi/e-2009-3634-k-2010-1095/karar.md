@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2009/3634 E. , 2010/1095 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı-karşı davalı .... Tekstil San. ve Tic. A.Ş vekili Avukat ... tarafından, davalı-karşı davacı .... Organize San. Bölgesi Yönetim Kurulu Başkanlığı aleyhine 12/09/2006 gününde verilen dilekçe ile menfi tespit ve alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl dava ve birleşen davanın kısmen kabulüne dair verilen 20/02/2008 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 3.617,15 TL'sinin davalı-karşı davacıya, 5.807,15 TL'sinin de davacı-karşı davalıya yükletilmesine ve peşin alınan harçların bundan mahsubuna 10/02/2010 gününde oybirliğiyle karar verildi.
