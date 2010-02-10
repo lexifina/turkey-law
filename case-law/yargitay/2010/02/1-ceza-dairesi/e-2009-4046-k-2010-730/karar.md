@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/4046 E. , 2010/730 K.
+
+"İçtihat Metni"
+...'ü kasten öldürmeye teşebbüsten, ...'ı da müessir fiil sonucu bıçakla yaralamaktan sanık ..., işbu suçlara katılmaktan sanık ...'in yapılan yargılanmaları sonunda: sanık ... hakkındaki davaların 765 sayılı TCK.nun 102/4 ve 104/2.maddeleri gereğince, sanık ...'in 09/11/2006 tarihinde ölmesi nedeniyle haklarındaki kamu davalarının düşürülmesine ilişkin (BAKIRKÖY) İkinci Ağır Ceza Mahkemesinden verilen 21/05/2008 gün ve 183/137 sayılı hükmün Yargıtay’ca incelenmesi müdahiller vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-a)Sanık ... hakkında kurulan hüküm yönünden yapılan incelemede;
+Sanık ...'in getirtilen nüfus kaydından 09.11.2006 tarihinde öldüğü anlaşılmakla, sanık hakkında açılan kamu davalarının 5237 sayılı Yasanın 64/1. maddesi gereğince düşmesine karar veren mahkeme hükmünde bir isabetsizlik görülmediğinden,
+b)Sanık ... hakkında kurulan hüküm yönünden yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin ve takdir kılınmış, kasten yaralama suçunun kanunda öngörülen cezasının üst sınırı itibariyle 765 sayılı TCK.nun 102/4 ve 104/2. maddelerine göre hesaplanan 7 yıl 6 aylık dava zamanaşımı süresi, suçun 14.09.2000 tarihinde işlendiği gözetildiğinde, hüküm tarihi olan 21.05.2008 tarihinden önce dolmuş bulunduğundan, açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle ortadan kaldırılmasına karar veren mahkeme hükmünde bir isabetsizlik bulunmadığından, müdahiller vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 10.02.2010 gününde oybirliği ile karar verildi.
