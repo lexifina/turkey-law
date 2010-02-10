@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/18759 E. , 2010/694 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik, dolandırıcılık
+HÜKÜM : Sanığın 5237 s. TCK.nun 157/1, 62, 51. maddeleri gereği 10 ay hapis ve 33.20 ytl apc ile cezalandırılmasına ve ertelemeye, 765 s. TCK.nun 345, 59/2; 647 SK.nun 6. maddeleri gereği 10 ay hapis cezası ile cezalandırılmasına ve ertelemeye dair.
+
+Gerekçeli karar başlığına, yanlış yazılan suç tarihinin, mahallinde 10.03.2001 olarak düzeltilmesi mümkün görülmüştür.
+Resmi belgede sahtecilik suçunun değişen suç vasfına göre, “özel belgede sahtecilik" ve bu suçun da dolandırıcılık” suçunun hile unsuru kabul edilmesi karşısında dolandırıcılık suçundan tek hüküm kurulması gerekirken, ayrıca özel belgede sahtecilik suçundan da mahkumiyet hükmü kurulması yasaya aykırı ise de;
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığın suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK. nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 Sayılı CMUK.nun 321 maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2 maddeleri gereğince ORTADAN KALDIRILMASINA, 10.02.2010 gününde oybirliğiyle karar verildi.
