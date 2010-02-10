@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2007/3825 E. , 2010/1469 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı kanuna muhalefet
+HÜKÜM : Sanığın beraatine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında gümrük kaçakçılığı suçundan açılan kamu davasında, suçtan doğrudan doğruya zarar görmeyen Tütün, Tütün Mamulleri ve Alkollü İçkiler Piyasası Düzenleme Kurumunun davaya katılmasına karar verilmesi hukuken geçersiz olup, hükmü temyize hak vermeyeceğinden, vekilinin vaki temyiz isteminin 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK.nun 317.maddesi uyarınca REDDİNE, 10.02.2010 gününde oybirliğiyle karar verildi.
