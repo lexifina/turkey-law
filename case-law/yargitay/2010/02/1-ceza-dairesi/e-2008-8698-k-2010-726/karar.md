@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2008/8698 E. , 2010/726 K.
+
+"İçtihat Metni"
+
+...'ın ölümüyle biten kavgaya iştirakten, ....'i kasten öldürmeye teşebbüsten, ....'ı silahla yaralamaktan, korku, panik yaratacak şekilde ateş etmekten ve izinsiz silah taşımaktan sanık ..., ....'i kasten öldürmeye teşebbüsten,ölümle biten kavgaya iştirakten,....'ı silahla yaralamaktan,korku,panik yaratacak şekilde ateş etmekten ve izinsiz silah taşımaktan sanık ...'un yapılan yargılanmaları sonunda: hükümlülüklerine, sanıkların korku ve panik yaratacak şekilde ateş etme suçları hakkında açılan kamu davasının CMK.nun 223/8 maddesi gereğince düşürülmesine ilişkin (...) Beşinci Ağır Ceza Mahkemesinden verilen 11/03/2008 gün ve 290/74 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrik ve takdire ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, 6136 sayılı Yasaya muhalefet suçundan fazla ceza verildiğine vesaireye, sanık ... müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 10.02.2010 gününde oybirliği ile karar verildi.
