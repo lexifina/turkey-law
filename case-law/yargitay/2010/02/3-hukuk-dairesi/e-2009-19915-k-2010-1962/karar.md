@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2009/19915 E. , 2010/1962 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 4.710 TL için yapılan ilamsız icra takibine vaki haksız itirazın iptaline, takibin devamına %40 icra inkar tazminatının faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davada, davalının kaçak elektrik kullanması nedeniyle 4710,00 TL’nin tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istenilmiştir.
+Mahkemece, davanın kabulü cihetine gidilmiş, hüküm,süresinde davalı tarafından temyiz edilmiştir.
+Dava haksız eylemden kaynaklanmaktadır.
+Davalı tarafın kaçak elektrik kullandığı iddiasını kabul etmemesi karşısında, kaçak kullanımı ve uğradığı zararı ispat yükü davacı taraf üzerindedir. Davacı tarafından dosyaya ibraz edilen, kaçak elektrik tutanağı, tespit tutanağı, abone dosyası gibi deliller davacının tek taraflı olarak düzenlediği belgeler olup, davalı tarafın imzasını içermediğinden ve davalı tarafça da kabul edilmediğinden bu belge ve deliller davalının kaçak elektrik kullandığını kabule yeterli değildir. Hal böyle olunca, öncelikle ispat yükünün davacı taraf üzerinde olduğu davacı tarafa hatırlatılarak tarafların tüm delillerinin sorulup saptanması, gösterdikleri ve gösterecekleri delillerin eksiksiz toplanması, toplanan ve toplanacak tüm delillere göre davalının kaçak elektrik kullandığı kanısına varıldığı taktirde Enerji Tarifeleri Yönetmeliği ve Elektrik Tarifeleri hükümleri doğrultusunda davalı tarafın sorumlu tutulabileceği kaçak elektrik bedelinin ve takip tarihi itibarıyla işlemiş gecikme faizlerinin hesaplanması için konusunda uzman bilirkişi veya bilirkişi kurulundan rapor alınması ve sonucuna göre bir hüküm kurulması gerekirken deliller tümü ile toplanmadan eksik araştırma ve soruşturma ile yazılı şekilde hüküm kurulması isabetsizdir.
+Kabule göre de; haksız fiilden doğan tazminat davalarında hükmedilecek miktar yapılacak yargılama sonucu belirlenebilir nitelikte olduğundan likit kabul edilemez. Bu durumda mahkemece, icra inkar tazminatı isteminin reddi gerekirken kabulü doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 11.02.2010 tarihinde oybirliğiyle karar verildi.
