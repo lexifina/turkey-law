@@ -1,0 +1,14 @@
+(Kapatılan)19. Hukuk Dairesi 2009/3678 E. , 2010/1373 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+Tarih : 4.12.2008
+Nosu : 876-695
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+Davacı vekili, müvekkilinin sanayi sicil belgesine sahip ihracatçı bir firma olduğunu, bu belgenin sunduğu yasal imkan gereği tükettiği elektriğin bedelini indirimli tarife üzerinden ödemekte iken davalı kurum tarafından hiçbir uyarı ve açıklama yapılmadan müvekkili aleyhine haksız yere ticarethane tarifesi üzerinden fatura tahakkuk ettirildiğini, müvekkilinin faturayı ödemek zorunda kaldığını iddia ederek fazla ödenen 12.194.00.-YTL.nin ödeme tarihinden itibaren reeskont faizi ile birlikte istirdadına karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevabında, davacı şirketin 6948 Sayılı Sanayi Sicil Kanunu’nun 1. maddesi gereği belgelerin düzenleniş tarihleri itibarı ile iki yılda bir yaptırılması gereken vizelerini yaptırma zorunluluğuna uymadığını, kurumlarınca yenilenmiş sicil belgesi verilmediği tarihlerde ticarethane tarifesi ile fatura tahakkuk ettirildiğini, kurum işlemlerinin doğru ve elektrik dağıtımı ile ilgili mevzuata uygun olduğunu savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre davacı şirkete ait Sanayi Sicil Belgesinin, davacının 12.12.2003 tarihli başvurusu üzerine 2003 yılı vizesinin yapıldığı ve davalı kuruma sunulduğu, 2003 yılına ait vizenin 27.11.2005 tarihine kadar geçerli olduğu halde, davalı kurumun bu hususu dikkate almadan davaya konu 7.10.2005-27.11.2005 arasındaki dönemdeki tüketimleri gösteren 30.11.2005 tarihli faturayı düzenlediği, davalı kurumun sanayi tarifesini dikkate almadan davacıya fazladan 12.057.98.-YTL. elektrik bedeli tahakkuk ettirdiği, davacının bu bedelin istirdadı isteminin yerinde olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dava konusu elektrik tüketim bedelinin davacı şirket tarafından ödendiği iftilafsızdır. Ne var ki davacının ödemeyi ihtirazi kayıtla yapıp yapmadığı dosyadaki bilgi ve belgelerden anlaşılamadığı gibi bu husus karar yerinde de tartışılmamıştır. Bu durumda mahkemece ödemeye ilişkin bilgi ve belgeler celbedilerek davacının ödeme yaparken ihtirazi kayıt koyup koymadığı veya halin icabından böyle bir durumun anlaşılıp anlaşılmadığı irdelenmeden, eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine 11.2.2010 gününde oybirliğiyle karar verildi.
