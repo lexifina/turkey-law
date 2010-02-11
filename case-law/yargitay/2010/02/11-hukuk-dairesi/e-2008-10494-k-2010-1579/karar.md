@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2008/10494 E. , 2010/1579 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Kadıköy 4. Sulh Hukuk Mahkemesi’nce verilen 22.04.2008 tarih ve 2007/1027-2008/604 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline Nakliyat Sigorta Poliçesi ile sigortalı emtianın davalılardan Ran Lojistik A.Ş. tarafından taşındığı sırada hasarlandığını, diğer davalı ... şirketinin CMR sigortacısı olduğunu, oluşan 702,90 EURO hasar bedelinin sigortalıya ödendiğini, başlatılan icra takibine davalıların haksız itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemişlerdir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, Nakliyat Sigorta Poliçesinden kaynaklanan tazminatın rücuen tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
+Sigorta şirketi ancak sigorta poliçesi hükümleri çerçevesinde ödemekle yükümlü olduğu tazminatı ödedikten sonra bunu TTK’nun 1301. maddesi gereğince rücuan rizikonun gerçekleşmesine neden olan kimseden isteyebilir. Bunun dışında poliçede teminat dışında kalan hallerde yapılan ödemelerden dolayı sigortacının rücu davası açması mümkün değildir. Bu durumda, sigorta şirketi tarafından yapılan ödemenin poliçe teminatı kapsamında yapılan bir ödeme mi, yoksa bir lütuf ödemesi mi (=ex gratia) olduğunun belirlenmesi, yapılan ödemenin poliçe teminatı kapsamında bir ödeme olduğunun anlaşılması halinde davacının dava açma hakkının varlığının kabulü, lütuf ödemesi olduğunun anlaşılması halinde, varsa ibraname getirtilip, devir ve temlik beyanının varlığı da araştırılarak sonucuna göre bir hüküm kurulması gerekir.
+Somut olayda, davacıya sigortalı emtia davalılardan Ran Lojistik A.Ş. tarafından taşındığı, alıcıya teslim edildiği sırada bir kısım emtianın hasarlandığına dair 15.07.2005 tarihli tutanağın tutulduğu, davalı taşıyıcı sürücüsünün de bu tutanakta imzasının olduğu sabittir. Öte yandan, davacı sigortalısı ödemeye dair Tazminat Makbuzuyla alacağını davacıya temlik etmiştir. Bu durumda yapılan ödemenin poliçe kapsamında olduğu ve davacının aktif dava ehliyetinin bulunduğunun kabulü gereklidir.
+Bu durumda, mahkemece, yukarıda yapılan açıklamalar çerçevesinde değerlendirme yapılarak sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde karar verilmesi doğru olmamıştır.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 11.02.2010 tarihinde oybirliğiyle karar verildi.
