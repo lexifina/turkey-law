@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/355 E. , 2010/1332 K.
+
+"İçtihat Metni"Davacı 1-... 2-... vek.Av.... ile davalı ... vek.Av.... arasında görülen dava hakkında Alanya 3.Asliye Hukuk Mahkemesinden verilen 31.03.2008 gün ve 141-221 sayılı hükmün reddine ilişkin Dairemizin 27.10.2009 gün ve 10650-9907 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Mahkemece davanın kısmen kabul, kısmen reddine, davacı ...’un açmış olduğu davanın husumet nedeniyle reddine, davacı ...’un davasının kısmen kabulü ile 2.557.06 YTL’nin davalıdan tahsiline dair verilen karar Dairemizin 15.07.2009 günlü kararı ile bozulmuş olup, bu karara karşı davalı vekili tarafından karar düzeltme isteminde bulunulmasıyla bu istemin 27.10.2009 günlü kararı ile miktar yönünden karar düzeltme isteminin reddine karar verilmiş olup, bu karara karşı da davalı vekilinin maddi hatanın giderilmesi talebiyle yeniden yapılan inceleme sonucu;
+1-Dairemiz kararı ile yapılan bozmadaki miktar göz önüne alındığında karar düzeltme sınırları içerisinde olduğu anlaşıldığından maddi hata sonucu verilen Dairemizin 27.10.2009 günlü ret kararının kaldırılarak maddi hatanın bu şekilde giderilmesine ve davalı vekilinin karar düzeltme isteminin incelenmesi gerekmiştir.
+2-Davalı vekilinin karar düzeltme talebinin incelenmesine gelince;
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı vekilinin karar düzeltme isteminin reddi gerekmektedir.
+SONUÇ:Yukarıda (1) nolu bentte gösterilen nedenlerle Dairemizin 27.10.2009 gün, 2009/10650 Esas, 2009/9907 K.sayılı karar düzeltme isteminin miktar yönünden reddi kararının kaldırılmasına ve maddi hatanın bu şekilde giderilmesine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin karar düzeltme isteminin REDDİNE, 3.20 TL ve takdiren 172.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 11.2.2010 gününde oybirliğiyle karar verildi.
