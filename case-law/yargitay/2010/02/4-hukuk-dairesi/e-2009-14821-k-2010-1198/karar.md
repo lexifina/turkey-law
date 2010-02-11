@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2009/14821 E. , 2010/1198 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... AŞ ve ... aleyhine 07/04/2008 gününde verilen dilekçe ile baz istasyonunun kaldırılmasının istenmesi üzerine mahkemece yapılan yargılama sonunda; dava konusuz kaldığından karar verilmesine yer olmadığına dair verilen 24/06/2009 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, baz istasyonunun kaldırılması istemine ilişkindir. Yerel mahkemece, davanın konusuz kaldığı gerekçesiyle karar verilmesine yer olmadığına ilişkin olarak verilen karar, davacılar tarafından temyiz olunmuştur.
+Dava, kaldırılması istenilen baz istasyonu, yargılama aşamasında kaldırıldığından konusuz kalmıştır. Yerel mahkemece karar gerekçesinde, dava açılmasına davalıların yol açtığı benimsenerek yargılama giderleri ile vekalet ücretinin davalılara yükletileceği belirtildiği halde hüküm fıkrasında, maddi hata nedeniyle, yargılama giderinin davacılar üzerinde bırakılmasına karar verilmiştir.
+Maddi hataya dayalı olduğu sonucuna varılan bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle hüküm fıkrasının yargılama giderlerine ilişkin 3 nolu bendinin tümden silinerek yerine 3 nolu bent olarak “3-Davacılar tarafından yapılan 64,00 YTL yargılama giderinin davalılardan alınarak davacılara verilmesine,” biçimindeki tümcenin yazılmasına ve kararın davacılar yararına düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 11/02/2010 gününde oybirliğiyle karar verildi.
