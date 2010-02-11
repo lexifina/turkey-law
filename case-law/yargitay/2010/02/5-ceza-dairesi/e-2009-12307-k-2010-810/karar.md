@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/12307 E. , 2010/810 K.
+
+"İçtihat Metni"
+213 sayılı Vergi Usul Kanuna muhalefet suçundan sanık ...’ın yargılanması sırasında; Gemlik 1. Asliye Ceza Mahkemesiyle Bursa 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Gemlik 1. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Bursa 2. Ağır Ceza Mahkemesinin itirazı yerinde bularak, görevsizlik kararının CMK.nun 271/4. maddeleri uyarınca kesin olarak kaldırılmasına karar verdiği, bu kararın kanun yararına bozma yoluna başvurulup usulen kaldırılmadığı müddetçe bağlayıcı ve kesin nitelikte bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının henüz doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesinin temini için Yargıtay C.Başsavcılığına TEVDİİNE, 11/02/2010 tarihinde oybirliğiyle karar verildi.
