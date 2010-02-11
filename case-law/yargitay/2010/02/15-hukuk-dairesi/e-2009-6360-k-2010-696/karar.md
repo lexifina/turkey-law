@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2009/6360 E. , 2010/696 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... .... Davalılar vekilleri gelmediler. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dava proje bedelinin tahsili istemiyle açılmış, mahkemece verilen ilk kararın Dairemizce bozulmasından sonra bozmaya uyan mahkemece davanın reddine dair verilen karar davacı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre davacının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddi gerekmiştir.
+2-Dava davalıların husumet ehliyetinin bulunmaması nedeniyle reddedilmiştir. Bu durumda karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 7/2. maddesi uyarınca davalılar yararına 575,00 TL vekâlet ücretine hükmedilmesi gerekirken, 5.459,68 TL nisbî vekâlet ücretine hükmedilmesi tarifeye aykırı bulunduğundan kararın bozulması gerekir ise de, düşülen bu hatanın giderilmesi yeniden yargılama yapılmasına ihtiyaç göstermediğinden HUMK’nın 438/VII. maddesi gereğince kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda (1.) bendde yazılı nedenlerle sair temyiz itirazlarının reddine, (2.) bent uyarınca kabulüyle hükmün 3. fıkrasında yer alan “5.459,68” rakamının karardan çıkartılarak yerine “575,00” rakamının yazılmasına ve kararın değişik bu şekliyle DÜZELTİLEREK ONANMASINA, 750,00 TL duruşma vekillik ücretinin davalılardan alınarak duruşmada vekille temsil olunan davacıya verilmesine, aşağıda yazılı bakiye 8,25 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 11.02.2010 gününde oybirliğiyle karar verildi.
