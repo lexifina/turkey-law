@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2010/303 E. , 2010/1359 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ,
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL.
+
+Taraflar arasında birleştirilerek görülen davada;
+Davacı, (miras bırakan) ...’un ehliyetsiz olduğu dönemde davalı ...ya verdiği vekaletname ile 83 parsel sayılı taşınmazdaki 7 nolu bağımsız bölümü davalı ...’ye satış yoluyla temlik ettiğini, hastanede düzenlenen vekaletnamenin mahcurun evinde düzenlenmiş gibi gösterildiğini, mahcurun yatalak ve konuşamaz halde olmasına rağmen sağlık raporu alınmadan hile ile vekalet alındığını, satış bedelinin düşük olup mahcura ödenmediğini ileri sürüp, ehliyetsizlik ve vekalet görevinin kötüye kullanılması nedeniyle tapu kaydının iptali ile mahcur adına tesciline karar verilmesini istemiş, yargılama sırasında ..., ölümü ile mirasçıları davaya devam etmişler ve davalı ... hakkındaki davayı atiye bırakmışlardır.
+Davalı ..., davaya konu vekaletnamenin noterlik kanunu ve genelgelere uygun tanzim edildiğini, noterin sorumluluğunu gerektirecek bir kusurun bulunmadığını, davalı ..., dava konusu taşınmazı bedelini ödeyerek satın aldığını, iyiniyetli olduğunu, davalı ..., uzaktan akrabası olan mahcurun kendi isteği ile vekaletname verdiğini, vekalet tarihinde hukuki ehliyetinin bulunduğunu, dava konusu taşınmazın geçerli vekaletnameye istinaden usulüne uygun olarak satışının yapıldığını belirterek, davanın reddini savunmuşlardır.
+Mahkemece, davalı ... hakkındaki davanın atiye terk edildiği, çekişme konusu taşınmazın temlikine konu vekaletnamenin tanzimi tarihinde mahcur (miras bırakan) ...,’nın hukuki ehliyete haiz bulunmadığı, noter ve vekilin yaşlı, yatalak ve konuşamayan kişinin işlem yapabilmesi için sağlık raporu alınması gerektiğini bilebilecek durumda oldukları, davalı ...’nün vekaletnameyi inceleyip daha sonra taşınmazı satın alması gerektiği, taşınmazın bedelinin ödendiğinin kanıtlanamadığı gerekçesiyle, davanın kısmen kabulüne, birleşen davanın ise kabulüne karar verilmiştir.
+Karar, davalılar ...ve ... tarafından süresinde duruşma istemli temyiz edilmiş olmakla, tetkik hakimi ...’ın raporu okundu. Düşüncesi alındı. Dosya incelendi. Gereği görüşülüp, düşünüldü.
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davalılar ...ve ...'nun temyiz itirazı yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 582.00.-TL. bakiye onama harcının temyiz eden davalılardan alınmasına, 11.2.2010 tarihinde oybirliğiyle karar verildi.
