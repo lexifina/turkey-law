@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2009/3713 E. , 2010/789 K.
+
+"İçtihat Metni"
+Müstehcen içerikli CD satmak suçundan sanık ...’in yapılan yargılanması sonunda; atılı suçtan beraetine dair, Elazığ 2. Sulh Ceza Mahkemesinden verilen 05.07.2007 gün ve 2007/408 Esas, 2007/354 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay C. Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkta ele geçirilen CD'ler üzerinde yaptırılan bilirkişi incelemesi ile "CD’lerde anal ve oral seks yapıldığının" saptanması karşısında, "doğal olmayan yoldan yapılan cinsel davranışlara ilişkin görüntüleri içeren" CD'leri bulunduran sanığın eyleminin 5237 sayılı TCK.nun 226/4. maddesinde tanımlanan suçu oluşturabileceği ve bu konudaki delilleri tartışıp değerlendirmenin üst dereceli Asliye Ceza Mahkemesine ait bulunduğu nazara alınarak CMK.nun 4. ve 5. maddeleri gereğince görevsizlik kararı verilmesi yerine duruşmaya devamla yazılı şekilde hükme varılması,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11.02.2010 tarihinde oybirliğiyle karar verildi.
