@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/6052 E. , 2010/786 K.
+
+"İçtihat Metni"
+Davacı ... tarafından 466 sayılı Yasa uyarınca açılan maddi ve manevi tazminat davasının yapılan incelemesi sonunda; maddi ve manevi tazminat isteminin kısmen kabulüne dair, Adana 5. Ağır Ceza Mahkemesinden verilen 02.05.2008 gün ve 2007/47 Esas, 2008/123 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi davacı vekili ve davalı hazine vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosya içeriğine, PKK terör örgütünün sair efradı olmak ve bu örgüte yardım etmek suçundan dolayı tutuklulukta geçen süre nedeniyle tazminat talebinde bulunulmasına, kurulan hükme, temyizin içeriğine ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 9. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.02.2010 tarihinde oybirliğiyle karar verildi.
