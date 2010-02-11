@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2009/8195 E. , 2010/558 K.
+
+"İçtihat Metni"Davalı ... tarafından 14.1.2008 tarihinde yapılan genel kurul toplantısının çağrı ve tutanak belgelerini içerecek şekilde dernek yönetim kurulu ve genel kurul karar defterinin getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 11.02.2010 gününde oybirliği ile karar verildi.
