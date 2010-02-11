@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/9837 E. , 2010/1292 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık bir adet taşınmazda ortaklığın giderilmesi istemine ilişkindir. Mahkemece ortaklığın satış suretiyle giderilmesine karar verilmiş, hüküm davalılardan ... ve ... tarafından temyiz edilmiştir.
+Paydaşlığın giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya bir kaçı diğer paydaşlara karşı açar. HMUK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Dava konusu ... ada ... parseldeki kat irtifakı tesis edilen 4 no'lu bağımsız bölüm paydaşlarından ... ile ...’nın dava açılmadan önce 1996 tarihinde ölmüş oldukları, ölü kişiler aleyhine dava açılıp hüküm verildiği temyiz dilekçesine eklenen nüfus kayıtları ile mirasçılık belgelerinden anlaşılmıştır. Mahkemece ölü davalılar ... ile ...’nın dosyada bulunan mirasçılık belgesinde yer alan mirasçılarına dava dilekçesi ve duruşma gününü bildirir davetiye tebliğ edilip davaya dahil edildikten sonra, işin esası hakkında bir karar verilmesi gerekirken, yazılı şekilde eksik inceleme ile hüküm tesisi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ; Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 11.02.2010 tarihinde oy birliğiyle karar verildi.
