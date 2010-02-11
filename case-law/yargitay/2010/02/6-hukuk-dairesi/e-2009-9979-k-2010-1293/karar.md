@@ -1,0 +1,6 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/9979 E. , 2010/1293 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak ortaklığın giderilmesi davaları çift taraflı davalardan olup niteliği gereği kendisini vekille temsil ettiren davalı lehine de vekalet ücretine karar verilmesi gerekirken davalı lehine vekalet ücreti verilmemesi doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasına "kendisini vekille temsil ettiren davalı lehine avukatlık asgari ücret tarifesi gereğince takdir edilen 500 TL maktu vekalet ücretinin davacılardan payları oranında tahsili ile davalıya verilmesine" ibaresi eklenmek sureti ile hükmün HUMK.nun 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve Taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 15.60.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 11.2.2010 tarihinde oybirliğiyle karar verildi.
