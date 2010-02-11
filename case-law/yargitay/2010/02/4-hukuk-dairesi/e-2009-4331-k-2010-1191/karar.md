@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2009/4331 E. , 2010/1191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı .... ve San. A.Ş aleyhine 14/10/2004 gününde verilen dilekçe ile haksız eylem nedeniyle tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 21/02/2008 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, davalı şirket tarafından ayıplı üretilen tüpün patlaması nedeniyle yaralanmadan dolayı uğranılan maddi ve manevi zararın, üreticinin sorumluluğuna ilişkin yasal düzenlemeler gereğince ödetilmesi istemine ilişkindir. Yerel mahkemece, zararın kullanıcı hatasından kaynaklandığı gerekçesiyle istem reddedilmiş; karar, davacı tarafından temyiz olunmuştur.
+4077 Sayılı Tüketicinin Korunması Hakkında Yasa'da, tüketiciler ile üreticiler arasındaki mal alım satımından kaynaklanan anlaşmazlıkların çözümü ile ilgili yeni kurallar getirilmiş ve bunlardan kaynaklanan davalara bakma görevi de aynı Yasa’nın 23. maddesi gereğince özel bir yargılama usulü ile Tüketici Mahkemelerine verilmiştir.
+Somut olayda davacı, satın aldığı davalının ürettiği tüpün patlaması nedeniyle zarara uğradığını ileri sürdüğüne göre yargılamanın da özel yetkili Tüketici Mahkemesinde yapılması gerekir. Görev kamu düzenine ilişkin olup yargılamanın her aşamasında yargıç tarafından kendiliğinden gözetilir.
+Yerel mahkemece, açıklanan yönler gözetilerek, mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken, işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davacının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 11/02/2010 gününde oybirliğiyle karar verildi.
