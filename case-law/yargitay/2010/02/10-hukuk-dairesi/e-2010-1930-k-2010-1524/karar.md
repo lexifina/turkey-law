@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/1930 E. , 2010/1524 K.
+
+"İçtihat Metni".....
+İnceleme konusu karar, işçilik alacaklarının ödetilmesi isteğine ilişkin olup, dosyanın ... ....Hukuk Dairesinin bozma kararı bulunmaktadır. Belirtilen nedenle dosyanını ... ....Hukuk Dairesine GÖNDERİLMESİNE, .../02/2010 gününde oybirliğiyle karar verildi.
+
+.....
