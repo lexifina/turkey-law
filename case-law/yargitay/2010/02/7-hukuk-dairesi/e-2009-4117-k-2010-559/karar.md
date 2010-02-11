@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/4117 E. , 2010/559 K.
+
+"İçtihat Metni" Taraflar arasındaki mirasçılık belgesinin iptali davası sonucunda mahkemece verilen karar davalı ...'ye tebliğ edilmediği gibi davalı ...'a yapılan tebligat 7201 Sayılı Kanunun 21.maddesi ile tüzüğün 28.maddesinde öngörülen şartları taşımamakta ve bu hali ile usulüne uygun bir tebliğ niteliğine sahip bulunmamaktadır.
+O halde mahkeme kararının davalılar ... ve ...'a usulüne uygun olarak tebliğ edilmesi ve 15 günlük temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 11.02.2010 gününde oybirliği ile karar verildi.
