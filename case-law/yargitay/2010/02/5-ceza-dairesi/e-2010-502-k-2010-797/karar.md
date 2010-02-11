@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/502 E. , 2010/797 K.
+
+"İçtihat Metni"
+Kan gütme sâikiyle adam öldürme, 6136 sayılı Kanuna muhalefet, adam öldürmeye iştirak suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Bursa 3. Ağır Ceza Mahkemesiyle Bursa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılı suçların niteliğine, iddianamelerde olayların anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suçlar yönünden şahsi ve hukuki irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Bursa 3. Ağır Ceza Mahkemesinin 2009/25 Esas sayılı dava dosyası ile Bursa 1. Ağır Ceza Mahkemesinin 2008/237 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Bursa 1. Ağır Ceza Mahkemesinin 2008/237 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11.02.2010 tarihinde oybirliğiyle karar verildi.
