@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2009/7394 E. , 2010/765 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, eser sözleşmesine dayalı bakiye alacağın ödenmesi istemiyle yapılan takibe vâki itirazın iptâline ilişkindir. Davalı borcunun kalmadığını savunmuş, mahkemenin davanın kabulüne dair kararı davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları reddedilmelidir.
+2-Davalı, ödeme belgesi olarak 11.08.2008 tarihli emre muharer senedi ibraz etmiştir. Davacı şirket yetkilisi de imzalı beyanında senedi, kendisinin düzenlediğini, bedelinin davalı tarafından ödendiğini, bu nedenle kendisine iade edildiğini, ancak bu senedin dava konusu işle ilgili olmayıp davalı ile şirket arasında daha önce yapılan işlerle ilgili olduğunu iddia etmiştir. Bu durumda davacı senedin başka işlerle ilgili olduğunu kanıtlamakla yükümlüdür. O halde mahkemece yapılması gereken iş, 11.08.2008 tanzim tarihli emre muharer senedin dava konusu dışında kalan başka ilişkiyle ilgili düzenlendiği hususunda davacıya yemin teklifine hakkı olduğu davalıya hatırlatılmalı sonucuna göre, başka işle ilgili olduğu kanıtlanamaz ise takibe konu alacaktan mahsupla kalan miktar bakımından takibin devamına karar verilmelidir. Hukuki değerlendirmede yanılgıya düşerek yazılı şekilde kabul kararı doğru olmadığından karar bozulmalıdır.
+SONUÇ: Yukarıda (1.) bendde açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, (2.) bent uyarınca hükmün davalı yararına BOZULMASINA, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 12.02.2010 gününde oybirliğiyle karar verildi.
