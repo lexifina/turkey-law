@@ -1,0 +1,5 @@
+5. Hukuk Dairesi 2010/1805 E. , 2010/1908 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava, kamulaştırma bedelinin arttırılması istemine ilişkin olup, işbölümü nedeniyle temyiz incelemesi Dairemizin görevi dışında bulunduğundan, dosyanın görevli 18. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 12.02.2010 tarihinde oybirliği ile karar verildi.
