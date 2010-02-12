@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/964 E. , 2010/592 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca duruşmalı olarak incelenmesi istenilmiş ve isteğin kanuni süresinde olduğu anlaşılmış isede hüküm tarihinde taşınmazın değeri kanunda mürafaa için öngörülen 12.680 TL'yi geçmediği anlaşıldığından ve duruşma masraflarını yatırmadığından duruşma isteminin reddine, dosyanın evrak üzerinde incelenmesine karar verildi. Tetkik hakiminin raporu okundu. Gereği görüşüldü.
+
+Mahkemece hükmüne uyulan bozma kararı çerçevesinde işlem yapılıp hüküm kurulduğuna, sözü edilen hükmün gerekçesi ile toplanıp değerlendirilen deliller ve hüküm yerinde gösterilen gerekçeler nedeniyle yerinde olmayan ve bozma kararı dışında kalarak kesinleşen yönler de gözönüne alınarak yazılı şekilde hüküm kurulduğuna göre davalı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile daire bozma kararı gereğine uygun bulunan hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,15 TL harcın hükmü temyiz eden davalı ...'dan alınmasına, 12.02.2010 gününde oybirliği ile karar verildi.
