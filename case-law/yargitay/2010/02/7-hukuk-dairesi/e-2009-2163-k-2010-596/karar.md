@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/2163 E. , 2010/596 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı ... ve arkadaşları tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Mahkemece hükmüne uyulan bozma kararı çerçevesinde işlem yapılıp hüküm kurulduğuna, sözü edilen hükmün gerekçesi ile toplanıp değerlendirilen deliller ve hüküm yerinde gösterilen gerekçeler nedeniyle yerinde olmayan ve bozma kararı dışında kalarak kesinleşen yönler de göz önüne alınarak yazılı şekilde hüküm kurulduğuna göre davalıların yerinde görülmeyen temyiz itirazlarının reddi ile daire bozma kararı gereğine uygun bulunan hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 12.02.2010 gününde oybirliği ile karar verildi.
