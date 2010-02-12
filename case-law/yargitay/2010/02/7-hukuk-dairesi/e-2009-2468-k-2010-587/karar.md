@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2009/2468 E. , 2010/587 K.
+
+"İçtihat Metni" Kayseri 2.Asliye Hukuk Mahkemesinin 1996/937 Esas sayılı, davacısı ..., davalısı hazine olan tapu iptal tescil davasıyla ilgili dava dosyasının ilgili mahkemesinden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.02.2010 gününde oybirliği ile karar verildi.
