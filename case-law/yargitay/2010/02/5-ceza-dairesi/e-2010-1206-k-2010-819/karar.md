@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/1206 E. , 2010/819 K.
+
+"İçtihat Metni"
+Adalet Bakanlığından alınan Ceza İşleri Genel Müdürlüğü ifadeli 09.02.2010 gün ve B.03.0.CİG.0.00.00.03.104-0966-2010/1589/6958 sayılı yazı içeriğine göre kasten adam öldürme, kasten adam öldürmeye teşebbüs ve 6136 sayılı Kanuna muhalefet etmek suçlarından sanıklar ..., ..., ... ve ... haklarında Şanlıurfa 3. Ağır Ceza Mahkemesinin 2009/229 Esas sayısında kayıtlı kamu davasının CMK.nun 19/2. maddesi uyarınca kamu güvenliğinin sağlanması yönünden başka bir yer Ağır Ceza Mahkemesine nakli istemi ile evrak Yargıtay C.Başsavcılığının 11.02.2010 gün ve ND/2010-30987 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki isteği yerinde görüldüğünden kamu güvenliği nedeniyle CMK.nun 19/2. maddesi uyarınca Şanlıurfa 3. Ağır Ceza Mahkemesinin 2009/229 esasında kayıtlı kamu davasının ... Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 12.02.2010 tarihinde oybirliğiyle karar verildi.
