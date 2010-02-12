@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/12867 E. , 2010/799 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 Sayılı TCK.nun 342/1 ve 80. mad.ce 3 yıl 6 ay H.C. (ayrıca TCK.nun 31. mad.si)
+
+Sanığın,sahte düzenlenen lise diplomasını noterde tasdik ettirip özel sürücü kursuna müracaat ederek sürücü sertifikası düzenletip buna dayanarak E sınıfı sürücü belgesi aldığının iddia ve kabul olunması karşısında, suça konu belgenin ,noter tarafından düzenlenmeyip onaylanması nedeniyle 1512 sayılı Noterlik Kanunu’nun 82.maddesinde belirtilen sahteliği sabit oluncaya kadar belge niteliğinde olmadığından, mahkemenin kabul ve uygulamasında bir isabetsizlik bulunmadığından tebliğnamedeki eleştiriye iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin eksik soruşturma yapıldığına,suçun unsurlarının oluşmadığına,hapis cezasının ertelenmesi gerektiğine,zamanaşımının gerçekleştiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 12/02/2010 gününde oybirliğiyle karar verildi.
