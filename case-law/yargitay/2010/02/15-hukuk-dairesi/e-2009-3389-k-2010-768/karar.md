@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2009/3389 E. , 2010/768 K.
+
+"İçtihat Metni"Davacı-k.davalı ... ile davalı-k.davacı ... Genel Müdürlüğü, Birleşen 2004/380 Esas sayılı davada davacı ... ile davalı ... Genel Müdürlüğü arasındaki davadan dolayı Ankara 9. Asliye Ticaret Mahkemesince verilen 03.05.2007 gün ve 2003/256-2007/190 sayılı hükmü onayan Dairemizin 15.01.2009 gün ve 2008/7323-2009/57 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 200,00'er TL para cezası ile bakiye 3,20'er TL red harcının karar düzeltme isteyen taraflara yükletilmesine, 12.02.2010 gününde oybirliğiyle karar verildi.
