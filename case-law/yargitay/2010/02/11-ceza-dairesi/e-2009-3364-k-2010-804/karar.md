@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/3364 E. , 2010/804 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu Görevlisinin Resmi Belgede Sahteciliği
+HÜKÜM : ...: TCK 355, 80, 59/2, CMK 231/5 maddeleri gereğince; 1ay 28 gün hapis ve 210 YTL adli para cezası, hükmün açıklanmasının geri bırakılmasına.
+İtirazın reddine., ...: TCK 355, 80, 59/2, CMK 231/5 maddeleri gereğince; 1ay 20 gün hapis ve 180 YTL adli para cezası, hükmün açıklanmasının geri bırakılmasına.
+
+Katılan vekilinin temyizinin sanıklar ... ve ... hakkındaki kamu davasının zamanaşımı nedeniyle düşürülmesine ilişkin hükme yönelik olduğu kabul edilerek yapılan incelemede gereği görüşüldü:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; bozma üzerine sanıklara yüklenen ilmuhaberde sahtecilik suçun yasada gerektirdiği cezasının türü ve üst sınırları itibariyle tabi olduğu, 765 sayılı TCK.nun 102/4.ve 104/2. maddelerinde öngörülen dava zamanaşımının,suçun işlendiği 15.2.2000,15.9.2000 tarihlerinden hüküm tarihine kadar gerçekleştiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış ise de; kamu davasının anılan madde uyarınca “ortadan kaldırılmasına” karar verilmesi gerekirken, yazılı şekilde 5271 sayılı CMK. nun 223/8 maddesi gereğince “düşürülmesine” karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan “CMK.nun 223/8 maddesi gereğince sanıklar hakkında açılan kamu davasının ayrı ayrı düşmesine” ibaresinin hüküm fıkrasından çıkarılıp, “sanıklar hakkında açılan kamu davasının ortadan kaldırılmasına” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.02.2010 gününde oybirliğiyle karar verildi.
