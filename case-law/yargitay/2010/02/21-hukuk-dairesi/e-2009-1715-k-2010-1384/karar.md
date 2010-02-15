@@ -1,0 +1,18 @@
+(Kapatılan)21. Hukuk Dairesi 2009/1715 E. , 2010/1384 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, 09.09.1974 tarihinde bir günlük sigortalı çalışmasının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava sigortalılık başlangıcının 09.07.1979 tarihi olduğunun tespiti istemine ilişkindir.
+Bir kimsenin sigortalı sayılabilmesi için sigortalı işe giriş bildirgesinin varlığı yeterli değildir.Aynı zamanda o kimsenin Yasa'nın belirlediği biçimde (506 sayılı Yasa'nın 2. maddesi ve 5510 sayılı Yasa'nın 4/a maddesi) eylemli olarak çalışması da koşuldur. Bu yön 506 sayılı Yasa'nın 6. maddesi ile 5510 sayılı Yasa'nın 7/a maddesinde ve Yargıtay Hukuk Genel Kurulu'nun 1999/21-549-555, 2005/21-437-448 ve 2007/21-306-320 sayılı kararlarında da vurgulanmıştır. Bu bakımdan davacının işyerinde eylemli olarak çalışıp çalışmadığının yöntemince araştırılması gerektiği ortadadır.
+Dosya içeriğinden, davacının..... adına tescilli iş yerinde 09.09.1974 tarihinde işe girdiğini gösterir giriş bildirgesinin usulüne uygun olarak Kuruma intikal ettirildiği, işyerinin 03.09.1974-07.04.1983 tarihleri arasında yasa kapsamında bulunduğu, işyerine ait dönem bordrolarının kuruma verilmediği, davacının 15.02.2008 tarihinde emeklilik talebinde bulunduğu, Kurumun bordroda adı bulunmayan davacının fiili çalışmasının mevcut olmadığı gerekçesi ile 03.09.1974 tarihli işe girişi kabul etmemesi ve sigortalılık başlangıç tarihi 01.05.1992 tarihli giriş bildirgesi esas alınarak belirlenmesi nedeniyle sigortalılık süresine ilişkin koşulun oluşmadığını bildirerek emeklilik talebini reddettiği, mahkemenin ise resmi kayıtlara göre bordro tanığı yada komşu iş yeri tanığı olduğu tespit edilmeyen tanıkların anlatımına göre sonuca gittiği görülmüştür.
+Bu tür davalar yalnızca bir günlük çalışmanın tespitinden ibaret olarak görülmemeli, bir günlük çalışmanın kabulü ile saptanacak sigortalılık başlangıcının sigortalıya sağlayacağı sigortalılık süresi ile birlikte kazandıracağı haklar dikkate alınmalı ve giriş bildirgesi ile birlikte eylemli çalışmanın bulunup bulunmadığı özellikle belirlenmeli, buna göre dönem bordrosunda yer alan ve davacının talep ettiği tarihte çalışması mevcut tanıklar ile gerektiğinde komşu işyerleri çalışanları olduğu kayıtlarla ya da emniyet yolu ile yaptırılacak araştırma ile belirlenen kimselerin beyanlarına başvurulmalı sonucuna göre karar verilmelidir.
+Yapılacak iş; Çalışmanın geçtiği işin içme suyu inşaatı işi olması ve yapılan araştırma sonucu içme suyu inşaatının Özel İdare Müdürlüğü tarafından yaptırılmadığının tespit edilmiş olması karşısında çalışmanın geçtiği içme suyu inşaatını kimin yaptırdığını muhtarlıktan sormak, giriş bildirgesinde bulunan imza üzerinde bilirkişi incelemesi yaptırmak, Kurumdan bilgi alınarak veya Emniyet yoluyla yaptırılacak araştırma sonucu iş yerine komşu veya yakın işyerlerinden belirlenen çalışanların ve işyeri sahiplerinin beyanlarına başvurmak, tüm deliller birlikte değerlendirilerek sonucuna göre karar vermekten ibarettir,
+Mahkemece bu olgular ve özellikle Dairemizin ve Yargıtay'ın bu konudaki değişmeyen kararları göz ardı edilerek yetersiz araştırma ile kurulan hüküm usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA,15.02.2010 gününde oybirliğiyle karar verildi.
