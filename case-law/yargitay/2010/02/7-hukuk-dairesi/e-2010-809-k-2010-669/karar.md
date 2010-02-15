@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/809 E. , 2010/669 K.
+
+"İçtihat Metni" 1-Dava dışı 103 ada 1, 106 ada 1 ve 3 parsel sayılı taşınmazlar ile bunlara komşu taşınmazların parsel numaraları belirlenerek onaylı tutanak örneği ve dayanağı belgelerin,
+2-Dava dışı 104 ada 1 parsel sayılı taşınmaza uygulanan 04.01.1954 tarih ve 19 sayılı sicilden gelen 06.10.1977 tarih ve 5 sayılı tapu kaydı ile haritasının,
+3-Dava konusu 104 ada 3, 4, 5, 10 parsel sayılı taşınmazlar, dava dışı 103 ada 1, 104 ada 1, 106 ada 1 ve 3 parsel sayılı taşınmazlar ile bu taşınmazlara komşu taşınmazları birlikte gösterecek şekilde geniş kapsamlı birleşik kadastro çap örneğinin Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.02.2010 gününde oybirliği ile karar verildi.
