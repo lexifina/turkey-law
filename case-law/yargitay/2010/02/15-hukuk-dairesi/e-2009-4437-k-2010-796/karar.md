@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2009/4437 E. , 2010/796 K.
+
+"İçtihat Metni"Davacı ... İnş.Taah.San.Tic.Ltd.Şti. ile davalı ..., Birleşen 2004/418 E. sayılı davada davacı ... ile davalı ... İnş.Taah.San.Tic.Ltd.Şti., Birleşen 2004/117 E. sayılı davada (Asıl Dava) davacı ... ile davalı ... İnş.Taah.San.Tic.Ltd.Şti. arasındaki davadan dolayı Bakırköy 10. Asliye Hukuk Hakimliğince verilen 06.11.2007 gün ve 2007/147-143 sayılı hükmü bozan Dairemizin 22.04.2009 gün ve 2008/3332-2009/2368 sayılı ilamı aleyhinde davacı-k.davalı tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünül
+- K A R A R
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 200,00 TL para cezası ile bakiye 3,20 TL red harcının karar düzeltme isteyen davacı-k.davalıya yükletilmesine, 15.02.2010 gününde oybirliğiyle karar verildi.
