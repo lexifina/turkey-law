@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/13809 E. , 2010/920 K.
+
+"İçtihat Metni"
+Uyuşturucu ve uyarıcı madde ticareti yapma veya sağlama suçlarından sanık ... hakkında yapılan yargılama sırasında; Elazığ 1. Ağır Ceza Mahkemesiyle, ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Elazığ 1. Ağır Ceza Mahkemesinin 2007/546 Esas sayılı dava dosyası ile ... 3. Ağır Ceza Mahkemesinin 2008/140 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 3. Ağır Ceza Mahkemesinin 2008/140 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15.02.2010 tarihinde oybirliğiyle karar verildi.
