@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/202 E. , 2010/827 K.
+
+"İçtihat Metni"
+
+... Avcılar'ı kasten öldürmeye teşebbüsten, ..., ..., ..., ... ile ... Avcılar'ı yaralamaktan sanık ..., ..., ... Avcılar, ..., ... ile ...'yı yaralamaktan, silahlı tehditten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanmaları sonunda: hükümlülüklerine, sanık ...'ın ... ile ...'ı yaralamaktan, sanık ...'ın ... ile ... 'ı yaralamaktan, silahlı tehdit ve izinsiz silah taşımaktan beraatlerine, ...'ın ...'yı yaralamaktan, sanık ...'ın ...'yı yaralamaktan açılan davaların TCK.nun 73/4 ve CMK.nun 223/8.maddesi uyarınca davaların düşmesine ilişkin Altıncı Ağır Ceza Mahkemesinden verilen 16/05/2008 gün ve 158/143 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Anayasa’nın 40/2, 1412 sayılı CMUK’nun halen yürürlükte olan 310. maddesi ile 5271 sayılı CMK’nun 231/3, 232/6, 234 ve 34/2. maddelerine aykırı olarak, hüküm fıkrasında yasa yoluna başvuru şeklinin açıkça gösterilmediği görülmekle;
+Katılanlar ..., ..., ...ve ...’e, CMK.nun 291. maddesi uyarınca “hükmün tebliğinden itibaren bir hafta içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine yapılacak bir beyanla hükmü temyiz edebileceği”ni gösterir açıklamalı tebligat ile birlikte hükmün tebliği ile, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na (TEVDİİNE), 15/02/2010 gününde oybirliği ile karar verildi.
