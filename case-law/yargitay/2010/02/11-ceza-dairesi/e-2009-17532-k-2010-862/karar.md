@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/17532 E. , 2010/862 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 213 sayılı Yasaya aykırı davranmak
+HÜKÜM : 213 sayılı VUK.nun 359/b-2, 765 sayılı TCK.nun 59.maddeleri gereğince 15 ay hapis cezası ile cezalandırılması.
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçların uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre hükümlü müdafiinin yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+1-)Uyarlama yargılaması sonunda verilen ve temyize konu olan kararın, CMK.nun 230 ve 232.maddelerine uygun şekilde gerekçeli olarak yazılması gerektiği, kararın gerekçe bölümünde, sanığa yüklenen ve sübutu kabul edilen suçun ne olduğu, iddia, savunma, C.Savcısının esas hakkındaki görüşü ile sübut delillerinin gösterilmesinden sonra, gerek suç tarihindeki gerekse, sonradan 01.06.2005 tarihinde yürürlüğe giren TCK ile diğer yasaların olaya ilişkin tüm hükümleri denetime olanak verecek şekilde uygulanıp, sonuç cezaların birbirleriyle karşılaştırılması suretiyle lehe yasanın belirlenmesini de içerecek biçimde gerekçeli karar yazılması gerektiği gözetilmeden, kesinleşen hükmün konusunun “sahte fatura düzenlemek suçu” olmasına rağmen, “sahte fatura kullanmak suçunun” sabit olduğundan bahisle ve takdiri indirim hükmü olarak 765 Sayılı TCK.nun 59/2 maddesi uygulandığı halde, erteleme konusunda 5237 Sayılı TCK.nun 51.maddesinin uygulanmayacağı belirtilmek suretiyle karma uygulama yapılması ve gerekçesiz karar verilmesi yasaya aykırı,
+2-)Hükümden sonra 08.02.2008 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5728 Sayılı Yasanın 562.maddesiyle değişik CMK.nun 231 ve TCK.nun 7/2 maddeleri gereğince hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, hükümlü ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 15.02.2010 gününde oybirliğiyle karar verildi.
