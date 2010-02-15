@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2009/2118 E. , 2010/677 K.
+
+"İçtihat Metni" Dava dışı 204 parsel sayılı taşınmaza ait onaylı kadastro tespit tutanak örneği ile kesinleşme sonucu oluşan tapu kayıt örneğinin Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.02.2010 gününde oybirliği ile karar verildi.
