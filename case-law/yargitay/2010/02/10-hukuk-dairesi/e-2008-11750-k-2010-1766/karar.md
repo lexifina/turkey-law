@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2008/11750 E. , 2010/1766 K.
+
+"İçtihat Metni".......
+
+Davacı SGK Başkanlığı vekili, zararlandırıcı sigorta olayı sonucu yaşamını yitiren sigortalının hak sahiplerine yapılan sosyal sigorta yardımları nedeniyle uğranılan zararın, 506 sayılı Kanunun 10. ve 26. madde hükümleri gereğince davalı işverenden rücuan tazminini istemiştir.
+
+Mahkemece, davanın kabulü yönünde hüküm kurulmuştur.
+
+Hükmün, taraflar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle; dava, zararlandırıcı sigorta olayından doğan rücu tazminatı istemine ilişkin olup, davanın yasal dayanağını oluşturan 506 sayılı Kanunun 26’ncı maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (tavan) miktarı ile sınırlı iken, Anayasa Mahkemesinin; 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayımlanan 23.11.2006 gün ve 2003/10 Esas - 2006/106 Karar sayılı kararı ile 26’ncı maddedeki “sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarlarla sınırlı olmak üzere” ibarelerinin Anayasaya aykırılığı nedeniyle iptaline karar verilmiş bulunması, Anayasanın 153’üncü maddesine göre, Anayasa Mahkemesinin iptal kararlarının Resmi Gazetede yayımlanarak yürürlüğe girmesi ve giderek elde bulunan ve kesinleşmemiş tüm davalarda uygulanmasının zorunlu olması, iptal kararının Resmi Gazetede yayımlandığı 21.03.2007 gününden sonra Hukuk Usulü Muhakemeleri Kanununun 76’ncı maddesi uyarınca yürürlükteki kanunları uygulamakla yükümlü bulunan mahkemelerin ve Yargıtay’ın yürürlükten kalkan bir
+./..
+-2-
+
+Yasa maddesine dayanarak inceleme yapma ve karar verme yetkilerinin bulunmadığının kabulünün doğal bulunması, 26’ncı maddedeki anılan ibarelerin iptali ile Kurumun rücu hakkının; kanundan doğan, kendine özgü, sigortalı veya hak sahiplerinin hakkından bağımsız, basit rücu hakkına dönüşmüş olması karşısında, ilk peşin değerli gelirlerin, tazmin sorumlularının kusuruna karşılık gelen tutarı ile sınırlı şekilde hüküm kurulması gerekmekte olup; inceleme konusu davada; kazanın meydana gelmesinde davalı işverenin kusursuz, sigortalının %75 oranında kusur yüklenmesinin oluşa uygun bulunmasına, sigortalı çalıştırılmaya başlandığı yasal süresi içinde Kuruma bildirilmediğinden 506 sayılı Kanunun 10’uncu madde koşullarının gerçekleşmiş olmasına, anılan madde hükmüne dayanılarak davalı işverinin ilk peşin değerli gelir ile sosyal yardım zammı toplamından % 37.5 oranında sorumlu olduğunun belirgin bulunmasına, 506 sayılı Kanun uyarınca açılan rücuan tazminat davalarına ilişkin olarak maddi gerçek zarar (dış tavan) hesabı yapılması gereğinin ortadan kalkmış olmasına, Hukuk Usulü Muhakemeleri Kanunun 74’üncü maddesinde yer alan, hakimin her iki tarafın iddia ve savunmalarıyla bağlı olup ondan fazlasına veya başka bir şeye karar veremeyeceğine ilişkin emredici kural gereğince talebin aşılamayacağına ve mahkemece istemin aynen hüküm altına alınmış bulunmasına göre, yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılardan alınmasına, 15.02.2010 gününde oybirliğiyle karar verildi.
+
+....
