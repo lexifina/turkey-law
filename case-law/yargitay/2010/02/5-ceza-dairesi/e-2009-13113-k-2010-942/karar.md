@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/13113 E. , 2010/942 K.
+
+"İçtihat Metni"
+Uyuşturucu ve uyarıcı madde ticareti yapma veya sağlama suçlarından sanık ... ve arkadaşları haklarında yapılan yargılama sırasında; Mersin 2. Ağır Ceza Mahkemesiyle, Mersin 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, sanıklar ve suçlar yönünden şahsi ve hukuki irtibat bulunmasına nazaran davaların birlikte yürütülmesinde yarar görüldüğünden Mersin 2. Ağır Ceza Mahkemesinin 2009/45 Esas sayılı dava dosyası ile Mersin 3. Ağır Ceza Mahkemesinin 2009/27 Esas sayılı dosyalarının BİRLEŞTİRİLMESİNE, davaların Mersin 3. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, Mersin 3. Ağır Ceza Mahkemesinin 07.04.2009 gün ve 2009/27 E. 2009/115 K. sayılı birleştirme kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15.02.2010 tarihinde oybirliğiyle karar verildi.
