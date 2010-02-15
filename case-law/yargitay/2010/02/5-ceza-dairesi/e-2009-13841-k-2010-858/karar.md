@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/13841 E. , 2010/858 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar ... ... ve ...'ın yargılanmaları sırasında; Ankara 4. Ağır Ceza Mahkemesiyle Ankara 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Ankara 4. Ağır Ceza Mahkemesinin 2008/258 Esas sayılı dava dosyası ile, Ankara 2. Ağır Mahkemesinin 2009/342 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Ankara 4. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15.02.2010 tarihinde oybirliğiyle karar verildi.
