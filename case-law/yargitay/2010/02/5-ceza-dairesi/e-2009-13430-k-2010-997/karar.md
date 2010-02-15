@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/13430 E. , 2010/997 K.
+
+"İçtihat Metni"
+Sahtecilik, kredi kartının kötüye kullanılması ve iftira suçlarından sanık ...'nın yargılanması sırasında; İzmir 11. Ağır Ceza Mahkemesiyle, İzmir 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, İzmir 10. Ağır Ceza Mahkemesinin birleştirmeye muvafakat verilmeme gerekçesine göre davaların birlikte yürütülmesinde yarar görülmediğinden İzmir 11. Ağır Ceza Mahkemesinin 2009/120 Esas sayılı dava dosyası ile, İzmir 10. Ağır Ceza Mahkemesinin 2008/24 Esas sayılı dava dosyalarının BİRLEŞTİRİLMELERİNE YER OLMADIĞINA, İzmir 11. Ağır Ceza Mahkemesinin 21.05.2009 gün 2009/120 E. 2009/82 K. sayılı birleştirme kararının kaldırılmasına, davaların ayrı ayrı kendi esasları üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15.02.2010 tarihinde oybirliğiyle karar verildi.
