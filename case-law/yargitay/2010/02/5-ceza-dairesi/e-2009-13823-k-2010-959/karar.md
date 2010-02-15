@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/13823 E. , 2010/959 K.
+
+"İçtihat Metni"
+5490 sayılı Kanuna aykırılık ve sahtecilik suçlarından sanık ... ...'nın yargılanması sırasında; Sivas 2. Ağır Ceza Mahkemesiyle, Divriği Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Divriği Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 2. Ağır Ceza Mahkemesinin 01.09.2009 gün ve 2009/125 E. 2009/77 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, Sivas 2. Ağır Ceza Mahkemesi Hakimler ve Savcılar Yüksek Kurulu’nun 23.10.2009 gün ve 461 sayılı kararı ile kapatıldığından dosyanın Sivas Ağır Ceza Mahkemesine gönderilmesine 15.02.2010 tarihinde oybirliğiyle karar verildi.
