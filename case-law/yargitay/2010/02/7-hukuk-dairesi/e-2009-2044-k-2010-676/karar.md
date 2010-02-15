@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2009/2044 E. , 2010/676 K.
+
+"İçtihat Metni" Davacı tarafın tutunduğu 02.06.1950 tarih ve 17 sayılı tapu kaydı ile K. Sani 1307 tarih 132 ila 142 sayılı tapu kayıtlarının ilk tesislerinden itibaren tüm tedavülleri ile birlikte oluşma nedenini de gösterecek şekilde Tapu Sicil Müdürlüğü ile Tapu ve Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.02.2010 gününde oybirliği ile karar verildi.
