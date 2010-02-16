@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2009/19187 E. , 2010/1770 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı Hazine, ... Köyü 210 parsel sayılı 20050 m2 yüzölçümündeki taşınmazın tapuda davalılar adına kayıtlı olduğunu, kesinleşen orman kadastrosu sınırları içinde iken 6831 Sayılı Yasanın 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkartılıp işlemin kesinleştiğini belirterek davalılar adına olan tapu kaydının iptali ile Hazine adına tescili istemiyle ... 2. Asliye Hukuk Mahkemesin dava açmış, GAZİOSMANPAŞA ilçesinde adli teşkilat kurulduğundan dava dosyası resen yetkisizlik kararı ile GAZİOSMANPAŞA ASLİYE HUKUK MAHKEMESİ’ne aktarılmıştır. Mahkemece, davanın ESASTAN REDDİNE karar verilmiş, hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 3116 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 25/05/1993 tarihinde ilan edilerek dava tarihinde kesinleşen ilk orman kadastrosunun aplikasyonu, herhangibir nedenle dışta kalan ormanların kadastrosu ve 6831 Sayılı Yasanın 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın orman tahdidi dışında kalan yerlerden olduğu ve taşınmazın baştan beri orman sınırı dışında olup, hiç 2/B madde uygulamasına konu olmadığı ve doğusundaki 102-103 OS. noktalarını birleştirilen hatta göre Kocameşelik Devlet Ormanından ayrıldığı anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 16/02/2010 gününde oybirliği ile karar verildi.
