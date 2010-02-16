@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2008/10758 E. , 2010/1760 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul Asliye 14.Ticaret Mahkemesi’nce verilen 23.01.2008 tarih ve 2005/993-2008/25 sayılı kararın Yargıtayca incelenmesi bir kısım davalılar vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, Batı Ofset Basım A.Ş.’ye TMSF tarafından elkonulduğunu, elkoyma sonrasında kasada olması gereken nakit ve çek tutarları ile mevcutlar arasında fahiş farklar bulunduğunun tespit edildiğini, bu durumun şirket kasasına ödenmemiş olmakla birlikte fiktif olarak ödenmiş görünen apel tahsilatlarından kaynaklandığını, davalıların bir kısmının figüran ortak bir kısmının hakim ortak konumunda bulunduklarını, diğerlerinin de değişik kademelerde yönetici sıfatlarının olduğunu, el ve iş birliği içinde bulunduklarını, muvazaalı ve organize hareket ederek bu zararı meydana getirdiklerini ileri sürerek, 9.063,64 YTL’nın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Bir kısım davalılar vekili ile davalılar, davanın reddini savunmuştur.
+Mahkemece, iddia, savunmalar, toplanan kanıtlara göre, davanın şirket zararının yönetici, denetçi ve çalışanlarından tahsiline yönelik olduğu, bu davaya HUMK'nun 17. maddesi uyarınca şirket merkezinde bakılacağı, bu yetkinin kamu düzenine ilişkin kesin yetki kuralı olduğu, 19.07.2007 tarih ve 336 sayılı HSYK kararı ile Bakırköy Ticaret Mahkemesi kurulduğu, davacı şirketi merkezinin bu mahkeme yargı alanında kaldığı gerekçesiyle dosyanın Bakırköy Ticaret Mahkemesine devrine, bir kısım davalılar yönünden HUMK’nın 409. maddesi gereğince açılmamış sayılmasına karar verilmiştir.
+Kararı, bir kısım davalılar vekilleri temyiz etmiştir.
+Dosyadaki yazılara kararın dayandığı delillere gerektirici sebeplere göre, bir kısım davalılar vekillerinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, bir kısım davalılar vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz edenden alınmasına, 16.02.2010 tarihinde oybirliğiyle karar verildi.
