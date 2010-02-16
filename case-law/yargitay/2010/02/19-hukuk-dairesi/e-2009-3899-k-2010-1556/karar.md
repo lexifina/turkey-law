@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2009/3899 E. , 2010/1556 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, müvekkilinin ve davalının kuyumculuk işi yaptığını ve müvekkilinin davalı şirketin irtibat müdürü dava dışı... aracılığı ile davalı şirketten altın alıp bedelini yine bu kişiye ödediğini, müvekkilinin davalıya hiçbir borcu olmamasına rağmen davalının müvekkili aleyhinde ilamsız takibe geçtiğini, Tebligat Kanunu'nun 35. maddesi uyarınca tebligatın yapılıp takibin bu suretle kesinleştiğini, bu nedenle dava açma zarureti doğduğunu belirterek müvekkilinin davalıya borçlu olmadığının tespiti ile % 40 tazminata hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, davacının ödeme yaptığını ileri sürdüğü kişinin müvekkili şirketi temsile yetkisi olmadığını öne sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda, taraf şirketleri arasında altın alışverişine yönelik ticari ilişki olduğu, davalı şirket adına ticari ilişkiyi davalının Alanya Şubesi elamanı dava dışı...’nın yürüttüğü, bu kişinin verilen siparişleri kabul edip yapılan ödemeleri de kabul ettiği, bu kişinin yaptığı işlemlerin B.K.’nun 32. maddesi uyarınca davalı şirketi bağlayacağı, yapılan ödemelerin makbuz karşılığı yapıldığı, ancak dava dışı bu kişinin hizmet nedeni ile emniyeti suistimal suçundan Antalya 8. Asliye Ceza Mahkemesinde yargılanıp mahkum olduğu, davalının ödeme hususunda teklif ettiği yeminin davacı şirket yetkilileri tarafından usulen yerine getirildiği gerekçesi ile davanın kısmen kabulüne, davacının tazminata ilişkin talebinin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 16.02.2010 gününde oybirliğiyle karar verildi.
