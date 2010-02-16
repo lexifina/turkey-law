@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2009/6742 E. , 2010/1141 K.
+
+"İçtihat Metni"
+İrtikap suçundan sanık ...’ın yapılan yargılanması sonunda; eyleminin görevi kötüye kullanma suçunu oluşturduğunun kabulü ile mahkümiyetine dair, ... 5. Ağır Ceza Mahkemesinden verilen 21.11.2007 gün ve 2006/261 Esas, 2007/502 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili ve sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece sanığın adli sicil kaydı da gözetilerek hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş katılan vekilinin ve sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 16.02.2010 tarihinde oybirliğiyle karar verildi.
