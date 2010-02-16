@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2009/6069 E. , 2010/694 K.
+
+"İçtihat Metni" Dava konusu 154 ada 36 parsel sayılı taşınmaza komşu 215 ada 70 parsel sayılı taşınmazın onaylı tutanak örneği ve varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, dava konusu ise dava dosyasının ilgili mahkemesinden getirtilerek dosya içerisine konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 16.02.2010 gününde oybirliği ile karar verildi.
