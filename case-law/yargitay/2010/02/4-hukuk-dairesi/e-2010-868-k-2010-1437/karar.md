@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/868 E. , 2010/1437 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 22/08/2008 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın zamanaşımı nedeniyle reddine dair verilen 10/11/2009 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre davacının, davalılardan ... ile ... ... AŞ'ne yönelik temyiz itirazları reddedilmelidir.
+2-Davacının diğer davalı ... Uluslararası Ticaret Ltd Ş'ne yönelik temyiz itirazına gelince; dava, trafik kazası nedeniyle yaralanmadan dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istem zamanaşımı nedeniyle reddedilmiş; karar, davacı tarafından temyiz olunmuştur.
+Hukuk Usulü Muhakemeleri Yasası'nın 75/1. maddesi gereğince yargıç, taraflardan birinin söylemediği şeyi veya iddia nedenlerini ve Borçlar Yasası'nın 140. maddesi gereğince de ileri sürülmediği takdirde zamanaşımını kendiliğinden gözetemez.
+Yerel mahkemece açıklanan yasal düzenlemeler gözetilerek, yöntemine uygun biçimde zamanaşımı savunmasında bulunmayan davalılardan ... Uluslararası Ticaret Ltd Ş hakkındaki istem yönünden işin esası incelenip sonucuna göre bir karar verilmesi gerekirken, yerinde olmayan yazılı gerekçeyle, tüm davalılar yönünden zamanaşımı nedeniyle istemin reddedilmiş olması olması usul ve yasaya uygun düşmediğinden, kararın adı geçen davalı aleyhine bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle davalılardan ... Uluslararası Ticaret Ltd Ş yönünden BOZULMASINA; davacının diğer davalılar ... ile ... ... AŞ'ne yönelik temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 16/02/2010 gününde oybirliğiyle karar verildi.
