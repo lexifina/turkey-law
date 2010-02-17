@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/798 E. , 2010/898 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı Malatya 2. Asliye Hukuk Hakimliğince (Tüketici Mahkemesi sıfatıyla) verilen 11.09.2009 gün ve 208/432-2009/386 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyada bulunan 29.08.2007 tarihli daire satış vaadi ve inşaat yapım sözleşmesi davacı ile ... İnşaat adına ... tarafından imzalanmıştır. Sözleşme daire satımına ilişkin olup, dairenin nitelikleri sözleşmede belirlendiğinden, taraflar arasındaki sözleşme nitelikli daire satımına ilişkin olup, karar da tüketici Mahkemesi sıfatı ile verildiğinden, dosyanın temyiz incelemesini yapma görevi Dairemize ait olmayıp, Yargıtay Yüksek 13.Hukuk Dairesine ait olduğundan, dosyanın anılan Yüksek Daireye gönderilmesi gerekmiştir. SONUÇ: Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yargıtay Yüksek 13.Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 17.02.2010 gününde oybirliğiyle karar verildi.
