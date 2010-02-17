@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/867 E. , 2010/895 K.
+
+"İçtihat Metni"Davacı ... Tic. Turizm San. ve Tic. A.Ş. ile davalı ... arasındaki davadan dolayı Mersin 2. Asliye Ticaret Mahkemesince verilen 29.01.2009 gün ve 2007/433-2009/18 sayılı hükmü onayan Dairemizin 07.12.2009 gün ve 2009/3478-2009/6569 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 7.740,00 TL’nin tahsili talep edilmiş, 5.843,00 TL’ye hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2009 tarihinden itibaren miktar ve değeri 8.510,00 TL’den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde ödediği karar düzeltme peşin harcının karar düzeltme isteyen davalıya geri verilmesine, 17.02.2010 gününde oybirliğiyle karar verildi.
