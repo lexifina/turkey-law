@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/13172 E. , 2010/1184 K.
+
+"İçtihat Metni"
+Yaralama suçundan sanıklar Mahmut ... ve arkadaşlarının yargılanmaları sırasında; Hakkari Ağır Ceza Mahkemesiyle, Hakkari Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hakkari de tek Ağır Ceza Mahkemesi bulunduğundan; Hakkari Asliye Ceza Mahkemesinin görevsizlik kararına itirazen inceleyip kaldıran Hakkari Ağır Ceza Mahkemesi kararı zımni görevsizlik niteliğinde görülmekle Hakkari Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hakkari Ağır Ceza Mahkemesinin 15.08.2008 gün ve 2008/123 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.02.2010 tarihinde oybirliğiyle karar verildi.
