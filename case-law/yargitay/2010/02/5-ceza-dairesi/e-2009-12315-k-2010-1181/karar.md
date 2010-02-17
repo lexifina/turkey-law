@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/12315 E. , 2010/1181 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık, yaralama, hakaret, tehdit ve ateş etmek suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Adana 1. Ağır Ceza Mahkemesiyle, Adana 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, delilleri takdir ve suç niteliğini belirleme görevinin üst dereceli mahkemeye ait bulunmasına ve Adana 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 1. Ağır Ceza Mahkemesinin 29.04.2009 gün ve 2009/223 E. 2009/200 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.02.2010 tarihinde oybirliğiyle karar verildi.
