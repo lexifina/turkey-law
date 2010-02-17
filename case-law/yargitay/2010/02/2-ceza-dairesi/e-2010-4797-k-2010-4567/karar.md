@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2010/4797 E. , 2010/4567 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hakaret
+HÜKÜM : MAHKUMİYET,Iskat
+
+Dosya incelenerek gereği düşünüldü;
+YKeşan Sulh Ceza Mahkemesinin 05.07.2006 gün, 2004/538, 2006/364 sayılı kararı ile hakaret suçundan 765 sayılı Yasanın 482/3.maddesi uyarınca 1 ... hapis cezası ile cezalandırılmasına ve aynı yasanın 485/2.maddesi uyarınca cezasının ıskatına karar verilen sanığın, 24.07.2006 tarihli temyiz istemi üzerine Dairemizin, 23.06.2009 gün 2008/30455, 2009/30213 sayılı bozma ilamına karşı Yargıtay C.Başsavcılığınca, şikayetçi olduğunu belirten suçtan zarar görene davaya katılmak isteyip istemediğinin sorulmaması nedeniyle hükmü temyize yetkisi bulunduğu gerekçesiyle itiraz yasa yoluna başvurulduğu ve Yargıtay Ceza Genel Kurulunun 20.10.2009 gün, 2009/2-172, 2009/241 sayılı kararı ile itirazın kabulüne, 23.06.2009 günlü dairemiz kararının kaldırılmasına karar verilip, Keşan Sulh Ceza Mahkemesinin 05.07.2006 gün 538-364 sayılı kararının müşteki Azize Nazlıgül'e tebliğ edilmesinin sağlanması için dosya dairemize gönderilmekle yapılan incelemede;
+22.06.2005 günlü oturumda sanıktan şikayetçi olduğunu belirten, 08.07.2005 günlü oturumda da bu ifadesini tekrar eden yakınana, 5271 sayılı Yasanın 238/2.maddesine aykırı olarak davaya katılmak isteyip istemediğinin sorulmaması ve hükümde yasa yolu mercii ve başvuru şekline yer verilmemesi nedeniyle, hükmün, başvurulacak yasa yolu, süresi, başvuru mercii ile başvuru şeklini açıkça belirten meşruhat ile yakınana tebliğ edilmesi, temyiz edip etmeyeceğinin belirlenmesi, ibraz ettiği takdirde temyiz dilekçesi de eklenerek dosyanın temyiz incelemesi yapılmak üzere iadesi için mahkemesine gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 17.02.2010 gününde oybirliğiyle karar verildi.
