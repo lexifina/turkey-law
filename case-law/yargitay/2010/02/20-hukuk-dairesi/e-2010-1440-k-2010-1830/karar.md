@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/1440 E. , 2010/1830 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Hükmüne uyulan Yargıtay 20 Hukuk Dairesinin 14.09.2005 gün 4684-10324 sayılı bozma kararında özetle: Çekişmeli Hatipli Tarakçıoğlu Mahallesi 269 ada 6 ve 270 ada 3 sayılı parseller hakkında açılan davanın reddine karar verilmişse de önceki bozma kararı gereklerine uyulmadığı, kesinleşen tahdit uygulamasının hükme yeterli olmadığı, 62 ve 63 orman sınır noktalarından geçen hat, tutanaklarda düz olarak tarif edilmediği halde pafta ile irtibatlandırılmadan düz çizildiği, bu nedenle yeniden uygulama yapılması" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kısmen kabulüne ve dava konusu 269 ada 6 ve 270 ada 3 parseller (A) ile işaretli sırasıyla 522 m2 ve 1722 m2 yüzölçümündeki bölümlerinin orman niteliği ile Hazine, (B) ile işaretli sırasıyla 948 m2 ve 2004 m2 bölümlerinin tespit gibi davalı adına tapuya tesciline karar verilmiş, hüküm Orman Yönetimi ve Hazine tarafından çekişmeli taşınmazların (B) bölümlerine yönelik temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1978 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, mahkemece uyulan bozma kararı gereğince ve uzman orman bilirkişi kurulu tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların (B) ile gösterilen bölümlerinin orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 17/02/2010 gününde oybirliği ile karar verildi.
