@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/15782 E. , 2010/1415 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Beraat
+
+Kovuşturmanın her aşamasında müdahale yoluyla kamu davasına katılma hakkı bulunan şikayetçi idareye duruşma günü usulen bildirilip, davaya katılma olanağı sağlanmadan yazılı şekilde hüküm kurulması suretiyle 5271 sayılı CMK.nın 234/1-b maddesine aykırı davranılması,
+Yasaya aykırı, şikayetçi T.C. Başbakanlık Gümrük Müsteşarlığı Habur Gümrük ve Muhafaza Başmüdürlüğü temsilcisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 17.02.2010 gününde oybirliğiyle karar verildi.
