@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/14019 E. , 2010/1228 K.
+
+"İçtihat Metni"
+Hürriyeti tahdit suçundan sanık ..., ..., ... haklarında yapılan yargılama sonunda, Çorum Ağır Ceza Mahkemesi ile Osmancık Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi, yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa yükletilen suçun niteliğine, iddianamede olayın anlatılış biçimine, dosya içeriğine, her iki mahkeme arasındaki görev uyuşmazlığı daha önce Dairemizin 16.11.2006 gün ve 2006/10113 Esas ve 2006/9160 sayılı Kararı ile Osmancık Asliye Ceza Mahkemesinin görevsizlik kararı kaldırılarak çözülmüş olup, bu merci tayini kararı kesin olduğu cihetle uyulmasının zorunlu bulunmasına ve Çorum Ağır Ceza Mahkemesinin gerekçesine göre, yerinde görülmeyen Osmancık Asliye Ceza Mahkemesinin 18.04.2007 gün ve 2006/427 E. 2007/97 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE,17.02.2010 tarihinde oybirliğiyle karar verildi.
