@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/13384 E. , 2010/1169 K.
+
+"İçtihat Metni"
+Yaralama suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Antalya 1. Ağır Ceza Mahkemesiyle, Antalya 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 14. Asliye Ceza Mahkemesinin 09.03.2009 gün ve 2009/85 E. 2009/151 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.02.2010 tarihinde oybirliğiyle karar verildi.
