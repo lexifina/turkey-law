@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/12297 E. , 2010/1175 K.
+
+"İçtihat Metni"
+Yaralama, mala zarar verme suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ünye Ağır Ceza Mahkemesiyle, Ünye Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, Ünye'de tek Ağır Ceza Mahkemesi bulunduğundan; Ünye Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Ünye Ağır Ceza Mahkemesi kararının zımni görevsizlik niteliğinde olmasına ve Ünye Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ünye Ağır Ceza Mahkemesinin 14.04.2009 gün ve 2009/203 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.02.2010 tarihinde oybirliğiyle karar verildi.
