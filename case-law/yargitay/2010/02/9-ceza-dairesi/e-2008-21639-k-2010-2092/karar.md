@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2008/21639 E. , 2010/2092 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanuna göre tazminat talebi
+
+Dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 07.03.2000 gün ve 2000/44-48 Ek sayılı kararı da nazara alınarak; tazminat istemine ilişkin dava beraat kararının kesinleştiği tarihten uzunca bir süre sonra açılmıştır. Davacının bu süre içinde hakkındaki hükmün kesinleştiğini bilmediğinden söz etmek yaşamın olağan akışına uygun bulunmamakla olup, davanın 466 sayılı Kanunun 2. maddesinde öngörülen süre içinde açıldığının kabulünün mümkün olmayacağı gözetilmeden yazılı şekilde tazminata hükmedilmesi,
+Kanuna aykırı, davalı Hazine vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA, 17.02.2010 tarihinde oybirliği ile karar verildi.
