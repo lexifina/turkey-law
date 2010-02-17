@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/13896 E. , 2010/1168 K.
+
+"İçtihat Metni"
+Yaralama suçundan sanık ...'in yargılanması sırasında; Eskişehir 4. Asliye Ceza Mahkemesiyle, Eskişehir Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Eskişehir'de tek Ağır Ceza Mahkemesi bulunduğundan; Eskişehir Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Eskişehir Ağır Ceza Mahkemesi kararı zımni görevsizlik niteliğinde olup, Eskişehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 4. Asliye Ceza Mahkemesinin 19.01.2009 gün ve 2006/659 E. 2009/16 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.02.2010 tarihinde oybirliğiyle karar verildi.
