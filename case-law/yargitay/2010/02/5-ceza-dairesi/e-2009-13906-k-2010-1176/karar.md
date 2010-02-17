@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/13906 E. , 2010/1176 K.
+
+"İçtihat Metni"
+Müessir fiil, silahla tehdit, hakaret, kavgada silah boşaltmak suçlarından sanıklar ... ve ...'in yargılanmaları sırasında; Karacasu Asliye Ceza Mahkemesiyle, Nazilli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, Nazilli'de tek Ağır Ceza Mahkemesi bulunduğundan; Karacasu Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Nazilli Ağır Ceza Mahkemesi kararı zımni görevsizlik niteliğinde olup, Karacasu Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nazilli Ağır Ceza Mahkemesinin 02.05.2007 gün ve 2007/461 Değişik İş E. 2007/446 Değişik İş K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17.02.2010 tarihinde oybirliğiyle karar verildi.
