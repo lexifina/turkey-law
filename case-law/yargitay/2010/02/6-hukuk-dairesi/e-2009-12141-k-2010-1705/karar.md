@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/12141 E. , 2010/1705 K.
+
+"İçtihat Metni"MAHKEMESİ :... İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu aleyhine tahliye istemli olarak kira alacağının tahsili amacıyla başlatılan icra takibine borçlunun itirazı üzerine, davacı alacaklı icra mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunmuş, mahkemece istemin kabulüne karar verilmiş karar davalı borçlu vekili tarafınan temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere kararın dayandığı gerekçelere göre davalının alacağa ilişkin temyiz itirazları yerinde değildir.
+2-Tahliyeye ilişkin temyiz itirazlarına gelince;
+Davada dayanılan ve karara esas alınan ... 5.İcra Müdürlüğü'nün 2009/3086 esas numaralı icra dosyasında ödeme emri borçluya 6.4.2009 tarihinde tebliğ edilmiş, iş bu dava 4.5.2009 tarihinde açılmıştır. Davacı takip talebinde 31.12.2007 başlangıç tarihli ve bir yıl süreli kira sözleşmesine dayanmış, borçlu itirazında sözleşme süresine karşı koymamıştır. Bu durumda 1 yıl ve daha fazla süreli kira sözleşmelerinde İİK.nun 269.maddesinin göndermesiyle uygulanması gereken B.K.'nun 260.maddesi uyarınca kiracıya kira parasının ödenmesi için 30 günlük ödeme süresi verilmesi gerekir. Borçluya gönderilen ödeme emrinde 30 günlük yasal ödeme süresi verildiğine göre verilen 30 günlük yasal ödeme süresi dolmadan 4.5.2009 tarihinde açılan tahliye davasının reddine karar vermek gerekirken yazılı gerekçeyle davanın kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda 1.bentte yazılı nedenle davalının alacağa ilişkin temyiz itirazlarının reddine alacağa ilişkin karar kısmının ONANMASINA, 2.bentte yazılı nedenle davalının tahliyeye ilişkin temyiz itirazlarının kabulü ile kararın tahliyeye yönelik olarak BOZULMASINA ve onanan kısım için aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 18.2.2010 tarihinde oybirliğiyle karar verildi.
