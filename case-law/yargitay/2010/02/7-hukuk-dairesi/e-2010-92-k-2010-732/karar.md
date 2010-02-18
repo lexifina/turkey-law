@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/92 E. , 2010/732 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı ... Genel Müdürlüğü tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava niteliği ve içeriği itibariyle fen ve ormancı bilirkişiler ... ve ... tarafından düzenlenen 27.11.2008 tarihli haritada (A) harfi ile gösterilen taşınmaz üzerinde bulunan muhdesatların aidiyetinin tespiti istemine ilişkindir.
+Davalı hazine adına orman dışına çıkarılan davalı ... tarafından kamulaştırmaya konu olduğu belirlenen taşınmaz üzerinde bulunan muhtesatların davacı ... tarafından meydana getirildiği, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı ... Genel Müdürlüğünün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, ... Genel Müdürlüğü harçtan muaf olduğundan harç alınmasına yer olmadığına, 18.02.2010 gününde oybirliği ile karar verildi.
