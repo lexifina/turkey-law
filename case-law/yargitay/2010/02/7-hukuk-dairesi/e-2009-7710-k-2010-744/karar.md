@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2009/7710 E. , 2010/744 K.
+
+"İçtihat Metni" Davalılar ..., ..., ..., ..., ..., ..., ..., ..., ..., ... mirasçıları ..., ..., ..., ..., ..., ... ile karardan sonra ölen ... mirasçıları ..., ... ..., ..., ...’a mahkeme hükmünün 7201 sayılı Tebligat Yasası ve Tüzüğü’ne uygun şekilde tebliği, temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.02.2010 gününde oybirliğiyle karar verildi.
