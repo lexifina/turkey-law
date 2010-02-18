@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/1664 E. , 2010/1971 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali tescil ve elatmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Davacı ... Yönetimi, 05.06.2006 tarihli dilekçesiyle tapuda davalılar adına kayıtlı olan ... köyü 1357 sayılı parselin yörede 1981 ve 1982 yıllarında yapılan ve 07.05.1982 tarihinde ilan edilerek kesinleşen orman kadastrosu sınırları içinde bırakıldığını, taşınmazın tapu kaydının iptalini ve orman niteliğiyle Hazine adına tescilini, davalıların el atmasının önlenmesin istemiş, Mahkemece davanın KISMEN KABULÜNE, çekişmeli ... köyü 1357 sayı ıpaselin harite Mühendisi bilirkişi ... Özçelik tarafından düzenlenen aporda (A) ile gösterlien 5300 m2 taşınmazın tapu kaydının iptaline ve Hazine adına orman niteliğiyle tesciline, (B) ile gösterilen 6200 m2 bölüm tapu kaydının aynen muhafazasına, davalıların (A) ile gösterilen 5300 m2 bölüme el atmasını önlenmesine karar verilmiş, hüküm davacı ... Yönetimi tarafından (B) ile gösterilen bölüme ilişkin olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava kesinleşmiş orman kadastrosu sınırları içindeki taşınmazın tapu kaydının iptal ve tesciline, el atmanın önlenmesine ilişkindir. ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 1981-1982 yıllarında yapılan ve 07.05.1982 tarihinde ilan edilen orman kadastrosu ve 1744 Sayılı Yasa ile değişik 6831 Sayıl Yasanın 2. Madde uygulaması vardır.
+Kesinleşmiş Orman kadastrosunun uygulanmasına dayalı araştırma, incelem ve keşif sonucu düzenlenen uzman bilirkişi raporuyla çekişmeli parselin (B) ile gösterilen 6200 m2 yüzölçümündeki bölümünün kesinleşmiş orman kadastrosu sınırları dışındaki orman sayılmayan yerlerden olduğu belirlenerek bu bölüme ilişkin davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre, davacı ... Yönetimini tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 18/02/2010 günü oybirliği ile karar verildi.
