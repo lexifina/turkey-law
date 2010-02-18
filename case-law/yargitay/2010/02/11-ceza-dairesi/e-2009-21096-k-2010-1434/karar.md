@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/21096 E. , 2010/1434 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 23.10.2003 tarih ve 2003/37-208 E.K.nolu ilamın aynen infazına
+
+Hükümlü hakkında ceza uygulaması yapıldıktan sonra başkaca indirim yapılmayacağının belirtilmesi ve C.Savcısının önceki esas hakkındaki mütalaayı tekrar ettiğinin anlaşılması karşısındaki tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre hükümlünün yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı Yasa ile hükümlü lehine bir düzenleme getirilmediğinden 01.06.2005 tarihinde yürürlüğe giren 5252 sayılı Yasanın anılan yasanın 6. maddesi gereğince ağır hapis cezasının hapis cezasına ve anılan Yasanın 5 maddesi uyarınca önceki hükümde yer alan "ağır para" cezasının, adli para cezasına çevrilmesi ve 01.05.2005 tarihinde yürürlüğe giren 5335 Sayılı yasanın 22. maddesi ile değişik 5083 Sayılı Türkiye Cumhuriyeti Devletinin Para Birimi Hakkındaki Kanunun 2. maddesine eklenen 3. fıkrası gereğince de para cezalarında bir yeni Türk Lirasının küsurunun atılması suretiyle infazına karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 Sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 Sayılı Yasanın 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, hükmolunan 3 yıl 6 ay ağır hapis cezasının hapse ve sonuç 16.177.933.000 TL ağır para cezasının da 16.177 liraya indirilip, sonuç ağır para cezasının 5252 sayılı Yasanın 5. maddesi uyarınca adli para cezasına dönüştürülmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.02.2010 gününde oybirliği ile karar verildi.
