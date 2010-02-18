@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/12390 E. , 2010/1468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni Kötüye Kullanma
+HÜKÜM : 765 sayılı TCK.nun 508, 522, 72 maddeleri ile 647 sayılı Kanunun 4 ve 5 maddeleri gereğince 585,00 YTL adli para cezası, bu cezanın 5 eşit taksitte aylık 117,00 YTL taksitler halinde tahsili
+
+Suç tarihinden önce kasıtlı bir suçtan dolayı mahkumiyet hükmü bulunan sanık hakkında 5728 sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulanma olanağı bulunmadığından, toplanıp karar yerinde gösterilen delillere göre sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan,sanığın, lehe yasaların uygulanmadığına, cezanın ertelenmesi gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 18.02.2010 gününde oybirliğiyle karar verildi.
