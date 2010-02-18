@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/13168 E. , 2010/1303 K.
+
+"İçtihat Metni"
+Bakaya kalmak suçundan sanık ...’ın yapılan yargılanması sırasında; ... 1. Sulh Ceza Mahkemesi ile İzmir Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; sanık hakkında açılan kamu davası ile ilgili olarak, ... 5. Sulh Ceza Mahkemesince suça bakmanın ... Sulh Ceza Mahkemesinin yetkisine girdiği iddiasıyla yetkisizlik kararı verildiği, ... 1. Sulh Ceza Mahkemesince de suça bakma yetkisinin İzmir Sulh Ceza Mahkemesine ait bulunduğuna dair yetkisizlik kararı verilerek uyuşmazlığın çözümü için dosyanın Dairemize gönderildiği anlaşılmış ise de; İzmir Sulh Ceza Mahkemesince bir karar verilmemiş olduğu, ortada çözümü gereken yetki uyuşmazlığının henüz doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.02.2010 tarihinde oybirliğiyle karar verildi.
