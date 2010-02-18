@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/4999 E. , 2010/745 K.
+
+"İçtihat Metni"Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşılmakla dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+İstek Yargılamanın iadesine ilişkin bulunmaktadır.
+Mahkemece davacı tarafın teminat yatırılmadığı gerekçesiyle esasa girilmeden red kararı verildiği, bu nedenle yargılamanın yenilenmesi talebinin değil dava dilekçesinin reddine karar verilmesi gerekirken yargılamanın yenilenmesi davasının reddi yönünde karar verilmesi usul ve yasaya aykırı ise de bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasının 1.bendinin hüküm yerinden çıkarılarak yerine 1.bent olarak “dava dilekçesinin reddine” sözlerinin yazılmasına hükmün düzeltilen bu şekli ile ONANMASINA, hüküm düzeltilerek onandığından harç alınmasına yer olmadığına, peşin alınan 13,10 TL harcın istek halinde davacı ...'e iadesine, 18.02.2010 gününde oybirliği ile karar verildi.
