@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2009/19432 E. , 2010/1974 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil ile elatmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 23.12.2008 gün ve 2008/15476-18292 sayılı bozma kararında özetle; “Çekişmeli ... İlçesi Kamburdere mevkii 199 sayılı parselin tapu maliki Hasan Şenyüz’ün dava açılmadan önce 04.06.2000 tarihinde öldüğünün dosya arısnda bulunan mirasçılık belgesinden anlaşıldığı, 04.05.1978 gün ve 4/5 sayılı İ.B.K uyarınca ölü kişi aleyhine dava açılmasının hukuki olanak bulunmadığı, davanın taraflarının da ıslah ile değiştirilemeyeceği, dava ehliyetinin dava şartlarından olduğu, mahkemece re sen gözetileceği, hal böyle olunca davanın pasif Husumet ehliyeti yokluğundan reddine karar verilmesi” gereğine değinilmiştir. Mahkemece bozma kararına uyulduktan sonra davanın dava ehliyeti yokluğundan REDDİNE karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosunda orman sınırları içinde bırakılmış olan taşınmazın tapu kaydının iptali ve orman niteliğiyle tescili, el atmanın önlenmesine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 3116 Sayılı Yasaya göre 1945 yılında yapılıp kesinleşen orman kadastrosu mevcuttur. Daha sonra 1982 yılında yapılıp ilan edilen ancak itirazlar incelenmediği için kesinleşmeyen aplikasyon ve 1744 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2. madde uygulaması, 1988 yılında başlanıp 1990 yılında tamamlanıp, 22.02.1991 ila 29.08.1991 tarihlerinde ilan edilerek dava tarihinden önce kesinleşmiş olan aplikasyon sınırlaması yapılmamış ormanların kadastrosu ve 2/B uygulaması vardır.
+2009/19432 - 2010/1974
+... birliğinde 1957 yılında yapılan genel kadastroda, 199 parsel sayılı 47000 m2 yüzölçümündeki taşınmaz Eylül 1953 tarih ve 23 sıra numaralı tapu kaydının tedavülleri ve 253 yazım numaralı vergi kaydı uygulanarak zeytinlik niteliğiyle Ömer ve Recep Karadeniz adlarına tesbiti kesinleşerek tapuya kayıt edilmiş, ifrazen çekişmeli 3976 sayılı parsel oluşmuş ve satış ile Hasan Şenyüz’e geçmiştir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 18/02/2010 günü oybirliği ile karar verildi.
