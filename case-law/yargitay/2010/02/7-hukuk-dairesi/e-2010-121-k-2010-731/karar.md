@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/121 E. , 2010/731 K.
+
+"İçtihat Metni" Mahkemece, Dairemizin 16.9.2009 gün ve 2009/1265-2009/3578 E-K sayılı iade kararı tam olarak yerine getirilmemiştir.
+101 ada 3 parsel sayılı taşınmazın kadastro tespit tutanağının askı ilanlarını gösterir şekilde tutanak aslı ile varsa dayanağı belgelerin kesinleşmiş ise tapu kayıtlarının Tapu Sicil Müdürlüğünden, dava konusu ise dava dosyasının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.02.2010 gününde oybirliği ile karar verildi.
