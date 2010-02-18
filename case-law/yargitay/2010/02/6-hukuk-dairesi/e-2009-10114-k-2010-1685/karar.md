@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/10114 E. , 2010/1685 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava üç adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HMUK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; Dava konusu edilen ... ve ... parsel sayılı taşınmazların paydaşlarından miras bırakan ... mirasçılarından ... dosyadaki nüfus kaydına göre karar tarihinden önce 16.11.2007 tarihinde vefat etmiş olup, nüfus kaydına göre üç mirasçısı bulunmaktadır. Mahkemece adı geçen kişinin mirasçılık belgesinin ilgilisinden temini ile mirasçılarının usulüne uygun olarak davaya dahil edilerek taraf teşkilinin sağlanması, ondan sonra yargılamaya devam edilerek işin esası ile ilgili bir karar verilmesi gerekirken bu husus üzerinde durulmadan karar verilmesi doğru olmadığı gibi, davalılardan ...’e dava dilekçesi ilanen tebliğ edilmiş olmasına rağmen divanhane askı ilan tutanaklarının tutulmamış olması da doğru değildir.
+Hüküm bu nedenlerle bozulmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle HMUK.nun 428 maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 18.2.2010 tarihinde oybirliğiyle karar verildi.
