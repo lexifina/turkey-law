@@ -1,0 +1,27 @@
+10. Hukuk Dairesi 2008/20274 E. , 2010/2014 K.
+
+"İçtihat Metni"......
+Davacı, 10.06.1985 tarihinden 20.11.1985 tarihine kadar hizmet akdi ile çalışmış olduğunun tesbitine karar verilmesini istemiştir.
+
+Mahkeme, ilâmında belirtildiği şekilde isteğin hak düşürücü süre geçtiğinden reddine karar vermiştir.
+
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesi uyarınca davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesidir. Anılan Kanunun 6. maddesinde ifade edildiği üzere, “sigortalı olmak hak ve yükümünden kaçınılamaz ve vazgeçilemez.” Anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin davalar, kamu düzenine ilişkin olduğundan, özel bir duyarlılık ve özenle yürütülmesi zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde re’sen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır. Ancak, 79/10. madde hükmüne göre; Kuruma bildirilmeyen hizmetlerin sigortalı hizmet olarak değerlendirilmesine ilişkin davanın, tespiti istenen hizmetin geçtiği yılın sonundan başlayarak 5 yıl içinde açılması gerekir. Bu yönde, anılan madde hükmünde yer alan hak düşürücü süre; yönetmelikle tespit edilen belgeleri işveren tarafından verilmeyen veya çalışmaları Kurumca tespit edilemeyen sigortalılar için geçerlidir.Bir başka anlatımla; sigortalıya ilişkin olarak işe giriş bildirgesi, dönem bordrosu gibi yönetmelikte belirtilen belgelerin Kuruma verilmesi yada çalışmaların Kurumca tespit edilmesi halinde; Kurumca öğrenilen ve sonrasında kesintisiz biçimde devam eden
+./...
+-2-
+
+çalışmalar bakımından hak düşürücü sürenin geçtiğinden söz edilemez.Ne var ki; sigortalının Kuruma bildiriminin işe giriş tarihinden sonra yapılması, bir başka ifade ile sigortalının hizmet süresinin başlangıçtaki bir bölümünün Kuruma bildirilmeyerek sonrasının bildirilmesi ve Kuruma bildirimin yapıldığı tarihten önceki çalışmaların, bildirgelerin verildiği tarihide kapsar biçimde kesintisiz devam etmiş olması halinde, Kuruma bildirilmeyen çalışma süresi yönünden hak düşürücü sürenin hesaplanmasında; bildirim dışı tutulan sürenin sonu değil, kesintisiz olarak geçen çalışmaların sona erdiği yılın sonu başlangıç alınmalıdır.
+
+Bu yasal düzenlemeler çerçevesinde eldeki davada; öncelikle, dava konusu dönemde davacının kesintisiz olarak çalıştığını iddia ettiği işyerinin belirlenecek olan işverenlerine husumet yöneltmesi için davacıya süre verilmeli, sonra, açılan davalar eldeki davayla birleştirilerek devam edilecek yargılamada; Davacının 02.07.1985 tarihli Sigorta sicil kartının varlığı nedeniyle, bu kartın düzenlenmesinde esas alınan dayanak belgeler ile davacının çalışmaları ile ilgili tüm belgeler davalı Kurumdan sorularak Kurum kayıtlarına geçen işe giriş bildirgesi veya kayıtlara geçen bildirimi var ise hak düşürücü süre bulunmadığından; puantaj kayıtları ve ücret tediye bordroları, dava konusu dönemde davacı çalışmalarını Kuruma bildiren işverenden getirtilmeli, iş bu belgelerden sigortalının imzasını içerenler yönünden imzanın kendisine aidiyeti sigortalı tarafından kabul edilenler ile inkar edilip de aidiyeti ehil bilirkişi incelemesiyle saptananlardan yine sigortalı tarafından hata-hile-ikrah durumu iddia ve ispat edilemeyenler bakımından, işbu yazılı belgelerin aksi eşdeğerde delillerle kanıtlanması için davacıya delilleri sorulmalı, dava konusu dönemde işyeri devri yada işverenler arasında organik bağ bulunması, başka bir deyişle kesintisiz çalışma söz konusu olması durumunda ilk işe giriş bildirgesi verilmesinden önceki davacı çalışmaları yönünden hakdüşürücü sürenin çalışmanın sona erdiği tarihin yılın sonundan başlayacağı gözetilmeli, gerektiğinde, dava konusu dönemde davacı ile birlikte çalışan ve işverenlerin bordrolarında kayıtlı kişiler ile, aynı yörede komşu veya benzeri işleri yapan başka işverenler ve bu işverenlerin çalıştırdığı bordrolara geçmiş kişiler saptanarak bilgi ve görgülerine başvurulmalı, bunun dışında sigortalının kayıtlarda gözükmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği ya da bildirim dışı kaldığı hususu gereğince araştırılmalı, işyerinde tespiti istenen dönemde Kurum müfettişlerince inceleme yapılıp yapılmadığı sorulmalı, inceleme yapılmışsa belgeler getirtilmeli yargılama sürecinde dinlenen tanık anlatımlarının değerlendirilmesinde, iş yerinin kapsamı, kapasitesi ve niteliği nazara alınmalı, böylece bu konuda gerekli tüm soruşturma yapılarak uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip; deliller hep birlikte değerlendirilip takdir edilerek varılacak sonuç uyarınca bir karar verilmelidir.
+
+../...
+-3-
+
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın eksik inceleme sonucu yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+
+O hâlde, davacı avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 18/02/2010 gününde oybirliğiyle karar verildi.
+
+.....
