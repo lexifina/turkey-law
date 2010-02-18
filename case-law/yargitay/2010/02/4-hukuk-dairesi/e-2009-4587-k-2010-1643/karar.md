@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2009/4587 E. , 2010/1643 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ...'nı temsilen.... tarafından, davalı ... ve diğerleri aleyhine 05/02/2003 gününde verilen dilekçe ile 2330 sayılı yasa gereği ödenen bedelin rücuen tahsilinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 23/10/2007 günlü kararın Yargıtay’ca incelenmesi davalı ... ve ... tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava dosyasına ekli "Dosya ... Formundan" hükmün davacı tarafından da temyiz edildiği anlaşılmakta ise de dosya içerisinde davacı tarafın temyiz dilekçesine rastlanılamamıştır. Ayrıca mahkeme kararının da davacı temsilcisi sıfatıyla ...'da bulunan ...'e Tebligat Kanunu 21. maddesine göre tebliğ edildiği görülmektedir. Davanın ...'da açıldığı ve davacı idarenin orada bulunan görevlilerce temsil edildiği gözetilerek, eski temsilci yerine orada bulunan ve kurumu temsil eden yeni temsilciye kararın usulünce tebliği yapılmalıdır. Gerek karar tebliğindeki eksikliğin giderilmesi gerek davacının varsa temyiz dilekçesinin gönderilmesi için dosyanın yerel mahkemesine çevrilmesine 18/02/2010 gününde oybirliğiyle karar verildi.
