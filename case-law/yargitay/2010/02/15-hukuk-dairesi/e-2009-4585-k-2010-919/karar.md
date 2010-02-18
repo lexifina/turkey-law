@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2009/4585 E. , 2010/919 K.
+
+"İçtihat Metni"Davacı ... Servisleri Tic. A.Ş. ile davalı ...-Türk Ambalaj San. A.Ş. arasındaki davadan dolayı Kadıköy 1. Asliye Ticaret Mahkemesince verilen 13.04.2006 gün ve 2003/979-2006/243 sayılı hükmü bozan Dairemizin 23.01.2009 gün ve 2008/5467-2009/305 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyaya ibraz edilen Kadıköy 1. Asliye Ticaret Mahkemesi’nin 2008/733 Esas 2009/248 Karar sayılı ilâmına göre davalının 16.04.2009 tarih itibariyle iflasın açılmasına karar verildiği anlaşıldığından, Dairemizin 23.01.2009 gün 2008/5467 Esas 2009/305 Karar sayılı ilâmının iflas idaresine tebliğ ettirilerek karar düzeltme süresinin geçmesi beklendikten ve talepte bulunulması halinde gerekli işlemler tamamlandıktan sonra Dairemize iadesi için mahalline GERİ ÇEVRİLMESİNE, 18.02.2010 gününde oybirliğiyle karar verildi.
