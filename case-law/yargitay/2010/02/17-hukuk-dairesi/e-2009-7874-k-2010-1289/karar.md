@@ -1,0 +1,11 @@
+(Kapatılan)17. Hukuk Dairesi 2009/7874 E. , 2010/1289 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün, süresi dışında davalı ... vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 1747 YTL hasar bedelinin sigortalıya ödendiğini, davalı tarafın olayda %100 oranında kusurlu bulunduğunu belirterek 1747 YTL’nın ödeme tarihinden işleyecek avans faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
+Davalılar oturumlara katılmadıkları gibi davaya yazılı olarakta cevap vermemişlerdir.
+Mahkemece davanın kabulü ile 1747 YTL tazminatın ödeme tarihinden işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmiş; hükmün davalı ... tarafından temyizi üzerine mahkemece 2.6.2009 tarihli ek karar ile temyiz isteminin (dilekçesinin) süre yönünden reddine karar verilmiş; temyiz isteminin süre yönünden reddine ilişkin ek kararı davalı ... tarafından temyiz edilmiştir.
+Yerel Mahkemenin 19.2.2009 gün 2008/89-2009/124 sayılı hükmü davalı ...’e 27.4.2009 tarihinde tebliğ edilmiş, temyiz dilekçesi HUMK’nun 437.maddesinde öngörülen 8 günlük yasal süre geçirildikten sonra 7.5.2009 tarihinde temyiz defterine kaydedilmiş; ve 8.5.2009 tarihinde temyiz harcı yatırılmıştır. Mahkemece, bu nedenle 2.6.2009 günlü ek karar ile davalının temyiz isteminin süre yönünden reddine karar verilmiş, mahkemenin temyiz talebinin reddine ilişkin ek kararı davalı ...’e 9.6.2009 tarihinde tebliğ edilmiştir. Davalı temyiz talebinin reddine ilişkin ek kararı 17.6.2009 tarihinde harcını yatırarak temyiz etmiştir. Mahkemece verilen temyiz talebinin reddine ilişkin hükmün HUMK’nun 432/son ve 434/son maddeleri gereğince temyiz süresi yasal olarak 7 gündür. Süresinden sonra yapılan temyiz isteminin reddi gerekir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı ...’ün süre yönünden temyiz dilekçesinin REDDİNE, peşin alınan harcın istek halinde temyiz eden davalı ...'e geri verilmesine 18.2.2010 tarihinde oybirliğiyle karar verildi.
