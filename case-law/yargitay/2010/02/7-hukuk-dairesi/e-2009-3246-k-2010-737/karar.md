@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2009/3246 E. , 2010/737 K.
+
+"İçtihat Metni" Bakırköy 3.Ağır Ceza Mahkemesinin 2003/100-2004/376 E.K sayılı dava dosyasının 11.Ceza Dairesinin 30.04.2009 tarihinde 2008/20234 Esas, 2009/4205 Karar sayısı ile karara bağlandığı anlaşıldığından anılan bu dosyanın temin edilerek dosya içine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.02.2010 gününde oybirliği ile karar verildi.
