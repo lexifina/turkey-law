@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/6757 E. , 2010/723 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalılar ..., ..., ..., ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava niteliği ve içeriği itibariyle 109 ve 247 parsel sayılı taşınmazlar üzerinde bulunan muhdesatların aidiyetinin tespitine ilişkindir.
+Tapuda kayıtlı taraflar arasında ortaklığın giderilmesi davasına konu olduğu belirlenen 109 ve 247 parsel sayılı taşınmazlar üzerinde bulunan muhtesatların davacı ... tarafından meydana getirildiği, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalılar ... ve arkadaşlarının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan 82,80 TL ilam harcının mahsubu ile geriye kalan 339,88 TL harcın temyiz eden davalılardan alınmasına, 18.2.2010 gününde oybirliği ile karar verildi.
