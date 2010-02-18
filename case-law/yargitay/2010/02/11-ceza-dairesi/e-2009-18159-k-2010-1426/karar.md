@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/18159 E. , 2010/1426 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : PTT banka veya kamu kurumlarını kul.dolandırıcılık
+HÜKÜM : Lehe olduğu değerlendirilerek 765 sayılı TCK.nın 504/3, 80, 522/1, 647/5 md.uyarınca 2 yıl 8 ay 20 gün hapis, 5910 YTL adli para cezası ile cezalandırılmasına, para cezasının taksitlendirilmesine
+
+Sanığın, şikayetçi ...’ın kızına ait ek kredi kartını kullanarak internet üzerinden sipariş verip ürünleri teslim almak suretiyle dolandırıcılık yaptığının iddia ve kabul edilmesine karşın; sanığın aşamalarda şikayetçinin kızına ait kredi kartını kullanarak internet üzerinden alışveriş yapmadığını ve herhangi bir ürün teslim almadığını savunması, şikayetçinin de kızına ait ek kredi kartının kullanılması sebebiyle banka tarafından aranıldığını, internet üzerinden yapılan alışverişe onay verip vermediğinin sorulduğunu, kendisinin de onay vermeyip kartı iptal ettirdiğini, internet üzerinden yapılan alışverişlerin ekstresinden düştüğünü beyan etmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması bakımından; öncelikle internet yoluyla satılan ürünlerin teslim edilip edilmediği, edildi ise kime teslim edildiği, gerektiğinde teslim belgesindeki imzanın sanığa ait olup olmadığı araştırılıp sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırmayla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 18.02.2010 gününde oybirliğiyle karar verildi.
