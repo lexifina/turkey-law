@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/23615 E. , 2010/1439 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet Nedeniyle Güveni Kötüye Kullanma
+HÜKÜM : 5237 sayılı TCK.nun 155/2, 52/2, 43/1, 62 ve 647 sayılı Yasanın 6.maddesi gereğince erteli 1 yıl 10 gün hapis ve 104 YTL adli para cezası
+
+5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 311. maddesi hükmüne göre, eski hale getirme istemiyle birlikte temyiz talebinde de bulunulması halinde, inceleme merciinin Yargıtay’ın ilgili dairesi olduğundan, hukuki dayanaktan yoksun olan Mahkemenin 08.01.2009 gün ve 6/114 sayılı eski hale getirme talebinin kabulü kararı kaldırılıp, 7201 sayılı Tebligat Yasasının 11 ve 17. maddeleri uyarınca vekille takip edilen davalarda tebligatın vekile ya da işyerinde bulunmadığı takdirde aynı yerdeki daimi memur veya müstahdemlerinden birine yapılması gerektiğinden, yoklukta verilen hükmün, sanık müdafii Av. ...’ın çalıştığı işyerinde daimi memur veya müstahdemlerinden birisi olmayan Av. ....’e tebliği işlemi geçersiz, sanık müdafiileri Av... ve Av...’ın eski hale getirme talebi ile 18.12.2008 havale tarihli temyiz başvurusunun süresinde olduğu kabul edilerek yapılan incelemede gereği görüşüldü:
+Hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231. maddesi gereğince “hükmün açıklanmasının geri bırakılması”na karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiileri Av... ve Av...’ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 18.02.2010 gününde oybirliği ile karar verildi.
