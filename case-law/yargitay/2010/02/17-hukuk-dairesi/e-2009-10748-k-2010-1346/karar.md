@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2009/10748 E. , 2010/1346 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali istemine ilişkin davada İstabul Asliye Ticaret ve 1.Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Dava, kredi kartı sözleşmesine dayalı, borcun ödenmemesi nedeniyle yapılan icra takibine vaki itirazın iptali istemine ilişkindir.
+4389 Sayılı Bankalar Yasasının 14/5-d maddesi 12.05.2001 gün ve 4672 sayılı ve daha sonra 12.12.2003 ve 5020 Sayılı Yasalarla değiştirilerek, “Bankalar ile fon ve bankaların iflas idareleri tarafından açılacak hukuk davalarına asliye ticaret mahkemesi tarafından bakılır. O yerde, birden fazla asliye ticaret mahkemesi bulunması halinde bu davalar (1) ve (2) numaralı asliye ticaret mahkemesinde görülür....” şeklini almıştır. Madde metnindeki “bankalar” ifadesi 4672 Sayılı Yasa ile eklendiğinden bankalar ile fon ve bankalarının iflas idaresi tarafından açılacak hukuk davalarının çözüm yerinin yasada belirtilen ticaret mahkemeleri olacağı kabul edilmişse de daha sonra yürürlüğe giren 19.10.2005 gün ve 5411 Sayılı Bankacılık Yasasının 142. maddesinde “Fon, Fon bankaları ve faaliyet izni kaldırılan bankaların iflas ve tasfiye idareleri tarafından açılacak hukuk davalarına asliye ticaret mahkemesinde bakılır, o yerde birden fazla asliye ticaret mahkemesi bulunması halinde, bu davalar (1) ve (2) numaralı asliye ticaret mahkemesinde görülür” hükmüne yer verilmiştir.
+5411 Sayılı Bankacılık Yasa’sı ile “4672” sayılı Yasa ile eklenen “bankalar” sözcüğü yasa metninde çıkarıldığına göre, yasa koyucunun ihtisaslaşma sağlanarak, hükümlerde doğruluk ve yargılamaya hız kazandırmak istemiş olduğu anlaşılmakla, sadece “Fon, Fon bankaları ve faaliyet izni kaldırılan bankaların iflas ve tasfiye idareleri tarafından açılacak hukuk davalarına birden çok asliye ticaret mahkemesi bulunan yerlerde 1. ve 2. Asliye Ticaret Mahkemelerinin” bakacağı sonucuna ulaşılmaktadır.
+Ayrıca, 01 Mart 2006 tarihinde yürürlüğe giren 5464 Sayılı Banka Kartları ve Kredi Kartları Yasasının 44. maddesinde de “bu kanunun uygulanması ile ilgili uyuşmazlıklarda kart hamilinin tüketici olması halinde 4077 Sayılı Tüketicinin Korunması Hakkındaki Kanunun 22. ve 23. maddesi hükümlerinin uygulanacağı, kart çıkaran kuruluşlar tarafından kart hamilleri aleyhine açılacak davalarda ise, 1086 Sayılı HUMK’nun görev ve yetkiye ilişkin hükümlerinin uygulanacağı hükmüne yer verilmiştir.
+Somut olayda; davacı ... olduğundan yukarıdaki yasal anlatımlar gözetilerek davanın İstanbul Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; ...U.Y.’nın 25. ve 26. maddeleri gereğince İstanbul Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 19.02.2010 gününde oybirliğiyle karar verildi.
