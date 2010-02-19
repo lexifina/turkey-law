@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2009/4689 E. , 2010/975 K.
+
+"İçtihat Metni"Davacı ... Müh. Mak. Doğalgaz Sis. Kontrol Denetleme San. ve Tic. Ltd. Şti. ile davalılar 1-..., 2-Kütahya Valiliğili İl Milli Eğitim Müdürlüğü arasındaki davadan dolayı Kütahya 1. Asliye Hukuk Hakimliğince verilen 14.11.2007 gün ve 2007/262-2007/462 sayılı hükmü onayan Dairemizin 17.04.2009 gün ve 2008/2228-2009/2254 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442. maddesi hükmünce 200,00 TL para cezası ile bakiye 3,20 TL red harcının karar düzeltme isteyen davacıya yükletilmesine, 19.02.2010 gününde oybirliğiyle karar verildi.
