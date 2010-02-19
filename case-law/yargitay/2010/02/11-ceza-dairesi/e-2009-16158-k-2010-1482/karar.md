@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/16158 E. , 2010/1482 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık (suç vasfındaki değişiklik nedeniyle ihaleye fesat karıştırma) ve görevi ihmal
+HÜKÜM : Sanık ... e İbrahim ...hakkında 765 sayılı TCK.nun 230/1, 59, 647 sayılı Yasanın 6.maddeleri gereğince erteli 300 YTL.apc.
+Sanık ... hakkında 765 sayılı TCK.nun 366/1, 59, 647 sayılı Yasanın 4, TCK.nun 72 ve 647 sayılı Yasanın 6.maddeleri gereğince erteli 300 YTL.APC.
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen ve suç vasfındaki vaki değişiklik nedeniyle ihaleye fesat karıştırma ve görevi ihmal suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının suçların işlendiği 8.12.2000 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış sanıklar müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 19.02.2010 gününde oybirliği ile karar verildi.
