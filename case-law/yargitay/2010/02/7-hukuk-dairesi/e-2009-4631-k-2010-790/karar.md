@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2009/4631 E. , 2010/790 K.
+
+"İçtihat Metni" Taraflar arasındaki dava sonucunda mahkemece davanın kabulüne karar verilmiş olmakla, aleyhine hüküm kurulan davalı ...'e mahkeme kararının 7201 Sayılı Yasa'ya uygun olarak tebliğ edilmediği anlaşılmıştır. Davalı ...'e mahkeme kararının usulüne uygun olarak tebliğ edilmesi, temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.02.2010 gününde oybirliği ile karar verildi.
