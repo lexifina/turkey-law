@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2009/2477 E. , 2010/766 K.
+
+"İçtihat Metni" Dava ve temyize konu 106 ada 94 parsel sayılı taşınmaza ait tespit tutanağı aslı ile varsa dayanağı belgelerin Kadastro Müdürlüğünden, tutanaklar devredilmiş ise Tapu Sicil Müdürlüğünden, dava konusu ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.02.2010 günüde oybirliği ile karar verildi.
