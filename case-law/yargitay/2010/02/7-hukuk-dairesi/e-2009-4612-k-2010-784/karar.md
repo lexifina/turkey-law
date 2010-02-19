@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/4612 E. , 2010/784 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava, hasımsız açılan mirasçılık belgesi verilmesi istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, karar davada taraf olmayan ... tarafından temyiz edilmiştir. Hasımsız olarak verilen mirasçılık belgesi aksi sabit olana kadar geçerlidir. Mirasçı olduğunu ileri süren kişi, her zaman mirasçılık belgesinin iptali istemi ile dava açabilir.
+Somut olayda temyiz talebinde bulunan tarafın her zaman mirasçılık belgesinin iptali davası açabileceği kuşkusuzdur. Hal böyle olunca temyiz eden ...'in iş bu temyiz talebinde hukuki yararının bulunmadığının kabulü gerekir. Bu nedenlerle temyiz eden ...'in temyiz inceleme isteğinin REDDİNE, peşin alınan 82,80 TL temyiz harcının temyiz eden ...'e iadesine, 19.02.2010 gününde oybirliği ile karar verildi.
