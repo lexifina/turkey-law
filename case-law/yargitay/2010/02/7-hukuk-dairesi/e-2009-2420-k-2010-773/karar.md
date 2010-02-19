@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/2420 E. , 2010/773 K.
+
+"İçtihat Metni" 1- Davacının tutunduğu Temmuz 325 tarih 94, Ağustos 339 tarih 4 ve 5 sayılı tapu kayıtları ile tespite esas alınan 12.07.1979 tarih ve 5 sayılı tapu kayıtlarının ve ifraz haritasının ilk oluştuğu günden itibaren tüm tedavülleri ile birlikte Tapu Kadastro Genel Müdürlüğünden,
+2- Şiran Kadastro Mahkemesinin 13.07.2005 tarih 2005/1-2 E.K sayılı dosyasının merciinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.02.2010 gününde oybirliğiyle karar verildi.
