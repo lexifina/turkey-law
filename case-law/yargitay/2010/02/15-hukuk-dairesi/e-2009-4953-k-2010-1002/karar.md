@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2009/4953 E. , 2010/1002 K.
+
+"İçtihat Metni"Davacı KOSGEB Küçük ve Orta Ölçekli San. Geliştirme Destekleme İdaresi Başkanlığı ile davalılar 1-... Turistik Tesisler ve İşl. Ltd. Şti., 2-... arasındaki davadan dolayı Ankara 1. Asliye Ticaret Mahkemesince verilen 22.11.2007 gün ve 2006/702-2007/530 sayılı hükmü onayan Dairemizin 19.03.2009 gün ve 2008/2393-2009/1567 sayılı ilamı aleyhinde davalı ... Turistik Tesisler ve İşl. Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 200,00 TL para cezası ile 35,50 TL red harcının karar düzeltme isteyen davalı ... Turistik Tesisler ve İşl. Ltd. Şti.’ye yükletilmesine, 22.02.2010 gününde oybirliğiyle karar verildi.
