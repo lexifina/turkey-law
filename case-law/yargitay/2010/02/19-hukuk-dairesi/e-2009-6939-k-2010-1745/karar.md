@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2009/6939 E. , 2010/1745 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki karşılıklı itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı esas davanın reddine, karşı davanın kabulüne yönelik olarak verilen hükmün davacı- karşı davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı- karşı davalı vek. Av. ... ile davalı- karşı davacı vek. Av. ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+Davacı vekili, müvekkili ile davalı arasındaki ticari ilişkiden satılan mal bedelinin zamanında ödenmemesi halinde vade farkı uygulanacağına dair anlaşma bulunduğunu ve davalının ödemelerini belirlenen günde yapmaması nedeniyle doğan vade farkı alacağının tahsili için yapılan icra takibine itiraz edildiğini iddia ederek itirazın iptalini talep ve dava etmiştir.
+Davalı savunmasında, yanlar arasında vade farkı anlaşması olmadığı gibi bir uygulamada bulunmadığını beyan ederek davanın reddini istemiştir.
+Karşı davası ile davalıya bedeli ödenen, ancak ayıplı olduğu için iade olunan malın bedelinin kendilerine geri verilmediğini, ayrıca ayıplı mal nedeniyle zarara uğranıldığını iddia ederek toplam 80.120 TL’nin tahsilini talep ve dava etmiştir.
+Mahkemece, davacının vade farkı alacağını kanıtlayamadığı, davalının iade olunan mal bedelini geri talep edebileceği, fazlaya dair zararını ispat edemediği gerekçeleriyle asıl davanın reddine, karşı davanın 176.89 TL kısmının kabulüne, fazla istemin reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle vade farkı alacağının ispatının davacı yanda olduğu gözetilerek düzenlenen bilirkişi raporuna göre yazılı şekilde karar verilmesinde bir usulsüzlük bulunmamasına göre, davacı- karşı davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı- karşı davacı yararına takdir edilen 750.00.-TL. duruşma vekalet ücretinin davacı- karşı davalıdan alınarak davalı- karşı davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alinmasına, 22.02.2010 gününde oybirliğiyle karar verildi.
