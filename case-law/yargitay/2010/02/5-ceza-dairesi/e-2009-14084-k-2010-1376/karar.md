@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/14084 E. , 2010/1376 K.
+
+"İçtihat Metni"
+Uyuşturucu ve uyarıcı madde ticareti yapma ve sağlama ve 6136 sayılı Yasaya muhalefet suçlarından sanıklar ... ve arkadaşları haklarında yapılan yargılama sırasında; ... Ağır Ceza Mahkemesiyle, Adana 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... Ağır Ceza Mahkemesinin 2008/12 Esas sayılı dava dosyası ile, Adana 7. Ağır Ceza Mahkemesinin 2007/61 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Adana 7. Ağır Ceza Mahkemesinin 2007/61 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.02.2010 tarihinde oybirliğiyle karar verildi.
