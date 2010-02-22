@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2007/18252 E. , 2010/2595 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Hükümlülüğüne ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Ceza Genel Kurulunun 18.9.2007 gün ve 2007/162-177 sayılı kararında da belirtildiği gibi, Yargıtay incelenmesi için başka bir temyiz istemine gerek olmadığı izlenimi yaratan yanıltıcı bir ifadeyle "...Yargıtay Cumhuriyet Başsavcılığı tarafından yeni ceza kanunları gereğince yeniden değerlendirilmek üzere iade edildiğinden dosyanın temyiz incelemesi için 7 günlük süre beklendikten sonra Yargıtaya gönderilmesine ... " ibaresinin hükme yansıtılmasının kişileri yasa yoluna başvuruda yanılgıya sevkedecek mahiyette olduğu gözetilerek, yasa yolu açıklamasını, her türlü kuşkuyu kaldıracak ifadeyle taraflara duyuran ve son hükmü süresinde temyiz etmedikçe önceki hükme ilişkin temyiz nedeniyle dosyanın incelenemeyeceğini bildirip yasa yolu mercii, süresi ve yöntemini netlikle ifade eden yeni bir bildirimin, açıklamalı tebligatla sanığa tebliğinden sonra yasal süre içinde temyiz ettiğinden sanığın temyizin süresinde olduğu kabul edilerek yapılan incelemede;
+Suçun işlendiği 24.06.2001 günü itibariyle temyiz inceleme gününde suç ve karar tarihinde yürürlükte bulunan ve lehe hükümler içeren 765 sayılı TCK.nun 102/4 ve 104/2.maddelerinde öngörülen zamanaşımı tahakkuk ettiğinden hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, kaçak olduğu anlaşılan dava konusu sigaraların 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 13/1 maddesi yollamasıyla 5237 sayılı TCK.nun 54/4.maddesi gereğince müsaderesine 22.02.2010 günü oybirliğiyle karar verildi.
