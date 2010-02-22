@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/9318 E. , 2010/1169 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE CEZA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanık ...'nin İİK'nun 331/1, TCK'nun 62 ve 52.maddeleri gereğince 5 ay hapis ve 80.00TL adli para cezası, hapis cezasının TCK'nun 51.maddesi gereğince ertelenmesine, bir yıl denetim süresine tabi tutulmasına, denetim süresi içinde yükümlülük belirlenmesine ve uzman kişi görevlendirilmesine yer olmadığına, CMK'nun 231.maddesinin uygulanmasına yer olmadığına, sanık ...'nin İİK'nun 331/1, 39/1, TCK 62 ve 52.maddeleri gereğince iki ay onbeş gün hapis ve 20.00 TL adli para cezası, hapis cezasının TCK'nun 51.madde gereğince ertelenmesine, bir yıl denetim süresine tabi tutulmasına, denetim süresi içinde yükümlülük belirlenmesine ve uzman kişi görevlendirilmesine yer olmadığına, CMK'nun 231.maddesinin uygulanmasına yer olmadığına karar verilmiş, verilen hüküm yasal süresi içerisinde sanıklar vekili tarafından temyiz edildiğinden Yargıtay C. Başsavcılığının onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak; GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay Başkanlar Kurulunun 1.2.2002 tarihli kararı gereğince 2004 sayılı İcra ve İflas Yasası'nda öngörülen suçlara ilişkin olarak aynı Yasa’nın 364.maddesi gereğince tetkik mercilerince verilen cezalara ilişkin hükümlerin temyiz incelemelerinin, tebliğname tarihlerine göre 01.03.2002 tarihinden geçerli olmak üzere Dairemiz görevli olup Asliye Ceza Mahkemesi tarafından verilen kararın temyiz incelemesi görevi 2797 sayılı Yargıtay Kanunu’nun 14.maddesi uyarınca Yargıtay 4.Ceza Dairesine aittir.
+Bu nedenle dosyanın Yargıtay Yüksek 4.Ceza Dairesi Başkanlığına gönderilmek üzere Yargıtay C.Başsavcılığına tevdiine, 22.02.2010 gününde oybirliğiyle karar verildi.
