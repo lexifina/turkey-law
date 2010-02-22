@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/1400 E. , 2010/1347 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sonunda; atılı suçtan beraetlerine dair, Bolu Sulh Ceza Mahkemesinden verilen 16.02.2005 gün ve 2004/500 Esas, 2005/59 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklara yüklenen sarkıntılık suçuna 765 sayılı TCK.nun 421/2. maddesinde öngörülen cezanın üst sınırı itibariyle aynı Kanunun 102/4. maddesinde belirlenen beş yıllık asli dava zamanaşımına tabi olduğu, zamanaşımını en son kesen 08.07.2004 ve 27.12.2004 günlü sorgu işlemleri ile inceleme tarihleri arasında bu sürenin gerçekleştiği anlaşıldığından hükmün 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davaların zamanaşımı nedeniyle DÜŞMESİNE, 22.02.2010 tarihinde oybirliğiyle karar verildi.
