@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2008/2632 E. , 2010/3030 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair.
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yaralanma sonucu yaşamsal tehlike geçirmeyen mağdurda kemik kırığı meydana gelmiş olmasına göre hükümden sonra 19.12.2006 tarihinde yürürlüğe giren 5560 sayılı Yasanın 4. maddesi ile 5237 sayılı TCK'nun 87/3 maddesinde yapılan değişiklik gözetilerek sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün sair yönleri incelenmeksizin bu nedenlerle BOZULMASINA, 22.2.2010 gününde oybirliğiyle karar verildi.
