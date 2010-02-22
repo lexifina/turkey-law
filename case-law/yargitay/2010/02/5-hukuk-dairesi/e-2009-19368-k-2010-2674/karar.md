@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2009/19368 E. , 2010/2674 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak ... karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak ... karşılığının tahsili istemine ilişkindir.
+Davaya konu teşkil eden kapama meyve bahçesi niteliğindeki taşınmaza gelir metoduna göre, üzerinde bulunan ve kesilmesi gereken ağaca yaş, cins ve verim durumu dikkate alınarak maktuen değer biçilmesinde ve irtifak ... karşılığının tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı kalan onama harcının alınmasına, peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 22.02.2010 gününde oybirliğiyle karar verildi.
