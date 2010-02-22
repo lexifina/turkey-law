@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/10185 E. , 2010/1009 K.
+
+"İçtihat Metni"
+Gasp suçunu kolaylaştırmak maksadıyla ...'yi öldürmekten ve gasptan sanıklar ..., ... ile ...'ın bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 03/06/2009 gün ve 134/193 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıklar İslam, ... ve Hidayet’in suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliklerini tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... ve müdafiinin sübuta vesaireye, sanıklar İslam ve Hidayet ile sanıklar müdafiinin sübuta, kararın usul ve yasaya aykırı olduğuna, delillerin hatalı takdir edildiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanıklar İslam ve Hidayet’e verilen cezanın miktarı ve tutuklulukta geçirdikleri süre dikkate alınarak sanıkların tahliye talebinin reddine, 22/02/2010 gününde oybirliği ile karar verildi.
