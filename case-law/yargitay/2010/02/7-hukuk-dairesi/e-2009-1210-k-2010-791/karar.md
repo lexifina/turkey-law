@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/1210 E. , 2010/791 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava, kadastro tespitine itiraz istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, Kadastro davalarında hükmedilecek vekalet ücretinin Avukatlık Ücret tarifesine göre değil 3402 sayılı Kadastro Kanununun 31.maddesi hükmü gözetilerek avukatın emek ve mesaisi dikkate alınarak maktuen belirlenmesi gerekmesine göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davalı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 22.02.2010 gününde oybirliği ile karar verildi.
