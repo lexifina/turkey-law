@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2007/6798 E. , 2010/1800 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen sahte fatura düzenlemek suçunun tabi olduğu suç tarihinde yürürlükte bulunan ve sanığın lehine olan 765 sayılı TCK.nun 102/4. ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 30.11.2000 tarihinden temyiz inceleme tarihine kadar, yasal defter ve belge gizlemek suçu yönünden ise aynı yasanın 102/4 maddesinde öngörülen asli dava zamanaşımının kesici son işlem olan sanığın sorgusunun yapıldığı 14.07.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı yasanın 8/1 yollamasıyla 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak kamu davasının gerçekleşen zamanaşımı nedeniyle sahte fatura düzenlemek suçu yönünden 765 sayılı yasanın 102/4 ve 104/2., yasal defter ve belge gizlemek suçu yönünden ise aynı yasanın 102/4. maddeleri uyarınca ORTADAN KALDIRILMASINA, 22.02.2010 gününde oybirliğiyle karar verildi.
