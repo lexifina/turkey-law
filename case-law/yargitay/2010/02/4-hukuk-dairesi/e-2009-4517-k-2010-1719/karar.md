@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2009/4517 E. , 2010/1719 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Oto. İnş. Tic. ve San. Ltd. Şti. aleyhine 18/11/2005 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 31/12/2008 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının temyiz itirazları reddedilmelidir.
+2-Davalının temyiz itirazına gelince; dava, sahte belge ile satış işlemi gerçekleştirilen aracın davacıya ait olduğunun tespiti, bu istem kabul edilmediği takdirde satış bedelinin ödetilmesi istemine ilişkindir. Yerel mahkemece istem reddedilmiş; karar, taraflarca temyiz olunmuştur.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 12. maddesi uyarınca dava konusunun para veya para ile değerlendirilebilir olması durumunda avukatlık ücreti, Tarife’nin üçüncü kısmına göre nispi olarak belirlenir.
+Yerel mahkemece, davacının konusu para olan maddi tazminat isteminin reddedildiği gözetilerek, davalı yararına yukarıda açıklanan Tarife gereğince nispi vekalet ücreti takdir edilmesi gerekirken maktu vekalet ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası’nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasının davalı yararına vekalet ücreti takdirine ilişkin üçüncü paragrafında yer alan "…575,00…" biçimindeki sayıların silinerek yerine "…1.320,00…" sayılarının yazılmasına; davacının temyiz itirazlarının ilk bentteki nedenlerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA ve temyiz eden davalıdan peşin alınan harcın istek halinde geri verilmesine 22/02/2010 gününde oybirliğiyle karar verildi.
+Bu doküman 5070 Sayılı Yasa hükümlerine göre elektronik olarak imzalanmıştır.
