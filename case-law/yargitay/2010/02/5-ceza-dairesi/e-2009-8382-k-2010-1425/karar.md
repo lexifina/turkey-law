@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2009/8382 E. , 2010/1425 K.
+
+"İçtihat Metni"
+Hayasızca hareketlerde bulunma suçundan sanık ...’in yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Bursa 3. Sulh Ceza Mahkemesinden verilen 12.12.2007 gün ve 2007/948 Esas, 2007/1139 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, sanığın onaylı nüfus kayıt örneği getirtilip adli sicil kaydı da nazara alınarak mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, C.Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22.02.2010 tarihinde oybirliğiyle karar verildi.
