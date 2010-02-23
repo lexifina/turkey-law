@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/7197 E. , 2010/867 K.
+
+"İçtihat Metni" Dava, kira sözleşmesinden kaynaklanan tazminat istemine ilişkindir.
+Taraflar arasında kira sözleşmesi bulunmakta olup alacak sözleşmeden kaynaklanmaktadır. Taraflar tacirdir. Dosya Yargıtay 11. Hukuk Dairesinin gönderme kararı ile dairemize gelmiştir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyizin kapsamı dikkate alındığında 2797 sayılı Yargıtay Kanununun 14. maddesi ve Başkanlar Kurulu Kararlarına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay (6). Hukuk Dairesine ait olduğu düşünülmekte ise de Başkanlar Kurulu'nun 4.2.2010 gün ve 3 sayılı kararı ile Yargıtay Dairelerince görevsizlik kararı verildiğinde, ikinci dairece başka bir daireye gönderme kararı verilmeden dosyanın doğrudan Hukuk Başkanlar Kurulu'na gönderilmesi kararlaştırıldığında görev konusunda meydana gelen uyuşmazlığın çözümlenmesi için dosyanın Yüksek Yargıtay Başkanlar Kurulu'na SUNULMASINA, 23.02.2010 gününde oybirliği ile karar verildi.
