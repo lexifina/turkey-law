@@ -1,0 +1,20 @@
+10. Hukuk Dairesi 2008/13215 E. , 2010/2356 K.
+
+"İçtihat Metni"......
+Davacı, 13.06.1993 tarihli iş kazasında sürekli iş göremez durumuna giren sigortalıya bağlanan gelirlerin 506 sayılı Yasanın 26. maddesi uyarınca tazminine karar verilmesini istemiştir.
+
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+İş kazasından doğan rücu tazminatı istemine ilişkin davanın yasal dayanağını oluşturan 506 sayılı Yasanın 26. maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26.maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptaline karar verilmiş olması; Anayasa’nın 153. maddesine göre, Anayasa Mahkemesi’nin iptal kararlarının, Resmi Gazetede yayınlanarak yürürlüğe girmesi ve giderek elde bulunan ve kesinleşmemiş tüm davalarda uygulanmasının zorunlu bulunması; iptal kararının Resmi Gazetede yayınlandığı 21.03.2007 gününden sonra Hukuk Usulü Muhakemeleri Kanunu’nun 76. maddesi uyarınca yürürlükteki yasaları tatbik etmekle yükümlü bulunan mahkemelerin ve Yargıtay’ın yürürlükten kalkan bir yasa maddesine dayanarak inceleme yapma ve karar verme yetkilerinin bulunmadığının kabulünün doğal bulunması; 26. maddedeki anılan cümlenin iptali ile Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, Kurum zararını oluşturan ilk peşin değerli gelirlerin, tazmin sorumlularının kusuruna isabet eden miktarıyla sınırlı şekilde hüküm kurulması gerekir.
+./..
+-2-
+
+Davacı Kurum tarafından 13.06.1993 tarihli iş kazası sonucu % 36.20 oranında sürekli iş göremez durumuna giren sigortalıya sürekli iş göremezlik geliri bağlandığı, sürekli iş göremezlik derecesinin, 01.09.1999 tarihi itibariyle %68’e yükseldiği belirtilmiştir. Kurumun davalının sigortalıda iş kazasına bağlı olarak oluşan sürekli işgöremezlik oranına yönelik itirazı değerlendirilerek; 506 sayılı Yasanın 109. (5510 sayılı Yasanın 95.) maddesinde öngörülen prosedür doğrultusunda inceleme yapılarak, öncelikle Sosyal Sigorta Yüksek Sağlık Kurulundan rapor alınması, anılan kurul tarafından verilen raporun davacı Kurum açısından bağlayıcı olmasına karşın davalı işverenin bu rapora da itiraz hakkının bulunduğu gözetilerek, itirazı halinde Adli Tıp Kurumu veya tıp fakültelerinin konuya ilişkin anabilim dalı uzmanlarından oluşturulan kurullardan rapor alınmak suretiyle, uğradığı iş kazasına bağlı olarak sigortalının sürekli işgöremezlik oranının kesin biçimde belirlenmesi gerekir. Bu hususta sigortalının Kurumdan, adrese dayalı nüfus kayıt sistemine geçilmesi gözetilerek nüfus müdürlüğünden ve aylık aldığı bankadan adresi araştırılarak muayenesinin yaptırılması, tıbbi belgelerin temin edilmesi ve sürekli işgöremezlik oranının belirlenmesi, sürekli işgöremezlik oranı konusunda ortaya çıkacak değişikliğin, sigortalıya bağlanan ilk peşin sermaye değerli gelir ve davalının tazminle sorumlu olduğu miktar üzerindeki etkisinin belirlenmesi gereğide gözetilerek hasıl olacak sonuca göre karar verilmesi gerekirken, yazılı şekilde sigortalının hastaneye sevkinin yapılamaması, tıbbi belgelerin bulunamaması, Kurumun kesin malüliyeti kanıtlayamadığından bahisle davanın reddine karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, 23.02.2010 gününde oybirliğiyle karar verildi.
+
+......
