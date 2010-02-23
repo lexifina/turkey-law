@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/9021 E. , 2010/1820 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 213 sayılı yasanın 359/b-1, 80, 59/2. maddeleri gereğince 17 ay 15 gün hapis cezası ile cezalandırılmasına..
+
+Sanığın "... Ltd Şti" yetkili müdürü iken suç tarihinden önce 21.08.2003 tarihli hisse devir sözleşmesi ile şirketteki hisselerinin tamamını devrettiği yönündeki savunması ve hükümden sonra temyiz dilekçesi ekinde ibraz edilen Ankara 33. Noterliğine ait 21.08.2003 tarihli hisse devir senedi fotokopisi karşısında; noter senedinin aslı veya onaylı sureti ile şirketin o yıla ait karar defteri getirtilip incelenerek hisse devrinin Ticaret Sicil Gazetesinde ilan edilip edilmediği de araştırılıp buna ilişkin gazetenin celbiyle dosya içersine konulması gerektiğinde hisseleri devralan ...'ında bu hususta dinlenilmesi ve 11.10.2006 tarihli iddianamede konu edilen Güvengaz A.Ş'ne düzenlenen faturalar içeriğinin bir kısım demirbaş eşyanın satışına ilişkin olduğu nazara alınarak fatura konusu boş tüp ve LPG dispanserlerinin (pompalarının) satış öncesi şirket envarterlerinde yer alıp almadığının belirlenmesi ve sevk irsaliyeleri teslim-tesellüm, ödeme belgeleri gibi evrakın ve bunlara ilişkin tüm kayıtların birlikte değerlendirilerek varılacak sonucu göre sanığın hukuki durumun takdir ve tayini gerekirken eksik soruşturmayla hüküm tesisi.
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 23.02.2010 gününde oybirliğiyle karar verildi.
