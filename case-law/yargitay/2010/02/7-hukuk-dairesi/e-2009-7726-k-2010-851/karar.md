@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2009/7726 E. , 2010/851 K.
+
+"İçtihat Metni" Davalı ... Ürünleri Limitet Şirketi'nin ticari sicil dosyasının bir örneğinin Ticaret Sicil Müdürlüğünden getirtilmesi, Antalya 1.Sulh Hukuk Mahkemesinin 2006/995 Esas sayılı dosyasının dosya içerisine alınması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 23.02.2010 gününde oybirliği ile karar verildi.
