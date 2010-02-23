@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/3411 E. , 2010/1063 K.
+
+"İçtihat Metni"
+
+...'yı kasten öldürmekten sanık ... 'un yapılan yargılanması sonunda: Hükümlülüğüne ilişkin İkinci Ağır Ceza Mahkemesinden verilen 12/09/2008 gün ve 417/214 sayılı hükmün Yargıtay’ca incelenmesi sanık ve müdahiller vekili taraflarından istenilmiş, sanık duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın adam öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdiri cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin sübuta, müdahiller vekilinin sair nedenlere dayanan ve yerinde görülmeyen temyiz itirazlarının reddine,
+Ancak; maktülün şef olduğu otelde sanığın masör olarak çalıştığı ve görev yerinden ayrılarak maktülün sorumluluk alanında gevezelik yaptığı için maktül tarafından uyarıldığı, hatta bu nedenle otel sahibi tarafından sanığın işten atıldığı, işten ayrılmasından maktülü sorumlu tutan sanığın olay günü maktül ile karşılaşınca otopsi raporunda belirtildiği şekilde maktülü kafasından darp ederek öldürdüğü olayda; maktülün işi ile ilgili ikazlardan ibaret eyleminin haksız tahrik oluşturmayacağı ve maktülden kaynaklanan haksız tahrik oluşturan eylemlerin bulunmadığı gözetilmeksizin, haksız tahrik hükmü uygulanmak suretiyle eksik ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin ve müdahiller vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün tebliğnamedeki düşünce hilafına (BOZULMASINA), 23/02/2010 gününde oybirliği ile karar verildi.
