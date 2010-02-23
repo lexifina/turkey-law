@@ -1,0 +1,26 @@
+(Kapatılan)21. Hukuk Dairesi 2009/11403 E. , 2010/1808 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Tarih : 25.06.2009
+No : 2008/36-2009/99
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle 74.795.00 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi taraf vekillerince istenilmesi ve davacı vekilince de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 23.02.2010 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı vekili Avukat ... ile karşı taraf vekili Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre, davacının tüm davalının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2- Dava 03.06.2005 tarihinde meydana gelen iş kazası sonucu % 35 oranında sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece davacının maddi tazminat isteminin kabulüne, manevi tazminat isteminin ise kısmen kabulüne karar verilmişse de manevi tazminatın takdirinde yanılgıya düşüldüğü, manevi tazminatın fazla takdir edildiği anlaşılmaktadır.
+Davacının iş kazası sonucu % 35 oranında sürekli iş göremezliğe uğradığı olayda davacının % 30, davalı işverenin ise % 70 oranında kusurlu olduğu dosya içeriğinden anlaşılmaktadır.
+Borçlar Kanunu’nun 47. maddesi hükmüne göre hakimin özel halleri göz önünde tutarak manevi zarar adı ile sigortalıya verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 26.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı’nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları tarafların sosyal ve ekonomik durumları paranın satın alma gücü, tarafların kusur durumu olayın ağırlığı davacının sürekli iş göremezlik oranı, işçinin yaşı, olay tarihi gibi özellikleri göz önünde tutması, hükmedilecek tutarın manevi tatmin duygusu yanında caydırıcılık uyandıran oranda olması gerektiği de söz götürmez.
+Bu ilkeler gözetildiğinde davacı yararına 35.000,00-TL manevi tazminata hükmedilmesi gerekirken 50.000,00-TL’sine hükmedilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının tümüyle silinerek yerine;
+“1-24.795,00-TL maddi tazminat ile takdiren 35.000,00-TL manevi tazminat olmak üzere toplam 59,795,00-TL tazminatın olay tarihi olan 03.06.2005 tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazla manevi tazminat talebinin reddine,
+2-Alınması gereken 3.228,93-TL ilam harcından peşin alınan 1.415,30-TL’nin indirimi ile kalan 1.813,63-TL ilam harcının davalıdan alınarak Hazine’ye gelir kaydına,
+3-Davacı tarafından başvurma ve peşin harç olmak üzere yatırılan toplam 1.843,23 TL harç giderinin davalıdan alınarak davacıya verilmesine,
+4-Reddedilen ve kabul edilen miktarlar nazara alınarak, davacı tarafça yapılan toplam 410,47-TL yargılama giderinden takdiren 230,00-TL’nin davalıdan alınarak davacıya verilmesine, kalan kısmın davacı üzerinde bırakılmasına,
+5-Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre, avukat ile temsil edilen davacı yararına hüküm altına alınan maddi tazminat miktarı üzerinden 2.879,50-TL, manevi tazminat miktarı üzerinden 3.900,00-TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine,
+6- Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre, avukat ile temsil edilen davalı yararına reddedilen manevi tazminat miktarı üzerinden 3.900,00-TL, avukatlık ücretinin davacıdan alınarak davalıya verilmesine,” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, davalı yararına takdir edilen 625.00 TL. duruşma Avukatlık parasının karşı tarafa yükletilmesine, temyiz harcının istek halinde temyiz edenlere yükletilmesine 23.02.2010 gününde oybirliğiyle karar verildi.
