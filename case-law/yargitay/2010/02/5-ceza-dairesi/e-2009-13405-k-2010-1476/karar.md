@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/13405 E. , 2010/1476 K.
+
+"İçtihat Metni"
+Suç işlemek amacıyla kurulan örgüte üye olmak suçundan sanık ...’nin yargılanması sırasında; Kadıköy 2. Çocuk Mahkemesiyle, ... 1. Çocuk Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, HSYK.nun 22.07.2005 gün ve 552 sayılı Kararı ve CMK.nun 17. maddeleri uyarınca ortak görevli ... Çocuk Ağır Ceza Mahkemesinin, Kadıköy 2. Çocuk Mahkemesinin yetkisizlik kararının kaldırılmasına karar verdiği, bu kararın kanun yararına başvurulup usulen kaldırılmadığı müddetçe bağlayıcı ve kesin nitelikle bulunduğu, bu itibarla ortada çözümü gereken yetki uyuşmazlığının henüz doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesinin temini için Yargıtay C.Başsavcılığına TEVDİİNE, 23.02.2010 tarihinde oybirliğiyle karar verildi.
