@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2008/3646 E. , 2010/1496 K.
+
+"İçtihat Metni"
+Porno CD satmak suçundan sanık ...’ın yapılan yargılanması sonunda; atılı suçtan beraetine dair, ... 1. Sulh Ceza Mahkemesinden verilen 09.05.2006 gün ve 2005/770 Esas, 2006/188 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Kolluk görevlileri tarafından tanzim olunan 18.04.2005 tarihli arama tutanağı ile tüm dosya kapsamına göre, porno CD’lerin sanığa ait dükkanda, vitrinin üzerinde ve tezgahların alt kısımlarında yapılan arama sonucunda elde edilmiş olması ve bu suretle CD’lerin satışa arz edildiğinin anlaşılması karşısında öncelikle ele geçen CD’lerdeki görüntülerin halkın ar ve haya duygularını incitip incitmediğinin, cinsi arzuları tahrik ve istismar eden nitelikte genel ahlaka aykırı olup olmadığının saptanması için uzman bilirkişi görüşü alınıp sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken yazılı gerekçelerle beraetine karar verilmesi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 23.02.2010 tarihinde oybirliğiyle karar verildi.
