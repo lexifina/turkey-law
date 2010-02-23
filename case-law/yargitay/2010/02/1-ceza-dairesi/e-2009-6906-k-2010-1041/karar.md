@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/6906 E. , 2010/1041 K.
+
+"İçtihat Metni"
+
+...'nun bilinçli taksirle ölümüne neden olmaktan ve izinsiz silah taşımaktan sanık ... , suç delillerini gizlemekten sanık ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin Ağır Ceza Mahkemesinden verilen 17/03/2009 gün ve 539/108 sayılı hükmün Yargıtay’ca incelenmesi sanıklar ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- 6136 Sayılı Kanunun 13/1. maddesinde hükmolunacak adli para cezalarının 08.02.2008 tarihinde yürürlüğe giren 5728 Sayılı Kanunun 156. maddesi uyarınca tür ve miktar itibarı ile değişikliğe uğradığı, Kanunda belirtilen suçlar için 30 günden 1000 güne kadar adli para cezası öngörüldüğü anlaşılmakla, mahkemenin yasak tabanca taşımak suçundan hükmettiği adli para cezasında bir isabetsizlik görülmemiş, tebliğnamenin hükmün düzeltilmesine ilişkin görüşüne iştirak edilmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanık ...’ın “taksirle öldürme”, “6136 Sayılı Kanuna muhalefet”; sanık ...’ın “suç delillerini gizleme” suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı takdiri indirim sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin cezaların fazla olduğuna, sanık ...’ın suçun unsurlarının oluşmadığına, müdahiller vekilinin suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 23.02.2010 gününde oybirliği ile karar verildi.
