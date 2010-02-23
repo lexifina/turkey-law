@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2009/16983 E. , 2010/2854 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde vasiyetnamenin tenfizi istenilmiştir. ... 2.Asliye Hukuk Mahkemesinin 2004/227 Esas sayılı dava dosyası da iş bu dosya ile birleştirilmiştir. Mahkemece davanın kabulüne, birleştirilen davanın ise reddine dair verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı-k.davacı vekili ile davalı ...tarafından istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden Davalı-K.Davacı Vek.Av.... geldi. Aleyhine temyiz olunan Davacı-K.Davalı Vek.Av.... geldi. Gelen vekillerin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için saat 14.00’e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilen davacı-k.davalı vekili için duruşma tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir edilen 750 TL vekalet ücretinin davalıdan alınıp davacı-k.davalı vekili tarafa verilmesine, 23.2.2010 tarihinde oybirliğiyle karar verildi.
