@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2009/7617 E. , 2010/1462 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalılar Vaha İht. Mad. Nak. Bilgi İşlem Sanayi Tic. Ltd. Şti ve ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkiline ait aracın, davalıların işleteni ve sürücüsü olduğu aracın çarpması sonucunda hasar gördüğünü, kazanın meydana gelmesinde davalı ...’nin de kusuru olduğunu ileri sürerek, değer kaybı araç mahrumiyetinden doğan zarar nedeniyle toplam 19.312,00 TL’nin davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmişlerdir.
+Davalılar Vaha İht. Mad. Nak. Bilgi İşlem Sanayi Tic. Ltd. Şti ve ... vekili, davanın reddini savunmuştur.
+Davalı ... vekili, idari yargının görevli olduğunu savunmuştur.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, davalı ... aleyhine açılan davanın görev yönünden reddine, kazanın meydana gelmesinde davalı araç sürücüsünün % 60 oranında kusurlu olduğu gerekçesi ile, bilirkişi raporu hükme esas alınarak, davanın kısmen kabulüne, 2.100,00 TL’nin davalılardan müteselsilen tahsiline karar verilmiş; hüküm, davalılar Vaha İht. Mad. Nak. Bilgi İşlem Sanayi Tic. Ltd. Şti. ve ... vekili tarafından temyiz edilmiştir.
+1-Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve Tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davalılar Vaha İht. Mad. Nak. Bilgi İşlem Sanayi Tic. Ltd. Şti ve ... vekilinin aşağıdaki bent kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Dava trafik kazasından kaynaklanan maddi tazminat istemine ilişkin olup, mahkemece davanın kısmen kabulüne karar verildiği halde, reddedilen tazminat tutarı yönünden kendilerine vekil ile temsil eden davalılar lehine vekalet ücretine karar verilmemesi doğru olmamış, kararın bozulması gerekmiş ise de, bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, hükmün HUMK’nun 438/7. bendi gereğince düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalılar Vaha İht. Mad. Nak. Bilgi İşlem Sanayi Tic. Ltd. Şti ve ... vekilinin diğer temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davalılar Vaha İht. Mad. Nak. Bilgi İşlem Sanayi Tic. Ltd. Şti ve ... vekilinin temyiz itirazlarının kabulü ile hükmün 5. bendinden sonra gelmek üzere “davalılar Vaha İht. Mad. Nak. Bilgi İşlem Sanayi Tic. Ltd. Şti ve ... kendilerini vekille temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen 2.065,00 TL’nin davacıdan alınarak davalılara verilmesine” ibaresinin eklenmesine, hükmün bu hali ile DÜZELTİLEREK ONANMASINA ve aşağıda dökümü yazılı 10,74 TL kalan onama harcının temyiz eden davalı Vaha İht. Mad. Nak. Bilgi İşlem Sanayi Tic. Ltd. Şti. ve ...'ndan alınmasına 23.2.2010 gününde oybirliğiyle karar verildi.
