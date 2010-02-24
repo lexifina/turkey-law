@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2009/7927 E. , 2010/1848 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+Tarih : 17/07/2008
+Nosu : 37/324
+
+Taraflar arasındaki karşılıklı alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı esas davanın reddine karşı davanın kısmen kabulüne yönelik olarak verilen hükmün davacı-karşı davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+Davacı vekili, taraflar arasında 11.250 adet bataryanın ithal edilerek teslimini öngören bir sözleşme akdedildiğini, müvekkilinin sözleşmede belirtilen edimini süresinde ifa edemediğini, ancak ithal edilen malların özel üretim olması nedeniyle piyasada satılamayacağını, davalının malları teslim almaktan imtina ederek müvekkilini zarara uğrattığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 7.500 TL’nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, söz konusu ticari ilişkiden dolayı davacının kusurlu olduğunu, bu nedenle müvekkilinin zarara uğradığını belirterek davanın reddini savunmuş, açmış olduğu karşı davada davacının edimini yerine getirmemesi nedeniyle müvekkilinin sözleşmenin ifa edileceği inancıyla üstlendiği, taahhütlerini yerine getirmediğini, bu nedenle kazandığı ihalenin idare tarafından feshedildiğini iddia ederek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000 TL’nin davalıdan tahsilini istemiş, yargılama sırasında ıslah yoluyla talep sonucunu genişleterek 101.967.53 TL’nin davacıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Mahkemece, davacının süresinde bataryaları teslim etmeyerek akde aykırı davrandığı, sözleşmenin 4 6/2.maddesi uyarınca davalı-karşı davacının zararlarını karşılamakla yükümlü olduğu, Petrotaş AŞ.’nin zararının 71.967 TL olduğu belirtilerek davacı ... Ltd.Şti.’nin davasının reddine, karşı davacı Petrotaş AŞ.’nin davasının 71.967 TL üzerinden kabulüne, fazlaya ilişkin istemin reddine karar verilmiş, hüküm davacı-karşı davalı ... Ltd.Şti.vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı-karşı davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 24.02.2010 gününde oybirliğiyle karar verildi.
