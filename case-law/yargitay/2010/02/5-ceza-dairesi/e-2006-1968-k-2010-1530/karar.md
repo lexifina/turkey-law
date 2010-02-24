@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/1968 E. , 2010/1530 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...'ün bozma üzerine yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Ankara 7. Ağır Ceza Mahkemesinden verilen 16.06.2005 gün ve 2005/184 Esas, 2005/119 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan zimmet suçunun Kanunda öngörülen cezasının üst sınırı itibarıyla 765 sayılı TCK.nun 102/3 ve 104/2. maddelerle belirlenen 15 yıllık asli ve ilave zamanaşımına tabi olduğu, suç tarihi 17.11.1991'den inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından hükmün 5237 sayılı TCK.nun 7/2. madde ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 24.02.2010 tarihinde oybirliğiyle karar verildi.
