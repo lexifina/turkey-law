@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/1382 E. , 2010/1525 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ... ...'nin yapılan yargılanması sonunda; atılı suçtan beraetine dair, Yalova Sulh Ceza Mahkemesinden verilen 07.02.2005 gün ve 2004/682 Esas, 2005/60 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan sarkıntılık suçunun Yasada örgörülen cezasının üst sınırı itibarıyla 765 sayılı TCK.nun 102/4. maddesinde belirtilen beş yıllık asli zamanaşımı süresine tabi olduğu, sanığın sorgusunun yapıldığı 08.12.2004 tarihinden itibaren incelemenin yapıldığı güne kadar belirtilen sürenin dolduğu ve bu arada zamanaşımını kesen veya durduran sebep bulunmadığı anlaşılmakla, 5237 sayılı TCK.nun 7/2 ve 5320 sayılı Yasanın 8/1. maddeleride gözetilerek hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 24.02.2010 tarihinde oybirliğiyle karar verildi.
