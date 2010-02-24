@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2009/10035 E. , 2010/1078 K.
+
+"İçtihat Metni"
+...'ı kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ..., ...'ı yaralamaktan ve izinsiz silah taşımaktan sanık ...'ın bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (BAKIRKÖY) Birinci Ağır Ceza Mahkemesinden verilen 17/10/2008 gün ve 155/383 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş, sanık ... müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-Sanık ... hakkında adam öldürmeye teşebbüs suçundan kurulan hükümde verilen ceza süresi de dikkate alındığında, sanık müdafiinin duruşmalı inceleme isteminin CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+2-a)Sanık ... hakkında 6136 sayılı Yasaya aykırılık, sanık ... hakkında yaralama ve 6136 sayılı Yasaya aykırılık suçlarından kurulan hükümlere yönelik yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutunun kabulünde bir isabetsizlik bulunmamış ise de; suç tarihi olan 19.11.2001 tarihi de dikkate alındığında, 765 sayılı TCK.nun 102/4 ve 104/2. maddelerine göre belirlenen 7 yıl 6 ay olan genel dava zamanaşımı süresinin temyiz incelemesinden önce dolduğu anlaşıldığından, hükümlerin (BOZULMASINA), ancak bozma nedeni yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye istinaden, 765 sayılı TCK.nun 102/4, 104/2. maddeleri uyarınca sanıklar hakkında 6136 sayılı Yasaya aykırılık ve yaralama suçlarından açılan kamu davasının ZAMANAŞIMI NEDENİYLE ORTADAN KALDIRILMASINA,
+b) Sanık ... hakkında adam öldürmeye teşebbüs suçundan kurulan hüküm yönünden yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrik ve takdire ilişkin cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin tahrikin ağır olduğuna, fazla ceza verildiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 24.02.2010 gününde oybirliği ile karar verildi.
