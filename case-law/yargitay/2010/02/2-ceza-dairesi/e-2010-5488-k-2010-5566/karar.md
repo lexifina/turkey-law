@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2010/5488 E. , 2010/5566 K.
+
+"İçtihat Metni"
+
+Çevrenin taksirle kirletilmesi suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanununun 182/1,62/1.maddeleri gereğince 1.000 Türk Lirası adli para cezası ile cezalandırılmasına dair ALİAĞA Sulh Ceza Mahkemesinin 27/02/2009 tarihli ve 2008/407 esas, 2009/270 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 09.12.2009 gün ve 2009/14098/69131 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 18.12.2009 gün ve 2009/283371 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, sanık hakkında Aliağa Cumhuriyet Başsavcılığınca 22/05/2008 tarihli ve 2008/317 sayılı iddianame ile 5237 sayılı Türk Ceza Kanununun 182/1.maddesine muhalefettin dava açıldığı, yargılama aşamasında sanığın eyleminin aynı Kanununun 182/1.maddesinin birinci cümlesinde yer alan çevrenin taksirle kirletilmesi suçu olarak kabul edilmesi karşısında, sanığın üzerine atılı suçun kabul edilen niteliği ve uygulanan kanun maddesi nazara alındığında, anılan Kanunun 75.maddesi kapsamına girip ön ödemeye tabi bulunduğu Sulh Ceza Mahkemesince sanığa usulüne uygun şekilde ön ödeme ihtarı yapılıp sonucuna göre karar verilmesi gerektiğinin gözetilmemesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemi yerinde görüldüğünden (ALİAĞA) Sulh Ceza Mahkemesinden verilip kesinleşen 27.02.2009 gün ve 2008/407,2009/270 sayılı kararın 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesinin 4.fıkrasının (a)bendi uyarınca BOZULMASINA,sonraki işlemlerin mahkemesince yerine getirilmesine 24.02.2010 tarihinde oybirliğiyle karar verildi.
