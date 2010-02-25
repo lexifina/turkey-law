@@ -1,0 +1,20 @@
+9. Hukuk Dairesi 2008/11764 E. , 2010/4892 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA :Davacı, fazla çalışma ve genel tatil alacaklarının ödetilmesine karar
+verilmesini istemiştir.
+Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının tüm ve davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2. Davacı tarafindan alacak kalemleri brüt alacak üzerinden talep edilmiş ve takibe de bu şekilde konulmuştur. Mahkemece net alacak üzerinden hesaplama yapılarak karar verilmiş olması hatalıdır.
+3. Işçilik alacaklarında uygulanması gereken faiz konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanununun çeşitli hükümlerinde faiz konusunda düzenlemelere yer verilmiştir. Anılan Yasanın 34. maddesinde, gününde ödemeyen ücretler için mevduata uygulanan en yüksek faizin uygulanacağı hükmü bulunmaktadır. Maddede sözü edilen ücret geniş anlamda ücret olup, çalışma karşılığı ücretler ile ikramiye, pirim, jestiyon ve benzeri ödemler ve fazla çalışma, hafta tatili ile bayram ve genel tatil ücretleri de bu kapsama dahildir. İşe iade davası ile tespit edilen en çok 4 aya kadar boşta geçen süreye ait ücret ve diğer haklar için de 4857 sayılı İş Kanununun 34. maddesinde sözü edilen özel faiz türü uygulanmalıdır.
+Öte yandan, ücretin toplu iş sözleşmesinden kaynaklanması halinde 2822 sayılı yasanın 61. maddesi uyarınca söz konusu alacağa uygulanması gereken faiz, en yüksek işletme kredisi faizi olmalıdır.
+Ücret alacağının 1475 sayılı yasa döneminde doğmuş olması durumunda 10.6.2003 tarihine kadar yasal faiz, bu tarih sonrası ücretler bakımından ise bankalarca mevduata uygulanan en yüksek faize karar verilmelidir. İşçinin ücret konusundaki talebinin “yasal faiz” olarak adlandırılmış olması da 4857 sayılı İş Kanununun 34. maddesinin uygulanmasına engel değildir. Gerçekten, ücret alacağı bakımından anılan 34. maddede faizle ilgili olarak yasal düzenleme yer aldığından, işçinin isteğinin, bahsi geçen özel faizin talep edildiği şeklinde değerlendirilmesi gerekir.
+Ucret alacağı bakımından faize hak kazanmak için kural olarak işverenin temerrüde düşürülmelidir. Ancak, bireysel ya da toplu iş sözleşmesinde açıkça bir ödeme günü kararlaştırıldığında, belirlenen ödeme tarihi sonrasında faiz işlemeye başlar.
+Ücret alacağı için özel banka kamu bankası ayrımı yapılmaksızın mevduata uygulanan en yüksek faiz oranının belirlenmesi gerekir. Yasada, “uygulanan en yüksek faiz” sözcüklerine yer verilmiş olmakla bahsi geçen faiz oranının uygulanıp uygulanmadığı tespit olunmalıdır. Bankaların belli dönemlerde T. C. Merkez Bankasına uygulayabileceklerini bildirdikleri faiz oranı filen uygulanmış olmadıkça ücret yönünden dikkate alınmaz.
+Bankaların uyguladıkları faiz oranları bir ya da birkaç aylık veya bir yıllık vadelerle belirlenmektedir. Bunlardan en uzun vade bir yıl olup, en yüksek faiz oranı da bir yıllık mevduata uygulanmaktadır. Bu durumda ücret alacağı için uygulanması gereken faiz, ödeme gününün kararlaştırıldığı ya da temerrüdün gerçekleştiği zamanda bankalarca bir yıllık mevduata uygulanan en yüksek faiz oranı olmalıdır. Aynı alacak için ikinci yılın başlangıcındaki en yüksek banka mevduat faizinin belirlenerek uygulanması, gecikme daha da uzunsa takip eden yıllar için de aynı yönteme başvurulması gerekir. Yıl içinde artan ve eksilen faiz oranları dikkate alınmaz. Yıllar itibarıyla faiz oranları değişebileceğinden kararda faiz oranının gösterilmemesi gerekir.
+Somut olayda davacı fazla çalışma alacağı ve genel tatil alacaklarına en yüksek mevduat faizi talep etmesine rağmen mahkemece yasal faize hükmedilmiş olması hatalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 25.02.2010 gününde oybirliğiyle karar verildi.
