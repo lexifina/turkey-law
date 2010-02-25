@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2008/11066 E. , 2010/2128 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Samsun Asliye Ticaret Mahkemesi’nce verilen 25/06/2008 tarih ve 2006/165-2008/133 sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili, müvekkillerinin murisi ...’un dava dışı banka ile imzaladığı konut kredisi sözleşmesi gereğince davalı nezdinde hayat sigortası poliçelerinin düzenlenmiş olduğunu, müvekkillerinin murisi ...’un 31.12.2005 tarihinde vefat ettiğini, müvekkillerinin hayat sigortasının teminatı olan tutarın ödenmesi için davalıya yaptıkları yazılı başvurunun hukuka aykırı olarak reddedildiğini ileri sürerek, 13.680,00 YTL’nin faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin davacıların murisi ile kullandığı kredi sözleşmesi çerçevesinde akdettiği hayat sigortası poliçesinin 21.04.2005 tarihinde sona ermiş olduğunu, bu tarihten sonra sigortalı tarafından sigortanın yenilenmesi için herhangi bir girişimde bulunulmadığını, ancak müteveffanın ağır bir beyin kanaması sonucu 20.12.2005 tarihinde hastaneye yatırılmasını müteakip ertesi gün olan 21.12.2005 tarihinde sigorta sözleşmesinin yeniden yaptırılmış olduğunu, bu tarihten kısa bir süre sonra 31.12.2005 tarihinde ...’un öldüğünü, müvekkilinin sözleşmeden cayma hakkını kullandığını, beyan yükümlülüğünü kasıtlı olarak ihlal eden davacıların taleplerinin haksız bulunduğunu savunarak, davanın reddini istemiştir.
+Mahkemece; iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre sigorta poliçesinin düzenlenmesi sırasında beyan yükümlülüğünün kasıtlı olarak ihlal edilmiş bulunduğu, bu durumda davalı sigorta şirketinin sözleşmeden cayma hakkını kullanmasının mümkün olduğu sonucuna varılarak, davanın reddine karar verilmiştir.
+Kararı, davacılar vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacılar vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz edenden alınmasına, 25.02.2010 tarihinde oybirliğiyle karar verildi.
