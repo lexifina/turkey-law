@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/10435 E. , 2010/1984 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık bir adet taşınmazda ortaklığın giderilmesi istemine ilişkindir. Mahkemece ortaklığın satış suretiyle giderilmesine karar verilmiş,hüküm davalılardan ... tarafından temyiz edilmiştir.
+Paydaşlığın giderilmesi davaları paylı ve elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Satış suretiyle ortaklığın giderilmesi istenen taşınmaz üzerinde intifa hakkı varsa, bu hak sahibinin davaya dahil edilmesi zorunlu olduğu gibi, taşınmazın 14.3.1960 gün ve 1/3 sayılı İçtihadı Birleştirme Kararı uyarınca intifa hakkı ile yükümlü olarak satılması gerekir. İntifa hakkı sahibi yalnız başına bu hakkının paraya çevrilmesini, taşınmazın intifasız satışını isterse diğer paydaşların muvafakatlarını aramaksızın taşınmazın intifasız satışına karar verilmesi gerekir.
+Olayımıza gelince;Dava konusu taşınmazın paydaşlarından davacı ... hissesinde ... İnşaat Tic.Ltd.Şti lehine intifa hakkı bulunduğu,ancak intifa hakkı sahibi şirketin davada taraf olarak gösterilmediği anlaşılmıştır. Mahkemece intifa hakkı sahibi adı geçen şirket’e dava dilekçesi ve duruşma gününü bildirir usulüne uygun tebligat yapılarak davaya dahil edildikten sonra,işin esası hakkında bir karar verilmesi gerekirken,taraf teşkili sağlanmadan yazılı şekilde hüküm tesisi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ;Yukarıda yazılı nedenlerle hükmün BOZULMASINA,bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yerolmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 25.2.2010 tarihinde oybirliğiyle karar verildi.
