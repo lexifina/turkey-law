@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/643 E. , 2010/1535 K.
+
+"İçtihat Metni"
+İrtikap suçundan sanık ...’ın yapılan yargılanması sonunda; eylemlerinin görevi kötüye kullanmak suçunu oluşturduğunun kabulü ile mahkümiyetine ve hakkındaki hükmün açıklanmasının geri bırakılmasına dair, Adana 1. Ağır Ceza Mahkemesinden verilen 10.09.2008 gün ve 2008/288 Esas, 2008/320 sayılı kararın süresi içinde Yargıtay’ca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kurulan hükmün açıklanmasının geri bırakılmasına dair kararın, 5271 sayılı CMK.nun 231/12. maddesi karşısında itiraza tabi olup temyizi mümkün bulunmadığından, CMK.nun 264. maddesi de gözetilerek temyiz isteğinin itiraz mahiyetinde kabulü ile merciince değerlendirilip gerekli karar verilmek üzere incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.02.2010 tarihinde oybirliğiyle karar verildi.
