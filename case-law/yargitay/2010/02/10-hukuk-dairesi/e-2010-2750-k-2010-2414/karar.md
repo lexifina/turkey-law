@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/2750 E. , 2010/2414 K.
+
+"İçtihat Metni"....
+İnceleme konusu karar, ... verilen ihtiyati haczin kaldırılması isteğine ilişkin olup, her ne kadar dosyayı inceleme görevi Yargıtay 4. Hukuk Dairesine ait ise de........ Dairesinin 28.01.2010 tarih 2528-2205 sayılı kararıyla dosyanın Dairemize gönderildiği görüldüğünden Yargıtay Başkanlar Kurulu’nun 04.02.2010 tarih ve 3 sayılı kararı gözetilerek dosyanın Hukuk Başkanlar Kuruluna GÖNDERİLMESİNE, 25.02.2010 gününde oybirliğiyle karar verildi.
+
+......
