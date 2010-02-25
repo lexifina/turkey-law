@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2009/1286 E. , 2010/1910 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 05/07/2002 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılar ..., ..., ..., ..., ... ve ... hakkındaki davanın kısmen kabulüne, diğer davalılar hakkındaki davanın reddine dair verilen 10/05/2006 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davalılar ..., ... ve ..., duruşmasız olarak incelenmesi de diğer davalı ... ve davacı vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine ve peşin alınan harcın bundan mahsubuna 25/02/2010 gününde oybirliğiyle karar verildi.
