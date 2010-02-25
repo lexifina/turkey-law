@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2009/7120 E. , 2010/1562 K.
+
+"İçtihat Metni"
+Cinsel amaçla kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...’ın yapılan yargılanmaları sonunda; atılı suçtan mahkümiyetlerine dair, ... Asliye Ceza Mahkemesinden verilen 10/10/2007 gün ve 2006/361 Esas, 2007/377 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan, dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümlerden sonra 08/02/2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanıklar yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, sanıklardan ... ve ...’ün adli sicil kayıtları da nazara alınarak mahkemece hükümlerin açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanıklar müdafiilerin temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25/02/2010 tarihinde oybirliğiyle karar verildi.
