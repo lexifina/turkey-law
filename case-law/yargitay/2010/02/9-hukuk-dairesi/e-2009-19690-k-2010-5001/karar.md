@@ -1,0 +1,27 @@
+9. Hukuk Dairesi 2009/19690 E. , 2010/5001 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İş Mahkemesi
+
+DAVA :Davacı, kıdem ve ihbar tazminatı, fazla çalışma, ücret, izin, genel tatil
+alacağının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davacı avukatı ile davalılardan Sağlak Bakanlığı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, tarafların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacı, davalı hastane işyerinde işçi olarak çalıştığını ve iş sözleşmesinin haksız olarak feshedildiğini belirterek kıdem, ihbar, ücret, izin, fazla çalışma ve genel tatil alacağı talebinde bulunmuştur.
+Davalı ..., davacının kendi işçisi olmadığını, diğer davalı Me-Ye-Te işçisi olduğunu, aralarında asıl-alt işveren ilişkisi bulunmadığını belirterek davanın reddini savunmuştur.
+Mahkemece davacının iş sözleşmesinin haksız olarak feshedildiği, davalılar arasında asıl-alt işveren ilişkisi bulunduğu belirtilerek kıdem, ihbar, izin ve genel tatil alacağı hüküm altına alınmıştır.
+Davacı işçinin ulusal bayram ve genel tatillerde çalışma karşılığı ücretlere hak kazanıp kazanmadığı hususu taraflar arasında uyuşmazlık konusudur.
+4857 sayılı İş Kanununun 47. maddesinde, Kanunun kapsamındaki işyerleri bakımından, ulusal bayram ve genel tatil günü olarak kabul edilen günlerde çalışma karşılığı olmaksızın o günün ücretinin ödeneceği, tatil yapılmayarak çalışıldığında ise, ayrıca çalışılan her gün için bir günlük ücreti ödeneceği hükme bağlanmıştır.
+2429 sayılı Ulusal Bayram ve Genel Tatiller Hakkında Kanunun 2. maddesinde resmi ve dini bayram günleriyle yılbaşı gününün genel tatil günleri olduğu açıklanmıştır. Buna göre genel tatil günleri, 1 Ocak, 23 Nisan, 19 Mayıs, 30 Ağustos günleri ile Arife günü saat 13.00’da başlanan 3.5 günlük Ramazan Bayramı ve Arife günü saat 13.00’de başlayan 4.5 günlük Kurban Bayramı günlerinden oluşur. Ulusal bayram günü ise, 28 Ekim saat 13.00 ten itibaren başlayan 29 Ekim günü de devam eden 1.5 gündür. 2429 sayılı yasanın 2.
+maddesinde 5892 sayılı yasayla yapılan değişiklik sonucu 1 Mayıs genel tatil günüdür. İşçinin ulusal bayram ve genel tatil günlerinde çalışıp çalışmayacağı toplu iş sözleşmesi veya iş sözleşmesiyle kararlaştırabilir.
+Ulusal bayram ve genel tatil günlerinde çalıştığını iddia eden işçi, bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda yer alan bayram ve genel tatil ücreti ödemesinin yapıldığı varsayılır. Bordroda ilgili bölümünün boş olması ya da bordronun imza taşımaması halinde işçi, ulusal bayram ve genel tatil günlerinde çalıştığını her türlü delille ispat edebilir.
+Ulusal bayram ve genel tatillerde çalışıldığının ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları, yazılı delil niteliğindedir. Ancak, sözü edilen çalışmanın bu tür yazılı belgelerle kanıtlanamaması durumunda, tarafların dinletmiş oldukları tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir.
+İmzalı ücret bordrolarında ulusal bayram ve genel tatil ücretlerinin ödendiği anlaşılıyorsa, işçi tarafından daha fazla çalışıldığının ileri sürülmesi mümkün değildir.
+Ancak, işçinin alacağının bordroda görünenden daha fazla olduğu yönünde bir ihtirazi kaydının bulunması halinde, ulusal bayram ve genel tatil çalışmalarının ispatı her türlü delille yapılabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olanın dışında ulusal bayram ve genel tatil çalışmalarının yazılı delille kanıtlaması gerekir.
+Ulusal bayram ve genel tatil çalışmalarının yazılı delil ya da tanıkla ispatı imkan dahilindedir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+Ulusal bayram ve genel tatil çalışmalarının uzun bir süre için hesaplanması ve miktarın yüksek çıkması halinde Dairemizce son yıllarda hakkaniyet indirimi yapılması gerektiği istikrarlı uygulama halini almıştır. Ancak, ulusal bayram ve genel tatil çalışmalarının taktiri delil niteliğindeki tanık anlatımları yerine, yazılı belgelere ve işveren kayıtlarına dayanması durumunda böyle bir indirime gidilmemektedir.
+Somut olayda davacı tanıkları ulusal bayram günlerinde çalışıldığı, ancak dini bayram günlerinde 1 veya 2 gün çalışıldığını beyan etmiştir. Buna rağmen bilirkişi tarafından tüm genel tatil günlerinde çalışıldığı kabul edilerek hesaplama yapılmıştır. Mahkemece bu hesaplamaya göre genel tatil alacağı hüküm altına alınmıştır. Davacı genel tatil çalışmasını tanık beyanı ile ispat etmektedir. Tanıkların dini bayramlarda yapılan çalışmaya ilişkin beyanlarına göre genel tatil çalışma alacağı hesaplanması gerekirken tüm genel tatil günlerinde çalışıldığı kabul edilerek hesaplama yapılması hatalıdır. Ayrıca genel tatil alacağından hakkaniyet indirimi yapılmaması hatalı olup bozmayı gerektirmiştir.
+SONUÇ : Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan harcın istek halinde ilgiliye iadesine, 25.2.2010 gününde oybirliği ile karar verildi.
