@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/2688 E. , 2010/2412 K.
+
+"İçtihat Metni"...
+İnceleme konusu karar, yargı yeri belirleme isteğine ilişkin olup, dosyanın Yargıtay 17.Hukuk Dairesine GÖNDERİLMESİNE, 25.02.2010 gününde oybirliğiyle karar verildi.
+
+....
