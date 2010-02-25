@@ -1,0 +1,22 @@
+1. Hukuk Dairesi 2010/796 E. , 2010/2030 K.
+
+"İçtihat Metni"
+MAHKEMESİ : SUSURLUK ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 15/09/2009
+NUMARASI : 2009/41-2009/330
+
+Taraflar arasında görülen davada;Davacılar, miras bırakanları K. Ö.'ın 19 parsel sayılı taşınmazını mirasçılardan mal kaçırmak amacıyla davalı oğluna satış suretiyle muvazaalı temlik ettiğini ileri sürerek miras payı oranında tapu iptali-tescil veya tenkis isteğinde bulunmuşlardır.
+Davalı, iddiaların yersiz olduğunu, bedeli karşılığı taşınmazı satın aldığını bildirip davanın reddini savunmuştur.
+Mahkemece, temliki işlemin mal kaçırma amaçlı ve muvazaalı olduğu iddiasının kanıtlanamadığı, tenkis koşullarının da oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ....... raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali, tescil veya tenkis isteğine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Dosya içeriği ve toplanan delillerden, çekişme konusu 19 parsel sayılı taşınmazın tarafların miras bırakanı K. Ö. tarafından 22. 11. 2004 tarihli akit ile davalı oğlu B.a satış suretiyle devredildiği, davacılarında, temliki işlemin kız çocuklarından mal kaçırmak amacıyla muvazaalı yapıldığını ileri sürerek eldeki davayı açtıkları anlaşılmaktadır.
+Bilindiği üzere, uygulamada ve öğretide "muris muvazaası" olarak tanımlanan muvazaa, niteliği itibariyle nispi (mevsuf-vasıflı) muvazaa türüdür. Söz konusu Muvazaada miras bırakan gerçek-ten sözleşme yapmak ve tapulu taşınmazını devretmek istemektedir. Ancak mirasçısını miras hakkından yoksun bırakmak için esas amacını gizleyerek, gerçekte bağışlamak istediği tapulu taşınmazını, tapuda yaptığı resmi sözleşmede iradesini satış veya ölünceye kadar bakma sözleşmesi doğrultusunda açıklamak suretiyle devretmektedir.
+Bu durumda yerleşmiş Yargıtay İçtihatlarında ve l–4–1974 tarih 1/2 sayılı İnançları Birleştirme Kararında açıklandığı üzere görünürdeki sözleşme tarafların gerçek iradelerine uymadığından, gizli bağış sözleşmesi de Medeni Kanunun 706, Borçlar Kanunun 213 ve Tapu Kanunun 26. maddelerinde öngörülen şekil koşullarından yoksun bulunduğundan, saklı pay sahibi olsun veya olmasın miras hakkı çiğnenen tüm mirasçılar dava açarak resmi sözleşmenin muvazaa nedeni ile geçersizliğinin tespitini ve buna dayanılarak oluşturulan tapu kaydının iptalini isteyebilirler.
+Hemen belirtmek gerekir ki bu tür uyuşmazlıkların sağlıklı, adil ve doğru bir çözüme ulaştırılabilmesi, davalıya yapılan temlikin gerçek yönünün diğer bir söyleyişle miras bırakanın asıl irade ve amacının duraksamaya yer bırakmayacak biçimde ortaya çıkarılmasına bağlıdır. Bir iç sorun olan ve gizlenen gerçek irade ve amacın tespiti ve aydınlığa kavuşturulması genellikle zor olduğundan bu yöndeki delillerin eksiksiz toplanılması yanında birlikte ve doğru şekilde değerlendirilmesi de büyük önem taşınmaktadır. Bunun için de ülke ve yörenin gelenek ve görenekleri, toplumsal eğilimleri, olayların olağan akışı, miras bırakanın sözleşmeyi yapmakta haklı ve makul bir nedeninin bulunup bulunmadığı, davalı yanın alış gücünün olup olmadığı, satış bedeli ile sözleşme tarihindeki gerçek değer arasındaki fark, taraflar ile miras bırakan arasındaki beşeri ilişki gibi olgulardan yararlanılmasında zorunluluk vardır.
+Öte yandan, miras bırakan tarafından sağlığında hak dengesini gözeten, kabul edilebilir ölçüde ve tüm mirasçıları kapsar biçimde bir paylaştırma yapılmışsa, mal kaçırmak kastından söz edilmeyeceğinden olayda 1.4.1974 tarih 1/2 sayılı Yargıtay İnançları Birleştirme Kararının uygulanamayacağı da kuşkusuzdur.
+Somut olayda; miras bırakanın taşınmaz satmasını gerektiren bir neden olmadığı gibi paraya ihtiyacının da bulunmadığı, değerler arasında fahiş fark bulunduğu,davalının 31. 3. 2009 tarihli celsedeki beyanında da muvazaayı zımnen kabul ettiği görülmektedir.
+O halde, dosyada toplanan deliller ve yukarıda değinilen ilkeler birlikte değerlendirildiğinde, temliki işlemin mirasçılardan mal kaçırma amaçlı ve muvazaalı olduğu, sonucuna varılmaktadır.
+Hal böyle olunca, davanın kabulüne karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı olduğu üzere karar verilmesi doğru değildir.
+Davacıların temyiz itirazları yerindedir. Kabulüyle, hükmün açıklanan nedenlerden ötürü HUMK. nun 428. maddesi uyarınca BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine,25.2.2010 tarihinde oybirliğiyle karar verildi.
