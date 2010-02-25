@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/7178 E. , 2010/1555 K.
+
+"İçtihat Metni"
+Davacı ... tarafından 466 sayılı Yasa uyarınca açılan maddi ve manevi tazminat davasının yapılan incelemesi sonunda; maddi ve manevi tazminat isteminin kısmen kabulüne dair, Iğdır Ağır Ceza Mahkemesinden verilen 09/09/2008 gün ve 2008/43 Esas, 2008/160 Karar sayılı hükmün Yargıtay’ca incelenmesi davacı vekili ve davalı hazine vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Davalı vekilinin, davacı vekilinin temyiz dilekçesinin kendisine tebliği üzerine verdiği, davacı tarafın temyiz isteminin reddine ve davanın kısmen kabulüne dair kararın bozulmasına ilişkin, 19/12/2008 havale tarihli dilekçesine rağmen, 27/04/2009 gün ve 5/2009/101753 sayılı tebliğnamede bu hususta görüş bildirilmediği anlaşıldığından, anılan noksanlığın giderilerek ek tebliğname düzenlenmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE, 25/02/2010 tarihinde oybirliğiyle karar verildi.
