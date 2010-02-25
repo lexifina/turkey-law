@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2008/17840 E. , 2010/2563 K.
+
+"İçtihat Metni".......
+
+Davacı vekili; davacının, davalı işverene ait işyerinde hizmet akdine dayalı olarak geçen ve Kuruma bildirilmeyen çalışmalarının (sigortalılık sürelerinin) tespitini istemiştir.
+Mahkemece, davanın reddi yönünde karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+...-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+...-) 5510 sayılı ... Ve ... Sigortası Kanununun 01.....2008 günü yürürlüğe giren geçici ...’nci maddesinin birinci fıkrasında; bu Kanunun yürürlük tarihine kadar 506 sayılı, 1479 sayılı, 2925 sayılı, bu Kanunla mülga 2926 sayılı, 5434 sayılı kanunlar ile 506 sayılı Kanunun geçici ...’nci maddesine göre sandıklara tâbi sigortalılık başlangıçları ile hizmet sürelerinin, fiilî hizmet süresi zammının, itibarî hizmet sürelerinin, borçlandırılan ve ihya edilen süreler ve sigortalılık sürelerinin tabi oldukları Kanun hükümlerine göre değerlendirilecekleri yönünde düzenleme yapılmış olmakla, genel olarak kanunların geriye yürümemesi (geçmişe etkili olmaması) kuralı karşısında davanın yasal dayanağı, 506 sayılı Kanunun 79’uncu maddesinin onuncu fıkrasıdır. ........2007 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren Avukatlık Asgari Ücret Tarifesi’nin ...’üncü maddesinin ikinci fıkrasında; müteselsilen sorumlu olanlar aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek, ret sebebi ayrı olan davalılar vekili lehine ise her ret sebebi için ayrı ayrı avukatlık ücretine hükmolunacağı belirtilmiştir. Diğer taraftan, Hukuk Usulü Muhakemeleri Kanununun 388’inci maddesinin son fıkrasında; yargılama sonunda kurulan hüküm sonucu kısmında, gerekçeye ait herhangi bir söz yinelenmeksizin, istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer, açık, kuşku ve duraksama uyandırmayacak şekilde gösterilmesinin gerekli olduğu açıklanmış, 389’uncu maddesinde ise, mahkemece verilen karar ile iki tarafa yüklenen görev ve tanınan hakların kuşku ve duraksamaya yol açmayacak surette oldukça açık yazılması gerektiği yönünde düzenleme yapılmıştır.
+./..
+
+-...-
+
+İnceleme konusu davada; davalılar yönünden davanın reddi sebebinin ortak olduğu belirgin bulunmasına karşın, davalılar yararına tek avukatlık ücretinin hüküm altına alınması gerekirken, mahkemece yanılgılı değerlendirme sonucu ücretin her bir davalı için ayrı belirlenmesi isabetsiz olduğu gibi, yargılama giderleri konusunda karar verilmeyerek yukarıda anılan düzenlemelere aykırı ve hükmün yerine getirilmesi aşamasında kuşku ve duraksamaya yol açıcı nitelikte hüküm oluşturulması da usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+S O N U Ç : Hükmün (...) numaralı bendinde yer alan sözcüklerin çıkartılarak yerine “Avukatlık Asgari Ücret Tarifesi hükümleri gereğince belirlenen 500,00 TL. avukatlık ücretinin davacıdan alınarak yargılamada vekil ile temsil olunan davalılara eşit oranda paylaştırılmasına,” sözcüklerinin yazılmasına, (...) numaralı bendinde yer alan sözcüklerin çıkartılarak yerine “Yargılama giderlerinin davacı üzerinde bırakılmasına,” sözcüklerinin yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davacıdan alınmasına,
+25.02.2010 gününde oybirliğiyle karar verildi.
+
+........
