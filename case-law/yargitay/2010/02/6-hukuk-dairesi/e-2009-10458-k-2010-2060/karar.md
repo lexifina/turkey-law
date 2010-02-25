@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/10458 E. , 2010/2060 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava paydaşlığın giderilmesi istemine ilişkindir. Mahkemece satış suretiyle paydaşlığın giderilmesine karar verilmiş, hüküm davalılardan ... vekili tarafından temyiz edilmiştir. Hükmü temyiz eden davalı ... dışındaki davalılara dava dilekçesi ilanen tebliğ edilmiştir.
+Ancak Tebligat Yasasının 4829 sayılı yasa ile değişik 28.maddesi, "Adresi meçhul olanlara tebligat ilanen yapılır. Tebliği çıkaran merci, muhatabın adresini resmi veya hususi müesseselerle dairelerden gerekli gördüklerine sorar ve zabıta vasıtasıyla tahkik ve tespit ettirir" hükmünü içermektedir. Öte yandan Tebligat Tüzüğünün 46.maddesi hükmüne göre muhatabın adresinin meçhul sayılması, Tüzüğün 13.maddesi mucibine yapılan soruşturmaya rağmen ikametgahının meskeninin veya işyerinin de bulunamamasıyla gerçekleşir.
+Tebligat Tüzüğünün 46.maddesinin göndermede bulunduğu 13.maddede tebligatı çıkaran merci tarafından adres araştırmasının ne surette yapılacağı gösterilmiştir.
+Bu hususlar ve Tüzüğün yukarıda sözü edilen 46.maddesinin son fıkrasında; ilanın, tebligatta başvurulacak son çare olduğu hükmü dikkate alınmadan davalılar ..., ..., ..., ... ve ...'a dava dilekçesinin yeterli araştırma yapılmadan sadece emniyet araştırması ile yetinilerek ilanen tebliği usule uygun olmadığından taraf teşkilinin sağlandığından bahsedilemez. Öncelikle usulünce taraf teşkilinin sağlanması ve ondan sonra işin esasının incelenmesi için hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 25.2.2010 tarihinde oybirliğiyle karar verildi.
