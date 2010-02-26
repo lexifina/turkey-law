@@ -1,0 +1,4 @@
+(Kapatılan)15. Hukuk Dairesi 2009/3983 E. , 2010/1111 K.
+
+"İçtihat Metni"Davacı ... İnş.Taah.San.Tic.Ltd.Şti. ile davalı ... Kooperatifi arasındaki davadan dolayı Tuzla Asliye Hukuk Hakimliğince verilen 12.07.2007 gün ve 2004/272-2007/598 sayılı hükmü bozan Dairemizin 23.02.2009 gün ve 2008/1229-2009/990 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 200,00 TL para cezası ile bakiye 3,20 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 26.02.2010 gününde oybirliğiyle karar verildi.
