@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/963 E. , 2010/2128 K.
+
+"İçtihat Metni"Davacı ... End.Taah.Tic.Ltd.Şti.vek.Av.... ile davalı ... Beton İnş.Taah.Tur.San.Ltd.Şti.vek.Av.... müdahil: ....vek.Av.... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 26/05/2009 gün ve 975/284 sayılı hükmün onanmasına ilişkin Dairemizin 12/11/2009 gün ve 8666/10472 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre ve özellikle HUMK'nun 455. ve sonraki madde hükümleri uyarınca tarafların isim ve sıfatlarına ilişkin hataların mahkeme tarafından tavzih yolu ile düzeltilebilecek bulunmasına göre, davalı ... Beton İnş.Taah.ve Tur. Nak. San. Tic. Ltd. Şti.'nin karar düzeltme isteminin REDDİNE, takdiren 172.00.-TL. para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 01.03.2010 gününde oybirliğiyle karar verildi.
