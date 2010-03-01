@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/14564 E. , 2010/1662 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve silahlı terör örgütüne üye olmak suçlarından sanık ...'ın yargılanması sırasında; ... 11. Ağır Ceza Mahkemesiyle, ... 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... 11. Ağır Ceza Mahkemesinin birleştirmeye muvafakat verilmeme gerekçesine göre davaların birlikte yürütülmesinde yarar görülmediğinden ... 10. Ağır Ceza Mahkemesinin 2008/281 Esas sayılı dava dosyası ile, ... 11. Ağır Ceza Mahkemesinin 2006/312 Esas sayılı dava dosyalarının BİRLEŞTİRİLMELERİNE YER OLMADIĞINA, ... 10. Ağır Ceza Mahkemesinin 12.05.2009 gün ve 2008/281 E. 2009/113 K. sayılı birleştirme kararının kaldırılmasına, davaların ayrı ayrı kendi esasları üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2010 tarihinde oybirliğiyle karar verildi.
