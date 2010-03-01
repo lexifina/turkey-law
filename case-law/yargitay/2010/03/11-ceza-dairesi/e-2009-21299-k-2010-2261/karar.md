@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/21299 E. , 2010/2261 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 5237 sayılı TCK.hükümlerince yeniden uyarlama talebinin reddine
+
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre hükümlüler müdafiilerinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5237 sayılı Yasa ile hükümlüler lehine bir düzenleme getirilmediğinden bahisle kurulan hükümde yer alan "ağır" hapis cezasının 5252 sayılı Yasanın 6.maddesi gereğince hapis cezasına aynı Yasanın 5.maddesi uyarınca ağır para cezanın adli para cezasına çevrilmesi ve hükümden önce 01.05.2005 tarihinde yürürlüğe giren, 5335 sayılı Yasanın 22.maddesi ile 5083 sayılı Yasanın 2.maddesine eklenen son fıkra uyarınca, bir Yeni Türk Lirasının altında kalan tutarların atılması suretiyle infazına karar verilmesi gerektiğinin gözetilmemesi yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasanın 8.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322.maddesi gereğince karar verilmesi mümkün bulunduğundan; hüküm fıkrası bütünüyle çıkartılıp yerine "suç tarihinde yürürlükte bulunan 765 sayılı Yasanın açıkça hükümlüler lehine olduğu anlaşıldığından yeniden karar verilmesine yer olmadığına ve kesinleşen önceki hükümdeki ağır hapis cezasının hapis ve sonuç 10.742.206.500TL.ağır para cezasının 10.742.00TL.adli para cezasına dönüştürülmesi suretiyle infazına" denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan kararın DÜZELTİLEREK ONANMASINA, 01.03.2010 gününde oybirliğiyle karar verildi.
