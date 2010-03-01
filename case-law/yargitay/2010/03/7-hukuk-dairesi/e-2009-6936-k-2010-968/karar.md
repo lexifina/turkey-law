@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2009/6936 E. , 2010/968 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 23.06.2009 gün ve 2008/3760-2009/2681 E.K. sayılı ilamın tashihi karar yoluyla incelenmesi davacı ile davalılardan İstanbul Büyükşehir Belediyesi ve ... İnş.A.Ş. tarafından istenilmekle, tetkik hakiminin raporu ve dosyadaki belgeler okundu. Gereği görüşüldü:
+Mahkemece davalı ... A.Ş. hakkındaki davanın esastan reddine karar verilmiş ise de ... A.Ş. ile İsbak A.Ş. arasındaki eser sözleşmesinde İsbak A.Ş.'ye yine ... A.Ş. ile ... Ltd.Şti. arasındaki eser sözleşmesi niteliğindeki alt yüklenici sözleşmesinde ... A.Ş.'ye yapılan işi kontrol ve denetleme yetkisinin tanınmamış olması nedeniyle somut olayda ... A.Ş.'nin kusursuz sorumluluğu, başka bir deyişle borçlu sıfatı bulunmadığından ... A.Ş. yönünden de davanın sıfat yokluğu nedeniyle husumetten red kararı verilmesi gerektiği kuşkusuzdur. Mahkemece bu davalı hakkındaki davanın esastan reddine karar verildiği gerekçesi yerinde değildir. Bu nedenle ... A.Ş.nin karar düzeltme istemi yerinde görülmemiştir.
+Karar düzeltme nedeni olarak ileri sürülen diğer yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle yerinde olmayan Hukuk Usulü Muhakemeleri Kanununun 440.maddesi hükmüne uymayan karar düzeltme isteğinin REDDİNE, aynı kanunun 442.maddesi hükmünce 172 TL para cezasının ve Harçlar Kanunu uyarınca peşin alınan red harcının mahsubu ile geriye kalan 3,20 TL harcın karar düzeltme isteğinde bulunanlardan ayrı ayrı alınmasına, 01.03.2010 gününde oybirliği ile karar verildi.
