@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/3283 E. , 2010/2295 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : CMK. nun 223/2-e maddesi gereği sanığın beraatine dair.
+
+Sanık tarafından kullanılan sahte olduğu iddia olunan faturayı düzenleyen firma hakkında tanzim olunan 15.12.2004 gün ve 03.9650/194-80 sayılı Vergi Tekniği Raporunda, adı geçen şirketin işlerini, kanser hastası olan ablası Yeter Tabak’ın kendisine verdiği vekaletnameye dayanarak yürüttüğünü beyan eden ...’in aslen muhasebeci olduğunu, işleri kötü gittiğinden % 3 komisyon karşılığında fatura temin ederek ihtiyacı olan kişi ve kurumlara herhangi bir mal ya da hizmet karşılığı olmaksızın % 6 komisyonla sahte fatura düzenlediğini beyan etmesi, raporun sonuç bölümünde ise, 2003 takvim yılında kullandığı ve düzenlediği bütün faturaların sahte olduğunun saptanması sanığın mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri ile fatura bedellerinin ödendiğine dair ticari teamüle uygun kanıtlama yeteneği olan geçerli hiçbir belge ibraz etmeyip ödemede bulunulduğunun belgelerle ispatlanamadığı gözetilerek kaçakçılık suçu, vergi inceleme raporları ve ekleri ile tüm dosya içeriğine göre unsurları itibariyle oluşan ve sübuta eren sahte fatura kullanmak suçundan sanığın mahkumiyetine karar verilmesi gerektiği halde, atılı suçu işlediğine ilişkin kesin ve inandırıcı somut deliller elde edilemediğinden bahisle beraat kararı verilmesi,
+Yasaya aykırı, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 01.03.2010 gününde oybirliğiyle karar verildi.
