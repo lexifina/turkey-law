@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2010/1772 E. , 2010/1997 K.
+
+"İçtihat Metni"Davacı-karşı davalı ... vek.Av.... ile davalı-karşı davacı ... AŞ.vek.Av.... arasında görülen dava hakkında ... Asliye Hukuk Mahkemesinden verilen 01.07.2008 gün ve 119/246 sayılı hükmün onanmasına ilişkin Dairemizin 20.10.2009 gün ve 12749-9641 sayılı ilamına karşı davalı-karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Asıl davada, 10.000 YTL manevi tazminat karşı davada ise, toplam 3.250 YTL tazminat istenmiş, mahkemece asıl davanın kısmen kabulüne, 4000 YTL manevi tazminatın davalıdan alınmasına, karşı davanın reddine karar verilmiştir.
+HUMK.nun değişik 440/III-1.maddesindeki karar düzeltme ile ilgili parasal sınır 21.7.2004 tarih, 25529 Sayılı Resmi Gazetede yayınlanan ve aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile 7.600.00.-YTL.ye çıkarılmıştır. Hüküm tarihi itibariyle bu sınır 7.600.00.-YTL.den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Bu nedenlerle asıl davanın kısmen kabulü, karşı davanın reddine yönelik onama kararı ile ilgili davalı-karşı davacının karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 01.03.2010 gününde oybirliğiyle karar verildi.
