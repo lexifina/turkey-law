@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/5605 E. , 2010/1028 K.
+
+"İçtihat Metni"
+Mahkemece, Dairemizin 29.06.2009 gün ve 2008/5779- 2009/2760 E.K. sayılı iade kararı tam olarak yerine getirilmemiştir.
+Dava ve temyize konu 79 ada 29 parsel sayılı taşınmazın tespitine dayanak yapılan tapu kaydının revizyon gördüğü müfrez 81 ada 2 parsel sayılı taşınmaza ait tutanak örneğinin ve her iki taşınmazı birlikte gösterir birleşik krokisi getirtilmiş ise de 81 ada 2 parsel sayılı taşınmazın tapu kaydında davalı olduğu bildirildiği halde dava dosyası getirtilmemiştir. 81 ada 2 parsel sayılı taşınmazın dava konusu olduğu dava dosyasının mahkemesinden getirtilerek dosyaya konulması; dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.03.2010 gününde oybirliği ile karar verildi.
