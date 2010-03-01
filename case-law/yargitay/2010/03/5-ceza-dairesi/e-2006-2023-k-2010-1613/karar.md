@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/2023 E. , 2010/1613 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...’un yapılan yargılanması sonunda; şikâyetten vazgeçme nedeniyle kamu davasının ortadan kaldırılmasına dair, ... Sulh Ceza Mahkemesinden verilen 08.09.2005 gün ve 2005/160 Esas, 2005/259 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan sarkıntılık suçunun tabi olduğu kanun maddesinde öngörülen cezanın tutarına nazaran 765 sayılı TCK.nun 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımına tabi olduğu, sorgusunun yapıldığı 21.05.2003'den inceleme tarihine kadar bu sürenin gerçekleştiği anlaşıldığından 5237 sayılı TCK.nun 7/2 ile 5320 sayılı Yasanın 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davasının aynı Kanunun 322 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 01.03.2010 tarihinde oybirliğiyle karar verildi.
