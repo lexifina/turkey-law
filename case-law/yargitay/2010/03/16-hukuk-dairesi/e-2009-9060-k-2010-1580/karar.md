@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2009/9060 E. , 2010/1580 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- 53 sayılı Toprak Tevzi Komisyonunun 31-L,M paftası ve 11 sayılı parselinden ifrazen oluşan 27, 28, 29, 30, 31, 32, 33 sayılı komisyon parsellerine ait dağıtım çetvelleri ile dağıtım haritasının ve oluşmuş ise tapu kayıtlarının;
+2-Fen bilirkişi rapor ve krokisine göre Hazinenin dayanağını oluşturan 12.10.1963 tarih ve 111 sıra numaralı tapu kaydı kapsamında kalan ve krokisinde 33 olarak etrafı kırmızı kalem ile çevrili bölüm içinde gösterilen tüm parseller ile bu parselleri dıştan çevreleyen tüm taşınmazlara ait onaylı kadastro tespit tutanağı örnekleri ile varsa dayanağı kayıtların, tutanakları kesinleşmiş ise kadastro sonucu olaşan tapu kayıtlarının, dava sonucu kesinleşmiş iseler kesinleşme şerhi içeren ilam örneklerinin;
+3-Belirtmelik tunanağınının dayanağını teşkil eden 1937 tarih 5 ve 6 tahrir numaralı vergi kayıtları ile T.Evvel 289 D.Tarih 21 sıra numaralı ve 1.Teşrin 320 tarih ve 5, 6, 7, 8 ve 10; 5.12.1960 tarih 733, 3.5.1962 tarih 1, 9.5.1962 tarih 6 sıra numaralı tapu kayıtlarının tesislerinden itibaren tüm tedavül kayıtları ile söz konusu kayıtların kadastro sırasında her hangi bir taşınmaza uygulanıp uygulanmadığı Tapu Sicil Müdürlüğü, Kadastro Müdürlüğü ve Özel İdare Müdürlüğünden ayrı ayrı sorularak, uygulanmışsa, uygulandığı taşınmazlara ait kadastro tutanaklarının onaylı örneklerinin ve tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtları ile tapu kayıtlarının uygulandığı taşınmazları, komşu taşınmazları ve çekişmeli taşınmazı birlikte gösterir geniş sınırlı birleşik kadastro pafta örneğinin getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01.03.2010 gününde oybirliğiyle karar verildi.
