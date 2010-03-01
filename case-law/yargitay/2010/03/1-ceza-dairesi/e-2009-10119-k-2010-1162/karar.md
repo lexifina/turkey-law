@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/10119 E. , 2010/1162 K.
+
+"İçtihat Metni"Kardeşi ...'yü taammüden öldürmekten sanık ..., kocası ...'yü öldürmesi için sanık ...'yü azmettirmekten sanık ...'nün bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (GEBZE) Ağır Ceza Mahkemesinden verilen 05.05.2009 gün ve 91/143 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’in kardeşini tasarlayarak öldürme, sanık ...’in eşini tasarlayarak öldürmeye azmettirme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin bir nedene dayanmayan, sanık ... müdafiinin, sübuta, eksik incelemeye, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 01.03.2010 gününde oybirliği ile karar verildi.
