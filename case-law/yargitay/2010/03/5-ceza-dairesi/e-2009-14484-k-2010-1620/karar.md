@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/14484 E. , 2010/1620 K.
+
+"İçtihat Metni"
+Hakaret suçundan ...'ın yargılanması sırasında; ... 9. Sulh Ceza Mahkemesiyle, ... 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5747 sayılı Büyükşehir Belediyesi Sınırları İçerisinde İlçe Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkındaki Kanunun geçici 3/3. maddesinde teşkilatlanma tamamlanıncaya kadar yeni kurulan ilçelerde merkezi idarelere ait her türlü ... ve işlemler ile idari ve adli davalar ve bunlara ilişkin bütün ... ve işlemlerin mevcut bağlılık durumuna göre yürütüleceğinin öngörülmesine, Bayraklı ilçesinin teşkilatlanma tarihinin 30.7.2008 olmasına ve ... 9. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Sulh Ceza Mahkemesinin 31.7.2008 gün ve 2008/270 E. 2008/1056 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2010 tarihinde oybirliğiyle karar verildi.
