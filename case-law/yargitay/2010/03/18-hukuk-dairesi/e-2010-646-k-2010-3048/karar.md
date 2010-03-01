@@ -1,0 +1,17 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/646 E. , 2010/3048 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde eğitim ve öğretim giderinden kaynaklanan 83.129,33 TL borcun 6.000 TL.sinden sorumlu olmadıklarının tespiti istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacılar vekili dava dilekçesinde; davacılardan ...’ın Deniz Lisesi’nde öğrenci iken 14.06.2007 tarihinde başarısızlık nedeniyle ilişiğinin kesildiğini, bu eğitimden dolayı kendilerine 83.129,33 TL borç tahakkuk ettirildiğini, istenen bu borcun 6.000 TL’sinden sorumlu olmadığının tespitini ve ödedikleri 1.000 TL’nin de infazda dikkate alınmasına karar verilmesini istemiş, mahkemece; alınan bilirkişi raporu doğrultusunda davacılardan ... yönünden davanın kısmen kabulüne, diğer davacı ... yönünden ise davanın kabulüne karar verilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+5401 sayılı Askeri Öğrencilerden Başarı Göstermeyenler Hakkında Yasa’nın 3. maddesinde, sağlık sebepleri dışında okullarla yükseköğretim kurumlarından çıkarılan öğrencilere Devlet tarafından yapılan bilumum masraflar faizi ile birlikte mukavelesi gereğince ödettirileceği hükmüne yer verilmiştir. Yargıtay uygulamalarında ise, borç miktarı saptanırken askeri okula başlarken verilen yüklenme senetleri içeriği dikkate alınmaktadır.
+Davacılar tarafından Deniz Lisesi’nde eğitime başlarken verilmiş bulunan Saray Noterliğince düzenlenmiş, 11.08.2003 gün ve 0003422 yevmiye numaralı yüklenme senedinde; yükümlünün okulla ilişiğinin kesilmesi halinde kendisine yapılan masrafları güncelleştirilmiş yada enflasyon katsayısı uygulanmış haliyle ödeyeceğine dair bir hükme yer verilmemiştir.
+Geri çevirme kararı üzerine dosyaya yeniden Genelkurmay Başkanlığı Deniz Kuvvetleri Komutanlığından getirtilen masraf çizelgesi, daha önce yargılama sırasında dosya içerisine getirtilen masraf çizelgesiyle aynı olup, ekinde yer alan son dönem maliyet çizelgesinin enflasyon katsayısı uygulanmak suretiyle belirlenmiş güncelleştirilmiş giderler olduğu anlaşıldığından, bu masraf çizelgesine göre belirlenen borcun yasa ve yüklenme senedi hükümlerine uygun belirlendiğinden söz edilemez.
+Bu sebeple, yukarıdaki açıklamalar dikkate alınarak; yükümlüye Deniz Lisesi öğrencisi iken yapılan gerçek, enflasyon katsayısı uygulanmamış, güncelleştirilmemiş son dönem giderleri dikkate alınarak ilişik kesme tarihi itibarıyla borçlu olduğu ve olmadığı miktarın bilirkişiye hesap ettirilip oluşacak sonuç doğrultusunda karar verilmesi gerekirken, bilirkişinin yerinde olmayan tüm yıllara ait amortisman giderinden enflasyon oranında indirim yaparak belirlenen asıl borç ve işlemiş faiz hesabı üzerinden davacıların borçlu olduğu ve olmadığı miktarın belirlenmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edenlerden davacı tarafa iadesine, 01.03.2010 gününde oybirliğiyle karar verildi.
