@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/7863 E. , 2010/1027 K.
+
+"İçtihat Metni"
+Kadıköy 1.Sulh Hukuk Mahkemesinin 1991/585 E. 1992/619 K., Üsküdar 4.Sulh Hukuk Mahkemesinin 1998/599 E. 1999/383 K.; Fatih 1.Sulh Hukuk Mahkemesinin 1996/317 E. 1999/1202 K. ve 2006/1169 E. 2007/466 K. Kadıköy 3.Sulh Hukuk Mahkemesinin 1980/1127 E. 1981/1074 K.; Kadıköy Asliye 4.Hukuk Mahkemesinin 1980/754 E. 1981/1266 K. sayılı dava dosyalarının getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.03.2010 gününde oybirliği ile karar verildi.
