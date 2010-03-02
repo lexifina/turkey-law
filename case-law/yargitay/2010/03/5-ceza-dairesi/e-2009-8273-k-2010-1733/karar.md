@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2009/8273 E. , 2010/1733 K.
+
+"İçtihat Metni"
+İrtikap suçundan sanıklar ... ve ...’in yapılan yargılanmaları sonunda; eylemlerinin dolandırıcılık suçunu oluşturduğunun kabulü ile mahkümiyetlerine dair, ... 6. Ağır Ceza Mahkemesinden verilen 11.12.2006 gün ve 2004/305 Esas, 2006/687 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümlerden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanıklar yararına olan 5728 sayılı Kanun’un 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece sanık ... ...’in adli sicil kaydı da gözetilerek hükümlerin açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanıklar müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 02.03.2010 tarihinde oybirliğiyle karar verildi.
