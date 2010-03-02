@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/1157 E. , 2010/1070 K.
+
+"İçtihat Metni"
+Dosyanın incelenmesinde hükmü temyiz eden ...'nden temyiz harcının alınmadığı anlaşılmaktadır. 492 sayılı Harçlar Kanununun 32.maddesi hükmü gereğince, gerekli harçlar ödenmedikçe müteakip usuli işlemler yapılamaz. Bu nedenle temyiz harcı yatırılmış ise buna ilişkin makbuzun dosya içerisine konulması, yatırılmamış ise harcın yatırılması için hükmü temyiz eden ...'ne meşruhatlı davetiye çıkarılması, çıkartılacak davetiyede harç yatırılmadığı takdirde temyizden vazgeçmiş sayılacağının hatırlatılması, bu konuda kesin süre verilmesi, dosyanın bizzat hakim tarafından titizlikle incelenmesi, harçların kontrol edilmesi, gereksiz yazışma ve masraf kaybına neden olunmaması, daha sonra temyiz incelemesi yapılmak üzere dosyanın gönderilmesi için yerel mahkemesine İADESİNE, 02.03.2010 gününde oybirliği ile karar verildi.
