@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/4304 E. , 2010/1199 K.
+
+"İçtihat Metni"Müstakil faili belli olmayacak şekilde ...'yi kasten öldürmeye teşebbüsten sanıklar ... ile ...'in bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 25/12/2008 gün ve 271/421 sayılı hükmün Yargıtay’ca incelenmesi sanık ... ve müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında hükmolunan cezanın miktarına göre yasal süreden sonraki duruşmalı inceleme isteminin CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin usule, eksik incelemeye ve sübuta; katılanlar vekilinin eksik soruşturmaya, 765 sayılı TCK.nun 463. maddesi ile haksız tahrik ve takdiri indirim hükümlerinin uygulanmasının yersizliğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 02.03.2010 gününde oybirliği ile karar verildi.
