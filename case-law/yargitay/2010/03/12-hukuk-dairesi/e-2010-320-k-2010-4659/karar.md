@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2010/320 E. , 2010/4659 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Sakarya 2. İcra Hukuk Mahkemesi
+TARİHİ : 15/12/2009
+NUMARASI : 2009/479-2009/597
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+İİK.nun 140. maddesi gereğince, “Satış tutarı bütün alacaklıların alacağını tamamen ödemeye yetmezse icra dairesi alacaklıların bir sıra cetvelini yapar.” Sıra cetvelini düzenleme yetkisi ilk haczi koyan icra dairesine aittir. Haczin talimatla uygulanması halinde sıra cetvelinin esas icra dairesince düzenlenmesi gerekir.
+İİK.nun 100. maddesi gereğince, borçluya ait paranın veya satılan malın tutarı vezneye girinceye kadar birden fazla alacaklı tarafından haciz konulması halinde anılan madde hükmü gereği icra müdürlüğünce derece kararı yapılması gerekir. Derece kararının yapılması için paranın mutlaka satış sonucu elde edilmesi zorunlu değildir.
+Somut olayda borçlunun 3.kişi Sakarya Elektrik Dağıtım AŞ. nezdinde bulunan istihkak alacakları üzerine haciz konulmuş, adı geçen kurum istihkaklar üzerinde başka dosyalardan da konulan hacizler bulunduğunu beyanla icra müdürlüğünce sıra cetveli yapılmasını talep etmiş, memurlukça talebin reddi üzerine de anılan kararı şikayet konusu yapmıştır. Şikayetçi icra takibinde alacaklı veya borçlu olmadığı gibi, haciz alacaklısı sıfatı da bulunmamaktadır. Bu nedenle icra müdürlüğünden sıra cetveli yapılması yönünde talepte bulunmasının yasal dayanağı yoktur. Üçüncü kişinin yapması gereken iş, nezdinde bulunan ve haczedilen parayı diğer hacizleri de belirtmek suretiyle ilk haczi koyan icra dairesine göndermekten ibarettir. Haczedilen paranın geldiği icra müdürlüğünce yapılacak sıra cetveline veya sıra cetveli yapılmaması halinde, bu işleme yönelik itiraz ve şikayet hakkı, ancak alacaklı, borçlu ve haciz alacaklılarına aittir. O halde şikayetin bu nedenle reddi yerine yazılı gerekçe ile reddi isabetsiz ise de sonuçta istem reddedildiğinden sonucu doğru kararın onanması gerekmiştir.
+SONUÇ : Şikayetçi vekilinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), 15,60 TL onama harcının mahsubuna, bakiye 1,55 TL. harcın temyiz edenden alınmasına, 02.03.2010 gününde oybirliğiyle karar verildi.
