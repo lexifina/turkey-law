@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2006/1952 E. , 2010/1706 K.
+
+"İçtihat Metni"
+Kaçırıp alıkoyma suçundan sanık ...’ın yapılan yargılanması sonunda; atılı suçtan beraetine dair, ... 2. Ağır Ceza Mahkemesinden verilen 29.06.2005 gün ve 2005/79 Esas, 2005/203 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin aşamalardaki özde değişmeyen anlatımları ve sanığın sorgu ve duruşmadaki ikrarları ile tüm dosya içeriğinden; aralarında duygusal ilişki bulunan 15 yaşından küçük mağdurenin ailesini evliliğe izin vermeye ikna etmek amacı ile 22.03.2005 günü gece saat 02 sıralarında evlerine gelip mağdureyle sabaha kadar birlikte dolaşıp dolmuşla ... iline gidip burada da gezmek suretiyle mağdureyi hakimiyet sahasına aldığı anlaşıldığından; sanığın sabit olan rıza ile kaçırıp alıkoyma suçundan cezalandırılması yerine suç unsurlarının oluşmadığından bahisle yazılı şekilde beraetine karar verilmesi,
+Kanuna aykırı, O Yer C.Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 02.03.2010 tarihinde oybirliğiyle karar verildi.
