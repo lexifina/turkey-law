@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2009/14999 E. , 2010/2144 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tük. Mah. Sıfatıyla)
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Tic. A.Ş aleyhine 14/04/2008 gününde verilen dilekçe ile ayıpla malın yenisiyle değiştirilmesi istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kabulüne dair verilen 10/09/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 02/03/2010 duruşma günü için yapılan tebligat üzerine temyiz eden davalı şirket vekili Av. ... geldi, karşı taraftan davacı adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 02/03/2010 gününde oybirliğiyle karar verildi.
