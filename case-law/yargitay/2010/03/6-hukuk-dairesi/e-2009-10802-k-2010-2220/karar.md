@@ -1,0 +1,6 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/10802 E. , 2010/2220 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılar tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, pay ve paydaş durumuna nazaran taşınmazların taksiminin mümkün bulunmamasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak davalı kendisini vekille temsil ettirmesine rağmen davalı vekili lehine vekalet ücretine hükmedilmemesi doğru değil ise de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasından vekalet ile ilgili kısmın kaldırılarak yerine “taraf vekilleri kendilerini vekille temsil ettirdiğinden avukatlık asgari ücret tarifesi uyarınca takdir edilen 500 YTL vekalet ücretinin taraflardan payları oranında tahsili ile diğer tarafa ödenmesine” ibaresinin eklenmek sureti ile hükmün HUMK.nun 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmaz malın satış bedelinden paylarına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 15.60-YTL’nın mahsubu ile bakiyesinin temyiz edenlerden alınmasına, 02.03.2010 tarihinde oybirliğiyle karar verildi.
