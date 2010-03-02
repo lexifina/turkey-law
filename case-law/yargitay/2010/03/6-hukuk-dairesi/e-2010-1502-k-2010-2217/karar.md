@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/1502 E. , 2010/2217 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık bir adet taşınmazın ortaklığının giderilmesine ilişkindir. Mahkemece taşınmazın satılarak ortaklığının giderilmesine karar verilmiş hüküm davalılardan ... tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HUMK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; Temyiz dilekçesine ekli nüfus kayıt suretlerinin incelenmesinden tapu paydaşlarından ...'nun 6.11.2003 tarihinde, ...'ün ise 22.12.2008 tarihinde öldüğü anlaşılmaktadır. Mahkemece adı geçen kişilerin mirasçılık belgeleri ilgililerinden temin edilerek yukarıda açıklandığı üzere tesbit edilen mirasçıları davaya dahil edilmek suretiyle taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken savunma hakkı kısıtlanmak suretiyle yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına,istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 2.3.2010 tarihinde oybirliğiyle karar verildi.
