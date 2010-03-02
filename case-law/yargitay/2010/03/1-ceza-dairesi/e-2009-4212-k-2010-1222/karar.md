@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/4212 E. , 2010/1222 K.
+
+"İçtihat Metni"Kardeşi ...'ü öldürmekten sanık ...'ün yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 05/06/2008 gün ve 371/207 sayılı hüküm re'sen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanığın duruşmaya müdafii göndermemesi nedeniyle, müdahillerin temyizi hakkında da kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Katılanların yetkisi bulunmadığından, vekillerinin duruşmalı inceleme isteminin CMUK.nun 317.maddesi uyarınca reddine karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanığın kasten kardeşini öldürmek suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, takdir ve tahrike ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, katılanlar vekilinin suç vasfının tasarlama olduğuna, tahrik ve takdiri indirim nedenlerinin uygulanmasının yersizliğine vesaireye; sanık müdafiinin meşru müdafaaya vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 02/03/2010 gününde oybirliği ile karar verildi.
