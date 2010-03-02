@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2009/22715 E. , 2010/4669 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gölpazarı İcra Hukuk Mahkemesi
+TARİHİ : 04/06/2009
+NUMARASI : 2009/7-2009/11
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Taşınır mal ihalelerinde de uygulanan İİK. nun 134/2. maddesinde, ihalenin feshini isteyecek kişiler sınırlı olarak sayılmıştır. Bunlar; satış isteyen alacaklı, borçlu ve pey sürmek suretiyle ihaleye iştirak edenlerdir. Somut olayda ihalenin feshi talebinde bulunan şikayetçi , Eskişehir 1.İcra Müdürlüğünün 2007/12635 esas sayılı icra takip dosyasında alacaklı sıfatını taşımakta olup, aynı taşınıra haciz uygulatmıştır. Ancak, ihale tarihinden evvel satışı yapılan taşınır hakkında kendi dosyasından satış isteminde bulunmadığından İİK. nun 134/2. maddesinde yazılı “satış isteyen alacaklı” sıfatını taşımadığı anlaşılmıştır. Bu durumda ihalenin feshi davası açmasına yasal imkan yoktur. Bu nedenle, mahkemece şikayetin aktif husumet yokluğundan reddi doğrudur. Ancak, İİK. nun 134. maddesinin ikinci fıkrasının son cümlesine göre işin esasına girilmeden ihalenin feshi talebinin reddi halinde davacının para cezasına mahkum edilemeyeceği öngörülmektedir. Bu durumda şikayetçinin ihalenin feshi istemi aktif husumet yokluğu nedeniyle ve işin esasına girilmeden reddedildiğinden, aleyhine ihale bedelinin %10’u oranında para cezasına hükmedilmesi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekmekle beraber anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması yoluna gidilmiştir.
+SONUÇ : Şikayetçi vekilinin temyiz itirazlarının kısmen kabulü ile Gölpazarı İcra Mahkemesi’nin 04.06.2009 ve tarih 2009/7-11 sayılı kararının hüküm bölümünün para cezası ile ilgili (2). maddesinin tamamının silinerek karar metninden çıkartılmasına, kararın düzeltilen bu şekliyle İ.İ.K. 366 ve H.U.M.K.’nun 438. maddeleri uyarınca (ONANMASINA),mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, 02.03.2010 gününde oybirliğiyle karar verildi.
