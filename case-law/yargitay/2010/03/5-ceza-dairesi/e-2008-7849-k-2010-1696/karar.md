@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2008/7849 E. , 2010/1696 K.
+
+"İçtihat Metni"
+Alenen hayasızca vaz'u hareket suçundan sanık ...’in yapılan yargılanması sonunda; mahkümiyetine dair, ... 2. Sulh Ceza Mahkemesinden verilen 25.04.2006 gün ve 2005/965 Esas, 2006/178 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığının yazısı ve Yüksek 2. Ceza Dairesinin görevsizlik kararı ile daireye gönderilmekle incelenerek gereği düşünüldü:
+21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Yasanın 28. maddesine eklenen fıkra gereğince Yargıtay C.Başsavcılığınca sanık hakkında tebliğname düzenlenmeden dosya Dairemize gönderilmiş ise de; iddianamedeki sevk ve nitelendirmeye, temyizin kapsamına göre 2797 sayılı Yasanın 28/2. maddesi uyarınca alenen hayasızca vaz'u harekette bulunma suçundan tebliğname düzenlenmesi gerektiği anlaşıldığından incelenmeyen dosyanın gereği yapılmak üzere Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2010 tarihinde oybirliğiyle karar verildi.
