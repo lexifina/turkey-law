@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/7706 E. , 2010/1196 K.
+
+"İçtihat Metni"...'i taammüden öldürmekten sanık ..., işbu suça yardımdan sanık ...'ın bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 27.01.2009 gün ve 488/11 sayılı hüküm resen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanıklar müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiilerinin temyiz dilekçelerinde ve duruşmalı incelemede sübuta, suç vasfına, haksız tahrik hükmünün uygulanması gerektiğine vesaireye, sanık ... müdafiinin temyiz dilekçesinde ve duruşmalı incelemede sübuta, teşdiden ceza tayininin yersizliğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tâbi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanık ... hakkında hükmolunan ceza miktarına ve tutuklulukta geçirdiği süreye göre müdafiinin tahliye isteminin reddine, 02.03.2010 gününde oybirliği ile karar verildi.
+02.03.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'un huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar ... ile ... müdafii Avukatlar ..., ... ve ...’nun yokluklarında 04.03.2010 gününde usulen ve açık olarak anlatıldı.
