@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2009/8008 E. , 2010/2195 K.
+
+"İçtihat Metni"Davacı ... - Temlik Alacaklısı ... Yönetim A.Ş. vek. Av. ... ile davalı 1-... Kumaş ve İplikçilik Tic. Ltd. 2-... Hazır Giyim San. Dış Tic. Ltd. Şti. 3-... vek. Av. ... aralarındaki itirazın iptali davası hakkında ... Asliye Ticaret Mahkemesinden verilen 22.12.2008 gün ve 167-743 sayılı hükmün davalılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmiştir. Belli günde davacı vek. Av. ... ile davalılar vek. Av. ...'in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Mahkemece verilen karar davalı taraf vekilince temyiz edilmiştir. Dosyada temyiz karar harcı (nispi harç) ve temyiz başvuru harcının tahsil edildiğine ilişkin bilgi ve belgeye rastlanılmamıştır.
+Harç ödenmedikçe müteakip işlem olan temyiz incelemesine başlanamayacağından davalılar (... hariç) ... Kumaş ve İpekçilik Tic. Ltd. Şti. ve ... Hazır Giyim San. Dış Tic. Ltd. Şti. Hakkında HUMK.'nun 434/3. Maddesi gereği işlem yapılmak üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 02.03.2010 gününde oybirliğiyle karar verildi.
