@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/4270 E. , 2010/1224 K.
+
+"İçtihat Metni"...'i kasten öldürmekten, (... oğlu) ...'i de öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ..., ... ile (... oğlu) ...'i yaralamaktan ve izinsiz silah taşımaktan sanık (... oğlu) ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (VEZİRKÖPRÜ) Ağır Ceza Mahkemesinden verilen 04.07.2008 gün ve 77/40 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii ile müdahiller vekili taraflarından istenilmiş, sanık ... müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık ... hakkında duruşmalı, sanık ... ile müdahillerin temyizleri veçhile incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Anayasanın 40/2 ve 5271 sayılı CMK. nun 34/2. maddelerine aykırı şekilde hüküm fıkrasında yasa yoluna başvuru şeklinin gösterilmediği görülmekle,
+Katılan (... oğlu 1990 d.lu) ... müdafiine, "CMK. nun 291. maddesi uyarınca hükmün açıklanmasından itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceği"ni gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belgeler ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 02.03.2010 gününde oybirliği ile karar verildi.
+02.03.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'un huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’in yokluğunda 04.03.2010 gününde usulen ve açık olarak anlatıldı.
