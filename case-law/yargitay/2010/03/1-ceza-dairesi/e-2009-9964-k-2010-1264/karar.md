@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/9964 E. , 2010/1264 K.
+
+"İçtihat Metni"Yağma suçunu kolaylaştırmak maksadıyla ...'yu öldürmeye teşebbüsten, görevli memura direnme, kimliği hakkında yalan söylemek ve izinsiz silah taşımaktan sanık ...'nın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (İSTANBUL) Altıncı Ağır Ceza Mahkemesinden verilen 24/02/2009 gün ve 441/48 sayılı hükmün Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Bozma öncesi kurulan hükümde 6136 sayılı Yasaya aykırılık suçundan sanığa, sonuç para cezası olarak 80,00 YTL adli para cezası verildiği, bu hüküm aleyhine karşı temyiz bulunmadığı halde CMUK.nun 326/son maddesi dikkate alınmayarak bozma sonrası verilen hükümde 375,00 TL adli para cezasına hükmedilmesi, yasaya aykırıysa da bu husus yeniden yargılanmayı gerektirmediğinden, CMUK.nun 322 maddesinin tanıdığı yetkiye dayanılarak; 375,00 TL olan sonuç adli para cezasının 80,00 TL olarak değiştirilmesine, karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 03.03.2010 gününde oybirliği ile karar verildi.
