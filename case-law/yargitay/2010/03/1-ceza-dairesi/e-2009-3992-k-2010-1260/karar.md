@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/3992 E. , 2010/1260 K.
+
+"İçtihat Metni"...'u kasten öldürmektenve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 20/10/2008 gün ve 230/284 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebinin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde sübuta, suç vasfına, eksik incelemeye, tahrik bulunduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 03/03/2010 gününde oybirliği ile karar verildi.
+03/03/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'un huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ... 'in yokluğunda 04/03/2010 gününde usulen ve açık olarak anlatıldı.
