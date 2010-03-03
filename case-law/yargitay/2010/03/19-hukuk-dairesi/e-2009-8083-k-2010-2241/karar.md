@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/8083 E. , 2010/2241 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vek.Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R
+Dava çeke dayalı olarak girişilen icra takibi nedeniyle menfi tesbit istemine ilişkindir.
+Davalı banka vekili takip dayanağı çekin ciro yoluyla devralındığını, çek keşidecisinin unvanının çek üzerinde tam olarak yer almadığını, takip öncesinde unvan ve adres üzerinde detaylı inceleme yapıldığını, ödeme emrinin tebliğinden sonra davacının itiraz yoluna gitmeden bu davayı açtığını, iyiniyetli hamil olan müvekkilinin takibi isim benzerliği nedeniyle sehven davalıya yönelttiğini, bu maddi hatanın her zaman düzeltilebileceğini, kaldı ki haciz uygulaması da yapılmadığını ve davacının bir zararının oluşmadığını, takip dosyasından işlemlere devam edilmediğini ve takibin gerçek hasma yöneltilmesi için yapılan başvurunun icra müdürünce reddedildiğini bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece çek hesabının dava dışı ... adlı şahsa ait olduğu ve davacı ile çeklerin bir ilgisinin bulunmadığı gerekçesi ile davacının dosyalardan borçlu bulunmadığının tesbitine karar verilmiş; hüküm davalı banka vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere ve özellikle Hukuk Usulü Muhakemeleri Kanunu’nun 94 üncü maddesindeki şartların bulunmamasına göre davalı banka vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 03.03.2010 gününde oybirliğiyle karar verildi.
