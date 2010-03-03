@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/10145 E. , 2010/1263 K.
+
+"İçtihat Metni"... 'i kasten öldürmekten sanıklar ... ile ...'nin bozma üzerine yapılan yargılanmaları sonunda; Hükümlülüklerine ilişkin (KOCAELİ) İkinci Ağır Ceza Mahkemesinden verilen 18.04.2008 gün ve 316/130 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... müdafiinin yasal süresindeki temyiz isteminden sonra, sanık ...'ın cezaevinden gönderdiği 26.11.2008 tarihli dilekçe ile dosyasının onaylanmasını istediği anlaşılmakla, Dairemizce de benimsenen Ceza Genel Kurulu'nun 05.02.2008 gün ve 2008/1-9-15 sayılı kararı uyarınca, cezanın onaylanması isteği, temyiz isteminden feragat niteliği taşıdığından, sanık ... ve müdafiinin temyiz talebi üzerine, sanık ... hakkında adam öldürme suçundan kurulan hüküm ile ceza miktarı bakımından sanık ... hakkında adam öldürme suçundan kurulan hüküm yönünden resen yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savnumaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... ve müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 03.03.2010 gününde oybirliği ile karar verildi.
