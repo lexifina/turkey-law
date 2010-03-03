@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2008/9214 E. , 2010/1297 K.
+
+"İçtihat Metni"...'u kasten öldürmekten sanıklar ... ile ..., ...'u yaralamaktan adıgeçen sanıklar ... ile ..., ...'i kasten öldrürmeye teşebbüsten sanık ..., ... ile ...'i yaralamaktan sanık ..., işbu yaralama suçlarına katılmaktan sanıklar ..., ..., ..., ..., ..., ... ile ...'un yapılan yargılanmaları sonunda: sanıklar ..., ..., ..., ..., ...'un hükümlülüklerine, sanıklar ..., ... ile ...'un üzerine atılı diğer suçtan, diğer sanıklar ..., ..., ..., ..., ... ile ...'un tüm suçlardan beraatlerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 11/12/2007 gün ve 65/468 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı, sanıklar ..., ..., ... müdafii ile müdahil sanıklar vekilleri tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Mağdur müdahil ... vekilinin 17.07. 2007 tarihli dilekçesi ile sanık ... ile birlikte, sanıklar ... ve ... yönünden de temyiz isteminde bulunduğu ve sanık ... ve ...ın bu suçlarına ilişkin hükümlerle ilgili tebliğnamede görüş bulunmadığı anlaşılmakla sanıklar ... ve ...’in mağdur ...’i yaralama suçlarından açılan davalarla ilgili kurulan hükümler yönünden ek tebliğname düzenlenmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 03.03.2010 gününde oybirliği ile karar verildi.
