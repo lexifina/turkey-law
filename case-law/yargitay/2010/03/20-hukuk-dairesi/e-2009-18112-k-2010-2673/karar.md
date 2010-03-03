@@ -1,0 +1,19 @@
+(Kapatılan)20. Hukuk Dairesi 2009/18112 E. , 2010/2673 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVACILAR : ... VE ARK.
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm katılan Hazine tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Yargıtayca incelenmesine gerek görülen;
+1) ... Köyünde 1964 yılında yapılan genel arazi kadastro çalışmaları sırasında düzenlenen 2 nolu kadastro paftasının orijinalinden çekilmiş fotokopisinin Kadastro Müdürlüğünden,
+2) 68, 73, 101, 102, 103, 488, 888, 889, 890, 891, 892, 893,894, 895, 897, 898, 899, 901 parsel sayılı taşınmazların kadastro tespit tutanaklarının örnekleri, var ise bu parsellere revizyon gören tapu ve vergi kayıtları, tutanakları kesinleşmiş ise kadastro yoluyla veya hükmen oluşan tapu kayıtları (iktisap sebeplerini ve tescil tarihlerini gösterir şekilde), davalı iseler dava dosyaları bulundukları yerlerden getirtilerek ,
+3) 1992 yılında yapılan ek kadastro sırasında ... Köyü 892, 893, 896, 897, 898, 899, 900 ve 901 parsel sayılı taşınmazlara uygulanan Şubat 1294 tarih 727, 728 ve 731 sıra nolarda...oğlu...adına olan tapu kayıtlarının ilk oluşumundan itibaren tüm gittilerinin Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından ve İstanbul Tapu Arşiv Bölge Müdürlüğünden ayrı ayrı istenerek,
+4) ... Köyü 02-B2 nolu kadastro paftasının fotogonometri yöntemiyle düzenlenen 1/5000 ölçekli paftasının Kadastro Müdürlüğünden istenerek,
+5) 1964 yılında yapılan genel arazi kadastro çalışmaları sırasında kadastro dışı bırakılan veya mahkeme kararıyla orman oldukları gerekçesiyle kadastro tespit tutanakları iptal edilen yerlerin 1992 yılında ek kadastrosunun yapıldığı (örneğin 1964 yılında 67 parsel olarak sınırlandırılan yerin orman olması sebebiyle ...Tapulama Mahkemesinin 1967/97-174 sayılı kararıyla kadastro dışı bırakıldığı ve kütük sayfasının kapatıldığı, 1992 yılında yapılan ek kadastro sırasında ise 898, 899, 900 ve 901 parsel numaralarını aldıkları) anlaşıldığından, ... Köyü 896 parselin bulunduğu yere 1964 yılında yapılan kadastro sırasında parsel nosu verilip verilmediği, parsel numarası verilmiş ise hangi parsel numarasının verildiği, parsel numarası verilmemiş ise hangi sebeple verilmediği ve 1992 yılında hangi sebeple ek kadastrosunun yapıldığı Kadastro Müdürlüğünden sorularak,
+6) ...Tapulama Mahkemesinin 1967/97-174 sayılı kararının tasdikli suretinin tapulama mahkemesi karar kartonundan, ...2.Asliye Hukuk Mahkemesinin 1985/1004 esas sayılı dosyasına ait kararın Asliye hukuk mahkemesi karar kartonundan araştırılıp bulunarak,
+7) Tapu Sicil Müdürlüğü 19.8.2009 gün 1762 sayılı yazı cevabında 67 parsele ait ...Tapulama Mahkemesinin 1967/97-174 sayılı dava dosyasını ...2.Asliye Hukuk Mahkemesinin 1985/1004 esas sayılı dosyasına gönderildiğini bildirdiğinden ...2.Asliye Hukuk Mahkemesinin 1985/1004 esas sayılı dava dosyasının akıbetinin sorulması ve ...2. Asliye Hukuk Mahkemesinin 1985/1004 esas sayılı dosyası ile ...Tapulama Mahkemesinin 1967/97-174 sayılı dava dosyasının mutlaka bulunarak Daireye gönderilmesi,
+8) 1992 yılında yapılan ek kadastro sırasında 892, 893, 896, 897, 898, 899, 900 ve 901 parsel sayılı taşınmazlara uygulanan, birlik çalışma defteri cilt 1, sayfa 647‘de ... harflere çevrilmiş olan Şubat 1294 tarih 727, 728 ve 731 sıra nolu tapu kayıtları birlik çalışma defteri ... Tapu Sicil Müdürlüğüne devredildiğinden kayıtların aslına uygun olarak çıkarılıp gönderilmesi için Tapu Sicil Müdürlüğüne yazı yazılması, alınacak cevapların,
+bu dosya arasına konulması; ayrıca, dava dosyasının H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın Yerel Mahkemeye Gönderilmesine 03.03.2010 günü oybirliğiyle karar verildi.
