@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/16041 E. , 2010/2672 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... Köyü 115 ada 65 parsel sayılı 3.544,88 m2 yüzölçümündeki taşınmaz, senetsiz ve belgesizden tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tespit edilmiştir. Davacı ..., çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla, ... ...; taşınmazın adına tapuya tescili istemiyle ayrı ayrı dava açmışlardır. Mahkemece, dava dosyaları birleştirildikten sonra davaların reddine yönelik verilen kararın davacılardan Hazine tarafından temyizi üzerine 7. Hukuk Dairesince bozulmuştur.
+Hükmüne uyulan Yargıtay 7. Hukuk Dairesinin 14.10.2005 gün 2005/3151-3132 sayılı bozma kararında özetle “Hükme dayanak yapılan orman raporunun yetersiz olduğu, bu sebeple bir orman mühendisi ve bir harita mühendisinden oluşturulacak bilirkişi kurulu aracılığıyla yeniden yapılacak keşifte kesinleşmiş tahdit haritası ve tapulama paftası ölçekleri eşitlenerek zemine uygulanıp, orman sınır noktalarını gösterecek şekilde çekişmeli taşınmazın tahdit haritasına göre konumunun duraksamaya yer vermeyecek biçimde saptanması, bilirkişilere tahdit hattı ile irtibatlı müşterek kroki düzenlettirilmesi, yöntemine uygun şekilde zilyetlik yoluyla taşınmaz edinme koşullarının araştırılması oluşacak sonuca göre karar verilmesi” gereğine değinilmiştir. Mahkemece bozma kararına uyulduktan sonra davanın reddine, dava konusu taşınmazın tespit gibi davalılar adlarına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 28.03.1979 tarihinde ilanı yapılıp kesinleşen orman kadastrosu ve 1744 Sayılı Yasanın 2.madde uygulaması, daha sonra 20.06.1990 tarihinde ilanı yapılıp kesinleşen 3302 Sayılı Yasanın 2/B madde uygulaması vardır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 03/03/2010 gününde oybirliği ile karar verildi.
