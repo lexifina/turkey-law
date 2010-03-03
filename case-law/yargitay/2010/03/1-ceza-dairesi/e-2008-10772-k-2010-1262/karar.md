@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2008/10772 E. , 2010/1262 K.
+
+"İçtihat Metni"... 'u kasten öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KARTAL) Birinci Ağır Ceza Mahkemesinden verilen 17/04/2008 gün ve 400/130 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1- Mağdurda 6 adet bıçak yarası bulunması, bunlardan kalbe ve toraksa nafiz olan bıçak yaralarının hayati tehlike yaratması ve basit tıbbi müdahale ile giderilebilecek ölçüde hafif nitelikte olmaması karşısında, teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK.nun 35.maddesi uygulanırken, meydana gelen zararın ağırlığı dikkate alınarak, cezanın üst sınıra yaklaşılarak belirlenmesi yerine, 10 yıl olarak eksik belirlenmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2- Sanık ... ve müdafiinin temyiz istemleri üzerine, sanık ... hakkında kurulan hükme hasren yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yasal savunma koşullarının bulunduğuna, tahrik hükümlerinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 03/03/2010 gününde oybirliği ile karar verildi.
