@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/8585 E. , 2010/1254 K.
+
+"İçtihat Metni"... ile ...'ü taammüden öldürmekten sanıklar ... ile ...'in bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (AKSARAY) Ağır Ceza Mahkemesinden verilen 28.04.2009 gün ve 192/148 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Sanık ...'un ve müdafiinin yüzüne karşı 28.04.2009 tarihinde tefhim olunan kararı, sanık ...'un cezaevinden gönderdiği 08.06.2009 tarihli dilekçe ile temyiz ettiği anlaşılmakla, sanık ...'un süreden sonra olan temyiz isteminin CMUK.nun 317. Maddesi uyarınca reddine karar verilmiştir.
+2- Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 17.04.2007 gün ve 2007/1-32-97 sayılı kararı uyarınca Haziran 2005 tarihinden önce işlenen suçlarda, her suç yönünden ayrı ayrı yapılan değerlendirme sonucu, her suçla ilgili lehe yasa ve buna göre her suçun sonuç cezası belirlendikten sonra, sanıklar hakkında 765 sayılı TCK.nun 68-77. maddelerindeki ilkelere göre cezaların toplanmasına ilişkin kararın infaz aşamasında verilmesi mümkün görülmüştür.
+3- Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'un suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ...'in, hakkında takdiri indirim maddesinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, her iki sanık yönünden resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 03.03.2010 gününde oybirliği ile karar verildi.
