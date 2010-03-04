@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2009/8121 E. , 2010/1843 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... Yayınlar kültür Hizm. Kırtasiye Dağ. Paz. San. Ltd. Şti. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 1.827 TL hasar bedelinin sigortalıya ödendiğini, davalı sürücünün olayda tam kusurlu olduğunu belirterek bu meblağın ödeme tarihinden işleyecek en yüksek mevduat faizi ile davalılardan tahsilini talep etmiş; 12.4.2007 tarihli oturumda davalı Kemal İvak hakkındaki davadan vazgeçtiğini beyan etmiştir.
+Davalı ... Yayınlar Kültür Hizm.Kırtasiye Dağıtım Paz. San. Tic. Ltd. Şti vekili kazaya karışan aracın müvekkili tarafından 2.12.2005 tarihli noter satış senedi ile 3.kişiye satıldığını, hasardan sorumlu olmadıklarını belirterek, davanın reddini savunmuştur.
+Mahkemece, davalı Kemal İvak hakkındaki davanın vazgeçme nedeniyle reddine, davalı ... Yayınlar Kültür Hizm. Kırtasiye Dağ. Paz. San. Tic. Ltd. Şti. hakkındaki davanın kısmen kabulü ile 1.734,60 TL tazminatın ödeme tarihinden işleyecek yasal faizi ile bu davalıdan tahsiline karar verilmiş; hüküm, davalı ... Yayınlar Kültür Hizm. Kırtasiye Dağ. Paz. San. Tic. Ltd. Şti. vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ... Yayınlar Kültür Hizm. Kırtasiye Dağ. Paz. San. Tic. Ltd. Şti'nin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 20,23 TL kalan onama harcının temyiz eden davalı ... Yayınlar Kültür Hizm. Kırtasiye Dağ. Paz. San. Tic. Ltd. Şti.'nden alınmasına 4.3.2010 gününde oybirliğiyle karar verildi.
