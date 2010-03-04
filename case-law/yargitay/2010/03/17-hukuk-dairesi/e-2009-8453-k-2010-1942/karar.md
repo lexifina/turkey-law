@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2009/8453 E. , 2010/1942 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalıya Zorunlu Mali Mesuliyet Sigortası ile sigortalı araçla tek taraflı kaza yapan davacıların desteği olan Bekir Seçer’in öldüğünü açıklayarak, fazlaya dair hakları saklı kalmak üzere, davacı ... için 4.000,00 TL, ... için 500,00 TL, ... ve ... için 750,00’şer TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, ıslah dilekçesiyle de, maddi tazminat talebini davacı ... için 36.000,00 TL, ... için 3.500,00 TL, ... için 4.250,00 TL ve ... için de 7.750,00 TL arttırmıştır.
+Davalı vekili cevap dilekçesinde, kusurun tamamının davacıların desteği olan sürücüde olduğunu, bu sebeple talep edilen tazminatın sigorta poliçesi teminatı kapsamında olmadığını savunarak davanın reddini savunmuştur.
+Mahkemece toplanan delillere, tüm dosya kapsamına ve Yargıtay bozma ilamına göre, davacıların murisinin tam kusurlu olarak tek taraflı trafik kazasında ölümü sebebiyle davacıların talep ettikleri destekten yoksun kalma tazminatından işletenin, dolayısıyla onun sorumluluğunu üstlenmiş bulunan zorunlu mali mesuliyet sigortacısının sorumlu tutulmasının olanaklı olmadığı gerekçesiyle davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dava dosyası içindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1,55 TL kalan onama harcının temyiz eden davacılardan alınmasına 4.3.2010 gününde oybirliğiyle karar verildi.
