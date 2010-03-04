@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/578 E. , 2010/1803 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...'in yapılan yargılanması sonunda; hizmet nedeniyle emniyeti suistimal suçundan mahkümiyetine dair, ... Ağır Ceza Mahkemesinden verilen 16.02.2006 gün ve 2005/425 Esas, 2006/41 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 11. Ceza Dairesinin görevsizlik kararı ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5278 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde öngörülen sınırın 2 yıla çıkarılması ve anılan Kanunun 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 04.03.2010 tarihinde oybirliğiyle karar verildi.
