@@ -1,0 +1,5 @@
+9. Hukuk Dairesi 2010/4177 E. , 2010/5956 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+Y A R G I T A Y K A R A R I
+Karar yokluğunda tefhim edilen davalılardan Keçiören Belediyesi Gıda Tüketim Malları Üretim Paz. San. Ve Tic. Ltd. Şti’ne mahkemenin gerekçeli kararının tebliğ edilip edilmediğini, tebliğ edilmiş ise tebligat parçasının, tebliğ edilmemiş ise tebliğ edilerek buna dair evrakın eklenerek gönderilmesi için geri çevrilmiş olması üzerine davalı vekili Av. Mustafa Nadi Ünal'a gerekçeli karar tebliğ edilmiştir . Ancak bu davalı vekili tarafından verilen 28.12.2009 tarihli dilekçe ve ekindeki azilname uyarınca davalı tarafından vekillikten azledildiği, kararın sehven tebliğ edildiği bildirilerek tebligat dosyaya iade edilmiştir.Bu durumda adı geçen davalıya usulüne uygun tebliğden söz edilemez. Mahkemece davalı asile gerekçeli kararın tebliği ile usulü işlemler tamamlandıktan sonra dosyanın gönderilmesi için mahalli mahkemesine GERİ ÇEVRİLMESİNE 04.03.2010 günnüde oybirliği ile kara verildi..
