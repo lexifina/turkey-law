@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2009/4306 E. , 2010/1303 K.
+
+"İçtihat Metni"... ile ...'i kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ÜSKÜDAR) Üçüncü Ağır Ceza Mahkemesinden verilen 16.10.2008 gün ve 310/312 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı, sanık müdafii ile müdahil vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık hakkında duruşmalı, müdahil ile C.Savcısının temyizleri veçhile incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Katılanların, 6136 sayılı Yasaya Aykırılık suçundan kurulan hükmü temyize yetkisi bulunmadığından, vekillerinin bu suçtan kurulan hükme yönelik temyiz isteminin CMUK.nun 317.maddesi uyarınca reddine karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın maktüller ... ve ... ...'i öldürme ve 6136 sayılı Yasaya Muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanığın eksik incelemeye, haksız tahrik bulunduğuna, takdiri indirim uygulanmamasına, hakimin reddi taleplerinin haksız şekilde red edildiğine, gerekçenin çelişkili olduğuna, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede haksız tahrik bulunduğuna, Cumhuriyet Savcısının öldürme suçları yönünden suç vasfına, katılanlar vekillerinin suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 04.03.2010 gününde oybirliği ile karar verildi.
+04.03.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı
+... ...'un huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ... ’un yokluğunda 11.03.2010 gününde usulen ve açık olarak anlatıldı.
