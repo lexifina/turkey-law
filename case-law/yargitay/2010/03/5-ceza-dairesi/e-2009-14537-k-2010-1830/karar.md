@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2009/14537 E. , 2010/1830 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...’nin yargılanması sırasında; ... 3. Asliye Ceza Mahkemesiyle, ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı ağır ceza mahkemesi yargı çevresinde bulunan ... 3. Asliye Ceza Mahkemesi ile ... 2. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK.nun 17. maddesi uyarınca ortak yüksek görevli ağır ceza mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2010 tarihinde oybirliğiyle karar verildi.
