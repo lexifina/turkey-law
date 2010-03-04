@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/14473 E. , 2010/1832 K.
+
+"İçtihat Metni"
+Hırsızlık suçundan sanık ...’nun yargılanması sırasında; ... 2. Çocuk Mahkemesi ile ... 1. Çocuk Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 2. Çocuk Mahkemesi ile ... 1. Çocuk Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının, CMK.nun 17. maddesi ve HSYK.nun 22.7.2005 gün ve 552 sayılı Kararı uyarınca müşterek yüksek görevli ... Çocuk Ağır Ceza Mahkemesince ... 2. Çocuk Mahkemesinin yetkisizlik kararının kaldırılması suretiyle çözümlendiği, bu kararın kanun yararına bozma yoluna başvurulup usulen kaldırılmadığı müddetçe bağlayıcı ve kesin nitelikte bulunduğu anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesinin temini için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2010 tarihinde oybirliğiyle karar verildi.
