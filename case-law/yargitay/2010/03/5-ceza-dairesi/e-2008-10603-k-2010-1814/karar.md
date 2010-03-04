@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2008/10603 E. , 2010/1814 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanıklar ..., ... ve ...’ın yapılan yargılanmaları sonunda; sanıkların eyleminin görevi ihmal olarak kabulü ile CMK.nun 231. maddesine göre hükmün açıklanmasının geri bırakılmasına dair, ... 7. Ağır Ceza Mahkemesinden verilen 10/04/2008 gün ve 2007/243 Esas 2008/68 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığının 09/07/2008 tarihli tebliğnamesi ile daireye verilmekle incelenerek gereği düşünüldü:
+Sanıklar haklarında CMK.nun 231/5 maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararların temyiz olanağı bulunmayıp, aynı Yasanın 5560 sayılı Yasa ile değişik 231/12 maddesine göre itiraza tabi olduğu ve karara karşı yapılan itirazın da ... 8. Ağır Ceza Mahkemesince reddedildiği anlaşıldığından, dosyanın incelenmeksizin mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 04/03/2010 tarihinde oybirliği ile karar verildi.
