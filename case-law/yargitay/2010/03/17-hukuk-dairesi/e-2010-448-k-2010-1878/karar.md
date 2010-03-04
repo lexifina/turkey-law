@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2010/448 E. , 2010/1878 K.
+
+"İçtihat Metni"Davacı ...Ş, ... Bank A.Ş (... Bank A.Ş) ile davalı ... San. A.Ş, ... Gıda ve İht. Malz. San ve Tic. Ltd.Şti aralarındaki dava hakkında İzmir 5.Asliye Ticaret Mahkemesinden verilen 27.11.2008 gün ve 2005/639-2008/672 sayılı hükmün Dairenin 20.10.2009 gün ve 2009/4716-2009/6605 sayılı kararı ile davalı ... San A.Ş vekilinin temyiz isteminin feragat nedeniyle reddine karar verilmiş olup, süresi içinde davalı ... San A.Ş vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Hükmü temyiz eden davalı ... San. A.Ş'nin temyiz istemi feragat nedeniyle reddedildiğinden peşin olarak ödenen temyiz harcının iadesine karar verilmemesi maddi hataya dayalı olduğundan karar düzeltme isteminin kabulü ile 20.10.2009 tarihli 4716-6605 sayılı ilamımızın sonuç kısmına "davalı ... San. A.Ş tarafından yatırılan temyiz peşin harcının iadesine" ibaresinin yazılmasına; karar düzeltme peşin harcının aynı davalıya iadesine 4.3.2010 tarihinde oybirliğiyle karar verildi.
