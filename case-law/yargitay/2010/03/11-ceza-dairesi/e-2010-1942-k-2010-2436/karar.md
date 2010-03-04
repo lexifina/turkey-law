@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/1942 E. , 2010/2436 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi evrak suretinde sahtekarlığı
+HÜKÜM : 5237 sayılı TCY.nın 204/1-3, 43, 62 md.leriuyarınca 3'er yıl 1 er ay 15 gün hapis cezası
+
+Yargıtay Ceza Genel Kurulu’nun 7.2.2006 gün ve 11/12 sayılı kararında açıklandığı üzere, hükümden sonra yürürlüğe giren 5237 sayılı Türk Ceza Kanununun hükümlü lehine olduğunun saptanması halinde verilen ve infazı gereken yeni kararın Ceza Muhakemesi Kanununa göre hüküm fıkrasında bulunması zorunlu unsurları taşıması, kararın gerekçesinde 5271 sayılı CMK.nun 230 maddesi uyarınca suç oluşturduğu kabul edilen eylemlerin gösterilmesi, nitelendirilmesi, cezaların ve/veya güvenlik önlemlerinin belirlenmesi, vekalet ücreti, yargılama giderleri hakkında da değişiklik yapılmakla hüküm bölümü ortadan kalkan ve böylece geçerliliği sona eren önceki karara atıf yapılmakla yetinilmeyip karar verilmesi gerektiği ve denetime esas olacak şekilde 765 sayılı TCK.nun ve 5237 sayılı TCK.nun somut olaylara ilişkin ilgili bütün hükümlerinin ayrı ayrı olarak uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe yasanın tespiti ve 5252 sayılı Yasanın 9/3. maddesi uyarınca duruşma açılarak hüküm kurulması gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı, hükümlülerin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebeptenden dolayı, 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 04.03.2010 gününde oybirliğiyle karar verildi.
