@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2007/4671 E. , 2010/2474 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik.
+HÜKÜM : Sanığın 5237 sayılı TCY.'nın 204/1,53/1. madde ve fıkraları gereğince 2 yıl hapsine ve hak yoksunluklarına ilişkin.
+
+Suç tarihinden önce kasıtlı suçtan dolayı kesinleşmiş mahkumiyet hükmünün bulunması nedeniyle hakkında 5728 sayılı Yasa ile değişik 5271 sayılı CMK.nun 231.maddesinin uygulanma olanağı bulunmayan sanık hakkında toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve taktirine, incelenen dosya içeriğine göre sanığın sübutun bulunmadığına,suçun unsurlarının oluşmadığına ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+5327 Sayılı TCK.nun 53. maddesinin 3.fıkrası uyarınca 1.fıkranın (c) bendindeki kendi alt soyu üzerindeki hak yoksunluğunun şartla tahliye tarihine kadar, diğer hak yoksunluklarının ise hapis cezasının infazına kadar uygulanacağı gözetilmeden sanığın anılan maddenin 1.fıkrasındaki tüm haklardan hükmolunan cezanın infazına kadar yoksun bırakılmasına karar verilmesi,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan 5237 Sayılı TCK.nun 53/1 maddesinin uygulanmasına ilişkin kısım çıkartılarak yerine “Sanığın 5237 Sayılı TCK.nun 53. maddenin 1. fıkrasının (c) bendinde yer alan kendi alt soyu üzerindeki haklardan koşullu salıverilme tarihine,1. Fıkrada yazılı diğer haklardan cezanın infazı tamamlanıncaya kadar yoksun bırakılmalarına” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.03.2010 gününde oybirliğiyle karar verildi.
