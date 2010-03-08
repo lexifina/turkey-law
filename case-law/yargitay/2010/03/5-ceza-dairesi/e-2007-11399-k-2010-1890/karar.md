@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2007/11399 E. , 2010/1890 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma ve bu suça iştirak suçlarından sanıklar ..., ..., ..., ..., ... ve ...'ın yapılan yargılanmaları sonunda; mahkümiyetlerine dair, ... Ağır Ceza Mahkemesinden verilen 27/04/2006 gün ve 2005/755 Esas, 2006/251 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında kurulan mahkümiyet hükmünün de sanık ... müdafii Av. .... tarafından temyiz edilmesine rağmen, 02.10.2007 günlü tebliğnamede bu hususta görüş bildirilmediği anlaşıldığından, anılan noksanlığın giderilerek ek tebliğname düzenlenmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE, 08.03.2010 tarihinde oybirliğiyle karar verildi.
