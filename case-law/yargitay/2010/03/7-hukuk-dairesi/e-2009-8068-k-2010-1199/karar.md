@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/8068 E. , 2010/1199 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Davacı ..., ortaklığın giderilmesi davasına konu 39997 ada 16 parsel sayılı taşınmaz üzerinde bulunan binanın 2. katındaki dairenin tarafından yapılmış olduğunun tespiti, bunun mümkün olmaması halinde ise taşınmazda meydana getirdiği artışın belirlenmesi istemiyle davalı ... ve paydaşlarını hasım göstermek suretiyle dava açmıştır. Mahkemece davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava niteliği ve içeriği itibariyle 39997 ada 16 parsel sayılı taşınmaz üzerinde bulunan muhdesatın aidiyetinin tespitine ilişkindir.
+Tapuda kayıtlı taraflar arasında ortaklığın giderilmesi davasına konu olduğu belirlenen 39997 ada 16 parsel sayılı taşınmaz üzerinde bulunan muhdesatın kendisi tarafından meydana getirildiğine dair iddiasını davacı ispat edemediği gibi muhdesatın tarafların ortak miras bırakanı tarafından meydana getirildiği, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen harcın mahsubu ile geriye kalan 8,25 TL harcın hükmü temyiz eden davacı ...'ten alınmasına, 08.03.2010 gününde oybirliği ile karar verildi.
