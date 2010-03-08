@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/903 E. , 2010/1882 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...’ın yapılan yargılanması sonunda; mahkümiyetine dair, ... 10. Asliye Ceza Mahkemesinden verilen 23/10/2007 gün ve 2005/1322 Esas, 2007/980 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Katılan ...’ya yokluğunda verilen hükmün tebliğinin gerektiği, ancak dosyada usulüne uygun tebligat yapıldığına dair bilgi ve belgeye rastlanmadığı anlaşıldığından varsa eklenmesi, aksi takdirde anılan tebligat noksanlığının giderilmesi ve ayrıca Yargıtay C.Başsavcılığınca düzenlenen ekli tebliğnamenin sanık müdafii ve katılan ...'ya tebliği ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden sonra iade edilmesinin temini için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 08.03.2010 tarihinde oybirliğiyle karar verildi.
