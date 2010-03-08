@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/6892 E. , 2010/1314 K.
+
+"İçtihat Metni"Adam öldürmek suçundan sanık olarak (ÇORUM) Ağır Ceza Mahkemesince yapılan yargılanması sonunda, beraatlerine karar verilen ... ile ...'ın tutuklu kaldıkları günler için 466 sayılı yasa uyarınca vaki tazminat istekleri üzerine (SUNGURLU) Ağır Ceza Mahkemesince yapılan incelemede; dosyada miktarı yazılı maddi-manevi tazminat ile vekalet ücretinin davalı hazineden alınarak adı geçen davacılara ödenmesine dair ittihaz olunan 24/03/2009 gün ve 109/55 sayılı kararın Yargıtayca incelenmesi davalı hazine vekili tarafından istenilmiş olduğundan dava dosyası Cumhuriyet Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaatine, takdirine ve dosya içeriğine göre, davacılar ... ve ...'ın tutuklu kaldıkları günler için lehlerine, yazılı miktarda maddi ve manevi tazminata hükmolunmasında yasaya aykırı bir husus bulunmadığından, davalı hazine vekilinin davanın süre yönünden reddine karar verilmesi, hükmolunan maddi ve manevi tazminat miktarının fazla olduğuna, faize dava tarihinden itibaren hükmedilmesi, vekalet ücreti yerine, dilekçe yazım ücreti verilmesi, hazine lehine vekalet ücretine hükmedilmesi gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 08.03.2010 gününde oybirliği ile karar verildi.
