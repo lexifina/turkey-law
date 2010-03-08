@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/964 E. , 2010/2416 K.
+
+"İçtihat Metni"Davacı ... Bankası A.Ş. Vek. Av. ... ile davalı 1-... 2-... Kimyevi Mad. İth. Ihr. Ltd. Şti. Vek. Av. ... 3- Türk ... Bank A.Ş. Vek. Av. ... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 07/02/2008 gün ve 2004/759-2008/41 sayılı hükmün onanmasına ilişkin Dairemizin 01.07.2009 gün ve 5262-6510 sayılı ilamına karşı davacı ile davalı ... ve ... Kimyevi Mad. İth. İhr. Ltd. Şti. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, davacı vekili ile davalılardan ... ve ... Kimyevi Ltd. Şti. vekilinin Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, 3.20.'ar -TL harç ve takdiren 172.00.'ar -TL.para cezasının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine, 08.03.2010 gününde oybirliğiyle karar verildi.
