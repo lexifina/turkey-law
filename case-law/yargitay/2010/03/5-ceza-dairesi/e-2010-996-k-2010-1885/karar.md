@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/996 E. , 2010/1885 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...’in yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, ... Sulh Ceza Mahkemesinden verilen 31.05.2007 gün ve 2006/24 Esas, 2007/129 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığının tebliğnamesiyle Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar haklarında verilen 18.06.2003 günlü ve 2003/9 Esas, 2003/23 Karar sayılı hükmün, O Yer C.Savcıları tarafından süresi içinde ... yönüyle temyiz edildiği, diğer sanık ... hakkındaki mahkümiyet hükmünün ise süresinde temyiz edilmeksizin kesinleştiği gözetilmeden, sanık ... hakkındaki bozma kararı sonrası duruşma açılarak yargılamaya dahil edilen sanık ... ile ilgili yeniden hüküm kurulduğu, bu hükmün hukuki değerden yoksun ve yok hükmünde bulunduğu, bu itibarla temyize hak kazandırmayacağı anlaşıldığından O Yer C.Savcısının temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nun 317. maddesi gereğince REDDİNE, 08.03.2010 tarihinde oybirliğiyle karar verildi.
