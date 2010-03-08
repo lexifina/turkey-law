@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2007/4936 E. , 2010/2541 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık,memuriyet şeref ve ünvanının gaspı
+HÜKÜM : 765 S.K 252/1,503/1,71,72.mad. uyarınca 1 yıl 3 ay hp ve 300 YTL apc
+
+Hükmü temyiz eden sanıklar müdafiinin her iki sanığı da temsil ettiği ve diğer sanıkla birlikte sanık ... adına verdiği temyiz dilekçesi süresinde olduğundan her iki sanık hakkında yapılan incelemede gereği görüşüldü.
+Şikayetçi ...'ya ait polis rozetini ele geçiren sanıklar ... ve ...'in daha sonra, hurdacılardan polis el ve araç telsizi alarak otolarına monte ettikleri, polis şapkası, yeleği, gaz tabancası edindikleri böylece kendilerine polis izlenimi verdikleri, 24.10.2002 tarihinde bir bayan ile otosunda oturmakta olan müşteki ...'a kendilerini polis olarak tanıtarak onları isim ve soyadlarının tutmadığı gerekçesiyle karakola götürmek bahanesiyle yola çıkardıkları, yolda müşteki ...'dan 300.000.000 TL. para alarak güya onları serbest bıraktıklarının iddia olunması, sanıkların kendilerini polis olarak tanıtıp, buna yönelik sergiledikleri hareketlerin suçun aldatma unsurunu oluşturduğu ve eylemin kül halinde kamu kurumunun araç olarak kullanılması suretiyle dolandırıcılık suçunu(5237 sayılı TCK.nun 158/1-d ile 765 Sayılı TCK. nun 504/3 maddeleri) oluşturup oluşturmadığına ilişkin delilleri değerlendirmek görevinin üst dereceli Ağır Ceza Mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321 nci maddesi uyarınca BOZULMASINA, ceza itibariyle kazanılmış hakkın saklı tutulmasına 8.3.2010 gününde oybirliğiyle karar verildi.
