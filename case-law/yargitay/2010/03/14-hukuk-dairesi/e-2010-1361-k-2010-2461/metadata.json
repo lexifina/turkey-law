@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "14. Hukuk Dairesi",
+  "chamber_as_listed": "14. Hukuk Dairesi",
+  "esas_no": "2010/1361",
+  "karar_no": "2010/2461",
+  "decision_date": "2010-03-08",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=633724600",
+  "source_id": "633724600",
+  "source_sha256": "562bef0876204cc8da1477275541055cc72f5f425ec9c8c2973fb193af898910",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:633724600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
