@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2009/15054 E. , 2010/2493 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... Hiz. A.Ş aleyhine 22/04/2009 gününde verilen dilekçe ile baz istasyonunun kaldırılması istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kabulüne dair verilen 26/10/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 09/03/2010 duruşma günü için yapılan tebligat üzerine temyiz eden davalı adına gelen olmadı, karşı taraftan davacı asil ... geldi. Açık duruşmaya başlandı. Hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+İlam, temyiz eden tarafa 16/11/2009 gününde tebliğ edilmiş, temyiz dilekçesi ise 03/12/2009‘de verilmiştir. HUMK’nun 432/1. maddesi uyarınca temyiz süresi onbeş gündür. Kararın tebliğ tarihi ile temyiz edildiği gün gözetildiğinde onbeş günlük yasal süresinin geçtiği anlaşılmaktadır. Bu nedenle temyiz dilekçesinin reddine ve peşin alınan harcın istek halinde geri verilmesine 09/03/2010 gününde oybirliğiyle karar verildi.
