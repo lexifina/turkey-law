@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/8131 E. , 2010/2399 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı vek.Av.... Oto vek.Av.... gelmiş, ihbar edilen taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Dava, satım sözleşmesi nedeniyle satılandaki ayıptan dolayı sözleşmenin feshi ve satış bedelinin iadesi, aracın tam randımanlı kullanılmamasından doğan zararın tahsili istemine ilişkindir.
+Davalı vekili, davacının TTK’nun 25/3.maddesi gereğince ayıbı süresinde bildirmediğini, aynı maddenin 4.fıkrasına göre zamanaşımı süresinin 6 ay olduğunu, aracın 22.01.2008 tarihinde servise getirildiğini, zamanaşımı süresinin dolduğunu, arızanın giderilmesi için müvekkiline yeterli süre verilmediğini, arızanın sözleşmenin feshini gerektirir nitelikte olmadığını bildirerek davanın reddini istemiştir.
+Mahkemece, benimsenen bilirkişi raporu doğrultusunda, araçtaki ayıbın gizli ayıp olup değiştirilmesi gerektiği gerekçesiyle davanın kısmen kabulü ile, aracın davalıya iadesi koşuluyla 63.737.00 TL’nin dava tarihinden itibaren reeskont faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 750.00.-TL. duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 08.03.2010 gününde oybirliğiyle karar verildi.
