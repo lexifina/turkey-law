@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/8171 E. , 2010/1207 K.
+
+"İçtihat Metni"
+Davalı ... Sanayici ve Yatırımcı İşadamları Derneği ile Samsun Yatırımcılar ve İşadamları Derneğinin aynı dernek mi, ayrı dernekler mi olduğunun İl Dernekler Müdürlüğünden sorulup saptanılması, ayrı ayrı dernekler olduğunun saptanılması halinde davalı ... Sanayici ve Yatırımcı İşadamları Derneği'ne ait tüzük ve genel kurul toplantı tutanakları ve eki belgelerinin getirtilerek dosya içine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 08.03.2010 gününde oybirliği ile karar verildi.
