@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/8448 E. , 2010/1198 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı ... ve ... tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Davacı ..., ortaklığın giderilmesi davasına konu 3866 parsel sayılı taşınmaz üzerinde bulunan binanın 2. katının tarafından yaptırılmış olduğunun tespiti istemiyle davalı ... ve paydaşlarını hasım göstermek suretiyle dava açmıştır. Mahkemece davanın kabulüne, davaya konu 3866 parsel sayılı taşınmazın uzman bilirkişi ... tarafından düzenlenen 21.11.2008 havale tarihli rapor ve haritada (C) harfi ile işaretli binanın ikinci katının davacıya ait olduğunun tespitine karar verilmiş; hüküm, davalı ... ve ... tarafından temyiz edilmiştir.
+Dava, ortaklığın giderilmesi davasına konu 3866 parsel sayılı taşınmaz üzerinde bulunan muhtesatın (binanın 2. katının) aidiyetinin tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davalı ... ve ...’un yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın hükmü temyiz eden davalı ... ve ...’tan alınmasına, 08.03.2010 gününde oybirliği ile karar verildi.
