@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/4365 E. , 2010/1309 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten, karısı ... 'ı öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (SALİHLİ) Ağır Ceza Mahkemesinden verilen 27/01/2009 gün ve 338/13 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle:duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten insan öldürme, kasten eşini öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, öldürmeye teşebbüs suçunda cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi, öldürme suçunda cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesi ve duruşmalı incelemede eksik incelemeye, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına ve tutukluluk süresine göre sanıklar müdafiinin tahliye isteminin reddine, 08.03.2010 gününde oybirliği ile karar verildi.
+08/03/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'un huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii avukat ... 'in yokluğunda 11/03/2010 gününde usulen ve açık olarak anlatıldı.
