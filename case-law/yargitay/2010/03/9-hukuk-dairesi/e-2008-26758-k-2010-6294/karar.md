@@ -1,0 +1,7 @@
+9. Hukuk Dairesi 2008/26758 E. , 2010/6294 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA :Davacı ve karşı davalı, kıdem ve ihbar tazminatı, fazla çalışma ücreti ve ücret alacaklarının ödetilmesine, davalı ve karşı davacı işveren maddi zararı uğradığı iddiasıyla açmış olduğu davada zararın tazmini davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle asıl davada gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine karşı davanın reddine ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı avukatınca istenilmesi üzerine dosya incelenerek işin duruşmayı tabi olduğu anlaşılmış ve duruşma için 09.03.2010 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı ve karşı davacı adına Avukat ... geldi.Karşı taraf adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi. gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, davalı tanıklarının keşif yerinde dinletilme olanağı olmasına rağmen dinletilmemesi, uzun süre tanıkların dinletilmesi konusunda hiçbir çaba gösterilmemesi, gecikmeli bir yargılamanın adaletsizliğe neden olacağı dikkate alınarak sonucu itibarı ile doğru olan kararın bu ilave gerekçeyle ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 09.03.2010 gününde oybirliğiyle karar verildi.
