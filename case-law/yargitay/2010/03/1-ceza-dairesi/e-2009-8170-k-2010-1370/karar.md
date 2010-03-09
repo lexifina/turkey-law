@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/8170 E. , 2010/1370 K.
+
+"İçtihat Metni"Adam öldürmek ve öldürmeğe teşebbüs suçlarından sanık olarak (...) Birinci Ağır Ceza Mahkemesince yapılan yargılanması sonunda, beraatine karar verilen ...'in tutuklu kaldığı günler için 466 sayılı yasa uyarınca vaki tazminat isteği üzerine (...) İkinci Ağır Ceza Mahkemesince yapılan incelemede; dosyada miktarı yazılı maddi-manevi tazminatın davalı hazineden alınarak adı geçen davacıya ödenmesine dair ittihaz olunan 26.02.2009 gün ve 118/37 sayılı kararın Yargıtayca incelenmesi davalı hazine vekili tarafından istenilmiş olduğundan dava dosyası Cumhuriyet Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-)Yargıtay Ceza Genel Kurulunun 13.03.2007 gün ve 2/63 sayılı kararında açıklandığı üzere; haksız tutuklamadan kaynaklanan tazminat davalarında ancak, davanın tamamen reddi halinde davalı hazine lehine vekalet ücretine hükmolunamayacağından, davanın kısmen kabulü halinde davalı hazine lehine vekalet ücretine hükmolunamayacağının gözetilmemesi, yasaya aykırı ise de, bu konuda aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2-)Toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaatine, takdirine ve dosya münderecaatına göre davacının tutuk kaldığı günler için lehine yazılı miktarda maddi ve manevi tazminata hükmolunmasında eleştiri nedeni dışında yasaya aykırı bir husus bulunmadığından, davalı hazine vekilinin dilekçesinde yazılı itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 09/03/2010 gününde oybirliği ile karar verildi.
