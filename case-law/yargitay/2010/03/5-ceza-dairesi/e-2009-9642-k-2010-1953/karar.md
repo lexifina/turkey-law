@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2009/9642 E. , 2010/1953 K.
+
+"İçtihat Metni"
+Söz atma suçundan sanık ... ...'in yapılan yargılanması sonunda: atılı suçtan mahkümiyetine dair, Kınık Sulh Ceza Mahkemesinden verilen 09.04.2007 gün ve 2005/116 Esas, 2007/89 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 2. Ceza Dairesinin 28.05.2009 tarihli görevsizlik kararı ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacAğının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 09.03.2010 tarihinde oybirliğiyle karar verildi.
