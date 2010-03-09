@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2009/13251 E. , 2010/3568 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili dava dilekçesinde, davacıların annesi ....'un nüfus kütüğünde çocukları olarak kayıtlı bulunan davalı ... ve ...'nün annelerinin, babaları ...'in ilk eşi ... olduğunu ileri sürerek anne adlarının düzeltilmesini istemiş, mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Mahkeme kararı davalılar ... ve ...'a Tebligat Yasasının 35.maddesi uyarınca tebliğ edilmişse de, Tebligat Yasasının 35.maddesine göre tebligat yapılabilmesi muhataba daha önce aynı adreste Yasaya uygun bir tebligat yapılabilmesi koşuluna bağlıdır. Davalılara daha önce aynı adreste yöntemine uygun şekilde bir tebligat yapılmadığı için son kez yapılan tebligatın da geçerliliğinden söz edilemez. Bu nedenle, adı geçen davalıların tebligata yarar açık adresleri ilgili kurumlardan (banka, ilçe seçim kurulu, askerlik şubesi, nüfus idaresi, tapu sicil müdürlüğü vd.) ve zabıta vasıtasıyla araştırılıp, tespit edilecek bu adrese gerekçeli kararın tebliğinin sağlanmasından, şayet adı geçenlerin tebligata yarar açık adresleri tespit edilemezse Tebligat Yasasının 28 ve devamı maddeleri uyarınca ilanen tebligatın yapılması sağlanıp, temyiz sürelerinin de dolması beklendikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09.03.2010 gününde oybirliğiyle karar verildi.
