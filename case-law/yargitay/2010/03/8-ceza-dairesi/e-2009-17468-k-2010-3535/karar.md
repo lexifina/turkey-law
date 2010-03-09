@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2009/17468 E. , 2010/3535 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavvüz
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+
+Hükümden Sonra yürürlüğe giren 5841 sayılı Kanunun 1. maddesiyle değişik 5237 sayılı Türk Ceza Kanununun 154/1. madde ve fıkrası ile 5278 sayılı Kanunun 562. maddesiyle değişik 5271 sayılı Ceza Muhakemesi Kanununun 231. maddesi kapsamında sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+
+Bozmayı gerektirmiş sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün bu sebepten dolayı (BOZULMASINA), 9.3.2010 gününde oybirliğiyle karar verildi.
