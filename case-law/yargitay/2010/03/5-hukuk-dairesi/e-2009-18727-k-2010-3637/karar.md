@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2009/18727 E. , 2010/3637 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazlar bedelinin tahsili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi davalı idare vekili tarafından verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 09.03.2010 günü temyiz eden davalı idare vekili ile aleyhine temyiz olunan davacılar vekilinin yüzlerine karşı duruşmaya başlanarak temyiz isteminin süresinde olduğu görülüp, taraf vekillerinin sözlü açıklamaları dinlendikten sonra, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmazlar bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Dikmen Vadisi 1, 2, 3, 4 ve 5. etaplara ilişkin Konut ve Çevre Geliştirme projesi kapsamındaki 1, 2 ve 3. Etap çalışmalarının tamamlanıp hayata geçirildiği 4 ve 5. Etap uygulaması nedeniyle dava konusu taşınmazı da kapsayan bölgede fiilen çalışmaların başladığı, bu plan kapsamında kalıp da anlaşma sağlanan şahıslara ait tüm konutların ve dava konusu taşınmazların etrafındaki yapı ve muhtesatların da yıkıldığı, bu alan içinde inşaat ve hafriyat çalışmalarının devam ettiği, muhtelif yerlerde şantiyeler kurulduğu, yapılan yıkımlar nedeniyle yolların, telefon ve elektrik hatlarının tahrip edildiği, bölgenin topografik yapısının bozulduğu, dava konusu taşınmazlardan yararlanma ve kullanma olanağının ortadan kalktığı, bu nedenle dava konusu taşınmaza kamulaştırmasız el atma olgusunun gerçekleştiği tespit edilmiştir.
+Mahkemece mahallinde yapılan keşif sonucu, taşınmazların dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca taşınmazların bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.Ancak;
+Dava konusu 270 parselin imar uygulaması sonucunda davacılara pay verilen 29134 Ada 2 parsel ve 29145 Ada, 1 parsel sayılı taşınmazlardaki davacılara ait payını iptali ile idare adına tesciline karar verilmesi gerekirken, imar öncesi 270 parseldeki davacılar payının iptali ile tescile karar verilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasındaki tescile ilişkin bölümdeki (5. Bölge Tapu Sicil Müdürlüğünde kayıtlı 270 no'lu parselde) kelime ve rakamlarının çıkarılmasına, yerine (29134 Ada, 2 parsel ve 29145 Ada, 1 parsel sayılı taşınmazlarda) kelime ve rakamlarının yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, temyiz eden davalı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 625,00-TL. vekalet ücretinin karşı tarafa yükletilmesine 09.03.2010 gününde oybirliğiyle karar verildi.
