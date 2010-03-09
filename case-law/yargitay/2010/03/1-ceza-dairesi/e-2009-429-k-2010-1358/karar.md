@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/429 E. , 2010/1358 K.
+
+"İçtihat Metni"...'yı kasten öldürmeye teşebbüsten sanık ..., ...'i yaralamaktan sanık ...'nın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (KAYSERİ) İkinci Ağır Ceza Mahkemesinden verilen 10.06.2008 gün ve 128/190 sayılı hükmün Yargıtay’ca incelenmesi müdahil-sanıklar vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdir ve tahrike ilişkin cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmediğinden, katılan-sanık ... müdafiinin sanık ...'in eyleminden kurulan hüküm yönünden suç vasfının öldürmeye teşebbüs olduğuna, tahrik bulunmadığına ve tahrik indirimin fazla yapılmasının yersizliğine, sanık ...'in eyleminden kurulan hüküm yönünden, TCK.nun 86/3-e maddesinin uygulanmasının ve aynı yasanın 50, 51. Maddelerinin uygulanmamasının yersizliğine vesaireye; katılan-sanık ... müdafiinin eksik incelemeye, tahrike, TCK.nun 51 ve CMK.nun 231. Maddelerinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 09.03.2010 gününde oybirliği ile karar verildi.
