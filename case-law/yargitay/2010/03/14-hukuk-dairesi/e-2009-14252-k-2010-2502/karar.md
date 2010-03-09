@@ -1,0 +1,18 @@
+(Kapatılan)14. Hukuk Dairesi 2009/14252 E. , 2010/2502 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 08.04.2008 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 23.06.2009 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili ve davalı ... vekili tarafından istenilmekle, tayin olunan 09.03.2010 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av.... ile karşı taraftan davalı ... vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, inanç sözleşmesine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davalılardan ..., iyiniyetli kayıt maliki olduğunu, açılan davanın reddini savunmuştur. Diğer davalı ... ise yargılama aşamasında davacı ile aralarında inanç ilişkisi olduğunu kabul etmiştir.
+Mahkemece, davacı ile davalı ... arasında inanç sözleşmesinin varlığı benimsenmiş, ancak davalı ...’nin iyiniyetli kayıt maliki olduğu gerekçesiyle dava reddedilmiştir.
+Hükmü, davacı ile davalılardan ... temyiz etmiştir.
+İnançlı işlemler, inananın teminat oluşturmak veya yönetilmek üzere mal varlığı kapsamındaki bir şey veya hakkını, inanılana devretmesi ve inanılanın da inanç anlaşmasındaki koşullara uygun olarak inanç konusu şeyi kullanmasını, amaç gerçekleştiğinde ise belirlenen şekilde inanana iade etmesini içeren işlemlerdir.
+İnançlı bir işlem ile inanan, sahibi olduğu bir Mülkiyet veya alacak
+hakkını inanılana kazandırıcı bir işlemle devretmekte ancak borçlandırıcı bir sözleşme ile de onu bazı yükümlülükler altına sokmaktadır.
+İnançlı işlemin taraflarını, inanan ve inanılan oluşturur. Bir hakkı ya da nesneyi, güvendiği bir kişiye inançlı olarak devreden kimseye “inanan” adı verilir. Devredilen hak veya nesneyi, kendisine ait bir hak olarak kendi yararına, doğrudan doğruya ve dolayı olarak kullanan kişiye de “inanılan” denir. İnananın, inanılana inançlı olarak kazandırdığı hak ya da nesne ise “inanç konusu şey” olarak nitelenir. İnançlı bir işlemde, kazandırıcı işlemin tarafları ile borç doğuran anlaşmanın tarafları aynıdır.
+İnançlı işlemde inanılan, hakkını kullanırken kararlaştırılan koşullara uymayı, amaç gerçekleşince veya süre dolunca hak veya nesneyi tekrar inanana (veya onun gösterdiği üçüncü kişiye) devretmeyi yüklenmektedir. İnançlı işlem, kazandırmayı yapan kişiye yani inanana belirli şartlar gerçekleşince, kazandırmanın iadesini isteme hakkı sağlayan bir sözleşmedir. Bu yükümlülüğün yerine getirilmemesi halinde bunun dava yoluyla hükmen yerine getirilmesi istenebilir.
+İnanç sözleşmesi, 05.02.1947 tarihli ve 20/6 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca ancak, yazılı delille kanıtlanabilir. Bu yazılı delil, tarafların getirecekleri ve onların imzalarını taşıyan bir belge olmalıdır.
+Somut olayda ise; davacı inanç sözleşmesinin varlığını yukarıda sözü edilen Yargıtay İçtihadı Birleştirme Kararı uyarınca yazılı delille kanıtlayamamıştır. Davalı ...’ın inanç ilişkisinin varlığına dair yaptığı yemin ise diğer davalıyı bağlamaz. Yeminin sonuçları ancak davacı ile davalı ... arasında bağlayıcıdır.
+Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davacı ile davalılardan ...’nin bütün temyiz itirazlarının reddi ile hükmün ONANMASINA, 750.00 TL Yargıtay duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 09.03.2010 tarihinde oybirliği ile karar verildi.
