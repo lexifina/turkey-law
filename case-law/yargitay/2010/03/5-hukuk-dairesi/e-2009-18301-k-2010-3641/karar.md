@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2009/18301 E. , 2010/3641 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı karşılığının tespiti ve bu hakkın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtay’ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş, davalılar vekilince de temyiz dilekçesinde duruşma isteminde bulunulmuş olmakla, duruşma için belirlenen 09.03.2010 günü temyiz eden davacı idare vekili ...'ın yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalılar vekilinin yokluğunda duruşmaya başlanarak temyiz isteminin süresinde olduğu görülüp, davacı idare vekilinin sözlü açıklamaları dinlendiken sonra, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı karşılığının tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+Arazi niteliğindeki taşınmaza net geliri esas alınarak değer biçilmesinde taşınmazın niteliği, tamamının yüzölçümü, geometrik durumu ve boru hattı güzergahı dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle irtifak hakkı karşılığının tespit edilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+6326 sayılı Petrol Kanununun 87/2-b maddesi gereğince kullanma hakkının davacı idareye ait olduğu belirtilerek irtifak hakkının Hazine adına tescil edilmesi gerektiği gözetilmeden davacı idare adına tesciline karar verilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasından irtifak hakkının tesciline ilişkin bölümün çıkartılmasına, yerine, “irtifak hakkının Hazine adına tesciline, kullanma hakkının davacı idareye ait olduğunun şerh Edilmesine” cümlesinin eklenmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harçlarının istenildiğinde ödeyenlere iadesine ve peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davacı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 625,00-TL. vekalet ücretinin karşı tarafa yükletilmesine 09.03.2010 gününde oybirliğiyle karar verildi.
