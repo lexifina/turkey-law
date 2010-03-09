@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/1943 E. , 2010/2567 K.
+
+"İçtihat Metni"
+
+Gerçeğe aykırı düzenlenen ikametgah ilmühaberlerini bilerek kullanmak suçlarından sanıklar ..., ..., ... ve ...'ın yapılan yargılamaları sonunda: mahkumiyetlerine dair Besni Asliye Ceza Mahkemesinden verilen 26.04.2006 gün ve 2005/2361 esas, 2006/667 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığının süreden red isteyen 17.09.2008 tarihli tebliğnamesi ile Daireye gönderilmiş, 13.10.2009 günlü "tevdii kararımız" sonrası Yargıtay C.Başsavcılığının 04.02.2010 gün ve 11/2010-22943 sayılı "noksan ikmali" yazısıyla dosya yeniden incelenmek üzere iade edilmiş olmakla gereği görüşüldü:
+Dairemizin 13.10.2009 günlü "tevdii kararı" doğrultusunda mahkemesince yapılan inceleme neticesinde 11.12.2009 tarihinde düzenlenen tutanak ile ekindeki onaylı fotokopi defter kayıtları nazara alındığında; sanıkların temyiz istemleri yasal süresi içinde kabul edilmiş ve 17.09.2008 tarihli tebliğnamedeki temyiz istemlerinin süreden reddine dair görüşe iştirak edilmemiştir.
+Hükümden sonra, 08.02.2008 günlü Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 5728 sayılı Yasanın 562. Maddesiyle değişik CMK.'nun 231 ve TCK.'nun 7/2. maddeleri uyarınca sanıklar hakkında "hükümlerin açıklanmasının geri bırakılmasına" karar verilip verilmeyeceğinin takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.'nun 321. maddesi uyarınca BOZULMASINA, 09.03.2010 gününde oybirliğiyle karar verildi.
