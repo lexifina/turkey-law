@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2009/46261 E. , 2010/6277 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Dairemizin 15.10.2009 gün 2008/10453 Esas – 2009/27049 karar
+sayılı kararı ile hükmün onanmasına karar verilmiş olup, davacı vekili, yüzde beşlerden indirim sebebiyle reddine karar verilen miktar yönünden davanın reddine dair karar verilmesinin hatalı olduğu ve yapılan indirimin fahiş olduğunu ileri sürerek, onama ilamının bu nedenle maddi hataya dayandığından bahisle ortadan kararının kaldırılarak ilk derece mahkemesi kararının bozulması talep etmiştir.
+Davalının anılan dilekçesi ile dosya incelenmiş, reddine karar verilen alacaklara göre nispi avukatlık ücretine karar verilmiş ise de, yüzde beş fazla ödemelerden yapılan indirim sonucu reddedilen miktar bakımından red vekalet ücretine karar verilmesi doğru değildir. Konu Dairemizce yapılan temyiz incelemesi sırasında gözden kaçırılmış ve vekalet ücretinin reddine karar verilen asıl alacak tutarlarından kaynaklandığı düşüncesiyle ilk derece mahkemesi kararı onanmıştır. Dairemiz kararının vekalet ücretiyle ilgili olarak maddi hataya dayandığı görüldüğünden, Dairemizin 15.10.2009 gün 2008/10453 Esas – 2009/27049 sayılı kararının ORTADAN KALDIRILMASINA karar verildi. Dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1.Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının tüm temyiz itirazlarıyla davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2.Mahkemece reddine karar verilen ikramiye, hafta tatili ücreti ve yüzde beş fazlasına dair talepler bakımından davacı yararına avukatlık ücretine hükmedilmesi yerinde ise de, fazla çalışma ücretinin ve bayram ve genel tatil ücretlerinin gününde ödenmemesinden kaynaklanana günlük yüzde beş fazla ödeme tutarları bakımından Borçlar Kanununun 43. ve 44. maddelerine göre indirim sebebiyle reddine karar verilen miktar yönünden red sebebiyle avukatlık ücretine karar verilmesi yerinde değildir. Karar bu yönden hatalı olup bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 09/03/2010 gününde oybirliğiyle karar verildi.
