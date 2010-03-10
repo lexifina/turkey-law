@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2007/5281 E. , 2010/2634 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : TCK.nun 202/2, 58/1-6-7, 53/1-a-b-c-d-e, 54/4, 63. maddeleri uygulanarak 1 yıl hapis cezası, cezanın mükerrirlere özgü infaz rejimi ile çektirilmesine, hak yoksunluğuna, sahte plakanın zoralımına, sanığın tahliyesine.
+
+Sanığın çalıntı otomobile sahte olarak yapılmış plaka takıp kullanmaktan ibaret eyleminin 5237 sayılı TCK.nun 204/1.maddesinde yazılı "sahte resmi belge kullanmak" suçunu oluşturduğu gözetilmeden yazılı şekilde (5237 sayılı TCK.nun 202/2, 58 maddeleri gereğince) hüküm kurulması karşı temyiz olmadığından bozma nedeni yapılmamış, 5237 sayılı TCK.nun 53.maddesinin uygulanmasında süre belirtilmediğinden ve bu hususun infaz sırasında gözetilmesi mümkün bulunduğundan tebliğnamedeki 5237 sayılı Kanunun 53/1-c bendinin düzeltilmesini isteyen görüşe iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık ve müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Suça konu sahte plakanın delil olarak dosyada saklanması yerine müsaderesine karar verilmesi yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasından "Emanetin 2006/3463 sırasında kayıtlı plakanın TCK.nun 54/4.maddesi gereğince müsaderesine" ibaresi çıkartılarak yerine "Emanetin 2006/3463 sırasında kayıtlı plakanın dosyada delil olarak saklanmasına" ibareleri eklenmek suretiyle eleştiri dışında sair yönleri usul ve yasaya uygun bulunan yukarıda belirtilen suçlara ilişkin mahkumiyet hükümlerinin DÜZELTİLEREK ONANMASINA, 10.03.2010 gününde oybirliğiyle karar verildi.
