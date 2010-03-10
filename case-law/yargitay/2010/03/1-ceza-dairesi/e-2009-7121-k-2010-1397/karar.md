@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/7121 E. , 2010/1397 K.
+
+"İçtihat Metni"...'in taksirle ölümüne sebebiyet vermekten ve izinsiz silah taşımaktan sanık ...'in bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ELBİSTAN) Ağır Ceza Mahkemesinden verilen 11/03/2008 gün ve 6/28 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1)Hükmedilen cezanın miktarı nazara alınarak, sanık müdafiinin süresinde yapmış olduğu duruşmalı inceleme talebinin CMUK.nun 318. maddesi uyarınca REDDİNE karar verilmiştir.
+2)Sanığın, evin içerisinde gerekli önlemleri almaksızın silahını temizlerken patlayabileceğini, evde bulunanlardan en az birinin yaralanıp ölebileceğini gözönüne alması gerekeceğinden eylemine uyan bilinçli taksirle insan öldürme suçundan cezalandırılması gerektiğinin düşünülmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+3)Toplanan deliller karar yerinde incelenip, sanığın taksirle insan öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul,oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, çelişkili tanık beyanının esas alınamayacağına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 10.03.2010 gününde oybirliği ile karar verildi.
