@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2009/9886 E. , 2010/1416 K.
+
+"İçtihat Metni"Öldürmeye teşebbüs ve izinsiz silah taşımak suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle duruşma açılmaksızın TCK.nun 81, 35, 29, 62, 53, 6136 sayılı Kanunun 13/1.maddeleri gereğince hükümlülüğüne dair (...) Birinci Ağır Ceza Mahkemesinden verilen 09/06/2005 gün ve 137/76 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+... 1. Ağır Ceza Mahkemesinin 09.06.2005 tarihli kararı temyizi kabil kararlardan olup, itiraz yoluna tabi olmadığından hükümlü müdafiinin yasal süresi içinde yaptığı itirazı üzerine ... 1. Ağır Ceza Mahkemesi’nin 06.07.2005 tarih 2005/137 Esas 2005/76 Karar sayılı “kararın düzeltilmesine gerek bulunmadığına” ilişkin kararı ile ... 2. Ağır Ceza Mahkemesi’nin 07.07.2005 tarih 2005/129 Müt. Sayılı “itirazın reddine” dair verdiği karar hukuken yok hükmünde sayılmakla, ... 1. Ağır Ceza Mahkemesi’nin 09.06.2005 tarih 2005/137-76 sayılı Kararının yapılan temyiz incelemesinde;
+765 Sayılı Türk Ceza Yasası uygulanarak verilmiş ve kesinleşmiş olan hükmün, 5237 Sayılı Türk Ceza Yasası'nın 7/2 ve 5252 Sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddesi gereğince yeniden ele alınıp, lehe olan yasanın belirlenmesi ve uygulanması sırasında;
+1)Kasten insan öldürme Suçunda uygulanan tahrik hükümleri nedeniyle takdir hakkının kullanılması ve 6136 sayılı Yasaya aykırılık suçu yönünden de seçenek yaptırımların uygulanması ihtimale söz konusu olduğundan, duruşmalı İnceleme yapılarak hüküm kurulması gerekirken, duruşma yapılmaksızın yazılı şekilde karar verilmesi,
+2) Hüküm tarihinden sonra Yürürlüğe giren 5728 sayılı Yasa’nın 562.maddesi ile değişik 5271 sayılı CMK.nun 231.maddesi uyarınca hükümlünün hukuki durumunun yeniden değerlendirilmesinin gerekmesi,
+Usule aykırı ve hükümlü müdafiinin temyiz itirazlarının bu itibarla kabulüyle hükmün, sair cihetleri incelenmeksizin, CMUK.nun 321. maddesi uyarınca (BOZULMASINA), 10/03/2010 gününde oybirliği ile karar verildi.
