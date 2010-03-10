@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/9840 E. , 2010/1390 K.
+
+"İçtihat Metni"...'ü kasten öldürmekten ve izinsiz silah taşımaktan sanık ..., suç delillerini gizlemekten sanık ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (ÜSKÜDAR) İkinci Ağır Ceza Mahkemesinden verilen 20.11.2008 gün ve 76/379 sayılı hükmün Yargıtay’ca incelenmesi sanıklar ve müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten insan öldürme ve 6136 sayılı Yasaya aykırılık suçları ile sanık ...'un suç delillerini gizleme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, savunma hakkının kısıtlandığına ilişen, müdahiller ... ve ... vekilinin suçların vasfına vesaireye yönelen, sanık ... müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarı ve tutuklulukta kalınan süre nazara alınarak sanık ... müdafiinin tahliye talebinin reddine 10.03.2010 gününde oybirliği ile karar verildi.
