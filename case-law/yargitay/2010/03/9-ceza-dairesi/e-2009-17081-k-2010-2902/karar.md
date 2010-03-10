@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2009/17081 E. , 2010/2902 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Hırsızlık ve mala zarar verme suçlarından sanık ...'ün 5237 sayılı Türk Ceza Kanununun 142/2-d, 62, 151/1, 62. maddeleri gereğince 2 yıl 6 ay hapis ve 3 ay 10 gün hapis cezaları ile cezalandırılmasına dair İzmir 2. Asliye Ceza Mahkemesinin 31.12.2007 tarihli ve 2007/189-774 sayılı kararı ile ilgili olarak;
+Sanığın üzerine atılı mala zarar verme suçunun şikayete tabi suçlardan olması ve uzlaşma hükümlerine bağlı bulunması karşısında, 5271 sayılı Ceza Muhakemesi Kanununun "Uzlaşma" başlıklı 253. maddesi hükümlerinin öncelikle uygulanması suretiyle sonucuna göre bir karar verilmesi gerektiğinin dikkate alınmamasında isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 10.11.2008 gün ve 55989 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 01.12.2008 gün ve 2008/245081 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Şikayetçiye ait aracın kilidini üzerinde taşıdığı bıçakla zorlamak suretiyle açıp aracı çaldığı kabul edilmek suretiyle hırsızlık ve mala zarar verme suçlarından cezalandırılmasına karar verilen hükümlünün hırsızlık konusu eşyayı çaldığı sırada zorunlu biçimde aynına zarar vermekten ibaret bu eylemi nedeniyle hırsızlık dışında ayrıca mala zarar verme suçundan da cezalandırılması isabetsiz olduğundan, bu hususta da kanun yararına bozma yoluna gidilip gidilmeyeceğinin takdir ve değerlendirilmesinden sonra incelenmek üzere iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.03.2010 tarihinde oybirliğiyle karar verildi.
