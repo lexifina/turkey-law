@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2010/1604 E. , 2010/2912 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Taksirle bir kişinin yaralanmasına sebep olma suçundan şüpheli ... hakkında yapılan soruşturma evresi sonucunda Eskişehir Cumhuriyet Başsavcılığınca düzenlenen 21/04/2009 tarihli ve 2008/19913 soruşturma, 2009/5314 sayılı kovuşturmaya yer olmadığına dair karara karşı itirazın reddine ilişkin mercii Kütahya 1. Ağır Ceza Mahkemesi başkanınca verilen 01/10/2009 tarihli ve 2009/1382 değişik iş sayılı kararı ile ilgili olarak;
+
+Tüm dosya kapsamına göre, Mimarlık Fakültesi öğrencisi mağdurun öğretim görevlisi eşliğinde ders ve uygulama için gittiği .... Tren Garında yüksek gerilime kapılarak elektrik çarpması sonucu hayatını tehlikeye sokacak, vücuduna acı verecek ve organlarından birinin işlevini yitirecek biçimde yaralandığı olayda, tam kusurlu olması sebebiyle Eskişehir Cumhuriyet Başsavcılığınca düzenlenen 21/04/2009 tarihli ve 2008/19913 soruşturma, 2009/5314 sayılı kovuşturmaya yer olmadığına dair karar verildiği olayda, atılı eylemle ile ilgili olarak kamu davası açılması için yeterli şüphe bulunduğu ve mevcut delillerin mahkemesince değerlendirilmesi gerektiği gözetilmeden itirazın kabulü yerine yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 25.12.2009 gün ve 73792 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 26.01.2010 gün ve 2010/11109 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Kütahya 1. Ağır Ceza Mahkemesinin 01.10.2009 tarih ve 2009/1382 değişik iş sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.03.2010 tarihinde oybirliğiyle karar verildi.
