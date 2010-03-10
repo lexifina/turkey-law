@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/7358 E. , 2010/1405 K.
+
+"İçtihat Metni"Adam öldürmek, adam öldürmeye azmettirmek ve izinsiz silah taşımak suçlarından sanıklar olarak (BATMAN) Ağır Ceza Mahkemesince yapılan yargılanması sonunda, beraatlerine karar verilen ... ile ...'in tutuklu kaldıkları günler için 466 sayılı yasa uyarınca vaki tazminat istekleri üzerine (MİDYAT) Ağır Ceza Mahkemesince yapılan incelemede; dosyada miktarı yazılı maddi-manevi tazminat ile vekalet ücretinin davalı hazineden alınarak adı geçen davacılara ödenmesine dair ittihaz olunan 12.07.2007 gün ve 50/72 sayılı kararın Yargıtayca incelenmesi davalı hazine vekili ile davacılar vekili taraflarından istenilmiş olduğundan dava dosyası Cumhuriyet Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Dava tarihi olan 09/04/2007’de yürürlükte olan 5353 sayılı Yasanın 20. Maddesiyle değişik 5271 sayılı CMK.nun 142/7. Maddesi uyarınca, mahkemenin kararını duruşmalı olarak vereceğini belirtmesi karşısında, dava tarihi itibariyle Cumhuriyet Savcısının da katılımıyla duruşmalı inceleme sonucu karar verilmesi yerine, Cumhuriyet Savcısının yazılı mütalaasıyla yetinilerek yazılı şekilde karar verilmesi,
+Usule aykırı olup, davacılar vekili ve davalı hazine vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, sair cihetleri incelenmeksizin, öncelikle bu nedenle hükmün değişik gerekçe ile tebliğnamedeki düşünce gibi CMUK.nun 321.maddesi uyarınca (BOZULMASINA), 10.03.2010 gününde oybirliği ile karar verildi.
