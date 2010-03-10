@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/9946 E. , 2010/1402 K.
+
+"İçtihat Metni"Yağma suçunu kolaylaştırmak maksadıyla ...'ı öldürmekten, nitelikli yağma ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BAKIRKÖY) Dördüncü Ağır Ceza Mahkemesinden verilen 23.02.2009 gün ve 44/63 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Yargıtay Ceza Genel Kurulu’nun Dairemizce de benimsenen 17.04.2007 gün ve 2007/1-32-97 sayılı kararı uyarınca, Haziran 2005 tarihinden önce işlenen suçlarda, her suç yönünden ayrı ayrı yapılan değerlendirme sonucu, her suçla ilgili lehe yasa ve buna göre her suçun sonuç cezası belirlendikten sonra, 765 sayılı TCK’nun 68-77 maddelerindeki ilkelere göre cezaların toplanmasına ilişkin kararın infaz aşamasında duruşma açılarak verilmesi mümkün görülmüş olup, bu gerekçeyle bozma öneren tebliğnamedeki düşünce benimsenmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, öldürme suçunda suç vasfına, yağma suçundan sübuta ve saireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re'sen de temyize tâbi bulunan hükmün tebliğnamedeki düşünce gibi ONANMASINA, 10.03.2010 gününde oybirliği ile karar verildi.
