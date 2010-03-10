@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2009/18323 E. , 2010/2906 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Taksirle ölüme neden olma suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 85/1, 62/1. maddeleri uyarınca 2 yıl 1 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5-8 maddesi gereğince hükmün açıklanmasının geri bırakılmasına, 5 yıl süreyle denetim süresine tâbi tutulmasına dair Bakırköy 14. Asliye Ceza Mahkemesinin 19/09/2008 tarihli ve 2008/70-1294 sayılı kararı ile ilgili olarak;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için hapis cezasının üst sınırının 2 yılı geçmemesi gerektiği gözetilmeden, hakkında 2 yıl 1 ay hapis cezası verilen sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 03.09.2009 gün ve 2009/10693/49869 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 08.10.2009 gün ve 2009/214722 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Bakırköy 14. Asliye Ceza Mahkemesinin 19.09.2008 tarih ve 2008/70 - 1294 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.03.2010 tarihinde oybirliğiyle karar verildi.
