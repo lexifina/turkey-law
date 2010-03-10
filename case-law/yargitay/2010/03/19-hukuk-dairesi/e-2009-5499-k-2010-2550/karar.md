@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2009/5499 E. , 2010/2550 K.
+
+"İçtihat Metni"Davacı 1-... 2-... vek.Av.... ile davalı T. ... Katılım Bankası A.Ş.vek.Av.... İhbar olunanlar: 1-... vek.Av.... 2-... aralarındaki ipoteğin fekki davası hakkında ... Asliye Hukuk Mahkemesinden verilen 23.10.2008 gün ve 374-599 sayılı hükmün taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Nispi harca tabi kararların temyizinde; temyiz harcı mahkemece alınmasına karar verilen karar ve ilam harcının 1/4'ü oranındaki meblağdır. Mahkemece, davalı vekilinden nisbi temyiz harcının eksik alınmış olduğu harç tahsil makbuzunun tetkikinden anlaşılmıştır.
+Davacılar vekili ise, hükmü katılma yoluyla temyiz etmiştir. ... Nöbetçi Asliye Hukuk Mahkemesi vasıtasıyla havale ettirilen bu temyiz dilekçesi üzerinde anılan mahkemeye ait muhabere kaydı var ise de, davacılar vekilince temyiz harcının yatırıldığına dair makbuza ve temyiz dilekçesinin temyiz defterine kaydına ilişkin bir bilgiye dosyada rastlanılmamıştır. Eğer, temyiz harcı alınmış ise, alındı belgesinin eklenmesi, tahsil edilmemiş ise yukarıda birinci paragrafta belirtilen eksiklikle birlikte bu paragrafdaki anılan harç ikmalinin de istemi için HUMK.nun 434/3.maddesi uyarınca işlem yapılmak üzere dosyasının mahkemesine GERİ ÇEVRİLMESİNE, 10.3.2010 gününde oybirliğiyle karar verildi.
