@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2009/19993 E. , 2010/2949 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 131 ada 2 parsel sayılı 858 m2 yüzölçümündeki taşınmaz, belgesizden fındıklık niteliğinde kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir. Davacı ..., taşınmazın öncesi itibariyle orman olduğu ve zilyetlikle kazanılacak yerlerden olmadığı iddiasıyla dava açmıştır. Mahkemece taşınmazın orman olmadığı gerekçesiyle davanın reddine, dava konusu taşınmazın tespit gibi tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yörede 3116 Sayılı Yasaya göre 1948 yılında seri bazda yapılıp kesinleşen orman kadastro çalışmaları ile 1975 yılında 1744 Sayılı Yasaya göre yapılıp dava tariihnde kesinleşen aplikasyon ve 2. madde uygulaması vardır.
+Mahkemece çekişmeli taşınmazın tamamı 2/B madde sahasında kalmaktaysa da, 2/B uygulamasının yapıldığı 1975 yılı ile davanın açıldığı 2007 yılı arasında davalılar yararına kazandırıcı zamanaşımı yolu ile taşınmaz edinme koşullarının oluştuğu gerekçesiyle davanın reddine karar verilmişse de, taşınmazın öncesi itibarıyla 1948 yılında kesinleşen orman kadastro sınırları içinde kaldığı ve 1975 yılında da orman niteliğini yitirmesi nedeniyle Hazine adına orman sınırları dışına çıkarıldığı, öncesi orman olan ve bu niteliğini kaybetmesi nedeniyle orman sınırları dışına çıkarılan taşınmazların 27.01.2009 tarihli Resmi Gazetede yayınlanarak aynı gün yürürlüğe giren 5831 Sayılı Yasanın 5. Maddesiyle, 6831 Sayılı Yasaya eklenen Ek 10. Maddesi uyarınca, Orman Yasasının 20.06.1973 tarih ve 1744 Sayılı Yasayla değişik 2. Maddesi, 23.09.1983 tarihli 2896 ve 05.06.1986 tarihli 3302 Sayılı Yasalarla değişik 2. Madde 1. Fıkra (B) bendi uygulamaları ile çıkarma işleminin kesinleştiği tarihten itibaren kazandırıcı zamanaşımı yolu ile iktisap edilemeyeceği gözetilerek Hazine adına tesciline karar verilmesi gerekirken ... şekilde karar verilmesi isabetsizdir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 10.03.2010 günü oybirliği ile karar verildi.
