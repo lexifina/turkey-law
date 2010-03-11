@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/938 E. , 2010/2017 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...’nın yapılan yargılanması sonunda; atılı suçtan beraetine dair, Pazaryeri Sulh Ceza Mahkemesinden verilen 29.03.2005 gün ve 2004/75 Esas, 2005/19 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi Üst Cumhuriyet Savcısı ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan sarkıntılık suçunun kanunda öngörülen cezasının üst sınırı itibariyle 765 sayılı TCK.nun 102/4. maddesine göre 5 yıllık asli zamanaşımına tabi olduğu, sanığın sorgusunun yapıldığı 16.02.2005 ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 11.03.2010 tarihinde oybirliğiyle karar verildi.
