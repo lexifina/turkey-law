@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2009/19538 E. , 2010/3023 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı örgüte üye olma
+Hüküm : 5237 sayılı TCK'nın 314/2, 62, 53/1-2-3, 58/6-9, 63, 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Adana Devlet Güvenlik Mahkemesi Cumhuriyet Başsavcılığının 08.03.2004 tarihli iddianamesi ile firari sanık hakkında silahlı terör örgütü üyesi olma suçundan dava açılmış ve 12.03.2004 tarihli gıyabi tevkif müzekkeresi ile aranmakta iken örgütsel faaliyetlerine ara vermeksizin devam ettiği sırada 29.08.2007 günü yakalanmış olup, Diyarbakır Cumhuriyet Başsavcılığının 17.10.2007 tarihli iddianamesi ile bu kez de hakkında Devletin birliğini ve ülkenin bütünlüğünü bozma, 6136 sayılı Kanuna aykırılık suçlarından dava açılmış ve Diyarbakır 6. Ağır Ceza Mahkemesinin 15.05.2008 gün ve 2007/458 Esas, 2008/208 sayılı kararı ile Devletin birliğini ve ülkenin bütünlüğünü bozma suçundan 5237 sayılı TCK'nın 302/1. maddesi gereğince mahkumiyetine dair verilen hükmün Dairemizin 07.04.2009 tarihli kararı ile onanarak kesinleştiği kayıtların incelenmesinden anlaşılmıştır.
+765 sayılı TCK'nın 168/2. maddesi ile 5237 sayılı TCK'da bu hükmün karşılığını oluşturan 314/2. maddesinde tanımlanan suç Devletin güvenliğine, toprak bütünlüğüne anayasal, düzene ve bu düzenin işleyişine karşı suçları işlemek amacıyla kurulan silahlı terör örgütü üyelerini cezalandırmaya yönelik hazırlık hareketlerini suç sayan ve yaptırıma bağlayan özel bir suç tipi olup somut olayda amaç suçun işlendiği ve sanığın 5237 sayılı TCK'nın 302/1. maddesinden mahkumiyetine karar verilip kesinleştiği de gözetilerek aynı fiili kapsayacak şekilde açılmış bulunan dava nedeniyle aynı sanık için önceden verilmiş ve kesinleşmiş hüküm bulunduğundan örgüt üyeliği suçundan açılan davanın reddine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 11.03.2010 tarihinde oybirliği ile karar verildi.
