@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2008/11730 E. , 2010/2701 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava, kasko sigorta poliçesine dayalı olarak yapılan ödemenin davalılardan rücuan tahsili istemine ilişkindir.
+Yargıtay Başkanlar Kurulu’nun 29.01.2007 tarih ve 1 sayılı kararı gereğince kasko sigorta poliçesine dayalı rücuan tazminat davalarının temyiz inceleme görevi,01.02.2007 tarihinden itibaren Yargıtay Yüksek 17. Hukuk Dairesi Başkanlığı’na verilmiştir.Bu durumda uyuşmazlığın niteliğine ve tarafların sıfatına göre mahkemece verilen kararın temyizini inceleme görevi Yargıtay 17.Hukuk Dairesi’ne aittir.Ancak, anılan Daire tarafından davanın nakliyat sigorta poliçesinden kaynaklanan rücuan alacak istemine ilişkin olduğu gerekçesiyle görevsizlik kararı verilerek dosya Dairemize gönderilmiş ise de sözkonusu görevsizlik kararının temyize gönderilen İzmir 8.Sulh Hukuk Mahkemesinin 2007/939 Esas-2008/334 Karar sayılı dosyasına ilişkin olarak yapılan bir değerlendirme sonucu verilmeyip, bu dosyanın içerisinde bulunan ancak davanın tarafları ve davaya konu uyuşmazlık ile ilgisi olmayan İzmir 2.Asliye Ticaret Mahkemesi’ne ait 2007/545 Esas-2008/329 sayılı Kararı’na dayalı olarak verildiği anlaşılmıştır.Bu nedenle oluşan görev uyuşmazlığını giderilmesi için dosyanın Yüksek Başkanlar Kurulu’na gönderilmesine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle dosyanın Yargıtay Yüksek Başkanlar Kurulu’na gönderilmek üzere Yargıtay Yüksek Birinci Başkanlığı’na GÖNDERİLMESİNE, 11.03.2010 tarihinde oybirliğiyle karar verildi.
