@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2007/5263 E. , 2010/2653 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : ...: 5237 Sayılı TCK'nun 204/ 1, 43. md. 2 yıl 6 ay hapis cezası,
+Eylemin 765 Sayılı TCK'nun 504. maddesi kapsamında kaldığından dolayı mahkemenin görevsizliğine dair karar.,...: Beraat,
+Eylemin 765 Sayılı TCK'nun 504. maddesi kapsamında kaldığından dolayı mahkemenin görevsizliğine dair karar.
+
+1- Sanık ... hakkında resmi belgede sahtecilik suçundan beraat ve dolandırıcılık suçundan görevsizlik,sanık ... hakkında dolandırıcılık suçundan görevsizlik kararlarına yönelik müdafilerin temyiz itirazlarının incelenmesinde:
+Resmi belgede sahtecilik suçundan sanık ... hakkında kurulan beraat kararına karşı gerekçe göstermeden süre tutum dilekçesi ile temyizde, sanığın hukuki yararı bulunmadığından bu suça yönelik sanık müdafiinin temyizi ile 5271 sayılı CMK.nun 5. maddesine göre adli yargı içersindeki mahkemeler arasında verilen görevsizlik kararlarına karşı itiraz hakkı olup, temyiz yolunun mümkün bulunmadığı cihetle dolandırıcılık suçuna yönelik her iki sanık müdafiinin vaki temyiz istemlerinin 5320 sayılıYasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 317. maddesi uyarınca REDDİNE dolandırıcılık suçu yönünden temyiz dilekçelerinin itiraz dilekçesi olarak kabulü ile gereğinin mahallinde ifasına,
+2-Sanık ... hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik müdafiinin temyiz itirazlarına gelince:
+Sanık hakkında düzenlenen 13.06.2001 tarihli iddianamede; sanığın aldığı çiçeklerin karşılığında 10.10.1999 tanzim,10.01.2000 vade tarihli 1.450.000.000 ve 1.500.000.000 TL, bedelli iki adet bonoya lehdar kısmına şikayetçinin adını yazıp hayali ... ismi ile imzalayarak ayrıca yine Toprakbank Hatay-İzmir şubesinden keşidecisi ...inşaat Turizm San. Tic. Ltd. şirketi olan 01.01.2000 tanzim tarihli 2.250.000.000 TL bedelli çekin arkasını ... olarak ciro edip şikayetçinin elemanına verdiği, şeklindeki anlatımın resmi belgede sahtecilik suçunu da kapsadığı cihetle, iddianamenin düzenlendiği tarihte yürürlükte bulunan 765 sayılı TCK. nun 342/1. maddesindeki suça bakıp delilleri takdir etmek görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken aynı konuda 12.06.2006 tarihli iddianame ile açılan davada yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 11.03.2010 gününde oybirliğiyle karar verildi.
