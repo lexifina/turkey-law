@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2009/12783 E. , 2010/2566 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı, taraflar arasında imzalanan Kredi Kartı Üyelik Sözleşmesi uyarınca davalıya kredi kartı verildiğini, ancak davalının kart harcamalarına ilişkin borcunu ödememesi üzerine girişilen takibe davalının haksız olarak itiraz ettiğini belirterek itirazın iptali ile %40 tazminata hükmedilmesini talep ve dava etmiştir.
+Davalı,davanın zamanaşımına uğradığını, ayrıca dava konusu borcun otomatik ödeme talimatı ile davacı bankaca hesaptan tahsil edildiğini, banka kayıtları incelendiğinde durumun ortaya çıkacağını belirterek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda itirazın iptali davasının, takipten itibaren (1) yıl içinde açılması gerektiği, borca itirazın aradan (7) gün geçtikten sonra öğrenildiği hususunun hayatın olağan akışına uygun olmadığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı banka vekillerince temyiz edilmiştir.
+Dava, Kredi Kartı Üyelik Sözleşmesine dayalı itirazın iptaline ilişkindir. İİK.’nun 67/1. maddesi “Takip talebine itiraz edilen alacaklı, itirazın tebliği tarihinden itibaren bir sene içinde mahkemeye başvurarak genel hükümler dairesinde alacağının varlığını ispat suretiyle itirazın iptalini dava edebilir.” hükmünü içermektedir. Madde metninden de anlaşılacağı gibi bir yıllık süre borçlunun itirazının alacaklıya tebliğ tarihinden itibaren başlar. Somut olayda davalı borçlunun itirazının, davacı alacaklı bankaya tebliğ edilmediği anlaşıldığından bir yıllık sürenin başlamayacağı da kuşkusuzdur. Hal böyle olunca, mahkemece yanılgılı gerekçelerle itirazın iptali davasının, takip tarihinden itibaren bir yıl içinde açılması gerektiği nedeni ile yazılı şekilde davanın reddinde isabet görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı banka vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 11.03.2010 gününde oybirliğiyle karar verildi.
