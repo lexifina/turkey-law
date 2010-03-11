@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/4666 E. , 2010/2671 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte kimlik kullanmak, dolandırıcılık
+HÜKÜM : ...: 5237 Sayılı TCK'nun 158/ 1-f-j, 43, 62, 53. md. 2 yıl 10 gün hapis ve 1.660 YTL a.p.c., ...: 5237 Sayılı TCK'nun 158/ 1-f-j, 43, 62, 53. md. 2 yıl 10 gün hapis ve 1.660 YTL a.p.c.,765 Sayılı TCK'nun 504/ 1, 80, 522/ 1, 59/ 2. md. 11 ay 20 gün hapis ve 311 YTL a.p.c.,
+765 Sayılı TCK'nun 350/ 1, 59/ 2. md. 10 ay hapis cezası,
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen “nitelikli dolandırıcılık ve sahte kimlik kullanmak ” suçlarının yasada gerektirdiği cezasının türü ve üst sınırları itibariyle tabi olduğu; olay tarihinde yürürlükte bulunan ve sanıkların lehine olan 765 Sayılı TCK.nun 102/4. ve 104/2. maddelerinde öngörülen dava zamanaşımının suçların işlendiği şikayetlerin yapıldığı 8.10.2001,1.2.2002,18.4.2002 tarihleri ve öncesi tarihlerden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış,sanıkların müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4. ve 104/2.maddeleri uyarınca ORTADAN KALDIRILMASINA,11/3/2010 gününde oybirliğiyle karar verildi.
