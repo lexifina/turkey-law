@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/3558 E. , 2010/3369 K.
+
+"İçtihat Metni"...
+İnceleme konusu karar, işçilik alacaklarının ödetilmesi isteğine ilişkin olup, Yargıtay 9.Hukuk Dairesinin Geri Çevirme kararı bulunmaktadır. Belirtilen nedenle dosyanın 9.Hukuk Dairesine GÖNDERİLMESİNE, 11/03/2010 gününde oybirliğiyle karar verildi.
+
+.....
