@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/1162 E. , 2010/2022 K.
+
+"İçtihat Metni"
+Müstehcen içerikli CD satmak suçundan sanık ...’un yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Mersin 9. Asliye Ceza Mahkemesinden verilen 14.07.2008 gün ve 2007/527 Esas, 2008/520 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden önce 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanun’un 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkartılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece sanığın adli sicil kaydı da gözetilerek hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11.03.2010 tarihinde oybirliğiyle karar verildi.
