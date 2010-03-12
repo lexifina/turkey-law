@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/2432 E. , 2010/2880 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle emniyeti suistimal
+HÜKÜM : Mahkumiyet
+
+Kararın gerekçe bölümünde 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan 765 Sayılı Yasa ile sonradan yürürlüğe giren 5237 Sayılı Yasanın ilgili bütün hükümleri olaya uygulanarak, ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe Yasanın tespiti gerektiği gözetilmeden, bu ilkelere uyulmadan ve uygulamalı karşılaştırma yapılmadan gerekçeden yoksun olarak denetime olanak vermeyecek şekilde soyut ifadelerle 765 sayılı Yasa hükümlerinin lehe olduğundan bahisle yazılı şekilde hüküm kurulması
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 12.03.2010 gününde oybirliğiyle karar verildi.
