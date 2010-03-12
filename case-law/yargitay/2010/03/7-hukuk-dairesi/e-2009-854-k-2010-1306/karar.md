@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/854 E. , 2010/1306 K.
+
+"İçtihat Metni"
+Davaya dahil edilen davalılar ..., ..., ... ve ... ile ..., ..., ... ve ... 'nun adları karar başlığına yazılmadığı gibi mahkeme kararının tebliğine ilişkin tebliğ belgelerine de dosya arasında rastlanmamıştır. Adı geçenlere mahkeme kararı tebliğ edilmiş ise tebliğ belgelerinin dosya arasına konulması, tebliğ edilmemiş ise 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliğ edilmesi, temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.03.2010 gününde oybirliği ile karar verildi.
