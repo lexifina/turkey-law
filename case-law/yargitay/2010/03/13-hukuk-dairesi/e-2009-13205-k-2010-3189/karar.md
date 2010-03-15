@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/13205 E. , 2010/3189 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalının öğrencilerinden ... velisi olduğunu, ...ın okullarında 6,7,8. sınıfları burslu okuması ve lise eğitimini okullarında devam ettirmesi için davalı ile taahütname imzaladıklarını, ...'ın liseye başlaması üzerine başka bir okula kayıt ettirildiğini, taahütname gereğince, 6,7,8.sınıflarda burslu okuyup taahütnameye uyulmadığından bu yıllara ait ücretlerin geriye dönük olarak ödenmesi gerektiğinden bahisle 23.275,00 YTL'nin tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın reddine karar verilmiş;hüküm,davacı tarafından temyiz edilmiştir.
+1-4822 Sayılı Yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanun'un Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde "bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet yasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar" hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan ta¬li ir eşyayı, konut ve tatil amaçlı taşınmaz mallan ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi mallan, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar.
+Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 Sayılı Yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımlan verilen taraflar arasında mal ve hizmet atışına ilişkin bir hukuki işlemin olması gerekir. Somut uyuşmazlıkta davacı (sağlayıcı-satıcı) davalıya (tüketici-alıcı) eğitim hizmeti sağladığı ve taraflar arasındaki ilişkili 4077 Sayılı Yasa kapsamında kaldığı anlaşılmaktadır.
+4077 Sayılı Yasanın 23. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya tüketici mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle il¬gili hususlarda kazanılmış hak söz konusu olmaz. Bu durumda mahkemece görevsizlik kararı verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırıdır.
+2-Bozma nedenine göre davacının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın (1) nolu bentte gösterilen nedenle BOZULMASINA, (2) nolu bentte gösterilen nedenle diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde iadesine, 15.3.2010 gününde oybirliğiyle karar verildi.
