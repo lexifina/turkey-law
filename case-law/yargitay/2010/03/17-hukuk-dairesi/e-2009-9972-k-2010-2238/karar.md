@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2009/9972 E. , 2010/2238 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde tüm taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak davacı baba ... için 19.690,95 TL, anne ... için 23.769,50 TL destekten yoksun kalma tazminatının ve davacılar için 45.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davacı ... için 19.690,95 TL; davacı ... için 23.769,50 TL maddi tazminatın ve davacılar için ayrı ayrı 15.000’er TL manevi tazminatın davalılar ... ve ... Taşımacılık A.Ş .yönünden olay tarihi olan 27.08.2007 tarihinden itibaren,davalı ... yönünden sadece maddi tazminattan dava tarihinden itibaren işleyecek yasal faizden poliçe limiti ile sınırlı olmak koşulu ile müştereken ve müteselsilen davalılardan tahsiline karar verilmiş, hüküm tüm taraf vekillerince temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına ve manevi tazminatın takdirinde B.K.nun 47. maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, tüm taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 974,65 TL fazla alınan temyiz peşin harcının davacılara geri verilmesine, aşağıda dökümü yazılı 3.371,67 TL kalan onama harcının temyiz eden davalılardan alınmasına 15.3.2010 gününde oybirliğiyle karar verildi.
