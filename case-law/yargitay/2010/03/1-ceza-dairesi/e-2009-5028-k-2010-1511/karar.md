@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2009/5028 E. , 2010/1511 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'nın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (İSTANBUL) Yedinci Ağır Ceza Mahkemesinden verilen 22.12.2008 gün ve 84/373 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık hakkında duruşmalı, müdahilin temyizi veçhile incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Katılanların, 6136 sayılı Yasaya aykırılık suçundan kurulan hükmü temyize yetkisi bulunmadığından, katılanlar vekilinin bu suçtan kurulan hükme yönelik temyiz isteminin CMUK.nun 317. Maddesi uyarınca reddine karar verilmiştir.
+2- Sanık hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükümde TCK.nun 53. Maddesinin uygulanmasına karar verilmemiş ise de, bu husus mahkumiyetin yasal sonucu olup infaz aşamasında dikkate alınması mümkün görüldüğünden bozma nedeni yapılmamıştır.
+3- Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede CMK.nun 231. Maddesinin uygulanması gereğine, tahrikin derecesine, yetersiz gerekçeye vesaireye, katılanlar vekilinin suç niteliğine, tahrike vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 15.03.2010 gününde oybirliği ile karar verildi.
+15.03.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'un huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’ın yokluğunda 18.03.2010 gününde usulen ve açık olarak anlatıldı.
