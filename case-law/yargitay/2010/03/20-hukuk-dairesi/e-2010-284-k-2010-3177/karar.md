@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/284 E. , 2010/3177 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+MÜDAHİL : ORMAN YÖNETİMİ
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine ile müdahil Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ...Köyü 216 ada 1 parsel sayılı 7032,66 m2 yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında olan yerlerden olmadığı halde ancak taşınmaz üzerinde hak iddia eden olmadığından hak kaybına neden olmamak için hazine adına tespit edilmiştir. Davacı gerçek kişi kazandırıcı zamanaşımı zilyetliği iddiası ile dava açmış; orman yönetimi taşınmazın orman sayılan yerlerden olduğu iddiası ile davaya müdahil olmuştur. Mahkemece davacı gerçek kişinin davasının reddine, asli müdahil Orman Yönetiminin davasının kabulü ile 216 ada 1 parselin orman vasfı ile Hazine adına tapuya tesciline karar verilmiş; hüküm davalı Hazine ile müdahil davacı ... Yönetimi tarafından yargılama giderine yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece müdahil Orman Yönetiminin davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; mahkemece müdahil Orman Yönetiminin davanın kabulüne karar verildiği halde Orman Yönetimi tarafından yatırılan 15,60.-TL müdahale harcı yargılama giderlerinden olduğu halde bu konuda hüküm kurulmamış olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasının 6.bendine “müdahil davacı ... Yönetimi tarafından yapılan toplam 15,60.-TL yargılama giderinin davalı Hazineden alınarak davacı ... Yönetimine verilmesine” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 15/03/2010 gününde oybirliği ile karar verildi.
