@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/21550 E. , 2010/3138 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 s.,. TCK.'nın 504/3, 522, 59/2.mad.ge.1 yıl 10 ay 15 gün hapis ve 1.410 YTL adli para cezasına ilişkin
+
+1- 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9.maddesi uyarınca eylemin, tartışmasız olarak suç olmaktan çıkarılması,ceza sorumluluğun kaldırılması veya belirlenen cezanın bir değerlendirme ve takdir gerektirmemesi hallerinde dosya üzerinde, mahkemece bir değerlendirme yapılarak suçun unsurlarının tayini takdir hakkı kullanılarak cezanın belirlenmesi veya kişiselleştirilmesinin gerektiği durumlarda ise davaya katılan veya şikayetçiye de haber verilerek duruşma açılıp sonucuna göre karar verilmesi gerektiğinden, 5252 Sayılı Yasanın 9. maddesinin 1.fıkrası uyarınca usulüne uygun şekilde duruşma açılıp anılan maddenin 3. fıkrası uyarınca da hükümlünün 765 Sayılı TCK.nun 504/3., 522. ve 59/2. maddeleri gereğince cezalandırılmasına ilişkin kesinleşmiş mahkumiyet hükmü ile sonradan 1.6.2005 tarihinde yürürlüğe giren 5237 Sayılı Yasanın temel cezanın tayini ile bireyselleştirilmesine ilişkin tüm hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenip sonucuna göre hüküm kurulması gerektiği gözetilmeden, duruşma açılmaksızın takdir hakkı da kullanılmak suretiyle yazılı şekilde dosya üzerinde karar verilmesi,
+Yasaya aykırı,
+2- Hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren ve sanıklar lehine sonuç doğuran 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231. maddesi gereğince, hükümlü hakkında “hükmün açıklanmasının geri bırakılması”na karar verilip verilmeyeceğinin takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş, hükümlünün temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA,15.03.2010 gününde oybirliğiyle karar verildi.
