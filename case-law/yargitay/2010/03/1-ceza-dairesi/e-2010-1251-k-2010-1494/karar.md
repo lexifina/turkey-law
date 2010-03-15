@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/1251 E. , 2010/1494 K.
+
+"İçtihat Metni"...'u kasten öldürmekten, ...'ı bıçakla yaralamaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BEYOĞLU) Üçüncü Ağır Ceza Mahkemesinden verilen 03/04/2008 gün ve 204/82 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliğini tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin, temyiz dilekçesinde ve duruşmalı incelemede, sanığın öldürme kastı bulunmadığına, yasal savunmaya, suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 15/03/2010 gününde oybirliği ile karar verildi.
+15/03/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'un huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ... 'un yokluğunda 18/03/2010 gününde usulen ve açık olarak anlatıldı.
