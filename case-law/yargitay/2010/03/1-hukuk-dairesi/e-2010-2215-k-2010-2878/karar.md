@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2010/2215 E. , 2010/2878 K.
+
+"İçtihat Metni"
+MAHKEMESİ : TRABZON 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 29/04/2009
+NUMARASI : 2008/21-2009/115
+
+Taraflar arasındaki davadan dolayı Trabzon 1. Asliye Hukuk Hakimliğinden verilen 29.4.2009 gün ve 21-115 sayılı hükmün Onanmasına ilişkin olan 21.11.2009 gün ve 10084-11797 sayılı kararın düzeltilmesi süresinde davacı vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+Dava, 3621 Sayılı Yasadan kaynaklanan tapu iptali ve terkin isteğine ilişkin olup, davanın reddine dair yerel mahkeme kararının davacı Hazinenin temyizi üzerine Dairece onandığı anlaşılmaktadır.
+Mahkemece, 5841 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 12.maddesinin 3.fıkrası hükmü gözetilmek suretiyle davanın hak düşürücü süre nedeniyle reddine, avukatlık parası ve yargılama giderlerinin davacı Hazineye yüklenmesine karar verilmiştir.
+Bilindiği üzere, her dava açıldığı tarihteki koşullara tabidir. Dava tarihi itibariyle davasında haklı olan bir kimsenin yargılama sırasında çıkan yasa gereğince haksız duruma düştüğü takdirde yargılama giderleri ve 1957 tarih 4/16 Sayılı İçtihadı Birleştirme Kararı gereğince bu giderlerden sayılan avukatlık ücretinden sorumlu tutulamayacağı açıktır.
+O halde, öncelikle dava konusu 1513 ada 18 parsel sayılı taşınmazın kadastro öncesi tüm tapu kayıtları getirtilerek Hazinenin taraf olduğu dava sonucunda tescil görüp görmediğinin araştırılması, Hazinenin taraf olduğu bir dava sonucunda tescil gördüğünün belirlenmesi halinde kesin hükmün tarafı olan Hazineyi bağlayacağı gözetilerek davalı tarafın yargılama giderlerinden sorumlu tutulmaması, aksi halde yöntemine uygun bir şekilde çekişmeli taşınmazın 28.11.1997 tarih 5/3 Sayılı İçtihadı Birleştirme Kararı uyarınca belirlenecek kıyı kenar çizgisine göre kıyı kenar çizgisinin deniz tarafında kalıp kalmadığının keşfen belirlenmesi ve sonucuna göre kıyıda kaldığının anlaşılması durumunda davalı tarafın yargılama giderlerinden sorumlu tutulması , çekişmeli taşınmazın kıyıda kalmaması halinde ise yargılama giderlerinden davacı Hazinenin sorumlu tutulacağının gözetilmesi gerekirken, yazılı olduğu üzere hüküm kurulmuş olması doğru değildir.
+Anılan bu husus karar düzeltme isteği üzerine bu defa yapılan inceleme sonucu anlaşıldığından davacı Hazinenin karar düzeltme isteğinin kabulü ile Dairenin 12.11.2009 tarih ve 2009/10084 Esas, 2009/11797 Karar sayılı onama kararının ortadan kaldırılmasına, yerel mahkemenin 29.04.2009 tarih ve 2008/21 Esas 2009/115 Karar sayılı kararının HUMK' nun 428.maddesi gereğince BOZULMASINA, 15.03.2010 tarihinde oybirliğiyle karar verildi.
