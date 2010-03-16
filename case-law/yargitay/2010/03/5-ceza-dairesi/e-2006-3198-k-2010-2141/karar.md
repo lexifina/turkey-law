@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2006/3198 E. , 2010/2141 K.
+
+"İçtihat Metni"
+Nitelikli zimmet suçundan sanıklar ..., ... ve ...’in yapılan yargılanmaları sonunda; sanık ...’ın atılı suçtan beraetine, sanıklar ... ve ...’in ise eylemlerinin görevi ihmal suçunu oluşturduğunun kabulü ile mahkümiyetlerine dair, Tunceli Ağır Ceza Mahkemesinden verilen 04.05.2005 gün ve 2004/60 Esas, 2005/23 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar ... ve ... müdafiileri ile katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi;
+Katılanın, temyiz incelemesinin duruşmalı yapılmasını isteme hakkı bulunmadığından vekilinin bu yöndeki talebinin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle sanık ... hakkında yüklenen suçtan verilen beraet hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Sanıklar ... ve ... hakkında kurulan hükümlere yönelik temyiz itirazlarına gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı Türk Ceza Kanunu'nun 7. maddesinde “zaman bakımından uygulama”, 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesinde ise, “lehe olan hükümlerin uygulanmasında usul” kurallarının düzenlenmesi, ayrıca 5252 sayılı Kanunun 12. maddesi ile 765 sayılı Türk Ceza Kanunu'nun yürürlükten kaldırılması, 5271 sayılı Ceza Muhakemesi Kanunu ve bu Kanunların hükümden sonra 01.06.2005 tarihinde yürürlüğe girmiş bulunması karşısında;
+5237 sayılı Kanunun 7. ve 5252 sayılı Kanunun 9. maddeleri uyarınca, sanıkların hukuki durumunun 5271 sayılı Ceza Muhakemesi Kanunu ve 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesi hükümleri de nazara alınarak yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiileri ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 16.03.2010 tarihinde oybirliğiyle karar verildi.
