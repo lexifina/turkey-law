@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2009/17238 E. , 2010/4059 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırma bedelinin arttırılması davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+
+Dava konusu Kapadık Çiftliği mevkiinde bulunan 306 Ada, 15 parsel sayılı taşınmazın 29.06.2007 tarihinde yeniden imar uygulaması görüp görmediği, tapu kaydının kapatılıp kapatılmadığı ilgili Tapu Sicil Müdürlüğünden sorularak, buna ilişkin belge ve kayıtlar ile bu taşınmaza ait tapu kaydının tüm tedavüllerinin getirtilmesinden sonra,
+Birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.03.2009 gününde oybirliğiyle karar verildi.
