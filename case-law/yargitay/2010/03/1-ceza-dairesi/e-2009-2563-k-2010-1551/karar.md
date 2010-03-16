@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2009/2563 E. , 2010/1551 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KONYA/EREĞLİ) Ağır Ceza Mahkemesinden verilen 03/04/2008 gün ve 35/67 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-) Sanık ... müdafiinin duruşmalı inceleme isteminin, verilen ceza miktarı dikkate alındığında CMUK.nun 318.maddesi uyarınca reddine karar verilmiştir.
+2-) Dosya kapsamına ve gösterilen gerekçeye göre, sanık ...'in av tüfeğiyle mağdur ...'e 25 metre mesafeden ateş ederek, saçmaların sağ omuz bölgesine isabet ettiği, mağdurun hayati fonksiyonlarını 3.derecede etkileyecek şekilde sağ klavikula kırığına ve omzundaki hareket kısıtlılığı nedeniyle uzuv zaafına neden olan yaralanması nedeniyle hayati tehlike geçirmeksizin 25 gün iş ve gücünden kalacak şekilde yaralandığı olayda; suçta kullanılan aletin özelliği, atış mesafesi, meydana gelen zararın ağırlığı ve hedef alınan vücut bölgesi dikkate alındığında mahkemenin sanığın eylemini öldürmeye teşebbüs olarak vasıflandırmasında bir isabetsizlik görülmediğinden, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+3-) Sanık ... hakkında kasten insan öldürmeye teşebbüs suçundan kurulan hükmün incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ilişen cezayı azaltıcı sebeplerinin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilerek reddedilmiş, incelenen dosyaya göre
+verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, ağır tahrik hükümlerinin uygulanmamasına, meşru müdafaanın varlığına, delillerin hatalı değerlendirilmesine, takdiri indirim uygulanmamasına, eksik incelemeye vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünceye aykırı olarak (ONANMASINA), sanığa verilen ceza miktarı ve tutuklulukta geçirdiği süre dikkate alındığında tahliye talebinin REDDİNE, 16/03/2010 gününde oybirliği ile karar verildi.
