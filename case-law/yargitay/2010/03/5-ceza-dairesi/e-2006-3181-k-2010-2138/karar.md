@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2006/3181 E. , 2010/2138 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...’ın yapılan yargılanması sonunda; atılı suçtan beraetine dair, ... Ağır Ceza Mahkemesinden verilen 19.04.2005 gün ve 2005/21 Esas, 2005/105 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sarıkamış Mal Müdürlüğü bünyesinde mevcut Takdir Komisyonu'nun sivil üyeleri olan ... ... ile ... ...'a eksik ödendiği iddia edilen huzur ücretlerine ilişkin bordrolardaki imzaların ilgililere gösterilip sorulması ve gerektiğinde imza incelemesi yaptırılması suretiyle bu şahısların eli mahsulü olup olmadığının belirlenmesinden sonra, dosya üzerinde uzman bilirkişi marifetiyle inceleme yaptırılarak ücret tahakkukuna ilişkin işlemlerin mevzuata uygun olup olmadığı ve sanığın zimmetinde para kalıp kalmadığı hususlarında rapor alınması ve hasıl olacak sonuca göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik incelemeye dayanılarak yazılı şekilde karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 16.03.2010 tarihinde oybirliğiyle karar verildi.
