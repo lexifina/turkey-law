@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2007/14571 E. , 2010/2154 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...’in yapılan yargılanması sonunda; atılı suçtan beraetine dair, Maden Sulh Ceza Mahkemesinden verilen 26.05.2006 gün ve 2005/15 Esas, 2006/41 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamede sanığın mağdureyi jandarma vasıtasıyla karakola çağırıp sarkıntılık içeren sözleri söylediğinin iddia olunması ve bir kısım tanıkların da mağdurenin suç tarihlerinde sıklıkla karakola gidip geldiklerini beyan etmeleri karşısında karakol komutanı olan sanığın üzerine atılı suçu 765 sayılı TCK.nun 251. maddesi kapsamında görevi sırasında işleyip işlemediğinin tartışılmasının ve bu husustaki delillerin tayin ve takdirinin üst dereceli Asliye Ceza Mahkemesine ait bulunduğu nazara alınarak görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm tesisi,
+Kanuna aykırı, O Yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 16.03.2010 tarihinde oybirliğiyle karar verildi.
