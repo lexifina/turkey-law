@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/3186 E. , 2010/2117 K.
+
+"İçtihat Metni"
+Rüşvet suçundan sanık ...’ın yapılan yargılanması sonunda; kamu davasının 1412 sayılı CMUK.nun 253/4. maddesi uyarınca durmasına dair, Mersin 3.Ağır Ceza Mahkemesinden verilen 20.05.2005 gün ve 2005/18 Esas, 2005/112 Karar sayılı hükmün süresi içinde katılan vekili ve sanık müdafii tarafından istenilmiş olduğundan dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+1412 sayılı CMUK.nun 253. (5271 sayılı CMK.nun 223/8) maddesinde öngörülen şekilde davayı esasta bitirici nitelikte bulunmayan durma kararı davanın esasını halleden son karar niteliğinde olmadığından ve temyiz yeteneği bulunmayıp itirazı kabil bulunmasına nazaran katılan vekili ve sanık müdafiin temyiz taleplerinin 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nun 317. maddesi uyarınca REDDİNE, temyiz dilekçeleri itiraz mahiyetinde kabul edildiğinden itiraz incelemesinin mahallinde yaptırılmasına 16.03.2010 tarihinde oybirliğiyle karar verildi.
