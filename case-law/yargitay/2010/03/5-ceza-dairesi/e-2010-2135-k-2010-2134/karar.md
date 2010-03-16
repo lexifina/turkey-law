@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/2135 E. , 2010/2134 K.
+
+"İçtihat Metni"
+Adalet Bakanlığından alınan Ceza İşleri Genel Müdürlüğü ifadeli 09.03.2010 gün ve B.03.0.CİG.0.00.00.03.104-8999-2009/2700/11582 sayılı yazı içeriğine göre tasarlayarak ve kan gütme saikiyle adam öldürme, mala zarar verme ve 6136 sayılı Kanuna muhalefet suçlarından sanıklar ..., ..., ... ve ... haklarında Isparta Ağır Ceza Mahkemesinin 2009/217 Esas sayısında kayıtlı kamu davasının CMK.nun 19/2. maddesi uyarınca kamu güvenliğinin sağlanması yönünden başka bir yer Ağır Ceza Mahkemesine nakli istemi ile evrak Yargıtay C.Başsavcılığının 12.03.2010 gün ve ND/2010-60675 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki isteği yerinde görüldüğünden kamu güvenliği nedeniyle CMK.nun 19/2. maddesi uyarınca Isparta Ağır Ceza Mahkemesinin 2009/217 esasında kayıtlı kamu davasının Mersin Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 16.03.2010 tarihinde oybirliğiyle karar verildi.
