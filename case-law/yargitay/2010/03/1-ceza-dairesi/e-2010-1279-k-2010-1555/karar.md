@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2010/1279 E. , 2010/1555 K.
+
+"İçtihat Metni"...'u taammüden öldürmekten ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (GEBZE) Ağır Ceza Mahkemesinden verilen 11/12/2007 gün ve 150/405 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında tasarlayarak insan öldürmek ve 6136 sayılı Kanuna muhalefet suçlarından kurulan hükümlerin incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın tasarlayarak insan öldürmek suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı sebeplerinin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede suç vasfına, tasarlamanın bulunmadığına, eksik araştırmaya, sanık için Adli Tıp Genel Kurulundan rapor alınması gerektiğine, ağır tahrikin varlığına, takdiri indirim hükümlerinin uygulanmamasına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddine;
+A-) Tasarlayarak insan öldürmek suçundan kurulan, re'sen de temyize tabi hükmün, tebliğnamedeki düşünceye uygun olarak (ONANMASINA),
+B-) 6136 sayılı Kanuna muhalefet suçundan kurulan hükmün,
+Hüküm tarihinden sonra yürürlüğe giren 5728 sayılı Kanunun 562.maddesi uyarınca değiştirilen 5271 sayılı CMK.nun 231.maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasında; ceza miktarının üst sınırının 2 yıla çıkarılması, soruşturulması ve kovuşturulması şikayete bağlı olan suçlarla ilgili sınırlandırmanın da kaldırılması nedeniyle yerel mahkemece yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün sair yönleri incelenmeksizin öncelikle bu nedenle tebliğnamedeki düşünceye uygun olarak (BOZULMASINA), 16/03/2010 gününde oybirliği ile karar verildi.
+16/03/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'un huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ... 'un yokluğunda 18/03/2010 gününde usulen ve açık olarak anlatıldı.
