@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/4962 E. , 2010/1532 K.
+
+"İçtihat Metni"Annesi ...'yi öldürmekten, Babası ... ile kardeşi ...'yi de öldürmeye teşebbüsten sanık ...'nin yapılan yargılanması sonunda: hükümlülüğüne ilişkin (AFYONKARAHİSAR) İkinci Ağır Ceza Mahkemesinden verilen 21/03/2008 gün ve 16/36 sayılı hüküm resen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1-Dosya içeriğine ve gösterilen gerekçeye göre; 5237 sayılı Yasanın 13-20 yıl arasında ceza öngören 35 maddesinin uygulanması sırasında zararın ağırlığı dikkate alındığında tayin olunan cezanın 15 yıl olarak belirlenmesinde isabetsizlik görülmemiş, tebliğnamedeki eleştiri düşüncesine iştirak edilmemiştir.
+2-Toplanan deliller karar yerinde incelenip, sanığın annesini öldürme, babası ve yaşı küçük kardeşini öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, takdiri cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re'sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi ONANMASINA, 16.03.2010 gününde oybirliği ile karar verildi.
