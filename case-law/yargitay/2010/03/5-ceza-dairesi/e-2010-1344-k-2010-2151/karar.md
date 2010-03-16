@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/1344 E. , 2010/2151 K.
+
+"İçtihat Metni"
+Sahtecilik ve dolandırıcılık suçlarından sanık ...’ın yargılanması sırasında; ... 1. Ağır Ceza Mahkemesiyle, Gebze Ağır Ceza Mahkemesi arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 1. Ağır Ceza Mahkemesinin 2008/255 Esas sayılı dava dosyası ile, Gebze Ağır Ceza Mahkemesinin 2008/210 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Gebze Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.03.2010 gününde oybirliğiyle karar verildi.
