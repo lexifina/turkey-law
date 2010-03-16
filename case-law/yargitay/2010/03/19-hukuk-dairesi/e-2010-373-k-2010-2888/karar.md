@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/373 E. , 2010/2888 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, 27.01.2001 tarihinde yapılan olağanüstü genel kurulda kooperatifin yönetim kurulu ve denetim kurulu üyelerinin değiştirildiğini, bundan sonra davalı yanca 9.800.000.000 TL’lik çekin tahsil edilmek amacıyla bankaya ibraz edildiğini, oysa kooperatif kayıtlarında böyle bir borca rastlanmadığını ileri sürerek müvekkilinin davalıya 9.800.000.000 TL borcunun olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı tarafın dava açıldıktan sonra vefat ettiği anlaşılmış ve davacı tarafça mirasçıları davaya dahil edilmiş, davalılar vekili davaya cevap vermemiştir.
+Mahkemece yapılan yargılama, toplanan deliller neticesinde davacı kooperatifin dava konusu çekteki imzayı inkar etmediği, çekin tek imzalı ve diğer unsurları doldurulmamış olarak verildiğini iddia ettiği, ödeme vasıtası olan çekin kooperatif kayıtlarında işlem görmemesinin bedelsizlik iddiası için yeterli olmadığı, çek sureti dosyaya sunulamadığından lehtarının kim olduğu hususunun da anlaşılamadığı, dava konusu çekin iptali istenilen çeklerden de olduğunun anlaşılamadığı gerekçeleri ile kanıtlanamayan davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle dava konusu çekin ibraz edilmemiş ve bu nedenle lehtar ya da hamilinin anlaşılamamış olmasına ve ileride ibraz edilmesi halinde ibraz eden aleyhine dava açılmasının mümkün bulunmasına, bu yönler gözetilerek yazılı şekilde hüküm kurulmasında isabetsizlik görülmemesine göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 16.03.2010 gününde oybirliğiyle karar verildi.
