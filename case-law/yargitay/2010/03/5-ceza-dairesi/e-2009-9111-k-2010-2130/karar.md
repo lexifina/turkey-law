@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/9111 E. , 2010/2130 K.
+
+"İçtihat Metni"
+Cinsel amaçla kişiyi hürriyetinden yoksun kılmaya teşebbüs suçundan sanık ...’ın yapılan yargılanması sonunda atılı suçtan mahkümiyetine dair, Sincan 3. Asliye Ceza Mahkemesinden verilen 30.10.2007 gün ve 2007/318 Esas, 2007/452 karar sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Suçtan zarar gören ve usulen davaya katılan ...’nin kanun yoluna başvurma hakkının bulunduğu nazara alınarak, yokluğunda verilen hükmün katılana tebliğinin gerektiği, ancak dosyada tebligat yapıldığına dair bilgi ve belgeye rastlanmadığı anlaşıldığından varsa eklenmesi, aksi takdirde anılan tebligat noksanlığının giderilmesi ve ayrıca Yargıtay C.Başsavcılığınca düzenlenen ekli tebliğnamenin sanık müdafiine tebliği ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.03.2010 tarihinde oybirliği ile karar verildi.
