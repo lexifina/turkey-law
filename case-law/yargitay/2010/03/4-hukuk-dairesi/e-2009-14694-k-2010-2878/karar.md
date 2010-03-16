@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2009/14694 E. , 2010/2878 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... Türk Kimya San. Ltd. Şti. aleyhine 28/03/2008 gününde verilen dilekçe ile alacak istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 30/12/2008 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı ve davalı ... Türk Kimya San. Ltd. Şirketi vekilleri taraflarından süresi içinde istenilmekle, daha önceden belirlenen 16/03/2010 duruşma günü için yapılan tebligat üzerine taraflardan kimsenin gelmediği görüldü, süresinde olduğu anlaşılan davacıların temyiz dilekçesinin kabulüne karar verildikten sonra dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü
+Dava, trafik kazası nedeniyle desteğin ölümünden dolayı tazminat istemine ilişkindir. Mahkemece istem kısmen kabul edilmiş; karar, davacılar ve davalılardan ... Türk Kimya Sanayi Ltd Ş tarafından temyiz edilmiştir.
+Davacılar 24/02/2010 günlü dilekçe ile davadan feragat ettiklerini belirtmiştir. Hukuk Usulü Muhakemeleri Yasası'nın 93 ve 95/1. maddeleri gereğince feragat, davanın her aşamasında gözetileceğinden ve kesin hüküm sonuçlarını doğuracağından, feragat nedeniyle bir karar verilmek üzere kararın bozulması gerekmiştir.
+2-Davalılardan ... Türk Kimya Ltd Şti. avukatı 24.02.2010 günlü dilekçe ile temyiz isteminden vazgeçtiğinden ve vekaletnamede temyizden vazgeçme yetkisi bulunduğundan, vazgeçme nedeniyle davalının temyiz dilekçesi reddedilmelidir.
+SONUÇ: Temyiz olunan kararın yukarıda (1) sayılı bentte gösterilen nedenle BOZULMASINA; davalılardan ... Türk Kimya Sanayi Ltd Ş'nin temyiz dilekçesinin (2) sayılı bentte gösterilen nedenlerle reddine ve temyiz eden taraflardan peşin alınan harçların istekleri halinde geri verilmesine 16/03/2010 gününde oybirliğiyle karar verildi.
