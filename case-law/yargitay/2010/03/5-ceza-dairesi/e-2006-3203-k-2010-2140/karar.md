@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/3203 E. , 2010/2140 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...’in yapılan yargılanması sonunda; atılı suçtan beraetine dair, ... Sulh Ceza Mahkemesinden verilen 25.05.2005 gün ve 2004/476 Esas, 2005/119 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan suçun tabi olduğu yasa maddesinde öngörülen cezanın üst sınırı itibarıyla 765 sayılı TCK.nun 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımına tabi olduğu, zamanaşımını kesen son işlem olan sanığın sorgusunun yapıldığı 01.02.2005'den inceleme tarihine kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Yasanın 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 16.03.2010 tarihinde oybirliğiyle karar verildi.
