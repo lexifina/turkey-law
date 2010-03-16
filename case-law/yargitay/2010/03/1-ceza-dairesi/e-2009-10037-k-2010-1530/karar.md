@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/10037 E. , 2010/1530 K.
+
+"İçtihat Metni"Gasp suçunu kolaylaştırmak maksadıyla ...'yi öldürmekten, gasptan ve izinsiz silah taşımaktan sanık ..., işbu suça yardımdan sanık ...'nun bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (BAKIRKÖY) Birinci Ağır Ceza Mahkemesinden verilen 17.04.2009 gün ve 14/99 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'nun nitelikli adam öldürme, yağma ve sanık ...'in 6136 sayılı Yasaya Muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, takdiri cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin teşdidin yerinde olmadığına vesaireye ilişen, sanık ... müdafiinin sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 16.03.2010 gününde oybirliği ile karar verildi.
