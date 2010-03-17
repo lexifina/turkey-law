@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2009/9229 E. , 2010/2988 K.
+
+"İçtihat Metni"Davacı ... Tekstil San.ve Tic.Ltd.Şti.vek.Av.... ile davalı 1-... Tekstil Makina Büra Ekipmanları San.ve Dış Tic.AŞ. 2-... Tekstil İml.ith.İhr.Dahili Tic.AŞ.vek.Av.... arasındaki görülen tazminat davası hakkında ... Asliye Ticaret Mahkemesinden verilen 18.03.2009 gün ve 121/140 sayılı hükmün davalılardan ... Teks.AŞ. vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalılardan ... Teks.Makine AŞ.vek.Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan, onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Heyetçe incelenmesine gerek görülen ... Finansal Kiralama A.Ş. İle ... Tekstil San. Tic. Ltd. Şti. arasındaki 16.5.2007 tarihli düzenleme şeklindeki finansal kiralama sözleşmesinin aslının veya aslına uygunluğu tasdik edilmiş okunaklı bir örneğinin birlikte gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 17.3.2.2010 gününde oybirliğiyle karar verildi.
