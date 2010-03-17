@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2007/15416 E. , 2010/5802 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 2937 sayılı yasaya aykırılık
+HÜKÜM : Beraatlerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yeni Binyıl Gazetesinin 26.4.2000 günü yayımlanan nüshasında "... iddialarını sürdürüyor... Bir MİT'çi gazeteci daha" başlıklı yazının yayımlanması üzerine katılan kurumun düzenlediği 28.04.2000 tarihli suç duyurusu yazısında MİT personelinin isim ve unvanlarının ilk kez kamuoyuna afişe edildiğinin belirtildiği ve ayrıca ... tarafından internet ortamında hazırlanan web sayfasında ortaya atılan bazı iddialarla başlatılan ve medyada çeşitli spekülasyonlara yol açan MİT'çi gazeteci tartışmaları yapıldığının belirtildiği, yazının yer aldığı gazetenin sorumlu yazı işleri müdürü sanık ...'nun savunmasında "dava konusu yazıyı (haberi) kimin gazeteye getirdiğini bilmediğini ancak söz konusu yazının haber amaçlı yazıldığını", gazetede yayımlanan yazı içeriğinde ise ...'ün internetteki sitesinde MİT'te çalışan gazetecilerin ismine yer verdiği belirtildikten sonra "...'un bu açıklamasından sonra ... MİT'e çalışan bir gazetecinin daha ismini verdi, ...'e göre.... Çalışıyor" yazılarak MİT personelinin isim, görevi ve geçmişte nerede çalıştığı belirtildiği dikkate alınarak, öncelikle ... tarafından internet sitesinde ve başka bir yöntemle böyle bir açıklama yapılıp yapılmadığı araştırılarak ve varsa buna ilişkin web sayfası kaydının temin edilerek dosyaya konduktan sonra sanıkların hukuki durumlarının değerlendirilmesi gerekirken, mahkumiyete yeterli dedil bulunmadığından bahisle eksik soruşturma sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan idare vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün isteme uygun olarak BOZULMASINA, 17.03.2010 günü oybirliğiyle karar verildi.
