@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/10904 E. , 2010/2939 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (Ticaret) Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince hernekadar duruşmalı olarak temyiz edilmiş ise de, miktar itibarıyla bu isteğin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacılar vekili, müvekkillerinin davalı şirkete olan borçlarına karşılık her biri 6.000.00.-YTL. tutarında bulunan toplam 12.000.00.-YTL. bedelindeki iki adet bonoyu davalıya teslim ettiğini, sonrasında PTT havaleleriyle borcun tamamının ödendiği halde davalı yanın bedelsiz kalan iki bonoyu müvekkilleri aleyhine takibe konu ettiğini belirterek bonolar nedeniyle müvekkillerinin davalıya borçlu olmadığının tespitine ve % 40 oranında tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, bonolardan kaynaklanan borcun PTT havaleleriyle davacılar tarafından davalı şirkete ödendiğinin kanıtlandığı ve böylece bedelsiz kalan bononun takibe konu edildiği gerekçesiyle davanın kabulüne, iki adet bonodan dolayı davacıların davalıya borçlu bulunmadığının tespitine ve bonoların iptaline, kesinleşen takip sonucu davacıların eşyalarının haczedilerek satılması neticesinde elde edilen ve davalıya ödenen 7.900.-YTL.nin davalıdan tahsiline, ayrıca davalının takibinde kötüniyetli olduğunun anlaşıldığı gözetilerek takip konusu alacağın % 40'ı oranında tazminatın davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 17.3.2010 gününde oybirliğiyle karar verildi.
