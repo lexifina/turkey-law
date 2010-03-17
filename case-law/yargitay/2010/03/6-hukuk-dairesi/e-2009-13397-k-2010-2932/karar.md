@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/13397 E. , 2010/2932 K.
+
+"İçtihat Metni"MAHKEMESİ : .../... İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu aleyhine kira alacağının tahsili için tahliye istemli olarak başlatılan icra takibine davalı borçlunun itiraz etmesi üzerine davacı alacaklı icra mahkemesinden itirazın kaldırılması kiralananın tahliyesi ve icra inkar tazminatı isteminde bulunmuş, mahkemece davanın kısmen kabulü ile kiralanan tahliye edilmiş olduğundan karar verilmesine yer olmadığına, davalı borçlunun itirazının kısmen kaldırılmasına karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre temyiz eden davacı alacaklı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacı vekilinin icra inkar tazminatına yönelik temyiz itirazlarına gelince; İ.İ.K.68/son maddesi gereğince “itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, talebin aynı nedenlerle reddi halinde alacaklı diğer tarafın talebi üzerine yüzde kırktan aşağı olmamak üzere tazminata mahkum edilir.” Mahkemece asıl alacağın 7.500,00 TL’lik kısmı için itirazın kaldırılması ve takibin devamına karar verildiğine göre bu miktar Üzerinden alacaklı lehine icra inkar tazminatına hükmedilmesi gerekirken bu konuda olumlu ya da olumsuz bir karar verilmemesi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ; Yukarıda 2 numaralı bentte yazılı nedenlerle davacının inkar tazminatına ilişkin temyiz itirazlarının kabulü ile kararın inkar tazminatına hasren BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 17.03.2010 tarihinde oybirliğiyle karar verildi.
