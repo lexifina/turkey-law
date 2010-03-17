@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2006/2689 E. , 2010/2166 K.
+
+"İçtihat Metni"
+Zorla kaçırıp alıkoymak ve tasaddide bulunmak suçlarından sanık ... ...'in yapılan yargılanması sonunda; atılı suçlardan beraetine dair, Ankara 1. Ağır Ceza Mahkemesinden verilen 16.06.2005 gün ve 2004/150 Esas, 2005/117 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+2828 sayılı Kanun uyarınca mağdure hakkında usulüne uygun koruma kararı alınıp alınmadığı ve alınmışsa aynı Kanunun 22 ve 24. maddeleri uyarınca koruma kararının sayılan istisnalar hariç, çocuk reşit olana kadar devam edeceğinden, devam edip etmediği araştırılıp, buna göre mağdureyi temsil ve hakkını korumaya yetkili olduğu belirlenmeden, Sosyal Hizmetler ve Çocuk Esirgeme Kurumu Genel Müdürlüğü’nün davaya katılma talebinin kabulüne karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, esası incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 17.03.2010 tarihinde oybirliğiyle karar verildi.
