@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/8365 E. , 2010/1438 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Davacı ... tarafından 1970 ada 6 parsel sayılı taşınmaz üzerindeki bodrum, zemin ve ilave iki katlı binanın kendisine ait olduğunun tespiti talebi ile dava açılmıştır. Davalı ... davayı kabul etmediğini belirtmiştir. Mahkemece davanın kısmen kabulüne, 1970 ada 6 parsel sayılı taşınmaz üzerinde bulunan bodrum, zemin ve iki normal kattan bodrum kat, birinci katın arka cephedeki dairesi ile ikinci kattaki iki dairenin davacı tarafından inşaa edildiğinin tespitine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava niteliği ve içeriği itibariyle taşınmaz üzerinde bulunan muhdesatın davacı tarafından meydana getirildiğinin tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan 82,80 TL harcın mahsubu ile geriye kalan 8,25 TL ilam harcının temyiz eden davacıdan alınmasına, 17.03.2010 gününde oybirligi ile karar verildi.
