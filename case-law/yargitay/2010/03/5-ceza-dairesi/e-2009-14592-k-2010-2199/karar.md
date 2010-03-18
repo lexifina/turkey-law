@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/14592 E. , 2010/2199 K.
+
+"İçtihat Metni"
+Uyuşturucu veya uyarıcı madde ticareti yapma suçundan sanık ...'ün yargılanması sırasında; ... 1. Ağır Ceza Mahkemesi ile ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamelerde olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 1. Ağır Ceza Mahkemesinin 2009/210 Esas sayılı dava dosyası ile, ... 3. Ağır Ceza Mahkemesinin 2007/426 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 3. Ağır Ceza Mahkemesinin 2007/426 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.03.2010 tarihinde oybirliğiyle karar verildi.
