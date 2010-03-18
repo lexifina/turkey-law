@@ -1,0 +1,13 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/11147 E. , 2010/2982 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık yirmi parça taşınmazda ortaklığın giderilmesi istemine ilişkin olup, mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+1)Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere göre ..., ..., ..., ..., ..., ..., ..., ..., ... ada ..., ..., ..., ..., ..., ..., ... ada ..., ..., ..., ..., ... parsel sayılı taşınmazlar hakkındaki hükme yönelik temyiz itirazları yerinde değildir.
+2) Dava konusu ... ada ... parsel sayılı taşınmaz hakkındaki hükme yönelik temyize gelince;
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HMUK. un 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; dava konusu ... sayılı parselde paydaş ... davada yer alması gerekirken, taraf olmamıştır. Yukarıda açıklanan ilkeler ışığında adı geçenin kendisi, ölü olması halinde yasal mirasçıları davaya dahil edilerek taraf teşkilinin sağlanması ve ondan sonra işin esasının incelenmesi gerekirken, savunma hakkı kısıtlanarak eksik inceleme ile yazılı şekilde hüküm kurulması doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalının ..., ..., ..., ..., ..., ..., ..., ..., ... ada ..., ..., ..., ..., ..., ..., .. ada .., .., ..., ..., ... parsel sayılı taşınmazlara yönelik temyiz itirazlarının reddi ile hükmün bu taşınmazlara yönelik kısmının ONANMASINA, 2 nolu bentte yazılı nedenlerle ... ada ... parsel sayılı taşınmaza yönelik temyiz itirazlarının kabulü ile hükmün bu taşınmaza yönelik kısmının BOZULMASINA ve onanan kısım için taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 15.60.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 18.3.2010 tarihinde oybirliğiyle karar verildi.
