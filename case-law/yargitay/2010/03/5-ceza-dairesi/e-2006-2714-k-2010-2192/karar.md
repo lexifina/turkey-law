@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2006/2714 E. , 2010/2192 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...’ın bozma üzerine yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Ankara 9. Ağır Ceza Mahkemesinden verilen 14.10.2005 gün ve 2005/264 Esas, 2005/202 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanan delillere, hükmün dayandığı gerekçe ve takdire göre, sair temyiz itirazlarının reddine,
+Ancak;
+5237 sayılı TCK.nun 53/1 maddesinin a-b-d-e bentlerinde belirtilen haklardan hapis cezasının infazı tamamlanıncaya kadar ve (c) fıkrasında belirtilen hak yoksunluğunun koşullu salıverme tarihine kadar hükmedilebileceğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Yasanın 8/1. maddesi de gözetilmek suretiyle hükmün bu sebepten dolayı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden yargılama yapılmaksızın düzeltilmesi mümkün bulunduğundan aynı yasanın 322 maddesinin verdiği yetkiye dayanarak, hükümde yer alan “5237 sayılı TCK.nun 53. maddesi uyarınca” ibaresiyle başlayan paragraf; “5237 sayılı TCK.nun 53/1. maddesinin a-b-d-e bentlerinde belirtilen güvenlik tedbirlerinin (hak yoksunluklarının) hapis cezasının infazı tamamlanıncaya kadar ve (c) bendinde düzenlenen güvenlik tedbirinin (hak yoksunluğunun) koşullu salıvermeye kadar uygulanmasına” biçiminde DÜZELTİLEREK ONANMASINA, 18.03.2010 tarihinde oybirliğiyle karar verildi.
