@@ -1,0 +1,23 @@
+9. Hukuk Dairesi 2010/8165 E. , 2010/7207 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İş Mahkemesi
+
+DAVA :Davacı, kıdem tazminatı ile ücret alacağının ödetilmesine karar
+Verilmesini istemiştir.
+Yerel mahkeme, isteği kısmen hüküm altına almıştır.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı, davalıya ait gemide gemi sörveyörü ve ISM/ISO baş tetikçisi olarak çalışmakta iken 02.05.2005 tarihinde istifa dilekçesi verdiği, dilekçesinde 30 Haziran 2005 tarihi itibari ile işten ayrılmak istediğini bildirdiği, davalı şirketin ise 31.05.2005 tarihinde ayrılabileceğini bildirdiği, 31.05.2005 tarihinde işten ayrıldığı, bel fıtığı rahatsızlığı olduğu, görevi gereği boru şeklindeki yerlere girip kontroller yapması gerektiği, aldığı rapor ile şirkten ayrılma isteğini belirttiği, şirketin de kabul ettiği, sağlık nedeni ile ayrılmak istemesine rağmen şirket tarafından kıdem tazminatının ödenmediği, iddiası ile kıdem tazminatı, alacağının hüküm altına alınmasını istemiştir.
+Davalı, davacının 02.05.2005 tarihinde istifa dilekçesi verdiği, istifası şirketçe uygun görüldüğünden işten ayrıldığını, 4857 Sayılı Kanunun 24. maddesinin 1. bendinin a fıkrası uyarınca iş sözleşmesinin konusu olan işin yapılması işin niteliğinden doğan bir sebeple işçinin sağlığı ve yaşayışı için tehlikeli olursa işçinin istifasının haklı bir nedene dayandığını kabul ederek kıdem tazminatı alabileceğini, davacının sağlık sorunlarından bahsederek istifa ettiğini, sağlık sorununun 24/1-a fıkrasına girmediğinin tartışmasız olduğunu, işin yürütümünün davacının ne sağlığı, ne de yaşayışı için tehlikeli olmadığını, davacının başından beri bunu bildiğini, isteğin yerinde olmadığını savunmuştur.
+Mahkemece, davacının iki yıldır bel ağrılarının olduğu, bu rahatsızlığının gemideki işini yapmasına engel olacak durumda bulunmadığının saptandığı, davacının yaklaşık 5 yıllık kıdeminin bulunduğu, sağlık nedeni ile iş akdini sona erdirdiği, 5 yıllık kıdemi olan bir çalışanın kıdem tazminatından vazgeçerek sebepsiz yere iş akdini sona erdirmesinin hayatın olağan akışına uygun olmadığı, ispat külfeti kendisinde olan davalı tarafından da bu hususun usulünce ispat edilemediği, gerekçesi ile isteğin kabulüne karar verilmiştir.
+Karar davalı tarafından temyiz edilmiştir.
+Taraflar arasındaki uyuşmazlık,davacı işçinin iş akdini haklı olarak feshedip etmediği, kıdem tazminatı hakkının olup olmadığı noktasında toplanmaktadır.
+Uyuşmazlığın hukuki dayanakları 4857 Sayılı kunun 120. maddesi uyarınca halen yürürlükte bulunan 1475 Sayılı Kanunun 14. maddesi ile 4857 Sayılı Kanunun 24/I-a maddesidir. Sözü edilen yasal düzenlemeler uyarınca, iş sözleşmesinin konusu olan işin yapılması işin niteliğinden doğan bir sebeple işçinni sağlığı ve yaşayışı için tehlikeli olması durumunda işçinin haklı nedenle iş akdini derhal feshetme hakkı doğacaktır. Bunun sonucu olarak da kıdem tazminatı istenebilecektir.
+Davacı işçi iş akdini fesih gerekçesini sağlık sebeplerine dayandırmıştır.
+Mahkemece, dosyaya ibraz olunan sağlık belgeleri eklenerek Sağlık Bakanlığı İstanbul Meslek Hastalıkları Hastanesine müzekkere yazılarak davacının rahatsızlığnıın gemideki işini yapmasına engel olup olmadığı yönünde rapor düzenlenmesi istenmiştir. Hastane tarafından verilen 19.01.2007 tarihli 135-A no.lu rapor ile rahatsızlığının gemideki işini yapmasına engel olmadığı belirtilmiştir.
+Rapor alınmak için yazılan müzekkerede ve raporda davacının yaptığı işin niteliği belirtilmemiştir. Dolayısı ile 4857 Sayılı Kanunun 24/I-a maddesince davacının iş sözleşmesinin konusu olan işin yapılması, işin niteliğinden doğan bir sebeple işçinin sağlığı ve yaşayışı için tehlikeli olup olmadığı hususu açıklığa kavuşturulmamıştır.
+Bu durumda, mahkemece yazılacak müzekkerede davacının yaptığı işin niteliği ve mahiyeti de açıklanarak iş sözleşmesinin konusu olan işin yapılması işin niteliğinden doğan bir sebeple işçinin sağlığı ve yaşayışı için tehlikeli olup olmadığı hususu tereddüde yer vermeden ortaya konulacak şekilde sağlık raporu alınmalıdır.
+Alınacak raporun sonucuna göre, davacı işçinin yaptığı işin sağlığı ve yaşayışı için tehlikeli olduğunun belirlenmesi durumunda şimdiki gibi, aksi halde davacı işçinin yaptığı feshin haksız olması nedeni ile kıdem tazminatı isteğinin reddine karar verilmesi gerekirken, eksik araştırma ve inceleme ile karar verilmiş olması hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 18/3/2010 gününde oybirliğiyle karar verildi.
