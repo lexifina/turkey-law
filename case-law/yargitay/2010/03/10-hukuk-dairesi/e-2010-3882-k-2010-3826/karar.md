@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/3882 E. , 2010/3826 K.
+
+"İçtihat Metni"...
+
+İnceleme konusu karar, işe iade isteğine ilişkin olup, dosyanın Yargıtay 9.Hukuk Dairesine GÖNDERİLMESİNE, 18/03/2010 gününde oybirliğiyle karar verildi.
+....
