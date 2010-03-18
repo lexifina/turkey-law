@@ -1,0 +1,9 @@
+1. Hukuk Dairesi 2010/3165 E. , 2010/3168 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESPİT
+
+-KARAR-
+
+Dava, orman araştırmasını gerektirir tapu iptali tescil isteğine ilişkindir. Davanın açıklanan bu nitelendirmesine göre, 2797 Sayılı Yargıtay Yasasının 14.maddesi uyarınca temyiz incelemesi Yüksek 20.Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına gönderilmesine, 18.03 .010 tarihinde oybirliğiyle karar verildi.
+Bu doküman 5070 Sayılı Yasa hükümlerine göre elektronik olarak imzalanmıştır.
