@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2010/833 E. , 2010/3074 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Bakanlığı'nı temsilen Hazine vekili Avukat ... tarafından, davalı ... aleyhine 06/05/2003 gününde verilen dilekçe ile haksız eylem nedeniyle tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 24/05/2007 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Davalı taraf, temyize cevap dilekçesi ile temyiz isteminde bulunmuş ise de temyiz harcını yatırmamıştır. Harcın tamamlattırılması yönünde ilgiliye tebligat çıkartılmış ve fakat öldüğü anlaşılmıştır. Bu kez davalının mirasçılarına harcın tamamlattırılması için meşruhatlı tebligat çıkartılmış olup mirasçılar tarafından mirasın reddedildiği ve harcın ödenmeyeceği bildirilmiştir. Şu durumda gerekli temyiz harcı yatırılmadığından davalının temyiz istem ve dilekçesinin reddi gerekmiştir.
+2-Davacının temyizine gelince; dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazları reddedilmelidir.
+SONUÇ: Davacının temyiz itirazlarının yukarıda (2) nolu bentte gösterilen nedenlerle, davalı temyiz istem ve dilekçesinin yukarıda (1) nolu bentte gösterilen nedenlerle reddi ile usul ve yasaya uygun olan kararın ONANMASINA 18/03/2010 gününde oybirliğiyle karar verildi.
