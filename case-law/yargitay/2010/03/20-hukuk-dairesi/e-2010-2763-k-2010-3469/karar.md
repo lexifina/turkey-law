@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2010/2763 E. , 2010/3469 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVALILAR : ... ... VE MÜŞTEREKLERİ
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalılardan ... ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi ... Beldesi 1964 parsel sayılı 4500 m² yüzölçümündeki taşınmazın tapuda davalılar adına kayıtlı olduğunu, yörede 2004 yılında yapılan ve kesinleşen orman kadastrosu sınırları içinde kaldığını ve istemin kesinleştiğini belirterek davalılar adına olan tapu kaydının iptali ile orman niteliğiyle Hazine adına tescili istemiyle dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu parselin tapu kaydının iptaline ve orman niteliğiyle Hazine adına tapuya tesciline, elatmanın önlenmesi isteminin reddine karar verilmiş, hüküm davacı ... Yönetimi ve davalılardan ... ... tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 2004 yılında 6831 sayılı yasa hükümlerine göre yapılan ve kesinleşen orman kadastrosunda, dava konusu taşınmaz orman sınırları içinde bırakılmış, 1975 yılında yapılan arazi kadastrosunda ise kişiler adlarına özel mülk olarak tesbit ve yolsuz olarak tescil edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın uzman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman tahdidi içinde kalan yerlerden olduğu saptanarak davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmadığından, davalı Hazinenin tüm davacı ... Yönetiminin ise diğer temyiz itirazları yerinde değildir. Ancak; dava konusu taşınmazın kesinleşen orman tahdidi içinde kaldığı ve davalı tarafın elatmasının önlenmesine karar verilmesi gerekirken davalının tasarrufunun taşınmazın tapu kaydının iptaline ilişkin hükmün kesinleşmesine kadar hukuka uygun olacağı gerekçesi ile bu istemin ret edilmiş olması H.G.K.'nun 19.02.2003 tarih 2003/20-102 esas ve 2003/90 karar sayılı ilamı karşısında doğru değilse de, kesinleşen orman tahdidi içinde kalan taşınmazın eylemli orman olduğu ve davalı tarafça da kullanılmadığı anlaşılmakla taşınmaza elatmanın önlenmesi isteminin reddine karar verilmesinde bir isabetsizlik görülmediğinden usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edenlere ayrı ayrı yükletilmesine 18/03/2010 günü oybirliği ile karar verildi.
