@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "6. Hukuk Dairesi",
+  "chamber_as_listed": "6. Hukuk Dairesi",
+  "esas_no": "2010/3048",
+  "karar_no": "2010/3089",
+  "decision_date": "2010-03-18",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=626377400",
+  "source_id": "626377400",
+  "source_sha256": "485283d99bef537b1710c17870bc0f307e122e9934b098bad8b1790bf8af18fb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:626377400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
