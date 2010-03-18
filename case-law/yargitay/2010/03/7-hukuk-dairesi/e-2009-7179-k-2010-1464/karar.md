@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7179 E. , 2010/1464 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı ...tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava, mirasçılık belgesi verilmesi istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere daha önce İstanbul 1.Asliye Hukuk Mahkemesinin 30.06.1959 gün ve 1959/616-575 esas ve karar sayılı ilamı ile ... kızı ...'nin ölümü ile mirasının kardeşi olan ... kızı ...'ye, ondan da tek başına Muzaffer Koplay'a intikal ettiğinin belirlenmiş olmasına, mirasçılık belgelerinin iptal edilmiş olmadıkça öncelikle nüfus kayıtlarına ve varsa daha önce verilmiş mirasçılık belgelerine değer verilerek düzenlenmesi gerekmesine göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından Maliye Hazinesi'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 18.03.2010 gününde oybirliği ile karar verildi.
