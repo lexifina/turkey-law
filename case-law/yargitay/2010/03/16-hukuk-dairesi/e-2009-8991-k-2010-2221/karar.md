@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2009/8991 E. , 2010/2221 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 101 ada 30 parsel sayılı taşınmaza komşu olan 101 ada 14, 29, 31, 32 ve 34 parsel sayılı taşınmazların kesinleşme durumunu gösterir şekilde onaylı tutanak örnekleri ile dayanak belgelerinin, tutanaklar kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, şayet davalı iseler dava dosyalarının, temyiz incelemesi için Yargıtay’a gönderilmiş ise onaylı karar örneklerinin,
+2- Fen bilirkişi raporunda Hazine adına kayıtlı 12.10.1963 tarih 109 sıra numaralı tapu kaydının kapsamı olarak belirtilen ve etrafı kırmızı renkle çizilerek belirlenen alan içerisinde kalan tüm parsellerin kesinleşme durumunu gösterir şekilde onaylı tutanak örnekleri ile dayanak belgelerinin, tutanaklar kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, şayet davalı iseler dava dosyalarının, temyiz incelemesi için Yargıtay’a gönderilmiş ise onaylı karar örneklerinin,
+3- Belirtmelik tutanağında (11) parsel karşısında yazılı 1937 tarih ve 10 tahrir nolu vergi kaydının oluşum belgelerinin getirtilerek dosya içine konulması, ayrıca bilirkişi raporunda vergi kaydının kapsamı olarak belirtilen ve etrafı mavi renkle çizilerek belirlenen alan içerisinde kalan tüm parsellerin kesinleşme durumunu gösterir şekilde onaylı tutanak örnekleri ile dayanak belgelerinin, tutanaklar kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, şayet davalı iseler dava dosyalarının, temyiz incelemesi için Yargıtay’a gönderilmiş ise onaylı karar örneklerinin,
+4- 01.06.2009 tarihli fen bilirkişi raporuna ekli krokide havaalanı kamulaştırma sahası olarak gösterilen alan içerisinde yer alan tüm taşınmazların kesinleşme durumlarını gösterir şekilde onaylı tutanak örnekleri ile dayanak belgelerinin, tutanaklar kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, şayet davalı iseler dava dosyalarının, temyiz incelemesi için Yargıtay’a gönderilmiş iseler onaylı karar örneklerinin celbi ile dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 18.03.2010 gününde oybirliğiyle karar verildi.
