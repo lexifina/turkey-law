@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2010/772 E. , 2010/3008 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davalılardan ... Otomotiv AŞ.'ye yönelik davanın reddine ve diğer davalı ... Oto Şti.'ne yönelik olarak açılan davada daha önce verilen 08.04.2008 tarihli kararın kesinleştiği için karar verilmesine yer olmadığına yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalılardan ... Otomotiv AŞ.vek.Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalılardan ... Otomotiv AŞ. yararına takdir edilen 750.00.-TL. duruşma vekalet ücretinin davacıdan alınarak davalılardan ... Otomotiv AŞ' ye ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 18.03.2010 gününde oybirliğiyle karar verildi.
