@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/8151 E. , 2010/3256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle emniyeti suistimal
+HÜKÜM : 765 sayılı TCK.nun 510, 522 maddeleri gereğince 1 yıl 2 ay hapis cezası ile cezalandırılmasına ilişkin
+
+Türkiye Cumhuriyeti Anayasasının 141, karar tarihinde yürürlükte bulunan 5271 sayılı Ceza Muhakemesi Kanununun 34, 230 ve 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 308/7. maddeleri uyarınca, mahkeme kararlarının Yargıtay denetimine olanak sağlayacak biçimde Açık olması ve Yargıtay’ın bu işlevini yerine getirebilmesi için, kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun açık olarak gerekçeye yansıtılması, ayrıca kararın gerekçe bölümünde, 5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan 765 sayılı Yasa ile sonradan yürürlüğe giren 5237 sayılı Yasanın ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe Yasanın tespiti gerektiği gözetilmeden, bu ilkelere uyulmadan ve uygulamalı karşılaştırma yapılmadan denetime olanak vermeyecek şekilde soyut ifadelerle yazılı şekilde 765 sayılı Yasa hükümlerine göre sanığın mahkumiyetine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 18.03.2010 gününde oybirliğiyle karar verildi.
