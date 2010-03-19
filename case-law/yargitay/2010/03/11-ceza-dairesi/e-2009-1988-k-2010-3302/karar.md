@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/1988 E. , 2010/3302 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 213 sayılı VUK'nun 359/b-1,765 sayılı TCK'nın 80.mad.uyarınca 35 ay hapis cezası ile cezalandırılmasına,
+
+9.3.2004 tarihli mahkumiyet hükmünün dosyada vekaleti bulunan avukat ...’ın temyiz istemi üzerine bozulduğu,bozma üzerine sanığa Adana Barosu’nun 11.5.2006 günlü müzekkeresi ile avukat ...’in müdafii olarak tayin olunduğu ve bu aşamadan sonraki tüm yargılama sürecinin de adı geçen avukat tarafından takip edildiği,dosyada vekaletnamesi bulunan avukat ...’ın istifa ettiğine,azledildiğine veya ölüm gibi vekalet ilişkisinin her hangi bir nedenle son bulduğuna ilişkin belgeye rastlanılmadığı, 30.5.2008 günlü son mahkumiyet hükmünün de sanığın ve vekaletnameli avukatın yokluğunda zorunlu müdafii huzuruyla tefhim edildiği,anılan gerekçeli kararın sanığa ya da vekaletnameli avukat ...’a tebliğ edildiğine ilişkin belgeye de rastlanılmadığı anlaşılmakla; Ceza Genel Kurulu’nun 18.03.2008 gün ve 7/56 Sayılı Kararında açıklandığı üzere kendisine zorunlu müdafii atandığından haberdar olmayan sanığa ve vekaleti bulunan avukat ...’a yokluklarında verilen gerekçeli karar ile atanan müdafiinin temyiz dilekçesi tebliğ edilerek, belgesi ile verilmesi halinde sanığa ve/veya vekaletnameli avukatına ait temyiz dilekçesinin de eklenmesinden sonra dosyanın iadesinin temini amacıyla Yargıtay C.Başsavcılığına TEVDİİNE,19.3.2010 gününde oybirliğiyle karar verildi.
