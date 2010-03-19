@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2010/1590 E. , 2010/1177 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi
+
+K A R A R
+
+Davada; davacı, 1330 parsel sayılı tapu kaydına dayanarak elatmanın önlenilmesini istemiş olduğuna ve hüküm Sulh Hukuk Mahkemesince oluşturulmuş bulunduğuna göre, 2797 sayılı Yargıtay Kanununun 14. maddesi hükmü gereğince, hükme yönelik temyiz itirazlarını inceleme görevi Yüksek Yargıtay (14.) Hukuk Dairesine ait olmakla gereği için dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE, 19.03.2010 tarihinde oybirliğiyle karar verildi.
