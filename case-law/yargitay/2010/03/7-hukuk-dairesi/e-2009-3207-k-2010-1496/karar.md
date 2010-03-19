@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/3207 E. , 2010/1496 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca duruşmalı olarak incelenmesi istenilmiş ve isteğin kanuni süresinde olduğu anlaşılmış isede hüküm tarihinde taşınmazın değeri kanunda mürafaa için öngörülen 14,200 TL'yi geçmediği anlaşıldığından duruşma isteminin reddine, dosyanın evrak üzerinde incelenmesine karar verildi. Tetkik hakiminin raporu okundu. Gereği görüşüldü;
+İstek yargılamanın iadesine ilişkin bulunmaktadır. Yargılamanın iadesini öngören Hukuk Usulü Muhakemeleri Kanununun 445.maddesinde yargılamanın iadesi nedenleri sınırlı olarak belirtilmiştir. Yargılamanın iadesini isteyen tarafından ileri sürülen yönler kanunda öngörülen nedenlerden hiçbirine uymamaktadır. Bu nedenlerle ve hükümde açıklanan diğer gerekçelere göre ileri sürülen temyiz itirazları yerinde olmadığından reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, peşin alınan harcın mahsubuyla geriye kalan 8,25 TL harcın hükmü temyiz eden davacıdan alınmasına, 19.03.2010 gününde oybirliği ile karar verildi.
