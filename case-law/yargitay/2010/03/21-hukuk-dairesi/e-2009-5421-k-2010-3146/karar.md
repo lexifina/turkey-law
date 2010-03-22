@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2009/5421 E. , 2010/3146 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İskenderun İş Mahkemesi
+TARİHİ : 03/02/2009
+NUMARASI : 2007/746-2009/39
+
+Davacı, haciz bildirimi nedeni ile S.Gümrük Müşavirliği Ltd.Şti.nin borcundan dolayı borçlu olmadığının tespiti ile haciz bildiriminin iptaline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Davacı şirket, Davalı Kurum tarafından 6183 sayılı Yasanın 79 maddesine göre gönderilen haciz bildirimi nedeni ile S.Gümrük Müşavirliği Limited Şirketi'nin borcundan dolayı Kuruma borçlu olmadığının tespiti ile haciz bildiriminin iptali istemine ilişkindir.
+Mahkemece istemin kabulü ile 2006/13566-13567; 13568-10713; 10714-10715 takip sayılı dosyalarda çıkarılan haciz bildiriminin davacı şirkete 22.10.2007 tarihinde tebliğ edildiğinin ve bu takip dosyalarından davalı Kuruma borçlu bulunmadığının tespitine karar vermiştir.
+İş Mahkemeleri 5521 sayılı Kanun ile kurulmuş olan istisnai nitelikteki özel mahkemelerdir. 1479 sayılı Yasa'nın 70. maddesi, "Bu Kanunun uygulanmasından doğan uyuşmazlıkların İş Mahkemelerinde görüleceğini" kurala bağlamıştır.
+Davanın yasal dayanağı olan 6183 sayılı Yasanın 79/3 maddesinde "Haciz bildirisi tebliğ edilen üçüncü şahıs; borcu olmadığı veya malın yedinde bulunmadığı veya haczin tebliğinden önce borcun ödendiği veya malın tüketildiği ya da kusuru olmaksızın telef olduğu veya alacak borçluya veya emrettiği yere verilmiş olduğu gibi bir iddiada ise durumu, haciz bildirisinin kendisine tebliğinden itibaren yedi gün içinde tahsil dairesine yazılı olarak bildirmek zorundadır. Üçüncü şahsın süresinde itiraz etmemesi halinde, mal elinde ve borç zimmetinde sayılır ve hakkında bu Kanun hükümleri tatbik olunacağı, 79/4 maddesinde ise " Herhangi bir nedenle itiraz süresinin geçirilmesi halinde üçüncü şahıs, haciz bildirisinin tebliğinden itibaren bir yıl içinde genel mahkemelerde menfi tespit davası açmak ve haciz bildirisinin tebliğ edildiği tarih itibarıyla amme borçlusuna borçlu olmadığını veya malın elinde bulunmadığını ispat etmek zorundadır. Menfi tespit davası açılması halinde mahkemece bu Kanunun 10 uncu maddesinde sayılan türden teminat karşılığında takip işlemlerinin durdurulmasına karar verilebilir. Teminat, alacaklı tahsil dairesine verilir ve haciz varakasına dayanılarak haczedilir. Taraflar arasında teminata ilişkin olarak çıkan anlaşmazlıklar, takip işlemlerinin durdurulması hakkında kararı veren mahkeme tarafından çözümlenir. Davasında haksız çıkan üçüncü şahıs aleyhine, haksız çıktığı tutarın % 10'u tutarında ayrıca inkâr tazminatına hükmedileceği" belirtilmiştir.
+Bu durumda, davacının istemi borçlu olmadığının tespitine ilişkin menfi tespit davası kabul edilerek davaya bakmaya genel mahkemeler görevli olduğundan dava dilekçesinin görevsizlik nedeniyle reddine kararı vermek gerekirken yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri ilişkin temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozmanın niteliğine göre davalının sair temyiz itirazlarının incelenmesine yer olmadığına, 22.03.2010 gününde oybirliğiyle karar verildi.
