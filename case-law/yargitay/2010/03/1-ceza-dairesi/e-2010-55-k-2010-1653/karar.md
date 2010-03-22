@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/55 E. , 2010/1653 K.
+
+"İçtihat Metni"...'yı kasten birlikte öldürmekten sanıklar ..., ..., ..., ..., ... ile ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (FETHİYE) Ağır Ceza Mahkemesinden verilen 25/05/2009 gün ve 10/94 sayılı hükmün Yargıtay’ca incelenmesi sanıklar ..., ... ve ... ile müdahil vekili taraflarından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-Adli emanetin 2004/414 sırasında kayıtlı zoralımı istenen satır, keser, şişe, sopa ve balta hakkında bir karar verilmediği anlaşılmış ise de, bu hususta zamanaşımı süresi içinde ayrıca karar verilmesi mümkün görüldüğünden, bu husus bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanıklar ..., ..., ..., ..., ... ve ... ’nin suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, sanık ... hakkında takdire, sanıklar ..., ..., ..., ... ve ... hakkında tahrike ve takdire ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, haksız tahrik hükümlerinin uygulanması gerektiğine vesaireye, sanıklar ... ve ... müdafilerinin bir sebebe dayanmayan, katılan ... vekilinin suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi hükümlerin kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 22/03/2010 gününde oybirliği ile karar verildi.
