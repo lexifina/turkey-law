@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/5281 E. , 2010/1637 K.
+
+"İçtihat Metni"...'i kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (NİĞDE) Ağır Ceza Mahkemesinden verilen 24.12.2008 gün ve 208/362 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı tahrik ve takdire ilişen sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin haksız tahrikte indirim miktarına vesaireye yönelen, katılanlar vekilinin haksız tahrik bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de incelemeye tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 22.03.2010 gününde oybirliği ile karar verildi.
