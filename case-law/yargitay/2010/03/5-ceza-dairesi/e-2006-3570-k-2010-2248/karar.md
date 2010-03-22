@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/3570 E. , 2010/2248 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanıklar ..., ..., ..., ..., ..., ... ve ...'ın yapılan yargılanmaları sonunda; ...'in atılı suçtan mahkümiyetine, diğer sanıkların ise beraetlerine dair, ... 7. Ağır Ceza Mahkemesinden verilen 14.06.2005 gün ve 2004/262 Esas, 2005/112 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanık ... müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, suç tarihlerine, Yargıtay Ceza Genel Kurulu'nun 08.02.2005 gün ve 2004/5-146 Esas, 2005/7 Karar ve 31.05.2005 gün ve 2004/11-158 Esas, 2005/58 sayılı Kararlarına, temyizin kapsamına ve Ceza Dairelerinin görevlerinin tayininde davadaki tavsif esas alınacağı hükmünü amir Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 7. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 22.03.2010 tarihinde oybirliğiyle karar verildi.
