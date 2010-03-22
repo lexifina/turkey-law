@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/1850 E. , 2010/1530 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava, 1170 ada 3 parsel sayılı taşınmaz üzerinde bulunan muhdesatın davacı tarafından meydana getirildiğinin tespiti ve tapunun beyanlar hanesinde gösterilmesi istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, dosya içeriğinde toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere göre mahkemece davacının dava açmakta hukuki yararı bulunduğu kabul edilerek davaya konu muhdesatın davacı tarafından meydana getirildiğinin tespitine karar verilmesinde bir isabetsizlik bulunmadığından, davalı hazinenin sair temyiz itirazları yerinde değildir.
+Ne var ki dava kısmen kabul edildiğine, davalı hazine yargılama sırasında vekille temsil edildiğine göre davalı hazine yararına hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre nispi vekalet ücreti takdiri ve ayrıca yargılama giderlerinin de taraflar arasında kabul ve red oranına göre paylaştırılması gerekirken yazılı şekilde hüküm kurulması isabetsiz, davalı hazinenin temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 22.03.2010 gününde oybirliği ile karar verildi.
