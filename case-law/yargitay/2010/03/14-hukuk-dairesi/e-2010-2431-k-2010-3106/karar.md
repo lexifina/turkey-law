@@ -1,0 +1,16 @@
+(Kapatılan)14. Hukuk Dairesi 2010/2431 E. , 2010/3106 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 01.10.2007 gününde verilen dilekçe ile tapu iptali tescil veya tazminat istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 02.11.2009 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, 14.09.2001 günlü adi yazılı düzenlenmiş “gayrimenkul satış vaadi sözleşmesi” başlıklı belgeye dayalı tapu iptali ve tescil istemine ilişkindir.
+Davalı, sözleşmenin biçim koşuluna uygun olarak düzenlenmediğini, davanın reddini savunmuştur.
+Mahkemece, dava kabul edilmiştir.
+Hükmü, davalı temyiz etmiştir.
+Borçlar Kanununda kural olarak sözleşmelerin yapılışı bir şekle tabi tutulmamıştır. Gerçekten BK’nun 11/1 maddesi uyarınca “akdin sıhhati konusunda kanunda sarahat olmadıkça hiçbir şekle tabi değildir”. Fakat kanun taraflardan birinin veya her ikisinin bazen de üçüncü kişilerin yahut kamunun menfaatini korumayı, hukuki güvenceyi sağlamayı amaçlamışsa şekil zorunluluğu getirebilir. Kanun şekli bazen geçerlilik şartı, bazen de ispat şartı olarak arar. Şayet şekil, geçerlilik (sıhhat) şartı olarak aranmışsa bu şarta uyulmadan yapılan sözleşme geçerli sonuç meydana getirmeyeceğinden ifası istenemez.
+Borçlar Kanununun 213. maddesine göre “gayrimenkul satımı muteber olmak için resmi senede raptedilmek şarttır.” Yasanın m.22/1’deki “bir akdin ilerde inşa edilmesine dair yapılan mukavele muteberdir” hükmü uyarınca eğer kanun ileride yapılacak akdi bir şekle bağlı kılmışsa (taşınmaz satışını) Borçlar
+Kanununun 22/2 maddesinde ifade edildiği üzere ön sözleşmenin (taşınmaz satış vaadi sözleşmesinin) de şekle uyularak yapılması zorunludur. Diğer taraftan 1512 sayılı Noterlik Kanununun noterlerin yapacağı işleri düzenleyen 60. maddesinin 3. fıkrası ve gayrimenkul satış vaadi sözleşmesinin “düzenleme şekilde yapılmasını” zorunlu kılan 89. maddesi taşınmaz satış vaadi sözleşmelerini yapma görevini noterlere vermiştir. Bir tanımlama yapmak gerekirse, noterde düzenlenen resmi senet; resmi bir memur tarafından hazırlanarak taraflar huzurunda okunup imzalanarak ve resmi memurca (noter tarafından) mühür ve imza ile onaylanan sözleşmedir. 07.10.1953 tarihli ve 8/7 sayılı Yargıtay İçtihadı Birleştirme Kararında vurgulandığı üzere resmi şekilde maksat tarafların hakiki iradelerini tam olarak görevli memur huzurunda (noterde) beyan etmeleridir. Aksi halde yasanın öngördüğü şekle uyulmadan yapılan bir sözleşmeye dayanılarak vaat alacaklısı tarafından tescil isteminde bulunulamaz.
+Mahkemece yapılan bu saptamalara göre davacının tescil istemine ilişkin talebin reddi, ikinci kademedeki isteğin değerlendirilmesi yerine orta yerde biçimine uygun düzenlenmiş bir sözleşme varmış gibi tescil talebinin kabulü doğru olmamıştır.
+Karar açıklanan nedenle bozulmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, 22.03.2010 tarihinde oybirliği ile karar verildi.
