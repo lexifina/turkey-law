@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2006/3571 E. , 2010/2281 K.
+
+"İçtihat Metni"
+Zorla kaçırıp alıkoyma ve sarkıntılık suçlarından sanık ...’nin yapılan yargılanması sonunda; atılı suçlardan beraetine dair, ... Ağır Ceza Mahkemesinden verilen 20.07.2005 gün ve 2005/30 Esas, 2005/86 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılan vekili ve O Yer C.Savcısı taraflarından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Mağdurenin aşamalardaki samimi anlatımları, tanık beyanları, olay yeri tespit tutanağı, doktor raporu ve tüm dosya içeriğine göre olay öncesinde mağdureyi birçok kez arayarak birlikte olmak istediğini söyleyen sanığın, olay tarihinde de evine gittiği mağdurenin kapıyı açması üzerine kolundan tutup dışarıya çektiği ve eylemini devam ettirmesi üzerine elindeki tüfek ile ateş etmesi nedeniyle sanığın kaçtığının anlaşılması karşısında zorla kaçırmaya eksik teşebbüs suçundan cezalandırılması yerine yazılı gerekçelerle beraetine karar verilmesi,
+Kabule göre de;
+Sanık hakkında aynı suç dönemine ilişkin eylemleri nedeniyle ... Asliye Ceza Mahkemesine 03.02.2005 tarihinde sarkıntılık ve şartlı tehdit suçlarından açılan kamu davasının akıbetinin araştırılması, sonuçlanmamış ise irtibat nedeniyle birleştirilmesi, birleştirme olanağı kalmamış ise sözü edilen dosyanın bu dosya içine konulması ve kanıtların birlikte değerlendirilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, katılan vekili ve O Yer C.Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22.03.2010 tarihinde oybirliğiyle karar verildi.
