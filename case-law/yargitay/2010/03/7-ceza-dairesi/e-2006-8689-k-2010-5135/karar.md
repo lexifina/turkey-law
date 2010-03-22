@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2006/8689 E. , 2010/5135 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Beraatlerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi olan 27.6.2002 günü itibariyle temyiz inceleme gününde suç tarihinde yürürlükte bulunan ve lehe hükümler içeren 765 sayılı TCK.nun 102/4 ve 104/2.maddelerinde öngörülen zamanaşımı gerçekleşmiş bulunduğundan 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, dava konusu eşyalardan bilirkişiler ... ve ... tarafından düzenlenen 02.03.2005 havale tarihli raporda beyan harici olarak gösterilen 72 adet üçlü sofra takımı, 138 adet plastik sofra eşyası, 450 adet plastik tuvalet eşyası, 161 adet şemsiye, 67 adet bebek giyim eşyası, 228 adet bebek bluzu, 431 adet bebek ceketi, 6 adet bebek giyim eşyası, 19 adet bebek tops, 52 adet swet-shirt, 154 adet çocuk gömleği, 83 adet kız çocuk elbisesi, 205 adet erkek çocuk elbisesi, 22 adet erkek çocuk ceketi, 4 adet çocuk puseti, 300 adet flüt, 52 adet müzik kutusu olarak belirtilen eşyaların kaçağa kaldığı anlaşıldığından 5607 sayılı Yasanın 13/1.maddesi yollamasıyla 5237 sayılı TCK.nun 54/4.maddesi uyarınca müsaderesine, gümrüğe beyan edilen eşyaların ise gümrük mevzuatı dairesinde işlemlerinin gümrük idaresince yerine getirilmesine, 22.3.2010 gününde oybirliğiyle karar verildi.
