@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2009/9741 E. , 2010/2263 K.
+
+"İçtihat Metni"
+Zimmet ve görevi kötüye kullanmak suçlarından sanık ...'nın yapılan yargılanması sonunda; zimmet ve görevi ihmal suçlarından mahkümiyetine dair, ... 1. Ağır Ceza Mahkemesinden verilen 24.01.2008 gün ve 2006/308 Esas, 2008/9 Karar sayılı hükümlerin süresi içinde Yargıtay'ca incelenmesi sanık müdafii ve C.Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümlerden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, sanığın adli sicil kaydı da nazara alınarak mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanık müdafiin ve C.Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22.03.2010 tarihinde oybirliğiyle karar verildi.
