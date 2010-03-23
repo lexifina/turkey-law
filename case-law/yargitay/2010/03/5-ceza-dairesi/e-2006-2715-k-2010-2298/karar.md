@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/2715 E. , 2010/2298 K.
+
+"İçtihat Metni"
+Alenen hayasızca harekette bulunmak suçundan sanık ...’nün yapılan yargılanması sonunda; ceza tertibine yer olmadığına dair, ... Sulh Ceza Mahkemesinden verilen 28.09.2005 gün ve 2004/855 Esas, 2005/750 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi O Yer C.Savcısı tarafından istenilmiş olduğundan dosya Yargıtay C.Başsavcılığının tebliğnamesiyle daireye gönderilmekle incelenerek gereği düşünüldü:
+Alenen hayasızca harekette bulunmak suçu için kanunda öngörülen cezanın üst sınırı itibariyle 765 sayılı TCK.nun 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımına tabi olduğu, sanığın sorgusunun yapıldığı 16.02.2005 tarihinden itibaren zamanaşımını kesen bir işlemin olmadığı, inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, hükmün 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 23.03.2010 tarihinde oybirliğiyle karar verildi.
