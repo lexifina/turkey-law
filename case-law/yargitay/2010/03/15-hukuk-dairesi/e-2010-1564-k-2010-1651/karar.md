@@ -1,0 +1,9 @@
+(Kapatılan)15. Hukuk Dairesi 2010/1564 E. , 2010/1651 K.
+
+"İçtihat Metni"
+
+Davacı ... ile davalılar ... vs. arasındaki davadan dolayı Ankara 1. Asliye Hukuk Hakimliğince verilen 22.10.2009 gün ve 338-264 sayılı hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Davalı ... ile diğer davalı şirket arasında eser sözleşmesi ilişkisi bulunmaktadır. Davacı ... davalı şirketin ortağı iken yapılan tasfiye sözleşmesi ile şirket ortaklığından ayrılmış, payına karşılık şirkete düşen dairelerden 5 adedinin davacıya verilmesi kararlaştırılmıştır. Davacıya verilmesi kararlaştırılan 5 adet dairenin arsa sahibi ... tarafından diğer davalı üçüncü kişi ...'a tapuda satılması nedeniyle davacı açtığı muvazaa nedenine dayalı tapu iptâli ve tescil davasını kazanmış, 5 adet dairenin davacı adına mahkeme kararı ile tesciline karar verilmiştir. Davacı ile davalılar arasında eser sözleşmesi ilişkisi bulunmamaktadır. Davacı bu davada davacı şirketteki payına karşılık kendisine verilmesi kararlaştırılan 5 adet dairenin teslim edilmemesi, tapu devrinin yapılmaması nedeniyle mahkeme kararı ile tapu kaydını aldığı döneme kadar olan kaybını dava konusu yaptığından istek ecrimisil niteliğindedir. Bu nedenle dosyanın temyiz incelemesini yapma görevi Yargıtay Yüksek 3. Hukuk Dairesi'ne aittir. Ancak Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'nun 04.02.2010 gün 3 sayılı kararı uyarınca dosyanın temyiz incelemesini yapmakla görevli Dairenin belirlenmesi için Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Dairenin belirlenmesi için Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 23.03.2010 gününde oybirliğiyle karar verildi.
