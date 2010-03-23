@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/797 E. , 2010/2327 K.
+
+"İçtihat Metni"
+Zimmet ve denetim görevini ihmal ederek zimmete neden olma suçlarından sanıklar ..., , ..., ..., ..., ... ve ...’ün yapılan yargılanmaları sonunda; sanık ... hakkındaki kamu davasının zamanaşımı nedeniyle ortadan kaldırılmasına ve diğer sanıkların atılı suçlardan mahkümiyetlerine dair, ... 7. Ağır Ceza Mahkemesinden verilen 08.10.2009 gün ve 2003/293 Esas, 2009/322 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar ..., ..., ..., ... ve ... müdafiileri ile sanıklar ..., ve ... tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... müdafiince bu sanık hakkındaki kamu davasının ortadan kaldırılması kararı da temyiz edildiği halde, tebliğnamede bu konuda görüş bildirilmemiş olmakla; ek tebliğname düzenlenmek üzere incelenmeyen dosyanın Yargıtay C.Başsacılığına TEVDİİNE, 23.03.2010 tarihinde oybirliğiyle karar verildi.
