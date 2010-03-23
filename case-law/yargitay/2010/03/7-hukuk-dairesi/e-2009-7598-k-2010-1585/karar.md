@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7598 E. , 2010/1585 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ve davalı şirket tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere, davalı gerçek kişilerin zarardan sorumluluğunu gerektirir usulsüz eylemlerin varlığının davacı yanca kanıtlanamamış bulunmasına göre davacı Türkiye Elektrik Dağıtım A.Ş. Genel Müdüdürlüğü ve davalı ... İnşaat Madencilik Petrol Ürünleri Sanayi ve Ticaret A.Ş.'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen 82,80 TL harcın mahsubu ile eksik ödenen 1,55 TL harcın davacı taraftan alınmasına, peşin ödenen 82,80 TL harcın mahsubu ile eksik ödenen 1.380,31 TL harcın davalı şirketten alınmasına, 23.03.2010 gününde oybirliği ile karar verildi.
