@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/13799 E. , 2010/3254 K.
+
+"İçtihat Metni"MAHKEMESİ : ... İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağı nedeniyle tahliye istekli olarak başlatılan icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlu tarafından itiraz edilmemesi üzerine davacı alacaklı icra mahkemesine başvurarak tahliye isteminde bulunmuştur. Mahkemece görev nedeniyle davanın reddine karar verilmesi üzerine karar davacı tarafından temyiz edilmiştir.
+İcra takibinde dayanılan ve karara esas alınan 15.6.2005 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davacı alacaklı 19.6.2009 tarihinde başlatmış olduğu icra takibinde 15.6.2009-15.12.2009 arası altı aylık kira bedeli toplamı 4.200 TL'nin tahsilini istemiş, davalı borçlu gönderilen ödeme emrine yasal süresinde itiraz etmediğinden takip İİK.nun 269/a maddesi gereğince kesinleşmiştir. Bu durumda davalı borçlu kira ilişkisini ve kira miktarını kabul etmiş olup, borçlu kira bedelini ödediğini kanıtlamakla yükümlüdür. Davalı borçlu şirket temsilcisi yargılama sırasında kiralananda büyük çapta tadilatlar yapıldığını ve bu tadilatların karşılığı olarak kira bedelinin ödenmediği zamanlarda kiralayan tarafından kendilerinden kira bedeli talep edilmeyeceğinin kararlaştırıldığını bildirmiştir. Bu durumda mahkemece temerrüt gerçekleştiğinden davanın kabulü ile kiralananın tahliyesine karar verilmesi gerekirken yazılı gerekçe ile görev nedeniyle davanın reddine karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Kararın yukarıda açıklanan nedenlerle BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine 23.3.2010 tarihinde oybirliğiyle karar verildi.
