@@ -1,0 +1,11 @@
+(Kapatılan)21. Hukuk Dairesi 2009/2262 E. , 2010/3197 K.
+
+"İçtihat Metni" Davacı ... vek.Av.... ... ile davalı ... Teks Tekstil Tic Aş vek.Av.... aralarındaki tazminat davası hakkında ... 12.... Mahkemesinden verilen davalı gün ve 217/554 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+K A R A R
+
+Dava 13.05.1998 tarihinde meydana gelen ... kazası sonucu %0 oranında sürekli ... göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece sürekli ... göremezlik oranına göre davacının maddi zararı oluşmadığından maddi tazminat isteminin reddine, manevi tazminat isteminin ise kısmen kabulüne karar verilmiş ve bu karar süresinde davalı tarafça temyiz edilmiştir.
+HUMK’na 5236 sayılı yasanın 19.maddesi ile eklenen Ek-4.maddeye göre ise “Görev, kesin hüküm, istinaf, temyiz, Yargıtay’da duruşma, senetle ispata ve sulh mahkemelerindeki taksim davalarında muhakeme usulünün belirlenmesine ilişkin maddelerdeki parasal sınırlar; her takvim yılı başından geçerli olmak üzere, önceki yılda uygulanan parasal sınırların; o yıl için 213 sayılı Vergi Usul Kanununun mükerrer 298 inci maddesi hükümleri uyarınca Maliye Bakanlığınca her yıl tespit ve ilân edilen yeniden değerleme oranında artırılması suretiyle uygulanır. Bu şekilde belirlenen sınırların on milyon lirayı (10,00-TL) aşmayan kısımları dikkate alınmaz.”
+2007 yılında bu parasal sınır 1.170,00-TL olarak uygulanmıştır. Öte yandan 17.11.2007 gün ve 26703 sayılı Resmi Gazetede ilan edilen Maliye Bakanlığı’na ait 377 sıra numaralı Vergi Usul Kanunu Genel Tebliğinde, 2007 yılı için belirlenen yeniden değerlendirme oranı % 7,2 olarak öngörülmüştür. Buna göre, 2008 yılında mahkemelerce verilecek kararların temyiz edilebilmesi için, temyize konu dava değerinin 1.250.00. YTL.’sini geçmesi gerekir.
+İnceleme konusu karar, bu tarihten sonra verilmiş ve davacı yararına 1000,00-TL’lik manevi tazminata ilişkin hüküm kesin nitelik taşıdığından 1.6.1990 gün ve 1989/3 E. 1990/4 K. Sayılı Yargıtay İçtihadı Birleştirme Kararı da göz önünde tutularak davalının temyiz dilekçesinin REDDİNE,temyiz harcının istek halinde davalıya iadesine 23.03.2010 gününde oybirliğiyle karar verildi.
