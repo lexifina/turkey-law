@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2010/2381 E. , 2010/3178 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İnegöl 1. Asliye Hukuk Mahkemesi’nce verilen 08/02/2008 tarih ve 2003/1164-2008/41 sayılı kararın Yargıtayca incelenmesi davalılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı kooperatifin ortağı iken ihraç edilen dava dışı ...’nın yerine 18.11.1993 tarihinde ortak olarak kaydedildiğini ve kooperatife ait daire için 190 YTL ödeme yaptığını, ancak ihraç edilen üyenin dava yolu ile geri dönmesi üzerine müvekkili adına tescilli dairenin tapusunun iptal edilerek bu kişi adına tescil edildiğini, davalı kooperatifin müvekkiline verebilecek başka da dairesinin bulunmadığını ileri sürerek, 50.000 YTL’nin temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Bir kısım davalılar vekili, müvekkili gerçek kişilerin sorumluluğunun bulunmadığını ve istenen tazminatın fahiş olduğunu savunarak, davanın reddini istemiştir.
+Diğer davalı, davaya cevap vermemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacının ortak olarak ödediği 190 YTL’nin dava tarihindeki değerinin 35.000 YTL olduğu gerekçesiyle davanın kısmen kabulüne, anılan bedelin temerrüt faizi ile birlikte davalılardan tahsiline karar verilmiştir.
+Kararı, davalılardan kooperatif ile ...ve ... vekili temyiz etmiştir.
+1- Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalılar vekilinin aşağıdaki bent kapsamı dışındaki temyiz itirazlarının reddi gerekmiştir.
+2- Dava, kooperatifin ortağı olan davacıya konut verilememesi nedeniyle uğranılan zarara karşılık konut bedelinin tazmini istemine ilişkin olup, husumet kooperatif ve yönetim kurulu eski üyelerine yöneltilmiştir.
+Davalı gerçek kişiler davacıyı ortaklığa kabul eden yönetim kurulu üyeleri olarak ortaklığa kabul işlemini kooperatif adına yapmaları nedeniyle davacıya karşı şahsi sorumlulukları bulunmadığı gibi kooperatife karşı talep hakkı bulunduğu sürece davacının yöneticilere karşı henüz dava açma hakkı da yoktur. Hükmedilen tazminattan sorumlu olan kooperatifin gerek duyması ve şartları oluştuğu takdirde yöneticilerine rücu etmesinin mümkün bulunmasına göre davalı gerçek kişiler hakkındaki davanın reddine karar verilmesi gerekirken, yazılı olduğu şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalılar vekilinin diğer temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle temyiz itirazlarının kabulüyle kararın, davalı gerçek kişiler yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 23.03.2010 tarihinde oybirliğiyle karar verildi.
