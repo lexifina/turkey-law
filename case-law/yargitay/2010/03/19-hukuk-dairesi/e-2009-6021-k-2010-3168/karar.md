@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/6021 E. , 2010/3168 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının müvekkili şirketten çeşitli zamanlarda tıbbi malzemeler satın aldığını, bedeli ödenmediği için girişilen icra takibine haksız olarak itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı duruşmada ... Tıp Malzemeleri isimli ticari işletmenin kendisi adına kayıtlı olduğunu, ancak bu işletmeyi kızı ...’in çalıştırdığını, kimlerden alış-veriş yaptığını bilmediğini, işyerinin kapandığını belirterek davanın reddini istemiştir.
+Mahkemece yapılan yargılama, toplanan deliller taraf defterleri üzerinde yaptırılan bilirkişi incelemesi neticesinde takibin dayanağı faturaların davacı defterinde yer aldığı gibi davalının işletme defterinde de kaydının bulunduğu, bu fatura bedellerinin ödendiği ya da deftere yanlışlıkla kaydedildiği hususunu davalı tarafın ispatlaması gerektiği, ancak bu hususta hiçbir delil sunulmadığından ticari defterlerin sahibi aleyhine delil teşkil ettiği gerekçeleri ile davanın kabulüne, davalının 1.954.94 YTL asıl alacağa yapmış olduğu itirazın iptaline, takip tarihinden itibaren asıl alacak miktarına değişen oranlar uygulanmak suretiyle yasal faiz yürütülmesine, alacak likit olmakla İİK’nun 67/2.maddesi gereğince 781.97 YTL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 23.03.2010 gününde oybirliğiyle karar verildi.
