@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/3555 E. , 2010/4198 K.
+
+"İçtihat Metni"...
+İnceleme konusu karar, 4857 sayılı Yasanın 30.maddesi uyarınca eksik özürlü işçi çalıştırılması nedeniyle tahakkuk ettirilen idari para cezası nedeniyle borçlu olunmadığının tespiti isteğine ilişkin olup, dosyanın Yargıtay 9.Hukuk Dairesine GÖNDERİLMESİNE, 23/03/2010 gününde oybirliğiyle karar verildi.
+
+.....
