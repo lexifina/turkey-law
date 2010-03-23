@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/931 E. , 2010/2338 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...’un bozma üzerine yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, ... Sulh Ceza Mahkemesinden verilen 10.11.2008 gün ve 2008/142 Esas, 2008/208 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan suçun tabi olduğu yasa maddesinde öngörülen cezanın tür ve tutarına nazaran 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık asli ve ilave zamanaşımına tabi olduğu, suç tarihi olan 04.09.2002’den inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından 5237 sayılı TCK.nun 7/2 ile 5320 sayılı Yasanın 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davasının aynı Yasanın 322. ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞMESİNE, 23.03.2010 tarihinde oybirliği ile karar verildi.
