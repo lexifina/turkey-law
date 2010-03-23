@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1885 E. , 2010/2307 K.
+
+"İçtihat Metni"Suç işlemek amacıyla kurulan örgüte üye olma, örgüt kurma ve resmi belgede sahtecilik suçlarından sanık ... ve arkadaşlarının yargılanmaları sırasında ... 1. Ağır Ceza Mahkemesiyle, ... 1. Ağır Ceza Mahkemesi arasında olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 1. Ağır Ceza Mahkemesince yöntemine uygun şekilde verilmiş bir birleştirme kararının bulunmadığı ve bu suretle ortada iki mahkeme arasında oluşmuş ve çözümü gerekli bir uyuşmazlığın henüz doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesinin temini için Yargıtay C.Başsavcılığına TEVDİİNE, 23.03.2010 tarihinde oybirliğiyle karar verildi.
