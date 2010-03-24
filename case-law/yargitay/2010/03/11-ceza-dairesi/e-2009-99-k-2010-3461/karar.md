@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/99 E. , 2010/3461 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık vs.
+HÜKÜM : 765 sayılı TCK 102/4 m. uyarınca düşme
+
+Sanığa yüklenen suçların yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK. nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 02.04.2002 tarihinden hüküm tarihine kadar gerçekleşmediği gözetilmeden iddianamenin düzenlendiği 12.02.2001 tarihinden itibaren kesici bir işlem olmadığı gerekçesiyle zamanaşımı nedeniyle davalarının ortadan kaldırılmasına karar verilmesi,
+Yasaya aykırı ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 5237 sayılı TCK. nun 7 ve 5252 sayılı Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen suçların yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK. nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 02.04.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiğinden yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün bulunduğundan sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK. nun 102/4. maddesi uyarınca ORTADAN KALDIRILMASINA, 24.03.2010 gününde oybirliğiyle karar verildi.
