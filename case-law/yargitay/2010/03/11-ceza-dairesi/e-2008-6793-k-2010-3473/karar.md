@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2008/6793 E. , 2010/3473 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kimliği hakkında yalan beyan (değişen suç vasfı nedeniyle suç uydurmak)
+HÜKÜM : Sanığın 765 sayılı TCK'nın 285/1, 59/2, 81/1. maddelerinin uygulaması ile 5 ay 15 gün hapis cezası ile cezalandırılmasına dair.
+
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı ve arttırıcı sebeblerin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş bulunduğundan sanığın delil bulunmadığına, suç unsurlarının oluşmadığına, cezanın ertelenmesi gerektiğine ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanığın, konut dokunulmazlığını ihlal suçundan yapılan adli tahkikat sırasında görevli polis memurlarına kendisini nüfus kayıt örneğine göre kardeşi olduğu anlaşılan “...” olarak tanıtıp bu kimlik bilgileri ile yalan beyanda bulunmak suretiyle evrak tanzimine neden olmakla 765 Sayılı TCK. nun 343/2. maddesi uyarınca cezalandırılması için açılan kamu davasında;
+Sanığın başka bir suçtan yakalaması bulunduğundan görevli polis memurlarına kimliğini ...olarak bildirdiği, kardeşi ... hakkında suç isnadında bulunmadığının anlaşılması karşısında; suç tarihinde yürürlükte olan 765 sayılı TCK nun 343/2.maddesi ile ismini bildirdiği gerçek bir kişi olduğundan suç tarihinden sonra yürürlüğe giren 5237 Sayılı TCK. nun 268/1. maddesi aracılığıyla 267/1. maddesinin karşılaştırılması suretiyle lehe olan yasanın saptanması gerektiği gözetilmeden, uygulama yeri bulunmayan 765 Sayılı TCK. nun 285/1. maddesiyle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 24.03.2010 gününde oybirliğiyle karar verildi.
