@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/768 E. , 2010/1792 K.
+
+"İçtihat Metni"...'i kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'nin bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KARTAL) İkinci Ağır Ceza Mahkemesinden verilen 12/02/2008 gün ve 26/63 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-a)Sanık ...'nin tabancayla mağdura birden fazla ateş ederek, sol zigoma ve gluteus bölgesinden hayati tehlikeye maruz kılmadan 15 gün iş ve güçten kalır derecede yaralanmasına neden olduğu olayda; teşebbüs nedeni ile 9 ila 15 yıl arasında ceza öngören 5237 sayılı TCK.nun 35 maddesi ile uygulama yapılırken meydana gelen zararın ağırlığı dikkate alınarak, alt ve üst sınırlar arasında makul bir ceza tayin edilmesi yerine, hiç isabet almaması durumlarında uygulanabilecek olan alt sınırdan uygulama yapılarak eksik ceza tayini,
+b)Mağdurun sanığa yönelik haksız fiil oluşturan söz ve davranışların neden ibaret olduğu denetime olanak verecek biçimde tartışılmadan yetersiz gerekçe ile haksız tahrik nedeniyle yazılı oranda indirim yapılarak eksik ceza tayin edilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanık ...'nin suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, eleştiri kaydıyla tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde eleştiri nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 24/03/2010 gününde oybirliği ile karar verildi.
