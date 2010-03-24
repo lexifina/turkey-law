@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2008/8627 E. , 2010/1795 K.
+
+"İçtihat Metni"...'ı kasten yaralamaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KONYA) Birinci Ağır Ceza Mahkemesinden verilen 15/05/2008 gün ve 119/189 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında kurulan 13.05.2008 tarihli hüküm, 16.05.2008 tarihli dilekçe ile sanık müdafisi tarafından temyiz edilmiş ise de, sanıkça verilen ve kararın temyiz edilmesini istemediğini bildiren 20.05.2008 tarihli dilekçe, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05.02.2008 tarih ve 2008/1-9/15 sayılı kararı uyarınca, temyizden vazgeçme olarak kabul edildiğinden, sanık müdafiinin temyiz talebinin CMUK.nun 317. Maddesi uyarınca reddiyle, mağdur-müdahil vekilinin temyizi üzerine yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bozma nedenleri dışında isabetsizlik görülmemiştir.
+Ancak ;
+1)Sanığın, sokak lambaları ile aydınlatmanın sağlandığı meydanda, hedef gözeterek, öldürmeye elverişli tüfek ile 15-20 metre gibi etkili mesafeden 3 el ateş ederek mağduru sol kolundan yaraladığı, radius ve ulna proximal diafiz parçalı kırıklarına, radial ve unlar arter lezyonlarına neden olan ateşli silah yaralanması nedeniyle mağdurun hayati tehlike geçirdiği, yaralanmasının basit tıbbi müdahale ile giderilemez nitelikte olduğu, vücuttaki kemik kırıklarının ve çıkıklarının hayat fonksiyonlarına etkisinin ağır (4.) derecede olduğu, olaya
+bağlı olarak sol üst ekstremitede gelişen fonksiyonel kaybın organlardan birinin işlevinin yitirilmesi niteliğinde olduğu anlaşılmakla, sanığın, eylemine uyan kasten insan öldürmeye teşebbüs suçundan cezalandırılması yerine yaralama suçundan yazılı şekilde karar verilmesi,
+2)Kabule göre de; 5237 sayılı TCK.nun 86/1,86/3-e,87/1-d,2-b maddeleri uyarınca verilen cezanın ayrıca kemik kırığı nedeniyle 87/3. madde uyarınca artırılmasına karar verilemeyeceğinin, bu durumun ancak temel cezanın alt sınırdan uzaklaşılarak tayin edilmesine esas alınabileceğinin düşünülmemesi,
+Bozmayı gerektirmekle, müdahil vekilinin temyiz itirazlarının bu itibarla kabulüyle, hükmün tebliğnamedeki düşünce gibi (BOZULMASINA), ceza miktarı ve tutuklulukta kalınan süre nazara alınarak sanık müdafiinin tahliye talebinin REDDİNE, 24/03/2010 gününde oybirliği ile karar verildi.
