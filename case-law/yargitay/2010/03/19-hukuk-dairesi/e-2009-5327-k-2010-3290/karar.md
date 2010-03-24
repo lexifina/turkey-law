@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2009/5327 E. , 2010/3290 K.
+
+"İçtihat Metni"Davacı ... Dağıtım A.Ş Genel Müdürlüğü vek.Av.... ile davalı ... vek.Av.... aralarındaki itirazın iptali davası hakkında ... Asliye Hukuk Mahkemesinden verilen 25.12.2008 gün ve 784-751 sayılı hükmün taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Davalı ... vekiline davacı tarafın temyiz dilekçesi 16.04.2009 tarihinde tebliğ edilmiş, davalı vekili 21.04.2009 havale tarihli temyize cevap dilekçesi sunarak hükmü katılma yoluyla temyiz etmiştir. Dosyanın incelenmesinde davalının cevapla temyizine ilişkin harcın yattığına veya dilekçenin temyiz defterine kaydedildiğine ilişkin bilgi ya da belgeye rastlanılmamıştır.Temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının yatırılması gerektiği hususu Hukuk Usulü Muhakemeleri Kanununun 434/son maddesinin amir hükmü olup, harç yatırılmışsa belgesinin eklenmesi, yatırılmamışsa anılan madde uyarınca işlem yapılması için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 24.03.2010 gününde oybirliğiyle karar verildi.
