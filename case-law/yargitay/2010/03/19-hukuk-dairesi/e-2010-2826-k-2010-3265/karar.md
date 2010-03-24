@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2010/2826 E. , 2010/3265 K.
+
+"İçtihat Metni"Davacı ... Teks. San. Tic. Ltd. Şti. Vek. Av. ... ile davalı ... vek. Av. ... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 21.09.2005 gün ve 2005/480-2008/241 sayılı hükmün onanmasına ilişkin Dairemizin 13.10.2009 gün ve 12162-9264 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Hukuk Usulü Muhakemeleri Kanunu’nun karar düzeltmeye ilişkin 440/III-1 nci maddesindeki parasal sınır 21.7.2004 tarih ve 25529 Sayılı Resmi Gazetede yayınlanarak aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile 7.600,-YTL.ye çıkarılmıştır. Buna göre 7.600,-YTL.den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Anılan kanunun 427 nci maddesinin 5 nci fıkrasına göre 7.600,-YTL.lik karar düzeltme sınırının belirlenmesinde bu maddenin 4 ncü fıkrası hükmü uygulanmak gerekir. Bu nedenlerle davalının onama ilamı ile ilgili karar düzeltme isteminin reddi gerekmektedir.
+SONUÇ :Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 24.03.2010 gününde oybirliğiyle karar verildi.
