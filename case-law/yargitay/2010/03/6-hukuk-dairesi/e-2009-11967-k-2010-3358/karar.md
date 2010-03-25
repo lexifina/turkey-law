@@ -1,0 +1,6 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/11967 E. , 2010/3358 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ...-... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak Harçlar Yasası gereğince taşınmazların satış bedeli üzerinden %09.9 (binde dokuz) oranında, menkul mallar yönünden ise maktu harç alınması gerekirken, mahkemece satış bedeli üzerinden %09 oranında harç alınması doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasından harçla ilgili kısmının kaldırılarak yerine “taşınmazların satış bedeli üzerinden %09.9 oranında, menkul mallar yönünden maktu harç alınmasına” ibaresinin eklenmek sureti ile hükmün HUMK.nun 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA, taşınır mallar için aşağıda yazılı temyiz giderinin temyiz edenden alınmasına, taşınmazların satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcının temyiz edenden alınmasına, 25.3.2010 tarihinde oybirliğiyle karar verildi.
