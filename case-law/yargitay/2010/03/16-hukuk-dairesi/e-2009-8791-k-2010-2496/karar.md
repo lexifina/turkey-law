@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2009/8791 E. , 2010/2496 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 108 ada 114 parsel sayılı 10680 metrekare yüzölçümündeki taşınmaz, tapu kaydı, vergi kaydı, taksim, ifraz, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle... adına 108 ada 115 parsel sayılı 10491.37 m2 yüzölçümündeki taşınmaz aynı nedenlerle ... adına; 108 ada 116 parsel sayılı 2594.12 m2 yüzölçümündeki taşınmaz aynı nedenlerle ... adına; 108 ada 117 parsel sayılı 1455.84 m2 yüzölçümündeki taşınmaz aynı nedenlerle verasette iştiraken ..., ... ve ... adına; 108 ada 118 parsel sayılı 4000 m2 yüzölçümündeki taşınmaz aynı nedenlerle ... adına ve 108 ada 119 parsel sayılı 5700 m2 yüzölçümündeki taşınmaz aynı nedenlerle ... adına tespit edilmiştir. Davacı ... , yasal süresi içinde tapu kaydı, vergi kaydı, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların da dava dışı 118 ada 111, 112 ve 113 parsel sayılı taşınmazlar gibi adına tespit ve tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 108 ada 114, 116, 117, 118 ve 119 parsel sayılı taşınmazların tespit malikleri adına; çekişmeli 108 ada 115 parsel sayılı taşınmazın verasette iştiraken tespit maliki ... mirasçıları adına tesciline karar verilmiş; hüküm, davacı ... mirasçıları tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.03.2010 gününde oybirliği ile karar verildi.
