@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2009/9981 E. , 2010/2412 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...’ın bozma üzerine yapılan yargılanması sonunda; eyleminin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğunun kabulü ile mahkümiyetine dair, ... 5. Ağır Ceza Mahkemesinden verilen 15/11/2006 gün ve 2006/272 Esas, 2006/394 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili ile sanık müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra 08/02/2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, katılan vekili ile sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25/03/2010 tarihinde oybirliğiyle karar verildi.
