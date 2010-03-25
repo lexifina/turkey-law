@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/5937 E. , 2010/3397 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketin 2634 sayılı Turizmi Teşvik Kanunu kapsamında Turizm İşletme belgesine haiz olup, davalı kurumla aralarında ... aboneliğine ilişkin sözleşme imzalandığı, bu kanun uyarınca ... tüketimine en düşük tarife uygulanması gerekirken, davalının Ticarethane tarifesi uygulanmak sureti ile müvekkilinden fazla bedel tahsil ettiğini, bu nedenle dava açma zarureti doğduğunu belirterek müvekkilinden haksız tahsil edilen bedelin istirdadına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili şirketin Özelleştirme kapsamına alındığını, bu nedenle 233 sayılı KHK’nın 35.maddesine göre alınan Bakanlar Kurulu kapsamından çıkarıldığını öne sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda, taraflar arasında ... aboneliğine ilişkin sözleşme imzalandığı, 4046 sayılı Özelleştirme Uygulamalarına ilişkin Kanunun 37.maddesinde özelleştirme programına alınan kuruluşlar hakkında 233 sayılı Kanun Hükmünde Kararname hükümlerinin uygulanacağı düzenlenmiş ise de anılan KHK ve 4736 sayılı yasa hükümleri uyarınca alınan 12.04.2002 gün 2002/4100 sayılı Bakanlar Kurulu kararının halen yürürlükte bulunduğu, bu nedenle davacı şirket hakkında indirimli tarifenin uygulanması gerektiği nedeni ile davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 25.03.2010 gününde oybirliğiyle karar verildi.
