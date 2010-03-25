@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/2120 E. , 2010/3511 K.
+
+"İçtihat Metni"MAHKEMESİ:Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Sanıkların 765 sayılı TCK.nun 342/1, 80, 59/2.maddeleri gereğince 1 yıl 11 ay 10 gün hapis cezası ile cezalandırılması, 647 sayılı Yasanın 6.maddesi uyarınca erteleme
+
+5237 sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; bozmaya uyulmak suretiyle yapılan yargılama sonunda sanıklara yüklenen “resmi evrakta sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, karar tarihinde yürürlükte bulunan ve sanıklar lehine olan 5237 sayılı TCK.nun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ... ve tüm sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında “resmi evrakta sahtecilik” suçundan açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e ve 67/4. maddeleri uyarınca DÜŞÜRÜLMESİNE, 25.03.2010 gününde oybirliğiyle karar verildi.
