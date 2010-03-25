@@ -1,0 +1,11 @@
+(Kapatılan)17. Hukuk Dairesi 2010/1513 E. , 2010/2690 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili davalılardan ... , ... ve ...nin müvekkiline olan borçları nedeniyle haklarında yaptıkları icra takibi sırasında borçlarına yetecek haczi kabil mallarının bulunmadığını borçlu davalı ... ’nun kendisine ait taşınmazı alacaklılardan mal kaçırmak amacı ile düşük bedelle diğer davalılardan ...’ye sattığını öne sürerek yapılan tasarrufun iptalini talep etmiştir.
+Davalılar ... ve ... davanın reddini savunmuşlar, diğer davalılar davaya cevap vermemişlerdir.
+Mahkemece ivazlar arasında fahiş fark bulunması nedeniyle davanın kabulüne karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, tasarrufa konu taşınmazın tapudaki satış bedeli 48.000.00 YTL olarak gösterilmesine karşın tasarruf tarihindeki gerçek değerinin 200.000.00 YTL. olduğunun bilirkişi raporunda açıkça vurgulanmasına, İİK'nun 278/2. fıkrasında aktin yapıldığı sırada, kendi verdiği şeyin değerine göre borçlunun ivaz olarak pek aşağı bir fiyat kabul ettiği, akitlerin bağışlama hükmünde sayılacağının ve iptale tabi olduğunun öngörülmesine, devamlılık arz eden yargısal uygulamalara göre taşınmazın tapudaki satış değeri ile gerçek
+değeri arasında bir misli ve daha fazla farkın fahiş olarak kabulü gerekmesine söz konusu maddenin uygulandığı hallerde 3.kişinin iyiniyetli yada borçlunun alacaklısından mal kaçırmak kastıyla hareket ettiği konusunu bilip bilmemesinin önem arzetmemesine, öte yandan 3.kişi olan ...’nin taşınmazı gerçek değeri ile satın aldığını ve de tapuda gösterilen satış bedelinden ayrı ödemelerde bulunduğunu yasal delillerle kanıtlayamamış olmasına ve kararda yazılı diğer gerekçelere göre davalı ...'nun yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 2.203,00 TL kalan temyiz peşin harcının davalı ...'ndan alınmasına 25.3.2010 gününde oybirliğiyle karar verildi.
