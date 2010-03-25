@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/2749 E. , 2010/1647 K.
+
+"İçtihat Metni"
+1-Davalı ... kızı ... (....)’e aleyhindeki mahkeme hükmünün tebliğini içeren belge dosyada bulunmamaktadır. İlgiliye mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin getirtilerek dosyaya konulması, aksi halde adı geçene aleyhindeki mahkeme hükmünün 7201 sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenilmesi,
+2-Tarafların tutunduğu T.Evvel 325 tarih ve 82 sayılı tapu kaydının ilk oluştuğu tarihten itibaren tüm tedavülleriyle birlikte Tapu Sicil Müdürlüğünden ve Tapu Kadastro Genel Müdürlüğünden getirtilmesi,
+3-Davacı ... mirasçıları ... ile ... ’i temsil eden Av.... ile Av.... aynı zamanda aleyhine hüküm kurulan davalı ... vekili olarak da duruşmaya girdiklerinden taraflar arasında menfaat çatışması bulunması nedeni ile 20.02.2009 tarihli mahkeme hükmünün davalı ...'e 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun şekilde tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.3.2010 gününde oybirliği ile karar verildi.
