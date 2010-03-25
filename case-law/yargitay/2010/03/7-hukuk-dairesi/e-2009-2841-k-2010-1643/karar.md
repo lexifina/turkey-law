@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/2841 E. , 2010/1643 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Kadastro sırasında dava ve temyize konu 145 ada 14 parsel sayılı 229,69 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak 1/2 payı davalı ... adına, 1/2 payı davalı ... ve paydaşları adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, 145 ada 14 parsel sayılı taşınmazın tespit gibi payları oranında davalılar adına tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ...'nın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA,peşin alınan ilam harcının mahsubu ile geriye kalan 8,25 TL harcın davacı taraftan alınmasına, 25.3.2010 gününde oybirliği ile karar verildi.
