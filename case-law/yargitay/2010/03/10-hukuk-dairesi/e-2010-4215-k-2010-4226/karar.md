@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/4215 E. , 2010/4226 K.
+
+"İçtihat Metni"....
+İnceleme konusu karar, sigorta şirketinin rücuan tazminat isteğine ilişkin olup, dosyanın Yargıtay 17.Hukuk Dairesine GÖNDERİLMESİNE, 25.03.2010 gününde oybirliğiyle karar verildi.
+
+.....
