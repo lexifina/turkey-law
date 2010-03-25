@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/2416 E. , 2010/3436 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 18/05/2009 gününde verilen dilekçe ile itirazın iptali ve tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin yetkisizliğine dair verilen 10/09/2009 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız haciz nedeniyle uğranılan maddi ve manevi zararın ödetilmesi isteğine ilişkindir. Yerel mahkemece, davalıların yerleşim yeri mahkemesinin yetkili olduğu gerekçesiyle, mahkemenin yetkisizliği nedeniyle dava dilekçesi reddedilmiş; karar, davacı tarafından temyiz olunmuştur.
+Hukuk Usulü Muhakemeleri Yasası'nın 9. maddesi gereğince her dava, yasada aksine bir düzenleme bulunmadıkça açıldığı günde davalının Medeni Yasa gereğince yerleşim yeri sayılan yer mahkemesinde görülür. Aynı Yasa’nın 21. maddesi gereğince de haksız eylemden doğan dava, haksız eylemin gerçekleştiği yer mahkemesinde açılabilir. Böyle bir durumda, davayı hangi mahkemede açacağı konusunda seçimlik hakkı bulunan davacı, davasını dilerse davalının yerleşim yerinin bulunduğu yer mahkemesinde, dilerse haksız eylemin gerçekleştiği yer mahkemesinde açabilir.
+Eldeki davanın açılmasına neden olan haksız haciz işlemi Bursa adli yargı sınırları içinde gerçekleştiğine göre, Bursa Asliye Hukuk Hakimliği’nde dava açan davacının, seçimlik hakkını, haksız eylemin gerçekleştiği yer mahkemesinde dava açmak suretiyle doğru olarak kullandığı anlaşılmaktadır.
+Yerel mahkemece açıklanan yönler gözetilerek, davalının yetki itirazının reddiyle işin esası incelenip varılacak sonuca uygun bir karar verilmesi gerekirken, yerine olmayan gerekçeyle, yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 25/03/2010 gününde oybirliğiyle karar verildi.
