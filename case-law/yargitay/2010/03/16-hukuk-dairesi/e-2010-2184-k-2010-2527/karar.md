@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2184 E. , 2010/2527 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay’ca incelenmesi istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu: GEREĞİ GÖRÜŞÜLDÜ:
+Davacılar, davalının annesi, kendilerinin anneannesi olan miras bırakan ...'ın sağlığında kendilerinden mal kaçırmak amacıyla, Solaklar Köyünde bulunan bir kısım taşınmazlarını davalıya hibe ettiğini, böylelikle saklı paylarının ihlal edildiğini belirterek, yapılan temliklerin saklı payları oranında tenkisen iptaline karar verilmesini talep etmişlerdir. Davalı davanın reddini savunmuştur. Mahkemece yapılan yargılama sonucunda davanın kabulüne, her bir davacı için 13.847,92'şer TL'nin davalıdan alınıp davacılara verilmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Hükme esas alınan 24.04.2007 tarihli bilirkişi raporunda, terekenin ölüm tarihindeki değeri hesaplanırken, davalıya bağışlanan 1057 parsel içinde bulunan ahır, davalı tarafından yaptırıldığından bahisle tenkis hesabında dikkate alınmamış olup, bu rapora davacıların da herhangi bir itirazı olmadığı halde, sabit tenkis oranı bulunduktan sonra davalının seçimlik hakkını kullandığı tarihte temlike konu taşınmazların değerleri yeniden belirlenirken sözü edilen ahırın değerinin de bu miktara eklenmesi suretiyle davalıdan tenkis edilecek miktarın fazla tayin edilmiş olması isabetsiz olduğu gibi, dava dilekçesinde faiz talepleri olmadığı halde 24.11.2009 tarihli oturumda faiz talep eden davacılar usulüne uygun herhangi bir ıslah talebinde bulunmamış olmalarına rağmen davacılar Semra ile Sema yararına takdir edilen miktarlara faiz takdir edilmesi de yerinde bulunmadığından temyiz itirazlarının kabulü ile hükmün BOZULMASINA, temyiz peşin harcının yatırana geri verilmesine 26.03.2010 gününde oybirliği ile karar verildi.
