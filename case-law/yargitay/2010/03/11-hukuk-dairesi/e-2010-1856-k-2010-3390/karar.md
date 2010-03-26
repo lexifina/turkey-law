@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2010/1856 E. , 2010/3390 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Konya 1. Asliye Ticaret Mahkemesi’nce verilen 12/09/2007 gün ve 2006/70-2007/450 sayılı kararı bozan Daire’nin 13.10.2009 gün ve 2008/380 - 2009/10496 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Mahkemece, 12.09.2007 tarihinde karar verilmesinden sonra davacı - karşı davalı ...'nın vefat etmesi nedeniyle vekili Av. ...tarafından murise ait veraset ilamı 21.10.2009 tarihinde ibraz edilmiş ve aynı vekil tarafından Dairemizin 2008/380 E, 2009/10496 K sayılı ve 13.10.2009 tarihli kararına karşı, ... varisi ...'nın vekili sıfatıyla karar düzeltme talebinde bulunmuş ise de gerek mirasçı ...'dan gerekse diğer mirasçılardan alınmış vekaletname ibraz edilmemiş ve veraset ilamında gösterilen mirasçılara da Dairemiz kararı tebliğ edilmemiştir.
+Muris ... vekili Av. ...mirasçıların vekili ise vekaletnamelerin kendisinden temini ile dosyaya konulması vekil değil ise bozma ilamının davacı ... mirasçılarına tebliği ile karar düzeltme süresinin beklenmesi, ve her halukârda Av. ..., ... vekili olarak karar düzeltme isteminde bulunduğundan bu kişiden alınmış vekaletnamenin temini ile karar düzeltme isteminin incelenmesi için dosyanın Dairemize gönderilmek üzere yerel mahkemesine geri çevirmek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın eksiklerin ikmalinden sonra dosyanın Dairemiz'e gönderilmesi için yerel mahkemesine GERİ ÇEVRİLMESİNE, 26.03.2010 tarihinde oybirliğiyle karar verildi.
