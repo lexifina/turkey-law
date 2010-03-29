@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/4894 E. , 2010/1738 K.
+
+"İçtihat Metni"
+1-Ağustos 1927 tarih, yoklama 1 sıra numaralı kaydın oluşum nedeni ve edinme sebeplerini de gösterir şekilde ilk tesis tarihinden itibaren tüm tedavüllerinin Tapu Sicil ve Tapu Kadastro Genel Müdürlüğünden,
+2-Anılan kaydın kadastro tespiti sırasında revizyon görüp görmediği araştırılarak varsa revizyon gördüğü taşınmazların kadastro tutanak örneklerinin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının Tapu Sicil Müdürlüğünden, davalı iseler dava dosyalarının ilgili mahkemesinden,
+3-101 ada 14, 21, 22, 32, 34, 35, 36, 37, 38, 39, 40, 42, 43, 44, 45, 46 ve 112 ada 1, 2, 3, 4 parsel sayılı taşınmazların kadastro tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, anılan parseller davalı iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.03.2010 gününde oybirliği ile karar verildi.
