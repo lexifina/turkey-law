@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/13491 E. , 2010/3566 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Emniyeti suistimal
+HÜKÜM : 5237 sayılı TCK.nun 141/1 maddesi uyarınca 1 yıl hapis
+
+Gerekçeli kararın "Çavdır İlçesi, Kayacık Köyü" adresine tebliğe çıkartıldığı, taşındığı belirtilerek iade edilmesi üzerine bu kez Tebligat Yasanının 35. maddesine göre tebliğ edildiği anlaşılmış ise de, daha önce bu adrese herhangi bir tebligat yapılmadığı gibi, temyiz isteminin reddine ilişkin kararın da sanığa "Pazar Mahallesi, Çavdır" adresinde tebliğ edildiği cihetle, Tebligat Yasasının 35. maddesi uyarınca yapılan tebligatın usule uygun olmadığı anlaşıldığından, bu karara yönelik sanığın temyizi süresinde olduğu kabul edilerek temyiz isteminin reddine dair usulsüz verilen 05.09.2006 gün ve 2006/21-714 Esas-Karar sayılı temyiz isteminin reddi kararının istem gibi kaldırılarak yapılan incelemede, gereği görüşüldü:
+Gerekçeli karar başlığına hatalı yazılan suç tarihinin 23.11.2002 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Daha önce kasıtlı bir suçtan mahkumiyeti bulunması nedeniyle 5728 Sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, ceza takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, suç tarihinde yürürlükte olan 765 Sayılı TCK. nu ile 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı TCK. nun bütün hükümleri olaya uygulanıp ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın, suçun sabit olmadığına, eksik inceleme ile karar verildiğine, lehe Yasa hükümlerinin uygulanmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 29.03.2010 gününde oybirliğiyle karar verildi.
