@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2009/6048 E. , 2010/1419 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+... ile ... aralarındaki dava hakkında .. 1.Asliye Hukuk Hakimliğinden verilen14.03.2008 tarih ve 190/86 sayılı hükmün Dairenin 14.07.2009 gün ve 1313/3875 sayılı ilamiyle onanmasına karar verilmişti. Davacı vekilleri tarafından süresinde kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği düşünüldü:
+K A R A R
+
+Dava dilekçesinde dava değeri 500 TL olup, mahallinde yapılan keşifte taşınmazın değeri toplam 7.414,40 TL olarak belirlenmiş ve bu değer nedeni ile dosya görevsizlikle Asliye Hukuk Mahkemesine gönderilmiştir. Mahkemece, 14.03.2008 tarihinde karar verilmiş, bu karar Dairemizin 14.07.2009 tarih 2009/1313 esas, 2009/3875 karar sayılı ilâmıyla onanmıştır. Davacı vekilleri 21.08.2009 tarihinde süresinde karar düzeltme talebinde bulunmuştur.
+HUMK.nun 440/III-1. maddesindeki karar düzeltme sınırı 14.07.2004 tarih 5219 sayılı Kanunla “altımilyar” liraya çıkarılmıştır. Kanun 21.07.2004 tarihinde 25529 sayılı Resmi Gazetede yayımlanarak yürürlüğe girmiştir. 01.06.2005 tarihinde yürürlüğe giren 5236 sayılı Kanunun ek 4. maddesi gereğince karar düzeltme sınırı 01.01.2009 tarihinden itibaren 8.510,00 TL’ye yükseltilmiştir. HGK’nin 23.02.2005 tarih 2005/13-32 esas, 2005/85 sayılı kararına göre “...Yargıtay Daireleri ya da HGK’ca verilen kararlara karşı karar düzeltme yoluna gidilmesinin mümkün olup olmadığı belirlenirken temyiz ya da karar düzeltme istemi hangi karara yönelik ise o karar tarihinde yürürlükte bulunan Kanun hükmü esas alınmalıdır...”. Dairemizin onama karar tarihi 14.07.2009 ve dava değeri de 7.414,40 TL olduğuna ve HUMK.nun 440/III-1. maddesinde belirlenen 8.510,00 TL’lik karar düzeltme sınırının altında bulunduğunun anlaşılmasına göre davacı vekillerinin karar düzeltme talebinin değerden REDDİNE ve 32,30 TL peşin harcın istek halinde karar düzeltme isteyen davacıya iadesine 29.03.2010 tarihinde oybirliğiyle karar verildi.
