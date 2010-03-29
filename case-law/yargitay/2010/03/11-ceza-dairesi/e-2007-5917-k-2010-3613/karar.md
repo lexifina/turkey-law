@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2007/5917 E. , 2010/3613 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 sayılı TCK nun 525/a-1-2, 62, 80, 525/d, 647 SK 5 md. 2 sene 4 ay hapis, 14000 YTL APC ( aylık 12 eşit taksit )
+
+Hükmolunan cezanın süresine göre koşulları oluşmadığından sanık müdafiinin süresinden sonra yaptığı incelemenin duruşmalı olarak yapılması isteminin, 5320 Sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 Sayılı CMUY.nın 318.maddesi uyarınca reddine karar verilerek yapılan incelemede gereği görüşüldü;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin sair temyiz itirazlarının reddine; ancak:
+1-)Katılan banka ile 23.05.2003 tarihinde üyelik sözleşmesi imzalayarak iş yerine POS makinesi bağlatan sanığın, suç tarihi olan 01.06.2003 tarihinde sahte üretilmiş yabancı bankalara ait kredi kartlarını her hangi bir alışveriş olmaksızın POS makinesinden geçirmek suretiyle ürettiği sliplerin bedellerini, katılan bankadan almaya çalışmaktan ibaret eyleminin suç tarihinde yürürlükte bulunan 765 Sayılı TCK.nun 525/b-2 maddesindeki suçu oluşturduğu gözetilmeden, yazılı şekilde hüküm kurulması,
+2-Sanığın, sahte banka kredi kartları ile 142.650.00 Liralık işlem yaparak 51.550.00 Liranın hesabına geçmesini sağladığı, ilgili bankanın 15.7.2003 tarihli yazısından anlaşılmakla, paranın hesabına geçmesi ile suçun tamamlandığı, banka hesabından bloke edilmesi, tedbir konulması veya hesaptan paranın çekilmemesi hallerinin oluşan suçu etkilemeyeceği gözetilmeden suçun teşebbüs aşamasında kaldığının kabulü,
+3-)765 Sayılı TCK.nun 525/d maddesinin uygulanması sırasında “..meslek icrası sırasında veya icrası dolayısıyla suçun işlendiği bir kamu hizmetinden veya meslek veya sanat veya ticaretten....süreyle yasaklanmasına..” denilmek yerine, “sanığın kamu hizmetinden, meslek sanat veya ticaretten....yasaklanmasına” denilmek suretiyle ve sanık aleyhine olacak biçimde uygulama yapılması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına 29.03.2010 gününde oybirliğiyle karar verildi.
