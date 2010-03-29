@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2007/16596 E. , 2010/5338 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı kanuna muhalefet
+HÜKÜM : Sanıkların beraatlerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+... Sınır Tic. Ltd. şirketi adına, 15.07.2003 ile 30.04.2004 tarihleri arasında 12 gümrük giriş beyannamesi muhteviyatı ile ithal edilen eşyanın, Türkiye'deki Gümrük Müdürlüğüne düşük bedelli faturalar ibraz edilip, eşyanın cif kıymetini noksan göstererek, eksik vergi ve resim ödemek suretiyle ithal ettiği iddiasıyla sanıklar hakkında dava açıldığı cihetle, emsal ithalatları yapan kuruluşlardan yeterli derecede ve konuya ışık tutacak nitelikte fiyat listeleri ve bu konuda yapılan ithallerle ilgili orijinal fatura örnekleri ve sair ithal belgelerine ait örnekler istenilerek ve bu kuruluşlardan seçilecek uzman bilirkişilere yeniden inceleme yaptırılmak suretiyle suç konusu eşyanın emsal ithalatlara kıyasla gerçek değerinin tespit ettirilmesi ve ithal eşyasının gümrük kıymetinin eşyanın satış bedeli olan yani ithal karşılığı gerçekte ödenen veya ödenecek fiyat olduğu hususu da gözetilerek, ithalatı gerçekleştiren sanıkların, suç konusu eşya ile ilgili olarak, satıcı firmaya mal bedeli olarak yaptıkları ödeme tutarları da araştırılması ve sanıklar hakkında 23.02.2006 tarih 2006/34545 soruşturma nosu ile sahtecilik suçundan açıldığı anlaşılan kamu davasına ilişkin dosyanın getirtilip incelenerek sonucuna göre delillerin takdiriyle sanıkların hukuki durumlarının tayini gerekirken, eksik araştırmaya dayalı olarak yazılı şekilde hüküm tesisi,
+Yasaya aykırı katılan idare vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, 29. 03. 2010 günü oybirliğiyle karar verildi.
