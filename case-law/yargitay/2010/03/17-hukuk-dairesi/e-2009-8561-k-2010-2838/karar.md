@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2009/8561 E. , 2010/2838 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün, süresi içinde davacılar vekilince temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkillerinin desteği ...’ın yolcu olarak bulunduğu, davalıya trafik sigortalı araç ile dava dışı aracın karıştığı trafik kazası sonucu ...’ın vefat ettiğini, davalının 30.11.2006 tarihinde destekten yoksun kalma tazminatı olarak 23.461.00 TL ödeme yaptığını, diğer aracın trafik sigortası olmaması nedeniyle Garanti Fonu aleyhine açılan davada ise, her iki araç sürücüsü 4/8’er oranında kusurlu bulunarak, kusur indirimi yapıldıktan sonra müvekkilleri lehine toplam 44.504.83 TL destek tazminatı hesaplanarak hükmedildiğini belirterek, müvekkili ... için 14.638.85.00 TL, ıslahla arttırılmış olarak ... için 4.220.63 TL, ... için 4.372.88 TL eksik ödenen destek tazminatının, 30.11.2006 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, bağımsız aktüer tarafından yapılan hesaplamaya göre, 30.11.2006 tarihinde davacılara 23.461.34 TL ödeme yapılarak ibraname alındığını, kesin ibranın her türlü dava hakkını ortadan kaldırdığını bildirerek, davanın reddini savunmuştur.
+Mahkemece, toplanan delillere, benimsenen bilirkişi raporuna ve kusur durumuna göre, davanın kısmen kabulü ile, davacı ... için 9.683.80 TL, ... için 4.220.63 TL, ... için 4.372.83 TL olmak üzere toplam 18.277.31 TL
+tazminatın, 30.11.2005 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile bu davacılara verilmesine, davacı ...’nin fazla isteğinin reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
+Dava, trafik kazası sonucu ölüm nedeniyle destekten yoksun kalma tazminatı istemine ilişkindir.
+Beden tamlığına karşı işlenen haksız eylemlerde zararın gerçek miktar ve kapsamı zamanla daha iyi anlaşılabileceğinden, mümkün olduğu kadar geç bir tarihin esas alınması gerekmektedir. Nitekim, BK.’nun 46/2. maddesinden, cismani zararın hüküm tarihindeki duruma göre hesaplanması gerektiği sonucuna varılmaktadır. Yine aynı kanunun 45. maddesi uyarınca asgari ücret, kamu düzeni ile ilgili olup, mahkemece, re’sen gözönünde tutulması zorunludur.
+O halde mahkemece, artan asgari ücret miktarları gözetilerek, hüküm tarihine en yakın tarihteki asgari ücret üzerinden destek tazminatı hesaplanması yönünden bilirkişiden ek rapor alınıp, sonucuna göre karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile, hükmün davacılar yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 29.3.2010 tarihinde oybirliğiyle karar verildi.
