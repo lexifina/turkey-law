@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2010/3350 E. , 2010/4726 K.
+
+"İçtihat Metni" 6136 sayılı Ateşli Silâhlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a aykırı davranma suçundan sanık ... hakkında yapılan yargılama sonunda, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 3 yıllık denetim süresi getirilmesine ve yükümlülüklere hükmedilmesine yer olmadığına dair (BAKIRKÖY) 3. Çocuk Mahkemesinin 2.7.2009 tarihli ve 2009/127 esas, 2009/318 sayılı kararı ve dosyası ile ilgili olarak;
+
+Benzer bir olay sebebiyle Yargıtay 2. Ceza Dairesinin 24.9.2008 tarihli ve 2008/22700 esas, 2008/14606 sayılı ilâmında belirtildiği üzere, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesinde yer alan "Sanığa yüklenen suçtan dolayı yapılan yargılama sonunda hükmolunan ceza, iki yıl veya daha az süreli hapis veya adlî para cezası ise; mahkemece, hükmün açıklanmasının geri bırakılmasına karar verilebilir." şeklindeki düzenleme karşısında, sanık hakkında öncelikle suçun sabit olması halinde ceza hükmü kurulması gerektiği nazara alınmadan, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanunu'nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 26.1.2010 gün ve 3802 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığından 17.2.2010 gün ve 2010/30979 sayılı ihbarnamesiyle Dairemize tevdii edilmekle incelendi:
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+5271 sayılı CMK.nun 231/5. madde ve fıkrasında yer alan “sanığa yüklenen suçtan dolayı yapılan yargılama sonunda hükmolunan ceza, iki yıl veya daha az süreli hapis veya adlî para cezası ise; mahkemece, hükmün açıklanmasının geri bırakılmasına karar verilebilir” şeklindeki düzenleme uyarınca, sanık hakkında öncelikle suçun sabit olması halinde ceza hükmü kurulması gerektiği nazara alınmadan yazılı şekilde karar verilmesi,
+
+Usul ve Yasaya aykırı olup, Adalet Bakanlığının kanun yararına bozma istemine dayalı Yargıtay C.Başsavcılığınca düzenlenen ihbarname içeriği bu nedenle yerinde görüldüğünden Bakırköy 3. Çocuk Mahkemesinin 2.7.2009 tarih ve 2009/127 esas, 2009/318 sayılı kararının 5271 sayılı CMK.nun 309. maddesinin 4. fıkrasının (b) bendi uyarınca (BOZULMASINA), müteakip işlemlerin mahkemesince yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 29.3.2010 gününde oybirliğiyle karar verildi.
