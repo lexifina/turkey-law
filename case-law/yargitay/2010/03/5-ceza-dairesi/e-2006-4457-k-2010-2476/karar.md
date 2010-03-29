@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2006/4457 E. , 2010/2476 K.
+
+"İçtihat Metni"
+Rüşvet teklif etmek suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, ... Ağır Ceza Mahkemesinden verilen 05.07.2005 gün ve 2005/91 Esas, 2005/249 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii ve O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+O Yer C.Savcısının 13.07.2005 günlü dilekçe ile sanık ... hakkında kurulan mahkümiyet hükmünü sanık lehine temyiz ederek beraetini talep ettiği, diğer sanıklar hakkında kurulan beraet hükmüne yönelik bir temyizin bulunmadığı gözetilerek yapılan incelemede;
+Hükümden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, O Yer C.Savcısı ve sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün belirtilen nedenle 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 29.03.2010 tarihinde oybirliğiyle karar verildi.
