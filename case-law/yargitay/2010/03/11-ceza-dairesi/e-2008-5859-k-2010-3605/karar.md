@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/5859 E. , 2010/3605 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 504/7,80 maddeleri uyarınca 2 yıl 4 ay hapis cezasına ilişkin
+
+5320 sayılı Yasanın 8/2.maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığınca gerçekleştirilen iade işlemi yerel mahkeme kararını ortadan kaldırmış olmakla, yapılan yargılama sonucu yeniden kurulan hükümde; Türkiye Cumhuriyet Anayasasının 141, 5271 sayılı Ceza Muhakemesi Kanununun 34/1, 230 ve 1412 sayılı Ceza Yargılama Yasasının 308/7.maddeleri uyarınca, Yargıtay denetimine olanak sağlayacak biçimde yeni kararın Ceza Muhakemesi Kanununa göre hüküm fıkrasında bulunması zorunlu unsurları taşıması, kararın gerekçesinde CMK.nun 230.maddesi uyarınca suç oluşturduğu kabul edilen eylemlerin gösterilmesi, savunmada ileri sürüleri hususlar ile hükme esas alınan ve reddedilen delillerin tartışılıp değerlendirilmesi, yüklenen suçun unsurlarının nelerden ibaret olduğunun açık olarak gerekçeye yansıtılması ve yeniden hüküm kurulması gerekirken bu ilkelere uyulmadan "geçerliliği sona eren" önceki hükümdeki sübuta ilişkin gerekçenin yazıldığı belirtilip "muhafaza olunmasına" karar verilerek norm denetiminden bahisle gerekçeden yoksun olarak ve denetime olanak vermeyecek şekilde yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık müdafiinin vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 29.03.2010 gününde oybirliği ile karar verildi.
