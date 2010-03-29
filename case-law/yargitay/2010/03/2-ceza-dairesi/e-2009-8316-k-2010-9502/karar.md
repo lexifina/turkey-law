@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2009/8316 E. , 2010/9502 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2007/145255
+MAHKEMESİ : Bakırköy 13. Asliye Ceza Mahkemesi
+TARİHİ : 13/11/2006
+NUMARASI : 2006/573
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+İdareye kayıtlı alt kapağı mühürlü sayaç harici giriş katın harici hattından üst kata seyyar kablo ile hat çekmek suretiyle kaçak elektrik kullandığı gerekçesiyle hakkında tutanak düzenlenen sanığın 18.10.2005 tarihli soruşturma aşamasındaki savunmasında “tutanağa konu adreste 20 senedir oturduğunu,evin kendisine ait olduğunu kendisi satın almadan önce harici hattın çekilmiş olabileceğini” ifade etmesine karşın kovuşturma aşamasında “evi satın aldığında kiracıların oturduğunu,eve taşındıktan iki ay sonra B.. B.. görevlilerinin gelerek kaçak hat çekmişsin dediklerini,evinde daha önce elektrik mühendisliğinde okuyan öğrencilerin oturduğunu ve kaçak hattı onların çektiğini” savunması ve gerek sanığın savunmalarından gerekse getirtilen tüketim belgelerinden kaçak hattın bulunduğu sabit olmasına rağmen bu hattın sanık tarafından çekilip çekilmediği veya sanık tarafından çekilmemekle birlikte sanığın kaçak hattan haberdar olup olmadığı hususunda tereddüt bulunduğunun anlaşılması karşısında öncelikle tutanağa konu eve ait tapu kaydı,telefon ve su aboneliklerine ilişkin kayıtlar getirtilip,sanığın daha önce tutanağa konu evde kiracı olarak oturduğunu iddia ettiği öğrencilerin kimlik bilgileri sanıktan sorulup tanık olarak dinlenerek ve zabıta aracılığıyla da araştırılarak sanığın hangi tarihten itibaren tutanağa konu evde oturduğu kesin olarak tespit edilerek,mahallinde konusunda uzman bilirkişi ve tutanak tanıkları ile birlikte keşif yapılıp seyyar kablo ile çekilen harici hattın sanık tarafından bilinip bilinemeyeceği hususunda bilirkişiden rapor alınarak ve kaçak bedelinin ödenmiş olmasının sanığın kaçak elektrik kullanmak kastının bulunmadığına dair delil teşkil etmeyeceği de gözetilerek hukuki durumunun buna göre değerlendirilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş,katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA,29/03/2010 tarihinde oybirliğiyle karar verildi.
