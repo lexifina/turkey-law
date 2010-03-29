@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/2004 E. , 2010/1692 K.
+
+"İçtihat Metni"
+1-Tespite esas alınan davalıların tutunduğu 1.6.1957 tarih, 414, 415 ve 417 sayılı tapu kayıtlarının Toprak Tevzi Komisyonu çalışmaları sırasında uygulandığı taşınmazlara ait belirtmelik tutanakları ile haritalarının onaylı örneklerinin İl Özel İdare Müdürlüğünden,
+2-Dava konusu taşınmazlara komşu 115 ada 1, 3, 21 ve 116 ada 2 parsel sayılı taşınmazların onaylı tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden,
+3-Dava konusu taşınmazlara komşu 115 ada 15 parsel sayılı taşınmazın dayanağı 20.4.2000 tarih 10 sayılı, 116 ada 3 parsel sayılı taşınmazın dayanağı 1.6.1957 tarih 417 sayılı, 119 ada 77 parsel sayılı taşınmazın dayanağı 18.2.2002 tarih 180 sayılı, 119 ada 79 parsel sayılı taşınmazın dayanağı 1.6.1957 tarih 319 sayılı tapu kayıtlarının ilk tesisinden itibaren tüm tedavülleri ve haritaları ile birlikte Tapu Sicil Müdürlüğünden getirtilmesi,
+4-Dava konusu taşınmazların tespit maliki davalı .... mirasçısı ... kızı ... ’e mahkeme hükmünün 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.3.2010 gününde oybirliği ile karar verildi.
