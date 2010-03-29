@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2009/10242 E. , 2010/2484 K.
+
+"İçtihat Metni"
+İhaleye fesat karıştırmak suçundan sanıklar ..., ..., ..., ..., ... ve ...’ın yapılan yargılanmaları sonunda; eylemlerinin görevi kötüye kullanma suçunu oluşturduğunun kabulü ile mahkümiyetlerine dair, ... 1. Ağır Ceza Mahkemesinden verilen 16.10.2007 gün ve 2006/187 Esas, 2007/315 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar ve müdafiileri tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümlerden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanıklar yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece hükümlerin açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanıklar ve müdafiilerin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 29.03.2010 tarihinde oybirliğiyle karar verildi.
