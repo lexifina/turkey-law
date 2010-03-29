@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "18. Hukuk Dairesi",
+  "chamber_as_listed": "18. Hukuk Dairesi",
+  "esas_no": "2010/322",
+  "karar_no": "2010/4807",
+  "decision_date": "2010-03-29",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=806255200",
+  "source_id": "806255200",
+  "source_sha256": "dec91dbcb9ac752f799eb13a060c85edc4df3e9a8f48d4d0dfb50d3cf963e78f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:806255200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\"); 2 further identifiers masked by the dataset compiler"
+}
