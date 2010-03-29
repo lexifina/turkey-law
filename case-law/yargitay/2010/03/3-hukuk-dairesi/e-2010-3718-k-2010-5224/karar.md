@@ -1,0 +1,12 @@
+3. Hukuk Dairesi 2010/3718 E. , 2010/5224 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde kira parasının 1.4.2009 gününden başlayarak aylık 1.250Tl olarak tesbiti istenilmiştir. Mahkemece davanın görev yönünden reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Dava dilekçesinde; davacının davalıya ait taşınmazda 1.4.2006 başlangıç tarihli ve 1 yıl süreli sözleşmeyle kiracı olarak bulunduğu, sözleşmedeki artış koşulu nedeniyle yenilenen üçüncü dönem aylık kira bedelinin 1.750 TL'ye ulaştığı, bu bedelin rayiç kira bedellerinin üzerinde olduğu ... sürülerek, 1.4.2009 tarihinde başlayan dönemin aylık kira parasının 1.250 TL olarak tespitine karar verilmesi istenilmiştir.
+Mahkemece; sözleşmenin 7. maddesinin "Kiracı, kira bedelini ekonomik koşullar ve emsal kira bedellerini esas alarak artıracağını beyan ve taahhüt eder." şeklinde düzenlendiği, açılan dava ile de kira parasının artırılmasına ilişkin bu şartın değiştirilmesinin amaçlandığı, davanın bu niteliğine göre bir kira tespit davası olmayıp, artırım şartının iptaliyle yeni ekonomik koşullara uyarlanması davası olduğu gerekçesiyle görevsizlik kararı verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Yanlar arasındaki kira sözleşmesi 1.4.2006 başlangıç tarihli olup, 1 yıl sürelidir. Hükmün gerekçesinde de belirtildiği üzere davacı kiracı kira bedelini ekonomik koşullar ve emsallere göre artırmaya kabul ve taahhüt etmiştir. Ancak, yerleşik Yargıtay kararları uyarınca kira sözleşmesinde kararlaştırılan kira artış şartı yenilenen ilk dönem taraflar için bağlayıcıdır. Davada ise sözleşmesinin süresi sona erdiği gibi yenilenen ilk dönemin kira bedelinin tespiti de istenilmemektedir. Yine, Yargıtay kararlarında kabul edildiği üzere kira bedelinin tespiti davası kiracı tarafından da açılabilir. Davada ki istemde uyarlama olmayıp, yeni dönem kira bedelinin indirilerek tespiti isteminden ibarettir.
+Yukarıda açıklanan nedenler uyarınca, mahkemece yanılgılı değerlendirme ile yazılı şekilde hüküm tesisi doğru olmayıp, bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 29.03.2010 tarihinde oybirliğiyle karar verildi.
