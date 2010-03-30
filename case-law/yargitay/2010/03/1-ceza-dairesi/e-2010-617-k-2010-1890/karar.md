@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/617 E. , 2010/1890 K.
+
+"İçtihat Metni"İzinsiz silah taşımak suçundan ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak uyarlama talebinin reddine dair (...) Ağır Ceza Mahkemesinden verilen 28.05.2009 gün ve 44/154 sayılı kararın Yargıtay’ca incelenmesi hükümlü vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 6136 sayılı Kanunun 13/1 ve 765 Sayılı Türk Ceza Kanununun 59. Maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesinin 27.12.1985 tarihli kararıyla ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7/2 maddesinin ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 9. maddesi gereğince yeniden ele alınıp, lehe olan yasanın belirlenmesi sonucu bozmadan sonra kurulan hükümde isabetsizlik görülmemiş olduğundan, hükümlü müdafiinin hükmün açıklanmasının geri bırakılması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünceye uygun olarak (ONANMASINA) 30.03.2010 gününde oybirliği ile karar verildi.
