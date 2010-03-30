@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/251 E. , 2010/1896 K.
+
+"İçtihat Metni"Adam öldürmek suçundan sanık olarak (...) İkinci Ağır Ceza Mahkemesince yapılan yargılanması sonunda, beraatine karar verilen ... 'nın tutuklu kaldığı günler için 466 sayılı Yasa uyarınca vaki tazminat isteği üzerine (...) Birinci Ağır Ceza Mahkemesince yapılan incelemede; dosyada miktarı yazılı maddi-manevi tazminat ile vekalet ücretinin davalı hazineden alınarak adı geçen davacıya ödenmesine dair ittihaz olunan 15.10.2009 gün ve 261/325 sayılı kararın Yargıtayca incelenmesi davalı hazine vekili tarafından istenilmiş olduğundan dava dosyası Cumhuriyet Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaatine, takdirine ve dosya münderecaatına göre davacının tutuk kaldığı günler için lehine yazılı miktarda maddi ve manevi tazminata hükmolunmasında yasaya aykırı bir husus bulunmadığından, davalı hazine vekilinin davanın reddine karar verilmesi ve reddolunan miktar üzerinden davalı lehine vekalet ücretine hükmolunması gerektiğine, tazminat miktarına, kararın usul ve yasaya aykırı olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle bozma üzerine verilen hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 30.03.2010 gününde oybirliği ile karar verildi.
