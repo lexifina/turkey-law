@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2009/7303 E. , 2010/3630 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Mirasçıları ... ve ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 30/12/2004 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 05/10/2007 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle kararda davacılar murisinin araç kullandığı belirtilmiş ise de, bu konuda kesin bir sonuca varılmasının dosyadaki delillerle, mümkün olmadığı aracın davacılar murisince mi yoksa davalılar murisince mi kullanıldığının anlaşılamamasına göre tüm temyiz itirazlarının reddiyle hükmün usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davacılara yükletilmesine ve peşin alınan harcın bundan mahsubuna 30/03/2010 gününde oybirliğiyle karar verildi.
