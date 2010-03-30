@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/4380 E. , 2010/1782 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+İddia ve savunmaya, mahkemece toplanıp değerlendirilen deliller ile duruşma tutanaklarına yansıyan bilgi ve belgelere göre saptanan dava niteliği ve dosya içeriğine; davacının dava konusu muhdesatların bulunduğu taşınmazın paydaşı olmadığı gibi taşınmazla ilgili olarak alınmış kamulaştırma kararı yada ortaklığın giderilmesi konusunda açılmış bir dava bulunmamasına, davacının borçlu davalıdan olan alacağını temin amacıyla eldeki davayı açmış olmasına rağmen icra tetkik merciinden dava açma konusunda yetki almamış bulunmasına, bu durumda soyut olarak muhdesatın aidiyetinin tespiti davasında hukuki yararının bulunmamasına göre davacı tarafın yerinde görülmeyen tüm temyiz itirazlarının reddi ile kararın ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 1,60 TL harcın davacı taraftan alınmasına, 30.03.2010 gününde oybirliği ile karar verildi.
