@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/929 E. , 2010/1902 K.
+
+"İçtihat Metni"...'yı taammüden ve töre saikiyle öldürmekten, kardeşi ...'i de öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ALANYA) Birinci Ağır Ceza Mahkemesinden verilen 09/06/2009 gün ve 85/154 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 17/04/2007 gün ve 2007/1-32-97 sayılı kararı uyarınca verilen cezaların infaz aşamasında 765 sayılı TCK.nun 68 ila 77 maddelerindeki ilkelere göre toplanmasına karar verilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin eksik incelemeye, haksız tahrik hükmü ile lehe olan diğer yasa hükümlerinin uygulanmadığına, kanıtların değerlendirilmesinde hata yapıldığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), hükmolunan ceza miktarına ve tutuklulukta geçirilen süreye göre sanığın tahliye isteminin reddine, 30/03/2010 gününde oybirliği ile karar verildi.
