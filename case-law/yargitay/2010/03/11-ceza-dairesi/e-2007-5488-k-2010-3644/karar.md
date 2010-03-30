@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2007/5488 E. , 2010/3644 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik- Dolandırıcılık
+HÜKÜM : Beraatlerine
+
+Mersin Kahveciler Esnaf Odası Başkanı, başkan yardımcısı ve genel sekreter olan sanıkların eylemleri, suç tarihinde yürürlükte olan 507 sayılı Esnaf ve Küçük Sanatkarlar Kanunu'nun 112 ( 21.6.2005 tarihinde yürürlüğe giren 5362 sayılı Esnaf ve Sanatkarlarla Meslek Kuruluşları Kanununun 59.)maddesi uyarınca odaya ait her çeşit evrak ve defterler üzerinde işlenen suçlar nedeniyle kamu görevlisi (memur) gibi sorumlu bulundukları da gözetilerek suç tarihlerinin, sanıklar tarafından düzenlenen belgelerin Bağ-Kur'a kayıt edildiği 23.03.2000 ile 20.06.2000 olarak mahallinde karar başlığında düzeltilmesi mümkün görülmüştür.
+1- Sanıklar hakkındaki resmi belgede sahtecilik suçunun yasal unsurlarının oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Katılan vekilinin “dolandırıcılık” suçundan kurulan beraat hükmüne yönelik temyizine gelince:
+1-5237 Sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Yasanın 9. maddeleri hükümleri karşısında; sanıklara yüklenen “dolandırıcılık” suçunun kanundaki cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4. maddesinde öngörülen 5 yıllık asli dava zamanaşımının, suç tarihleri olan 23.03.2000 ile 20.06.2000 den iddianame tarihine (4.7.2006) kadar gerçekleştiği gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak; bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki dolandırıcılık suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4. maddesi uyarınca ORTADAN KALDIRILMASINA, 30.03.2010 gününde oybirliğiyle karar verildi.
