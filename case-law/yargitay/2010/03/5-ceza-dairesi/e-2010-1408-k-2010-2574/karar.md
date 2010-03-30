@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/1408 E. , 2010/2574 K.
+
+"İçtihat Metni"
+Rüşvet almak suçundan sanık ...’ın yapılan yargılanması sonunda; eylemenin görevi kötüye kullanma suçunu oluşturduğunun kabulü ile kamu davasının zamanaşımı nedeniyle düşmesine dair, ... 1. Ağır Ceza Mahkemesinden verilen 30.10.2006 gün ve 2005/29 Esas, 2006/386 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi müştekiler ...ve ... vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü;
+Dairemizin 28.07.2009 gün, 2008/8346 Esas ve 2009/10067 Karar sayılı ilamıyla gerekçeli kararın müşteki ... vekiline tebliğinin gerektiği yönündeki kararı üzerine, yerel mahkemece usulüne uygun şekilde tebligatın yapıldığı ve müşteki vekilince de süresi içinde temyiz dilekçesi verildiği anlaşılmakla müşteki ... vekilinin temyiz istemi konusunda görüş bildirilip ek tebliğname düzenlenmek üzere dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2009 tarihinde oybirliğiyle karar verildi.
