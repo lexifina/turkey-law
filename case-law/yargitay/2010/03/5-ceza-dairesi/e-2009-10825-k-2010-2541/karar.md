@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2009/10825 E. , 2010/2541 K.
+
+"İçtihat Metni"
+Cinsel amaçla kişiyi hürriyetinden yoksun kılma suçundan sanık ...’in yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, ... Asliye Ceza Mahkemesinden verilen 29.11.2006 gün ve 2006/50 Esas, 2006/91 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece sanığın adli sicil kaydı da gözetilerek hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 30.03.2010 tarihinde oybirliğiyle karar verildi.
