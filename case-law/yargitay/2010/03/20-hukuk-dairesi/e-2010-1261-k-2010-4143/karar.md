@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/1261 E. , 2010/4143 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi, tapuda davalı Hazine ve ... ... Kutlu adına kayıtlı olan...İlçesi ... Mahallesi 83 ada 26 sayılı parselin yörede 36 Numaralı Orman Kadastro Komisyonu tarafından yapılan ve 28.10.1987 ila 28.04.1988 tarihinde ilan edilen orman kadastrosunda orman olarak sınırlandırıldığını, yolsuz tescil niteliğindeki davalı gerçek kişi adına olan tapu kaydının iptali ve orman niteliği ile Hazine adına tescilini istemiştir. Mahkemece, harita mühendisi bilirkişi tarafından düzenlenen 04.06.2009 tarihli rapor ve krokide A-1 ve A-2 ile gösterilen 494,83 m2 ve 167,22 m2 yüzölçmündeki taşınmaz bölümlerinin orman kadastrosu sınırları içindeki Devlet Ormanı, olduğunun belirlendiği gerekçesiyle davanın KABULÜNE, çekişmeli parselin bu bölümlerinin tapu kaydının iptaline ve orman niteliğiyle Hazine adına tapuya kayıt ve tesciline, kalan (B) harfiyle gösterilen 21862.95 m2 bölümünün davalılar üzerinde bırakılmasına karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosu sınırları içinde kalan tapu kaydının iptal ve tesciline ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın temyize konu (A1 ve A2) bölümlerinin orman sınırları içinde kalan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 30/03/2010 gününde oybirliği ile karar verildi.
