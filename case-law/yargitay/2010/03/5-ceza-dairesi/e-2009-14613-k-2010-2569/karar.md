@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/14613 E. , 2010/2569 K.
+
+"İçtihat Metni"
+Nitelikli dolandırıcılık suçundan sanıklar ....ve ...’in yargılanmaları sırasında; ... 31. Asliye Ceza Mahkemesi ile ... 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve 5271 sayılı CMK.nun 5560 sayılı Kanunla değişik 6. maddesinde düzenlenen “duruşmada suçun hukuki niteliğinin değiştiğinden bahisle görevsizlik kararı verilerek dosya alt dereceli mahkemeye gönderilemez” ilkesine göre, yerinde görülmeyen ... 12. Ağır Ceza Mahkemesinin 17.02.2009 gün ve 2008/31 E. 2009/26 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2010 tarihinde oybirliğiyle karar verildi.
