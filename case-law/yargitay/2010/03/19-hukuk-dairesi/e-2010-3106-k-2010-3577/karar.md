@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2010/3106 E. , 2010/3577 K.
+
+"İçtihat Metni"Davacı ... vek.Av.... ile davalı ... vek.Av.... arasında görülen dava hakkında ... Sulh Hukuk Mahkemesinden verilen 28.04.2008 gün ve 1132/878 sayılı hükmün onanmasına ilişkin Dairemizin 07/10/2009 gün ve 11723/8973 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+HUMK.nun 440/III-2.maddesi uyarınca Sulh Hukuk Mahkemelerinden verilen kararların aynı kanunun 8.nci maddesinde belirtilen istisnaları dışında kalanlarının onanmasına veya bozulmasına ilişkin Yargıtay kararlarına karşı karar düzeltme yoluna başvurulamayacağından karar düzeltme isteminin reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 30.03 .2010 gününde oybirliğiyle karar verildi.
