@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2010/4222 E. , 2010/4101 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasından dolayı Yerel Mahkemece verilen yukarıda gün ve sayısı ... hükmün; Dairemizin 27.05.2009 gün ve 2009/6568 - 8713 sayılı ilamıyla bozulmasına karar verilmiş, süresi içinde ... tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Yargıtayca inceleme yapılabilmesi için;
+1) Asliye Hukuk Mahkemesinin 2000/3 - 15 sayılı dava dosyasının,
+2) Dava konusu 104 ada 27 sayılı parselin kuzeyindeki yoldan sonra yer alan 280, 281, 288, 340, 342 sayılı parsellere ilişkin kadastro tesbit tutanak örnekleri ile kesinleşenlere ait tapu kayıtlarının, davalı olanların dava dosyalarının,
+bu dosya içine konulması; ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın Yerel Mahkemeye Gönderilmesine 30/03/2010 gününde oybirliği ile karar verildi.
