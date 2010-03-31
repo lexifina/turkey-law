@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2007/6272 E. , 2010/3683 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 62, 53, 51/7. maddeleri gereğince 1 yıl 8 ay hapis cezası, hak yoksunluğu..
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin soruşturmanın eksik yapıldığına, delil bulunmadığına ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanığın, Mümin Yılmaz adına kayıtlı aracın vergi borcu bulunmasına rağmen bulunmadığına dair Bursa ili Defterdarlığı, Mudanya Vergi Dairesi’nden alınmış gibi sahte olarak düzenlediği 25.06.2004 tarihli “motorlu taşıtların satış veya devrine ait ilişik kesme belgesi”ni aracı satın alan müştekiye verdiği iddia ve kabul olunmasına göre; belgenin niteliği itibarıyla yetkili olmadığı halde "sahte şahadetname düzenleyip kullanmak" şeklinde gerçekleşen eylemin, suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 355. maddesi aracılığıyla 356. (5237 sayılı TCK.nun 204/1.) maddesinde öngörülen şahadetnamede sahtecilik suçunu oluşturduğu gözetilmeden, suç nitelendirilmesinde yanılgıya düşülerek anılan Kanunun 342/1.maddesi ile 5237 sayılı Kanun’un 204/1. maddesi karşılaştırılmak suretiyle ve 765 Sayılı Kanunda yer almayıp, 5237 Sayılı TCK.nun 53. maddesinde düzenlenen ve hapis cezasına mahkumiyetin kanuni sonucu uygulanan güvenlik tedbirlerinin bulunması itibariyle 5237 Sayılı Yasanın aleyhe olduğu dikkate alınmadan yazılı şekilde 5237 Sayılı Yasaya göre hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün 5320 Sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 31.03.2010 gününde oybirliğiyle karar verildi.
