@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2009/20205 E. , 2010/5499 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 677 Sayılı Kanuna Aykırılık
+HÜKÜM : Sanığın hükümlülüğüne
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın hükümlülüğüne ilişkin 04.11.2003 gün ve 2003/59-623 sayılı kararın temyizi üzerine, 07.05.2004 gün ve 2003/59-623 sayılı kararla süreden sonra temyiz isteğinin reddine karar verilerek temyiz incelemesi yapılmak üzere dosya Yargıtay Cumhuriyet Başsavcılığına gönderildikten sonra, 5320 sayılı yasanın 8/2.madde fıkrasındaki "bu kanunun yürürlük tarihinden önce ilk derece mahkemelerince karar verilmiş olup, temyiz edilmekle Yargıtay Cumhuriyet Başsavcılığına gönderilmiş bulunan dava dosyalarından, lehe kanun hükümlerinin uygulanması yönünde mahkemesince değerlendirme yapılması gerektiği açıkça anlaşılanlar, Yargıtay Cumhuriyet Başsavcılığınca doğrudan ilgili mahkemesine iade edilebilir" hükmü karşısında, temyiz isteğinin reddine dair kararda lehe kanun hükümlerinin uygulanması yönünde mahkemesince değerlendirme yapılmasının olanaklı bulunmaması nedeniyle, Yargıtay Cumhuriyet Başsavcılığınca 30.05.2005 günlü yazı ile dosyanın mahkemesine iadesi ve iade üzerine yeniden kurulan hüküm hukuki değerden yoksun olup, ilk hükmün zabıta marifetiyle 25.03.2004 günü tebliğ edildiği ve 29.03.2004 günlü temyizin süresinde olduğu gözetilerek, sanığın temyiz isteğinin reddine ilişkin 07.05.2004 günlü karar kaldırılıp, 04.11.2003 günlü hükme yönelik olarak yapılan incelemede;
+Zapt edilip emanete alınan eşya yönüyle mahallinde her zaman bir karar alınması mümkün görülmüştür.
+Zamanaşımını kesen son işlem olan mahkumiyet hükmünün kurulduğu 04.11.2003 günü itibariyle temyiz inceleme gününde, suç tarihinde yürürlükte bulunan ve lehe hükümler içeren 765 sayılı TCK. nun 102/4 maddesinde öngörülen zamanaşımını tahakkuk ettiğinden hükmün istem gibi BOZULMASINA, anılan madde uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 31.03.2010 gününde oybirliğiyle karar verildi.
