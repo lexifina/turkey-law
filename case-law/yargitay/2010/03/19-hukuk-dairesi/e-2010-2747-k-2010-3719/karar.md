@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2010/2747 E. , 2010/3719 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki ihtiyati hacze itirazın incelenmesi sonunda kararda yazılı nedenlerden dolayı itirazın kabulüne yönelik olarak verilen kararın süresi içinde ihtiyati haciz isteyen vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+İhtiyati haciz isteyen vekili, kullandırılan kredinin ödenmemesi nedeniyle hesabın kat edildiğini ve alacağın muaccel hale geldiğini belirterek asıl borçlu ... Tıbbi Ürünler Ltd.Şti. ile kefiller hakkında ihtiyati haciz isteminde bulunmuş, talep uygun görülerek mahkemece ihtiyati haciz kararı verilmiştir.
+İhtiyati hacze itiraz eden vekili, yapılan takibe vaki itiraz üzerine takibin durduğunu, alacaklının 7 günlük yasal sürede itirazın iptalini veya itirazın kaldırılmasını talep etmediğini, bu nedenle ihtiyati haczin hükümsüz olduğunu belirterek ihtiyati haczin kaldırılmasını talep etmiştir.
+Mahkemece, borçlunun yapmış olduğu itiraz üzerine takibin durdurulmasına karar verilerek bu kararın alacaklıya tebliğ edildiği tarihten itibaren 7 gün içerisinde itirazın kaldırılması veya itirazın iptalinin alacaklı tarafından talep edilmemesi nedeniyle ihtiyati haczin hükümsüz kaldığı belirtilerek ihtiyati haczin kaldırılmasına karar verilmiş, hüküm ihtiyati haciz isteyen vekili tarafından temyiz edilmiştir.
+İcra ve İflâs Kanunu'nun (İİK) 265’nci maddesinde ihtiyati haciz kararına itiraz sebepleri açıkça belirtilmiştir. Anılan maddede borçlunun, kendisi dinlenmeden verilen ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata itiraz edebileceği düzenlenmiş olup, bu itiraz sebepleri sınırlıdır. İİK’nın 264’üncü maddesinde öngörülen ihtiyati haczi tamamlayan merasime uyulmadığının tespiti durumunda, icra müdürlüğünce ya da şikayet üzerine icra hukuk mahkemesi tarafından ihtiyati haczin hükümsüzlüğüne karar verilmesi mümkün bulunduğundan, İİK’nın 265’inci maddesi kapsamında kalmayan bu durumun, ihtiyati haciz kararını veren mahkeme tarafından incelenmesi suretiyle ihtiyati haczin kaldırılmasına hükmedilmesi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenle ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek hâlinde iadesine, 31.3.2010 günü oybirliği ile karar verildi.
