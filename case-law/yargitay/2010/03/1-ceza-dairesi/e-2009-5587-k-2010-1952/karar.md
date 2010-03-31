@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/5587 E. , 2010/1952 K.
+
+"İçtihat Metni"Yağma suçunu kolaylaştırmak maksadıyla ...'u öldürmekten, ...'ı da öldürmeye teşebbüsten, yağmadan ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 15.09.2008 gün ve 225/211 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede sübuta, eksik incelemeye, suçun mağdur tarafından işlendiğine ve sanığın beraat etmesi gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 31.03.2010 gününde oybirliği ile karar verildi.
+31.03.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukatlar ... ile ...’nin yokluklarında 01.04.2010 gününde usulen ve açık olarak anlatıldı.
