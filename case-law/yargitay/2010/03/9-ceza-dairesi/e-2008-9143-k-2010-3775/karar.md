@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2008/9143 E. , 2010/3775 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım
+Hüküm : 2911 sayılı Kanunun 33/c, 5237 sayılı Kanunun 62/1, 53/1, 63. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+1- Ceza Genel Kurulunun Dairemizce de benimsenen 04.03.2008 gün ve 2007/9- 282 esas, 2008/44 sayılı kararında da belirtildiği üzere, 01 Haziran 2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nın 314. maddesinin 3. fıkrasında; "Suç işlemek amacıyla örgüt kurma suçuna ilişkin diğer hükümler, bu suç açısından aynen uygulanır." hükmüne yer verilmiş olup örgüt kurma suçuna ilişin 220. maddenin 6. Fıkrasında ise "Örgüte üye olmamakla birlikte örgüt adına suç işleyen kişi ayrıca örgüte üye olmak suçundan dolayı cezalandırılır" hükmü de nazara alındığında; tüm dosya kapsamına göre, sanığın örgütün stratejisi doğrultusunda yayın yapan örgüte ait yayın organları tarafından yapılan eylem çağrısı üzerine organize edilen 30.03.2006 tarihindeki korsan gösteriye katılma, yol üzerinde lastik yakarak örgüt ve elebaşısı lehine slogan atma, yüzlerini kapatarak güvenlik güçlerine taş atan grup içinde yer alma şeklinde gelişen olayda; sanığın eylemlerinin 5237 sayılı TCK'nın 314/3 ve 220/6. maddesi yollaması ile 314/2 ve 3713 sayılı Kanunun 7/2. maddesinde yazılı suçları oluşturacağı gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+2- Kabule göre de; 5271 sayılı CMK'nın 250. maddesinde sayılan suçlara bakmak üzere kurulan mahkemenin, anılan Kanunun 252/1-g maddesindeki istisna hükmü da nazara alındığında; 2911 sayılı Kanuna aykırılıktan açılan davaya bakmasına yasal olanak bulunmadığı gibi silahlı terör örgütüne yardım suçunun 2911 sayılı Kanuna aykırılık suçuna dönüşemeyeceğinin de gözetilmemesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden sonuç ceza yönünden kazanılmış hak saklı kalmak üzere, hükmün bu sebeplerden dolayı BOZULMASINA, 31.03.2010 tarihinde oybirliğiyle karar verildi.
