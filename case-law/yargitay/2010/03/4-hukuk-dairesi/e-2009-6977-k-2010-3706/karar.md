@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2009/6977 E. , 2010/3706 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve ... aleyhine 11/11/2002 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan mahkemece yargılama sonunda; maddi tazminatın feragat nedeniyle reddine, manevi tazminatın kısmen kabulüne, davalı ... hakkındaki ispatlanamayan davanın reddine dair verilen 14/11/2008 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalı ... vekili taraflarından istenilmekle, davalı vekilinin süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+1-Davacının temyiz yönünden; karar, taraflarca temyiz edilmiştir. Bunlardan davacı ..., HUMK'nun 432/1. maddesinde yazılı onbeş günlük ve 427/4 ve 433/2. maddelerinde belirlenen on günlük süreleri geçirdikten sonra temyiz ettiğine göre temyiz dilekçesi reddedilmelidir.
+2-Davalılardan ...'in temyizine gelince; Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle ONANMASINA; davacıların temyiz dilekçesinin ilk bentteki nedenlerle reddine ve aşağıda yazılı onama harcının temyiz eden davalı ...'e yükletilmesine ve temyiz eden davacıdan peşin alınan harcın istek halinde geri verilmesine 31/03/2010 gününde oybirliğiyle karar verildi.
