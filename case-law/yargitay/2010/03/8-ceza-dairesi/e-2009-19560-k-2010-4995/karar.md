@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2009/19560 E. , 2010/4995 K.
+
+"İçtihat Metni" Kasten yangın çıkartmak suretiyle adam öldürme suçundan sanık ...'nın yapılan yargılaması sonunda; hükümlülüğüne ve 5237 sayılı TCK.nun 53/1. maddesinin a, b, c, d ve e bentlerinde öngörülen hakları hapis cezasının infazı tamamlanıncaya kadar kullanmaktan yoksun bırakılmasına, koşullu salıverilmesi halinde 5237 sayılı TCK.nun 53/3. maddesi gereğince aynı yasanın 53/1-c maddesinde belirtilen yasal hakları kullanımındaki yoksunluğun sona ermesine dair (BARTIN) Ağır Ceza Mahkemesinden verilen 31.7.2007 gün ve 2007/91 esas, 2007/123 karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili tarafından istenilmiş olup, CMK.nun 318. maddesi gereğince sanık yönünden re'sen duruşmalı incelemeye alınarak dava evrakı C.Başsavcılığının 8.8.2008 günlü onama istekli tebliğnamesiyle dairemize gönderilmiş ve duruşma günü tayin edilerek sanık ve müdafiine tebligat çıkarılmıştır. Yapılan tebligata rağmen duruşmada müdafii ile temsil edilmeyen sanık hakkındaki incelemenin duruşmasız olarak yapılmasına karar verilip incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Bozmaya uyularak; yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya münderecatına göre müdahiller vekili ile sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle resen de temyize tabi olan hükmün, istem gibi (ONANMASINA), 31.3.2010 gününde oybirliğiyle karar verildi.
