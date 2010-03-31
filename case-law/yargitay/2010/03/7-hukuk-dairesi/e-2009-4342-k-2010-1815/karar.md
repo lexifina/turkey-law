@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/4342 E. , 2010/1815 K.
+
+"İçtihat Metni"
+Hükmü temyiz eden katılan davacı ...’nın miras bırakanı ... davaya ... mezrası 335,342,329,331,332,357,356 ve 374 parsel sayılı taşınmazlar için katılmıştır. Davacının temyiz talebine konu Çayırlı Kadastro Mahkemesinin 6.12.2006 tarih 1998/4 2006/9 E.K sayılı ilamında sadece 367,368,369,370,371 ve 372 parsel sayılı taşınmazlarla ilgili hüküm kurulmuş diğer taşınmazlara yönelik dava daha önce tefrik edilmiş ve başka bir esasa kaydedilmiştir. Hakkında hüküm kurulan taşınmazlarla ilgili davacı ve babası ... tarafından açılmış bir dava bulunmadığı gibi açılan davaya da katılmamışlardır. Bu nedenle katılan davacı ... mirasçısı ...’nın hükmü temyiz etmede hukuki yararı bulunmadığından temyiz inceleme isteğinin REDDİNE, 31.3.2010 gününde oybirliği ile karar verildi.
