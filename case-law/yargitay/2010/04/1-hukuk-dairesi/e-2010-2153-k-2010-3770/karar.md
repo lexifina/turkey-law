@@ -1,0 +1,25 @@
+1. Hukuk Dairesi 2010/2153 E. , 2010/3770 K.
+
+"İçtihat Metni"
+MAHKEMESİ : EZİNE ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 02/04/2008
+NUMARASI : 2005/71-2008/45
+
+Taraflar arasında görülen davada;
+Davacılar, miras bırakanları A. K.'ın maliki olduğu 21 parsel sayılı taşınmazın davalı oğlu O.a ölünceye kadar bakım koşuluyla 17 parsel sayılı taşınmazını da oğlunun baldızı olan diğer davalıya satış suretiyle muvazaalı temlik ettiğini ileri sürerek miras payları oranında tapu iptali ve tescil isteğinde bulunmuşlardır.
+Davalılar, iddiaların yersiz olduğunu bildirip davanın reddini savunmuşlardır.
+Mahkemece, muvazaa iddialarının kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi .raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Dosya içeriği ve toplanan delillerden, davacılar ve davalı Osman'ın miras bırakanı A.K.ın 21 parsel sayılı taşınmazını 05.3.2002 tarihli akit ile davalı oğlu O.a ölünceye kadar bakım aktiyle temlik ettiği, 17 parsel sayılı taşınmazını da 12.2.2004 tarihli akit ile oğlu O.baldızı olan diğer davalı G.'e satış suretiyle temlik ettiği görülmektedir.
+Davacılar, temliki işlemlerin mirasçılardan mal kaçırmak amacıyla muvazaalı yapıldığını ileri sürerek eldeki davayı açmışlardır.
+Mahkemece, 21 parsel sayılı taşınmaz yönünden, miras bırakanın bakıma ihtiyacı bulunduğu ve davalı O.ın sözleşmeden kaynaklanan bakım görevini yerine getirdiği, temliki işlemin mal kaçırma amaçlı ve muvazaalı olmadığı gerekçesiyle davanın reddine karar verilmiş olmasında bir isabetsizlik yoktur. Davacıların bu yöne değinen temyiz itirazı yerinde değildir. Reddine ;
+Davacıların 17 parsel sayılı taşınmaz ile ilgili temyiz itirazlarına gelince;
+Bilindiği üzere, uygulamada ve öğretide "muris muvazaası" olarak tanımlanan muvazaa, niteliği itibariyle nispi (mevsuf-vasıflı) muvazaa türüdür. Söz konusu Muvazaada miras bırakan gerçek-ten sözleşme yapmak ve tapulu taşınmazını devretmek istemektedir. Ancak mirasçısını miras hakkından yoksun bırakmak için esas amacını gizleyerek, gerçekte bağışlamak istediği tapulu taşınmazını, tapuda yaptığı resmi sözleşmede iradesini satış veya ölünceye kadar bakma sözleşmesi doğrultusunda açıklamak suretiyle devretmektedir.
+Bu durumda yerleşmiş Yargıtay İçtihatlarında ve l–4–1974 tarih 1/2 sayılı İnançları Birleştirme Kararında açıklandığı üzere görünürdeki sözleşme tarafların gerçek iradelerine uymadığından, gizli bağış sözleşmesi de Medeni Kanunun 706, Borçlar Kanunun 213 ve Tapu Kanunun 26. maddelerinde öngörülen şekil koşullarından yoksun bulunduğundan, saklı pay sahibi olsun veya olmasın miras hakkı çiğnenen tüm mirasçılar dava açarak resmi sözleşmenin muvazaa nedeni ile geçersizliğinin tespitini ve buna dayanılarak oluşturulan tapu kaydının iptalini isteyebilirler.
+Hemen belirtmek gerekir ki bu tür uyuşmazlıkların sağlıklı, adil ve doğru bir çözüme ulaştırılabilmesi, davalıya yapılan temlikin gerçek yönünün diğer bir söyleyişle miras bırakanın asıl irade ve amacının duraksamaya yer bırakmayacak biçimde ortaya çıkarılmasına bağlıdır. Bir iç sorun olan ve gizlenen gerçek irade ve amacın tespiti ve aydınlığa kavuşturulması genellikle zor olduğundan bu yöndeki delillerin eksiksiz toplanılması yanında birlikte ve doğru şekilde değerlendirilmesi de büyük önem taşınmaktadır. Bunun için de ülke ve yörenin gelenek ve görenekleri, toplumsal eğilimleri, olayların olağan akışı, miras bırakanın sözleşmeyi yapmakta haklı ve makul bir nedeninin bulunup bulunmadığı, davalı yanın alış gücünün olup olmadığı, satış bedeli ile sözleşme tarihindeki gerçek değer arasındaki fark, taraflar ile miras bırakan arasındaki beşeri ilişki gibi olgulardan yararlanılmasında zorunluluk vardır.
+Öte yandan, miras bırakan tarafından sağlığında hak dengesini gözeten, kabul edilebilir ölçüde ve tüm mirasçıları kapsar biçimde bir paylaştırma yapılmışsa, mal kaçırmak kastından söz edilmeyeceğinden olayda 1.4.1974 tarih 1/2 sayılı Yargıtay İnançları Birleştirme Kararının uygulanamayacağı da kuşkusuzdur.
+Somut olayda, miras bırakanın taşınmaz satmasını gerektiren bir nedeninin ve paraya ihtiyacının bulunmadığı, satış değeri ile gerçek değer arasında aşırı fark bulunduğu ve satış bedellerinin ödendiğinin de kanıtlanamadığı, ayrıca davalı G.durumu bilen veya bilebilecek konumda olduğu, dosya kapsamıyla sabit olup, bu olgular yukarıda değinilen ilkeler ile birlikte değerlendirildiğinde, miras bırakanın gerçek iradesinin mirasçılardan mal kaçırmak olduğu kabul edilmelidir.
+Hal böyle olunca, 17 parsel sayılı taşınmaz yönünden, davanın kabulüne karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı olduğu üzere karar verilmesi doğru değildir.
+Davacıların bu yöne değinen temyiz itirazları yerindedir. Kabulüyle, hükmün açıklanan nedenlerden ötürü HUMK. nun 428. maddesi uyarınca BOZULMASINA,alınan peşin harcın temyiz edene geri verilmesine, 1.4.2010 tarihinde oybirliğiyle karar verildi.
