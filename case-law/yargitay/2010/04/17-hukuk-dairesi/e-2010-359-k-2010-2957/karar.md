@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2010/359 E. , 2010/2957 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılardan Detay Yapı Ltd. Şti. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalılardan ...’in müvekkiline olan borcu nedeniyle hakkında yaptıkları icra takibi sırasında borcunu karşılayacak haczi kabil malının bulunmadığını ancak alacaklılardan mal kaçırmak amacıyla kendisine ait olan taşınmazı diğer davalı şirkete sattığını öne sürerek satış işlemlerine ilişkin tasarrufun iptalini talep etmiştir.
+Davalılardan Detay Yapı Ltd. Şti. vekili davanın reddini istemiş, diğer davalı cevap vermemiştir.
+Mahkemece davalı Şirketin borçlunun durumunu bilebilecek kişilerden olması ve ivazlar arasında fark bulunması nedeniyle davanın kabulüne ve davalılar arasındaki satış işleminin icra takip dosyasındaki alacak ve fer’ileri ile sınırlı olmak üzere iptaline karar verilmiş, hüküm davalılardan Detay Yapı Ltd. Şti. vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, tasarrufa konu taşınmazın tapudaki satış bedeli 63.000.00TL olarak gösterilmesine karşın tasarruf tarihindeki gerçek değerinin 366.660.00TL. olduğunun bilirkişi raporunda açıkça vurgulanmasına, İİK'nun 278/2. fıkrasında aktin yapıldığı sırada, kendi verdiği şeyin değerine göre borçlunun ivaz olarak pek aşağı bir fiyat kabul ettiği, akitlerin bağışlama hükmünde sayılacağının ve iptale tabi olduğunun öngörülmesine devamlılık arz eden yargısal uygulamalara göre taşınmazın tapudaki satış değeri ile gerçek değeri arasında bir misli ve daha fazla farkın fahiş olarak kabulü gerekmesine söz konusu maddenin uygulandığı hallerde 3.kişinin iyi niyetli yada borçlunun alacaklısından mal kaçır-
+mak kastıyla hareket ettiği konusunu bilip bilmemesi önem arzetmemesine, öte yandan 3.kişi olan Detay Yapı Ltd. Şti.nin taşınmazı gerçek değeri ile satın aldığını ve de tapuda gösterilen satış bedelinden ayrı ödemelerde bulunduğunu yasal delillerle kanıtlayamamış olmasına ve kararda yazılı diğer gerekçelere göre davalı ... Ltd. Şti. Vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.326,35 TL kalan onama harcının temyiz eden davalılardan Detay Yapı Ltd. Şti.'nden alınmasına 1.4.2010 gününde oybirliğiyle karar verildi.
