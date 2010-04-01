@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "21. Hukuk Dairesi",
+  "chamber_as_listed": "21. Hukuk Dairesi",
+  "esas_no": "2010/3799",
+  "karar_no": "2010/3565",
+  "decision_date": "2010-04-01",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=615429200",
+  "source_id": "615429200",
+  "source_sha256": "335134bbc4ad99d3cbf4df6d4382a4a647ed6e2569c5c9ca3a7b07627dea3ea9",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:615429200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
