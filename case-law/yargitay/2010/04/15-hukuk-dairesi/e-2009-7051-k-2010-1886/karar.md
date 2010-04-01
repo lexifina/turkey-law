@@ -1,0 +1,9 @@
+(Kapatılan)15. Hukuk Dairesi 2009/7051 E. , 2010/1886 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı BOTAŞ Boru Hatları ile Petrol Taşıma A.Ş. arasında çıkan anlaşmazlığın çözülmesi için seçilen ..., ... ve ...’dan oluşan Hakem kurulu tarafından verilen 05.09.2009 tarih ve 2009/1152 D.iş sayılı kararın temyizen tetkiki davacı vekili tarafından istenmiş ve dosya Ankara 3. Asliye Ticaret Mahkemesince 09.11.2009 tarihli yazı ile gönderilmiş olmakla temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve dosyadaki kağıtlar okunduktan sonra gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulu’nun 28.1.1994 günlü ve Esas: 1993/4, Karar:1994/1 Sayılı İçtihadı Birleştirme Kararında taraflar tahkim sözleşmesi veya şartında hakemlerin, uyuşmazlığı maddi hukuk kurallarına göre çözümlenmelerini öngördükleri takdirde, buna aykırı karar verilmesinin temyiz nedeni oluşturacağı kabul edilmiştir. Taraflar arasındaki hakem şartında, (sözleşmede) uyuşmazlığın Türk Maddi Hukuk kurallarına, kanunlara ve sözleşmelerine göre çözümlenmesi kabul edilmiştir. Bu nedenle temyiz konusu karar HUMK.nun 533. maddesinde sayılan nedenlerle ve yasa ve sözleşme hükümlerine aykırılıklar halinde de bozulabileceğinden dosya ve temyiz nedenlerinin bu doğrultuda incelenmesi gerekli görülmüştür;
+Dosyadaki bilgilere, toplanan delillere sözleşme ve yasa hükümlerine, hakemlerce yapılan yargılama sonucunda verilen kararda bir isabetsizlik bulunmamasına ve özellikle sözleşmede öngörülen boru hatlarının başlangıç ve bitiş noktalarının değişmiş bulunmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle usul, yasa ve sözleşmeye uygun bulunan hakem kararının ONANMASINA, fazla alınan temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 01.04.2010 gününde oybirliğiyle karar verildi.
