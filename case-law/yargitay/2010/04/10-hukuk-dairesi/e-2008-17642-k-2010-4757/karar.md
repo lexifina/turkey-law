@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2008/17642 E. , 2010/4757 K.
+
+"İçtihat Metni".....
+
+Davacı, iş kazası sonucu ölen sigortalının hak sahiplerine bağlanan gelirleri 506 sayılı Yasanın 26 ve 87.maddeleri uyarınca tazminine karar verilmesini istemiştir.
+Mahkemece, ilamında belirtilen şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan .....avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, hükmü temyiz eden davalıların sair temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağını oluşturan 506 sayılı Kanunun 26.maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26.maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, hak sahiplerine bağlanan ilk peşin değerli gelirlerin(... için 5.508,97 TL,.... 683,83 TL olmak üzere toplam =12.235,84 TL ); tazmin sorumlularının kusuruna isabet eden miktarıyla sınırlı şekilde hüküm kurulması gereği gözetilerek, davalıların toplam kusurunun %70 olması ve gelirin %50’sinin tahsilinin talep edilmesi karşısında, hak sahiplerine bağlanan ve yukarıda belirlenen ilk peşin sermaye değerli gelirlerin %50 istem karşılığı olan 6.117,92 TL yönünden
+......
+
+davanın kabulüne karar verilmesi gerekirken, HUMK 74.maddesi ihlal edilerek talep aşılmak suretiyle artışları da içeren toplam talebin %50 istem karşılığı olan 11.863,00 TL’nin tahsiline karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir. Kuşkusuz hükmü temyiz etmeyen davalılar ... ve ... yönünden, davacı Kurum lehine oluşan usulü kazanılmış hak durumunun gözetilmesi gerekir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır
+SONUÇ: 1-Hükmün 1 no’lu bendinin ilk satırında yer alan “11.863,00” rakamlarının silinerek, yerine, “6.117,92” rakamlarının yazılmasına; aynı bendin son satırının son sözcüğünden sonra gelmek üzere “Hükmü temyiz etmeyen davalılar ... ve ... yönünden, davacı Kurum lehine oluşan usulü kazanılmış hak durumunun gözetilmesine” cümlesinin eklenmesine,
+2-Hükmün harca ilişkin 3 no’lu bendinde yer alan “630,88” rakamlarının silinerek, yerine, “330,36” rakamlarının yazılmasına, aynı bendin son satırının son sözcüğünden sonra gelmek üzere “Hükmü temyiz etmeyen davalılar ... ve ... yönünden oluşan usulü kazanılmış hak durumunun gözetilmesine” cümlesinin eklenmesine,
+3-Hükmün 5 no’lu bendinde yer alan “1.401,96” rakamlarının silinerek, yerine, “734,15” rakamlarının yazılmasına, aynı bendin son satırının son sözcüğünden sonra gelmek üzere “Hükmü temyiz etmeyen davalılar ... ve ... yönünden, davacı Kurum lehine oluşan usulü kazanılmış hak durumunun gözetilmesine” cümlesinin eklenmesine, kararın bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılardan .....ınmasına, 01/04/2010 gününde oybirliğiyle karar verildi.
+
+......
