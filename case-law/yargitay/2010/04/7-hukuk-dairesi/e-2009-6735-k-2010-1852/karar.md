@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2009/6735 E. , 2010/1852 K.
+
+"İçtihat Metni"
+Hasımsız olarak görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava mirasçılık belgesi verilmesi istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş ise de, oluşturulan hüküm davanın niteliğine ve yasal düzenlemelere uygun düşmemiştir.
+Mirastan çıkarma ve yoksunluk sebeplerinin gerçekleşmesi yada mirasın reddi veya mirastan feragat edilmiş olması ilgili kişinin mirasçılık belgesinde mirasçı olarak gösterilmesine ve kendisine mirastan pay verilmesine engel bir neden değildir. Ne varki bu olguların hukuki sonuçlarının terekenin bölüştürülmesi sırasında gözetileceğinin hüküm yerinde gösterilmesi gerekir.
+Somut olaya gelince, dosya içeriğinde toplanan delillerden miras bırakan ....’ın ölümüyle geriye mirasçı olarak eşi ....ile çocukları.... ve ....’ı bıraktığı, adı geçenlerin Silivri Sulh Hukuk Mahkemesinin 03.06.1999 tarih 1999/96-1999/334 E.K sayılı ilamıyla mirası reddettikleri anlaşılmaktadır. Az yukarıda açıklanan hukuksal olgu dikkate alınarak mahkemece mirası reddeden miras bırakanın eş ve çocuklarının miras paylarını gösterecek şekilde mirasçılık belgesinin düzenlenmesi ayrıca hüküm yerinde bu mirasçıların mirası reddettiklerine işaret edilmesi gerekirken yazılı şekilde hüküm kurulması isabetsiz, davacının temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin ödenen 82,80 TL temyiz harcının istek halinde davacıya iadesine, 01.04.2010 gününde oybirliği ile karar verildi.
