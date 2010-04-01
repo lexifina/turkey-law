@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/3264 E. , 2010/2003 K.
+
+"İçtihat Metni"Annesi ... ile ...'ı silahla ayrı ayrı yaralamaktan sanık ...'un yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 29.03.2007 gün ve 34/110 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Sanığın tekerrüre esas sabıkası bulunduğu halde 765 sayılı TCK.nun tekerrüre ilişkin hükümlerinin uygulanmaması aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın silahla yaralama suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların niteliği tayin, mağdur ...'a yönelik yaralama suçunda tahrike ve tüm suçlarda takdire ilişkin cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin meşru savunmaya vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 01.04.2010 gününde oybirliği ile karar verildi.
