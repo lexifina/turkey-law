@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/6968 E. , 2010/1873 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 7.7.2009 gün ve 2009/2418-2983 E.K sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ..., , ..., ... ...., ... ...., ..., ..., ... ....ve ... tarafından istenilmekle, Raportör üyenin açıklamalı raporu okundu. Gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle,yerinde olmayan Hukuk Usulü Muhakemeleri Kanununun 440.maddesi hükmüne uymayan karar düzeltme isteğinin REDDİNE, aynı kanunun 442.maddesi hükmünce 172 TL. para cezasının davacılar ... ve arkadaşlarından alınmasına, harçlar kanunu uyarınca alınması gereken 35,50 TL harcın mahsubu ile fazla alınan 47,30 TL nin istem halinde davacılar ... ve arkadaşlarına iadesine, 2.4.2010 gününde oybirliği ile karar verildi.
