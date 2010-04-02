@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/9158 E. , 2010/2650 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 209 ada 115, 151, 273 ada 6, 10, 108 ada 18, 197 ada 12, 138 ada 25, 115 ada 23, 8, 10, 109 ada 39 ve 161 ada 2 parsel sayılı, 5512,64, 3991,46, 1544,56, 1796,44, 2436,39, 3407,10, 3003,14, 2346,74, 5273,05, 3111,19, 8845,81 ve 94,48 metrekare yüzölçümündeki taşınmazlar, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına tespit edilmiştir. Davacılar ... ve ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların kök muris ... .... mirasçıları adına tescili istemi ile dava açmışlardır. Mahkemece yapılan yargılama sonunda, davanın kabulüne, çekişmeli taşınmazların kadastro tespitlerinin iptali ile muris ... .... mirasçıları adına payları oranında tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 02.04.2010 gününde oybirliği ile karar verildi.
