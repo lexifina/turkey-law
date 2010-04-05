@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/499 E. , 2010/2011 K.
+
+"İçtihat Metni"...'yi kasten öldürmeye teşebbüsten sanık ..., ...'yi bıçakla yaralamaktan sanık ...'ın bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 15.06.2009 gün ve 464/202 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- Sanık ... hakkında kasten yaralama suçundan verilen para cezası, CMUK.nun 305. maddesi uyarınca miktarı itibariyle kesin nitelikte olup temyiz kabiliyeti bulunmadığından, sanık müdafiinin bu suça yönelen temyiz isteminin CMUK.nun 317. maddesi uyarınca reddine karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanık ...’in suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliğini tayin, tahrik ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 05.04.2010 gününde oybirliği ile karar verildi.
