@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2009/7827 E. , 2010/3919 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 25/05/2006 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 18/03/2009 günlü kararın Yargıtay’ca incelenmesi davalılar ... ve ... vekili Avukat ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle hüküm fıkrasının 8. Bendinde davalı yararına hükmedilen avukatlık ücretinin esasen reddedilen maddi tazminat için verdiği ancak maddi hata sonucu manevi tazminat üzerinden verildiğinin yazılmış olması sonuca etkili olmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 05/04/2010 gününde oybirliğiyle karar verildi.
