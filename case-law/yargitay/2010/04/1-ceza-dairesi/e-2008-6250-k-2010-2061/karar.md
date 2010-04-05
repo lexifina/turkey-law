@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/6250 E. , 2010/2061 K.
+
+"İçtihat Metni"...'yı kasten öldürmeye teşebbüsten sanık ...'nın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin ... (...) Ağır Ceza Mahkemesinden verilen 31/05/2007 gün ve 17/86 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Ceza miktarına göre sanık müdafiinin duruşmalı inceleme isteminin reddine karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmediğinden, sanık müdafiinin suçun unsurlarının oluşmadığına, suç niteliğine, zamanaşımı nedeniyle davanın ortadan kaldırılmasına karar verilmesi, yargılama giderleri ve vekalet ücretinin sanığa yükletilmemesi gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 05/04/2010 gününde oybirliğiyle karar verildi.
