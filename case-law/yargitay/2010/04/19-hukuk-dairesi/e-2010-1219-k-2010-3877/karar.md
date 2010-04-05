@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/1219 E. , 2010/3877 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki birleşen alacak-menfi tespit davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ... ile davalı ... vek.Av.... ve diğer davalı ... ile vek.Av....'in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan asiller ve avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+1-Davalı ..., bonolara ciro yolu ile hamil olup, bonoları ise bonoların bilerek borçlunun zararına hareket ederek iktisap ettiği kanıtlanamadığından davacının davalı ...'a yönelik temyiz itirazlarının tümüyle davalı ...'a yönelik aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Davacının diğer davalı ...’a yönelik temyiz itirazlarına gelince;
+Davacı bilirkişi raporuna itiraz etmiş ise de, mahkemece bu itirazlar üzerinde yeterince durulmadan hüküm kurulmuştur. Mahkemece davacının itirazları yönünden, delil tespiti ve servis raporları da değerlendirilerek yeni bir bilirkişi heyetine inceleme yaptırılıp, uygun sonuç dairesinde bir karar verilmesi gerekirken eksik inceleme neticesinde yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenle davacının davalı ...'a yönelik tüm, davalı ...'a yönelik diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, vekilleri Yargıtay duruşmasında hazır bulunan davalı ... yararına, takdir edilen 750.00.-TL. duruşma vekalet ücretinin davacıdan alınarak bu davalıya, davacı yararına, takdir edilen 750.00.-TL. duruşma vekalet ücretinin de davalı ...'dan alınarak davacıya verilmesine, peşin harcın istek halinde iadesine, 05.04.2010 gününde oybirliğiyle karar verildi.
