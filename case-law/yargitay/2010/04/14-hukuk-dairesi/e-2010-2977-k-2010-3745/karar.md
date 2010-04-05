@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2010/2977 E. , 2010/3745 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 20.08.2009 gününde verilen dilekçe ile tapu tahsis belgesine dayalı tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 30.12.2009 günlü hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, taşınmaz satış vaadi sözleşmesine dayalı tapu iptali ve tescil istemine ilişkindir.
+Davalı, dava konusu taşınmazın sit alanı kapsamında olduğunu, satış vaadi sözleşmesinin dayanıksız kaldığını, açılan davanın reddini savunmuştur.
+Mahkemece, bilirkişi raporu doğrultusunda istek kabul edilmiş, hüküm davalının temyizi üzerine Dairemizin 04.06.2009 tarihli ilamı ile ve ilamda yazılan gerekçelerle bozulmuş, mahkemece bozma ilamına uyulmuş, dava reddedilmiştir.
+Hükmü, davacı temyiz etmiştir.
+Davadaki istemin dayanağı, 13.02.1996 tarihli düzenleme şeklinde yapılan sözleşmedir. Sözleşme içeriğinden, ifraz sonucu 759 ada 7 parsel numarasını alan ve davalı adına tapuda kayıtlı 305 m2 yüzölçümündeki taşınmaz üzerine gecekondu yapıldığı için, belediye meclis kararıyla çekişmeli yeri bedelinin taksitle ödenmesi koşuluyla davacılara satışının yapılacağı anlaşılmaktadır.
+Gerçekten, Dairemiz bozma ilamında vurgulandığı üzere, kısaca İmar Affı Kanunu olarak bilinen 2981 sayılı kanunun “istisnalar” başlıklı 3.maddesi hükmüne göre, kanunun İstanbul ve Çanakkale boğazları ile 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu uyarınca belirlenmiş ve belirlenecek yerlerde uygulama olanağı yoktur.
+Dairemiz bozma ilamından sonra, İstanbul VI Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu Müdürlüğü dosyaya gönderdiği 3.10.2009 tarihli yanıtında dava konusu 759 ada 7 parselin “İstanbul Kuzey Kesimi Karadeniz Kuşağı Doğal Sit Alanında III. Derece Doğal Sit Alanında Bulunduğunu” belirtmiştir. 5563 sayılı Kanunla Değişik 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanununun 11.maddesinin 1.fıkrasının 2.cümlesine göre “Ancak Kültür ve Tabiat Varlıklarını Koruma Bölge Kurullarınca birinci grup olarak tescil ve ilan edilen kültür varlıklarının bulunduğu taşınmazlar ile birinci ve ikinci derece arkeolojik sit alanlarındaki taşınmazlar zilyetlik yolu ile iktisap edilemez” hükmü getirilmiş, böylelikle yeni düzenlemede “….birinci grup olarak tescil ve ilan edilen kültür varlıklarının bulunduğu taşınmazlar ile birinci ve ikinci derece arkeolojik sit alanlarını” kazanılamayacağı öngörüldüğünden doğal sit alanları ve üçüncü derece arkeolojik sit alanlarında bulunan taşınmazların koşulları oluştuğu takdirde kazanılmaları olanaklı hale gelmiştir.
+Yukarıda belirtildiği gibi taşınmazın “İstanbul Kuzey Kesimi Karadeniz Kuşağı Doğal Sit Alanında III. Derece Doğal Sit Alanında bulunduğu” saptandığından, olayda, 2981 sayılı Kanununun 3.maddesinde öngörülen istisna hükümleri uygulanamaz. O halde dayanılan satış vaadi sözleşmesine değer tanınarak istemin hüküm altına alınması gerekirken İstanbul VI Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu Müdürlüğünün 3.10.2009 tarihli yazısına yanlış anlam verilerek davanın reddi doğru olmadığından karar bozulmalıdır.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 05.04.2010 tarihinde oybirliğiyle karar verildi
