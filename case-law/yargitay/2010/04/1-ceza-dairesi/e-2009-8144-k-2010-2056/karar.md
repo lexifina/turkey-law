@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2009/8144 E. , 2010/2056 K.
+
+"İçtihat Metni"...'nu kasten öldürmeye teşebbüsten sanık ...'nun yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 28/05/2009 gün ve 59/105 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında mahkemece verilen 28/05/2009 tarih ve 59-105 sayılı hüküm yasal süresi içinde müdafii 28/05/2009 tarihinde temyiz etmiş ise de, sanık 15/02/2010 tarihli dilekçesi ile hükmün onanmasını istediğinden, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05/02/2008 tarih ve 1-9/15 sayılı kararı uyarınca, bu talep, temyiz isteminden vazgeçme olarak kabul edilmekle, sanık müdafiinin temyiz talebinin, feragat nedeniyle CMUK.nun 317.maddesi gereğince REDDİNE, hüküm re'sen de temyize tabi olmadığından dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05/04/2010 gününde oybirliği ile karar verildi.
