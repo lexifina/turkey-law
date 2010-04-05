@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2008/21754 E. , 2010/4820 K.
+
+"İçtihat Metni"......
+
+Davacı, davalılardan işverene ait işyerinde 01.01.1997-13.03.2001, 11.09.2002-30.04.2004, 01.10.2004-18.02.2005 tarihleri arasında hizmet akdiyle çalıştığının tespitine karar verilmesini istemiştir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle, davacının 30.11.1981 doğumlu olmasına, 506 sayılı Kanunun 60/G maddesinde “bu maddenin uygulanmasında; 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tâbi olanların sigortalılık süresi, 18 yaşını doldurdukları tarihte başlamış kabul edilir. Ancak bu tarihten önceki süreler için ödenen Malullük, Yaşlılık ve Ölüm Sigortaları primleri, prim ödeme gün sayılarının hesabına dahil edilir” hükmünün öngörülmesine, yasadaki “malullük, yaşlılık ve ölüm sigortalarına tâbi olanlar” sözcüklerinin sigortalılar yararına bir yorumla, tâbi olması gerekenleri de kapsadığının kabulü gerekmesine, aynı Yasanın Geçici 54. maddesi kapsamında 01.04.1981 tarihinden önce malullük, yaşlılık ve ölüm sigortalarına tescili bulunmayan davacının sigortalılık başlangıcının 18 yaşın ikmal edildiği 30.11.1999 tarihi olarak davalı Kurumunca hükmün infazı sırasında gözetilmesinin mümkün bulunmasına, bu tarihten önceki hizmet sürelerinin ise yalnızca prim ödeme gün sayısına dahil edilmesi gerekmesine göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazalı temyiz harcının temyiz eden davalılardan ..... alınmasına, 05.04.2010 gününde oybirliğiyle karar verildi.
+.....
