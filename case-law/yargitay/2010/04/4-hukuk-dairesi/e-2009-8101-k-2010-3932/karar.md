@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2009/8101 E. , 2010/3932 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 15/12/2006 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 04/11/2008 günlü kararın Yargıtay’ca incelenmesi davalılardan ..., ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalıların diğer temyiz itirazına gelince; dava, haksız eylem nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalılardan ... ile ... tarafından temyiz olunmuştur.
+Davacı, taşınmaz üzerindeki kömürlüğe ve su sayacına temyiz eden davalıların verdikleri zararın ödetilmesini istemiş, bu istemin kömürlüğe verilen zarara ilişkin bölümü kabul edilmiştir.
+Yerel mahkemece, istemin reddedilen bölümü üzerinden davalılardan ... ile ... yararına maktu avukatlık ücreti takdir edilmemiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasına "Davalılardan ... ve Ekrem Diribaş yararına takdir olunan 500,00 TL maktu avukatlık ücretinin davacıdan alınarak adı geçen davalılara verilmesine," biçimindeki tümcenin eklenilmesine; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 05/04/2010 gününde oybirliğiyle karar verildi.
