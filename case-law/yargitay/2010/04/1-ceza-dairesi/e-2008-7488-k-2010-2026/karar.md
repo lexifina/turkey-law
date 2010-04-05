@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2008/7488 E. , 2010/2026 K.
+
+"İçtihat Metni"Kız kardeşi ...'ü töre saikiyle öldürmekten sanık ...'ün yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 17/01/2008 gün ve 213/10 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Dosyada sanığın yaşının düzeltilmesini içeren 17/01/2008 tarih ve 213/10 sayılı gerekçeli kararın nüfus müdürlüğüne tebliğine ilişkin belge olmadığından, 5490 sayılı Nüfus Hizmetleri Kanunu'nun 37 maddesi gereğince yasa yollarına başvuru hakkının sağlanması açısından gerekçeli kararın nüfus müdürlüğü temsilcisine tebliği ile tebligatın yapıldığını gösteren belge ve verilirse temyiz dilekçesi ve bu halde ek tebliğname düzenlendikten sonra Dairemize iade edilmek üzere mahalli mahkemesine gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavclığı'na (TEVDİİNE), 05/04/2010 gününde oybirliği ile karar verildi.
