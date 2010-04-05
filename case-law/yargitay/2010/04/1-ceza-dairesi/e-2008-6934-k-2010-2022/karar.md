@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2008/6934 E. , 2010/2022 K.
+
+"İçtihat Metni"... ile ...'ü kasten öldürmeye teşebbüsten sanık ..., ...'u yaralamaktan sanık ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (KOZAN) Ağır Ceza Mahkemesinden verilen 05/02/2008 gün ve 200/68 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş, sanık ... müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1a-Ceza miktarına göre sanık ... müdafiinin duruşmalı inceleme isteminin reddine karar verilmiştir.
+b-Sanık ...’in yaşı küçük olduğu halde 24.08.2007 tarihli oturumun gizli yerine açık yapılması telafisi mümkün olmadığından bozma nedeni yapılmamıştır.
+2A) Sanık ...’nun kasten öldürmeye teşebbüs suçları yönünden;
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmediğinden, sanık müdafiinin usule, eksik incelemeye, meşru müdafaa şartlarının varlığına, suç niteliğine, gönüllü vazgeçme hükümlerinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında kurulan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA,
+B) Sanık ...’in mağdur ...’i yaralama suçu yönünden;
+Sanığın suçunun takibinin şikayete bağlı suçlardan bulunmaması nedeniyle yasal koşulların oluşmadığı gerekçesiyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmiş ise de, hüküm tarihinden sonra yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231. maddesi uyarınca sanığın hukuki durumunun yeniden değerlendirilmesinin gerekmesi,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, sanık hakkında kurulan hükmün tebliğnamedeki düşünce gibi BOZULMASINA, 05/04/2010 gününde oybirliğiyle karar verildi.
