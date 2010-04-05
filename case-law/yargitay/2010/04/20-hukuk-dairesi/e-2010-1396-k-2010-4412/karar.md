@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/1396 E. , 2010/4412 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 236 ada 19 parsel sayılı 2931,39 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı adına tespit edilmiştir. Davacı Hazine, taşınmazın Hazineye ait olan 20.02.2001 tarih 115 sıra da kayıtlı tapu kayıtları kapsamında kaldığı iddiası ile dava açmıştır. Mahkemece verilen kesin mehile rağmen keşif giderleri yatırılmadığından davanın reddine ile dava konusu parselin tespit gibi davalı adına tesciline karar verilmiş, hüküm davacı hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce yapılan ve 22.03.1999 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+Mahkeme tarafından davacı hazine vekiline keşif giderlerini yatırılması için verilen kesin önel H.Y.U.Y.m. 363 ve devamı maddelerinde gösterilen şekilde usulüne uygun olarak verilmemiş ise de Dairemizce daha önce temyiz incelemesi yapılan dava dosyalarından ... Köyünde 2/B maddesi uyarınca orman sınırları dışına çıkarılan yerlerin tescilinin istendiği, talep sonuçunda tahdit dosyasında mevcut orman sayılmayan alanlarında 2/B madde kapsamında değerlendirilerek zuhulen zabıt kaydının ... Köyü için 20.02.2001 tarih 115 sıra da kayıtlı tapu kaydı ile hazine adına 2/B maddesi belirtilmek sureti ile tescillerinin yapıldığı iş bu zabıt kayıtlarının 2/B maddesi ile ilgisinin bulunmadığı, taşınmazların orman sınırları dışında ziraat alanı olarak bırakılan kısımda kaldığı ve hazinenin dayandığı tapu kaydının yolsuz olarak oluştuğu anlaşıldığından Hazinenin temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 05.04.2010 günü oybirliği ile karar verildi.
