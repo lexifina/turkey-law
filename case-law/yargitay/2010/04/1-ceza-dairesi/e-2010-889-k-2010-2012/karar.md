@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/889 E. , 2010/2012 K.
+
+"İçtihat Metni"İzinsiz silah taşımaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Dördüncü Ağır Ceza Mahkemesinden verilen 25.06.2009 gün ve 111/227 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine kurulan hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin CMK.nun 231. maddesinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 05.04.2010 gününde oybirliği ile karar verildi.
