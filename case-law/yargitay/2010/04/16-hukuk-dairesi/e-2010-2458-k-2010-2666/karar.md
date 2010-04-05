@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2458 E. , 2010/2666 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli taşınmaza komşu olan 120 ada 25 ve 30 sayılı parsellerin kadastro tespit tutanaklarının kesinleşme durumlarını da gösteren kadastro tutanaklarının onaylı örneklerinin var ise, dayanakları olan belgelerin, tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, hükmen kesinleşmiş iseler mahkeme ilamlarının,
+2- Önceki geri çevirme kararımızın 2 nolu bendi ile çekişmeli taşınmazlara komşu olan 120 ada 23, 24, 26 ve 27 sayılı parsellere ait Gürpınar Kadastro Mahkemesi'nin 2007/484 Esas sayılı dava dosyası istenilmiş olmasına rağmen 2007/448 Esas sayılı dosyaya ilişkin karar örneğinin gönderilmiş olduğu anlaşıldığından Gürpınar Kadastro Mahkemesi'nin 2007/484 Esas sayılı dava dosyasının, karara çıkmış ve kesinleşmiş ise buna ilişkin onaylı karar örneği ile Yargıtay denetiminden geçmiş ise ilgili Yargıtay kararının onaylı örneğinin dosyasına konulması, geri çevirme kararı gereklerinin yerine getirilmesinde titizlik gösterilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05.04.2010 gününde oybirliğiyle karar verildi.
