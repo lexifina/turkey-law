@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2008/19539 E. , 2010/5025 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, iş kazası sonucu ölen sigortalının haksahiplerine bağlanan gelirler ile yapılan harcama ve ödemelerden oluşan Kurum zararının ilk davadan bakiyesinin rücuan tahsili istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan .... vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağını oluşturan 506 sayılı Kanunun 26. maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve...sayılı kararı ile 26. maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, ilk peşin değerli gelirler ile harcama ve ödemelerin; ilk rücu davasına ilişkin kesinleştiği iddia edilen dava dosyası da celbedilmek suretiyle, tazmin sorumlularının kusuruna isabet eden miktarının bakiyesiyle sınırlı kısmına hükmedilmesi gerekirken, gerçek zarar tavan değeri gözetilerek hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalılardan .... vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan .... iadesine, 06.04.2010 gününde oybirliğiyle karar verildi.
