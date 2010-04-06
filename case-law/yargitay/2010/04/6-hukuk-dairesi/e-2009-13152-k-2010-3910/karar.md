@@ -1,0 +1,6 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/13152 E. , 2010/3910 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar dahili davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına ve davada Medeni Kanun’un 640 ve devamı maddeleri uyarınca mirasın paylaşılmasına ilişkin bir istek olmayıp miras bırakandan intikal eden taşınmaz hakkında bağımsız olarak ortaklığın giderilmesi davası açılabileceğine, dava konusu edilen bağımsız bölüm nitelikli taşınmazın paydaş sayısı ve pay oranları itibariyle aynen bölünmesine olanak bulunmamasına nazaran satış kararı verilmesinde bir usulsüzlük olmamasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 15.60.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 06.04.2010 tarihinde oybirliğiyle karar verildi.
