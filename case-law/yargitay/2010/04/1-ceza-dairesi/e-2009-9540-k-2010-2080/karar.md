@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/9540 E. , 2010/2080 K.
+
+"İçtihat Metni"...'ı kasten yaralamaktan ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 12/05/2009 gün ve 1/98 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında kasten silahla yaralama ve 6136 sayılı Kanuna muhalefet suçlarından kurulan hükmün incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmadan sonra verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, sanığın beraat etmesi gerektiğine, delillerin hatalı değerlendirilmesine, eksik incelemeye vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 06/04/2010 gününde oybirliği ile karar verildi.
