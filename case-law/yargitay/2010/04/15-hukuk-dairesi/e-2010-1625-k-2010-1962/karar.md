@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2010/1625 E. , 2010/1962 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Dava, iş bedelinin tahsili için başlatılan icra takibinin davalının itirazı üzerine durması nedeniyle itirazın iptâli, icra takibinin devamı, icra inkâr tazminatı istemleriyle açılmış, mahkemece pasif husumet yokluğu nedeniyle davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Dosyada bulunan tarihsiz sözleşme, davacı yüklenici ile davalı apartman yönetimi adına yönetici ... tarafından imzalanmıştır. Sarıyer İcra Müdürlüğü'nün 2009/9677 sayılı takip dosyasında da borçlu olarak ... Sitesi D3 Blok yönetimi adına yönetici ... gösterilmiştir. Davalı apartman yöneticisinin itirazı nedeniyle icra takibinin durması sonucu açılan davada da, davalı olarak ... Sitesi D3 Blok yönetimi adına ... davalı olarak gösterilmiştir. Sözleşme site yönetimi adına yönetici tarafından imzalandığı gibi icra takibi ve açılan davada da davalı olarak site yönetimi gösterilmiş olup, davalı ...'nın şahsı hakkında yapılmış icra takibi ve açılmış bir dava bulunmamaktadır. ...'nın yöneticilikten ayrılmış olması sonucu etkilemez. İcra takibi site yönetimi hakkında yapılıp itiraz üzerine dava da site yönetimi hakkında açıldığına ve sözleşmenin tarafı da site yönetimi olduğuna göre, davalı gösterilen ... Sitesi D3 Blok adına yöneticisine tebligat yapılarak yargılamanın sürdürülmesi ve sonucuna göre bir karar verilmesi gerekirken, davanın ...'nın şahsı hakkında açıldığı kabul edilmek suretiyle pasif husumet yokluğu nedeniyle davanın reddine karar verilmesi doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davacı yüklenici yararına BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 06.04.2010 gününde oybirliğiyle karar verildi.
