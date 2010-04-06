@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/5941 E. , 2010/2116 K.
+
+"İçtihat Metni"Kızı ...'i öldürmekten sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Yedinci Ağır Ceza Mahkemesinden verilen 19.03.2009 gün ve 414/77 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’in kızını öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmediğinden, sanık müdafiinin temyiz dilekçesi ve duruşmalı incelemede usule, eksik incelemeye, suç niteliğine, tahrik ve takdiri indirim hükmünün uygulanması gerektiğine, lehe yasa değerlendirmesinde hata yapıldığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 06.04.2010 gününde oybirliğiyle karar verildi.
+06.04.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’in yokluğunda 08.04.2010 gününde usulen ve açık olarak anlatıldı.
