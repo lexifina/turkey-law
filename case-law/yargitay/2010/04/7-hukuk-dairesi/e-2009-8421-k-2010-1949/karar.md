@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2009/8421 E. , 2010/1949 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay’ca incelenmesi davacı tarafça istenilmiş olup, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, tetkik hâkiminin açıklamaları dinlendi.Gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan maddi tazminat alacağının tahsili istemine ilişkindir.
+Mahkemece yargı yolu bakımından davaya bakmakla görevli olmadığı gerekçe gösterilerek dava dilekçesinin görev yönünden reddine karar verilmiş ise de varılan sonuç davanın niteliğine ve tarafların sıfatına uygun düşmemiştir.
+Özelleştirme kapsamında Tedaş Genel Müdürlüğüne bağlı müessese müdürlükleri tüzel kişilikleri sona erdirildikten sonra ayrı birer tüzel kişilik olarak örgütlenmiş olup, hakkında dava açılan ... Elektrik Dağıtım A.Ş.’de bu kapsamda özel hukuk hükümlerine tabi anonim şirket statüsünü kazanmış bulunmaktadır.
+Şu halde, tacir olan ve faaliyetlerini özel hukuk hükümlerine göre yürüten yanlar arasında haksız fiilden doğan zararın tazminine ilişkin uyuşmazlığın adli yargı yerinde görülmesi gerektiği kuşkusuzdur. Davalı tarafından verilen hizmetin kamu hizmeti niteliğinde olması da bu olguyu değiştirmez.
+Hal böyle olunca; mahkemece az yukarıda açıklanan hukuki olgular dikkate alınarak davalı tarafın yargı yolu (görev) itirazının reddine karar verilip, taraflardan delillerinin sorulup saptanması, gösterecekleri delillerin toplanması, toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre davanın esası yönünden bir karar verilmesi gerekirken, yazılı şekilde hüküm kurulması isabetsiz, davacı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin ödenen 82,80 TL temyiz harcının istek halinde davacı tarafa iadesine, 06.04.2010 gününde oybirliği ile karar verildi.
