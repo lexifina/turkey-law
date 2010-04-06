@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "6. Ceza Dairesi",
+  "chamber_as_listed": "6. Ceza Dairesi",
+  "esas_no": "2008/16968",
+  "karar_no": "2010/3755",
+  "decision_date": "2010-04-06",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1056254700",
+  "source_id": "1056254700",
+  "source_sha256": "28d085dc09ea02b38818871e87407383f3ac1afc028caf6627efcc39b7f36c88",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1056254700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
