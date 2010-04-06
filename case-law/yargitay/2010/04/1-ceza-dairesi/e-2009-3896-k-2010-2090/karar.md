@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/3896 E. , 2010/2090 K.
+
+"İçtihat Metni"...'yı kasten öldürmeye teşebbüsten, ...'i yaralamaktan sanık ...'ın yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 14.12.2006 gün ve 76/272 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle:incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-Sanık ... hakkında mağdur-müdahil ...'i yaralama suçundan verilen para cezasına ilişkin mahkumiyet kararı CMUK.nun 305/1 maddesi uyarınca kesin nitelikte olup, temyizi mümkün olmadığından, sanık müdafiinin bu suçun vasfına yönelik olmayan temyiz talebinin CMUK.nun 317 maddesi uyarınca reddine karar verilmiştir.
+2-Toplanan deliller karar yerinde incelenip, sanığın mağdur-müdahil ...'i silahla yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdiri cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta vesair nedenlere ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 06/04/2010 gününde oybirliği ile karar verildi.
