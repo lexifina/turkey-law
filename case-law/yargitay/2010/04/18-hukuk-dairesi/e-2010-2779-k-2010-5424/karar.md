@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/2779 E. , 2010/5424 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılardan ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Davalılardan ...'ın "İnkay TOKİ Konutları 7.Blok Daire:2 Kütahya" adresine tebliğe çıkartılan duruşma gününe ilişkin tebligat, Tebligat Yasası hükümlerine uygun tebliğ edilmiş, daha sonra ise mahkemenin gerekçeli kararı muhatabın "..... Fırın Sk. No:1/6 ...." adresine tebliğe çıkartılmış ve iade edilmesi üzerine bu adrese Tebligat Yasasının 35. maddesi uyarınca tebliğ edilmiştir.
+Tebligat Yasasının 35. maddesi uyarınca tebligat yapılabilmesi için, muhatabın daha önce aynı adresine usulüne uygun bir tebligat yapılması gerekmektedir. Davalının yukarıda bahsedilen "... Fırın Sokak no:1/6 Kütahya" adresine usulüne uygun bir tebligat yapılmadığından mahkemenin gerekçeli kararının da aynı adrese Tebligat Yasası'nın 35. maddesi uyarınca yapılan tebligatın geçerli olduğundan söz edilemez.
+Bu sebeple davalı ...'ın daha önce usulüne uygun tebligat yapılan "İnkay TOKİ Konutları 7. Blok Daire:2 Kütahya" adresine mahkemenin gerekçeli kararı tebliğe çıkartılıp, tebliğ edilemediği taktirde aynı adrese Tebligat Yasası'nın 35. maddesi uyarınca gerekli tebligat yapılarak temyiz süresinin dolmasının beklenmesinden,
+2-Davalılardan ...'ye, daha önce mahkemenin gerekçeli kararı (Dairece bozmadan önce tesis edilen gerekçeli karar) Tebligat Yasası'nın 28. ve devamı maddeleri uyarınca ilanen tebliğ edilmiştir. İlanen tebligatdan sonra yapılacak tebligatların ise yine aynı usulde yapılması gerekmektedir. Buna rağmen, mahkemenin gerekçeli kararı adı geçen davalıya Tebligat Yasası'nın 35. maddesi uyarınca tebliğ edilmiştir. Bu şekilde yapılan bir tebligatın geçerli olduğundan da söz edilmez.Bu sebeple, davalı ...'ye mahkemenin gerekçeli kararının Tebligat Yasası'nın 28. ve devamı maddeleri uyarınca ilanen tebliğ edilerek temyiz süresinin dolmasının beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 06.04.2010 gününde oybirliğiyle karar verildi.
