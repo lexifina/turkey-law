@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/297 E. , 2010/2121 K.
+
+"İçtihat Metni"...'ü kasten yaralamaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 11/06/2009 gün ve 405/169 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, bozmaya uyularak verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin sanığın cezai ehliyetinin bulunmadığına, mağdurun yaralanmasının nitelikli olmadığına, haksız tahrik hükmünün uygulanması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 06/04/2010 gününde oybirliği ile karar verildi.
