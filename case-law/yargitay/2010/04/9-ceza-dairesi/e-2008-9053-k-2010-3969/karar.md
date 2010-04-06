@@ -1,0 +1,16 @@
+9. Ceza Dairesi 2008/9053 E. , 2010/3969 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Mala zarar verme
+Hüküm : 1- Sanık ... hakkında; TCK’nın 151/1, 52/2. maddeleri gereğince mahkumiyet,
+2- Sanıklar ... ve ... hakkında; TCK’nın 151/1, 29, 62, 50/1-b-3. maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Tüm temyizlerin sanık sıfatı ile yapıldığı anlaşılmakla;
+5237 sayılı TCK’nın malvarlığına yönelik bazı suçlarda etkin pişmanlığı düzenleyen 168. maddesinde, failin, azmettirenin veya yardım edenin etkin pişmanlık göstererek mağdurun uğradığı zararı aynen geri verme ya da tazmin suretiyle tamamen gidermesi halinde mağdurun rızası aranmaksızın, kısmî geri verme veya tazmin halinde ise, mağdurun rıza göstermesi koşuluyla ve etkin pişmanlığın gerçekleştiği yargılama aşaması dikkate alınarak ceza indirimi öngörülmüş, öte yandan aynen geri verme veya tazmin tedbiri aynı Kanunun 50/1. maddesinde hapis cezasına seçenek yaptırımlar arasında gösterilmiş ise de, yasal bir indirim nedeninin, bundan yararlanmama iradesini ortaya koyan failin cezasını etkisiz kılacak biçimde aynen tazmin tedbirine dönüştürülmesinin mümkün olmadığı, böyle bir uygulamanın mağdurun zararını soruşturma veya kovuşturma aşamalarında gidermeyen faillere yeni bir olanak tanırken, soruşturma veya kovuşturma aşamalarında zararı ödeyen sanık aleyhine ve adalete aykırı bir sonuç doğuracağı, maddenin düzenleniş amacının da bu şekilde yorumlanamayacağı gözetilmeden, etkin pişmanlık hükümlerinden yararlanmayan sanıklar ... ve ... hakkında mala zarar verme suçundan verilen 25 gün hapis cezasının 5237 sayılı TCK’nın 50/1-b maddesi uyarınca mağdurun uğradığı zararın giderilmesi tedbirine dönüştürülmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+1- Sanık ... ... hakkında kurulan hükme yönelik incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2- Sanıklar ... ve ... hakkında kurulan hükme yönelik incelemeye gelince;
+a) Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 11.03.2008 tarih, 2008/7-14 esas, 2008/50 sayılı kararı ile; 5271 sayılı CMK’nın 231. maddesinde değişiklik yapan 5728 sayılı Kanunun 562. maddesinin amaç, kapsam ve gerekçesi de nazara alındığında; hükümden sonra yürürlüğe giren 5728 sayılı Kanunun 562. maddesiyle değişik CMK’nın 231. maddesindeki “hükmün açıklanmasının geri bırakılması”na ilişkin düzenleme karşısında suçun niteliği, hükmolunan cezanın türü gözetilip dosyada bulunan adli sicil kaydı da değerlendirilerek sanık ... ...’un hukuki durumunun yeniden tayin ve takdirinde zorunluluk bulunması bozmayı gerektirmiş,
+b) Sanık ...’nin sanıklar ... ve ...’un evine zarar verdiğine dair mahkumiyetine yeterli, her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığı, zarar gördüklerini iddia eden ... ve ...’un olaydan hemen sonra sıcağı sıcağına verdikleri ifadelerinde de olayı sanık ...’nin yaptığını sandıklarını beyan ettikleri gözetilmeden sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi, kanuna aykırı,
+Sanıkların temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA 06.04.2010 gününde oybirliğiyle karar verildi.
