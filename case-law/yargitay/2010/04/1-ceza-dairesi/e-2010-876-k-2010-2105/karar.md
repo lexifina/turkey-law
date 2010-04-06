@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/876 E. , 2010/2105 K.
+
+"İçtihat Metni"...'u kasten öldürmekten, karısı ...'ı da yaralamaktan ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 13/10/2009 gün ve 230/565 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- Sanığın mağdur ...’yı “kasten yaralama” suçu yönünden verilen adli para cezası CMUK’nun 305. maddesi uyarınca miktarı itibariyle kesin nitelikte olup temyiz kabiliyeti bulunmadığından, sanık müdafiinin temyiz isteminin CMUK.nun 317. maddesi uyarınca reddine karar verilmiştir.
+2- Sanığın “kasten öldürme” suçu yönünden,
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı haksız tahrik ve takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, bozmaya uyularak verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan, müdahil vekilinin haksız tahrik ve takdiri indirim nedenlerinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 06/04/2010 gününde oybirliği ile karar verildi.
