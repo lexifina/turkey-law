@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2010/1424 E. , 2010/2703 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanıklar ... ve ...’in yapılan yargılanmaları sonunda; atılı suçtan mahkümiyetlerine dair, Erciş Ağır Ceza Mahkemesinden verilen 05.09.2008 gün ve 2008/61 Esas, 2008/176 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+CMK.nun 234/b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için suçtan zarar gören Van İl Özel İdaresi’nin duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanların müdahil olmasalar dahi kanun yollarına başvurma haklarının bulunduğu gözetilerek; hükmün bildirilmesinin gerektiği, ancak dosyada Van İl Özel İdaresi’nin duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın suçtan zarar gören kuruma haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlığı giderilerek tebellüğ belgesinin ve İl Özel İdaresi tarafından hükümlerin temyiz edilmesi durumunda temyiz dilekçesinin ve ayrıca Yargıtay C.Başsavcılığınca düzenlenen ekli tebliğnamenin sanıklar müdafiilerine tebliği ile buna dair belgelerin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06.04.2010 tarihinde oybirliğiyle karar verildi.
+
+...
