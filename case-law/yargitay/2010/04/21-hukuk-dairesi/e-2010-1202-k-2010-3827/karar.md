@@ -1,0 +1,8 @@
+(Kapatılan)21. Hukuk Dairesi 2010/1202 E. , 2010/3827 K.
+
+"İçtihat Metni"Davacı, ... vek.Av.... ile davalılar 1-Sosyal Güvenlik Kurumu vek.Av.... 2-...vek.Av.... aralarındaki tespit davası hakkında İzmir 2.İş Mahkemesinden verilen 23.6.2008 gün ve 374-306 sayılı kararın onanmasına ilişkin Dairemizin 1.10.2009 gün ve 13587-11903 sayılı ilamına karşı davalılardan ...tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+K A R A R
+
+5521 sayılı İş Mahkemeleri Kanunun 8.maddesinin son fıkrası hükmüne göre İş Mahkemelerince verilen kararlarla ilgili olarak Yargıtay'ca verilen kararlara karşı karar düzeltme yoluna başvurulamaz.Dairemiz kararında maddi yanılgı da söz konusu değildir.Bu bakımdan,davalı ...avukatının karar düzeltme isteği niteliğini taşıyan başvurusunun reddi gerekir.
+SONUÇ:Yukarıda yazılı sebepten ötürü davalı ... Ltd.Şti avukatının karar düzeltme talebinin REDDİNE,karar düzeltme harcının istek halinde davalılardan ... Elektronik Ltd.Şti 'ne iadesine 06.04.2010 gününde oybirliğiyle karar verildi.
