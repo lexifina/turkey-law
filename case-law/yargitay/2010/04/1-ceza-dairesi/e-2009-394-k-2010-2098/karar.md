@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2009/394 E. , 2010/2098 K.
+
+"İçtihat Metni"...'u kasten yaralamaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 24/04/2008 gün ve 77/28 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı haksız tahrik ve takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, bozmaya uyularak verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin 5237 sayılı TCK hükümlerinin lehe olduğuna, haksız tahrikin derecesine, hapis cezasının adli para cezasına çevrilip ertelenmesi gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 06/04/2010 gününde oybirliği ile karar verildi.
