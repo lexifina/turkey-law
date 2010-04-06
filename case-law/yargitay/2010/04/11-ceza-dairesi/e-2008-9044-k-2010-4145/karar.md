@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/9044 E. , 2010/4145 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 sayılı TCK'nun 503, 522, 81/1, 647 S.Y. 4. md. 1.313 YTL a.p.c.
+
+Sanık ...’ın ... isimli pazarlama firmasının sahibi, temyize gelmeyen diğer sanık ...’nin ise bu firmada çalışan pazarlama elamanı olduğu, olay tarihinde diğer sanığın katılanın evine giderek önce bir adet tost makinesi satıp daha sonra çekiliş yaptırdığı, hediye olarak fırın kazandığını söyleyip katılan ile 120.000.000 TL.tutarında sözleşme imzalayarak sözleşme konusu malı teslim ettiği, dosyada bulunan hediye kartının önyüzünde çekilişte hediye olarak çıkan eşyaların teslim koşullarının 4 madde halinde gösterildiği, buna göre “1. taksidin ödenmesinden sonra müracaat edilmesi” ve “ hediye olarak verilen ürünün KDV ve Kargo masrafları müşteriye aittir” şeklinde belirtildiği öte yandan ödeme sözleşmesinin arkasında sözleşme şartlarının 8 madde halinde gösterildiği, okuma yazma bilen katılanın öngörülen şartları bilerek ve isteyerek sözleşme imzalayıp alışveriş yaptığı ve ihtilafın hukuki nitelikte olduğunun anlaşılması karşısında sanığın yasal unsurları oluşmayan suçtan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321 nci maddesi uyarınca BOZULMASINA, aynı Yasanın 325.maddesi uyarınca BOZMA'nın hükmü temyiz etmeyen sanık ... Gültekin'e de sirayet ettirilmesine 06.04.2010 gününde oybirliğiyle karar verildi.
