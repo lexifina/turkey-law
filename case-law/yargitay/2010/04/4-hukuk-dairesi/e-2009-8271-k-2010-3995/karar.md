@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2009/8271 E. , 2010/3995 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... Servis Dağ. Ltd. Şti. ve ... aleyhine 23/12/2005 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 27/11/2008 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılardan ... Servis Dağ. Ltd. Şti. vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 06/04/2010 duruşma günü için yapılan tebligat üzerine temyiz eden davalı şirket vekili Avukat ... ile karşı taraftan davacılar vekili Avukat ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dava, trafik kazası nedeniyle desteğin ölümünden dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalılardan ... Servis Dağıtım Ltd Ş tarafından temyiz olunmuştur.
+Olay ile ilgili ceza davasının henüz kesinleşmediği ve Yargıtay aşamasında olduğu anlaşılmaktadır.
+Borçlar Yasası'nın 53. maddesi gereğince ceza mahkemesinin beraat kararı, hukuk hakimi yönünden bağlayıcı değilse de ceza mahkemesince belirlenecek maddi olgular hukuk hakimi yönünden de bağlayıcıdır.
+Somut olayda nedensellik bağının kesin olarak belirlenmesi yönünden ceza mahkemesindeki davanın sonucu beklenmeli ve ondan sonra varılacak sonuca uygun bir karar verilmelidir.
+Yerel mahkemece açıklanan yönler gözetilmeyerek, yerinde olmayan gerekçeyle, yazılı biçimde karar verilmiş olması, usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve temyiz eden şirket yararına takdir olunan 750,00 TL duruşma avukatlık ücretinin davacılara yükletilmesine ve peşin alınan harcın istek halinde geri verilmesine 06/04/2010 gününde oybirliğiyle karar verildi.
