@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/6131 E. , 2010/4106 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin dava dışı Semka Ltd.Şti.’ne alacaklı hanesi boş 02.06.2005 vade tarihli 30.000 Euro bedelli bono verdiğini, dava dışı şirkete 16.000 Euro ödeme yapıldığını, ancak senedi ele geçiren davalı şirketin alacaklı hanesine kendi adını yazıp 30.000 Euro üzerinden icra takibi yaptığını ileri sürerek müvekkilinin davalıya bonodan dolayı borçlu olmadığına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı tarafından senedin anlaşmaya aykırı olarak doldurulduğunu, davacının 16.000 Euro’nun ödendiğine ilişkin iddiasını HUMK.nun 290.maddesi gereğince yazılı delille ispatlaması gerektiğini ileri sürerek davanın reddini savunmuştur.
+Mahkemece, davacının aleyhine davalı tarafça davaya konu senede dayalı olarak yapılan icra takibi sırasında 06.09.2007 tarihinde tutulan haciz zaptında davalıya 30.000 Euro borcu olduğunu, 16.000 Euro’yu ödediğini beyan ettiği, MK.6.maddesi gereğince ispat yükünün davacıda olduğu, davacının HUMK.nun 290.maddesine göre iddiasını yazılı delille ispatlayamadığı, HUMK.nun 288.maddesi uyarınca tanık da dinletemeyeceği, davacının yemin teklifinde bulunmayacağını beyan ettiği, davalı defterlerinde bono ile ilgili bir kaydın bulunmadığının bilirkişi tarafından beyan edildiği, davacının iddiasını ispatlayamadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilice temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 07.04.2010 gününde oybirliğiyle karar verildi.
