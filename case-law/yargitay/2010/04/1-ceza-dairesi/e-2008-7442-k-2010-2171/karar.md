@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/7442 E. , 2010/2171 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye teşebbüsten sanık ..., ... ile ...'ı yaralamaktan sanık ..., tehditten sanık ... ile adıgeçen sanık ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Ağır Ceza Mahkemesinden verilen 12.06.2007 gün ve 425/126 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii ile müdahil-sanık taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Sanık ...'in tehdit suçundan cezalandırılmasına ilişkin 12.06.2007 tarihli kararın sanığın yokluğunda ve müdafii huzurunda verildiğinin hüküm fıkrasında belirtildiği, kararın sanığa tebliğ edilmediği, dosyada verilmiş bir vekaletname de bulunmadığı anlaşılmakla;
+12.06.2007 tarihli kararın sanık ...'e usulüne uygun şekilde tebliğinin yapılıp, tebliğ evrakının ve verildiği takdirde temyiz dilekçesi ve bu halde düzenlenecek ek tebliğname ile birlikte incelenmek üzere Dairemize iade edilmesi için dosyanın incelenmeksizin mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.04.2010 gününde oybirliği ile karar verildi.
