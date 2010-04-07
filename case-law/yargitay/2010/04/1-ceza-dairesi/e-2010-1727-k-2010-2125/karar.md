@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/1727 E. , 2010/2125 K.
+
+"İçtihat Metni"...'yı kasten öldürmeye teşebbüsten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 13/02/2008 gün ve 296/27 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, yasal savunma şartlarının bulunduğuna, tahrikin derecesine ve sanık hakkında teşdiden ceza verilmemesi gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi ONANMASINA, 07.04.2010 gününde oybirliği ile karar verildi.
