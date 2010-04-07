@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/1763 E. , 2010/4078 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit-istirdat davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı ve davacı vekilince katılma yolu ile duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı vek.Av.... ...'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve davalı vekilinin temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+1-Davalı vekilinin temyiz dilekçesi davacı vekiline 07.01.2010 tarihinde tebliğ edilmesine rağmen davacı vekilinin 29.01.2010 tarihinde katılma yolu ile verdiği temyiz dilekçesinin HUMK’nun 433/2.maddesinde belirtilen 10 günlük süreden sonra yapıldığından davacı vekilinin katılma yolu ile temyiz isteminin süreden reddine karar vermek gerekmiştir.
+2-Davalı vekilinin temyizine gelince;
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine ve özellikle davalı tarafından ibraz edilen protokol ve davalı tarafından teklif edilen yeminin davacı tarafından eda edilmiş bulunmasına göre davalı vekilinin temyiz itirazlarının reddi gerekmiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz isteminin süreden reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan taraflar yararına takdir edilen 750.00.-TL. duruşma vekalet ücretinin yek diğerinden alınarak bir diğerine ödenmesine, aşağıda yazılı onama harcının temyiz edenlerden davalıdan alınmasına, davacının peşin harcının istek halinde iadesine, 07.04.2010 gününde oybirliğiyle karar verildi.
