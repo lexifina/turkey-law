@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/18136 E. , 2010/4222 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik
+HÜKÜM : ...: Beraat kararına ilişkin.,...: 5237 s.y.TCKnın 204/1,204/3,43,53.mad.ge.3 yıl 9 ay hapis cezasına ilişkin.
+
+Sanık ...’nın değişik kişilere ait çalıntı araçları beş aylık süre içinde sahte belgelerle değişik isimler adına trafiğe tescil ettirerek satmaktan ibaret eyleminin, her bir araç için ayrı ayrı zincirleme suçu oluşturduğu gözetilmeden yazılı şekilde eksik ceza tayini karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Sanık ... hakkında toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri Uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde eleştirilen husus dışında bir isabetsizlik görülmemiş, sanık ... hakkında elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan sanık ... müdafii ile Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 07.04.2010 gününde oybirliğiyle karar verildi.
