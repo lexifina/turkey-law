@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2009/8359 E. , 2010/4041 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 20/03/2003 gününde verilen dilekçe ile ölümlü trafik kazasından doğan maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılar ... ile ... hakkındaki davanın husumet nedeni ile reddine, davalılar ... ve ... hakkındaki davanın kısmen kabulüne, davacı ... hakkındaki maddi tazminat davasının reddine dair verilen 27/11/2008 günlü kararın Yargıtay’ca incelenmesi davacılar ile davalı ... vekilleri taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 17,15 TL'sinin davacılara, 475,20 TL'sinin de davalı ...'a yükletilmesine ve peşin alınan harçların bundan mahsubuna 07/04/2010 gününde oybirliğiyle karar verildi.
