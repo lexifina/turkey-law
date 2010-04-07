@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/17052 E. , 2010/4224 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 2 müştekiye karşı ayrı ayrı olmak üzere lehe olduğu değerlendirilerek 765 sayılı TCK.nın 503/1, 522, 71, 72, 647/5, 95.mad.uyarınca 2 şer yıl 2 şer ay 12 şer gün hapis, 1375 er YTL adli para cezası ile, neticeten 4 yıl 4 ay 24 gün hapis, 3025 YTL adli para cezası ile cezalandırılmasına, para cezasının taksitlendirilmesine
+
+Lehe kabul edilen 765 sayılı TCK.nun 503/1.maddesi gereğince şikayetçi ...'a yönelik eylemi nedeniyle hükmolunan para cezasının hesaplanmasında takas suretiyle elde edilen araç bedelinin ilave edilmemesi suretiyle para cezasının eksik tayin olunması aleyhe temyiz olmadığından bozma nedeni sayılmamıştır.
+Toplanan deliller karar yerinde incelenip, yüklenen suçların sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezaları artırıcı sebeplerin nitelik ve dereceleri takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçları denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen kararlarda eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 07.04.2010 gününde oybirliğiyle karar verildi.
