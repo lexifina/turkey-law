@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/2029 E. , 2010/4750 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali tescil ve kal davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi, 25.09.2007 tarihli dilekçesiyle ... 30 ada 35 sayılı parselin, yörede 3116 Sayılı Yasa hükümlerine göre 1938 yılında yapılıp kesinleşen orman kadastrosu sınrıları içinde bırakıldığını, daha sonra 1950 yılında Belgrad Devlet Ormanının muhafaza ormanı olarak belirlendiğini, 2/B uygulamasına konu edilmediğini, taşınmazın kesinleşmiş orman kadastorsu sınırları içinde olduğu dikkate alınmadan, yapılan genel kadastroda kişiler adına tapulandığı ve yolsuz olarak tapuya kayıt edildiğini, taşınmazın davalı adına olan tapu kaydının iptalini ve orman niteliğiyle Hazine adına tapuya tescilini, taşınmaz üzerindeki binaların kallini istemiştir. Mahkemece davanın REDDİNE karar verilmiş, hüküm Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, tapu iptali tescil ve kal niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 3116 Sayılı Yasaya göre yapılıp, 04.01.1938 tarihinde ilan edilerek kesinleşen orman kadastrosu ve daha sonra 1744 Sayılı Yasaya göre yapılıp 28.08.1979 ve itirazlı yerler için 04.11.1980 tarihinde ilan edilerek kesinleşen 2. madde uygulaması, 3302 Sayılı Yasaya göre yapılıp 29.12.1989 tarihinde ilan edilerek kesinleşen aplikasyon ve 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve kesinleşmiş orman kadastro tutanak ve haritaları ile eski tarihli memleket haritası ve amenajman planının uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporuyla çekişmeli parselin kesinleşmiş orman kadastrosu sınırları dışında bırakıldığı belirlenerek davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre, davacı ... Yönetiminin yerinde görülmeyen tüm temyiz itirazlarının rediyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz eden Orman Yönetimine yükletilmesine 08/04/2010 günü oybirliği ile karar verildi.
