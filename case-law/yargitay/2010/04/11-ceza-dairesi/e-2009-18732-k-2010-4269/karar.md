@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2009/18732 E. , 2010/4269 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik, Görevi Kötüye Kullanma
+HÜKÜM : 1-Sanıklar ... ve ... hr. Beraat
+2-Sanık ... hk.765 sayılı TCK.240/1, 80, 59, 72, 647 S.Y.4, 5.md. 2.310,00 YTL adli para cezası
+
+1-5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklar ... ve ...’e yüklenen “görevi kötüye kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK. nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan 02.10.2003 sorgu tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK.nun 321 maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4. maddesi gereğince ORTADAN KALDIRILMASINA,
+2-Sanık ... hakkında görevi kötüye kullanmak suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin,katılan vekilinin ve O Yer C. Savcısının temyiz itirazlarına gelince:
+Hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK. nun 231 ve TCK.nun 7/2 maddeleri gereğince, sanık hakkında “hükmün açıklanmasının geri bırakılması” kararı verilip verilmeyeceği hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafi,katılan vekili ve O Yer C. Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 08.04.2010 gününde oybirliğiyle karar verildi.
