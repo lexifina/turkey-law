@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/6373 E. , 2010/4242 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle emniyeti suistimal
+HÜKÜM : Beraat.
+
+Nakliyecilik yapan sanığın Gübre Fabrikaları T.A.Ş.’nin İskenderun’da bulanan deposundan Balışeyh Tarım Kredi Kooperatifine götürmek üzere yüklediği 18 ton gübreyi yolda gübre niteliğinde olmayan başka bir madde ile değiştirerek mal edindiğinin iddia olunması, sanığın ise aşamalarda 18.10.2004 günü İskenderun’dan yüklediği 18 ton gübreyi 20.10.2004 tarihinde aldığı şekliyle teslim ettiğini, bu taşıma sırasında Aksaray ili Ortaköy ilçesini yaklaşık 25 km. geçtikten sonra kamyonun “sol ilave dingil makası kulağı”nı kırdığını, burada aracı bırakıp Aksaray ili sanayi sitesi hurdacılarından çıkma makas kulağı alıp kamyonun yanına dönerek, kamyonu tamir edip yola devam ettiğini savunması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması için öncelikle sanığın belirttiği hurdacı araştırılıp ifadesinin tespiti ve gübrelerin bulunduğu çuvalların orijinal çuval olup olmadığı ve orijinal ise ağızlarının açılıp açılmadığı ya da fabrikasyon özelliklerini taşıyıp taşımadığı suç tarihi ve öncesinde gübre fabrika ve deposunda kullanılan gübre çuvalları da araştırılıp sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırmayla yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 08.04.2010 gününde oybirliğiyle karar verildi.
