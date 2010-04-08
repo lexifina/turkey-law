@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/19766 E. , 2010/4253 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıkların 5237 S.Y. nın 158/11-c-d ve 53. maddelerine göre 2 yıl 6 ay hapis cezası ile cezalandırılmalarına
+
+Sanık ... müdafiinin vaki duruşmalı inceleme isteminin hükmolunan cezanın süresine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 318.maddesi uyarınca reddine oybirliğiyle karar verilerek yapılan incelemede gereği görüşüldü:
+Hükmolunan hapis cezalarının süreleri itibariyle haklarında 5728 sayılı Yasa ile değişik CMK.nun 231.maddesinin uygulanma olanağı bulunmayan sanıklarla ilgili olarak toplanan deliller karar yerinde incelenip, suçun sübutu kabul, oluş, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun 7 ve 5252 sayılı Kanunun 9/3.maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan sanıklar ... ve ... (Danabaş) ile müdafiileri ve sanık ... müdafiinin suçun sübuta ermediğine, eksik inceleme sonucu karar verildiğine, savunma hakkının kısıtlandığına ve lehe yasa hükümlerinin uygulanması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 08.04.2010 gününde oybirliğiyle karar verildi.
