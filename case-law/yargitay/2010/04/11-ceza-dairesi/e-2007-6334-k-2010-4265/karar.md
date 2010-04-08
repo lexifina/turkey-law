@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/6334 E. , 2010/4265 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 765 SK 355, 72, 40; 647 SK 4,6 m.uyarınca 1100 YTL apc
+
+Sanık hakkında Samsun C. Başsavcılığının 28.05.2004 gün ve 2004/7437-2608-197 sayılı iddianamesi ile "gerçeğe aykırı nüfus cüzdanı değiştirme belgesi düzenlemek" suretiyle resmi belgede sahtecilik suçuna teşebbüsten Samsun 2. Ağır Ceza Mahkemesine kamu davası açıldığı ve yapılan yargılama sonucu iddianamedeki diğer suç ve sanıkla ilgili 25.01.2005 gün ve 2004/143,2005/6 sayılı karar verilip sanığa yüklenen gerçeğe aykırı nüfus cüzdanı değiştirme belgesi verilmesi eyleminin görevi ihmal suçu kapsamında olduğundan bahisle evrak tefrik edilerek aynı mahkemenin 2005/20 Esasına kaydedildiği ve sanık hakkında 4483 sayılı yasanın 3/j maddesi uyarınca soruşturma izni alınması gerektiğinden bahisle bu kez 28.01.2005 gün ve 2005/20-7 sayılı yargılamanın durdurulması kararı verildiğinin anlaşılması karşısında; Samsun Valiliği’nin 18.03.2005 gün ve 30 sayılı soruşturma izni üzerine Ağır Ceza mahkemesindeki yargılamaya devam edilmesi gerekirken aynı konuda Samsun C.Başsavcılığının 28.04.2005 gün ve 2005/1827-2115-1207 sayılı iddianamesi ile açılan davanın mükerrer olduğu gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 08.04.2010 gününde oybirliğiyle karar verildi.
