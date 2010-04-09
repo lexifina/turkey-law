@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/632 E. , 2010/4280 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi evrakta sahtecilik
+HÜKÜM : 1-5237 sayılı TCK'nın 37/1, 204/1-3 md.si uyarınca 6 yıl hp cezası
+2-5237 sayılı TCK'nın 37/1, 158/1-d, 35/2 md.leri uyarınca 1 yıl 4 ay hp ve 8.000 YTL adli para cezası (tüm sanıklar için)
+
+Yargıtay Ceza Genel Kurulunun 20.02.2007 gün 5/46-39 sayılı kararında da açıklandığı üzere, mahkemece 5271 Sayılı CMUK. nun 232/6 maddesi uyarınca başvurulması olanaklı yasa yolunun, süresinin, başvuru yapılacak merci ile başvuru şeklinin hiçbir kuşkuya yer vermeyecek şekilde açıkça gösterilmesinin zorunlu olduğu sanıklar ..., ... ve ...’ın yüzlerine karşı 11.06.2009 günü tefhim olunan hükmü yasal süresi geçtikten sonra 19.06.2009 tarihli dilekçeler ile temyiz ettikleri anlaşılmış ise de;anılan Genel Kurul kararında belirtildiği üzere temyiz süresinin tefhimden itibaren başladığının belirtilmemiş olması karşısında adı geçen sanıkların temyiz istemlerinin süresinde olduğu kabul edilerek,yasal koşulları bulunmadığından sanıklar ... ve ...’ın vaki duruşmalı inceleme talebinin 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 318. maddesi uyarınca reddine karar verilip incelenerek gereği görüşüldü:
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezayı arttırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış,savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanıkların ve sanık ... müdafiinin sübutun bulunmadığına,sanık ...’in suça katılmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,9.4.2010 gününde oybirliğiyle karar verildi.
