@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2689 E. , 2010/2856 K.
+
+"İçtihat Metni"MAHKEMESİ : ESKİŞEHİR 1. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudu eksiltmek suçundan sanık ...’in İİK’nun 331 ve 647 sayılı Kanunun 6.maddesi gereğince 3 ay 15 gün hapis cezası ile cezalandırılmasına ve verilen cezanın ertelenmesine karar verilmiş, hüküm yasal süresi içerisinde sanık vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-ortadan kaldırma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suç, işlendiği tarih itibariyle İİK’nun 331.maddesinde altı aydan üç yıla kadar hapis ve bir milyar liradan yüz milyar liraya kadar ağır para cezasıyla yaptırıma bağlanmış olup, cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar borçlu sanığın lehine olan 765 sayılı TCK’nun 102/4 ve 104/2.maddelerinde öngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı süresinin dolduğu anlaşılmakla, sair yönleri incelenmeksizin hükmün İİK’nun 366.maddesi gereğince BOZULMASINA, 1412 sayılı CMUK’un 322/1 ve 765 sayılı TCK’nun 102/4 ve 104/2.maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 12.04.2010 gününde oybirliğiyle karar verildi.
