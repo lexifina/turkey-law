@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/11939 E. , 2010/2839 K.
+
+"İçtihat Metni"
+İhkakı hak ve hürriyeti tahdit suçlarından sanıklar ..., ..., ..., ..., ... ve ....’un yapılan yargılanmaları sonunda; sanık ....’in atılı suçlardan ve sanıklar ..., ..., ..., ..., ...’un ihkakı hak suçundan bereatlerine, sanıklar ..., ..., ..., ..., ...’un kişiyi hürriyetinden yoksun kılma suçundan mahkümiyetlerine dair, ... Ağır Ceza Mahkemesinden verilen 15.05.2006 gün ve 2004/.... Esas, 2006/... Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi mağdur vekili ve sanıklar müdafiileri tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke, hükmün içeriğine, temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre; temyiz incelemesi yapma görevi Yüksek 8. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 12.04.2010 tarihinde oybirliğiyle karar verildi.
