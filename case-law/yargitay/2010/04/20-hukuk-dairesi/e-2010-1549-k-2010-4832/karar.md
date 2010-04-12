@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/1549 E. , 2010/4832 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında Asarcık İlçesi, ... Köyü 160 ada 37 parsel sayılı 3029.42 m2 m2 yüzölçümündeki taşınmaz, tarla niteliği ile belgesizden davalı ... adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmış, müdahil Hazine orman niteliği ile Hazine adına tescilini istemiştir. Mahkemece, davanın kabulüne, çekişmeli parselin tespitinin iptaline ve orman niteliğiyle Hazine adına tapuya kayıt tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dillekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 29.08.2010 tarihinde ilan edilerek kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, mahkemece dava konusu taşınmazın kesinleşmiş tahdit haritasına dayalı yapılan inceleme sonucu orman sayılan yerlerden olduğu saptanarak davanın kabulüne karar verilmesinde bir isabetsizlik bulunmamaktadır. Ancak, dava konusu taşınmaz kesinleşen tahdit içinde olup, bu tür yerlere Hazine tarafından her zaman dava açılabileceğinden, Hazinenin müdahale talebi ve davasının kabulüne karar verilmesi gerekirken, müdahale talebinin reddine karar verilmesi doğru değil ise de; bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; 24.02. 2009 tarihli hükmün 1. bendinde yer alan “...asli müdahale talebinin reddine” kelimelerinin kaldırılarak, bunun yerine "Hazinenin müdahale talebinin kabulüne ve asli müdahil Hazine yönünden de davanın kabulüne” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 12/04/2010 günü oybirliğiyle karar verildi.
