@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/6308 E. , 2010/2225 K.
+
+"İçtihat Metni"Karısı ...'ı öldürmekten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 23/12/2008 gün ve 441/167 sayılı hüküm re'sen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliğini tayin, tahrik ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde haksız tahrikte indirim miktarına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de incelemeye tabi hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 12/04/2010 gününde oybirliği ile karar verildi.
+12/04/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'ün yokluğunda 15/04/2010 gününde usulen ve açık olarak anlatıldı.
