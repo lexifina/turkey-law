@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/3652 E. , 2010/2145 K.
+
+"İçtihat Metni"
+Kayseri 3. Asliye Hukuk Mahkemesinin 2005/411 Esas 2008/104 Karar sayılı görevsizlik kararının taraflara tebliğ edildiğini gösteren tebliğ belgeleri dosyada bulunmamaktadır. Tebliğ belgelerinin getirtilerek dosyaya konulması, aksi takdirde görevsizlik kararının 7201 Sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenilmesi, neticesine göre durumun belgelendirilerek dosyaya konulması,
+Dava konusu taşınmaza komşu 102 ada 122, aynı ada 137 parsel sayılı taşınmazlara ait tutanak örneklerinin varsa tapu kaydının Tapu Sicil Müdürlüğünden, vergi kaydının Özel İdare Müdürlüğünden, davalı iseler dava dosyalarının ilgili mahkemeden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.04.2010 gününde oy birliği ile karar verildi.
