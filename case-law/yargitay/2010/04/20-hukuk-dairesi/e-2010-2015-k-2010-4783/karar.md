@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/2015 E. , 2010/4783 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Orman Yönetimi vekili ve dahili davalı ... ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 150 ada 8, 152 ada 8 ve 12 parsel sayılı sırasıyla 1033,50 m2, 3563,59 m2 ve 2648,71 m2 yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tesbit edilmiştir. Davacı Orman Yönetimi, taşınmazların kesinleşen orman kadastro sınırları içinde kaldığı ve orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne ve dava konusu 152 ada 8 ve 150 ada 8 parsellerin tamamı ile 152 ada 12 parselin (A)=595,19 m2 bölümünün orman niteliği ile Hazine, 152 ada 12 parselin (B)=2033,52 m2 bölümünün tesbit gibi davalılar adlarına tapuya tesciline karar verilmiş, hüküm davacı Orman Yönetimi vekili ve dahili davalı ... ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce 1744 Sayılı Yasaya göre 23.05.1983 tarihinde yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 2896 Sayılı Yasaya göre 23.10.1985 tarihinde yapılıp dava tarihinde kesinleşen aplikasyon ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların kısmen orman sayılan kısmen de orman sayılmayan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edenlere ayrı ayrı yükletilmesine 12/04/2010 gününde oybirliği ile karar verildi.
