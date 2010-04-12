@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2008/19223 E. , 2010/5165 K.
+
+"İçtihat Metni".... adına.... ile 1-... 2-... 3-..... adlarına Av. ... arasındaki dava hakkında .... verilen 16.05.2008 günlü ve ....sayılı hükmün, davacı Kurum ve davalılardan ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Vazgeçme nedeniyle temyiz isteminin reddine ilişkin verilen 19.06.2008 tarihli kararın, davacı Kurumun avukatına tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise anılan kararın yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, 12.04.2010 gününde oybirliğiyle karar verildi.
