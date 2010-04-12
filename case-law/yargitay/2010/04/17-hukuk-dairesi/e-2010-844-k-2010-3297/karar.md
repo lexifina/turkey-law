@@ -1,0 +1,6 @@
+(Kapatılan)17. Hukuk Dairesi 2010/844 E. , 2010/3297 K.
+
+"İçtihat Metni"Davacı ... Gıda Hayv. Tur. Sey. Tic. Ltd. Şti. ile davalılar ..., ... Tur. İnş. Gıda Taah. San. Tic. Ltd. Şti. Ve ... Besin Mad. Tic. San. AŞ. aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 15.2.2007 gün ve 2005/127 2007/44 sayılı hükmün Dairenin 26.10.2009 gün ve 2009/7756 2009/6765 sayılı kararı ile onanmasına karar verilmişti. Süresi içinde davalı ... Besin Mad. Tic. AŞ. tarafından kararın düzeltilmesi istenilmiş, davacı şirket temsilcisi tarafından davadan feragat dilekçesi verilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı şirket temsilcisi 15.1.2010 tarihli dilekçesiyle davadan feragat ettiğini bildirdiğinden vaki feragat nedeniyle karar verilmek üzere hükmün bozulması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 15.2.2007 tarih 2009/7756-6765 Esas, Karar sayılı onama ilamının kaldırılmasına, feragat nedeniyle karar verilmek üzere yerel mahkeme kararının BOZULMASINA, temyiz peşin harcı ve karar düzeltme harcının istek halinde karar düzeltme isteyen davalı ... Besin Mad. tic. San. AŞ'ne geri verilmesine 12.4.2010 tarihinde oybirliğiyle karar verildi.
