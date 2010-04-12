@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/1063 E. , 2010/2222 K.
+
+"İçtihat Metni"Kendiliğinden hak almaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 12.05.2009 gün ve 55/111 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’nin suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık ve sanık müdafiinin kararın usul ve yasaya aykırı olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 12.04.2010 gününde oybirliği ile karar verildi.
