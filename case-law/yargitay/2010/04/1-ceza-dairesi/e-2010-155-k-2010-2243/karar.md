@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/155 E. , 2010/2243 K.
+
+"İçtihat Metni"...'ı kasten yaralamaktan sanık ...'nun bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 28/05/2009 gün ve 395/195 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1) Sanık müdafiinin duruşma talebinin ceza miktarı itibariyle CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+2) Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliğini tayin, tahrik ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine kurulan hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik soruşturmaya, teşdiden ceza tayinine vesaireye yönelen, katılan vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 12/04/2010 gününde oybirliği ile karar verildi.
