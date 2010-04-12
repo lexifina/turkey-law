@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/1294 E. , 2010/2120 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Kural olarak öğretide ve uygulamada kararlılık kazanan görüşlere göre feragat kabul gibi irade beyanları usulün 151. maddesi hükmü uyarınca yöntemine uygun biçimde belgelendirilmiş olmak koşuluyla kesin hükmün bütün sonuçlarını doğurur. Gerçekten bu olgu usulün 93 ve onu izleyen maddeleri hükmünde de duraksamasız vurgulanmıştır. Feragat kayıtsız ve koşulsuz olmalıdır. Davacı taraf vekilinin 23.10.2008 günlü oturumda usulün 151. maddesi hükmü uyarınca belgelendirilen beyanında sözü edilen taşınmazlar hakkındaki davalarından feragat ettiğini duraksamasız kayıtsız ve koşulsuz açıklamıştır. Feragatten dönmeyi haklı gösterecek herhangi bir hukuksal neden öne sürülmemiştir.
+Mahkemece bu olgular ile usulün 237.maddesi hükmü dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubuyla geriye kalan 17,05 TL ilam harcının davacıdan alınmasına, 12.04.2010 gününde oybirliğiyle karar verildi.
