@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/801 E. , 2010/2855 K.
+
+"İçtihat Metni"MAHKEMESİ : KADIKÖY 5. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek ve İİK'nun 332.maddelerine muhalefet etmek suçlarından sanık ...'in beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Müşteki vekili 23.12.2008 havale tarihli şikayet dilekçesiyle sanığın, İİK'nun 331 ve 332.maddeleri gereğince cezalandırılmasına karar verilmesini talep ettiği, mahkemece yapılan yargılama sonucunda anılan her iki suçtan dolayı sanığın beraatine karar verilmiş olup, temyiz talebi kararın tümüne yönelik olduğu halde, düzenlenen tebliğnamede sadece İİK'nun 331.maddesi için verilen hükme ilişkin olarak kararın bozulması isteminde bulunulduğu, İİK’nun 332.maddesinden dolayı kurulan hüküm hakkında bir kanaat belirtilmediğinin anlaşılması nedeniyle İİK'nun 332.maddesine aykırılık suçu nedeniyle açısından tebliğname tanzimi için dosyanın Yargıtay C.Başsavcılığına tevdiine, 12.04.2010 gününde oybirliğiyle karar verildi.
