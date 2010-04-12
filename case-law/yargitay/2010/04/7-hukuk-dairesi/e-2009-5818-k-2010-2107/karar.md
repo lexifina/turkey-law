@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/5818 E. , 2010/2107 K.
+
+"İçtihat Metni"
+Dava konusu parsel 204 ada 108 parsel olup, dosyanın davacısı ..., vekili Av...., verilen hükümde 2008/11-2009/23 E.K. sayılı olduğu halde, dosyada mevcut 12.08.2009 hakim havaleli temyiz dilekçesinde temyiz eden davacının ... temyiz edilen hükme konu parsellerin ise 225 ada 19, 219 ada 5-12, 170 ada 4, 103 ada 235, 203 ada 22 parselller olduğu bu temyiz dilekçesinin 2007/266, 2009/11 E.K. sayılı başka bir dosyaya ait bulunduğu anlaşılmaktadır.
+Hal böyle olunca, başka bir dosyada verilen kararın temyizine ilişkin dilekçenin ait olduğu dosya içine gönderilmesi, kayıtların incelenerek ve davanın taraflarından da bilgi alınmak suretiyle 2008/11 esas, 2009/23 karar sayılı dava dosyasında verilen hükmün temyiz edilip edilmediğinin araştırılması, temyiz edilmiş ise temyiz dilekçesinin dosyaya eklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek, gereksiz yazışma ve yargılama giderlerine meydan verilmemesi, hüküm temyiz edilmiş ise ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.04.2010 gününde oybirliği ile karar verildi.
