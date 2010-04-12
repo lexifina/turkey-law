@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/173 E. , 2010/2215 K.
+
+"İçtihat Metni"Ölümle sonuçlanan kavgaya katılmaktan sanık ...'in bozma üzerine yapılan yargılanması sonunda: 5271 sayılı CMK.nun 223/8.maddesi gereğince açılan kamu davasının dürüşülmesine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 29/01/2009 gün ve 8/9 sayılı hükmün Yargıtay’ca incelenmesi müdahil vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın yaralama suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin edilerek, şikayet yokluğu nedeniyle 5237 sayılı TCK.nun 73. ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın düşürülmesine karar verilmesinde isabetsizlik bulunmadığından, müdahil vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 12/04/2010 gününde oybirliğiyle karar verildi.
