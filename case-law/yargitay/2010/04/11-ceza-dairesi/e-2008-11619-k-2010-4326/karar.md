@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/11619 E. , 2010/4326 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik
+HÜKÜM : ..., ...: 5237 Sayılı TCK.nun 155/2 ve 52. mad.ce 4 sene H.C. ve 4.000 YTL A.P.C. ...: Beraat
+
+1-27.10.2002 tarihinde hastaneye kaldırılıp, 31.10.2002 tarihinde bilinci kapanan ve 11.11.2002 tarihinde de vefat eden ...’nun keşideci olarak göründüğü, Ankara 29.10.2002 keşide yer ve tarihli 950.000 TL (keşide tarihine göre 950 milyar lira) meblağlı suça konu çek üzerindeki keşideci imzasının, müteveffa ...’nun eli ürünü olmadığı, sanık ... tarafından vekil sıfatıyla da atılmayıp, ...’nun imzasına benzetilmeye çalışılarak sahte olarak atılmış olduğu tespit olunmuş ve Rize ilinde ikamet edip, çekin eline geçiş sebebi konusunda çelişkili beyanları bulunan sanık ... tarafından icra takibine konularak bedelinin büyük bölümünün tahsil edilmiş olduğunun anlaşılması karşısında; oluşa uygun kabule göre mal kaçırma amacına yönelik girişimin varlığı da gözetildiğinde, olay tarihlerinde Gelibolu’da olduğuna dair somut her hangi bir delil bulunmayan, aksine gerek icra takip dosyasında gerekse, dava dosyasında adres olarak Ankara adresini bildiren ve müteveffanın oğlu olan sanık ... ile diğer sanıkların sübut bulan sahte resmi belgeyi kullanmak suçundan mahkumiyetlerine karar verilmesi gerektiğinin gözetilmemesi,
+2- Katılanın şahsi hak talebiyle ilgili olarak 5320 Sayılı Yasanın Geçici 1.maddesi uyarınca bir karar verilmemesi,
+Yasaya aykırı, o yer C.Savcısı ile katılan vekili ve sanıklar ... ve ... müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı, 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 12.04.2010 gününde oybirliği ile karar verildi.
