@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2010/3582 E. , 2010/4311 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki genel kurul kararının iptali davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 22/12/2009 gün ve 2009/10491-2009/14622 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde davacılar ... ve diğerleri vekili ile fer'i müdahil Öz Vardar Cam. San. ve Tic. Ltd. Şti. ve diğerleri tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanununun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteğinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 172,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı ret karar harcının 35,50 TL'sinin karar düzeltme isteyen davacılara, 35,50 TL'sinin de fer'i müdahillere yükletilmesine, peşin alınan harçların bunlardan mahsubuna 13/04/2010 gününde oybirliğiyle karar verildi.
