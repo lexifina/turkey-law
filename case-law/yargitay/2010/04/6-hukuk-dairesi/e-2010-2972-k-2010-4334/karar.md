@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/2972 E. , 2010/4334 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı iştirak halindeki mülkiyetin müşterek mülkiyete çevrilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık iki adet taşınmazda elbirliği mülkiyetinin paylı mülkiyete çevrilmesi istemine ilişkindir. Mahkemece istemin kabulüne karar verilmiş, hüküm davalılardan ... tarafından temyiz edilmiştir.
+T.M.K.nun 644.maddesi hükmü uyarınca bir mirasçı, terekeye dahil malların tamamı veya bir kısmı üzerinde elbirliği mülkiyetinin, paylı mülkiyete dönüştürülmesi isteminde bulunduğu takdirde, Sulh Hakimi, diğer mirasçılara çağrıda bulunarak belirleyeceği süre içinde varsa itirazlarını bildirmeye davet eder. Elbirliği mülkiyetinin devamını haklı kılacak bir itiraz ileri sürülmediği veya mirasçılarından biri belirlenen süre içinde paylaşma davası açmadığı takdirde istem konusu mal üzerindeki elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesine karar verilir.
+Olayımızda, dava konusu ... ada ... ve ... nolu parseller hakkında taraflarca ... 1.Sulh Hukuk Mahkemesinde 30.4.2008 tarihinde ortaklığın giderilmesi davası açıldığı ve bu davanın halen derdest olduğu anlaşılmaktadır. Dava konusu taşınmazlara ilişkin paydaşlarca ortaklığın giderilmesi davası açıldığına göre artık mahkemece elbirliği mülkiyetinin paylı mülkiyete çevrilmesine karar verilemez. Bu nedenle davanın reddine karar vermek gerekirken yazılı şekilde karar verilmesi doğru olmadığından hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 13.4.2010 tarihinde oybirliğiyle karar verildi.
