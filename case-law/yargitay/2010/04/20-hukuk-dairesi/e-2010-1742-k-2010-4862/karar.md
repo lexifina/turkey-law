@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/1742 E. , 2010/4862 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki 2/B uygulamasına itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Yörede 1954 yılında yapılan genel arazi kadastrosu sırasında, Ayonos Köyü 35 parsel sayılı 19000 m2 yüzölçümündeki taşınmaz, mezarlık niteliği ile davalı Köy Tüzelkişiliği adına tespit edilmiş olup çekişmeli 316 parsel 35 numaralı parselin ifrazı sonucu oluşmuştur ve mezarlık niteliği ve 15923 m2 yüzölçümü ile halen tapuda davalı adına kayıtlıdır. Davacı ... Yönetimi, taşınmazın bulunduğu yörede orman kadastrosu yapıldığını ve 19.08.2008 tarihinde ilan edildiğini, taşınmazın orman sayılan yerlerden olup halen orman niteliğini taşıdığını, davalılar adına olan tapu kaydının iptali ve orman vasfı ile Hazine adına tescili talebi ile dava açmıştır. Hazine davaya müdahil olmuş ve taşınmazın tapu kaydının iptali ile Hazine adına tapuya tescilini talep etmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından temyiz edilmiştir.
+Dava, 2/B uygulamasına itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde ilk orman kadastrosu 1949 yılında 3116 Sayılı Yasaya göre yapılan orman tahdidi ile 2005 yılında yapılan ve 19.08.2008 tarihinde ilan edilen orman kadastrosu yapılmış olan ormanlarda aplikasyon ve 2/B uygulaması ile henüz sınırlandırması yapılmamış ormanlarda orman kadastrosu ve 2/B uygulaması vardır.
+Çekişmeli 316 parsel sayılı taşınmaz, yapılan araştırma ve incelemede halen kullanılan kadim mezarlık olduğu, 6831 Sayılı Yasanın 1/D maddesi uyarınca da kadim mezarlıkların orman sayılmayacağına göre, davacı ... Yönetiminin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 13/04/2010 günü oybirliği ile karar verildi.
