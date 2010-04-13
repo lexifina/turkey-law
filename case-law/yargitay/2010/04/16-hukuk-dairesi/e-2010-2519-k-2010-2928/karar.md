@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2519 E. , 2010/2928 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 111 ada 57, 128 ada 11 parsel sayılı 115.097.14, 1514.60 metrekare yüzölçümündeki taşınmazlardan, 111 ada 57 parsel sayılı taşınmaz ham toprak niteliği nedeniyle davalı Hazine, 128 ada 11 parsel sayılı taşınmaz ise kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli 111 ada 57 parsel sayılı taşınmazın fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen bölümünün davacı ... adına tesciline, çekişmeli 111 ada 57 parsel sayılı taşınmazın aynı rapor ve krokide (B) ve (C) harfleri ile gösterilen bölümleri ile çekişmeli 128 ada 21 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... ile davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 13.04.2010 gününde oybirliği ile karar verildi.
