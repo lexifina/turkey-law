@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2010/1297 E. , 2010/4256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 04.03.2007 gününde verilen dilekçe ile elatmanın önlenmesi ve kal, birleşen davada ise temliken tescil istenmesi üzerine yapılan muhakeme sonunda; davacı ...'ın aktif dava ehliyeti olmadığından davanın reddine, davacı ...'ın davasının kabulüne elatmanın önlenmesi ve kal isteminin kabulüne, temliken tescil davasının reddine dair verilen 21.07.2009 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı-davacı ... mirasçıları vekili tarafından istenilmekle, tayin olunan 13.04.2010 günü için yapılan tebligat üzerine temyiz eden davalı-davacılar ... vd. vekili Av. ...... ile karşı taraftan davacı-davalılar ... vd. vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, yerel mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 750.00 TL Yargıtay duruşma vekalet ücretinin davalı-davacılardan alınarak davacı-davalılara verilmesine, 13.04.2010 tarihinde oybirliği ile karar verildi.
