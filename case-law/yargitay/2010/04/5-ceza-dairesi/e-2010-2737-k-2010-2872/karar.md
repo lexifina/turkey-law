@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2737 E. , 2010/2872 K.
+
+"İçtihat Metni"Uyuşturucu ve uyarıcı maddeyi ticaret amacıyla bulundurmak ve güvenlik güçlerine direnmek suçlarından hükümlü ...'nin yargılaması sırasında; ... 7. Ağır Ceza Mahkemesiyle, ... 11. Ağır Ceza Mahkemesi (CMK.nun 250. maddeyle görevli) arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, ... 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 11. Ağır Ceza Mahkemesi'nin (CMK.nun 250. maddesiyle görevli) 16.12.2009 gün ve 2009/1023 Değişik ... sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13.04.2010 tarihinde oybirliğiyle karar verildi.
