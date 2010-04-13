@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/1531 E. , 2010/2272 K.
+
+"İçtihat Metni"Adam öldürmek suçundan ... ile ... haklarında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 448,59. maddeleri gereğince hükümlülüklerine dair (...) Üçüncü Ağır Ceza Mahkemesinden verilen 18/06/2009 gün ve 199/225 sayılı karar re'sen temyize tabi olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Resen temyize tabi hükümlü ...'ın maktul ...'i öldürme, hükümlü ...'ın maktul ...'ı öldürme suçlarına hasren yapılan incelemede;
+Hükümlüler ... ve ... haklarında 765 sayılı TCK.nun 448,59,31,33.maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu bozmaya uyularak, uyarlama yapılmasına yer olmadığına dair kurulan hükümde isabetsizlik görülmediğinden, re'sen temyize tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 13/04/2010 gününde oybirliği ile karar verildi.
