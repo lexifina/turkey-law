@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/9223 E. , 2010/2297 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 21/02/2008 gün ve 141/29 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında kasten insan öldürme suçundan kurulan hükmün incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına göre suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, suç vasfına, yasal savunmaya, ağır tahrik hükümlerinin uygulanmamasına, delillerin değerlendirilmesine vesaireye yönelen, katılan vekilinin tahrik hükümlerinin uygulanmasına, eksik incelemeye vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 13/04/2010 gününde oybirliği ile karar verildi.
