@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/7205 E. , 2010/2299 K.
+
+"İçtihat Metni"...'i kasten öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Beşinci Ağır Ceza Mahkemesinden verilen 28/12/2007 gün ve 205/419 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında kasten insan öldürmeye teşebbüs suçundan kurulan hükmün incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına göre suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin delillerin hatalı değerlendirilmesine, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünceye uygun olarak (ONANMASINA), sanığa verilen ceza miktarı ve tutuklulukta geçirdiği süre dikkate alındığında sanık müdafiinin tahliye talebinin REDDİNE, 13/04/2010 gününde oybirliği ile karar verildi.
