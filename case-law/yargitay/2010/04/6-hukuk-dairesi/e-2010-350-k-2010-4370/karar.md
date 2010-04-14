@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/350 E. , 2010/4370 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali davasına dair karar davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava kira alacağının tahsili amacıyla başlatılan icra takibine karşı borca ve yetkiye yapılan itirazın iptali ve tahliye istemine ilişkindir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçeye göre davacı vekilinin sair temyiz itirazları yerinde değildir.
+2-Davacı vekilinin vekalet ücretine ilişkin temyizine gelince;
+Kira alacağının tahsili amacıyla başlatılan tahliye istemli ilamsız icra takibi sırasında, borçlunun icra dairesinin yetkisine ve borca birlikte itiraz etmesi nedeniyle borca ve yetkiye yönelik itirazın iptali için genel mahkemede dava açılmıştır. Mahkemece icra dairesi yetkisiz kabul edilerek davanın reddine karar verilmiştir. İtirazın iptali davasında, mahkemenin yetkisine itiraz edilmiş olsun veya olmasın, mahkeme öncelikle Tetkik Merciinin yerine geçerek, icra dairesinin yetkisine yönelik itirazı inceleyerek kesin olarak sonuçlandırmak zorundadır. Bu ön şart yerine getirildikten sonra işin esasına girilip karar verilecektir.Mahkemece icra dairesi yetkisiz kabul edilerek dava reddedildiğine göre hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7/2 maddesi gereğince kendisini vekille temsil ettiren davalı yararına vekalet ücretine hükmetmek gerekirken yazılı şekilde nisbi vekalet ücretine hükmedilmesi doğru görülmediğinden kararın vekalet ücretine hasren bozulması gerekmiştir.
+SONUÇ:Davacı vekilinin temyiz itirazlarının kabulü ile hükmün 2 nolu bentte yazılı nedenlerle vekalet ücretine hasren BOZULMASINA istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 14.4.2010 tarihinde oybirliğiyle karar verildi.
