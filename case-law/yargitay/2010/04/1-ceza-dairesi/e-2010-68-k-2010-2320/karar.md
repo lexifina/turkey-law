@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/68 E. , 2010/2320 K.
+
+"İçtihat Metni"...'ı silahla yaralamaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 09.07.2009 gün ve 23/97 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanık müdafii taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'in suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin yasal savunma şartlarının oluştuğuna, tahrikin varlığına, sanık hakkında takdiri indirim maddesinin uygulanması gerektiğine vesaireye yönelen, Cumhuriyet Savcısının tahrikin varlığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 14.04.2010 gününde oybirliği ile karar verildi.
