@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/4335 E. , 2010/2195 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Kadastro sırasında 782 ve 994 parsel sayılı taşınmazlar kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit ve tescil edilmiştir. Davacı hazine tapu kaydına dayanarak taşınmazların kadastroca davalı adına oluşturulan tapu kaydının iptali ile davacı hazine adına tapuya tescili istemi ile dava açmıştır. Mahkemece davanın reddine karar verilmiş, hüküm davacı hazine tarafından temyiz edilmiştir.
+Dava konusu 782 ve 994 parsel sayılı taşınmazların davacı hazinenin dayandığı tapu kaydının kapsamı dışında kaldığı, mahkemece hükme dayanak yapılan emsal dosyada yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından, davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 14.04.2010 gününde oybirliği ile karar verildi.
