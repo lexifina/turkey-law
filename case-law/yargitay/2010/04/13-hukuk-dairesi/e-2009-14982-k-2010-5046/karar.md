@@ -1,0 +1,6 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/14982 E. , 2010/5046 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... vekili avukat ... ..., 2-..., 3-... aralarındaki dava hakkında ... 14. Asliye Hukuk Mahkemesinden verilen 23.7.2009 gün ve 315-300 sayılı hükmün davalı ... avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Mahkeme kararının, aleyhine hüküm tesis edilen davalılar ... ve ... ‘a tebliğine ilişkin tebligat örneğinin incelenmesinde ,tebligatın davalıların adresi olarak belirtilen adrese çıktığı ancak tebligatı alan ... Şöförler Odasının davalılar adına çıkan tebliği sehven tebliğ aldıklarını .davalıların bu adreste bulunmadığını ,sehven alınan tebligatın iade edildiği anlaşılmakla bu haliyle tebligatın davalılara usulüne uygun tebliğ edilip edilmediği tespit edilemediğinden, bu hususların mahkemece araştırılması, usulüne uygun tebliğ edilmediğinin belirlenmesi halinde kararın davalılara usulüne uygun olarak tebliğinin sağlanması , temyiz süresi de beklendikten sonra birlikte gönderilmek üzere dosyanın mahalline tekrar iadesine,
+SONUÇ: Tebligat eksikliğinin tamamlanması için dosyanın mahalline GERİ ÇEVRİLMESİNE, 14.4.2010 gününde oybirliğiyle karar verildi.
