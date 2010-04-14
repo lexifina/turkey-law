@@ -1,0 +1,9 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/3656 E. , 2010/5129 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+Mahkemenin, davacının temyiz dilekçesinin miktar yönünden reddine ilişkin 5.11.2009 gün ve 180-245 sayılı kararı yasaya uygun olduğundan bu karara yönelik temyiz itirazlarının reddiyle kararın onanması gerekir.
+SONUÇ: Yukarıda yazılı nedenle kararın ONANMASINA, aşağıda dökümü yazılı 17.15 TL. kalan harcın temyiz edenden alınmasına, 14.4.2010 gününde oybirliğiyle karar verildi.
