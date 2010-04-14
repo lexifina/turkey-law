@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/6741 E. , 2010/4399 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, genel kredi sözleşmelerine dayalı olarak başlatılan icra takibinde davalıların verdikleri kısmi itiraz dilekçesiyle takipten sonra işletilecek faiz oranına haksız olarak itiraz ettiklerini belirterek itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, müvekkilinden Kursan Plastik A.Ş. tarafından aynı mahkemenin 2006/232 Esasında kayıtlı derdest olan iflasın ertelenmesi talepli davada verilen ihtiyati tedbir kararı gereğince adı geçen davalı aleyhine yapılan takiplerin durdurulduğunu, bu davalı yönünden iflasın ertelenmesi davasının neticesinin beklenmesi gerektiğini, takipte istenen faiz oranının sözleşmeye aykırı ve fahiş olduğunu bildirerek davanın reddini savunmuştur.
+Mahkemece, toplanan delilere ve bilirkişi raporuna göre, kredi sözleşmesinin 45.maddesine göre temerrüt faizi oranının % 71,45 olduğu, ancak davalılar vekilinin temerrüt faizi oranını % 72,22 olarak 17.1.2008 tarihli dilekçesiyle kabul ettiği gerekçeleriyle davanın kısmen kabulüne, davalıların itirazlarının kısmen iptaliyle icra takibine takip tarihinden itibaren % 72,22 ve ileride değişmesi halinde değişen oranlarda temerrüt faizi uygulanmak suretiyle devamına, davacının fazlaya ilişkin taleplerinin reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle davalı tarafın 19.2.2009 tarihli beyanıyla kabul etmiş olduğu faiz oranına hükmedilmesinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 14.4.2010 gününde oybirliğiyle karar verildi.
