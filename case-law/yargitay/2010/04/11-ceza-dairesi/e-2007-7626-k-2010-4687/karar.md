@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/7626 E. , 2010/4687 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle emniyeti suistimal
+HÜKÜM : Beraat
+
+Tanık ...’ın “söz konusu tutanakların üzerlerinde yazılı tarihte değil açılmış olan bir dava sebebiyle patronlarının ve iş mahkemesinin davalısı olan müşterilerinin isteği doğrultusunda çağrıldığı adliyede daha önce düzenlenmiş halde kendisine imza ettirildiğine” ilişkin hükmün gerekçesinde yer alan açıklamasının, beyanının alındığı 06.03.2007 günlü duruşma zaptındaki ifadesine göre bu açıklıkta bulunmadığı,gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından;sanığın daha az mazot aldığı halde sanki 100,00 ve 50,00 TL’lik mazot almış gibi fatura aldığına ilişkin 16.12.2003 ve 18.12.2003 günlü tutanakları tanzim eden ... Soğutma Isıtma Cihazları Akaryakıt Gıda Turizm İnş. Tic. ve San. Ltd Şirketi çalışanları oldukları anlaşılan ... ile ...in tutanakların sonradan düzenlenip düzenlenmediği ve bunun katılanın isteği ile hazırlanıp hazırlanmadığı hususlarında dinlenip, anılan tutanaklar da gözetilerek gerçeğe aykırı fatura düzenlemek suçundan işlem yapılıp yapılmadığı ilgili vergi dairesinden sorulup araştırılarak toplanan tüm deliller birlikte değerlendirilip sonucuna göre karar verilmesi gerekirken yazılı şekilde eksik araştırma ile hüküm kurulması,
+Yasaya aykırı,katılan vekili ve O Yer C. Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 15.04.2010 gününde oybirliğiyle karar verildi.
