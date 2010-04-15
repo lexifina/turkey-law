@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2008/20090 E. , 2010/5525 K.
+
+"İçtihat Metni"...adına ... ile ... arasındaki dava hakkında ... verilen 11.06.2008 günlü ve ... sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, davalı ...’e tebliğ edilememesi üzerine, 7201 sayılı Tebligat Kanununun 35. maddesine göre tebliğ edildiği, ancak anılan muhataba kanunun gösterdiği usullere göre yapılmış bir tebliğ sonrası adres değişikliğini mahkemeye bildirmeme durumunun oluşmadığı anlaşılmakla;
+Adı geçen davalının tebligata yarar adresinin araştırılarak bu adrese yöntemince, adres tespit edilemezse 7201 sayılı Tebligat Kanununun 28. maddesi gereği ilanen tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, diğer davalıların temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 15.04.2010 gününde oybirliğiyle karar verildi.
