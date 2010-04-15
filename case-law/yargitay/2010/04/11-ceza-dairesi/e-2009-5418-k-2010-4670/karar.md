@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/5418 E. , 2010/4670 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz Kalmış Senedi Tahsile Koymak-Tefecilik
+HÜKÜM : Beraat
+
+I-Sanığa yüklenen “bedelsiz senedi tahsile koymak” suçundan şikayetçi Hazinenin doğrudan doğruya zararının bulunmaması nedeniyle kamu davasına müdahil olma hakkının bulunmadığı cihetle, bu suç yönünden usulsüz olarak verilen katılma kararı hukuken geçersiz olup anılan suçtan kurulan hükmü temyiz etme hak ve yetkisi vermeyeceğinden, şikayetçi Hazine adına vekilinin, bu suçtan kurulan hükme yönelik vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317. maddesi uyarınca istem gibi REDDİNE,
+II-Katılan Hazine vekilinin, “tefecilik” suçundan kurulan hükme yönelik temyiz itirazlarına gelince:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “tefecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 12.10.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan Hazine vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen anılan suçtan kurulan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında “tefecilik” suçundan açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri gereğince ORTADAN KALDIRILMASINA, 15.04.2010 gününde oybirliğiyle karar verildi.
