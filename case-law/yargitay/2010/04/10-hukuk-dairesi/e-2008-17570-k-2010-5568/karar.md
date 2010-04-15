@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2008/17570 E. , 2010/5568 K.
+
+"İçtihat Metni" ... adına Av.... ile ... aralarındaki dava hakkında .... Mahkemesinden verilen 12.06.2008 günlü ve... sayılı hükmün, davalı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+İnceleme konusu karar;davalı Kurum'dan 2022 sayılı Yasa kapsamında alınan aylıkların, zorunlu ... kapsamsında ki çalışma nedeniyle iptali üzerine çıkarılan yersiz aylık borcu nedeniyle, davalı Kurum işleminin iptali ve borçlu olmadığının tespiti istemine ilişkin olup, her ne kadar dosyayı inceleme görevi Yargıtay 3.Hukuk Dairesine ait ise de, Yargıtay 7.Hukuk Dairesinin 19/09/2008 tarih ve ... sayılı kararıyla dosyanın Dairemize gönderildiği görüldüğünden Yargıtay Başkanlar Kurulu’nun 04.02.2010 tarih ve 3 sayılı kararı gözetilerek dosyanın Hukuk Başkanlar Kuruluna GÖNDERİLMESİNE, 15/04/2010 gününde oybirliğiyle karar verildi.
