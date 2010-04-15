@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/3662 E. , 2010/2233 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Kadastro sırasında 128 ada 5 parsel sayılı 407,32 metrekare yüzölçümündeki taşınmaz tapu kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar ..... ve ... adına tespit edilmiştir. Davacı hazine mahkeme ilamlarına dayanarak hazine adına tescili istemiyle dava açmıştır. Mahkemece davanın reddine, 128 ada 5 parsel sayılı taşınmazın tespit gibi davalılar ....ve ... adına payları oranında tapuya tesciline karar verilmiş; hüküm, davacı hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 128 ada 5 parsel sayılı taşınmazın davalı tarafın tutunduğu, hazinenin taraf olduğu tescil davası sonucunda oluşan 24.4.1987 tarih, 4 sayılı tapu kaydı ve haritası kapsamında kaldığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 15.4.2010 gününde oybirliği ile karar verildi.
