@@ -1,0 +1,10 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/13560 E. , 2010/4514 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık iki adet taşınmazda paydaşlığın giderilmesi istemine ilişkindir.Mahkemece paydaşlığın satış suretiyle giderilmesine karar verilmiş,hüküm davalı tarafından temyiz edilmiştir.
+Paydaşlığın giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya bir kaçı diğer paydaşlara karşı açar. HMUK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Davaya konu ... ve ... parsel nolu taşınmazların dosyada mevcut tapu kaydına göre davalı ... adına kayıtlı olduğu,yine dosya arasında bulunan ... Asliye Hukuk Mahkemesinin 14.5.2009 tarihinde kesinleşmiş kararı ile taşınmazlara ilişkin tapu kaydının iptali ile davacılar ve davalı adlarına paylı olarak tapuya kayıt ve tesciline karar verildiği ancak mahkeme ilamının henüz infaz edilmediği görülmüştür.Mahkemece ... Asliye Hukuk Mahkemesinin kesinleşmiş ilamının tapuda infazının sağlanması için davacı tarafa uygun mehil verilmesi ve hasıl olacak sonuca göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA ,bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 15.4.2010 tarihinde oybirliğiyle karar verildi.
