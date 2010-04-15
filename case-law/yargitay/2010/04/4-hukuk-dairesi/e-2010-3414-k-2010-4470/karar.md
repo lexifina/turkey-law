@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/3414 E. , 2010/4470 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Yatırım San. Tic. AŞ ve Aslı Gazetecilik ve .... AŞ aleyhine 17/01/2005 gününde verilen dilekçe ile yayın yolu ile kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 19/03/2009 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazına gelince; dava, yayın yolu ile kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Yerel mahkemece istem reddedilmiş; karar davacı tarafından temyiz olunmuştur.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 10/3. maddesi gereğince manevi tazminat davalarının tümden reddedildiği durumlarda avukatlık ücreti, Tarife'nin ikinci kısmının ikinci bölümüne göre belirlenir.
+Yerel mahkemece, bu maddedeki düzenlemeye aykırı olarak davalı yararına fazla avukatlık ücret takdir edilmiş olması usul ve uygun yasaya düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi uyarınca kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın (2) sayılı bentte gösterilen nedenle hüküm fıkrasının davalı yararına avukatlık ücreti takdirine ilişkin 4 nolu bendinde yer alan "…2.900…" biçimindeki sayı dizisi silinerek yerine "…575,00…" sayı dizisinin yazılmasına; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 15/04/2010 gününde oybirliğiyle karar verildi.
