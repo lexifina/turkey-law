@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2008/19971 E. , 2010/5536 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, iş kazasında sürekli işgöremezlik durumuna giren sigortalıya gelirlerle diğer ödemelerin 506 sayılı Kanunun 26. maddesi uyarınca rücuan tahsili istemine ilişkindir.
+Mahkemece, ilamında belirtildiği üzere davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraflar vekillerince temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağını oluşturan 506 sayılı Kanunun 26.maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve ... sayılı kararı ile 26.maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı, ya da, hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, buna ilişkin mahkemenin kabul gerekçesinde bir isabetsizlik yok ise de;
+Rücu davalarında faiz başlangıcının, gelirler yönünden, onay, diğer giderler yönünden, sarf ve ödeme tarihi olduğu gözetilmeksizin, hüküm altına alınan 75,48 TL'lik geçici işgöremezlik ödeneğinin, faiz başlangıcının yazılı şekilde tayini, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ:Hüküm fıkrasında, 75,48 TL'lik geçici işgöremezlik ödeneğinin faiz başlangıcı olarak belirtilen "09.09.2007" tarihinin silinerek, yerine, "09.04.2004" yazılmasına, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalıdan alınmasına, 15.04.2010 günü oybirliği ile karar verildi.
