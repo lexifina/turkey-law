@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2006/4760 E. , 2010/2947 K.
+
+"İçtihat Metni"
+466 sayılı Yasa uyarınca maddi ve manevi tazminat talebinde bulunanlar ..., ... ve ...'ın taleplerinin kısmen kabulüne ve kısmen reddine dair, Salihli Ağır Ceza Mahkemesinden verilen 19/09/2005 gün ve 2005/... Esas, 2005/... Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi davalı ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığının 28/04/2006 günlü tebliğnamesi ile daireye gönderilmekle incelendi;
+HUMK.nun 427/2. maddesindeki parasal sınırın bir milyar (bin TL) olarak belirlenmesine nazaran davacı ... lehine hükmedilen toplam 953.00 TL maddi ve manevi tazminat miktarına göre kesin olan hükmün temyizinin mümkün olmadığından davalı ... vekilinin bu davacı yönünden temyiz isteminin CMUK.nun 317. maddesi uyarınca REDDİNE ve incelemenin davacılar ... ve ... haklarındaki hükümlerle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+466 sayılı Yasa uyarınca davacılar ... ve ... lehine hükmedilen maddi ve manevi tazminat kararları usul ve yasaya uygun olduğundan davalı ... vekilinin temyiz itirazlarının reddiyle hükümlerin tebliğname gibi ONANMASINA, 15/04/2010 tarihinde oybirliğiyle karar verildi.
