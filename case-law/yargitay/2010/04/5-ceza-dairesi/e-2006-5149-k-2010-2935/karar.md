@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/5149 E. , 2010/2935 K.
+
+"İçtihat Metni"
+Sarkıntılık ve tehdit suçlarından sanık ...’in yapılan yargılanması sonunda; atılı suçlardan beraetine dair, ... 10. Asliye Ceza Mahkemesinden verilen 16.05.2005 gün ve 2003/978 Esas, 2005/508 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dosya Yargıtay C.Başsavcılığının tebliğnamesiyle daireye gönderilmekle incelenerek gereği düşünüldü:
+Sarkıntılık ve tehdit suçları için kanunda öngörülen cezaların üst sınırı itibariyle 765 sayılı TCK.nun 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımına tabi olduğu, sanığın sorgusunun yapıldığı 01.03.2005 tarihinden itibaren zamanaşımını kesen bir işlemin olmadığı, inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, hükmün 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 15.04.2010 tarihinde oybirliğiyle karar verildi
