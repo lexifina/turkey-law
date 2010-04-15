@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2010/676 E. , 2010/4456 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğeri vekili Av. ... Kalkan tarafından, davalı ... ve diğeri aleyhine 18/11/2002 gününde verilen dilekçe ile tazminat, davacı ... vekili Av. ... tarafından davalılar Kemal ve ... Oyak Sigorta A.Ş aleyhine 03/10/2002 gününde verilen dilekçe ile tazminat, davacı ... ndak vekili Av. ... tarafından davalılar ... ve ... aleyhine 07/10/2002 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davacılar ... ve ...'nın davalarının kısmen kabulüne, davacı ... 'ın davasının reddine dair verilen 20/04/2007 günlü kararın Yargıtay’ca incelenmesi davalı-karşı davacı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 15/04/2010 gününde oybirliğiyle karar verildi.
