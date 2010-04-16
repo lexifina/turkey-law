@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2853 E. , 2010/3081 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay’ca incelenmesi istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu: GEREĞİ GÖRÜŞÜLDÜ:
+Davacı; tarafların ortak miras bırakanı olan .......'ın sahibi olduğu taşınmazların sağlığında kendisinin mahfuz hissesini ihlal kastı ile davalılara bağışladığını belirterek, davalılar adına tapuda kayıtlı olan taşınmazların tapu kayıtlarının saklı payı oranında iptali ile adına tescili; ifrazın mümkün olmaması halinde saklı pay karşılığının para olarak yasal faizi ile birlikte davalılardan tahsili istemi ile dava açmıştır. Davalılar; miras bırakının sağlığında malvarlığını mirasçıları arasında paylaştırdığını, mal kaçırma kastının olmadığının davacının bu işleme rızasının bulunduğunu, başka taşınmazları da olduğunu belirterek davanın reddini savunmuşlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.15. TL. onama ilam harcının temyiz eden taraftan alınmasına, 16.04.2010 gününde oybirliği ile karar verildi.
