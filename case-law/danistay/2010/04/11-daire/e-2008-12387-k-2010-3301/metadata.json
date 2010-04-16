@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "11. Daire",
+  "chamber_as_listed": "11. Daire",
+  "esas_no": "2008/12387",
+  "karar_no": "2010/3301",
+  "decision_date": "2010-04-16",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=18469500",
+  "source_id": "18469500",
+  "source_sha256": "b74398ac31c1d872aaeab9bd14f55fc7391a0ba68e04d4aac8148307e83bf007",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:18469500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
