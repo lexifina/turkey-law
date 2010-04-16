@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/3866 E. , 2010/2496 K.
+
+"İçtihat Metni"...'u yaralamaktan sanıklar ... ile ..., genel güvenliği tehlikeye sokmaktan adıgeçen sanık ...'nın yapılan yargılanmaları sonunda:sanık ...'nın genel güvenliği tehlikeye sokmaktan hükümlülüğüne, diğer suçtan ve sanık ...'ün tüm suçlardan beraatlerine ilişkin (...) Dokuzuncu Ağır Ceza Mahkemesinden verilen 25/09/2006 gün ve 198/304 sayılı hükmün Yargıtay’ca incelenmesi müdahil vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Anayasa’nın 40/2 ve 5271 sayılı CMK.nun 34/2. maddelerine aykırı şekilde hüküm fıkrasında yasa yoluna başvuru şeklinin gösterilmediği anlaşılmakla;
+Sanık ... müdafiine CMUK.nun 310.maddesi uyarınca hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na (TEVDİİNE), 16/04/2010 gününde oybirliği ile karar verildi.
