@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/9645 E. , 2010/3076 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 103 ada 2 , 3, 104 ada 1, 3, 4, 6, 7, 8, 106 ada 2, 3, 4, 5, 6, 7 ve 107 ada 1 parsel sayılı 19600,00, 1800,00, 5166,50, 19733,00, 11233,00, 11567,00, 2245,39, 256,44, 11380,87, 118,23, 2377,30, 1672,76, 2001,67, 20333,00 ve 17458,25 metrekare yüzölçümündeki taşınmazlar, Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tesbit edilmiştir. Davacı ... tarafından davalı ... ve müşterekleri aleyhine Asliye Hukuk Mahkemesinde açılan el atmanın önlenmesi davası çekişmeli taşınmazlar hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların kök muris ... mirasçıları adına tesciline karar verilmiş, hüküm davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA,16.04.2010 gününde oybirliği ile karar verildi.
