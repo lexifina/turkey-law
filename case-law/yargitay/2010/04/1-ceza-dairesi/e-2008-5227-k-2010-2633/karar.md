@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/5227 E. , 2010/2633 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye teşebbüsten sanıklar ... ile ...'nın yapılan yargılanmaları sonunda: sanık ...'nun hükümlülüğüne, sanık ...'nın beraatine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 07/12/2007 gün ve 290/343 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-Sanık ... yönünden beraat kararının gerekçesine yönelik bir temyiz talebi bulunmadığı anlaşılmakla, verilen beraat kararını temyizde sanığın hukuki menfaati olmadığından, müdafiinin bu sanık yönünden temyiz isteminin CMUK.nun 317. maddesi uyarınca reddine karar verilmiştir.
+2-07.12.2007 tarihinde sanık ... müdafiinin yüzüne karşı verilen hükmü, müdafiinin CMUK.nun 310. maddede öngörülen bir haftalık yasal süreden sonra, 14.01.2008 tarihinde temyiz ettiği, hükmün re’sen de temyize tabi olmadığı anlaşılmakla; süresinden sonra vaki temyiz talebinin CMK.nun 310-317.maddesi uyarınca tebliğnamedeki düşünce gibi reddine, dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 19/04/2010 gününde oybirliği ile karar verildi.
