@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/1101 E. , 2010/3095 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 2. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ... hakkında disiplin cezası verilmesine yer olmadığına karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının düzelterek onama istemli tebliğnamesiyle dosya, Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Çıkarılan ödeme emri üzerine borçlu sanık yerine 25.10.2007 tarihli mal beyanında bulunanın vekili olması karşısında, vekilin beyanından dolayı sanığın cezalandırılamayacağı göz önüne alınarak, sanığın beraati yerine, hükmün esasını oluşturan ve tefhimle geçerlilik kazanan kısa kararda sanık hakkında disiplin cezası verilmesine yer olmadığına karar verilmesi yasaya aykırı bulunmakla hükmün BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "sanık hakkında disiplin cezası verilmesine yer olmadığına" ifadesi çıkarılarak, yerine "sanığın beraatine" ifadesi yazılmak suretiyle hükmün 5320 sayılı Yasa'nın 8.maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 322.maddesi uyarınca istem gibi düzeltilerek ONANMASINA, 19.04.2010 gününde oybirliğiyle karar verildi.
