@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/1964 E. , 2010/2635 K.
+
+"İçtihat Metni"...'yi taammüden öldürmekten sanık ...'in yapılan yargılanması sonunda: 765 sayılı TCK.nun 102/1, 104/2 maddeleri uyarınca kamu davasının ortadan kaldırılmasına ilişkin (...) Yedinci Ağır Ceza Mahkemesinden verilen 27.02.2009 gün ve 309/84 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin edilerek dava zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/1, 104/2 maddeleri uyarınca kamu davasının ortadan kaldırılmasına karar verilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, Cumhuriyet Savcısının zamanaşımı süresinin dolmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 19.04.2010 gününde oybirliği ile karar verildi.
