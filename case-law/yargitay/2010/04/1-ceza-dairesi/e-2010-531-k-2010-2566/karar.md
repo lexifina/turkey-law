@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/531 E. , 2010/2566 K.
+
+"İçtihat Metni"... ile ...'ı olası kastla yaralamaktan ve izinsiz silah taşımaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda:hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 22/06/2009 gün ve 178/282 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde, incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA),19/04/2010 gününde oybirliği ile karar verildi.
