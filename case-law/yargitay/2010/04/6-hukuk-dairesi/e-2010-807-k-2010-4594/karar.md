@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/807 E. , 2010/4594 K.
+
+"İçtihat Metni"MAHKEMESİ :... İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği Görüşülüp düşünüldü.
+Dava, itirazın kaldırılması, takibin devamı istemine ilişkindir. Mahkemece işin halli yargılama gerektirdiğinden bahisle davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Taraflar arasında düzenlenen 17.12.2005 tanzim 01.03.2006 başlangıç tarihli 10 yıl süreli kira sözleşmesi hususunda bir uyuşmazlık bulunmamaktadır. Davacı bu kira sözleşmesine dayanarak 5.12.2006 tarihinde başlattığı icra takibi ile takip tarihine kadar ödenmeyen birikmiş 917.701.TL kira alacağının tahsilini istemiştir. Davalı borçlu icra takibine süresinde yaptığı itirazında sadece borca ve faize itiraz etmiştir. Bu şekildeki itiraz borca itiraz niteliğinde olup, borçlu itiraz ettiği kısmın cihet ve miktarını açıkça göstermediğinden İİK.'nun 62.maddesi gereğince takip talepnamesinde belirtilen kira miktarı kesinleşmiştir. İcra takibinin dayanağı 17.12.2005 tarihli kira sözleşmesi olduğuna göre artık davalı borçlu kira borcunu ödediğini İİK.'nun 269/c maddesindeki belgelerden biri ile kanıtlamakla yükümlüdür. Hal böyle olunca kiralayandan yazılı delil istenmesi ve ispat yükünün ona yükletilmesi kabul edilemez. Davalının İİK.'nun 63.maddesi gereğince itiraz sebepleri ile bağlı olduğu, bu itiraz nedenlerini değiştirip genişletemeyeceği de dikkate alındığında olayda uyuşmazlığın hallinin yargılamayı gerektirmediğinin kabulü ile işin esası hakkında bir karar vermek gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 19.4.2010 tarihinde oybirliğiyle karar verildi.
