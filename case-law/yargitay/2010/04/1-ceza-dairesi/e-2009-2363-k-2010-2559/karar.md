@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/2363 E. , 2010/2559 K.
+
+"İçtihat Metni"(... oğlu) ...'i yaralamaktan sanık (... oğlu) ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 16.07.2008 gün ve 91/97 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- Sanığın tekerrüre esas nitelikte sabıkası bulunduğu halde cezasının tekerrür nedeniyle arttırılmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...’in kasten yaralama suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçunun niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedeni dışında isabetsizlik görülmediğinden, sanık müdafiinin sübuta, lehe hükümlerin uygulanmadığına, delillerin takdirinde hata edildiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi ONANMASINA, 19.04.2010 gününde oybirliğiyle karar verildi.
