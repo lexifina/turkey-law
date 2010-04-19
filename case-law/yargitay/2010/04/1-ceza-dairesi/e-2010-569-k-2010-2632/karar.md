@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/569 E. , 2010/2632 K.
+
+"İçtihat Metni"Kardeşi ..., ... ile ...'i kasten öldürmeye teşebbüsten sanık ...'in yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 18/06/2009 gün ve 130/184 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında mahkemece verilen 18/06/2009 tarih ve 130-184 sayılı hüküm yasal süresi içinde müdafii tarafından 18/06/2009 tarihinde temyiz edilmiş ise de, sanık 30/06/2009 ve 02/07/2009 tarihli dilekçeleri ile hükmün onanmasını istediğinden, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05/02/2008 tarih ve 1-9/15 sayılı kararı uyarınca bu talep temyiz isteminden vazgeçme olarak kabul edilmekle, sanık müdafiinin temyiz talebinin feragat nedeniyle CMUK.nun 317 maddesi gereğince REDDİNE, hükümler resen de temyize tabi olmadığından dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/04/2010 gününde oybirliği ile karar verildi.
