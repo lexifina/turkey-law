@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/863 E. , 2010/2634 K.
+
+"İçtihat Metni"... ile ...'i ayrı ayrı kasten yaralamaktan ve izinsiz silah taşımaktan sanıklar ... ile ...'ın yapılan yargılanmaları sonunda: 765 sayılı TCK.nun 102/1, 104/2 maddeleri uyarınca kamu davasının ortadan kaldırılmasına ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 04.06.2009 gün ve 136/187 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların nitelikleri tayin edilerek dava zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4, 104/2 maddeleri uyarınca kamu davasının ortadan kaldırılmasına karar verilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin vekalet ücreti hükmedilmesi gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 19.04.2010 gününde oybirliği ile karar verildi.
