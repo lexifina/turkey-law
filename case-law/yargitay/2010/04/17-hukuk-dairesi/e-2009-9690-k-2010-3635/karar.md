@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2009/9690 E. , 2010/3635 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün, süresi içinde davacı vekilince temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkili şirkete ait, davalı ...Ş.’ne kasko sigortalı çekici ve dorseye, diğer davalıların malik, sürücü ve trafik sigortacısı oldukları aracın tam kusurlu çarpması sonucu hasarlandığını belirterek, hasar bedeli, değer kaybı ve kâr mahrumiyeti olmak üzere toplam 35.000.00 TL’nın, 22.06.2007 tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan (Aksigorta A.Ş. poliçe limiti ile sınırlı ve dava tarihinden itibaren işleyecek faizden sorumlu olarak) müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalı ...Ş. vekili, sigortalı araç sürücüsünün E sınıfı sürücü belgesi bulunduğunu, KTK.’nun 39/a maddesi uyarınca D sınıfı sürücü belgesi sahibince kullanılmadığından, Kasko Sigortası Genel Şartları A.5.5.4. maddesi uyarınca rizikonun teminat dışında kaldığını bildirerek, davanın reddini savunmuştur.
+Davalı ... ile davalı ... vekili duruşmadaki beyanlarında, davanın reddini savunmuştur.
+Davalı Aksigorta A.Ş. vekili cevap dilekçesinde, sigortalı araç sürücüsünün kusuru oranında ve 5.750.00 TL poliçe limiti ile sınırlı sorumlu olduklarını savunmuştur.
+Mahkemece, toplanan delillere, benimsenen bilirkişi raporuna ve kusur durumuna göre, davacıya ait çekici ve dorse sürücüsü kaza tarihinde E sınıfı sürücü belgesine sahip olup, D sınıfı sürücü belgesini almadığı, sürücü kurslarından alınan sürücü sertifikası, Yasa’nın öngördüğü sürücü belgesine dönüştürülmediği taktirde, KTK.’nun 42/a maddesinin bu belgeye dayanılarak sahibine karayolunda araç kullanma yetkisini vermediği, Kasko Sigortası Genel şartları A.5.5.4. maddesi uyarınca zararın teminat kapsamı dışında kaldığı anlaşılmakla, davalı ...Ş. aleyhindeki davanın reddine; diğer davalılar hakkındaki davanın kısmen kabulü ile, 33.122.13 TL hasar bedeli (Aksigorta A.Ş. poliçe limitinden ve dava tarihinden itibaren işleyecek yasal faizden sorumlu olmak üzere), 938.90 TL değer kaybı ve 938.90 TL gelir kaybı olmak üzere toplam 35.000.00 TL’nın, 22.06.2007 tarihinden itibaren işleyecek yasal faiziyle birlikte, HDI Sigorta A.Ş. dışında kalan diğer davalılardan müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1,55 TL kalan onama harcının temyiz eden davacıdan alınmasına 19.4.2010 gününde oybirliğiyle karar verildi.
