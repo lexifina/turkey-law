@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2773 E. , 2010/3101 K.
+
+"İçtihat Metni"MAHKEMESİ : SAMANDAĞ İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanık ...'un İİK'nun 331/1, 331/5, TCK'nun 522.maddeleri gereğince 4 ay hapis cezasıyla cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık tarafından temyiz edildiğinden,Yargıtay C.Başsavcılığının bozma-ortadan kaldırma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suç, İİK'nun 331.maddesinde altı aydan üç yıla kadar hapis cezası ile yaptırım altına alınmıştır. Yasada bu suç için öngörülen cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar sanığın lehine olan 765 sayılı TCK'nun 102/4 ve 104/2.maddelerinde öngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı süresinin dolduğu anlaşılmakla, sair yönleri incelenmeksizin hükmün İİK'nun 366.maddesi gereğince BOZULMASINA, 1412 sayılı CMUK'nun 322/1 ve 765 sayılı TCK'nun 102/4 ve 104/2.maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 19.04.2010 gününde oybirliği ile karar verildi.
