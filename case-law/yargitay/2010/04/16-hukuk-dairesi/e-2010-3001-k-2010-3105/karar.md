@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3001 E. , 2010/3105 K.
+
+"İçtihat Metni"MAHKEMESİ : İNEGÖL İCRA MAHKEMESİ
+
+Ödeme şartını ihlal etmek eyleminden borçlu ...'ın İİK'nun 340.maddesi gereğince 3 aya kadar hapsen tazyikine karar verilmiş, hüküm yasal süresi içerisinde sanık tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının tetkiksiz iade istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+Ödeme şartını ihlal eylemi için İcra ve İflas Kanunu’nun 340.maddesinde üç aya kadar tazyik hapsi cezası öngörülmesi ve 1 Haziran 2005 tarihinde yürürlüğe giren 5358 sayılı Yasa'nın 21. maddesi ile değiştirilen İİK'nun 353/1. maddesi uyarınca müeyyidesi disiplin ve tazyik hapsi olarak belirlenen eylemlerden dolayı yapılacak yargılama sonucu verilecek tüm kararların niteliğine bakılmaksızın tefhim ve tebliğ tarihinden itibaren 7 gün içerisinde yargı çevresinin bulunduğu ağır ceza mahkemesine itiraz edilebileceği açıkça hükme bağlanması karşısında, karara karşı temyiz yoluna başvurulması isabetsiz olduğundan temyiz isteminin REDDİNE, İİK'nun 353/1. maddesi gereğince itiraz merciince karar verilmek üzere dosyanın istem gibi mahalli mahkemesine İADESİNE, 19.04.2010gününde oybirliğiyle karar verildi.
