@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2009/10451 E. , 2010/3648 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün, süresi içinde davalı ... vekilince temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkiline ait araca park halinde iken, davalıların malik ve sürücüsü oldukları aracın tam kusurlu çarpması sonucu hasarlandığını belirterek, hasar bedeli ve değer kaybı olmak üzere toplam 7.387.00 TL’nın, kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalı ... ile davalı ... vekili, kusura ve tazminat miktarına itiraz ederek, davanın reddini savunmuştur.
+Mahkemece, toplanan delillere, benimsenen bilirkişi raporuna ve kusur durumuna göre, davanın kısmen kabulü ile, 6.220.40 TL’nın, 03.01.2005 kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, fazla istemin reddine karar verilmiş; hüküm, davalı ... vekilince temyiz edilmiştir.
+1-Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalı ... vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkinidir.
+Hükme esas alınan 02.04.2008 tarihli bilirkişi raporunda, aracın tamirinin ekonomik olup olmadığı, perte ayrılmasının gerekip gerekmediği hususunda herhangi bir açıklama yoktur. Mahkemece, aracın tamir edileceği benimsenerek tazminata hükmedilmiştir. Bu durumda, aracın tamirinin ekonomik olup olmadığı, tamir ekonomik olmayacak ise aracın kaza tarihindeki hurda (pert) bedeli ve 2.el piyasa değerinin belirlenmesi, 2.el değerden hurda bedeli indirilmek suretiyle davacının gerçek zararının tespiti yönünden bilirkişiden ek rapor alınarak, ayrıca, davalı aracının trafik sigortacısı ... Sigorta A.Ş.’nden de dava konusu kaza ile ilgili olarak davacıya herhangi bir ödeme yapılıp yapılmadığı sorulup, sonucuna göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ... vekilinin sair temyiz itirazlarının reddine; (2) nolu bentte açıklanan nedenlerle, davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün adı geçen davalı yaranına BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı ...'a geri verilmesine 19.4.2010 gününde oybirliğiyle karar verildi.
