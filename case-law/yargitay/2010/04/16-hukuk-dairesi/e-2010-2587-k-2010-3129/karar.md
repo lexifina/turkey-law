@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2587 E. , 2010/3129 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 122 ada 7, 8 ve 9 parsel sayılı 2.882,19, 18.796,04, 26.656,44 metrekare yüzölçümündeki taşınmazlar, zilyetleri yararına edinme koşullarının oluşmaması nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli 122 ada 7 sayılı parselin fen bilirkişisi raporunda mavi renkle gösterilen 1.241,50 metrekare yüzölçümündeki 122 ada 8 sayılı parselin yeşil renkle taralı 6.911,50 metrekare yüzölçümündeki bölümleri ile 122 ada 9 sayılı parselin (B) harfi ile gösterilen bölümünün davacı ... adına, çekişmeli taşınmazların geriye kalan bölümlerinin tespit gibi tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 19.04.2010 gününde oybirliği ile karar verildi.
