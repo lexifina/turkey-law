@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/10626 E. , 2010/2610 K.
+
+"İçtihat Metni"...'i kasten öldürmeye teşebbüsten sanıklar ..., ... ile ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Ağır Ceza Mahkemesinden verilen 10.03.2008 gün ve 343/65 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Anayasanın 40/2, 1412 sayılı CMUK.nun halen yürürlükte olan 310. Maddesi ve 5271 sayılı CMK. nun 34/2, 231 ve 234. maddelerine aykırı şekilde hüküm fıkrasında yasa yoluna başvuru şeklinin gösterilmediği görülmekle;
+Katılan ...'a halen yürürlükte bulunan CMUK.nun 310. Maddesi uyarınca hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatla birlikte gerekçeli kararın tebliği ile tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 19.04.2010 gününde oybirliği ile karar verildi.
