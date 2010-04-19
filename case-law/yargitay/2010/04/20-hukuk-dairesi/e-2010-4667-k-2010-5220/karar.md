@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/4667 E. , 2010/5220 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ile davalı Hazine vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 101 ada 19 ve 30 parsel sayılı sırasıyla 2655.33 m2 ve 9114.13 m2 yüzölçümündeki taşınmazlar, kısmi ilan süresi içerisinde Orman Yönetimi tarafından orman tespit ve sınırlandırılmasına karşı dava açıldığından malik haneleri boş bırakılarak tesbit edilmiştir. Davacı ... Yönetimi, orman niteliği ile tespiti yapılan 101 ada 1 parsele bitişik olan taşınmazların da orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu 101 ada 19 parselin orman niteliği ile Hazine adına, 101 ada 30 parselin tarla niteliği ile 1964 doğumlu ... adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi ve davalı Hazine vekilleri tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli temyize konu 101 ada 30 parselin orman sayılmayan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 19/04/2010 gününde oybirliği ile karar verildi.
