@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2009/6541 E. , 2010/2540 K.
+
+"İçtihat Metni"Karısı ...'ı yaralamaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Sekizinci Ağır Ceza Mahkemesinden verilen 01/11/2007 gün ve 236/367 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’ın eşini kasten yaralama suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçunun niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmediğinden, sanık müdafiinin eksik incelemeye, tahrik nedeniyle yapılan indirimin az olduğuna, cezanın tedbir ya da paraya çevrilip ertelenmesi gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 19/04/2010 gününde oybirliğiyle karar verildi.
