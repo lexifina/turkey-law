@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3038 E. , 2010/3109 K.
+
+"İçtihat Metni"MAHKEMESİ : GAZİOSMANPAŞA İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanıklar ... ve Birol Gülseren'in İİK'nun 337/a, TCK'nun 52.maddeleri gereğince ayrı ayrı 1.800.00 TL adli para cezasıyla cezalandırılmalarına dair karara yönelik temyiz isteminin reddine karar verilmiş, hüküm yasal süresi içerisinde sanıklar savunmanı tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının temyiz isteminin reddi istemli tebliğnamesiyle dosya, Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ :
+Gaziosmanpaşa İcra Mahkemesince 03.02.2009 gün ve 2007/6453 esas, 2009/143 sayılı kararıyla sanıkların cezalandırılmalarına dair verilen karara yönelik temyiz isteminin, netice itibarıyla hükmedilen cezanın temyiz edilebilme sınırının altında olması nedeniyle reddine karar verilmiş, sanıklar vekili tarafından 22.06.2009 tarihinde verilen temyiz isteminin reddi kararına karşı 30.06.2009 tarihinde temyiz yasa yoluna başvurulmasına karşın tebliğnamede verilen ilk karara karşı tebliğname düzenlendiği anlaşılmakla, temyiz isteminin reddi kararına ilişkin olarak tebliğname düzenlenip düzenlenmeyeceğinin takdiri için dosyanın Yargıtay C.Başsavcılığına tevdiine, 19.04.2010 gününde oybirliği ile karar verildi
