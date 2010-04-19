@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/755 E. , 2010/3097 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 4. İcra Mahkemesi
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanıklar ..., ... ve ...'nın ayrı ayrı beraatlerine karar verilmiş; hüküm, yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+6762 sayılı Türk Ticaret Kanunu'nun 136. maddesinde ticaret şirketlerinin nev'ilerinin; kollektif, komandit, anonim, limited ve kooperatif şirketlerinden ibaret olduğu belirtilmiş olup, anılan yasa incelendiğinde yukarıda sayılan şirketler yönünden ticareti terk hususu değil, bunun yerine infisah ve tasfiyelerinin öngörüldüğü, eş anlatımla bu şirketlerde ticareti terk yerine ortaklık ilişkisi sona erdirildiğinden ve tasfiyeleri sonrasında kayıtlı olduğu ticaret sicil memurluğunda terkin işlemi sırasında İİK'nun 44. maddesine göre mal beyanında bulunma yükümlülükleri olmadığından, sözü edilen şirket yetkilileri için ticareti terk suçunun işlenmesinin mümkün olmaması nedeniyle Yargıtay C. Başsavcılığının bozma istemine iştirak edilememiştir.
+Açıklanan nedenlerle sanığın beraati yerine farklı gerekçelerle beraatine karar verilmesi isabetsiz ise de sonucu itibarıyla doğru olan kararın isteme aykırı olarak ONANMASINA, 19.04.2010 gününde oybirliği ile karar verildi.
