@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/8015 E. , 2010/4723 K.
+
+"İçtihat Metni"Mahkemesi :Asliye HukukMahkemesi
+
+Taraflar arasındaki menfi tespit-istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, müvekkilinin 25.5.2004 tarihinde davalıya kampanzasyon projesi müracaatında bulunduğunu, kabul bedelini ödediğini, kampanzasyon kabul heyetinin oluşturulduğu ve 2004/4. ayından itibaren kampanzasyan sistemine göre fatura geldiğini, buna rağmen davalı tarafça 2004-2007 yılları arasındaki reaktif bedel karşılığı 13.964.-TL. nin davacıdan tahsil edildiğini bildirerek davalıya borçlu olmadığının tespitine, ödenen 13.964.-TL.nin yasal faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı tarafın kampanzasyon tesisi için başvurmasına rağmen işi takipsiz bıraktığından sistemin kurulmadığını, buna rağmen sistem hatası nedeniyle 13.5.2004 ile 15.5.2007 tarihleri arasında reaktif bedel tahakkuk ettirilmediğinin anlaşılması üzerine bu dönemleri kapsayan fatura düzenlendiğini, bedelin de davacı tarafça ödendiğini bildirerek davanın reddini istemiştir.
+Mahkemece toplanan delillere göre, davacı tarafça prosedürün yerine getirilmesine rağmen davalı tarafın kusuruyla kampanzasyon tesisinin kurulmadığı, tahakkuk ettirilen faturanın haksız olduğu gerekçeleriyle davacının tahakkuk ettirilen 13.964.-TL. reaktif enerji bedeli nedeniyle borçlu olmadığının tespitine, ödenmiş olan 13.964.-TL.nin 13.7.2007 dava tarihinden itibaren davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 19.4.2010 gününde oybirliğiyle karar verildi.
