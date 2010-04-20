@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/6481 E. , 2010/2662 K.
+
+"İçtihat Metni"...'ı taammüden öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 25.12.2008 gün ve 254/542 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında tasarlayarak insan öldürme ve 6136 sayılı Kanuna Muhalefet suçlarından kurulan hükümlerin incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede sanığın üzerine atılı suçu işlemediğine, delillerin hatalı değerlendirilmesine, eksik incelemeye vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi hükümlerin tebliğnamedeki düşünceye uygun olarak (ONANMASINA), sanığa verilen ceza miktarı ve tutuklulukta geçirdiği süre dikkate alındığında tahliye talebinin reddine 20.04.2010 gününde oybirliği ile karar verildi.
+
+20.04.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukatlar ... ve ...’nin yokluklarında 22.04.2010 gününde usulen ve açık olarak anlatıldı.
