@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/683 E. , 2010/2321 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, hükmüne uyulan bozma kararı çerçevesinde işlem yapılmış bulunmasına, zarara neden olan tesisatın davalı tarafın izniyle döşenmiş olmasının başlı başına davalının sorumlu tutulması gereken bir neden olmamasına, davalının sorumlu tutulabilmesi için teknik olarak tesisat geçirilmemesi gereken bir yerden tesisat geçirilmesi veya uygun olmayan malzemelerle tesisat döşenmesine rağmen bu tesisata izin vermek suretiyle kusurlu davrandığının belirlenmesi gerekmesine, davacının davalının bu şekilde kusur oluşturan bir eylemini iddia ve kanıtlayamamış bulunmasına göre, davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile daire bozma kararı gereğine uygun bulunan hükmün ONANMASINA, peşin ödenen 82,80 TL harcın mahsubu ile eksik ödenen 1,55 TL harcın davacı taraftan alınmasına, 20.04.2010 gününde oybirliği ile karar verildi.
