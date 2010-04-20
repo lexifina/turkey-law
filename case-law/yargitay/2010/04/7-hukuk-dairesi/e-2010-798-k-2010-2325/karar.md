@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/798 E. , 2010/2325 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı ASKİ Genel Müdürlüğü tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere ve davacının zararının tespit sırasında mahkeme heyeti ve bilirkişi tarafından bizzat sayım yoluyla saptanıp, hükme esas alınan bilirkişi raporunda da zarar gören malların hasar tarihi itibariyle değerleri mahkemece yapılan araştırma ile tespit edilmiş değerler esas alınarak belirlenmiş bulunmasına göre davalı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen 899,40 TL harcın mahsubu ile eksik ödenen 83,02 TL harcın davalı taraftan alınmasına, 20.04.2010 gününde oybirliği ile karar verildi.
