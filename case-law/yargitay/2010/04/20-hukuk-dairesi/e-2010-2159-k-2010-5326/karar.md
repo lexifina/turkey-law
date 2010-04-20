@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/2159 E. , 2010/5326 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 217 ada 1 parsel sayılı 13902,46 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliği ile davalılar adına tespit edilmiştir. Davacı ..., taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu ve imar ihya edilmediği iddiasıyla dava açmıştır. Mahkemece, dava konusu taşınmazın kadastro tespitinin iptali ile orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde, 3116 ve 4785 sayılı yasalar gereğince orman kadastrosu yapılmış, 26.8.1948 tarihinde kesinleşmiştir. Yörede 2000 yılında aplikasyon ve 2B madde uygulaması yapılmış, 1.8.2000 tarihinde ilan edilerek kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın 6831 Sayılı Yasanın 17/2. maddesi hükmüne göre orman içi açıklığı niteliğinde olduğu, 15.07.2007 günlü Resmi Gazetede yayınlanan Orman Kadastrosunun Uygulanması Hakkındaki Yönetmeliğin 26/a maddesi gereğince orman olarak sınırlandırılmasının zorunlu bulunduğu, H.G.K.'nun 10.12.1997 gün 1997/20-830-1034, 17.12.1997 gün 1997/20-808-1039, 22.10.2003 gün 2003/20-665-614 ve 11.10.2004 gün 2004/7-531-581 sayılı kararlarında da açıklandığı gibi bu tür yerler kesinleşen orman kadastro sınırları dışında bulunsa bile devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle zilyetlikle kazanılamayacağına göre, Davalıların yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edenlere yükletilmesine 20.04.2010 gününde oybirliği ile karar verildi.
