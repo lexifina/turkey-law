@@ -1,0 +1,15 @@
+(Kapatılan)20. Hukuk Dairesi 2010/1460 E. , 2010/5338 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında dava konusu ... KÖYÜ, 58 parsel sayılı taşınmaz 8580m2 yüzölçümü ile çalılık niteliğinde Temmuz 318 tarih 50 numaralı tapu kaydı nedeniyle 11/11/985 tarihinde ... BİLGİN ve arkadaşları adına tespit edilmiş, tespite Orman Yönetimi ve ...’ın itirazı üzerine Kadastro Komisyonunun 24/10/1989 tarihinde itirazının reddine karar verilmiştir.
+Davacı ... YÖNETİMİ davaya konu taşınmazların orman sayılan yerlerden olduğunu ileri sürerek kadastro komisyonunun kararının iptali ile orman nitelinde Hazine adına tescili istemiyle her parsel için mahkemenin ayrı esas sayılı dosyalarında dava açmıştır
+Mahkemece, 13/09/1991 gün ve 1990/5-1991/188 sayılı karar ile davanın KABULÜNE, davaya konu taşınmazın, ORMAN NİTELİĞİNDE HAZİNE adına tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmekle Yargıtay 20. Hukuk Dairesinin 1994/5386-9236 sayılı karar ile "Mahkemece yapılan araştırma ve incelemenin hükme yeterli olmadığından eski tarihli memleket haritası, ... fotoğrafları ve varsa amenajman planı ilgili yerlerden getirtilip, önceki bilirkişiler dışında halen ... ve Orman Bakanlığı ve bağlı birimlerinde görev yapmayan bu konuda uzman yüksek orman mühendisleri arasından seçilecek orman yüksek mühendisi ve bir ... elemanı aracılığıyla yeniden yapılacak inceleme ve keşifte, çekişmeli taşınmaz ile birlikte ... araziye de uygulanmak suretiyle taşınmazın öncesinin bu belgelerde ne şekilde nitelendirildiği belirlenmesi; öncesi orman olan bir yerin üzerindeki orman bitki örtüsü yokedilmiş olsa dahi, salt orman toprağının orman sayılan yer olduğu düşünülmeli; ... yapısı, bitki örtüsü ve çevresinin incelenmesi çekişmeli taşınmazın konumunu ... parsellerle birlikte haritalar üzerinde gösterecekleri yalnız büro incelemesine değil, uygulamaya ve araştırmaya dayalı, bilirkişilerin onayını taşıyan krokili bilimsel verileri bulunan yeterli rapor alınması" gereğine değinilmiştir
+Mahkemece bozmaya uyularak, davanın KABULÜNE, davaya konu taşınmazın, ORMAN NİTELİĞİNDE HAZİNE adına tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılmamıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna ve eski tarihli memleket haritasında orman alanında göründüğü gibi fiilende orman niteliğinde olduğu saptandığına göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 20/04/2010 gününde oybirliği ile karar verildi.
