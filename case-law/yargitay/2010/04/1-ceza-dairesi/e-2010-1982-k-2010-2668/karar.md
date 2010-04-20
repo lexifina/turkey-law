@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/1982 E. , 2010/2668 K.
+
+"İçtihat Metni"...'nu kasten öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 30/07/2009 gün ve 2/222 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında kurulan 30/07/2009 tarihli hüküm, 31/07/2009 tarihli dilekçe ile sanık müdafii tarafından temyiz edilmiş ise de, sanık tarafından verilen 03/08/2009 tarihli dilekçe ile "dosyayı temyiz etmek istemediğini, Yargıtay'a gönderilmeden tasdik edilmesini" istediği anlaşılmakla, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05/02/2008 tarih ve 2008/1-9/15 sayılı kararı uyarınca cezanın onaylanması isteği temyizden vazgeçme olarak kabul edildiğinden, hüküm resen de temyize tabi bulunmadığından, CMK.nun 266 maddesi uyarınca dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 20/04/2010 gününde oybirliği ile karar verildi.
