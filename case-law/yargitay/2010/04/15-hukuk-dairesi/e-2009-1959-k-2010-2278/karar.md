@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2009/1959 E. , 2010/2278 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı-k.davacı ... İşl. Nak. Taş. San. Tic. Ltd. Şti. vekili tarafından istenmiş olmakla duruşma için tayin edilen günde taraf vekilleri yapılan tebligata rağmen gelmediklerinden incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra işin gereği konuşulup düşünüldü
+
+- K A R A R -
+
+Davacı tarafından açılan davada davalı için üretilen sanayi tipi mutfak eşyalarının satış bedelinden kaynaklanan alacak ile ilgili yapılan takibe itirazın iptâli talep edilmiş, mahkemece davanın kısmen kabulüne dair verilen karar davalı-karşı davacı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı-k.davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-İtirazın iptâli davalarında borçlunun icra inkâr tazminatı ile sorumlu tutulabilmesi için alacağın likit ve itirazında haksız olması gerekir. Somut olayda davacı-karşı davalı tarafından 05.10.2006 tarihli faturaya dayalı olarak takibe geçilmiş, mahkemece hükmolunan alacak yargılama sonucu belirlendiğinden alacağın likit olduğundan ve borçlunun itirazında haksız olduğundan bahsedilemez. Buna rağmen icra inkâr tazminatına hükmedilmesi nedeniyle kararın bozulması gerekirse de düşülen bu hatanın giderilmesi yeniden yargılama yapılmasına ihtiyaç göstermediğinden HUMK’nın 438/VII maddesi gereğince kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı-karşı davacının sair temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile mahkeme kararının hüküm fıkrasının 3. paragrafında bulunan “Hüküm altına alınan miktar üzerinden %40 icra inkâr tazminatı tutarı olan 3.271,30 YTL inkâr tazminatının davalıdan alınıp davacıya verilmesine” cümlesinin karardan çıkarılmasına, yerine "Davacının koşulları oluşmayan icra inkâr tazminatı isteminin reddine" cümlesinin yazılmasına ve kararın değiştirilmiş bu haliyle DÜZELTİLEREK ONANMASINA, davalı karşı davacı duruşmada vekille temsil edilmediğinden lehine vekâlet ücreti tayinine yer olmadığına, aşağıda yazılı bakiye 52,25 TL temyiz ilam harcının temyiz eden davalı-k.davacı ... İşl. Nak. Taş. San. Tic. Ltd. Şti.’den alınmasına, 20.04.2010 gününde oybirliğiyle karar verildi.
