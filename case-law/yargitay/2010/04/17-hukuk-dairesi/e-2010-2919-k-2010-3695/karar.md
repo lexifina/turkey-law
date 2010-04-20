@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2010/2919 E. , 2010/3695 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi,
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde, davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalılardan Sadettin’in işleteni, Tahsin’in sürücüsü olduğu aracın neden olduğu trafik kazasında yaralanan ... ’in, müvekkili aleyhine açtığı dava sonucunda hükmedilen tazminatın, müvekkilince icra dosyasına ödendiğini, yapılan bu ödemenin zarar sorumluları olan davalılardan rüuan tahsili için başlatılan icra takibinin davalıların haksız itirazı ile durduğunu ileri sürerek, 23.989,22 YTL asıl alacak ve 1.432,00 YTL işlemiş faiz üzerinden yapılan icra takibine vaki itirazın iptali ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, taraf olmadıkları yargılama sonucunda hükmedilen tazminatın talep edilemeyeceğini, ödenen tazminatın fahiş olduğunu, kusur oranının da doğru tespit edilmediğini, Sadettin’in aracını kazadan önce diğer davalıya sattığını savunarak, davanın reddini istemişlerdir.
+Mahkemece davanın kabulüne dair verilen karar Dairemiz tarafından bozulmuş bozma ilamına uyan mahkemece, iddia, savunma ve toplanan kanıtlara göre, davalı araç sürücüsünün 6/8 oranında kusurlu olduğu, bu kusur oranı ve Adli Tıp Kurmu tarafından belirlenen tazminatın hükme esas alındığı gerekçesi ile, davanın kabulüne icra takibine yapılan itirazın iptali ile, takibin devamına, icra inkar tazminatına karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+1-Dava, ... tarafından ödenen tazminatın rücuan tahsili istemine ilişkindir. Mahkemece bozma ilamına uyulmuş ise de, bozma ilamı gereği yerine getirilmeden hüküm kurulmuştur. Bozma ilamında da açıklandığı üzere ... aleyhine açılan ve ...'nın tazminat ödemesine neden olan tazminat davasında, davalılar taraf değildir. Bu nedenle davalının rücuan talep edebileceği tazminatın belirlenmesi gerekir. Mahkemece, bozma ilamına uyulduğu halde, rücuya konu tazminat tutarının belirlenmesi için bilirkişi raporu alınarak sonucuna göre karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.
+2-Mahkemece verilen ilk hükümde icra inkar tazminatı isteminin reddine karar verildiği ve bu hususta, davalılar yararına usuli müktesep hak oluştuğu gözardı edilerek, davalılar aleyhine icra inkar tazminatına hükmedilmesi de doğru görülmemiştir.
+SONUÇ: Yukarıda 1 ve 2 numaralı bentte açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının kabulü ile hükmün davalılar yararına BOZULMASINA ve peşin alınan harcın istek halinde temyiz edenler Tahsin ve Sadettin'e geri verilmesine 20.4.2010 gününde oybirliğiyle karar verildi.
