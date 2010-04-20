@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2009/13197 E. , 2010/4632 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 07/11/2005 gününde verilen dilekçe ile rücuan tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın davalılardan ... ve ... yönünden kabulüne diğer davalılar yönünden reddine dair verilen 03/12/2008 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılardan ..., duruşmasız incelenmesi de davacı vekili taraflarından süresi içinde istenilmekle, daha önceden belirlenen 20/04/2010 duruşma günü için yapılan tebligat üzerine temyiz eden davalı asil ... ile karşı taraftan davacı hazine vekili Av. ... geldiler. Açık duruşmaya başlandı. Hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Davalılardan ...'in adresi belli olduğu halde karar tebliği ilanen yapılmıştır. Adı geçen davalının bilinen adresine usulüne uygun şekilde mahkeme kararının tebliğ edilerek, temyiz süresinin beklendikten sonra gönderilmek üzere dosyanın yerel mahkemesine geri çevrilmesine 20/04/2010 gününde oybirliğiyle karar verildi.
