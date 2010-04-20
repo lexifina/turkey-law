@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/7383 E. , 2010/4779 K.
+
+"İçtihat Metni"Mahkemesi :Asliye HukukMahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, davalıların miras bırakanı ... hayatta iken yaptığı alışveriş neticesi 1.140.-YTL.lik senet imzalayıp verdiğini, bu senedi müvekkilinin de kefil olarak imzaladığını bu senedin alacaklısı dava dışı ... Gıda ve Temel İhtiyaç Mad. Mües. A.Ş. icra takibine giriştiği için kefil olan müvekkilinin maaşına haciz konulmak suretiyle toplam 3.360.00.-YTL.tahsilat yapıldığını, kefil sıfatı ile ödenen bu paranın rücuen tahsili için girişilen icra takibine haksız olarak itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına % 40 tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama, toplanan deliller neticesinde davacının ceza evinde tutuklu sıfatı ile bulunması nedeniyle davalı tarafın davanın vasi tarafından takip edilmesi gerektiği yönündeki savunmasına itibar edilmemiş ve davacının kefil sıfatı ile ödediği miktarı ödediği tarihten itibaren işleyecek faizi ile birlikte davalılardan isteyebileceği gerekçesiyle davanın kabulüne, takibin 3.360.00.-TL.asıl alacak 5.746.44.-TL.işlemiş faiz olmak üzere toplam 9.106.44.-TL.alacak üzerinden icra takibinin devamına, davalıların takibe vaki itirazlarının bu şekilde iptaline, asıl alacağın % 40'ı oranındaki icra inkar tazminatının davalılardan tahsiline karar verilmiş, hüküm davalılar vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, 20.4.2010 gününde oybirliğiyle karar verildi.
