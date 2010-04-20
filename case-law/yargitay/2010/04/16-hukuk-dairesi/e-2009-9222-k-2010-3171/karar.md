@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/9222 E. , 2010/3171 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Müdahilin dayanağını oluşturan K.Evvel 1288 tarih 60 sıra numaralı, 10 dönüm miktarındaki tapu kaydının sınırında kıraç bulunması nedeniyle değişebilir sınırlı olduğu, tespit tarihi itibariyle zilyetlikle iktisap edilebilecek arazinin ise 100 dönüm olduğu, sabit huduttan başlamak üzere ifraz edilecek 110 dönüm arazinin kayıt malikinin mirasçıları adına, geri kalan 56800 metrekarelik bölümün ise Hazine adına tesciline karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda çekişmeli 29 parsel sayılı taşınmazın fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen bölümünün müdahil davacı ...'ın murisi .... mirasçıları adlarına payları oranında, aynı rapor ve krokide (B) harfi ile gösterilen bölümünün ise davacı Hazine adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA 20.04.2010 gününde oybirliği ile karar verildi.
