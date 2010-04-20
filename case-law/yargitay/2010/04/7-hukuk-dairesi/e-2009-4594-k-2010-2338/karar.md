@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/4594 E. , 2010/2338 K.
+
+"İçtihat Metni"
+1-983 ada 16 ve 38 parsel sayılı taşınmazlara ait kadastro tespit tutanağı örnekleri ile varsa dayanak tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, davalı ise dava dosyalarının mahkemesinden getirtilerek dosya içerisine konulması,
+2-Hükme dayanak yapılan davalı ...'ın 100 dönümden fazla taşınmaz aldığı belirtilen 2006/44, 2006/130, 2006/185, 2006/204, 2006/607, 2006/608, 2006/621, 2006/851, 2006/864 ve 2006/887 esas sayılı dava dosyaları hükme bağlanıp kesinleşmiş ise kesinleşme şerhi verilmiş karar örnekleri ile anılan dosyalarda dava konusu olan taşınmazlara ait tutanak örneklerinin, kesinleşmemiş ise dava dosyalarının getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.04.2010 gününde oybirliği ile karar verildi.
