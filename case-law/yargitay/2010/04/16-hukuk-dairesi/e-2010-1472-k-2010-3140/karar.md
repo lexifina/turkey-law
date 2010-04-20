@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/1472 E. , 2010/3140 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vs. vekili Avukat ... ile aleyhine temyiz istenilen ... vs. vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Temyiz incelemesi sırasında Niğde, Merkez, Bağlama Köyü Cumhuriyet ve Hürriyet Mahallelerinde davacılar ile kardeşleri ..., .... anneleri Alime adına tespit edilen taşınmazlar olup olmadığının belirlenmesine gerek duyulmuştur. Bu nedenle mahalli Tapu Sicil ve Kadastro Müdürlüklerine yazı yazılarak davacılar ile anneleri Alime adına Hürriyet ve Cumhuriyet Mahallelerinde kadastro tespiti yapılıp yapılmadığının sorulması, yapıldığının anlaşılması halinde bu taşınmazlara ilişkin kadastro tutanak örneklerinin, davalı iseler ilgili dava dosyalarının getirtilmesi ve bu eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.04.2010 gününde oybirliğiyle karar verildi.
