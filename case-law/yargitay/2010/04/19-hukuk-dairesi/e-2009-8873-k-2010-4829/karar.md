@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/8873 E. , 2010/4829 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, müvekkili şirketin işlettiği “... Otel” isimli tesisin 10.10.2007-9.6.2008 tarihleri arasındaki elektrik tüketimi bedelinin 2634 Sayılı Turizm Teşvik Kanunu ve 2002/4100 Sayılı Bakanlar Kurulu kararnamesine aykırı olarak davalı kurumca sanayi tarifesi yerine ticarethane tarifesinden tahakkuk ve tahsil edildiğini belirterek 16.736.48.-TL.nin her bir ödemenin yapıldığı tarihten itibaren avans faiziyle birlikte davalıdan istirdadına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, husumetin Hazine'ye yöneltilmesi gerektiğini, enerji desteği alıp almadığının araştırılmasının zorunlu olduğunu, 233 Sayılı KHK uyarınca turizm belgeli işletmelere tanınan imtiyazın ortadan kaldırıldığını, davanın zamanaşımına uğradığını belirterek davanın reddini savunmuştur.
+Mahkemece, davacıya Hazine Müsteşarlığınca enerji desteği uygulanmadığı, 12.4.2002 gün ve 2002/4100 sayılı Bakanlar Kurulu Kararının halen yürürlükte bulunduğu, davacı şirkete en düşük tarifeden fatura tahakkuk ettirilmesi gerektiği, 10.10.2007-9.6.2008 tarihleri arasında fazla tahakkuk ve tahsil edilip iade edilmesi gereken bedelin 16.460.24.-TL. olduğu belirtilerek söz konusu miktarın ödeme tarihlerinden itibaren değişen oranlarda avans faiziyle birlikte davalıdan alınıp davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 21.4.2010 gününde oybirliğiyle karar verildi.
