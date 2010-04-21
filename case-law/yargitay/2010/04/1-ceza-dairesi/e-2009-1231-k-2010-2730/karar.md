@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2009/1231 E. , 2010/2730 K.
+
+"İçtihat Metni"Yağma suçunu kolaylaştırmak maksadıyla ...'ı öldürmekten ve yağmadan sanık ...'in bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 06/06/2008 gün ve 53/283 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı taktiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin 765 sayılı TCK'nun 79.maddesinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen de re’sen temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 21/04/2010 günü oybirliği ile karar verildi.
