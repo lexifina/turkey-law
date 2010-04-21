@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/8083 E. , 2010/2773 K.
+
+"İçtihat Metni"...'ü kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 08/10/2007 gün ve 7/185 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Anayasa’nın 40/2, 1412 sayılı CMUK.nun halen yürürlükte olan 310 maddesi ile 5271 sayılı CMK.nun 231,232/6,234 ve 34/2 maddelerine aykırı olarak, hüküm fıkrasında kanun yoluna başvuru şeklinin açıkça gösterilmediği anlaşılmakla;
+Katılan ...'e CMK.nun 291 maddesi uyarınca hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 21/04/2010 gününde oybirliği ile karar verildi.
