@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2009/9680 E. , 2010/4719 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve ... vekili Avukat ... tarafından, davalı .... Şti ve ... aleyhine 17/01/2007 gününde verilen dilekçe ile yaralamalı trafik kazasından doğan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 09/04/2009 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davalılar vekili, duruşmasız olarak incelenmesi de davacılar vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne ve miktar itibariyle duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle davalılardan Nejdet Ok'un karar başlığında gösterilmemiş olması maddi hataya ilişkin olup, her zaman düzeltilebileceğine göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 17.15 TL'sinin davacılara, 594.00 TL'sinin de davalılara yükletilmesine ve peşin alınan harçların bunlardan mahsubuna 21/04/2010 gününde oybirliğiyle karar verildi.
