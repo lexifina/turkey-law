@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/8354 E. , 2010/2783 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ..., işbu suça iştirakten sanık ...'nin yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 10.01.2008 gün ve 274/6 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Anayasanın 40/2, 1412 sayılı CMUK.nun halen yürürlükte olan 310. Maddesi ile 5271 sayılı CMK.nun 231, 232/6, 234 ve 34/2. maddelerine aykırı olarak hüküm fıkrasında kanun yoluna başvuru şeklinin gösterilmediği anlaşılmakla;
+Katılan ... vekili Av. ...'a CMK. nun 291. maddesi uyarınca hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 21.04.2010 gününde oybirliği ile karar verildi.
