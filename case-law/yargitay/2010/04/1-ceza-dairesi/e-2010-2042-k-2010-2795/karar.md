@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/2042 E. , 2010/2795 K.
+
+"İçtihat Metni"Yağma suçunu kolaylaştırmak maksadıyla ...'ı öldürmekten ve yağmadan sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Çocuk Ağır Ceza Mahkemesinden verilen 27.12.2007 gün ve 23/239 sayılı hükmün Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanığın sübuta ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, öldürme suçu yönünden resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 21.04.2010 gününde oybirliği ile karar verildi.
