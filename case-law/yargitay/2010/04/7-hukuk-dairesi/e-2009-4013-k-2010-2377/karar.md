@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/4013 E. , 2010/2377 K.
+
+"İçtihat Metni"
+1- Dava ve temyize konu 1159 parsel sayılı taşınmazın tespit maliki Hakkı oğlu 1340 doğumlu Şerif Altındağ'ın tüm mirasçılarını gösterecek şekilde nüfus aile kayıt tablosunun Nüfus Müdürlüğünden,
+2-Davacının tutunduğu K.evvel 1323 tarih 13 sayılı sicilden gelen 1340 tarih 7 sayılı tapu kaydı ile tespite esas alınan Şubat 326 tarih 5 sayılı tapu kayıtlarının oluştuğu ilk tarihten itibaren tüm tedavülleri ile birlikte onaylı örneklerinin varsa haritasının Tapu Kadastro Genel Müdürlüğünden ve Tapu Sicil Müdürlüğünden,
+3-Tapu Kadastro Genel Müdürlüğünden tapu kayıtları geldikten sonra davacı tarafın tutunduğu K.evvel 1323 tarih 13 sayılı sicilden gelen 1340 tarih 7 sayılı tapu kayıtlarının kadastro tespitleri sırasında hangi taşınmazlara revizyon gördüğünün Tapu Sicil Müdürlüğünden sorulması,
+4-Dava ve temyize konu 1159 parsele komşu 1158 ve 1160 parsel sayılı taşınmazlara ait onaylı tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.04.2010 gününde oybirliği ile karar verildi.
