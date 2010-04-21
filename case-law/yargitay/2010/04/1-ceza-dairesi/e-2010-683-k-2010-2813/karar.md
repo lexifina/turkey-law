@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/683 E. , 2010/2813 K.
+
+"İçtihat Metni"...'ı yaralamaktan sanık ...'un bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 15/04/2009 gün ve 14/117 sayılı hükmün Yargıtay’ca incelenmesi müdahil vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten yaralamak suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişkin cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde isabetsizlik görülmediğinden,katılan vekilinin suç vasfına, tahrike vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 21/04/2010 gününde oybirliği ile karar verildi.
