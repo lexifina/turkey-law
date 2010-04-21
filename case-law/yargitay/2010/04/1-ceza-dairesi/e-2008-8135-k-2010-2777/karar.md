@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/8135 E. , 2010/2777 K.
+
+"İçtihat Metni"Öldürmek kastı olmaksızın müessir fiil sonucu ...'ün ölümüne sebebiyet vermekten sanık ...'nın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Onuncu Ağır Ceza Mahkemesinden verilen 17.05.2007 gün ve 423/152 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Anayasanın 40/2, 1412 sayılı CMUK.nun halen yürürlükte olan 310. Maddesi ile 5271 sayılı CMK.nun 231, 232/6, 234 ve 34/2. maddelerine aykırı olarak hüküm fıkrasında kanun yoluna başvuru şeklinin gösterilmediği anlaşılmakla;
+Katılan ...'e CMK. nun 291. maddesi uyarınca hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 21.04.2010 gününde oybirliği ile karar verildi.
