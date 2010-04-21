@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/10208 E. , 2010/2840 K.
+
+"İçtihat Metni"Adam öldürmeye teşebbüs ve izinsiz silah taşımak suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak öldürmeye teşebbüsten TCK.nun 81/1,25,62,53. maddeleri gereğince hükümlülüğüne, izinsiz silah taşımaktan uyarlama isteminin reddine dair (...) Ağır Ceza Mahkemesinden verilen 29/05/2009 gün ve 86/150 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 sayılı TCK.nun 448,62,59 ve 6136 sayılı Kanunun 13/1 ve 765 sayılı TCK.nun 59.maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca duruşma açılarak yapılan uyarlama sonucu kurulan hükümlerde bozma nedeni dışında isabetsizlik görülmediğinden hükümlü müdafiinin sair temyiz itirazının reddiyle,
+A- Kasten insan öldürmeye teşebbüs suçundan kurulan hükmün tebliğnamedeki düşünce gibi ONANMASINA,
+B- 6136 sayılı Kanuna mualefet suçundan kurulan hüküm yönünden; hüküm fıkrasında hükmün açıklanmasının geri bırakılmasına yer olup olmadığı konusunun tartışılmaması,
+Yasaya aykırı olduğundan hükümlü müdafiinin temyiz itirazı bu nedenle yerinde görüldüğünden hükmün tebliğnamedeki düşünce gibi CMUK.nun 321.maddesi uyarınca (BOZULMASINA), 21/04/2010 gününde oybirliği ile karar verildi.
