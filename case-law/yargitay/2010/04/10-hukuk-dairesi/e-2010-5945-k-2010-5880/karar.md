@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/5945 E. , 2010/5880 K.
+
+"İçtihat Metni"....
+İnceleme konusu karar, işe iade isteğine ilişkin olup, dosyanın Yargıtay 9.Hukuk Dairesine GÖNDERİLMESİNE, 21/04/2010 gününde oybirliğiyle karar verildi.
+
+.....
