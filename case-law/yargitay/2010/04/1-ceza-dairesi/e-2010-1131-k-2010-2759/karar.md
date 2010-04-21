@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/1131 E. , 2010/2759 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 19.11.2009 gün ve 216/354 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin kararın hatalı olduğuna, 765 sayılı TCK.nun 448. Maddesinin uygulanması gerektiğine, tahrikin varlığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle kısmen re’sen de temyize tâbi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 21.04.2010 gününde oybirliği ile karar verildi.
