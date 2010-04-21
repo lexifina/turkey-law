@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/2034 E. , 2010/2752 K.
+
+"İçtihat Metni"...'i kasten öldürmekten sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 28/02/2008 gün ve 208/55 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire yönelen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmada tahrik olduğuna, eksik incelemeye vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 20.04.2010 gününde oybirliği ile karar verildi.
+20.04.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’nun yokluğunda 29.04.2010 gününde usulen ve açık olarak anlatıldı.
