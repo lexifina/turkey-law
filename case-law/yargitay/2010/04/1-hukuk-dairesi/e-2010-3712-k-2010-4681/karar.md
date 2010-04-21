@@ -1,0 +1,7 @@
+1. Hukuk Dairesi 2010/3712 E. , 2010/4681 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ELATMANIN ÖNLENMESİ
+Taraflar arasındaki davadan dolayı Gelibolu Asliye Hukuk Hakimliğinden verilen 11.3.2009 gün ve 190-47 sayılı hükmün Onanmasına ilişkin olan 24.12.2009 gün ve 12402-13751 sayılı kararın düzeltilmesi süresinde davalı vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+-KARAR-
+Karar düzeltme dilekçesinde yazılı nedenler HUMK’nun 440. maddesinde gösterilen dört halden hiçbirine uymamaktadır. Bu nedenle karar düzeltme isteğinin REDDİNE, davalıdan usulün 442/3. maddesi ve 4421 Sayılı Yasa gereğince takdiren 172.00.-TL. para cezası ile 35.50.-TL. red harcının alınarak Hazineye gelir kaydına, 21.4.2010 tarihinde oybirliğiyle karar verildi.
