@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2008/21817 E. , 2010/5935 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+Yargıtay 10.Hukuk Dairesinin iş bölümü alanı, özel Kanunlarda başkaca hüküm bulunmadığı taktirde Yargıtay Kanununun 14. maddesiyle sınırlıdır. Anılan madde hükmünde ise, Dairemizin hasren 506 ve 1479 sayılı Kanundan doğan uyuşmazlıklara ilişkin olarak İş Mahkemelerinden verilen hüküm ve karaları inceleyeceği öngörülmüştür.
+2797 sayılı Yargıtay Kanununun 14. maddesi uyarınca, Sulh Hukuk Mahkemesi tarafından görülen davanın yargılaması sonucunda verilen inceleme konusu karar belirgin bir şekilde Dairemizin görev alanı dışında kalmakta ve niteliği bakımından Yargıtay 3.Hukuk Dairesinin işbölümü alanı içine girmektedir. Ne var ki, Yargıtay 13. Hukuk Dairesince, davanın kendi işbölümü alanlarına girmeyip dairemizin işbölümü alanına girdiği yolunda karar verildiğinden, Yargıtay Başkanlar Kurulu’nun 04.02.2010 tarih ve 3 sayılı kararın 1-d hükmü gereğince, dosyanın Hukuk Başkanlar Kuruluna gönderilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerden ötürü dava dosyasının Hukuk Başkanlar Kuruluna verilmek üzere Yargıtay Yüksek Birinci Başkanlığına GÖNDERİLMESİNE, 21.04.2010 gününde oybirliğiyle karar verildi.
