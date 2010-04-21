@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/3453 E. , 2010/2380 K.
+
+"İçtihat Metni"
+Dava ve temyize konu 74 ada 19 parsel sayılı taşınmaza ait yenileme tutanağının aslı ile varsa dayanağı tapu kaydının dava konusu taşınmaz ile komşu taşınmazı olan 74 ada 18 parsel sayılı taşınmazın tesis kadastro tespit tutanağı, tesis kadastrosu yoluyla oluşan tapu kaydı ve varsa tesis kadastrosuna dayanak tapu kaydının Tapu Sicil Müdürlüğünden, vergi kaydının Özel İdare Müdürlüğünden, davalı ise dava dosyasının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.04.2010 gününde oybirliği ile karar verildi.
