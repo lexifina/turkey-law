@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2009/6635 E. , 2010/2013 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Sınırlandırmanın iptali ve tescil
+
+K A R A R
+Dava; miras yoluyla intikal ve eklemeli kazanmayı sağlayan zilyetlik nedenlerine dayanılarak açılmış, taşınmazın devir şekli hususunda bir açıklamada bulunulmamıştır. Dosya içerisinde tarafların ortak miras bırakanı Haydar Uşar'a ait nüfus kaydı veya mirasçılık belgesi bulunmamaktadır. Önceki gönderme kararında dava konusu 101 ada 113 parselin kadastro tutanağının okunaklı ve onaylı suretinin dosyaya konulması istenilmiş ise de, mahkemece yazılmasına rağmen Susuz Tapu Sicil Müdürlüğü tarafından gönderilmemiş, mahkeme hakimi tarafından gerekli denetim yapılmadan müzekkere cevabı dosyasına konulmuştur. Diğer yönden kadastro tutanağının üstünde taşınmazın Kadastro Mahkemesinin 2007/16 Esas sayılı dosyasında davalı olduğu bildirilmiş olmasına karşın anılan dava dosyası istenilmemiştir. Gereksiz yazışmalara meydan verilmeksizin yukarıda açıklanan miras bırakan Haydar Uşar'a ait nüfus kaydı veya mirasçılık belgesi ve dava konusu parselin iktisap sütununu da içeren okunaklı ve onaylı kadastro tutanağı örneği ile Kadastro Mahkemesine ait 2007/16 Esas sayılı dava dosyasının ilgili yerlerden istenilerek dosya arasına konulması, ondan sonra temyiz incelemesi yapılabilmesi için geri çevrilmek üzere dosyanın mahal mahkemesine İADESİNE, 22.04.2010 tarihinde oybirliğiyle karar verildi.
