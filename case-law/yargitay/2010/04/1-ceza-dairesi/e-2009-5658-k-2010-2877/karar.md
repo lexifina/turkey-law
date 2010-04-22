@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2009/5658 E. , 2010/2877 K.
+
+"İçtihat Metni"... ile ...'yu kasten yaralamaktan ve şartlı tehditten sanık ..., işbu yaralama suçuna yardımdan sanık ...'nın yapılan yargılanmaları sonunda: Hükümlülüklerine, ...'nin tehditten beraatine ilişkin (...) Ağır Ceza Mahkemesinden verilen 29.04.2008 gün ve 444/180 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı, sanıklar müdafii ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Temyizin kapsamına, iddianame ve görevsizlik kararındaki sevk ve nitelemeye göre sanık ... hakkındaki mağdurlar ... ve ...'i kasten yaralama, mağdur ...'ı şartlı tehdit, sanık ... hakkındaki mağdurlar ... ve ...'i kasten yaralama suçlarından kurulan hükme ait temyizen inceleme işi Yargıtay Kanununun 14. Maddesi uyarınca Yargıtay Yüksek 3. Ceza Dairesinin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.04.2010 gününde oybirliği ile karar verildi.
