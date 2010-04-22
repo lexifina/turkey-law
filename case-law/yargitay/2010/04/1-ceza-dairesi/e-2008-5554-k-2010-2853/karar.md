@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/5554 E. , 2010/2853 K.
+
+"İçtihat Metni"... ile ...'ı yaralamaktan sanık ..., ...'i yaralamaktan sanık ...'nın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Ağır Ceza Mahkemesinden verilen 23/03/2007 gün ve 159/62 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Anayasa'nın 40/2, 5271 sayılı CMUK.'nun 34/2,232/6 ve CMUK.nun 310. maddelerine aykırı şekilde hüküm fıkrasında yasa yoluna başvuru şeklinin gösterilmediği anlaşılmakla;
+Duruşmada şikayetçi olduğunu beyan eden, ancak katılma hakkı kendisine hatırlatılmayan ve hükmü temyiz etme hakkı bulunan ...'ye CMK.nun 291.maddesi uyarınca hükmün tebliğinden itibaren bir hafta içinde hükmü veren mahkemeye, bu mümkün olmadığı takdirde hükmü veren mahkemeye gönderilmek üzere başka mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na (TEVDİİNE), 22/04/2010 gününde oybirliği ile karar verildi.
