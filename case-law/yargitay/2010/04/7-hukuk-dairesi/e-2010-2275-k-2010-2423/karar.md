@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/2275 E. , 2010/2423 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacılar tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü :
+Kadastro sırasında 115 ada 1 parsel sayılı 192429,31 metrekare yüzölçümündeki taşınmaz mera niteliğiyle sınırlandırılmak suretiyle tespit edilmiştir. Davacılar ... ve ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece davanın reddine, 115 ada 1 parsel sayılı taşınmazın mera niteliğinde orta malı olarak sınırlandırılmasına karar verilmiş; hüküm, davacılar .... ve ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 115 ada 1 parsel sayılı taşınmazın 4753 ve 5618 sayılı Kanuna göre tesis edilen mera haritası kapsamında kaldığı ve kamu malı niteliğinde mera olduğu mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir.
+Kural olarak bu nitelikteki taşınmazlar üzerinde sürdürülen zilyetliğin süresi ne olursa olsun hukukça değer taşımaz. Mahkemece bu olgular dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davacıların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL temyiz harcının davacı taraftan alınmasına, 22.4.2010 gününde oybirliğiyle karar verildi.
