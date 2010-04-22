@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/10811 E. , 2010/2863 K.
+
+"İçtihat Metni"...'i kasten öldürmeye teşebbüsten sanık ...'nın bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 05/06/2008 gün ve 1/81 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Anayasa’nın 40/2,5271 sayılı CMK.nun 34/2,232/6 ve CMUK 310 maddelerine aykırı şekilde, hüküm fıkrasında yasa yoluna başvuru şeklinin gösterilmediği anlaşılmakla;
+Katılan ... vekili Av....'e CMK 291 maddesi uyarınca hükmün tebliğinden itibaren bir hafta içinde hükmü veren mahkemeye, bu mümkün olmadığı takdirde hükmü veren mahkemeye gönderilmek üzere başka mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 22/04/2010 gününde oybirliği ile karar verildi.
