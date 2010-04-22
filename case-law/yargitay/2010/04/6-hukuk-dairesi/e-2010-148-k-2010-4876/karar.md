@@ -1,0 +1,6 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/148 E. , 2010/4876 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, pay ve paydaş durumuna nazaran taşınmazların taksiminin mümkün bulunmamasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak satış bedelinin dağıtılmasına ilişkin olarak "davalı borçlunun payına düşecek satış bedelinin icra dosyasına aktarılmasına" şeklinde infaz memurunu bağlayacak şekilde karar verilmesi doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasından yukarıda yazılı kısmın çıkarılarak yerine "satış bedelinin tapu kaydı ve mirasçılık belgesindeki paylar oranından taraflara ödenmesine" ibaresinin eklenmek sureti ile hükmün HMUK.'nun 438. maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 15.60.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 22.4.2010 tarihinde oybirliğiyle karar verildi.
