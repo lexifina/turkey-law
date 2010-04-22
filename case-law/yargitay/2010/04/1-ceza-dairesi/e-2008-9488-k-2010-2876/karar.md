@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2008/9488 E. , 2010/2876 K.
+
+"İçtihat Metni"... ile ...'i kasten öldürmeye teşebbüsten sanık ..., işbu suçlara iştirakten sanık ...'ın yapılan yargılanmaları sonunda: sanık ...'nın hükümlülüğüne, sanık ...'ın beraatine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 10.04.2007 gün ve 145/120 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- Cumhuriyet Savcısı tarafından 13.04.2007 tarihli dilekçe ile sanık ... hakkında kasten öldürmeye teşebbüs suçundan kurulan hükmün temyiz edildiği, 27.07.2007 tarihli dilekçe ile sanık aleyhine olan temyiz isteminden vazgeçildiği anlaşılmakla temyiz isteminin reddine karar verilmiştir.
+2- Sanık ... hakkında kasten öldürmeye teşebbüs suçlarından kurulan hükümlere yönelik sanık müdafiinin temyiz istemi üzerine yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanığın kasten öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 22.04.2010 gününde oybirliği ile karar verildi.
