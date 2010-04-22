@@ -1,0 +1,6 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/2556 E. , 2010/4878 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan Bekir Aksoy tarafından temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava ortaklığın giderilmesi istemine ilişkindir. Davalı ... tarafından 14.5.1997 tarihli hükmün kendisine tebliğ edilmediğinden bahisle 22.7.2009 tarihinde temyiz dilekçesi verilmiş ise de, dosya kapsamından anlaşılacağı üzere temyize konu kararın mahkemece 10.9.1998 tarihinde kesinleştirilerek 2.3.2005 tarihinde satış memurluğuna gönderildiği, satış memurluğunca düzenlenen kıymet takdiri raporunun 1.4.2006 tarihinde, bilirkişi raporunun 11.8.2008 tarihinde ve satış ilanının 28.4.2009 tarihinde usulüne uygun şekilde temyiz talebinde bulunan davalı ...’a tebliğ edilmiş oldukları anlaşılmıştır. Her ne kadar hüküm adı geçen davalıya tebliğ edilememiş ise de, yukarıda belirtilen tarihlerde karardan haberdar olan davalının 22.7.2009 tarihinde vermiş olduğu temyiz dilekçesinin süresinde olduğu kabul edilemeyeceğinden temyiz isteminin REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 22.4.2010 tarihinde oybirliğiyle karar verildi.
