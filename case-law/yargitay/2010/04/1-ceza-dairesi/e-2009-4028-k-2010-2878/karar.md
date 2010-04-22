@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2009/4028 E. , 2010/2878 K.
+
+"İçtihat Metni"... ile ...'ı müstakil faili belli olmayacak şekilde yaralamaktan sanıklar ..., ... ile ..., ...'yı yaralamaktan sanıklar ... ile ...'in yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Ağır Ceza Mahkemesinden verilen 25/07/2006 gün ve 137/218 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Temyizin kapsamına, iddianame ve görevsizlik kararındaki sevk ve nitelemeye göre sanıklar ..., ..., ... haklarındaki mağdurlar ... ve ...'i kasten yaralama, sanıklar ... ve ... haklarındaki mağdur ...'yı kasten yaralama suçlarından kurulan hükme ait temyizen inceleme işi Yargıtay Kanununun 14 maddesi uyarınca Yargıtay Yüksek 3. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22/04/2010 gününde oybirliği ile karar verildi.
