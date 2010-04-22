@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/859 E. , 2010/2383 K.
+
+"İçtihat Metni" Hasımsız olarak görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi dahili davalı Dernek tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava, hasımsız açılan derneğin kendiliğinden dağıldığının tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş ise de oluşturulan hüküm yasal düzenlemelere uygun düşmemiştir.
+T.M.K. 87/5 maddesinde düzenlenen olağan genel kurul toplantısının iki defa üst üste yapılamaması nedeniyle derneğin kendiliğinden dağıldığının tespiti davalarında dernek tüzel kişiliği’nin taraf olarak gösterilmesi zorunludur. Davacı taraf, derneğin kendiliğinden dağıldığının tespitini istediği bu dava dilekçesinde hasım göstermemiştir. Dernek organlarının açılan davadan haberdar olması üzerine mahkemeye müracaat ederek dahili davalı olmuşlardır. Hasım gösterilmeyerek açılan bir davanın sonradan ıslahla dahi hasımlı hale dönüştürülmesi mümkün değildir.
+Hal böyle olunca mahkemece davanın bu gerekçe ile reddine karar verilmesi gerekirken, işin esasına girilerek yazılı gerekçe ile davanın kabul edilmesi isabetsiz, dahili davalı derneğin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabülü ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, peşin yatırılan 82.80 TL harcın istek halinde ilgilisine iadesine 22.04.2010 gününde oybirliği ile karar verildi.
