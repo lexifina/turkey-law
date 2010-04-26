@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/10612 E. , 2010/2945 K.
+
+"İçtihat Metni"...'i kasten öldürmeye teşebbüsten, ... ile ...'nu da yaralamaya teşebbüsten, genel güvenliği tehlikeye sokmaktan ve izinsiz silah taşımaktan sanık ...'nun yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 01/04/2008 gün ve 375/118 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Anayasa'nın 40/2, 1412 sayılı CMUK.'nun halen yürürlükte olan 310. maddesi ile ve 5271 sayılı CMK. nun 34/2,231 ve 234. maddelerine aykırı şekilde hüküm fıkrasında yasa yoluna başvuru şeklinin gösterilmediği görülmekle;
+Katılanlar ..., ... ... ve ...'e "CMK.nun 291.maddesi uyarınca hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceği"ni gösteren meşruhatla birlikte gerekçeli kararın tebliği ile, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na (TEVDİİNE), 26/04/2010 gününde oybirliği ile karar verildi.
