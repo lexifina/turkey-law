@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/2525 E. , 2010/5588 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 02.02.2009 tarih 2008/17036-1256 sayılı bozma kararında özetle: "Davacı ... Yönetiminin dava dilekçesine ekli kroki ile kadastro paftası çakıştırıldığında ekli krokide 146 numarası ile gösterilen dava konusu alan içinde 115 ada 1 parsel sayılı taşınmaz ile 153 ada 35 numaralı parselin (B) ile gösterilen 2048 m2 kısmının da bulunduğu ve orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada 153 ada 35 numaralı parselin (B) ile gösterilen kımının orman sayılan yerlerden olduğu anlaşıldığı halde, mahkemece (B) ile gösterilen 2048 m2 kısmın orman vasfı ile Hazine adına, (A) ile gösterilen 24294,68 m2 kısmın ise tespit gibi davalı adına tesciline karar verilmesi" gereğine değinilmiştir. Mahkemece bozma kararına uyulduktan sonra davanın kısmen kabulü ile 153 ada 35 parsel sayılı taşınmazın (B) ile gösterilen 2046 m2 kısmının orman vasfı ile Hazine adına, (A) ile gösterilen 24294,68 m2 kısmının tespit gibi tarla vasfı ile davalı adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna ve kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 26.04.2010 gününde oybirliği ile karar verildi.
