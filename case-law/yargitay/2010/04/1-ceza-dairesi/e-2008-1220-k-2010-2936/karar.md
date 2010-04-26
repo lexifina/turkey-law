@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2008/1220 E. , 2010/2936 K.
+
+"İçtihat Metni"...'ı müstakil faili belli olmayacak şekilde kasten öldürmekten sanıklar ..., ... ile ..., izinsiz silah taşımaktan sanıklar ... ile ...'un yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 04/04/2007 gün ve 180/204 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1.Sanıklar ..., ... ve ... hakkında faili belli olmayacak şekilde insan öldürmeye teşebbüs suçundan kurulan hüküm yönünden;
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin sübuta, suç vasfına, haksız tahrikin derecesine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA),
+2.Sanıklar ... ve ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hüküm yönünden;
+Hüküm tarihinden sonra yürürlüğe giren 5728 sayılı Kanun’un 562. maddesi uyarınca değiştirilen 5271 sayılı CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılmasında; ceza miktarının üst sınırının 2 yıla çıkartılması, soruşturulması ve kovuşturulması şikayete bağlı olan suçlarla ilgili sınırlandırmanın da kaldırılması nedeniyle yerel mahkemece yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün, tebliğnamedeki düşünce hilafına (BOZULMASINA), 19/04/2010 gününde oybirliği ile karar verildi.
