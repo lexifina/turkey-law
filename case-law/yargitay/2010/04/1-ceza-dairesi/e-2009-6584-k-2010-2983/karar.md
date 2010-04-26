@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2009/6584 E. , 2010/2983 K.
+
+"İçtihat Metni"...'yi kasten öldürmekten sanık ..., ...'yi kasten öldürmeye teşebbüsten sanık ...'in yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Ağır Ceza Mahkemesinden verilen 07/10/2008 gün ve 166/286 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ilişen cezayı azaltıcı sebebinin derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 26/04/2010 gününde oybirliği ile karar verildi.
