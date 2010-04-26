@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2009/2943 E. , 2010/2980 K.
+
+"İçtihat Metni"...'i kasten öldürmekten sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 20/06/2008 gün ve 277/279 sayılı hüküm re'sen temyize tabi olmakla beraber Yargıtay’ca incelenmesi C.Savcısı, sanık müdafii ile müdahil vekili taraflarından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, suç vasfına, Cumhuriyet Savcısının haksız tahrik bulunduğuna yönelen, müşteki ...'nın bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle re’sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 26/04/2010 gününde oybirliği ile karar verildi.
