@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/3945 E. , 2010/2498 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, hükmüne uyulan bozma kararı çerçevesinde işlem yapılmasına, hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulmasına, davacının dava ve temyize konu 102 ada 8, 106 ada 25, 144 ada 17, 149 ada 1, 152 ada 9, 155 ada 7 ve 17, 158 ada 15 parsel sayılı taşınmazları kayden davalıya sattığının belirlenmesine göre davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile daire bozma kararı gereğine uygun bulunan hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın davacı ...’tan alınmasına, 26.04.2010 gününde oybirliği ile karar verildi.
