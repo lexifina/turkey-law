@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2008/22177 E. , 2010/6014 K.
+
+"İçtihat Metni".... adına Av. ... ile 1-..... 2-... adlarına ....arasındaki dava hakkında... verilen 12.09.2008 günlü ve .... sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece, davalılar vekiline vekaletnamenin sadece davalı şirket adına verildiği gözetilerek, öncelikle gıyabi hükmü davalı ... adına tebliğ alan avukattan kesin süre içeren muhtıra ile vekaletname ibrazı istenmeli, vekaletname ibrazı halinde dosyanın aynen, ibraz edilmemesi halinde ise gıyabi hükmün davalı ...’ya yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 24.04.2010 gününde oybirliğiyle karar verildi.
