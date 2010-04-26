@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2007/7289 E. , 2010/4777 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 5237 Sayılı TCK.nun 204/1 ve 62. mad.ce 1 yıl 8 ay H.C. (ayrıca TCK.nun 53/1, 63 ve 54/1 mad.si)
+
+I) Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Koşulları bulunduğu halde sanık hakkında 5237 sayılı TCK.nun 58.maddesinin uygulanmamasındaki isabetsizlik karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Daha önce kasıtlı suçtan mahkumiyeti bulunan sanık hakkında 5728 sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulanma olanağı bulunmadığı anlaşıldığından; yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine , incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanığa yüklenen suçun kanıtı bulunan sahte sürücü belgesinin dosyada delil olarak saklanması yerine müsaderesine karar verilmesi ve 5237 sayılı Yasanın 53. maddesinin 1. fıkrasının (c) bendinde yer alan kendi alt soyu üzerindeki hak yoksunluğunun koşullu salıverilmeye kadar uygulanabileceğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan “TCK.nun 54/1.maddesi gereğince müsaderesine ” ibaresi ile 5237 sayılı TCK’nun 53. maddesinin uygulanmasına ilişkin bölüm çıkartılarak yerlerine “dosyada delil olarak saklanmasına” ve “TCK.nun 53. maddenin 3. fıkrası uyarınca 1. fıkranın (c) bendinde yer alan kendi alt soyu üzerindeki haklardan koşullu salıverilme tarihine, 1. fıkrada yazılı diğer haklardan cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına“ denilmek suretiyle sair yönleri eleştiri dışında usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II) Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarına gelince;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine , incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- Sanığa yüklenen suçun kanıtı bulunan sahte sürücü belgesinin dosyada delil olarak saklanması yerine müsaderesine karar verilmesi ve 5237 sayılı Yasanın 53. maddesinin 1. fıkrasının (c) bendinde yer alan kendi alt soyu üzerindeki hak yoksunluğunun koşullu salıverilmeye kadar uygulanabileceğinin gözetilmemesi, yasaya aykırı,
+2- Hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231. maddesi gereğince, “hükmün açıklanmasının geri bırakılmasının” takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 26.04.2010 gününde oybirliğiyle karar verildi.
