@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2008/22069 E. , 2010/6003 K.
+
+"İçtihat Metni"... adına...arasındaki dava hakkında....tarafından verilen 17.04.2008 günlü ve 274/142 sayılı hükmün temyizen incelenmesi davacı Kurum avukatı ile davalı ... avukatı tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Davalılar ....yokluklarında verilen hükmün, aleyhine hüküm kurulan davalılara 7201 sayılı kanun 35. maddesi uyarınca yapılan tebliği; davalılara daha önce bu adreste usulüne uygun tebliğ yapılmadığından geçersizdir.
+Mahkemece davalılar....yokluklarında verilen hükmün; 7201 sayılı kanun 28. maddesinde belirtilen usule göre tespit edilecek adreslerine yöntemince tebliğ edilerek, adresleri tespit edilemediği takdirde 7201 sayılı tebligat kanununda düzenlenen diğer tebliğ yollarına başvurularak usulünce tebliğinin sağlanmasını takiben temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 26/04/2010 gününde oybirliğiyle karar verildi.
