@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/853 E. , 2010/2923 K.
+
+"İçtihat Metni"...'i taammüden öldürmeye teşebbüsten sanıklar ... ile ...'in bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 20/11/2009 gün ve 178/336 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1) Sanıklar müdafiinin duruşma talebinin cezanın miktarı itibariyle CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+2) Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliklerini tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 26/04/2010 gününde oybirliği ile karar verildi.
