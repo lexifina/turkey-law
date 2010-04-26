@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/1209 E. , 2010/2985 K.
+
+"İçtihat Metni"..., ..., ... ile ...'ü silahla yaralamaktan ve izinsiz silah taşımaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 19.11.2009 gün ve 142/174 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- Gerekçeli karar başlığında suç tarihinin 22.11.2005 yerine 22.01.2005 olarak gösterilmesi, mağdurların isimlerinin yazılmaması mahallinde giderilebilir yanlışlık ve eksiklik olarak değerlendirilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanık ...’ın olası kastla yaralama suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre, verilen hükümlerde isabetsizlik görülmediğinden, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 26.04.2010 gününde oybirliğiyle karar verildi.
