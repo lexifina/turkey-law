@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2009/9444 E. , 2010/2982 K.
+
+"İçtihat Metni"Adam öldürmek suçundan ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1-d-son, 29, 62/1.maddeleri gereğince hükümlülüğüne dair (...) Ağır Ceza Mahkemesinden verilen 03/06/2009 gün ve 150/112 sayılı karar re'sen temyize tabi olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 sayılı TCK.nun 450/1, 51/2, 59, 31, 33 maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu kurulan hükümde isabetsizlik görülmediğinden, resen temyize tabi hükmün tebliğnamedeki düşünce gibi ONANMASINA, 26/04/2010 gününde oybirliği ile karar verildi.
