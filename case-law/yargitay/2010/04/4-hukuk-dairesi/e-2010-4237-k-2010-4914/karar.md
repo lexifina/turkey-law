@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2010/4237 E. , 2010/4914 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı .... vd. vekili Avukat ... tarafından, davalı ... İnş. Tic. Ltd. Şti. ve Teb Sigorta A.Ş aleyhine 14/04/2006 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 30/12/2008 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya içeriğinden, kararı temyiz eden davalıya temyiz giderlerinin karşılanması için çıkartılan muhtıranın 16/2/2010 gününde davalıya tebliğ edildiği; süresi içinde ve 22/2/2010 günü eksikliklerin giderildiği; ancak, bu konuya ilişkin olarak verilen dilekçenin mahkemenin bir başka dosyası içine konulduğu ve durumun 5/4/2010 günün fark edildiği anlaşıldığından, davalının temyiz isteminden vazgeçmiş sayılmasına ilişkin 3/4/2010 günlü ek karar kaldırılıp temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 26/04/2010 gününde oybirliğiyle karar verildi.
