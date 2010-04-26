@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/9 E. , 2010/2922 K.
+
+"İçtihat Metni"...'i kasten yaralamaktan sanık ...'nin yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Beşinci Ağır Ceza Mahkemesinden verilen 24.01.2008 gün ve 307/14 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- Sanığın adli sicil kayıtlarına göre daha önce kasıtlı suçtan mahkumiyeti bulunduğu ve bu nedenle 5728 sayılı Kanunla değişik 5271 sayılı CMK.nun 231/6-a maddesi uyarınca hükmün açıklanmasının geri bırakılmasından yararlanamayacağı anlaşılmıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliğini tayin, tahrik ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin yasal savunmaya, haksız tahrikte indirim miktarına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 26.04.2010 gününde oybirliği ile karar verildi.
