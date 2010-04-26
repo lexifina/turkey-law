@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2010/1299 E. , 2010/2423 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalılar vekili tarafından istenmiş ise de miktar itibariyle duruşma isteğinin reddiyle incelemenin evrak üzerinde yapılmasına karar verilmiş, temyiz dilekçesinin süresi içinde verildiği anlaşılmış ve eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Asıl dava ve birleşen davalar, kat karşılığı inşaat sözleşmesi uyarınca kira tazminatının tahsili istemiyle açılmış, bilahare müddeabih ıslah edilmiş, mahkemenin ıslah edilen miktarına göre davanın kabulüne dair kararı davalılar tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalıların aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Mahkemece dava tarihinden önce temerrüt bulunmadığından faizin dava tarihinden başlatılması gerektiği belirtilmiş ve asıl davada dava tarihinden faiz yürütülmüş ise de birleşen davalarda 09.08.1998 tarihinden faize hükmedilmiştir. Oysa gerekçedeki kabul gibi davadan önce faiz yürütülmesi doğru olmadığı gibi ıslahla arttırılan miktara ıslah harcının ödendiği 28.06.2005 tarihinden faiz yürütülmeden alacağın tamamı davada istenmiş gibi dava tarihlerinden faizin başlatılması da doğru olmadığından karar bozulmalıdır. Nevar ki düşülen bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün HUMK’nın 438/VII. maddesi uyarınca düzelterek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalıların diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hüküm fıkrasının 1, 2, 3, 4. bentlerinde yer alan sırasıyla 15.10.2003” ve “09.08.1998” tarihlerinin çıkartılarak yerine yine “hüküm altına alınan 3.960,00 TL’nin 1.000,00 TL’sine dava tarihi olan 15.10.2003, kalan 2.960,00 TL’sine ıslah tarihi olan 28.06.2005 tarihinden” yazılmasına ve hükmün değiştirilen bu şekliyle DÜZELTİLEREK ONANMASINA, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalılar SS ... Konut Yapı Kooperatifi ile Ozan Proje İnş. ve Tic.Ltd.Şti.ye geri verilmesine, 26.04.2010 gününde oybirliğiyle karar verildi.
