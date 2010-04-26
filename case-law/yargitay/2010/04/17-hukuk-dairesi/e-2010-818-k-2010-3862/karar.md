@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2010/818 E. , 2010/3862 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı sigorta şirketi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada davacının yaralandığını ve aracında hasar meydana geldiğini açıklayıp, fazlaya dair haklarını saklı tutarak 5.000 TL maddi, 5.000 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsilen (davalı sigorta şirketinden sigorta poliçesi limiti ile sınırlı olarak) tahsiline karar verilmesini talep etmiştir. Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kısmen kabulü ile, 697,50 TL motosiklet hasarı, 262,61-TL iş görmezlik zararı ve 637,50-TL tedavi gideri olmak üzere toplam 1.597,61-TL'nin davalılardan tahsili ile davacıya verilmesine,davalı ... yönünden olay tarihinden itibaren, davalı ... sigorta yönünden ise dava tarihinden itibaren yasal faiz yürütülmesine, 2.000 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalı ...'dan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı sigorta şirketi vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, davalı sigorta şirketi tarafından yapılan ödemenin infaz aşamasında her zaman dikkate alınabileceğine göre, davalı sigorta şirketi vekilinin yerinde görülmeyen tüm
+temyiz itirazlarının reddiye usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 2.087,40 TL kalan onama harcının temyiz eden davalı sigortadan alınmasına 26.4.2010 gününde oybirliğiyle karar verildi.
