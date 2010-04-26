@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/1224 E. , 2010/2906 K.
+
+"İçtihat Metni"...'yi kasten öldürmeye teşebbüsten sanık ...'un bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 28.03.2008 gün ve 46/94 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-a) Sanığın nüfus kaydına göre 01.01.1958 olan doğum tarihinin gerekçeli karar başlığında 1957 olarak yazılması mahallinde giderilmesi mümkün yazım hatası olarak kabul edilmiştir.
+b) Sanık hakkında 5237 Sayılı TCK.nun hak yoksunluğunu düzenleyen 53. maddesinin uygulanmasına karar verilmemiş ise de, bu hususun infaz aşamasında dikkate alınması mümkün görülmüştür.
+2- Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 26.04.2010 gününde oybirliği ile karar verildi.
