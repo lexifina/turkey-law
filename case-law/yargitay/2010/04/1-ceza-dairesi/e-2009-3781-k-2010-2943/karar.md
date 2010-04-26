@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/3781 E. , 2010/2943 K.
+
+"İçtihat Metni"Adam öldürmek suçundan ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 81/1, 29, 62. Maddeleri gereğince hükümlülüğüne dair (...) İkinci Ağır Ceza Mahkemesinden verilen 17.07.2008 gün ve 5/219 sayılı karar resen temyize tabi olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 Sayılı TCK.nun 448, 51/1, 59, 31, 33. maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu kurulan hükümde düzeltme nedeni dışında isabetsizlik görülmemiştir.
+Ancak;
+Uyarlama yargılaması nedeniyle yapılan yargılama giderlerinin hükümlüye yükletilmesi usul ve yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, “dosyada dökümü yazılı bulunan ( 21,80 ) TL yargılama giderinin hükümlüden tahsiline” ibaresinin hükümden çıkarılmasına, karar verilmek suretiyle DÜZELTİLEN ve resen temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 26.04.2010 gününde oybirliği ile karar verildi.
