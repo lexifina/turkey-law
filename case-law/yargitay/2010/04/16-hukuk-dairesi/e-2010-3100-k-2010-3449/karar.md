@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3100 E. , 2010/3449 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 199 ada 1 ve 46 parsel sayılı 26.289.36 ve 27723.51 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adına tespit edilmiştir. Davacı ... tarafından, Hazine ve Köy Tüzel Kişiliğine karşı 199 ada 1 parsele yönelik açılan tescil davası davaya konu olan parsel hakkında tutanak düzenlenmesi nedeniyle Kadastro Mahkemesine aktarılmıştır. Davacı ..., yasal süresi içerisinde taşınmazların ortak muristen geldiği ve taksim edilmediği iddiasına dayanarak dava açmıştır. Kadastro mahkemesinde çekişmeli taşınmazların tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın reddine ve çekişmeli 199 ada 1 ve 46 parsel sayılı taşınmazların davalılar adına tesciline karar verilmiş; hüküm, müdahil Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.04.2010 gününde oybirliği ile karar verildi.
