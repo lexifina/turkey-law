@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2007/6063 E. , 2010/4789 K.
+
+"İçtihat Metni"
+Nitelikli dolandırıcılık suçundan sanık ...'ün bozmaya uyularak yapılan yargılaması sonunda: mahkumiyetine dair Salihli Ağır Ceza Mahkemesinden verilen 01.12.2005 gün ve 2005/223 Esas, 2005/378 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi o yer C.Savcısı ve sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.başsavcılığının bozma isteyen 02.07.2007 tarihli tebliğnamesi ile daireye gönderilmekle sanık müdafiinin duruşmalı inceleme isteminin hükmolunan cezanın süresine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.'nun 318.maddesi uyarınca reddine karar verilip,incelenerek gereği görüşüldü:
+Hükümden sonra, 08.02.2008 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 5728 sayılı Yasanın 562.maddesiyle değişik CMK.nun 231 ve TCK.nun 7/2. maddeleri uyarınca hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, o yer C.Savcısı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 27.04.2010 gününde oybirliği ile karar verildi.
