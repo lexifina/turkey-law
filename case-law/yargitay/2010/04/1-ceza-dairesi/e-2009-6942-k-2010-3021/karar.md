@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/6942 E. , 2010/3021 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 19.12.2008 gün ve 525/578 sayılı hüküm resen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-a) Karar başlığına maktul yerine müşteki yazılması mahallinde düzeltilebilir maddi hata kabul edilmiştir.
+b) Sanık müdafiinin kamu davasının reddi kararını temyizinde hukuki yararı bulunmadığından, bu karara yönelik temyiz isteminin CMUK.nun 317. Maddesi uyarınca reddine karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın adam öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrike ve takdire ilişen sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, duruşmalı incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, tahrik indiriminin daha fazla olması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 27.04.2010 gününde oybirliği ile karar verildi.
+27.04.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’nin yokluğunda 29.04.2010 gününde usulen ve açık olarak anlatıldı.
