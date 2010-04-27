@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/2468 E. , 2010/3018 K.
+
+"İçtihat Metni"Adam öldürmek suçundan ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 81, 29, 62, 53. Maddeleri gereğince hükümlülüğüne dair (...) İkinci Ağır Ceza Mahkemesinden verilen 28.12.1999 gün ve 115/116 sayılı dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 Sayılı TCK.nun 448, 51/1, 59, 31, 33. Maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden dosya üzerinde yapılan yargılama sonucu kurulan hüküm, hükümlü ve katılanlar tarafından temyiz edilmediği gibi ceza miktarı itibariyle resen de temyize tabi bulunmadığından, dosyanın incelenmeksizin tebliğnamedeki düşünce gibi mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.04.2010 gününde oybirliği ile karar verildi.
