@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2009/29106 E. , 2010/10355 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Mersin 3. İcra Hukuk Mahkemesi
+TARİHİ : 14/10/2009
+NUMARASI : 2009/584-2009/1137
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Borçlu kambiyo senetlerine mahsus haciz yoluyla takipte, takip dayanağı çekteki imzaya itiraz etmiş. Mahkemece Adli Tıp ve Grafoloji Uzman bilirkişiden alınan rapora göre itirazın kabulüne karar verilmiştir.
+Herhangi bir belgedeki imza ve yazının, atfedildiği kişiye ait olup olmadığı hususunda yapılacak bilirkişi incelemesinin, konunun uzmanınca ve yeterli teknik donanıma sahip bir laboratuvar ortamında, optik araç gereç yardımıyla binoküler mikroskopla büyütülerek kıyaslama, ultraviyole lambası ve ınfraded ışınları altında tahrifat, belgelerin arka yüzündeki yatık ışık verilerek fülaj izi görüntüsü, alttan aydınlatmalı lambalarla imza kopyacılığı, grafolojik, grafometrik esaslar içerisinde milimetrik mukayeseli ölçümler ve belgelerin niteliğine göre gerekli değişiklik fenni metotlarla yapılması, bu alet ve yöntemlerle gerek incelemeye konu ve gerekse karşılaştırmaya esas belgelerdeki imza veya yazının tersim, seyir, baskı derecesi, eğim, doğrultu gibi yönlerden taşıdığı özelliklerin tam ve kuşkuya yer vermeyecek şekilde belirlenip karşılaştırılması; sonuçta imza veya yazının atfedilen kişiye ait olup olmadığının, dayanakları gösterilmiş, tarafların, mahkemenin ve Yargıtay'ın denetimine elverişli bir raporla ortaya konulması; gerektiğinde karşılaştırılan imza veya yazının hangi nedenle farklı veya aynı kişinin eli ürünü olduklarını fotoğraf yada diğer uygun görüntü teknikleriyle de desteklenmesi şarttır. (HGK.nun 06.06.2001 tarih ve 2001/12-466 E. - 2001/483 K. sayılı kararı)
+Hükme esas alınan bilirkişi raporunda hangi ortamda, ne tür teknik cihazlar kullanılarak inceleme yapılıp sonuca varıldığı açıklanmamış, ulaşılan sonucun maddi dayanakları denetime elverişli şekilde ortaya konulmamıştır. Bu nitelikteki bir bilirkişi raporuna dayalı olarak hüküm kurulamaz. (HGK.nun 30.05.2001 tarih ve 2001/12-246 E. 2001/467 K. sayılı kararı)
+Mahkemece yapılacak iş yukarıda açıklanan yöntem ve ilkelere uygun olarak yeniden bilirkişi incelemesi yaptırılması ve oluşacak sonuca göre bir karar verilmesidir. Eksik incelemeye ve yetersiz bilirkişi raporuna dayalı karar verilmesi isabetsizdir.
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 27.04.2010 gününde oybirliğiyle karar verildi.
