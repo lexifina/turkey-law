@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/2933 E. , 2010/3037 K.
+
+"İçtihat Metni"
+Uyuşturucu veya uyarıcı madde ticareti, suç işlemek amacıyla örgüt kurma ve kurulan örgüte üye olma suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 12. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) ile ... 3. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 12. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesi’nin (CMK.nun 250. maddesiyle görevli) 28.07.2009 tarih, 2009/109 E. 2009/105 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.04.2010 tarihinde oybirliğiyle karar verildi.
