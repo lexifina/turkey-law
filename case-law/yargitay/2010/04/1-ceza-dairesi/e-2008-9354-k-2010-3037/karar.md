@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/9354 E. , 2010/3037 K.
+
+"İçtihat Metni"...'ü taammüden öldürmekten sanık ..., işbu öldürme suçuna iştirakten sanıklar ... ile ..., izinsiz silah taşımaktan sanık ...'in yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Altıncı Ağır Ceza Mahkemesinden verilen 19/03/2007 gün ve 257/224 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Anayasa’nın 40/2 ve 5271 sayılı CMK.nun 34/2 maddelerine aykırı şekilde hüküm fıkrasında yasa yoluna başvuru şeklinin gösterilmediği görülmekle;
+Katılan vekillerine, "CMK.nun 291 maddesi uyarınca hükmün açıklanmasından itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceği"ni gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belgeler ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 27/04/2010 gününde oybirliği ile karar verildi.
