@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/808 E. , 2010/2535 K.
+
+"İçtihat Metni"
+1-Davacı hazinenin tutunduğu 1961 tarih, 4 sayılı tapu kaydının ilk tesisinden itibaren tüm tedavülleri ile birlikte ve revizyon gördüğü parselleri de gösterecek şekilde tapu kayıtlarının ve revizyon gördüğü parsellerin onaylı tutanak örneklerinin Tapu Sicil Müdürlüğünden,
+2-Dava konusu 131 ada 5 parsele komşu 132 ada 1, 130 ada 1, 2, 3, 129 ada 1 ve 2, 128 ada 1 ve 2, 127 ada 1, 2 ve 3, 126 ada 1 ve 2, 125 ada 1 ve 2, 124 ada 1 ve 2, 123 ada 1 parsel sayılı taşınmazların onaylı tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 27.04.2010 gününde oybirliği ile karar verildi.
