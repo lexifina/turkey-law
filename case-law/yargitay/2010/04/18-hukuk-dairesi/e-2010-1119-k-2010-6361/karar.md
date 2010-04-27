@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/1119 E. , 2010/6361 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Genç Cumhuriyet Başsavcılığının 22.12.2006 gün ve 2008/344-3 nolu davanamesiyle ,...,...,...,...,ve....'un nüfus kütüğünde "....." olan anne adlarının "....t" olarak düzeltilmesi istenmiş, mahkemece davanın kabulüne karar verilmiş, hüküm ... tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Anne adının düzeltilmesine karar verilen ...'un, ..., ....,...,..., ve anneleri ...'nın gerekçeli kararda TC. Kimlik numaralarının yazılmamış olması doğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm fıkrasının birinci bendinin ikinci satırında "d.lu"dan sonra gelmek üzere ".... TC. Kimlik nolu", beşinci satırında "kayıtlı"dan sonra gelmek üzere "[TCKN]", ikinci bendinin ikinci satırında "d.lu"dan sonra gelmek üzere "[TCKN]", dördüncü satırında "kayıtlı"dan sonra gelmek üzere [TCKN]", üçüncü bendinin ikinci satırında "d.lu"dan sonra gelmek üzere "[TCKN]", beşinci satırında "kayıtlı"dan sonra gelmek üzere "[TCKN]", dördüncü bendinin ikinci satırında "d.lu"dan sonra gelmek üzere "[TCKN]", beşinci satırında "kayıtlı"dan sonra gelmek üzere "[TCKN]", beşinci satırında "kayıtlı"dan sonra gelmek üzere "[TCKN]", beşinci bendinin ikinci satırında "d.lu"dan sonra gelmek üzere "[TCKN]", dördüncü satırında "kayıtlı"dan sonra gelmek üzere [TCKN]", altıncı bendinin ikinci satırında "d.lu"dan sonra gelmek üzere "[TCKN]", dördüncü satırında "kayıtlı"dan sonra gelmek üzere"[TCKN]", yedinci bendinin ikinci satırında "d.lu"dan sonra gelmek üzere "[TCKN]", dördüncü satırında "kayıtlı"dan sonra gelmek üzere "[TCKN]", sekizinci bendinin ikinci satırında "d.lu"dan sonra gelmek üzere "[TCKN]", dördüncü satırında "kayıtlı"dan sonra gelmek üzere [TCKN]", dokuzuncu bendinin ikinci satırında "d.lu"dan sonra gelmek üzere "[TCKN]", dördüncü satırında "kayıtlı"dan sonra gelmek üzere "[TCKN]" ibarelerinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 27.04.2010 gününde oybirliğiyle karar verildi.
