@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/14629 E. , 2010/3063 K.
+
+"İçtihat Metni"
+Suç işlemek amacıyla örgüt kurmak ve nitelikli dolandırıcılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 2. Ağır Ceza Mahkemesi ile ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 2. Ağır Ceza Mahkemesinin 2008/515 Esas sayılı dava dosyası ile, ... 1. Ağır Ceza Mahkemesinin 2007/... Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 1. Ağır Ceza Mahkemesi’nin 2007/135 esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.04.2010 gününde oybirliğiyle karar verildi.
