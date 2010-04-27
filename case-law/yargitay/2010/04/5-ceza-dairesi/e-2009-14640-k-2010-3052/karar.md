@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2009/14640 E. , 2010/3052 K.
+
+"İçtihat Metni"Pasaport Kanunu’na muhalefet suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 1. Sulh Ceza Mahkemesi ile ... Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya yargıtay c.başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+incelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Sulh Ceza Mahkemesi’nin 03.11.2006 tarih, 2006/498 E. 2006/489 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için yargıtay C.Başsavcılığına TEVDİİNE, 27.04.2010 tarihinde oybirliğiyle karar verildi.
