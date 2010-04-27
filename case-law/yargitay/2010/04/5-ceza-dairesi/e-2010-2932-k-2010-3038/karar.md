@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/2932 E. , 2010/3038 K.
+
+"İçtihat Metni"
+Suç işlemek amacıyla örgüt kurma, kurulan örgüte üye olma, yardım etme, nitelikli hırsızlık, mala zarar verme, 6136 sayılı Kanun’a muhalefet ve mühürde sahtecilik suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesi ile ... 10. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesi’nin 06.11.2009 tarih, 2009/851 E. 2009/678 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.04.2010 tarihinde oybirliğiyle karar verildi.
