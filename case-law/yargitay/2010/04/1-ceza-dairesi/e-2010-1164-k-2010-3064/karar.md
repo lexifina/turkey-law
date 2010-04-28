@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/1164 E. , 2010/3064 K.
+
+"İçtihat Metni"...'ı taammüden öldürmekten sanıklar ... ile ..., işbu suça iştirakten sanık ...'in bozma üzerine yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 06/03/2009 gün ve 125/65 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar ... ve ... müdafiilerinin bir sebebe dayanmayan vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanıklar ... ve ... yönünden re'sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA 28.04.2010 gününde oybirliği ile karar verildi.
