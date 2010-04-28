@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2009/9381 E. , 2010/3069 K.
+
+"İçtihat Metni"Adam öldürmek suçundan sanık olarak (TOKAT) Ağır Ceza Mahkemesince yapılan yargılanması sonunda, beraatine karar verilen ...'ın tutuklu kaldığı günler için 466 sayılı Yasa uyarınca vaki tazminat isteği üzerine (...) Ağır Ceza Mahkemesince yapılan incelemede; vaki tazminat isteminin süresinden sonra açılması nedeniyle reddine dair ittihaz olunan 22.04.2009 gün ve 138/40 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmiş olduğundan dava dosyası Cumhuriyet Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaatine, takdirine ve dosya kapsamına göre davanın süresinde açılmadığından reddine karar verilmesinde yasaya aykırı bir husus bulunmadığından, davacı vekilinin davanın süresinde açıldığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 28.04.2010 gününde oybirliği ile karar verildi.
