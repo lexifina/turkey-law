@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2010/610 E. , 2010/4617 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza
+
+Taksirle ölüme neden olma suçundan sanık ...'ın 5237 sayılı Türk Ceza Kanunu'nun 85/1, 62. maddeleri gereğince 2 yıl 1 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/9. maddesi uyarınca sanığın katılanlara verdiği zararı denetim süresi içerisinde aylık taksitler halinde ödemek suretiyle tamamen gidermesi koşuluyla hükmün açıklanmasının geri bırakılmasına, aynı Kanun'un 231/8. maddesi uyarınca sanığın 5 yıl denetim süresine tabi tutulmasına dair Elbistan 2. Asliye Ceza Mahkemesinin 13.10.2009 tarihli ve 2008/517 esas, 2009/262 sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, 5271 sayılı Kanun'un 231/5. maddesi gereğince iki yıldan fazla süreli hapis cezalarına hükmedilmesi halinde hükmün açıklanmasının geri bırakılmasına karar verilemeyeceğinin gözetilmemesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 11.12.2009 gün ve 69677 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 28.12.2009 gün ve 289756 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Elbistan 2. Asliye Ceza Mahkemesinin 13.10.2009 tarih ve 2008/517-2009/262 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE 28.04.2010 tarihinde oybirliği ile karar verildi.
