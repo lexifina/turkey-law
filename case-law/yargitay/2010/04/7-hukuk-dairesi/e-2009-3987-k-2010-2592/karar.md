@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/3987 E. , 2010/2592 K.
+
+"İçtihat Metni"
+1-Davacı ... vekili Av. ...'e hükmün tebliğine ilişkin tebligat evrakı dosyada bulunamamıştır. Varsa ilgili tebligat evrakının dosyaya konulması, olmadığı takdirde ilgiliye 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi,
+2-Davaya konu 1724 ada 8 parsel sayılı taşınmazın tespit tutanak aslı ile varsa dayanağı tapu kaydının Tapu Sicil Müdürlüğünden, vergi kaydının Özel İdare Müdürlüğünden, dava konusu ise dava dosyası mahkemesinden,
+3-Davaya konu 1724 ada 8 parsel sayılı taşınmaz ile ilgili açıldığı ileri sürülen İstanbul 15. Asliye Hukuk Mahkemesinin 1973/31 E. sayılı dava dosyası ile İstanbul 7. Asliye Hukuk Mahkemesinin 1968/108 E. eski, 1973/31 yeni esas sayılı dava dosyasının Fatih 3. Asliye Hukuk Mahkemesine yetkisizlikle gönderildiği bildirildiğinden ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 28.04.2010 gününde oybirliği ile karar verildi.
