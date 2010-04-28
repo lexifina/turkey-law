@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2009/17108 E. , 2010/4614 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza
+
+Yasadışı Silâhlı PKK/KONGRA-GEL terör örgütünün propagandısını yapmak suçundan sanık ...'ın, 3713 sayılı Terörle Mücadele Kanunu'nun 7/2, 5237 sayılı Türk Ceza Kanunu'nun 31/3, 62/1. maddeleri uyarınca 6 ay 20 gün hapis cezası ile cezalandırılmasına dair Diyarbakır 5. Ağır Ceza Mahkemesinin 12/03/2009 tarihli ve 2009/43-193 sayılı kararı ile ilgili olarak;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 150/2 maddesindeki, "Müdafii bulunmayan şüpheli veya sanık; çocuk, kendisini savunamayacak derecede malul veya sağır ve dilsiz ise, istemi aranmaksızın bir müdafi görevlendirilir" hükmü nazara alınarak dosyadaki nüfus kaydına göre, suç tarihinde 15-18 yaş grubunda bulunan sanığa zorunlu müdafii tayin edilmeden savunması alınmak suretiyle savunma hakkının kısıtlanmasında isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 28.08.2009 gün ve 47720 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 28.09.2009 gün ve 209922 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Diyarbakır 5. Ağır Ceza Mahkemesinin 12.03.2009 tarih ve 2009/43-2009/193 değişik iş sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28.04.2010 tarihinde oybirliği ile karar verildi.
