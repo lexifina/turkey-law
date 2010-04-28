@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/3686 E. , 2010/3094 K.
+
+"İçtihat Metni"
+Adalet Bakanlığından alınan Ceza İşleri Genel Müdürlüğü ifadeli 20.04.2010 gün ve B.03.0.CİG.0.00.00.03-104-2302-2010/5260/25092 sayılı yazı içeriğine göre kasten adam öldürme ve kasten adam öldürmeye teşebbüs suçlarından sanık ... hakkında ... 1. Ağır Ceza Mahkemesinin 2010/84 Esas sayısında kayıtlı kamu davasının CMK.nun 19/2. maddesi uyarınca kamu güvenliğinin sağlanması yönünden başka bir yer Ağır Ceza Mahkemesine nakli istemi ile evrak Yargıtay C.Başsavcılığının 20.04.2010 gün ve ND/2010/97703 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü.
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki isteği yerinde görüldüğünden kamu güvenliği nedeniyle CMK.nun 19/2. maddesi uyarınca ... 1. Ağır Ceza Mahkemesinin 2010/84 esasında kayıtlı kamu davasının ... Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 28.04.2010 tarihinde oybirliğiyle karar verildi.
