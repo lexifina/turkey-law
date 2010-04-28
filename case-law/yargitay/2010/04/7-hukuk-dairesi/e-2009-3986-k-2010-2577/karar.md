@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/3986 E. , 2010/2577 K.
+
+"İçtihat Metni"
+Dava, kadastroca 127 ada 1 parsel sayısı ile tespit ve tescil edilen taşınmazının imar uygulaması sonucu 3194/3290 sayılı Yasanın 10/c maddesi hükmü gereğince oluşan 294 ada 13 parsel sayılı taşınmazın tapu kaydının iptal ve tescili istemine ilişkindir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı temyizin kapsamı dikkate alındığında 2797 sayılı Yargıtay Kanununun 14.maddesi ve Başkanlar Kurulu Kararlarına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay (1). Hukuk Dairesine ait olduğu düşünülmekte ise de Başkanlar Kurulu'nun 4.2.2010 gün ve 3 sayılı kararı ile Yargıtay Dairelerince görevsizlik kararı verildiğinde, ikinci dairece başka bir daireye gönderme kararı verilmeden dosyanın doğrudan Hukuk Başkanlar Kurulu'na gönderilmesi kararlaştırıldığından ve daha önce Yargıtay (8). Hukuk Dairesince Dairemize gönderme kararı verildiğinden, görev konusunda meydana gelen uyuşmazlığın çözümlenmesi için dosyanın Yüksek Yargıtay Başkanlar Kurulu'na SUNULMASINA, 28.04.2010 gününde oybirliği ile karar verildi.
