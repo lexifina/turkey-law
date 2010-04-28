@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/104 E. , 2010/3061 K.
+
+"İçtihat Metni"...'ın taksirle ölümüne sebebiyetten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Dördüncü Ağır Ceza Mahkemesinden verilen 28/05/2009 gün ve 20/111 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış,savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan, müdahil vekilinin suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+CMUK.nun 322. maddesi gereğince;
+Taksirle adam öldürme suçundan hüküm kurulduğu halde, sanık hakkında TCK.nun 53. maddesinin uygulanması Yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, “5237 sayılı TCK.nun 53. maddesiyle ilgili uygulamanın” hüküm fıkrasından çıkartılmak suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA 28.04.2010 gününde oybirliği ile karar verildi.
