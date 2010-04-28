@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2009/8203 E. , 2010/3074 K.
+
+"İçtihat Metni"Adam öldürmek ve öldürmeğe teşebbüs suçlarından sanık olarak (...) Dördüncü Ağır Ceza Mahkemesince yapılan yargılanması sonunda, TCK.nun 46 maddesi gereğince ceza tertibine yer olmadığına karar verilen ...'ın tutuklu kaldığı günler için 466 sayılı yasa uyarınca vaki tazminat isteği üzerine (...) Birinci Ağır Ceza Mahkemesince yapılan incelemede; davanın reddine dair ittihaz olunan 17/02/2009 gün ve 251/68 sayılı kararın Yargıtayca incelenmesi davalı ... vekili tarafından istenilmiş olduğundan dava dosyası Cumhuriyet Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Davacı vekili, 31.03.2009 tarihli dilekçesiyle verilen hükmü temyiz ettiği halde tebliğnamede davacı vekilinin temyizine ilişkin görüş bildirilmediği anlaşılmakla, davacı vekilinin temyizine ilişkin görüş bildirilmesi amacıyla dosyanın Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 28/04/2010 gününde oybirliği ile karar verildi.
