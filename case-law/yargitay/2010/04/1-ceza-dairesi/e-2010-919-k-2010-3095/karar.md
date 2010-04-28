@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2010/919 E. , 2010/3095 K.
+
+"İçtihat Metni"Adam öldürmek ve öldürmeye teşebbüs suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1,g, 62, 82/1,g, 35, 62. Maddeleri gereğince hükümlülüğüne dair (...) Ağır Ceza Mahkemesinden verilen 22.06.2009 gün ve 193/148 sayılı kararın Yargıtay’ca incelenmesi hükümlü vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 Sayılı TCK. Gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu bozma üzerine kurulan hükümde isabetsizlik görülmediğinden, hükümlü müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, resen de temyize tabi hükmün tebliğnamedeki düşünce gibi ONANMASINA, 28.04.2010 gününde oybirliği ile karar verildi.
