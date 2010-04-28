@@ -1,0 +1,19 @@
+6. Ceza Dairesi 2009/17383 E. , 2010/5031 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Sanık ... hakkında kurulan hükmün incelenmesinde;
+
+Suçun işlendiği 2.2.2002 tarihi ile inceleme tarihi arasında, uygulanması istenen 765 sayılı TCK’nun 492/1-son maddesinde öngörülen cezanın tür ve süresine göre aynı Yasanın 102/4 ve 104/2. maddelerinde yazılı 7 yıl 6 aylık sürenin geçmiş bulunması,
+
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki hırsızlık suçundan açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE,
+
+Hükümlü ... hakkında kurulan hükmün incelenmesine gelince;
+
+16.10.2002 gün ve 2002/123 - 626 sayılı hükmün sanık ...’un yasal süresi içerisindeki temyizi üzerine Yargıtay 10. Ceza Dairesinin 30.01.2006 gün ve 2005/2603– 2006/537 sayılı ilamıyla adı geçen sanık yönünden 5237 sayılı TCY.nın 1.6.2005 tarihinde yürürlüğe girmesi nedeniyle lehe hükmün belirlenmesi için bozulduğu ve bozmadan hükmü temyiz etmeyen ...’in de yararlanmasına karar verildiği, hükümlü ...’in temyizi bulunmadığından, adı geçen hükümlü yönünden hükmün kesinleştiğinin anlaşılması karşısında, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 18.09.2007 gün ve 2007/125-2007/186 sayılı kararında da açıklandığı üzere, temyiz olunmaksızın kesinleşmesi nedeniyle lehe Yasanın belirlenmesine ilişkin olduğu kabul edilen hükümlü ... hakkındaki uyarlama yargılaması ile genel hükümlere göre hakkındaki yargılama süren sanık ... hakkındaki davanın, farklı hükümlere bağlı olması ve birlikte görülemeyeceği gözetilip, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca ayırma kararı verilmesi gerekirken yargılamaya devam olunarak hükümlü ... hakkında yazılı biçimde karar verilmesi,
+
+Bozmayı gerektirmiş, hükümlü ... savunmanının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, 28.04.2010 tarihinde oybirliğiyle karar verildi.
