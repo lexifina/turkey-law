@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/2375 E. , 2010/3116 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'ün yapılan yargılanması sonunda; mahkümiyetine dair, ... 1. Asliye Ceza Mahkemesinden verilen 11.07.2006 gün ve 2005/... Esas, 2006/... Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 8. Ceza Dairesinden görevsizlikle Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıktan şikayetçi olduğunu belirten müştekiye yokluğunda verilen hükmün tebliğinin gerektiği ancak dosyada tebligat yapıldığına dair bilgi ve belgeye rastlanmadığı anlaşıldığından varsa eklenmesi, aksi takdirde anılan tebligat noksanlığının giderilmesi ve ayrıca Yargıtay C.Başsavcılığınca düzenlenen ekli tebliğnamenin kendisine tebliği ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden sonra iade edilmesinin temini için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 28.04.2010 tarihinde oybirliğiyle karar verildi.
