@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2009/6944 E. , 2010/3085 K.
+
+"İçtihat Metni"...'yı kasten öldürmekten sanık ...'ün yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Ondördüncü Ağır Ceza Mahkemesinden verilen 31/07/2008 gün ve 250/230 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle:sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 28/04/2010 gününde oybirliği ile karar verildi.
