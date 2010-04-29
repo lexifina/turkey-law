@@ -1,0 +1,6 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/1428 E. , 2010/5195 K.
+
+"İçtihat Metni"MAHKEMESİ :... İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davalılara gerekçeli karar Tebligat Kanununun 21.maddesine göre tebliğ edilmiş ise de usulüne uygun tebligat yapılmadığı anlaşılmıştır. (Tebligat Yasası'nın 21 ve Tebligat Tüzüğü'nün 28. maddesi gereğince, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan her biri gösterilen adreste bulunmaz iseler tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp imzalatması, imzadan çekinmeleri halinde de bu durumu yazıp imzalaması gerekirken tebligatlarda haber verildiği yazılan apartman görevlisinin imzası alınmamıştır.) Davalılara hükmün yukarıda açıklandığı üzere Tebligat Yasasının 21. maddesine uygun şekilde tebliğ edilerek on günlük yasal temyiz süresi beklenildikten sonra tebligat parçalarının evraka eklenmesi ve ondan sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 29.04.2010 tarihinde oybirliğiyle karar verildi.
