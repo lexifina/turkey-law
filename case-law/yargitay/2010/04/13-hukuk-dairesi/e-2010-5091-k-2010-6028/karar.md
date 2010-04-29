@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/5091 E. , 2010/6028 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl ve birleşen davaların kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+1-Mahkemece, bu davada birleştirilen 2009/10 esas, 2006/106-530-168-169 esas sayılı dava dosyalarında hükmedilen miktarlar 1400 TL lk temyiz sınırının altında kaldığından bu davalılara yönelik temyiz dilekçelerinin reddine
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.00 YTL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2009 tarihinden itibaren 1400 TL.ye ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davalı tarafından temyiz edilen bölüm karar tarihi itibariyle 1400 TL yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427 maddesinin 2.fıkrası gereğince davalının, davacılar , ... haklarında verilen karara yönelik temyiz ... bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+2-Diğer davalılar yönünden ;
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA,
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının davacılar , ... , , ... 'e yönelik temyiz dilekçesinin REDDİNE, 2.bentte açıklanan nedenlerle diğer davacılar hakkında kurulan hükmün ONANMASINA, 29.4.2010 gününde oybirliğiyle karar verildi.
