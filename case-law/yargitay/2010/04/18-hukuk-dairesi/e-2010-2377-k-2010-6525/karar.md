@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/2377 E. , 2010/6525 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi davalı ... ve davalı .... tarafından, incelemenin duruşmalı olarak yapılması ise davalı..... tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalı Hazine vekili Av. .... geldi. Aleyhine temyiz olunan davacı adına gelen olmadı. Gelen vekilin sözlü açıklamaları dinlendikten sonra dosya eksiklik nedeniyle geri çevrilmiş bu kez iade edilmekle dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Dava konusu edilen taşınmazlardan ..... Mahallesi .... ada 62 parsel sayılı taşınmazın kamulaştırılmasına ilişkin bir kararın bulunmadığı davacı Rektörlüğün 14.01.2010 tarihli yazısından anlaşılmıştır. Buna göre davacı idarenin bu taşınmaza yönelik kamulaştırma bedelinin tespiti ve tescili istemli dava açması mümkün olmadığından mahkemece 750 ada 62 parsel sayılı taşınmaza yönelik davanın reddine karar verilmesi gerekirken bu taşınmaz yönünden de davanın kabulü doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davalı yararına takdir edilen 750.00 TL. vekalet ücretinin davacıdan alınarak davalı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edenlerden davalı .....'a iadesine 29.04.2010 gününde oybirliğiyle karar verildi.
