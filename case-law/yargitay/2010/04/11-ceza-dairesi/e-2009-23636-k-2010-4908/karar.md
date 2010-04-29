@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/23636 E. , 2010/4908 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik. Suç vasfındaki vaki değişiklik nedeniyle "özel belgede sahtecilik"
+HÜKÜM : 765 sayılı TCK.'nun 345, 59, 81/1-3, 647/4-5-6.mad gereğince 3.612 YTL adli para cezası
+
+Daha önce kasıtlı bir suçtan mahkumiyeti bulunması nedeniyle, 08.02.2008 tarihinde yürürlüğe giren 5278 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK. nun 231/5 maddesinden yararlanamayacağı anlaşılan sanık hakkında yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre, 765 Sayılı Yasa hükümlerinin açıkça lehe olduğu anlaşılmakla, hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, sanığın sahtecilik amacıyla hareket etmediğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddine, ancak,
+Para cezasının ödenmemesi halinde gecikme zammı uygulanacağına dair 5275 sayılı Yasada bir hüküm bulunmadığı gözetilmeden anılan yasanın 122. maddesiyle yürürlükten kaldırılan 647 sayılı Yasanın 5/6. maddesi uyarınca gecikme zammına hükmolunması,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “ ödenmeyen para cezasının muaccel olduğu tarihten itibaren 6183 sayılı Kanunun 51. maddesinde belirlenen gecikme zammı oranının yarısı oranında gecikme zammı uygulanmasına” cümlesi çıkarılmak suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.04.2010 gününde oybirliğiyle karar verildi.
