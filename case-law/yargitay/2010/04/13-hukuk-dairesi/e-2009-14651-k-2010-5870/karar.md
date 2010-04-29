@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/14651 E. , 2010/5870 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalı abonenin 1.7.2000-15.6.2001 tarihleri arasında tahakkuk eden elektrik faturalarının ödenmediğini , yapılan takibe de haksız itiraz edildiğini ileri sürerek, itirazın iptali ile % 40 tazminata karar verilmesini istemiştir.
+Davalı, aboneliği bulunan taşınmazda Sadi Eğlmez'in oturduğunu, kullanımın da ona ait olduğunu savunarak davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davalının 22.2.1982 yılında elektrik abonesi olduğu, 15.6.2001 tarihine kadar davalı adına aboneliğin devam ettiği ve tüm dosya kapsamı ile tartışmasızdır. Alınan 7.5.2009 tarihli bilirkişi raporunda da açıklandığı üzere, her 10 yılda bir abonelerin periyodik olarak davacı kurum tarafından sayaçların değiştirilmesi gerekirken 27 yıldan beri abone sayacının değiştirilmediği bu nedenle 1978 tarihli sayacın güvenirliğinin tartışmalı olduğu, sayacın doğru çalışıp çalışmadığının kontrolünün gerektiği , aksi halde borca esas tüketim endeksinin ne şekilde kullanılırsa kullanılsın aşırı tüketim olduğu açıklanmıştır.
+Kural olarak abonelik sözleşmesi iptal edilmediği sürece, kim tarafından kullanılırsa kullanılsın tüketilen 2009/14651-2010/5870
+elektrik bedelinden idareye karşı abone olarak sorumludur. Dolayısıyla abone olan davalının sorumlu olduğu tartışmasızdır. Ancak abonelikte kurulu sayacın doğru çalışıp çalışmadığı saptanmalı doğru çalıştığı tesbit edildiği takdirde, dava konusu alacak 1.7.2000-15.6.2001 tarihli faturalar karşılığıdır. Faturaların düzenlendiği tarihte yürürlükte olan Elektrik Tarifeleri Yönetmeliğinin 50/a maddesinde göre, fatura bedeli ödenmediğinde muayyen bir süre sonunda aboneliğin elektriğinin kesilmesi gerekir. Yönetmeliğin bu açık hükmüne aykırı davranmakla davacı idare, zararın artmasına kendi müterafik kusuru ile yol açmıştır. Öyle olunca B.K 98. maddesi yollaması ile 44. maddesi hükmüne göre meydana gelen zarardan indirim yapılmalıdır. Öncelikle faturalar ödenmediği için, yönetmelik hükümlerine göre abonelik elektriğinin kesilmesi gerekli tarih belirlenip, bu tarihe kadar ki sarfiyatın tamamından davalı abonenin sorumlu olduğu kabul edilmeli, daha sonraki süreye ilişkin fatura bedellerinden de yine davalı abone sorumlu tutulmalı ancak davacıda zararın artmasında müterafik kusurlu olduğundan BK.44. maddesi hükmüne göre uygun bir indirim yapılmalıdır. Sayacın doğru çalışmadığı anlaşıldığı takdirde olay tarihindeki tarifeler yönetmeliği hükümleri gözetilip değerlendirme yapılarak sonucuna uygun bir karar verilmedir. Mahkemece, açıklanan hususlar nazara alınmadan aksine düşüncelerle yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan şekilde temyiz olunan kararın davalı yararına BOZULMASINA, 29.4.2010 gününde oybirliğiyle karar verildi.
