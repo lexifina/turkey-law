@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/5558 E. , 2010/3139 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Beraatine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 22/05/2007 gün ve 199/182 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Anayasa'nın 40/2, 1412 sayılı CMUK.nun 34/2, 232/6 ve CMUK.nun 310. maddelerine aykırı şekilde hüküm fıkrasında yasa yoluna başvuru şeklinin gösterilmediği anlaşılmakla;
+Katılan ... vekili Av. ... ve katılan ...'a CMK.nun 291.maddesi uyarınca hükmün tebliğinden itibaren bir hafta içinde hükmü veren mahkemeye, bu mümkün olmadığı takdirde hükmü veren mahkemeye gönderilmek üzere başka mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na (TEVDİİNE), 29/04/2010 gününde oybirliği ile karar verildi.
