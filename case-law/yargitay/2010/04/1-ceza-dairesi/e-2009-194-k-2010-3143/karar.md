@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/194 E. , 2010/3143 K.
+
+"İçtihat Metni"...'i kasten öldürmekten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 08/04/2008 gün ve 137/81 sayılı hüküm re'sen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme sebebi dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin, yetersiz gerekçeye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+Sanık hakkında kazanılmış hak nedeni ile CMUK.nun 326.maddesinin yazılmaması Yasaya aykırı ise de, bu husus yeniden yargılama yapmayı gerektirmediğinden CMUK.nun 322.maddesinin verdiği yetkiye istinaden hüküm fıkrasındaki mahsus yerine "CMUK.nun 326/son maddesi gereğince" ibaresi eklenerek karar vermek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce hilafına (ONANMASINA), 29/04/2010 gününde oybirliği ile karar verildi.
