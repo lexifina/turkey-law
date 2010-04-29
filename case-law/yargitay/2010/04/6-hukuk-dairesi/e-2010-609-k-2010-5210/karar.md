@@ -1,0 +1,6 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/609 E. , 2010/5210 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davalılardan ...'ün yurt dışındaki adresine hükmün tebliğ edilemediği, mahkemece başkaca tebligat yapılmadan dosyanın temyiz incelemesine gönderildiği anlaşılmıştır. Adı geçen davalıya dava dilekçesinin tebliğ edildiği yurt dışı adresi ile gerekçeli kararın tebliği için gönderilen adresin aynı olmadığı görülmüştür. Mahkemece adı geçen davalının doğru adresine yeniden gerekçeli kararın tebliğ edilmesi, tebliğ edilemez ise Tebligat Yasası'nın 35.maddesi gereğince tebligat yapılması gerekmektedir. Dava konusu edilen ... ada ... parsel sayılı taşınmazda 1/2 pay sahibi olarak görünen ... oğlu ... ile dosyanın tarafları arasında bağlantı kurulamamıştır. ...'ın nüfus kaydının, varsa tapuda isim tashihine ilişkin kesinleşmiş mahkeme ilamından bir örneğin ve ... ada ... sayılı parsele ilişkin son tapu kaydının ilgili yerlerden temini ile karar tebliğindeki eksiklik de giderilerek evraka eklenmesi ve dosyanın ondan sonra gönderilmesi için GERİ ÇEVRİLMESİNE 29.4.2010 tarihinde oybirliğiyle karar verildi.
