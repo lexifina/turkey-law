@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/1370 E. , 2010/2603 K.
+
+"İçtihat Metni"
+1-Davacı ...’ın dayandığı 25.9.1938 tarih ve 1010 sayılı tapu kaydının ilk oluştuğu tarihten itibaren tüm tedavülleriyle birlikte Tapu Sicil Müdürlüğünden ve Tapu Kadastro Genel Müdürlüğünden getirtilmesi, ayrıca başka taşınmazlara revizyon görüp görmediği, revizyon görmüşse revizyon gördüğü taşınmazların tespit tutanaklarının onaylı birer örneğinin Tapu Sicil Müdürlüğünden,
+2-Dava ve temyize konu 101 ada 91 parsel sayılı taşınmaza komşu 101 ada 3, 4, 5, 9, 10 ve 11 parsel sayılı taşınmazların tutanak örnekleri ile varsa dayanağı tapu kaydının Tapu Sicil Müdürlüğünden, vergi kaydının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının mahkemesinden,
+3-Gerekçeli kararın (Kadastro Mahkemesinin 2007/125-2008/159 E-K sayılı) 3. ve varsa devamı sayfaları dosyada bulunmamaktadır. Gerekçeli kararın 3. ve devamı sayfalarının dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.4.2010 gününde oybirliği ile karar verildi.
