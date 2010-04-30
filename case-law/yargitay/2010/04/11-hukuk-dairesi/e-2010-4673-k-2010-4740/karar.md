@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2010/4673 E. , 2010/4740 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İzmir 2. Asliye Ticaret Mahkemesi’nce verilen 23.11.2006 gün ve 2004/90-2006/587 sayılı kararı noksan ikmalinden Daire’nin 09.10.2009 gün ve 2009/8712 - 2009/10343 sayılı kararı aleyhinde davalılardan Atlas Brokerlik Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davalı ... Ltd. Şti. vekili olarak Av. ...'ın karar düzeltme isteminde bulunması üzerine Dairemizin 09.10.2009 tarihli kararı ile adı geçen avukatın 23.02.2007 günlü dilekçe ile vekillikten istifa ettiğini bildirmiş olması nedeniyle bu tarihten sonra düzenlenmiş yeni bir vekaletname varsa ibrazı için dosya geri çevrilmiştir. Ancak adı geçen avukatın varsa istifa tarihinden sonra düzenlemiş vekaletname ibraz etmesi için herhangi bir tebligat yapılmadan ilgisi olmayan başka avukatlara tebligat yapılıp onların dosyayla ilgileri bulunmadığı belirtir dilekçe vermesi üzerine Tebligat Kanunu 35.maddesine göre davalı ... Ltd. Şti.'ne tebligat yapılarak dosya iade edilmiştir. Bu nedenle vekil olarak davalı ... Ltd. Şti. adına karar düzeltme isteminde bulunan Av. ...'a tebligat yapılarak, istifa tarihinden sonra düzenlenmiş bir vekaletname olup olmadığı belirlenerek, varsa ibrazı sağlanması gerektiğinden, bu eksikliğin giderilmesi için dosya yerel mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ : Yukarıda açıklanan eksikliğin giderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 30.04.2010 tarihinde oybirliğiyle karar verildi.
