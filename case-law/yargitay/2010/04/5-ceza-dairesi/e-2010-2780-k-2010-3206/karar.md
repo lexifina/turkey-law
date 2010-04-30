@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/2780 E. , 2010/3206 K.
+
+"İçtihat Metni"
+3713 sayılı Kanuna muhalefet etmek suçundan sanık ...'in yargılanması sırasında; ... 9. Ağır Ceza Mahkemesiyle, ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, 5532 sayılı Kanun ile değişik 3713 sayılı Kanunun 9. maddesinde “bu kanun kapsamına giren suçlarla ilgili davalara 5271 sayılı CMK.nun 250. maddesinde belirtilen ağır ceza mahkemelerinde bakılır." hükmünün getirilmiş olması ve ... 2. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen ... 9. Ağır Ceza Mahkemesinin 05.02.2010 gün 2010/22 E. 2010/6 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.04.2010 tarihinde oybirliğiyle karar verildi.
