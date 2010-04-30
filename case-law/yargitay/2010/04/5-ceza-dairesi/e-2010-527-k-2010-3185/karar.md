@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/527 E. , 2010/3185 K.
+
+"İçtihat Metni" Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve suç ortaklarının yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle, ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, ... 1. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen ... Asliye Ceza Mahkemesinin 25.09.2008 gün 2007/9 E. 2008/210 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.04.2010 tarihinde oybirliğiyle karar verildi.
