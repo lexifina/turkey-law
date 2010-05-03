@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3194 E. , 2010/3509 K.
+
+"İçtihat Metni"MAHKEMESİ : URLA İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanıklar ... ve ...' nın İİK’nun 331/1, 765 sayılı TCK’nun 522.maddeleri gereğince ayrı ayrı 3 ay 15’er gün hapis cezasıyla cezalandırılmalarına karar verilmiş, hüküm yasal süresi içerisinde sanıklar vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-ortadan kaldırma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen isnat edilen eylem suç tarihi itibarıyla İİK'nun 331.maddesinde, altı aydan üç yıla kadar hapis cezasıyla yaptırıma bağlanmış olup, yasada bu suç için öngörülen cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar borçlu sanıkların lehine olan 765 sayılı TCK'nun 102/4 ve 104/2.maddelerinde öngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı süresinin dolduğu anlaşılmakla, sair yönler incelenmeksizin hükmün İİK'nun 366.maddesi gereğince BOZULMASINA, 1412 sayılı CMUK'nun 322/1 ve 765 sayılı TCK'nun 102/4. ve 104/2.maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 03.05.2010 gününde oybirliğiyle karar verildi.
