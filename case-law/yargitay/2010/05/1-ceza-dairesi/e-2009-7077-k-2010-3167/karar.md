@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/7077 E. , 2010/3167 K.
+
+"İçtihat Metni"...'i taammüden öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'nın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ELBİSTAN) Ağır Ceza Mahkemesinden verilen 25.03.2009 gün ve 106/58 sayılı hükmün Yargıtay’ca incelenmesi sanık ve müdahil vekili taraflarından istenilmiş, sanık duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- 5728 sayılı Kanunla değişik 6136 Sayılı Kanunun 13/1 ve TCK.nun 62. maddeleri uyarınca, hürriyeti bağlayıcı ceza yanında 500 TL adli para cezasına hükmedilmesinde bir isabetsizlik görülmediğinden, tebliğnamedeki bu hususa yönelen düşünce benimsenmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların niteliklerini tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, tasarlama unsurunun bulunmadığına, haksız tahrikte indirim oranına, 6136 Sayılı Kanuna Muhalefet suçunda CMK.nun 231. maddesinin uygulanması gerektiğine vesaireye, katılan vekilinin haksız tahrik hükümlerinin uygulanmaması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 03.05.2010 gününde oybirliği ile karar verildi.
