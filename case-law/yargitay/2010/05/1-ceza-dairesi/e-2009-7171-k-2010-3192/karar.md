@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2009/7171 E. , 2010/3192 K.
+
+"İçtihat Metni"
+...'yı kasten öldürmekten, ...'i de kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 16.01.2009 gün ve 222/12 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Oluşa ve dosya içeriğine göre;
+a) Maktulün, sanığa hakaret etmesinden ve yakasından tutmasından ibaret olan ve haksız tahrik oluşturan eylemi nedeniyle 12 yıldan 18 yıla kadar hapis cezası öngören TCK.nun 29. Maddesi gereğince üst sınıra yakın ceza tayin edilmesi yerine 15 yıl hapis cezası tayini,
+b) Aynı masada oturduğu maktüle tabanca ile ateş eden sanığa müdahale etmek isteyen mağdurada sanığın bir el tabanca ile ateş ederek mağdurun kasığından yaralanmasına neden olduğu olayda, mağdur ...'den kaynaklanan haksız eylem oluşturan bir söz ve davranış bulunmadığı halde, haksız tahrik hükümlerinin uygulanması suretiyle eksik ceza tayin edilmesi,
+Aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın insan öldürme, öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, suç vasfına, yasal savunmaya yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle; sanık ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükümde takdiri indirim maddesinin 5237 sayılı TCK.nun 59. maddesi olarak gösterilmesi yasaya aykırı ise de, bu husus yeniden yargılama yapmayı gerektirmediğinden, CMUK.nun 322. maddesinin tanıdığı yetkiye dayanılarak, hüküm fıkrasında “TCK.nun 59” ibaresi yerine “TCK.nun 62” ibaresinin konulmasına karar verilmek suretiyle düzeltilen hüküm ile, sanık ... hakkında insan öldürme ve öldürmeye teşebbüs suçlarından kurulan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 03.05.2010 gününde oybirliği ile karar verildi.
