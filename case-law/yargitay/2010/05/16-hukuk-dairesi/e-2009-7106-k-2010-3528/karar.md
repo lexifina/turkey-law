@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2009/7106 E. , 2010/3528 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosyanın incelenmesi sonucunda, geri çevirme kararı gereklerinin eksiksiz olarak yerine getirilmediği görülmüştür. Çekişmeli 165 ada 20 sayılı parsele ait tutanak aslının bulunduğu yerden getirtilerek dosya içine konulması; aynı parsel hakkında başka bir dava var ise araştırılarak belgelendirilmesi istenildiği halde, kadastro tutanak aslının ve dava dosyasının gönderilmediği anlaşılmakla, 12.03.1999 tarihli celse tutanaklarından kadastro tutanak aslının Kadastro Mahkemesinin 1991/237 Esas sayılı dosyasında davalı olduğu belirlenmekle, Kadastro Mahkemesinin 1991/237 Esas sayılı dava dosyasının getirtilip dosyasına konulması, aynı parsel hakkında başka bir dava var ise araştırılarak belgelendirilmesi, geri çevirme kararı gerekleri yerine getirilirken titizlik gösterilmesi ve bu işlemler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 03.05.2010 gününde oybirliğiyle karar verildi.
