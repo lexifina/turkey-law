@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/1145 E. , 2010/5328 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... Belediye Bşk. tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık,bir adet taşınmazdaki paydaşlığın giderilmesi istemine ilişkindir. Mahkemece davanın kabulüne, paydaşlığın satılarak giderilmesine karar verilmiş, hüküm davalılardan ... vekili tarafından temyiz edilmiştir.
+Elbirliği ve paylı mülkiyet halindeki taşınmazların ortaklığın giderilmesi davasında satış bedelinin tarafların tapu kaydındaki ve mirasçılık belgesindeki paylarına göre dağıtılması gerekirken satış bedelinin dağıtımı konusunda hüküm kurulmamış olması doğru değil ise de bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasına gerek görülmediğinden hüküm fıkrasının 1. bendinin sonuna eklenmek üzere “satış bedelinin tapu kaydındaki ve mirasçılık belgesindeki payları oranında taraflara dağıtılmasına” ibaresi eklenmek suretiyle hükmün HUMK.nun 438.maddesi uyarınca düzeltilerek ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 15.60.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 3.5.2010 tarihinde oybirliğiyle karar verildi.
