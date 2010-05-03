@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3195 E. , 2010/3510 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 3. İCRA MAHKEMESİ
+
+Taahhüdü ihlal eyleminden borçlu ...’in beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden,Yargıtay C.Başsavcılığının tetkiksiz iade istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen eylem İİK'nun 340.maddesinde tazyik hapsi ile yaptırıma bağlanmış olup, 1 Haziran 2005 tarihinde yürürlüğe giren 5358 sayılı Yasa’nın 21. maddesi ile değiştirilen İİK'nun 353/1. maddesi uyarınca müeyyidesi disiplin ve tazyik hapsi olarak belirlenen eylemlerden dolayı yapılacak yargılama sonucu verilecek tüm kararların niteliğine bakılmaksızın tefhim ve tebliğ tarihinden itibaren 7 gün içerisinde yargı çevresinin bulunduğu ağır ceza mahkemesine itiraz edilebileceği açıkça hükme bağlandığı gözetilmeden temyiz yoluna başvurulması isabetsiz olduğundan temyiz isteminin REDDİYLE, İİK'nun 353/1 ve devamı maddeleri gereğince itiraz merciince karar verilmek üzere dosyanın incelenmeksizin istem gibi mahalli mahkemesine iadesine, 03.05.2010 gününde oybirliğiyle karar verildi.
