@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/2775 E. , 2010/5825 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki mera tahsis kararının iptali davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, 27.04.2004 tarihli dilekçesi ile ... Köyü 64 ve 82 sayılı parsellerin 1957 yılında yapılan kadastro sırasında mera olarak tespit edilip özel siciline kaydedildiğini, daha sonra 4342 Sayılı Mera Yasasının yürürlüğe girmesinden sonra İl Tarım Müdürlüğünün 3045 sayılı yazıları ile mera komisyonu kurulduğu, ... Köyünde belirtilen parsellerle ilgili yapılan aplikasyona ilişkin itirazlarının olup olmadığının sorulduğunu, yaptıkları inceleme ile taşınmazların orman olduğunun tespiti üzerine mera komisyonuna itirazda bulunulduğunu, itirazlarının reddine ilişkin kararın 29.03.2004 tarihinde kendilerine tebliğ edildiğini, taşınmazların orman sayılan yerlerden olduğunu belirterek mera tahsis kararının iptali ile orman niteliğiyle Hazine adına tapuya tescilini istemiştir. Mahkemece, dava konusu taşınmazların orman sayılmayan yerlerden olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, mera tahsis kararının iptali istemine ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 04.05.2010 gününde oybirliği ile karar verildi.
