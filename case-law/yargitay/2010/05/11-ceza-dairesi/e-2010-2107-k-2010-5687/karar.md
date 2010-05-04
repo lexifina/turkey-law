@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/2107 E. , 2010/5687 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarını zararına dolandırıcılık, evrakta sahtecilik
+HÜKÜM : Zamanaşımı nedeniyle düşme
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca, bozmaya uyulmak suretiyle yapılan yargılama sonunda sanığa yüklenen “nitelikli dolandırıcılık” ve “çiftçilik belgesinde sahtecilik” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi oldukları suç tarihlerinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son usuli işlem olan, sanığın sorgusunun yapıldığı 26.10.2001 tarihinden hüküm tarihine kadar gerçekleştiği gözetilerek sanık hakkında anılı suçlardan açılan kamu davalarının, gerçekleşen asli dava zamanaşımları nedeniyle 765 sayılı TCK.nun 102/4. maddesi gereğince ortadan kaldırılmasına karar verilmesi gerekirken, 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının gerçekleştiğinden bahisle yazılı şekilde 5271 sayılı CMK.nun 223/8. maddesi gereğince düşürülmesine karar verilmesi,
+Yasaya aykırı, isede; bu husus yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün bulunduğundan sanık hakkında anılı suçlardan açılan kamu davalarının gerçekleşen asli dava zamanaşımları nedeniyle 765 sayılı TCK.nun 102/4. maddesi uyarınca ORTADAN KALDIRILMASINA, 04.05.2010 gününde oybirliğiyle karar verildi.
