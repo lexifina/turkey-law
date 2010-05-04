@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/388 E. , 2010/5779 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, 684, 685 parseller ve yol ile çevrili olan ve ... Köyünde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiş, ... bu yerin kendisine ait olduğunu ileri sürerek davaya katılmıştır. Mahkemece yapılan yargılama sonucunda katılan gerçek kişinin davasının H.Y.U.Y.'nın 409/1 maddesi gereğince işlemden kaldırılmasına, davacının davasının reddine, ... İlçesi ... Köyü Bahçedere Mevkiinde bulunan 684 ve 685 parseller arasında kalan tapulama harici fundalığın yeni bir parsel numarası verilerek orman niteliğinde Hazine adına tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Taşınmazın bulunduğu yörede 1981 yılında genel arazi kadastrosu yapılmış, çekişmeli yer fundalık olarak tapulama dışı bırakılmıştır.
+Orman kadastrosu ise 1941 yılında yapılmış, 27/01/1950 tarihinde ilan edilerek kesinleşmiştir. Daha sonra 1989 yılında başlanarak 21/02/1991 tarihinde ilan edilip kesinleşen 6831 Sayılı Yasanın 2/B madde uygulamaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve taşınmazın eylemli biçimde orman ağaçları ile kaplı olduğunun tespit edilmiş olmasına, bu nitelikteki taşınmazın 1989 yılında yapılıp kesinleşen orman kadastrosu sınırları dışında bırakılsa dahi, 05.11.2003 gün ve 4999 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 7. Maddesi gereğince her zaman orman sınırları içine alınabileceği gözetilerek hüküm kurulmuş olmasına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 04/05/2010 gününde oybirliği ile karar verildi.
