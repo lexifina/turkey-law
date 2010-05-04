@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/15692 E. , 2010/6127 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliğine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı Banka, davalının kullanmış olduğu eğitim kredisine ilişkin ödemelerin yapılmaması nedeniyle 10.8.2007 tarihinde kat ihtarı gönderildiğini, ihtara rağmen borcun ödenmemesi üzerine başlatılan icra takibine de haksız olarak itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
+Davalı davanın reddini dilemiştir.
+Mahkemece, taraflar arasında cari hesap şeklinde işleyen kredinin, tüketici kredisi değil, ticari nitelikte bir kredi olduğu, davada tüketici mahkemesinin görevli olmadığı belirtilerek, mahkemenin görevsizliğine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+4822 sayılı yasa ile değişik 4077 sayılı yasanın amaç başlıklı 1.maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2.maddesinde “Bu kanun, birinci maddede belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3.maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder.” şeklinde tanımlanmıştır. Yine 10. maddesinde, “Tüketici kredisi, tüketicilerin bir mal veya
+2009/15692-2010/6127
+hizmet edinmek amacıyla kredi verenden nakit olarak aldıkları kredidir” hükmü getirilmiştir. Aynı yasanın 23. maddesinin 1. fıkrasında ise “bu kanunun uygulanmasıyla ilgili olarak çıkacak her türlü ihtilaflara tüketici mahkemelerinde bakılır” hükmüyle kanunun uygulanmasından doğacak ihtilaflara bakacak görevli mahkeme belirtilmiştir.
+Somut olayda taraflar arasındaki ilişkinin, davalının özel okulda eğitim gören çocuğunun eğitim giderlerinin karşılanması, okul taksitlerinin düzenli olarak ödenebilmesi için imzalanan ve ticari amacı bulunmayan eğitim kredisine ilişkin sözleşmeden kaynaklandığı, dolayısıyla 4077 sayılı yasa kapsamında kaldığı anlaşılmaktadır. O halde taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davada Tüketici Mahkemesi görevli olup, mahkemece işin esası incelenerek, sonucuna göre bir karar verilmesi gerekirken, aksine düşüncelerle yazılı şekilde görevsizlik kararı verilmiş olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Temyiz edilen hükmün, yukarda açıklanan nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine, 4.5.2010 gününde oybirliğiyle karar verildi.
