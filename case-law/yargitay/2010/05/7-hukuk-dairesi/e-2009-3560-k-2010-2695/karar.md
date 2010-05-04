@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/3560 E. , 2010/2695 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Kadastro sırasında dava konusu 233 ada 5 parsel sayılı 2992.14 m2 yüzölçümündeki taşınmaz davalı ..., 130 ada 16 parsel sayılı 5487.50 m2 yüzölçümündeki taşınmaz ise eşit paylarla davalı ... ile elbirliği mülkiyeti hükümleri gereğince ... ... mirasçıları olan davacı ... ve müşterekleri adlarına kazandırıcı zamanaşımı zilyetliğine dayanılarak ayrı ayrı tespit edilmiştir. Davacı ... miras hakkına ve satın almaya dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazların tespit gibi tapuya tesciline karar verilmiş, hüküm; davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından, davacı ...'un yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın hükmü temyiz eden davacıdan alınmasına, 04.05.2010 gününde oybirliği ile karar verildi.
