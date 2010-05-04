@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/3013 E. , 2010/3249 K.
+
+"İçtihat Metni"...'i kasten öldürmekten sanık ...'ün yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (AKHİSAR) Ağır Ceza Mahkemesinden verilen 08/07/2008 gün ve 96/193 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın adam öldürmek suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrike ve takdire ilişen sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin TCK.nun 25.maddesinin şartlarının varlığına, tahrik indiriminin daha fazla olması gerektiğine, usuli eksikliğe vesair nedenlere yönelen müdahil vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 04/05/2010 gününde oybirliği ile karar verildi.
