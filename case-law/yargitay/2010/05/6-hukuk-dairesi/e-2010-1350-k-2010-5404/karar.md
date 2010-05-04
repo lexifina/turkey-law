@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/1350 E. , 2010/5404 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, beş adet taşınmazın satışı suretiyle paydaşlığının giderilmesine ilişkindir. Mahkemece, davanın kabulüne karar verilmesi üzerine hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak mahkemece hüküm kurulurken infaza müdahale edecek şekilde "satış bedelinin paylaştırılmasında borçlu ...'ın payına isabet edecek bedelin Kırşehir İcra Müdürlüğü'nün 2006/3728 Esas sayılı takip dosyasına ödenmesine karar verilmesi doğru değil ise de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden HUMK.'nun 438. maddesi hükmü gereğince hüküm fıkrasından yukarıda yazılı ibarenin çıkarılması suretiyle hükmün bu düzeltilmiş şekliyle ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 25.60.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 04.05.2010 tarihinde oybirliğiyle karar verildi.
