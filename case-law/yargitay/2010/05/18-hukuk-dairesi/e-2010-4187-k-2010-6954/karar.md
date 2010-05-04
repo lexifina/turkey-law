@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/4187 E. , 2010/6954 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde çatının onarımına izin verilmesi, 500 TL. tazminatın davalılardan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılardan ..., ..., ..., ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+1-Temyize konu edilen ve hüküm altına alınan tazminat miktarı 1.400TL.sını geçmemektedir.
+HUMK.nun 5219 Sayılı Yasa ile değişik 427. maddesinin ikinci fıkrası uyarınca miktar veya değeri 1.400 TL'yı geçmeyen kararlar kesin olduğundan miktar yönünden temyiz dilekçesinin REDDİNE,
+2-Terasın izolasyonu ve bu işler için davacıya yetki verilmesine ilişkin isteme gelince;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Anataşınmazın korunması, onarımı ve bakımının Kat Mülkiyeti Yasasının 35. maddesinin d bendi uyarınca yöneticinin görevleri arasında olduğu, yöneticinin bu işi kat maliklerinden toplayacağı avansla yapacağı dikkate alınarak, mahkemece, bilirkişinin saptadığı onarım maliyetinin kat maliklerinden avans niteliğinde olarak, Yasanın 20/b maddesi uyarınca arsa payları oranında toplanması, yapım masraflarının daha fazla olması durumunda kalan kısmın da kat maliklerinden alınması suretiyle onarımı yapıp tamamlaması konusunda öncelikle yöneticiyi görevlendirmesi, yöneticinin bu görevini yerine getirmemesi halinde davacının yetkili kılınması gerektiğinin düşünülmemiş olması doğru değil ise de, bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, mahkeme kararının hüküm fıkrasının 1 nolu bendinin dokuzuncu satırındaki “7.066,70 TL’nin” ibaresinden sonra gelen kısmının çıkartılması ve yerine “ Kat Mülkiyeti Kanununun 20/b maddesine göre arsa payları oranında kat maliklerinden toplanması, gerçekleşecek harcama avans tutarını aştığı takdirde aşan kısmın da kat maliklerinden aynı şekilde alınması suretiyle yönetici tarafından yaptırılmasına, bunun için yöneticiye 60 gün süre verilmesine, yönetici tarafından bu süre içinde yaptırılmadığı takdirde karar gereğinin İcra Müdürlüğü vasıtasıyla yerine getirilmesi hususunda davacı tarafa yetki verilmesine” tümcesi yazılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 04.05.2010 gününde oybirliğiyle karar verildi.
