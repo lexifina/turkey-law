@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/8312 E. , 2010/5681 K.
+
+"İçtihat Metni"
+
+213 sayılı Vergi Usul Yasasına aykırılık suçundan sanıklar ... ve ...'un yapılan yargılamaları sonunda: sanık ...'in beraatine, sanık ...'in ise mahkumiyetine dair İzmir 3.Asliye Ceza Mahkemesinden verilen 22.3.2007 gün ve 2006/480 Esas, 2007/92 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan vekili ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığının onama isteyen 24.10.2007 tarihli tebliğnamesi ile daireye gönderilmekle, sanık ... müdafiinin duruşmalı inceleme isteminin hükmolunan cezanın süresine göre koşulları bulunmadığından 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 318.maddesi uyarınca reddine karar verilip dosya incelenerek gereği görüşüldü.
+1-22.11.2006 tarihli duruşmada hazır bulunan sanık ..., katılma istemi hususunda dinlenmeden şikayetçi hazinenin kamu davasına katılmasına karar verilmesi suretiyle CMK.nun 238/3.maddesine aykırı davranılması yasaya aykırı;
+2-Karardan sonra 08.02.2008 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 5728 sayılı Yasa ve 03.05.2009 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 5904 sayılı yasalarla değişik VUK.nun 359/a-2 maddesi ile 5728 sayılı Yasayla değişik CMUK.nun 231.maddesinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin ve sanık ...'in "beraatine" ilişkin hükme yönelen katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 04.05.2010 gününde oybirliği ile karar verildi.
