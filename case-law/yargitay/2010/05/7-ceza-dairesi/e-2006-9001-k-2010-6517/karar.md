@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2006/9001 E. , 2010/6517 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 213 Sayılı Kanuna Muhalefet
+HÜKÜM : Kamu davasının TCK.nun 102/4. ve 104/2. maddeleri gereğince ortadan kaldırılmasına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargılamanın yenilenmesi davasında zamanaşımı hususu gözetildiğinde;
+Hüküm kesinleştikten sonra yürürlüğe giren 5237 sayılı TCK.nun 66/5. maddesinin sanık hakkında uygulama şartlarının bulunmadığı anlaşılmaktadır. Bu durum karşısında suç ve kesinleşme tarihinde yürürlükte bulunan 765 sayılı TCK.nun dava zamanaşımını düzenleyen 96-111. madde hükümlerinin birlikte değerlendirilmesi gerekmektedir. Buna göre;
+Yargılamanın iadesi kararı üzerine yapılan yargılamada asli dava geri gelmeyeceğinden bu aşamada dava zamanaşımı söz konusu olamaz. Kesinleşmiş karardan önce geçen zamanaşımı süresi ile yargılamanın iadesi kararından sonra geçecek zamanaşımı süresi birlikte değerlendirilemez. İade-i muhakeme kararı üzerine mahkeme yeni delillerle önceki delilleri birlikte değerlendirerek, sonuçta yeni delilleri önceki hükmün iptalini gerektirmeyecek nitelikte görürse önceki hükmün onanmasına karar vermekle yükümlüdür. Önceki hüküm iptal edilmez de onanırsa zamanaşımından dolayı hüküm bozulamaz. Buna karşılık ister lehe isterse aleyhe olsun iade-i muhakeme kararı üzerine yapılan yargılama sonunda eski hüküm iptal olunur ve belirlenecek yeni duruma göre, bir mahkumiyet hükmü kurmak gerekirse belirlenen yeni durumun gerektirdiği zamanaşımı dikkate alınacak ve başlangıcı da suç tarihi kabul edilecektir. Ancak, yargılamanın iadesi kararı ile önceki mahkumiyet hükmü iptal olunur ve yeni duruma göre beraat kararı vermek gerekirse zamanaşımı söz konusu olamaz. Bu durumda beraat kararı verilmelidir. (Yargıtay 1. Ceza Dairesinin 8.12.1999 gün 1999/3547-4139 kararı da aynı yöndedir.)
+Bu açıklamalar ışığında incelenen dosyaya dönüldüğünde;
+Mahkemece iade-i muhakeme kararı verildikten sonra yapılan yargılama sonucunda, ya yeni delillerle birlikte eski deliller değerlendirilerek önceki hükmün onanmasına ya da yeni delillerle birlikte durumun değiştiğinin kabul edilmesi halinde hükmün iptali ile yeni duruma göre bir karar verilmesi gerekirken zamanaşımı dolduğu gerekçesi ile önceki hükmün iptaline karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 04.05.2010 günü oybirliğiyle karar verildi.
