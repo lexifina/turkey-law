@@ -1,0 +1,7 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/1375 E. , 2010/5396 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, ... parsel sayılı taşınmazın satışı suretiyle ortaklığının giderilmesine ilişkindir. Mahkemece, davanın kabulüne karar verilmesi üzerine hüküm davalı ..., ... ve ... tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, mevut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir isabetsizlik bulunmamasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak mahkemece hüküm kurulurken infaza müdahale edecek şekilde “ satış bedelinin paylaştırılmasında borçlular ..., ... ve ...'nın payına isabet edecek bedelin ... İcra Müdürlüğü'nün 2008/246 Es. Sayılı takip dosyasına aktarılmasına” karar verilmesi doğru değil ise de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden HUMK’nun 438. maddesi hükmü gereğince hüküm fıkrasından yukarıda yazılı ibarenin çıkarılması suretiyle hükmün bu düzeltilmiş şekliyle ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 11.20.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 4.5.2010 tarihinde oybirliğiyle karar verildi.
