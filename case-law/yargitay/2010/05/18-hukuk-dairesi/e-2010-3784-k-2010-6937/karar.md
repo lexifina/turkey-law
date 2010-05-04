@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/3784 E. , 2010/6937 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili dava dilekçesinde, müvekkilinin "..." olan adının "..." olarak düzeltilmesini istemiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+5490 Sayılı Nüfus Hizmetleri Yasasının 36. maddesinin 1/a bendinde, nüfus kayıtlarına ilişkin düzeltme davalarının düzeltmeyi isteyen kişilerin yerleşim yeri adresinin bulunduğu yerdeki görevli asliye hukuk mahkemesinde görüleceği hükme bağlanmıştır. Aynı Yasanın 7/g ve 50/1. ve bu Yasaya dayanılarak çıkartılan, 15.08.2007 tarihinde yürürlüğe konulan Adres Kayıt Sistemi Yönetmeliğinin 13/1. maddeleri hep birlikte değerlendirildiğinde; yerleşim yeri adreslerinin tutulmasında kişilerin yazılı beyanının esas alınacağı ve adres beyan formundaki bildirimlerin aksi sabit oluncaya kadar geçerli kabul edileceği öngörülmüştür. Temyiz aşamasında dosyaya sunulan nüfus kayıt örneğinden davacının dava tarihi itibarıyla yerleşim yeri adresinin ... Mah. ... Sok. ... ...-... olduğu, ayrıca davacının vekiline verdiği vekaletnamede de yerleşim yeri olarak aynı adresi gösterdiği dikkate alınarak ayrıntıları yukarıda belirtilen mevzuat hükümlerine göre davanın, ... Asliye Hukuk Mahkemesinde açılıp bakılması gerekçesi ile dava dilekçesinin yetki yönünden reddine karar verilmesi gerekirken, davanın esası hakkında hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 04.05.2010 gününde oybirliğiyle karar verildi.
