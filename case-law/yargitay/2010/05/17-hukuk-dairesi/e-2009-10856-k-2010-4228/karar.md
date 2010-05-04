@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2009/10856 E. , 2010/4228 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... şirketi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkiline ait aracın davalı şirkete kasko sigorta poliçesi ile sigortalı olduğunu, aracın tek taraflı kazada ağır hasar gördüğünü, araç bedelinin sigortalıya ödenmediğini belirterek, 16.500 TL. tazminatın olay tarihinden işleyecek reeskont faizi ile davalıdan tahsilini talep etmiştir.
+Davalı vekili, sigortalının doğru beyan mükellefiyetini yerine getirmediğini, aracın özel araç olarak bildirildiği halde kiralık araç olarak kullanıldığını hasarın kasko sigorta poliçesi teminatı kapsamında bulunmadığını davanın reddini savunmuştur.
+Mahkemece, sürücünün davacının çalışanı olduğu kiralık araç olarak kullanıldığını davalı ... şirketinin hasarın teminat kapsamında olmadığını somut delillerle ispat edemediği gerekçesi ile davanın kısmen kabulü ile 10.000 TL. tazminatın 12.12.2006 tarihinden işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş, hüküm davalı ... şirketi vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ...Ş vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekmiştir.
+2-Dava kasko sigorta sözleşmesinden kaynaklanan tazminat istemine ilişkindir.
+Kasko sigorta şirketi hasar miktarına ilişkin belgelerin kendisine verilmesinden itibaren en geç 15 gün içinde gerekli incelemeleri tamamlayıp, hasar ve tazminat miktarını tespit edip sigortalıya bildirmek zorundadır. Dolayısıyla, sigortalı araçtaki hasarın belirlenmesi bir incelemeyi gerektirmektedir. Bu nedenle, gerçek zararın tespitinden sonra sigorta şirketinin temerrüde düştüğünün kabulü gerekir. O halde, davalının en erken ekspertiz raporu düzenleme tarihinde gerçek zararı öğrenerek, tazmin yükümlülüğü doğduğu ve bu tarih itibariyle temerrüde düştüğünün kabulü ile buna göre hüküm kurulması gerekirken, temerrüt tarihi olarak yazılı şekilde olay tarihinin esas alınması doğru olmayıp bozma nedeni ise de yanlışlığın giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden HUMK.nun 438/7.maddesi gereğince hükmün düzeltilmesi uygun görülmüştür.
+SONUÇ;Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle hüküm fıkrasının birinci bendine yazılı “12.12.2006 tarihinden itibaren " tümcesinin hüküm fıkrasından çıkarılarak yerine “ 27.12.2006 ekspertiz rapor tarihinden itibaren ” tümcesinin yazılarak düzeltilmesine ve hükmün DÜZELTİLEREK ONANMASINA ve aşağıda dökümü yazılı 459,00 TL kalan onama harcının temyiz eden davalı ...Ş'den alınmasına 4.5.2010 gününde oybirliğiyle karar verildi.
