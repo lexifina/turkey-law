@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/992 E. , 2010/5694 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıklar hakkında 765 s.y.TCK.nın 503/1.mad.ge.8kez 1 yıl hapis ve 2.000 YTL adli para cezası-TCK.nın 503/1.mad.ge.2 kez 1 yıl hapis ve 1.500 YTL adli para cezası-TCK.nın 503/1.mad.ge.4 kez 1 yıl hapis ve 1.000 YTL adli para cezası-TCK.nın 503/1mad.ge.1 kez 1 yıl hapis ve 1.750 YTL adli para cezası-5237 s.y. TCK.nın 157/1, 52/2, 168/2, 53.mad.ge.6 kez 6 ay hapis ve 1.000 YTL adli para cezası-TCK.nın 157/1, 52/2, 168/2, 53.mad.ge.2 kez 6 ay hapis ve 750 YTL adli para cezası-TCK.nın 157/1, 52/2, 168/2, 53.mad.ge.4 kez 6 ay hapis ve 500 YTL adli para cezası- TCK.nın 157/1, 52/2, 168/2, 53.mad.ge. 1 kez 6 ay hapis ve 870 YTL adli para cezasına ilişkin
+5237 sayılı TCK.nun 7/2. maddesi gözetilerek; hükümden sonra, 08.02.2008 gün ve 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231. maddesinin 5 ve 14. fıkraları gereğince sanıklar hakkında hükmün açıklanmasının geri bırakılmasına kararı verilip verilmeyeceğinin takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK. nun 321.maddesi gereğince istem gibi BOZULMASINA, 04.05.2010 gününde oybirliğiyle karar verildi.
