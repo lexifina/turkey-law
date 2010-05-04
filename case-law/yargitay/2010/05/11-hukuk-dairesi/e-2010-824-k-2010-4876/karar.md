@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2010/824 E. , 2010/4876 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Antalya Asliye 1.Ticaret Mahkemesi’nce verilen 18.01.2008 gün ve 2006/154-2008/15 sayılı kararı bozan Daire’nin 26.10.2009 gün ve 2008/6380-2009/10943 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanununun 5219 sayılı Kanun ile değişik 440/III-1.maddesi uyarınca 01.01.2009 tarihinden sonra karar düzeltme sınırı 8.510-YTL.na yükseltilmiştir. 26.10.2009 tarihinde temyiz incelemesi yapılan davada davacı, toplam 7.985 YTL.nin faiziyle tahsilini talep ve dava etmiş,mahkemece, davanın kısmen kabulü ile, 5.323,33 YTL'nın dava tarihinden itibaren değişen oranlarda reeskont faizi ile davalıdan alınıp davacıya verilmesine karar verilmiştir. Karar düzeltme istemine konu miktar, 8.510-YTL.sının altında olup, davalı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının istek halinde karar düzeltme isteyene iadesine, 04.05.2010 tarihinde oybirliğiyle karar verildi.
