@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7955 E. , 2010/2715 K.
+
+"İçtihat Metni"
+492 sayılı Harçlar Kanunu hükümlerine göre yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemler yapılamaz. Harcın hiç veya eksik yatırılması halinde mahkemece ilgilisine harcın tamamlatılması, müteakip işlemlerin daha sonra yapılması gerekir.
+Temyiz işleminin harca tabi olduğu, hükmü temyiz eden ve yargı harçlarından muaf olmayan davacı ...Ş.'nin de temyiz harçlarını yatırması gerektiği kuşkusuzdur. Ne var ki, adı geçen davacının temyiz harçlarını yatırdığını kanıtlamaya yarar harç makbuzu dosya içinde bulunmamaktadır.
+Hal böyle olunca davacı taraf temyiz harcını yatırmış ise buna ilişkin harç makbuzunun dosya içine konulması, harç yatırılmamış ise davacı tarafa meşruatlı davetiye gönderilerek verilecek uygun süre içinde temyiz harcının yatırılmasının ve harç makbuzunun dosya içine konulmasının sağlanması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 04.05.2010 gününde oybirliği ile karar verildi.
