@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2008/973 E. , 2010/5683 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Yeni bir hüküm kurulmasına yer olmadığına
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Uyarlama istemi üzerine verilmiş olan 18.10.2007 günlü kararın hükümlü ...'a tebliğ edildiğine ilişkin dosya içerisinde bilgi ve belgeye rastlanılmadığı ve önceki yargılama sırasında, hükümlünün savunmanlığını yapan Av. ...'in savunmanlık görevinin, hükmün kesinleşmesiyle son bulduğu, bu nedenle yapılacak tebligatın (tefhimin) geçerli olmayacağı gözetilip, ilkeleri, Ceza Genel Kurulunun 30.01.2007 gün ve 9-18 sayılı kararında açıklandığı üzere; Türkiye Cumhuriyeti Anayasasının 40/2, 5271 sayılı CMK.nun 34/2, 40/2, 231/2 ve 232/6. maddelerine göre; mahkeme kararlarında ilgili kişilerin hangi kanun yolları ve mercilere başvuracağını, sürelerini ve şeklini kuşkuya yer vermeyecek şekilde açıkça gösterilmesi gerektiğinin belirtildiği halde anılan kararda, temyiz süresinin ne zaman başlayacağı gösterilmediği gözetilerek; adı geçen hükümlüden, hükmü temyiz eden Av. ...'in temyizine muafakatı olup olmadığı sorulup ve yokluğunda verilen 18.10.2007 günlü karara karşı; temyiz yasa yolunun açık olduğu ve temyiz süresinin tebliğ tarihinden itibaren başlayacağı açıklamalı olarak yöntemine göre tebliğ edilip, buna ilişkin belge ve sunarsa temyiz dilekçesi de eklendikten ve hükmü temyizi halinde ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesinin sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 05/05/2010 günü oybirliğiyle karar verildi.
