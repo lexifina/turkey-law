@@ -1,0 +1,17 @@
+9. Ceza Dairesi 2009/18816 E. , 2010/4964 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Anayasal düzeni ortadan kaldırmaya teşebbüs etmek, Silahlı örgüte yönetici olma
+Hüküm : Sanık ... hakkında: 5237 sayılı TCK'nın 314/1, 3713 sayılı Kanunun 5, 5237 sayılı TCK'nın 53/2-1, 58/9, 63. maddeleri uyarınca mahkumiyet
+Sanık ... haklarında: 765 sayılı TCK'nın 146/1, 5237 sayılı TCK'nın 62, 765 sayılı TCK'nın 31, 33, 40. maddeleri gereğince mahkumiyet
+
+Usulüne uygun tebligata rağmen sanıklar müdafilerinin duruşmaya gelmedikleri ve geçerli bir mazerette bildirmedikleri anlaşıldığından, duruşmasız olarak yapılan inceleme sonunda gereği düşünüldü:
+1- Sanık ... hakkındaki hükme yönelik temyizin incelenmesinde;
+Bozmaya uyularak yapılan yargılama sonunda; toplanan deliller karar yerinde incelenip, sanığın üyesi bulunduğu silahlı terör örgütünün, Türkiye Cumhuriyeti Anayasasını cebir ve şiddet kullanarak değiştirme amacına yönelik olarak vahamet arz eden olayları gerçekleştirdiği, sanığın sübutu kabul olunan eyleminin amaç suçun işlenmesi doğrultusundaki örgütsel bağlılık ile ülke genelindeki organik bütünlüğüne göre, amacı gerçekleştirme tehlikesi yaratabilecek nitelikte olduğu belirlenip, kovuşturma sonuçlarına uygun şekilde suçun vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş incelenen dosya kapsamına göre verilen hükümde aşağıdaki husus dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde bulunmayan temyiz itirazlarının reddine, ancak;
+765 sayılı TCK'nın lehe olduğu kabul edilerek uygulama yapıldığına göre; takdiri indirime ilişkin uygulamanın anılan Kanunun 59. maddesi yerine 5237 sayılı TCK'nın 62. maddesi uyarınca yapılması,
+Kanuna aykırı olup hükmün bu nedenle BOZULMASINA, bu hususun yeniden duruşma yapılmaksızın CMUK'nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün 2. bendindeki "5237 sayılı Türk Ceza Kanununun 62." ibaresi çıkartılıp yerine "765 sayılı Türk Ceza Kanununun 59." ibaresi yazılmak suretiyle diğer yönleri doğru bulunan ve res'en de temyize tabi olan hükmün DÜZELTİLEREK ONANMASINA,
+2- Sanık ... hakkındaki hükme yönelik temyizlere gelince;
+a) Yöneticisi olduğu silahlı terör örgütünün faaliyetlerinin yürütüldüğü eve güvenlik güçlerince yapılan operasyon üzerine çıkan çatışma sonucunda yakalandığı anlaşılan sanığın eyleminin 5237 sayılı TCK'nın 302/1 ve 765 sayılı TCK'nın 146/1. maddeleri kapsamında değerlendirilmesi gerekirken suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+b-) Kabul ve uygulamaya göre de;
+5237 sayılı Türk Ceza Kanununun 7/2, 5252 sayılı Kanunun 9/3. maddeleri uyarınca, suçun işlendiği zamandaki Kanun ile sonradan yürürlüğe giren Kanunun ilgili tüm hükümlerinin 5237 sayılı TCK'nın 314/3, 220/5. maddeleri uyarınca örgüt yöneticilerinin örgütün faaliyeti çerçevesinde işlenen bütün suçlardan dolayı ayrıca fail olarak cezalandırılacakları dikkate alınarak ve takdire ilişkin hususlar da gözetilerek somut olaya ayrı ayrı uygulanması ve 765 sayılı Kanuna ve 5237 sayılı Kanuna göre hükmedilecek cezalar belirlendikten sonra sanığın lehine olan Kanunun tespiti ve uygulanması, bu durumun gerekçeye de yansıtılması suretiyle hüküm kurulması gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafii ile Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan re'sen de temyize tabi olan hükmün BOZULMASINA, 05.05.2010 tarihinde oybirliği ile karar verildi.
