@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2008/4432 E. , 2010/3313 K.
+
+"İçtihat Metni"...'u kasten öldürmekten sanık ..., işbu suça yardımdan sanık ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 01/08/2007 gün ve 192/373 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı, sanıklar müdafii ile müdahiller vekili taraflarından istenilmiş, sanıklar müdafii duruşma da talep etmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanıklar hakkında duruşmalı, müdahilin temyizi veçhile incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’nin kasten insan öldürme ve sanık ...’nın kasten insan öldürme suçuna yardım suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan sanıklar müdafiinin temyiz dilekçesinde ve duruşmalı incelemede sübuta, suç vasfına, tahrikin varlığına vesaireye ilişen, müdahiller vekilinin eksik inceleme ile karar verildiğine, suç vasfına, sanık ...’nın suça azmettirdiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle kısmen re’sen de temyize tâbi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 05/05/2010 gününde oybirliği ile karar verildi.
+
+05/05/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar ... ile ... müdafii Avukat ...'ın yokluğunda 06/05/2010 gününde usulen ve açık olarak anlatıldı.
