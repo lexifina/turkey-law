@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/20385 E. , 2010/5714 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Sanıklar hakkındaki kamu davasının 765 S. TCK. nun 102/4, 104/2. maddeleri gereği zamanaşımı nedeniyle düşürülmesine dair
+
+Sanıkların, 765 Sayılı TCK. nun 342/1,80. maddelerinde öngörülen resmi belgede sahtecilik suçunu işlediklerine ilişkin düzenlenen iddianame anlatımında bahsedilen Başbakanlık Hazine Müsteşarlığı Hazine Kontrolörleri Kurulunun 236/6 sayı ve 28.01.2002 günlü raporunda; ihracatçı şirketler üzerinden ihracat yapılmış gibi gösterilip yurt dışındaki firmalar adına tanzim olunan gerçek bir mal hareketine dayanmayan ihracat faturalarına dayalı gümrük çıkış beyannameleri ve döviz alım belgelerinin sahte olarak düzenlendiğinin belirtilmesi karşısında, sahte gümrük çıkış beyannamelerinden de dava açıldığı dikkate alınarak delillerin toplanmasından sonra söz konusu belgelerin sahte olduğunun kabulü halinde 765 sayılı TCK. nun 342/1,80. (5237 sayılı TCK. nun 204/1,43.) maddelerindeki resmi belgede sahtecilik suçu olarak kabulü gerektiği gözetilmeden kamu davasının sadece döviz alım belgelerinin sahte olarak düzenlenmesi nedeniyle açıldığı ve bu belgelerin de özel belge niteliğinde olduğu gerekçesiyle 765 sayılı Yasanın 345. maddesindeki suçun zamanaşımı süresi dolduğundan bahisle yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321 nci maddesi uyarınca BOZULMASINA, 05.05.2010 gününde oybirliğiyle karar verildi.
