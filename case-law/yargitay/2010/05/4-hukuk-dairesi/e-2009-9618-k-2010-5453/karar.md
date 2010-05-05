@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2009/9618 E. , 2010/5453 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 21/06/2007 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/05/2009 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle desteğin ölümünden dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalı tarafından temyiz edilmiştir.
+Davalı, ... nehri kenarında kum çıkarmak üzere, İl Özel İdaresi ile yaptığı sözleşme gereğince bir yer kiralamıştır. Ölüm olayının gerçekleştiği su dolu çukurun bulunduğu yer davalının kiraladığı ruhsatlı kum ocağının dışında ve 152 metre uzaklıktadır. Keşifte dinlenen davacı tanıkları nehir yatağını değiştirmek için davalının işletme sahası dışına çukurlar açtığını söylemişlerdir. Bismil Cumhuriyet Savcılığı tarafından yapılan araştırmada çukurları kimin açtığı belirlenememiş olup soruşturması devam etmektedir.
+Borçlar Yasası'nın 53. maddesi gereğince ceza mahkemesinin beraat kararı, hukuk yargıcı yönünden bağlayıcı değilse de ceza mahkemesince belirlenecek maddi olgular hukuk yargıcı yönünden de bağlayıcıdır. Dava konusu olayın özelliği nedeniyle ceza mahkemesindeki davanın sonucu beklenmeli ve ondan sonra tüm kanıtlar birlikte değerlendirilerek varılacak sonuca uygun bir karar verilmelidir.
+Yerel mahkemece açıklanan yönler gözetilmeyerek, yerinde olmayan gerekçeyle, yazılı biçimde karar verilmiş olması, usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 05/05/2010 gününde oybirliğiyle karar verildi.
