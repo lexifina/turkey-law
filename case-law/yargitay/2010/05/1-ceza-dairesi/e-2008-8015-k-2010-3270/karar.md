@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2008/8015 E. , 2010/3270 K.
+
+"İçtihat Metni"...'i kasten öldürmeye teşebbüsten sanık ......'nun yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ELMALI) Ağır Ceza Mahkemesinden verilen 15/05/2007 gün ve 227/145 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, tahrike ilişkin cezayı azaltıcı sebebin derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin sübuta,eksik incelemeye, suç vasfına, tahrik nedeniyle daha fazla indirim yapılması gerektiğine, takdire vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05.05.2009 gün ve 2009/2-2-115 sayılı ilamı uyarınca tekerrüre esas alınan önceki mahkûmiyetin doğrudan verilen para cezası olup, 1412 sayılı CMUK.nun 305. maddenin 2. fıkrası uyarınca kesin nitelikte olduğundan,sanık hakkında TCK.nun 58.maddesinin uygulanamayacağının düşünülmemesi yasaya aykırıysa da bu husus yeniden yargılamayı gerektirmediğinden CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından 58.maddenin uygulanmasına ilişkin kısmın çıkartılmasına,karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), Hükmolunan ceza miktarı ve tutuklulukta geçen süreye göre tahliye talebinin reddine, 05.05.2010 gününde oybirliği ile karar verildi.
