@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/6274 E. , 2010/2773 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava ve temyize konu 212 ada 91 ve 86 parsel sayılı taşınmazların tarihi sit alanı içerisinde kaldığı, üzerinde birinci grup olarak tarif edilen korunması gerekli kültür varlığı bulunmadığı, tespit gününde davacı taraf yararına 3402 sayılı Kadastro Kanununun 14.maddesi hükümlerinde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği iddia, savunma, toplanıp değerlendirilen deliller, mahkemece yapılan keşif ve uygulama ile belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 6.5.2010 gününde oybirliği ile karar verildi.
