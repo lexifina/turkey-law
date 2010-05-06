@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2009/10385 E. , 2010/5622 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince duruşmasız, davalı vekilince de her ne kadar duruşmalı olarak temyiz edilmiş ise tebligat giderlerinin yatırılmadığından bu isteğin reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, ödenmeyen elektrik tüketim bedelinin tahsili için girişilen icra takibine davalı abonenin haksız olarak itiraz ettiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
+Davalı vekili cevabında, davanın reddi gerektiğini savunarak, lehlerine tazminata hükmolunmasını istemiştir.
+Mahkemece davanın kısmen kabulüne, davalının icra takibine vaki itirazının iptaline, toplam takip tutarı 3.116.57 TL üzerinden takibin devamına, %40 icra inkar tazminatı sübut bulmadığından reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin tüm, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2- Elektrik kullanımından doğan alacak likit (hesap edilebilir) nitelikte olduğundan İİK.nun 67/2.maddesi uyarınca davacı yararına icra inkar tazminatına hükmedilmesi gerekirken bu yöndeki talebin reddi doğru değil ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün HUMK.nun 438/7.maddesi uyarınca düzeltilerek onaması uygun görülmüştür.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalının tüm, davacının sair temyiz itirazlarının reddi ile, (2) nolu bentte açıklanan nedenlerle kararın hüküm fıkrasının (1) sayılı bendinin 2.ve 3.satırında yer alan "%40 icra inkar tazminatının sübut bulmadığından reddine" ibaresinin karardan çıkarılarak yerine "alacak tutarı likit (hesap edilebilir) olduğundan davalının itirazında haksızlığına karar verilen kısım üzerinden %40 icra inkar tazminatının davalıdan alınarak davacıya verilmesine” ibaresinin yazılmasına ve hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin harcın istek halinde iadesine, 06.05.2010 gününde oybirliğiyle karar verildi.
