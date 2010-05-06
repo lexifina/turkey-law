@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2009/11973 E. , 2010/3415 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanıklar ..., ..., ..., ... ve ...’ın bozma üzerine yapılan yargılanmaları sonunda; sanık ...'ın görevi kötüye kullanmaktan mahkümiyetine, sanıklar ..., ..., ... ve ...’ın ise görevi kötüye kullanmaktan mahkümiyetlerine ve CMK.nun 231/5. maddesi uyarınca hükümlerin açıklanmasının geri bırakılmasına dair, Seydişehir Ağır Ceza Mahkemesinden verilen 25/06/2008 gün ve 2008/493 Esas, 2008/517 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanıklar müdafileri tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından 24/09/2009 tarihli tebliğname ile daireye verilmekle incelendi;
+Sanıklar ..., ..., ... ve ... haklarında CMK.nun 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararların temyiz olanağı bulunmayıp, aynı Yasanın 19/12/2006 tarihli 5560 sayılı yasa ile değişik 231/12. maddesine göre itiraza tabi bulunduğundan, CMK.nun 264. maddesi gözetilerek temyiz istemlerinin itiraz mahiyetinde olduğunun kabulü ile bu hususta mahallinde merciince bir karar verilmek üzere incelemenin sanık ... hakkında kurulan hükümle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü;
+Sanığın oluşu görevi kötüye kullanmak olarak kabul olunan suçuna 765 sayılı TCK.nun 240. maddesinde öngörülen cezanın tutarına nazaran aynı Yasanın 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık asli ve ilave zamanaşımına tabi olduğu, suç tarihi olan 01/01/2002 ve inceleme günü arasında bu sürenin gerçekleştiği anlaşılmakla 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Yasanın 8/1. maddesi de gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davasının aynı Yasanın 322. ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞÜRÜLMESİNE, 06/05/2010 tarihinde oybirliği ile karar verildi.
+
+...
