@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/5455 E. , 2010/5797 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul yasasına Muhalefet
+HÜKÜM : Beraat
+
+Savaş Gıda Hayvancık Tic.San.Ltd.Şti.nin temsilcisi olan sanığın 2000 yılında yasal yollardan yurt dışına çıkıp, 2004 yılında döndüğünü, bu dönem içerisinde herhangi bir ticari faaliyette bulunmadığını, defter, belge ve kayıt tutmadığını, kendinde bulunan fiş ve benzeri belgeleri vergi denetmenine ibraz ettiğini ve elinde başkaca belge bulunmadığını savunması, 17.01.2005 tarihli vergi suçu raporunda da bir kısım fatura, sevk irsaliyesi ve perakende satış fişlerine Araklı İlçe Jandarma Komutanlığınca el konulduğunun ve incelemeye gönderilmediğinin belirtilmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılabilmesi bakımından öncelikle; Araklı İlçe Jandarma Komutanlığınca hangi defter ve belgelere niçin elkonulduğunun sorulması, sonucuna göre elkoyma tutanağı ve ilgili diğer belgelerin aslı ya da onaylı örneklerinin dosyaya celbi, savunmada belirtilen defter ve belgenin ibraz edilip edilmediğinin vergi denetmeninden sorulması, Ceza Genel Kurulu’nun 23.11.1999 gün ve 273/288 sayılı kararında açıklandığı üzere defter ve belgelerin kaybolması durumunda usulüne uygun tebligat aranmayacağına yönelik içtihadı da nazara alınıp tüm deliler birlikte değerlendirilerek soncuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırmayla yazılı şekilde beraat hükmü kurulması,
+Yasaya aykırı,katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 06.05.2010 gününde oybirliğiyle karar verildi.
