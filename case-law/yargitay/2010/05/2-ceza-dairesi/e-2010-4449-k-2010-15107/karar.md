@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2010/4449 E. , 2010/15107 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Kasten Yaralama
+HÜKÜM : Temyiz İsteğinin Reddi
+
+Dosya incelenerek gereği düşünüldü;
+Temyiz isteminin reddine dair 03/03/2008 gün ve 46/11 sayılı ek kararda bir isabetsizlik görülmediğinden bu karara yönelik temyiz itirazlarının reddiyle, temyiz isteminin reddine dair ek kararın istem gibi ONANMASINA, 06/05/2010 gününde oybirliğiyle karar verildi.
