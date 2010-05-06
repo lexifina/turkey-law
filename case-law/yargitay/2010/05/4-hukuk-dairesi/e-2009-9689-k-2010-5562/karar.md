@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2009/9689 E. , 2010/5562 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... ve ... aleyhine 14/09/2007 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 23/12/2008 günlü kararın Yargıtay’ca incelenmesi davalı ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince; dava trafik kazası nedeniyle desteğin ölümünden dolayı uğranılan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalılardan ... tarafından temyiz olunmuştur.
+Davacılar, kabul edilecek manevi tazminata olay gününden itibaren faiz yürütülmesini istemişlerdir.
+Tazminat hukuku ilkeleri gereğince, haksız eylemden kaynaklanan zararın ödetilmesi amacıyla açılan davalarda, istek bulunması durumunda, kabul edilen tazminata olay gününden itibaren faiz yürütülmesi gerekir.
+Yerel mahkemece açıklanan yönler gözetilmeyerek, kabul edilen manevi tazminatlara olay gününden itibaren faiz yürütülmesi gerekirken, olay gününden önceki bir tarih olan 30.05.2005 gününden itibaren yasal faiz yürütülmüş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının manevi tazminat takdirine ilişkin 1 nolu bendinde yer alan “…30.05.2005…” biçimindeki sayı dizisinin silinerek yerine “…olay günü olan 28.11.2006…” sayı ve sözcük dizisinin yazılmasına; davalının öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 06/05/2010 gününde oybirliğiyle karar verildi.
