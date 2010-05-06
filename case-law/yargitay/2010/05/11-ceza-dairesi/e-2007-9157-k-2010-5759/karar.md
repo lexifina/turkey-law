@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2007/9157 E. , 2010/5759 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Yasasına Aykırılık
+HÜKÜM : Beraat
+
+1-Sanıkların kullandığı ve sahte olduğu iddia olunan faturaları düzenleyenLtd. şirketinin ve yetkililerinin işyeri ve ikamet adreslerinde bulunamadığı, faaliyet ve üretim için gerekli depo imalathane gibi üretim yapılması işin tahsis edilen bir yere sahip olmadıklarının belirtilmesi karşısında gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından; anılan şirket hakkında düzenlendiği belirtilen ve dosya arasında bulunmayan vergi tekniği ve vergi suçu raporlarının onaylı suretleri getirtilerek incelenmesi, yetkilileri hakkında kamu davalarının açılıp açılmadığının araştırılması, açıldığının tespiti halinde dava dosyalarının celbi ile ayrıntılı özetlerinin tutanağa geçirilmesi, bu davayı ilgilendiren bilgi ve belgelerin onaylı örneklerinin alınarak dosyaya konulması,yüksek meblağ içeren fatura bedellerinin elden ödendiğine ilişkin savunmanın ticari teamüllere,belgeleme zorunluluğuna ve ticari yaşamın işleyişine uygun olup olmadığının tartışılıp toplanan deliller birlikte değerlendirilerek varılacak sonuca göre sanıkların hukuki durumunun takdir ve tayini gerekirken, eksik soruşturmayla yazılı karar verilmesi,
+2- Dava şartı olan Defterdarlık mütalaasının sanık ... hakkında verildiği sanık ... hakkında, iddianamede tavsifi yapılan suç ile ilgili 213 sayılı Yasanın 367. maddesi uyarınca mütalaa bulunmadığı gözetilmeden davaya devamla yazılı şekilde sanık hakkında hüküm kurulması,
+Yasaya aykırı,katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 06.05.2010 gününde oybirliğiyle karar verildi.
