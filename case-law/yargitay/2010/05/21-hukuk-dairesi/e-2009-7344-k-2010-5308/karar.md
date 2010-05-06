@@ -1,0 +1,5 @@
+(Kapatılan)21. Hukuk Dairesi 2009/7344 E. , 2010/5308 K.
+
+"İçtihat Metni" Davacı ... vek.av.... ile davalılar Sosyal Güvenlik Kurumu vs. vek.av.... aralarındaki tespit davası hakkında ... ... Mahkemesinden verilen 9.4.2009 gün ve 444/131 sayılı hükmün Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R
+Davalılardan ...’a gerekçeli karar TKm.35 uyarınca dava dilekçesindeki adresine tebliğ edilmiştir.Oysa yargılama sırasında dava dilekçesindeki bu adrese çıkartılan tebligat davalının adresten ayrılması veaçık adresinin bilinmemesi nedeniyle tebliğ edilmeksizin iade edilmiştir.Davalının yargılama aşamasında verdiği 26.08.2008 havale tarihli cevap dilekçesinde ise açık adresinin .... olduğu anlaşılmaktadır.Bu nedenle davalının cevap dilekçesinde bildirdiği adresine hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu' nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE,06.05.2010 gününde oybirliğiyle karar verildi.
