@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/5410 E. , 2010/2766 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Kadastro sırasında dava konusu 104 ada 18 parsel sayılı 2460,64 m² yüzölçümündeki taşınmaz davalı ... adına tespit edilmiştir. Davacı hazine vergi kayıtlarına dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 104 ada 18 parsel sayılı taşınmaza davacı hazinenin tutunduğu vergi kayıtlarının uymadığı, taşınmaz üzerinde tespit tarihinde zilyet ... yararına 3402 sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delilerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 06.05.2010 gününde oybirliği ile karar verildi.
