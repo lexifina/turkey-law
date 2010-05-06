@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2010/552 E. , 2010/4308 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkiline kasko sigortalı ... plakalı aracın, davalının maliki ve sürücüsü olduğu ... plakalı aracın karıştığı trafik kazası sonucu hasarlandığını belirterek, fazlaya dair hakları saklı kalmak üzere, sigortalıya ödenen 17.348,11 TL tazminatın 21.03.2007 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, toplanan delillere ve tüm dosya kapsamına göre davanın kısmen kabulüyle, 14.500,00 TL tazminatın 21.03.2007 ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalının yerinde görülmeyen tüm temyiz
+itirazlarının reddiyle, usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 845,53 TL kalan onama harcının temyiz eden davalıdan alınmasına 6.5.2010 gününde oybirliğiyle karar verildi.
