@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2010/5557 E. , 2010/6067 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil ile orman kadastrosuna itiraz davasından dolayı Yerel Mahkemece verilen yukarıda gün ve sayısı ... hükmün; Dairemizin 16/02/2010 gün ve 2009/19081-2010/1808 sayılı ilamıyla onanmasına karar verilmiş, süresi içinde ... ve arkadaşları vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+Karar düzeltme dilekçesinde değinilen hususlar temyiz aşamasında da ileri sürülmüştür.
+Dairemiz kararı bu konulara cevap teşkil edecek nitelikte olduğu ve dava konusu parselin belgesiz zilyetliğe dayanarak 1957 yılında kadastro tapusunun oluşturulduğu, yapılan araştırmada taşınmazın öncesinin orman toprağı niteliğinde orman sayılan yer olduğu belirlenerek birleşen dosyada karşı davacı kişilerin orman kadastrosuna itiraza ilişkin davaları reddedildiğine göre orman kadastrosunun 14.11.1999 tarihi itibariyle kesinleşmiş sayılacağı ve davacı ... Yönetiminin de bu 1999 yılında kesinleşen orman kadastrosuna göre iptal ve tescil davası açtığına göre Orman Yönetiminin kadastrodan sonraki nedene dayandığı, yasalarımızda kadastrodan sonraki nedenlere dayanarak tapu iptali ve tescil davası açılamayacağın ilişkin bir hüküm bulunmadığına, 3402 Sayılı Yasanın 12/3. maddesi kadastrodan önceki nedene dayanarak iptal ve tescil istenemeyeceğini hükme bağladığına göre, usul ve yasaya da uygundur.
+SONUÇ: Yukarıda açıklanan nedenlerle ve H.Y.U.Y.nın 440. maddesinde ... hallerden hiçbirine uymayan karar düzeltme isteğinin REDDİNE, aynı yasanın 442. maddesi uyarınca takdiren 172.00.- TL. para cezası ile Harçlar Yasası uyarınca 35.50.- TL. red harcının düzeltme isteyenlerden alınmasına 07/05/2010 gününde oybirliği ile karar verildi.
