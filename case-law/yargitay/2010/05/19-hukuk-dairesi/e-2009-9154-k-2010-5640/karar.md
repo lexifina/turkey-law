@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/9154 E. , 2010/5640 K.
+
+"İçtihat Metni"Mahkemesi :Asliye HukukMahkemesi
+
+Taraflar arasındaki karşılıklı itirazın iptali-tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı esas ve karşı davanın reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, müvekkili ile davalı arasında sözlü olarak kendilerine ait ... plakalı kamyonun davalıya satışı ve karşılığında davalıdan ... ve ...plakalı araçlar ile 9.500.-TL.nakit alınması anlaşmasının yapıldığını, ... plakalı aracın mülkiyetinin davalıya devir edildiğini, ancak davalının edimlerini tamamen yerine getirmediğini, alacağın tahsili için yapılan icra takibine itiraz edildiğini iddia ederek itirazın iptalini talep ve dava etmiştir.
+Davalı vekili savunmasında, davacı ile aralarında sözlü bir anlaşma olmadığını ve alım satımların resmi şekilde yapılıp araç bedelinin ödendiğini beyan ederek davanın reddini istemiş, karşı davası ile karşı davalının müvekkili şirketin ticari itibarını sarstığı gerekçesiyle 1.000.-TL.maddi 10.000.-TL.manevi tazminatın tahsilini talep ve dava etmiştir.
+Mahkemece, trafikte kayıtlı araçların alım satımlarının 2918 Sayılı Yasaya göre resmi şekilde yapılacağı ve resmi senede göre satış bedelinin tahsil olunduğu, bunun aksinin davacı yanca kanıtlanamadığı, karşı davada da karşı davacının zararını ispat edemediği gerekçesiyle asıl davanın ve karşı davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle 12.3.2007 tarihli resmi satış belgesine göre satım konusu aracın bedelinin tahsil edildiğinin kabulünde bir isabetsizlik bulunmamasına ve karşı davada zararın kanıtlamadığı gözetilerek istemin reddinde usul ve yasaya aykırı bir yön olmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 10.5.2010 gününde oybirliğiyle karar verildi.
