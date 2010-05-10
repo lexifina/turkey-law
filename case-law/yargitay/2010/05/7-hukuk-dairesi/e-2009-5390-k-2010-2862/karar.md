@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/5390 E. , 2010/2862 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Kadastro sırasında 210 ada 9 parsel sayılı 436.33 m2 yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olduğundan söz edilerek ham toprak niteliğiyle davalı hazine adına tespit edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliği ve mahkeme ilamına dayanarak Hazine ve ... Köyü Tüzel Kişiliğini hasım göstermek suretiyle dava açmıştır. Mahkemece davalı Köy Tüzel Kişiliği aleyhine açılan davanın husumet nedeniyle reddine, davalı hazine aleyhine açılan davanın kabulüne, dava konusu 210 ada 9 parsel sayılı taşınmazın davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 210 ada 9 parsel sayılı taşınmaz üzerinde tespit tarihinde zilyet davacı ... yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 10.05.2010 gününde oybirliği ile karar verildi.
