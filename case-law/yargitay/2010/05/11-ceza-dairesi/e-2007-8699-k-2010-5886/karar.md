@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2007/8699 E. , 2010/5886 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, 6136 sayılı Yasaya muhalefet
+HÜKÜM : 6136 sayılı Yasaya muhalefet suçundan; 6136 sayılı Yasanın 13/1, TCK.nun 53/1, 58. maddeleri uyarınca 1yıl hapis ve 450 YTL adli para cezasıyla cezalandırılmasına, hak kullanımından yoksun bırakılmasına, mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbiri uygulanmasına,
+Resmi belgede sahtecilik suçundan; TCK.nun 204/1, 53/1, 58. maddeleri uyarınca 2 yıl hapis cezasıyla cezalandırılmasına, hak kullanımından yoksun bırakılmasına, mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbiri uygulanmasına dair.
+Yapılan yargılama sonucu toplanan deliller karar yerinde incelenip, sanığa yüklenen “sahtecilik" ve "6136 sayılı yasaya aykırılık” suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezaları artırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, daha önce kasıtlı bir suçtan mahkumiyeti bulunan sanığın 5728 Sayılı Yasa ile değişik CMK.nun 231. maddesinden yararlanamayacağı anlaşılmış ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın, her iki suçun da unsurlarının oluşmadığına, beraatine karar verilmesi gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 10.05.2010 gününde oybirliğiyle karar verildi.
