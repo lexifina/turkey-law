@@ -1,0 +1,24 @@
+1. Hukuk Dairesi 2010/4274 E. , 2010/5462 K.
+
+"İçtihat Metni"
+MAHKEMESİ : UŞAK 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 16/10/2007
+NUMARASI : 2006/266-2007/267
+
+Taraflar arasında görülen davada;
+Davacı, kayden maliki olduğu 79 ve 80 sayılı parsellerini gelini olan davalıya ölünceye kadar bakım akti ile temlik ettiğini, ancak davalının edimini yerine getirmediğini ileri sürerek, tapu iptal ve tescil isteğinde bulunmuştur.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, iddianın kanıtlanamadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Karar, davacı tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ... raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+Dava, akte aykırılık nedenine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; davacının çekişme konusu 79 ve 80 parsel sayılı taşınmazlarını ölünceye kadar bakılma koşuluyla 27.7.2005 tarihli akitle davalıya temlik ettiği anlaşılmaktadır.
+Davacı, bakım koşulunun yerine getirilmediğini ileri sürerek, eldeki davayı açmıştır.
+Bilindiği üzere; ölünceye kadar bakıp gözetmek sözleşmesi basitçe taraflarına karşılıklı hak ve borçlar yükleyen, bazı yönleri itibarıyla talih ve tesadüfe, ayrıca şekle bağlı bir sözleşme şeklinde tanımlanabilir. Nitekim, söz konusu sözleşme B.K.nun 511. maddesinde, “kaydı hayat ile bakma mukavelesi, akitlerden birinin diğerine ölünceye kadar bakmak ve onu görüp gözetmek şartıyla bir mamelek yahut bazı malların temlikini iltizam etmesinden ibaret olan bir akit” olarak tarif edilmiştir.
+Anılan yasanın bu ve devamı maddelerinin açık hükümlerin de belirtildiği gibi ölünceye kadar bakım sözleşmesi ile, bakım alacaklısı sözleşmeye konu olan mamelek veya bazı mallarının mülkiyetini bakım borçlusuna geçirme, bakım borçlusu da kural olarak bakım alacaklısını kendi ailesi içerisine alıp, ona özenle ölünceye kadar bakıp gözetmek yükümlülüğü altına girer. Hemen belirtmek gerekirki, bakım borçlusunun bakıp gözetmek yükümlülüğü, aksi kararlaştırılmadığı sürece bakım alacaklısını ailesi içerisine alıp, ikametini temin etme yanında, besleme giydirme hastalığında hekime götürüp, gerekli ihtimamı gösterme, manevi yönden her türlü yardım ve desteği sağlama gibi ödevleri de içerisine alır. Kuşkusuz bakım borçlusu yükümlülüklerini yerine getirirken, aldığı malların kıymetine, bakım alacaklısının önceden sahip olduğu içtimai mevkiine ve hakkaniyet kurallarına göre hareket etmek zorundadır. Öte yandan, yükümlülüklerin yerine getirilmemesinin sonuçları BK.nun 5l7. maddesinde açıklanmış sözleşmeden doğan ödevlere aykırılık yüzünden ilişki çekilmez olmuşsa, ya da başka önemli nedenlerle ilişkinin sürdürülmesi aşırı ölçüde güçleşmiş veya olanaksız hale gelmişse taraflardan herbirinin tek yanlı olarak sözleşmeyi fesh etme, verdiği şeyi geri alma hatta karşı tarafın kusurlu olması halinde tazminat isteme hakkı tanınmıştır. O halde, yükümlülüklerini yerine getirmeyen bakım borçlusuna karşı bakım alacaklısı her zaman fesih hakkını kullanabilmekte, fesih geçmişe etkili (makable şamil) olmak üzere sözleşmeyi sona erdirdiğinden verdiği şeyi de geri isteyebilmektedir.
+Öte yandan, BK.nun 517/son maddesi hükmüne göre; Hakim mukaveleyi feshedecek yerde, iki taraftan birinin talebi ile yahut re’sen artık birlikte yaşamalarına nihayet verip buna mukabil alacaklıya kaydı hayat ile bir irat tahsis edebilir.”
+Uyuşmazlığın değinilen hüküm (BK.nun 517/son maddesi) uyarınca çözüme bağlanması; bakım yükümlülüğünün bir arada yaşamak suretiyle yerine getirilmesi imkanlarının ortadan kalktığı yada büyük ölçüde sınırlandığı haller için düşünülmelidir. Bunun yanısıra, takdir edilecek irat, yanların özel ve ekonomik durumlarına uygun ve adil olmalıdır.
+Somut olayda, temlikten sonra cerayan eden olaylar nedeniyle tarafların biraraya gelmeleri ve aktin devamı imkanının kalmadığı, bakım alacaklısı ile davalının 6 ay gibi çok kısa bir süre birlikte aynı evde kaldıkları, davalının bakım edimini gerektirdiği şekilde yerine getirmediği, ona bulaşık yıkatma gibi zahmetli işlere zorladığı bakım alacaklısının malını mülkünü ve kendisini istemediğini tanık huzurunda açıkça ifade ettiği, ayrıca akde tamamen aykırılık teşkil edecek şekilde onu, birlikte yaşadıkları evden kovduğu anlaşılmaktadır.
+O halde, somut olgular yukarıda belirtilen ilkeler çerçevesinde değerlendirildiğinden, bakım borçlusunun yükümlülüklerini yerine getirdiği söylenemez.
+Hal böyle olunca, davanın kabulüne karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı olduğu üzere hüküm kurulmuş olması doğru değildir.
+Davacının, temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nedenlerden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 10.5.2010 tarihinde oybirliğiyle karar verildi.
