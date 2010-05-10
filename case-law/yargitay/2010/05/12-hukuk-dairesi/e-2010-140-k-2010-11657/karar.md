@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2010/140 E. , 2010/11657 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Bursa 5. İcra Hukuk Mahkemesi
+TARİHİ : 03/06/2008
+NUMARASI : 2008/17-2008/333
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 08.10.2009 tarih, 17964/18433 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Borçlu vekili, Bursa İcra Mahkemesine başvurarak icra emri tebligatının usulsüz olduğunu, tahliye emrinin tebliğ tarihi olan 23.05.2007 tarihinin öğrenme tarihi olarak tespiti ile ayrıca kıymet takdiri tebliğinin usulsüz olması ve satış ilanının bizzat borçluya tebliğ edilmiş görünmekte ise de, tebligat parçasındaki imzanın borçluya ait olmaması nedenleriyle ihalenin feshini istemiştir.
+Mahkemece de kabul edildiği üzere, borçluya çıkarılan icra emrinin 7201 sayılı Tebligat Kanunu’nun 21. ve Tüzüğün 28. maddelerine uygun olarak usulünce tebliğ edilmediği açıktır. Anılan bu tebligatın usulsüz olması halinde, Tebligat Kanununun 32. maddesi gereğince muhatabın usulsüz tebliğe muttali olduğunu beyan ettiği tarih, tebliğ tarihi sayılır.Sorun borçlunun icra dosyasından ve borçtan ne zaman haberdar olduğudur.Dosyada da görüldüğü üzere, satış ilanı bizzat borçlunun kendisine tebliğ edilmiştir.Yetkisiz Mudanya İcra Hukuk Mahkemesinde görülen 2007/78 esas sayılı dosyada satış ilanı tebligat parçasındaki imzanın borçluya ait olup olmadığının tespiti yapılmamış olup, bu dosyanın sonucunun beklendiği anlaşıldığından, mahkemece, satış ilanı tebligat parçasındaki imzanın borçluya ait olup olmadığı usulünce yapılacak imza incelemesi ile tesbit edilerek, oluşacak duruma göre bir karar verilmesi gerekirken eksik inceleme ve yazılı gerekçe ile sonuca gidilmesi isabetsiz olup, açıklanan nedenlerle mahkeme kararının bozulması gerekirken, maddi yanılgı sonucu onandığı anlaşılmakla alacaklı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 08.10.2009 tarih ve 2009/17964 E., 2009/18433 K. sayılı onama ilamının kaldırılmasına, mahkeme kararının yukarıda açıklanan nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 10.05.2010 gününde oybirliğiyle karar verildi.
