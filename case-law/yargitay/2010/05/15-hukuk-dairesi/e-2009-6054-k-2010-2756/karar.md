@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2009/6054 E. , 2010/2756 K.
+
+"İçtihat Metni"Davacı ... Genel Müdürlüğü ile davalılar 1-... Turz.İnş.Tem.Hiz. Gıda Nak.San. ve Tic.Ltd.Şti. 2-... Turz.Taah. ve Tic.Ltd.Şti. 3-... Doğalgaz İnş.Tem.Mad. ve Hava Meydan Donatım Sis.Taah.Tic. ve San.Ltd.Şti. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 02.11.2006 gün ve 2004/828-2006/683 sayılı hükmü onayan Dairemizin 01.07.2008 gün ve 2007/5180-2008/4447 sayılı ilamı aleyhinde davalı ... Turz.İnş.Tem.Hiz. Gıda nak.San. ve Tic.Ltd.Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 200,00 TL para cezası ile bakiye 6,60 TL red harcının karar düzeltme isteyen davalı ... Turz.İnş.Tem.Hiz. Gıda nak.San. ve Tic.Ltd.Şti.ye yükletilmesine, 10.05.2010 gününde oybirliğiyle karar verildi.
