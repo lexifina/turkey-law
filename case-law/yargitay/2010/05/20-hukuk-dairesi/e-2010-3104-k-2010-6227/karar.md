@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/3104 E. , 2010/6227 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar, 24/07/2008 tarihinde kadastro mahkemesine verdiği dava dilekçesinde, ... Köyü 132 ada 1 parsel sayılı orman niteliğiyle tesbit edilen taşınmaz içinde kalan bir kısım yerin kendi zilyedliğinde olduğunu iddia ederek adlarına tescilini istemişlerdir. Mahkemece, davanın askı ilan süresi içinde açılmadığı gerekçesiyle görevsizlik kararı verilerek dosya Asliye Hukuk Mahkemesine aktarılmıştır. Asliye Hukuk Mahkemesince taşınmazın orman sayılan yerlerden olduğu belirlenerek davanın reddine karar verilmiş, hüküm davacı ... ve ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptali tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı içinde bırakılmıştır. Genel arazi kadastrosu işlemi 2008 yılında yapılmış ve orman olan taşınmazlara ait tutanaklar 10/01/2008 - 08/02/ 2008 tarihleri arasında ilan edilmiş ve kesinleşmiştir. Gerçek kişiler adına tesbit edilen taşınmaza ait tutanaklar ise 25/07/2008 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edenlere yükletilmesine 11/05/2010 gününde oybirliği ile karar verildi.
