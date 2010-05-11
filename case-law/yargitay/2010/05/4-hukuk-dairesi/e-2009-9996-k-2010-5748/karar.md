@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2009/9996 E. , 2010/5748 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 23/06/2006 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 29/04/2009 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, trafik Kazası nedeniyle desteğin ölümünden dolayı uğranılan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, trafik kazasının meydana gelişinde davalı sürücünün kusuru bulunmadığına ilişkin bilirkişi görüşü benimsenerek istem reddedilmiş; karar, davacılar tarafından temyiz olunmuştur.
+Dava konusu trafik kazası nedeni ile davalı sürücü ... Asliye Ceza Mahkemesi’nin 2006/197-2008/417 Esas sayılı dava dosyasında yargılanıp cezalandırıldığı anlaşılmaktadır.
+Borçlar Yasası'nın 53. maddesi gereğince ceza mahkemesinin beraat kararı, hukuk yargıcı yönünden bağlayıcı değilse de ceza mahkemesince belirlenecek maddi olgular hukuk yargıcı yönünden de bağlayıcıdır. Ceza mahkemesinde, davalı sürücünün kazanın meydana gelişinde kusuru bulunduğu saptanarak cezalandırılmasına karar verildiği anlaşıldığına göre, dava konusu olayın özelliği nedeniyle ceza mahkemesindeki davanın kesinleşmesi beklenmeli ve ondan sonra tüm kanıtlar birlikte değerlendirilerek varılacak sonuca uygun bir karar verilmelidir.
+Yerel mahkemece açıklanan yön gözetilmeyerek, yerinde olmayan gerekçeyle, yazılı biçimde karar verilmiş olması, usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 11/05/2010 gününde oybirliğiyle karar verildi.
