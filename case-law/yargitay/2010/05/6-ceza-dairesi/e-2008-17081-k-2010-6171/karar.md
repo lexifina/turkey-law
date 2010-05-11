@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2008/17081 E. , 2010/6171 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanıklar ..., ..., ... ve ... 18 yaşını doldurmadığı halde, 5271 sayılı CMK’nun 185. maddesine aykırı olarak oturumların kapalı yerine açık yapılması giderilme olanağı olmadığından; eylemin, silahla, birden fazla kişi tarafından birlikte, işyerinde ve gece işlenmiş olması gözetilip 5237 sayılı TCY’nın 61. maddesine göre değerlendirme yapılarak alt sınırdan uzaklaşılması gerektiğinin düşünülmemesi, 5237 sayılı TCY’nın 150. maddesinin 2. fıkrasındaki “malın değerinin azlığı” kavramının, 765 sayılı TCY’nın 522. maddesindeki hafif ve pek hafif ölçütleriyle, her iki maddenin de cezadan indirim olanağı sağlanmak dışında benzerliği bulunmadığı, “değerin azlığı” nın 5237 sayılı Yasaya özgü, ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi, olayın özelliği ve sanıkların özgülenen kastı da gözetilmek suretiyle, daha çoğunu alabilme olanakları varken, yalnızca gereksinimleri kadar ve değer olarak da gerçekten az olan şeylerin alınması durumunda, yasal gerekçeleri de açıklanarak uygulanabileceği gözetilmeden, koşulları oluşmadığı halde aynı Yasanın 150/2. maddesiyle cezalarından indirim yapılması, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanıklar ..., ..., ..., ... ve ... savunmanlarının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında usul ve yasaya uygun bulunan hükümlerin istem gibi ONANMASINA, 11.05.2010 tarihinde oybirliğiyle karar verildi.
