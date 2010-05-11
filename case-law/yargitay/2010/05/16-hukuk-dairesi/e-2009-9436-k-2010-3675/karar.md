@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2009/9436 E. , 2010/3675 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 181 parsel sayılı 4614.77 metrekare yüzölçümündeki taşınmaz, Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan elatmanın önlenmesi ve tescil davası davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın kabulüne ve çekişmeli 101 ada 181 parsel sayılı taşınmazın mesire yeri olarak sınırlandırılıp özel siciline yazılmasına karar verilmiş; hüküm, davacı ... Tüzel Kişiliği vekili, davalı Sivas Özel İdare Müdürlüğü vekili ile davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 11.05.2010 gününde oybirliği ile karar verildi.
