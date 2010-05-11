@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/3987 E. , 2010/7363 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davaname ile ...'ın nüfus kütüğünde 06.04.1992 olan doğum tarihinin 06.04.1990 olarak düzeltilmesini istemiş, mahkemece davanın reddine karar verilmiş, hüküm Cumhuriyet Savcısı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Doğum tarihinin düzeltilmesine ilişkin davalar diğer kayıt düzeltme davaları gibi kamu düzeni ile yakından ilgili bulunduğundan, hakim taleple bağlı kalmayarak kendiliğinden de yapacağı araştırma ile elde edeceği bulgulara göre ve öteki kayıtlarla çelişki meydana getirmeyecek şekilde karar vermek zorundadır.
+Davaname ile ...'ın, nüfus kütüğünde yazılı 06.04.1992 olan doğum tarihindeki doğum yılının 1990 olarak düzeltilmesi istenmiş, mahkemece sağlık kurulu raporunun kesin durumu yansıtmadığı tanık anlatımlarının da somut olmadığı dikkate alınarak yeterli delil bulunmadığı gerekçesi ile davanın reddine karar verilmiştir. ... Eğitim ve Araştırma Hastanesince verilen 23.10.2008 tarihli sağlık kurulu raporunda adı geçenin "18 yaş üstü ile uyumlu" olduğu tespit edildiğine göre, rapor kayıtlı yaşı doğrulamamaktadır. Yargıtay uygulamalarına esas, Adli Tıp Kurumunun kararlılık kazanmış bilimsel görüşlerine göre, 25 yaşa kadar yaş tespiti yapılabileceğinden ...'ın kaç yaşlarında olabileceği konusunda ... Adli Tıp Kurumu ilgili ihtisas dairesinden rapor alınmak üzere, yaş saptamasına esas teşkil eden tüm hastane belgeleri anılan hastaneden getirtilip dosyaya konulup dosya ile birlikte yaşının düzeltilmesi istenenin Adli Tıp Kurumuna gönderilip orada alınacak rapor doğrultusunda hüküm kurulması gerektiğinin düşünülmemesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 11.05.2010 gününde oybirliğiyle karar verildi.
