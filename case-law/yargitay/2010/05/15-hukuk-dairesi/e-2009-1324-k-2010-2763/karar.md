@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2009/1324 E. , 2010/2763 K.
+
+"İçtihat Metni"Davacı ... Kooperatifi ile davalı ... Kooperatifi arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 16.10.2008 gün ve 2004/551-2008/428 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davalı vekili 08.01.2009 tarihli dilekçe ile temyiz isteminde bulunmuş ise de; davalı kooperatif kaşesi basılarak imzalayanların kim oldukları yazılmayarak verilen 26.01.2009 havale tarihli dilekçe ile kooperatif adına temyizden feragat edildiğinden mahkemesince bu dilekçeyi veren şahısların kimlik tespitleri yapılarak ve kooperatif adına beyanda bulunmaya yetkili olup olmadıkları araştırılıp düzenlenecek tutanakla tespit edildikten sonra, dilekçeyi verenlerin yetkili ve imzanın kendilerine ait olduğunun anlaşılması halinde temyizden feragat konusunda mahallinde gerekli kararın verilmesi, aksi durumda temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 11.05.2010 gününde oybirliğiyle karar verildi.
