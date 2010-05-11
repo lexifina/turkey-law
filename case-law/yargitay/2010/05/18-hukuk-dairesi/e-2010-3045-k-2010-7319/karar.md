@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/3045 E. , 2010/7319 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalı asil ... ile davacı vekili Av.... geldiler. Gelen asil ve vekilin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Yargıtay uygulamalarına göre, dikkate alınması gereken özel bir neden veya yanlış bulunmadığı takdirde ciddi istatistiki bilgilere dayandığı bilinen Tarım Müdürlüğü ortalama verilerinin (dekar başına verim, üretim gideri ve toptan satış fiyatı) değerlendirmeye esas alınması gerekir. Şu kadar ki, üretim giderlerinin içerisine tarla kirası, masrafların faiz karşılığı ve genel idari giderler dahil edilmemelidir.
+Somut olayda ise, bilirkişi raporunda, resmi veri listesindeki üretim giderlerini oluşturan unsurlar arasında yer alan tarla kirası düşülmeden hesaplama yapılmıştır. Böylece, üretim giderlerini yüksek almak suretiyle taşınmazın net gelirini düşük bulan bilirkişi kurulu raporunun hükme esas alınması,
+2-22.900 m² yüzölçümlü dava konusu taşınmazın 1.626,42 m²'si kamulaştırılmış, geriye 21.273,58 m²'lik tek parça kalmıştır. Kamulaştırmadan artan bölümün gerek yüzölçümü, gerekse konumu ve geometrik durumu itibariyle tarımsal işletme bütünlüğünün etkilenmeyeceği, herhangi bir değer kaybına uğramayacağı düşünülmeden artan kesimde kamulaştırılan alanın değerinin %35'i oranında değer kaybına hükmedilmesi,
+Doğru görülmemiştir.
+Mahkemece, yukarıda sözü edilen bozma sebepleri doğrultusunda bilirkişi kurulundan ek rapor alınmalı, alınan bu ek raporun bozmaya uygunluğu da denetlendikten sonra oluşacak sonuç doğrultusunda karar verilmelidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davacı yararına takdir edilen 750,00 TL. vekalet ücretinin davalıdan alınarak davacı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 11.05.2010 gününde oybirliğiyle karar verildi.
