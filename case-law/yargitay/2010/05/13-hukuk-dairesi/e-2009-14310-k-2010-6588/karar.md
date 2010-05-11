@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/14310 E. , 2010/6588 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalıya 3400 İngiliz Sterlini borç para verdiğini, davalının ihtara rağmen ödemede bulunmadığı gibi tahsili için yapılan icra takibine de haksız olarak itiraz ettiğini ileri sürerek itirazın iptali ile icra inkar tazminatının tahsilini istemiştir.
+Davalı, davacıdan borç para almadığını, dayanak belgedeki imzanında kendine ait olmadığını savunarak davanın reddini dilemiştir.
+Mahkemece, asıl alacak kısmına yapılan itirazın iptaline, icra inkar tazminatı isteminin reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-İİK’nın 67/2 maddesi uyarınca icra inkar tazminatına hükmedilebilmesi için borçlunun takip sırasında ödeme emrine itiraz etmesi ve alacaklının mahkemede dava açarak haklı çıkması yasal koşullardandır. Borçlunun kötüniyetle itiraz etmesi yasal koşul değildir. İcra inkar tazminatı işin çabuk bitirilmesine engel olan borçluya karşı konulmuş yaptırımdır. Bunlardan ayrı olarak alacağın likit ve belli olması gerekir. Borçlu yalnız başına ne kadar borçlu olduğunu tespit edebilir durumda ise alacağın likit ve belli olduğunun kabulü zorunludur. Öte yandan alacağın muhakkak bir belgeye bağlı olmasıda şart değildir. Açıklanan yasal kurallar ışığında takip konusu alacak değerlendirildiğinde icra inkar 2009/14310-2010/6588
+tazminatına hükmedilmesi gerekir. Mahkemece yanlış değerlendirme sonucu bu istemin reddine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne varki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden usulün 438/7 maddesi gereğince hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının tüm, davacının diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca mahkeme kararının hüküm bölümünün birinci bendinin son satırında yer alan (ve icra inkar tazminatın talebinin) sözlerinin karardan çıkartılarak, birinci bendin sonuna eklenmek üzere (yasal koşullar oluştuğundan asıl alacak miktarının %40’ı oranındaki icra inkar tazminatının davalıdan alınarak davacıya verilmesine söz ve rakamlarının yazılmasına, hükmün bu değiştirilmiş ve düzeltilmiş şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde iadesine, 11.5.2010 gününde oybirliğiyle karar verildi.
