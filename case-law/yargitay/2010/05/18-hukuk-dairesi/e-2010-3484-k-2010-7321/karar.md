@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/3484 E. , 2010/7321 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı vekili Av.... ile aleyhine temyiz olunan davacı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Kamulaştırma Yasasının 15.maddesinin son fıkrasında, bilirkişilerce -aynı yasanın 11.maddesinin (f) bendi hükmü gözetilerek- yapılacak değer tespitinde, idarece belgelerin mahkemeye verildiği günün (02.04.2009 dava tarihi) esas tutulacağı öngörülmüştür. Buna göre dava tarihi olan 2009 yılına ait verilerin esas alınarak kamulaştırma bedelinin tespit edilmesi gerekirken, bilirkişi kurulunca henüz 2009 yılına ait verilerin oluşmadığı gerekçesi ile taşınmazın değerlendirilmesinde 2008 yılı verilerin esas alınması suretiyle bedel belirlenmiş olması doğru görülmemiştir.
+Mahkemece, geri çevirme kararı üzerine dosya içersine getirtilen 2009 yılına ait veri listesine uygun ek rapor alınmalı, alınan bu ek raporun verilere uygunluğu da denetlendikten sonra oluşacak sonuç doğrultusunda karar verilmelidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davalı yararına takdir edilen 750,00 TL. vekalet ücretinin davacıdan alınarak davalı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edene iadesine, 11.05.2010 gününde oybirliğiyle karar verildi.
