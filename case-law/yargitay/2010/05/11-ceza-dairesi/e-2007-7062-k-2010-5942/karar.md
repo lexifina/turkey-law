@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2007/7062 E. , 2010/5942 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Sanığın 765 sayılı TCK.nun 342/1, 80.maddeleri gereği 2 yıl 6 ay hapis cezası ile cezalandırılmasına dair.
+
+1-Sanığın şikayetçi ...’yu tanımadığını,ticari ilişkilerinin olmadığını savunması, şikayetçi ...‘nun ise soruşturma evresinde alınan ifadesinde sanığı sabıkalılar albümünden teşhis ettiğini ve sanığa reklam işi yaptığını bu nedenle suça konu iki çeki aldığını beyan etmesi,çekler üzerinde yapılan yazı, rakam ve imza incelemesi sonucu sanığın eli ürünü olmadığının tespiti karşısında;şikayetçinin yaptığı iş karşılığında kesmesi gereken fatura ile defter kayıtlarının getirtilmesi, tanıkları varsa dinlenmesi,'a ait yazı, rakam ve imza örneklerinin alınıp suça konu çeklerdekilerle karşılaştırılması,sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik incelemeye dayanarak yazılı şekilde hüküm kurulması,
+2-Kabule göre;suça konu sahte olarak düzenlenmiş iki adet çekin aynı anda ele geçirilmesinden ibaret olayda, suç tarihinde yürürlükte bulunan 765 Sayılı TCK.nun 80.maddesinin koşulları oluşmakta ise de, farklı bir düzenleme getiren 5237 Sayılı TCK.nun 43. maddesinin uygulanabilmesi için “bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi” gerektiği, aksi halde suçun, aynı anda bir kişiye karşı birden fazla işlenmesi halinde teselsülün gerçekleşmediğinin kabulü gerektiği ve bu nedenle de 5237 Sayılı TCK.nun sanık lehine olduğu gözetilmeden, yazılı şekilde 765 Sayılı Yasa uygulanarak fazla ceza tayini,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 11.05.2010 gününde oybirliğiyle karar verildi.
