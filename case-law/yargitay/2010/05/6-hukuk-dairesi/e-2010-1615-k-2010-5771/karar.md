@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/1615 E. , 2010/5771 K.
+
+"İçtihat Metni"MAHKEMESİ :... İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava ödenmeyen kira bedelinin tahsili amacıyla yapılan icra takibine vaki itirazın kaldırılması ve kiralananın tahliyesi istemlerine ilişkindir. Mahkemece davalı şirket hakkında iflasın ertelenmesine karar verildiği gerekçesiyle davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Hukuk davalarının tatilini düzenleyen İ.İ.K.'nun 194. maddesi "acele haller müstesna olmak üzere müflisin davacı ve davalı olduğu hukuk davaları durur ve ancak alacaklıların ikinci toplantısından on gün sonra devam olunabilir" hükmünü taşımaktadır. Gerek uygulamada gerekse öğretide tahliye davalarının acele davalardan olduğu tartışmasızdır. Ayrıca adli ara vermeyi düzenleyen HUMK.'nun 176. maddesinde adli tatilde görülen davalar arasında tahliye davaları da sayılmıştır. Zira tahliye davaları basit yargılamaya tabi, yasa koyucu tarafından bir an önce çözümü amaçlanan davalardandır.
+Olayımıza gelince; Davalı kiracının Beyoğlu 1.Asliye Ticaret Mahkemesi'nin 30.04.2009 tarih ve 2008/203 Esas sayılı ilamı ile iflasın 30.04.2009 tarihinden bir yıl süreyle ertelenmesine karar verilmiştir. Davacı tarafından icra takibi 17.07.2009 tarihinde başlatılmıştır. ... 1.Asliye Ticaret Mahkemesi'nin 2008/203 Esas sayılı ilamı iflas ile ilgili tedbir kararı olup tahliyeyi etkilemediğinden mahkemece işin esası incelenerek bir karar vermek gerekirken yazılı gerekçe ile istemin reddine karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 11.05.2010 tarihinde oybirliğiyle karar verildi.
