@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/7584 E. , 2010/3525 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Dördüncü Ağır Ceza Mahkemesinden verilen 14/05/2009 gün ve 329/173 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanık hakkında duruşmalı, müdahillerin temyizi veçhile incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede suç vasfına, yasal savunma koşullarının oluştuğuna, sanığın beraat etmesi gerektiğine vesaireye ilişen, müdahiller vekilinin tahrikin bulunmadığına, uygulamada da tahrik nedeniyle cezada fazla indirim yapıldığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarı ve tutuklulukta kalınan süre nazara alınarak sanık müdafiinin tahliye talebinin REDDİNE, 12/05/2010 gününde oybirliği ile karar verildi.
+
+12/05/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ... 'un yokluğunda 13/05/2010 gününde usulen ve açık olarak anlatıldı.
