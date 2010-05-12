@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2007/6238 E. , 2010/5995 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Emniyeti Suistimal
+HÜKÜM : 765 S. TCK NUN 510--522--2 YIL 6 AY HP--
+
+Suç tarihinden önce kasıtlı suçtan dolayı kesinleşmiş mahkumiyet hükmünün bulunması ve ceza miktarı nedeniyle 8.2.2008 tarihinde yürürlüğe giren 5728 sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulanma olanağı bulunmayan sanık hakkında, toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, oluş, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosya içeriğine göre 765 sayılı Yasa hükümlerinin açıkça sanık lehine olduğunu ve yüklenen hizmet nedeniyle emniyeti suistimal suçundan şikayetçi Gümrük Müsteşarlığı’nın doğrudan doğruya zarar görmediğinden katılma kararının kaldırılmasına yönelik vaki temyiz isteminin reddi gerektiğini kabul eden mahkemenin takdirinde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübutun bulunmadığına, şikayetçi vekilinin davaya katılmalarına karar verilmesi gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle sanığın mahkumiyetine ilişkin 23.02.2006 günlü karar ile şikayetçi idare adına vekilininin temyiz isteminin reddine ilişkin 24.02.2006 günlü ek kararın istem gibi ONANMASINA, 12.05.2010, gününde oybirliği ile karar verildi.
