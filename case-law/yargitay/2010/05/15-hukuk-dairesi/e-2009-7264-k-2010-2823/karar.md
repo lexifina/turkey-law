@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2009/7264 E. , 2010/2823 K.
+
+"İçtihat Metni"Davacı-k.davalı ... Konfeksiyon Tekstil Boya A.Ş. İflas İdaresi ile davalı-k.davacı ... Giyim San.Tic.Ltd.Şti. arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 31.12.2008 gün ve 2008/41-2008/800 sayılı hükmü bozan Dairemizin 18.09.2009 gün ve 2009/2102-4852 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 200,00 TL para cezası ile bakiye 3,20 TL red harcının karar düzeltme isteyen davacı-k.davalıya, 200,00 TL para cezası ile bakiye 3,20 TL red harcının karar düzeltme isteyen davalı-k.davacıya yükletilmesine, 12.05.2010 gününde oybirliğiyle karar verildi.
