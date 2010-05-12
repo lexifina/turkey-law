@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/5294 E. , 2010/5966 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanmak, özel evrakta sahtecilik, dolandırıcılık
+HÜKÜM : Beraat
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen "dolandırıcılık, görevi kötüye kullanmak ve özel belgede sahtecilik" suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi oldukları, suç tarihinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4.maddesinde öngörülen 5 yıllık asli dava zamanaşımlarının; kesici son usuli işlem olan sanıklar ..., ... ve ...'nun sorgularının yapıldığı 13.12.2004 ve 24.03.2005, sanık ...) hakkında ise ihzar müzekkeresinin çıkarıldığı 13.12.2004 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar haklarındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4.maddesi uyarınca ORTADAN KALDIRILMASINA, 12.05.2010 gününde oybirliği ile karar verildi.
