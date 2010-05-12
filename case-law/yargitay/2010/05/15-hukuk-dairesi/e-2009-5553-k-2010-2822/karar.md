@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2009/5553 E. , 2010/2822 K.
+
+"İçtihat Metni"Davacı-k.davalı ... Örme ve Konf. San. Tic. A.Ş. ile davalı-k.davacı ... İkmal Merkez Kom. İzafeten İçişleri Bakanlığı adına ... Muhakemet Müdürlüğü arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 20.07.2007 gün ve 2002/1203-2007/483 sayılı hükmü bozan Dairemizin 17.07.2009 gün ve 2008/2330-2009/4452 sayılı ilamı aleyhinde davalı-k.davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 200,00 TL para cezasının karar düzeltme isteyen davalı-k.davacıya yükletilmesine,21.1.1982 Sayılı Kanunla değiştirilen 492 Sayılı Harçlar Kanununun 13. maddesine eklenen (J) bendi gereğince davalı-k.davacıdan harç alınmasına yer olmadığına, 12.05.2010 gününde oybirliğiyle karar verildi.
