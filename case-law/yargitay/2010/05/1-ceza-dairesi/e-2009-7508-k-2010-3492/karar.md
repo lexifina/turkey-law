@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/7508 E. , 2010/3492 K.
+
+"İçtihat Metni"... ile ...'ı kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: hükümlülüğüne ilişkin (AFYONKARAHİSAR) İkinci Ağır Ceza Mahkemesinden verilen 17/04/2009 gün ve 45/50 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş, sanık duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık hakkında duruşmalı, müdahillerin temyizleri veçhile incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-6136 sayılı Kanuna aykırılık suçundan kurulan hüküm yönünden;
+Suç tarihi itibariyle 5728 sayılı Kanunun 156 maddesiyle değişik 6136 sayılı Kanunun 13/1 maddesi gereğince adli para cezasının belirlenmesinde hukuka aykırılık bulunmadığından, aksi düşünceyle düzeltme isteyen tebliğnamedeki görüş benimsenmemiştir.
+2-Toplanan deliller karar yerinde incelenip, sanığın kasten iki kişiyi öldürmek ve 6136 sayılı Kanuna aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, takdire ve tahrike ilişkin cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmediğinden, katılanlar vekillerinin bir nedene dayanmayan; sanık müdafiinin temyiz dilekçelerinde ve duruşmalı incelemede tahrike vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 12/05/2010 gününde oybirliği ile karar verildi.
+
+12/05/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii avukat ... 'ın yokluğunda 13/05/2010 gününde usulen ve açık olarak anlatıldı.
