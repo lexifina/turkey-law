@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2010/661 E. , 2010/2808 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan alacak talebine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar davalı ... vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Mahkemece hüküm altına alınan alacağın dönem sonu itibariyle hesaplanacak yasal faizi ile tahsiline karar verilmiştir. Davalının bu tarihte temerrüde düşürüldüğü kanıtlanmamış olup temerrüdün davacı tarafından çekilen 02.06.2000 tarihli ihtar ile gerçekleştiği anlaşılmaktadır. Buna göre ihtarın tebliğ tarihi ile ihtarnamede belirtilen süre sonu olan 24.06.2000 tarihinden itibaren faize hükmedilmesi gerekirken yazılı şekilde karar verilmesi doğru olmayıp, kararın bozulması gerekir ise de bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün HUMK’nın 438/VII. maddesi gereğince düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı ...’nın sair temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile mahkeme kararının hüküm fıkrasının 2. bendinde bulunan “dönem sonu itibarı ile” kelimelerinin karardan çıkarılmasına, yerine “02.06.2000 tarihli ihtarın tebliği ve verilen süreye göre 24.06.2000 tarihinden” kelime ve tarihlerinin eklenmesine, kararın değiştirilmiş bu hali ile DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 12.05.2010 gününde oybirliğiyle karar verildi.
