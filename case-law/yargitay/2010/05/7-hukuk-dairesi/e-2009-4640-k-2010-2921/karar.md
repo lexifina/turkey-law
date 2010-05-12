@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2009/4640 E. , 2010/2921 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacılar tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Kadastro sırasında 120 ada 131 parsel sayılı 5360,90 m2 yüzölçümündeki taşınmaz vergi kaydına, satın almaya, kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... oğlu ... adına tespit edilmiştir.
+Davcılar ... ve arkadaşları miras yolu ile gelen hakka dayanarak taşınmazda miras paylarının adlarına tapuya tescili istemi ile dava açmışlardır.
+Mahkemece davanın reddine, taşınmazın tespit gibi davalı adına tapuya tesciline karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
+Taraflar, dava konusu taşınmazın tespitinde uygulanan vergi kaydı dışında herhangi bir kayda dayanmamışlardır. Dava konusu taşınmaz tarafların ortak miras bırakanı İsmail kızı ... ...'a ait ve adına 1936 tarih 520 tahrir nosu ile vergide kayıtlı iken ...'nin 28 Haziran 1968 tarihli satış senedi ile davalı ...'ye satarak zilyetliğini devrettiği, taşınmaz üzerinde davalı yararına 3402 sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile mülk edinme koşullarının gerçekleştiği, böylece taşınmaz üzerinde davacıların ... ... terekesinden gelen miras paylarının kalmadığı, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacıların yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, peşin alınan 82,80 TL harcın mahsubu ile bakiye 8,25 TL harcın hükmü temyiz eden davacılardan alınmasına, 12.05.2010 tarihinde oybirliği ile karar verildi.
