@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/1167 E. , 2010/6298 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil ile şerhlerin silinmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi; ... Köyü 1180 parsel sayılı taşınmazın kesinleşen orman tahdit haritası içinde kalan bölümünün tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline ve davalılar lehine konulan tüm şerhlerin silinmesine karar verilmesi istemiyle dava açmıştır. 1180 parsel sayılı 16,11 m2 yüzölçümündeki taşınmaz tarla niteliği ile Hazine adına tapuda kayıtlı olup, beyanlar hanesinde ..., ..., , ..., , ..., ..., ... ve ... ... mirasçılarının zilyetliğinde olduğu şerhi bulunmaktadır. Mahkemece, dava konusu taşınmazın kesinleşen orman tahdit haritası dışında kalmakta ise de üzerinin 25 ila 35 yaşlarındaki kızılçam ağaçlarıyla kaplı olduğu, eylemli orman niteliğinde bulunduğu gerekçesi ile davanın kabulüne dava konusu taşınmazın tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline, davalılar lehine konulan tüm şerhlerin silinmesine karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir..
+Dava, tapu iptali, tescil ve şerhlerin silinmesi niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 1744 Sayılı Yasa hükümlerine göre yapılıp 13.04.1982 tarihinde alan edilerek kesinleşen orman kadastrosu ve 2. madde uygulaması, daha sonra 26.08.2005 tarihinde ilan edilerek kesinleşen 6831 Sayılı Yasanın 4999 Sayılı Yasa ile değişik 9. madde uyarınca yapılan düzeltme işlemi vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 12/05/2010 gününde oybirliği ile karar verildi.
