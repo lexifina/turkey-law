@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/7343 E. , 2010/3497 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'nün bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 25/11/2008 gün ve 457/502 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Dosyanın incelenmesinde; Anayasa'nın 40/2, 1412 sayılı CMUK'nun halen yürürlükte olan 310.maddesi ile 5271 sayılı CMK'nun 231,234 ve 34/2.maddeleri uyarınca ilgililere yasa yolu, mercii, süresi ve şeklinin tefhimi yanında, bu hususların kararda da yer alması gerektiği halde, hüküm fıkrasında yasa yoluna başvuru şekli gösterilmediğinden, çıkartılan çağrı kağıdında bu yönde açıklama bulunmadığından, katılan ... vekiline CMK'nun 291.maddesi uyarınca "hükmün tebliğinden itibaren bir hafta içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine yapılacak bir beyanla hükmü temyiz edebileceği"ni gösterir açıklamalı bildirimde bulunularak, tebligat evrakı ve verildiği takdirde temyiz dilekçesi ile ve bu durumda düzenlenecek ek tebliğname ile birlikte incelenmek üzere Dairemize iade edilmesi için dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na (TEVDİİNE), 12/05/2010 gününde oybirliği ile karar verildi.
