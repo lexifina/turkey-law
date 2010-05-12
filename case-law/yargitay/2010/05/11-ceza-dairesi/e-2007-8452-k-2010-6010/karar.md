@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2007/8452 E. , 2010/6010 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 765 sayılı TCK. 345. maddesi uyarınca 1 yıl hapse dair.
+
+Suç tarihinden önce kasıtlı bir suçtan mahkumiyetine karar verilmiş olması nedeniyle karar tarihinden sonra yürürlüğe giren 5728 sayılı Yasayla değişik CMK.nun 231. maddesinin uygulama olanağı bulunmayan sanık hakkında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin suçun unsurlarının oluşmadığına,sübutun bulunmadığına,paraya çevrilip ertelenmesi gerektiğine ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Sanığın smine sahte düzenlenmiş “nakil ilmuhaberi” ni ibraz ederek 08.10.2003 tarihinde kendisini Avcılar İlçesii Muhtarlığı’na kayıt ettirdiği, iki gün sonra adı geçen Muhtarlığa nüfus cüzdanını kaybettiğinden bahisle müracaat ederek 10.10.2003 tarihli “nüfus cüzdanı talep belgesi”ni düzenlettiği,ikametgah nakil belgesinin sahteliğinden şüphelenip gerçek olmadığını tespit eden muhtar ’nin ihbarı üzerine sahte belgelerle yakalandığının anlaşılması ve nüfus cüzdanı talep belgesinin sahte düzenlenmesinin dava konusu yapılması karşısında;sanığın fiilinin 765 sayılı TCK.nun 35.maddesi kapsamında sahtecilik suçunu oluşturacağı gözetilmeden suç vasfının tayininde yanılgıya düşülerek yazılı şekilde özel belgede sahtecilik suçundan mahkumiyet hükmü kurulması,
+Yasaya aykırı,sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA,ceza miktarı yönünden kazanılmış hakkının saklı tutulmasına 12/5/2010 gününde oybirliğiyle karar verildi.
