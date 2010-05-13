@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/3660 E. , 2010/6438 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+.
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 116 ada 8 ve 9 parsel nolu taşınmazların batısında kalan kısım ... olarak tespit harici bırakılmıştır. Davacı, kazandırıcı zamanaşımı zilyedliğine dayanarak Kuluncak Kadastro Mahkemesinde dava açmıştır. Kadastro Mahkemesince dava dilekçesinin görev yönünden reddine, dava dosyasının görevli asliye hukuk mahkemesine gönderilmesine karar verilmiş, görevsizlik kararının kesinleşmesi üzerine Asliye Hukuk mahkemesince tescili istenen taşınmazın tespit dışı bırakılması tarihinden dava tarihine kadar 20 yıllık kazandırıcı zamanaşımı süresinin geçmediği gerekçesi ile davanın REDDİNE karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde dava tarihinden önce 1997 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın 1996 yılında yapılıp kesinleşen ve kadastro sırasında 284 ada 1 parsel numarası verilerek 27340688 m2 yüzölçümü ile orman niteliği ile Hazine adına tescil edilen orman parseli içinde kaldığı bilirkişi raporundan tam olarak anlaşılamıyor ise de eski tarihli memleket haritasının uygulanması sonucu (A) ve (B) ile gösterilen yerlerin orman olduğu, (C) ile gösterilen yerin ise üç tarafı ormanla çevrili ormanın devamı orman içi açıklık niteliğinde olup, 6831 Sayılı Yasanın 17/2. maddesi gereğince özel mülkiyete konu olamayacak yerlerden olduğu anlaşıldığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 13/05/2010 gününde oybirliği ile karar verildi.
