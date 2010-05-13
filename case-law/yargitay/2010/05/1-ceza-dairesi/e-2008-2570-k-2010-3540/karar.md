@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2008/2570 E. , 2010/3540 K.
+
+"İçtihat Metni"...'nı kasten öldürmekten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (AFYONKARAHİSAR) Birinci Ağır Ceza Mahkemesinden verilen 08/05/2007 gün ve 286/104 sayılı hüküm re'sen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından da istenilmiş, sanık müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1) Sanık müdafiinin yasal süreden sonra olan duruşmalı inceleme isteminin CMUK.nun 318.maddesi uyarınca reddine karar verilmiştir.
+2) Nüfus kaydına göre 01/07/1956 doğumlu sanığın, gerekçeli karar başlığında sanığa ait kimlik bilgileri bölümünde, doğum tarihinin 13/07/1956 olarak yazılması mahallinde düzeltilebilir eksiklik olarak kabul edilmiştir.
+3) Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan sanığın meşru savunmanın varlığına, sanık müdafiinin meşru savunmanın, haksız tahrikin varlığına, takdiri indirim sebebinin uygulanması gerektiğine, eksik incelemeye vesaireye, katılanlar vekilinin suç vasfının tasarlayarak öldürme olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+CMUK.nun 322.maddesinin tanıdığı yetkiye istinaden;
+a) Adli emanetin 2006/469 sırasında kayıtlı bulunan ancak gerekçeli kararda emanet numarası 2006/409 olarak gösterilen ve müsaderesine karar verilen suçta kullanılan bıçak, maktulün mirasçılarına iadesine karar verilen tabanca ile dosyada delil olarak saklanmasına karar verilen 2 adet 9 mm. çaplı boş kovan ve 2 adet mermi çekirdeğinin kararda emanet numarasının 2006/469 olarak düzeltilmesine,
+b) Hapis cezasının kanuni sonucu olarak sanık hakkında uygulanan TCK.nun 53.maddesinin 1.fıkrasının a,b,c ve d bendlerinde yer alan güvenlik tedbirleri yanında aynı maddenin e bendinde yer alan güvenlik tedbirinin de kararın mahsus bölümüne eklenmesine, karar verilmek suretiyle DÜZELTİLEN ve re'sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 13/05/2010 gününde oybirliği ile karar verildi.
