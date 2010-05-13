@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/4899 E. , 2010/6044 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik, Dolandırıcılık
+HÜKÜM : Düşme kararı
+
+5237 sayılı TCK.nun 7. ve 5252 sayılı Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “dolandırcılık” suçunun yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımlarının, suç tarihinden hüküm tarihine kadar gerçekleştiğinden, kamu davalarının ortadan kaldırılması yerine, düşürülmesine karar verilmesi yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayı Yasanın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından “düşürülmesine” ibaresi çıkarılıp yerine “ortadan kaldırılmasına” ibaresi eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK, sanığa yüklenen “ resmi belgede” sahtecilik suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinden sonra yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK.nun 66/1-e maddesinde öngörülen asli dava zamanaşımının iddianame tarihinden hüküm tarihine kadar gerçekleştiği gerekçeleri gösterilerek mahkemece kabul ve taktir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle bu hükmün DOĞRUDAN ONANMASINA, 11.05.2010 gününde oybirliğiyle karar verildi.
