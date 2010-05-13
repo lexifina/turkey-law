@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/3492 E. , 2010/6442 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... İlçesi ... Köyü 105 ada 71 parsel sayılı 5837.98 m2 yüzölçümündeki taşınmaz, tarla niteliği ve 6831 Sayılı Yasanın 2/B maddesi gereği orman sınırları dışına çıkarılan yerlerden olması nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın KABULÜNE, çekişmeli parselin orman niteliği ile Hazine adına tapuya kayıt ve tesciline karar verilmiş hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 2004 tarihinde yapılıp kesinleşen orman kadastrosu ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu saptanarak ... biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak; mahkemece tespitin iptaline karar verilmesi gerekirken kadastro tespit tutanağının iptaline karar verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasında 2. bentte yer alan “tespit tutanağının” kelimeleri kaldırılarak; bunun yerine, “tespitinin” kelimesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 13/05/2010 günü oybirliğiyle karar verildi.
