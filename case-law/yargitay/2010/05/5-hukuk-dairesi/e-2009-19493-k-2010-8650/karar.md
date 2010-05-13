@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2009/19493 E. , 2010/8650 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 2942 Kamulaştırma Kanununun 36. maddesine dayalı tapu iptali ve tescil davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 17.07.2007 gün ve 2007/5991 Esas - 2007/9555 Karar sayılı ilama karşı dahili davalı vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+2942 sayılı Kamulaştırma Kanununun 36. maddesine dayalı tapu iptal ve tescil davasının kabulüne dair hüküm taraf vekillerince temyiz edilmiş, davacı idare vekilinin temyizi de olduğu halde karara yazılmamış, hüküm Dairemizce onanmış, bu onama kararına karşı taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan delil ve belgelere, kararın dayandığı gerekçelere göre davacı idare vekilinin karar düzeltme istemleri HUMK.nun 440. Maddesinde yazılı nedenlerden hiçbirisine uymadığından reddine,
+Dahili davalı ... vekilinin karar düzeltme istemine gelince;
+14.03.2009 tarihinde yürürlüğe giren 5341 sayılı Yasanın 2. Maddesi ile 3402 sayılı Kadastro Yasasının 12. maddesinin 3. fıkrasında yapılan değişiklikle 10 yıllık hak düşürücü sürenin, taşınmazın niteliğine yahut devlet veya diğer kamu tüzel kişiliği dahil tarafların sıfatına bakılmaksızın uygulanacağı yürürlük tarihinden önce açılmış ve henüz kesin hükme bağlanmamış davalarda da uygulanır hükmü getirilmiştir.
+Bu nedenle kadastro tespit tutanağının kesinleştiği tarihten itibaren 10 yıllık hak düşürücü sürenin geçtiği gözetilerek açılan davanın reddine karar verilmesi gerekirken, yazılı gerekçelerle kabulüne karar verilmesi doğru görülmediğinden, dahili davalı ... vekilinin karar düzeltme isteminin kabulüne, Dairemizin 17.07.2007 gün ve 2007/5991-9555 sayılı onama kararının kaldırılmasına, hükmün yukarıda açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, Harçlar Kanunu gereğince alınması gereken 35,50-TL. Harcın ve H.U.M.K’nun 442.maddesi gözönünde bulundurularak takdiren 172,00-TL. para cezasının davacı idareden alınarak Maliye Hazinesine gelir kaydedilmesine, dahili davalıdan peşin alınan karar düzeltme harcının istenildiğinde iadesine, 13.05.2010 gününde oybirliğiyle karar verildi.
