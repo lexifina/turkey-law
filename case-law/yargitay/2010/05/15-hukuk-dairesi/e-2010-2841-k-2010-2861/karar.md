@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/2841 E. , 2010/2861 K.
+
+"İçtihat Metni"Davacı ... İnş.San.Tic.Ltd.Şti. ile davalılar 1-... Müdürlüğü’ne izafeten ... Valiliği 2-... arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 02.04.2009 gün ve 2008/776-2009/171 sayılı hükmü onayan Dairemizin 03.12.2009 gün ve 2009/5445-2009/6517 sayılı ilamı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 39.484,00 TL’nin tahsili talep edilmiş, 6.088,96 TL’ye hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2009 tarihinden itibaren miktar ve değeri 8.510,00 TL’den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “Karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davalı ...’ne geri verilmesine, 13.05.2010 gününde oybirliğiyle karar verildi.
