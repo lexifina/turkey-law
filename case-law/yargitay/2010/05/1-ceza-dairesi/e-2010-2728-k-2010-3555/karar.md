@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/2728 E. , 2010/3555 K.
+
+"İçtihat Metni"....'ı kasten öldürmekten sanıklar ..., ... ile ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 31/01/2008 gün ve 143/19 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip,sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafilerinin temyiz dilekçesinde ve duruşmada sübuta,eksik incelemeye, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), hükmolunan ceza miktarı ve tutuklulukta geçen süreye göre tahliye taleplerinin reddine, 14.05.2010 gününde oybirliği ile karar verildi.
+
+14/05/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'nun huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar ..., ... ile ... müdafii avukat ....'nun yokluğunda 27/05/2010 gününde usulen ve açık olarak anlatıldı.
