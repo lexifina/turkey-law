@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/7836 E. , 2010/6112 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Müessir fiil, özel belgeyi bozmak
+HÜKÜM : Sanıklar ..., ..., ..., ... için: 5237 sayılı Kanunun 86/2, 62, 52/2.maddeleri gereğince 2.000.00YTL.adli para cezası(mağdur ...'e yönelik eylem),
+... için: 5237 sayılı Kanunun 208, 62, 5271 sayılı Kanunun 231.maddesi gereği 10 ay hapse ilişkin hükmün açıklanmasının geri bırakılması kararı (sanık ... hakkında)
+Yargıtay Ceza Genel Kurulu’nun 07.04.2009 gün ve 2009/6-67-84 sayılı kararında da belirtildiği üzere, 5271 Sayılı CMK.nun 231/12 maddesi gereğince, itiraza tabi olan sanık ... hakkında "özel belgeyi yok etmek" suçundan verilen hükmün açıklanmasının geri bırakılması kararı ile tüm sanıklar hakkında "kasten yaralama" suçundan doğrudan hükmolunan 2000 TL. Adli para cezasına ilişkin hükmün 5219 sayılı Kanunun 3.maddesi ile değişik 1412 sayılı CMUK.nun 305.maddesindeki temyiz kesinlik sınırının 21.07.2004 tarihinden itibaren 2.000YTL. çıkartılmış olması nedeniyle kesinlik sınırının altında kaldığı anlaşıldığından sanıklar müdafileri ile sanıkların vaki temyiz istemlerinin 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 305 ve 317.maddeleri uyarınca REDDİNE ,5271 sayılı CMK.nun 264/2 maddesi uyarınca sanık ... hakkında "özel belgeyi yok etmek" suçundan kurulan hükme yönelik sanık müdafiinin başvurusunun itiraz olarak kabulü ile gereğinin mahallinde takdir ve ifası için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,17.05.2010 gününde oybirliğiyle karar verildi.
