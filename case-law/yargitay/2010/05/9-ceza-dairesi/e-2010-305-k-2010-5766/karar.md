@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2010/305 E. , 2010/5766 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/2-3, 62, 52. maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+İddianamedeki sevk ve nitelendirmeye, temyizin kapsamına, Yargıtay Kanununun 14. maddesi hükümlerine göre, işin incelenmesi Yüksek 2. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.05.2010 tarihinde oybirliğiyle karar verildi.
