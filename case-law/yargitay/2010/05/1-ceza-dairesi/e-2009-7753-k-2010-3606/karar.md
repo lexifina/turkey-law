@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/7753 E. , 2010/3606 K.
+
+"İçtihat Metni"...'nu kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: hükümlülüğüne ilişkin (ÜNYE) Ağır Ceza Mahkemesinden verilen 20/01/2009 gün ve 190/9 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-a)Katılan vekilinin 6136 sayılı Yasaya aykırılık suçundan verilen hükmü temyize yetkisi bulunmadığından bu suça ilişkin temyiz talebinin CMUK.nun 317. maddesi uyarınca reddine karar verilmiştir.
+b)Sanığın 6136 sayılı Kanuna muhalefet suçu yönünden, 5237 Sayılı TCK.nun 53. maddesinin uygulanmasına karar verilmemiş ise de, bu hususun infaz aşamasında dikkate alınması mümkün görülmüştür.
+2-Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların niteliklerini tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafilerinin meşru savunmaya, eksik soruşturma, delillerin hatalı takdir edildiğine, TCK.nun 27/2 ve CMK.nun 231. maddelerin uygulanması gerektiğine vesaireye, katılan vekilinin kararın usul ve yasaya aykırı olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanığa verilen cezanın miktarı ve tutuklulukta geçirilen süre dikkate alınarak sanık müdafiinin tahliye talebinin reddine 17/05/2010 gününde oybirliği ile karar verildi.
