@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/2163 E. , 2010/3603 K.
+
+"İçtihat Metni"Adam öldürmek suçundan ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 81/1,29/1,62/1.maddeleri gereğince hükümlülüğüne dair (...) Birinci Ağır Ceza Mahkemesinden verilen 26/03/2009 gün ve 381/135 sayılı kararın Yargıtay’ca incelenmesi müdahil vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 765 sayılı TCK.nun 448, 51/1, 59, 31 ve 33. maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu bozma üzerine kurulan hükmün incelenmesinde; düzeltme nedeni dışında isabetsizlik görülmediğinden, katılan vekilinin haksız tahrik bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, 5237 sayılı TCK’nun 53/1.maddesi uyarınca belli hakları kullanmaktan yoksun bırakılan sanık hakkında, 53/1-a-b-d-e bentlerindeki hakları kullanmaktan hapis cezasının infazı tamamlanıncaya kadar, 53/1-c bendindeki hakları kullanmaktan koşullu salıverilme tarihine kadar yoksun kılınmasına karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 17/05/2010 gününde oybirliği ile karar verildi.
