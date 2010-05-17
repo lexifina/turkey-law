@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/9664 E. , 2010/6122 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat.
+
+Sanığın savunmasında suça konu faturaları düzenleyen şirketin sahibini bilmediğini, yaptıkları araştırmada bir olumsuzluk tespit etmeleri nedeniyle Ekim 2003 dönemi KDV beyannamesini pişmanlıkla yenilediklerini, kendisinin alacağını çekle tahsil etmesine rağmen ödemelerinin tamamının elden yapıldığını beyan etmesi ve suça konu faturaları düzenleyen hakkında 2001, 2002 ve 2003 takvim yıllarında sahte fatura düzenlediğinden bahisle inceleme yapılması karşısında; sanığın yetkilisi olduğu şirketin kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen hakkında düzenlendiği anlaşılan 17.11.2003 gün sayılı Vergi Tekniği Raporunun onaylı örneği dosyaya getirtilip sahteliği belirleyen delillerin nelerden ibaret olduğunun tespit edilip, düzenleyen şirketin yetkilileri hakkında dava açılmış olup olmadığının araştırılması, açıldığının tespiti halinde dava dosyası celp ile incelenerek özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi ve toplanan tüm deliller değerlendirilerek sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerekirken eksik soruşturma ve inceleme ile yazılı şekilde beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 17.05.2010 gününde oybirliğiyle karar verildi.
