@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2008/13676 E. , 2010/5503 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Samsun Asliye Ticaret Mahkemesi’nce verilen 24.09.2008 tarih ve 2007/185-2008/171 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili, davalılar ve dava dışı ...’ın 2003 yılında ‘Sampas Samsun Ağaç Masif Panel San.Tic.Ltd.Şti.’ kurduklarını, anasözleşmeyle 10 yıl süre ile davacı ve davalı ...’ın şirket müdürlüğüne seçildiklerini, davalıların aynı zamanda 1993 yılında kurulan ‘...İnş.Turizm San.Tic.Ltd. Şti.’ortak ve müdürü olduklarını, her iki şirketin faaliyet konularının aynı olduğunu ileri sürerek davalı ...'ın müdürlük görevinden azline, davalıların ortaklıktan çıkarılmasını talep ve dava etmiştir.
+Davalılar vekili, TTK 551/3. maddesi gereğince sermayenin yarısından fazlasına sahip olan ortakların mutlak ekseriyeti ile ortağın şirketten çıkarılmasının istenebileceğini savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, TTK 551/3. maddesi gereğince sermayenin yarısından fazlasına sahip olan ortakların mutlak ekseriyeti ile ortağın şirketten çıkarılmasının istenebileceği, davacının yüzde 15 sermaye sahibi olduğu, TTK 547. maddesi gereğince müdür olan bir ortağın şirketin muvafakatı olmadan şirketin uğraştığı ticaret dalında kendi adına iş göremeyeceğinin öngörüldüğü, davalıların ortak ve müdür olduğu şirketin 1993 yılında kurulduğu, diğer şirketin ise 2003 yılında kurulduğu, davacının, davalıların diğer şirkete ortak ve müdür olduklarını bildiği ve zımni olarak rıza gösterdiği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz edenden alınmasına, 17.05.2010 tarihinde oybirliğiyle karar verildi.
