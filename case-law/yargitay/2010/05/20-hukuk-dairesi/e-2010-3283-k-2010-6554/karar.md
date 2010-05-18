@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/3283 E. , 2010/6554 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 132 ada 10, 153 ada 291 ve 153 ada 501 sayılı parseller belgesizden tarla niteliğiyle davalı adına tesbit edilmiştir. Davacı Hazine, taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne, 132 ada 10 parselin orman niteliğiyle Hazine, 153 ada 291 sayılı parselin tesbit gibi davalı, 153 ada 501 sayılı parselin A (261 m2) bölümünün orman niteliğiyle Hazine ve B (313 m2) bölümünün tesbit gibi tesciline karar verilmiş hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiriza ilişkindir.
+Yörede orman kadastro çalışmaları 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükümlerine göre yapılmış, taşınmazlar orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların temyize konu 153 ada 291 sayılı parselin tamamı ile 153 ada 501 sayılı parsellerin (B) ile işaretli bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davalı yararına 3402 Sayılı Yasanın 14. maddesinde ... kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 18/05/2010 gününde oybirliği ile karar verildi.
