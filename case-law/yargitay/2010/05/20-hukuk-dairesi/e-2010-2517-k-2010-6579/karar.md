@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/2517 E. , 2010/6579 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 192 ada 14 parsel sayılı 3687 m2 yüzölçümündeki taşınmaz, ham ... niteliğiyle Hazine adına tesbit edilmiştir. Davacı, taşınmazın kendi zilyetliğinde olduğu iddiasıyla, müdahil Orman Yönetimi ise kısmen 1992 yılında yapılıp kesinleşen orman kadastro sınırları içinde kaldığı iddiasıyla açmışlardır. Mahkemece, Orman Yönetiminin davasının kabulüne, gerçek kişinin davasının reddine ve dava konusu taşınmazın 16.07.2009 tarihli krokide (B)= 3674 m2 işaretli bölümün orman niteliğiyle Hazine adına tapuya tesciline, (A)= 12 m2 bölümün Hazine adına tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 21.05.1992 tarihinde ilan edilip kesinleşen orman kadastrosu ile 18.01.2007 tarihinde ilan edilip kesinleşen 4999 Sayılı Yasanın 9. maddesi gereğince fenni hataların düzeltilmesi çalışması vardır.
+Toplanan deliller, uzman bilirkişi raporları ve tüm dosya kapsamından çekişmeli taşınmazın (B) harfli bölümünün yörede 1992 yılında yapılan orman kadastro çalışmasında orman sınırları içinde kaldığı ve orman sayılan yerlerden olduğu, 4999 Sayılı Yasa gereğince yüzölçümü ve fenni hataların düzeltilmesi çalışmasının hatalı yapıldığı ve kesinleşen orman sınırları içindeki alanların orman sınırları dışında bırakıldığı, ancak 4999 Sayılı Yasa ile orman kadastro komisyonlarına orman sınırlarını değiştirme yetkisinin verilmediği gözönüne alınarak mahkemece kurulan hükümde bir isabetsizlik bulunmadığından Hazinenin temyiz itirazlarının reddi ile hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 18.05.2010 günü oybirliği ile karar verildi.
