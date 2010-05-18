@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/2090 E. , 2010/3664 K.
+
+"İçtihat Metni"İzinsiz silah taşımak ve tehdit suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak uyarlama talebinin reddine dair (...) Üçüncü Ağır Ceza Mahkemesinden verilen 09.09.2009 gün ve 308/312 sayılı kararın Yargıtay’ca incelenmesi hükümlü vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 765 Sayılı TCK’nun 188/3, 4, 59; 6136 Sayılı Kanunun 13/1, 765 Sayılı TCK’nun 59. maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 Sayılı TCK’nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yapılan uyarlama sonucu bozmaya uyularak kurulan hükümlerde bir isabetsizlik görülmediğinden, hükümlü müdafiinin sanığa verilen cezaların seçenek yaptırımlara çevrilmesi, ertelenmesi ve hükmün açıklanmasının geriye bırakılması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 18.05.2010 gününde oybirliği ile karar verildi.
