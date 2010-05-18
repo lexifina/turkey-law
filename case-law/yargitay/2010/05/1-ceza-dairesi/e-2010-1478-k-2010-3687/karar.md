@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/1478 E. , 2010/3687 K.
+
+"İçtihat Metni"....'yı kasten öldürmekten sanıklar ..., ... ile ...'un bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Altıncı Ağır Ceza Mahkemesinden verilen 03.12.2009 gün ve 317/399 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Sanık ... hakkında kasten insan öldürme suçundan kurulan ve resen temyize tabi bulunmayan hüküm, sanık müdafii tarafından 07.12.2009 tarihli dilekçe ile temyiz edilmiş ise de, sanık müdafiinin vekaletnamesindeki yetkiye dayanarak 04.03.2010 tarihli dilekçe ile temyiz başvurusundan vazgeçtiğini belirtmesi, sanığın ise 09.02.2010, 18.02.2010 ve 08.03.2010 tarihli dilekçeleri ile temyiz isteminden vazgeçme olarak kabul edilen dosyanın onaylanması yönündeki talepleri karşısında adı geçen sanık hakkında kurulan hüküm inceleme kapsamı dışında tutulmuştur.
+2- Sanıklar.... ve ..... hakkında kasten insan öldürme suçundan kurulan hükümlerin incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin bir nedene dayanmayan, sanık ... müdafiinin atılı suçun unsurlarının oluşmadığına, suç kastı bulunmadığına, tahrikin derecesine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 18.05.2010 gününde oybirliği ile karar verildi.
