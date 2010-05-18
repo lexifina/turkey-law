@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/3676 E. , 2010/3639 K.
+
+"İçtihat Metni"İşlemiş olduğu suçu gizlemek, delil ve emarelerini ortadan kaldırmak ve kendisini cezadan kurtarmak maksadıyla ...'i öldürmekten ve izinsiz silah taşımaktan sanık ...'nin bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Dördüncü Ağır Ceza Mahkemesinden verilen 19/09/2008 gün ve 153/274 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın nitelikli insan öldürmek ve 6136 sayılı Kanuna muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre bozmadan sonra kurulan hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin hükmolunan ceza miktarına, karma kanun uygulaması yapılmasına, CMK.nun 231 maddesinin tartışılmasız bırakılmasına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 18/05/2010 gününde oybirliği ile karar verildi.
