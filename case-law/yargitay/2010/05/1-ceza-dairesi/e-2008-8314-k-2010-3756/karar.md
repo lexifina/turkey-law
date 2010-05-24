@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2008/8314 E. , 2010/3756 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ... 'in yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Dördüncü Ağır Ceza Mahkemesinden verilen 16/10/2007 gün ve 86/250 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-Sanık ... hakkında Asliye Ceza Mahkemesinde açılan ve daha sonra bu dava dosyasıyla birleşen dosyada yaşamsal tehlikeye neden olacak şekilde silahla yaralama suçundan 5237 sayılı TCK.nun 86/1,3-e, 87/1-d maddelerinin uygulanması istemiyle kamu davası açıldığı, Ağır Ceza Mahkemesinde sanık ve müdafiinin hazır olduğu oturumda Cumhuriyet Savcısı esas hakkındaki mütalaasında; sanık hakkında öldürmeye teşebbüs suçundan TCK.nun 81/1,35/2, 29/1. maddelerinin uygulanmasını istediği, mütalaaya karşı diyeceklerinin sanık ve müdafiinden sorulduğu anlaşılmakla; sanığa, TCK.nun 81/1, 35/2.maddelerinin uygulanması nedeniyle ek savunma hakkı verilmesi gerektiğine ilişen tebliğnamedeki bozma düşüncesi benimsenmemiştir.
+2-Öldürmeye teşebbüs suçunda tebliğnamede sanığa ek savunma hakkı verilmediği gerekçesiyle bozma istendiği, sanığın temyizi nedeniyle öldürmeye teşebbüs suçundan kurulan hükümle ilgili esas hakkında görüş bildirilmediği anlaşılmakla, bu hususta görüş bildirilmek üzere ek tebliğname düzenlenmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24/05/2010 gününde oybirliği ile karar verildi.
