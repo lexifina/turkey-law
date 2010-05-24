@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/4205 E. , 2010/3089 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalılar tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşılmakla, dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, temyize konu 401 parsel sayılı taşınmaza ilişkin hükmün daha önce Yargıtay denetiminden geçerek kesinleşmiş bulunmasına, hüküm yerinde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalıların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 24.05.2010 gününde oy birliği ile karar verildi.
