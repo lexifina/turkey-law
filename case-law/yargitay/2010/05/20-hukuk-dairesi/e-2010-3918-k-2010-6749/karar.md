@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2010/3918 E. , 2010/6749 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve 2/B madde uygulamasına itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar, ... Köyü ... mevkiindeki taşınmazın 09.05.1947 tarih 8 nolu tapuda kayıtlı olduğunu, orman kadastro komisyonunca 111 nolu parsel numarası verilerek 2/B madde uygulaması ile orman sınırları dışına çıkarılmış ise de, idarece yapılan itiraz üzerine tekrar orman sınırları içine alınarak 26.07.2007 tarihinde 6 aylık sürede ilan edildiğinden komisyonu tarafından yapılan işlemin iptali ile taşınmazın tamamının orman alanı dışına çıkarılması ve adına tescilini istemiştir. Mahkemece davanın aktif husumet ehliyeti yokluğu nedeniyle reddine karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, altı aylık süre içinde açılan orman kadastrosu ve 2/B madde uygulamasına itiraz niteliğindedir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve taşınmazın 1974 yılında yapılan orman kadastro sınırları içerisinde kaldığına, orman kadastrosuna itiraz davası açma yönünden hak düşürücü sürenin çoktan geçtiğine, kesinleşen orman kadastro sınırları içinde kalan tapu kayıtlarının hukuki değerini yitireceğine ve 2007 yılında yapılan aplikasyon ve 2/B madde uygulamasının davacıya yeni bir dava hakkı vermeyeceğine ve aktif dava ehliyeti de bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edenlere yükletilmesine 24/05/2010 gününde oybirliği ile karar verildi.
