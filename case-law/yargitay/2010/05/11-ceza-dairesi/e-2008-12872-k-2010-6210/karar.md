@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/12872 E. , 2010/6210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCY 503/1, 522 maddeleri gereğince; 4 ay hapis ve 114 YTL adli para cezası.
+
+Sanığın sabıkasına esas Kütahya Ağır Ceza Mahkemesinin 28.09.2000 tarih,1999/166 E,2000/119 K.sayılı hapis cezası da içerir önceki hükümlülüğünün infaz tarihleri araştırılarak tekerrüre esas teşkil edip etmediğinin değerlendirilmemesi aleyhe temyiz bulunmadığından , temel cezanın alt sınırdan tayin olunması,elde edilen haksız yararın pek hafif bulunması nedeniyle 765 sayılı TCK. nun 522. maddesi uyarınca cezadan indirim yapılması karşısında 765 Sayılı TCK. nun açıkça lehe sonuç doğurduğu anlaşıldığından karşılaştırma yapılmaması isabetsizliği ve 765 Sayılı TCK. nun 503/1. maddesinde öngörülen misli tabirinden maksadın sağlanan haksız menfaatin kendisini ifade ettiği gözetilmeden yazılı şekilde suça konu değerin iki katı olarak adli para cezasına hükmolunması suç tarihi itibariyle adli para cezasının 343.-TL ye çıkartılmış olması nedeniyle sonuca etkili bulunmadığından, bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, sanığın daha önce kasıtlı suçtan mahkümiyeti bulunması nedeniyle 8.2.2008 gün ve 5728 sayılı Yasa ile değişik 5271 sayılı CMK. nun 231. maddesinin 5 ve 14. fıkralarından yararlanamayacağı anlaşılmış ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 24.05.2010 gününde oybirliğiyle karar verildi
