@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/5082 E. , 2010/3704 K.
+
+"İçtihat Metni"...'ü kasten silahla yaralamaktan ve korku, kaygı ve panik yaratacak şekilde ateş etmekten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 05.11.2008 gün ve 109/535 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanık müdafii taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’ın kasten silahla yaralama, genel güvenliği kasten tehlikeye sokma suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, yaralama suçunda cezayı azaltıcı tahrik sebebinin nitelik ve derecesi, genel güvenliği kasten tehlikeye sokma suçunda cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmediğinden, sanık müdafiinin eksik incelemeye, tahrik nedeniyle yapılan indirimin az olduğuna, kasten silahla yaralama suçunda şikayet bulunmadığından düşme kararı verilmesi gerektiğine vesaireye, Cumhuriyet Savcısının sanığın genel güvenliği kasten tehlikeye sokma suçundan değil tehdit suçundan cezalandırılması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle sanık hakkında kurulan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 24.05.2010 gününde oybirliğiyle karar verildi.
