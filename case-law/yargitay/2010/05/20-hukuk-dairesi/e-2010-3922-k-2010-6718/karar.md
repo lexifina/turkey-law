@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/3922 E. , 2010/6718 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Yörede 1978 yılında yapılan genel arazi kadastrosu sırasında, çekişmeli Yukarıkılıçlı Köyü 320 parsel sayılı taşınmaz 14.11.1949 tarih 118 nolu tapu ve 118 nolu vergi kaydına dayanılarak 15550 m2 yüzölçümü ile ... ... adına tespit edilmiştir. Kadastro tespitine Orman Yönetimi ve Hazine itiraz etmiş; Tapulama Mahkemesinin 19.12.1986 tarih 1986/1192- 757 sayılı kararı ile Orman Yönetimi ve Hazinenin davasının reddine, 320 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş olup halen aynı şekilde ... ... adına tapuda kayıtlıdır. Davacı Hazine, çekişmeli taşınmazın 2/B madde uygulaması sonucunda Hazine lehine orman sınırları dışına çıkarılan yerlerden olduğunu, tapu kaydının iptali ile Hazine adına tapuya tescili talebi ile dava açmıştır. Mahkemece, davanın kesin hüküm nedeni ile reddine karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B sınırları içinde kalan taşınmazın tapusunun iptali ve tescil davası niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede dava tarihinden önce yapılan ve 04.03.1988 tarihinde ilan edilerek kesinleşen orman kadastrosu ile 2/B madde uygulaması bulunmaktadır .
+Mahkemece, çekişmeli taşınmazın yörede 04.03.1988 tarihinde ilan edilen ve kesinleşen orman kadastrosu ve 2/B madde uygulaması sırasında orman sınırları dışında ziraat alanı olarak bırakılan alanda kaldığı anlaşıldığından, bu nedenle reddine karar verilmesi gerekirken, farklı bir gerekçeyle reddi doğru değilse de, redde ilişkin hüküm sonuç olarak doğru olduğundan, usul ve yasaya uygun olan hükmün H.Y.U.Y.’nın 438/son. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 24/05/2010 günü oybirliği ile karar verildi.
