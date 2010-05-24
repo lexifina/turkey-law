@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2008/5571 E. , 2010/3748 K.
+
+"İçtihat Metni"Kocası ...'i öldürmekten sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (İSTANBUL) İkinci Ağır Ceza Mahkemesinden verilen 27.11.2007 gün ve 124/410 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi müdahiller vekili tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, katılanlar vekilinin haksız tahrik bulunmadığına, takdiri indirim uygulanmasına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanığın eşi ...'ı öldürmek suçu yönünden kurulan hükümde 5237 sayılı TCK.nun 82/1-d maddesinin uygulanması gerektiğinin gözetilmemesi yasaya aykırı ise de, bu husus yeniden yargılama yapmayı gerektirmediğinden, CMUK.nun 322. maddesinin tanıdığı yetkiye dayanılarak, hüküm fıkrasında “TCK.nun 81/1-d” ibaresinin “TCK.nun 82/1-d” olarak değiştirilmesine, karar verilmek suretiyle DÜZELTİLEN, re’sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 24.05.2010 gününde oybirliği ile karar verildi.
