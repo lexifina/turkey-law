@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2010/8426 E. , 2010/9202 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 2.095 lira alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davada, davacıya ait taşınmaza davalı tarafından karpuz ekildiği; ürünün az, giderin fazla gösterilip neticede sadece 650 TL ortaklık payı ödendiği oysa davacı payına 2745 TL verilmesi gerektiği ileri sürülerek bakiye 2095 TL alacağın tahsili istenilmiş; mahkemece, davacının iddiasını yazılı delille ve yemin teklif etmeyerek ispat edemediği gerekçesiyle istemin reddine karar verilmiştir.
+Davacı ortak. ortaklık konusu tarladan alınacak üründen payına düşeni alamamış bulunmasından doğan zararı davalıdan istemektedir.
+Davacı maliki olduğu ... İlçesi ... Köyü 25.840 m2 büyüklüğündeki 3069 parsele ortak karpuz ekildiğini ileri sürmüş, bu iddiası dinlettiği tanıklarca da doğrulanmıştır. Davalı , davaya cevap vermemekle iddayı inkar etmiştir.
+Bu durumda adi ortaklığın davacı tarafından usulen isbatı gerekir.
+Davacı vekilince dilekçe ekinde elde edilen ürünle ilgili kantar tartı fişleri, ekim ve hasatla ilgili masraflara ilişkin elle yazılmış belgeler ibraz edilmiştir.
+Bu belgelere ilişkin olarak davalının HUMK.nun 230 ve müteakip maddeleri uyarınca isticvap edilerek belgelerin davalının eli ürünü olduğunun anlaşılması halinde bu durum yazılı delil başlangıcı teşkil edeceğinden, ortaklığın tanık dahil her türlü delille ispatı mümkün bulunmaktadır. Bu nedenle öncelikle davalının dilekçe ekinde sunulan belgelerle ilgili olarak isticvap edilmesi, yazıların davalı eli ürünü olduğunun anlaşılması halinde; adi ortaklığı isbat zımnında taraflara delillerini bildirmeleri için imkan tanınması, gerektiğinde yemin hakkı da hatırlatılıp yapılacak araştırma sonucu ortaklığın ispatı halinde resmi mercilerden alınacak veriler baz alınarak elde edilebilecek net kazancın bilirkişi aracılığı ile belirlenerek sonuca gidilmesi, bu suretle adi ortaklığın kanıtlanamaması halinde de; HUMK.nun 293/4.maddesi hükmü uyarınca o yörede bu tür icar akitlerinin senede bağlanmaması yönünde oluşmuş ve öteden beri uyulagelmiş teamül olup olmadığı araştırılıp gerektiğinde bu konuda bilirkişi görüşüne de başvurulmalıdır. Eksik inceleme sonucu alacak iddiasının yazılı delille kanıtlanamadığı gerekçesiyle davanın reddi doğru bulunmamış, kararın bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 24.5.2010 tarihinde oybirliğiyle karar verildi.
