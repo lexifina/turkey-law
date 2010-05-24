@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/976 E. , 2010/3733 K.
+
+"İçtihat Metni"Adam öldürmek suçundan sanık olarak (HAKKARİ) Ağır Ceza Mahkemesince yapılan yargılanması sonunda, beraatine karar verilen ...'in tutuklu kaldığı günler için 466 sayılı yasa uyarınca vaki tazminat isteği üzerine (...) Birinci Ağır Ceza Mahkemesince yapılan incelemede; dosyada miktarı yazılı maddi-manevi tazminatın davalı hazineden alınarak adı geçen davacıya ödenmesine dair ittihaz olunan 10/06/2009 gün ve 59/248 sayılı kararın Yargıtayca incelenmesi davalı hazine vekili ile davacı vekili taraflarından istenilmiş olduğundan dava dosyası Cumhuriyet Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaatine, takdirine ve dosya münderecatına göre davacının tutuklu kaldığı günler için lehine yazılı miktarda maddi ve manevi tazminata hükmolunmasında yasaya aykırı bir husus bulunmadığından, davacı vekilinin reddedilen maddi ve manevi tazminatın kabul edilmesi gerektiğine, davalı hazine vekilinin tazminat şartlarının bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA,24/05/2010 gününde oybirliği ile karar verildi.
