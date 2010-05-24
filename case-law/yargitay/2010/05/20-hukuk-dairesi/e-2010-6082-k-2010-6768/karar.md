@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/6082 E. , 2010/6768 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 101 ada 8, 10 ve 33 parsel sayılı sırasıyla 7296,88 m2, 1291,88 m2 ve 1815,49 m2 yüzölçümündeki taşınmazlar, belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar adlarına tesbit edilmiştir. Davacı ..., taşınmazların orman sayılan yerlerden olduğu iddiası ile dava açmıştır. Mahkemece davanın kısmen kabulü ile 101 ada 8 parsel sayılı taşınmazın (A) ile gösterilen 3310,08 m2, 101 ada 10 parsel sayılı taşınmazın (A) ile gösterilen 423,49 m2 ve 101 ada 33 parsel sayılı taşınmazın (A) ile gösterilen 730,93 m2 bölümlerinin orman niteliği ile Hazine adına, 101 ada 8 parsel sayılı taşınmazın (B) ile gösterilen 4086,80 m2,101 ada 10 parsel sayılı taşınmazın (B) ile gösterilen 868,39 m2 ve 101 ada 33 parsel sayılı taşınmazın (B) ile gösterilen 1084,56 m2 bölümlerinin tespit gibi davalılar adlarına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yörede 3402 Sayılı Yasanın 4. maddesi gereğince orman sınırlandırılması yapılmış ve çekişmeli taşınmazlar orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların kısmen orman sayılan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 24/05/2010 gününde oybirliği ile karar verildi.
