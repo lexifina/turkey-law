@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/6085 E. , 2010/6776 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davacı ... Yönetimi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1) Davalının dayanağı tapu kaydının 19 ada 8 parsel olarak 19.5.1936 tarihinde iktisap sebebi intikal yazılarak ... – ... ve ... adlarına tescil edildiği daha sonra 1969 yılında yol geçmekle 19 ada 8 numaralı parselin 18-19 ve 20 parsellere bölündüğü , 18 numaralı parselin yol olarak orman genel müdürlüğü adına yol olması nedeni ile 19 ada 19 ve 20 numaralı parsellerin önceki malikleri üzerine tescil edildiği anlaşılmaktadır. 19 ada 8 numaralı parselin 19.5.1936 tarihinde intikalen hangi sebeple tescil edildiği ve 1936 yılında 19 ada 8 parsel ile bunun batısındaki 6,7,9,19,11,12 ve 14 numaralı parsellerin 1936 yılında hangi sebeple ve kimler adına tescil edildiği , tapu kayıtları ve tapu kayıtlarının dayanağı olan evraklar üzerinde gerekli inceleme yapılarak bildirilmesinin tapu sicil müdürlüğünden istenmesi,
+2) Dosyanın Orman Mühendisi ... ve harita mühendisleri ... ... ve ... 'ya verilerek 1936 yılında düzenlenen 19 ada 5,6,7,8,9,10,11,12,13 ve 14 nolu parselleri gösterir harita ile 147 ada da bulunan 1 ila 15 numaralı parselleri gösterir kadastro paftası ile çakıştırılarak 19 ada 5,6,7,8,9,10,11,12,13 ve 14 nolu parsellerin kadastro paftasında hangi parsellere isabet ettiği gösterecek şekilde ek rapor alınıp,
+3) Dava dosyasının, hükme esas alınan raporu düzenleyen ... ve orman bilirkişilerine verilerek keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritasının ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine ( 1/10000 ölçekli olacak şekilde )bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine ablike edilmek suretiyle, çekişmeli taşınmazın konumunu ... parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı rapor kendilerinden alınarak dosya içine konulması,
+Ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın Yerel Mahkemeye Gönderilmesine 24.05.2010 gününde oybirliği ile karar verildi.
