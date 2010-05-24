@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/1574 E. , 2010/3024 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay’ca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 11.05.2010 günü belirlenen saatte temyiz eden ... Müh.İnşaat Sanayi Taahhüt ve Tic.Ltd.Şti.vekili Av.... ve aleyhine temyiz istenilen ... vd.vekili Av.... geldiler. Gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Tetkik Hakiminin raporu okundu. Dosyadaki belgeler incelendi. Tetkik Hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava, 476 ve 477 nolu parseller üzerinde bulunan muhdesatların tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ... Mühendislik Tic.Ltd.Şti'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, Yargıtay duruşmasında kendisini vekil ile temsil ettiren davalı ... yararına takdir ve tespit olunan 750,00 TL vekalet ücretinin davacı taraftan alınarak davalı ... ...'a verilmesine, 24.05.2010 gününde oybirliği ile karar verildi.
