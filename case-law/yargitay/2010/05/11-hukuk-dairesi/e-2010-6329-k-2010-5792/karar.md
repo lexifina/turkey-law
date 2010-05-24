@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2010/6329 E. , 2010/5792 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Edremit 2.Asliye Hukuk Mahkemesi’nce verilen 10.09.2008 tarih ve 2005/818 - 2008/510 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, hakkında aidat borcunu ödememesi nedeni ile ortaklıktan çıkarma kararı verildiğini, ihraç işlemi tamamlandıktan sonra kooperatife aidat borcu ödediğini ileri sürerek davalı kooperatife ortak olduğunun tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı hakkında verilen ortaklıktan çıkarma kararının kesinleştiğini, hissesinin açık artırma ile satıldığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davacının ortaklıktan çıkarma kararının kesinleşmesinden sonra iki kez ödemede bulunduğu, bu ödemelerin kooperatif kayıtlarına alındığı, çıkarma kararından sonra yapılan ödemenin benimsenerek kabulünün karardan vazgeçildiği anlamına geldiği, davacının ihraçtan vazgeçildiğine ilişkin güven duygusuyla hareket ettiği, ihraca konu ihtarda borcun 572,54 YTL olduğu, davacının 100 YTL ödemede bulunduğu, ihraç kararının yerinde olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, davacının davalı kooperatife ortak olduğunun tespiti istemine ilişkindir.
+Davacı hakkında, davalı kooperatif tarafından ihraç kararı verildiği ve ihraç kararının kesinleştiği hususu çekişmesizdir. Davacı ihraç sonrası davalı kooperatifin banka hesabına iki defa aidat ödemesinde bulunmuş, bu aidatlar kooperatif kayıtlarına geçmiştir. Dairemizin kökleşmiş içtihatlarına göre, kooperatif yönetim kurulunca ayrıca bir karar ile ortaklığa kabul edilip, karar ve ortaklar defterine kayıt edilmese dahi, kooperatife ödenen aidatların tahsil edilmesi durumunda, artık ortaklığın zımnen benimsediğinin kabulü gerekir. Somut olayda, davalı kooperatif aidat ödemelerini kabul etmekle zımnen ihraç kararından vazgeçtiğini göstermiştir. Mahkemece, bu hususun nazara alınmayarak talebin reddine karar verilmesi doğru olmamış, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 24.05.2010 tarihinde oybirliğiyle karar verildi.
