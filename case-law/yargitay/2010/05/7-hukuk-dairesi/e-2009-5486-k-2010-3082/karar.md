@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/5486 E. , 2010/3082 K.
+
+"İçtihat Metni"
+Dahili davalılar ..., ... ... ile ...'e gerekçeli karar tebliğ edilmediği gibi davalılar ..., ... dahili davalılar ..., ... ve ...'e yapılan tebligatlar da Tebligat Kanununa uygun bulunmamaktadır. Adı geçenlere 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi,
+Davalı ...'e yapılan tebligatların ölü olduğundan bahisle iade edildiği bunun üzerine mirasçı ...'ın davaya dahil edildiği ancak dosya içinde mevcut nüfus kaydına göre tespit maliki davalı ... sağ olduğu anlaşılmaktadır. Davalı ...'in ölü olup olmadığının araştırılarak öldüğünün tespit edilmesi halinde ölüm kaydının nufusa işletilerek temin edilecek verasete esas nüfus aile kayıt tablosunun temin edilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 24.05.2010 gününde oybirliği ile karar verildi.
