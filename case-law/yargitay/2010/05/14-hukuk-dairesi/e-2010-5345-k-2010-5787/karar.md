@@ -1,0 +1,22 @@
+14. Hukuk Dairesi 2010/5345 E. , 2010/5787 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 21.11.2007 gününde verilen dilekçe ile inanç sözleşmesine dayalı tapu iptali ve tescil, olmazsa tazminat istenmesi üzerine yapılan duruşma sonunda; tapu iptali ve tescil talebinin kabulüne dair verilen 15.04.2009 günlü hükmün Yargıtayca incelenmesi davalılar ..., ..., ... ve ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, inanç sözleşmesine dayalı tapu iptali ve tescil, olmadığı takdirde tazminat isteğine ilişkindir.
+Davalılardan ..., ...,... ve ... davanın reddini savunmuşlar, davalı ... davanın doğru olduğunu beyan etmiş, diğer davalı ... yargılamalara katılmamış ve savunmada bulunmamıştır.
+Mahkemece, davanın kabulü ile tarafların murisi ...’a ait 7/8 payın 1/2’sinin iptali ile 7/16 payın davacı adına tesciline karar verilmiştir.
+Hükmü, davalılar ...,..., ... ve ... vekili temyiz etmiştir.
+İnançlı işlemler, inananın teminat oluşturmak veya yönetilmek üzere mal varlığı kapsamındaki bir şey veya hakkını, inanılana devretmesi ve inanılanın da inanç anlaşmasındaki koşullara uygun olarak inanç konusu şeyi kullanmasını, amaç gerçekleştiğinde ise belirlenen şekilde inanana iade etmesini içeren işlemlerdir.
+İnançlı bir işlem ile inanan, sahibi olduğu bir mülkiyet veya alacak hakkını inanılana kazandırıcı bir işlemle devretmekte ancak borçlandırıcı bir
+sözleşme ile de onu bazı yükümlülükler altına sokmaktadır.
+İnançlı işlemin taraflarını, inanan ve inanılan oluşturur. Bir hakkı ya da nesneyi, güvendiği bir kişiye inançlı olarak devreden kimseye “inanan” adı verilir. Devredilen hak veya nesneyi, kendisine ait bir hak olarak kendi yararına, doğrudan doğruya ve dolayı olarak kullanan kişiye de “inanılan” denir. İnananın, inanılana inançlı olarak kazandırdığı hak ya da nesne ise “inanç konusu şey” olarak nitelenir. İnançlı bir işlemde, kazandırıcı işlemin tarafları ile borç doğuran anlaşmanın tarafları aynıdır.
+İnançlı işlemde inanılan, hakkını kullanırken kararlaştırılan koşullara uymayı, amaç gerçekleşince veya süre dolunca hak veya nesneyi tekrar inanana (veya onun gösterdiği üçüncü kişiye) devretmeyi yüklenmektedir. İnançlı işlem, kazandırmayı yapan kişiye yani inanana belirli şartlar gerçekleşince, kazandırmanın iadesini isteme hakkı sağlayan bir sözleşmedir. Bu yükümlülüğün yerine getirilmemesi halinde bunun dava yoluyla hükmen yerine getirilmesi istenebilir.
+İnanç sözleşmesi, 05.02.1947 tarihli ve 20/6 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca ancak, yazılı delil ile kanıtlanabilir. Bu yazılı delil, tarafların getirecekleri ve onların imzalarını taşıyan bir belge olmalıdır.
+Açıklanan nitelikte bir yazılı delil bulunmasa da, yanlar arasındaki uyuşmazlığın tümünü kanıtlamaya yeterli sayılmamakla beraber bunun vukuuna delalet edecek karşı tarafın elinden çıkmış (inanılan tarafından el ile yazılmış fakat imzalanmamış olan bir senet veya mektup, daktilo veya bilgisayarla yazılmış olmakla birlikte inanılanın parafını taşıyan belge, usulüne uygun onanmamış parmak izli veya mühürlü senetler gibi) yazılı delil başlangıcı niteliğinde bir belge varsa HUMK’nun 292.maddesi uyarınca inanç sözleşmesi “tanık” dahil her türlü delille ispat edilebilir.
+Yazılı delille veya yazılı delil başlangıcı yoksa inanç sözleşmesinin ikrar (HUMK.m.236), yemin (HUMK.m.344) gibi kesin delillerle de ispat edilmesi olanaklıdır. Davacının yemin deliline dayanması halinde mahkemenin davacıya bu hakkını hatırlatması gerekir.
+Somut olayda davacı; iddialarını, yazılı delil veya yazılı delil başlangıcı ile kanıtlayamamıştır. Dinlenilen tanık beyanlarına göre davanın kabulü yasaya aykırıdır. Ancak, dava dilekçesinde ve sonradan bildirilen delil dilekçesinde davacı, “yemin” deliline de dayandığından bu hakkı hatırlatılmalı, sonucuna uygun bir hüküm kurulmalıdır. Hükmün belirtilen nedenlerle bozulması gerekmiştir.
+Kabule göre de; dava konusu taşınmazın hüküm fıkrasında 885 ada 45 parsel yerine 885 ada 41 parsel olarak yazılması, mahallinde düzeltilebilir
+maddi hata olarak görülmüş ve bu hususa değinilmekle yetinilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalılar..., ..., ... ve ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin yatırılan temyiz harcının yatıranlara iadesine, 24.05.2010 gününde oybirliği ile karar verildi.
