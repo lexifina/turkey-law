@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2006/11156 E. , 2010/3939 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanık ...’ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Burhaniye Ağır Ceza Mahkemesinden verilen 01.12.2005 gün ve 2005/134 Esas, 2005/495 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+CMK.nun 234/b maddesi gereğince kovuşturma evresinde sahip olduğu davaya katılma ve öteki haklarını kullanabilmesi için suçtan zarar gören ... Belediye Başkanlığı’nın duruşmadan haberdar edilmesi gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanların müdahil olmasalar dahi kanun yollarına başvurma haklarının bulunduğu gözetilerek; hükmün bildirilmesinin gerektiği ve ancak dosyada ... Belediye Başkanlığı’nın duruşmadan haberdar edildiğine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın suçtan zarar gören kuruma haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlığı giderilerek tebellüğ belgesinin ve ... Belediye Başkanlığı tarafından hükmün temyiz edilmesi durumunda temyiz dilekçesinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.05.2010 tarihinde oybirliğiyle karar verildi.
+...
