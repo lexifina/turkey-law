@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2985 E. , 2010/3838 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 5. İCRA MAHKEMESİ
+
+Alacaklılarını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanık ...'nın beraatine karar verilmiş; hüküm, yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden Yargıtay C.Başsavcılığının bozma-ortadan kaldırma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla inceleme raporu ve dosyadaki belgeler okunarak
+GEREĞİ GÖRÜŞÜLDÜ:
+Suçun işlendiği tarih itibariyle sanığa isnat edilen suç, İİK'nun 331. maddesinde altı aydan üç yıla kadar hapis ve bir milyar liradan yüz milyar liraya kadar ağır para cezasıyla yaptırıma bağlanmıştır. Yasada bu suç için öngörülen cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar sanığın lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen 5 yıllık asli zamanaşımı süresine tabidir. Sanık hakkında zamanaşımını kesen en son işlemin 09.09.2004 tarihli mahkumiyet kararından sonra inceleme tarihine kadar zamanaşımını kesen herhangi bir muamelenin yapılmaması nedeniyle zamanaşımı süresinin dolduğu anlaşılmakla, sair yönler incelenmeksizin hükmün İİK'nun 366. maddesi gereğince BOZULMASINA, 1412 sayılı CMUK'nun 322/1. ve 765 sayılı TCK'nun 102/4. ve 104/2. maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 25.05.2010 gününde oybirliği ile karar verildi.
