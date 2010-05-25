@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2346 E. , 2010/3816 K.
+
+"İçtihat Metni"MAHKEMESİ : KAYSERİ 2. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ...'ın İİK'nun 338/1, 5237 sayılı TCK'nun 62/1, 51/1 ve 51/3.maddeleri gereğince erteli 2 ay 15 gün hapis cezasıyla cezalandırılmasına ve 531.00 TL tazminatın sanıktan tahsiliyle müştekiye verilmesine karar verilmiş, hüküm yasal süresi içerisinde sanık tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak,
+GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa tebliğ edildiği varsayılan duruşma gününü bildirir davetiyede “5.8 bizzat” yazısı ve altında imza ile “5.8.2006 ... Seyhan” isim ve imzasının bulunmasına rağmen sanığın temyiz dilekçesinde; duruşma günü ve şikayet dilekçesine ilişkin tebligatı almadığını ve birinci haciz ihbarnamesine itirazı içeren dilekçe altındaki imzanın kendisine ait olmadığını beyan etmesi karşısında, tebligat parçasında neden iki ayrı imzanın bulunduğu ve tebligatın kime yapıldığı ve birinci haciz ihbarnamesine itirazı içeren dilekçe altındaki imzanın sanığa ait olup olmadığı hususlarında araştırma yapılmaksızın eksik inceleme ile sanığın cezalandırılmasına ve tazminata mahkum edilmesine karar verilmesi, isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 25.05.2010 gününde oybirliğiyle karar verildi.
