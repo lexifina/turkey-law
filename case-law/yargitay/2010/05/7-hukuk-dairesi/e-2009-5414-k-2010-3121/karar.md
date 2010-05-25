@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2009/5414 E. , 2010/3121 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Kadastro sırasında 112 ada 11 ve 111 ada 13 parsel sayılı sırasıyla 30.028,98 m2, 25.009,96 m2 yüzölçümündeki taşınmazlar miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... ve müşterekleri adına tespit edilmiştir. Davacı ... vergi kaydına, miras yoluyla gelen hakka dayanarak dava açmıştır. Dava sırasında davalılar tapu kaydına da dayanmışlardır. Mahkemece davanın reddine, dava konusu taşınmazların davalılar adına tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 112 ada 11, 111 ada 13 parsel sayılı taşınmazlar üzerinde tespit tarihinde zilyet davalı ... ve paydaşları yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Öte yandan davacı ...’ün 1936 tarih 28 ve 33 numaralı vergi kayıtlarına dayanmış ise de zilyetlikle birleşmeyen vergi kaydına mahkemece değer verilmemesinde de bir isabetsizlik bulunmamaktadır.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ...'ün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL. harcın temyiz edenden alınmasına, 25.05.2010 gününde oybirliğiyle karar verildi.
