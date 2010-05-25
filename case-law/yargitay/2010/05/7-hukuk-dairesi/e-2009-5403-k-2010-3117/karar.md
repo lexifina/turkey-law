@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/5403 E. , 2010/3117 K.
+
+"İçtihat Metni"
+Dava konusu 117 ada 4 ve 5 parsel sayılı taşınmazların doğu, kuzey ve güney sınırlarında bulunan ... Köyü kadastro çalışma alanı içerisinde tespit edilen komşu parsellerin çap örneği Kadastro Müdürlüğünden getirtilerek bu suretle parsel numaraları belirlendikten sonra, komşu parsellere ait tutanak örneği ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden, getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.05.2010 gününde oybirliği ile karar verildi.
