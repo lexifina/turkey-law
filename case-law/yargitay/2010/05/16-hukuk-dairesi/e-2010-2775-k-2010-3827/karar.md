@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2775 E. , 2010/3827 K.
+
+"İçtihat Metni"MAHKEMESİ : Yatağan İcra Mahkemesi
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ...'ın İİK'nun 338/1.maddesi gereğince 3 ay hapis cezasıyla cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suç 02.03.2006 tarihinde işlenmesine karşın İİK'nun 347. maddesinde belirtilen üç aylık ve her halde bir yıllık süre geçtikten sonra 23.01.2008 tarihinde şikayette bulunulması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde sanığın cezalandırılmasına karar verilmesi yasaya aykırı olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "sanığın 3 ay hapis cezasıyla cezalandırılmasına" ifadesi çıkarılarak yerine "İİK'nun 347. maddesi uyarınca müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün 5320 sayılı Yasa'nın 8. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi gereğince kısmen istem gibi düzeltilerek ONANMASINA, 25.05.2010 gününde oybirliği ile karar verildi.
