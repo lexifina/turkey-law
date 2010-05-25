@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2009/12392 E. , 2010/6380 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalılardan ...Faktoring A.Ş. vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalıardan... İnş.Tic.A.Ş. Temsilcisi ...gelmiş, diğer davalı ve davacı taraftan kimse gelmemiş olduğundan onların yokluğunda duruşmaya başlanarak hazır bulunan şirket temsilcisinin sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, davalı factoring şirketinin 16.9.2008 keşide tarihli 46.000.-TL.lik çeki bankaya takasa verince, müvekkilinin dört adet çekinin kayıp olduğunu farkettiğini, çek üzerindeki imza ve yazıların müvekkili şirket yetkilisine ait olmadığını ileri sürerek, çekten dolayı borçlu olmadıklarının tespitini talep ve dava etmiştir.
+Davalı ... Factoring A.Ş.vekili, müvekkilinin çeki diğer davalı şirketten temlik yolu ile aldığını, alacağın ihtilaflı olmadığını belirledikten sonra çeki devraldığını belirterek, davanın reddini istemiştir.
+Diğer davalı davaya cevap vermemiştir.
+Mahkemece, imza incelemesine ait bilirkişi raporu ile çekteki keşideci imzasının davacı şirket yetkilisine ait olmadığı anlaşıldığından imza inkarına yönelik itiraz herkese karşı ileri sürülebileceğinden davanın kabulüne, Halk Bankası ... Ticari İstanbul Şubesine ait ... çek nolu 16.9.2008 keşide tarihli 46.000.-TL.bedelli çek nedeniyle davacının davalılara borçlu olmadığının tespitine, davacının kötüniyet tazminatı talebinin şartları oluşmadığından reddine karar verilmiş, hüküm davalılardan ...Factoring A.Ş. vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılardan ...Factoring A.Ş. vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 25.5.2010 gününde oybirliğiyle karar verildi.
