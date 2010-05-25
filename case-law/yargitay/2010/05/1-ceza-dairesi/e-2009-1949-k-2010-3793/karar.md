@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/1949 E. , 2010/3793 K.
+
+"İçtihat Metni"...'yı kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'nin yapılan yargılanması sonunda: hükümlülüğüne, diğer sanık ...'ya ceza verilmesine yer olmadığına ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 05/05/2008 gün ve 36/51 sayılı hükmün Yargıtay’ca incelenmesi müdahil-sanık ... müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Anayasa'nın 40/2, 1412 sayılı CMUK.nun halen yürürlükte olan 310 maddesi ile 5271 sayılı CMK.nun 231,234 ve 34/2 maddelerine aykırı olarak hüküm fıkrasında kanun yolunun şeklinin gösterilmediği anlaşılmakla; aynı Yasanın 40 maddesi uyarınca eski hale getirme hakkını kullanabilmeleri açısından katılan ... ve katılan-sanık ...'nın yokluklarında, katılan-sanık ... vekili Av.....'ün yüzüne karşı verilen hükmü CMUK.nun 310 ve CMK.nun 291 maddeleri uyarınca hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceklerini gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 25/05/2010 gününde oybirliği ile karar verildi.
