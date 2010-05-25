@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/9330 E. , 2010/6349 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince hernekadar duruşmalı olarak temyiz edilmiş ise de miktar itibariyle bu istemin reddi ile incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, müvekkili şirketin davalı şirketten satın aldığı aracın alınmasından birkaç gün sonra sorun çıkardığını, motor ve şasesinin paslı olduğunu ve motorunda ... suyu olduğunu yapılan tespitte bu hasarın aracının satış bedelinin % 10 kadar olduğunun belirlendiğini, davalıya ayıp ihbarında bulunulduğunu belirterek aracın satış bedelinin % 10'nun müvekkiline iadesi ile maddi ve manevi tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevabında, davaya konu aracın dışarıdan darbe veya benzeri bir durum olmadan paslanma veya korozyonun olmayacağını, tespit raporunun bilimsel inceleme yapılmadan düzenlendiğini, aracın davacı tarafından servise getirilmediğini belirterek davanın reddini savunmuştur.
+Mahkemece yapılan yargılama sonucunda davaya konu aracın motoru ve diğer parçalarının bir kısmında görülen çok sayıdaki küçük lekelerin ... suyu kalıntısı olabileceğini, davalı firmanın diğer araçları ile karşılaştırıldığında aracın bazı bölgelerinde normalin üstünde korozyon olduğunu, bu nedenle aracın ayıplı olduğunu, ayıbın aracın değerinde % 15 indirim gerektirecek ölçüde olduğunu belirterek davanın kısmen kabulüne, kısmen reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 25.5.2010 gününde oybirliğiyle karar verildi.
