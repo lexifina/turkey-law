@@ -1,0 +1,11 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/2138 E. , 2010/6169 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı ... mirasçısı, ...-... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece ortaklığın satış suretiyle giderilmesine karar verilmesi üzerine hüküm davalı mirasçısı ... ve ... tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HUMK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; hükmü temyiz eden ... ve ...'ın temyiz dilekçesine eklediği nüfus kaydından dava konusu taşınmazda paydaş olan ...'ın 30.11.1996 tarihinde öldüğü anlaşılmıştır. Her ne kadar ölü kişi aleyhine dava açılamaz ise de ortaklığın giderilmesi davalarının özelliği gereği ölü paydaş hakkında açılan dava reddolunmayıp, bütün mirasçılarının davaya katılması bu şekilde taraf teşkilinin sağlanması gerekir. Bu durumda mahkemece davalı ...'ın mirasçılık belgesinin taraflardan temin edilerek mirasçılık belgesinde adı geçen tüm mirasçıların davaya dahil edilmesi, mirasçılara usulüne uygun dava dilekçesinin tebliğ olunması ve taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken, taraf teşkili sağlanmadan yazılı şekilde karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 25.5.2010 tarihinde oybirliğiyle karar verildi.
