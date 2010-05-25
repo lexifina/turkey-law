@@ -1,0 +1,10 @@
+(Kapatılan)21. Hukuk Dairesi 2009/3632 E. , 2010/5963 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı, ... 6. Asliye Ticaret Mahkemesinin 2000/171 E. Sayılı dosyası ile açılan rücu davasının yapılan yargılaması neticesinde davalının %15 kusurlu bulunması nedeniyle fazladan ödendiği anlaşılan 17.173.40 TL’nin ödeme tarihinden itibaren yasal faiziyle birlikte tahsili davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle davanın reddine ilişkin hükmün davacı vekilince süresinde, davalı vekilince de süresi dışında duruşmalı olarak temyiz edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 25.05.2010 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı vekili Avukat ...ile karşı taraf vekili Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve aşağıda karar tesbit edildi.
+K A R A R
+1-Hüküm, ... Mahkemesinden verilmiştir. 5521 sayılı ... Mahkemeleri Kanununun 8.maddesi hükmüne göre ise ... Mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyiz olunması gerekir.
+Olayda hüküm 23.07.2007 tarihinde davalı avukatına tebliğ edilmiş temyiz ise 22.08.2007 tarihinde vuku bulmuştur. Şu duruma göre davada 8 günlük temyiz süresi fazlası ile geçmiştir.
+O halde, 01.06.1009 Tarih ve l989/3 E. 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme kararı da göz önünde tutularak davalı avukatının temyiz dilekçesinin süre aşımı yönünden reddine,
+2-Davacı avukatının temyizine gelince: Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davacı avukatının yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA,temyiz harcının istek halinde davalıya iadesine,aşağıda yazılı temyiz harcının temyiz edenlerden davacıya yükletilmesine 25.05.2010 gününde oybirliğiyle karar verildi.
