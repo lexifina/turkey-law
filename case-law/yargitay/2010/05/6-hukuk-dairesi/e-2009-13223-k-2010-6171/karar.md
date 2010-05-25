@@ -1,0 +1,9 @@
+(Kapatılan) 6. Hukuk Dairesi 2009/13223 E. , 2010/6171 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı önalım davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık önalım hakkı nedeniyle davalıya satılan payın iptal ve tescili istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+Tebligat Kanununun 21 ve Tebligat Tüzüğü'nün 28.maddesi gereğince, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmaz iseler tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp imzalatması, imzadan çekinmeleri halinde de bu durumu yazıp imzalaması gerekir.
+Olayımızda ise; Davalıya gönderilen dava dilekçesi ekli duruşma gününü gösterir davetiye Tebligat Kanununun 21. maddesine göre tebliğ edilmiş ise de, muhatabın adreste bulunmama sebebi yukarıda belirtilen ilgililerden sorularak tebligat parçasına yazılmadığı gibi haber verildiği yazılan komşunun imzası da alınmamıştır. Bu durumda dava dilekçesi ve duruşma gününe ilişkin davalıya yapılan tebligat geçersizdir. Mahkemece davalıya dava dilekçesi ve duruşma günü bildirir usulüne uygun tebligat yapıldıktan sonra, işin esası hakkında bir karar verilmesi gerekirken, taraf teşkili sağlanmadan yazılı şekilde hüküm tesisi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ.Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın BOZULMASINA, bozma nedenine göre sair yönlerin şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 25.05.2010 tarihinde oybirliğiyle karar verildi.
