@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2010/1840 E. , 2010/5836 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Konya Asliye 1.Ticaret Mahkemesi’nce verilen 13.12.2006 gün ve 2006/644-2006/632 sayılı kararı onayan Daire’nin 11.07.2008 gün ve 2007/7864-2008/10040 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Mahkemece davanın reddine dair verilen karar davacı vekilinin temyiz istemi üzerine Dairemizce yapılan inceleme sonunda 15.09.2008 tarih ve 2007/7864 E. 2008/10040 K. sayılı ilamla onanmış, bu karar davacı vekilinin bildirdiği “İzmir 2 Cad No:57-9 Kızılay/Ankara” adresine tebliğe çıkarılmış, bu adresten “... Bulvarı 95/6 Maltepe/Ankara” adresine sevkedilmiş, sevkedilen bu adreste davacı vekilinin adliyede olduğu açıklaması yapılarak sekreteri...'ya 05.11.2008 tarihinde tebliğ yapılmış, anılan onama kararı hakkında davacı vekilince 28.11.2008 tarihinde karar düzeltme isteminde bulunulmuş, bu dilekçe Dairemizin 30.04.2009 tarih 2009/270 E. 514 K sayılı ilamı ile süreden reddedilmiş, bunun üzerine 15.6.2009 tarihli karar düzeltme isteminde bulunulmuş,bu dilekçe Dairemizin 3.12.2009 tarih 2009/9453 E.12402 K sayılı ilamı ile reddedilmiştir.
+HUMK' nun 442/1 nci maddesinde karar düzeltme yoluna ancak bir kez başvurulabileceği öngörüldüğünden davacı vekilinin 14.10.2010 tarihli karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının istek halinde karar düzeltme isteyene iadesine, 25.05.2010 tarihinde oybirliğiyle karar verildi.
