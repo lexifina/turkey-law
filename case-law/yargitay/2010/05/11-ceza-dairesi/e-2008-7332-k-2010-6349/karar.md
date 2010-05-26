@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/7332 E. , 2010/6349 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel evrakta sahtecilik
+HÜKÜM : 765 sayılı TCK.nın 345 ve 647 sayılı Yasanın 4. maddeleri gereği 2.190 YTL adli para cezası
+
+Suç tarihinden önce kasıtlı bir suçtan dolayı mahkumiyeti bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK.nun 231.maddesinin uygulanma olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2006 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9.maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Suçun kanıtı niteliğinde olan sahte biletlerin dosyada delil olarak saklanması yerine yazılı şekilde müsaderesine karar verilmesi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki müsadereye ilişkin kısım çıkarılarak yerine "Adli Emanetin 2002/2168 sırasında kayıtlı sahte maç biletlerinin delil olarak dosyada saklanmasına" denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26.05.2010 gününde oybirliği ile karar verildi.
