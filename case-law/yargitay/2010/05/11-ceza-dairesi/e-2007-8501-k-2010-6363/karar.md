@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/8501 E. , 2010/6363 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Sanığın CMK. nun 223/2-c maddesi gereği beraatine dair.
+
+2002 ve 2003 takvim yıllarına ait defter ve belgeleri ibraz etmeyerek 213 sayılı yasanın 359/a-2.madde ve fıkrasına aykırı hareket ettiği iddia olunan sanığın, sobadan çıkan yangın sonucu işyerinin kapısının kenarında bulunan masası ile masada bulanan defter ve belgelerinin yandığını savunmasına karşın; itfaiye tutanağında yangının soba içerisine dökülen yanıcı maddenin patlaması ve parlaması sonucu çıktığının ve kendiliğinden söndüğü için müdahale edilmediğinin belirtilmesine, sanığın savunmasında geçen masanın,defter ve belgelerinin yandığına ilişkin bir tespite yer verilmemesine, yangın olayı ile ilgili zabıta tarafından adli soruşturma da yapılmamasına,sanık tarafından vergi dairesine yangınla ilgili bir bildirimde bulunulmayıp mahkemeden de bir karar da alınmamasına, masada duran ve geçmiş 2 yıla ait defter ve belgelerin kendiliğinden sönen yangında zayi olduğu savunmasının hayatın olağan deneyimlerine ve dosya kapsamındaki belgelerle uyumlu olmamasına göre; mücbir sebebin ne şekilde gerçekleştiği yeterince tartışılmadan, sanığın savunması,itfaiyenin yetersiz tutanağı ile olay günü sanığın da yaralandığı gözetilerek suç kastıyla hareket ettiğine dair yeterli delil bulunmadığından bahisle yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 26/5/2010 gününde oybirliği ile karar verildi.
