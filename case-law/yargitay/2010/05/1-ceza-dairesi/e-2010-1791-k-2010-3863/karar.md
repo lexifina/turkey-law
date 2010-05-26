@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/1791 E. , 2010/3863 K.
+
+"İçtihat Metni"...'u kasten öldürmekten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BAKIRKÖY) İkinci Ağır Ceza Mahkemesinden verilen 12.06.2009 gün ve 99/162 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık müdafii ve müdahil vekili taraflarından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, tahrike ilişkin cezayı azaltıcı sebebin derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, yasal savunmaya, tahrik nedeniyle daha fazla indirim yapılması gerektiğine, takdire, katılan vekilinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, resen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), hükmolunan ceza miktarı ve tutuklulukta geçen süreye göre tahliye talebinin reddine, 26.05.2010 gününde oybirliği ile karar verildi.
