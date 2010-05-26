@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2010/2719 E. , 2010/6308 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Aykırılık
+HÜKÜM : 1-TCK. 102/4. md. uyarınca Kamu Davasının Düşürülmesi,
+2-Beraat,
+
+I) Katılan vekilininin sanık hakkında “1998 takvim yılında sahte fatura kullanmak” suçundan açılan kamu davasının zamanaşımı nedeniyle düşürülmesine ilişkin hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen 1998 yılında "sahte fatura kullanmak " suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK.nun 102/4 maddesinde öngörülen 5 yıllık asli dava zamanaşımının, suçun işlendiği 26.01.1999 tarihinden, ilk kesici işlem olan iddianamenin düzenlendiği 27.04.2004 tarihine kadar gerçekleştiğinden davanın ortadan kaldırılması yerine düşürülmesine karar verilmesi,
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "CMK’nun 223/8 maddesine göre düşürülmesine" ibaresinin çıkartılıp yerine "1998 yılında sahte fatura kullanmak suçundan açılan kamu davasının ortadan kaldırılmasına" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II)Sanığın “2000 takvim yılında sahte fatura kullanmak” suçundan beraatine ilişkin hükme yönelik katılan vekilinin temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen 2000 takvim yılında “sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabii olduğu, suçun işlendiği tarihte yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 26.01.2001 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA,
+ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 104/2 maddeleri gereğince ORTADAN KALDIRILMASINA, 26.05.2010 gününde oybirliğiyle karar verildi
