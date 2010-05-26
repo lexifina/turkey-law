@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/3785 E. , 2010/7141 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında 182 ada 86 parsel sayılı 226 hektar 2356 m2 yüzölçümündeki taşınmaz, ham toprak niteliği ile Hazine adına tesbit edilmiştir. Davacılar, zilyetlik ve tapu kayıtlarına tutunarak dava açmıştır. Mahkemece davanın reddi ile dava konusu taşınmazın orman niteliğiyle orman idaresi adına tapuya tesciline karar verilmiş, hüküm davacılar tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne gore orman sınırlandırması yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına göre ... biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, ormanların mülkiyet hakkı Hazineye ait olduğu halde dava konusu taşınmazın orman niteliği ile Orman Yönetimi adına tapuya tesciline karar verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasının 2. bendinin hükümden çıkartılarak bunun yerine, “ 182 ada 86 parsel sayılı 226 hektar 2356 m2 yüzölçümündeki taşınmazın orman niteliği ile Hazine adına tapuya tesciline” cümlesinin yazılması suretiyle düzeltilmesine ve H.Y.U.Y.nın 438/7. maddesi gereğince hükmün düzeltilmiş bu haliyle ONANMASINA, aşağıda ... onama harcının temyiz edenlere yükletilmesine 26.05.2010 tarihinde oybirliği ile karar verildi.
