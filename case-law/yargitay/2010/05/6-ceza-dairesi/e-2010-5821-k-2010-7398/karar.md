@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2010/5821 E. , 2010/7398 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+İddianamedeki sevk maddelerine, uygulamaya, temyizin içeriğine ve Yargıtay Kanunu'nun 14.maddesi ile 29.01.2007 gün ve (1) sayılı Başkanlar Kurulu Kararına göre işin incelenmesi Yüksek 2.Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın anılan daireye gönderilmesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/05/2010 tarihinde oybirliğiyle karar verildi.
