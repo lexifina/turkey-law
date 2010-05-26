@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2010/15591 E. , 2010/16782 K.
+
+"İçtihat Metni"
+Elektrik enerjisi hakkında hırsızlık Suçundan şüpheli ... hakkında yapılan soruşturma sonucunda Gaziosmanpaşa Cumhuriyet Başsavcılığınca düzenlenen 26/08/2009 tarihli ve 2009/21078 soruşturma, 2009/10230 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine ilişkin mercii (İstanbul) 5. Ağır Ceza Mahkemesi Başkanınca verilen 25/12/2009 tarihli ve 2009/1178 müteferrik sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 18/04/2010 gün ve 2010/4582/24910 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 04.05.2010 gün ve 2010/100745 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, sanığın abone Olmadan elektrik sayacından geçirdiği elektriği kullanmak olarak belirlenen eyleminde ibraz edilen delillerin kamu davasının açılmasını gerektirir nitelikte bulunduğu gibi bu delillerin mahkemesince takdir ve değerlendirilmesi gerektiği gözetilmeksizin, itirazın kabulü ile kamu davasının açılmasına karar verilmesi yerine, yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemi yerinde Görüldüğünden (İSTANBUL) 5.Ağır Ceza Mahkemesi Başkanlığı'ndan verilip kesinleşen 25.12.2009 gün ve 2009/1178 D.İş sayılı kararın, 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesinin 4.fıkrasının (a) bendi uyarınca BOZULMASINA, sonraki işlemlerin itiraz merciince yerine getirilmesine, 26.05.2010 tarihinde oybirliğiyle karar verildi.
