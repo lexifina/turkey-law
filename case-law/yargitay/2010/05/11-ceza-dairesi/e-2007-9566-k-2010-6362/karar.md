@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/9566 E. , 2010/6362 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+San.ve Tic.Ltd.Şirketi’nin yetkilisi olan sanığın yurtdışından ithal ettiği "pentaeritritol" ve "titandioksit" adli kimyevi ürünlerin kıymetlerini düşük beyan ederek serbest dolaşım gümrük beyannamesi ve ekindeki faturaları sahte düzenleyerek "resmi belgede sahtecilik" suçunu işlediğinin iddia olunması, sanık hakkında aynı olaya ilişkin Kaçakçılık Kanunu’na muhalefet suçundan Kocaeli 1.Asliye Ceza Mahkemesi’nin 2004/372 esas, 2006/139 sayılı kararının Uyap ortamında yapılan araştırmada yüksek Yargıtay 7.Ceza Dairesi’nin 24.12.2008 gün ve 2007/6015 esas,2008/22623 sayılı kararı ile eksik soruşturmaya dayanılarak bozulduğunun anlaşılması karşısında; gerçeğin kuşkuya yer vermeyecek biçimde belirlenebilmesi bakımından adı geçen Asliye Ceza Mahkemesine Kaçakçılık Kanunu’na muhalefet suçundan açılan dava sonucu beklenip anılan dava dosyasının celp ile özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren delillerin onaylı suretlerinin dosyaya intikali sağlanıp, gerektiğinde yeniden bilirkişi raporu alınarak sonucunu göre hüküm kurulması gerektiği gözetilmeden kesinleşmeyen beraat kararına ve eksik inceleme sonucu düzenlenen bilirkişi kurulunun yetersiz raporuna dayanarak yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 28/5/2010 gününde oybirliği ile karar verildi.
