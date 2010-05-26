@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/2861 E. , 2010/3159 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalılar hazine ve ... Elektrik Dağıtım A.Ş. tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın kısmen kabulüne karar verilmesinde bir isabetsizlik bulunmadığından davalılar hazine ve ... Elektrik Dağıtım A.Ş'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 580,02 TL harcın davalı ... Elektrik Dağıtım A.Ş'den alınmasına, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.05.2010 gününde oybirliği ile karar verildi.
