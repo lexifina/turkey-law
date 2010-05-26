@@ -1,0 +1,6 @@
+(Kapatılan)15. Hukuk Dairesi 2009/983 E. , 2010/2992 K.
+
+"İçtihat Metni"Davacı-k.davalılar 1-..., 2-..., 3-... ile davalı-k.davacı ... İnş. Taah. Tic. San. Ltd. Şti. Birleşen davanın davacıları 1-..., 2-..., 3-... ile davalı ... İnş. Taah. Tic. San. Ltd. Şti. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 26.06.2008 gün ve 2001/2188-2008/404 sayılı hükmün Yargıtayca incelenmesi davacı-k.davalılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Mahkeme hükmü davacı-karşı davalılar vekiline 24.11.2008 tarihinde tebliğ edilmiş, temyiz dilekçesi ise HUMK.nun 432. maddesinin l. fıkrası hükmünde öngörülen 15 günlük yasal süre geçirildikten sonra davacı-karşı davalılar vekili tarafından 15.12.2008 tarihinde verilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün ve 3/4 Sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı-karşı davalılar vekilinin temyiz isteminin süre yönünden REDDİNE, ödediği temyiz ve Yargıtay başvurma peşin harcının istek halinde temyiz eden davacı-k.davalılar ..., ... ve ...'e geri verilmesine, 26.05.2010 gününde oybirliğiyle karar verildi.
