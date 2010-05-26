@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/4809 E. , 2010/3161 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Kadastro sırasında dava ve temyiz konusu 118 ada 147 parsel sayılı 1801 m2 yüzölçümündeki taşınmaz, maliki bilinemediğinden söz edilerek davalı hazine adına tespit edilmiştir. Davacı ... ... satınalma ile geçen kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmaştır. Mahkemece davanın kabulüne, taşınmazın davacı adına tapuya tesciline karar verilmiş, hüküm davalı hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 118 ada 147 parsel sayılı taşınmaz üzerinde tespit tarihinde zilyet davalı ... ... yararına 3402 Sayılı Kadastro Kanununun 14. ve 17 maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.05.2010 gününde oybirliği ile karar verildi.
