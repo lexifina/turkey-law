@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2009/1725 E. , 2010/7299 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık , Konut Dokunulmazlığını Bozma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Ceza Genel Kurulunun 23.12.2008 gün ve 2008/6-258-240 sayılı kararlarında da vurgulandığı üzere; hüküm ve kararlarda, başvurulacak yasa yolu, süresi, başvuru yapılacak merci ile başvuru şeklinin açıkça belirtilmesi zorunlu olduğu, bunlardan birisinin veya birkaçının kararda gösterilmemiş olması ya da yanlış gösterilmesi; 2709 sayılı Türkiye Cumhuriyeti Anayasası’nın 40/2, 5271 sayılı CYY’nın 34/2, 231/3, 232/6 ve 40. maddelerine açıkça aykırılık oluşturacağından ve yapılan tefhim ve tebliği geçersiz kılacağı, hakkında verilen mahkumiyet kararını temyiz etmeyen sanık ...'ın yüzüne karşı tefhim edilen 26.06.2008 günlü kararda; hükme karşı başvurulacak temyiz süresinin “...kararın tebliğinden itibaren...” başlayacağı biçiminde yanlış gösterildiğinden, tefhimin geçersiz olduğunun anlaşılması karşısında; sanık ...'a anılan karara karşı; temyiz yasa yoluna başvuru süresinin, tebliğ tarihinden itibaren başlayacağı, başvurabilecekleri makamlar ve başvuru şeklini gösterir biçimde açıklamalı olarak yöntemine göre tebligat yapılıp, buna ilişkin belgeler ve sunarsa temyiz dilekçesi de eklendikten ve hükmün temyizi halinde, adı geçen sanık yönünden de tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesinin sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 26/05/2010 tarihinde oybirliğiyle karar verildi.
