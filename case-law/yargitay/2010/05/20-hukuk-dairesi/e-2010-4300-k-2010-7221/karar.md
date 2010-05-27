@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/4300 E. , 2010/7221 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 23/12/2008 gün ve 2006/14- 2007/233 sayılı bozma kararında özetle; "Alınan raporun yetersiz olduğu, bu nedenle iki orman mühendisi bilirkişi marifetiyle keşif yapılıp memleket haritası, amenajman planı ve ... fotoğrafları uygulanması, taşınmazın orman sayılan yerlerden olup olmadığının tam olarak belirlenmesi, orman sayılmayan yerlerden olduğunun tespit edilmesi halinde dayanak tapu kaydının kapsamının 3402 sayılı yasanın 20/A maddesine göre belirlenmesi ve sonuca göre karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve bilirkişiler , ... ... ve ... ... tarafından düzenlenen 23.11.2009 havale tarihli bilirkişi raporuna ekli krokide yeşil renk ile taralı olarak gösterilen (A), (B1), (B2) harfleri ile gösterilen çekişmeli taşınmazların bulunduğu yere ilişkin 96 nolu orman kadastro komisyonu tarafından yapılan 25.05.2006 tarihli tespitlerin iptal edilerek orman tahdid haritası dışına çıkartılmasına karar verilmiş, hüküm davalı Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 25.05.2006 tarihinde ilan edilerek kesinleşmeyen orman kadastrosu ve 2/B madde uygulaması vardır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 27/05/2010 gününde oybirliği ile karar verildi.
