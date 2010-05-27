@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/4095 E. , 2010/7290 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro ... İlçesi, ... Mahallesi 480 ada 118 parsel sayılı 14 hektar 3985,52 m² yüzölçümündeki taşınmaz, belgesizden mera niteliğiyle orta malı olarak sınırlandırılmıştır. Davacı ... Yönetimi, taşınmazın kesinleşen orman kadastrosu sınırları içerisinde kaldığı iddiasıyla dava açmıştır. Mahkemece; davanın kısmen kabulüne ve dava konusu 118 nolu parselin 08.08.2008 günlü ... bilirkişi ifraz haritasında (A) ile işaretli 24754,44 m² bölümünün parselden ifrazı ile orman niteliğiyle Hazine adına tesciline, ifraz neticesinde geriye kalan 119231,08 m² bölümün ise yeniden tespit gibi mera olarak sınırlandırılmasını ve özel siciline kayıt edilmesine, 08.08.2008 günlü teknik bilirkişinin ifraz ve tevhit haritasının kararın eki sayılmasına karar verilmiş, hüküm davacı ... Yönetimi ve davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 6831 sayılı yasaya göre yapılan orman kadastrosu ve 2/B madde uygulamaları 15.08.1994 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın kısmen orman kadastrosu içinde - kısmen orman kadastrosu dışında kalan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 27.05.2010 gününde oybirliği ile karar verildi.
