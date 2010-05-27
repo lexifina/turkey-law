@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/3699 E. , 2010/7183 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü, ... Mevkii 102 ada 344 parsel sayılı 5973,87 m² yüzölçümündeki taşınmaz, dava dışı 57 nolu parsele uygulanan 1937 tarihli 457 nolu vergi kaydı miktar fazlası olarak zeytinlik niteliğiyle davalı Hazine adına tespit edilmiştir. Davacı taşınmazın zilyetliğinde bulunan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece; davanın reddine ve dava konusu parselin tespit gibi aynı vasıf ve yüzölçümü ile davalı adına tesciline karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1991 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın reddi yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; dava konusu 102 ada 344 sayılı parsel üzerinde bulunan ve davacı tarafından dikildiği anlaşılan zeytin ağaçlarının tapu kütüğünün beyanlar hanesinde gösterilmemiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasında yer alan 1. bendin sonuna “dava konusu taşınmaz üzerinde bulunan 25 yaş civarında 165 adet zeytin ağacının davacıya ait olduğunun 3402 Sayılı Yasanın 19/2 maddesi uyarınca tapu kütüğünün beyanlar hanesinde gösterilmesine” cümlesinin eklenmesi suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 27/05/2010 gününde oybirliği ile karar verildi.
