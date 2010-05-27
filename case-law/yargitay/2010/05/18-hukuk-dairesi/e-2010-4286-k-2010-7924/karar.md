@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/4286 E. , 2010/7924 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar dava dilekçesinde, nüfus kaydında ikiz olarak 01.06.2006 doğum tarihli olarak yazılı çocuklarından ...'in doğum yılının 2003, ...'in doğum yılının 2002 olarak düzeltilmesini istemişlerdir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dava, davacıların çocukları ... ve ...'in nüfus kütüğünde yazılı 01.10.2006 olan doğum tarihinin iptali ile ...'in 01.10.2003, ...'in 01.10.2002 olarak düzeltilmesi istemine ilişkindir.
+Davacıların ... Devlet Hastanesinden alınan Sağlık Kurulu raporlarında her iki çocuğun da 4 yaşa uygun olduğunun bildirilmesi üzerine ... Adli Tıp Şube Müdürlüğünden rapor alınmış ise de, bu rapor tek hekim tarafından düzenlenmiş ve çocukların 4 yaş içindeki çocuk ile uyumlu olduğu, hastane doğum kaydının adli tahkikat açısından önem arzettiği bildirilmiştir. Dosya içerisinde bulunan ... Kaymakamlığı Merkez Sağlık Ocağı Tabipliğinin 12.11.2009 günlü yazısı ekinde gönderilen belgelerde, ...'ün 09.06.2003 tarihinde ...'ün de 01.07.2002 tarihinde aşısının yapıldığı, aynı yazı ekindeki doğum defteri sayfası fotokopisinde ...'ün 08.04.2003 tarihinde doğum yaptığı anlaşılmaktadır.
+Açıklanan bu hususlar dikkate alınarak sağlıklı bir sonuca ulaşılabilmesi için Adli Tıp Kurumunun bu konu ile ilgili uzman dairesinden ikiz olup olmadıklarını da açıklayan rapor alınıp, davacıların göstereceği ve doğumu bilen tanıklar dinlenerek ayrıca doğum olayı hastanede gerçekleşmiş ise buna ait resmi belgeler getirtilerek, hastanede doğmuşlarsa resmi kurum kayıtları esas alınarak belirlenecek duruma göre bir karar verilmesi gerekirken, yetersiz araştırma ve eksik inceleme sonucu davanın reddi yolunda hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK'nun 428.maddesi gereğince BOZULMASINA, 27.05.2010 gününde oybirliğiyle karar verildi.
