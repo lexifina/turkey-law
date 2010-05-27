@@ -1,0 +1,8 @@
+(Kapatılan)15. Hukuk Dairesi 2009/2827 E. , 2010/3029 K.
+
+"İçtihat Metni"Davacılar 1-..., 2-... ile davalı ... İnş. Dek. Tic. Ltd. Şti. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 30.12.2008 gün ve 2008/186-2008/563 sayılı hükmün duruşmalı olarak temyizen tetkiki davacılar vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ... .... Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+İncelenmesine gerek görüldüğünden;
+1-... İlçesi, ... Mahallesi, ... ada 5 ve 6 parsel numaralı taşınmazların daha sonra yapılan tüm tevhidlerini ve intikalleri ile tüm maliklerini ve paylarını gösterir şekilde tapu kayıtlarının ilgili tapu sicil müdürlüğünden getirtilmesi,
+2-Davacılar vekilinin temyiz dilkeçesindeki beyanlarından dava konusu taşınmazlarla ilgili olarak davalı yüklenici aleyhine açılmış sözleşmenin feshi davası varsa davacılar vekilinden mahkemesi ve dosya numarası tespit edilerek ve ilgili dosyalar mahkemelerinden getirtilerek birlikte gönderilmesi,
+3-Dava konusu parsellerin daha sonra 477 ada 118 parsel olduğu dikkate alınmak suretiyle sonradan oluşan parsel yönünden veya bu parselin oluşmasına dayanak olan parseller yönünden yüklenici şirketle başka arsa malikleri ile yapılmış kat karşılığı inşaat sözleşmeleri olup olmadığının davalı taraftan araştırılarak, varsa sözleşmelerin birer örneklerinin gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.05.2010 gününde oybirliğiyle karar verildi.
