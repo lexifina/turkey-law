@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/3868 E. , 2010/7200 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 201 ada 1, 5 ve 198 ada 104 parsel 403.68, 1793.22 ve 237.68, m2 yüzölçümündeki taşınmazlar, fındıklık niteliği ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazların orman niteliğinde olduğu iddiasıyla ayrı ayrı dava açmıştır. Mahkemece dava dosyaları birleştirilerek 201 ada 1 parsel yönünden davanın KISMEN KABULÜNE bilirkişi raporunda (A) harfi ile gösterilen 79.96 m2'lik kısmın bu parselden tefriki ile ayrı bir parsel numarası verilerek orman vasfı ile Hazine adına tapuya kayıt ve tesciline, 198 ada 104 parsel yönünden davanın REDDİNE, çekişmeli taşınmazın tespit gibi tesciline, 201 ada 5 sayılı parsel yönünden davanın KABULÜNE, çekişmeli taşınmazın orman niteliği ile Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde 1966 yılında 6831 Sayılı Yasa uyarınca yapılıp kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın kısmen orman kadastrosu dışında kalan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 27/05/2010 gününde oybirliği ile karar verildi.
