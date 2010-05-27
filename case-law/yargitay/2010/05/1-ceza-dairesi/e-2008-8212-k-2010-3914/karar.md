@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2008/8212 E. , 2010/3914 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye ve yağmaya iştirakten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 13.09.2007 gün ve 622/271 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Anayasanın 40/2, 1412 sayılı CMUK.nun halen yürürlükte olan 310 maddesi ile 5271 sayılı CMK. nun 231, 234 ve 34/2 maddelerine aykırı olarak hüküm fıkrasında kanun yoluna başvuru şeklinin açıkça gösterilmediği anlaşılmakla;
+Müşteki Arail Karabeyeva'nın 23.12.2004 tarihli duruşmada verdiği ifadesinde sanıktan şikayetçi olup cezalandırılmasını istediği, ancak daha sonra usulüne uygun çağrılıp katılma hakkının sorulmadığı gibi gerekçeli hükmünde müştekiye tebliğ edilmediği görülmekle, CMK. nun 291. maddesi uyarınca hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile bu durumda düzenlenecek ek tebliğnameyle birlikte Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 27.05.2010 gününde oybirliği ile karar verildi.
