@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/1130 E. , 2010/6395 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 s. TCK'nın 503/1,522 ve 647 s.y.nın 6. maddesi gereğince Erteli 1 yıl 6 ay hapis ve 8386 YTL adli para cezası
+
+Suçun bankanın varlığı olan çek kullanılmak suretiyle işlendiğinin iddia olunması karşısında, sanığın eyleminin TCK.nun 504/3.(5237 sayılı Kanunun 158/1-F) maddesine uygun olup olmadığı ve delilleri değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde karar verilmesi yasaya aykırı ise de, usul ekonomisi gözetilerek;
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Yasanın 9. madde hükümleri karşısında; sanığa yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, 20.06.2000 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiğinden sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının vaki zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 27.05.2010 gününde oybirliği ile karar verildi.
