@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/3663 E. , 2010/7859 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiş olup, incelemenin duruşmalı olarak yapılması ise davalılar vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalılar vekili Av.... ile davacı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosya eksiklik nedeniyle geri çevrilmiş bu kez iade edilmekle dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-Yargıtay’ın yerleşmiş uygulamalarında, iklim koşulları, arazinin topoğrafik yapısı ve bölgesindeki konumu (büyük yerleşim yerlerine uzaklığı vb) gözönünde tutulduğunda, dava konusu taşınmazın bulunduğu yerle benzer nitelikte olan, ülkemizin değişik yörelerindeki (değeri önemli şekilde etkileyen kanıtlanmış, farklı ve özel bir faktör bulunması hali hariç) sulu tarım arazilerinin değerlendirilmesinde kapitalizasyon faiz oranı %5, kuru tarım arazilerinde ise %6 olarak alınmaktadır.
+Dava konusu taşınmazın kuru tarım arazisi niteliğinde olduğu bilirkişi raporunda açıkça saptandığına göre yukarıda açıklandığı gibi belirlenen bu niteliğine uygun kapitalizasyon faiz oranının esas alınması gerekirken, %5 oranına göre kamulaştırma bedelini tespit eden bilirkişi kurulu raporu doğrultusunda hüküm kurulması,
+2-Yargıtay uygulamalarına göre, dikkate alınması gereken özel bir neden veya yanlış bulunmadığı takdirde ciddi istatistiki bilgilere dayandığı bilinen Tarım Müdürlüğü ortalama verilerinin (dekar başına verim, üretim gideri ve toptan satış fiyatı) değerlendirmeye esas alınması gerekir. Hükme esas bilirkişi raporunda zeytinin ortalama verimi olan 460 kg yerine 600 kg üzerinden hesaplama yapılması,
+Doğru görülmemiştir.
+Mahkemece hükme esas alınan bilirkişi kurulundan ek rapor alınıp oluşacak sonuç doğrultusunda bir karar verilmelidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, Yargıtay duruşmasında vekille temsil edilen davacı yararına takdir edilen 750,00 TL. vekalet ücretinin davalıdan alınarak davacı tarafa verilmesine, temyiz peşin harcının istek halinde temyiz edenlerden davalı tarafa iadesine, 27.05.2010 gününde oybirliğiyle karar verildi.
