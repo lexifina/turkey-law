@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/7520 E. , 2010/6484 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında 2003 yılında imzalanan bayilik sözleşmesi gereğince müvekkilinin faaliyet bölgesinin genişletildiğini, 2007 yılından sonra davalı şirketin sözleşmeye aykırı olarak satış sistemini tek taraflı değiştirdiğini, ek indirim oranı teklif ettiğini, bayiler ile müvekkili şirket arasında güvensizlik ortamı oluşturduğunu ve 01.06.2007 tarihinde tek taraflı olarak sözleşmeyi fesh ettiğini belirterek müvekkili şirketin mahrum kaldığı kârın, manevi tazminatın ve cezai şartın ödenmesini talep ve dava etmiştir.
+Davalı vekili, sözleşmenin feshinin haklı nedene dayandığını, davacı şirketin bayilik görevini yerine getirmediğini, borçları ödemediğini belirterek davanın reddini istemiştir.
+Mahkemece, davalı firmanın B.K.nun 106.maddesindeki çekle uygun olarak önel vererek sözleşmeyi feshetmediği, davacının ödeme yapmaması ile davalının sözleşmeyi usulüne uygun olmadan feshetmenin farklı konular olduğu, davalının davacıya bu nedenle cezai şart ödemekle yükümlü olduğu, bunun yanında bilirkişilerce hesap edilen zararın cezai şart miktarından düşük olması ve akdin ifasının cezai şartla birlikte istenebileceği kararlaştırılmadığından maddi zararın talep edilemeyeceği gerekçeleriyle davanın kısmen kabulüne karar verilmiş, hüküm her iki taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 27.05.2010 gününde oybirliğiyle karar verildi.
