@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/6518 E. , 2010/6396 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Yargıtay Ceza Genel Kurulu'nun 28.12.2004 gün ve 173/228 sayılı kararında da açıklandığı üzere; sanığın, bankanın maddi varlıklarından olan çeki kullanmak suretiyle dolandırıcılık suçunu işlediğinin iddia olunması karşısında; eylemin 5237 sayılı TCK.nun 158/1-f maddelerinde öngörülen banka aracı kılınmak suretiyle dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca istem gibi BOZULMASINA, 27.05.2010 gününde oybirliği ile karar verildi.
