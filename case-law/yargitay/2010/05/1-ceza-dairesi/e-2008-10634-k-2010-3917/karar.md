@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2008/10634 E. , 2010/3917 K.
+
+"İçtihat Metni"... ile ...'i kasten öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (AMASYA) Ağır Ceza Mahkemesinden verilen 18.03.2008 gün ve 6/56 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Sanığın, mağdur ...’a bıçak ile birden fazla vurması sonucu, solda karın boşluğuna geçerek omentum ile jejunum lezyonları ve petroperitonealde hematoma neden olup, hayati tehlike de doğuracak şekilde yaralanmasına sebebiyet verdiği olayda, zararın ağırlığı dikkate alındığında, 5237 sayılı Yasanın 9-15 yıl arasında ceza öngören 35. maddesinin uygulanması sırasında, alt ve üst sınırlar arasında makul bir ceza tayini yerine 9 yıl olarak belirlenerek eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın mağdur ... ve ...’a yönelik kasten öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik inceleme yapıldığına, ceza miktarlarına, suçların unsurlarının oluşmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 27.05.2010 gününde oybirliği ile karar verildi.
