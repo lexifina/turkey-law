@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/5760 E. , 2010/3200 K.
+
+"İçtihat Metni"
+Dava konusu 172 ada 2 parsel sayılı taşınmazın kuzeyinde yoldan sonra gelen 188 ada 42 ve 43 parsel sayılı taşınmazlar ile güneyde yoldan sonra gelen 1, 14 ve 15 parsel sayılı taşınmazların onaylı tutanak suretlerinin varsa dayanak tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, davalı ise dava dosyalarının kesinleşmiş ise kesinleşme şerhi verilmiş karar örneklerinin Mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 27.05.2010 gününde oybirliği ile karar verildi.
