@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/9609 E. , 2010/6562 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, kırsal alanda Sosyal Destek Projesi kapsamında ... Köyü Tarımsal Kalkınma Kooperatifi üyesi olan davalılara kredi ve süt sığırı verildiğini ve taraflar arasında Taahhüt ve Borçlanma Sözleşmesi imzalandığını ancak davalıların sözleşmeye aykırı davrandıklarının tespit edilmesi üzerine müvekkili banka tarafından takibe geçildiğin, davalıların takibe itirazlarının yasal dayanağı olmadığını öne sürerek itirazın iptali ile %40 tazminata hükmedilmesini talep ve dava etmiştir.
+Davalılar vekili, müvekkillerinin davacı bankadan kredi kullandıkları halde kendilerine süt ineği teslim edilmediğini, müvekkillerinin köyde değil il merkezinde ikamet ettiklerini, köyle bir ilgilerinin bulunmadığını, ineklerin üçüncü şahıslara teslim edildiğini öğrendiklerini öne sürerek davanın reddi ile %40 tazminata hükmedilmesini istemiştir.
+Mahkemece yapılan yargılama sonunda taraflar arasında imzalanan sözleşme uyarınca davacı banka tarafından davalılara kredi kullandırıldığı ayrıca davalılara teslim edilmek üzere ... Köyü Tarımsal Kalkınma Kooperatif başkanına 2 adet büyükbaş hayvanın verildiği, davalıların sözleşmeye aykırı davranılması üzerine davacı bankaca takibe geçildiği, davacı bankanın davalılardan alacaklı olduğu gerekçesiyle davanın kabulü ile davacı yararına %40 tazminata karar verilmiş, hüküm davalılar vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 27.05.2010 gününde oybirliğiyle karar verildi.
