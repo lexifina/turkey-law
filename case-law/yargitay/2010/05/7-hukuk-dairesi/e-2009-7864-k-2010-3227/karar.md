@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/7864 E. , 2010/3227 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün bozulmasına ilişkin olarak daireden verilen 03.07.2009 gün ve 2008/4869-2009/2894 E.K. sayılı ilamın tashihi karar yoluyla incelenmesi davacı ... ile davalı ... ... tarafından istenilmekle, tetkik hakiminin raporu ve dosyadaki belgeler okundu.Gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle ve karar düzeltme isteminden sonra davacının öldüğünün anlaşılmasına, bu aşamada Dairemizce taraf teşkili yönünden yapılacak herhangibir işlemin bulunmamasına göre yerinde olmayan Hukuk Usulü Muhakemeleri Kanununun 440.maddesi hükmüne uymayan karar düzeltme isteğinin REDDİNE,aynı kanunun 442.maddesi hükmünce 172 TL. para cezasının ve Harçlar Kanunu uyarınca peşin alınan red harcının mahsubu ile geriye kalan 3,20 TL harcın karar düzeltme talebinde bulunan davacı ... ve davalı ... ...'den ayrı ayrı alınmasına, 28.05.2010 gününde oybirliği ile karar verildi.
