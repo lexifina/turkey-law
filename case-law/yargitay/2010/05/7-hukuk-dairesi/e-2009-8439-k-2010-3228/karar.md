@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/8439 E. , 2010/3228 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 15.09.2009 gün ve 2009/2589-3555 E.K. sayılı ilamın tashihi karar yoluyla incelenmesi Davalı ... İnşaat San.ve Tic.Ltd.Şti. tarafından istenilmekle, raportör üyenin raporu ve dosyadaki belgeler okundu.Gereği görüşüldü:
+Dava; haksız eylemden kaynaklanan tazminat istemine ilişkindir. Mahkemece davanın kabulü yönündeki karar Dairemizce hükme esas alınan hasar raporları arasındaki çelişkinin giderilmesine işaret edilerek davalı yararına bozulmuş, davalının takas/mahsup def'i hakkında herhangi bir hüküm ve bozma nedeni oluşturulmamıştır.
+Davalı şirket kendisinden istenen tazminat tutarına itiraz ettiği gibi, davacıya iki adet menhol yaptığını ve bedelinin ödenmediğini, davacıya bir borcu tespit edildiği takdirde davacıdan olan alacağının takas/mahsubu gerektiğini belirttiği halde, mahkemece bu hususta HUMK'un 204.maddesi gereğince herhangi bir değerlendirme yapılmamış, bu husus Dairemizin 15.09.2009 tarih ve 2009/2589-3555 sayılı ilamında da irdelenmemiştir.
+O halde davalı ... Ltd.Şti.vekilinin karar düzeltme itirazının kabulü Dairemizin 25.09.2009 tarih 2009/2589-3555 sayılı bozma ilamının kaldırılmasına, anılan bozma nedeni ile birlikte takas mahsup def'inin de değerlendirilmesi hususunun bozma nedeni yapılmasına, karar düzeltme isteminde bulunan davalı şirketçe ödenen 32,30 TL harcın istek halinde iadesine, 28.05.2010 gününde oybirliği ile karar verildi.
