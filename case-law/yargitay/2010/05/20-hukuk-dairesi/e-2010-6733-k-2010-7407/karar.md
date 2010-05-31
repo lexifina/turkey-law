@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/6733 E. , 2010/7407 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 125 ada 17 parsel sayılı 2127,93 m2 , 125 ada 20 parsel sayılı 635,46 m2, 158 ada 26 parsel sayılı 1361,62 m2 ve 180 ada 10 parsel sayılı 8602,18 m2 yüzölçümündeki taşınmazlar, belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak ... adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazların orman sayılan yerlerden olduğu iddiası ile davacı gerçek kişi taşınmazların kök muris Muhsine'den geldiği iddiası ile dava açmıştır. Mahkemece gerçek kişinin davasının reddine, Orman Yönetiminin davanın kısmen kabulü ile 125 ada 17, 20 ve 180 ada 10 parsellerin tamamı ile 158 ada 26 parselin (A) ile gösterilen 340,96 m2' lik kısmının orman vasfı ile Hazine adına, kalan kısmın tespit gibi ... mirasçıları adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından 158 ada 26 parsele yönelik olarak temyiz edilmiştir.
+Dava kadastro tesbitine itirazdır.
+Çekişmeli taşınmazların bulunduğu yörede tespit tarihinden önce yapılan ve 04.04.2002 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli temyize konu parselin kısmen orman sayılmayan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 31/05/2010 gününde oybirliği ile karar verildi.
