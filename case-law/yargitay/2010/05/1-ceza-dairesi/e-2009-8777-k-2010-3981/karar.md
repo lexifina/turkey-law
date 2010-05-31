@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/8777 E. , 2010/3981 K.
+
+"İçtihat Metni"
+...'i kasten öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: hükümlülüğüne ilişkin (BAKIRKÖY) Altıncı Ağır Ceza Mahkemesinden verilen 02/03/2009 gün ve 164/55 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1.Sanığın, mağduru biri batına nafiz olacak ve dalak yaralanması ile birlikte dalağın alınmasına neden olacak şekilde üç bıçak darbesiyle yaralayarak hayati tehlike geçirmesine sebebiyet verdiği olayda, zararın ağırlığı dikkate alındığında, 5237 sayılı TCK.nun 9 ila 15 yıl arasında hapis cezası öngören 35. maddesinin uygulanması sırasında cezanın üst sınıra yakın tayini yerine 11 yıl olarak belirlenmesi aleyhe temyiz bulunmadığından, bozma nedeni yapılmamıştır.
+2.Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, haksız tahrikin derecesine, yasal savunmaya, sanık hakkında TCK 34/1 maddesinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 31/05/2010 gününde oybirliği ile karar verildi.
