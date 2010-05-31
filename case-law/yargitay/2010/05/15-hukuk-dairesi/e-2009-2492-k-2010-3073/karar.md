@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2009/2492 E. , 2010/3073 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava taraflar arasında düzenlenen eser sözleşmesinden kaynaklanan alacak talebine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Davada taraflar arasında düzenlenen protokollere göre 23.664,53 TL’nin 04.02.2000 temerrüt tarihinden itibaren yasal faizi ile tahsili talep edilmiş, mahkemece dava kısmen kabul edilerek 18.764,76 TL’nin 28.12.2005 tarihinden itibaren yasal faizi ile tahsiline karar verilmiş ise de dava dosyası içerisinde bulunan ve davacı tarafından davalıya çekildiği anlaşılan 21.03.2007 tarihli ihtarın davalıya 26.03.2007 tarihinde tebliğ edildiği, ihtarnamede belirtilen süre dikkate alındığında temerrüdün 25.03.2007 tarihinde gerçekleştiği faiz başlangıcının da bu tarihten başlaması gerektiği anlaşılmaktadır. Kararın bu nedenle bozulması gerekir ise de düşülen bu yanlışlığın giderilmesi yeniden yargılama yapılmasına ihtiyaç göstermediğinden kararın HUMK’nın 438/VII. maddesi gereği düzeltilerek onanması uygun görülmüştür.
+SONUÇ:Yukarıda 1. bentte açıklanan sebeplerle davalının sair temyiz itirazlarının reddine, 2. bent uyarınca mahkeme kararının hüküm fıkrasının 2. bendinin 1. satırında bulunan “28.12.2005” tarihinin karardan çıkartılarak yerine “25.03.2007” tarihinin yazılmasına, kararın değiştirilen bu şekli ile DÜZELTİLEREK ONANMASINA, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 31.05.2010 gününde oybirliğiyle karar verildi.
