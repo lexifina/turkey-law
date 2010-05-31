@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2009/10762 E. , 2010/6471 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğeri vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 04/11/2004 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 09/06/2009 günlü kararın Yargıtay’ca incelenmesi davacılar vekili ve davalılardan ... vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle desteğin ölümünden dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davacılar ile davalılardan ... tarafından temyiz olunmuştur.
+Hukuk Usulü Muhakemeleri Yasası'nın 388/3. maddesi gereğince de, mahkeme kararlarının gerekçe bölümünde; yanların sav ve savunmaların özeti, anlaştıkları ve anlaşamadıkları olgular, çekişmeli konular hakkında toplanan kanıtlar, kanıtların tartışılması, ret ve üstün tutulma nedenleri, yerinde görülen olgulardan çıkarılan sonuçlar ile hukuki nedenin gösterilmesi gerekir. Bu yönden gerekçe, mahkemenin benimsediği olgular ile hüküm bölümü arasındaki yasal bağ niteliğindedir.
+Yerel mahkemece açıklanan yasal düzenleme gereğince, davacıların yöntemine uygun olarak ıslah ettikleri maddi tazminat ile ilgili de olumlu veya olumsuz bir karar verilmesi gerektiğinin gözetilmemiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenlerle davacılar yararına BOZULMASINA; bozma nedenine göre davalının tüm, davacıların öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve temyiz eden davacılardan peşin alınan harcın istek halinde geri verilmesine 31/05/2010 gününde oybirliğiyle karar verildi.
