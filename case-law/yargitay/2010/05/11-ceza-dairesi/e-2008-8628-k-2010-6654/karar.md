@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/8628 E. , 2010/6654 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Adli mercilere yalan beyanda bulunmak
+HÜKÜM : Sanığın 5237 S.Y. nın 206 ve 62/1. maddelerine göre 5 ay hapis cezası ile cezalandırılmasına
+
+5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca; 765 Sayılı TCK. ile 5327 Sayılı TCK.nun olaya ilişkin tüm hükümleri uygulanıp, cezalar kişiselleştirilerek, Sonuç cezaların birbirleriyle karşılaştırılması suretiyle lehe yasanın belirlenmesi gerektiği gözetilmemiş ise de; 765 Sayılı TCK.nun 343/2 ve 81/1 maddeleri uygulanarak hükmolunacak ceza miktarına göre 765 Sayılı Yasanın aleyhe sonuç doğuracağının açıkça anlaşılması karşısında mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiş, hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanması gereken 5237 Sayılı TCK.nun 53.maddesinin infaz aşamasında dikkate alınması olanaklı görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen “adli işlem sırasında yalan beyanda bulunmak” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, daha önce kasıtlı bir suçtan mahkumiyeti bulunması nedeniyle 5728 Sayılı Yasa ile değişik CMK.nun 231/5.maddesinin uygulanmayacağı anlaşılmış ve incelenen dosyaya göre verilen hükümde eleştirilen husus dışında bir isabetsizlik görülmemiş olduğundan sanığın, bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 31.05.2010 gününde oybirliğiyle karar verildi.
