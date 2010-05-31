@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/1853 E. , 2010/6601 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanı,pasaport ve ruhsatnamelerde sahtecilik
+HÜKÜM : TCK 350/3 maddeleri gereğince; 1 yıl hapis cezası ve belgelerin delil olarak dosyada saklanmasına.
+
+Sanığın, adına sahte olarak düzenlenmiş nüfus cüzdanı ve sürücü belgesini aynı anda kullanılması eylemi nedeniyle hakkında suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 80.maddesinin uygulanmaması isabetsizliği aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Suç tarihinden önce kasıtlı bir suçtan mahkumiyeti bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulama olanağı bulunmayan sanık hakkında, toplanan deliller karar yerinde incelenip, sanığa yüklenen “Nüfus cüzdanı ve sürücü belgesinde sahtecilik” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın lehe olan hükümlerin uygulanması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle mahkumiyet hükmünün istem gibi ONANMASINA, 31.05.2010 gününde oybirliğiyle karar verildi.
