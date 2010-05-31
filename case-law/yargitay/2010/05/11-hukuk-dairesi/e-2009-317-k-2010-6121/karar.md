@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2009/317 E. , 2010/6121 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 1.Asliye Ticaret Mahkemesi’nce verilen 31.03.2008 tarih ve 2006/435 - 2008/154 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı banka nezdinde internet bankacılığına açık hesabından, davalının yeterli güvenlik önlemi almaması nedeniyle istem ve bilgisi dışında internet korsanlığı yoluyla, ... isimli şahsın hesabına 47.000,00 TL aktarıldığını ileri sürerek, anılan meblağın temerrüt faiziyle birlikte tahsilini talep ve dava etmiştir.
+Davalı vekili, davaya konu işlemin davacıya ait egemenlik alanında bulunan şifre kullanılmak suretiyle gerçekleştirildiğini, kusurun davalıda olduğunu, müvekkilinin internet bankacılığı konusunda gerekli güvenlik önlemlerini eksiksiz aldığından kusuru bulunmadığını, davanın sebepsiz zenginleşme davası olarak havale alıcısına yöneltilmesi gerektiğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı banka nezdinde bulunan davacıya ait hesaptaki paranın başka kişinin hesabına internet yoluyla havale edilmesinde, davacıya atfedilebilecek kusur bulunmadığı, güven kurumu olan bankanın hafif kusurundan dahi sorumlu olduğu, bankanın internet korsanlığını önlemek için ek tedbir almadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 2.157,31 TL temyiz ilam harcının temyiz edenden alınmasına, 31.05.2010 tarihinde oybirliğiyle karar verildi.
