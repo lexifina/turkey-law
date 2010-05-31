@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/8457 E. , 2010/3934 K.
+
+"İçtihat Metni"
+...'i kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'un yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 09.07.2009 gün ve 26/206 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii ve müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık hakkında duruşmalı, müdahillerin temyizi hakkında da kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- Katılanlar vekilinin yetkisi bulunmadığından duruşma talebinin CMUK.nun 318. maddesi gereğince reddine karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrik ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde TCK’nun 25 ve 27/2. maddelerinin uygulanması gerektiğine, haksız tahrikte indirim miktarına vesaireye yönelen, katılanlar vekilinin suç vasfına, haksız tahrik bulunmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de incelemeye tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanığa verilen cezanın miktarı ve tutuklu kaldığı süre dikkate alınarak tahliye talebinin reddine, 31.05.2010 gününde oybirliği ile karar verildi.
+
+31.05.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'nun huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ....’un yokluğunda 03.06.2010 gününde usulen ve açık olarak anlatıldı.
