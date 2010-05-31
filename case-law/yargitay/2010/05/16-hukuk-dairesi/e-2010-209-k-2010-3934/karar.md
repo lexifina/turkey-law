@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/209 E. , 2010/3934 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 119 ada 3, 101 ada 208 parsel sayılı 13271.10 ve 73.700,94 metrekare yüzölçümündeki taşınmazlardan 119 ada 3 sayılı parselde zilyetliğin 1990 yılında terk edilmesi nedeniyle, 101 ada 208 sayılı parsel ise Devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davacının 119 ada 3 sayılı parsele yönelik davasınınn kısmen kabulü ile çekişme konsu 119 ada 3 sayılı parselin teknik bilirkişi rapor ve krokisinde (B) harfi ile gösterilen 9289.39 metrekarelik bölümünün davacı murisi ... ... mirasçıları adına miras payları oranında tesciline, geriye kalan ve krokisinde (A) harfi ile gösterilen 2165.39 metrekarelik, (C) harfi ile gösterilen 1816.32 metrekarelik bölümlerinin Hazine adına tesciline; 101 ada 208 parsele yönelik davasının reddi ile 101 ada 208 sayılı parselin tespit gibi tesciline karar verilmiş; hüküm davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 31.05.2010 gününde oybirliği ile karar verildi.
