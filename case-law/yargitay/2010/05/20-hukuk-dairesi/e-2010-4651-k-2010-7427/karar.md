@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/4651 E. , 2010/7427 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve müdahil Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 120 ada 35 parsel sayılı 29500 m2 yüzölçümündeki taşınmaz, davacı ... Yönetimi tarafından kısmi ilan süresi içerisinde orman tespit ve sınırlandırılmasına itiraz davası açılması nedeniyle ...'in tapulu yeri olduğu da belirtilerek tutanağın malik hanesi boş bırakılarak Kadastro Mahkemesine gönderilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmış, Hazine aynı iddia ile davaya katılmıştır. Mahkemece davanın kısmen kabulüne ve dava konusu parselin (B)=18443 m2 bölümünün 106 ada 1 nolu orman parselinin devamı olarak orman niteliği ile Hazine adına, (A) ve (C) toplam 11057 m2 bölümünün ... mirasçıları adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi ve müdahil Hazine vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın temyize konu (A) ve (C) bölümlerinin orman sayılmayan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 31/05/2010 gününde oybirliği ile karar verildi.
