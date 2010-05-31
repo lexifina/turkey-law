@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2008/10940 E. , 2010/3939 K.
+
+"İçtihat Metni"Adam öldürmeye teşebbüs, tehdit, yaralamak ve izinsiz silah taşımak suçlarından ... ile ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak.... hakkında uyarlama talebinin reddine, ... hakkında TCK.nun 81, 35, 62, 170/1, 6136 sayılı Kanunun 13/1.maddeleri gereğince hükümlülüğüne dair (...) Ağır Ceza Mahkemesinden verilen 17/03/2008 gün ve 68/78 sayılı kararın Yargıtay’ca incelenmesi hükümlüler müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında mahkemece tefrik kararı verildiğinden hükümlüler ... ve ..... hakkında kurulan mahkumiyet hükümlerine hasren yapılan incelemede;
+Hükümlü ... hakkında 765 sayılı TCK.nun 448,62, 59,31,33; 313/3; 264/7 ve 6136 sayılı kanunun 13/1. maddeleri ile hükümlü ... hakkında 765 sayılı TCK.nun 456/4, 59; 313/3-4 ve 6136 sayılı kanunun 13/1. maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu bozma üzerine kurulan hükümlerde isabetsizlik görülmediğinden, hükümlü ... müdafiinin bir sebebe dayanmayan, hükümlü ... müdafiinin sübuta ve haksız tahrike yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 31/05/2010 gününde oybirliği ile karar verildi.
