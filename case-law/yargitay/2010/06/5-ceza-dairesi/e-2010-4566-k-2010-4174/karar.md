@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4566 E. , 2010/4174 K.
+
+"İçtihat Metni"Suç işlemek için örgüt kurmak, suç işlemek için kurulan örgütün üyesi olmak ve nitelikli yağma suçlarından sanıklar ... ve arkaşlarının yargılanmaları sırasında; İstanbul 10. Ağır Ceza Mahkemesiyle, Bursa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 10. Ağır Ceza Mahkemesinin 15.04.2010 gün ve 2010/194 E. 2010/186 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.06.2010 tarihinde oybirliğiyle karar verildi.
