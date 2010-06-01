@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/5701 E. , 2010/3351 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi davacı Hazine tarafından istenilmekle temyiz isteğinin süresinde olduğu anlaşıldı, dosya incelendi. Dosyadaki belgeler okundu, tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Kadastro sırasında 895 ada 3 parsel sayılı 44.718,31 m2 yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar ... ve ... adına tespit edilmiştir. Davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu öne sürerek dava açmıştır. Mahkemece, davacı hazinenin davasının reddine, taşınmazın tespit gibi tapuya tesciline, karar verilmiş; hüküm, davacı hazine tarafından temyiz edilmiştir.
+Dava konusu taşınmaz üzerinde tespit tarihinde zilyet davalılar ... ve ... yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harçlar kanununun l3/j maddesi hükmünce hazineden ilam harcı alınmasına yer olmadığına, 01.06.2010 gününde oybirliğiyle karar verildi.
