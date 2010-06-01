@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2010/4351 E. , 2010/7551 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 102 ada 11 - 16 ve 109 ada 25 parsel sayılı sırasıyla 1344,59 m2, 535,16 m2 ve 2181,05 m2 yüzölçümündeki taşınmazlar, belgesizden tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir. Davacı Hazine, taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulü ile dava konusu 16 ve 25 sayılı taşınmazların tamamı ile 11 parselin ... bilirkişi raporunda (A) işaretli 623,51 m2'lik bölümünün kadastro tespitlerinin iptali ile orman niteliğiyle Hazine adına tapuya tesciline, (B) işaretli 721,08 m2'lik bölümün tespit gibi tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre orman sınırlandırması yapılmış, taşınmazlar orman sınırları dışında bırakılmıştır.
+1- Müdahil Orman Yönetimi hükmü temyiz etmiş ise de, bir davada hükmü temyiz hakkının davanın taraflarına ait olduğu, yargılama sırasında dava ihbar edilen Orman Yönetiminin verdiği müdahale dilekçesini harçlandırarak H.Y.U.Y.’nın öngördüğü şekilde taraf sıfatını kazanmadığı anlaşıldığından temyiz dilekçesinin REDDİNE karar vermek gerekmiştir.
+2- Davacı Hazinenin temyiz itirazları yönünden;
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli 16 ve 25 sayılı parsellerin tamamı ile 11 sayılı parselin (A) bölümünün orman sayılan yerlerden olduğu, 11 parselin (B) bölümünün orman sayılan yerlerden olmadığı ve adına tescil kararı verilen kişiler yararına 3402 Sayılı Yasanın 14. maddesinde ... kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığından hükmün ONANMASI gerekmiştir.
+SONUÇ : 1- Yukarıda birinci bentte açıklanan nedenlerle; Orman Yönetiminin temyiz dilekçesinin REDDİNE, istek halinde yatırdığı peşin harcın Orman Yönetimine geri verilmesine,
+2- Yukarıda ikinci bentte açıklanan nedenlerle; Hazinenin temyiz itirazlarının reddi ile hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 01/06/2010 günü oy birliği ile karar verildi.
