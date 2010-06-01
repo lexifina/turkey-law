@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4550 E. , 2010/4173 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu ve uyarıcı madde kabul etmek ve bulundurmak suçundan sanık ...'nin yargılanması sırasında; Ankara 10. Ağır Ceza Mahkemesiyle, Ankara 12. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 12. Sulh Ceza Mahkemesinin 19.11.2009 gün ve 2009/34 E. 2009/1486 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.06.2010 tarihinde oybirliğiyle karar verildi.
