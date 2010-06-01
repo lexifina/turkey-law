@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/705 E. , 2010/6671 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : TCK 204/1, 62/1, 51/1-3-6 m. uyarınca 1 yıl 8 ay hapis.
+
+Sanık müdafiinin vaki duruşmalı inceleme isteminin hükmolunan cezanın süresine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 318.maddesi gereğince REDDİNE, karar verilip incelenerek gereği görüşüldü.
+Tekerrüre esas sabıkası bulunan sanık hakkında 765 sayılı TCK.nun 342/1, 59, 81/1.maddeleri uyarınca kurulacak hüküm, 5237 sayılı TCK.nun 204/1, 62.maddelerine göre hükmolunan cezadan daha fazla olup sanık aleyhine sonuç doğuracağından ve sabıkalı olan sanığın cezasının ertelenemeyeceği gözetilmeden tecile karar verilmesi aleyhe temyiz olmadığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Suçtan önce kasıtlı bir başka suçtan mahkümiyeti bulunması nedeniyle 5728 sayılı Yasayla değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, bir sebebe dayanmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 01.06.2010 gününde oybirliği ile karar verildi.
