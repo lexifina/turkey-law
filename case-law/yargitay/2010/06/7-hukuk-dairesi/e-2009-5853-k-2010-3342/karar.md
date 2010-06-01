@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/5853 E. , 2010/3342 K.
+
+"İçtihat Metni"
+1-Dava konusu 1048 ada 11 parsel sayılı taşınmazın batısında bulunan komşu 1048 ada 10 parsel sayılı taşınmazın onaylı tutanak örneği ile varsa tapu kaydının Tapu Sicil Müdürlüğünden, vergi kaydının Özel İdare Müdürlüğünden, dava konusu ise dava dosyasının ilgili mahkemesinden,
+2-Dava konusu 1048 ada 11 parsel sayılı taşınmaza uygulanan 18.02.1953 tarih, 45 sayılı tapu kaydının dayanağı olan Ahlat Sulh Hukuk Mahkemesinin 26.12.1952 tarih 1952/171 esas sayılı dava dosyasının ilgili mahkemesinden, dosya bulunamadığı takdirde tescil ilamı ile haritasının onaylı örneğinin Tapu Sicil Müdürlüğünden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.06.2010 gününde oybirliği ile karar verildi.
