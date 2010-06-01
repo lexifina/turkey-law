@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3905 E. , 2010/4175 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma, resmi belgede sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Samsun 2. Ağır Ceza Mahkemesiyle, Kocaeli 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 2. Ağır Ceza Mahkemesinin 24.11.2009 gün ve 2009/275 E. 2009/238 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.06.2010 tarihinde oybirliğiyle karar verildi.
