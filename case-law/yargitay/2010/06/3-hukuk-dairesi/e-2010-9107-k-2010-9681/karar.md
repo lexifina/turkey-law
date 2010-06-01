@@ -1,0 +1,18 @@
+3. Hukuk Dairesi 2010/9107 E. , 2010/9681 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde kiracılık sıfatının tesbiti istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davacı vekili dava dilekçesinde, dava konusu büfenin davalı ... tarafından dava dışı Ortobedik Özürlüleri Koruma ve Güçlendirme Derneğine 28.7.1998 başlangıç tarihli sözleşme ile kiraya verildiğini, davacının da sözkonusu dernekten 1.4.2000 tarihli kira sözleşmesi ile alt kiracı olarak taşınmazı kiraladığını, davalı belediyenin dernek ile yaptıkları kira akdinin feshedildiğini, davalı tarafından davacıya tahliye etmesi için ihtarname gönderildiğini, oysa kiraların davacı tarafından davalıya ödendiğini belirterek davacının kiracılık sıfatının tesbitini talep etmiştir.
+Davalı ... vekili cevabında, kira sözleşmesi yaptıkları kiracı derneğin kendiliğinden ortadan kalktığını, kira sözleşmesinin feshedildiğini, davacının 1.1.2008'den beri işgalci olduğunu beyan etmiştir.
+Mahkemece; davanın kabulü ile davacının 10 yıldır kiracı sıfatı ile kullandığını, derneğin davacıya devrine zımnen muvafakat gösterdiklerini belirterek davacının büfede kiracı sıfatı ile bulunduğunun tesbitine karar verilmiş, hükmü davalı vekili temyiz etmiştir.
+Davalı ... ile dava dışı Ortobedik Özürlüleri Koruma ve Güçlendirme Derneği arasında düzenlenen 28.7.1998 tarihli kira sözleşmesinin 3.maddesine göre derneğin, "belediyenin yazılı izni olmadan devir edemez" koşuluna rağmen davacıya 1.4.2000 tarihli alt kira sözleşmesi gereğince devrettiği ve davacının en son aylık 94 TL kira ödediği anlaşılmaktadır. Dava dışı derneğin kendiliğinden ortadan kalkması sonucunda davalı ... ile yaptıkları kira sözleşmesi de fesh edilmiş, belediyenin davacıya gönderdiği 27.2.2008 tarihli ihtarname ile davacının tahliyesi talep edilmiştir.
+Davada uyuşmazlık, davalı ile dava dışı kiracı dernek arasında düzenlenen kira sözleşmesinin feshedilmesi durumunda alt kiracı olan davacının dernek ile yaptığı sözleşmenin de sona erip ermeyeceği noktasında toplanmaktadır.
+Davalı ile dava dışı dernek arasındaki kira sözleşmesinin 1.1.2008 tarihi itibariyle feshedildiği ihtilafsızdır. Alt kiracının kira ilişkisi kiracıya bağlı olarak devam eder. Kiralayan ile kiracı arasındaki kira ilişkisi herhangi bir şekilde sona erdiğinde alt kiracının da kiracılığı son bulur. Taşınmaz, kiracı tarafından 3.kişiye (alt kiracıya) kiralandığında kira ilişkisinin tarafı olarak kiracılık devam eder. Alt kiracı, kira sözleşmesinin tarafı durumuna geçmez. Bu nedenle davalı ... ile kiracı arasındaki kira sözleşmesi feshedilmesi nedeniyle alt kiracı olan davacının da kiracılığı kiracı derneğe bağlı olarak son bulmuştur. Çünkü kiralayan (davalı) ile alt kiracı (davacı) arasında sözleşmesel bağlantı yoktur.
+İkinci kiracı (alt kiracı), birinci kiracının kira sözleşmesinden ... haklarını onun adına kullanan bir kimse durumundadır.
+Alt kira sözleşmesinin ilk sözleşmenin ayakta kaldığı sürece geçerli olduğu ve ilk sözleşmenin feshi ile alt kira sözleşmesinin de kendiliğinden fesholunmuş sayılacağı düşünülmeden, mahkemece; davalı tarafından davacının kiracılığına zımnen muvafakat gösterildiğinden bahisle davanın kabulüne karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 01.06.2010 tarihinde oybirliğiyle karar verildi.
