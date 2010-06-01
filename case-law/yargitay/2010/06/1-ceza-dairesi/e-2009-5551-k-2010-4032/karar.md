@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/5551 E. , 2010/4032 K.
+
+"İçtihat Metni"...'yı kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 22/10/2008 gün ve 122/336 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, suç niteliğine, delillerin yanlış değerlendirildiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+a-)Öldürmeye teşebbüs suçundan kurulan hükmün tebliğnamedeki düşünce gibi (ONANMASINA),
+b-)6136 sayılı yasaya aykırılık suçu yönünden;
+Sanığa atılı suçun temas ettiği maddedeki cezanın nev’i ve miktarına göre, 24.05.2002 olan suç tarihinden temyiz incelemesi tarihine kadar 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen zamanaşımı süresinin geçtiği anlaşılmakla, hükmün tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA), bozma sebebi yeniden yargılama yapılmasını gerektirmediğinden, CMUK.nun 322. maddesinin tanıdığı yetkiye dayanılarak, 765 sayılı TCK.nun 102/4, 104/2. maddeleri uyarınca kamu davasının (ORTADAN KALDIRILMASINA),31/05/2010 gününde oybirliği ile karar verildi.
