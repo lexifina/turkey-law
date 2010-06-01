@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3801 E. , 2010/4167 K.
+
+"İçtihat Metni"4389 sayılı Bankalar Kanununa muhalefet suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İstanbul 8. Ağır Ceza Mahkemesiyle, İstanbul 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Dairemizin 27.12.2004 gün ve 2004/9825 Esas, 2004/8195 Karar sayılı ilamı ile İstanbul 6. Ağır Ceza Mahkemesinin görevsizlik kararının kaldırılmasına karar verildiği, bu itibarla uyuşmazlığın kesin olarak çözüldüğü anlaşıldığından, yerinde görülmeyen İstanbul 6. Ağır Ceza Mahkemesinin 30.09.2009 gün 2005/52 Esas, 2009/351 Karar sayılı GÖREVSİZLİK kararının kaldırılmasına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.06.2010 tarihinde oybirliğiyle karar verildi.
