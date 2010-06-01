@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/5660 E. , 2010/3344 K.
+
+"İçtihat Metni"
+1-Dava konusu 1064 ada 24 parsel sayılı taşınmazla ilgili hükümde belirtilen ...., Noterliğince düzenlenmiş 10.10.1975 tarih ve 1236 yevmiye nolu vasiyetnamenin onaylı örneğinin ilgili noterlikten,
+2-Davacı ... ile davalı ...'ın ortak miras bırakanı ...ile belirlenecek tüm mirasçıları adlarına kadastro tespiti sırasında taşınmaz mal tespiti yapılıp yapılmadığı, yapılmış ise bu taşınmazlara ait kadastro tespit tutanaklarını onaylı örneklerinin varsa tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemelerinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.06.2010 gününde oybirliği ile karar verildi.
