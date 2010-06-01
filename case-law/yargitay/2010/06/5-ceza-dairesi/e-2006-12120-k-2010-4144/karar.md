@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/12120 E. , 2010/4144 K.
+
+"İçtihat Metni"Sarkıntılık suçundan sanık ...’nin yapılan yargılanması sonunda; atılı suçtan beraetine dair, Bursa 3. Sulh Ceza Mahkemesinden verilen 30.11.2005 gün ve 2005/324 Esas, 2005/1900 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılanlar vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıkla aralarında bir husumet bulunmayan ve kendi onur ve namuslarını ilgilendiren bir konuda iftira atmaları için geçerli sebep bulunmayan mağdurelerin aşamalarda samimiyetinden şüpheye düşürecek bir tutarsızlık görülmeyen anlatımlarına göre; sanığın üzerine atılı sarkıntılık suçlarını işlediği sabit olduğu halde mahkümiyeti yerine yazılı şekilde beraet hükümleri kurulması,
+Kanuna aykırı, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321.maddesi uyarınca BOZULMASINA, 01.06.2010 tarihinde oybirliğiyle karar verildi.
