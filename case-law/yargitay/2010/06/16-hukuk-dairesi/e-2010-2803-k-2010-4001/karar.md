@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2803 E. , 2010/4001 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 124 ada 4 ve 5 parsel sayılı 1186.11 ve 128.69 metrekare yüzölçümündeki taşınmazlar, Toprak Tevzii Komisyon çalışması sırasında Hazine adına kayıt edildiği, ancak 1930 ve 1943 yılı ve öncesinden beri süregelen kazandırıcı zamanaşımı zilyetliği, hibe ve satış nedeniyle 124 ada 4 sayılı parsel davalı ..., 124 ada 5 sayılı parsel davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde 4753 sayılı Yasa'ya göre oluşan tapu kaydı ve taşınmazların kimsenin zilyetliğinde olmadığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 124 ada 4 sayılı parselin tespit gibi davalı ... adına, 124 ada 5 sayılı parselin tespit gibi davalı ... adına tesçiline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 01.06.2010 gününde oybirliği ile karar verildi.
