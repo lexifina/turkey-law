@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/2345 E. , 2010/6653 K.
+
+"İçtihat Metni"MAHKEMESİ :... İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından 36.171.-TL kira alacağının tahsili amacıyla başlatılan icra takibine davalı müteselsil kefil ...'ın itiraz etmesi üzerine davacı itirazın kaldırılması ve takibin devamı isteminde bulunmuştur. Mahkemece kira sözleşmesinin inkar edildiğinden bahisle istemin reddine karar verilmesi üzerine karar davacı alacaklı tarafından temyiz edilmiştir.
+Davacı 12.02.2008 tarihinde başlatmış olduğu icra takibinde aylık 2500.-Dolar'dan 10.02.2007 - 10.01.2008 kira dönemi kira parası olarak 36.171.-TL'nin tahsili isteminde bulunmuştur. Takibe dayanak yapılan kira sözleşmesi 10.02.2006 başlangıç tarihli ve iki yıl süreli olup birinci yıl kiranın aylık 2000.-Dolar olduğu ikinci yıl 2500.-Dolar olduğu ve her ay ödeneceği hüküm altına alınmıştır. Davalı süresinde icra müdürlüğüne yapmış olduğu itirazında kira sözleşmesine ve borca itiraz ettiğini beyan etmiş açıkça imzaya itirazda bulunmamıştır. Bu durumda davalının kira sözleşmesine itiraz etmediği kabul edilmelidir. Davalı borçlu müteselsil kefil olarak takip talepnamesinde istenen kira alacağından sorumludur. Mahkemece itirazın kaldırılmasına ve takibin devamına karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle davacının temyiz itirazlarının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 02.06.2010 tarihinde oybirliğiyle karar verildi.
