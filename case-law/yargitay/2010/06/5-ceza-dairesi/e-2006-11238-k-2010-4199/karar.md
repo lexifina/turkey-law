@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2006/11238 E. , 2010/4199 K.
+
+"İçtihat Metni"Zimmet ve resmi evrakta sahtecilik suçlarından sanıklar ..., ..., ..., ..., ..., ... ve ...'in yapılan yargılanmaları sonunda; atılı suçlardan beraetlerine dair, Bursa 2. Ağır Ceza Mahkemesinden verilen 24/05/2005 gün ve 2004/251 Esas, 2005/79 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılanlar vekilleri ve O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Katılan ... vekilinin sanıklar ..., ..., ..., ... ve ... haklarında resmi evrakta sahtecilik suçundan kurulan beraet hükümlerini de temyiz etmesine karşın, Yargıtay C.Başsavcılığının 22.10.2006 tarihli tebliğnamesinde bu hususta görüş bildirilmediği anlaşılmakla, sözü edilen noksanlığın ikmali ile iade edilmek üzere incelenmeyen dosyanın C.Başsavcılığına TEVDİİNE, 02.06.2010 tarihinde oybirliğiyle karar verildi.
