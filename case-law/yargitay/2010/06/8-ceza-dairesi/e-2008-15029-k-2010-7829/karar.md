@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2008/15029 E. , 2010/7829 K.
+
+"İçtihat Metni"
+
+Hükümlü ... hakkında 5728 sayılı Kanunla değişik 5271 sayılı Kanunun 231. maddesinin uygulanması konusunda vaki talep üzerine yapılan inceleme sonunda; hükmün açıklanmasının geri bırakılmasına yer olmadığına ilişkin verilen karara karşı yapılan itirazın reddine dair (ÇORUM) Ağır Ceza Mahkemesinden verilen 9.4.2008 gün ve 2008/275 değişik iş karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 31.10.2008 günü daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hükümlü hakkında verilen "hükmün açıklanmasının geri bırakılmasına yer olmadığına" ilişkin kararlara karşı, Yargıtay Ceza Genel Kurulu'nun 2008/11-250 Esas, 2009/13 karar sayılı kararında da belirtildiği üzere 5728 sayılı Yasanın geçici 1/2. madde ve fıkrası ile 5275 sayılı Yasanın 98 ile 101. maddeleri uyarınca, itiraz mümkün olup temyiz olanağının bulunmadığı, Çorum Ağır Ceza Mahkemesi'nin 9.4.2008 tarihli 2008/275 Değişik İş sayılı kararı ile itirazın reddine karar verildiğinin anlaşılması karşısında, itiraz üzerine verilen kararlar CMK'nun 271/4 maddesi gereğince kesin olduğundan CMUK.nun 317. maddesi uyarınca temyiz isteminin reddi ile dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsvcılığına (İADESİNE), 2.6.2010 gününde oybirliğle karar verildi.
