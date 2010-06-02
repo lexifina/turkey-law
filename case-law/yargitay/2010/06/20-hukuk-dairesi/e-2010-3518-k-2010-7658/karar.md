@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/3518 E. , 2010/7658 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi; ... Köyü 176, 205 ve 398 parsel sayılı taşınmazların kesinleşen orman tahdit haritası içinde kaldıklarından tapu kayıtlarındaki tarla niteliklerinin orman olarak düzeltilmesi istemiyle dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazların tapu kayıtlarındaki tarla olan niteliklerinin orman olarak düzeltilmesine karar verilmiş, hüküm davalı Hazine tarafından vekalet ücreti yönünden temyiz edilmiştir..
+Çekişmeli taşınmazın bulunduğu yörede 28.06.1940 tarihinde ilan edilerek kesinleşen orman kadastrosu, 1951 yılında 5653 Sayılı Yasa hükümlerine göre yapılan makiye ayırma, 1968 yılında genel arazi kadastrosu, 15.06.1988 tarihinde ilanı yapılıp kesinleşen aplikasyon ve 3302 Sayılı Yasanın 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman bilirkişilerin raporlarına göre davanın kabulü yönünde kurulan hükümde isabetsizlik bulunmamaktadır. Ancak, dava tapu kaydındaki cins değişikliğine yönelik olduğundan karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre maktu vekalet ücreti takdir edilmesi gerekirken nisbi vekalet ücreti takdir edilmesi doğru değil ise de, bu durum hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple hükmün vekalet ücretine yönelik 4. bendinde yer alan “5.700 TL.-”nin hükümden çıkarılarak bunun yerine “575.00.-TL” yazılmak suretiyle düzeltilmesine, ve hükmün HYUY’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 02.06.2010 günü oybirliğiyle karar verildi.
