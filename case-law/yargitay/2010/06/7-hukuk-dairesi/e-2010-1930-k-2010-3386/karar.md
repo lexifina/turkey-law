@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/1930 E. , 2010/3386 K.
+
+"İçtihat Metni"
+Önceki tarihli iade kararı tam olarak yerine getirilmeden dosya dairemize gönderilmiştir. 67, 68, 70, 145, 144, 118, 117, 93, 92 ve 70 parsel sayılı taşınmazların itirazlı olmalarına rağmen komisyon tutanakları, dava açılmış ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyalar bulunamadığı takdirde karar kartonundan onaylı karar örneği ile esas defterinden bu kararların hangi tarihte kesinleştiği de belirlenerek kararlar üzerine kesinleşme şerhi verdirildikten sonra dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 02.06.2010 gününde oybirliği ile karar verildi.
