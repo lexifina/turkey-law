@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/8451 E. , 2010/4091 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten, ...'ı da yaralamaktan sanık ...'ın yapılan yargılanması sonunda: hükümlülüğüne ilişkin (İSTANBUL) Dördüncü Ağır Ceza Mahkemesinden verilen 29/05/2009 gün ve 57/131 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürmek ve kasten yaralamak suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede suç vasfına, meşru müdafaaya, tahrike vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 02/06/2010 gününde oybirliği ile karar verildi.
+
+02/06/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'nun huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii avukat ... 'nın yokluğunda 03/06/2010 gününde usulen ve açık olarak anlatıldı.
