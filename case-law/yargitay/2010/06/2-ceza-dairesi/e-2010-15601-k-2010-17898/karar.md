@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2010/15601 E. , 2010/17898 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanıklar ..., ..., ... ve ...'in, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 62, 52/1. maddeleri uyarınca ayrı ayrı 2.000,00 Türk lirası adlî para cezası ile cezalandırılmalarına, müştekinin zararının giderilmediğinden 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına yer olmadığına, sanıklar hakkında 5237 sayılı Kanun'un 53/1-2. fıkrası ile aynı maddenin 3. fıkrasının birinci cümlesinin uygulanmasına dair KAYSERİ 1. Ağır Ceza Mahkemesinin 21/12/2009 tarihli ve 2009/183-514 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 17.04.2010 gün ve 2010/4428-24731 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 04.05.2010 gün ve 2010/100764 sayılı tebliğnamesiyle dairemize gönderilmekle okundu:
+GEREĞİ DÜŞÜNÜLDÜ:
+İddianamedeki sevk ve anlatıma, Yargıtay Kanunu'nun 14.maddesine göre kanun yararına bozma istemini inceleme görevi 5.Ceza Dairesine ait olduğundan, dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 02.06.2010 tarihinde oybirliğiyle karar verildi.
