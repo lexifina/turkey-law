@@ -1,0 +1,35 @@
+Hukuk Genel Kurulu 2010/6-242 E., 2010/293 K.
+
+AKDE AYRKIRILIK VE FUZULİ İŞGAL NEDENİYLE TAHLİYE
+
+818 S. BORÇLAR KANUNU [ Madde 259 ]
+
+"İçtihat Metni"
+
+Taraflar arasındaki "Akde aykırılık ve fuzuli işgal nedeniyle tahliye" davasından dolayı yapılan yargılama sonunda; A... 9.Sulh Hukuk Mahkemesince davanın reddine dair verilen 29.01.2009 gün ve 2008/1058 E-2009/152 K. sayılı kararın incelenmesi davacı vekili tarafından istenilmesi üzerine, Yargıtay 6.Hukuk Dairesinin 09.07.2009 gün ve 2009/4347-6710 sayılı ilamı ile;
+
+(…
+
+…Uyuşmazlık akde aykırılık ve fuzuli işgal nedeniyle tahliye istemine ilişkindir. Mahkemece istemin reddine karar verilmesi üzerine hüküm davacı tarafından temyiz edilmiştir.
+
+Davacı vekili, dava dilekçesinde, davalının 01.06.1984 başlangıç tarihli kira sözleşmesi ile kiracı olduğu işyerinin, sözleşmenin 8/A-4.maddesinde düzenlenen devir yasağına rağmen başkası tarafından kullanıldığının tespiti üzerine gönderilen ihtar ile eski hale getirilmesi istenildiği halde akde aykırılığın devam ettiğini belirterek kiracı M..'ın akde aykırılık nedeniyle, 3.kişi konumunda bulunan M... Kolektif Şirketinin fuzuli işgal nedeniyle tahliyesini talep etmiştir. Davalı, şirketin kendi ile oğlu arasında kurulan aile şirketi olduğunu, taşınmazı başkasına devretmediğini halen kiracı olduğunu, şirketin 1986 yılında kurulmuş olduğunu davacının bu durumdan haberdar olduğu ve zımni muvafakatinin bulunduğunu ileri sürerek davanın reddini savunmuştur. Mahkemece davanın reddine karar verilmiştir.
+
+Borçlar Kanununun 256.maddesi hükmü uyarınca kiracı kiralananı kira süresi boyunca tam bir ihtimam dairesinde kullanmak zorundadır. Anılan madde hükmü gereğince akde aykırılıktan dolayı kiracının tahliyesine karar verilebilmesi için kiracıya akde aykırı davranışına son vermesi hususunda kiralayan tarafından süreli bir ihtar tebliğ ettirilmesi ve tanınan bu süre içerisinde de akde aykırılığın giderilmemiş olması gerekir. Kiralananın açıktan fena kullanılması durumunda akde aykırılığın giderilmesi amacıyla kiracıya ihtar gönderilmesine gerek yoktur.
+
+Olayımıza gelince; Davaya dayanak yapılan ve hükme esas alınan 01.06.1984 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmenin 8/A/4'ncı maddesinde; "kiracının kiralayanın müsaadesi ve muvafakati olmadıkça kiracı kiralananı bir şahsa kısmen veya tamamen devretmemeyi, kiralamamayı ve kendisine ortak yapmamayı kabul etmiştir" şeklinde düzenlenmiştir.
+
+Taraflar arasında çekişme konusu olmayan bu madde geçerli olup tarafları bağlar. Davalı M... tarafından oğlu ile M... Kolektif Şirketinin kurulduğu dosya içerisindeki 19.12.1986 tarihli ticari sicil gazetesinden anlaşılmaktadır. Davalı M...'ın sözleşmede düzenlenen yasağa rağmen kiralanana oğlunu ortak almak suretiyle şirket haline geldiği, davalının savunması, kesilen faturalar ve kiralananda bulunan vergi levhasından anlaşılmıştır. Nitekim bu husus mahkemenin de kabulündedir. Mahkemece davacının bu durumu bildiği ve örtülü icazet verdiği kabul edilmiş ise de çeşitli kamu kurumlarının ortaklığı sonucu olaşan tüzel kişi olan davacı kiralayanın icazetinden söz edilemez. Davacı tarafından keşide edilen ihtarnameye rağmen akde aykırılık giderilmediğinden davanın kabulü ile davalıların tahliyelerine karar verilmesi gerekirken, yazılı gerekçelerle davanın reddine karar verilmesi doğru değildir…
+
+…)
+
+Gerekçesiyle bozularak dosya yerine geri çevrilmekle yeniden yapılan yargılama sonunda; mahkemece önceki kararda direnilmiştir.
+
+TEMYİZ EDEN : Davacı vekili
+
+HUKUK GENEL KURULU KARARI
+
+Hukuk Genel Kurulu'nca incelenerek direnme kararının süresinde temyiz edildiği anlaşıldıktan ve dosyadaki kağıtlar okunduktan sonra gereği görüşüldü:
+
+Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtlara, bozma kararında açıklanan gerektirici nedenlere göre, Hukuk Genel Kurulu'nca da benimsenen Özel Daire bozma kararına uyulmak gerekirken, önceki kararda direnilmesi usul ve yasaya aykırıdır. Bu nedenle direnme kararı bozulmalıdır.
+
+S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı HUMK.nun 429.maddesi gereğince BOZULMASINA, istek halinde temyiz peşin harcının geri verilmesine, 02.06.2010 gününde, ikinci görüşmede oyçokluğu ile karar verildi.
