@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/7407 E. , 2010/6701 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte özel evrak tanzimi
+HÜKÜM : 765 sayılı TCK.nun 342/1, 80.maddeleri gereğince 2 yıl 6 ay hapis cezasına ilişkin
+
+Sanığın, yüzüne karşı verilen 12.02.2004 tarihli mahkumiyet hükmüne yönelik yasal süresi içinde temyiz isteminde bulunduğu ve Yargıtay C.Başsavcılığının 5320 Sayılı Yasanın 8/2. maddesi uyarınca dosyayı mahkemesine iade etmesi üzerine 12.02.2004 tarihli hüküm ortadan kalktığı, yeniden yargılamaya devam olunup sanık müdafiinin yüzüne karşı itiraz yolu açık olarak verilen 11.05.2006 tarihli mahkumiyet hükmünü temyiz etmediği ve sanığın önceki 08.04.2004 tarihli temyiz istemiyle ilgili olarak temyiz incelemesi yapılamayacağı ancak, yerel mahkemece verilen 11.05.2006 tarihli hükme karşı temyiz yolu açık olduğunun bildirilmesi ve temyiz davası açılması halinde inceleme yapılması için dosyanın Yargıtay’a gönderilmesi gerektiği cihetle; başvurulabilecek yasa yolunu, süresini, başvuru yapılacak merci ile başvuru şeklini açıkça gösterir şekilde zorunlu müdafiine 22.08.2009 tarihinde ve müdafii atandığından haberi olmayan sanığa 05.02.2010 tarihinde usulüne uygun olarak gerekçeli karar tebliğ edildiği halde temyiz isteminde bulunulmadığının anlaşılması karşısında; mahkemece 11.05.2006 tarihli mahkumiyet hükmüyle ilgili olarak temyiz isteminin incelenmesi gerektiği düşüncesiyle gönderilen dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.06.2010 gününde oybirliğiyle karar verildi.
