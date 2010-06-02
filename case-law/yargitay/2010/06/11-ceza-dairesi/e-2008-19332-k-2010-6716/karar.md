@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2008/19332 E. , 2010/6716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıkların ayrı ayrı 765 s. TCK.nun 503/1, 522/1; 647 SK.nun 5; 6183 SK.nun 51. maddeleri gereği 2 yıl 6 ay hapis cezası ile cezalandırılmasına, gecikme zammı uygulanmasına ve taksitlendirmeye dair.
+
+Şikayetçinin aşamalarda değişmeyen beyanlarında; sanık ...’un da diğer sanığın yanında olup dayısının oğlu olarak tanıtıldığını ve sanık ...’ın bir küp altını gösterdiğini beyan etmesi ve mahkemenin de gerekçesinde şikayetçinin beyanına dayandığını belirtmesi karşısında tebliğnamedeki sanık ... ile ilgili (1) nolu bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, sanıklara yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan,sanıklar müdafiinin,yeterli delil bulunmadığına ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine,ancak;
+Para cezasının ödenmemesi halinde gecikme zammı uygulanacağına dair 5275 sayılı Yasada bir hüküm bulunmadığı gözetilmeden anılan Yasanın 122. maddesiyle yürürlükten kaldırılan 647 sayılı Yasanın 5/5. maddesi uyarınca gecikme zammına hükmolunması,
+
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususta, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı Yasanın 322. maddesi gereğince karar verilmesi mümkün bulunduğundan; karar fıkrasının 5. bendinde yer alan “gecikme zammı uygulanmasına,” ilişkin bölümün çıkarılması suretiyle sair yönleri usul ve yasaya uygun bulunan kararın DÜZELTİLEREK ONANMASINA, 02.06.2010 gününde oybirliğiyle karar verildi.
