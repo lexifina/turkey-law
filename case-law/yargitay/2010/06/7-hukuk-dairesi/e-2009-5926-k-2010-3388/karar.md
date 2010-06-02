@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/5926 E. , 2010/3388 K.
+
+"İçtihat Metni"
+1- Temyiz eden davacılar vekili Av. ...'ın ... ve ...'ya ait vekaletnamesinin dosyada bulunmadığı anlaşılmakla adı geçen vekilin davacılara ait harçlandırılmış vekaletnamesinin getirtilerek dosyaya konulması, vekaletname bulunmadığı takdirde davacı asiller ...., ve ...'ya 7201 sayılı Tebligat Kanunu ve Nizamnamesi uyarınca hükmün tebliği, temyiz süresinin beklenmesi,
+2- Davacı tarafın tutunduğu T.evvel 1299 tarih 99 sayılı sicilden gelen 30.09.1947 tarih 139 sayılı tapu kaydı ile 30.09.1947 tarih 261 sayılı tapu kayıtlarının kadastro tespitleri sırasında hangi taşınmazlara revizyon gördüğünün Tapu Sicil Müdürlüğünden sorulması,
+3- Dava konusu taşınmazlara komşu 135 ada 55 parsel sayılı taşınmaza ait onaylı tutanak örneği ile varsa dayanağı tapu kaydının Tapu Sicil Müdürlüğünden, vergi kaydının Özel İdare Müdürlüğünden, dava konusu ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 02.06.2010 gününde oybirliği ile karar verildi.
