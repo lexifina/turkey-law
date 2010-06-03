@@ -1,0 +1,21 @@
+2. Ceza Dairesi 2009/15220 E. , 2010/18011 K.
+
+"İçtihat Metni"Tebliğname No : 6 - 2006/232170
+MAHKEMESİ : Germencik Asliye Ceza Mahkemesi
+TARİHİ : 23/05/2006
+NUMARASI : 2006/312 Karar - 2006/93 Esas
+SUÇ : Hırsızlık
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan, 5271 sayılı CMK’nun 231/6. maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmama” koşulunun bulunmaması nedeniyle, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+Dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Sanık hakkında 5237 sayılı TCK.nun 142/1-f, 168, 62. maddeleri uyarınca belirlenen 6 ay 20 gün hapis cezasının aynı kanunun 52. maddesi uyarınca günlüğü 20 YTL’den 4000,00 YTL yerine yazılı şekilde 6000,00 YTL adli para cezasına çevrilerek fazla ceza tayini,
+2-Daha önce kasıtlı bir suçtan dolayı 3 aydan fazla hapis cezasına mahkum edilmemiş olan sanık hakkında tayin olunan cezanın ertelenmesine yer olmadığına karar verilirken 5237 sayılı TCK.’nun 51/1.maddesinin b bendinde belirtilen “suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaatin oluşup oluşmaması” hususunun değerlendirilmesi gerekirken “suçun işleniş şekli, sanığın geçmişteki hali ve sabıkalı oluşu” şeklindeki yasada yer almayan gerekçelerle yazılı şekilde karar verilmesi ,
+3-5237 Sayılı TCK.nun 58/6. maddesinde tekerrür halinde hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirileceği ve ayrıca mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağı öngörülmektedir. Aynı yasanın 7.fıkrası uyarınca da hükümlük kararında bu durumun belirtilmesi gerekmektedir.
+Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirlerinin yer aldığı 5275 Sayılı Kanunun 108. maddesinde ise, yalnızca mükerrirler hakkında tayin olunan özgürlüğü bağlayıcı ceza olan hapis cezalarının ne şekilde infaz edileceği belirtilmiş olup, bu maddede adli para cezasının infazı konusunda her hangi bir düzenleme bulunmamaktadır.
+5275 Sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 106. maddesinde adli para cezasının infazı düzenlenmiş olup, bu maddede mükerrirler hakkında hükmolunan “adli para cezasının” infazına ilişkin bir düzenlemeye yer verilmemiştir
+Bu durumda, 5237 Sayılı TCK.nun 58, 5275 Sayılı Kanunun 106 ve 108. maddeleri birlikte değerlendirildiğinde, sanık hakkında adli para cezasına hükmedildiği için, hükümlülük kararında, mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimlik serbestlik tedbirinin uygulanacağının belirtilemeyeceği, sonucu ortaya çıkmaktadır.
+Yukarıda açıklanan nedenlerle; sanık hakkında hükmolunan cezanın niteliği itibariyle 5237 Sayılı TCK.nun 58. maddesinin 6 ve 7. fıkraları uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimlik serbestlik tedbiri uygulanmasına karar verilemeyeceği gözetilmeden yazılı şekilde hüküm kurulması,
+4- Kabul ve uygulamaya göre de;
+Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin ne şekilde uygulanacağı, süresi ve bu hususta karar verecek merci 5275 Sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanunun 108. maddesinde düzenlenmiş olup, aynı maddenin 5. fıkrası ile tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıvermeye ilişkin hükümlerin uygulanacağı belirtilmiştir. Bu nedenlerle denetimli serbestlik tedbirinin süresinin infaz aşamasında 5275 Sayılı Kanun hükümleri uyarınca belirlenmesinin gerektiği gözetilerek 5237 sayılı TCK.nun 58. maddesinin 7. fıkrası gereğince hükümlü hakkında mükerrilere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesiyle yetinilmesi gerekirken infazı kısıtlar biçimde bir yıl süreyle denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 03.06.2010 gününde oybirliğiyle karar verildi.
