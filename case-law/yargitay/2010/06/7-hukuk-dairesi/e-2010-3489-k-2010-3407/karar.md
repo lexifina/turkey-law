@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/3489 E. , 2010/3407 K.
+
+"İçtihat Metni"
+Mahkemece, Dairemizin 18.6.2009 gün ve 2008/6261- 2009/2557 E.K. sayılı ve 25.2.2010 gün ve 2010/972-2010/919 E.K sayılı iade kararları tam olarak yerine getirilmemiştir.
+Dava konusu 333 ada 66 parsel sayılı taşınmazın güneyinde bulunan komşu 321 ada 1 parsel sayılı taşınmazın tutanak örneği ile varsa dayanağı tapu kaydının Tapu Sicil Müdürlüğünden, vergi kaydının Özel İdare Müdürlüğünden, dava konusu ise dava dosyasının mahkemesinden getirtilerek dosyaya konulması, (her ne kadar son iade kararımızdan sonra 321 ada 1 parsel sayılı taşınmazın tespit tutanağı örneği gönderilmiş ise de gönderilen tutanak örneğinden adı geçen taşınmazın ....,/...., mahallesinde bulunduğu anlaşılmaktadır.) dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 3.6.2010 gününde oybirliği ile karar verildi.
