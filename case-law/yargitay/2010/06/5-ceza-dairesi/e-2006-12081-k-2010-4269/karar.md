@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2006/12081 E. , 2010/4269 K.
+
+"İçtihat Metni" Evlenme akdi olmaksızın evlenmenin dini merasimini yaptırmak suçundan sanık ...’ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Balıkesir 1. Asliye Ceza Mahkemesinden verilen 17.11.2005 gün ve 2005/915 Esas, 2005/810 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 03.06.2010 tarihinde oybirliğiyle karar verildi.
