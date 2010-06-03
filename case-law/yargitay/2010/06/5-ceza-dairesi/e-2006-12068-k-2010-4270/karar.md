@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2006/12068 E. , 2010/4270 K.
+
+"İçtihat Metni"İrtikap, sahtecilik ve bu suça iştirakten sanıklar ... ve ...’ın yapılan yargılanmaları sonunda; ...'ın irtikap suçundan beraetine, sahtecilik suçundan mahkümiyetine, ...’ın sahtecilik suçundan beraetine dair Kayseri 1. Ağır Ceza Mahkemesinden verilen 21.12.2005 gün ve 2005/95 Esas, 2005/558 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık ... müdafii ve O Yer C. Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyiz isteminin sanıklar hakkında sahtecilik suçundan kurulan hükümlere yönelik bulunmasına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 11. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 03.06.2010 tarihinde oybirliğiyle karar verildi.
