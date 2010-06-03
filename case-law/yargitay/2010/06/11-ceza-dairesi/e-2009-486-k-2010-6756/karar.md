@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/486 E. , 2010/6756 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık(Suç vasfında değişiklik nedeniyle memura yalan beyanda bulunmak)
+HÜKÜM : 26.06.2008 gün ve 2008/71 E. 2008/257 K.sayılı temyiz talebinin reddi
+
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 04.10.1993 gün ve 187/227 sayılı kararında açıklandığı üzere tür ve miktarı itibariyle kesin olan kararların suç vasfına yönelik temyizi halinde Yargıtay'ca inceleme yapılmasının olanaklı bulunması, şikayetçi idare vekilinin temyizinin de suç vasfına yönelik olduğunun anlaşılması karşısında usul ve yasaya aykırı bulunan 26.06.2008 gün ve 2008/71 esas, 2008/257 karar sayılı temyiz isteminin reddi kararı kaldırılarak yapılan incelemede gereği görüşüldü:
+İlçe Tarım Müdürlüğü'nce 2006 tarihinde meydana gelen don felaketi nedeniyle zarar görenlerden herhangi bir kurumdan çalışarak veya emekli olarak maaş almayanlara ve meydana gelen zararı diğer gelirleri ile karşılayamayanlara 2090 sayılı "Tabii Afetlerden Zarar Gören Çiftçilere Yapılacak Yardımlar Hakkında Kanun" gereğince yardım parası ödemesi yapıldığı, sanığın da kayısı bahçesinin dondan zarar görmesi nedeniyle yaptığı başvuru sırasında doldurduğu 06.11.2006 tarihli taahhütnamesinde 15.06.2005'den beri Emekli Sandığında emekli maaşı aldığı halde, herhangi bir kurumdan maaş almadığını beyan etmek suretiyle haksız olarak devletten yardım parası aldığının anlaşılması karşısında; suçtan zarar gördüğü anlaşılan Tarım ve Köyişleri Bakanlığının davaya katılmakta yararı bulunduğu gözetilmeden adı geçen idare adına hazine vekilinin katılma talebinin reddine karar verilmesi,
+Yasaya aykırı, şikayetçi idare vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca istem gibi BOZULMASINA, 03.06.2010 gününde oybirliğiyle karar verildi.
