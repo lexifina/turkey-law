@@ -1,0 +1,26 @@
+(Kapatılan)21. Hukuk Dairesi 2009/10073 E. , 2010/6344 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, 15.05.2000-01.07.2004 tarihleri arasında SSK sigortalılığı haricinde tarım ... sigortalısı olduğunun ve 01.02.2007 tarihinden itibaren yaşlılık aylığı almaya hak kazandığının tespitiyle, bağlanacak aylıkların yasal faiziyle birlikte tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlerine göre, davalı Kurum vekilinin aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, davacının 15.5.2000-1.7.2004 tarihleri arasında 2926 Sayılı Yasa kapsamında Tarım ... sigortalısı olduğunun tespiti ile 01.02.2007 tarihinden itibaren kısmi yaşlılık aylığı bağlanarak her bir aylığın ödenmesi gereken tarihten itibaren yasal faizi ile birlikte tahsili istemine ilişkindir.
+Mahkemece davacının 15.5.2000-1.7.2004 tarihleri arasında 2926 sayılı Yasaya tabi sigortalı olduğunun tespiti ile davacıya tahsis talep tarihi olan 16.1.2007 tarihini takip eden ay başı olan 01.02.2007 tarihinden itibaren kısmi yaşlılık aylığı bağlanması gerektiğinin tespiti ile her bir aylığın ödenmesi gerektiği tarihten itibaren yasal faizi ile birlikte davalıdan alınıp davacıya ödenmesine karar verilmiştir.
+Mahkemece davacının 15.5.2000-1.7.2004 tarihleri arasında 2926 sayılı Yasa kapsamında Tarım ... sigortalısı olduğunun ve askerlik borçlanması ile birlikte ihtilafsız 1.1.1993-15.5.2000,1.7.2004-16.1.2007 tarihleri arasındaki 2926 sayılı Yasaya tabi Tarım ... sigortalılığı 15 yıllık sigortalılık,57 yaş sınırı doldurulmuş olmakla davacıya 01.02..2007 tarihinden itibaren kısmi yaşlılık aylığı bağlanması gerektiğinin tespiti yönünden verilen karar yerinde ise de her bir aylığın ödenmesi gerektiği tarihten itibaren yasal faizi ile birlikte davalıdan alınıp davacıya verilmesine ilişkin verilen karar usul ve yasaya uygun değildir.
+Davalar mahkemeden istenen hukuki korunmaya göre eda, tespit ve inşai olmak üzere sınıflandırılır.
+Hukuk Usulü Muhakemeleri Kanunu'nda tespit davaları açıkça düzenlenmiş değildir. Ancak, bu davaların da dinlenilebilir olduğu, gerek öğretide ve gerekse de uygulamada kabul edilmektedir.
+Özel kanun hükümleri ile düzenlenen tespit davaları dışında kalan bir hukuki ilişkinin var olup olmadığını belirleyen tespit davasının dinlenilebilmesi için genel dava şartlarının yanında iki ek şartın da bulunması gerekir. Tespit davasının konusu, yalnız hukuki ilişkiler olabilir. Davacının bu hukuki ilişkinin tespitinde hukuki yararı bulunmalıdır.
+Hukuki yararın varlığı dava koşulu niteliğinde olup; mahkemece kendiliğinden göz önünde tutulur.
+Kural olarak eda davalarında hukuki yararın varlığı asıldır ve ayrıca bu yönde bir ispat yükümlülüğü yoktur. Tespit davalarında ise; hukuki ilişkinin varlığının, "hemen" tespit edilmesinde davacının korunmaya değer bir hukuki yararının bulunması gerekir.
+Davacının tespit davası ile istediği hukuki koruma diğer dava çeşitlerinden biri ile sağlanabiliyorsa o zaman davacının tespit davası açmakta hukuki yararı yoktur.
+Sosyal güvenlik hukukunda tespit davaları niteliği itibariyle eda davası gibi sonuç doğurur.
+Gerçekten Kurum'un, davacının 15.5.2000-1.7.2004 tarihleri arasında 16.5.2000-31.8.2000 dönemindeki SSK sigortalılığı dışında 2926 sayılı Yasaya tabi sigortalı olduğunu kabul edip, askerlik borçlanması ile birlikte yaşlılık aylığı koşulları değerlendirilerek aylık bağlaması halinde davacının yaşlılık aylığının ödenmesi ile ilgili dava açmasına gerek kalmadan amaçladığı sonuca ulaşmış olacaktır.
+Öte yandan davacı vekili dava dilekçesinde ödenmeyen aylıkların faizi ile birlikte tahsilini talep etmiş ise de bu aylıkların tutarı olan müddeabihi belirtmemiştir.
+Eda davası açılabilecek hallerde istisnai hükümler dışında tesbit davası açılamaz. Esasen her eda davası içeriğinde bir tesbit isteminide içerir. Davacı haklı olduğu inancında ise eda davası açmak suretiyle istekte bulunabilir. Nitekim davacı tespit davası ile birlikte ödenmeyen aylıkların ödeme tarihi itibariyle faizi ile birlikte tahsiline karar verilmesini istemiştir. Mahkemece eda davası açılması gereken durumda tesbit davası açılmasında davacının da hukuki yararının bulunmadığının göz ardı edilerek tesbit kararı verilmesi doğru değildir. Açılan dava sigortalılık tesbiti ve yaşlılık aylığı ödenmesi gerektiğinin tesbitine ilişkin olup eda hükmünü içeremez.Ödenmeyen yaşlılık aylıklarının tahsiline ilişkin miktar belirtilerek harcı yatırılmak suretiyle açılmış bir eda davası bulunmadığından, ödenmeyen kısmi yaşlılık aylıklarının ödeme tarihinden itibaren yasal faizi ile tahsiline karar verilmesi usul ve yasaya aykırıdır.
+Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK 438/7.maddesi gereği hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle, hükmün 3.bendinin silinmesine hükmün değiştirilen ve düzeltilen bu şekli ile ONANMASINA, 3.6.2010 gününde oybirliği ile karar verildi.
