@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/6099 E. , 2010/4129 K.
+
+"İçtihat Metni"... ...'i kasten öldürmekten sanıklar ... ... ile ...'nin yapılan yargılanmaları sonunda: ...'in hükümlülüğüne, ...'ın beraatine ilişkin (HAKKARİ) Ağır Ceza Mahkemesinden verilen 16.03.2007 gün ve 186/47 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanık ... müdafii taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ... yönünden elde edilen delillerin hükümlülüğe ... nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, eksik incelemeye vesaireye, Cumhuriyet Savcısının sanık ... yönünden sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, beraat ve mahkumiyet hükümlerinin tebliğnamedeki düşünce gibi (ONANMASINA) 03.06.2010 gününde oybirliği ile karar verildi.
