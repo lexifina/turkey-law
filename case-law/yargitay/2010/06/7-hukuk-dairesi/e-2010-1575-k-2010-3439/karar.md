@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/1575 E. , 2010/3439 K.
+
+"İçtihat Metni"
+İzmir ili....,ilçesi Kozbeyli Köyü Kayalıdere mevkiinde tespiti yapılan 275 parsel sayılı taşınmazın tespit tutanağında Karaağaç mevkii 701 tahrir sayılı ve 83 kapı nolu olarak gösterilen vergi kaydı ile bu vergi kaydının oluşturulması ile ilgili kayıt ve belgeler vergi kayıt maliki ...karısı... ile ilgili kimlik bilgilerini de gösterecek şekilde kayıt ve belgelerin Foça Özel İdare Müdürlüğünden, bulunamadığı takdirde Devlet Arşivleri Genel Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 03.06.2010 gününde oybirliği ile karar verildi.
