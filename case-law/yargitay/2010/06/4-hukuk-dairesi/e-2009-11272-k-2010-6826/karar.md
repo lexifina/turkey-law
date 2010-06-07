@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2009/11272 E. , 2010/6826 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Telekominikasyon A.Ş vekili Avukat ... tarafından, davalı ... aleyhine 05/01/2007 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 05/05/2007 günlü kararın Yargıtay’ca incelenmesi davalı vekili ile davacı vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazına gelince, dava, haksız eylem nedeniyle uğranılan zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, taraflarca temyiz olunmuştur.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 12. maddesi uyarınca dava konusunun para veya para ile değerlendirilebilir olması durumunda avukatlık ücreti, Tarife’nin üçüncü kısmına göre nispi olarak belirlenir.
+Yerel mahkemece, maddi tazminat isteminin bir bölümü kabul edilen davacı yararına yukarıda açıklanan Tarife gereğince avukatlık ücreti takdir edilmemiş olması;
+3-Davalının diğer temyiz itirazına gelince; uyuşmazlık konusu olay haksız eylem niteliğinde olup taraflar arasındaki ilişkinin niteliği gereği olayda uygulanacak faiz ölçüsü ticari faiz olmayıp yasal faizdir.
+Yerel mahkemece açıklanan yönler gözetilerek, kabul edilen maddi tazminata ticari faiz yürütülmüş olması;
+Usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasına 5 nolu bent olarak “5-Kabul edilen tutar üzerinden karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince hesap ve takdir edilen 700,00 TL avukatlık ücretinin davalıdan alınıp davacıya verilmesine,” biçimindeki tümcenin eklenmesine; (3) sayılı bentte gösterilen nedenle hüküm fıkrasının tazminat tutarına ilişkin 1 nolu bendinde yer alan “…Merkez Bankasının kısa vadeli avanslara uyguladığı…”biçimindeki sözcük dizisi silinerek yerine “…yasal…” sözcüğünün yazılmasına; tarafların öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve temyiz eden davacıdan peşin alınan harcın istek halinde geri verilmesine 07/06/2010 gününde oybirliğiyle karar verildi.
