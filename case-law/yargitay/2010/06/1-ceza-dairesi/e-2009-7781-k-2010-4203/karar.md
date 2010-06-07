@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/7781 E. , 2010/4203 K.
+
+"İçtihat Metni"... 'ı kasten öldürmekten sanıklar ... ile ...'nün yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (BAKIRKÖY) Onüçüncü Ağır Ceza Mahkemesinden verilen 04/02/2009 gün ve 536/28 sayılı hüküm re'sen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanıklar müdafii tarafından da istenilmiş, sanık ... duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-Sanık ... müdafiinin süresinden sonra vaki duruşma talebinin CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+2-Toplanan deliller karar yerinde incelenip, sanıklar ... ve ... ...’in kasten öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların niteliklerini tayin, sanık ... yönünden tahrike her iki sanık yönünden takdire ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiin haksız tahrikte indirim oranına vesaireye, sanık ... müdafiinin sübuta, delillerin hatalı takdir edildiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanık ...’a verilen cezanın miktarı ve tutuklulukta geçirdiği süre dikkate alınarak sanık müdafiinin tahliye talebinin reddine, 07/06/2010 gününde oybirliği ile karar verildi.
