@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2010/2379 E. , 2010/3515 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı tarafın dava ve temyize konu yaptığı taşınmazın kadastro sırasında tutanağının düzenlenmediği, ilgililerin tespit gününde hazır bulunup dava konusu taşınmaz hakkında uyuşmazlık çıkartmadıkları, çekişmeli taşınmazın kadastro dışı yol olarak bırakıldığı anlaşılmıştır.
+Kural olarak da tespit tutanağı düzenlenmeyen taşınmaz ya da taşınmazlar hakkında açılacak davaların genel mahkemede çözümlenmesi zorunlu, kadastro mahkemesinde görülmesi olanaksızdır. Görev kamu düzenine ilişkin olup istek olmasa bile yargılamanın her aşamasında mahkemece resen gözetilmesi zorunludur. Dava tutanağı düzenlenmeyen yola açılmıştır.
+Dava dilekçesinde husumet de gerçek hasma yöneltilmemiştir. Ne var ki görev husumet olgusunun çakışması halinde önce görev daha sonra husumet olgusunun irdelenip incelenmesi gerekir.
+Açıklanan bu olgular dikkate alınarak dava dilekçesinin görev yönünden reddine, dosyanın görevli hukuk mahkemesine gönderilmesine, 131 ada 2 ve 3 parsel sayılı taşınmazın tutanak ve eki belgelerin kütüklerin devri halinde Tapu Sicil Müdürlüğüne, aksi halde Kadastro Müdürlüğüne geri çevrilmesine karar verilmesi gerekirken, işin esası hakkında yazılı şekilde hüküm kurulması isabetsiz, davacı ...'ın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgilisine iadesine, 07.06.2010 gününde oybirliği ile karar verildi.
