@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/4965 E. , 2010/3532 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, hükmüne uyulan bozma kararı çerçevesinde işlem yapılmasına, hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulmasına göre davalı Hazinenin sair temyiz itirazları yerinde değildir.
+Ne varki, mahkemece 1036 ada 45 parsel sayılı taşınmaz yerine sehven 1039 ada 36 parsel sayılı taşınmaz hakkında hüküm kurulması isabetsiz, davalı Hazinenin temyiz itirazları bu nedenle yerinde ise de yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden hüküm fıkrasının 1 numaralı bendinin ikinci satırındaki "1039 ada 36" sözlerinin çıkartılarak yerine "1036 ada 45" sözlerinin hüküm yerine yazılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 07.06.2010 gününde oybirliği ile karar verildi.
