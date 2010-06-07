@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2006/13519 E. , 2010/4357 K.
+
+"İçtihat Metni"Konut dokunulmazlığını bozma ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...'in yapılan yargılanması sonunda; atılı suçlardan mahkümiyetine dair, Selim Asliye Ceza Mahkemesinden verilen 16.12.2005 gün ve 2005/155 Esas, 2005/260 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hükümden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değşik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, konut dokunulmazlığını bozma suçundan verilen kararda, mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+5237 sayılı TCK.nun da cezaların toplanmasına ilişkin bir düzenleme bulunmadığı, bu nedenle de her hüküm için TCK.nun 50 ve 51. maddelerinin ayrı ayrı değerlendirilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca tebliğname gibi BOZULMASINA, 07.06.2010 tarihinde oybirliğiyle karar verildi.
