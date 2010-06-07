@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2010/6844 E. , 2010/14001 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İzmir 8. İcra Hukuk Mahkemesi
+TARİHİ : 20/05/2009
+NUMARASI : 2009/432-2009/649
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Borçlu vekili tarafından, 23.03.2009 tarihinde yapılan ihalenin feshi istemiyle icra mahkemesine başvurulması üzerine, mahkemece yapılan yargılama sonunda 20.05.2009 tarihinde istemin reddine karar verilmiş, işbu karar borçlu vekili tarafından 28.05.2009 tarihinde temyiz edilmiştir. Daha sonra borçlu vekilinin davadan ve temyizden vazgeçildiğine ilişkin 10.07.2009 tarihli dilekçesini sunması üzerine, mahkemece dosya yeniden ele alınmış ve evrak üzerinde yapılan inceleme sonucunda, davadan feragat sebebiyle talebin reddine, İİK’nun 134.maddesi gereğince ihale bedelinin %10’u oranındaki para cezasının davacıdan tahsiline dair 25.12.2009 tarih ve 2009/432 E., 2009/649 K. sayılı ek karar tesis edilmiştir.
+Dairemiz ile Yargıtay’ın diğer Hukuk Daireleri ve Hukuk Genel Kurulu’nun yerleşik uygulamalarına göre, mahkemece esas hakkında karar verilmesiyle davadan el çekildiğinden, bu aşamadan sonra davadan ve temyizden feragat nedeniyle de olsa yerel mahkemece dosyanın ele alınarak esasa ilişkin yeni bir karar verilmesi mümkün değildir. Yerel mahkemece ancak Yargıtay’ın ilgili Hukuk Dairesince kararın bozulması halinde bu konuda karar verilebilir. Mahkemece, esas hakkındaki ilk karar Yargıtay’ca bozulup ortadan kaldırılmadan dosyanın ele alınıp davadan feragat istemi hakkında doğrudan karar verilmesi isabetsiz olduğundan borçlunun bu yöne ilişkin isteminin kabulü ile mahkemenin 25.12.2009 tarih ve 2009/432 E., 2009/649 K. sayılı ek kararının oybirliğiyle kaldırılmasına karar verildi. Temyiz incelemesine geçildi.
+Mahkemenin esas hakkındaki ilk kararının borçlu vekili tarafından 28.05.2009 tarihinde temyiz edilmesinden sonra, borçlu vekilinin 10.07.2009 tarihli dilekçesiyle davadan ve temyiz isteminden vazgeçtiği, vekaletnamesinde bu konuda yetkisinin bulunduğu anlaşılmakla, davadan feragat hakkında mahkemesince bir karar verilmek üzere kararın bozulması gerekmiştir.
+SONUÇ : Borçlu vekilinin davadan feragati hakkında mahkemesince bir karar verilmek üzere 20.05.2009 tarih ve 2009/432 E., 2009/649 K. sayılı kararın İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 07.06.2010 gününde oybirliğiyle karar verildi.
