@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4466 E. , 2010/4105 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... ada ... parsel sayılı 1.679,45 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... Çayırı ... Tüzel Kişiliği adına tespit edilmiştir. Davacı Hazine, askı ilan süresinden sonra çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kesin hüküm nedeniyle reddine ve çekişmeli parselin tespit gibi tesçiline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Mahkemece; davanın esasına girilerek yazılı şekilde davanın reddine karar verilmiş ise de kadastro mahkemeleri, askı ilanı içerisinde açılan davalara bakmakla görevlendirilmiş olup, bu süre geçtikten sonra açılan davalara bakma görevi genel mahkemelere ait bulunmaktadır. Çekişmeli 112 ada 194 sayılı parsel hakkındaki dava askı ilan süresinden sonra dava açılmış olup görevsizlik kararı verilmesi gerekirken davanın esasına girilerek yazılı şekilde davanın reddine karar verilmiş olması isabetsiz, davacı Hazine temsilcisinin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulüyle, hükmün BOZULMASINA, 07.06.2010 gününde oybirliğiyle karar verildi.
