@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/4966 E. , 2010/3526 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, hükmüne uyulan bozma kararı çerçevesinde işlem yapılmasına, hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulmasına göre davacı hazinenin sair temyiz itirazları yerinde değildir.
+Ne var ki davalı ...'ın bayii olan babası Mehmet Kırklar'ın kendisi, ölü ise mirasçıları adına 3402 sayılı Kadastro Kanununun 14. madde hükmü gereğince kayıtsız ve belgesizden taşınmaz mal tespit yada tescil edilip edilmediği Tapu Sicil, Kadastro ve Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden ayrı ayrı sorulup saptanmamıştır.
+O halde hükmüne uyulan bozma kararı çerçevesinde az yukarda açıklanan nedenlere göre araştırma, soruşturma ve uygulama yapılmalı, bundan sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna uygun bir karar verilmelidir. Mahkemece bozma kararına uyulduğu halde gerekleri tümü ile yerine getirilmeden yazılı şekilde hüküm kurulması isabetsiz, davacı hazinenin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 07.06.2010 gününde oybirliği ile karar verildi.
