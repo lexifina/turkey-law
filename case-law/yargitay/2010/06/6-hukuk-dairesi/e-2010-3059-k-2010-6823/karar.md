@@ -1,0 +1,8 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/3059 E. , 2010/6823 K.
+
+"İçtihat Metni"MAHKEMESİ :... İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklının kira alacağının tahsili amacıyla tahliye istekli olarak başlattığı icra takibine davalı borçlunun süresinde itiraz etmesi üzerine davacı alacaklı icra mahkemesine başvurarak tahliye isteminde bulunmuştur. Mahkeme tahliyeye karar vermiş, karar davalı borçlu tarafından temyiz edilmiştir.
+Davacı alacaklı vekili davalı borçlu aleyhine 5.3.2009 tarihinde başlattığı icra takibi ile 30.8.2009 tarihinden 28.2.2009 tarihine kadar yedi aylık kira bedeli 2450 TL’nin ödenmesini, borcun süresinde ödenmemesi halinde kiralananın tahliyesini istemiştir. Ödeme emri borçluya 19.3.2009 tarihinde tebliğ edilmiş, davalı borçlu 24.3.2009 tarihinde borca itiraz etmiştir. Davacı alacaklı borca itirazın kaldırılmasını istemeden icra mahkemesinden kiralananın tahliyesini talep etmiş, mahkemece kiralananın tahliyesine karar verilmiştir. Borçlu yasal süre içinde icra takibine itiraz ettiğinden, davacı alacaklının itirazın kaldırılmasını talep etmeden doğrudan doğruya icra mahkemesinden tahliye isteminde bulunamayacağı ve icra mahkemesince de itirazın kaldırılmasına karar verilmeden kiralananın tahliyesine karar verilemeyeceği açıktır. Davanın bu nedenle reddi gerekirken yazılı gerekçeyle tahliye kararı verilmesi doğru değildir. Bu nedenle kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 7.6.2010 tarihinde oybirliğiyle karar verildi.
