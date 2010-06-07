@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2009/15993 E. , 2010/18279 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Elektrik hırsızlığı
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Şikayetçi kurumun, kovuşturma evresinde yöntemine uygun biçimde davetiye tebliğ olunmak suretiyle duruşmadan haberdar edilmesine karşın, 5271 sayılı CMK.nun 238.maddesi uyarınca, davaya katılma isteminde bulunmayan ve katılan sıfatını almayan şikayetçi kurumun hükmü temyiz yetkisi bulunmadığından, şikayetçi vekilinin temyiz inceleme isteğinin 1412 sayılı CMUK.nun 317.maddesi gereğince istem gibi REDDİNE,
+2-Sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan 5271 sayılı CYY.nın 231/6.maddesinin (a) bendinde yazılı ‘kasıtlı bir suçtan mahkum olmama’ nesnel koşulunun bulunmaması nedeniyle, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede,
+5237 sayılı TCK'nun 58/6. maddesine göre, tekerrür halinde hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesi ve aynı maddenin 8. fıkrasında yer alan mükerrirlerin mahkum olduğu cezanın infazı ile denetimli serbestlik tedbirinin uygulanmasının kanunda gösterilen şekilde yapılması gerektiği biçimindeki düzenlemeler doğrultusunda, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108/1-c maddesinde, tekerrür halinde işlenen suçtan dolayı mahkum olunan süreli hapis cezasının dörtte üçünün infaz kurumunda iyi halli olarak çekilmesi durumunda, koşullu salıverilmeden yararlanılabileceği ve ancak aynı maddenin 2.fıkrasına göre, tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağına dair hükümler içermesi karşısında, mükerrirlere özgü infaz rejiminin uygulanabilmesi için hapis cezasına hükmedilmesi gerektiği gözetilmeden, hakkında para cezasına hükmedilen sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK.nun 321.maddesi gereğince istem gibi BOZULMASINA, ancak bu aykırılığın aynı Kanunun 322.maddesine göre düzeltilmesi mümkün olduğundan,
+Sanık hakkında 5237 sayılı TCK.nun 58.maddesi uyarınca, mükerrirlere özgü infaz rejiminin uygulanmasına ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına ilişkin bölümün hüküm fıkrasından çıkartılmasına karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07/06/2010 tarihinde oybirliğiyle karar verildi.
