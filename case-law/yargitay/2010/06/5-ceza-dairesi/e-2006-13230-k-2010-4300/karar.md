@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2006/13230 E. , 2010/4300 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan sanıklar ... ve ...’ın bozma üzerine yapılan yargılanmaları sonunda; atılı suçtan mahkümiyetlerine dair, ... 1. Ağır Ceza Mahkemesinden verilen 18.11.2005 gün ve 2005/53 Esas, 2005/156 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanıklar müdafiin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 07.06.2010 tarihinde oybirliğiyle karar verildi.
