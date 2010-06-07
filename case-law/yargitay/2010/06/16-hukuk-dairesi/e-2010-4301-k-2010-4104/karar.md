@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4301 E. , 2010/4104 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 323 ada 6 parsel sayılı taşınmaz Sulh Hukuk Mahkemesinde dava konusu olduğundan sözedilerek yüzölçümü ve malikhanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı tarafından davalılar aleyhine Sulh Hukuk Mahkemesinde açılan elatmanın önlenmesi ve tescil davası, davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli parselin fen bilirkişilerinin 8.7.2008 tarihli rapor ve krokilerinde (H) harfi ile gösterilen 108.67 m2’lik bölümünün tescil dışı bırakılmasına, 323/6/K rakam ve harfi ile gösterilen 170.22 m2’lik bölümünün çay bahçesi niteliği ile davalı ... adına tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 07.06.2010 gününde oybirliği ile karar verildi.
