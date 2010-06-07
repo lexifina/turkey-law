@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/9384 E. , 2010/6806 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle emniyeti suistimal
+HÜKÜM : 765 Sayılı TCK.nun 510 ve 522. mad.ce 2 yıl 4 ay H.C.
+
+Suçtan doğrudan doğruya zarar görmeyen sigorta şirketinin davaya katılmasına karar verilmesi, lehine vekalet ücreti tayin edilmediği gibi temyiz isteminde de bulunulmadığından sonuca etkili görülmemiştir.
+Hükmolunan ceza miktarı itibariyle 5728 sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulama olanağı bulunmayan sanık hakkında, toplanan deliller karar yerinde incelenip, sanığa yüklenen “hizmet nedeniyle güveni kötüye kullanma” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin nitelik ve derecesi ile azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin suçun unsurları itibariyle oluşmadığına ve soruşturmanın eksik yapıldığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle mahkumiyet hükmünün istem gibi ONANMASINA, 07.06.2010 gününde oybirliğiyle karar verildi.
