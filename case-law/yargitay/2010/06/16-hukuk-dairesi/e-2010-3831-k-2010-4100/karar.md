@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3831 E. , 2010/4100 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 08.06.2009 tarihli geri çevirme kararı gerekleri tam olarak yerine getirilmemiştir. Geri çevirme kararında; Davaya konu 106 ada 12 sayılı parsele ait kadastro tutanak aslı ile bu parsel ile ilgili başka bir dava var ise dava dosyası istenildiği halde "Kadastro Mahkemesi'nin 106 ada 12 sayılı parsel ile ilgili 1999/8 Esas, 1999/2 Karar sayılı " dosyası gönderilmiştir. Ancak bu dosya içerisinde de çekişmeli 106 ada 12 sayılı parsele ait kadastro tutanak aslı bulunmamaktadır. Bu nedenlerle, çekişmeli 106 ada 12 sayılı parsele ait kadastro tutanak aslı ile bu parsel ile ilgili başka bir dava var ise dosyasının bulunduğu yerden getirtilerek dosyasına konulması, geri çevirme kararında sözü edilen eksikliklerin titizlikle takip edilmesi, geri çevirme kararlarının tam olarak yerine getirilmemesinde ihmali yada kusuru bulunanlar hakkında yasal sorumluluğun doğacağı hususunun unutulmaması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 07.06.2010 gününde oybirliğiyle karar verildi.
