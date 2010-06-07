@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/21669 E. , 2010/6833 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat kararı.
+
+Sanıkların gazete ilanı üzerine sözkonusu şirkete iş başvurusunda bulunduklarını,kısa bir süre çalıştıklarını,bu şirketin sahipleri ve isimli kişilerin kendilerinden ikametgah ve nüfus cüzdanı istediklerini,bazı kağıtlara imza attırdıklarını savunmaları,sanıkların şirketine ait kesilmiş faturalarla birlikte sözkonusu BDM kimyevi maddeler ve boya paz san.tic.ltd.şti.ne ait vergi levhası ile boş faturaların da sanıkların savunmasında sözü edilen adını kullanan ’ın ikametgahında yapılan aramada ele geçirilmesi, 2003 yılı ocak, mart, nisan döneminde verilen beyannamede KDV matrahlarının çok yüksek olmasına rağmen ödenmesi gereken KDV.nin düşük olması ve işyerinde yapılan aramada sanıkların şirketi tarafından düzenlenmiş faturalarla birlikte pek çok başka firmaya ait sahte fatura ele geçirilen ’ın 11.03.2003 tarihli C.Savcılığında verdiği ifadesinde “…belirtilen şirketlerden sadece BDM şirketini bildiğini,bunu da ’ın ağabeyinin firması olması nedeniyle bildiğini…” beyan etmesi karşısında,adı geçen şahıslar da dinlenerek gerektiğinde yüzleştirilmeleri suretiyle delillerin birlikte değerlendirilerek sanıkların hukuki durumlarının tayini gerektiği gözetilmeden yazılı şekilde eksik araştırmayla hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 07.06.2010 gününde oybirliğiyle karar verildi.
