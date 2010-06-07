@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/9098 E. , 2010/6832 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Toptan hurda ve maden alım satımı yapan sanığın 01/05/2003 tarihinde işe başladığı halde 19/03/2004 tarihine kadar hiç işletme gideri yapmadığı, ancak bu süre içinde 2.828.124.312.000 TL hasılat elde ettiği ve malların tamamının Hurda... Tic. Ltd. ştiden alındığı ve adı geçen şirket hakkında sahte belge düzenlemek suçundan vergi incelemesi yapıldığı, aynı dönemlerde satış faturalarının tamamının Dörtyol Vergi Dairesi mükellefi adına düzenlendiği, iş yeri gözleminde beyannamelerdeki işlemi yapacak kapasitede olmadığının belirtilmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından;hakkında 2003, 2004 yılı ile ilgili düzenlendiği anlaşılan inceleme raporlarının ve faturalardaki mal akışını gösteren sevk ve taşıma irsaliyelerinin getirtilmesi, fatura bedeliyle ilgili hizmetin personel, işyeri donanımı ve mahiyeti itibariyle yerine getirilme olanağının bulunup bulunmadığının araştırılması sonucu deliller değerlendirilerek hukuki durumun tayini yerine, faturalar bedellerinin muteber ödeme şekli olarak bilinen banka aracılığıyla gerçekleştirildiğinin ve bu şekilde kaçakçılık suçu fiilinin bilerek ve kasten işlenmediği gerekçesiyle beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA,07.06.2010 gününde oybirliğiyle karar verildi.
