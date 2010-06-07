@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/2193 E. , 2010/4170 K.
+
+"İçtihat Metni"Adam öldürmek, öldürmeye ve gaspa teşebbüs ile yağma suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1,149/1,35/2,149/1,765 sayılı Kanunun 73 maddeleri gereğince hükümlülüğüne dair (İSTANBUL) Altıncı Ağır Ceza Mahkemesinden verilen 28/07/2009 gün ve 155/326 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+765 Sayılı Türk Ceza Yasası uygulanarak verilmiş ve kesinleşmiş olan hükmün, 5237 Sayılı Türk Ceza Yasası’nın 7/2 ve 5252 Sayılı Türk Ceza Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddesi gereğince yeniden ele alınıp, lehe olan yasanın belirlenmesi ve uygulanması sırasında; duruşma açılarak yapılan uyarlama sonucu kurulan hükümlerde yasaya aykırı cihet görülmediğinden, hükümlünün suç kastı bulunmadığına, mağdur ...’e yönelik eylemin vasfına, yağma suçunu işlemediğine, haksız tahrikin varlığına, verilen cezanın yerinde olmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA),07/06/2010 gününde oybirliği ile karar verildi.
