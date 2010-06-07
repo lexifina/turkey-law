@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/5276 E. , 2010/7834 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 131 ada 2, 3, 4 ve 5 parsel sayılı sırasıyla 2150,51 m2, 5930,44 m2, 6215,04 m2 ve 8004,38 m2 yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tespit edilmiştir. Davacı ... Yönetimi, kısmi ilan süresi içerisinde orman tespit ve sınırlandırılmasına itiraz davası açılması nedeniyle dava konusu taşınmazlara ait kadastro tutanakları Kadastro Mahkemesine gönderilmiştir. Mahkemece davanın kabulüne ve dava konusu parsellerin orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine vekili tarafından yargılama giderleri ve vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece Orman Yönetiminin davasının kabulü ile taşınmazın orman niteliği ile Hazine adına tapuya tescili yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; dava, kısmi ilan süresinde orman tespit ve sınırlandırılmasına itiraz olarak açıldığından, yasal hasım konumundaki Hazinenin yargılama giderlerinden ve vekalet ücretinden sorumlu tutulması doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle; hükmün 5. bendinin ikinci satırlarında yer alan “... davalı Hazineden ve ...” ve 6. bendin ikinci satırında yer alan "ve davalı Hazineden" kelimelerinin hüküm yerinden çıkartılmak suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 07.06.2010 günü oybirliğiyle karar verildi.
