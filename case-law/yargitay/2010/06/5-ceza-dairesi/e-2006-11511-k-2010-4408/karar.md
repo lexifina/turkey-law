@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/11511 E. , 2010/4408 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma ve konut dokunulmazlığını bozma suçlarından sanıklar ... ve ...’nın yapılan yargılanmaları sonunda; atılı suçlardan mahkümiyetlerine dair Uşak Ağır Ceza Mahkemesinden verilen 06.09.2005 gün ve 2005/153 Esas, 2005/176 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü;
+Gerekçeli kararda savunmada ileri sürülen görüşlere yer verilmemesi, delillerin tartışılıp değerlendirilmemesi, hükme esas alınan ve reddedilen delillerin belirtilmemesi, ulaşılan kanaatin ve sanığın suç oluşturan fiilinin açıklanmaması ve bunun nitelendirilmesinin yapılmaması suretiyle 5271 sayılı CMK.nun 230/1-a-b-c maddesine aykırı davranılması,
+Kanuna aykırı, sanıklar müdafiilerin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 08.06.2010 tarihinde oybirliğiyle karar verildi.
