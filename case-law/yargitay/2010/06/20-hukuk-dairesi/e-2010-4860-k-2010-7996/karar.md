@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/4860 E. , 2010/7996 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 111 ada 11, 125 ada 87, 137 ada 44, 145 ada 14 ve 15 parsel sayılı, sırasıyla 3711, 6500, 42634, 1107, 2486 m2 yüzölçümündeki taşınmazlar, çalılık ve çamlık niteliğiyle Hazine adına tesbit edilmiştir. Davacı, zilyetlik iddiasıyla dava açmıştır. Mahkemece, davanın reddine, dava konusu 137 ada 44 sayılı parselin 103 ada 1 nolu orman parseli ile birleştirilerek Hazine adına tesciline, 87-14 ve 15 sayılı parsellerin tespit gibi tesciline, 111 ada 1 parsel hakkında açılmış bir dava bulunmadığından kesinleştirilmesi için tutanak aslının tapu sicil müdürlüğüne gönderilmesine, 110 ada 1 parsel hakkındaki davanın tefrikine karar verilmiş, hüküm davacı ve Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 3116 Sayılı Yasa gereğince orman kadastrosu yapılmıştır. Daha sonra 1977 yılında aplikasyon ve 1744 Sayılı Yasa ile değişik 2. madde uygulaması yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre ... şekilde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak davaya konu 111 ada 11 sayılı taşınmazın hüküm fıkrasında “111 ada 1 parsel” olarak yazılmış olması doğru değilse de bu husus hükmün bozulmasına ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasının üçüncü bendinin hükümden çıkartılarak yerine, “111 ada 11 parsel hakkında açılmış bir dava bulunmadığından kesinleştirilmesi için tutanak aslının tapu sicil müdürlüğüne gönderilmesine,” cümlesinin yazılması suretiyle düzeltilmesine ve H.Y.U.Y.nın 438/7. maddesi gereğince hükmün düzeltilmiş bu haliyle ONANMASINA, aşağıda ... onama harcının gerçek kişiye yükletilmesine, Hazineden harç alınmasına yer olmadığına 08.06.2010 tarihinde oybirliği ile karar verildi.
