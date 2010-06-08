@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2006/13939 E. , 2010/4414 K.
+
+"İçtihat Metni"Rüşvet almak suçundan sanıklar ..., ... ve ...’ın bozma üzerine yapılan yargılanmaları sonunda; sanıklar ... ve ...’ın eylemlerinin rüşvet almaya teşebbüs suçunu oluşturduğunun kabulü ile mahkümiyetlerine ve sanık ...’ın atılı suçtan beraetine dair, Bursa 5. Ağır Ceza Mahkemesinden verilen 27.12.2005 gün ve 2005/352 Esas, 2005/299 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar ... ve ... müdafiileri ile katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında verilen beraet hükmünün incelenmesinde:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraet hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle hükmün tebliğname gibi ONANMASINA,
+Sanıklar ... ve ... hakkında kurulan hükümlere yönelik temyiz itirazlarına gelince:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hükümlerden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanıklar yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, sanık ...’ın adli sicil kaydı da gözetilerek, mahkemece hükümlerin açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanıklar müdafiilerin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 08.06.2010 tarihinde oybirliğiyle karar verildi.
