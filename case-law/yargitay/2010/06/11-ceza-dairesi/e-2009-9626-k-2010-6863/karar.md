@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/9626 E. , 2010/6863 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 213 sayılı Yasanın 359/b-1. maddesi uyarınca 18 ay hapis cezasıyla cezalandırılamasına dair.
+
+01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulması gerektiğinin gözetilmemesi 765 sayılı yasanın açıkça lehe olduğunun anlaşılması nedeniyle ve Ceza Genel Kurulu’nun 05.03.2002 gün ve 28/179 sayılı kararında açıklandığı üzere, aynı takvim yılında değişik vergi dönemlerinde çok sayıda sahte fatura düzenlenmesi suçunun cezasının zincirleme işlenmesi nedeniyle arttırılması ve faturaların adet ve tutarları, zararın miktarı, kastın yoğunluğu ve suçun işlenmesindeki özellikler dikkate alınarak temel cezanın alt sınırdan uzaklaşılarak tayin edilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından, bozma sebebi yapılmamış, sanık hakkında sahte fatura düzenlemek suçundan açılan dava hakkında mahallinde karar verilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebeplerinbulunmadığı takdir kılınmış, incelenen dosyaya göre verilen kararda eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 8.6.2010 gününde oybirliğiyle karar verildi.
