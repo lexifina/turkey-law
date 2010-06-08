@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2006/11486 E. , 2010/4409 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ...’nın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Zonguldak 2. Ağır Ceza Mahkemesinden verilen 06.12.2005 gün ve 2003/218 Esas, 2005/194 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer Cumhuriyet Savcısı ve sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma, duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen O Yer Cumhuriyet Savcısı ve sanık müdafiin temyiz itirazlarının reddiyle hükmün ONANMASINA, 08.06.2010 tarihinde oybirliğiyle karar verildi.
