@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2006/13928 E. , 2010/4389 K.
+
+"İçtihat Metni"Sarkıntılık ve sövme suçlarından sanık ...’nın yapılan yargılanması sonunda; atılı suçlardan mahkümiyetine dair, Gediz Sulh Ceza Mahkemesinden verilen 29.11.2005 gün ve 2005/163 Esas, 2005/272 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmü yasal sürede verdiği süre tutum dilekçesi ile temyiz eden müşteki ...’a gerekçeli kararın tebliğ edilmediği anlaşıldığından, gerekçeli kararın müştekiye tebliği ile tebellüğ belgesinin ve verildiği takdirde gerekçeli temyiz dilekçesinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08.06.2010 tarihinde oybirliğiyle karar verildi.
