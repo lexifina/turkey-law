@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/1076 E. , 2010/4251 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten ve izinsiz silah taşımaktan sanıklar ... ile ...'ın bozma üzerine yapılan yargılanmaları sonunda: izinsiz silah taşımaktan hükümlülüklerine, öldürmekten beraatlerine ilişkin (...) Altıncı Ağır Ceza Mahkemesinden verilen 01/12/2009 gün ve 326/393 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii ile müdahil vekili taraflarndan istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-a)Müdahil ...'ın sıfat ve yetkisi bulunmadığından, adam öldürme ve 6136 sayılı Yasaya muhalefet suçlarından kurulan hükümleri temyiz isteminin;
+b)Sanık ...'ın adam öldürme suçundan verilen beraat kararını temyizde hukuki yararı bulunmadığından, gerekçeye yönelik olmayan sanık müdafiinin temyiz isteminin,
+CMUK.nun 317 maddesi uyarınca reddine karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'ın 6136 sayılı Yasaya muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin TCK.nun 50,51 ve CMUK.nun 231 maddelerinin uygulanması gerektiğine ilişen, sanık ... müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 08/06/2010 gününde oybirliği ile karar verildi.
