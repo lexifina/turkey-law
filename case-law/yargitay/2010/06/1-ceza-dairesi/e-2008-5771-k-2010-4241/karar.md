@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2008/5771 E. , 2010/4241 K.
+
+"İçtihat Metni"Yağma suçunu kolaylaştırmak maksadıyla ...'ı öldürmekten ve yağmadan sanık ..., izinsiz silah taşımaktan sanık ... ile adıgeçen sanık ...'ın yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 17/09/2007 gün ve 118/314 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanık ... müdafii taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’ın yağma suçunun işlenmesini kolaylaştırmak maksadıyla tasarlayarak öldürme ve yağma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı taktiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, suç vasfına, tasarlamanın şartlarının oluşmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+A-Sanık ... hakkında yağma suçunun işlenmesini kolaylaştırmak maksadıyla tasarlayarak öldürme ve yağma suçlarından kurulan kısmen resen de temyize tabi bulunan mahkumiyet hükümlerinin tebliğnamedeki düşünce gibi (ONANMASINA),
+B-Sanıklar ... ve ... hakkında 6136 sayılı yasaya muhalefet suçu yönünden;
+Hüküm tarihinden sonra yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK’nun 231. maddesin uyarınca sanığın hukuki durumunun değerlendirilmesinin gerekmesi,
+Bozmayı gerektirmiş, sanık ... müdafii ile Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün tebliğnamedeki düşünce gibi (BOZULMASINA), 08/06/2010 gününde oybirliği ile karar verildi.
