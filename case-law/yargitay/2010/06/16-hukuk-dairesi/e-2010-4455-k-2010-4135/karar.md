@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4455 E. , 2010/4135 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay’ca incelenmesi istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu: GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "743 sayılı Türk Kanunu Medenisinin 507/4.maddesi ile miras bırakanı ölümünden 1 yıl önceki bağışlarının saklı pay kurallarını gidermek amacı ile yapıldığının ispat edilmesi halinde tenkise tabi tutulacağının hükme bağlanmış bulunduğu, miras bırakanın dava konusu taşınmazdaki 1/2 payın intifa hakkı üzerinde kalmak koşulu ile 14.07.1982 tarihinde davalı ... Cemiyetine kayıtsız ve şartsız bağışladığı, aradan on dokuz yıl geçtikten sonra 19.12.2001 tarihinde ölmüş olduğu bağış işleminin saklı paya tecüvüz kastiyle yapıldığını gösterir bir delil de getirilmemiş olduğu belirtilerek davanın reddine karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, 17.15 TL. onama ilam harcının temyiz eden taraftan alınmasına, 08.06.2010 gününde oybirliği ile karar verildi.
