@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/4224 E. , 2010/8030 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki KADASTRO TESPİTİNE İTİRAZ davasının yapılan yargılaması sonunda kurulan 03/12/2009 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davalı ... vekili tarafından istenilmekle, tayin olunan 08/06/2010 günü için yapılan tebligat üzerine,duruşmalı temyiz eden davalı ... vekili avukat ... geldi, karşı taraftan davacı ... YÖNETİMİ vekili avukat ... geldi, başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra, gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Daha sonra dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında dava konusu ... Köyü, 114 ada 121 parsel sayılı taşınmaz 26649.11 m2 yüzölçümü ve fındık bahçesi niteliğinde belgesiz kazandırıcı zamamanaşımı zilyetliği nedeniyle ile davalılar adına tespit edilmiştir. Davacı, çekişmeli taşınmazın devlet ormanı sayılan yer olduğunu ve özel mülkiyete konu olamayacağını ileri sürerek orman niteliğinde hazine adına tescilini istemiştir. Mahkemece davanın kabulüne, davaya konu taşınmazın orman niteliğinde Hazine adına TESCİLİNE, karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava,kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. madde hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın, uzman orman bilirkişi tarafından yöntemine uygun biçimde eski tarihli memleket haritası ve ... fotoğrafı ile amenajman planına göre yapılan uygulama ve araştırmada, orman sayılan yerlerden olduğunun saptandığına göre, davalının temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA ve yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen 750.00.-TL vekalet ücretinin temyiz eden davalı ...’den alınarak davalı ... YÖNETİMİ’ne verilmesine, aşağıda ... onama harcının temyiz edenlere yükletilmesine 08/06/2010 gününde oybirliği ile karar verildi.
