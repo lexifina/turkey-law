@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/5774 E. , 2010/3587 K.
+
+"İçtihat Metni"
+Dava konusu 104 ada 70 parsel sayılı taşınmazın komşu parselleri olan 104 ada 33, 35 ve 69 parsel sayılı taşınmazların kadastro tutanak örneği ile varsa dayanak tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu taşınmaza komşu 104 ada 71 parsel sayılı taşınmaza revizyon gören 15.6.1965 tarih 58 numaralı tapu kaydının ilk tesisinden itibaren tüm tedavülleriyle Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 08.06.2010 gününde oybirliği ile karar verildi.
