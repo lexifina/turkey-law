@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/2864 E. , 2010/4230 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye teşebbüsten, ...'ı da yaralamaktan sanık ..., ...'ı yaralamaktan sanık ...'ün bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (BANDIRMA) Ağır Ceza Mahkemesinden verilen 23/01/2009 gün ve 190/8 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’nin mağdur ...’yi kasten öldürmeye teşebbüs ve mağdur ...’yı kasten yaralama, sanık ...’in mağdur ...’yı kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafiilerinin sanık ...’nin mağdur ...’ye yönelik eyleminde sübuta ve suç vasfına, sanıklar hakkında yaralama suçundan kurulan hükümlerde sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 08/06/2010 gününde oybirliği ile karar verildi.
