@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3181 E. , 2010/4145 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... ... mirasçıları vekili Avukat ... ... ile aleyhine temyiz istenilen Hazine vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Temyiz incelemesi sırasında çekişmeli taşınmazın kuzeyinde bulunan 136, 138, 139, batısında bulunan 32 ve güneydoğusunda bununan 59 ve 22 parsel sayılı taşınmazlara ait kadastro tutanak örnekleri ile tespitin dayanakları olan kayıt ve belgelerin tesis ve tüm tedavülleri ile birlikte incelenmesine gerek görülmüştür. Sözü edilen kadastro tutanak örnekleri ile dayanak belgelerin (tesis ve tedavülleri ile birlikte) bulundukları yerlerden getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.06.2010 gününde oybirliğiyle karar verildi.
