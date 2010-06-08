@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/4128 E. , 2010/3579 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca duruşmalı olarak incelenmesi istenilmiş ve isteğin kanuni süresinde olduğu anlaşılmış ise de hüküm tarihinde taşınmazın değeri kanunda mürafaa için öngörülen 14200 TL'yi geçmediği anlaşıldığından duruşma isteminin reddine, dosyanın evrak üzerinde incelenmesine karar verildi. Gereği görüşüldü;
+Kadastro sırasında 108 ada 7 parsel sayılı 12.884 m2 yüzölçümündeki taşınmaz tapu kaydına dayanılarak davalı ...Ş. adına tespit edişmiştir. Davacı ... başka bir tapu kaydına dayanarak davalı adına olan tapunun iptali ile taşınmazın 4/12 sinin adına tescilini öne sürerek davalı şirket aleyhine tapu iptal ve tescil davası açmıştır. Mahkemece davanın reddine, karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın davacı taraftan alınmasına, 08.06.2010 gününde oybirliği ile karar verildi.
