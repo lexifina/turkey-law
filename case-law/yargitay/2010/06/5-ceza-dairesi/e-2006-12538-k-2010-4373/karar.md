@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2006/12538 E. , 2010/4373 K.
+
+"İçtihat Metni"Zimmet suçundan sanık ...'nin yapılan yargılanması sonunda; mahkümiyetine dair, Sinop Ağır Ceza Mahkemesinden verilen 30.11.2005 gün ve 2005/30 Esas, 2005/100 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, Yargıtay 11. Ceza Dairesinin 22.11.2004 tarihli bozma ilamına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 11. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 07.06.2010 tarihinde oybirliğiyle karar verildi.
