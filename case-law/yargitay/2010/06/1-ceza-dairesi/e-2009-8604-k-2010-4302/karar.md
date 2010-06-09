@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/8604 E. , 2010/4302 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten sanıklar ..., ... ile ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (BAFRA) Ağır Ceza Mahkemesinden verilen 25.06.2009 gün ve 98/104 sayılı hüküm resen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanıklar müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık ... hakkında duruşmalı, diğer sanıkların duruşmaya müdafii göndermemeleri nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıkların kasten insan öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin temyiz dilekçesinde ve duruşmalı incelemede sübuta, atfı cürüm olduğuna, ...’ün hazırlık beyanlarının işkenceye dayalı olduğuna, maktülün ölüm sebebinin belirlenemediğine, eksik inceleme ile karar verildiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tâbi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 09.06.2010 gününde oybirliği ile karar verildi.
+09.06.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'nun huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... ... müdafii Avukat ...’ın yüzüne karşı 10.06.2010 gününde usulen ve açık olarak anlatıldı.
