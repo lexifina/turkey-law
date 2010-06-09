@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/13137 E. , 2010/4462 K.
+
+"İçtihat Metni"Zorla alıkoymak suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Bursa 3. Ağır Ceza Mahkemesinden verilen 14.11.2005 gün ve 2003/13 Esas, 2003/340 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Lehe Yasanın belirlenmesi sırasında, her iki Kanunla ilgili uygulamanın denetime olanak verecek şekilde kararda gösterilmesi gereğine uyulmamış ise de; temel cezanın alt sınırdan tayini, artırım ve indirimlerin ise en lehe oranlar üzerinden yapılması halinde dahi 5237 sayılı TCK.nun açıkca aleyhe sonuç doğurduğu anlaşıldığından, anılan noksanlık sonuca etkili görülmeyerek bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul edilen fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle hükmün ONANMASINA, 09.06.2010 tarihinde oybirliğiyle karar verildi.
