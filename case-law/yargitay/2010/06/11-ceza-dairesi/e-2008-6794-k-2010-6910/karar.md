@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2008/6794 E. , 2010/6910 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanmak
+HÜKÜM : Beraat
+
+1-Sanıklar ..., ..., ...,, ..., ..., ..., ... haklarında elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Katılan vekilinin sanıklar ..., ...,..., ..., ...,, ... ve ... hakkında kurulan beraat hükmüne yönelen temyizine gelince:
+Dairemizin 1.3.2007 gün ve 2005/9482 Esas 2007/1308 Karar sayılı bozma ilamında etraflıca açıklandığı üzere, fazla ödeme yapılmasına neden olunan imalatların gerçekte hiç yapılmaması veya sonradan tamamlanmaması hallerinde ödemeye esas alınan belgelerin düzenlenmesi fiillerinin 765 sayılı TCK. nun 340. maddesi yollamasıyla 339. maddesinde yazılı "gerçeğe aykırı sahte belge düzenlemek" suçunu oluşturacağı gözetilerek, mahkemece bozmadan sonra alınan bilirkişi heyetinin“hesaplanan fazla ödemeye ait imalatların sonradan fiilen yapılması gereken imalattan olması söz konusu değildir,ancak ara hak edişlerle ödenen fazla ödemelerin sonraki hak edişlerle ve kesin hesapla düzeltilmesi mümkündür” şeklindeki rapor içeriği karşısında,her üç inşaatta da hiç yapılmamış,sonradan yapılması ve tamamlanması mümkün olmayan imalatlar nedeniyle fazla ödemeye sebep olunduğu bu ödemelerin daha sonraki hak edişlerde mahsup edilmesi suçu ortadan kaldırmayacağından, kontrol ve imalata ilişkin denetimdeki sorumluluklarını yerine getirmeyerek ödemeye esas alınan belgeler olan "yapılan işler listesi" ile "hak ediş raporlarının" gerçeğe aykırı düzenlenmesine neden olduğu anlaşılan sanıklar Kahramanmaraş İlçesi İlköğretim okulu inşaatının kontrol mühendisleri sanıklar
+
+..., İlçesi Beldesi ilköğretim okulu inşaatı kontrol mühendisleri sanıklar ... ile İlçesi ilköğretim okulu inşaatında kontrol mühendisleri sanıklar ..., ... ve kontrol şefi ... ile irade birliği içinde hareket eden yüklenici firma temsilcileri ..., ... ile ...’ın mahkumiyetleri yerine kamu zararının oluşmadığından bahisle beraatlerine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 09.06.2010 gününde oybirliğiyle karar verildi.
