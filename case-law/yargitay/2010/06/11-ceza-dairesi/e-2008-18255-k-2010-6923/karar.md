@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/18255 E. , 2010/6923 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu Kurumunu Dolandırma
+HÜKÜM : BERAAT
+
+I-Sanık ... hakkında "dolandırıcılık" suçundan açılan kamu davasına karar tarihinde yürürlükte bulunun 1412 sayılı CMUK. nun 366. (5271 sayılı CMK. nun 238.) maddesi uyarınca usulüne uygun şekilde katılma isteminde bulunup bu sıfatı kazanmayan şikayetçinin temyize yetkisi bulunmadığı cihetle vekilinin vaki temyiz isteminin 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 317.maddesi uyarınca REDDİNE,
+II-5237 sayılı TCK.nun 7 ve 5252 sayılı Kanunun 9. maddeleri hükümleri karşısında; diğer sanıklara yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen 5 yıllık asli dava zamanaşımının, kesici son işlem olan sanıkların sorgularının yapıldığı sanık ... yönünden 17.05.2005, sanıklar ..., ..., ..., ... yönünden ise 26.05.2005 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak anılan sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4. maddesi uyarınca ORTADAN KALDIRILMASINA, 09.06.2010 gününde oybirliğiyle karar verildi.
