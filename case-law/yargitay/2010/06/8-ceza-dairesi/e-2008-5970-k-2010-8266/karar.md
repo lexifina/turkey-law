@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2008/5970 E. , 2010/8266 K.
+
+"İçtihat Metni"
+
+Haksız olarak tutuklu kaldığı günler için 466 sayılı Yasa gereğince tazminat isteminde bulunan ... hakkında yapılan inceleme sonunda; talebin reddine dair (KADIKÖY) 1. Ağır Ceza Mahkemesinden verilen 19.7.2006 gün ve 2006/78 esas, 2006/313 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi davacı vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 22.4.2008 günü daireye gönderilmekle incelendi.
+Gereği görüşülüp düşünüldü:
+Ceza Muhakemesi Kanununun 141 ila 144 üncü maddeleri hükümlerinin 1 Haziran 2005 tarihinden itibaren yapılan işlemler hakkında uygulanabileceği, bu tarihten önceki işlemler hakkında ise, 7.5.1964 tarihli ve 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanun hükümlerinin uygulanacağı biçimindeki Ceza Muhakemesi Kanunun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 6. maddesi hükmü gözetilerek, İstanbul 1. nolu Devlet Güvenlik Mahkemesinin 22.5.2006 günlü yazısı içeriğinden kesinleşmiş beraat kararının davacıya tebliğ edilmediğinin belirtilmiş olmasına göre davanın ittıla üzerine üç aylık hak düşürücü süre geçmeden açıldığının anlaşılması karşısında davaya devamla sonucuna göre bir karar verilmesi gerektiği gözetilmeden süresinde açılmadığından söz edilerek davanın reddine karar verilmesi, Bozmayı gerektirmiş davacı vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı (BOZULMASINA), 9.6.2010 gününde oybirliğiyle karar verildi.
