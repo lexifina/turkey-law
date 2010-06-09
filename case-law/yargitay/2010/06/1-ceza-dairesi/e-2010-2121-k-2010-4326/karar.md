@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/2121 E. , 2010/4326 K.
+
+"İçtihat Metni"Yaralama suçundan ... hakkında verilen ve temyiz edilmeksizin kesinleşen hükme 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 86/1-3, 87/1-d, 31. maddeleri gereğince hükümlülüğüne dair (BAFRA) Ağır Ceza Mahkemesinden verilen 25.06.2009 gün ve 69/109 sayılı kararın Yargıtay’ca incelenmesi hükümlü vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 765 sayılı TCK. hükümleri gereğince kurulup, temyiz edilmeksizin kesinleşen hükümden sonra yürürlüğe giren 5252 sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu kurulan hükümde kanuna aykırı cihet görülmediğinden, hükümlü müdafiinin teşdide vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+CMUK.nun 322. Maddesinin tanıdığı yetkiye dayanılarak; uyarlama yargılaması niteliği itibariyle hükümlünün lehine olan yasanın belirlenmesine yönelik olup, hükümlü aleyhine yargılama giderine hükmedilemeyeceğinden; yargılama giderinin hükümlüden tahsiline ilişkin kısmının hüküm fıkrasından çıkartılmasına karar verilmek suretiyle DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 09.06.2010 gününde oybirliği ile karar verildi.
