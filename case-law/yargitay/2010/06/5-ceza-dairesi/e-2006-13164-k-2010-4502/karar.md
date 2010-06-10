@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2006/13164 E. , 2010/4502 K.
+
+"İçtihat Metni" Resmi nikah olmadan evlenmenin dini merasimini yapmak suçundan sanık ...’nin yapılan yargılanması sonunda; mahkümiyetine dair, Osmaniye 2. Asliye Ceza Mahkemesinden verilen 20/10/2005 gün ve 2004/33 Esas, 2006/546 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından 30/11/2006 tarihli tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında düzenlenen iddianame içeriğine, sevke, kurulan hükme, temyizin içeriğine ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10/06/2010 tarihinde oybirliğiyle karar verildi.
