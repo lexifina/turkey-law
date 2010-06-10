@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2008/3283 E. , 2010/8405 K.
+
+"İçtihat Metni"
+
+Hükümlü ... hakkında 5237 sayılı TCK.nun lehe hükümlerinden yararlanması konusundaki vaki talep üzerine yapılan yargılaması sonunda; hükümlülüğüne dair (KADIKÖY) 4. Asliye Ceza Mahkemesinden verilen 12.7.2009 gün ve 2002/698 esas, 2002/635 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 14.3.2008 günü daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair itirazlarının reddine gelince; ancak,
+1- 5237 sayılı TCK.nun 7. maddesinde suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanun hükümleri farklı ise, failin lehine olan kanun uygulanır ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesinde de "lehe olan hüküm önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle belirlenir" hükmü karşısında; 5237 sayılı TCK.nun 62. maddesi hükmü 765 sayılı TCK.nun 59. maddesine göre lehe bir düzenleme kabul edilerek ve 5237 sayılı TCK.nun 50. ve 51. maddelerinin 647 sayılı Yasanın 4. ve 6. maddelerine göre lehe seçenek yaptırımlar ve erteleme koşulları taşıdığı, ikisinin birlikte uygulama olanağı yoksa da bunlardan birinin uygulanmasının mümkün olabileceği gözönüne alınarak, 5252 sayılı Yasanın 9/3. maddesine uygun karşılaştırma ve belirleme yapıldıktan sonra karar verilmesi gerektiği gözetilmeden yazılı biçimde hüküm kurulması,
+2- Sanığın nüfus kaydına uygun sabıka kaydı getirtilerek hükümden sonra yürürlüğe giren 5728 sayılı Kanunun 562. maddesiyle değişik 5271 sayılı Ceza Muhakemesi Kanununun 231. maddesindeki koşulların varlığı halinde, hükmün açıklanmasının geri bırakılması yönünde mahkemesince değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş hükümlünün temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı (BOZULMASINA), 10.6.2010 gününde oybirliğiyle karar verildi.
