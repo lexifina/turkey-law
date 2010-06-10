@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/6245 E. , 2010/6996 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 213 s.y.VUK'nun 359/b-1,80,59,647 s.y.6.mad.ge.17 ay 15 gün erteli hapis cezasına ilişkin.
+
+Sanık hakkında " San. ve Tic. Ltd.Şti.nin" sorumlu müdürü (yetkilisi) olması nedeniyle Vergi Dairesi Başkanlığı’nın 06.03.2006 gün sayılı vergi suçu raporu ve mütalaasına uygun olarak 2003 takvim yılında "sahte fatura kullanmak" suçundan 26.04.2007 tarih ve 2007/13333 esas sayılı iddianame ile açılan ve 26.10.2007 tarihli kararla incelemeye konu dava dosyası ile birleştirilmesine karar verilen kamu davası ile ilgili olarak zamanaşımı içerisinde karar verilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanığın 16.04.2007 tarihli iddianameye konu edilen ve ferdi vergi mükellefiyetine ait işyeri ile ilgili 2003 yılında sahte fatura kullanmak suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK. nun 7 ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK. hükümleri olaya uygulanarak ortaya çıkan sonuçları denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenmiş, CMK.nun 231/5.maddesinin uygulanmama nedeni belirtilmiş incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 10.06.2010 gününde oybirliğiyle karar verildi.
