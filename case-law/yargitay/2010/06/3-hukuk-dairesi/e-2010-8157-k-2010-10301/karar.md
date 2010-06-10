@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2010/8157 E. , 2010/10301 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 2313,29 TL alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davada, su abonesi iken tükettiği su bedelini ödemeyen ve bu nedenle aboneliği iptal edilen davalının sayaçsız ve sözleşmesiz olarak kullandığı kaçak su bedeli olan 2.313,29 liranın 16.06.2008 tarihinden itibaren işleyecek faizi ile davalıdan tahsili talep ve dava edilmiştir.
+Mahkemece, tekel şeklinde hizmet yürüten kamu kuruluşlarının sözleşme yapma serbestisi olmadığı gibi sözleşme fesih özgürlüğü de bulunmadığı gerekçe gösterilerek davanın reddine, davacı İSKİ Genel Müdürlüğünün davalı ile abonelik sözleşmesini devam ettirip abonelik uyarınca tüketilen su bedelini tahakkuk ettirerek tahsili için davalı aleyhine yasal yollara başvurmakta muhtariyetine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Kaçak su tutanaklarının (6 adet) düzenlendiği tarihte yürürlükte bulunan İSKİ tarifeler Yönetmeliğinin 51. maddesi hükümlerine göre, borcunu ödemeyen abonelerin suları kapatılır. Su kapanmasına rağmen, borç ödenmez ise ve su kapama tarihinden 6 ay sonra borç tahsil edilemezse hesap tasfiye edilerek sözleşme iptal edilir ve sayacı kaldırılır. Tasfiyesi mümkün olmayan alacaklar için yasal yollara başvurulur.
+HGK'nun 10.10.2001 tarih 930/710 ... kararı uyarınca, kaçak kullanım tespit tutanağının aksi inandırıcı delillerle kanıtlanmadığı sürece sözü edilen belgeye göre hüküm kurulmak gerekir.
+Davacı, sözleşme yapmak ve böylece karşı edim borçlanmak şartıyla kamuya hizmet veren bir kuruluştur. Davalı taraf bu kamu hizmetinden sözleşme vasıtasıyla yararlanacağı yerde, böyle bir sözleşme yapmaksızın veya var olan sözleşmeden ... borçlarını ödemeksizin sözleşmenin iptaline sebep olup, karşılıksız ve kaçak kullanımla bu hizmetten yararlanmaktadır. O halde, taraflar arasında dürüstlük ilkesine uygun olarak (sözleşme benzeri) bir borç ilişkisinin kurulduğunu kabul ile davacı idarenin bu gibi durumlarda yönetmelik ve tarife hükümlerine uygun olarak belirlediği bedelin davalı tarafından ödenmesi gerekir.
+Davalı, sözleşmeden ... ve ödenmediği için sözleşmenin iptali ve sayacın kaldırılmasına neden olan borçlarını ödediği taktirde davacı kurum, davalının yeni abonelik tesisi talebini yerine getirmek durumunda olup getirmediği taktirde davalının bu muarazanın giderilmesini isteme ... her zaman mevcuttur.
+Açıklanan nedenlerle, fiilen ortada bir kaçak-kullanım bulunmasına, buna ilişkin tutanaklara ve davalının yeni abonelik başvurusu bulunmamasına göre, yargılama sırasında alınan bilirkişi raporuna göre karar vermek gerekirken yazılı gerekçe ile davanın reddine karar verilmiş olması doğru görülmemiş, bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 10.06.2010 tarihinde oybirliğiyle karar verildi.
