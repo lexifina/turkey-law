@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/4453 E. , 2010/4389 K.
+
+"İçtihat Metni"İşlemiş olduğu suçu gizlemek, delil ve emarelerini ortadan kaldırmaktan ve de kendisini cezadan kurtarmak maksadıyla ...'ı öldürmekten, hırsızlıktan ve izinsiz silah taşımaktan sanık ...'ün bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 19.01.2009 gün ve 338/11 sayılı hüküm resen temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Anayasanın 40/2, 1412 sayılı CMUK.nun halen yürürlükte olan 310. Maddesi ile 5271 sayılı CMK.nun 231, 234 ve 34/2. maddelerine aykırı olarak hüküm fıkrasında yasa yoluna başvuru şeklinin açıkça gösterilmediği anlaşılmakla;
+Katılanlar ..., ..., ... ve ... vekili Av. ... ile tutuklu-sanık ... ve müdafii Av. ... ... e CMUK.nun 310. Maddesi uyarınca hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması, ayrıca tutuklu-sanık ... yönünden tutuklu bulunduğu ceza infaz kurumu ve tutukevi müdürüne beyanda bulunmak suretiyle veya bu hususta bir dilekçe vererek temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belgeler ve verilirse temyiz dilekçesi ile bu durumda düzenlenecek ek tebliğnameyle birlikte Dairemize iadesi için dosyanın incelenmeksizin mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 10.06.2010 gününde oybirliği ile karar verildi.
