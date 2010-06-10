@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2009/12791 E. , 2010/7296 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+Tarih : 23.06.2009
+No : 291-967
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin 3167 sayılı Kanunun 10.maddesi uyarınca muhatap bankanın sorumluluğu uyarınca karşılıksız kalan (14) çek nedeni ile davalı banka aleyhinde takibe geçtiğini, davalının itirazı sonucu takibin durduğunu belirterek haksız itirazın iptali ile %40 tazminata hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, bahse konu 14 adet çekin doğrudan banka şubesine değil takas odasına ibraz edildiğini, müvekkili bankanın 3167 sayılı Kanunun 10.maddesi uyarınca sorumluluğunun oluşmadığını savunarak davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonunda; davacının çek yaprağı bedelinin ibraz anında istememesinin sonradan istenmeyeceği anlamına gelmediği, kaldı ki ödemenin alınmadığına dair delil sunulmadığı, davalı bankanın bu ödemeden sorumlu olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı banka vekilince temyiz edilmiştir.
+3167 sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanununun 4.maddesinde 4814 sayılı Kanun ile 26.02.2003 tarihinde yapılan değişiklikle çekin karşılığının tamamen veya kısmen bulunmaması halinde bankanın ödeme yükümlülüğünün 10.maddede belirlenen sorumluluk miktarı saklı kalmak üzere, çek hesabında bulunan miktarla sınırlı olduğu 10.maddede belirlenen miktar dahil olmak üzere kısmi ödeme halinde çekin ön ve arka yüzünün onaylı fotokopisinin ücretsiz olarak hamiline verileceği, çek hamilinin bu fotokopiyle müracaat borçlularına veya kambiyo senetleri hakkındaki takip usullerine başvurabileceği gibi Cumhuriyet Savcılığına şikayette bulunurken dilekçesine bu fotokopiyi ekleyeceği ve bunu icra daireleri ile mahkemelerde ispat aracı olarak kullanabileceği mahkemece veya icra dairesinin istemi halinde çekin aslının bu mercilere gönderileceği hükme bağlanmıştır(Yargıtay Hukuk Genel Kurulu’nun 2010/19-251 esas, 2010/301 karar ve 02.06.2010 tarih sayılı kararı).
+O halde mahkemece yukarıda yapılan açıklamalar çerçevesinde çek asıllarının bankaya bırakılarak kısmi ödemenin talep edilmesi halinde bankanın ödeme yükümlülüğünün bulunduğu gözetilmeden yazılı şekilde davanın kabulünde isabet görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 10.06.2010 gününde oybirliğiyle karar verildi.
