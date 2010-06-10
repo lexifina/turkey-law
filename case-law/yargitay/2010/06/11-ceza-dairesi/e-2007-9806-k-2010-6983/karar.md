@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2007/9806 E. , 2010/6983 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, suç tasnii
+HÜKÜM : 765 sayılı TCK 283/1, 647 sayılı yasanın 4. maddeleri gereğince 270 YTL adli para cezası
+Sanık ...'nın dolandırıcılık suçundan beraatine..
+
+Katılan ...nin 28.11.2005 ve 02.02.2006 tarihli dilekçeleri ile temyiz isteminin sanık ... hakkında dolandırıcılık suçundan kurulan beraat hükmüne yönelik olduğu anlaşılmakla,anılan suça hasren yapılan inceleme sonunda gereği görüşüldü:
+1-Sanık ...’ya yüklenen "dolandırıcılık" suçundan katılan ...nin doğrudan doğruya zarar görmemesi nedeniyle kamu davasına katılma hakkı bulunmadığı cihetle; usulsüz verilen müdahale kararı hukuken geçersiz olup hükmü temyiz etme hak ve yetkisi vermediğinden vekilinin vaki temyiz isteminin 5320 Sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK nun 317. maddesi uyarınca REDDİNE,
+2-Sanık ... hakkında dolandırıcılık suçundan kurulan beraat hükmüne yönelik katılan ... vekilinin temyiz itirazlarının incelenmesinde:
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “dolandırıcılık ” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nın 102/4. maddesinde öngörülen 5 yıllık asli dava zamanaşımının,kesici son işlem olan 17.09.2003 sorgu tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nın 321 maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nın 102/4. maddesi gereğince ORTADAN KALDIRILMASINA,
+3-Sanıklar ... ve ... hakkında "suç uydurma" suçundan kurulan mahkumiyet hükümlerine yönelik sanıklar müdafileri ile katılan ... vekilinin temyiz itirazlarına gelince:
+Hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK. nun 231 ve TCK.nun 7/2 maddeleri gereğince, sanıklar hakkında “hükmün açıklanmasının geri bırakılması” kararı verilip verilmeyeceği hususunun tartışılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafileri ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 10.06.2010 gününde oybirliğiyle karar verildi.
