@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/6960 E. , 2010/8508 K.
+
+"İçtihat Metni"
+... vekili avukat ...... ile ... vekili avukat ... aralarındaki dava hakkında ... 3.Asliye Ticaret Mahkemesinden verilen 16.4.2009 tarih ve 496-160 sayılı hükmün Dairenin 2.2.2010 tarih ve 2009/9828-2010/1122 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Mahkemece, Dairemizin 17.5.2007 gün ve 2326-6829 sayılı bozma ilamına uyularak yapılan yargılama sonucunda, davanın 13.416.77 TL asıl alacak ve bu asıl alacak üzerinden %40 icra inkar tazmınatının davalıdan alınıp davacıya verilmesine karar verilmiş, ve bu karar dairemizce onanmış olup davalı bu kez karar düzeltme isteminde bulunmuştur.
+1-Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan davalının aşağıdaki bendin kapsamı dışında kalan karar düzeltme isteğinin reddi gerekir.
+2-Mahkemece 11.320.00 TL vekalet ücreti ve 2.096.77 TL asıl alacak olmak üzere toplam 13.416.77 TL üzerinden itirazın iptaliyle bu miktar üzerinden %40 icra inkar tazminatına hükmedilmiştir. İcra inkar tazminatının asıl alacak tutarı olan 2.096.77 TL üzerinden hesaplanması gerekirken ücreti vekaletinde dahil edilerek hükmedilmesi usul ve yasaya aykırı olup bozulması gerekirken sehven onandığı bu kez yapılan incelemeyle anlaşılmıştır.
+Ne varki bu yanlışlık yeniden yargılamayı gerektirmediğinden davalının karar düzeltme talebinin kabulü ile Dairemizin onama ilamının kaldırılarak mahkeme kararının açıklanan nedenlerle düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda birinci bentde açıklanan nedenlerle davalının sair karar düzeltme istemlerinin reddine, ikinci bentde açıklanan nedenlerle Dairemizin 2.2.2010 tarih ve 9828-1122 sayılı onama ilamının kaldırılarak, mahkemenin hüküm fıkrasının "Asıl alacak üzerinden davacı yararına %40 tazminat verilmesine" sözcüklerinin çıkartılarak yerine "asıl alacak tutarı olan 2.096.77 TL üzerinden %40 icra inkar tazminatının davalıdan alınarak davacıya verilmesine" rakam ve sözcüklerinin yazılmasına, hükmün değiştirilmiş ve düzetilmiş bu şekliyle ONANMASINA, 10.6.2010 gününde oybirliğiyle karar verildi.
+...
