@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/6048 E. , 2010/7019 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+2-... VEKİLİ AVUKAT ...
+2-... AŞ. VEKİLİ AVUKAT ...
+3-...
+
+Davacı ... ve ... vekili Avukat ... Başoflas tarafından, davalı ... Ltd. Şti ve diğerleri aleyhine 04/10/2002 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 06/10/2009 günlü kararın Yargıtay’ca incelenmesi davalı ...AŞ vekili ile davalı ... Ltd. Şti vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 10/06/2010 gününde oybirliğiyle karar verildi.
