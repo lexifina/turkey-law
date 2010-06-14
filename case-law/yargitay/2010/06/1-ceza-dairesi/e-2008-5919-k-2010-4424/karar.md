@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2008/5919 E. , 2010/4424 K.
+
+"İçtihat Metni"... 'ı taammüden öldürmekten sanıklar ..., ..., ..., ..., suçluyu kayırmaktan sanık ..., izinsiz silah taşımaktan adları geçen sanıklar ... ve ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine, ...'in beraatine ilişkin (MUĞLA) İkinci Ağır Ceza Mahkemesinden verilen 11.09.2007 gün ve 184/199 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanıklar müdafii taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Katılan ... ... dosyada mevcut olup Av. ... ... ...'yı vekil tayin ettiği vekaletnamede adres olarak ... 22. Sokak Kat:3 Numara 23 Sefaköy, Halkalı, İstanbul adresini bildirmesine rağmen, vekilinin vekillikten çekilmesi üzerine gerekçeli kararın ... Sokak Kat: 3 Numara 23 Sefaköy, Halkalı, İstanbul adresine tebliğe çıkarıldığı, ancak tebliğ edilemediği anlaşılmakla, kararın katılan ... ...'in dosyada bilinen doğru adresine usulüne uygun şekilde kendisine tebliğ ile tebligatı gösteren belge verilirse temyiz dilekçesi ile birlikte ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 14.06.2010 gününde oybirliği ile karar verildi.
