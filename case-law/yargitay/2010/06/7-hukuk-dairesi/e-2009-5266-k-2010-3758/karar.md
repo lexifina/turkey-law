@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/5266 E. , 2010/3758 K.
+
+"İçtihat Metni"
+1-Mahkeme hükmünün davacı ...ve.....,na tebliğine dair tebliğ belgeleri dosya içerisinde bulunmamaktadır. Mahkeme hükmünün adı geçen şahıslara tebliğ edilmiş ise tebliğ belgelerinin dosya içerisine konulması, tebliğ edilmediğinin anlaşılması halinde 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliğ edilmesi, temyiz süresinin beklenilmesi,
+2-Dava konusu 133 ada 3 parsel sayılı taşınmazın davalı olduğu anlaşılan Daday Kadastro Mahkemesinin 127 E. sayılı dava dosyası ile varsa davalı olduğu başka dosyalarının ilgili mahkemelerinden,
+3-Dava konusu 133 ada 3 parsel sayılı taşınmaza komşu 133 ada 1 ve 2 parsel sayılı taşınmazlara ait tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 14.06.2010 gününde oybirliği ile karar verildi.
