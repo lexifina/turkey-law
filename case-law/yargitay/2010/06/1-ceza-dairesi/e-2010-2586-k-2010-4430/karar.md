@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/2586 E. , 2010/4430 K.
+
+"İçtihat Metni"Adam öldürmek ve yağma suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1, 39/2, 497/2, 80, 522, 81/1-3, 765 sayılı TCK.nun 77/1 maddeleri gereğince hükümlülüğüne dair (ÜNYE) Ağır Ceza Mahkemesinden verilen 15/10/2009 gün ve 181/182 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 Sayılı TCK.nun 450/7, 65/3, 81/1-3, 31, 33 ve 765 sayılı TCK.nun 497/2, 80, 522, 81/1-3, 13, 29, 31, 33 maddeleri, gereğince kurulup Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 Sayılı Türk Ceza Yasası'nın 7/2 ve 5252 Sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddesi gereğince yeniden duruşma açılarak yapılan uyarlama sonucu verilen hükümlerde bozma nedeni dışında bir isabetsizlik görülmediğinden hükümlü müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+A)Hükümlü ... hakkında insan öldürme suçundan kurulan hükmün (ONANMASINA),
+B) Hükümlü ... hakkında yağma suçundan kurulan hüküm yönünden;
+765 Sayılı Türk Ceza Yasası ile yapılan uygulamanın lehe olduğu anlaşıldığından, uyarlama isteminin reddine karar verilmesi ile yetinilmesi gerekirken, hükümlü hakkında 765 sayılı TCK.nun 497/2,80,522/1,81/1-3,13,29,31,33 maddeleri ile hüküm kurulmak suretiyle infazda karışıklığa neden olunması,
+Yasaya aykırı olduğundan, hükümlü müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün tebliğnamedeki düşünce gibi (BOZULMASINA),14/06/2010 gününde oybirliği ile karar verildi.
