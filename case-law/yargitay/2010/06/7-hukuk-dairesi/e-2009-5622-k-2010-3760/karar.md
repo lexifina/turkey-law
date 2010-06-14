@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/5622 E. , 2010/3760 K.
+
+"İçtihat Metni" 1-Dava konusu 101 ada 136 parsel sayılı taşınmaza komşu 101 ada 139, 140, 199 ve 203 parsel sayılı taşınmazlara ait tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden,
+2-Davacı hazinenin tutunduğu 10.5.1946 tarih ve 210 sayılı tapu kaydının geldisi 14.8.1940 tarih ve 64 sayılı iskan tapu kaydının haritasının İl Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 14.06.2010 gününde oybirliği ile karar verildi.
