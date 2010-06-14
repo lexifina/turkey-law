@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/9132 E. , 2010/4404 K.
+
+"İçtihat Metni"... , ... ... ve ... 'ı ayrı ayrı kasten öldürmekten, ...'yi olası kastla yaralamaktan ve izinsiz silah taşımaktan sanık ...'nin yapılan yargılanması sonunda: hükümlülüğüne, diğer sanıklar ... ve ... ...'nin beraatlerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 16/09/2008 gün ve 95/204 sayılı hükmün Yargıtay’ca incelenmesi katılan sanıklar ..., ... ve ... müdafiileri ile müdahiller vekili taraflarından istenilmiş, sanık ... duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık ... hakkında duruşmalı, diğer temyizler veçhile incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+20/09/2007 tarihli oturumda davaya katılma talebi kabul edilen ve CMK 260 maddesine göre ise temyize yetkisi bulunan maktule ... ...'nin kardeşi olan katılan ... ...'ye gerekçeli kararın tebliği ile tebligat evrakı ve birlikte verdiği takdirde temyiz dilekçesi de eklenerek, buna göre tebliğname de düzenlendikten sonra Dairemize iade edilmesi için dosyanın incelenmeksizin mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na (TEVDİİNE), 14/06/2010 gününde oybirliği ile karar verildi.
+
+14/06/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafiileri avukatlar... ile ... 'in yokluklarında 17/06/2010 gününde usulen ve açık olarak anlatıldı.
