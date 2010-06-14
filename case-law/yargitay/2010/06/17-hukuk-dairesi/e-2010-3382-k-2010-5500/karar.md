@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2010/3382 E. , 2010/5500 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalı taraflara ait araç sürücülerinin kusurlu hareketleri ile meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak davacı ... ve ... için 5.000 er TL, Emre için 1.000 TL destekten yoksun kalma tazminatını ve davacı ... için 20.000 TL, ... için 15.000 TL, ... için 5.000 TL manevi tazminatı kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.Davacılar vekili ıslah ile maddi tazminat talebi miktarı toplamını bilirkişi raporu doğrultusunda ... için 20.096 TL, ... için 9.000 TL ye yükseltmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; Davacı ...'un maddi tazminat talebinin reddine. Davalı ... ... hakkındaki davanın husumetten reddine. Davacılar ... ve ... yönünden maddi tazminattan davanın kısmen kabulü ile, ... için 5.630 TL, ... için 12.560 TL nin davalılar ... ve Koç Allianz Sigorta A.Ş. den ( Sigorta şirketinin poliçe limiti olan 40.000,00 tl ile sınırlı kalması kaydıyla) , yine davacı ... için 2.252 TL ve ... için 5.024 TL.nin davalılar Keriman ve Başak Sigorta ...den (sigorta şirketinin poliçe limiti olan 40.000,00 TL ile sınırlı kalması kaydıyla), davalı ... şirketleri yönünden dava tarihinden, diğer davalılar Keriman ve ... yönünden olay tarihi olan 24.05.2005 tarihinden itibaren yasal faizi ile birlikte belirtilen davalılardan müştereken ve müteselsilen alınıp, bu davacılara verilmesine. Manevi tazminat talebinin kısmen kabulü ile, davacılardan ... ve ... için 8.000'er TL manevi tazminatın 5.000'er TL'sinin davalı ... ...'dan, 3.000'er TL.sinin ...'dan, davacı ... için 3.000 TL manevi tazminatın 2.000 TL.sinin davalı ... ...'dan, 1.000 TL.sinin davalı ... İslam'dan olay tarihi olan 24.05.2005 tarihinden itibaren işleyecek yasal faizi ile birlikte müştereken ve müteselsilen alınıp, davacılara verilmesine karar verilmiş, hüküm davalı .... tarafından temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.715,70 TL kalan onama harcının temyiz eden davalı ... şirketinden alınmasına 14.6.2010 gününde oybirliğiyle karar verildi.
