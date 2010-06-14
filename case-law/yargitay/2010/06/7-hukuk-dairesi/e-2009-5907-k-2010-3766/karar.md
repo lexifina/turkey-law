@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/5907 E. , 2010/3766 K.
+
+"İçtihat Metni" Taraflar arasında kadastro tespitinden ... dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 13.04.2009 gün ve 2008/4474-2009/1149 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davacı ... ve ... tarafından istenilmekle, tetkik hakiminin raporu ve dosyadaki belgeler okundu. Gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan Hukuk Usulü Muhakemeleri Kanununun 440. maddesi hükmüne uymayan karar düzeltme isteğinin REDDİNE, aynı kanunun 442. maddesi hükmünce 172,00 TL para cezasının karar düzeltme isteğinde bulunan davacı ... ve ...'den alınmasına, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 14.06.2010 gününde oybirliği ile karar verildi.
