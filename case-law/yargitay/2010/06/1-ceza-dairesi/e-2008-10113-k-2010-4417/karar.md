@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2008/10113 E. , 2010/4417 K.
+
+"İçtihat Metni"Yağma suçunu kolaylaştırmak maksadıyla ...'ı öldürmeye teşebbüsten ve yağmadan sanık ...'ün bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Dokuzuncu Ağır Ceza Mahkemesinden verilen 18/02/2008 gün ve 23/20 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1) Sanığın mağdura bıçakla vurarak, batına nafiz olacak şekilde sol karın bölgesinden isabetle epigastrik arter ve ven yaralanması ile hayati tehlike geçirmesine neden olduğu olayda, teşebbüs nedeniyle 5237 sayılı TCK’nun 35. maddesi ile uygulama yapılırken, meydana gelen zararın ağırlığı dikkate alınarak, cezanın alt sınırın üzerinde tayini gerekirken, hiç isabet almayan mağdurlara yönelik eylemlerde verilebilecek şekilde, alt sınırdan ceza verilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanığın adam öldürmeye kalkışma ve yağma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliklerini tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine kurulan hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin sübuta, suç vasfına, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 14/06/2010 gününde oybirliği ile karar verildi.
