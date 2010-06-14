@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2008/6178 E. , 2010/4412 K.
+
+"İçtihat Metni"...'u kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'un yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 14/12/2007 gün ve 304/209 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1)Katılanlar vekilinin 6136 sayılı Yasaya aykırılık suçundan verilen hükmü temyize yetkisi bulunmadığından, bu suça ilişkin temyiz talebinin CMUK.nun 317. maddesi uyarınca reddine karar verilmiştir.
+2)Toplanan deliller karar yerinde incelenip, sanığın öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde öldürme suçunun niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin sanığın cezai ehliyetinin bulunmadığına, eksik soruşturmaya vesaireye, katılanlar vekilinin suç vasfına, takdiri indirim hükümlerinin uygulanmaması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+A)Sanığın öldürme suçundan kurulan re’sen de temyize tabi hükmün tebliğnamedeki düşünce gibi (ONANMASINA),
+B)Sanığın 6136 Sayılı Kanuna Muhalefet suçu yönünden;
+Sanığın adli sicil kaydındaki ilamların silinme koşulları da araştırılarak, hüküm tarihinden sonra yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231. maddesi uyarınca sanığın hukuki durumunun yeniden değerlendirilmesinin gerekmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün sair cihetleri incelenmeksizin tebliğnamedeki düşünceye aykırı olarak CMUK.nun 321. maddesi uyarınca (BOZULMASINA), 14/06/2010 gününde oybirliği ile karar verildi.
