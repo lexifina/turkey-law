@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2010/4804 E. , 2010/10555 K.
+
+"İçtihat Metni"Davacı ... Müd. ile davalı ... aralarındaki ecrimisil davasına dair ... 1. Asliye Hukuk Hakimliğinden verilen 17.4.2001 günlü ve 2000/610 E.-2001/268 K. ... hükmün Bozulması hakkında dairece verilen 24.11.2009 günlü ve 2009/16592 E.-19073 K. ... ilama karşı davalı tarafından kararın düzeltilmesi istenilmiştir.
+
+Y A R G I T A Y K A R A R I
+Davalı adına gönderilen dava dilekçesi Arpaemini Mah. ... Cad. No:70 ... adresine gönderilmiş, ancak böyle bir numara adına rastlanılamadığından tebligat iade edilmiştir. Adres araştırması sonucunda bildirilen adrese dava dilekçesi tebliğ edilmiştir. Mahkeme kararınında belirtilen bu adrese tebliğ edilmesi gerekirken, dava dilekçesinde bildirilen yanlış adrese gönderilmiştir. Kararın tebliğ edilememesi üzerine de, Tebligat Kanunun 35. Maddesi hükmü uygulanarak karar tebliğ edilmiştir. Mahkeme kararının davalıya usulünce adresine tebligat yapılması imkanı varken, Tebligat Kanununun 35. md. göre yapılmış olması yasaya aykırıdır. Davalı temyiz dilekçesinde icra takibi ile hakkında açılan davayı öğrendiğini bildirmiştir.
+Hal böyle olunca davalının gerekçeli karardan nezaman haberdar olduğunun anlaşılabilmesi bakımından davalıdan adı geçen icra dosya numarası sorulup celbedilerek dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 14.06.2010 gününde oybirliğiyle karar verildi.
