@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2008/832 E. , 2010/8670 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Beraatine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Kararın niteliğine, ceza verilecek olması halinde hükmolunacak cezanın miktar ve nevine göre, 21 Temmuz 2004 gün ve 25529 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5219 sayılı Kanununun 3/B madde ile değişik 1412 sayılı CMUK'nın 305/1.maddesine göre hükmün temyizi kabil bulunmadığından 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nın 317.maddesi uyarınca müdahil vekilinin temyiz isteğinin REDDİNE, 14.06.2010 günü oybirliğiyle karar verildi.
