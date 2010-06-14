@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/9193 E. , 2010/4403 K.
+
+"İçtihat Metni"Kardeşi ...'yı öldürmeye teşebbüsten sanık ...'nın yapılan yargılanması sonunda: hükümlülüğüne ilişkin (KONYA) İkinci Ağır Ceza Mahkemesinden verilen 31/03/2009 gün ve 193/81 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesi ve duruşmalı incelemede sübuta, eksik incelemeye, teşebbüs nedeniyle alt sınırdan ceza verilmesi gerektiğine, haksız tahrikin varlığına, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına ve tutuklulukta geçen süreye göre sanık müdafiinin tahliye isteminin reddine,14/06/2010 gününde oybirliği ile karar verildi.
+
+14/06/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii avukat ...'in yokluğunda 17/06/2010 gününde usulen ve açık olarak anlatıldı.
