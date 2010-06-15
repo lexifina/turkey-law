@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2009/4436 E. , 2010/3785 K.
+
+"İçtihat Metni" Davalı ... mirasçısı ...'e mahkeme hükmünün tebliğine dair tebliğ belgesi dosya içerisinde bulunmamaktadır. Davalı ... mirasçısı ...'e mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin dosyaya konulması, edilmediğinin belirlenmesi halinde 7201 sayılı Tebligat Kanunu ve Nizamnemesine uygun olarak tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.06.2010 gününde oybirliği ile karar verildi.
