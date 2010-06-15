@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2009/9946 E. , 2010/7226 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 31/07/2007 gününde verilen dilekçe ile tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın reddine dair verilen 25/03/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, daha önceden belirlenen 15/06/2010 duruşma günü için yapılan tebligat üzerine temyiz eden davacı asil ... ile karşı taraftan davalı asiller ... ve ... geldiler, diğer davalı ... adına kimse gelmedi. Açık duruşmaya başlandı. Hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dava, düşük sicil notu vermek ve işyerinde duygusal bütünlüğünün yıpratılması amacıyla üzerine gidilmek suretiyle kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Yerel mahkemece davanın reddine karar verilmiş; karar davacı tarafından temyiz olunmuştur.
+Dava dosyası içerisinde davacı hakkında, davalılar tarafından 2004 yılı sicilin doldurulduğu anlaşılmasına rağmen davalıların davacı hakkında doldurdukları sicil raporunun onaylı suretinin bulunmadığı anlaşılmaktadır. Ayrıca davacı hakkında tutulduğu belirtilen 14/04/2004 tarihli görev yerini izinsiz terk ve uyuma suçuna ilişkin tutanaklarında onaylı suretlerinin bulunmadığı anlaşılmıştır. Yeterli denetim yapılması için eksikliği belirtilen 3 adet belgenin dosyaya getirtilmesi suretiyle eksikliğin giderilmesi için dosyanın yerel mahkemesine geri çevrilmesine 15/06/2010 gününde oybirliğiyle karar verildi.
