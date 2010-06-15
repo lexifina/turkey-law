@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/9178 E. , 2010/4529 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten sanık ...'nun yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 23/02/2009 gün ve 354/113 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından da istenilmiş, sanık duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle:sanık hakkında duruşmalı, müdahilin temyizi veçhile incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, tahrike ilişkin cezayı azaltıcı sebebin derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmada yasal savunmaya, olası kastın varlığına, tahrik nedeniyle daha fazla indirim yapılması gerektiğine, takdire vesaireye, katılan vekilinin tahrik olmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 16/06/2010 gününde oybirliği ile karar verildi.
+
+16/06/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii avukat ... 'in yokluğunda 17/06/2010 gününde usulen ve açık olarak anlatıldı.
