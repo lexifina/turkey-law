@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/1730 E. , 2010/3811 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi davacı tarafından istenilmiş olup, temyiz isteminin süresinde olduğu anlaşılmakla; dosya incelendi,gereği görüşüldü:
+Dava taşınmaz üzerinde bulunan muhdesatın aidiyetinin tespiti istemine ilişkindir.
+1-İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine, dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere, faydalı giderler yönünden sebepsiz zenginleşme davası açılmasının mümkün bulunmasına göre, davacı tarafın yerinde görülmeyen sair temyiz itirazlarının REDDİNE,
+2-Davacı tarafın vekalet ücreti ile ilgili hükme yönelik temyiz itirazlarına gelince; mahkemece kabulüne karar verilen muhdesat için keşifte belirlenen değer üzerinden harç tamamlatılmış olmasına göre, davacı taraf yararına muhdesatın değeri üzerinden nisbi vekalet ücreti takdir ve tayin olunması gerekirken, bu olgu göz ardı edilerek yazılı şekilde maktu vekalet ücretine hükmedilmesi isabetsiz, davacı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin ödenen 82,80 TL harcın istek halinde davacıya iadesine, 15.06.2010 gününde oybirliği ile karar verildi.
