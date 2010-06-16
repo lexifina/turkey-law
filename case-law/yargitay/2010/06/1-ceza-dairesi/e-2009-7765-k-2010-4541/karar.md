@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/7765 E. , 2010/4541 K.
+
+"İçtihat Metni"... ...'u kasten öldürmekten, ... ... ile ...'u kasten yaralamaktan sanık ..., ...'u yaralamaktan sanık ..., ...'ı yaralamaktan sanıklar ... ... ve ...'un yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (BAKIRKÖY) İkinci Ağır Ceza Mahkemesinden verilen 14.01.2009 gün ve 41/3 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii ve müdahiller vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Sanıklar ... ve ... müdafileri, mağdur-müdahil sanıklar ... ve ... vekilleri ile maktulden müdahiller vekillerinin temyiz talepleri üzerine yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrik ve takdire ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar ... ve ... müdafiinin bir sebebe dayanmayan, mağdur-müdahil sanıklar ... ve ... vekilleri ile maktulden-müdahiller vekillerinin sanıklar müdafii sıfatıyla sanık ... yönünden 647 sayılı Yasanın 4 ve 6. Maddelerinin uygulanması gerektiğine, müdahiller vekilleri sıfatıyla ...'a karşı eylemden suç vasfına, sanıklar ... ve ... yönünden tahrik bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 16.06.2010 gününde oybirliği ile karar verildi.
