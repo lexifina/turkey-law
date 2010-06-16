@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2009/11859 E. , 2010/7280 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+3-... AŞ
+
+Davacı Karayolları Genel Müdürlüğü vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 12/12/2006 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 07/02/2008 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, dava konusu tazminatın dava açılmadan önce ödendiği gerekçesiyle, istem reddedilmiş; karar, davalılardan ... tarafından temyiz olunmuştur.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 12. maddesi uyarınca dava konusunun para veya para ile değerlendirilebilir olması durumunda avukatlık ücreti, Tarife’nin üçüncü kısmına göre nispi olarak belirlenir.
+Yerel mahkemece, davacının maddi tazminat isteminin tümden reddedildiği gözetilerek, davalı yararına yukarıda açıklanan Tarife gereğince nispi avukatlık ücreti takdir edilmesi gerekirken, maktu olarak belirlenen avukatlık ücretinin, maddi hataya dayalı olarak davacı yararına takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası’nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasının davalılardan ... yararına avukatlık ücreti takdirine ilişkin dördüncü paragrafında yer alan "…500,00 YTL vekalet ücretinin davalıdan alınarak davacıya…" biçimindeki sayı ve sözcük dizisinin silinerek yerine "…941,40 YTL avukatlık ücretinin davacıdan alınarak davalıya…" sayı ve sözcük dizisinin yazılarak kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 16/06/2010 gününde oybirliğiyle karar verildi.
