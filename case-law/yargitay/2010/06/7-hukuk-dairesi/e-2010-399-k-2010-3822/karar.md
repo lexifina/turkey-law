@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/399 E. , 2010/3822 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün bozulmasına ilişkin olarak daireden verilen 13.10.2009 gün ve 2009/3259-4335 E.K. sayılı ilamın tashihi karar yoluyla incelenmesi davacı ... Nak. ve Tic.Ltd.Şti. tarafından istenilmekle, tetkik hakiminin raporu ve dosyadaki belgeler okundu.Gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan Hukuk Usulü Muhakemeleri Kanununun 440.maddesi hükmüne uymayan karar düzeltme isteğinin REDDİNE,aynı kanunun 442.maddesi hükmünce 172 TL. para cezasının karar düzeltme talebinde bulunandan alınmasına, peşin alınan red harcının mahsubu ile fazla alınan 12,40 TL harcın istek halinde karar düzeltme talebinde bulunan davacı tarafa iadesine, 16.06.2010 gününde oybirliği ile karar verildi.
