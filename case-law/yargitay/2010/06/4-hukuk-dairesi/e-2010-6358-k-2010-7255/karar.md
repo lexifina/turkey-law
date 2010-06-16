@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2010/6358 E. , 2010/7255 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Global San ve Tic. AŞ aleyhine 02/09/2009 gününde verilen dilekçe ile bedelin iadesi istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin yetkisizliğine dair verilen 25/12/2009 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre davacının aşağıdaki bendin kapsamı dışındaki temyiz itirazları reddedilmelidir.
+2-Davacının diğer temyiz itirazına gelince; dava, üretim hatası bulunan araç bedelinin ödetilmesi istemine ilişkindir. Yerel mahkemece, davalı Şirket merkezinin yetkili olduğu gerekçesiyle, mahkemenin yetkisizliği nedeniyle dava dilekçesi reddedilmiş; karar, davacı tarafından temyiz olunmuştur.
+Hukuk Usulü Muhakemeleri Yasası'nın 9. maddesi gereğince her dava, yasada aksine bir düzenleme bulunmadıkça açıldığı günde davalının Medeni Yasa gereğince yerleşim yeri sayılan yer mahkemesinde görülür. Aynı Yasa’nın 21. maddesi gereğince de haksız eylemden ... dava, haksız eylemin gerçekleştiği yer mahkemesinde açılabilir. Böyle bir durumda, davayı hangi mahkemede açacağı konusunda seçimlik hakkı bulunan davacı, davasını dilerse davalının yerleşim yerinin bulunduğu yer mahkemesinde, dilerse haksız eylemin gerçekleştiği yer mahkemesinde açabilir.
+Eldeki davada üretim hatası niteliğindeki haksız eylem Kemerhisar-Niğde arasında yolcu taşıma işi yapıldığı esnada, Bor adli yargı sınırları içinde gerçekleştiğine göre, Bor Asliye Hukuk Hakimliği’nde dava açan davacının, seçimlik hakkını, haksız eylemin gerçekleştiği yer mahkemesinde dava açmak suretiyle doğru olarak kullandığı anlaşılmaktadır.
+Yerel mahkemece açıklanan yönler gözetilerek, davalının yetki itirazının reddiyle işin esası incelenip varılacak sonuca göre bir karar verilmesi gerekirken, yerine olmayan gerekçeyle, yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 16/06/2010 gününde oybirliğiyle karar verildi.
