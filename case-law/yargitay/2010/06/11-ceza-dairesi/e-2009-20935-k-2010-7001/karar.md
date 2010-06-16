@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/20935 E. , 2010/7001 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kredi kartının izinsiz kullanılması suretiyle yarar sağlama- hırsızlık
+HÜKÜM : a.TCK.nun 141/1, 62/1, 53/1, 63.mad.uyarınca 1 yıl 15 gün hapis.
+B. TCK.nun 245/1, 62/1, 52/2-4, 53/1, 63.mad. Uyarınca 2 yıl 6 ay hapis (2 kez)
+Sanığın katılana ait Halkbank kredi kartını kullanarak değişik bankalara ait ATM. Cihazlarından birden fazla nakit para çekimi yaptığı gözetilerek teselsül hükümlerinin uygulanmaması, Halkbank ve Akbank'a ait kredi kartlarının kötüye kullanılması suçlarından hüküm kurulurken hüküm adli para cezasının alt sınırdan ayrılarak tayin olunmasına karşın hapis cezalarının alt sınırdan hükmolunması ve her iki suçtan belirlenen 750 tam gün sayısının TCK.nun 52.maddesi uyarınca 1 gün karşılığı olarak belirlenen 20.TL.den adli para cezasına çevrilmesi sırasında sonuç adli para cezalarını 15.000 TL.olarak tayin olunması gerekirken hesap hatası sonucu yazılı şekilde 1.500 TL.olarak hükmolunması karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller yerinde incelenip, sanığın suçlarının sübutu kabul oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükümlerin istem gibi ONANMASINA, 16.6.2010 gününde oybirliğiyle karar verildi.
