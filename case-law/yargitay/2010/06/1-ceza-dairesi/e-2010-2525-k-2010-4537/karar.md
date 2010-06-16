@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/2525 E. , 2010/4537 K.
+
+"İçtihat Metni"... 'i öldürmeye teşebbüsten sanık ...'in yapılan yargılanması sonunda: yasal süresinden sonra yapılan temyiz talebinin reddine ilişkin (ERCİŞ) Ağır Ceza Mahkemesinden verilen 04.11.2009 gün ve 104/215 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Baro tarafından atanan ve sanık ...’ın 10.07.2009 tarihli duruşmada müdafii olarak kabul etmek suretiyle huzurunda savunmasını yaptığı Avukat ...’in 01.10.2009 tarihinde yüzüne karşı verilen kararı, CMUK.nun 310. Maddesi uyarınca yasal süre olan "bir haftalık" süre dolduktan sonra 04.11.2009 tarihinde temyiz ettiği, mahkemece 04.11.2009 tarih ve 2008/104-215 sayılı ek karar ile "yasal süresinden sonra yapılan temyiz talebinin reddine" karar verildiği anlaşılmakla, temyiz talebinin reddine ilişkin ek kararda bir isabetsizlik görülmediğinden, sanık müdafiinin red kararına yönelik temyiz itirazlarının reddiyle, usul ve yasaya uygun olan mahkemece verilen 04.11.2009 tarihli temyiz talebinin reddine ilişkin kararın tebliğnamedeki düşünce gibi ONANMASINA, 16.06.2010 gününde oybirliği ile karar verildi.
