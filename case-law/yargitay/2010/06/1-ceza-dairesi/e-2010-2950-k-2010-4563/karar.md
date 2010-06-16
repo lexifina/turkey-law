@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2010/2950 E. , 2010/4563 K.
+
+"İçtihat Metni"... ile ...'ı aynı sebep ve kasıt altında öldürmekten sanık ..., işbu suçlara katılmaktan sanık ...'in bozma üzerine yapılan yargılanmaları sonunda: İlkcan'ın hükümlülüğüne, ...'ın beraatine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 08/04/2008 gün ve 26/102 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş, sanık ... müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanık ... hakkında duruşmalı diğer sanığın temyizi veçhile incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Anayasanın 40/2 ve 1412 sayılı CMUK.nun 310. Maddesi ile 5271 sayılı CMK.nun 34/2, 232/6 maddelerine aykırı şekilde hüküm fıkrasında yasa yoluna başvuru şeklinin gösterilmediği görülmekle;
+Müdahiller ... ve ...'a CMUK.nun 310. Maddesi uyarınca hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak kararın tebliğ edilmesi istendiği halde, meşruhat verilmeden kararın 7201 sayılı Tebligat Kanununun 35. Maddesi uyarınca tebliğ edildiği görülmekle; Yargıtay ilamının dikkatlice okunduktan sonra, müdahiller ... ve ...'a CMUK.nun 310. Maddesi uyarında hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak tebligatı gösteren belge ve verilirse temyiz dilekçesiyle ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 16.06.2010 gününde oybirliği ile karar verildi.
+
+16.06.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’in yokluğunda 24.06.2010 gününde usulen ve açık olarak anlatıldı.
