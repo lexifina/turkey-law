@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2009/8848 E. , 2010/4572 K.
+
+"İçtihat Metni"... ile ...'yi kasten öldürmeye teşebbüsten sanık ...'un yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KONYA) İkinci Ağır Ceza Mahkemesinden verilen 30.12.2008 gün ve 366/392 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’in suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde mağdur ...’i kasten öldürmeye teşebbüs suçunun niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin mağdur ...’e karşı eylemde vasfa, teşebbüste teşdit uygulanmasına, tüm eylemlerde yasal savunmaya, sair nedenlere ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+a) Mağdur ...’i kasten öldürmeye teşebbüs suçundan kurulan hükmün tebliğnamedeki düşünce gibi ONANMASINA,
+b) Sanık hakkında mağdur ...’a karşı kasten öldürmeye teşebbüs suçundan kurulan hüküm yönünden;
+Oluşa ve delillere göre; sanığın mağdur ...’a bıçakla vurarak sağ uylukta inguinalden femoral arter ve ven yaralaması meydana getirerek, hayati tehlike geçirip, 25 gün iş ve gücüne engel olacak şekilde yaraladığı, eylemine son vererek mağdurun yarasını gömleğini çıkararak sardığı, ambulans çağrılmasını istediği anlaşılmakla, sanık icra hareketlerini tamamlayıp neticenin meydana gelmesini engellediğinden eyleminin öldürmeye teşebbüs olarak nitelendirilmesi gerekmekle beraber, 5237 sayılı TCK.nun 36. maddesinde düzenlenen gönüllü vazgeçme hükmü gözönünde tutularak yaralama suçundan hüküm kurulması gerektiği gözetilmeden yazılı şekilde öldürmeye teşebbüs suçundan karar verilmesi,Yasaya aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmekle hükmün tebliğnamedeki düşünce gibi BOZULMASINA 16.06.2010 gününde oybirliği ile karar verildi.
