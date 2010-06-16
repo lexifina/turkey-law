@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/5253 E. , 2010/8486 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Hazine, ... Köyü 106 ada 95 parsel sayılı 7600 m2 yüzölçümündeki taşınmazın, tapuda davalı adına kayıtlı olduğunu, eski tarihli belgelerde ve eylemli orman olduğnu belirterek davalı adına olan tapu kaydının iptali ile Hazine adına tescili istemiyle dava açmıştır. Mahkemece, davanın görev yönünden reddine karar verilmiş, hüküm davacı Hazine vekili tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescili niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 3116 Sayılı Yasa gereğince yapılan orman kadastrosu 14.06.1945 tarihinde ilan edilerek kesinleşmiştir. 1994 yılında yapılan genel arazi kadastrosu sırasında taşınmaz, kişiler adına tarla olarak tespit edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 16/06/2010 gününde oybirliği ile karar verildi.
