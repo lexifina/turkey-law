@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/304 E. , 2010/3815 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 10.11.2009 gün ve 2009/4082-5079 E.K. sayılı ilamın tashihi karar yoluyla incelenmesi davacı Varan Otelcilik Turistik ve Hizmetler A.Ş. tarafından istenilmekle, tetkik hakiminin raporu ve dosyadaki belgeler okundu. Gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle,yerinde olmayan Hukuk Usulü Muhakemeleri Kanununun 440.maddesi hükmüne uymayan karar düzeltme isteğinin REDDİNE, aynı kanunun 442.maddesi hükmünce 172 TL para cezasının karar düzeltme isteğinde bulunan davacı taraftan alınmasına, peşin alınan 47,90 TL harçtan 35,50 TL tashihi karar red harcının mahsubu ile fazla alınan 12,40 TL harcın istek halinde ilgilisine iadesine, 16.06.2010 gününde oybirliği ile karar verildi.
