@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/9062 E. , 2010/4531 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten sanık ...'un yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 27/04/2009 gün ve 36/121 sayılı hüküm resen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrik ve takdire ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde yasal savunma koşullarının bulunduğuna, 5237 sayılı TCK.nun 27/2 maddesinin uygulanması gerektiğine, suç vasfına, tahrikin ağır olduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 16/06/2010 gününde oybirliği ile karar verildi.
+
+16/06/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii avukat ...'in yokluğunda 17/06/2010 gününde usulen ve açık olarak anlatıldı.
