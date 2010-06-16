@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2010/7071 E. , 2010/7280 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Taksirle ölüme sebep olmak suçundan sanık ... ...'nın, 5237 sayılı Türk Ceza Kanunu'nun 85/1, 62. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetime tabi tutulmasına dair Ankara 21. Asliye Ceza Mahkemesinin 09/07/2008 tarihli ve 2007/88 esas, 2008/590 sayılı kararına yönelik itirazın reddine ilişkin Ankara 3. Ağır Ceza Mahkemesinin 20/10/2008 tarihli ve 2008/579 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için 5271 sayılı Kanun'un 231/6-c maddesinde yer alan zararın giderilmesi objektif şartının yerine getirilmediğinin anlaşıldığı gözetilerek itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 08.04.2010 gün ve 21853 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 20.04.2010 gün ve 90410 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Ankara 3. Ağır Ceza Mahkemesinin 20.10.2008 tarih ve 2008/579 değişik iş sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.06.2010 tarihinde oybirliğiyle karar verildi.
