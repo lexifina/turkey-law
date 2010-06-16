@@ -1,0 +1,16 @@
+(Kapatılan) 6. Hukuk Dairesi 2010/3452 E. , 2010/7344 K.
+
+"İçtihat Metni"MAHKEMESİ :... 1.İcra Mahkemesi
+KARAR TARİHİ :25.02.2010
+DAVACI(ALACAKLI) :...
+DAVALI(BORÇLU) :...
+ÜÇÜNCÜ ŞAHIS :
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağının tahsili amacıyla başlatılan tahliye istemli icra takibine yapılan itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir. Mahkemece itirazın faiz alacağı yönünden kaldırılmasına ve temerrüt nedeniyle kiralananın tahliyesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Davacı vekili, müvekkilinin davaya konu taşınmazı 23.07.2009 tarihinde satın aldığını, davalı ile önceki malik arasında yapılmış olan kira sözleşmesi gereği, kira bedellerini ödemesi için davalıya ihtarname gönderdiğini, davalının 2009 yılı Kasım ayı kira parasını ödememesi üzerine, alacağın tahsili amacıyla tahliye istemli icra takibi başlatıldığını, davalının kira bedeli olan 1325 TL yi yasal sürede müvekkilinin hesabına yatırdığını, ancak takip dosyasında var olan faiz, takip masrafı ve vekalet ücretini ödemediğini, borca da itiraz ettiğini belirterek itirazın kaldırılması ve kiralananın tahliyesine karar verilmesini istemiştir. Davalı ödeme emrinin tebliğ edildiği gün takibe konu kira alacağı olan 1325 TL’yi davacının banka hesabına yatırdığını faiz ve icra masraflarının temerrüde konu olamayacağını belirterek davanın reddi ile %40 oranında kötü niyet tazminatı ödenmesi isteminde bulunmuştur. Mahkeme faiz alacağı yönünden itirazın kaldırılmasına, temerrüt nedeniyle kiralananın tahliyesine karar vermiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde bir isabetsizlik olmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davalı vekilinin tahliyeye ilişkin temyiz itirazlarına gelince;
+Davada dayanılan ve hükme esas alınan 01.09.2003 başlangıç tarihli ve 1 yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kiracının temerrüdünden bahsedilebilmesi için yasal sürede (6, 30 veya 60 gün) kira borcunun ödenmemiş olması gereklidir.
+Yasal ödeme süresi içinde faiz, icra masrafları, vekalet ücreti ve benzeri eklentilerin ödenmemesi temerrüdün oluşumunu sağlamaz. Yatırılan paranın Borçlar Kanunu'nun 84. maddesi gereğince öncelikle faiz icra masrafları ve vekalet ücreti alacağına mahsubu mümkün değildir. Bu nedenle takibe konu kira borcu hariç faiz, avukatlık ücreti ve takip masrafları gibi kalemlerin ödenmemesi nedeniyle tahliye kararı verilemez. Açıklanan bu gerekçeye göre mahkemece tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde tahliye talebinin de kabulüne karar verilmesi doğru görülmediğinden hükmün bozulması gerekmiştir.
+SONUÇ:Kararın yukarıda (1) nolu bentde yazılı nedenle itirazın kaldırılmasına ilişkin kısmının ONANMASINA, (2) nolu bentde yazılı nedenle tahliyeye yönelik kısmının BOZULMASINA ve onanan kısım için aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 16.06.2010 tarihinde oybirliğiyle karar verildi.
