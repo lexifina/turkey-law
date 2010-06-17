@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/5796 E. , 2010/8690 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil ve el atmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı Hazine vekili, arazi kadastrosunda orman sayılan yerlerden olduğundan tapulama harici bırakılan .... Köyü 235 sayılı parselin 6831 Sayılı Yasanın 2/B maddesi gereğince Hazine adına orman sınırı dışına çıkarıldığını belirterek, taşınmazın tapu kayıtlarının iptali ile Hazine adına tescilini ve davalıların müdahalesinin önlenmesini istemiş, mahkemece davanın kabulüne davalıların 235 parsel sayılı taşınmaza müdahalesinin önlenmesine ve 14767.18 m2 miktarlı taşınmazın davacı hazine adına tapuya kayıt ve tesciline karar verilmiş hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava, 2/B madde uygulamasına dayalı tescil ve müdahalenin önlenmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 16/05/1990 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması ile 1980 yılında yapılan arazi kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman ... bilirkişisince sayısallaştırma sonucu belirlenen yüz ölçümüne göre, mahkemece davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak, hüküm yerinde dava konusu parselin 2/B madde uygulaması ile orman sınırları dışına çıkartıldığına ilişkin kütüğün beyanlar hanesine şerh yazılmasına karar verilmesi gerekirken, bu konuda karar verilmemiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrası 1. bendin dördüncü satırında yer alan “TESCİLİNE” kelimesinden sonra, gelmek üzere “tapu kaydının beyanlar hanesine 6831 Sayılı Yasanın 2/B maddesi gereğince orman sınırları dışına çıkarılmıştır ibaresinin yazılmasına” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 17.06.2010 günü oybirliği ile karar verildi.
