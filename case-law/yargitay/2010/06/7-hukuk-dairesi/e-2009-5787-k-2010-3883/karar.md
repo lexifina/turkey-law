@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/5787 E. , 2010/3883 K.
+
+"İçtihat Metni" 1-Davacıların tutunduğu Milas Asliye Hukuk Mahkemesinin 1982/195-302 sayılı dava dosyasının, bulunamadığı takdirde onaylı karar suretinin ilgili mahkemesinden getirtilerek dosyaya konulması,
+2-Davacıların dayandığı 1324 tarih 152 nolu tapu kaydı malikleri görünen ... ... oğulları ... ve ... ile davacılar ... ve ... ile miras ilişkisini gösterir şekilde mirasçılık belgesi veya nüfus kayıtlarının ilgili nüfus müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.06.2010 gününde oybirliği ile karar verildi.
