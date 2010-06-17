@@ -1,0 +1,8 @@
+Hukuk Daireleri Başkanlar Kurulu 2010/408 E. , 2010/618 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Suruç Asliye Hukuk Mahkemesinden verilen, tarafları, tarih ve numarası yukarıda yazılı hükmün incelenmesi sırasında Yargıtay 1.Hukuk Dairesinin 25.03.2010 gün, 2010/2911-3451 sayılı, 14.Hukuk Dairesinin 26.02.2010 gün 2010/1762-2037 sayılı kararlarıyla meydana gelen görev uyuşmazlığının giderilmesi istenilmekle, 2797 sayılı Yasa uyarınca toplanan Başkanlar Kurulu’nca dairelerin görevsizlik kararlarıyla dava dosyası incelenerek gereği görüşüldü:
+Dava, İİK. nun 277 ve devamı maddeleri uyarınca muvazaa iddiasına dayalı tasarrufun iptali istemine ilişkindir.
+Uyuşmazlığın bu niteliği itibariyle hükmün temyiz inceleme görevi 17.Hukuk Dairesine aittir.
+S O N U Ç : Yukarıda açaklanan nedenlerle dosyanın 17.Hukuk Dairesine gönderilmesine, 17.06.2010 gününde oybirliğiyle karar verildi.
