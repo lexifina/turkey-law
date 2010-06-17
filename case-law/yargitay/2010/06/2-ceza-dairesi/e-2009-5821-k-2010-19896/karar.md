@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2009/5821 E. , 2010/19896 K.
+
+"İçtihat Metni"Tebliğname No : 2 - 2007/136161
+MAHKEMESİ : Uzunköprü Sulh Ceza Mahkemesi
+TARİHİ : 09/05/2007
+NUMARASI : 2007/160
+SUÇ : Eşini Basit Yaralama
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan, 5271 sayılı CMK. nun 231/6. maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmama” koşulunun bulunmaması nedeniyle, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+Dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak;
+1- 5237 sayılı TCK.nun 58. maddesinin 3. fıkrasında “tekerrür halinde sonraki suça ilişkin kanun maddesinde seçimlik olarak hapis cezasıyla adli para cezası öngörülmüşse hapis cezasına hükmolunacağı” ve aynı kanunun 50. maddesinin 2. fıkrasında ise “suç tanımında hapis cezası ile adli para cezasının seçenek olarak öngörüldüğü hallerde hapis cezasına hükmedilmişse bu cezanın artık adli para cezasına çevrilemeyeceği” düzenlenmiş olup bu düzenlemeler birlikte değerlendirildiğinde; sanık hakkında mükerrir olması nedeniyle yasada seçenek olarak öngörülen yaptırımlardan zorunlu olarak hapis cezasına hükmedilmiş olması nedeniyle bu kısa süreli hapis cezasının aynı Kanunun 50/1 maddesinde yazılı seçenek yaptırımlardan birisine çevrilmesine bir engel bulunmadığı gözetilerek; sanığın kişiliği, sosyal ve ekonomik durumu, yargılama sürecinde duyduğu pişmanlık ve suçun işlenmesindeki özellikler değerlendirilerek belirlenen kısa süreli hapis cezasının aynı maddede belirtilen adli para cezası ya da önlemlerden birisine çevrilmesi gerekip gerekmediği tartışılmadan yazılı şekilde 50/2 ve 58/3. maddeleri gereğince para cezasına çevrilmesine yer olmadığına karar verilmesi karar verilmesi,
+2- Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin ne şekilde uygulanacağı, süresi ve bu hususta karar verecek merci 5275 Sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanunun 108. maddesinde düzenlenmiş olup, aynı maddenin 5. fıkrası ile tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıvermeye ilişkin hükümlerin uygulanacağı belirtilmiştir. Bu nedenlerle denetimli serbestlik tedbirinin süresinin infaz aşamasında 5275 Sayılı Kanun hükümleri uyarınca belirlenmesinin gerektiği gözetilerek 5237 sayılı TCK.nun 58. maddesinin 7. fıkrası gereğince hükümlü hakkında mükerrilere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesiyle yetinilmesi gerekirken infazı kısıtlar biçimde bir yıl süreyle denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 17.06.2010 tarihinde oybirliğiyle karar verildi.
