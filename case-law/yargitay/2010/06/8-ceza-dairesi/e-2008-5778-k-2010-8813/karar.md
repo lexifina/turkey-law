@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2008/5778 E. , 2010/8813 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen kanıtlara, mahkemenin yargılama sonuçlarına uygun olarak oluşan kanaat ve takdirine göre müdafiinin yerinde görülmeyen sair itirazların reddine, ancak:
+1- 5237 sayılı TCK.nun 7. maddesinde suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanun hükümleri farklı ise, failin lehine olan kanunlar uygulanır ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3 maddesinde de "lehe olan hüküm önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle belirlenir" hükmü karşısında; 5237 sayılı TCK.nda tekerrürden dolayı bir ceza artırımı öngörülmediği, sanık hakkında 5237 sayılı TCY'nın 58/7.maddesi gereğince "mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmeyeceği, olay ve uygulama itibariyle, 5237 sayılı TCK.nun 765 sayılı TCK.na göre sanık lehine olduğu ve lehe yasanın bütün halinde uygulanması gerektiği gözetilmeden, yazılı şekilde karma uygulama yapılması,
+2- 29.12.2004 günlü Resmi Gazete'de yayımlanarak 1.6.2005 tarihinde yürürlüğe giren 5275 sayılı "Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun"un 122. maddesiyle 647 sayılı Yasanın yürürlükten kaldırılması karşısında, kaldırılan bu yasanın 4786 sayılı Yasa ile değişik 5/5. madde ve fıkrası uyarınca ödenmeyen para cezasına gecikme zammı uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirdiğinden hükmün CMUK.nun 321. maddesi gereğince (BOZULMASINA), ancak bu aykırılığın CMUK.nun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından 765 sayılı TCK'nun 81/2. madde ve fıkrasının uygulandığı bölüm ile 6183 sayılı Yasanın 51. maddesindeki faiz oranının yarısının uygulanacağına ilişkin kısmın hükümden çıkarılması, sanık hakkında 6136 sayılı Yasanın 13/1., 5237 sayılı TCK'nun 62. maddeleri uyarınca tayin olunan sonuç cezanın 10 ay hapis ve 285 Türk Lirası adli para cezası olarak belirlenmesi suretiyle hükmün (DÜZELTİLEREK ONANMASINA), 17.6.2010 gününde oybirliğiyle karar verildi.
