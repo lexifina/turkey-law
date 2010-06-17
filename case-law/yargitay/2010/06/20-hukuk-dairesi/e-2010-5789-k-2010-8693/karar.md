@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/5789 E. , 2010/8693 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... ... Köyünde bulunan 600 parsel sayılı 16500 m² yüzölçümündeki taşınmazın tapuda davalı adına kayıtlı olduğunu, yörede 2006 yılında yapılan çalışmalarda 6831 Sayılı Yasanın 2/B maddesi uyarınca Hazine adına orman tahdidi dışına çıkarıldığını belirterek tapusunun iptali ile Hazine adına tescilini istemiştir. Mahkemece, davanın KISMEN KABULÜNE çekişmeli taşınmazın 7680,84 m2 kısmının tapusunun iptali ile tarla vasfı ile Hazine adına karar verilmiş, hüküm davacı ... tarafından taşınmazın kabul edilmeyen kısmına yönelik olarak temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalıp nitelik kaybı nedeniyle Hazine adına orman rejimi dışına çıkartılan taşınmazın tapu kaydının iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 15.08.2007 tarihinde kesinleşen aplikasyon ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre ... biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, hüküm yerinde dava konusu parselin kabul edilen bölümünün, 2/B madde uygulaması ile orman sınırları dışına çıkartıldığına ilişkin, kütüğün beyanlar hanesine şerh yazılmasına karar verilmesi gerekirken, bu konuda karar verilmemiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasının 1. bendine “tapu kaydının beyanlar hanesine taşınmazın 6831 Sayılı Yasanın 2B maddesi gereğince Hazine adına orman sınırları dışına çıkartılan yerlerden olduğu şerhinin verilmesine” cümlesinin eklenmesi suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 17.06.2010 günü oybirliği ile karar verildi
