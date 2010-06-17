@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4824 E. , 2010/4311 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 137 ada 13 parsel sayılı 4767.85 metrekare yüzölçümündeki taşınmaz, aynı köyde 1963 yılında görev yapan Toprak Tevzi Komisyonu çalışmaları sonucunda oluşmuş tapu kaydı ile Hazine adına kayıtlı olmakla birlikte hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... oğlu ... adına; 137 ada 15 parsel sayılı 5153.74 m2 yüzölçümündeki taşınmaz aynı nedenle Hazine adına kayıtlı olmakla birlikte hibe, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... adına tespit edilmiştir. Davacı Hazine vekili, yasal süresi içinde Toprak Tevzi Komisyonu çalışmaları sonucunda oluşmuş tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 137 ada 13 parsel sayılı taşınmazın tespit gibi ..., 137 ada 15 parsel sayılı taşınmazın tespit gibi ... adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.06.2010 gününde oybirliği ile karar verildi.
