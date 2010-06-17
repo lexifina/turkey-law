@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/5550 E. , 2010/8671 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... mirasçısı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ...Köyü 144 ada 30 ve 32 parsel sayılı sırasıyla 1184,15 m2 ve 1090,03 m2 yüzölçümündeki taşınmazlar, fındık bahçesi niteliğiyle, öncesinde 143 ada 1, 2 ve 3, 144 ada 1 ila 13, 16, 17, 18, 20 ila 27, 29 ila 33, 154 ada 1, 2, 5 ve 6 sayılı parsellerin bir bütün olarak Mayıs 1289 Y tarih ve 88 numaralı sicilden gelen Haziran 1962 tarih ve 78 numaralı tapu kaydı ve diğer tedavüller kapsamında kaldığından söz edilerek sırasıyla ... ve ... adına tesbit edilmiştir. Orman Yönetimi, taşınmazın orman sayılan yerlerden olduğu, tesbitlerinin iptali ve orman niteliğiyle Hazine adına tapuya tescilini istemiştir. Mahkemece davanın KABULÜNE, parselin tesbitinin iptaline ve orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... mirasçısı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli taşınmaz bu işlemde orman kadastro sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına kararın dayandığı gerekçeye ve eski tarihli memleket haritası, amenajman planı ve ... fotoğraflarının uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporuyla çekişmeli parsellerin orman sayılan yerlerden olduğu, davalı tarafın tutundu kıran sınırı itibariyle değişebilir nitelikte sınır içeren 1 dönüm yüzölçümündeki tapu kaydının çekişmeli parseli kapsadığının söylenemeyeceği belirlenerek davanın kabulüne karar verilmesinde isabetsizlik bulunmadığına göre, davalı gerçek kişinin tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 17/06/2010 günü oybirliği ile karar verildi.
