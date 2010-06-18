@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/577 E. , 2010/4355 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 218 ada 34 ve 218 ada 35 parsel sayılı 3308,74 ve 2648,30 metrekare yüzölçümündeki taşınmazlar, imar ve ihya eden şahıslar yararına kazandırıcı zamanaşımı zilyetliği nedeniyle mülk edinme şartları gerçekleşmeyip, devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeniyle davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Yargılama sırasında ..., kazandırıcı zamanaşımı zilyetliğine dayanarak 218 ada 34 sayılı parselin kadastro tesbitinin iptali ile adına tescili istemi ile davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacının davasının kısmen kabulüne, müdahilin davasının kabulüne, 218 ada 35 sayılı parselin davacı ... adına, 218 ada 34 sayılı parselin ise müdahil ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.06.2010 gününde oybirliği ile karar verildi.
