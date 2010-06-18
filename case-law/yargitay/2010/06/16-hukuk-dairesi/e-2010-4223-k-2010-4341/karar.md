@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4223 E. , 2010/4341 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 521 ada 63 parsel sayılı 19046,71 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeni ile davalı ... adına, 521 ada 64 parsel sayılı 5970,85 metrekare yüzölçümündeki taşınmaz ise satış ve kazandırıcı zamanaşımı zilyetliği nedeni ile davacı ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak adına tespit edilen 521 ada 64 parsel sayılı taşınmazın yüzölçümünün eksik tespit edildiği, eksikliğin 521 ada 63 parsel sayılı taşınmazda kaldığı iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 521 ada 63 parsel sayılı taşınmazın kadastro tespitinin iptali ile teknik bilirkişiler tarafından düzenlenen rapor ve krokide “A” harfiyle ve kırmızı boya ile gösterilen 7871.19 metrekarelik bölümünün ifraz edilerek çekişmeli 521 ada 64 parsel sayılı taşınmaza eklenmesine ve 521 ada 64 parselin yüzölçümünün 13842.04 metrekare olarak düzeltilmek suretiyle davacı ... adına tesciline, çekişmeli 521 ada 63 parsel sayılı taşınmazın ifrazdan sonra yüzölçümünün 11175.52 metrekare olarak düzeltilmek suretiyle davalı ... adına tesciline karar verilmiş; hüküm, davalılardan ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 18.06.2010 gününde oybirliği ile karar verildi.
