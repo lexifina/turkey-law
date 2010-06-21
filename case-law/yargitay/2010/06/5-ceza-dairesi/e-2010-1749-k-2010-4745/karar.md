@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1749 E. , 2010/4745 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nın yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle, ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 6. Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyen ... 2. Ağır Ceza Mahkemesince, itiraz reddedilmiş olmakla ... Ağır Ceza Mahkemesine dosyanın gönderilmesi yerine Dairemize gönderildiğinden ve bu nedenle henüz ortada çözümlenmesi gereken bir uyuşmazlık doğmadığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
