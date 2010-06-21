@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/270 E. , 2010/4551 K.
+
+"İçtihat Metni"Efrada kötü muamele suçundan sanık ...’ın yargılanması sırasında; Erzurum 1. Ağır Ceza Mahkemesiyle, Aşkale Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, kanıtların değerlendirilmesi ve suç vasfının tayini görevinin üst dereceli mahkemeye ait bulunmasına ve Aşkale Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 1. Ağır Ceza Mahkemesinin 16.04.2009 gün ve 2009/57 E. 2009/116 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
