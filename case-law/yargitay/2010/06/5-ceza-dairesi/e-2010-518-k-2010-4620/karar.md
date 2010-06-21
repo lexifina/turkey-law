@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/518 E. , 2010/4620 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve ...'un yargılanmaları sırasında; ... 10. Asliye Ceza Mahkemesiyle, Silvan Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silvan Asliye Ceza Mahkemesinin 24.10.2008 gün ve 2008/293 E. 2008/175 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
