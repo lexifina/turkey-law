@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2008/7804 E. , 2010/8902 K.
+
+"İçtihat Metni"
+
+Silah ruhsat süresi dolan ve silah ruhsatını yeniletmeyen sanık ...'a ait silah ve eklerinin müsaderesi C.Savcılığınca istenilmekle yapılan yargılanması sonunda; müsaderesine dair (ELEŞKİRT) Asliye Ceza Mahkemesinden verilen 20.9.2006 gün ve 2005/116 esas, 2006/136 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 20.5.2008 günü daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Ruhsat süresinin bitiminde kendisine gerekli tebligat yapılan sanığın 6 aylık süre içinde ruhsatını yeniletmediği anlaşılmakla, 3.1.2000 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren Ateşli Silahlar ve Bıçaklar Hakkında Değişiklik yapılmasına ilişkin yönetmeliğin 3. ve 17. maddesi gereğince silahın yönetimce el konulup başkasına devrinin sağlanması, devir sağlanamadığı takdirde yönetimin silahın zoralımı için adli makamlara başvurması gerektiği, silahı taşıdığına ilişkin kanıt da bulunmadığı gözetilerek silahın zapt edilmesinden sonra üçüncü kişilere devri için sanığa tanınması gereken 6 aylık süre dolmadan müsadere isteminde bulunulduğu anlaşılmakla; silahın devrinin sağlanması için yönetime teslimine karar verilmesi,Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı (BOZULMASINA), 21.6.2010 gününde oybirliğiyle karar verildi.
