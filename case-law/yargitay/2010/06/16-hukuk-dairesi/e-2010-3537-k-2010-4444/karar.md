@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3537 E. , 2010/4444 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 2. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanıklardan ...’in İİK’nun 331/1, TCK’nun 52/2.maddeleri gereğince 6 ay hapis ve 100.00 TL adli para cezasıyla cezalandırılmasına, sanık ...’in beraatine karar verilmiş, hüküm yasal süresi içerisinde sanık ... vekili ve şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama-bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Suça konu tasarrufların iptaline ilişkin davanın kabulüne karar verilen Adana 4. Asliye Hukuk Mahkemesinin 2008/2 esas ve 2008/459 sayılı kararının kesinleşip kesinleşmediği dosya içeriğinden anlaşılamamaktadır. Anılan dosyanın kesinleşmesi beklenerek sonucuna göre sanıkların hukuki durumlarının tayini gerekirken eksik inceleme ile yazılı şekilde karar verilmesi,
+Kabule göre de; 4949 sayılı Yasa ile değişik İcra ve İflas Kanunu’nun 331. maddesinin suça iştirak edenlere yönelik yaptırım içeren “son” fıkrasına, 1.6.2005 tarihinde yürürlüğe giren 5358 sayılı Yasa’nın 1. maddesi ile değişik İcra ve İflas Kanunu’nun 331.maddesinde yer verilmemiş ise de, olayın oluş şekline ve suça iştirak ederek katıldığı iddia edilen sanığın eylemine göre, 5237 sayılı TCK’nun 37-41. maddelerinde düzenlenen suça iştirake ilişkin hükümlerin uygulanması gerektiği nazara alınmadan hüküm kurulması,
+İsabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle, hükmün istem gibi BOZULMASINA, 21.06.2010 gününde oybirliğiyle karar verildi.
