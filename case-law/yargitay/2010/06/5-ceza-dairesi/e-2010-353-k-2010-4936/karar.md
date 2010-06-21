@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/353 E. , 2010/4936 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ...'ın yargılanması sırasında; İzmir 22. Asliye Ceza Mahkemesiyle, İzmir 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 22. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 6. Ağır Ceza Mahkemesinin 02.02.2009 gün ve 2009/40 E. 2009/8 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
