@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2893 E. , 2010/4583 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...’ın yargılanması sırasında; Salihli Ağır Ceza Mahkemesiyle, Salihli 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, kanıtların değerlendirilmesi ve suç vasfının tayini görevinin üst dereceli mahkemeye ait bulunmasına ve Salihli 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Salihli Ağır Ceza Mahkemesinin 21.10.2009 gün ve 2009/268 E. 2009/223 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
