@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/376 E. , 2010/4660 K.
+
+"İçtihat Metni"Sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve ...'ün yargılanmaları sırasında; İstanbul 7. Ağır Ceza Mahkemesiyle, İstanbul 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen İstanbul 7. Ağır Ceza Mahkemesinin 21.08.2007 gün ve 2007/281 E. 2007/234 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
