@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1281 E. , 2010/4710 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Kadıköy 2. Ağır Ceza Mahkemesiyle, Kadıköy 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 2. Ağır Ceza Mahkemesinin 16.09.2009 gün ve 2009/279 E. 2009/225 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
