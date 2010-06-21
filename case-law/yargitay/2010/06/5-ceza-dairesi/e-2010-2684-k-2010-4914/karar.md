@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/2684 E. , 2010/4914 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ...'ın yargılanması sırasında; Karabük Ağır Ceza Mahkemesiyle, Eflani Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Karabük Ağır Ceza Mahkemesinin itiraz üzerine verdiği 29.07.2009 gün ve 2009/485 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Karabük Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eflani Asliye Ceza Mahkemesinin 09.07.2009 gün ve 2006/56 E. 2009/36 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
