@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4527 E. , 2010/4854 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Yunak Asliye Ceza Mahkemesi ile Akşehir Ağır Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Yunak Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Akşehir Ağır Ceza Mahkemesinin 08.01.2008 gün ve 2008/3 E. 2008/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi
