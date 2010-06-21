@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/5313 E. , 2010/3966 K.
+
+"İçtihat Metni"Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Mahkemece HUMK'un 409. maddesi gereğince davanın açılmamış sayılmasına karar verilmiş ise de, varılan sonuç dosya içeriğine ve yasa hükümlerine uygun düşmemektedir.
+Mahkemece davanın ilk yenilemeden sonra bir defadan fazla takipsiz bırakılamayacağı gerekçesi ile davanın açılmamış sayılmasına karar verilmiştir.
+HUMK'nun da değişiklik yapan 3156 Sayılı Yasanın geçici maddesinde anılan yasanın yürürlüğe girdiği 5.4.1985 tarihinden sonra açılacak davalara uygulanması öngörülmüş ve istisnalar arasında da Usulün 409. maddesi yer almamıştır. Bu olgu gözetildiğinde davanın açıldığı 23.1.1975 tarihi itibariyle değişiklikten önceki 409. maddesi uyarınca işlem yapılması, ilk yenilemeden sonra üç defadan fazla takipsiz bırakılması halinde ancak davanın açılmamış sayılmasına karar verilmesi gerekir.
+Hal böyle olunca, davanın esası hakkında bir karar verilmesi gerekirken, bu hukuksal olgular göz ardı edilerek davanın açılmamış sayılmasına karar verilmesi isabetsiz, davacı ...’nün temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan 82,80 TL harcın istek halinde davacı ...’ne iadesine, 21.06.2010 gününde oybirliği ile karar verildi.
