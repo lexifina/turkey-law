@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4060 E. , 2010/4864 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan suçundan sanık ...’un yargılanması sırasında; Ankara 5. Ağır Ceza Mahkemesi ile Ankara 5. Sulh Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Ankara 5. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Ankara 5. Sulh Ceza Mahkemesinin 19.02.2010 gün ve 2010/496 E. 2010/306 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
