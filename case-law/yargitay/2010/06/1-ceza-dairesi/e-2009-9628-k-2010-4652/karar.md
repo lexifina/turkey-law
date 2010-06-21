@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/9628 E. , 2010/4652 K.
+
+"İçtihat Metni"...'yi kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 05.05.2009 gün ve 389/125 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- 6136 sayılı Yasaya aykırılık suçu yönünden; sanık hakkında hürriyeti bağlayıcı ceza ile birlikte adli para cezasına da hükmolunması gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'in kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede suç niteliğine, haksız tahrik ve takdiri indirim hükümlerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 21.06.2010 gününde oybirliği ile karar verildi.
+
+21.06.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ... ’nın yokluğunda 24.06.2010 gününde usulen ve açık olarak anlatıldı.
