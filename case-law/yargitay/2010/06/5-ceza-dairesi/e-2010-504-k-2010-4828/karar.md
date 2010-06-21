@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/504 E. , 2010/4828 K.
+
+"İçtihat Metni"Tehdit, hakaret ve kasten yaralama suçlarından sanıklar ... ve suç ortaklarının yargılanmaları sırasında; Ünye Ağır Ceza Mahkemesiyle, Aybastı Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Aybastı Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ünye Ağır Ceza Mahkemesinin 25.08.2009 gün ve 2009/200 E. 2009/147 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
