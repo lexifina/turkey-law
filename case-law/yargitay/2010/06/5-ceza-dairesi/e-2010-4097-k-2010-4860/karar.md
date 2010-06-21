@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4097 E. , 2010/4860 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...’nin yargılanması sırasında; Konya 2. Ağır Ceza Mahkemesi ile Konya 8. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Konya 2. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Konya 8. Asliye Ceza Mahkemesinin 09.04.2009 gün ve 2008/300 E. 2009/346 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
