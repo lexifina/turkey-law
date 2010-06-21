@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/2691 E. , 2010/4980 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle, ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 25.09.2009 gün ve 2009/664 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 17.07.2009 gün ve 2009/269 E. 2009/161 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
