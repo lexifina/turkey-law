@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2744 E. , 2010/4538 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ordu Ağır Ceza Mahkemesiyle, İkizce Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ordu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İkizce Asliye Ceza Mahkemesinin 22.03.2007 gün ve 2006/23 E. 2007/19 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
