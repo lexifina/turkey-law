@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2009/3277 E. , 2010/7027 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : ...: 765 sayılı TCK 503/1, 65/3, 59/2, 647 sayılı yasanın 4-5. maddelerine göre 1350 YTL adli para cezası
+Diğer sanıkların beraatlerine
+
+1-)5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklar ..., ..., ... ve ...’a yüklenen dolandırıcılık suçlarının yasada gerektiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanık ...’ın sorgusunun yapıldığı 12.11.2004 ve diğer sanıklar ..., ... ve ...’ın sorgularının yapıldığı 19.04.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 Sayılı CMUY.nın 321.maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322.maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar ..., ..., ... ve ... hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 maddesi uyarınca ORTADAN KALDIRILMASINA,
+2-)Katılan vekilinin, sanık ...’ya yönelik temyizi üzerine yapılan incelemede;
+1-Sanığın, Babaeski Asliye Ceza Mahkemesinin 2004/107 Esas sayılı dava dosyasında dolandırıcılık suçundan yargılanan İsmail Karasu’nun suçuna fer’i fail olarak iştirak ettiğinin kabul olunması karşısında; anılan dava dosyasının getirtilip incelenmesi, birleştirilmelerinin olanaklı olmaması halinde bu davayı ilgilendiren delillerin onaylı örneklerinin dosyaya intikalinin sağlanmasından sonra deliller birlikte değerlendirilerek sonucuna göre hukuki durumunun takdir ve tayini gerekirken, eksik soruşturmayla yazılı şekilde hüküm kurulması yasaya aykırı,
+
+2-Hükümden sonra 08.02.2008 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5728 Sayılı Yasanın 562.maddesiyle değişik CMK.nun 231/5 ve TCK.nun 7/2 maddeleri gereğince hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 21.06.2010 gününde oybirliğiyle karar verildi.
