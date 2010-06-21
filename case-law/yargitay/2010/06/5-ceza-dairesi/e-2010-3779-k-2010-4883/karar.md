@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3779 E. , 2010/4883 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...’in yargılanması sırasında; İstanbul 3. Asliye Ceza Mahkemesi ile İzmir 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, İstanbul 3. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen İzmir 10. Asliye Ceza Mahkemesinin 06.10.2008 gün ve 2007/516 E. 2008/565 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
