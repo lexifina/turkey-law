@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1300 E. , 2010/4595 K.
+
+"İçtihat Metni"5682 sayılı Kanuna muhalefet suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; İstanbul 3. Sulh Ceza Mahkemesi ile Silopi Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 3. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silopi Sulh Ceza Mahkemesinin 25.06.2007 gün ve 2007/467 E. 2007/480 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
