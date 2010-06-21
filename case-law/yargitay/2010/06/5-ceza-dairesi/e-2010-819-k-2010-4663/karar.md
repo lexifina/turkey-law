@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/819 E. , 2010/4663 K.
+
+"İçtihat Metni"Sahtecilik ve dolandırıcılık suçlarından sanık ...'nin yargılanması sırasında; Mersin 2. Asliye Ceza Mahkemesiyle, Adana 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 2. Asliye Mahkemesinin 13.07.2007 gün ve 2007/858 E. 2007/693 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
