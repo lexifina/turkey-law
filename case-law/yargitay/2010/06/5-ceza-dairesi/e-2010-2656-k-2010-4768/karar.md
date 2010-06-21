@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2656 E. , 2010/4768 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı müdahale yoluyla haksız çıkar sağlama, bilişim sistemlerinin kullanılması suretiyle hırsızlık, resmi belgede sahtecilik suçlarından sanıklar ... ile ...'nun yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesiyle, ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 18.09.2009 gün ve 2009/305 E. 2009/285 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
