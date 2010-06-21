@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/837 E. , 2010/4824 K.
+
+"İçtihat Metni"Kasten yaralama, tehdit ve hakaret suçlarından sanık ...'nın yargılanması sırasında; Karacasu Asliye Ceza Mahkemesiyle, Nazilli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Karacasu Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nazilli Ağır Ceza Mahkemesinin 28.07.2009 gün ve 2009/266 E. 2009/214 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
