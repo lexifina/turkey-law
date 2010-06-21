@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/316 E. , 2010/4786 K.
+
+"İçtihat Metni"Müessir fiil ve kavgaya katılma suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ankara 1. Çocuk Mahkemesiyle, Ankara 2. Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 1. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 2. Çocuk Ağır Ceza Mahkemesinin 23.12.2005 gün ve 2004/549 E. 2005/2409 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
