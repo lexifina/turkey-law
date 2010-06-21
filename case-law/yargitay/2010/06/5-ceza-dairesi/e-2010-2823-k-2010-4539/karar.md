@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2823 E. , 2010/4539 K.
+
+"İçtihat Metni"5682 sayılı Kanuna muhalefet suçundan sanık ...'ın yargılanması sırasında; Şişli 2. Sulh Ceza Mahkemesi ile Hatay Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Şişli 2. Sulh Ceza Mahkemesinin suç yerinin Hatay olduğundan bahisle verdiği yetkisizlik kararı üzerine Hatay Sulh Ceza Mahkemesi tarafından usulünce verilmiş karşı yetkisizlik kararının bulunmadığı ve bu itibarla ortada çözümü gereken yetki uyuşmazlığının henüz doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesinin temini için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
