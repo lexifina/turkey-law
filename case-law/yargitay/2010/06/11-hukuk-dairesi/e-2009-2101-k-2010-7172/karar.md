@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2009/2101 E. , 2010/7172 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Samsun Asliye Ticaret Mahkemesi’nce verilen 12.11.2008 tarih ve 2008/149 - 2008/234 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı kooperatif ortaklığının 02.06.1998 tarihinde son bulmasına karşın ödemelerinin geri verilmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 7.000,00 TL'nın 02.06.2001 tarihinden itibaren ticari faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, usulsüz tebligat yapıldığından bahisle yasal süreden sonra verdiği cevap dilekçesinde, Kooperatifler Kanunu'nun 17. maddesi uyarınca davanın zamanaşımına uğradığını, esasen davacının müvekkil kooperatifin ortağı olmadığını, davacı tarafından yapılan ve iadeye esas bir ödemenin de bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece, 1163 sayılı Kooperatifler Kanunu'nun 17. maddesi nde öngörülen zamanaşımı süresinden sonra açıldığı yolundaki zamanaşımı def'inin yerinde olduğu sonucuna varılarak davanın zamanaşımı nedeniyle reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, çıkma payının tahsiline ilişkin olup, 1163 sayılı Yasa'nın 17. maddesine göre ise ortağın ayrılma payı ayrıldığı yıl bilançosuna göre hesaplanır.
+Bu itibarla, mahkemece öncelikle davalı kooperatif anasözleşmesi celbedilerek anasözleşmenin ayrılma payı ile ilgili olarak ne gibi hükümler taşıdığı, 1998 yılı bilançosunun hangi tarihte onaylandığı kooperatifçe aynı madde kapsamında alınmış bir erteleme kararı bulunup bulunmadığı ve bu suretle alacağın hangi tarihte muaccel olduğu belirlenerek, davalı tarafın zamanaşımı def'i buna göre değerlendirmek gerekirken, zamanaşımı başlangıcının ihraç kararının kesinleşme tarihi olarak kabul ederek yazılı şekilde hüküm tesisi bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile hükmün davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 21.06.2010 tarihinde oybirliğiyle karar verildi.
