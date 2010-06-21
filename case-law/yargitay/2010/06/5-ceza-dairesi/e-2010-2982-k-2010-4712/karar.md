@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2982 E. , 2010/4712 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'in yargılanması sırasında; ... 1. Asliye Ceza Mahkemesiyle, Erdemli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erdemli 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 29.9.2009 gün ve 2009/474 E. 2009/547 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
