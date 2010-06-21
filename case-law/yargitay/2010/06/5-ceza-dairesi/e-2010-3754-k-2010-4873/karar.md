@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3754 E. , 2010/4873 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...’nın yargılanması sırasında; Bursa 2. Ağır Ceza Mahkemesi ile İnegöl 2. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Bursa 2. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen İnegöl 2. Asliye Ceza Mahkemesinin 24.12.2008 gün ve 2008/886 E. 2008/857 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
