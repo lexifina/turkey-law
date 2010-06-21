@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2825 E. , 2010/4787 K.
+
+"İçtihat Metni"Hakaret ve kasten yaralama suçlarından sanıklar ... ve ...'ın yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle, İncirliova Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İncirliova Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 27.08.2009 gün ve 2009/202 E. 2009/197 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
