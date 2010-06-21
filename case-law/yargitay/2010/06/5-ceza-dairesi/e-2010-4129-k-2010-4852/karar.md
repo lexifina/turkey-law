@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4129 E. , 2010/4852 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve 5607 sayılı Yasaya muhalefet suçlarından sanıklar ... ve ...’nın yargılanmaları sırasında; Avanos Asliye Ceza Mahkemesi ile ... Ağır Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Avanos Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen ... Ağır Ceza Mahkemesinin 24.03.2009 gün ve 2009/24 E. 2009/67 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
