@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/814 E. , 2010/4616 K.
+
+"İçtihat Metni"Sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve ...'in yargılanmaları sırasında; İstanbul 1. Ağır Ceza Mahkemesiyle, İstanbul 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 1. Ağır Ceza Mahkemesinin 10.10.2007 gün ve 2007/297 E. 2007/240 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
