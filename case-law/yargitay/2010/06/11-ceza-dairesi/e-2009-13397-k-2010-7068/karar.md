@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/13397 E. , 2010/7068 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık (suç vasfındaki vaki değişiklik nedeniyle 3167 Sayılı Kanuna Muhalefet)
+HÜKÜM : 3167 sayılı yasanın 16/1-3 maddesine göre 2000 YTL adli para cezası , bir yıl süre ile çek hesabı açtırmasının yasaklanmasına,
+
+20.12.2009 tarihli Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5941 sayılı “Çek Kanunu” ile 3167 sayılı “Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkında Kanun” yürürlükten kaldırılmış, dava konusu suçun unsurları ve yaptırımları farklı biçimde yeniden düzenlenmiş olduğundan; 5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek, sanığın hukuksal durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan,sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA,21.06.2010 gününde oybirliğiyle karar verildi.
