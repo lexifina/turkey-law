@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/354 E. , 2010/4924 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 2. Ağır Ceza Mahkemesiyle, ... 1. Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 1. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen ... 2. Ağır Ceza Mahkemesi itirazı yerinde bularak görevsizlik kararının CMK.nun 271/4. uyarınca kesin olarak kaldırılmasına karar verildiği cihetle çözümü gereken görev uyuşmazlığının henüz doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
