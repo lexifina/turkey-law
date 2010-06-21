@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1015 E. , 2010/4822 K.
+
+"İçtihat Metni"Kasten yaralama ve mala zarar verme suçlarından sanıklar ... ve ...'ın yargılanmaları sırasında; Trabzon 2. Ağır Ceza Mahkemesiyle, Trabzon 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Trabzon 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 2. Asliye Ceza Mahkemesinin 26.05.2009 gün ve 2008/491 E. 2009/259 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
