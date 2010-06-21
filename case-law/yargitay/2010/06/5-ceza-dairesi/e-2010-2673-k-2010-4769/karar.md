@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2673 E. , 2010/4769 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'ın yargılanması sırasında; Ankara 4. Asliye Ceza Mahkemesiyle, Ankara 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 3. Ağır Ceza Mahkemesinin 16.10.2008 gün ve 2008/334 E. 2008/321 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
