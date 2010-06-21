@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/394 E. , 2010/4809 K.
+
+"İçtihat Metni"Kasten yaralama, tehdit ve mala zarar verme suçlarından sanık ...'ın yargılanması sırasında; Burhaniye Ağır Ceza Mahkemesiyle, Havran Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Havran Asliye Ceza Mahkemesinin 07.05.2009 gün ve 2007/58 E. 2009/116 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
