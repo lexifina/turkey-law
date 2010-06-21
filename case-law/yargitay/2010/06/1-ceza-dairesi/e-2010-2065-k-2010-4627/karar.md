@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/2065 E. , 2010/4627 K.
+
+"İçtihat Metni"Adam öldürmek ve izinsiz silah taşımak suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak uyarlama talebinin reddine dair (...) Birinci Ağır Ceza Mahkemesinden verilen 24/06/2009 gün ve 112/106 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında maktuller ... ve çocuk sayılan ...’ı öldürmek suçundan 765 Sayılı TCK.nun 450/5,51/1,59/1. maddeleri , 6136 sayılı Yasaya aykırılık suçundan 6136 sayılı yasanın 13/1, 765 Sayılı TCK nun 59/2. maddeleri uyarınca kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu bozma üzerine kurulan uyarlama talebinin reddine dair kararda isabetsizlik görülmemiş olduğundan, hükümlü müdafiinin 765 sayılı TCK’nin 77/1.maddesi uyarınca hüküm kurulması gerektiğine, katılanlar vekilinin eksik inceleme, haksız tahrik ve takdiri indirim nedenlerinin bulunmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle kısmen re’sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 21/06/2010 gününde oybirliği ile karar verildi.
