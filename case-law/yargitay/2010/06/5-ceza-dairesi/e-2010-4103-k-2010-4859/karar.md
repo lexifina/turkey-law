@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4103 E. , 2010/4859 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...’in yargılanmaları sırasında; Osmaniye 1. Ağır Ceza Mahkemesi ile Düziçi Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Osmaniye 1. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Düziçi Asliye Ceza Mahkemesinin 04.11.2009 gün ve 2006/200 E. 2009/163 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
