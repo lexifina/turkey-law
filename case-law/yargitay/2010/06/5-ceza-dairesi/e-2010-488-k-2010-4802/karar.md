@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/488 E. , 2010/4802 K.
+
+"İçtihat Metni"Kasten yaralama ve 6136 sayılı Kanuna aykırılık suçlarından sanıklar ... ve ...'nun yargılanmaları sırasında; Gaziantep 1. Ağır Ceza Mahkemesiyle, Gaziantep 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 1. Ağır Ceza Mahkemesinin 15.06.2009 gün ve 2009/276 E. 2009/257 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
