@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1008 E. , 2010/4641 K.
+
+"İçtihat Metni"Tefecilik ve bedelsiz kalan senedi kullanma suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İskenderun Ağır Ceza Mahkemesiyle, Dörtyol 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Dörtyol 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun Ağır Ceza Mahkemesinin 16.10.2007 gün ve 2007/349 E. 2007/327 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
