@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2008/1938 E. , 2010/9362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1918 Sayılı Yasaya Aykırılık
+HÜKÜM : Davanın düşürülmesi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 12.05.1999 gün ve 1008 sayılı transit beyannamesine konu akaryakıtı, yönetimindeki ... plakalı tanker ile ... Gümrük Müdürlüğü'nden Nahcivan'a götürmesi gerekirken dava konusu transit beyannamesine konu akaryakıtı yurtdışı etmeyip yurtiçinde kaçağa sarf ettiği iddiası ile Dörtyol Asliye Ceza Mahkemesi'ne dava açılmış olup aynı olay nedeniyle sanık hakkında Doğubayazıt Asliye Ceza Mahkemesi'ne 19.5.1999 tarihinde iddianame ile de dava açıldığı ve Doğubayazıt Asliye Ceza Mahkemesi'nin 31.10.2000 gün 1999/145 esas ve 2000/349 karar sayılı ilamı ile sanığın mahkumiyetine dair verilen hükmün dairemizin 21.5.2002 gün ve 2002/6503-7435 sayılı ilamı ile onanarak kesinleştiği cihetle, inceleme konusu olan Dörtyol Asliye Ceza Mahkemesi'ndeki davanın konusu ile Doğubayazıt Asliye Ceza Mahkemesi'nde görülen davanın konusu ve sanığın aynı olduğu gözetilerek suç tarihinde yürürlükte bulunan 1412 sayılı CMUK'un 253/3 ve hüküm tarihinde yürürlükte bulunan 5271 sayılı CMK'nın 223/7.maddeleri uyarınca aynı fiil nedeniyle aynı sanık için önceden verilmiş kesin hüküm bulunması nedeniyle davanın reddine karar verilmesi gerektiği ve olayda zamanaşımı süresinin nazara alınmayacağı gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, müdahil idare vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 321.maddesi uyarınca BOZULMASINA, 21.06.2010 günü oybirliğiyle karar verildi.
