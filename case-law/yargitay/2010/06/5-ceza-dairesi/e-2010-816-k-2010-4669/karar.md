@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/816 E. , 2010/4669 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; İskenderun 1. Asliye Ceza Mahkemesiyle, Hatay 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun 1. Asliye Ceza Mahkemesinin 27.09.2007 gün ve 2007/730 E. 2007/691 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
