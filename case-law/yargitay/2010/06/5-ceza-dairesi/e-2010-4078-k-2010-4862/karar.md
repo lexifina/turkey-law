@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4078 E. , 2010/4862 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Salihli Ağır Ceza Mahkemesi ile Salihli 2. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Salihli Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Salihli 2. Asliye Ceza Mahkemesinin 05.11.2009 gün ve 2008/628 E. 2009/455 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
