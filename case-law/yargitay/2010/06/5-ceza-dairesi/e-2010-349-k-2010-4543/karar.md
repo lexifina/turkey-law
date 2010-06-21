@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/349 E. , 2010/4543 K.
+
+"İçtihat Metni"Göçmen kaçakçılığı suçundan sanıklar ... ve ... haklarında yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle, Didim Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Didim Asliye Ceza Mahkemesinin 20.01.2009 gün ve 2008/97 E. 2009/52 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
