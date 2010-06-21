@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/291 E. , 2010/4711 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyanda bulunmak suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ordu Ağır Ceza Mahkemesiyle, Gölköy Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ordu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gölköy Sulh Ceza Mahkemesinin 12.04.2007 gün ve 2007/27 E. 2007/56 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
