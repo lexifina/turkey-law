@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2847 E. , 2010/4816 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'in yargılanması sırasında; Kütahya Ağır Ceza Mahkemesiyle, Altıntaş Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Altıntaş Sulh Ceza Mahkemesinin 02.10.2009 gün ve 2009/83 Esas, 2009/153 Karar sayılı görevsizlik kararına O Yer C.Savcısı tarafından itiraz edildiği ancak merciince bu konuda bir karar verilmeden dosyanın gönderildiği ve bu aşamada ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığından TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
