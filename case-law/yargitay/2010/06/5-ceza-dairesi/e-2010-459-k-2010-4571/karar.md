@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/459 E. , 2010/4571 K.
+
+"İçtihat Metni"Yağma suçundan sanık ...’in yargılanması sırasında; Muğla 2. Ağır Ceza Mahkemesiyle, Ortaca Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, kanıtların değerlendirilmesi ve suç vasfının tayini görevinin üst dereceli mahkemeye ait bulunmasına ve Ortaca Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 2. Ağır Ceza Mahkemesinin 03.11.2009 gün ve 2009/135 E. 2009/305 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
