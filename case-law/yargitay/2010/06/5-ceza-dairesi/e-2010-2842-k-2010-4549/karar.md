@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2842 E. , 2010/4549 K.
+
+"İçtihat Metni"Bilişim sistemlerine hukuka aykırı müdahale suretiyle haksız çıkar sağlamak suçundan sanık ...'in yargılanması sırasında; Gölcük 2. Asliye Ceza Mahkemesiyle, Silivri 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gölcük 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri 2. Asliye Ceza Mahkemesinin 03.12.2008 gün ve 2008/393 E. 2008/405 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
