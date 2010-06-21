@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3730 E. , 2010/4874 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...’ın yargılanmaları sırasında; Gaziantep 3. Ağır Ceza Mahkemesi ile ... 2. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Gaziantep 3. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 09.02.2009 gün ve 2009/115 E. 2009/42 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
