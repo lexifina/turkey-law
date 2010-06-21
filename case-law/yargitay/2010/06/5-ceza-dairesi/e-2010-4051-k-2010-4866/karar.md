@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4051 E. , 2010/4866 K.
+
+"İçtihat Metni"Belgede sahtecilik suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Şanlıurfa 2. Ağır Ceza Mahkemesi ile Harran Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Harran Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Şanlıurfa 2. Ağır Ceza Mahkemesinin 09.04.2008 gün ve 2006/47 E. 2008/107 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
