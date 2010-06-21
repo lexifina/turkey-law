@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2961 E. , 2010/4398 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 2. İcra Mahkemesi
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek etmek suçundan sanık ...'nın İİK'nun 331.TCK'nun 52/2.maddesi gereğince 6 ay hapis ve 100.00TL adli para cezasıyla cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+4949 sayılı Yasa ile değişik İİK'nun 331.maddesinin suça iştirak edenlere yönelik yaptırım içeren "son" fıkrasına, 1.6.2005 tarihinde yürürlüğe giren 5358 sayılı Yasa'nın 1.maddesi ile değişik İcra ve İflas Kanunu'nun 331.maddesinde yer verilmemiş ise de, olayın oluş şekline ve suça iştirak ederek katıldığı iddia edilen sanığın eylemine göre, 5237 sayılı "TCK'nun 37-41.maddelerinde düzenlenen suça iştirake ilişkin hükümlerin uygulanması gerektiği nazara alınmadan sanık ...'ün beraatine karar verilmesi isabetsiz ise de, bu husus müşteki tarafından temyize konu edilmediğinden aleyhe bozma yoluna gidilmemiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK.’nun 366. maddesi uyarınca istem gibi ONANMASINA 21.06.2010 gününde oybirliğiyle karar verildi.
