@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3687 E. , 2010/4850 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve banka veya kredi kartlarının kötüye kullanılması suçlarından sanık ...’in yargılanması sırasında; İstanbul 3. Ağır Ceza Mahkemesi ile İstanbul 11. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, İstanbul 3. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen İstanbul 11. Asliye Ceza Mahkemesinin 11.06.2007 gün ve 2006/96 E. 2007/561 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
