@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1334 E. , 2010/4962 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan hükümlü ...'ın yargılanması sırasında; Hatay 4. Asliye Ceza Mahkemesiyle, Hatay Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, hükümlünün üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay Ağır Ceza Mahkemesinin 09.06.2009 gün ve 2009/350 E. 2009/252 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
