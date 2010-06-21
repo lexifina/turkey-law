@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4654 E. , 2010/4890 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...’ın yargılanması sırasında; Elazığ 1. Asliye Ceza Mahkemesi ile Bingöl 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Elazığ 1. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Bingöl 1. Asliye Ceza Mahkemesinin 06.11.2009 gün ve 2009/397 E. 2009/493 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
