@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3000 E. , 2010/4557 K.
+
+"İçtihat Metni"İftira suçundan sanık ...'ın yargılanması sırasında; Hayrabolu Asliye Ceza Mahkemesiyle, Kırklareli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hayrabolu Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırklareli 2. Asliye Ceza Mahkemesinin 07.09.2009 gün ve 2009/203 E. 2009/300 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
