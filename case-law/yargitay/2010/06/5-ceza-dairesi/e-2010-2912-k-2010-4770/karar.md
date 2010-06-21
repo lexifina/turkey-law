@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2912 E. , 2010/4770 K.
+
+"İçtihat Metni"Kasten yaralama, tehdit ve mala zarar verme suçlarından sanıklar ... ve ...'ın yargılanmaları sırasında; Adana 5. Ağır Ceza Mahkemesiyle, Adana 1. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 1. Çocuk Mahkemesinin 30.07.2009 gün ve 2009/633 E. 2009/736 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
