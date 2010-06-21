@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/423 E. , 2010/4624 K.
+
+"İçtihat Metni"Sahtecilik ve hırsızlık suçlarından sanık ...'ın yargılanması sırasında; Bitlis Ağır Ceza Mahkemesiyle, Tatvan Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bitlis Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tatvan Asliye Ceza Mahkemesinin 08.05.2009 gün ve 2009/254 E. 2009/219 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
