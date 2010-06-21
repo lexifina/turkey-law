@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2950 E. , 2010/4702 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yargılanması sırasında; İzmir 23. Asliye Ceza Mahkemesiyle, Gaziantep 14. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, İzmir 23. Asliye Ceza Mahkemesinin 27.5.2009 gün ve 2009/507 E. 2009/481 K. sayılı yetkisizlik kararına karşı sanığın 27.07.2009 günlü dilekçesi ile itiraz ettiği cihetle dosyanın itiraz merciine gönderilerek talep hakkında bir karar alınması yerine, Dairemize gönderildiği ve bu itibarla henüz çözümlenmesi gereken bir uyuşmazlıktan söz edilemeyeceği anlaşılmakla incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
