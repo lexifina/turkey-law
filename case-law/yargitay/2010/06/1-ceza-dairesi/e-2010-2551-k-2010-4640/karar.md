@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/2551 E. , 2010/4640 K.
+
+"İçtihat Metni"...'ı olası kastla öldürmekten, genel güvenliği tehlikeye sokmaktan ve izinsiz silah taşımaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 16/09/2009 gün ve 210/272 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç niteliğine, suçun unsurları itibariyle oluşmadığına, 6136 sayılı yasaya aykırılık ile korku, kaygı ve panik yaratacak şekilde ateş etme suçlarında verilen hapis cezasının paraya çevrilmesi gerektiğine, sanığın lehine olan yasa hükümlerinin uygulanmadığına yönelen ve yerinde görülmeyen, temyiz itirazlarının reddiyle olası kastla öldürme suçu yönünden re’sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 21/06/2010 gününde oybirliği ile karar verildi.
