@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/274 E. , 2010/4586 K.
+
+"İçtihat Metni"Genel güvenliğin kasten tehlikeye sokulması ve mala zarar verme suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle, Uludere Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK.nun 225/1. maddesi hükmüne ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uludere Asliye Ceza Mahkemesinin 08.05.2008 gün ve 2006/232 E. 2008/246 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
