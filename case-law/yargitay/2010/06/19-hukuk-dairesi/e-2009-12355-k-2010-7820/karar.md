@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2009/12355 E. , 2010/7820 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+Tarih : 1.10.2009
+Nosu : 449-460
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, müvekkilinin 5580 Sayılı Özel Eğitim Kanunu kapsamında faaliyet gösteren özel bir eğitim kurumu olduğunu, 14.2.2007 tarihli Resmi Gazetede yayınlanan anılan yasanın 12.maddesinin son cümlesinde “okulların su, doğalgaz ve elektrik ücretlendirilmesinin resmi okullara uygulanan tarife üzerinden uygulanır” hükmünün yer aldığını, aynı yasanın geçici 3.maddesinde “bu kanunun 12.maddesinin 2006/2007 Öğretim yılından itibaren uygulanır” denildiğini, anılan düzenlemeler doğrultusunda davalı kuruma fazladan tahakkuk ettirdikleri tutarın bundan sonra tahakkuk edecek tutarlara mahsup edilmesini talep ettiklerini, davalının yasa gereğini yerine getirmediğini, hatta 2007 yılı sonuna kadar eski tarifeyi uygulamaya devam ettiğini, davalının bu tutum ve davranışı nedeniyle müvekkilinin 16.000.-TL.fazla ödeme yaptığını belirterek şimdilik 10.000.-TL.nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davacı vekili, 22.5.2009 ıslah tarihli dilekçesiyle toplam 13.495.-TL.nin davalıdan tahsilini istemiştir.
+Davalı vekili, 5580 Sayılı Yasanın 15.maddesinde “bu kanun yayımı tarihinde yürürlüğe girer” hükmünün öngörüldüğünü, davaya konu miktarın nereden kaynaklandığının anlaşılamadığını bildirerek davanın reddini istemiştir.
+Mahkemece, toplanan delilere ve bilirkişi raporuna göre davacının 5580 sayılı Özel Öğretim Kurumları Kanunu kapsamında faaliyet gösterdiği 5580 Sayılı Yasanın 12/2. maddesinin 14.2.2007 tarihinden itibaren uygulanması gerektiği, davacının 26.2.2007 tarihinde davalıya başvurduğu tarihten 20.9.2007 tarihine kadar olan dönem için 13.495.-TL.fazla ödeme yaptığı gerekçeleriyle davanın kısmen kabulüne, 27.2.2007 tarihinden sonraki aylar için ödenen toplam 13.495.-TL.nin aylık ödeme tarihlerinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine, 27.2.2007 tarihinden önceki ödemelerle ilgili talebin reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 21.6.2010 gününde oybirliğiyle karar verildi.
