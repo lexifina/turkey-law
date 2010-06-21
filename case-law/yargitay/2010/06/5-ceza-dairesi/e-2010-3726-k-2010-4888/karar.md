@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3726 E. , 2010/4888 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...’nin yargılanması sırasında; Çorlu Ağır Ceza Mahkemesi ile Çorlu 2. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Çorlu Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Çorlu 2. Asliye Ceza Mahkemesinin 26.12.2008 gün ve 2006/575 E. 2008/783 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
