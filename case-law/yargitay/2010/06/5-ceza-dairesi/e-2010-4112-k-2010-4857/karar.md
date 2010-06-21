@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4112 E. , 2010/4857 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...’un yargılanması sırasında; Bursa 5. Ağır Ceza Mahkemesi ile Gemlik 2. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Bursa 5. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Gemlik 2. Asliye Ceza Mahkemesinin 02.12.2008 gün ve 2007/406 E. 2008/475 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
