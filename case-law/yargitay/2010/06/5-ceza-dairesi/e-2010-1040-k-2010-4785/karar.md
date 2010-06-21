@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1040 E. , 2010/4785 K.
+
+"İçtihat Metni"Kasten yaralama ve tehdit suçlarından sanıklar ... ve suç ortaklarının yargılanmaları sırasında; Diyarbakır 3. Ağır Ceza Mahkemesiyle, Dicle Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Dicle Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 3. Ağır Ceza Mahkemesinin 20.05.2009 gün ve 2009/155 E. 2009/184 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
