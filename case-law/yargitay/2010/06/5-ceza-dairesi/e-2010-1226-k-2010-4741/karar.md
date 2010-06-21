@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1226 E. , 2010/4741 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Kadıköy 3. Ağır Ceza Mahkemesiyle, Kadıköy 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 6. Asliye Ceza Mahkemesinin 05.06.2007 gün ve 2006/965 E. 2007/462 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
