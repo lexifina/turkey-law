@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/531 E. , 2010/4547 K.
+
+"İçtihat Metni"5490 sayılı Kanuna aykırılık suçundan sanık ...’un yargılanması sırasında; Kırşehir Ağır Ceza Mahkemesiyle, Kaman Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırşehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kaman Asliye Ceza Mahkemesinin 09.07.2009 gün ve 2009/66 E. 2009/120 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
