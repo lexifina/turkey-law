@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4106 E. , 2010/4858 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...’ın yargılanması sırasında; ... Asliye Ceza Mahkemesi ile ... Ağır Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, ... Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen ... Asliye Ceza Mahkemesinin 21.10.2009 gün ve 2009/193 E. 2009/181 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
