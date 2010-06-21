@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2010/468 E. , 2010/7080 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık-Özel Belgede Sahtecilik
+HÜKÜM : 765 sayılı TCK 102/4, 104/2 m.uyarınca ortadan kaldırma
+
+1)Katılan vekilinin sanık hakkındaki zamanaşımı nedeniyle ortadan kaldırma kararına yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri Hükümleri karşısında; sanığa yüklenen “ nitelikli dolandırıcılık ve özel belgede sahtecilik” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 maddesinde öngörülen asli dava zamanaşımı, sanığın sorgusunun yapıldığı 03.04.2001 tarihinden hüküm tarihine kadar gerçekleştiğinden bu suçlardan açılan kamu davalarının vaki zamanaşımı nedeniyle ortadan kaldırılmasına karar verilmesi gerektiği dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA ,
+2) Katılan vekilinin sanıklar , ... ve hakkındaki beraat hükmüne yönelik temyiz itirazlarına gelince;
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen “ nitelikli dolandırıcılık ve özel belgede sahtecilik” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 Sayılı TCK.nun 102/4. maddesinde öngörülen 5 yıllık asli zamanaşımının, kesici son işlem olan sanıklar ve ’in sorgularının yapıldığı 05.10.2001,sanık ...’in sorgusunun yapıldığı 21.09.2001 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye
+
+Dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 maddesi uyarınca ORTADAN KALDIRILMASINA,21.06.2010 gününde oybirliğiyle karar verildi.
