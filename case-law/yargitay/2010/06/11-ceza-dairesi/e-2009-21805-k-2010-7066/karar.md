@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/21805 E. , 2010/7066 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Emniyeti Suistimal (değişen suç vasfına göre "hırsızlık")
+HÜKÜM : TCY 491/ilk, 522, 59/2, 647/4-5 maddeleri gereğince, 450.00 YTL adli para cezası
+
+Sanığın dosyada mevcut adli sicil kaydından silinme koşulları oluşmayan “hırsızlık” suçundan kurulmuş önceki mahkumiyetlerinin 5728 sayılı Kanunun 562. maddesiyle değişik CMK. nun 231. maddesinin 5 ve 14. fıkralarından yararlanmasına engel teşkil ettiği anlaşıldığından tebliğnamedeki hükmün açıklanmasının geri bırakılmasının değerlendirilmesi gerektiği yönündeki bozma düşüncesine iştirak olunmamıştır.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkeminin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine;ancak:
+Mahkemenin 23.09.2004 tarih ,2003/ 350 E. 2004/345 K.sayılı, önceki hükmü yalnız sanık tarafından temyiz edilmiş ve bozmaya uyulmuş olunmakla; “…yeniden verilen hüküm, önceki hükümle belirlenmiş olan cezadan daha ağır olamaz.” şeklindeki CMUK.nun 326/son (CMK.nun 307/son) maddesindeki emredici kurala uyulmaksızın yazılı şekilde karar verilmesi suretiyle kazanılmış hakkın ihlal edilmesi yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 Sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 Sayılı CMUY.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, hüküm fıkrasındaki “sonuç 450.00 TL adli para cezasının “CMUK.nun 326/son (CMK.nun 307/son) maddesi uyarınca 355.-TL.adli para cezasına indirilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.06.2010 gününde oybirliğiyle karar verildi.
