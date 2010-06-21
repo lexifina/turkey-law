@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3002 E. , 2010/4701 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanık ...'ın yargılanması sırasında; Bursa 3. Ağır Ceza Mahkemesiyle, İnegöl 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, kanıtların değerlendirilmesi ve suç vasfının tayini görevinin üst dereceli mahkemeye ait bulunmasına ve İnegöl 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 3. Ağır Ceza Mahkemesinin 14.05.2009 gün ve 2009/188 E. 2009/140 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
