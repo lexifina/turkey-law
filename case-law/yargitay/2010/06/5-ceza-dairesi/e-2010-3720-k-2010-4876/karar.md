@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3720 E. , 2010/4876 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Kahramanmaraş 1. Ağır Ceza Mahkemesi ile Kahramanmaraş 1. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Kahramanmaraş 1. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Kahramanmaraş 1. Asliye Ceza Mahkemesinin 04.06.2009 gün ve 2008/406 E. 2009/494 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
