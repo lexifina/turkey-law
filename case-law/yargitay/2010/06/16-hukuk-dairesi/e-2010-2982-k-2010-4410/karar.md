@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2982 E. , 2010/4410 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 7. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ... hakkında açılan davanın düşürülmesine karar verilmiş hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden,Yargıtay C.Başsavcılığı'nın düzeltilerek onama istemli tebliğnamesi ile dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Yargılamanın 30.4.2009 tarihine bırakıldığından hazır bulunduğu 26.02.2009 tarihinde yapılan duruşma ile haberdar olan müştekinin belirlenen bu tarihteki oturum için verdiği mazeret dilekçesinin kabul edilmemesi halinde müştekinin şikayet hakkının İİK'nun 349.maddesi gereğince düşürülmesine karar verilmesi gerekirken, davanın düşürülmesine karar verilmesi yasaya aykırı olduğundan hükmün CMUK'nun 321.maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasından ".... davanın düşürülmesine" kısmının çıkarılarak yerine İİK'nun 349.madesinin 6.fıkrası gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün düzeltilerek ONANMASINA, 21.06.2010 gününde oybirliği ile karar verildi.
