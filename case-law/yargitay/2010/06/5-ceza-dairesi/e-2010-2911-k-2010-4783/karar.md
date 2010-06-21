@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2911 E. , 2010/4783 K.
+
+"İçtihat Metni"Taksirle öldürme suçundan sanık ...'ün yargılanması sırasında; Bursa 3. Ağır Ceza Mahkemesiyle, Gemlik 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Gemlik 2. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Bursa 3. Ağır Ceza Mahkemesinin itirazı yerinde bularak görevsizlik kararının CMK.nun 271/4. maddesi uyarınca kesin olarak kaldırılmasına karar verildiği cihetle çözümü gereken görev uyuşmazlığının henüz doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
