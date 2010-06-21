@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4065 E. , 2010/4865 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...’in yargılanmaları sırasında; Kayseri 1. Ağır Ceza Mahkemesi ile Kayseri 6. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Kayseri 1. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Kayseri 6. Asliye Ceza Mahkemesinin 06.05.2008 gün ve 2008/999 E. 2009/398 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
