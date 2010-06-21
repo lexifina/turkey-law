@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1046 E. , 2010/4621 K.
+
+"İçtihat Metni"Bileşim sistemi kullanılmak suretiyle menfaat sağlama suçundan sanıklar ... ve ...'un yargılanmaları sırasında; İstanbul 3. Ağır Ceza Mahkemesiyle, İstanbul 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 2. Asliye Ceza Mahkemesinin 03.02.2009 gün ve 2008/912 E. 2009/32 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
