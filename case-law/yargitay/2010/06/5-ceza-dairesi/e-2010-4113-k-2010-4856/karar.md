@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4113 E. , 2010/4856 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...’in yargılanması sırasında; ... 1. Ağır Ceza Mahkemesi ile Tuzla Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, ... 1. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Tuzla Asliye Ceza Mahkemesinin 29.09.2009 gün ve 2009/180 E. 2009/862 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
