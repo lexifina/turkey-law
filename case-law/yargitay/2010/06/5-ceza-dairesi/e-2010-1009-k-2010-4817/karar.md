@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1009 E. , 2010/4817 K.
+
+"İçtihat Metni"Yağma, tehdit ve kasten yaralama suçlarından sanıklar ... ve ...'in yargılanmaları sırasında; Gaziantep 2. Ağır Ceza Mahkemesiyle, ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... 2. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Gaziantep 2. Ağır Ceza Mahkemesinin itirazı yerinde bularak görevsizlik kararının CMK.nun 271/4. maddesi uyarınca kesin olarak kaldırılmasına karar verildiği cihetle çözüme gereken görev uyuşmazlığının henüz doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
