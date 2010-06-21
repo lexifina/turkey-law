@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3783 E. , 2010/4846 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Antalya 2.Ağır Ceza Mahkemesi ile Antalya 7.Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Antalya 2. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Antalya 7. Asliye Ceza Mahkemesinin 12.03.2009 gün ve 2008/6 E. 2009/210 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
