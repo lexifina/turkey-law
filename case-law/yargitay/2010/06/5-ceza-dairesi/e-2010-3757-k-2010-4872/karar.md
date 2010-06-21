@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3757 E. , 2010/4872 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan suçundan sanık ...’ın yargılanması sırasında; ... 6. Asliye Ceza Mahkemesi ile ... 31. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, ... 6. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen ... 31. Asliye Ceza Mahkemesinin 06.01.2009 gün ve 2009/28 E. 2009/5 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
