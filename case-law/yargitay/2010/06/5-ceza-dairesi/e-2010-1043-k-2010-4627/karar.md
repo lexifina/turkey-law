@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1043 E. , 2010/4627 K.
+
+"İçtihat Metni"Sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar ... ve ...'ın yargılanmaları sırasında; Adana 4. Asliye Ceza Mahkemesiyle, Adana 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 5. Ağır Ceza Mahkemesinin 16.12.2008 gün ve 2008/438 E. 2008/410 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
