@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1336 E. , 2010/4723 K.
+
+"İçtihat Metni"Sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ...'in yargılanması sırasında; Konya 1. Ağır Ceza Mahkemesiyle, ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 1. Ağır Ceza Mahkemesinin 08.09.2009 gün ve 2009/274 E. 2009/257 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
