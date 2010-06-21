@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1339 E. , 2010/4805 K.
+
+"İçtihat Metni"Adam öldürmeye teşebbüs, kasten yaralama, mala zarar verme ve suç üstlenme suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Gebze 4. Asliye Ceza Mahkemesiyle, Gebze Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze Ağır Ceza Mahkemesinin 29.01.2009 gün ve 2008/326 E. 2009/23 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
