@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2701 E. , 2010/4414 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 2. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ... İnş.ve Tur.San.Tic.Ltd.Şti. hakkında açılan davada müştekinin şikayetinin reddine karar verilmiş hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığı'nın bozma istemli tebliğnamesi ile dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Gerçeğe aykırı beyanda bulunmak suçuna ilişkin kurulan hükme yönelik temyiz incelemesi sonunda;
+Şikayet dilekçesinde borçlu tüzel kişiliği temsil eden şirket yetkilisinin ismi belirtilmemiş olup, tüzel kişiliğin şikayeti halinde şikayet dilekçesinde gösterilmeyen kişilerin araştırılmasına ve cezalandırılmasına yasal imkan bulunmaması nedeniyle İİK'nun 345. maddesi gereğince davanın reddine karar verilmesi gerekirken, yazılı şekilde karar verilmesi yasaya aykırı olduğundan, hükmün CMUK'nun 321. Maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasından "..şikayetin reddine" kısmının çıkarılarak yerine "şikayet dilekçesinde borçlu tüzel kişiliği temsil eden şirket yetkilisinin ismen belirtilmemiş olması nedeniyle İİK'nun 345. maddesi gereğince davanın reddine" ifadesi yazılmak suretiyle hükmün CMUK'nun 322.maddesi uyarınca düzeltilerek ONANMASINA,
+Tazminat talebine yönelik temyiz incelemesi sonunda ise;
+Müşteki vekili 24.11.2008 tarihli şikayet dilekçesiyle sanık hakkında İİK'nun 89/4. maddesi gereğince tazminata da hükmedilmesini talep ettiği halde bu konuda olumlu veya olumsuz bir karar verilmemesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 21.06.2010 gününde oybirliğiyle karar verildi.
