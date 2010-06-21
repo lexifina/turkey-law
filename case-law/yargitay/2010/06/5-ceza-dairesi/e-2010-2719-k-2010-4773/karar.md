@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2719 E. , 2010/4773 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Elazığ 2. Ağır Ceza Mahkemesiyle, Elazığ 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elazığ 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 2. Asliye Ceza Mahkemesinin 09.07.2009 gün ve 2006/720 E. 2009/491 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
