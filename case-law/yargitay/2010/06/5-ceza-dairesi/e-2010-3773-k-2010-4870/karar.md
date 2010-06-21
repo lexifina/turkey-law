@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3773 E. , 2010/4870 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...’in yargılanmaları sırasında; Iğdır Ağır Ceza Mahkemesi ile Iğdır 2. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Iğdır Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Iğdır 2. Asliye Ceza Mahkemesinin 23.07.2009 gün ve 2008/376 E. 2009/415 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2010 tarihinde oybirliği ile karar verildi.
