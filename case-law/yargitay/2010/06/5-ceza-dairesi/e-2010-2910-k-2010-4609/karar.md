@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2910 E. , 2010/4609 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nun yargılanması sırasında; Ankara 7. Ağır Ceza Mahkemesiyle, Ankara 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, kanıtların değerlendirilmesi ve suç vasfının tayini görevinin üst dereceli mahkemeye ait bulunmasına ve Ankara 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Ankara 7. Ağır Ceza Mahkemesinin 03.03.2010 gün ve 2010/94 E. 2010/46 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.06.2010 tarihinde oybirliğiyle karar verildi.
