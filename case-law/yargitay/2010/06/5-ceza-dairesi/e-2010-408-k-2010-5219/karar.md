@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/408 E. , 2010/5219 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etme suçundan sanıklar ... ve ... Teks. Konf. Paz. Tic. Ltd. Şti.'nin yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle, Çatalca Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 1. Asliye Ceza Mahkemesinin 18.05.2009 gün ve 2009/1041 E. 2009/724 K. sayılı görevsizlik kararına süresinde sanık tarafından temyiz edildiği, bu talebin itiraz mahiyetinde olduğu, itiraz ile ilgili bir karar verilmeksizin dosyanın Yargıtay'a gönderildiği, bu itibarla kararın henüz kesinleşmediği anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesinin temini için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
