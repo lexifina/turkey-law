@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2901 E. , 2010/5154 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'nun yargılanması sırasında; Muğla 1. Ağır Ceza Mahkemesiyle, Marmaris 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Marmaris 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 1. Ağır Ceza Mahkemesinin 08.09.2009 gün ve 2009/274 E. 2009/294 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
