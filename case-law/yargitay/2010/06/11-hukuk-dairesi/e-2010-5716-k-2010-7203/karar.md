@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2010/5716 E. , 2010/7203 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul Asliye 11.Ticaret Mahkemesi’nce verilen 21.02.2008 gün ve 2006/746-2008/81 sayılı kararı bozan Daire’nin 19.01.2010 gün ve 2008/9239-2010/504 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalı bankada bulunan hesabından internet şifresinin girilerek tanımadığı kişilerin değişik bankalardaki hesaplarına havale yapılmak suretiyle toplam 32.400 YTL aktarıldığını, havalelerden bir kısmının iade edildiğini, davalı bankanın gerekli güvenlik önlemlerini almaması nedeniyle oluşan zarardan sorumlu olduğunu ileri sürerek, 22.740 YTL’nin temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davacının kişisel bilgilerini koruyamaması nedeniyle oluşan zarardan müvekkilinin sorumlu olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, davacının ek güvenlik önlemlerini almaması nedeniyle oluşan zarardan %10 oranında, davalı bankanın ise davacı hesaplarından usulsüz havalelerin yapılmasına engel olamaması nedeniyle %90 oranında kusurlu olduğu gerekçesiyle, davanın kısmen kabulüne, 20.466 YTL’nın temerrüt faizi ile birlikte davalıdan tahsiline dair verilen karar,davalı vekili ve katılma yolu ile davacı vekilinin temyizi üzerine, davalı vekilinin tüm temyiz itirazları reddedilip, tüm kusurun davalı bankada olduğunun kabulü gerekirken, davacının müterafik kusurlu kabul edilmesinin doğru görülmediği gerekçesiyle, davacı yararına bozulmuştur.
+Davalı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 35,50 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 172,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 22.06.2010 tarihinde oybirliğiyle karar verildi.
