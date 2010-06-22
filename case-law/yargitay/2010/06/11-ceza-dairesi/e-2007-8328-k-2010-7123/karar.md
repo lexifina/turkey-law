@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2007/8328 E. , 2010/7123 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 1-Sahtecilik suçundan: TCK 204/1, 43/1, 62, 53/1-a,b,c,d,e maddeleri gereğince; 3 yıl 1 ay 15 gün hapis ve yasada sayılı haklardan yoksun bırakılmasına.
+1-Dolandırıcılık suçundan: TCK 158/1-d, 43/1, 62, 52/2, 53/1-a,b,c,d,e maddeleri gereğince; 3 yıl 1 ay 15 gün hapis ve 10.400. YTL adli para cezası ve yasada sayılı haklardan yoksun bırakılmasına.
+Suça konu emanetteki belgelerin delil olarak dosyada saklanmasına.
+
+1- Toplanan deliller karar yerinde incelenip, yüklenen "resmi belgede sahtecilik" suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre hüküm kurulmuş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin eksik inceleme yapıldığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle anılan hükmün ONANMASINA,
+2- Sanık müdafiinin "dolandırıcılık" suçundan kurulan hükme yönelik temyizine gelince:
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının tür ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve
+
+sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği en son tarih olan 12.12.2001 temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 Sayılı CMUK.nun 321 maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki yukarıda belirtilen suçla ilgili kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2 maddeleri gereğince ORTADAN KALDIRILMASINA, 22.06.2010 gününde oybirliği ile karar verildi.
