@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1775 E. , 2010/5100 K.
+
+"İçtihat Metni"Bakaya kalmak suçundan sanık ...’nın yargılanması sırasında; ... Sulh Ceza Mahkemesiyle, Finike Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, sanığın nüfusa kayıtlı olduğu yere, bağlı bulunduğu askerlik şubesine ve Finike Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Sulh Ceza Mahkemesinin 18.01.2007 gün ve 2007/10 E. 2007/13 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
