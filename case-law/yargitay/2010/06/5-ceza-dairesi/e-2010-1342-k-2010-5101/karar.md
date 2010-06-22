@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1342 E. , 2010/5101 K.
+
+"İçtihat Metni"Geç iltihak suretiyle bakaya kalmak suçundan sanık ...’in yargılanması sırasında; Isparta Sulh Ceza Mahkemesiyle, Iğdır Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Iğdır Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Isparta Sulh Ceza Mahkemesinin 04.01.2007 gün ve 2007/94 E. 2007/9 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
