@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2796 E. , 2010/5006 K.
+
+"İçtihat Metni"Vergi Usul Kanunu’na muhalefet suçundan sanık ...’nın yargılanması sırasında; ... 3. Asliye Ceza Mahkemesi ile Kadıköy 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 3. Asliye Ceza Mahkemesi’nin 07.04.2009 tarih, 2009/448 E. 2009/346 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
