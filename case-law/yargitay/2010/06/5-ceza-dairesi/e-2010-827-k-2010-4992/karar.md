@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/827 E. , 2010/4992 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde bulundurmak suçundan sanık ...’nun yargılanması sırasında; Iğdır Sulh Ceza Mahkemesi ile Iğdır Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve bağlılık kuralına göre, yerinde görülmeyen Iğdır Ağır Ceza Mahkemesi’nin 26.02.2007 tarih 2007/32 E. 2007/140 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
