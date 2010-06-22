@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1031 E. , 2010/5155 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanıklar ..., ..., ... ve ...'in yargılanmaları sırasında; Ankara 1. Ağır Ceza Mahkemesiyle, Ankara 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, delillerin takdiri ve tartışması ile suç niteliğini belirleme görevinin üst dereceli mahkemeye ait bulunmasına ve Ankara 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 1. Ağır Ceza Mahkemesinin 21.12.2009 gün ve 2009/428 E. 2009/381 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
