@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/297 E. , 2010/5044 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde bulundurmak suçundan sanıklar ..., ... ve ...’ün yargılanmaları sırasında; Eskişehir Ağır Ceza Mahkemesi ile Eskişehir 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 3. Sulh Ceza Mahkemesi’nin 20.09.2007 gün ve 2006/404 E. 2007/390 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
