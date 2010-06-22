@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/302 E. , 2010/5074 K.
+
+"İçtihat Metni"Bakaya kalmak suçundan sanık ...’nin yargılanması sırasında; ... Sulh Ceza Mahkemesiyle, ... 2. Sulh Ceza Mahkemesi ve Çaldıran Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çaldıran Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Sulh Ceza Mahkemesinin 06.06.2007 gün ve 2007/91 E. 2007/89 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
