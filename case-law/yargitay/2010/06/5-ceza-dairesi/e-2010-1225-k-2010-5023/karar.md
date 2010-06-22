@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1225 E. , 2010/5023 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma suçundan sanıklar ..., ... ve ...’ın yargılanmaları sırasında; İstanbul 13. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) ile Kocaeli 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 13. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 1. Ağır Ceza Mahkemesi’nin 30.03.2007 gün ve 2007/110 E. 2007/96 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
