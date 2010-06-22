@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/465 E. , 2010/5108 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanıklar ... ve ...’in yargılanmaları sırasında; Tutak Asliye Ceza Mahkemesiyle, Ağrı Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ağrı Ağır Ceza Mahkemesinin itiraz üzerine verdiği 16.09.2009 gün ve 2009/193 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Tutak Asliye Ceza Mahkemesi kararındaki gerekçeye ve delillerin değerlendirilmesi ve suç vasfını tayin görevinin üst dereceli mahkemeye ait bulunmasına göre, yerinde görülmeyen Ağrı Ağır Ceza Mahkemesinin 16.09.2009 gün ve 2009/193 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
