@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/525 E. , 2010/5170 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ...'un yargılanması sırasında; Ankara 1. Ağır Ceza Mahkemesiyle, Ankara 26. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 26. Asliye Ceza Mahkemesinin 13.05.2009 gün ve 2009/271 E. 2009/374 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
