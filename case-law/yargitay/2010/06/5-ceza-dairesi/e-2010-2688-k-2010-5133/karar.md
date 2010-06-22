@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2688 E. , 2010/5133 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Mardin 1. Ağır Ceza Mahkemesiyle, Kızıltepe 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kızıltepe 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mardin 1. Ağır Ceza Mahkemesinin 01.02.2010 gün ve 2010/23 E. 2010/22 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
