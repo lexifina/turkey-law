@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/477 E. , 2010/5031 K.
+
+"İçtihat Metni"2313 sayılı Kanun’a muhalefet ve kullanmak için uyuşturucu veya uyarıcı madde bulundurmak suçlarından sanıklar ... ve ...’in yargılanmaları sırasında; ... Ağır Ceza Mahkemesi ile Afşin Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afşin Asliye Ceza Mahkemesi’nin 03.03.2009 tarih, 2009/113 E. 2009/85 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
