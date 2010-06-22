@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2010/6115 E. , 2010/7205 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 2.Fikri ve Sınai Haklar Hukuk Mahkemesi’nce verilen 10.07.2008 gün ve 2006/300-2008/169 sayılı kararı onayan Daire’nin 15.02.2010 gün ve 2008/11240-2010/1719 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu' nun 5219 sayılı Kanun ile değişik 440/III-1.maddesi uyarınca 2010 yılı için karar düzeltme sınırı 8.690,00 YTL' sına yükseltilmiştir. 15.02.2010 tarihinde temyiz incelemesi yapılan davada davacı, 1.879,00 YTL.maddi tazminatın davalıdan tahsilini istemiştir. Mahkemece, davanın kabulüne dair verilen karar onanmıştır. Karar düzeltme istemine konu miktar, 1.879,00 YTL olup, davalı vekilinin karar düzeltme dilekçesinin aynı yasanın 442/3 ncü maddesi uyarınca miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının istek halinde karar düzeltme isteyene iadesine, 22.06.2010 tarihinde oybirliğiyle karar verildi.
