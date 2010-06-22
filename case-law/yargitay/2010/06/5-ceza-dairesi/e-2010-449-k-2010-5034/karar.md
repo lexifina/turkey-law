@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/449 E. , 2010/5034 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıca madde bulundurmak suçundan sanık ...’nin yargılanması sırasında; İstanbul 1. Sulh Ceza Mahkemesi ile Foça Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Foça Sulh Ceza Mahkemesi’nin 24.12.2008 gün ve 2008/298 E. 2008/305 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
