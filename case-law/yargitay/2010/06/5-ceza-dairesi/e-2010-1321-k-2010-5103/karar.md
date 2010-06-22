@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1321 E. , 2010/5103 K.
+
+"İçtihat Metni"Bakaya kalmak suçundan sanık ...’un yargılanması sırasında; Kadıköy 5. Sulh Ceza Mahkemesiyle ... 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, nüfusa kayıtlı olduğu yerin Kadıköy, Askerlik şubesinin ise ... adli yargı sınırları içerisinde olduğunun anlaşılmasına göre, ... 2. Sulh Ceza Mahkemesinin 06.07.2009 gün 2009/343 E. 2009/487 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
