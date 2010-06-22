@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/1742 E. , 2010/4664 K.
+
+"İçtihat Metni"...'i kasten öldürmekten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 27.05.2008 gün ve 51/241 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanık müdafii taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Anayasa’nın 40/2, 1412 sayılı CMUK’nun halen yürürlükte olan 310. maddesi ile 5271 sayılı CMK’nun 231, 234 ve 34/2. maddeleri uyarınca ilgililere yasa yolu, mercii, süresi ve şeklinin tefhimi yanında, bu hususların kararda da yer alması gerektiği halde hüküm fıkrasında kanun yolu şeklinin gösterilmediği anlaşılmakla, aynı Yasanın 40.maddesi uyarınca eski hale getirme haklarını kullanabilmeleri açısından, müdahil ...'e CMK’nun 291.maddesi uyarınca hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceklerini gösteren meşruhatlı bildirimde bulunularak, tebligat evrakı ve verdiği takdirde temyiz dilekçesi ile bu durumda düzenlenecek ek tebliğname ile birlikte incelenmek üzere Dairemize iade edilmesi için dosyanın incelenmeksizin mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, 22.06.2010 gününde oybirliği ile karar verildi.
