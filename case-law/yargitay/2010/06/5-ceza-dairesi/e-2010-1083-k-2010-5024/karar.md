@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1083 E. , 2010/5024 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma suçundan sanıklar ..., ..., ... ve ...’ in yargılanmaları sırasında; Van 4. Ağır Ceza Mahkemesi (CMK. 250. madde ile görevli) ile Hakkari Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hakkari Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 4. Ağır Ceza Mahkemesi’nin (CMK. 250. madde ile görevli) 20.08.2009 gün ve 2009/194 E. 2009/185 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
