@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1831 E. , 2010/5256 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etme suçundan sanık ...'in yapılan yargılanması sırasında; ... 1. Asliye Ceza Mahkemesiyle, Büyükçekmece 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı yer Ağır Ceza Mahkemesi yargı çevresinde bulunan ... 1. Asliye Ceza Mahkemesi ile Büyükçekmece 2. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK.nun 17. maddesi uyarınca müşterek görevli Ağır Ceza Mahkemesi olduğundan, dosyanın incelenmeksizin gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
