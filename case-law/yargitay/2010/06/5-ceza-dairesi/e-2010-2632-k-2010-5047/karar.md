@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2632 E. , 2010/5047 K.
+
+"İçtihat Metni"Edimin ifasına fesat karıştırma suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Van 2. Asliye Ceza Mahkemesiyle, Van 1. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Van 2. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Van 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak kaldırdığı, Van’da birden fazla Ağır Ceza Mahkemesi bulunduğundan, bu kararın kesin ve bağlayıcı olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının mevcut olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
