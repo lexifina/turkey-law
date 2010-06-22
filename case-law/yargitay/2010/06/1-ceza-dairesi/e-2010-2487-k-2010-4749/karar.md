@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/2487 E. , 2010/4749 K.
+
+"İçtihat Metni"... ... ...'ı kasten öldürmeye teşebbüsten sanık ...'nin bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KAYSERİ) Birinci Ağır Ceza Mahkemesinden verilen 19.10.2009 gün ve 156/370 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Sanığın, mağdurun, hayati önemi olan vücut bölgelerini hedef seçip, bıçakla üç kez vurarak, göğüs boşluğunda kanamaya, karaciğer ve böbrek yaralanması ile hayati tehlike geçirmesine neden olduğu olayda; teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK’nun 35. maddesi ile yapılan uygulama sırasında, meydana gelen zararın ağırlığı dikkate alınarak üst sınıra yakın bir ceza yerine, mağdurda hiç yaralanma olmamış gibi 9 yıl hapis cezasına hükmolunması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın “öldürmeye teşebbüs” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafinin suç vasfına, TCK’nun 51 ve CMK’nun 231. maddelerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 22.06.2010 gününde oybirliği ile karar verildi.
