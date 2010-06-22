@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2614 E. , 2010/5203 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etme suçundan sanık ...'ın yargılanması sırasında; ... 1. Asliye Ceza Mahkemesi ile Gaziantep 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 6. Asliye Ceza Mahkemesinin 03.04.2007 gün ve 2007/388 E. 2007/291 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
