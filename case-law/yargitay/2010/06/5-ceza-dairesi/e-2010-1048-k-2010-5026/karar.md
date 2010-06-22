@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1048 E. , 2010/5026 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma suçundan sanıklar ..., ... ve ...’ın yargılanmaları sırasında; ... Ağır Ceza Mahkemesi ile ... Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, ... Ağır Ceza Mahkemesince görevsizlik kararı verilerek dosyanın gerekçeli kararda görevli olduğu bildirilen Silfke Sulh Ceza Mahkemesi’ne gönderilmesi yerine, görev ihtilafı oluşmadan dairemize gönderildiği anlaşıldığından, gereği için incelenmeyen dosyanın mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
