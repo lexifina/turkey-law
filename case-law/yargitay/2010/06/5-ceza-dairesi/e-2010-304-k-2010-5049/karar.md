@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/304 E. , 2010/5049 K.
+
+"İçtihat Metni"Geç iltihak suretiyle bakaya kalmak suçundan sanık ...’in yargılanması sırasında; Sincan 2. Sulh Ceza Mahkemesiyle, Gölbaşı (Ankara) Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gölbaşı (Ankara) Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sincan 2. Sulh Ceza Mahkemesinin 14.01.2008 gün ve 2008/93 Esas, 2008/3 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
