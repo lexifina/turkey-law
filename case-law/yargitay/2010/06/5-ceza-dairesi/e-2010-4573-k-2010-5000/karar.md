@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4573 E. , 2010/5000 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma suçundan sanıklar ..., ... ve ...’nın yargılanmaları sırasında; İstanbul 10. Ağır Ceza Mahkemesi (CMK. 250. madde ile görevli) ile ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 10. Ağır Ceza Mahkemesinin (CMK. 250. madde ile görevli) 15.12.2009 gün ve 2009/184 E. 2009/244 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
