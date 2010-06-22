@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/470 E. , 2010/5159 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'nun yargılanması sırasında; Burdur Ağır Ceza Mahkemesiyle, Çavdır Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Burdur Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çavdır Sulh Ceza Mahkemesinin 27.05.2009 gün ve 2009/35 E. 2009/80 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
