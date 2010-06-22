@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/306 E. , 2010/5041 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde bulundurmak suçundan sanık ...’ün yargılanması sırasında; ... 1. Sulh Ceza Mahkemesi ile ... 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Sulh Ceza Mahkemesi’nin 11.03.2008 gün ve 2007/1374 E. 2008/411 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
