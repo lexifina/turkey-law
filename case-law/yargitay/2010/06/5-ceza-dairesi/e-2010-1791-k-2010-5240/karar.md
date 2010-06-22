@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1791 E. , 2010/5240 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etme suçundan sanık ...'nın yapılan yargılanması sırasında; ... 13. Ağır Ceza Mahkemesiyle, Büyükçekmece 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 13. Ağır Ceza Mahkemesinin 02.07.2009 gün ve 2009/33 E. 2009/209 sayılı görevsizlik kararına süresinde katılan vekili tarafından temyiz edildiği, bu talebin itiraz mahiyetinde olduğu, itiraz ile ilgili bir karar verilmeksizin dosyanın Yargıtay'a gönderildiği, ... 13. Ağır Ceza Mahkemesinin görevsizlik kararının henüz kesinleşmediği anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesinin temini için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
