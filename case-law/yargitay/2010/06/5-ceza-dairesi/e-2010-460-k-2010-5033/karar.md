@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/460 E. , 2010/5033 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İstanbul 11. Ağır Ceza Mahkemesi (CMK. 250. madde ile görevli) ile Kocaeli 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 11. Ağır Ceza Mahkemesi (CMK. 250. madde ile görevli) kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 1. Ağır Ceza Mahkemesi’nin 18.02.2008 gün ve 2008/327 E. 2008/268 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
