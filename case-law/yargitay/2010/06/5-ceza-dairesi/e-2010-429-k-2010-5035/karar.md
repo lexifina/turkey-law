@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/429 E. , 2010/5035 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde bulundurmak suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 8. Ağır Ceza Mahkemesi ile ... 7. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Sulh Ceza Mahkemesi’nin 30.07.2009 gün ve 2009/655 E. 2009/673 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
