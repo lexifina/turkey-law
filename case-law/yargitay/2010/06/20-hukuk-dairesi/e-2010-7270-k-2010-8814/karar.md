@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/7270 E. , 2010/8814 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Hazine ... Beldesi 2532 parsel sayılı 4800m2 yüzölçümündeki taşınmazın tapuda davalı adına kayıtlı olduğunu, bir bölümünün yörede 1942 yılında yapılan ve kesinleşen orman kadastrosu sınırları içinde iken 1989 yılında yapılıp 13/04/1999 tarihinde ilan edilerek kesinleşen 6831 Sayılı Yasanın 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkartılıp işlemin kesinleştiğini belirterek davalı adına olan tapu kaydının iptali ile Hazine adına tescili istemiyle dava açmıştır. Mahkemece, Hazinenin davasının kısmen kabulüne ve dava konusu parselin bilirkişi krokisinde (A) harfi ile işaretli 65.00 m2’lik bölümüne ait tapu kaydının iptaline, kütüğün beyanlar hanesine “6831 Sayılı Yasanın 2/B madde uygulaması ile orman rejimi dışına çıkartılmıştır” şerhi de verilerek hali hazır niteliği ile; (B2) harfi ile işaretli 1305.35 m2’lik bölümünün orman niteliğinde Hazine adına tapuya tesciline karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalıp nitelik kaybı nedeniyle Hazine adına orman rejimi dışına çıkartılan taşınmazın tapu kaydının iptal ve tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1942 yılında 3116 Sayılı Yasa hükümlerine göre yapılan ve kesinleşen orman kadastrosunda, dava konusu taşınmaz bölümü orman sınırları içinde bırakılmış, 1989 yılında yapılan ve 13/04/1999 tarihinde ilan edilerek kesinleşen aplikasyon ve 2/B madde uygulaması sonucu Hazine adına orman rejimi dışına çıkartılmış, 1978 yılında yapılan arazi kadastrosunda ise taşınmazın, daha önce yapılan orman kadastrosu sınırları içinde olduğu göz önünde bulundurulmadan, hata ile ikinci kere kadastrosu yapılarak kişiler adlarına özel mülk olarak tespit ve yolsuz olarak tescil edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 22/06/2010 gününde oybirliği ile karar verildi.
