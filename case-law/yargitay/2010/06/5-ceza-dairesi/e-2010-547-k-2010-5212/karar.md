@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/547 E. , 2010/5212 K.
+
+"İçtihat Metni"Koruma tedbirleri nedeniyle tazminat davası ile ilgili olarak davacı ... hakkında yapılan yargılanması sırasında; ... Ağır Ceza Mahkemesi, Midyat Ağır Ceza Mahkemesi ve ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Midyat Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine, ... Ağır Ceza Mahkemesinin 25.11.2009 gün ve 2009/201 Esas, 2009/210 sayılı Kararla dosyanın yetkili ... Ağır Ceza Mahkemesine gönderildiği ve henüz çözümü gereken yetki ihtilafı oluşmadan dairemize gönderildiği anlaşıldığından, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
