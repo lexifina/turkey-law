@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/387 E. , 2010/5038 K.
+
+"İçtihat Metni"2313 sayılı Kanun’a muhalefet suçundan sanık ...’ün yargılanması sırasında; Mersin 2. Ağır Ceza Mahkemesi ile Mersin 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 1. Asliye Ceza Mahkemesi’nin 23.03.2009 gün ve 2008/611 E. 2009/85 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
