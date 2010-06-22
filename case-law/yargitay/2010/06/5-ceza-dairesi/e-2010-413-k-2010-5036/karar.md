@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/413 E. , 2010/5036 K.
+
+"İçtihat Metni"2313 sayılı Kanun’a muhalefet suçundan sanık ...’ın yargılanması sırasında; ... 2. Ağır Ceza Mahkemesi ile Turgutlu 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Turgutlu 2. Asliye Ceza Mahkemesi’nin 06.12.2006 gün ve 2006/526 E. 2006/634 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
