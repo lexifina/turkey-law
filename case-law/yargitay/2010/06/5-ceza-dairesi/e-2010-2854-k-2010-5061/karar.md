@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2854 E. , 2010/5061 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...’nun yargılanmaları sırasında; Tarsus 1. Asliye Ceza Mahkemesiyle, Tarsus Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Tarsus 1. Asliye Ceza Mahkemesi kararındaki gerekçeye ve delillerin değerlendirilmesi ve suç vasfını tayin görevinin üst dereceli mahkemeye ait bulunmasına göre, yerinde görülmeyen Tarsus Ağır Ceza Mahkemesinin 31.12.2009 gün ve 2009/447 E. 2009/441 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
