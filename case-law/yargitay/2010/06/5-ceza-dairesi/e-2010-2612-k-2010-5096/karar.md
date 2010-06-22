@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2612 E. , 2010/5096 K.
+
+"İçtihat Metni"İrtikap suçundan sanık ...’ın yargılanması sırasında; Hakkari Ağır Ceza Mahkemesiyle, Yüksekova 1. Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Yüksekova 1. Asliye Ceza Mahkemesi kararındaki gerekçeye ve delillerin değerlendirilmesi ve suç vasfını tayin görevinin üst dereceli mahkemeye ait bulunmasına göre, yerinde görülmeyen Hakkari Ağır Ceza Mahkemesinin 15.03.2007 gün ve 2007/2 E. 2007/44 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
