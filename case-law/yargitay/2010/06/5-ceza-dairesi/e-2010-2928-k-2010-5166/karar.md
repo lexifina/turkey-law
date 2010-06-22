@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2928 E. , 2010/5166 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Denizli 3. Ağır Ceza Mahkemesiyle, Honaz Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, delillerin takdiri ve tartışması ile suç niteliğini belirleme görevinin üst dereceli mahkemeye ait bulunmasına ve Honaz Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 3. Ağır Ceza Mahkemesinin 30.06.2009 gün ve 2009/325 E. 2009/262 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
