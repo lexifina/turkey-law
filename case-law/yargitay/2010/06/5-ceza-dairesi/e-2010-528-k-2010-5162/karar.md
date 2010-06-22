@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/528 E. , 2010/5162 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'nin yargılanması sırasında; Akhisar Ağır Ceza Mahkemesiyle, Akhisar 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Akhisar Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akhisar 2. Asliye Ceza Mahkemesinin 12.05.2009 gün ve 2009/115 E. 2009/94 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
