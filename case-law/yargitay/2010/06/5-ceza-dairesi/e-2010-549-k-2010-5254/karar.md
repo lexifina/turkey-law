@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/549 E. , 2010/5254 K.
+
+"İçtihat Metni"Koruma tedbirleri nedeniyle tazminat davası ile ilgili olarak davacı ... hakkında yapılan yargılama sırasında; ... Ağır Ceza Mahkemesiyle, Midyat Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Midyat Ağır Ceza Mahkemesinin davacı hakkında verilen tutuklama kararını itirazen inceleyip tutukluğun devamına karar vermekten ibaret işleminin CMK. 142/2. madde kapsamında tazminat konusu işlemle ilişkili olmasına göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 25.11.2009 gün ve 2009/204 E. 2009/199 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
