@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/348 E. , 2010/5217 K.
+
+"İçtihat Metni"Koruma tedbirleri nedeniyle tazminat davası ile ilgili olarak davacı ...'ın yargılanması sırasında; Yalova Ağır Ceza Mahkemesiyle, Muğla 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve Yalova Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 2. Ağır Ceza Mahkemesinin 24.07.2008 gün ve 2008/43 E. 2008/191 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
