@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/309 E. , 2010/4994 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma suçundan sanık ...’in yargılanması sırasında; Hatay 1. Ağır Ceza Mahkemesi ile Diyarbakır 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 3. Ağır Ceza Mahkemesi’nin 17.03.2009 tarih, 2009/89 E. 2009/106 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
