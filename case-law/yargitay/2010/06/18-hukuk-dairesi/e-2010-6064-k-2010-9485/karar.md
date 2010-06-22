@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/6064 E. , 2010/9485 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Dosya içerisinde bulunan ... İlçesi ...Belediyesinin 07.11.2008 tarihli yazısında dava konusu ... Köyü 102 parsel sayılı taşınmazın imar planı dışında, nazım imar planı içinde ve belediye mücavir alanı içinde olduğu, belediye yol, su, elektrik, çöp toplama ve kanalizasyon hizmetlerinden yararlanmadığı, iskana açık yerlerden olmadığı belirtilmiş; Dairenin geri çevirme kararı üzerine dosyaya getirtilen aynı belediyenin 05.03.2010 tarihli yazısında ise belediye imar planının olduğu, kısmen yol, park ve konut olarak planlandığı, ayrıca parselin bir kısmından demiryolu geçtiği, 26.11.1991 tarihli imar planının olduğu, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı içerisinde bulunduğu, belediyenin yol, su ,elektrik, kanalizasyon ve çöp toplama hizmetlerinden faydalandığı, etrafının meskun olup beldenin gelişme alanında olduğu bildirilmiş, böylece belediyenin her iki imar yazısı arasında çelişki oluşturulmuştur. Buna göre mahkemece bu çelişkiler giderilerek, dava konusu taşınmazın değerlendirme tarihi olan 11.03.2008 tarihi itibariyle hangi imar planı (1/1000, 1/5000) içinde olduğu ve plana alındığı tarihin, belediye hizmetlerin yararlanma durumu, etrafının meskun olup olmadığı, beldenin gelişme istikametinde bulunup bulunmadığının tespiti ile belediyeden alınacak yazının dosya içerisine konmasından sonra inceleme yapılmak üzere iadesi için dosyanın mahkemesine bir kere daha GERİ ÇEVRİLMESİNE, 22.06.2010 gününde oybirliğiyle karar verildi.
