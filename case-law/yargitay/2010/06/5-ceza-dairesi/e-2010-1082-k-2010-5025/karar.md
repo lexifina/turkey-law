@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1082 E. , 2010/5025 K.
+
+"İçtihat Metni" Uyuşturucu veya uyarıcı madde ticareti suçundan sanıklar ... ve ...’ın yargılanmaları sırasında; Mersin 1. Ağır Ceza Mahkemesiyle, Tarsus Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Mersin 1. Ağır Ceza Mahkemesince dosyaların re'sen birleştirilmesi hususunda verilmiş bir karar bulunmadığından, uyuşmazlıktan söz edilemeyeceği cihetle, henüz çözümü gereken bir birleştirme uyuşmazlığı doğmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2010 tarihinde oybirliğiyle karar verildi.
