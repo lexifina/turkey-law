@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2007/10066 E. , 2010/7222 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevli memura mukavemet, Sövme, Resmi belgeyi yok etme
+HÜKÜM : 5237 S. TCK 265/2,62; 205/1,62; 125/3-a,62,52/2-4. MAD. 2 YIL 6 AY ve 1YIL 8 AY HAPİS; 6000 YTL APC, 6 TAKSİT
+
+I-"Kamu görevlisinin görevini engellemek amacıyla direnme" suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafii ile katılanın temyiz itirazlarının incelenmesinde;
+Hükmolunan hapis cezasının süresi itibariyle 5728 Sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin delil bulunmadığına, fazla ceza verildiğine, hapis cezasının paraya çevrilip ertelenmesi gerektiğine, katılanın ise eksik ceza verildiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II-"Resmi belgeyi bozmak" ve "hakaret" suçlarından kurulan mahkumiyet hükümlerine yönelik sanık müdafii ile katılanın temyiz itirazlarına gelince;
+Toplanan deliller karar yerinde incelenip, suçların sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin delil bulunmadığına, fazla ceza verildiğine, hapis cezasının paraya çevrilip ertelenmesi gerektiğine, katılanın ise eksik ceza verildiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+Hükümden sonra 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK. nun 231. ve TCK. nun 7/2. maddeleri gereğince, “hükmün açıklanmasının geri bırakılmasına” karar verilip verilmeyeceğinin takdirinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafii ile katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 23.06.2010 gününde oybirliği ile karar verildi.
