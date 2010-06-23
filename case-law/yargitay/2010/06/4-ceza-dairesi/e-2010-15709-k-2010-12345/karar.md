@@ -1,0 +1,23 @@
+4. Ceza Dairesi 2010/15709 E., 2010/12345 K.
+
+AÇILMAYAN DAVA HAKKINDA HÜKÜM KURULAMAZ
+
+"İçtihat Metni"
+
+Tehdit suçundan sanık M... T...'un, 5237 sayılı Türk Ceza Kanunu'nun 106/1, 29, 62/1, 50/1, 52/2.maddeleri uyarınca 1.800.00 yeni Türk lirası adli para cezası ile cezalandırılmasına dair Kahramanmaraş 1.Sulh Ceza Mahkemesinin 30.06.2008 tarihli ve 2004/589 esas, 2008/727 sayılı kararının Adalet Bakanlığınca 11.05.2010 gün ve 2010/29919 sayılı yazısı ile yasa yararına bozulmasının istenmesi üzerine Yargıtay Cumhuriyet Başsavcılığının 26.05.2010 gün ve 2010/121810 sayılı tebliğnamesiyle dava dosyası Daireye gönderilmekle incelendi:
+
+Tebliğnamede "Tüm dosya kapsamına göre, 5271 sayılı Ceza Muhakemesi Kanunu'nun 225/1.maddesindeki "Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir." şeklindeki düzenlemeye göre, 28.05.2004 tarihli Kahramanmaraş Cumhuriyet Başsavcılığınca düzenlenen iddianamede sanık hakkında tehdit suçundan açılmış bir dava olmadığı gibi, iddianame anlatımında da tehdit eyleminden bahsedilmediği halde yazılı şekilde karar verilmesinde isabet görülmemiştir" denilmektedir.
+
+Gereği görüşüldü;
+
+İncelenen dosyada, 28.5.2004 tarihli iddianamenin sevk maddesinde sanıklardan M... T... hakkında yaralama ve kavgada silah çekme suçları nedeniyle, M... B... hakkında yaralama ve A. B…
+
+… adındaki sanık hakkında tehdit suçu nedeniyle kamu davasının açıldığı belirtilmesine karşın, davaya konu eylemlerin anlatıldığı bölümde ;
+
+"Olay günü saat 14'00 sıralarında işyeri önünde otururken sanıkların müştekiyi M... B...'in silah çektiğini, ellerinde sopalarla saldırdıklarını, kendini korumak için dükkana girdiğini sanıkların da ayakkabı dükkanına girip emanetin 2004/505 sırasında kayıtlı ekmek bıçağı ile M... T...'un yaralayıp sopa ile dövdükleri dövdüklerini kendisini darp eden sanıklardan M... B...'in elindeki sopa ile saldırdıkları bu nedenle sanıklardan şikayetçi olduğunu incelenen hazırlık evrakı, sanıkların ikrarı, doktor raporları, dinlenen tanık beyanlarına göre sanıkların suçu sübut bulunmakla…
+
+…" şeklinde olayın açıklandığı, bu anlatıma göre hangi sanık hakkında hangi eylem nedeniyle dava açıldığının belirli olmamasına karşın, sevk maddelerine göre mahkemenin; sanıklar M... B...'in ve M... B...'in, yakınan sanık M... T...u yaralama suçu nedeniyle cezalandırılmasına, yakınan sanık M... T...'un ise hakkında kavgada silah çekme suçundan açılan dava yönünden, suçun nitelik değiştirmesi nedeniyle eylemin yakınan sanık M... B...'i yaralamaya teşebbüs suçunu oluşturacağı görüşüyle TCY.nın 86/2, 86/3-e, 35,29, 52. Maddeleri uyarınca 600 YTL adli para cezasıyla cezalandırılmasına karar verdiği, ayrıca her ne kadar iddianamede A.Bilgiç adındaki bir sanığın tehdit suçundan cezalandırılması istenmekte ise de, bu isimde bir sanığın olmaması ve iddianame eklerine ve oluşa göre tehditle ilgili suçlamanın sanık M... T... hakkında olduğu gerekçesiyle bu sanık hakkında TCY.nın 106/1, 29, 50. Maddeleri gereği 1.800 YTL adli para cezasına hükmedildiği anlaşılmaktadır.
+
+CYY.nın 225/1. maddesi uyarınca; "hüküm ancak iddianamede unsurları gösterilen suça ilişkin fiil ve fail hakkında verilir." Dolayısıyla, yargılama hukukumuzda kabul edilen sisteme göre, mahkemenin hakkında dava açılmayan bir konuda yargılama yapması ve hüküm kurması olanaklı bulunmamaktadır.
+
+Yasa yararına bozma isteğine konu dosyada, açıklanan iddianame içeriğine göre hangi sanık hakkında hangi eylemden dolayı dava açıldığının belirli olmadığı, fakat sevk maddelerine göre sanık M... T... hakkında yaralama ve kavgada silah çekme suçlarından dolayı dava açıldığının belirtildiği, mahkemenin ise kavgada silah çekme suçunun yaralamaya teşebbüs olarak nitelik değiştirdiğinin kabul edilmesine karşın, yaralama suçu nedeniyle hüküm kurulmadığı, fakat sanığın savunmasının alındığı 13.1.2005 tarihine göre 765 sayılı TCY.nın 102/4. maddesindeki 5 yıllık dava zamanaşımının dolduğu ve bu hususta mahkemesince düşme kararı verilebileceğinin anlaşıldığı, diğer taraftan bu sanık hakkında tehdit suçu nedeniyle açılmış bir dava bulunmamasına karşın mahkumiyet hükmü kurulması yasaya aykırı bulunduğundan 5271 sayılı CYY'nın 309/4-d maddesi uyarınca; KAHRAMANMARAŞ 1. SULH CEZA MAHKEMESİNİN 30.6.2008 tarih ve 727 sayılı kararının YASA YARARINA BOZULMASINA, bozulan kararda sanık M... T... hakkında tehdit suçu nedeniyle TCY.nın 106/1, 29, 50. maddeleriyle kurulan 1.800 YTL adli para cezası şeklindeki hüküm fıkrasının karardan çıkartılması suretiyle yasaya aykırılığın giderilmesine, karardaki öbür hususların olduğu gibi bırakılmasına, 23.6.2010 tarihinde oybirliğiyle karar verildi.
