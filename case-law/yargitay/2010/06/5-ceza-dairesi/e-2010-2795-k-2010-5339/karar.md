@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2795 E. , 2010/5339 K.
+
+"İçtihat Metni"5179 sayılı Kanuna aykırılık suçundan sanıklar ... ve ...'in yargılanmaları sırasında; ... 2. Asliye Mahkemesiyle, Beykoz 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ... 2. Asliye Ceza Mahkemesi ile Beykoz 1. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK.nun 17. maddesi uyarınca müşterek görevli Ağır Ceza Mahkemesi olduğundan, dosyanın incelenmeksizin gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
