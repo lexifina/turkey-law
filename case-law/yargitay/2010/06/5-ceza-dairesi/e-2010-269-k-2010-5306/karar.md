@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/269 E. , 2010/5306 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sonunda; Ankara 10. Ağır Ceza Mahkemesi ile Ankara 14. Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve Ankara 10. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Ankara 14. Asliye Ceza Mahkemesinin 14.09.2009 gün ve 2009/1162 E. 2009/808 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
