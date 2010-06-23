@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/328 E. , 2010/5293 K.
+
+"İçtihat Metni"Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sonunda; ... 1. Ağır Ceza Mahkemesi ile ... 1. Ağır Ceza Mahkemesi arasındaki olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve ... 1. Ağır Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 07/09/2009 gün ve 2009/212 E. 2009/296 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
