@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1726 E. , 2010/5400 K.
+
+"İçtihat Metni"Hırsızlık ve çalıntı kredi kartını kullanma suçlarından sanık ...'ın yargılanması sırasında; Eskişehir Ağır Ceza Mahkemesiyle, Eskişehir 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 1. Asliye Ceza Mahkemesinin 8.11.2005 gün ve 2005/601 E. 2005/886 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.6.2010 tarihinde oybirliğiyle karar verildi.
