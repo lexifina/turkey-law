@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/378 E. , 2010/5328 K.
+
+"İçtihat Metni"Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sonunda; Akşehir Ağır Ceza Mahkemesi ile Yunak Asliye Ceza Mahkemesiarasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve Yunak Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Akşehir Ağır Ceza Mahkemesinin 18/07/2007 gün ve 2007/100 E. 2007/123 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
