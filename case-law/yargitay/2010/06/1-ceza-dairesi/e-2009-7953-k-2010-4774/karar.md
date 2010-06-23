@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2009/7953 E. , 2010/4774 K.
+
+"İçtihat Metni"...'i kasten öldürmeye teşebbüsten, ... ile ...'u da yaralamaktan ve izinsiz silah taşımaktan sanık ... 'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ÜSKÜDAR) İkinci Ağır Ceza Mahkemesinden verilen 23/12/2008 gün ve 114/437 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-Sanık hakkında hükmolunan hürriyeti bağlayıcı ceza süresi dikkate alındığında, müdafiinin duruşmalı inceleme isteminin CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+2-Sanık ... hakkında mağdurlar ... ve ...'i yaralama ve 6136 sayılı Yasaya aykırılık suçlarından kurulan hükümler yönünden yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutunun kabulünde bir isabetsizlik bulunmamış ise de; suç tarihi olan 01.04.2001 tarihi de dikkate alındığında, 765 sayılı TCK.nun 102/4 ve 104/2. maddesine göre belirlenen 7 yıl 6 ay olan genel dava zamanaşımı süresinin hüküm tarihi olan 23.12.2008 tarihinden önce dolduğu anlaşıldığından, hükümlerin (BOZULMASINA), ancak bozma nedeni yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye istinaden, 765 sayılı TCK.nun 102/4, 104/2. maddeleri uyarınca sanık hakkında mağdurlar ... ve ...'i yaralama ve 6136 sayılı Yasaya aykırılık suçlarından açılan kamu davalarının ZAMANAŞIMI NEDENİYLE ORTADAN KALDIRILMASINA,
+3-Sanık ... hakkında mağdur ...'i öldürmeye teşebbüs suçundan kurulan hüküm yönünden yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrik ve takdire ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve saireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 23/06/2010 gününde oybirliği ile karar verildi.
