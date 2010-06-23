@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/283 E. , 2010/5286 K.
+
+"İçtihat Metni"Sahte resmi evrak kullanımı suretiyle dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sonunda; ... 3. Ağır Ceza Mahkemesi ile ... 11. Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve ... 11. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 17.07.2007 gün ve 2007/228 E. 2007/169 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
