@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/2664 E. , 2010/4783 K.
+
+"İçtihat Metni"...'ı olası kastla öldürmekten sanık ...'nın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BURHANİYE) Ağır Ceza Mahkemesinden verilen 28.04.2009 gün ve 387/115 sayılı hüküm resen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Sanık ... müdafiinin süresinden sonra yapmış olduğu duruşmalı inceleme talebinin CMUK.nun 318.maddesi uyarınca reddine karar verilmiştir.
+2- Sanık ... hakkında 6136 sayılı Yasaya aykırılık suçundan CMK.nun 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar, aynı Yasanın 231/12. maddesi uyarınca itiraza tabi kararlardan olup temyiz kabiliyeti bulunmadığı ve sanık müdafiince yapılan itirazın ise merciince karara bağlandığı anlaşılmakla, bu suça yönelik temyiz talebinin CMUK.nun 317.maddesi uyarınca reddine karar verilmiştir.
+3- Toplanan deliller karar yerinde incelenip, sanığın olası kastla insan öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin yasal savunma koşullarının oluştuğuna, meşru savunmada sınırın aşıldığına, tahrikin varlığına, sanığın hazırlık beyanlarına itibar edilemeyeceğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tâbi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 23.06.2010 gününde oybirliği ile karar verildi.
