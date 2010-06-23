@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2721 E. , 2010/5411 K.
+
+"İçtihat Metni"1705 sayılı Yasaya aykırılık suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Elazığ 2. Ağır Ceza Mahkemesiyle, Elazığ 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine delilleri takdir ve suç niteliğinin belirlenmesi üst dereceli mahkemeye ait bulunmasına ve Elazığ 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 2. Ağır Ceza Mahkemesinin 05.10.2009 gün ve 2009/231 E. 2009/223 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
