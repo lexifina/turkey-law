@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/453 E. , 2010/5283 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... haklarında yapılan yargılama sonunda; Mersin 7. Asliye Ceza Mahkemesi ile Mersin 1. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve Mersin 1. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Mersin 7. Asliye Ceza Mahkemesinin 16.09.2009 gün ve 2009/634 E. 2009/958 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
