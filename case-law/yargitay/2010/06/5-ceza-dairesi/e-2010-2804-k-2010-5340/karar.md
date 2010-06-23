@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2804 E. , 2010/5340 K.
+
+"İçtihat Metni"Trafik ceza tutanağına itiraz eden ... ve ... Trafik Tescil Denetleme Büro Amirliği hakkında yapılan yargılama sırasında; Tuzla Sulh Ceza Mahkemesiyle, Gebze 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tuzla Sulh Ceza Mahkemesinin 4.5.2009 gün ve 2009/69 E. 2009/66 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.6.2010 tarihinde oybirliğiyle karar verildi.
