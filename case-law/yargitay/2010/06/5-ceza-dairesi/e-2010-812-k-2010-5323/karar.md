@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/812 E. , 2010/5323 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ..., ..., ... hakkında yapılan yargılama sonunda; Kahramanmaraş 1. Ağır Ceza Mahkemesi ile Kahramanmaraş 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve Kahramanmaraş 2. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Kahramanmaraş 1. Ağır Ceza Mahkemesinin 04.10.2007 gün ve 2007/179 E. 2007/420 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
