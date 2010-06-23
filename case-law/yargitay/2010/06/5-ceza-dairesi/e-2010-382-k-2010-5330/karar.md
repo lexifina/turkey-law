@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/382 E. , 2010/5330 K.
+
+"İçtihat Metni"Sahte belge ve plaka kullanmak, dolandırıcılık suçlarından sanık ... ve arkadaşları hakkında yapılan yargılama sonunda; Çarşamba 1. Asliye Ceza Mahkemesi ile Çarşamba Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Çarşamba Ağır Ceza Mahkemesinin itiraz üzerine verdiği 13/08/2009 gün ve 2009/770 Değişik İş sayılı kararın zımni görevsizlik niteliğinde olduğunun kabulü ile yapılan incelemede;
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve Çarşamba Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Çarşamba 1. Asliye Ceza Mahkemesinin 20.05.2009 gün ve 2005/125 E. 2009/378 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
