@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2791 E. , 2010/5356 K.
+
+"İçtihat Metni"Çocuğun kaçırılıp alıkonulması suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Turgutlu Sulh Ceza Mahkemesiyle, Antalya 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Turgutlu Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 3. Sulh Ceza Mahkemesinin 28.3.2008 gün ve 2008/657 E. 2008/438 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.6.2010 tarihinde oybirliğiyle karar verildi.
