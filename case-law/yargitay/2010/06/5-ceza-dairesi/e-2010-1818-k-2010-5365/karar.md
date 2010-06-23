@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1818 E. , 2010/5365 K.
+
+"İçtihat Metni"5188 sayılı Yasaya aykırılık suçundan sanık ...'ün yargılanması sırasında; ... 7. Sulh Ceza Mahkemesiyle, Şişli 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şişli 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Sulh Ceza Mahkemesinin 25.6.2009 gün ve 2009/551 E. 2009/627 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.6.2010 tarihinde oybirliğiyle karar verildi.
