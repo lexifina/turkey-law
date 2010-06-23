@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2806 E. , 2010/5387 K.
+
+"İçtihat Metni"Bedelsiz kalmış senedi tahsile koymak suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ortaca Asliye Ceza Mahkemesiyle, Muğla 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlaştılış biçimine ve Muğla'da birden fazla Ağır Ceza Mahkemesi bulunmakla Ortaca Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Muğla 1. Ağır Ceza Mahkemesinin kararı kesin nitelikte olup, ortada çözümlenmesi gereken uyuşmazlık bulunmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.6.2010 tarihinde oybirliğiyle karar verildi.
