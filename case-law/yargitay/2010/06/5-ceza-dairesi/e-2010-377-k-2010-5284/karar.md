@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/377 E. , 2010/5284 K.
+
+"İçtihat Metni"Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan sanıklar ..., ... ve ... haklarında yapılan yargılama sonunda; İstanbul 4. Ağır Ceza Mahkemesi ile ... 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve ... 5. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 4. Ağır Ceza Mahkemesinin 10/08/2007 gün ve 2007/295 E. 2007/262 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
