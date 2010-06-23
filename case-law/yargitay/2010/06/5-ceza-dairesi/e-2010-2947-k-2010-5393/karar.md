@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2947 E. , 2010/5393 K.
+
+"İçtihat Metni"Bilişim sisteminin işleyişinin engellenmesi veya bozma suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İstanbul 3. Ağır Ceza Mahkemesiyle, İstanbul 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 2. Asliye Ceza Mahkemesinin 20.1.2009 gün ve 2009/147 E. 2009/9 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.6.2010 tarihinde oybirliğiyle karar verildi.
