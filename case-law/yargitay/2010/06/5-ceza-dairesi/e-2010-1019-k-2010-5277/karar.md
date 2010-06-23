@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1019 E. , 2010/5277 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ..., ... haklarında yapılan yargılama sonunda, Adıyaman 2. Ağır Ceza Mahkemesi ile Gölbaşı (Adıyaman) Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve Adıyaman 2. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Gölbaşı (Adıyaman) Asliye Ceza Mahkemesinin 03/03/2009 gün ve 2008/236 E. 2009/28 sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
