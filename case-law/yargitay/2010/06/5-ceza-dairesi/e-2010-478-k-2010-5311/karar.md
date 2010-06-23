@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/478 E. , 2010/5311 K.
+
+"İçtihat Metni"Dolandırıcılık, resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sonunda; Muğla 1. Ağır Ceza Mahkemesi ile Yatağan Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve Yatağan Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Muğla 1. Ağır Ceza Mahkemesinin 20.10.2009 tarih, 2009/352 E. 2009/330 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
