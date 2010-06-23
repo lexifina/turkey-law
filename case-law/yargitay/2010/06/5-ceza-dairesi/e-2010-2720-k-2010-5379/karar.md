@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2720 E. , 2010/5379 K.
+
+"İçtihat Metni"5490 sayılı Yasaya aykırılık suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; Ankara 10. Ağır Ceza Mahkemesiyle, Ankara 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 10. Ağır Ceza Mahkemesinin 4.2.2010 gün ve 2010/52 E. 2010/17 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.6.2010 tarihinde oybirliğiyle karar verildi.
