@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/514 E. , 2010/5298 K.
+
+"İçtihat Metni"Kamu kurum ve kuruluşlarının zararına dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sonunda; ... 3. Ağır Ceza Mahkemesi ile Çorlu Ağır Ceza Mahkemesi arasındaki olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve ... 3. Ağır Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen Çorlu Ağır Ceza Mahkemesinin 12.01.2009 gün ve 2009/13 E. 2009/2 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
