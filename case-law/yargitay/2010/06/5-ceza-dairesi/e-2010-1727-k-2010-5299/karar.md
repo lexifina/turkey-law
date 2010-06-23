@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1727 E. , 2010/5299 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sonunda; Osmaniye 1. Ağır Ceza Mahkemesi ile Osmaniye 2. Asliye Ceza Mahkemesi arasındaki görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve Osmaniye 2. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Osmaniye 1. Ağır Ceza Mahkemesinin 22.11.2007 gün ve 2007/133 E. 2007/240 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
