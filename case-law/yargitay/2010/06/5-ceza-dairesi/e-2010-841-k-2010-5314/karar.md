@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/841 E. , 2010/5314 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ..., ... ve ... haklarında yapılan yargılama sonunda; Adana 3. Ağır Ceza Mahkemesi ile Adana 2. Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve Adana 3. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Adana 2. Asliye Ceza Mahkemesinin 25.05.2009 gün ve 2007/460 E. 2009/516 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
