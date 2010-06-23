@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2010/7080 E. , 2010/7587 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+
+Taksirle bir kişinin yaralanmasına neden olma suçundan sanık ...'ün, 5237 sayılı Türk Ceza Kanunu'nun 89/1, 89/2-b, 62, 52/2. maddeleri uyarınca 3.000 Türk lirası adlî para cezası ile cezalandırılmasına, sürücü belgesine 4 ay süreyle el konulmasına dair Tavşanlı Sulh Ceza Mahkemesinin 29/12/2009 tarihli ve 2008/515 esas, 2009/712 sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, suçun işlendiği 05/08/2008 tarihi itibarıyla sanığın sürücü belgesinin bulunmadığı, 12/08/2009 tarihi itibarıyla sürücü belgesini edindiği, dolayısıyla sanık hakkında sürücü belgesinin geri alınmasına karar verilemeyeceğinin gözetilmemesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 12.04.2010 gün ve 23032 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 26.04.2010 gün ve 95516 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Tavşanlı Sulh Ceza Mahkemesinin 29.12.2009 tarih ve 2008/515-2009/712 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, bozma nedenine göre uygulama yapılarak; sürücü belgesinin geri alınmasına ilişkin on birinci bendin hükümden çıkartılmasına, kararın diğer kısımlarının aynen bırakılmasına, infazın buna göre yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
