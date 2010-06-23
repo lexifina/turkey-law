@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/6714 E. , 2010/4805 K.
+
+"İçtihat Metni"... ...'ı kasten öldürmeye teşebbüsten ve hürriyetinden yoksun kılmaktan sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 29/12/2008 gün ve 209/491 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in katılan ...'ı kasten öldürmeye teşebbüs ve hürriyetinden yoksun kılmak suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, sübuta, suç vasfına, kişiyi hürriyetinden yoksun kılma suçu yönünden dava zamanaşımı süresinin dolduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 23/06/2010 gününde oybirliği ile karar verildi.
