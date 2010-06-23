@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2733 E. , 2010/5382 K.
+
+"İçtihat Metni"Kasten yaralama, silahla yaralamaya teşebbüs, 6136 sayılı Yasaya aykırılık ve genel güvenliği tehlikeye düşürmek suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Elazığ 1. Asliye Ceza Mahkemesiyle, Elazığ 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Elazığ'da birden fazla Ağır Ceza Mahkemesi bulunmakla; Elazığ 1. Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Elazığ 1. Ağır Ceza Mahkemesinin kararı kesin olup, çözümlenmesi gereken bir uyuşmazlık olmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.6.2010 tarihinde oybirliğiyle karar verildi.
