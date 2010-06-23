@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2997 E. , 2010/5372 K.
+
+"İçtihat Metni"Hırsızlığa teşebbüs, tehdit ve hakaret suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Antalya 3. Ağır Ceza Mahkemesiyle, Antalya 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 8. Asliye Ceza Mahkemesinin 2.2.2009 gün ve 2004/1094 E. 2009/108 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.6.2010 tarihinde oybirliğiyle karar verildi.
