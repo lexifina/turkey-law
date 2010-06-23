@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2010/4656 E. , 2010/7964 K.
+
+"İçtihat Metni"
+Davacı ...Ş.vek.Av.... ile davalı Müflis ... Bulkon Gıda San.A.Ş.İflas İdaresi vek.Av.... aralarındaki kayıt-kabul davası hakkında Sincan Asliye Ticaret Mahkemesinden verilen 30.12.2009 gün ve 126-220 sayılı hükmün taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+
+1- Mahkeme kararı davalı Müflis ... Entegre Tavukçuluk San. AŞ. İflas İdaresi vekili Av. ...’e 09.03.2010 günü tebliğ edilmiş olup, adı geçenin İcra ve İflas Kanunu’nun 164/I nci maddesinde öngörülen 10 günlük yasal süre geçtikten sonra, 23.03.2010 tarihinde temyiz isteminde bulunduğu anlaşılmıştır. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün ve 3/4 Sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtay’ca da bu yolda karar verilebileceğinden, süresinden sonra yapılan temyiz isteminin reddi gerekmiştir.
+2- Davacı vekilinin temyiz istemi ise 30.03.2010 günü kendisine temyiz dilekçesinin tebliği üzerine, 31.03.2010 günü katılma yolu ile yapılmıştır. Katılma yolu için temyizden söz edilebilmek için, karşı yanca süresi içinde ve usulüne uygun biçimde temyiz incelemesi istenmiş olmalıdır. Davalı yanın temyiz istemi süreden reddedildiğinden, davacının katılma yoluyla temyiz hakkı bulunmamaktadır. Açıklanan nedenle davacının temyiz istemi de reddedilmelidir.
+SONUÇ: Yukarıda 1 sayılı bentte açıklanan nedenle davalı, 2 sayılı bentte açıklanan nedenle davacı yanın temyiz istemlerinin REDDİNE, peşin harcın istek halinde iadesine, 23.06.2010 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+İflasta sıra cetveline itiraz davaları ile ilgili kararların temyiz süresi konusunda İcra ve İflas Kanununda açık bir düzenleme bulunmamaktadır. İcra ve İflas Kanununda iflas davası ile ilgili kararların tebliğinden itibaren 10 gün içinde (İİK.m.299), konkordatonun bir alacaklı yönünden feshi talebi üzerine verilen kararların tebliğinden (İİK.m.307), tamamen feshi talebi üzerine verilen kararların tefhiminden (İİK.m.308/2) itibaren 10 gün içinde temyiz edilebileceği hükme bağlanmıştır. İcra ve İflas Kanunu’nun 363. maddesinde öngörülen 10 günlük temyiz süresi icra mahkemesi kararlarıyla ilgilidir. İflasta sıra cetveline itiraz davaları ile ilgili kararların temyiz süresinin ne olacağının genel hükümlere göre belirlenmesi gerekir. Bu durumda HUMK.’nun 432. maddesi uyarınca temyiz süresi tebliğ ile başlamalı ve 15 gün olarak kabul edilmelidir. Temyiz süresi 15 gün içinde yapıldığı için temyiz itirazlarının incelenmesi gerektiğinden temyiz isteminin süre yönünden reddine ilişkin sayın çoğunluğun görüşüne katılmıyorum.
