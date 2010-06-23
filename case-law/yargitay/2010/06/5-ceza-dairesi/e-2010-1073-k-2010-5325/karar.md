@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1073 E. , 2010/5325 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik, mühürde sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve ... hakkında yapılan yargılama sonunda; Konya 2. Asliye Ceza Mahkemesi ile Konya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve Konya 2. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Konya 2. Ağır Ceza Mahkemesinin 16/04/2009 gün ve 2009/31 E. 2009/118 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
