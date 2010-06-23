@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/5849 E. , 2010/8931 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki zilyetliğin tesbiti davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davalı... Köyü 943 parselin 1993 yılında yapılan kadastrosu sırasında 2/B niteliğiyle Hazine adına tespit ve tescil edilmişse de kendi zilyetliğinde olduğunu bildirerek, tapunun iptali ile adına tescilini istemiştir. Mahkemece 2/B sahalarının zilyetlik yoluyla kazanılamayacağı ve davacının 2924 Sayılı Yasanın 11. maddesinde ... şartları da taşımadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B niteliğiyle tapuda kayıtlı taşınmazda zilyetliğin tespiti istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 17.03.1997 tarihinde kesinleşen orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve 2924 Sayılı Yasanın 11/3. maddesine göre ”......muhdesat ile tasarruf edenlerin isimlerinin kadastro çalışmaları sırasında, kadastro tutanağının beyanlar hanesinde gösterileceği” ve “kadastro çalışmaları sonucunda belirlenen kişilerin, bu maddenin 4. fıkrasına göre gerçek hak sahibi olup olmadıkları hususunun ayrıca Orman Bakanlığınca tespit edileceği” yine 2924 Sayılı Yasanın 21. maddesi gereğince çıkartılan yönetmeliğin 45. maddesine göre ”Hak sahipleri tespit komisyonu, beyanlar hanesinde ismi ... kişilerin, hak sahipliği tanımı çerçevesinde, hak sahibi olup olmadıklarını tespit eder ve hak sahibi olarak tespit edilenleri, hak sahibi sicil defterine işler” hükmü bulunduğu, aynı yönetmeliğin 46. maddesinde, komisyonun hak sahibi olarak tanımlamadığı kişilerin itiraz ve dava haklarının düzenlendiği, bu nedenle açıklanan durumlara uymayan davanın dinlenme olanağının bulunmadığından davanın reddine karar verilmesinde isabetsizlik olmadığına göre, davacının temyiz itirazlarının reddi ile sonuç itibarıyla doğru olan hükmün ONANMASINA, Aşağıda ... onama harcının temyiz edene yükletilmesine 23/06/2010 gününde oybirliği ile karar verildi.
