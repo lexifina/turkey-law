@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/5684 E. , 2010/8980 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+2007 yılında yapılan genel arazi kadastrosu sırasında ... Köyü 101 ada 594, 595, 596, 597, 598, 616, 617, 618, 619, 622, 623, 625, 626, 627, 628, 629 ve 630 parsel sayılı taşınmazlar, hakkında ... Sulh Hukuk Mahkemesinde 2003/315 esas sayılı dava bulunduğundan söz edilerek 3402 Sayılı Yasanın 5. maddesi uyarınca malikleri mahkemece belirlenmek üzere davalı olarak tespit edilmişlerdir..
+Davacı ... 18.04.2002 tarihli dilekçe ile; kazandırıcı zamanaşımı zilyetliğine tutunarak Küstüllü Köyünde bulunan dava dilekçesinde sınırlarını belirttiği taşınmazlara davalıların el atmalarının önlenmesi istemiyle Asliye Hukuk Mahkemesinde dava açmıştır, dava dosyası görevsizlikle Sulh Hukuk Mahkemesine gönderilmiştir. Sulh Hukuk Mahkemesi 07.12.2007 gün 2003/315-2007/1099 sayılı karar ile çekişmeli taşınmazlar hakkında kadastro tespit tutanağı düzenlendiği gerekçesiyle dava dosyasını 3402 Sayılı Yasanın 27. maddesi uyarınca Kadastro Mahkemesine aktarmıştır. Orman Yönetimi; çekişmeli taşınmazların orman sayılan yerlerden olduğu iddiasıyla davaya katılmıştır. Davacı ... davasından feragat etmiştir. Mahkemece, ...’in davasının feragat yönünden reddine, Orman Yönetiminin davasının kabulüne, dava konusu taşınmazların orman niteliği ile Hazine adına tapuya tescillerine karar verilmiş hüküm davalılardan ... ... ... tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna ve kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazların bulunduğu yerde 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılan orman kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların orman sayılan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 23/06/2010 gününde oybirliği ile karar verildi.
