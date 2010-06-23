@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2702 E. , 2010/5338 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ... ve ...'nun yargılanmaları sırasında; Dazkırı Asliye Ceza Mahkemesinin 2008/183 Esas ve 2008/7 Esas sayılı dosyaları arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Birleştirme kararlarına karşı CMK.'da düzenlenmiş bir başvuru yolunun bulunmadığı, bu itibarla ortada çözümlenmesi gereken bir uyuşmazlık doğmadığı, kaldıki Asliye Ceza Mahkemesi kararına karşı vaki itiraz niteliğindeki başvuruyu incelemenin de Dairemizin görevi olmadığı anlaşılmakla; dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
