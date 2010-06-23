@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2855 E. , 2010/5289 K.
+
+"İçtihat Metni"Nitelikli doandırıcılık suçundan sanıklar ... ve ... haklarında yapılan yargılama sonunda, Balıkesir 2. Ağır Ceza Mahkemesi ile ... Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve Balıkesir 2. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 23.02.2009 gün ve 2008/153 E. 2009/52 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
