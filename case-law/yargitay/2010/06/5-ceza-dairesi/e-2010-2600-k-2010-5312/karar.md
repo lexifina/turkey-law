@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2600 E. , 2010/5312 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve arkadaşları hakkında yapılan yargılama sonunda; Ankara 2. Ağır Ceza Mahkemesi ile ... 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve ... 9. Ağır Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen Ankara 2. Ağır Ceza Mahkemesinin 12/02/2008 gün ve 2008/46 E. 2008/36 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
