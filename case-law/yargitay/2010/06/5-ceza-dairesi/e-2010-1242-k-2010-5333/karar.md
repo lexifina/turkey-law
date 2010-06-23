@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1242 E. , 2010/5333 K.
+
+"İçtihat Metni"Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sonunda; Kahramanmaraş 1. Ağır Ceza Mahkemesi ile Kahramanmaraş 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve Kahramanmaraş 1. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Kahramanmaraş 2. Asliye Ceza Mahkemesinin 14.11.2005 gün ve 2003/1332 E. 2005/689 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
