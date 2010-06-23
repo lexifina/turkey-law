@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2596 E. , 2010/5272 K.
+
+"İçtihat Metni"Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sonunda; ... 4. Asliye Ceza Mahkemesi ile ... 1. Ağır Ceza Mahkemesi arasındaki görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve ... 1. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen ... 4. Asliye Ceza Mahkemesinin 22/11/2007 gün ve 2007/626 E. 2007/837 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
