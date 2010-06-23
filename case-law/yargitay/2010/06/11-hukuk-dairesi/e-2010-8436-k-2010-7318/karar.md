@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2010/8436 E. , 2010/7318 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki uyuşmazlık, haksız eyleme dayalı tazminat istemine ilişkindir.uyuşmazlığın niteliğine ve tarafların sıfatına göre,dosyanın temyiz incelemesi, Yüksek Yargıtay 4. Hukuk Dairesinin görevine girmektedir.
+SONUÇ : Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay Yüksek 4. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
