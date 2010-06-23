@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/1787 E. , 2010/5332 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ..., ... ve ... haklarında yapılan yargılama sırasında; Fethiye 2. Asliye Ceza Mahkemesi ile Fethiye Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Fethiye Ağır Ceza Mahkemesinin itiraz üzerine verdiği 19/10/2009 gün ve 2009/643 Değişik İş sayılı kararının zımni görevsizlik niteliğinde olduğunun kabulü ile yapılan incelemede;
+Yüklenen suçun niteliğine, iddianamede olayın anlatılış biçimine, incelenen dosya içeriğine ve Fethiye 2. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Fethiye Ağır Ceza Mahkemesinin 19/10/2009 gün ve 2009/643 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.06.2010 tarihinde oybirliğiyle karar verildi.
