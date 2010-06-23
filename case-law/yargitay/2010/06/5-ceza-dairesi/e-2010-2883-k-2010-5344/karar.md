@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2883 E. , 2010/5344 K.
+
+"İçtihat Metni"Hırsızlık ve bu suça yardım etmek suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 5. Ağır Ceza Mahkemesiyle, ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, delilleri takdir ve suç niteliğini belirlemenin üst dereceli mahkemeye ait bulunmasına ve ... 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Ağır Ceza Mahkemesinin 11.6.2007 gün ve 2007/176 E. 2007/283 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.6.2010 tarihinde oybirliğiyle karar verildi.
