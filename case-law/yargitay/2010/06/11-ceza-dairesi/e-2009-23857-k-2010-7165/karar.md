@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/23857 E. , 2010/7165 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi evrakta sahtecilik
+HÜKÜM : 5237 S.K.nun 204/1, 62.md.uyarınca 1 yıl 8 ay hp, vekalet ücreti
+
+Suç tarihinden önce kesinleşmiş mahkumiyet hükmü bulunan ve adli sicilden silinme koşullarının oluşmaması nedeniyle 5728 sayılı Yasa ile değişik 5271 sayılı CMK.nun 231.maddesinin uygulanma olanağı bulunmayan sanık hakkında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+Resmi Belgede Sahtecilik suçunun cezası, 765 sayılı TCK.nun 342/1.maddesinde 2 yıldan 8 yıla kadar hapis, 5237 sayılı TCK.nun 204/1.maddesinde ise, 2 yıldan 5 yıla kadar hapis olmasına rağmen, temel cezanın alt sınırdan tayini halinde 5237 sayılı TCK.nun 53.maddesinde düzenlenen ve hapis cezasına mahkumiyetinin kanuni sonucu olarak uygulanan güvenlik tedbirlerinin 765 sayılı Kanunda bulunmaması nedeniyle 5237 sayılı TCK.nun aleyhe sonuç doğurduğu gözetilmeden üst sınır itibariyle 5237 sayılılı Yasa hükümlerinin lehe olduğundan bahisle yazılı şekilde hüküm kurulması yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUY.nun 322.maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, hüküm fıkrasında yer alan "...5237 sayılı TCK.nun 204/1 ve 62.maddeleri..." ibareleri çıkarılmak ve "....765 sayılı TCK.nun 342/1 ve 59.maddeleri...." denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.06.2010 gününde oybirliğiyle karar verildi.
