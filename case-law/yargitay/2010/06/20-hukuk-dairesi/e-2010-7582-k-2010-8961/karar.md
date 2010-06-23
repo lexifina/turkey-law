@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2010/7582 E. , 2010/8961 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki şerhin silinmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında, ... Köyü 265 parsel sayılı 2.000 m2 yüzölçümündeki taşınmaz, Aralık 1957 tarih 82 sıra numaralı tapu kaydı uygulanarak tarla niteliği ile ... ve ortakları adlarına 1968 yılında tespit edilmiş, daha sonra satış yoluyla davacı ...’a geçmiştir. Çekişmeli taşınmazın tapu kaydına 17.12.1993 tarihinde “ormanla ilişkisi vardır” şerhi konulmuştur. Davacı ...; çekişmeli taşınmazın makiye ayrıldığı ve ... tevzi komisyonunca topraksız çiftçiye dağıtıldığı, YİBBGK’nun 1993/5-1996/1 sayılı kararı uyarınca geçerli tevzi tapusunun olduğu, orman ile ilgisinin bulunmadığı, çekişmeli taşınmazın tapu kaydının beyanlar hanesine konulan orman şerhinin iptaline karar verilmesi istemiyle dava açmıştır.
+Mahkemece davanın kabulüne, dava konusu taşınmazın tapu kütüğünün beyanlar hanesine konulan “bu parselin ormanla ilişkisi vardır” şerhinin iptaline karar verilmiş, hüküm davalılardan Hazine tarafından temyiz edilmiştir.
+Dava, taşınmazın tapu kütüğünün beyanlar hanesindeki orman şerhinin silinmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 28.06.1940 tarihinde ilan edilerek kesinleşen orman kadastrosu, 1951 yılında 5653 Sayılı Yasa hükümlerine göre yapılan makiye ayırma, 1968 yılında genel arazi kadastrosu, 15.06.1988 tarihinde ilanı yapılıp kesinleşen aplikasyon ve 3302 Sayılı Yasanın 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi tarafından yöntemine uygun biçimde yapılan uygulama ve araştırma sonucunda çekişmeli taşınmazın 1940 yılında 3116 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman sınırlama haritası içinde kaldığı, 1950 yılında 5653 Sayılı Yasa hükümlerine göre makiye ayrıldığı, ... tevzi komisyonunca gerçek kişi adına dağıtım ve tescilinin yapıldığı, taşınmazın tamamının tevzi haritası ve tapu kaydı kapsamında kaldığı, % 0-5 eğimli olduğu, üzerinde fabrika binası
+bulunduğu, orman ve ... muhafaza karakteri taşımadığı, makiye ayrılan yerlerde özel yasalar uyarınca oluşturulan tapulara değer verileceği Y.İ.B.B.K.nın 22.03.1996 gün 1993/5-1 sayılı ve H.G.K.nun Y.K.D'nin Ekim 2002 sayısında yayınlanan 27.02.2002 gün ve 2002/1-19/97 sayılı kararı ile kabul edildiği ve taşınmazın makiye ayırmadan sonra 4753 ve 5618 Sayılı Yasa hükümleri uyarınca tevzi edildiği anlaşıldığına göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 23/06/2010 gününde oybirliği ile karar verildi.
