@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2642 E. , 2010/5406 K.
+
+"İçtihat Metni"Çevreyi kasten kirletmek suçundan sanık ...'ın yargılanması sırasında; Kemer Sulh Ceza Mahkemesiyle, Antalya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, delilleri takdir ve suç niteliğinin belirlenmesi üst dereceli mahkemeye ait bulunmasına ve Kemer Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 3. Ağır Ceza Mahkemesinin 23.9.2009 gün ve 2009/404 E. 2009/444 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.6.2010 tarihinde oybirliğiyle karar verildi.
