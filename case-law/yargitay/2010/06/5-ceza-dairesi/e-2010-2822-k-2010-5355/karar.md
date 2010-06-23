@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2822 E. , 2010/5355 K.
+
+"İçtihat Metni"6831 sayılı Yasaya aykırılık suçundan sanık ...'ın yargılanması sırasında; Mazıdağı Sulh Ceza Mahkemesiyle, Kızıltepe Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Mazıdağı Sulh Ceza Mahkemesi ile Kızıltepe Sulh Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yeri CMK.nun 17. maddesi uyarınca müşterek görevli Ağır Ceza Mahkemesi olduğundan, dosyanın incelenmeksizin gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.6.2010 tarihinde oybirliğiyle karar verildi.
