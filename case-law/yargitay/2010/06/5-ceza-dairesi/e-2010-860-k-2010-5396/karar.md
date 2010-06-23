@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/860 E. , 2010/5396 K.
+
+"İçtihat Metni"Mala zarar verme ve yaralama suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İznik Asliye Ceza Mahkemesiyle, Bursa 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, Bursa'da birden fazla Ağır Ceza Mahkemesi bulunmakla; İznik Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Bursa 2. Ağır Ceza Mahkemesinin kararı kesin nitelikte olduğundan ortada çözümlenmesi gereken bir uyuşmazlık bulunmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.6.2010 tarihinde oybirliğiyle karar verildi.
