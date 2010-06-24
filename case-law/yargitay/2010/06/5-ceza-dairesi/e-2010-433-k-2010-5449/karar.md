@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/433 E. , 2010/5449 K.
+
+"İçtihat Metni"5188 sayılı Yasaya muhalefet suçundan sanık ...'ün yargılanması sırasında; Ankara 7. Sulh Ceza Mahkemesiyle, Şişli 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 7. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şişli 1. Sulh Ceza Mahkemesinin 16.02.2009 gün ve 2009/252 E. 2009/100 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
