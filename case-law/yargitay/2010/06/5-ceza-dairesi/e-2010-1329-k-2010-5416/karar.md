@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1329 E. , 2010/5416 K.
+
+"İçtihat Metni"Yağma suçundan sanık ...'nin yargılanması sırasında; Elazığ 1. Ağır Ceza Mahkemesiyle, Elazığ 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Elazığ 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elazığ 3. Asliye Ceza Mahkemesinin 08.09.2009 gün ve 2007/111 E. 2009/615 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
