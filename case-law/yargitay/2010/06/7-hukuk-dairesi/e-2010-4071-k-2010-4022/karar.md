@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/4071 E. , 2010/4022 K.
+
+"İçtihat Metni" Hasımsız olarak açılan dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava mirasçılık belgesinin iptali istemine ilişkindir. Mirasçılık belgesinin iptali davalarında daha önce alınan mirasçılık belgesinde mirasçı olarak görünen bütün mirasçıların veya bu kişilerin vefat etmeleri halinde kanuni mirasçılarının taraf olmaları zorunludur. Davacı taraf, mirasçılık belgesinin iptali isteminde bulunmuş ise de, dava dilekçesinde hasım göstermemiştir. Hasım gösterilmeden açılan bir davanın sonradan ıslahla dahi hasımlı hale dönüştürülmesi mümkün değildir.
+Hal böyle olunca mahkemece davanın açıklanan bu gerekçe ile reddine karar verilmesi gerekirken, yazılı gerekçe ile reddedilmesi isabetsiz, davacının temyiz itirazları bu nedenle yerinde ise de hüküm sonucu bakımından doğru olduğundan ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.06.2010 gününde oybirliğiyle karar verildi.
