@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4096 E. , 2010/5652 K.
+
+"İçtihat Metni"Dolandırıcılık suçun sanık ...’nin yargılanması sırasında; Konya 2. Ağır Ceza Mahkemesiyle, Konya 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 2. Ağır Ceza Mahkemesinin 21.10.2009 gün ve 2009/439 E. 2009/358 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
