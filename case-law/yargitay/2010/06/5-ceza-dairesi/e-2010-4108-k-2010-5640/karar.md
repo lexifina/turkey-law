@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4108 E. , 2010/5640 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ...’nun yargılanması sırasında; Erciş Asliye Ceza Mahkemesiyle, Erciş Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erciş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erciş Asliye Ceza Mahkemesinin 07.04.2009 gün ve 2008/405 E. 2009/192 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
