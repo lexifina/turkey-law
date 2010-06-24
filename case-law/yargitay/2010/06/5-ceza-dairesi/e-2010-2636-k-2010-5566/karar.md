@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2636 E. , 2010/5566 K.
+
+"İçtihat Metni"Kasten yaralama, kasten yaralamaya teşebbüs ve hakaret suçlarından şikayetçi sanıklar ..., ..., ..., ... ve ...'in yargılanmaları sırasında; Konya 1. Ağır Ceza Mahkemesiyle Konya 5. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 5. Sulh Ceza Mahkemesinin 14/07/2009 gün ve 2009/241 E. 2009/537 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/06/2010 tarihinde oybirliğiyle karar verildi.
