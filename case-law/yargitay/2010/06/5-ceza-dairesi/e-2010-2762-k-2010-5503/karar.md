@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2762 E. , 2010/5503 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ..., ... ve ...'ün yargılanmaları sırasında; Bingöl Ağır Ceza Mahkemesiyle, Genç Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Genç Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bingöl Ağır Ceza Mahkemesinin 28.10.2008 gün ve 2008/220 E. 2008/282 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
