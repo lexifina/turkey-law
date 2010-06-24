@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1743 E. , 2010/5590 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanık ...’in yargılanması sırasında; Elmalı Ağır Ceza Mahkemesiyle, Demre Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, delillerin değerlendirilmesi ve suç vasfını tayin görevinin üst dereceli mahkemeye ait bulunmasına ve Demre Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elmalı Ağır Ceza Mahkemesinin 30/10/2009 gün ve 2009/244 E. 2009/224 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/06/2010 tarihinde oybirliğiyle karar verildi.
