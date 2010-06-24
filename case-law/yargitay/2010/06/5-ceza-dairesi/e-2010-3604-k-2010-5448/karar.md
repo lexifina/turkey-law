@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3604 E. , 2010/5448 K.
+
+"İçtihat Metni"Dolandırıcılık ve sahtecilik suçlarından sanık ...'nin yargılanması sırasında; Isparta Ağır Ceza Mahkemesiyle, Isparta 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, suç niteliğini belirlemek, delillerin takdiri ve değerlendirilmesinin üst dereceli mahkemenin görevinde bulunmasına ve Isparta 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Isparta Ağır Ceza Mahkemesinin 08.02.2008 gün ve 2008/14 E. 2008/20 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
