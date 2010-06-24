@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4987 E. , 2010/4490 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 1041 ada 31 parsel sayılı 17243.32 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... adına, 1041 ada 51 parsel sayılı 6514.26 m2 yüzölçümündeki taşınmaz toprak tevzi komisyonu çalışmaları sonucunda oluşmuş tapu kaydı nedeniyle Hazine adına tespit edilmiştir. Davacı Hazine temsilcisi, yasal süresi içinde 1041 ada 31 parsel sayılı taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak, davacı ..., yasal süresi içinde satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak 1041 ada 51 parsel sayılı taşınmazın adına tescili istemiyle ayrı ayrı dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda Hazinenin davasının reddine, ...'ın davasının kabulü ile 1041 ada 31 ve 51 parsel sayılı taşınmazların ... oğlu ... adına tesciline karar verilmiş; hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.06.2010 gününde oybirliği ile karar verildi.
