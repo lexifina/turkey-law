@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/2812 E. , 2010/5577 K.
+
+"İçtihat Metni"Bina içinde muhafaza altına alınmış eşya hakkında hırsızlığa teşebbüs, mala zarar verme, silahla tehdit ve konut dokunulmazlığının ihlali suçlarından sanık ...’ın yargılanması sırasında; Diyarbakır Çocuk Ağır Ceza Mahkemesiyle, Diyarbakır 2. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Diyarbakır Çocuk Ağır Ceza Mahkemesinin itiraz üzerine verdiği 15/10/2009 gün ve 2009/151 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 2. Çocuk Mahkemesinin 06/10/2009 gün ve 2009/421 E. 2009/453 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/06/2010 tarihinde oybirliğiyle karar verildi.
