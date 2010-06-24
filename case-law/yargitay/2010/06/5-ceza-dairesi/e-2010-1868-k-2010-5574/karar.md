@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1868 E. , 2010/5574 K.
+
+"İçtihat Metni"Silahla tehdit, tehdit, mala zarar verme ve ruhsatsız tabanca taşıma suçlarından sanık ...’nun yargılanması sırasında; Bingöl Ağır Ceza Mahkemesiyle, Bingöl 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü :
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bingöl Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bingöl 1. Asliye Ceza Mahkemesinin 01/07/2009 gün ve 2009/130 E. 2009/227 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/06/2010 tarihinde oybirliğiyle karar verildi.
