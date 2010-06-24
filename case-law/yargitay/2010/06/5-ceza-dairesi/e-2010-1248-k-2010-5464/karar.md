@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1248 E. , 2010/5464 K.
+
+"İçtihat Metni"5015 sayılı Yasaya muhalefet suçundan sanık ...'nun yargılanması sırasında; Ankara 7. Asliye Ceza Mahkemesiyle, Mersin 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 8. Asliye Ceza Mahkemesinin 27.03.2008 gün ve 2008/265 E. 2008/309 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
