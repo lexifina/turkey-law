@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3629 E. , 2010/5691 K.
+
+"İçtihat Metni"Dolandırıcılık ve hizmet nedeniyle güveni kötüye kullanma suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Adana 9. Asliye Ceza Mahkemesiyle, Adana 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 9. Asliye Ceza Mahkemesinin 10.06.2009 gün ve 2009/578 E. 2009/930 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
