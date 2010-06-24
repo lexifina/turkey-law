@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/828 E. , 2010/5455 K.
+
+"İçtihat Metni"Aile hukukundan kaynaklanan yükümlülüğün ihmali suçundan sanıklar ... ve ...'in yargılanmaları sırasında; ... 2. Sulh Ceza Mahkemesiyle, İstanbul 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 2. Sulh Ceza Mahkemesinin 31.10.2007 gün ve 2007/908 E. 2007/791 K. sayılı YETKİSİZLİKK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
