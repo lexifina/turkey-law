@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3651 E. , 2010/5461 K.
+
+"İçtihat Metni"Bilişim sistemlerini kullanarak dolandırıcılık suçundan sanık ...'ın yargılanması sırasında; Kayseri 1. Ağır Ceza Mahkemesiyle, ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 1. Ağır Ceza Mahkemesinin 03.12.2009 gün ve 2009/445 E. 2009/487 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
