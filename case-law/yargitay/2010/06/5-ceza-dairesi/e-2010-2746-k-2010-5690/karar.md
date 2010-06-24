@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/2746 E. , 2010/5690 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Hatay 4. Asliye Ceza Mahkemesiyle, Hatay Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hatay Ağır Ceza Mahkemesinin itiraz üzerine verdiği 16.11.2007 gün ve 2007/1116 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay Ağır Ceza Mahkemesinin 16.11.2007 gün ve 2007/1116 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
