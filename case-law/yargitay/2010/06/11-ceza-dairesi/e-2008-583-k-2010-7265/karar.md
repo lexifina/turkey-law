@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2008/583 E. , 2010/7265 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek.
+HÜKÜM : 213 S.Y. 359/a-2-son, TCK 59/2, 5237 SY 50 maddeleri gereğince; 3000 YTL adli para cezası.
+
+1-213 Sayılı Kanunun 139/2. maddesinde incelemenin dairede yapılmasını gerektiren nedenlerden birinin varlığı önceden belirlenmeden faaliyetini sürdüren mükelleflere defter ve belgelerin ibrazı için yapılan tebligatların hukuken geçerli olmayacağı, sanığın hazırlık aşamasında verdiği beyanında, işyerinde çalışmaya devam ederken memlekete gittiğini, bu sürede işyerini yeğenlerinin çalıştırdığını defter ve belgeleri olup vergi denetmenine neden ibraz etmediklerini bilmediğini ve işyerini 2005 yılı sonlarında kapattığını beyan etmesi ,25.08.2006 tarihli kaçakçılık suçu raporuna göre ise defter ve belge istem yazısının 21.04.2006 tarihinde ticari faaliyetini sürdürdüğü anlaşılan sanığın işyerinde yapıldığının belirtilmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi açısından, sanığın işyerinin tebligat tarihinde faal olup olmadığı araştırılarak, işyerinin kapatılmış olması halinde işyerinde vergi incelemesi yapılması zorunluluğunun bulunmadığı, 213 sayılı Kanunun 139/2. madde ve fıkrasındaki istisnai şartların varlığının kabulü gerekeceği gözetilerek sonucuna göre sanığın hukuki durumunun taktir ve tayini gerekirken eksik inceleme sonucu yazılı şekilde karar verilmesi,
+2-Suç tarihinde yürürlükte bulunan,5728 sayılı Yasanın 276. maddesiyle yapılan değişiklikten önceki 213 sayılı Yasanın 359/a-2 maddesi uyarınca “hükmedilecek hapis cezasının para cezasına çevrilmesinde hapis cezasının her bir günü için sanayi sektöründe çalışan 16 yaşından büyük işçiler için yürürlükte bulunan asgari ücretin bir aylık brüt tutarının yarısının esas alınacağı” gözetilmeden 5237 sayılı TCK’nın 50. maddesi uygulanmak suretiyle yazılı şekilde karar verilmesi,
+3-Suçun 01.06.2005 tarihinden sonra işlenmesi nedeniyle olayda 765 sayılı TCK hükümlerinin uygulanma olanağı bulunmadığı gözetilmeden verilen cezadan anılan yasanın 59. maddesi uyarınca indirim yapılması,
+4-Tayin olunan adli para cezasının taksitlendirilmesine ilişkin uygulama maddesinin karar yerinde gösterilmemesi,
+5-Kendini vekille temsil ettiren katılan idare lehine vekalet ücretine hükmolunması gerektiğinin gözetilmemesi
+
+6-Kısa kararda tahsiline karar verilen yargılama giderlerinin gerekçeli kararda gösterilmemesi,
+7-Hükümden sonra 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 276. maddesi ile değişik 213 sayılı VUK’nun 359/a-2 maddesindeki hükmün uygulanıp uygulanmayacağı hususunun tartışılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 24.06.2010 gününde oybirliğiyle karar verildi.
