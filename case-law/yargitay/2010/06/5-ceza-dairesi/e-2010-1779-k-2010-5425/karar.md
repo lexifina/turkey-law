@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1779 E. , 2010/5425 K.
+
+"İçtihat Metni"Kendiliğinden hak almak ve dolandırıcılık suçlarından sanıklar ... ve ...'ın yargılanmaları sırasında; Gaziantep 1. Ağır Ceza Mahkemesiyle, Gaziantep 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 6. Asliye Ceza Mahkemesinin 03.04.2009 gün ve 2005/245 E. 2009/435 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
