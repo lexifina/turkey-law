@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1801 E. , 2010/5609 K.
+
+"İçtihat Metni"Kamu görevlisine hakaret suçundan sanık ...'nun yargılanması sırasında; Kayseri 3. Sulh Ceza Mahkemesiyle, Boğazlıyan Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Boğazlıyan Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 3. Sulh Ceza Mahkemesinin 01/07/2009 gün ve 2009/360 E. 2009/791 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/06/2010 tarihinde oybirliğiyle karar verildi.
