@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2755 E. , 2010/5512 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'ın yargılanması sırasında; Hakkari Ağır Ceza Mahkemesiyle, Yüksekova 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hakkari Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yüksekova 2. Asliye Ceza Mahkemesinin 17.09.2007 gün ve 2007/205 E. 2007/193 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
