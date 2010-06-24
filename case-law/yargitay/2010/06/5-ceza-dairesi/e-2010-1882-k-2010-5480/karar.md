@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1882 E. , 2010/5480 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nın yargılanması sırasında; Ordu Ağır Ceza Mahkemesiyle, Ordu 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek zımmi olarak uyuşmazlığın oluştuğunun kabulü ile gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ordu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ordu 2. Asliye Ceza Mahkemesinin 30.09.2009 gün ve 2009/598 E. 2009/897 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
