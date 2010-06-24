@@ -1,0 +1,16 @@
+(Kapatılan)21. Hukuk Dairesi 2010/5775 E. , 2010/7428 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı,davalı işveren nezdinde 1.7.1989-1.7.1999 tarihleri arası çalıştığının tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davacı ile davalılardan Sosyal Güvenlik Kurumu ve ... vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Davacı, davalılardan işverenlere ait işyerinde hizmet akdine dayalı olarak geçen ve Kuruma kayıt ve tescil edilmeyen çalışmalarının tesbitini ve işçilik alacaklarının tahsilini istemiştir.
+Mahkemece, feragat nedeni ile hizmet tesbiti davasının reddine ve kararda yazılı işçilik alacaklarının davalılardan ... Blok A.Ş.'den tahsiline karar verilmiştir.
+Dava hukuksal nitelikçe, çalışılmasına rağmen Kuruma bildirilmeyen hizmetlerin tesbitine ilişkindir. Bu yönüyle dava konusunun doğrudan 506 sayılı Yasa’da öngörülen sigortalılık hak ve yükümlülüklerini etkileyeceği ortadadır. Sözü edilen sosyal sigortalılık, kişinin Anayasa’da ifadesini bulan temel sosyal haklardan olan sosyal güvenlik hakkına ilişkindir. Nitekim, Anayasa’nın 12. maddesine göre, herkes, kişiliğine bağlı, dokunulmaz, devredilmez, vazgeçilmez temel hak ve hürriyetlere sahiptir. Anayasa’nın 60. maddesinde ise, “herkes, sosyal güvenlik hakkına sahiptir.” hükmüne yer verilmiştir. Bu iki hüküm birlikte değerlendirildiğinde, sosyal güvenlik hakkının kişiye sıkı sıkıya bağlı dokunulmaz ve feragat edilemez bir hak olduğu sonucuna ulaşılmaktadır.
+506 sayılı Sosyal Sigortalar Kanunu’nun 6. maddesinde de, bu ilke aynen benimsenerek, çalışanların işe alınmalarıyla kendiliğinden sigortalı olduğu, bu suretle sigortalı olmak hak ve yükümünden kaçınılamayacağı ve vazgeçilemeyeceği, sözleşmelere sosyal sigorta yardım ve yükümlerini azaltmak veya başkasına devretmek yolunda hükümler konulamayacağı belirtilmiştir. Bu haliyle sigortalı olmak, kişi bakımından sadece bir hak olmayıp, aynı zamanda bir yükümlülüktür (M.Çenberci, Sosyal Sigortalar Kanunu Şerhi, 1985, sh. 90). Bu nedenle, sigortalılık hakkından feragat edilemez. Kamu düzenini ilgilendiren bu tür tespit davalarında hakimin özel bir duyarlılık göstererek delilleri kendiliğinden toplaması ve sonucuna göre karar vermesi gerekir. Yargıtay Hukuk Genel Kurulu’nun 11.02.2004 gün, E:2004/21-54, K:2004/54 sayılı kararı da bu doğrultudadır. Bu durumda, mahkemece, davanın hukuksal niteliği gözönünde bulundurulmaksızın feragat nedeniyle işin özüne inilmeden hizmet tesbiti davasının reddine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının ve davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozmanın niteliğine göre davacının ve davalılardan Serkan Blok A.Ş. ile Sosyal Güvenlik Kurumunun diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına,temyiz harcının istek halinde davacıya iadesine 24.06.2010 gününde oybirliğiyle karar verildi.
