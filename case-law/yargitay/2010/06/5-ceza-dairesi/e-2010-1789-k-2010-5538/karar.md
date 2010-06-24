@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1789 E. , 2010/5538 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'nın yargılanması sırasında; Rize Ağır Ceza Mahkemesiyle, Rize 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Rize Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Rize 1. Asliye Ceza Mahkemesinin 01.04.2009 gün ve 2009/77 E. 2009/217 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
