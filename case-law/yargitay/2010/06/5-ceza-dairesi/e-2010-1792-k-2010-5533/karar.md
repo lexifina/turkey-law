@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1792 E. , 2010/5533 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'in yargılanması sırasında; Kayseri 1. Ağır Ceza Mahkemesiyle, Kayseri 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 1. Sulh Ceza Mahkemesinin 26.12.2008 gün ve 2008/920 E. 2008/1296 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
