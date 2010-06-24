@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3732 E. , 2010/5678 K.
+
+"İçtihat Metni"Dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...’ın yargılanması sırasında; Balıkesir 1. Asliye Ceza Mahkemesiyle, Balıkesir 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Balıkesir 1. Asliye Ceza Mahkemesinin 16.06.2009 gün ve 2007/1144 E. 2009/640 K. sayılı görevsizlik kararının Balıkesir 2. Ağır Ceza Mahkemesince itirazen incelenip kaldırılmış olmasına ve Balıkesir’de birden fazla Ağır Ceza Mahkemesi bulunmasına göre ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
