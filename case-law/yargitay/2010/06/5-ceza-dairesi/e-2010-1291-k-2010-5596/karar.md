@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/1291 E. , 2010/5596 K.
+
+"İçtihat Metni"Kasten yaralama, mala zarar verme, kötü muamele ve ruhsatsız bıçak taşıma suçlarından sanık ...’in yargılanması sırasında; Hakkari Ağır Ceza Mahkemesiyle, Hakkari Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Hakkari Ağır Ceza Mahkemesinin itiraz üzerine verdiği 24/12/2007 gün ve 2007/166 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Hakkari Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hakkari Asliye Ceza Mahkemesinin 18/10/2007 gün ve 2007/208 E. 2007/297 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/06/2010 tarihinde oybirliğiyle karar verildi.
