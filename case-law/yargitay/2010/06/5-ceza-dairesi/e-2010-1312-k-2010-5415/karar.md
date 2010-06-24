@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1312 E. , 2010/5415 K.
+
+"İçtihat Metni"Başkasına ait banka kredi kartını kullanıp yarar sağlama suçundan sanık ...'ün yargılanması sırasında; İstanbul 11. Asliye Ceza Mahkemesiyle, ... 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 11. Asliye Ceza Mahkemesinin 28.07.2009 gün ve 2009/566 E. 2009/875 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
