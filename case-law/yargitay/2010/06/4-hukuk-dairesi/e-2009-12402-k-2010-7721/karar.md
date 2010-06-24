@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2009/12402 E. , 2010/7721 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+2-...
+
+Temyiz olunan kararın kamulaştırmasız el atılan yer bedeline ilişkin bulunmasına göre, temyiz inceleme görevi Yargıtay Yasası’nın 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 5. Hukuk Dairesine aittir.
+SONUÇ: Açıklanan nedenlerle, temyiz itirazlarının incelenmesi için dosyanın Yargıtay 5. Hukuk Dairesi Başkanlığına gönderilmesine 24/06/2010 gününde oybirliğiyle karar verildi.
