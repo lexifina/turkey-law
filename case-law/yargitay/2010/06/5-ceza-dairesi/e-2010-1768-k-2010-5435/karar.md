@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1768 E. , 2010/5435 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yargılanması sırasında; Adana 10. Asliye Ceza Mahkemesiyle, Adana 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 10. Asliye Ceza Mahkemesinin 01.11.2007 gün ve 2007/541 E. 2007/727 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
