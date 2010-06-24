@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1751 E. , 2010/5599 K.
+
+"İçtihat Metni"Şantaj ve tehdit suçlarından sanık ...'ın yargılanması sırasında; Gebze Ağır Ceza Mahkemesiyle, Gebze 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze Ağır Ceza Mahkemesinin 22/07/2009 gün ve 2008/315 E. 2009/259 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/06/2010 tarihinde oybirliğiyle karar verildi.
