@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3856 E. , 2010/5659 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ...’ın yargılanması sırasında; Gaziantep 9. Asliye Ceza Mahkemesiyle, Gaziantep 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 9. Asliye Ceza Mahkemesinin 30.07.2009 gün ve 2008/30 E. 2009/1043 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
