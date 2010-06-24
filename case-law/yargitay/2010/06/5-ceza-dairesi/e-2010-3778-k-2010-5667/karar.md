@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3778 E. , 2010/5667 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...’ın yargılanması sırasında; İstanbul 15. Asliye Ceza Mahkemesiyle, İstanbul 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 15. Asliye Ceza Mahkemesinin 19.06.2009 gün ve 2009/383 E. 2009/563 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
