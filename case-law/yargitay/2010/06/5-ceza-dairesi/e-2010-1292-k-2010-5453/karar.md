@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1292 E. , 2010/5453 K.
+
+"İçtihat Metni"Kanunun suç saydığı fiili övmek suçundan sanık ...'nun yargılanması sırasında; Diyarbakır 4. Ağır Ceza Mahkemesiyle, Diyarbakır 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 3. Asliye Ceza Mahkemesinin 06.03.2008 gün ve 2004/1962 E. 2008/151 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
