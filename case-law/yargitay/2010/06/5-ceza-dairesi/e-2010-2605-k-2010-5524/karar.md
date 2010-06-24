@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2605 E. , 2010/5524 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Gebze Ağır Ceza Mahkemesiyle, Gebze 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 2. Asliye Ceza Mahkemesinin 30.10.2007 gün ve 2004/252 E. 2007/404 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
