@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/7677 E. , 2010/8996 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında .... Mevkii 105 ada 45 parsel sayılı 3097,97 m² yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğiyle davalı ... adına, aynı yer 46 parsel sayılı 21990,49 m² yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğiyle davalılar ..., ..., ..., ... adlarına tespit edilmiştir. Davacı Hazine vekili, taşınmazların sınırında orman bulunduğunu, mera özelliklerini taşıdıkları, bu tür yerlerin imar, ihya ve zilyetlikle kazanılamayacağını, bu nedenle yapılan tespitin iptaliyle taşınmazların Hazine adına tesciline karar verilmesini talep etmiştir. Mahkemece; davanın reddine ve dava konusu parsellerin yeniden tespit gibi aynı vasıfla davalılar adına tapuya tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz davasıdır.
+Çekişmeli taşınmazların bulunduğu yerde 6831 Sayılı Yasanın 3302 Sayılı Yasayla değişik hükümlerine göre yapılan orman kadastrosu ve 2/B madde uygulamaları ilan edilerek 28.11.2007’de kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davalılar yararına 3402 Sayılı Yasanın 14. maddesinde ... kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 24/06/2010 gününde oybirliği ile karar verildi.
