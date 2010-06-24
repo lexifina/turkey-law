@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4525 E. , 2010/5642 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...’nun yargılanması sırasında; Mersin 8. Asliye Ceza Mahkemesiyle, Kağızman Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kağızman Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 8. Asliye Ceza Mahkemesinin 06.11.2007 gün ve 2007/260 E. 2007/9 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
