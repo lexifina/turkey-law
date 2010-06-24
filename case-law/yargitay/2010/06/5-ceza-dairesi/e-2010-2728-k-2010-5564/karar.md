@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2728 E. , 2010/5564 K.
+
+"İçtihat Metni"Tehdit, kasten yaralama ve mala zarar verme suçlarından sanık ...’in yargılanması sırasında; Sakarya 2. Ağır Ceza Mahkemesiyle, Karasu Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, delillerin değerlendirilmesi ve suç vasfını tayin görevinin üst dereceli mahkemeye ait bulunmasına ve Karasu Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 2. Ağır Ceza Mahkemesinin 25/08/2009 gün ve 2009/283 E. 2009/188 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/06/2010 tarihinde oybirliğiyle karar verildi.
