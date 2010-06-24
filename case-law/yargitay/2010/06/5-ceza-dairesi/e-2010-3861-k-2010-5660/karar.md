@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3861 E. , 2010/5660 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanıklar ... ve ...’un yargılanmaları sırasında; Şanlıurfa 5. Asliye Ceza Mahkemesiyle, Şanlıurfa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 5. Asliye Ceza Mahkemesinin 14.01.2009 gün ve 2009/39 E. 2009/9 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
