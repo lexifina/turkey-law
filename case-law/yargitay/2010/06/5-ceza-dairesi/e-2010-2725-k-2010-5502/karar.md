@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2725 E. , 2010/5502 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; Denizli 3. Ağır Ceza Mahkemesiyle, Denizli 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 5. Asliye Ceza Mahkemesinin 16.06.2009 gün ve 2007/593 E. 2009/407 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
