@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3848 E. , 2010/5655 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...’ın yargılanması sırasında; Sivas 1. Ağır Ceza Mahkemesiyle, Kangal Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kangal Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 1. Ağır Ceza Mahkemesinin 01.03.2007 gün ve 2007/28 E. 2007/40 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
