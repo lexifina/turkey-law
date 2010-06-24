@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/3560 E. , 2010/4031 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... ile davalılardan ..., ..., ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, dosyadaki belgeler okundu. Tetkik hakiminin açıklamaları dinlendi. Gereği görüşüldü:
+Dava, mirasçılık belgesinin iptali ile yenisinin verilmesi istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın kabulüne karar verilmesinde bir isabetsizlik bulunmadığından, davacı ... ile davalılardan ..., ..., ... ve ...'ün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, davacı taraftan harç peşin alındığından yeniden alınmasına yer olmadığına, davalı taraftan peşin alınan harcın mahsubu ile geriye kalan 17,05 TL harcın hükmü temyiz eden davalılardan alınmasına, 24.06.2010 gününde oybirliği ile karar verildi.
