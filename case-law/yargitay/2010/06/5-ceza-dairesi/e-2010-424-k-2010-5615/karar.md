@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/424 E. , 2010/5615 K.
+
+"İçtihat Metni"Görevi yaptırmamak için direnme, görevli memura hakaret ve alkol veya uyuşturucu maddenin etkisi altındayken araç kullanma suçlarından sanıklar ... ve ...'ın yargılanmaları sırasında; İzmir 2. Asliye Ceza Mahkemesiyle, ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 18/02/2009 gün ve 2009/140 E. 2009/49 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/06/2010 tarihinde oybirliğiyle karar verildi.
