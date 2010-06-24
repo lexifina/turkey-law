@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/6766 E. , 2010/7292 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 sayılı TCK.nın 503/1, 522 ve 647 sayılı Yasanın 5.maddeleri gereğince 1 yıl 1 ay hapis ve 7583 YTL. Adli para cezası
+
+Suçun, bankanın maddi varlığı olan çek kullanılmak suretiyle işlendiğinin iddia olunması karşısında, sanığın eyleminin 765 sayılı TCK.nun 504/3.(1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun 158/1-f) maddesine uygun olup olmadığı ve delilleri değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde karar verilmesi yasaya aykırı ise de, usul ekonomisi gözetilerek;
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Yasanın 9. madde hükümleri karşısında; sanığa yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, 25.5.2002 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı yasanın 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün olduğundan sanık hakkındaki kamu davasının vaki zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 24.06.2010 gününde oybirliği ile karar verildi.
