@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3866 E. , 2010/5662 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanıklar ... ve ...’in yargılanmaları sırasında; Şişli 7. Asliye Ceza Mahkemesiyle, İstanbul 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şişli 7. Asliye Ceza Mahkemesinin 23.11.2007 gün ve 2006/221 E. 2007/1249 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
