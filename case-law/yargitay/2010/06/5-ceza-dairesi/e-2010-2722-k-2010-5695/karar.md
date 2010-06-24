@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2722 E. , 2010/5695 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...’nin yargılanması sırasında; İskenderun 1. Asliye Ceza Mahkemesiyle, İskenderun Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun 1. Asliye Ceza Mahkemesinin 08.05.2009 gün ve 2009/192 E. 2009/264 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
