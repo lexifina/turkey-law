@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1842 E. , 2010/5419 K.
+
+"İçtihat Metni"Özel belgeyi bozmak, yok etmek veya gizlemek suçundan sanık ...'ın yargılanması sırasında; Kahramanmaraş 1. Ağır Ceza Mahkemesiyle, Kahramanmaraş 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kahramanmaraş 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kahramanmaraş 1. Ağır Ceza Mahkemesinin 30.09.2009 gün ve 2009/33 E. 2009/291 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
