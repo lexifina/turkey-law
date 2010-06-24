@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1820 E. , 2010/5492 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; Bitlis Ağır Ceza Mahkemesiyle, Bahçesaray Asliye Ceza Mahkemesi arasında oluşan olumsuz zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... kararındaki gerekçeye göre, yerinde görülmeyen Bahçesaray Asliye Ceza Mahkemesinin 23.11.2005 gün ve 2005/16 E. 2005/31 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.06.2010 tarihinde oybirliğiyle karar verildi.
