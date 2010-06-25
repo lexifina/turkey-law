@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5329 E. , 2010/5699 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde nakil ve ticareti suçundan sanık ... ve arkadaşlarının yargılanmaları sırasında; Ankara 3. Ağır Ceza Mahkemesiyle Ankara 12. Ağır Ceza Mahkemesi (CMK 250. madde ile görevli) arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Ankara 12. Ağır Ceza Mahkemesinin (CMK 250. madde ile görevli) kararındaki gerekçeye göre yerinde görülmeyen Ankara 3. Ağır Ceza Mahkemesinin 05.04.2010 gün 2010/166 E. 2010/83 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.06.2010 tarihinde oybirliğiyle karar verildi.
