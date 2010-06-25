@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2916 E. , 2010/4519 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosya, Önceki geri çevirme ilamında belirtilen eksiklikler tamamlanmadan gönderilmiştir.
+1- Geri çevirme kararı ile çekişmeli 48 parsel sayılı taşınmazın tespitine esas 260 tahrir numaralı vergi kaydının çıkartılarak dosyasına eklenmesi istenilmiş ise de Beykoz İlçe Özel İdare Müdürlüğü'nün 18.12.2009 tarihli yazısı ile Koçulu Köyüne ait bina ve arazi kayıtlarının Ümraniye İlçe Özel İdare Müdürlüğü'ne teslim edildiği, bu kayıtların daha sonra Devlet Arşivleri Genel Müdürlüğüne gönderildiği belirtilmiş, Başbakanlık Devlet Arşivleri Genel Müdürlüğü'nün 12.01.2010 tarihli yazısında ise ... Arazi Tahrir Cetvelinin Genel Müdürlüklerine intikal etmediği bildirilerek istenilen kayıtlar gönderilmemiştir. Tespite esas 260 tahrir numaralı vergi kaydı ile komşu 13 ve 14 sayılı parsellere uygulanan 284 tahrir numaralı, 47 sayılı parsele uygulanan 276 tahrir numaralı, 46 sayılı parsele uygulanan 285 tahrir numaralı ve 50 sayılı parsele uygulanan 259 tahrir numaralı vergi kayıtlarının ilgili yerlerden yeniden araştırılarak getirtilip dosyasına konulması,
+2- Çekişmeli taşınmazın tespitine dayanak teşkil eden Ağustos 1299 tarih ve 19 sıra numaralı sülus paya ait kaydın, diğer payları da gösterir şekilde tesisinden itibaren tüm tedavülleri yeniden araştırılarak, getirtilip dosya içine konulması,
+3- Davalılar ..., ..., ... ve ...'ya mahkeme kararı ve temyiz dilekçesinin yöntemine uygun şekilde tebliği ile temyiz sürelerinin beklenilmesi bundan sonra inceleme yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 25.06.2010 gününde oybirliğiyle karar verildi.
