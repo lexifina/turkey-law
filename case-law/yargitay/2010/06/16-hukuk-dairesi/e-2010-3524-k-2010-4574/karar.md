@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3524 E. , 2010/4574 K.
+
+"İçtihat Metni"MAHKEMESİ :İCRA HUKUK MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık Hikmet Şen'in beraatine, İİK'nun 89/4.maddesi gereğince talep edilen tazminatın reddine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+İİK'nun 89/4.maddesine göre "Üçüncü şahıs, haciz ihbarnamesine müddeti içinde itiraz ederse, alacaklı, üçüncü şahsın verdiği cevabın aksini tetkik merciinde ispat ederek üçüncü şahsın 338/1. maddesi hükmüne göre cezalandırılmasını ve ayrıca tazminata mahkum edilmesini isteyebilir. Tetkik mercii, tazminat hakkındaki davayı genel hükümlere göre halleder." hükmü karşısında haciz ihbarnamesine verilen cevabın gerçeğe aykırı olduğu iddiası nedeniyle üçüncü kişinin cezalandırılma ve tazminat istemli olarak açılan davalara ceza mahkemesi sıfatıyla bakılacağı gözetilmeksizin, hukuk mahkemesi sıfatıyla yargılamaya devamla sanığın beraatine ve tazminat isteminin reddine karar verilmesi isabetsiz olduğundan sair hususlar incelenmeksizin hükmün istem gibi BOZULMASINA, 28.06.2010 gününde oybirliğiyle karar verildi.
