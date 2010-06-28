@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/22997 E. , 2010/7590 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz kalmış senedi tahsile koymak
+HÜKÜM : 765 sayılı TCK.mad. 509/1, 72, 647 sayılı Yasa md. 4,6 gereğince 1268 YTL adli para cezası, erteleme, hükmün açıklanmasının geri bırakılmasına yer olmadığına dair karar
+
+Sanık hakkında temel hapis cezası belirlendikten sonra adli para cezasına çevrilme işleminin, esas alınan hapis cezasının suça konu senedin değeri göz önüne alınarak artırım yapılması sonucu belirlenen miktar üzerinden yapıldığı anlaşılmakla sonuca etkisi bulunmadığından 765 sayılı TCK.'nın 522 maddesi ile ilgili uygulamanın mahallinde eklenmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, yüklenen “kısmen bedelsiz kalan senedi tahsile koymak ” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve 8.2.2008 tarihinde yürürlüğe giren 5728 sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulanmadığı sanık hakkında incelenen dosyaya göre verilen kararda eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin delillerin yeterli olmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 28.06.2010 gününde oybirliğiyle karar verildi.
