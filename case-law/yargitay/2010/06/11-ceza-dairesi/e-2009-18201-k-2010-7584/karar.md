@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/18201 E. , 2010/7584 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği, dolandırıcılık
+HÜKÜM : 765 s.y. TCK.nın 342/3, 80, 59/2, 647 s.y. 4.md.ge 2.100 YTL adli para cezası
+TCK.nın 504/7, 522/1, 59/2.md.ge.1 yıl 10 ay hapis ve 4.760 YTL adli para cezası- Neticede TCK.nın 72.mad.ge 1 yıl 10 ay hapis ve 6.860 YTL adli para cezasına ilişkin
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; değişen suç vasfına göre sanığa yüklenen "resmi belgenin özetinde sahtecilik" suçu ile "dolandırıcılık" suçunun yasada gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımlarının, sahtecilik suçunun işlendiği 03.09.2002 tarihi ile dolandırıcılık suçunun işlendiği 27.11.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUY.nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 28.06.2010 gününde oybirliği ile karar verildi.
