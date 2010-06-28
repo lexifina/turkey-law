@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5036 E. , 2010/5764 K.
+
+"İçtihat Metni"5846 sayılı Kanuna muhalefet suçundan sanık ...’ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, ... 3. Asliye Ceza Mahkemesinden verilen 29.12.2008 gün ve 2008/420 Esas, 2008/598 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke, hükmün içeriğine, temyiz kapsamına ve Yargıtay Kanununun 14. maddesine göre; temyiz incelemesi yapma görevi Yüksek 7. Ceza Dairesine ait bulunduğundan, dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 28.06.2010 tarihinde oybirliğiyle karar verildi.
