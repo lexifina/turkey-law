@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5030 E. , 2010/5765 K.
+
+"İçtihat Metni"Görevi yaptırmamak için direnme suçundan sanık ...’in yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Beykoz 2. Asliye Ceza Mahkemesinden verilen 06.11.2008 gün ve 2007/500 Esas, 2008/646 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianamedeki sevke, hükmün içeriğine, temyiz kapsamına ve Yargıtay Kanununun 14. maddesine göre; temyiz incelemesi yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan, dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 28.06.2010 tarihinde oybirliğiyle karar verildi.
