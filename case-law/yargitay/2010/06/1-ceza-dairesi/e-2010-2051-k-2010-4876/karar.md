@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/2051 E. , 2010/4876 K.
+
+"İçtihat Metni"Gasp suçunu kolaylaştırmak maksadıyla ... 'yi öldürmekten ve gasptan sanıklar ..., ... ile ...'ın bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 12/02/2008 gün ve 17/43 sayılı hüküm re'sen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık ... müdafi tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Sanıklar ..., ... ve ... hakkında öldürme ve yağma suçlarından verilen cezaların 765 sayılı TCK.nun 73. Maddesi uyarınca toplanmasına karar verilmemiş ise de, mahkemece infaz aşamasında toplanmasına karar verilmesi mümkün görülmüştür.
+2- Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'un bir suçu gizlemek ve delillerini ortadan kaldırmak için öldürme, ...'ın bir suçu gizlemek ve delillerini ortadan kaldırmak için öldürme ve yağma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının nitelikleri tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmediğinden, sanık ... müdafiinin eksik incelemeye, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanıklar ... ve ...'ın öldürme, sanık ...'in öldürme ve yağma suçlarından kurulan ve kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 28.06.2010 gününde oybirliği ile karar verildi.
