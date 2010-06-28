@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2008/13033 E. , 2010/5717 K.
+
+"İçtihat Metni"Zimmet suçundan hükümlü ... hakkında 5237 sayılı TCK.nun uygulanıp uygulanmayacağı ile ilgili olarak Ankara 6. Ağır Ceza Mahkemesinden bozma üzerine verilen 18.03.2008 gün ve 2007/340 Esas, 2008/91 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi hükümlü müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi;
+Hükmün mahiyetine göre hükümlü müdafiin duruşma isteğinin CMUK.nun 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Bozmaya uyularak gereği yerine getirilmek ve gerekçesi gösterilmek suretiyle verilen 5237 sayılı Yasanın lehe kabul edilip buna göre hükümlünün cezasının yeniden belirlenmesine dair hüküm usul ve kanuna uygun olduğundan yerinde görülmeyen hükümlü müdafii ve katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 28.06.2010 tarihinde oybirliğiyle karar verildi.
