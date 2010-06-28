@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/18733 E. , 2010/7543 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 Syl.TCK.Md.342/1,59 647 Syl.Yasa Md.6 gereğince 1 yıl 8 ay hapis cezası.
+
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 03.06.2008 gün 2008/7-133-2008/162 sayılı kararında açıklandığı üzere, koşullu bir düşme nedeni oluşturan "hükmün açıklanmasının geri bırakılması" müessesenin objektif koşulların varlığı halinde, diğer kişiselleştirme hükümlerinden önce ve re'sen mahkemece değerlendirilmesi gerektiğinden ve dava konusu olayda 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231. maddesinin uygulanabilmesi için öngörülen koşullardan “mağdurun uğradığı zararın giderilmesi” koşulunun gerçekleşmediğinin anlaşılması nedeniyle tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebep takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 28.06.2010 gününde oybirliği ile karar verildi.
