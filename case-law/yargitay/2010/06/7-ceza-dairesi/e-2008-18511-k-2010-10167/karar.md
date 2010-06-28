@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2008/18511 E. , 2010/10167 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 1.Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 Sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülüğüne
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5728 sayılı yasa ile 5846 sayılı yasada yapılan değişiklikler ve aynı yasanın 562. maddesi uyarınca hükmün açıklanmasının geri bırakılması uygulaması olanaklı hale geldiğinden 5237 sayılı TCK'nun 7. maddesi gözetilerek, yasal koşullarının oluşup oluşmadığının saptanması ve sonucuha göne uygulama yapma görevinin yerel mahkemeye ait bulunması zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün sair yönleri incelenmeksizin BOZULMASINA, 28.6.2010 günü oybirliğiyle karar verildi.
