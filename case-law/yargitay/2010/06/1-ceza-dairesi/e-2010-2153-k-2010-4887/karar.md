@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/2153 E. , 2010/4887 K.
+
+"İçtihat Metni"...'i kasten öldürmekten, ... ...'ı da yaralamaktan sanık ...'nun bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KONYA) Üçüncü Ağır Ceza Mahkemesinden verilen 01.06.2009 gün ve 143/180 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi ile müdahil vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1- Müşteki ...’in yokluğunda verilip 09.07.2009 tarihinde kendisine tebliğ edilen kararı yasal süresinden sonra 29.07.2009 tarihinde temyiz ettiği anlaşılmakla, süresinden sonra yapılan temyiz talebinin CMUK.nun 317. Maddesi uyarınca reddine karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafinin sanığın öldürme kastı bulunmadığına, yasal savunmaya, yasal savunmada sınırın aşılmasına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, insan öldürme suçu yönünden re,sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 28.06.2010 gününde oybirliği ile karar verildi.
