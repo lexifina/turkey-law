@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/4100 E. , 2010/4112 K.
+
+"İçtihat Metni"Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava konusu 786 ve 1104 parsel sayılı taşınmazların davacı hazinenin dayandığı tapu kaydının kapsamı dışında kaldığı, mahkemece hükme dayanak yapılan emsal dosyada yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından, davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 28.06.2010 gününde oybirliği ile karar verildi.
