@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2008/9874 E. , 2010/4929 K.
+
+"İçtihat Metni"...'i kasten öldürmekten, hırsızlıktan ve izinsiz silah taşımaktan sanık ...'nun yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BAKIRKÖY) Altıncı Ağır Ceza Mahkemesinden verilen 22.10.2007 gün ve 96/635 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanık müdafi taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Anayasanın 40/2, 1412 sayılı CMUK.nun halen yürürlükte olan 310. Maddesi ile 5271 sayılı CMK.nun 34/2, 231 ve 234. maddelerine aykırı olarak hüküm fıkrasında yasa yoluna başvuru şeklinin gösterilmediği görülmekle;
+Katılan ... vekili ile katılan ...'e; CMK. nun 40. maddesi uyarınca eski hale getirme hakkını kullanabilmesi açısından, 1412 sayılı Yasanın halen yürürlükte olan 310/1-2. Maddesi uyarınca "hükmün tebliğinden itibaren bir hafta içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine yapılacak bir beyanla hükmü temyiz edebileceğini gösterir açıklamalı tebligat ile birlikte hükmün tebliği ile, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 28.06.2010 gününde oybirliği ile karar verildi.
