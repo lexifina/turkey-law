@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/1901 E. , 2010/5769 K.
+
+"İçtihat Metni" Sarkıntılık suçundan hükümlüler ... ve ... hakkında 5237 sayılı TCK.nun uygulanıp uygulanmayacağı ile ilgili olarak bozma üzerine Bolu Ağır Ceza Mahkemesince yapılan yargılama sonunda verilen 11.09.2008 gün ve 2008/78 Esas, 2008/146 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi hükümlüler müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre 5237 sayılı TCK lehe kabul edilip buna göre hükümlülerin cezalarının yeniden belirlenmesine dair hükümler usul ve kanuna uygun olduğundan hükümlüler müdafiin temyiz itirazlarının reddiyle ONANMASINA, 28.06.2010 tarihinde oybirliğiyle karar verildi.
