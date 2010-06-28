@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/2778 E. , 2010/4896 K.
+
+"İçtihat Metni"Adam öldürmek ve izinsiz silah taşımak suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak öldürmekten TCK.nun 82/1, 62/1. Maddeleri gereğince hükümlülüğüne, izinsiz silah taşımak suçundan uyarlama talebinin reddine dair (ELBİSTAN) Ağır Ceza Mahkemesinden verilen 04.11.2009 gün ve 160/158 sayılı karar resen temyize tabi olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 765 Sayılı TCK.nun 450/4-10, 59, 31, 33 ve 6136 sayılı Yasanın 13/1. Maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddesi uyarınca, yeniden duruşma açılarak yapılan uyarlama sonucu bozma üzerine kurulan hükümlerin ceza miktarı itibariyle re’sen yapılan incelenmesinde bir isabetsizlik görülmediğinden, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA,28.06.2010 gününde oybirliği ile karar verildi.
