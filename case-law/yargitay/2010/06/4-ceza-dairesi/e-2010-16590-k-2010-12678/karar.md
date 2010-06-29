@@ -1,0 +1,6 @@
+4. Ceza Dairesi 2010/16590 E. , 2010/12678 K.
+
+"İçtihat Metni"
+Hükümlü ve tutuklunun kaçması suçundan sanık ...'nun 5237 sayılı Türk Ceza Kanunun 292/1, 62. maddeleri gereğince 5 ay hapis cezası ile cezalandırılmasına dair Sincan 1. Sulh Ceza Mahkemesinin 27.05.2009 tarihli ve 2009/240 esas, 2009/831 sayılı kararına karşı temyiz talebinin reddine ilişkin aynı Mahkemenin 05.02.2010 tarihli ve 2009/240 esas, 2009/831 sayılı ek kararının Adalet Bakanlığınca 12.05.2010 gün ve 30368 sayılı yazı ile yasa yararına bozulmasının istenmesi üzerine Yargıtay Cumhuriyet Başsavcılığının 03.06.2010 gün ve 127127 sayılı tebliğnamesiyle dava dosyası Daireye gönderilmekle incelendi:
+Yasa yararına bozma isteği hakkında bir karar verilebilmesi açısından, Sincan 1. Sulh Ceza Mahkemesinin 05.02.2010 tarihli temyiz isteğinin reddi kararının sanığa tebliğ edilip edilmediğinin belirlenmesi ve tebliğ edilmiş ise tebliğ belgesinin dosya içerisine konulması gerektiği,
+Anlaşıldığından, Adalet Bakanlığının yasa yararına bozma isteği hakkında bir KARAR VERMEYE YER OLMADIĞINA ve dosyanın belirtilen eksiklik giderildikten sonra dairemize gönderilmek üzere incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 29.06.2010 tarihinde oybirliğiyle karar verildi.
