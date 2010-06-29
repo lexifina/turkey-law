@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2010/6042 E. , 2010/7574 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Kadıköy Asliye 2.Ticaret Mahkemesi’nce verilen 10.03.2008 gün ve 2006/526-2008/137 sayılı kararı bozan Daire’nin 01.02.2010 gün ve 2008/9894-2010/1059 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili ile davalı arasında imzalanan 19.06.2003 tarihli acentelik sözleşmesinin feshedildiğini, acentelik sözleşmesinin 14. maddesinde ve Sigorta Murakabe Kanununun 7. maddesinde acentenin bir hafta süresince tahsil ettiği primlerin komisyon ve ilgili vergiler düşüldükten sonra kalan kısmını en geç ertesi hafta son iş günü bitimine kadar sigorta şirketine intikal ettirme zorunluluğu bulunmasına rağmen, davalının aracılık yapıp tanzim ettiği sigorta poliçeleri dolayısıyla müvekkiline ödemede bulunmadığını, başlatılan icra takibine davalının itiraz ettiğini ileri sürerek, itirazın iptali ve takibin devamına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kabulüne dair verilen karar, davalı vekilinin temyiz istemi üzerine Dairemizce bozulmuştur.
+Bu kez davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere ve davalı vekilince bilirkişi raporunda belirtilen alacak kalemlerine tek tek ve dayanakları da gösterilmek suretiyle itirazda bulunulduğuna göre, bilirkişi raporunun da bu itirazların nasıl karşılandığını gösterir, hüküm kurmaya, izlemeye ve denetime elverişli bir şekilde düzenlenmesinin gerekmesine, somut uyuşmazlıkta hazırlanan bilirkişi raporunun ise davalının itirazlarının tek tek nasıl karşılandığı belirtilmeden düzenlenmiş bulunmasına göre, davacı vekilinin yerinde görülmeyen tüm karar düzeltme itirazlarının reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm karar düzeltme itirazlarının REDDİNE, alınması gereken 35,50 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 172,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 29.06.2010 tarihinde oybirliğiyle karar verildi.
