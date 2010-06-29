@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2010/4782 E. , 2010/7971 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... ... tarafından, davalı ... aleyhine 12/04/2004 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 12/06/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili ile davalı vekili taraflarından süresi içinde istenilmekle, daha önceden belirlenen 29/06/2010 duruşma günü için yapılan tebligat üzerine temyiz eden davalı asil ... ile karşı taraftan davacı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve temyiz eden davacı yararına takdir olunan 750.000 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 89.10 TL'sinin davalıya, 17.15 TL'sinin de davacıya yükletilmesine ve peşin alınan harçların bundan mahsubuna 29/06/2010 gününde oybirliğiyle karar verildi.
