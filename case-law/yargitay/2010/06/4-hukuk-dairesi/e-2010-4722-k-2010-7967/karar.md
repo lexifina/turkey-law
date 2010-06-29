@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2010/4722 E. , 2010/7967 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Plaza Sitesi Yönetimi adına ... vekili Avukat ... tarafından, davalı ... İletişim Hizmetleri A.Ş ve diğeri aleyhine 26/08/2009 gününde verilen dilekçe ile el atmanın önlenmesi ile baz istasyonunun kaldırılması istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın reddine dair verilen 05/11/2009 günlü kararın Yargıtay’da incelenmesi davacı vekili ve incelemenin duruşmalı olarak yapılması da temyize cevap dilekçesiyle davalı ... İletişim Hizmetleri A.Ş vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 29/06/2010 duruşma günü için yapılan tebligat üzerine temyiz eden davacı adına kimse gelmedi, karşı taraftan davalı ... İletişim Hizmetleri A.Ş vekili Av. ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı ... İletişim Hizmetleri A.Ş yararına takdir olunan 750,00 TL duruşma avukatlık ücretinin temyiz eden davacıya yükletilmesine 29/06/2010 gününde oybirliğiyle karar verildi.
