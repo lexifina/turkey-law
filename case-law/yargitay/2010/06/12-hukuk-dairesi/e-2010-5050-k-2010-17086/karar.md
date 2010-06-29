@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2010/5050 E. , 2010/17086 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Mut İcra Hukuk Mahkemesi
+TARİHİ : 17/11/2009
+NUMARASI : 2009/35-2009/30
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü:
+İcra mahkemesi kararlarından hangilerinin temyiz olunabileceği özel hükümlerle ve genel olarak da İİK.nun 363. maddesinde birer birer açıklanıp gösterilmiştir. Bunların dışında kalan mahkeme kararları kesindir. Yargıtayca incelenmesi istenen karar bu maddelerle tespit edilen kararlar arasına girmeyip kesin nitelikte bulunduğundan temyiz dilekçesinin (REDDİNE), 29/06/2010 gününde oybirliğiyle karar verildi.
