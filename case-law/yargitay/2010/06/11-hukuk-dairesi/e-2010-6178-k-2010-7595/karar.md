@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2010/6178 E. , 2010/7595 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Ankara Asliye 2.Ticaret Mahkemesi’nce verilen 21.05.2008 gün ve 2007/67-2008/295 sayılı kararı düzeltelerek onayan Daire’nin 08.02.2010 gün ve 2008/10462-2010/1358 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 sayılı Kanun ile değişik 440/III-1.maddesi uyarınca 2010 yılı için karar düzeltme sınırı 8.690.00 TL' na yükseltilmiştir. 08.02.2010 tarihinde temyiz incelemesi yapılan davada mahkemece asıl davanın kabulü ile (1.000) YTL'nın, birleşen davanın kısmen kabulü ile (6.136,78) YTL'nın davalıdan tahsiline dair verilen karara ilişkin davalı vekilinin sair temyiz itirazları reddedilip, birleşen davada verilen karar vekalet ücreti bakımından davalı yararına bozulmuştur.Karar düzeltme istemine konu miktar, asıl davada (1.000) YTL, birleşen davada ise (6.136,78) YTL olup, davalı vekilinin karar düzeltme dilekçesinin aynı yasanın 442/3 ncü maddesi uyarınca miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme dilekçesinin REDDİNE, 29.06.2010 tarihinde oybirliğiyle karar verildi.
