@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/2280 E. , 2010/7634 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 53/1 maddesi uyarınca 3 yıl hapis, 500 YTL adli para cezası
+
+Yokluğunda verilen hüküm 7201 sayılı Tebligat Kanunun 10 ve 35/1. maddelerine aykırı davranılarak 24.01.2008 tarihli sorgusunda beyan ettiği bilinen en son adresi yerine eski adresinde aynı Yasanın 35/2. maddesi uyarınca usulsüz tebliğ olunan ancak 28.04.2009 tarihinde müddetname örneğinin tebliği ile en geç bu tarihte hükümden haberdar olan sanığın 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı Yasanın 310/1. maddesinde öngörülen bir haftalık yasal süresinden sonra 22.05.2009 tarihli dilekçesi ile vaki eski hale getirme ile birlikte temyiz isteminin hükümde Anayasa’nın 40/2 ve 5271 sayılı Yasanın 34/2, 231/2 ve 232/6. maddelerine aykırı davranılarak başvurulabilecek yasa yolunun süresinin başlangıcı ve şeklinin gösterilmemesi nedeniyle ayrıntıları Yargıtay Ceza Genel Kurulu’nun 30.01.2007 gün ve 9/18 sayılı kararında açıklandığı üzere süresinde olduğunun kabulü gerektiği anlaşılmakla yapılan incelemede gereği görüşüldü:
+Sanığın adli sicil kaydında gözüken mahkumiyetlerinin 5237 sayılı TCK.nun 58. maddesi uyarınca tekerrüre esas olup olmadıklarının araştırılmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen "dolandırıcılık" suçlarının sübutu kabul, oluşa, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın eksik soruşturma sonucunda karar verildiği, beraati gerektiğine ilişen ve yerinde görülmeyen tüm temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 29.06.2010 gününde oybirliğiyle karar verildi.
