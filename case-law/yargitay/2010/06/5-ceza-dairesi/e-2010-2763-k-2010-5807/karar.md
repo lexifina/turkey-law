@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/2763 E. , 2010/5807 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan hükümlü ...’ün yargılamanın yenilenmesi talebiyle ilgili olarak yapılan yargılanması sonunda; talebin reddine dair, Sakarya 1. Ağır Ceza Mahkemesinden verilen 06.11.2008 gün ve 2006/83 Esas, 2006/174 sayılı Kararın süresi içinde Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümlü hakkında verilen yargılamanın yenilenmesi isteminin reddine dair kararın, 5271 sayılı CMK.nun 319/3. maddesi karşısında itiraza tabi olup temyizi mümkün bulunmadığından, CMK.nun 264. maddesi de gözetilerek temyiz isteğinin itiraz mahiyetinde kabulü ile merciince değerlendirilip gerekli karar verilmek üzere incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29.06.2010 tarihinde oybirliğiyle karar verildi.
