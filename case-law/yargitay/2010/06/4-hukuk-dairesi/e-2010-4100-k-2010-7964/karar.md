@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2010/4100 E. , 2010/7964 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ...Ş ve diğeri aleyhine 24/09/2008 gününde verilen dilekçe ile baz istasyonunun kaldırılması istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kabulüne dair verilen 25/12/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı ...Ş vekili tarafından istenmiş, mahkemece ek karar ile temyiz isteminin reddine karar verilmiş, ret kararı süresinde davalı ...Ş vekili tarafından istenilmekle, daha önceden belirlenen 29/06/2010 duruşma günü için yapılan tebligat üzerine temyiz eden davalı ...Ş vekili Av. ... ile karşı taraftan davacılar vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Hükmü temyiz eden tarafa kararın tebliğ edildiği tarih ile temyiz dilekçesinin mahkemeye verildiği tarih arasında yasada öngörülen temyiz süresi geçmiştir. Mahkemece bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin hükmün ONANMASINA
+ve davacılar yararına takdir olunan 750,00 TL duruşma avukatlık ücretinin temyiz eden davalı ...Ş'ye yükletilmesine 29/06/2010 gününde oybirliğiyle karar verildi.
