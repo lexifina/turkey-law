@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/2853 E. , 2010/5057 K.
+
+"İçtihat Metni"Eşi ... ...'ü öldürmekten sanık ... ...'ün bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (NAZİLLİ) Ağır Ceza Mahkemesinden verilen 13.10.2009 gün ve 298/289 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık müdafi ile müdahiller vekili taraflarından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın kasten eşini öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, müdahiller vekilinin tahrikin bulunmadığına, eksik ceza tayin edildiğine, cezada teşdit uygulanması gerektiğine, 62.maddenin uygulanma koşullarının bulunmadığına vesaireye yönelen, sanık müdafinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tâbi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 30.06.2010 gününde oybirliği ile karar verildi.
