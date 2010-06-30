@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/7216 E. , 2010/5054 K.
+
+"İçtihat Metni"...'u kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'nın bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (ŞIRNAK) Ağır Ceza Mahkemesinden verilen 22/04/2008 gün ve 57/104 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafi göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan sanık müdafinin eksik incelemeye, suç vasfına, yasal savunmaya, tahrikin ağır olduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 30/06/2010 gününde oybirliği ile karar verildi.
