@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/6490 E. , 2010/5070 K.
+
+"İçtihat Metni"Karısı ...'ı öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BAKIRKÖY) Ondördüncü Ağır Ceza Mahkemesinden verilen 20/11/2008 gün ve 282/329 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanığın duruşmaya müdafi göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-Sanık savunması, maktulün ölmeden önceki beyanı ve hükme esas alınan tanık açıklamalarına göre; olayın doğrudan görgü tanığının bulunmadığı, tanık açıklamalarının kanaat belirtmeye yönelik olduğu dikkate alındığında maktulden kaynaklanan ve sanığa yönelen haksız bir söz ve davranış bulunmadığı halde TCK.nun 29. maddesi uygulanmak suretiyle eksik ceza tayini karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş,incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 30.06.2010 gününde oybirliği ile karar verildi.
