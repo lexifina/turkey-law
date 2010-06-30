@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2008/10941 E. , 2010/5828 K.
+
+"İçtihat Metni"4389 sayılı Bankalar Kanununa muhalefet suçundan sanık ...'ın yapılan yargılanması sonunda; mahkümiyetine dair, İstanbul 4. Ağır Ceza Mahkemesinden bozma üzerine verilen 21.12.2006 gün ve 2004/490 Esas, 2006/390 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+İddianame içeriğine, sevke, temyizin kapsamına ve Yargıtay 7. Ceza Dairesince daha önce incelenip bozma kararı ile görüş belirtilmesine, yargılamanın bu bozma üzerine icra edilmiş olmasına ve Yargıtay Kanunu'nun 14. maddesine göre, temyiz incelemesi yapma görevi Yüksek 7. Ceza Dairesine ait bulunduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 30.06.2010 tarihinde oybirliğiyle karar verildi.
