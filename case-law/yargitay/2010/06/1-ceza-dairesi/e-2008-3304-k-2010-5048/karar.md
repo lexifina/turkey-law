@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2008/3304 E. , 2010/5048 K.
+
+"İçtihat Metni"... , ... ile ... Acabey'i ayrı ayrı kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ..., ... Acabey'i kasten öldürmeye teşebbüsten sanık ..., ... ile ...'ı yaralamaktan sanık ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 10.10.2006 gün ve 177/585 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Anayasa’nın 40/2, 1412 sayılı CMUK.nun halen yürürlükte olan 310. maddesi ile 5271 sayılı CMK.nun 34/2, 231 ve 234. maddeleri uyarınca ilgililere kanun yolu, mercii, süresi ve şeklinin tefhimi yanında, bu hususların kararda da yer alması gerektiği halde hüküm fıkrasında kanun yoluna başvuru şeklinin gösterilmediği görülmekle;
+CMK.nun 40. Maddesi uyarınca eski hale getirme hakkını kullanabilmesi açısından, sanık ... müdafi Av. ... ... ..., sanık Maas müdafi Av. ... ile sanık ... müdafi Av. ... ’e, CMK’nun 291.maddesi uyarınca “hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini” gösteren meşruhatlı bildirimde bulunularak, tebligat evrakı ve verdikleri takdirde temyiz dilekçesi ile bu durumda düzenlenecek ek tebliğname ile birlikte incelenmek üzere Dairemize iade edilmesi için, dosyanın incelenmeksizin mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, 30.06.2010 gününde oybirliği ile karar verildi.
