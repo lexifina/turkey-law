@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/490 E. , 2010/7670 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : PTT, Banka eya kamu kurumlarını kullanarak dolandırıcılık
+HÜKÜM : TCY 504/3, 80, 522 maddeleri gereğince; 2 yıl 8 ay 20 gün hapis ve 3815 YTL adli para cezası
+
+Ceza süresi nedeniyle koşulları bulunmadığından 08.02.2008 tarihinde yürürlüğe giren 5278 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK. nun 231/5 maddesinden yararlanamayacağı anlaşılan sanık hakkında yapılan yargılama sonunda toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı nedenlerin nitelik ve derecesi, azaltıcı sebebin ise bulunmadığı takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin eksik incelemeye, sübutun bulunmadığına, nitelendirmenin yanlış olduğuna, gerekçede hataya düşüldüğüne yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 30.06.2010 gününde oybirliğiyle karar verildi.
