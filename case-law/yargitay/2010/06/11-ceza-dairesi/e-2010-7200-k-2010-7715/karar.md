@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/7200 E. , 2010/7715 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : PTT banka veya kamu kurumlarını kullanarak dolandırıcılık
+HÜKÜM : 1- 765 syl. TCK.Md. 504/3, 80, 522, 81/1 gereğince 4 yıl 26 ay 9 gün hapis, 34864 ytl adli para cezası
+2- 765 syl. TCK.md. 504/3, 80, 522, 81/1 gereğince 4 yıl 26 ay 9 gün hapis 27274 ytl adli para cezası
+
+Daha önce kasıtlı suçtan mahkumiyeti bulunması ve hükmolunan cezalar itibariyle 5728 Sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezayı arttırıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK. nun 7. ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK. hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin sübutun bulunmadığına,eksik soruşturma yapıldığına,alt sınırdan ayrılma gerekçesi gösterilmediğine,tekerrür hükümlerinin uygulanamayacağına ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+765 sayılı TCK.nun 81/1.madde ve fıkrası uyarınca tekerrür nedeniyle hükmolunan hapis cezalarında artırım yapılırken hesap hatası sonucu 4 yıl 26 ay 7 gün yerine yazılı şekilde 2 gün fazla tayini,
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, “sonu 7033 ve 4010 ile biten sahte oluşturulan kredi kartlarının kullanılması suçları nedeniyle 765 sayılı TCK.nun 81/1.maddesi uyarınca hükmolunan sonuç hapis cezalarının 4 yıl 26 ay 7 güne indirilmesi” suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 30.06.2010 gününde oybirliğiyle karar verildi.
