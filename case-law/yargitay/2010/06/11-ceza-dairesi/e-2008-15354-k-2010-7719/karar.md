@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/15354 E. , 2010/7719 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi evrakta sahtekarlığı
+HÜKÜM : 765 sayılı TCY 339, 59/2 md.leri uyarınca 2 yıl 6 ay hapis cezası
+
+Yasal koşulları bulunmadığından sanık ... müdafiinin vaki duruşmalı inceleme talebinin 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 318. maddesi uyarınca reddine karar verilip incelenerek gereği görüşüldü:
+Konut Yapı Kooperatifi’nin birinci ve ikinci başkanı olan sanıkların katılan ... ’in yurtdışında bulunmasına rağmen katılanı vekaleten temsil edip yönetim kurulu üyeliğine seçip sahte toplantı belgesi düzenleyerek ve katılanın imzasını taklit ederek tasfiye kurulu oluşturup kooperatif arsasını düşük bedelle satarak resmi belgede sahtecilik suçunu işledikleri kabul olunmuş ise de;sahteliği kabul olunan vekaletnamede 17.12.1999 tarihli bilirkişi raporuna göre sahtecilik yapılmadığı,sanıkların aşamalarda kooperatifin tüm işlemlerinin sanık ...’ın sonradan ölen eşi kooperatif üyesi tarafından idare edildiğini savunmaları,sahteliği belirlenen karar defterindeki yazı ve imzaların ise sanıkların eli ürünü olmadığının belirlenmesi ve kooperatifle ilgili ödemelerin de tarafından tahsil olunması, tanıklar ve ’in anlatımları karşısında;kardeş olan sanıkların eğitim ve sosyo- kültürel yapıları itibariyle eşi ve enişteleri olan suçun faili ’nun fiiline bilinçli olarak katıldıklarının kuşkuya yer vermeyecek biçimde belirlenemediği gözetilmeden taktire dayalı olarak mahkumiyetlerine karar verilmesi,
+Yasaya aykırı,sanıkların müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 30.06.2010 gününde oybirliği ile karar verildi
