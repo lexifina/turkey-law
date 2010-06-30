@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2010/4421 E. , 2010/8232 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+KARAR TARİHİ :22.12.2009
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye-alacak davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, temerrüt nedeniyle tahliye ve kira alacağının tahsili istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmesi üzerine hüküm, davalı vekili tarafından temyiz edilmiştir.
+Tebligat Yasasının 12 ve 13, Tebligat Tüzüğünün 17 ve 18.maddeleri tüzel kişilere yapılacak tebligat hususunu düzenlemiş olup, anılan madde hükümlerine göre tebligatın tüzel kişinin selahiyetli mümessillerine yapılması, tebligat yapılacak kimselerin herhangi bir sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak bir halde oldukları takdirde tebliğin tüzel kişinin o yerdeki memur ve müstahdemlerinden birine yapılması gerekir. Dava dilekçesi davalı şirkete, “ ehil işçisi” imzasına tebliğ edilmiş olup yukarıda açıklandığı üzere dava dilekçesinin davalı şirkete yöntemine uygun şekilde tebliğ edildiğinden söz edilemez. Davalı taraf yargılamaya katılmamış,cevap dilekçesi de vermemiştir. Dava, davalının yokluğunda görülüp bitirilmiştir. Çekişmeli yargıda tarafların duruşmaya çağrılması zorunludur. HUMK'nun 73.maddesine göre kanunun gösterdiği istisnalar dışında, hakim, tarafları dinlemeden veya iddia ve savunmalarını bildirmeleri için kanuna uygun biçimde davet etmeden hükmünü veremez.
+Bu durumda, mahkemece, davalıya duruşma gününü bildirir davetiyenin yöntemine uygun şekilde tebliğ edilmek suretiyle taraf teşkili sağlandıktan sonra işin esası hakkında karar verilmesi gerekirken yazılı şekilde hüküm kurulması isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre davalı vekilinin sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 30.06.2010 tarihinde oybirliğiyle karar verildi.
