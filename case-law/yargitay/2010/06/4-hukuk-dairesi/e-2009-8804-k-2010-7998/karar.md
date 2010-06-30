@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2009/8804 E. , 2010/7998 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 08/03/2007 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 25/12/2008 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince; dava, 2003 yılı ek bütçesi ile 2004 ve 2005 yıllarına ilişkin Altyapı Yatırım Fonu bütçesinde davalı adına hesaplanan kurum payı alacağının ödetilmesi istemine ilişkindir. Yerel mahkemece istem kabul edilmiş; karar, davalı tarafından temyiz olunmuştur.
+Davacı, alacağının her bir yıl için bütçede belirlenen kurum payı alacağının gerçekleştiği (tahakkuk ettiği) günden itibaren yürütülecek ile ödetilmesini istediği halde direnim (temerrüt) gününden itibaren faiz yürütülmüş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının alacak tutarına ilişkin 1 nolu bendinde yer alan “...temerrüt...” sözcüğünün silinerek yerine “...gerçekleşme (tahakkuk)...” sözcüğünün yazılmasına; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 30/06/2010 gününde oybirliğiyle karar verildi.
