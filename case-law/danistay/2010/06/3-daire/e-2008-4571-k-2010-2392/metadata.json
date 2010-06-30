@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "3. Daire",
+  "chamber_as_listed": "3. Daire",
+  "esas_no": "2008/4571",
+  "karar_no": "2010/2392",
+  "decision_date": "2010-06-30",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=18484100",
+  "source_id": "18484100",
+  "source_sha256": "acffe21717b7224601ebda1eea5947f6524273236251ad98aea459920a1e56ef",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:18484100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
