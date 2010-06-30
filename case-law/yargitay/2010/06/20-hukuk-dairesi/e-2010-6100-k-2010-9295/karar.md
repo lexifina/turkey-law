@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/6100 E. , 2010/9295 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+2006 yılında yapılan kadastro sırasında ... Köyü 144 ada 19 parsel sayılı 1.964,64 m2 yüzölçümündeki taşınmaz, senetsiz ve belgesizden, ... Boşluk ve arkadaşlarının zilyetliğinde olduğu ancak belge sunmadıklarından söz edilerek fındık bahçesi niteliği ile davalı Hazine adına tespit edilmiştir. Davacı ...; ırsen intikal ve kazandırıcı zamanaşımı zilyetliğine tutunarak çekişmeli taşınmazın dedesi ... Boşnakoğlu veya mirasçıları adlarına tapuya tescili istemiyle dava açmıştır. Mahkemece, dava konusu taşınmazın orman sayılan yerlerden olduğu, zilyetlik yoluyla kazanılamayacağı gerekçesiyle davanın reddine, dava konusu taşınmazın tespit gibi Hazine adına tapuya tesciline karar verilmiş, hüküm davacı kişi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılan orman kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın uzman orman bilirkişi tarafından eski tarihli memleket haritası ve ... fotoğrafına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşıldığına, tapu ve zilyetlikle ormandan ... kazanma olanağı sağlayan 3402 Sayılı Yasanın 45. maddesinin ilgili fıkraları, Anayasa Mahkemesinin 01.06.1988 gün ve 31/13 E.K.; 14.03.1989 gün ve 35/13 E.K. ve 13.06.1989 gün ve 7/25 E.K. sayılı kararları ile iptal edilmiş olduğu, diğer fıkraları da 03.03.2005 tarihinde yürürlüğe giren 5304 Sayılı Yasa ile yürürlükten kaldırıldığından bu yollarla ormandan yer kazanılamayacağına; öncesi orman olan bir yerin üzerindeki orman bitki örtüsü yok edilmiş olsa dahi, salt orman toprağının orman sayılan yer olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 30.06.2010 gününde oybirliği ile karar verildi.
