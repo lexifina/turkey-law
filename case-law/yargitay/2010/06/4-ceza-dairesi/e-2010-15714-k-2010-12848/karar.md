@@ -1,0 +1,5 @@
+4. Ceza Dairesi 2010/15714 E. , 2010/12848 K.
+
+"İçtihat Metni"
+Memura yalan beyanda bulunmak suçundan sanık ...'nın, 765 sayılı Türk Ceza Kanunun 343/2, 59/2, 647 sayılı Cezaların İnfazı Hakkında Kanunun 4. maddesi gereğince 1.350 yeni Türk lirası adli para cezası ile cezalandırılmasına, cezanın 5237 sayılı Türk Ceza Kanunun 58/6. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına dair, Maçka Asliye Ceza Mahkemesinin 09.11.2006 tarihli ve 2006/80- 2006/149 sayılı kararının Adalet Bakanlığınca 24.07.2008 gün ve 41839 sayılı yazı ile yasa yararına bozulmasının istenmesi üzerine Yargıtay Cumhuriyet Başsavcılığının 04.06.2010 gün ve 164990 sayılı tebliğnamesiyle dava dosyası Daireye gönderilmekle incelendi:
+İddianemede açıklanan eyleme, Yargıtay Yasasının 14. maddesine ve temiyzin kapsamına göre, işin incelenmesi 11. Ceza Dairesinin görevine girdiğinden, dosyanın ilgili daireye sunulmak üzere, Yargıtay C.Başsavcılığına gönderilmesine, 30.06.2010 tarihinde oybirliğiyle karar verildi.
