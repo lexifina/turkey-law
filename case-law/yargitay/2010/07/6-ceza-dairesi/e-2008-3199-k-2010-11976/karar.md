@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2008/3199 E. , 2010/11976 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Yeniden hüküm kurulmasına yer olmadığına
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Mahkemece 3.10.2007 tarih ve 2003/342-2004/46 sayılı ek kararın hükümlü ...'a yargılama aşamasında 1412 sayılı CMUK’nın 138.maddesi gereğince atanan Av....'ya 17.10.2007 günü tebliğ edilip, bu avukatın uyarlama kararını 19.10.2007 günü temyiz ettiği, ancak 1412 sayılı CMUK’nın 138 ve 5271 sayılı CMK’nın 150.maddesine göre hükmün kesinleşmesiyle zorunlu savunman ilişkisinin son bulup ve savunmanın hükmü temyiz etme yetkisi bulunmadığından anılan ek kararın hükümlü ...’a tebliğine ilişkin belgeye de dosya içerisinde rastlanılamadığından ve diğer hükümlü ...'a 3.10.2007 tarihli ek kararın tebliğ edilmediğinin anlaşılması karşısında; hükümlüler ... ve ... 'a 3.10.2007 tarih ve 2003/342-2004 /46 sayılı ek karar CMK’nun 232/6.maddesine uygun olarak yasa yolu başvurusu için ek kararın tebliğinden itibaren 7 gün içinde Yargıtay'a temyiz yoluna başvurubileceklerini ve başvuru yöntemini açıklayan, ayrıca hükümlü ... bakımından savunmanın temyizine onay verilip verilmediğinin sorulması için, bu açıklamayı içeren ihtaratlı tebligat yapılarak, adı geçen hükümlünün başvurması halinde bu husus kendisine sorulup,:yukarda betirtilen hususlara ilişkin belgeler , sunarlarsa temyiz dilekçeleri de eklendikten ve ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 01.07.2010 tarihinde oybirliğiyle karar verildi.
