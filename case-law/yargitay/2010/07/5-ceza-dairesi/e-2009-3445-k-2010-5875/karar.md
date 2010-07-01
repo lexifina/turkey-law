@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/3445 E. , 2010/5875 K.
+
+"İçtihat Metni"
+Tehdit, sarkıntılık, sövme ve söz atma suçlarından sanıklar ... ve ...’in yapılan yargılanmaları sonunda; Muhammed’in tehdit ve söz atma suçlarından beraetine, sanık ...’ın ise sarkıntılık eylemlerinin söz atma suçunu oluşturduğunun kabulü ile söz atma, tehdit ve sövme suçlarından mahkümiyetine dair, Denizli 6. Asliye Ceza Mahkemesinden verilen 12.07.2007 gün ve 2006/256 Esas, 2007/322 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılan vekili ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Denizli 1. Sulh Ceza Mahkemesi görevsizlik kararı içeriğine, sevke, temyizin kapsamına, birden fazla kişi tarafından birlikte tehdit suçunun sarkıntılık ve söz atma suçlarına göre daha ağır ceza içermesine ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 01.07.2010 tarihinde oybirliğiyle karar verildi.
