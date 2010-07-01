@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2010/4121 E. , 2010/8351 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Üsküdar 1.İcra Mahkemesi
+KARAR TARİHİ :29.12.2009
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibine davalı borçlunun itiraz etmemesi üzerine takip kesinleşmiştir. Bunun üzerine davacı alacaklı icra mahkemesinden temerrüt nedeni ile kiralanın tahliyesini istemiştir. Mahkemece tahliye isteminin kabulüne karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+Yargılamanın sağlıklı bir biçimde sürdürülebilmesi, her şeyden önce tarafların yargılama gününü bilmeleri ile mümkündür. HUMK.nun 73. maddesi, "mahkeme tarafları dinlemeden, onları iddia ve savunmalarını bildirmeleri için uygun şekilde davet etmeden hükmünü veremez" kuralını içermektedir. Hukuk mahkemelerinde asıl olan tarafların huzuru ile yargılamanın yürütülmesi olup usulün olanak tanıdığı hallerde duruşmaya gelinmese dahi ilgilinin yokluğunda yargılamanın yürütüldüğü hallerde vardır. Bu gibi durumlarda gerekli uyarıyı taşıyan çağrı kağıdının tebliğ edilmesinden ve yasaya uygun taraf teşkilinin tamamlanmasından sonra işin esasına girilmesi, kanıtlar toplanarak sonuca ulaşılması gereklidir. Bu itibarla tebligat bilgilendirme özelliği yanında belgelendirme özelliği de bulunan bir usul işlemidir. 7201 sayılı Tebligat Yasası ve Tüzüğünün amacı da tebliğin muhatabına ulaşması konusu ile ilgili olarak kişilerin bilgilendirilmesi ve bunun belgeye bağlanmasıdır
+Olayımızda, davalı vekilinin mazereti kabul edilerek kendisine duruşma gününü bildirir davetiye tebliğ edilmesi gerekirken mahkemece duruşma gün ve saatini bildirir tebligat davalı asillere yapılmıştır. Tebligat Kanunu’nun 11. maddesine göre vekille takip edilen işlerde tebligat vekile yapılır. Duruşma gün ve saatini bildirir tebligatın da vekile tebliği gerekir. Borçlu asile tebligat yapılması taraf teşkilinin tamamlandığı sonucunu doğurmaz. Borçlu vekiline duruşma gününü bildirir tebligat yapıldıktan sonra işin esası hakkında karar verilmesi gerekirken bu yön gözetilmeden savunma hakkı kısıtlanmak sureti ile yazılı şekilde karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır
+SONUÇ:Yukarıda açıklanan nedenlerle BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 1.7.2010 tarihinde oybirliğiyle karar verildi.
