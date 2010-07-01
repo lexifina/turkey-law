@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/11691 E. , 2010/8414 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili kooperatifi temsilen Kooperatif Başkanı ... ile ... Üye ... tarafından keşide edilen ve lehtarı ... olan çekin ciro yolu ile davalının eline geçtiğini ve tahsil için bankaya ibraz edildiğini, ancak çekteki ... adına atılan imzanın sahte olduğunu, Kooperatif Başkanı ...’ın kendisini alacaklı göstermek için bu çeki tanzim ettiğini, bu kişinin ve ...’un kooperatifteki görevlerinin 2003 yılı Ekim ayında sona erdiğini belirterek müvekkilinin bu çek nedeniyle borçlu olmadığının tespiti ile çekin iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, dava konusu çekin ibra tarihli olarak düzenlenip, ... tarafından borcuna karşılık müvekkiline verildiğini, müvekkilinin iyiniyetli hamil olduğunu öne sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda; dava konusu 10.09.2004 tarihli çekin keşide tarihinde davacı kooperatifi temsile ..., ... ve ... isimli kişilerden herhangi ikisinin müşterek imzaları ile yetkili oldukları çekte imzası bulunan ...’un davacı kooperatifte yetkisinin bulunmadığı, tek başına ...’ın imzasının kooperatifi borç altına sokmayacağı gerekçesi ile davanın kısmen kabulü ile davacı kooperatifin davalıya borçlu olmadığının tespitine, çekin iptaline ilişkin talebin reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 01.07.2010 gününde oybirliğiyle karar verildi.
