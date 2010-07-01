@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/1160 E. , 2010/8377 K.
+
+"İçtihat Metni"Davacı ... Özel Sağlık Tesisleri ve Malzeme San.Tic. A.Ş vek.Av.... ile davalı ... Otomotiv Ürün.Tic.Temizlik Servis Hizm.A.Ş vek.Av.... İhbar Olunan ... Otomotiv İth.ve ... A.Ş vek.Av.... aralarındaki ayıplı misliyle değiştirilmesi davası hakkında ... 2.Asliye Ticaret Mahkemesinden verilen 14.05.2009 gün ve 620-236 sayılı hükmün davalı ile ihbar olunan vekillerince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ... ile davalı veki.Av.... ve ihbar olunan vek.Av.Murat Bozkurt'un gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dosyanın heyetçe incelenmesinde, hükmü temyiz eden ... Otomotiv İthalat ve Dağıtım A.Ş vekil, Av.M.... . temyiz dilekçesinde imzası bulunmadığı anlaşıldığından imza eksikliğinin tamamlandıktan sonra dosyanın gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 01.07.2010gününde oybirliğiyle karar verildi.
