@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2010/6543 E. , 2010/8285 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+KARAR TARİHİ :28.5.2009
+
+Sulh Hukuk Mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar dairemizin 18.3.2010 gün ve 2009 / 12825 esas 2010 / 2994 karar sayılı ilamı ile tahliye ilişkin kararın bozulmasına karar verilmiş idi. Bu kararın maddi hata nedeniyle tashihen tetkiki davacı kiracı tarafından süresi içinde istenilmiş olduğu, ancak hüküm,dava değeri itibariyle karar düzeltme sınırının altında kalmakta ise de maddi hataların düzeltilmesi için karar düzeltme sınırına bakılmaksızın dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Mahkemece, temerrüt nedeniyle tahliyeye ve 2.58 TL kira alacağının tahsiline karar verilmesi üzerine hüküm davalı tarafça temyiz edilmiş ve Dairemizce,alacağa ilişki hükmün onanmasına,temerrüt ihtarının tebliği üzerinden 30 günlük ödeme süresi dolmadan dava açıldığı gerekçesiyle tahliyeye ilişkin hükmün bozulmasına karar verilmiş ise de, temerrüt ihtarının davalı kiracıya 22.1.2007 tarihinde tebliğ edilmiş olduğu,davanın 30 günlük yasal ödeme süresi geçtikten sonra 28.2.2007 tarihinde açıldığı,böylece temerrüt olgusunun gerçekleştiği, ancak , sehven önceki incelemede temerrüt ihtarının tebliğ tarihinin 7.2.2007 olarak görülmesi nedeniyle maddi hata sonucu tahliyeye ilişkin hükmün bozulmasına karar verildiği bu defa ki incelemeden anlaşılmakla davacı kiralayanın karar düzeltme isteğinin kabulüne karar verilmesi gerekmiştir.
+SONUÇ: Davacı kiralayanın karar düzeltme isteğinin kabulü ile Dairemizin 18.3.2010 gün ve 2009 / 12825 esas 2010 / 2994 karar sayılı onama-bozma kararının kaldırılarak mahalli mahkemenin 28.5.2009 gün ve 2007 / 289 esas 2009 / 1583 karar sayılı kararının ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenlerden alınmasına, 1.7.2010 tarihinde oybirliğiyle karar verildi
