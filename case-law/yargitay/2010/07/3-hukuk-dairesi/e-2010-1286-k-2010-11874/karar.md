@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2010/1286 E. , 2010/11874 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 4000 TL manevi tazminatın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Dava, özlük haklarının ödenmemesi nedeniyle manevi tazminat istemine ilişkindir. Davacının, görevden alınması nedeniyle idare mahkemesine açtığı davada işlemin iptali ve özlük haklarının istendiği, atama işlemi yönünden yürütmeyi durdurma kararı verildiği, idari davanın derdest olduğu, davacının özlük haklarının ödenmediği nedeniyle davalıdan manevi tazminat istediği anlaşılmaktadır. Mahkemece, özlük hakları yönünden idari yargıda dava sürecinin devam etmesi nedeniyle davanın reddine karar verilmiştir. İdari yargıda kurum aleyhine özlük hakları yönünden devam eden yargılama sonucunda verilecek karar gereğince kurumun kamu görevlisine rücuu sözkonusu olabilecektir. Öte yandan davalının kişisel kusurlu olduğu da iddia ve ispat edilmemiştir. Özlük haklarının ödenmemesi nedeniyle manevi tazminat isteminin öncelikle kamu kurumundan istenmesi gerektiğinden mahkemece husumet nedeniyle davanın reddedilmesi yerine davanın yazılı gerekçeyle reddi doğru değilse de bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK'nun 438. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+Bu itibarla mahkeme kararının gerekçesinin yukarıda açıklanan şekilde düzeltilmesine, hüküm fıkrasının birinci bendinin silinerek yerine “...husumet yönünden davanın reddine...” sözcüklerinin yazılmasına, kararın düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 1.55 TL bakiye temyiz harcının temyiz edene yükletilmesine, 01.07.2010 tarihinde oybirliği ile karar verildi.
