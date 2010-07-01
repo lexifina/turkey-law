@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/3225 E. , 2010/5847 K.
+
+"İçtihat Metni"
+Rüşvet vermeye teşebbüs suçundan sanık ...'un yapılan yargılanması sonunda; atılı suçtan mahkümiyetine ve hükmün açıklanmasının geri bırakılmasına dair, Kocaeli 1. Ağır Ceza Mahkemesinden verilen 02.12.2008 gün ve 2008/161 Esas, 2008/350 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında rüşvet vermeye teşebbüs suçundan verilen hükmün açıklanmasının geri bırakılmasına dair kararın, 5271 sayılı CMK.nun 231/12. maddesi karşısında itiraza tabi olup temyizi mümkün bulunmadığından, CMK.nun 264. maddesi de gözetilerek temyiz isteğinin itiraz mahiyetinde kabulü ile, sanık müdafiin temyizi itiraz olarak kabul edilerek merciince de itirazın reddine karar verildiği anlaşıldığından, dosyanın incelenmeksizin mahalline iadesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.07.2010 tarihinde oybirliğiyle karar verildi.
