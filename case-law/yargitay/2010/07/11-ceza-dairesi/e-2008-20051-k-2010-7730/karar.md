@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2008/20051 E. , 2010/7730 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık(Suç vasfındaki vaki değişiklik nedeniyle bilişim suçu)
+HÜKÜM: 765 Sayılı TCK.nun 525/b-2, 80 ve 59. mad.ce 2 yıl 11 ay H.C. ve 336 YTL A.P.C.
+
+Sanık müdafiinin duruşmalı inceleme isteminin süresinden sonra yapılmış olmasına ayrıca hükmolunan cezanın türü ve süresine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 318. maddesi uyarınca reddine oybirliğiyle karar verildikten sonra, incelenerek gereği görüşüldü:
+Toplanıp karar yerinde gösterilen delillere göre, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı-azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine,ancak;
+Adli para cezasından 765 sayılı TCK’nın 59. maddesi uyarınca 1/6 oranında indirim yapılması halinde 333 TL yerine yazılı şekilde fazla cezaya hükmolunması,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan “336 YTL” ibaresi yerine “333 TL” yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01.07.2010 gününde oybirliğiyle karar verildi.
