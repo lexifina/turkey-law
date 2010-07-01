@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2010/256 E. , 2010/8381 K.
+
+"İçtihat Metni"Davacı ...Katılım Bankası A.Ş vek.Av.... ile davalı ... vek.Av.... aralarındaki itirazın iptali davası hakkında ... 5. Asliye Ticaret Mahkemesinden verilen 15.10.2009 gün ve 33-475 sayılı hükmün davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+HUMK.nun temyiz faslındaki maddelerin değişik hükümlerine göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir.Bunların hiç ödenmemiş veya eksik ödenmiş olduğu sonradan anlaşılırsa kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilip verilen süre içinde harç ve giderlerin tamamlanmadığı takdirde mahkeme kararınnı temyiz edilmemiş sayılmasına karar verir. Bu ret kararı tebliğinden itibaren yedi gün içinde temyiz edilebilir. Temyiz edildiği ve gerekli giderlerde yatırıldığı takdirde dosya kararı veren mahkemece Yarıtay'a yollanır.
+İnceleme konusu olan bu işte temyiz dilekçesi verilirken sözü edilen harç ve giderler ödenmemiş ve bu giderlerin ödenmediği de bilindiği halde belirtilen şekilde işlem yapılmamıştır.HUMK 434/III maddesi gereği işlem yapılması için dosyanın GERİ ÇEVRİLMESİNE, 01.07.2010 gününde oybirliğiyle karar verildi.
