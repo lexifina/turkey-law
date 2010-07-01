@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/463 E. , 2010/4678 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davacı Hazine temsilcisinin temyiz dilekçesinde hakim havalesi bulunmadığından dilekçenin hangi tarihte temyiz defterine kaydedildiğinin araştırılarak durumun düzenlenecek tutanakla belgelenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01.07.2010 gününde oybirliğiyle karar verildi.
