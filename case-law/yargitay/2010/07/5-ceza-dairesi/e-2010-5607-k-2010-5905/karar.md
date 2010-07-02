@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/5607 E. , 2010/5905 K.
+
+"İçtihat Metni"
+Suç işlemek amacıyla örgüt kurma, bu amaçla kurulmuş örgüte üye olma, yağma, kişiyi hürriyetinden yoksun kılma, 6136 sayılı Yasaya muhalefet, tehdit ve kasten yaralama suçlarından sanık ... ve arkadaşlarının yargılanmaları sırasında; ... 4. Ağır Ceza Mahkemesiyle, İstanbul 12. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, ... 4. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen İstanbul 12. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesiyle görevli) 25.11.2009 gün ve 2009/137 E. 2009/259 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.07.2010 tarihinde oybirliğiyle karar verildi.
