@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/5606 E. , 2010/5906 K.
+
+"İçtihat Metni"
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün B.03.0.CİG.0.00.00.03106 - 02-2855-2010/5887/28304 sayılı yazıyla;
+Kuzey Kıbrıs Türk Cumhuriyeti Girne Alsancak dağlarında avlanırken tedbirsizlik ve dikkatsizlik sonucu arkadaşı ...l'u vurarak ölümüne sebebiyet veren Türkiye Cumhuriyeti ve aynı zamanda Kuzey Kıbrıs Türk Cumhuriyeti vatandaşı olan ...'ın Türkiye'de yakalanmadığı ve Türkiye'de ikametinin de bulunmadığı belirtilerek Türkiye'de takibat yapılabilmesi için Ceza Muhakemesi Kanunu 14/3. maddesi gereğince yetkili mahkemenin tayini talebinde bulunulması üzerine dosya Yargıtay C.Başsavcılığının 02.06.2010 tarih 2010/129221 sayılı yazısı ekinde Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Yabancı ülkede işlenen ve kanun hükümleri uyarınca Türkiye'de soruşturulması ve kovuşturulması gereken bir suç söz konusu olduğundan ve suçun şüpheli veya sanığı da Türkiye'de yakalanmamış, yerleşmemiş veya adresi bulunmadığından 5271 sayılı CMK.nun 14/1 ve 13/3. maddeleri gözetildiğinde ilk usul işleminin yapıldığı yer olan Ankara Cumhuriyet Başsavcılığının ve mahkemesinin yetkili kılınmasına CMK.nun 14/3. maddesi uyarınca, 02.07.2010 tarihinde oybirliğiyle karar verildi.
