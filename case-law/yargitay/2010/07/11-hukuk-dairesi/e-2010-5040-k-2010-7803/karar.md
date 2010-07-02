@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/5040 E. , 2010/7803 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Kadıköy Asliye 3.Ticaret Mahkemesi’nce verilen 14.10.2008 gün ve 2007/611-2008/625 sayılı kararı bozan Daire’nin 12.10.2009 gün ve 2009/2503-10482 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalıya tekne sigorta poliçesiyle sigortalı yolcu motorunun şiddetli deniz dalgalanması ve kötü hava nedeniyle su alarak hasarlandığını ileri sürerek, sigortanın yaptığı kısmi ödeme dışındaki bakiye 30.320,00 TL hasarın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, teknenin bakımsızlığı nedeniyle hasarın oluştuğunu ve rizikonun teminat kapsamında olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, rizikonun sigorta poliçesi kapsamında olduğu gerekçesiyle davanın kısmen kabulüne dair verilen karar, davalı vekilinin temyizi üzerine, TTK’nun 1380.maddesinin 2/B fıkrası ile ilgili teminat dışı hale ilişkin davalı savunması üzerinde yeterince durulmadığı, hasar miktarının tespitine ilişkin bilirkişi raporunun denetime imkân vermediği gibi, davalı itirazlarını da karşılamaktan uzak olduğu gerekçesiyle davalı yararına bozulmuştur.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 35,50 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 172,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 02.07.2010 tarihinde oybirliğiyle karar verildi.
