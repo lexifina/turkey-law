@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/5424 E. , 2010/5894 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ... ve arkadaşlarının yargılanmaları sırasında; İzmir 6. Ağır Ceza Mahkemesiyle, İzmir 10. Ağır Ceza Mahkemesi arasında olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, suç tarihlerine nazaran her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla davaların birlikte yürütülmesinde yarar görülmediğinden İzmir 6. Ağır Ceza Mahkemesinin 10.12.2009 günlü 2007/247 E. 2009/402 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.07.2010 oybirliğiyle karar verildi.
