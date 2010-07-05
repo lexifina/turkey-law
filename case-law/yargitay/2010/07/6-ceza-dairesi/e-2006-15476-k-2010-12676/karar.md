@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2006/15476 E. , 2010/12676 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+5271 sayılı CMK.nın 06.12.2006 tarih ve 5560 sayılı Yasa ile değişik 150/3 ve 26.12.2006 tarihli Ceza Genel Kurulu’nun 2006/8-317 E. ve 2006/319 sayılı kararına göre, daha önce üst sınırı en az 5 yıl hapis cezasını gerektiren suçlarda sanıklar için zorunlu savunman atanması öngörülmüş iken, değişiklikten sonra bu zorunluluk, alt sınırı 5 yıl ve daha fazla ceza gerektiren suçlardan yargılanan sanıklarla sınırlandırıldığı anlaşıldığından, tebliğnamedeki bu yönden bozma isteyen düşünceye iştirak edilmemiş, sanık hakkında Ankara 7.Ağır Ceza Mahkemesinin 26.03.1998 tarihli kararıyla kasten adam öldürmek suçundan verilen 15 yıl Ağır hapis cezasının, 17.05.1999 tarihinde kesinleştiğinden, mahkumiyeti bulunması nedeni ile, 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562.maddesi ile değişik 5271 sayılı CMK.nun 231.maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında verilen özgürlüğü bağlayıcı ceza, 647 sayılı Yasanın 4. maddesi gereğince para cezasına çevrilirken, suç tarihi itibariyle günlüğü 12 TL. yerine 16.513 Liradan hesaplanarak fazla cezaya hükmolunması,
+2-5252 sayılı Yasanın 5. maddesi uyarınca ağır para cezasının adli para cezasına dönüştürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazı ile tebliğnamedeki düşünce bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğname gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 Sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında sonuç olarak hükmolunan 1.613.00 TL. adli para cezasının, 1.200.00 TL. adli para cezasına dönüştürülmesi hüküm fıkrasından ‘‘ağır para cezasına’’ ilişkin bölüm çıkarılarak, yerine ‘‘adli para cezasına’’cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.07.2010 gününde oybirliğiyle karar verildi.
