@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/7018 E. , 2010/4296 K.
+
+"İçtihat Metni"
+Davacılar ..., ..., ..., ..., ..., ..., ..., ... ve ...davada Avukat ... tarafından temsil edilmelerine rağmen gerekçeli karar usule aykırı şekilde davacı asillere tebliğ edilmiştir. Adı geçenlerin vekili Avukat ...'a mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği, temyiz süresinin beklenilmesi, şayet davacılar vekili Av. ...'ın davadan çekildiği tespit edildiği takdirde durumun belgelendirilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.07.2010 gününde oybirliği ile karar verildi.
