@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3188 E. , 2010/4720 K.
+
+"İçtihat Metni"MAHKEMESİ :İCRA HUKUK MAHKEMESİ
+
+Sanık Akbank A.Ş’nin gerçeğe aykırı beyanda bulunmak suçundan cezalandırma ve tazminat talebinin reddine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+İİK’nun 89/4.maddesine göre “Üçüncü şahıs, haciz ihbarnamesine müddeti içinde itiraz ederse, alacaklı, üçüncü şahsın verdiği cevabın aksini tetkik merciinde ispat ederek üçüncü şahsın 338/1. maddesi hükmüne göre cezalandırılmasını ve ayrıca tazminata mahkum edilmesini isteyebilir. Tetkik mercii, tazminat hakkındaki davayı genel hükümlere göre halleder.” hükmü karşısında haciz ihbarnamesine verilen cevabın gerçeğe aykırı olduğu iddiası nedeniyle üçüncü kişinin cezalandırılma ve tazminat istemli olarak açılan davalara ceza mahkemesi sıfatıyla bakılabileceği gözetilmeksizin, hukuk mahkemesi sıfatıyla yargılamaya devamla sanığın beraatine ve tazminat isteminin reddine karar verilmesi isabetsiz olduğundan sair hususlar incelenmeksizin hükmün istem gibi BOZULMASINA, 05.07.2010 gününde oybirliği ile karar verildi.
