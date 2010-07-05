@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/1520 E. , 2010/7884 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 213 Sayılı Yasaya Muhalefet
+HÜKÜM : Beraat
+
+Dosyada fotokopisi mevcut dava konusu olmayan denge ticaret orman ürünleri satıcısı tarafından düzenlenenseri numaralı ve 20.06.2003 tarihli faturanın sanığın yetkilisi olduğu Otomotiv Pet.İnş:nak.Tur.Tic.Ltd.Şti.nce düzenlenmediği gerekçesiyle Mahkemece beraat hükmü kurulmuş ise de vergi denetmenlerive tarafından düzenlenen vergi tekniği- vergi suçu raporları ile sanığın şirketi tarafından adına sahte fatura düzenlendiği iddia olunanMermer san.Tic.A.Ş vekili Av.ve yeminli mali müşavir beyanlarından ve iddianamede suça konu edilen faturanın hükme esas alınan sözkonusu fatura olmayıp , sanığın yetkilisi olduğu Otomotiv Pet.İnş.nak.Tur.Tic.Ltd.Şti.nce düzenlenen seri ve sıra numaralı 20.06.2003 tarihli fatura olduğu bu faturanın gerçek emtia alım satımına dayanmadığından bahisle yeminli mali müşavir tarafından faturanın mal ve hizmeti satın aldıkları İrfan Yiğit’ten alınması gerektiğininMermer san.Tic.A.Ş ne bildirilmesi ve uyarılması sonrasında hükme esas alınan faturanın alındığı anlaşılmakla suça konu fatura akıbeti ve gerçek emtia alım satımına dayalı olup olmadığı araştırılarak toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik incelemeye dayalı olarak dava dışı fatura esas alınarak yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 05.07.2010 gününde oybirliğiyle karar verildi.
