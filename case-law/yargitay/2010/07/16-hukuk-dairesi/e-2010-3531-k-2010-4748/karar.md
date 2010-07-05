@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3531 E. , 2010/4748 K.
+
+"İçtihat Metni"MAHKEMESİ : Antalya 1. İcra Mahkemesi
+
+İİK’nun 331, 332, 333/a, 345/a maddelerine muhalefet etmek suçlarından sanıklar ..., ...,, ..., ... ve ...’nun ayrı ayrı beraatlerine karar verilmiş; hüküm, yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama ve bozma istemli tebliğnamesiyle dosya daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+İİK’nun 332, 333/a, 345/a maddelerine muhalefet etmek suçlarına ilişkin kurulan hükme yönelik temyiz incelemesi sonunda;
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK.’nun 366. maddesi uyarınca istem gibi ONANMASINA,
+İİK’nun 331.maddesine muhalefet etmek suçuna yönelik hükmün temyiz incelemesi sonunda ise;
+Sanıklara isnat edilen suç 11.4.2005 tarihinde işlenmesine karşın İİK'nun 347. maddesinde belirtilen üç aylık ve her halde bir yıllık süre geçtikten sonra 17.7.2007 tarihinde şikayette bulunulması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde sanıkların beraatine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanıkların beraatine" ifadesi çıkarılarak yerine "....İİK’nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün 5320 sayılı Kanun’un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’nun 322. maddesi gereğince istem gibi düzeltilerek ONANMASINA, 05.07.2010 gününde oybirliği ile karar verildi.
