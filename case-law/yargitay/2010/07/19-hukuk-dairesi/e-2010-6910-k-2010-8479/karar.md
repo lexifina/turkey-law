@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/6910 E. , 2010/8479 K.
+
+"İçtihat Metni"Davacı .... ... Ticari Şubesi vek.Av.... Temlik Alan davacı: Girişm Varlık Yönetim A.Ş. Vek.Av.... ile davalı ... vek.Av.... aralarındaki itirazın iptali davası hakkında ... Asliye Ticaret Mahkemesinden verilen 1.4.2009 gün ve 158-68 sayılı hükmün temlik alan vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dairemizin 19.4.2010 günlü çevirme kararında temyiz dilekçesinin süresinde temyiz defterine kaydedilip edilmediğinin araştırılması ve temyiz harçlarının ikmali için HUMK.nun 434.madesi uyarınca işlem yapılması istenmiş, yerel mahkemece sadece süresinde temyiz defterine kayıt yapıldığı ve davacının harçtan muaf olduğu belirtilerek dosya yeniden Dairemize gönderilmiştir. Davacı ... Varlık Yönetim A.Ş. dava konusu alacağı ... T.A.Ş.den temlik aldığından harçtan muaf değildir. Dairemiz çevirme kararlarının gereği konusunda daha titiz davranılarak temyiz harçlarının ikmali ile HUMK.nun 434.maddesi uyarınca işlem yapılmak üzere dosyanın yerel mahkemesine ÇEVRİLMESİNE, 5.7.2010 gününde oybirliğiyle karar verildi.
