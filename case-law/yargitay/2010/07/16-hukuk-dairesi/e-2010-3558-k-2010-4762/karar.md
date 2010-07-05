@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3558 E. , 2010/4762 K.
+
+"İçtihat Metni"MAHKEMESİ : KADIKÖY 4. İCRA MAHKEMESİ
+
+Gerektiği halde sermaye şirketinin iflasını istememek suçundan sanıklar ..., ... ve ...’ın ayrı ayrı beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Şikayet yoluna başvurulduğu 25.03.2008 tarihinden sonra 10.06.2008 gününde alacaklı vekilinin Kadıköy Asliye 4 Ticaret Mahkemesinin 2008/480 esas sayılı dosyası ile iflas davası açması sonrasında borçlu şirketin 16.10.2008 tarihinde iflasına dair verilen kararın 27.12.2008 tarihinde kesinleşmesi karşısında, sanıklara isnat edilen suçun oluşup oluşmadığının anlaşılabilmesi için şikayet tarihi itibariyle İİK'nun 179. ve TTK'nun 324. maddesinde öngörülen koşullarda şirketin aktif ve pasif durumu belirlenerek sonucuna göre şirketin iflasının istenmesinin gerekip gerekmediğinin tespitinin zorunlu olduğu gözetilmeksizin eksik inceleme ile sanıkların beraatlerine karar verilmesi isabetsiz olduğundan temyiz itirazları yerinde görülmekle hükmün kısmen istem gibi BOZULMASINA, 05.07.2010 gününde oybirliği ile karar verildi.
