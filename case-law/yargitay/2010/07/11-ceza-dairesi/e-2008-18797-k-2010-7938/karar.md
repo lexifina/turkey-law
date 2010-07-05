@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/18797 E. , 2010/7938 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu Kurum ve Kuruluşlarının Zararına Dolandırıcılık
+HÜKÜM : 5237 sayılı TCK.nun 158/1-e-f, 43, 168/2, 62, 51 maddeleri gereğince 1 yıl 15 gün hapis ile 2.500,00 YTL adli para cezası ve hapis cezasını erteleme, 1 yıl 15 gün denetim süresi
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve taktirine, incelenen dosya içeriğine göre katılan idare vekili ile sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1-)765 Sayılı TCK.nun 29.maddesi uyarınca temel cezanın tayininde esas alınmayıp, 522.madde gereğince cezanın artırılmasını gerektiren “sağlanan haksız menfaatin değeri” 5237 Sayılı TCK.nun 61. maddesine göre temel cezanın tayininde dikkate alınması gerektiği de gözetilerek, 01.06.2005 tarihinde yürürlüğe giren 5252 Sayılı Yasanın 9/3 maddesi uyarınca suç tarihinde yürürlükte bulunan 765 Sayılı TCK.nun ilgili tüm hükümleri ile aynı tarihte yürürlüğe giren 5237 Sayılı TCK.nun tüm hükümleri ayrı ayrı uygulanıp, elde edilecek sonuçların denetime imkan verecek şekilde karşılaştırılması suretiyle lehe yasanın belirlenmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+2-)5271 sayılı CMK.nın 230/1-a maddesi gereğince, mahkumiyet hükmünün gerekçesinde C.Savcısının esas hakkındaki görüşüne yer verilmemesi ve aynı yasanın 232/2-c maddesi uyarınca suçun işlendiği yer ve zaman diliminin gerekçeli karar başlığında gösterilmemesi,
+Yasaya aykırı, katılan idare vekili ile sanık müdafiinin temyiz itirazları ile bu nedenle yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 Sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 05.07.2010 gününde oybirliğiyle karar verildi.
