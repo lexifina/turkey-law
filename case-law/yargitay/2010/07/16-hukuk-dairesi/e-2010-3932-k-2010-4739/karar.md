@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3932 E. , 2010/4739 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 5. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanık ... hakkında açılan davada müştekinin şikayetin reddine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suça konu aynı eylem nedeniyle Ankara 5.İcra Mahkemesince yapılan yargılama sonunda, müştekinin duruşma günü gelmediği gibi vekil de göndermediğinden bahisle 2009/39 esas ve 2009/62 numaralı kararla İİK’nun 349/6.maddesi gereğince şikayet hakkının düşürülmesi kararının verildiğinin anlaşılması karşısında, mahkemece, şikayetin reddine karar verilmesi yasaya aykırı olup hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasının ilk paragrafının çıkarılarak yerine "...açılan davanın CMK’nun 223/7.maddesi gereğince reddine," ifadesi yazılmak suretiyle hükmün 5320 sayılı Kanun’un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’un 322. maddesi gereğince istem gibi düzeltilerek ONANMASINA, 05.07.2010 gününde oybirliği ile karar verildi.
