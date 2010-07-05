@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/4710 E. , 2010/10118 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : ... vd. Vek.Av....
+... vd. Vek.Av....
+... Vek.Av....
+... Vek.Av....
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar ve davacı vekilleri tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dava konusu taşınmazın üzerindeki muhdesatın (zemin üstü yapılar vs.) aidiyeti konusunda mevcut tüm bilgi ve belgelerin davacı idareden ve Tapu Sicil Müdürlüğünden getirtilmesinden sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05.07.2010 gününde oybirliğiyle karar verildi.
