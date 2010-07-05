@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2008/13559 E. , 2010/5952 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...’ın bozma üzerine yapılan yargılanması sonunda; kamu davasının uzlaşma nedeniyle düşürülmesine dair, Ankara 11. Sulh Ceza Mahkemesinden verilen 14.07.2006 gün ve 2005/1259 Esas, 2006/651 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan sarkıntılık suçuna öngörülen cezanın üst sınırı itibariyle 765 sayılı TCK.nun 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımına tabi olduğu, mahkemenin 30.06.2004 tarihli mahkümiyet kararından itibaren zamanaşımını kesen bir işlemin olmadığı, inceleme tarihine kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Yasanın 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 05.07.2010 tarihinde oybirliğiyle karar verildi.
