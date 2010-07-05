@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4092 E. , 2010/4712 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün, Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 6, 7, 8, 9, 10 ve 11 parsel sayılı 165650, 46200, 432100, 379500, 327650 ve 212950 metrekare yüzölçümündeki taşınmazlar, tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı Oğuz Fikret Güneri ve arkadaşları adına tespit edilmiş; tespit kesinleşmiş ve intikaller ile davalılar adına tescil edilmiştir. Davacı ... ve arkadaşları, murisleri adına kayıtlı tapu kayıtlarına ve taşınmazları icara vermek suretiyle zilyet bulundukları iddiasına dayanarak davalılar adına oluşan tapu kayıtlarının iptali ve payları oranında adlarına tescili istemi ile dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, muris Hüseyin Bektaş'ın tereke mümessili davacı ... vekili ve davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 05.07.2010 gününde oybirliği ile karar verildi.
