@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2009/1153 E. , 2010/9786 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Genel güvenliği tehlikeye sokabilecek şekilde kasten ateş etme
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+Ateşlenebilen bir silahın işlevine uygun ve sonuç doğurmaya elverişli bulunmayan "kuru sıkı" olarak tabir edilen tabanca ile yerleşik yerde ateş etme şeklindeki ..., 5326 sayılı Kabahatler Kanunu'nun 36/1. madde ve fıkrasında tanımı yapılan gürültüye neden olma kapsamında olup idari yaptırımı gerektirdiği ve anılan Yasanın 18/1. madde ve fıkrası hükmü gözönüne alındığında mülkiyetin kamuya geçirilmesinin de mümkün olmadığı gözetilmeden, eylemin nitelendirilmesinde yanılgıya düşülerek sanığın 5237 sayılı Türk Ceza Kanununun 170/1-c maddesi uyarınca cezalandırılmasına ve "kuru-sıkı" tabancanın da sahibine iadesi yerine müsaderesine karar verilmesi,
+
+Bozmayı gerektirmiş sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün (BOZULMASINA), 5.7.2010 gününde oybirliğiyle karar verildi.
