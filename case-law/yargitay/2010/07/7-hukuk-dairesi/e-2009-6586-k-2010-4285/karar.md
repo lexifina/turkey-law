@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/6586 E. , 2010/4285 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 178 ada 2 parsel sayılı 8039.44 m2 yüzölçümündeki taşınmaz malikinin belirlenemediğinden söz edilerek hali arazi niteliği ile davalı hazine adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zaman aşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın kabulüne dava konusu taşınmazın davacı adına tapuya tesciline karar verilmiş, hüküm; davalı hazine tarafından temyiz edilmiştir.
+Dava konusu 178 ada 2 parsel sayılı taşınmaz üzerinde tespit gününde lehine tescil hükmü verilen davacı ... yararına 3402 Sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğunan harç alınmasına yer olmadığına, 05.07.2010 gününde oybirliği ile karar verildi.
