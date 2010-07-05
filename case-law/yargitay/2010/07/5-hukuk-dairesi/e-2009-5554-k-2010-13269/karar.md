@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2009/5554 E. , 2010/13269 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaza yönelik el atmanın önlenmesi ve yıkılan duvarın bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacılar vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Kamulaştırmasız el atılan taşınmaza yönelik el atmanın önlenmesi ve yıkılan duvarın bedelinin tahsili istemine ilişkin davada, davanın kabulüne dair verilen hüküm, davalı idare vekilinin temyizi üzerine Dairemizce bozulmuş, mahkemece bozma ilamına uyularak davanın reddine karar verimiş, hüküm davacılar vekilince temyiz edilmiştir.
+Dosyada bulunan delil ve belgelere göre dava konusu taşınmaza 1982 yılında el atıldığı anlaşılmaktadır.
+16.05.1956 gün ve 1956/1-6 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca, taşınmazına el konulan kişi, el atmanın önlenmesi davası açabileceği gibi, dilerse kamulaştırmasız el atılan taşınmaz bedelinin tahsili davası da açabilmekte ise de; 30.06.2010 tarihinde yürürlüğe giren 5999 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununa eklenen Geçici 6. madde uyarınca “09.10.1956 tarihi ile 04.11.1983 tarihi arasında malikin rızası olmaksızın taşınmazlara fiili olarak el konulması halinde, uzlaşmazlık tutanağının tanzim edildiği veya 2. fıkradaki sürenin uzlaşmaya davet olmaksızın sona erdiği tarihten itibaren üç ay içerisinde malik tarafından sadece tazminat davası açılabilir” hükmü karşısında, davacıya talebi açıklattırılmak suretiyle yeni düzenleme doğrultusunda işlem yapılarak sonucuna göre;
+Karar verilmek üzere hükmün açıklanan nedenlerle HUMK.nun 428.maddesi gereğince BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, peşin alınan temyiz harcının istenildiğinde iadesine ve peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 05.07.2010 gününde oybirliğiyle karar verildi.
