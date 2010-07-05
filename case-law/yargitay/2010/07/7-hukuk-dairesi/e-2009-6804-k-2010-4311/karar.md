@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2009/6804 E. , 2010/4311 K.
+
+"İçtihat Metni"
+1-Davacı hazinenin tutunduğu 8.8.1958 tarih 517 sayılı tapu kaydının tüm oluşum belgeleri ile varsa haritasının onaylı örneğinin Tapu Sicil Müdürlüğünden,
+2-Davacı hazinenin tutunduğu 8.8.1958 tarih 517 sayılı tapu kaydının kadastro tespiti sırasında her hangi bir taşınmaza revizyon görüp görmediğinin, revizyon görmüş ise revizyon gördüğü taşınmazlara ait kadastro tespit tutanak örneklerinin Tapu Sicil Müdürlüğünden,
+3-Dava konusu 108 ada 42 parsel sayılı taşınmazın batısındaki ark ve yoldan sonraki 110 ada 18 parsel sayılı taşınmaza ait kadastro tutanak örneği, varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden,
+4-Dava konusu 108 ada 42 parsel sayılı taşınmazın güneyindeki Örnek Köyü sınırlarında kalan komşu taşınmazların parsel numaralarının belirlenerek onaylı tutanak örnekleri ve varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden,
+5-108 ada 33, 34, 35, 36, 37, 38, 39, 40, 41, 110 ada 12, 13, 14, 15, 16, 17 ve 18 parsel sayılı taşınmazlarla ilgili tutanakların kesinleşip kesinleşmediği, kesinleşmiş ise oluşan tapu kayıtlarının Tapu Sicil Müdürlüğünden,
+6-Dava konusu 108 ada 42 parsel sayılı taşınmazın güneyindeki Örnek Köyü sınırlarında kalan komşu taşınmazları gösterecek şekilde geniş sınırlı birleşik kadastro çap örneğinin Kadastro Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.07.2010 gününde oybirliği ile karar verildi.
