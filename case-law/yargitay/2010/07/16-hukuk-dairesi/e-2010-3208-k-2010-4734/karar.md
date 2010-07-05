@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3208 E. , 2010/4734 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 8. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanıklar ... ve ... haklarında açılan davada müştekinin şikayet hakkının reddine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Mahkemece sanıklara isnat edilen suçun oluşup oluşmadığının saptanması yönünde, şikayete konu taşınmazların satış tarihi, satış bedeli ile satın alanla aralarında hukuki bağ bulunup bulunmadığı hususları araştırılarak, bu çerçevede tasarrufun iptali dava dosyası getirtilip incelenmeden ve gerektiğinde sonucu beklenmeden, sanıklara ait nüfus kayıtları eksikliğinin re’sen ilgili nüfus müdürlüğünden ya da UYAP ortamından temin edilebileceği de gözetilmeden, bu konuda usulsüz olarak verilen kesin süreye rağmen eksikliği yerine getirmediği gerekçesiyle müşteki vekilinin şikayet hakkının reddine karar verilmesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 05.07.2010 gününde oybirliğiyle karar verildi.
