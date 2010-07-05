@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/3364 E. , 2010/5911 K.
+
+"İçtihat Metni"
+466 sayılı Yasa uyarınca manevi tazminat talebinde bulunan ...’nın manevi tazminat talebinin kısmen kabulü ve kısmen reddine dair, Vezirköprü Ağır Ceza Mahkemesinden verilen 20.05.2005 gün ve 2005/8 Esas, 2005/36 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi davacı vekili ve davalı Hazine temsilcisi tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesinin görevsizlik kararı ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Objektif bir kriter olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı ve benzeri hususlar da gözetilmek suretiyle, zenginleşme sonucu doğurmayacak şekilde, hak ve nesafet kurallarına uygun makul bir miktar olarak tayin ve tespiti gerekirken, uzun süre tutuklu kalan davacı ...’ya bu ölçülere uymayacak miktarda az manevi tazminata karar verilmesi,
+Kanuna aykırı, davacı vekili ile davalı Hazine temsilcisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1 maddesi de gözetilerek CMUK.nun 321. maddesi gereğince BOZULMASINA, 05.07.2010 tarihinde oybirliğiyle karar verildi.
