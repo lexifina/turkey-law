@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/6869 E. , 2010/4291 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı ... vasisi tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 161 ada 1, 234 ada 6 parsel sayılı sırasıyla 14301.44 m2, 593.09 m2 yüzölçümündeki taşınmazlar tapu kaydına, satın almaya ve miras yoluyla gelen hakka dayanarak ... mirasçıları adlarına tespit edilmiştir. Davacılar ... ve ... miras yoluyla gelen hakka, paylaşmaya ve bağışlamaya dayanarak dava açmıştır. Mahkemece davanın kabulüne, 161 ada 1 parsel sayılı taşınmazın eşit paylarla davacılar adlarına, 234 ada 6 parsel sayılı taşınmazın davacı ... adına tapuya tesciline karar verilmiş,hüküm; davalı, ... vasisi tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın kabulüne karar verilmesinde bir isabetsizlik bulunmadığından davalı ... vasisinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın hükmü temyiz eden davalıdan alınmasına, 05.07.2010 gününde oybirliği ile karar verildi.
