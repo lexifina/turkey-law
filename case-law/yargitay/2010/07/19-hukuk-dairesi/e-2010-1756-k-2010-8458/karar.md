@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/1756 E. , 2010/8458 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili Av. ... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, müvekkili ile davalı arasında imzalanan yağ satış sözleşmesi gereği davalıya yağ satıldığını, bakiye mal bedelinin tahsili için girişilen icra takibine davalının itiraz ettiğini belirterek itirazın iptaline, takibin devamına, % 40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının müvekkilinden hiçbir alacağı bulunmadığını, geçmiş aylarda alacaklı şirketle müvekkili arasında yağ alışverişi olduğunu ve satıcının teslim ettiği yağ bedellerini aldığını, bildirerek davanın reddini istemiştir.
+Mahkemece, benimsenen bilirkişi raporu doğrultusunda, davacı tarafından sevk edilen malların karşılığı olarak davalı şirketin takip tarihi itibariyle 236.500.59 TL borçlu olduğu, takibin kısmen iptali ile 236.500.59 TL üzerinden devamına, fazla istemin reddine, % 40 tazminata karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 750.00.-TL. duruşma vekalet ücretinin davalıdan alınarak davacıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 05.07.2010 gününde oybirliğiyle karar verildi.
