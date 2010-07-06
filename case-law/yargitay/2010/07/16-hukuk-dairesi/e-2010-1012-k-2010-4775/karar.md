@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/1012 E. , 2010/4775 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 107 ada 34 parsel sayılı 694 metrekare yüzölçümündeki taşınmaz, mezarlık niteliğiyle ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tesçil edilmiştir. Davacılar ..., ...., ... ve ..., yasal süresi içinde tapu kaydına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli 107 ada 34 parsel sayılı taşınmazın fen bilirkişi raporunda (B) harfi ile gösterilen bölümünün tapusunun iptali ile davacılar adlarına 02.12.1982 tarih 2 sıra numaralı tapu kaydındaki payları oranında tesçiline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere göre, davalı ... vekilinin sair temyiz itirazları yerinde değildir. Ancak; Mahkemece; infazı kabil ve infaz sırasında tereddüt oluşturmayacak şekilde karar verilmesi gerektiğinden, adlarına tesçile karar verilen kişilerin açık kimlikleri ile pay oranlarının kararda gösterilmemesi isabetsiz olduğundan temyiz itirazlarının bu nedenlerle kabulü ile hükmün BOZULMASINA, 06.07.2010 gününde oybirliğiyle karar verildi.
