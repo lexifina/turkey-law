@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/3308 E. , 2010/5980 K.
+
+"İçtihat Metni"
+İrtikap suçundan sanık ...’un yapılan yargılanması sonunda; eyleminin görevi kötüye kullanma suçunun oluşturduğunun kabulü ile mahkümiyetine ve hükmün açıklanmasının geri bırakılmasına dair, Nazilli Ağır Ceza Mahkemesinden verilen 30.10.2008 gün ve 2008/74 Esas, 2008/339 sayılı kararın süresi içinde Yargıtay’ca incelenmesi O Yer Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında görevi kötüye kullanma suçundan verilen mahkümiyet hükmünün açıklanmasının geri bırakılmasına dair kararın CMK.nun 231/12. maddesi uyarınca itirazı kabil olup temyizi mümkün bulunmadığı cihetle CMK.nun 264. maddesi hükmü de gözetilerek, O Yer Cumhuriyet Savcısı tarafından verilen temyiz dilekçesinin itiraz mahiyetinde kabulü ile merciince değerlendirilmesi için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.07.2010 tarihinde oybirliğiyle karar verildi.
