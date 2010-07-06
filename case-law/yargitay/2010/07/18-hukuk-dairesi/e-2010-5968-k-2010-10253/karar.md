@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/5968 E. , 2010/10253 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, 83.582,80 TL eğitim ve öğretim alacağının davalılardan müştereken ve müteselsilen tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı ... vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı vekili Av.... ile aleyhine temyiz olunan davacı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili dava dilekçesinde, davalı ...’nun Deniz Lisesinde öğrenciyken okulla ilişiğinin kesildiğini, adına faiz hariç 83.582,80TL borç tahakkuk ettirildiğini, diğer davalının ise kefil olduğunu, 83.582,80TL alacağın sarf tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsilini istemiş; mahkemece davalıların personel ve amortisman giderlerinden de sorumlu olacağını kabul eden bilirkişi raporu alınmış ve bu rapor doğrultusunda hüküm kurulmuş, karar davalı vekili tarafından temyiz edilmiştir.
+Dava, 5401 Sayılı Askeri Öğrencilerden Başarı Göstermeyenler Hakkında Kanun’dan kaynaklanan eğitim ve öğretim alacağının tahsili istemine ilişkin olup, taraflar arasındaki uyuşmazlığın 30 Haziran 2010 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 6000 sayılı “Askeri Mahkemeler Kuruluşu ve Yargılama Usulü Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun”un 12. ve 13. maddeleriyle 5401 Sayılı Yasaya eklenen hükümler çerçevesinde değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmek üzere mahkeme hükmünün bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 06.07.2010 gününde oybirliğiyle karar verildi.
