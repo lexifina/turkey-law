@@ -1,0 +1,8 @@
+(Kapatılan)21. Hukuk Dairesi 2010/7850 E. , 2010/8060 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalı ... Ltd. Şti aralarındaki tespit davası hakkında Ankara 7. İş Mahkemesinden verilen 11.11.2009 gün ve 674/718 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+K A R A R
+Dairemizce 11.05.2010 tarihinde, yapılan inceleme sonunda, davalı vekilinin temyiz talebinin süre aşımı nedeniyle reddine ilişkin yerel mahkemenin 11.01.2010 tarihli ek kararının davalı tarafça temyiz edilmesi nedeniyle temyiz dilekçesinde temyiz defterine kayıt şerhi bulunmakta ise de temyiz harcının ve temyiz yoluna başvuru harcının yatırılmadığından bahisle harç noksanının giderilmesi için dosya mahalline geri çevrilmişse de anılan noksanlığın ikmal edilmeksizin dosyanın geri gönderildiği anlaşılmaktadır.
+Yargıtay kararlarının gereğinin yerine getirilmemesinin dosyanın temyiz incelemesini geciktirdiği gibi ilgililerin sorumluluğuna yol açacağı açıktır.
+Yukarıda açıklanan nedenlerle; Yerel mahkememin 11.01.2010 tarihli ek kararının davalı tarafça temyizine ilişkin 14.01.2010 tarihli temyiz dilekçesinin temyiz defterine kayıt edilmekle birlikte temyiz başvuru harcının ve peşin temyiz harcının yatırılmadığı anlaşıldığından davalıya eksik harçları ikmal etmesi için H.U.M.K'nun 434.maddesi uyarınca mehil verilmesi, süresi içinde de temyiz başvuru harcı ve peşin temyiz harcı ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde belirtilen harçlar yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.07.2010 gününde oybirliğiyle karar verildi.
