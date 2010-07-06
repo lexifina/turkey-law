@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/2677 E. , 2010/4353 K.
+
+"İçtihat Metni"
+1-Davalı ...’e aleyhindeki mahkeme hükmünün tebliğini içeren belge dosyada bulunmamaktadır. Tebliğ edilmiş ise tebliğ belgesinin getirtilerek dosyaya konulması, aksi halde aleyhindeki mahkeme hükmünün 7201 sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenmesi,
+2-Dava konusu muhdesatların bulunduğu 3223 ada 17 parsel sayılı taşınmazda paydaş bulunan tapu kayıt maliklerinden ...oğlu ...’e ait mirasçılık belgesinin taraflardan temini ya da adı geçenin verasete esas teşkil edecek şekilde nüfus aile kayıt tablosunun ilgili Nüfus Müdürlüğünden getirtilerek dosya içerisine konulması,
+3-Dava konusu taşınmazda paydaş olmadığı belirlenen ancak aleyhinde hüküm oluşturulan davalı ...’e aleyhindeki mahkeme hükmünün 7201 sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenmesi,
+4-Davalı ... vekillerinin vekillikten çekildikleri belirlenmekle, aleyhindeki mahkeme hükmünün adı geçene 7201 sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.07.2010 gününde oybirliği ile karar verildi.
