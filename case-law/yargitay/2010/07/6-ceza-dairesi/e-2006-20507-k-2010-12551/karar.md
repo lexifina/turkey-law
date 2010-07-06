@@ -1,0 +1,19 @@
+6. Ceza Dairesi 2006/20507 E. , 2010/12551 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, Hırsızlık malı satın almak
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+A- Sanık ... hakkında kurulan hükmün temyiz incelenmesinde;
+Sanığa yüklenen ve 765 sayılı TCY’nın 512/1. maddesinde düzenlenen, suç eşyasını satın almak suçu için öngörülen cezaların alt ve üst sınırına göre, aynı Yasanın 102/4 ve 104/2. maddelerinde yazılı 7 yıl 6 aylık zamanaşımının, suç tarihi olan 15.03.2001 tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görüldüğünden, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi aracılığıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 765 sayılı TCY’nın 102/4 ve 104/2. maddeleri gereğince zamanaşımı nedeniyle ORTADAN KALDIRILMASINA (DÜŞMESİNE),
+B- Sanıklar ... ve ... hakkında kurulan hükme yönelik temyiz itirazlarına gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre, suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-) 5252 sayılı Yasanın 9/3. maddesi uyarınca, sanıklar yararına olan hüküm önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağından, 765 sayılı Yasaya göre hırsızlık ile 5237 sayılı TCY’na göre hırsızlık, işyeri dokunulmazlığını bozma ve mala zarar verme eylemleri nedeniyle uygulama yapılıp, her iki Yasaya göre uygulanan Yasa maddeleriyle, verilmesi gereken cezalar denetime olanak sağlayacak şekilde ayrı, ayrı tespit edilip, sonuç cezalar karşılaştırılarak lehe olan yasa belirlenerek uygulama yapılması gerekirken, kıyaslanan 5237 sayılı yasa maddelerinin soyut olarak sayılmasıyla yetinilmesi suretiyle eksik ve denetime olanak vermeyecek biçimde hüküm kurulması,
+2-) Zorlanmak suretiyle açılan alüminyum doğramadan yapılma kapının sağlam ve dayanıklı olduğuna ilişkin kanıtların neler olduğu karar yerinde açıklanıp gösterilmeden, bu konudaki yetersiz bilirkişi görüşüne dayanılarak 765 sayılı Yasanın 493/1. maddesi ile uygulama yapılması,
+3-) Suçun, geceden sayılan zaman dilimi içinde işlendiğine ilişkin kanıtların neler olduğu karar yerinde açıklanıp gösterilmeden, lehe yasanın belirlenmesi amacıyla yapılan karşılaştırmada 5237 sayılı Yasanın 143. Maddesinin değerlendirmeye alınması,
+4-) Sanıkların eylemine uyan 765 sayılı TCY'nın 493/1 (kapının sağlam ve dayanıklı olduğunun belirlenmesi halinde) 491/4, 522, 81/2-3. maddeleriyle, 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCY'nın aynı suça uyan 142/1-b; 116/2, 119/1-c; 151/1. maddelerinde öngörülen cezaların alt ve üst sınırları bakımından, anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında; 5237 sayılı TCK’nun 73/8. maddesi ile 5271 Sayılı CMK’nun 253 ve 254. maddeleri uyarınca mala zarar verme suçu yönünden uzlaştırma girişiminde bulunulduktan sonra lehe olan yasanın uygulamaya göre belirlenmesi gerektiğinin gözetilmemesi,
+3-) 5560 sayılı Yasanın 24 ve 25. maddeleri ile değişik 5271 sayılı CMK’nun 253 ve 254. maddeleri uyarınca işyeri dokunulmazlığını bozma suçu yönünden uzlaştırma girişiminde bulunulması zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ... ve ... savunmanlarının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, 06.07.2010 tarihinde oybirliğiyle karar verildi.
