@@ -1,0 +1,6 @@
+2. Ceza Dairesi 2010/10342 E. , 2010/22296 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın yüzüne karşı verilen hükümde yasa yolu süresinin, hükmün açıklanmasından veya tebliğinden itibaren başlayacağı belirtilerek sanığın yanıltılması nedeniyle verilen hükmün tebliği gerektiği halde, kendisine hükmün tebliğ edildiğine dair dosyada bir belgeye rastlanmadığından ve gerekçeli kararın hüküm fıkrasında, 5271 sayılı CMK. nın 232/6 ve 34/2. maddeleri gereğince kararda başvurulacak yasa yolu ve süresi yanında mercii ve şekli de kuşkuya yer vermeyecek şekilde açıkça gösterilmediğinden, gerekçeli kararın “hükmün tebliğinden itibaren bir hafta içinde hükmü veren mahkemeye veya bulunulan yer mahkemesine, bir dilekçe verilmesi veya zabıt katibine tutanağa geçirilip hakime tasdik ettirilecek beyanla Yargıtay nezdinde temyiz yasa yoluna başvurabileceğine” dair açıklamalı tebligat ile sanığa tebliği ile, tebligat ilmühaberi ile birlikte verilmesi halinde temyiz dilekçesi de eklenerek incelenmek üzere dairemize gönderilmesi için dosyanın incelenmeksizin mahalline İADE edilmek üzere Yargıtay C. Başsavcılığına GÖNDERİLMESİNE, 06.07.2010 gününde oybirliğiyle karar verildi.
