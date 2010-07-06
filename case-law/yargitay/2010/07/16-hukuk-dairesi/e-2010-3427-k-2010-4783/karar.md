@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3427 E. , 2010/4783 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Temyiz incelemesi sırasında davacı tarafın dayandığı tapu kaydının tüm tesis ve tedavülleri ile birlikte incelenmesine gerek görülmüştür. Bu nedenle;
+1) Tapu Kadastro Genel Müdürlüğü Tapu Arşiv Daire Başkanlığı'na yazı yazılarak, davacı tarafın dayandığı 1311 tarih (dosya içindeki bir kayıtta Kanunisani 1311, diğer kayıtta ise Teşrinisani 1311 tarihli olduğu yazılıdır) 49 sıra numaralı ve 1500 dönüm miktarlı tapu kaydının tüm tesis ve tedavülleriyle birlikte istenmesi,
+2) Tapu Arşiv Daire Başkanlığı'na yazılan yazıya cevap verildikten sonra sözkonusu kayıtların mahalli sicilde tedavül görüp görmediğinin mahalli Tapu Sicil Müdürlüğünden araştırılarak (davacı vekilinin temyiz dilekçesi ekinde tedavül gören tapu kayıtlarından sözedilmektedir.) varsa tüm tedavül kayıtlarının, haritalarının, tedavüllerine esas alınan mahkeme kararları ile dava dosyalarının bulundukları yerlerden getirtilerek dosya içine konulması ve bundan sonra temyizen incelenmek üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 06.07.2010 gününde oybirliğiyle karar verildi.
