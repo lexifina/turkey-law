@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/7162 E. , 2010/5195 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2009/135447
+
+...'u olası kastla öldürmekten, ...'yi kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ..., tehditten ve hakaretten sanık ...'nun bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Dokuzuncu Ağır Ceza Mahkemesinden verilen 12/01/2009 gün ve 165/5 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafi tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1-Sanık ... müdafinin yasal süresinden sonraki duruşmalı inceleme isteminin CMUK’nun 318.maddesi uyarınca reddine karar verilmiştir.
+2-Toplanan deliller karar yerinde incelenip, sanık ...’in maktül ...’yı olası kastla öldürme, mağdur ...’i kasten öldürmeye teşebbüs ve 6136 sayılı yasaya aykırılık, sanık ...’nın tehdit ve hakaret suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı sanık ... için taktiri indirim sebebinin niteliği, sanık ... için bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık ... müdafinin, sübuta, eksik incelemeye, suç vasfına, sanık hakkında 5237 sayılı TCK'nun 25,27,29 ve 62. maddelerinin uygulanması gerektiğine vesaireye yönelen, sanık ... müdafinin, sübuta, haksız tahrikin varlığına vesaireye ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan sanıkların mahkumiyetlerine dair kurulan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 06/07/2010 günü oybirliği ile karar verildi.
