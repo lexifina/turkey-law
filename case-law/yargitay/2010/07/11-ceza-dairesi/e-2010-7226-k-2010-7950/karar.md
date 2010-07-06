@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/7226 E. , 2010/7950 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık-Sahte Trafik Tescil Belgesi düzenlemek
+HÜKÜM : Beraat
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen "dolandırıcılık" ve "sahte trafik tescil belgesi düzenlemek" suçlarının yasada gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabi oldukları, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, en son kesici işlem olan sorgularının yapıldığı sanık ... açısından 22.02.2005, sanıklar ..., ... ve ... açılarından 21.04.2005 ve sanık açısından ise 15.06.2005 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve o yer Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşları nedeniyle 765 Sayılı TCK.nun 102/4 maddesi uyarınca ORTADAN KALDIRILMASINA, 06.07.2010 gününde oybirliği ile karar verildi.
