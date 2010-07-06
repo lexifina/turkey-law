@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2010/2020 E. , 2010/4327 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre davacı tarafın aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde değildir.
+Ne var ki, davacı tarafın hükmedilen faizin niteliğine yönelik temyiz itirazlarına gelince; mahkemece, takip tarihinden itibaren yasal faiz yürütülerek alacağın tahsiline karar verilmiş ise de, varılan sonuç davanın niteliğine, tarafların sıfatına uygun düşmemiştir.
+3095 sayılı Yasa’nın 2/3 üncü maddesi uyarınca gerçek veya tüzel kişi tacirler arasında haksız eylem dahil her türlü nedenden kaynaklanan alacaklarda istek halinde T.C.Merkez Bankası’nın kısa vadeli kredilere uyguladığı avans oranında temerrüt faizine hükmedilmesi zorunludur.
+Davanın niteliği dosyanın içeriği tarafların sıfatı ve az yukarıda açıklanan hukuksal olgu dikkate alındığında takip talebinde istenen % 27 oranı o tarih itibariyle TCMB’nın kısa vadeli kredilere uyguladığı avans oranına tekabül ettiğinden talebin avans faizi olduğu, takip tarihinden itibaren avans faizine hükmedilmesi gerekirken, hüküm yerinde yasal faize hükmedilmesi isabetsiz, davacı tarafın temyiz itirazları
+
+bu nedenlerle yerinde ise de yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden, hüküm yerinin 4.paragrafından “yasal faiz” sözlerinin çıkarılmasına, yerine “avans faizi” sözlerinin yazılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, hüküm düzeltilerek onandığından peşin ödenen temyiz harcının istek halinde davacı tarafa iadesine, 06.07.2010 gününde oybirliği ile karar verildi.
