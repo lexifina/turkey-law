@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2008/2926 E. , 2010/5988 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...'in bozma üzerine yapılan yargılanması sonunda; atılı suçtan beraetine dair, Bursa 1. Ağır Ceza Mahkemesinden verilen 03.05.2006 gün ve 2005/268 Esas, 2006/177 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+04.10.2000 tarihli ilk bozma ilamından sonraki aşamada sanık hakkında Bursa Cumhuriyet Başsavcılığı’nın 14.06.2001 gün ve 2001/11737 Esas sayılı iddianamesiyle “defter ve kayıtlarda bulunmayan 507.044.960 TL'lik harcama” ile ilgili eyleminden dolayı zimmet suçundan açılan kamu davasının, mahkemenin 2000/334 Esas sayılı dava dosyası içinde birleştirilmesinden sonra, açılan bu kamu davasına ilişkin iddianamenin sanığın yüzüne okunup yasal hakları hatırlatılmak suretiyle usulüne uygun şekilde sorgusu yapılması gerektiği gözetilmeyerek CMK.nun 191 ve 147. maddelerine muhalefet edilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 06.07.2010 tarihinde oybirliğiyle karar verildi.
