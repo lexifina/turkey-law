@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2010/2045 E. , 2010/6426 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı ... şirketi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalıya ait, davacı şirkete Zorunlu Mali Sorumluluk Sigorta poliçesi ile sigortalı aracın karıştığı kaza sonucu zarar gören diğer araçlara poliçe limiti dahilinde hasar bedelinin ödendiğini, sigortalı araç sürücüsünün alkollü olarak kaza yapmış olması nedeniyle rücu hakkının doğduğunu belirterek 8.081 TL. tazminatın ödeme tarihinden işleyecek avans faizi ile davalıdan tahsilini talep etmiştir.
+Davalı karşı davacı vekili, sürücünün alkol almadığını kazanın alkolün etkisi ile meydana gelmediğini, davacı şirketin aynı zamanda müvekkiline ait aracın kasko sigortacısı olduğunu araçta meydana gelen hasar bedelinin ödenmediğini, aracın ağır hasarlı olarak 5.750 TL.na satıldığını belirterek kalan 14.150 TL tazminatın dava tarihinden itibaren karşı davalıdan tahsilin talep etmiştir.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre, kazanın münhasıran alkolün etkisi, ile meydana gelmediği gerekçesi ile asıl davanın reddine, karşı davanın kısmen kabulü ile 9.375 TL tazminatın karşı dava tarihinden itibaren davacı karşı davalı ... şirketinden tahsiline karar verilmiş hüküm davacı ... vekili tarafından temyiz edilmiştir.
+Dava Zorunlu Mali Sorumluluk Sigorta poliçesinden kaynaklanan rücuen tazminat istemine ilişkindir. Karşı dava ise kasko sigorta sözleşmesinden kaynaklanana tazminat davasıdır. Davacı ...Ş. davalıya ait aracın kasko sigortacısıdır. Kasko sigortacısı sözleşme kurulduktan sonra poliçe limitleri dahilinde sigortalıya ait araçta meydana gelen hasar bedelinin tamamından sorumlu olduğu halde kasko sigorta şirketinin de diğer davalıların kusur oranına göre hasar bedelinden kısmen sorumlu tutulması doğru deil bozma nedeni ise de temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve kazanın meydana gelmesinde münhasıran alkolün etkisi bulunmayıp kazaya karışan araçların kusurlu davranışlarının etkili olmasına göre davacı karşı davalı ...Ş. vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 430,55 TL kalan onama harcının temyiz eden davacı ... şirketinden alınmasına 6.7.2010 gününde oybirliğiyle karar verildi.
