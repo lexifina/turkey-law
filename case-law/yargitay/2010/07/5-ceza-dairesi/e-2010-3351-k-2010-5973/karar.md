@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2010/3351 E. , 2010/5973 K.
+
+"İçtihat Metni"
+Rüşvet verme, görevli memura mukavemet etme ve resmi makamlara kimliği hakkında yalan beyanda bulunma suçlarından sanık ...’ın yapılan yargılanması sonunda; atılı suçlardan mahkümiyetine dair, İzmir 7. Ağır Ceza Mahkemesinden verilen 17.01.2008 gün ve 2005/379 Esas, 2008/5 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi;
+Sanığa tayin edilen cezanın miktarına göre müdafiin duruşma isteğinin CMUK.nun 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Hükümlerden sonra 08.02.2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece sanığın adli sicil kaydı da gözetilerek hükümlerin açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 06.07.2010 tarihinde oybirliğiyle karar verildi.
