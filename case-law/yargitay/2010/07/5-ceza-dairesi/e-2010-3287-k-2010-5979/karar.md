@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/3287 E. , 2010/5979 K.
+
+"İçtihat Metni"
+Rüşvet vermeye teşebbüs suçundan sanık ...’ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine ve hükmün açıklanmasının geri bırakılmasına dair, İzmir 4. Ağır Ceza Mahkemesinden verilen 08.10.2008 gün ve 2007/298 Esas, 2008/303 sayılı kararın süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında rüşvet vermeye teşebbüs suçundan verilen mahkümiyet hükmünün açıklanmasının geri bırakılmasına dair kararın CMK.nun 231/12. maddesi uyarınca itirazı kabil olup temyizi mümkün bulunmadığı sanık müdafiin temyiz istemi CMK.nun 264. maddesi gereğince itiraz niteliğinde olup İzmir 5. Ağır Ceza Mahkemesinin 17.11.2008 gün ve 2008/912 Değişik İş sayılı kararı ile reddine karar verildiğinden incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.07.2010 tarihinde oybirliğiyle karar verildi.
