@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/3656 E. , 2010/6045 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan sanık ...'ın yargılanması sırasında; Gebze 3. Asliye Ceza Mahkemesiyle, Gebze Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Gebze'de tek Ağır Ceza Mahkemesi bulunmakla; Gebze 3. Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldırılan Gebze Ağır Ceza Mahkemesinin kararı zımni görevsizlik niteliğinde olmasına ve Gebze Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 3. Asliye Ceza Mahkemesinin 17.06.2009 gün ve 2008/652 E. 2009/525 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07.07.2010 tarihinde oybirliğiyle karar verildi.
