@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/11907 E. , 2010/8549 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, müvekkilinin Turizm İşletme Belgesine haiz ... Otel adlı işletmenin sahibi olup, davalı kurumun elektrik abonesi olduğunu, Turizm Teşvik Kanunu'nun 16.maddesi uyarınca en düşük sanayi tarifesi üzerinden elektrik bedeli ödemesi gerekmesine rağmen davalının yüksek tarifeden toplam 49.573.99.-TL.lik fatura tahakkuk ettirdiğini ileri sürerek her bir faturaya ilişkin olarak yapılan ödemenin, ödeme tarihlerinden itibaren avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin özelleştirme kapsamı içine alındığını, işletmelere tarife indirimi getiren 2002/4100 Sayılı Bakanlar Kurulu kapsamından çıkarıldığını, Turizm Teşvik Belgeli İşletme Tarife indiriminin sona erdirildiğini beyan ederek davanın reddini savunmuştur.
+Mahkemece benimsenen bilirkişi raporu doğrultusunda, davacı şirkete ait otel işletmesinde kullanılan enerji bedelinin tespitinde birim fiyatı olarak sanayi tarifesi uygulamasından vazgeçilerek ticarethane tarifesinin esas alınması nedeniyle 25.12.2007-17.12.2008 dönemine ilişkin davaya konu 12 adet faturadan dolayı davalıya fazla ödeme yapıldığı gerekçesiyle davacının istirdat davasının kabulü ile 49.573.99.-TL.nin her bir faturaya ilişkin fazla ödemenin ödeme tarihlerinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 7.7.2010 gününde oybirliğiyle karar verildi.
