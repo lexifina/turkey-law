@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/6895 E. , 2010/8591 K.
+
+"İçtihat Metni"Davacı ... vek.Av.... ile davalı ... vek.Av.... aralarındaki sıra cetveline itiraz davası hakkında Develi İcra Hukuk Mahkemesinden verilen 24.11.2009 gün ve 26-47 sayılı hükmün davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Heyetçe incelenmesine gerek görülen Develi Vergi Dairesinin borçlu ... hakkında yaptığı icra takiplerine ilişkin dosyaların (06.04.2005 gün ve 1816 sayılı dosyası ile 02.04.2007 gün ve 1697 sayılı dosyaların) diğer dosyalarla birlikte gönderilmesine karar verilerek dosya mahalline geri çevrilmiş ise de, mahkemece gönderilen dosya ekinde anılan takip dosyalarının mevcut olmadığı anlaşılmakla, Dairemizin dosyanın geri çevirme gerekleri yerine getirilmemesi dosyayı sürümcemede bırakacağından bu kez daha dikkatli ve titiz davranılarak eksikliğin giderilmesi, aksi durumun yasal sorumluluk doğuracağının bilinmesi, bu dosyaların ivedilikle birlikte gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 07.07.2010 gününde oybirliğiyle karar verildi.
