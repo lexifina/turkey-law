@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/6122 E. , 2010/6032 K.
+
+"İçtihat Metni"
+Suç işlemek amacıyla örgüt kurmak ve örgüt faaliyeti çerçevesinde uyuşturucu veya uyarıcı madde ticareti yapmak suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İzmir 10. Ağır Ceza Mahkemesiyle İstanbul 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden İzmir 10. Ağır Ceza Mahkemesinin 2009/176 Esas sayılı dava dosyası ile, İstanbul 11. Ağır Ceza Mahkemesinin 2009/55 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul 11. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 7.7.2010 tarihinde oybirliğiyle karar verildi.
