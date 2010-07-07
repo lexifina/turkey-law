@@ -1,0 +1,6 @@
+(Kapatılan)15. Hukuk Dairesi 2010/1742 E. , 2010/3934 K.
+
+"İçtihat Metni"Davacı ...Ş. Genel Müdürlüğü ile davalılar 1-... Ltd. Şti., 2-Faik Bilgin, 3-..., 4-..., 5-..., 6-..., 7-... arasındaki davadan dolayı Kadıköy 1. Asliye Ticaret Mahkemesince verilen 19.02.2008 gün ve 2006/108-2008/64 sayılı hükmü onayan Dairemizin 22.10.2009 gün ve 2008/5463-2009/5569 sayılı ilamı aleyhinde davacı ile davalılar ... Ltd. Şti., ... ve ... vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında davacı ile davalı ... Ltd. Şti., ... ve ...'ın HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 200,00 TL para cezasının karar düzeltme isteyen davacıya, 200,00 TL para cezasının karar düzeltme isteyen davalı Senkron İnş. San. ve Tic. Ltd. Şti.'ye, 200,00 TL para cezasının karar düzeltme isteyen davalı ...'e, 200,00 TL para cezasının karar düzeltme isteyen davalı ...'a yükletilmesine, fazla alınan karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalılara geri verilmesine, 07.07.2010 gününde oybirliğiyle karar verildi.
