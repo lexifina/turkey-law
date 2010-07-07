@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2010/23308 E. , 2010/22637 K.
+
+"İçtihat Metni"
+
+Müessir fiil suçundan sanık ...'nın, 765 sayılı TCK.nun 456/4 ve 19.maddeleri uyarınca 343,00 Türk lirası adli para, 457/2.maddesi uyarınca 1/6 oranında artırım yapılarak 514,00 Türk Lirası adli para cezası ile cezalandırılmasına dair LADİK Asliye Ceza Mahkemesinin 29/01/2010 tarihli ve 2009/62 esas, 2010/3 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 07.06.2010 ... ve 2010/6771-36387 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 24.06.2010 ... ve 2010/146705 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+GEREĞİ DÜŞÜNÜLDÜ:
+Ladik Asliye Ceza Mahkemesinin, 29.01.2010 tarih, 2009/62, 2010/3 sayılı kararına karşı sanığın 03.03.2010 tarihli temyiz isteminin, mahkemenin 05.03.2010 ..., aynı sayılı ek kararı ile reddine karar verildiği ve red kararının 12.03.2010 günü sanığa tebliğ edildiği, sanığın, 17.03.2010 tarihinde yeniden temyiz isteminde bulunduğu ve dosyanın Yargıtay'a gönderilmemesi nedeniyle temyiz isteminin reddine ilişkin kararın kesinleşmediği belirlenmekle, red kararının kesinleşmesinden sonra yeniden kanun yararına bozma isteminde bulunulması mümkün olmakla, dosyanın temyiz incelemesi yapılmak üzere Yargıtay'a gönderilmesi için mahkemesine iade edilmek üzere Yargıtay C.Başsavcılığına İADESİNE, 07.07.2010 tarihinde oybirliğiyle karar verildi.
