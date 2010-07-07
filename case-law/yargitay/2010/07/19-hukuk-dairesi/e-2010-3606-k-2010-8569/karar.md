@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/3606 E. , 2010/8569 K.
+
+"İçtihat Metni"Davacı ... Petrol ve Tic.A.Ş. Vek.Av.... ile davalılar 1-... Pet. Ürün. ... Oto San. Tic.Ltd.Şti. Vek.Av.... Ar ... 2-Milangaz LPG Dağıtım A.Ş. Vek.Av.... İhbar Olunan: ... Petrol Otogaz Petrol ürünelri Otomotiv Mak. İnş.Nakl.Gıda Tekstil Elekt. Müh. Hiz.Tic.Ltd.Şti. Vek.Av.... arasında görülen dava hakkında Afyonkarahisar 2.Asliye Hukuk Mahkemesinden verilen 24.1.2008 gün ve 121-13 sayılı hükmün bozulmasına ilişkin Dairemizin 28.4.2009 gün ve 7027-3729 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, 03.20.-TL harç ve takdiren 172.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 7.7.2010 gününde oybirliğiyle karar verildi.
