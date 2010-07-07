@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/15265 E. , 2010/10147 K.
+
+"İçtihat Metni"1-... mirasçıları a)... b)... c) ... d)... 2- ... 3-... 4-... 5-... adlarına vekaleten 6-B.. A.. vekili avukat ... ile 1-... 2-P.. Y.. 3-T.. D.. 4-N.. D.. 5-A.. K.. vekili avukat ... aralarındaki dava hakkında ... 2.Asliye Hukuk Mahkemesinden verilen 15.10.2009 gün ve 107/619 sayılı hükmün davacılar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacılar vekili avukat ... gelmiş davalılar tarafından gelen olmadığından duruşmaya başlanılmış ve hazır bulunanların sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+İncelenmesine gerek görülen davacılar tarafından 4.7.2003 tarihli protokol nedeniyle Cumhuriyet Başsavcılığına yapılan şikayet ile ilgili hazırlık soruşturması dosyasının celp edilerek eklenmesi bundan sonra birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 7.7.2010 gününde oybirliğiyle karar verildi.
