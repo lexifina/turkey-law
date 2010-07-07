@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/5380 E. , 2010/6037 K.
+
+"İçtihat Metni"
+Silahlı terör örgütüne bilerek ve isteyerek yardım etmek suçundan sanıklar ..., ... ve ...'ın yargılanmaları sırasında; Van 4. Ağır Ceza Mahkemesiyle, Diyarbakır 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Van 4. Ağır Ceza Mahkemesinin 2009/254 Esas sayılı dava dosyası ile, Diyarbakır 4. Ağır Mahkemesinin 2009/485 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Diyarbakır 4. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 7.7.2010 tarihinde oybirliğiyle karar verildi.
