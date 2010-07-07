@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/6421 E. , 2010/9774 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılardan Orman Yönetimi ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 27.11.2008 gün 2008/13258-16774 sayılı onama bozma kararında özetle; "... İlçesi ... Köyü 135 ada 158 parselin (A) ile işaretlenen bölümünün orman sayılan yerlerden olduğu anlaşıldığından bu yere yönelik hükmün ONANMASINA, (B) ile işaretlenen kesiminin ise eylemli orman niteliğinde olduğundan orman niteliği ile Hazine adına tescile karar verilmesi" gereğine değinilmiştir. Mahkemece bozma kararına uyularak dava konusu taşınmazın (B) ile işaretlenen 14.668,89 m2 yüzölçümlü bölümünün orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacılardan Orman Yönetimi ve davalı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+Mahkemece bozma kararı uyarınca işlem yapılarak ... şekilde kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; mahkemece bozma öncesi ve sonrası verilen kararlarla çekişmeli taşınmazın tamamı orman yapıldığı, böylelikle Orman Yönetimi tarafından açılan dava kabul edildiği halde davalı Hazine yararına vekalet ücreti takdir edilmesi olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; Hazineye vekalet ücreti takdirine ilişkin hükmün 7. bendinin tamamen kaldırılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 07/07/2010 gününde oybirliği ile karar verildi.
