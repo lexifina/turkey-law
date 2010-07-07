@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/2731 E. , 2010/6020 K.
+
+"İçtihat Metni"
+Suç işlemek için örgüt kurmak ve hırsızlık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 3. Asliye Ceza Mahkemesiyle, Çubuk Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 3. Asliye Ceza Mahkemesinin 2007/1 Esas sayılı dava dosyası ile, Çubuk Asliye Mahkemesinin 2006/423 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Çubuk Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 7.7.2010 tarihinde oybirliğiyle karar verildi.
