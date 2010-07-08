@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2009/10977 E. , 2010/8694 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, 108485 numaralı aboneliğin ödenmeyen su kullanım faturalarından ve kaçak kullanım faturasından kaynaklanan alacaklarını tahsil için giriştikleri icra takibine davalıların haksız olarak itiraz ettiklerini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
+Davalı ... Ltd.Şti.vekili cevabında, müvekkili şirketin 22.04.2003 tarihinden beri davaya konu adreste faaliyet gösterdiğini, dolayısıyla anılan tarihten itibaren su faturalarından sorumlu olup, önceki faturalardan sorumlu olamayacağını, bu döneme ilişkin borçla ilgili icra dosyasına ödeme taahhüdünde bulunduklarını, buna rağmen davacının kötüniyetle dava açtığını savunarak davanın reddini istemiştir.
+Diğer davalı, davaya cevap vermemiştir.
+Mahkemece iddia, savunma, toplanan delillere ve benimsenen bilirkişi ek raporuna göre, davalı ... Ltd.Şti.nin 22.04.2003 tarihi sonrası faaliyete başladığından, bu tarihten sonraki borçtan sorumlu olup, toplam borcunun 5.222.44.-YTL.olduğu, diğer davalı abonenin sözleşmenin tarafı olmakla ve abone sözleşmesini iptal ettirmediğinden gerek kaçak kullanım, gerekse normal kullanımdan kaynaklanan borçtan sorumlu olduğu, ancak kaçak kullanım, haksız fiil niteliğinde olduğundan, bu miktara gecikme zammı ve gecikme zammı KDV.si istenemeyceği, kaçak kullanım tarihinden itibaren yasal faiz istenebileceği gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, fazla yatırılan peşin harcın istek halinde iadesine, 08.07.2010 gününde oybirliğiyle karar verildi.
