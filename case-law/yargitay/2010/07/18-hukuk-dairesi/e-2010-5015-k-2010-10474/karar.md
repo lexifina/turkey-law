@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/5015 E. , 2010/10474 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVACILAR : ..., ...,...
+DAVALILAR : 1-..., ... Vek.Av. ...
+2- ...
+Vek.Av. ...
+
+Dava dilekçesinde, işyerine çevrilen meskenin eski hale getirilmesi istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dava konusu ...,... ada 6 parselde kayıtlı taşınmaza ait dosya içinde iki ayrı yönetim planı örneği bulunmaktadır. Her iki yönetim planı örneği birlikte gönderilerek çelişkinin nereden kaynaklandığı sorularak, mevcut geçerli yönetim planının onaylı bir örneğinin ilgili Tapu Sicil Müdürlüğünden getirtilmesinden sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 08.07.2010 gününde oybirliğiyle karar verildi.
