@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/15239 E. , 2010/10182 K.
+
+"İçtihat Metni"... Turizm Tic. Ltd. Şti vekili avukat ... ile G.. B.. vekili avukat ... feri müdahil ..., Y.. E.. vekilia vukat ... A.. T.. aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 26.5.2008 gün ve 57-209 sayılı hükmün davacı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı şirket yetkilisi ... vekili avukat ... avukat ... ile davalı Belediye Başkanlığı vekili avukat ... geldi diğer davalılar tarafından gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunanların sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+İncelemesine gerek görülen ... Asliye Hukuk Mahkemesinin 2000/312 esas 2002/309 karar sayılı ilamı ile ... Ağır Ceza Mahkemesinin 1998/87 esas 2000/37 karar sayılı dosyaların aslının eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 8.7.2010 gününde oybirliğiyle karar verildi.
