@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/1103 E. , 2010/5336 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/08/242922
+
+...'u kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: hükümlülüğüne ilişkin (BAKIRKÖY) İkinci Ağır Ceza Mahkemesinden verilen 17/04/2008 gün ve 129/108 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1-Sanığın mağdura tabanca ile bir el ateş etmesi sonucu sol hemotoraks, sol diyafram, grade (derece) 1 dalak, grade (derece) 4 böbrek, transvers kolon, L1 vertebra yaralanması, splenektomi (dalağın ameliyatla çıkarılması), nefrektomi (böbreğin ameliyatla çıkarılması) ile hayati tehlikeye neden olan, L1 vertebra kırığının hayati fonksiyonlarını 3 (orta) derecede etkiyelecek ve splenektomi ile nefrektominin ayrı ayrı organlarda işlev kaybı niteliği de oluşturacak şekilde, toraks ve batına nafiz yaralanmasına sebebiyet verdiği olayda, zararın ağırlığı dikkate alındığında, 5237 sayılı Yasanın 9-15 yıl arasında ceza öngören 35 maddesinin uygulanması sırasında cezanın üst sınıra yakın tayini yerine, 12 yıl olarak belirlenerek eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanığın kasten öldürmeye teşebbüs ve 6136 sayılı Kanuna muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafinin suç vasfına, eksik inceleme yapıldığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 08/07/2010 gününde oybirliği ile karar verildi.
