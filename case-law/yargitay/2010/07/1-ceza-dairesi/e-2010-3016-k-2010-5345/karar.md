@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2010/3016 E. , 2010/5345 K.
+
+"İçtihat Metni"
+TEBLİĞNAME : 1-B/2010/87443
+
+Adam öldürmeye teşebbüs ve izinsiz silah taşımak suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 81/1,35/2,62/1,6136 sayılı Kanunun 13/1 maddeleri gereğince hükümlülüğüne dair (AFYONKARAHİSAR) Birinci Ağır Ceza Mahkemesinden verilen 09/02/2010 gün ve 277/22 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-)Hükümlü ... hakkında 765 Sayılı TCK.nun 448,62,59,6136 sayılı Yasanın 13/1,765 sayılı TCK.nun 81 maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu kurulan hükümde düzeltme nedeni dışında isabetsizlik görülmediğinden, hükümlünün yasal savunmaya, alt sınırdan ceza verilmesi gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+CMUK.nun 322 maddesinin verdiği yetkiye dayanılarak;
+6136 sayılı Kanuna aykırılık suçundan hürriyeti bağlayıcı ceza yanında verilen temel adli para cezasının suç tarihi itibariyle 0,42 TL olduğu ve bu miktarın 1. TL.nin altında kaldığı, 5335 sayılı Kanunun 22 maddesiyle 5083 sayılı Türkiye Cumhuriyeti Devletinin Para Birimi Hakkında Kanunun 2 maddesine eklenen ve 01/05/2005 tarihihinde yürürlüğe giren yasa uyarınca 1 TL.nin altında kalan tutarlar dikkate alınmayacağından adli para cezasına hükmedilemeyeceğinin gözetilmemesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasındaki ruhsatsız silah taşımak suçundan temel adli para cezası olarak belirlenen "450 TL" adli para cezasının hükümden çıkartılmasına karar verilmek suretiyle DÜZELTİLEN, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 08/07/2010 gününde oybirliği ile karar verildi.
