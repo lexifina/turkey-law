@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/13754 E. , 2010/8207 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 213 sayılı yasaya muhalefet
+HÜKÜM : 213 sy. VUK'nun 359/b-1, 62 mad.ge.2 kez 1998 ve 1999 yılları için 15 ay hapis cezası.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “ 1998 ve 1999 takvim yıllarında sahte fatura düzenlemek ” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu; suç tarihlerinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK.nun 102/4. ve 104/2 maddelerinde öngörülen dava zamanaşımının 1998 takvim yılı yönünden en aleyhe kabulle 1.5.1998, 1999 takvim yılı için ise 1.12.1999 olan suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki her iki yılla ilgili kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2 maddeleri uyarınca ORTADAN KALDIRILMASINA, 08.07.2010 gününde oybirliği ile karar verildi.
