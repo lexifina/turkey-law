@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/6719 E. , 2010/4403 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 133 ada 4 parsel sayılı 527.03 m2 yüzölçümündeki taşınmaz kargir bina ve arsası olarak, aynı ada 17 parsel sayılı 48.10 m2 yüzölçümündeki taşınmaz bahçe niteliğiyle davacı ... adına tespit edilmiştir. Davacı ... dava konusu 133 ada 4 parsel sayılı taşınmazın yüzölçümünün yanlış ölçüldüğünü 133 ada 17 parsel sayılı taşınmazın ise niteliğinin 2 katlı kargir bina ve arsası olarak düzeltilmesi için dava açmıştır. Mahkemece davanın reddine, dava konusu 133 ada 4 ve 17 parsel sayılı taşınmazların tespit gibi davacı ... adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından, davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın hükmü temyiz eden davacı taraftan alınmasına, 08.07.2010 gününde oybirliği ile karar verildi.
