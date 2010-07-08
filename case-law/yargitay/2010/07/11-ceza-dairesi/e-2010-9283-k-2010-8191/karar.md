@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/9283 E. , 2010/8191 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıclılık
+HÜKÜM : 765 sayılı TCK.nun 504/3, 522, 59, 647 sayılı Yasanın 6.maddeleri gereğince 6 ay 20 gün hapis, 14 YTL.apc.ve erteleme
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; bozmaya uyulmak suretiyle yapılan yargılama sonunda sanığa yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 19.09.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında “nitelikli dolandırıcılık” suçundan açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri gereğince istem gibi ORTADAN KALDIRILMASINA, 08.07.2010 gününde oybirliğiyle karar verildi.
