@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/5364 E. , 2010/10224 K.
+
+"İçtihat Metni"Yüksek Öğrenim Kredi ve Yurtlar kurumu Genel Müdürlüğü vekili avukat ... ile 1-R.. Y.., 2-..., 3-M.. E.., 4-K.. G.., 5-M.. K.., 6-B.. A.., 7-İ.. B.., 8-M.. S.., 9-M.. K.., 10-Y.. A.., 11-Ş.. T.., 12-... Petrol Tic. Ltd. Şti, 13-... Petrol Tic. San. Ltd. Şti vekili avukat ... aralarındaki dava hakkında ... 4. Asliye Hukuk Mahkemesinden verilen 28.4.2009 tarih ve 274-91 sayılı hükmün Dairenin 28.1.2010 tarih ve 9624-247 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, ve aynı kanunun 442 maddesi hükmünce 172.00 (Yüzyetmişiki) Lira para cezasının karar düzeltme isteyene yükletilmesine, 8.7.2010 gününde oybirliğiyle karar verildi.
