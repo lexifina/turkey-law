@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2010/4906 E. , 2010/10149 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık, genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme, kasten yaralama ve silahla tehdit
+HÜKÜM : Sanık ...'in 6136 sayılı Yasaya aykırılık, genel güvenliği tehlikeye sokacak şekilde kasten ateş etme, kasten yaralama ve silahla tehdit suçlarından, sanık ...'ın 6136 sayılı Yasaya aykırılık, genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme ve silahla tehdit suçlarından hükümlülüklerine ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+1- Sanık ... hakkında verilen kararın 12.2.2008 tarihinde sanık müdafiinin yüzüne karşı tefhim edildiği, hükmün sanık müdafii tarafından CMUK.nun 310. maddesinde belirlenen bir haftalık süreden sonra 29.2.2008 tarihinde temyiz olunduğunun anlaşılması ve 6136 sayılı Yasaya aykırılık suçundan doğrudan doğruya zarar görmeyen müştekinin davaya müdahale hakkı bulunmadığı müdahele kararı verilmiş olması temyiz hakkı bahşetmeyeceğinden; müşteki vekilinin sanık ... ve ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükme yönelik temyiz isteğinin CMUK.nun 317. maddesi gereğince oybirliğiyle (REDDİNE),
+2- Sanık ... hakkında 6136 sayılı Yasaya aykırılık ve yaralama suçlarından kurulan hükme yönelik olarak sanık müdafiinin ve yaralama suçuna yönelik olarak müdahil vekilinin temyiz itirazlarının incelenmesinde:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya münderecatına göre sanık ... müdafii ve müdahil vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün istem gibi (ONANMASINA),
+3- Sanık ... ve ... hakkında korku, kaygı veya panik yaratabilecek tarzda silahla ateş etme, silahlı tehdit suçlarından kurulan hükümlere yönelik sanık ... müdafii ve müdahil vekilinin temyizine yönelik olarak yapılan incelemede;
+Sanıkların aralarında husumet bulunan müşteki ...'nin çalıştığı işyerine gelerek ellerinde bulunan silahlar ile havaya ateş etme ve müştekiye yönelik olarak sanık ...'ın "kafana sıkarım" sanık ...'ın olaya müdahele etmek isteyenler olunca "hepinizi öldürürüm, valiyi getirin sıkarım şu şerefsize" diyerek tehdit etmesi şeklinde gelişen eylemlerinin 5237 sayılı TCK.nun 106/2-a-c, ile 170/1-c madde ve fıkralarında yazılı suçları oluşturacağı, ancak aynı Yasanın 44. maddesindeki düzenleme uyarınca en ağır cezayı gerektiren silahla tehdit suçundan dolayı cezalandırıl- malarıyla yetinilmesinin gerektiği gözetilmeden, ayrıca korku, kaygı veya panik yaratabilecek tarzda silahla ateş etme suçundan da mahkumiyet hükmü kurulması suretiyle fazla cezaya hükmedilmesi,
+Bozmayı gerektirmiş sanık ... müdafii ve müdahil vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı (BOZULMASINA), 8.7.2010 gününde oybirliğiyle karar verildi.
