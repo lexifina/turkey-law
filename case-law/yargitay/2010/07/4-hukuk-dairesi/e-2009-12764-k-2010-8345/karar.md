@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2009/12764 E. , 2010/8345 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Temsilcisi ... tarafından, davalı ... aleyhine 18/08/2008 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 24/06/2009 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı taraflarından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının tüm, davacının öteki temyiz itirazları reddedilmelidir.
+2-Davacının öteki temyiz itirazına gelince; dava, haksız eylem nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, istem kabul edilmiş; karar, taraflarca temyiz olunmuştur.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 12. maddesi uyarınca dava konusunun para veya para ile değerlendirilebilir olması durumunda avukatlık ücreti, Tarife’nin üçüncü kısmına göre nispi olarak belirlenir.
+Yerel mahkemece, davacının maddi tazminat isteminin kabul edilen bölümü gözetilerek, davacı yararına yukarıda açıklanan Tarife gereğince avukatlık ücreti takdir edilmesi gerekirken, vekilin duruşmalara katılmadığı gerekçesiyle eksik avukatlık ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası’nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasının davacı yararına avukatlık ücreti takdirine ilişkin beşinci paragrafında yer alan “...150,00...” biçimindeki sayı dizisi silinerek yerine “...865,65...” sayı dizisinin yazılmasına; davalının tüm, davacının öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine ve temyiz eden davacıdan peşin alınan harcın istek halinde geri verilmesine 08/07/2010 gününde oybirliğiyle karar verildi.
