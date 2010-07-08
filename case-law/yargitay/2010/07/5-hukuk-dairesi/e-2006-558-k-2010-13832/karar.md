@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2006/558 E. , 2010/13832 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaza müdahalenin men'i ve kal davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 17.10.2005 gün ve 2005/3085 Esas – 2005/10967 Karar sayılı ilama karşı davacılar vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+El atmanın önlenmesi ve kal istemine ilişkin davada, davanın kabulüne dair verilen hüküm, davalı idare vekilinin temyizi üzerine 20 yıllık hak düşürücü süre nedeniyle davanın reddine karar verilmek üzere Dairemizce bozulmuş bu karara karşı davacılar vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyadaki bilgi ve belgelere göre, dava konusu taşınmaza hangi tarihte el atıldığı kesin olarak saptanamamıştır.
+Bu nedenle dava konusu taşınmaza hangi tarihte el atıldığı belirlendikten sonra 09.10.1956-04.11.1983 tarihleri arasında el atıldığının belirlenmesi halinde;
+16.05.1956 gün 1956/1-6 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca taşınmazına el konulan kişi el atmanın önlenmesi davası da açabilmekte ise de; 30.06.2010 tarihinde yürürlüğe giren 5999 sayılı Yasa ile 2942 sayılı Kamulaştırma Kanununa eklenen geçici 6. maddesindeki “09.10.1956 tarihi ile 04.11.1983 tarihi arasında malikin rızası olmaksızın fiili olarak el halinde uzlaşmazlık tutanağının tanzim edildiği veya 2. fıkradaki sürenin uzlaşmaya davet olmaksızın sona erdiği tarihten itibaren üç ay içerisinde malik tarafından sadece tazminat davası açılabilir.” hükmü karşısında davacıya talebi açıklattırılmak suretiyle yeni düzenleme doğrultusunda işlem yapılarak sonucuna göre karar verilmek üzere hükmün BOZULMASI gerektiği anlaşılmakla davacılar vekilinin karar düzeltme isteminin kabulüne,
+Dairemizin 17.05.2005 gün ve 2005/3085-10967 sayılı BOZMA kararının kaldırılmasına, hükmün yukarıda açıklanan nedenlerle H.U.M.K.nun 428.maddesi gereğince BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, peşin alınan karar düzeltme harcının istenildiğinde iadesine, 08.07.2010 gününde oybirliğiyle karar verildi.
