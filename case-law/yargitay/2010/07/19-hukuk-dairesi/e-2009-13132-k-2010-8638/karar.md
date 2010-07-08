@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2009/13132 E. , 2010/8638 K.
+
+"İçtihat Metni"Davacı ... Tekstil Turz. İnş. Gıda Mob. San.Tİc. Ltd. Şti. vek. Av. ... ile davalı ... ... Dağt. A.Ş. Vek. Av. ... .... aralarındaki menfi tespit davası hakkında ... 7. Asliye Ticaret Mahkemesinden verilen 14/04/2009 gün ve 2007/417-2009/220 sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Hükmü temyiz eden davacı vekiline kararın tebliğ edildiğine ilişkin belge dosyada bulunduğu halde, belgeden kararın hangi tarihte tebliğ edildiği anlaşılamamaktadır. Kayıtlar üzerinde inceleme yapılmak suretiyle gerekirse dağtımı yapan kurumdan tebliğ tarihi sorularak tebliğ tarihinin saptanması, bu belirlemeye göre temyizin süresinde olmadığı sonucuna varıldığı takdirde HUMK.'nun 432/4. maddesi uyarınca bir karar verilmesi, aksi halde temyiz incelemesi yapılmak üzere yeniden gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 08.07.2010 gününde oybirliğiyle karar verildi.
