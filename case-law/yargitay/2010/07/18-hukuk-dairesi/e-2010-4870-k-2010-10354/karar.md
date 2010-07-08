@@ -1,0 +1,19 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/4870 E. , 2010/10354 K.
+
+"İçtihat Metni" ...
+MAHKEMESİ : Kocaeli 3. Sulh Hukuk Mahkemesi
+TARİHİ : 27/01/2010
+NUMARASI : 2008/1828-2010/93
+DAVACI : ... Vek.Av. ...
+DAVALILAR : 1- ...,...
+...,...
+
+Dava dilekçesinde, ortak yerde bulunan ve davacının manzarasına engel olan ağaçların sökülmesi veya yerlerinin değiştirilmesi ile davalının yaptığı veranda parmaklıklarının sökülerek eski hale getirilmesi istenilmiştir. Mahkemece davanın davalılardan ... yönünden kabulüne karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Davacıdan alınacak bilgilere göre dava konusu edilen anataşınmazın bulunduğu parselde kat mülkiyeti ya da kat irtifakı kurulmuş olup olmadığının, kurulmuş ise davacı ile davalı ...'a ait bağımsız bölümleri gösteren tapu kayıtlarının ilgili Tapu Sicil Müdürlüğünden getirtilip dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 08.07.2010 gününde oybirliğiyle karar verildi.
+
+...
+
+Karşılaştırıldı. ...
