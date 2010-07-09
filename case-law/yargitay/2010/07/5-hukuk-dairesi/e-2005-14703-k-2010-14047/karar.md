@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2005/14703 E. , 2010/14047 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 20.10.2005 gün ve 2005/12024 Esas - 2005/11208 Karar sayılı ilama karşı davacılar vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+Dava konusu taşınmaza ilişkin tapu kaydının ilk tesis tarihinden itibaren, tüm geldi ve gittilerini gösterir tedavül kayıtları ile birlikte; maliki, edinme sebebi ve edinme tarihleri açıkça gösterilmek suretiyle Tapu Sicil Müdürlüğünden sorularak,
+Alınacak cevapla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09.07.2010 gününde oybirliğiyle karar verildi.
