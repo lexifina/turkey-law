@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/6923 E. , 2010/4463 K.
+
+"İçtihat Metni" 1- Dava konusu olduğu anlaşılan 111 ada 53 parsel sayılı taşınmaza ait kadastro tutanağının aslı, varsa dayanağı belgelerin Tapu Sicil Müdürlüğünden, davalı ise dava dosyasının ilgili mahkemesinden,
+2- 111 ada 27 ve 28 parsel sayılı taşınmazlara ait tutanak örnekleri ve varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden,
+3-Davalı tarafın tutunduğu Haziran 1321 tarih ve 16, Ağustos 1339 tarih ve 11 sayılı tapu kayıtlarının ilk tesisinden itibaren tüm tedavülleri ve varsa haritaları ile birlikte Tapu ve Kadastro Genel Müdürlüğü Tapu Arşiv Dairesi Başkanlığı ve Tapu Sicil Müdürlüğünden,
+4-Davalı tarafın tutunduğu 1960 tarih 44 ve 45 sayılı tapu kayıtlarının revizyon görüp görmediği, görmüş ise revizyon gördüğü taşınmazlara ait onaylı tutanak örnekleri, tutanakları kesinleşmiş ise tapu kayıtlarının Tapu Sicil Müdürlüğünden,
+5-Dava konusu 111 ada 37 ve 53 parsel sayılı taşınmazlara ilişkin Toprak Tevzi Komisyonunca düzenlenen belirtmelik tutanakları, haritaları ile tüm eklerinin onaylı örneklerinin İl Özel Müdürlüğünden getirtilerek dosya içine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.07.2010 gününde oybirliği ile karar verildi.
