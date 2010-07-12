@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/6381 E. , 2010/6152 K.
+
+"İçtihat Metni"
+Sövme ve sarkıntılık suçlarından sanık ...’in yapılan yargılanması sonunda; atılı suçlardan mahkümiyetine dair, Şişli 1. Sulh Ceza Mahkemesinden verilen 08.05.2008 gün ve 2005/1398 Esas, 2008/377 Karar sayılı hükmün Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Dosyada yokluğunda verilen kararın sanığa tebliğine dair tebligat parçasına rastlanmadığı gibi temyize gönderme formuda bulunmadığından, temyiz isteminin süresinde yapılıp yapılmadığının tespiti açısından kararın tebliğine ilişkin belgenin varsa eklenmesi ve Yargıtay C.Başsavcılığınca düzenlenen ekli tebliğnamenin sanığa tebliği ile tebellüğ belgelerinin ve verildiği takdirde cevap dilekçesinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12.07.2010 tarihinde oybirliğiyle karar verildi.
