@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/3111 E. , 2010/4437 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay’ca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 06.07.2010 günü belirlenen saatte temyiz eden ... vekili Av.....,ve aleyhine temyiz istenilen ... ve arkadaşları vekili Av.... geldi. Gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Dava niteliği ve içeriği itibariyle taşınmaz üzerinde bulunan muhtesatın aidiyetinin tespitine ilişkindir.
+Tapuda kayıtlı taraflar arasında ortaklığın giderilmesi davasına konu olduğu belirlenen 42015 ada 3 parsel sayılı taşınmaz üzerinde bulunan muhtesatların davacılar ....,...., ve ... tarafından meydana getirildiği, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı-davalı ...’in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, Yargıtay duruşmasında kendisini vekille temsil ettiren davacı ... ve arkadaşları yararına takdir ve tespit olunan 750,00 TL vekalet ücretinin davacı-davalı ...'ten alınarak davacı tarafa verilmesine, 12.07.2010 gününde oybirliği ile karar verildi.
