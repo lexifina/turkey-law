@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2010/3858 E. , 2010/8859 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+KARAR TARİHİ :17.11.2009
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan Maliye Hazinesi tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.Davalılardan ...’e hükmün tebliğine ilişkin tebligat parçasına dosya arasında rastlanılmamıştır. Ayrıca davalılar ... ve ...’e hüküm Tebligat Yasası’nın 35.maddesine göre tebliğ edilmiş ise de,adı geçen davalılara dava dilekçesi tebliğ edilen adreslere hükmün tebliğe çıkarılmadığı,yanlış adreslere hükmün tebliğe çıkarıldığı ve tebliğ edilememesi nedeniyle de Tebligat Yasası’nın 35.maddesine göre tebligat yapıldığı görülmüştür.Yine dosya arasında mevcut tapuda isim tashihine ilişkin kesinleşmiş mahkeme ilamlarının tapuda infaz edilmedikleri ve tapu kayıtlarının son hallerini (kesinleşmiş ilamların infazından sonraki) gösterir örneklerinin dosya arasında bulunmadığı görülmüştür. Davalılar ...’e hükmün tebliği, davalılar ... ve ...’e hükmün usulüne uygun şekilde tebliği ve tapuda isim tashihlerine ilişkin kesinleşmiş ilamların tapuda infazlarının sağlanarak tapu kayıtlarının son durumunu gösterir birer örneklerinin evraka eklenmesi ve dosyanın ondan sonra gönderilmesi için GERİ ÇEVİRİLMESİNE, 12.07.2010 tarihinde oybirliğiyle karar verildi.
