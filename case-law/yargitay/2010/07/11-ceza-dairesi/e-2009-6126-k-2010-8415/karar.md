@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/6126 E. , 2010/8415 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 sayılı TCY.nın 503/1, 80, 522, 59/2 md.leri uyarınca 1 yıl 5 ay 15 gün hapis ve 19.687 YTL adli para cezası
+
+Suçun, bankanın maddi varlığı olan çek kullanılmak suretiyle işlendiğinin iddia olunması karşısında, sanığın eyleminin 765 sayılı TCK.nun 504/3.maddesine uygun olup olmadığı ve delilleri değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde karar verilmesi
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 Sayılı CMUK.nun 321 maddesi uyarınca istem gibi BOZULMASINA, ancak 5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “"dolandırıcılık" suçunun yasada gerektirdiği cezasının tür ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımı, suçun işlendiği 24.01.2000 tarihinden temyiz inceleme tarihine kadar gerçekleştiğinden yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün bulunduğundan sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2 maddeleri gereğince ORTADAN KALDIRILMASINA, 12.07.2010 gününde oybirliğiyle karar verildi.
