@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2006/10911 E. , 2010/6155 K.
+
+"İçtihat Metni"
+Basit zimmet ve zimmete sebebiyet vermek suçlarından sanıklar ..., ..., ..., ... ve ...’ın yapılan yargılamaları sonunda; beraetlerine dair, ... 2. Ağır Ceza Mahkemesinden verilen 14.11.2005 gün ve 2000/138 Esas, 2005/406 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle sanıklar ..., ... ve ... haklarında zimmet suçundan verilen beraet hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle tebliğname gibi ONANMASINA,
+Sanıklar ... ve ... haklarında zimmete sebebiyet verme suçundan kurulan hükmün temyiz incelemesine gelince;
+Sanıklara isnat olunan suça öngörülen cezanın üst sınırı itibariyle 765 sayılı TCK.nun 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımına tabi olduğu, sanıkların mahkemece sorgularının yapıldığı 07.06.2001 tarihinden itibaren zamanaşımını kesen bir işlemin olmadığı, inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Yasanın 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davaların zamanaşımı nedeniyle DÜŞMESİNE, 12.07.2010 tarihinde oybirliğiyle karar verildi.
