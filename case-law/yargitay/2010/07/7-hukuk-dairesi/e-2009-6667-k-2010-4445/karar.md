@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/6667 E. , 2010/4445 K.
+
+"İçtihat Metni"
+Davalılar ..., ..., ... ve ...'ın belgesizden zilyetlik yoluyla iktisap ettiği taşınmaz bulunup bulunmadığı yönünden mahkemece araştırma yapılıp cevabi yazıların dosyaya konulduğu yazılı ise de dosyada bulunmamaktadır. Tapu Sicil ve Kadastro Müdürlüğünden davalıların belgesizden zilyetlik yoluyla iktisap ettiği taşınmaz bulunup bulunmadığı ayrı ayrı sorulup, cevabi yazıların dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 12.07.2010 gününde oybirliği ile karar verildi.
