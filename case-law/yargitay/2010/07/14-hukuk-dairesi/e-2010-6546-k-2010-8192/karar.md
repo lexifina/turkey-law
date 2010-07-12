@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2010/6546 E. , 2010/8192 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 16.06.2009 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; dava dilekçesinin görev yönünden reddine ve mahkemenin görevsizliğine dair verilen 16.12.2009 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılama ve dosya içeriğine göre mahkeme kararı ve dayanılan gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 4077 sayılı Yasanın 23/II maddesi uyarınca davacı harçtan muaf olduğundan harç alınmasına yer olmadığına, 12.07.2010 tarihinde oybirliği ile karar verildi.
