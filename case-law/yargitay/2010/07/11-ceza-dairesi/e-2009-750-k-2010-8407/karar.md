@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/750 E. , 2010/8407 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 5237 s.y.TCK'nın 204/1,62/1,51/1,53.mad.ge.erteli 1 yıl 8 ay hapis cezasına ilişkin.
+
+Suç tarihinden önce kasıtlı suçlardan dolayı kesinleşmiş mahkumiyet hükümlerinin bulunması nedeniyle hakkında 5728 sayılı Kanun ile değişik 5271 sayılı CMK.nun 231.maddesinin uygulanma olanağı bulunmayan sanıkla ilgili olarak toplanan deliller karar yerinde incelenip, yüklenen “sahte resmi evrak kullanmak” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş sanık hakkında incelenen dosyaya göre verilen kararda bir isabetsizlik görülmemiş olduğundan sanık müdafiinin hapis cezasının paraya çevrilmesi gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 12.07.2010 gününde oybirliğiyle karar verildi.
