@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2010/9760 E. , 2010/22986 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+1.Mühür bozma suçundan hükmolunan cezanın miktar ve türüne göre hükmün; 21.7.2004 tarihinde yürürlüğe giren 5219 Sayılı Kanunun 3-B maddesi ile değişik 1412 Sayılı CMUK.nun 305/1. maddesi gereğince hüküm tarihi itibariyle temyizi mümkün olmadığından sanığın temyiz isteğinin aynı kanunun 317. maddesi gereğince REDDİNE,
+2.Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz itirazlarına gelince,
+
+Hükümden sonra 08.02.2008 tarihli Resmi Gazetede yayımlanarak aynı ... yürürlüğe giren 5728 sayılı Yasa’nın 562.maddesi ile değişik 5271 sayılı CYY'nın 231.maddesi uyarınca; hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağı hususunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı istem gibi BOZULMASINA, 12.07.2010 gününde oybirliğiyle karar verildi.
