@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/6151 E. , 2010/4436 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay’ca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 06.07.2010 günü belirlenen saatte temyiz eden ... vekili Av...., ve aleyhine temyiz istenilen davalı ... geldiler. Gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Dava 317 ada 51 parsel sayılı taşınmaz üzerinde bulunan muhdasatın davacı tarafından meydana getirildiğinin tespiti istemine ilişkindir.
+İddia, savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, dosya içeriğinde toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, özellikle davacı ... ile davalılardan ... arasında 18.4.1992 tarihli yazılı inşaat anlaşmasına değer verilerek davanın kısmen kabul kısmen reddine karar verilmesinde bir isabetsizlik bulunmamasına göre davacı ... ile davalılardan ...'un yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harçların mahsubu ile geriye kalan 6,70 TL harcın davacı ...'dan, 276,70 TL harcın ise davalı ...'tan alınmasına, 12.07.2010 gününde oybirliği ile karar verildi.
