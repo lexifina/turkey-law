@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/6759 E. , 2010/4448 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 3555 parsel sayılı 555 m² yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalıların ortak miras bırakanı ... adına tespit edilmiş, yapılan tespit 03.08.1976 tarihinde kesinleşmiştir. Davacı hazine, tapu kaydına dayanarak tespit maliki ... mirasçıları olan davalılar aleyhine tapu iptal ve tescil davası açmıştır. Mahkemece davanın reddine karar verilmiş; hüküm, davacı hazine tarafından temyiz edilmiştir.
+Dava konusu 3555 parsel sayılı taşınmazın davacı hazinenin tutunduğu T.Evvel 1302 tarih 23 sayılı tapu kaydının kapsamı dışında kaldığı, mahkemece hükme dayanak yapılan emsal dosyada yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından, davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 12.07.2010 gününde oybirliği ile karar verildi.
