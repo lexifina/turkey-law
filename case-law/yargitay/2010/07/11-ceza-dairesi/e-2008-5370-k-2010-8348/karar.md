@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2008/5370 E. , 2010/8348 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bir hukuki ilişkiye dayanan alacağını ispat için belge düzenlemek- dolandırıcılık
+HÜKÜM : 1-Dolandırıcılık suçundan beraatine,
+2- 765 Sayılı TCK'nun 347/son cümle,59/2, 647 SK'nun 4,6 maddeleri gereğince neticeten 225 YTL adli para cezası ile cezalandırılmasına, cezanın ertelenmesine
+
+Sanık müdafilerinin, hükmolunan cezanın süresi göre koşulları oluşmadığından, katılan vekillerinin ise, yetkileri bulunmadığından, vaki duruşmalı inceleme istemlerinin 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK nun 318 maddesi uyarınca reddine oybirliğiyle karar verilerek, yapılan incelemede gereği görüşüldü:
+1-5237 sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; bozmaya uyulmak suretiyle yapılan yargılama sonunda sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen 5 yıllık asli dava zamanaşımının, kesici son usuli işlem olan sanığın sorgusunun yapıldığı 18.12.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekillerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen anılan suçtan kurulan hükmün 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında “dolandırıcılık” suçundan açılan kamu davasının gerçekleşen asli dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4. maddesi gereğince ORTADAN KALDIRILMASINA,
+II-Sanık müdafiileri ile Cumhuriyet Savcısının “sahtecilik” suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+
+Hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231. maddesi gereğince, sanık hakkında “hükmün açıklanmasının geri bırakılması”na karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiileri ve Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen sanık hakkındaki anılı suçtan kurulan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 12.07.2010 gününde oybirliğiyle karar verildi.
