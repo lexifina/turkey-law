@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/2171 E. , 2010/4469 K.
+
+"İçtihat Metni"
+Taraflar arasındaki dernek feshi davasının karar düzeltme incelemesi sırasında heyetimizce incelenmesine gerek görülen Batman Cumhuriyet Başsavcısının 11.12.2007 tarihli ve 2007/29 nolu fezleke ile Diyarbakır CMK 250 maddesiyle yetkili Cumhuriyet Savcılığına gönderilen evrak üzerine şüpheliler ... hakkında terör örgütü propagandası yapmak suçundan dolayı ceza davası açılıp açılmadığı, açılmışsa ilgili dosyanın yada onaylı örneğinin getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 12.07.2010 gününde oybirliği ile karar verildi.
