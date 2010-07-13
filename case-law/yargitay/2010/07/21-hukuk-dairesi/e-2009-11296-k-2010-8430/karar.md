@@ -1,0 +1,17 @@
+(Kapatılan)21. Hukuk Dairesi 2009/11296 E. , 2010/8430 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, 6.6.1976-11.12.1977-1.1.1978-1.4.1984 tarihleri arası 1479 sayılı Yasa sigortalısı olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+Dava, davacının 06.06.1976-11.12.1977 tarihleri arasında muhtar vekili ve 01.01.1978-01.04.1984 tarihleri arasında muhtar olarak görev yaptığı sürelerin 1479 sayılı Yasa kapsamında ...’lu olduğunun sayılması gerektiğinin tespiti istemine ilişkindir
+Mahkemece, davacının 06.06.1976-11.12.1977 ve 01.01.1978-01.04.1984 tarihleri arasında 1479 sayılı Yasa kapsamında ... sigortalı olduğunun tespitine karar verilmiş ise de; varılan sonuç usul ve yasaya uygun bulunmamıştır.
+Gerçekten 1479 sayılı Yasa’da 506 sayılı Yasanın 79.maddesine koşut geçmiş ... hizmetlerinin tespitine ilişkin bir düzenleme mevcut değildir. Hal böyle olunca geçmiş ... hizmetlerinin tespitine karar verilmesine yasaca olanak bulunmamaktadır. Ancak, 1479 sayılı Yasa'ya 24.07.2003 tarihli 4956 sayılı Yasa ile eklenen ve 02.08.2003 tarihinde yürürlüğe giren Geçici madde 18’e göre bu kanuna göre sigortalılık nitelikleri taşıdığı halde 04.10.2000 tarihine kadar kayıt ve tescil edilmeyen sigortalıların hak ve mükellefiyetlerinin 04.10.2000 tarihinde başlayacağı, ancak bu kanuna göre zorunlu sigortalı olarak tescil edilmiş olanların bu kanunun yürürlük tarihinden itibaren altı ay içinde Kuruma yazılı olarak başvurmaları ve 20.04.1982-04.10.2000 tarihleri arasındaki vergi kayıtlarını belgelemek ve prim borçlarını 1 yıl içinde ödemek kaydı ile bu süreleri sigortalılık süresi olarak değerlendirebilecekleri bildirilmiştir.
+Somut olayda davacının 1479 sayılı Yasa kapsamında kayıt ve tescili bulunmadığı gibi Kuruma başvurusunun da bulunmadığı, bu davanın 28.01.2008 tarihinde açıldığı, 06.06.1976-11.12.1977 tarihleri arasında Köy muhtarlığı vekilliği, 01.01.1978-01.04.1984 tarihleri arasında da muhtarlık görevini yerine getirdiği, 01.03.1990 tarihinden itibaren 2926 sayılı Yasa kapsamında tarım ... sigortalısı olarak tescilinin bulunduğu ve devam ettiği dosyadaki bilgi ve belgelerden anlaşılmaktadır. 4956 sayılı Yasa ile eklenen Geçici 18.madde de ise “yasaya göre sigortalılık niteliği taşıdığı halde 4.10.2000 tarihine kadar kayıt ve tescil yaptırmamış olanların ” sigortalılıklarının 4.10.2000 tarihinden itibaren
+başlayacağının belirtilmesi karşısında davacının 06.06.1976-11.12.1977 tarihleri arasında muhtar vekili ve 01.01.1978-01.04.1984 tarihleri arasında muhtar olarak görev yaptığı sürelerin 1479 sayılı Yasa kapsamında ... sigortalısı olarak kabul edilmesi mümkün değildir. Bu yön, Yargıtay Hukuk Genel Kurulu’nun 15.11.2006 gün 2006/21-703-728 sayılı kararlarında da vurgulanmıştır
+.Mahkemece bu maddi ve hukuki olgular göz önünde tutulmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalı Kurum vekili’nin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 13.07.2010 gününde oybirliğiyle karar verildi.
