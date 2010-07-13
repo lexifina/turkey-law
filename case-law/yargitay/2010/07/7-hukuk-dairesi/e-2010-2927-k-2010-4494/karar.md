@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/2927 E. , 2010/4494 K.
+
+"İçtihat Metni"
+1-Davalılar ... ve ... adına hüküm tebliğ edilen Av....’nin adı geçen davalılar adına aldığı vekaletnamelerin aslı yada onaylı örnekleri dosya içerisinde bulunmamaktadır. Adı geçen davalılar tarafından Av....’ye verilmiş vekaletname mevcut ise baro pulu eklenmiş aslının veya onaylı örneğinin getirtilerek dosyaya konulması, adı geçen avukata verilmiş vekaletnamenin bulunmadığının belirlenmesi halinde aleyhlerindeki hükmün davalı ... ve ...’e 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun biçimde tebliği, temyiz sürelerinin beklenilmesi,
+2-Alaşehir Sulh Hukuk Mahkemesinin 1999/717 esas sayılı ortaklığın giderilmesi davasına ilişkin dava dosyasının ilgili mahkemeden getirtilerek dosya içerisine konulması,
+3-Dava konusu muhdesatların üzerinde bulunduğu 287 ve 485 parsel sayılı taşınmazlara ait tapulama tespit tutanağı örneklerinin ilgili Tapu Sicil Müdürlüğünden getirtilerek evraka eklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.07.2010 gününde oybirliği ile karar verildi.
