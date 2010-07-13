@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2006/256 E. , 2010/14530 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASINA hakkında Daireden çıkan kararı kapsayan 20.10.2005 gün ve 2005/12076 Esas - 2005/11224 Karar sayılı ilama karşı davacı idare vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R –
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasında, davanın kabulüne dair verilen hüküm davalı idare vekilinin temyizi üzerine Dairemizce bozulmuş, bu karara karşı davacı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyadaki bilgi ve belgelere göre, dava konusu taşınmaza 1953 yılında el konulduğu anlaşılmaktadır.
+221 sayılı Kanunun 1. maddesinde “6830 sayılı İstimlak Kanununun yürürlüğe girdiği 09.10.1956 tarihine kadar kamulaştırma işlerine dayanmaksızın Kamulaştırma Kanunlarının göz önünde tuttuğu maksatlara fiilen tahsis edilmiş olan gayrimenkuller ilgili amme hükmi şahsı veya müessesesi adına tahsis tarihinde kamulaştırılmış sayılır”, 4. maddesinde de; Gayrimenkulün bedelini dava hakkı, bu Kanunun yürürlüğe girdiği tarihten itibaren iki sene sonra düşer.” hükümleri yer almaktadır.
+221 sayılı Yasa 12.01.1961 günü yürürlüğe girdiğinden, davacının dava hakkı 2 sene sonrası olan 13.01.1963 günü sona ermiş olup, dava konusu taşınmaza 1953 yılında el atıldığından, davanın bu nedenle reddi gerektiği halde, Dairemizce 2942 sayılı Kamulaştırma Kanununun 38. maddesine dayalı olarak bozulduğu, bu bozmanın maddi hataya dayalı olduğu, maddi hataya dayalı bozmanın taraflar lehine kazanılmış hak oluşturmayacağı, bu defa yapılan incelemede anlaşıldığından, davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 20.10.2005 gün, 2005/12076-11224 sayılı bozma kararının kaldırılmasına ve yukarıda açıklanan nedenlerle 221 sayılı Yasanın 4. maddesi uyarınca davanın reddine karar vermek üzere hükmün BOZULMASINA, 13.07.2010 gününde oybirliğiyle karar verildi.
