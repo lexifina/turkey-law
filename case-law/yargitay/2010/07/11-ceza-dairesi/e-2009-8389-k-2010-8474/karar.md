@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/8389 E. , 2010/8474 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık (suç vasfında vaki değişiklik nedeniyle "özel belgede sahtecilik")
+HÜKÜM : Sanığın 765 s.y.nın 345, 59/2, 647 s.y.nın 4 ve 6.maddelerine göre 900 YTL apc ile cezalandırılmasına ve verilen cezanın ertelenmesine
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen "dolandırıcılık" suçunun vasfında vaki değişiklik nedeniyle "özel belgede sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, olay tarihinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 2000 yılından temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafii, katılan vekili ve O Yer Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 13.07.2010 gününde oybirliği ile karar verildi.
