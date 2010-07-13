@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/7386 E. , 2010/8589 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki haksız şikayete dayalı manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 13/04/2010 gün ve 2009/8704-2010/4303 sayılı ilamıyla temyiz dilekçesinin reddine karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, hasız şikayet nedeniyle kişilik haklarına saldırıdan dolayı uğranılan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istem reddedilmiştir. Davacının temyizi üzerine karar Dairemizce süresinde olmadığı gerekçesiyle temyiz dilekçesi reddedilmiştir. Davacı kararın düzeltilmesini istemiştir.
+02.02.2009 günü Acıpayam Postanesi’nde işlem gören yerel mahkemenin gerekçeli kararının 05.02.2009 günü Denizli Postanesi’ne ulaştığı, davacıya tebliğ tarihi olarak 05.01.2009 gününün yazıldığı, daha sonra alınan yanıttan PTT kayıtlarında tebliğ tarihi olarak 06.02.2009 gününün belirtildiği, UYAP ekranında da aynı tarihin tebliğ tarihi olarak gösterildiği ve böylece davacının temyiz başvurusunun süresinde yapıldığı anlaşıldığından Dairemizin davacının temyiz istemlerinin süre yönünden reddine ilişkin 13.04.2010 gün ve 2009/8704-2010/4303 sayılı kararı kaldırılıp temyiz incelemesine geçilmiştir.
+SONUÇ: Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine, peşin alınan tashihi karar harcının istek halinde geri verilmesine 13/07/2010 gününde oybirliğiyle karar verildi.
