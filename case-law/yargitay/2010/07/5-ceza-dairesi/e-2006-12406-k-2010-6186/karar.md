@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/12406 E. , 2010/6186 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...’ın yapılan yargılanması sonunda; eyleminin görevi ihmal suçunu oluşturduğunun kabulü ile açılan kamu davasının 4616 sayılı Kanun uyarınca kesin hükme bağlanmasının ertelenmesine dair, Balıkesir Ağır Ceza Mahkemesinden verilen 24.10.2005 gün ve 2003/255 Esas, 2005/512 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında görevi ihmal suçundan dolayı 4616 sayılı Yasanın 1/4. maddesi uyarınca kamu davasının kesin hükme bağlanmasının ertelenmesine dair verilen karar temyizi kabil olmayıp itirazı mümkün bulunduğundan, CMK.nun 264. maddesi hükmü de gözetilerek temyiz dilekçesinin itiraz dilekçesi mahiyetinde kabulü ile mahallinde merciince değerlendirilip gerekli karar verilmek üzere incelenmeyen dosyanın mahalline iadesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13.07.2010 tarihinde oybirliğiyle karar verildi.
