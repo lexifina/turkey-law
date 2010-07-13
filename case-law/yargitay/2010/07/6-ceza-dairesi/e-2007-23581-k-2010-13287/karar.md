@@ -1,0 +1,16 @@
+6. Ceza Dairesi 2007/23581 E. , 2010/13287 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+I- Sanık hakkında yakınan ...’na karşı eylemi nedeniyle kurulan hükme yönelik temyiz incelemesinde;
+Suça konu eşyanın değeri nedeniyle indirim yapılırken uygulanan yasa maddesinin gösterilmemesi suretiyle 5271 Sayılı CMK’nun 232/6. maddesine aykırı davranılmış ise de; yasa maddesinin yerinde eklenmesi olanaklı görülmüş, 5237 Sayılı TCY’nın 150. maddesinin 2. fıkrasındaki “malın değerinin azlığı” kavramının, 765 sayılı TCY’nın 522. maddesindeki hafif ve pek hafif ölçütleriyle, her iki maddenin de cezadan indirim olanağı sağlanmak dışında benzerliği bulunmadığı, “değerin azlığı” nın 5237 sayılı Yasaya özgü, ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi, olayın özelliği ve sanığın özgülenen kastı da gözetilmek suretiyle, daha çoğunu alabilme olanağı varken, yalnızca gereksinimi kadar ve değer olarak da gerçekten az olan şeylerin alınması durumunda, yasal gerekçeleri de açıklanarak uygulanabileceği gözetilmeden, koşulları oluşmadığı halde aynı Yasanın 150/2. maddesiyle cezadan indirim yapılması, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, O Yer Cumhuriyet Savcısı ile sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve yasaya uygun bulunan hükmün ONANMASINA,
+II- Yakınan ...’a karşı eylemi nedeniyle kurulan hükme yönelik temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-) 5237 Sayılı TCY’nın 150. maddesinin 2. fıkrasındaki “malın değerinin azlığı” kavramının, 765 sayılı TCY’nın 522. maddesindeki hafif ve pek hafif ölçütleriyle, her iki maddenin de cezadan indirim olanağı sağlanmak dışında benzerliği bulunmadığı, “değerin azlığı” nın 5237 sayılı Yasaya özgü, ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi, olayın özelliği ve sanığın özgülenen kastı da gözetilmek suretiyle, daha çoğunu alabilme olanağı varken, yalnızca gereksinimi kadar ve değer olarak da gerçekten az olan şeylerin alınması durumunda, yasal gerekçeleri de açıklanarak uygulanabileceği gözetilmeden, koşulları oluşmadığı halde aynı Yasanın 150/2. maddesiyle cezadan indirim yapılması,
+2-) Sanığın, yargılandığı eylem nedeniyle gözetim ve tutuklulukta kalmadığının anlaşılması karşısında; 5237 Sayılı TCY’nın 63. maddesi gereğince gözetim ve tutuklulukta geçen sürelerin mahsubuna karar verilmesi,
+Bozmayı gerektirmiş, O Yer Cumhuriyet Savcısı ile sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, 13.07.2010 tarihinde oybirliğiyle karar verildi.
