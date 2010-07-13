@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2010/9915 E. , 2010/8551 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLÜ : ...
+SUÇ : Dolandırıcılık, sahtecilik
+HÜKÜM : Hükümlünün 5237 S.K.nun 204/1-3, 43, 62/1 ve 53.maddelerine göre 3 yıl 1 ay 15 gün hapis cezası ile cezalandırılmasına 5237 SK.nun 158/1-d-e-j, 62/1, 52 ve 53.maddelerine göre 2 yıl 6 ay hapis ve 4.000 YTL.APC.ile cezalandırılmasına
+
+Yargıtay Ceza Genel Kurulu’nun 06.03.2007 gün ve 13/54 sayılı kararında da açıklandığı üzere yokluğunda verilen uyarlama kararı ve hükmün kesinleşmesi ile vekâlet ilişkisi sona eren müdafiinin temyiz dilekçesi kendisine tebliğ olunan hükümlünün bir itiraz da bulunmaması nedeni ile vekâlet ilişkisinin yeniden kurulduğunun ve temyiz isteminin kabulü gerekeceği sonucuna varılmakla yapılan incelemede gereği görüşüldü:
+Hükümlü hakkında dolandırıcılık suçundan kurulan hükümde 5377 sayılı Yasa ile değişik 5237 sayılı TCK.nun 158/son maddesinin uygulanmadığı anlaşılmakla tebiğnamedeki bozma düşüncesine iştirak olunmamıştır.
+Hükmolunan ceza miktarları itibari ile 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulanma olanağı bulunmayan hükümlü hakkında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre hükümlü müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Yargıtay Ceza Genel Kurulu'nun 07.02.2006 gün ve 11/12 sayılı kararında da açıklandığı üzere; karar tarihinden sonra yürürlüğe giren yasanın lehe olduğunun kabulü ile kesinleşmiş hükümden farklı yeni bir hüküm kurulması halinde önceki kararın infaza esas alınacak hüküm bölümü ortadan kalkıp geçerliliği sona ereceği için, önceki hükümdeki yargılama giderlerinin ve emanette kayıtlı eşyaların durumunun infazda doğabilecek kuşku ve duraksamaları gidermek üzere uyarlama kararında da aynen gösterilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+
+Yasaya aykırı ise de yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına “Emanetin 2002/53 sırasında kayıtlı ilgili noterliklerden getirilmiş sahte belge asıllarının ve tapu sicil müdürlüğünden getirilmiş belgelerin asıllarının ilgili yerlere iadesine, örneklerinin dosyada kanıt olarak alıkonulmasına” ve “1,85 TL yargılama giderinin mahkumiyetine karar verilen sanıklardan müteselsilen tahsiline” ibareleri eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 13.07.2010 gününde oybirliğiyle karar verildi.
