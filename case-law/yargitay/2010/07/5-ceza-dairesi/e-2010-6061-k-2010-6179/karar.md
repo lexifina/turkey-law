@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/6061 E. , 2010/6179 K.
+
+"İçtihat Metni"
+Kamu kurumu aleyhine dolandırıcılık, bu suça iştirak, rüşvet almak ve rüşvet vermek suçlarından sanıklar ..., ..., ..., ..., ..., ... ve ...’ın yapılan yargılanmaları sonunda; beraetlerine dair, Yozgat Ağır Ceza Mahkemesinden verilen 04.10.2004 gün ve 2003/193 Esas, 2004/283 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan Bağ-Kur vekili ile ..., ... ve Maliye Bakanlığı vekilleri tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame ile hükmün içeriğine ve dosya kapsamına göre, dairemizin 09.02.2010 gün ve 2006/628 Esas, 2010/737 Karar sayılı tevdi kararı uyarınca davadan haberdar edilmelerini müteakip mahkemenin anılan hükmünü temyiz eden ..., ... ve Maliye Bakanlığı vekillerinin dilekçeleri hakkında görüş bildirilmediği anlaşıldığından, ek tebliğname düzenlenmek suretiyle anılan noksanlığın ikmalinden sonra temyiz incelemesi için dairemize iade edilmek üzere incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 13.07.2010 tarihinde oybirliğiyle karar verildi.
