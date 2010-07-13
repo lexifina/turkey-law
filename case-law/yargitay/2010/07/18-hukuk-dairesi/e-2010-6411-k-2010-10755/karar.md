@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/6411 E. , 2010/10755 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+Vek.Av....
+
+Dava dilekçesinde, terasa yapılan müdahalenin önlenmesi ve eski hale getirme istenilmiştir. Mahkemece davanın reddine karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davacı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davacı vekili Av. ... ile aleyhine temyiz olunan davalı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilen davalı yararına takdir edilen 750,00 TL. vekalet ücretinin davacıdan alınarak davalı tarafa verilmesine, 13.07.2010 gününde oybirliğiyle karar verildi.
+
+...
