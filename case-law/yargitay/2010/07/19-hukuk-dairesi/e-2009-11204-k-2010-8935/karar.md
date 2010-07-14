@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2009/11204 E. , 2010/8935 K.
+
+"İçtihat Metni"Davacı-karşı davalı ... vek.Av.... ile davalı-karşı davacı ... .... ve ... Fab.A.Ş.(... Paz.A.Ş.)vek.Av.... ve Birleşen dosya davalısı ... Paz ve Dış.Tic.Ltd.Şti. aralarındaki karşılıklı birleşen menfi tespit-alacak-itirazın iptali davası hakkında ... 6.Asliye Ticaret Mahkemesinden verilen 10.7.2008 gün ve 892-430 sayılı hükmün davalı-karşı davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dosya tetkikinden ; asıl kararın tebliğ edildiğine dair tebligat parçaları bulunmakta ise de, mahkemece verilen 24.12.2008 tarihli ek kararın taraflara tebliğine ilişkin tebligat belgelerine rastlanılmamıştır. Bu durum karşısında mahkemece belirtilen bu ek kararın tebliği yapılmış ise tebligat belgelerinin dosyaya eklenmesi, eğer tebligat yapılmamış ise bu eksikliğin ikmal edilerek temyiz süresi de beklendikten sonra yeniden gönderilmek üzere dosyasının mahkemesine GERİ ÇEVRİLMESİNE, 14.7.2010 gününde oybirliğiyle karar verildi.
