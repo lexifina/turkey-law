@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/4773 E. , 2010/6210 K.
+
+"İçtihat Metni"
+
+Kan gütme saikiyle adam öldürme, öldürmeye teşebbüs, korku, yaralama ve 6136 sayılı Yasaya aykırılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Erzurum 3. Ağır Ceza Mahkemesiyle, Erzurum 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin suç tarihleri ve olayların farklı bulunmasına, dosyaların birleştirilmesinde fiili ve hukuki yarar görülmemesine, her iki dosyadaki mevcut delillerin onaylı örneklerinin getirtilmesinin mümkün bulunmamasına ve Erzurum 1. Ağır Ceza Mahkemesinin gerekçesine göre, Erzurum 3. Ağır Ceza Mahkemesinin 09.12.2009 gün ve 2008/133 Esas, 2009/198 Karar sayılı birleştirme kararının kaldırılmasına, davaların her iki mahkemenin kendi dosyaları üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14.07.2010 tarihinde oybirliğiyle karar verildi.
