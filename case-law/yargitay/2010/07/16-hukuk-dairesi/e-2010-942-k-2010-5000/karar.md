@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/942 E. , 2010/5000 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 104 ada 71 ve 78 parsel sayılı 2109256 ve 10616,62 metrekare yüzölçümündeki taşınmazlar, devletin hüküm ve tasarrufu altındaki ham toprak niteliğindeki yerlerden olmaları nedeniyle Hazine adına tespit edilmiş; 104 ada 131 parsel sayılı 1.282.084, 47 m2 yüzölçümündeki taşınmaz ise, kadim mera olması nedeniyle orta malı mera olarak sınırlandırılmıştır. Davacı ... oğlu ..., yasal süresi içinde irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak her üç taşınmaza yönelik, davacı ... oğlu ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak 104 ada 131 parsel sayılı taşınmaza yönelik ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davaların reddine karar verilmiş; hüküm, davacı ... ve davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.07.2010 gününde oybirliği ile karar verildi.
