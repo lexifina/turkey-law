@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2009/11172 E. , 2010/8933 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili bankanın ... 5.Asliye Ticaret Mahkemesi’nin 05.06.1995 tarihli kararıyla iflasına karar verildiğini, bu karar öncesinde ise 20.04.1994 tarihinde Bakanlar Kurulu Kararı’yla bankacılık işlemleri yapma yetkisinin kaldırıldığını, davalının müvekkili bankaya kredi borcu bulunmakta olup, bankanın alacaklısı olan dava dışı şirketler ile yukarıda belirtilen tarihler arasında akdettiği temlik senetleri sonucu dava dışı bu alacaklıların alacağını temlik alarak müvekkili bankaya karşı olan kredi borcuna dair takas mahsup talebinde bulunmuş ise de, elde etmiş olduğu 72.200.-YTL.menfaat tutarı kadar müvekkili bankanın zararına yol açtığını ve bu takas işleminin geçersiz olduğunu belirterek, müvekkilinin uğradığı 72.200.-YTL.lik zarardan doğan alacağın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, temlik sözleşmelerinin geçerli olup, müvekkilince takas talebinde bulunulmuş ise de davacı yanca kabul edilmediğini, aksine davacı tarafından müvekkili aleyhine takipler yapılarak bir kısım alacağından tahsil edildiğini, bu kapsamda açılan davaların sürdüğünü, oysa davacının aktifinde bir azalma da olmadığını bildirerek, davanın reddi gerektiğini savunmuştur.
+Mahkemece, benimsenen bilirkişi raporu doğrultusunda İİK.nun 201.maddesi uyarınca davacının takasa itiraz ve alacak isteminin koşulları oluşmadığından bahisle davacı yanca kanıtlanamayan davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 14.07.2010 gününde oybirliğiyle karar verildi.
