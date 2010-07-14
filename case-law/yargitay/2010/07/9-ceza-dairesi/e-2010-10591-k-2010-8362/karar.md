@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2010/10591 E. , 2010/8362 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 26.06.2009
+Esas-Karar No : 2008/697-2009/380
+
+Mala zarar verme suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 151/1, 62/1. maddeleri uyarınca 3 ay 10 gün hapis cezası ile cezalandırılmasına, sanığın cezasının anılan Kanun'un 50/1-d maddesi uyarınca 1 ay 20 gün süre ile katılanın evinin önünden geçmeme seçenek yaptırımına çevrilmesine dair Salihli 1. Asliye Ceza Mahkemesinin 26/06/2009 tarihli ve 2008/697 esas, 2009/380 sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre; sanığa tayin edilen hürriyeti bağlayıcı cezanın seçenek yaptırma çevrilirken, kanun koyucunun amacına uygun, akla ve mantığa muhalif olmayan tarafları tatmin edici, denetime elverişli, infaz kabiliyeti mümkün bir seçenek yaptırıma hükmedilmesi gerektiği, yasal, yeterli ve geçerli bir gerekçeye dayanılmadan, sanığın kişiliğini ve suçun işlenmesindeki özellikleri değerlendirmeden yazılı şekilde seçenek yaptırma çevrilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 27.05.2010 gün ve 33534 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 15.06.2010 gün ve 2010/139647 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, Salihli 1. Asliye Ceza Mahkemesinin 26.06.2009 tarih ve 2008/697-2009/380 sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, bozma nedenine göre uygulama yapılarak; hükmedilen hapis cezasının 5237 sayılı TCK'nın 50/1-d maddesi uyarınca 1 ay 20 gün süreyle sinemaya gitmekten yasaklanması seçenek yaptırımına çevrilmesine, kararın diğer kısımlarının aynen bırakılmasına, infazın buna göre yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.07.2010 tarihinde oybirliğiyle karar verildi.
