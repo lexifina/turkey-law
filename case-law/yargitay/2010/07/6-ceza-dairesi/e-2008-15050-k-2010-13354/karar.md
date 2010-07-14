@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2008/15050 E. , 2010/13354 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-Sanıkların, 29.4.2007 günü saat 22.30 sıralarında yakınandan yağmaladıkları aracına ait ruhsat ile içinde bulunan şifresini yanlış aldıkları kredi kartlarını, 1.200 dolar tutarında bir adet ve toplam 4.000 YTL tutarındaki iki adet bono ile 9.500 YTL tutarındaki çeki, yakınanın olayın hemen ardından kendilerini telefonla arayıp geri istemesi üzerine, 30.4.2007 günü saat 01.00 sıralarında ... Polis Karakoluna gidip, sanık ...’ye önce cinsel ilişki teklifinde bulunan müştekiyi dövmeye karar verip otomobiline bindikten sonra ıssız bir yere gidip 5-10 dakika oturduklarını sonrada yakınanın yanlarından ayrılıp arabasıyla tekrar geri dönüp, sanık ...’a çarptığını söyleyip bu şekilde ifade vererek karakola teslim ettikleri ve aynı gün gündüz vaktinde söz konusu evrakları geri isteyen yakınandan bir milyar lira para vermesi durumunda iade edeceklerini söyleyip, buluşma yerinde yakınan ve arkadaşlarıyla kavga etmeleri sonucu yakalanmaları biçimindeki olayda, yakınan hakkında soruşturma yapılmasını sağlayan ve yakınanı zor duruma düşürüp isteyecekleri para için kendi konumlarını güçlendiren sanıkların eylemlerinde etkin pişmanlık koşullarının oluşmadığı gözetilmeden, haklarında TCY.nın 168/3. maddesiyle indirim yapılarak eksik cezaya hükmolunması;
+2-Sanık ...'ın adli sicil kaydında yer alan ... 1. Ağır Ceza Mahkemesinin 13.2.2002 gün ve 2001/81 – 2002/41 sayılı, 29.05.2003 tarihinde kesinleşmiş, yağma suçundan verilme 18 yıl 4 ay hapis cezasını içeren hükümlülüğünün tekerrüre esas oluşturduğu gözetilip hakkında mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmemesi;
+Bozmayı gerektirmiş, sanıklar ..., ... ile ... ve savunmanları ile o yer Cumhuriyet Savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 14.07.2010 tarihinde oybirliğiyle karar verildi.
