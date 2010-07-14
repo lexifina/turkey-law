@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2010/23309 E. , 2010/23833 K.
+
+"İçtihat Metni"
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık ...'nın 5237 sayılı Türk Ceza Kanununun 179/2, 50/1-a maddeleri gereğince 600 ... Türk lirası adlî para cezası ile cezalandırılmasına dair (SİNCAN) 1. Sulh Ceza Mahkemesinin 09/05/2008 tarihli ve 2007/436 esas, 2008/373 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 05/06/2010 ... ve 2010/6658/36189 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 24/06/2010 ... ve 2010/146715 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, sanığın 11/03/2007 tarihinde alkollü olarak kullandığı aracı ile maddi hasarlı trafik kazasına sebebiyet vermek şeklindeki eylemi sebebiyle Sincan 2. Sulh Ceza Mahkemesinin 24/05/2007 tarihli ve 2007/298-337 sayılı kararı ile cezalandırılmasına karar verildiğinin anlaşılması karşısında, aynı fiil nedeniyle açılan davanın 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/7. maddesi gereğince reddine karar verilmesi yerine yazılı şekilde mahkûmiyet hükmü kurulmasında isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemi yerinde görüldüğünden (SİNCAN) 1.Sulh Ceza Mahkemesinden verilip kesinleşen 09.05.2008 ... ve 2007/436, 2008/373 sayılı kararın 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesinin 4.fıkrasının (d) bendi uyarınca BOZULMASINA, sanık hakkında aynı suçtan dolayı sonradan açılan kamu davasının 5271 sayılı Ceza Muhakemesi Kanunu'nun 223/7.maddesi uyarınca REDDİNE, hükmolunan cezanın çektirilmemesine, mahsup işleminin yerel adli makamlarca yerine GETİRİLMESİNE, 14.07.2010 tarihinde oybirliğiyle karar verildi.
