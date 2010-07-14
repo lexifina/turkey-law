@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2010/4806 E. , 2010/8911 K.
+
+"İçtihat Metni"Davacı ... .... vek.Av.... müdahiller 1-... ve .... Bankası A.Ş vek.Av.... 2-.... Bankası A.Ş vek.Av.... 3-.... A.Ş vek.Av.... davası hakkında ... 1.Asliye Ticaret Mahkemesinden verilen 15.04.2009 gün ve 612-137 sayılı hükmün bozulmasına ilişkin Dairemizin 05.11.2009 gün ve 8167-10203 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Mahkemece iflasın ertelenmesi talebi hakkında verilen hüküm temyiz eden davacı şirket vekiline 04.02.2010 tarihinde tebliğ edildiği halde, temyiz dilekçesi İcra ve İflas Kanunu’nun 164 ncü maddesinde öngörülen 10 günlük yasal süre geçirildikten sonra 18.02.2010 tarihinde verilmiştir. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün ve 3/4 E. K. sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtay’ca da bu yolda karar verilebileceğinden, süresinden sonra yapılan temyiz isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davacı şirket vekilinin temyiz isteminin süre yönünden REDDİNE, 14.07.2010 gününde oybirliğiyle karar verildi.
