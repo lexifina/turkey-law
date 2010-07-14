@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/3085 E. , 2010/5509 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/09/38671
+
+...'ı kasten öldürmekten sanık ...'nın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KAYSERİ) Birinci Ağır Ceza Mahkemesinden verilen 22.08.2008 gün ve 232/229 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürmek suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdir ve tahrike ilişkin cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafinin temyiz dilekçesinde meşru müdafaa, eksik incelemeye, tahrikte indirim oranına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, TCK.nun 53. Maddesinin uygulanmasına karar verilen sanık hakkında bu maddenin 1. Fıkrasının hükümde belirtilmemesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. Maddesinin tanıdığı yetkiye dayanılarak, hükümdeki TCK.nun 53. Maddesinin uygulandığı bölümlere "53/" ibraresinden sonra gelmek üzere "1-" ibaresinin eklenmesine karar verilmek suretiyle DÜZELTİLEN ve sair yönleri usul ve yasaya uygun olan hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 14.07.2010 gününde oybirliği ile karar verildi.
