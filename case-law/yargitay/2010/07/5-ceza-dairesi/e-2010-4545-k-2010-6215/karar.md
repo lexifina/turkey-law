@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/4545 E. , 2010/6215 K.
+
+"İçtihat Metni"
+Suç işlemek için örgüt kurmak, resmi belgede sahtecilik, bilişim sistemlerini ve banka ve kredi kurumlarını aracı kılmak suretiyle dolandırıcılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Adana 4. Asliye Ceza Mahkemesiyle, Adana 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, Adana'da birden fazla Ağır Ceza Mahkemesi bulunmakla; Adana 4. Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Adana 1. Ağır Ceza Mahkemesinin kararı kesin nitelikte olup, çüzümü gereken bir uyuşmazlık bulunmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14.7.2010 tarihinde oybirliğiyle karar verildi.
