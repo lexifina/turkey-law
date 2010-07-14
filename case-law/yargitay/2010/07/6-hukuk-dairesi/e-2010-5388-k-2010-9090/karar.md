@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2010/5388 E. , 2010/9090 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+KARAR TARİHİ :25.02.2009
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı önalım davasına dair karar Dairemizin 8.4.2010 gün ve 2465-4152 sayılı ilamı ile onanmasına karar verilmesi üzerine bu defa davalılar tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Önalım hakkının kullanılmasında davacının dayandığı pay elbirliği mülkiyetine konu ise tüm ortakların birlikte dava açması veya birinin açtığı davaya diğerlerinin muvafakat etmesi gerekir.Çünkü bu gibi hallerde 11.10.1982 gün 3/2 sayılı İçtihadı Birleştirme Kararı uyarınca davanın tereke adına açıldığının kabulü gerekir.Muvafakat duruşmaya gelip bu konuda beyanda bulunmakla veya imzası noterce onaylı muvafakat belgesi ibraz edilmesi suretiyle yahut davacı adına davayı takip eden avukata vekalet verilmesi ile sağlanabilir. Bu yolda ortakların tümünün muvafakatı sağlanamazsa Türk Medeni Kanununun 640.maddesi hükmü uyarınca miras bırakanın terekesine görevli mahkemede temsilci atanması için davacıya süre verilir.Temsilci davacı dışında biri olursa davacının sıfatı biter davayı temsilci takip eder. Dava hakkına ilişkin olan bu hususun hakim tarafından kendiliğinden öncelikle nazara alınması gerekir.
+Davacılar; ..., ... ve ... dava konusu taşınmaz paydaşlarından ...'ın payına dayanarak önalım hakkını kullanmışlardır. Tapu paydaşı ...'ın 1969 tarihinde öldüğü ve davacılar dışında ... ve ... isimli iki mirasçısının daha olduğu anlaşılmaktadır. Bu davacılar yönünden yukarıda açıklandığı şekilde taraf teşkilinin sağlanması ve ondan sonra işin esasının incelenmesi gerekirken yazılı şekilde karar verilmesinin doğru olmadığı bu defaki incelemeden anlaşılmakla hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Davalının karar düzeltme isteminin kabulü ile Dairemizin 1.12.2009 gün ve 5788-10384 sayılı onama kararının kaldırılarak hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 14.07.2010 tarihinde oybirliğiyle karar verildi.
