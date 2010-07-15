@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2010/6702 E. , 2010/8393 K.
+
+"İçtihat Metni"MAHKEMESİ : Sivas Asliye 1.Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Sivas Asliye 1.Hukuk Mahkemesi’nce verilen 23.10.2007 gün ve 2005/209-2007/237 sayılı kararı bozan Daire’nin 16.02.2010 gün ve 2009/12273-2010/1738 sayılı kararı aleyhinde davacı-k.davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Mahkemece verilen 23.10.2007 tarihli kararın davalı-k.davacı vekilince temyizi üzerine karar Dairemizin 2008/2552 E, 2009/6864 K sayılı ilamıyla onanmışsa da davalı-k.davacı vekilinin karar düzeltme istemi üzerine karar Dairemizin 2009/12273 E, 2010/1738 K sayılı ilamıyla ilamda yer alan gerekçelerle bozulmuştur. Davacı-k.davalı vekilinin karar düzeltme istemli dilekçesi Dairemizin karar düzeltme kararına yönelik olup, bu karara karşı karar düzeltme olanağının bulunmaması karşısında bu aşamada incelenme olanağı bulunmayan karar düzeltme istemli dilekçenin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı-k.davalı vekilinin karar düzeltme istemli dilekçesinin REDDİNE, ödediği karar düzeltme harcın isteği halinde karar düzeltme isteyene iadesine, 15.07.2010 tarihinde oybirliğiyle karar verildi.
