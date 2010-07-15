@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2009/18190 E. , 2010/13638 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanığın eylemine uyan 765 sayılı TCY.nın 491/3,522/1.maddelerine uyan suçun gerektirdiği cezanın türü ve üst sınırına göre öngörülen zamanaşımını düzenleyen aynı Yasanın 102/4 ve 104/2. maddeleriyle, 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCY.nın aynı suça uyan 142/1-b,53. maddelerine uyan suçların gerektirdiği ceza için belirlenen zamanaşımını düzenleyen aynı Yasanın 66/2 ve 67. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında zamanaşımın bakımından 765 Yasa hükümlerinin sanık yararına olduğu anlaşılmakla; aynı Yasanın 102/4. ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımının, suç tarihi olan 30.11.2001 tarihi ile inceleme tarihine göre geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE ,15/07/2010 tarihinde oybirliğiyle karar verildi.
