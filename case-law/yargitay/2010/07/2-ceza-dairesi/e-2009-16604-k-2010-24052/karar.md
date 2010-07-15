@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2009/16604 E. , 2010/24052 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+
+Dosya incelenerek gereği düşünüldü;
+O yer Cumhuriyet Savcısının temyiz itirazının sanık ... hakkında kurulan hükme yönelik olduğu belirlenerek yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 27.12.2005 tarih ve 2005/162-173 sayılı kararında belirtildiği gibi, 5252 sayılı Yasanın 9. maddesinin 1. fıkrasına göre, ister genel prensip uyarınca duruşmalı yargılamada, isterse ayrıksı yöntem olarak evrak üzerinde yapılan inceleme sonunda verilmiş bulunsun, sonraki lehe yasa nedeniyle yapılan uyarlama yargılamasında verilen kararlar hüküm niteliğinde olduklarından bu hükümlere karşı 1412 sayılı CMUK' nun 305. maddesinde belirtilen istisnalar dışında temyiz yasa yoluna başvurulabileceğinden, Devrek Sulh Ceza Mahkemesinin lehe yasa nedeniyle uyarlama yapılması istemi üzerine evrak üzerinde inceleme yaparak verdiği 08.12.20006 tarih 2003/360-2005/134 sayılı hükmün temyize tabi olduğu ve bu karara karşı yapılan itiraz üzerine Devrek Asliye Ceza Mahkemesinin 22.12.2006 tarih, 2006/89 müteferrik sayılı itirazın reddine dair kararın hukuken geçersiz olduğu anlaşıldığından Devrek Asliye Ceza Mahkemesinin anılan kararı kaldırılarak yapılan incelemede;
+Devrek Sulh Ceza Mahkemesince lehe yasa nedeniyle uyarlama talebinin reddine karar verilen 19.04.2005 tarihli kararda sanık hakkında kasten yaralama suçundan hükmolunan cezanın miktar ve türüne göre 08.12.2006 tarihli hükmün; 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanununun 3-B maddesi ile değişik 1412 sayılı CMUK' nun 305/1 maddesi gereğince hüküm tarihi itibariyle temyizi mümkün olmaması nedeniyle temyiz talebinin aynı kanunun 317. maddesi uyarınca REDDİNE, 15/07/2010 tarihinde oybirliğiyle karar verildi.
