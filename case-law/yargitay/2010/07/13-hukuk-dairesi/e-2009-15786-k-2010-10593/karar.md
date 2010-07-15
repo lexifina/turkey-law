@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2009/15786 E. , 2010/10593 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... 2-... 3-... İhr. İth. Tic. Ltd. Şti. vekili avukat ... aralarındaki dava hakkında ... 2.Asliye Hukuk Mahkemesinden verilen 22.10.2009 gün ve 540-521 sayılı hükmün davalılar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalılar vekili avukat ... ile davacı ...'in gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunanların sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+İncelenmesine gerek görülen ... 1.Asliye Ticaret Mahkemesi'nin 2002/115 esas, ... 1.İcra Hukuk Mahkemesi'nin 2002/35 esas, ... 5.İcra Müdürlüğü'nün 2001/5255 takip sayılı ve ... 2.Ağır Ceza Mahkemesi'nin 2003/109 esas sayılı dosyaların asıllarının eklenerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 15.7.2010 gününde oybirliğiyle karar verildi.
