@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/9075 E. , 2010/8971 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yetkisiz kimsenin vesikada sahteciliği
+HÜKÜM : Mahkumiyet
+
+Sanığın, gerçekte arazisi olmadığı ve tarımsal faaliyette bulunmadığı halde arazi beyan edip doğrudan gelir desteği aldığının iddia ve kabul olunması karşısında; eylemin, suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 504/7 ve sonradan yürürlüğe giren 5237 sayılı TCK.nun 158/1-e maddelerinde öngörülen kamu kurumu aleyhine dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirilmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılış şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak, 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Yasanın 9.madde hükümleri karşısında; sanığa yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2.maddelerinde öngörülen dava zamanaşımı, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiğinden yeniden yargılama yapılmasını gerektirmeyen bu hususta usul ekonomisi de gözetilerek CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan sanık hakkındaki kamu davasının vaki zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4ve 104/2.maddeleri uyarınca ORTADAN KALDIRILMASINA, 16.07.2010 gününde oybirliğiyle karar verildi.
