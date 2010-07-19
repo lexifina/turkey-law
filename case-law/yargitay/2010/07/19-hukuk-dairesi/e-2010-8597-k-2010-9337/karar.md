@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/8597 E. , 2010/9337 K.
+
+"İçtihat Metni"Davacı ... Isıtma Klima Tekn. San. Tic. Şti vek. Av. ... ile davalı ...Türkiye ... Alışveriş Hiz. Ltd. Şti vek. Av. ... arasında görülen dava hakkında ... 1. Asliye Ticaret Mahkemesinden verilen 02.12.2008 gün ve 200/405 sayılı hükmün onanmasına ilişkin Dairemizin 04.03.2010 gün ve 4838/2317 sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Karar düzeltme isteminde bulunan davalı vekiline Dairemiz ilamının tebliğine ilişkin dosyada herhangi bir belge veya kayda rastlanılamamıştır. Bu husus araştırılarak tebliğ edilmişse, tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ tarihinin bildirilmesi, tebliğ edilmemişse bu hususun belirtilmesi için dosyanın yerel mahkemeye GERİ ÇEVRİLMESİNE ve bu gibi hususlarda gerekli dikkat ve özenin gösterilerek gecikmelere neden olunmamasına, 19.07.2010 gününde oybirliğiyle karar verildi.
