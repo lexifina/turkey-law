@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/7189 E. , 2010/10993 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : 1-..., ...,...
+2- ...
+3-... Vek.Av....
+4-..., ...
+
+Dava dilekçesinde, Kamulaştırma Yasasının 17.maddesine göre tescil istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm bir kısım davalılar vekillerince ayrı ayrı temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Mahkeme kararının davalılardan ...'na tebliğine ilişkin belgede gösterilen adreste hiç kimsenin bulunmadığı yazılmışsa da adreste bulunmama sebebi ile bu bilgiyi veren kişi veya kişilerin isim ve imzaları alınmadığı gibi durumun bildirildiği komşunun da imzası alınmadığından Tebligat Yasasının 21. ve Tüzüğün 28.maddesi hükmüne uyulmaması nedeniyle yapılan tebligat geçersizdir. Bu nedenle mahkeme kararının davalı ...'na usulünce tebliğ edilerek temyiz süresinin beklenmesinden sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 19.07.2010 gününde oybirliğiyle karar verildi.
