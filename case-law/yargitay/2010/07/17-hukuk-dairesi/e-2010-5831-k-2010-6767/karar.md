@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2010/5831 E. , 2010/6767 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+-K A R A R-
+Dosya içeriğine göre dava, araç satım sözleşmesinden kaynaklanan tazminat istemine ilişkindir. Başkanlar Kurulu Kararı ve Yargıtay Yasasının 14. maddesine göre temyiz inceleme görevi Yüksek 13.Hukuk Dairesine aittir.
+Bu nedenlerle dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE 19.7.2010 tarihinde oybirliğiyle karar verildi.
