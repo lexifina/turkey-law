@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2010/8395 E. , 2010/9294 K.
+
+"İçtihat Metni"Davacı ...vek.Av.... Konkurdan ile davalılar 1-... 2-... 3-... arasında görülen dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 13.01.2009 gün ve 833-7 sayılı hükmün düzeltilerek onanmasına ilişkin Dairemizin 01.04.2010 gün ve 6093-3768 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı 4.617.09.-TL.alacağın tahsili istemiyle girişilen icra takibine vaki itirazın iptali isteminde bulunmuş, mahkemece 13.01.2009 gününde davanın kısmen kabulüne karar verilmiştir.
+Hukuk Usulü Muhakemeleri Kanunu’nun karar düzeltmeye ilişkin 440/III-1 nci maddesindeki parasal sınır 21.7.2004 tarih ve 25529 Sayılı Resmi Gazetede yayınlanarak aynı tarihte yürürlüğe giren 5219 Sayılı Kanun ile 8.510.-YTL.ye çıkarılmıştır. Buna göre 8.510.-YTL.den az olan hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Anılan kanunun 427 nci maddesinin 5 nci fıkrasına göre 8.510-YTL.lik karar düzeltme sınırının belirlenmesinde bu maddenin 4 ncü fıkrası hükmü uygulanmak gerekir. Bu nedenlerle davacının onama ilamı ile ilgili karar düzeltme isteminin reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerle karar düzeltme isteminin REDDİNE, 19.07.2010 gününde oybirliğiyle karar verildi.
