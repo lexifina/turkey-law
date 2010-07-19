@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/6015 E. , 2010/11169 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVACILAR : ...
+Vekilleri Av....
+DAVALILAR : ..., ...
+Vekilleri Av....
+
+Dava dilekçesinde, kat malikleri kurulu kararına aykırı yapılan tadilatların projedeki haline getirilmesi istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dairenin 09.02.2010 tarihli geri çevirme kararında dava konusu anataşınmazın bağımsız bölümlerin 07.08.2005, 05.09.2005 ve 03.10.2005 tarihleri itibariyle maliklerini gösterir tapu kaydı istenmiş olmasına rağmen, bağımsız bölümlerin son maliklerini gösterir tapu kaydının gönderilmiş olduğu anlaşılmaktadır. Gönderilen tapu kayıtlarının incelenmesinden anataşınmazdaki 1, 2, 6, 7 ve 10 numaralı bağımsız bölümlerin maliklerinde yukarıda belirtilen tarihler itibariyle bir değişiklik bulunmadığı ancak, 3, 4, 5, 8 ve 9 numaralı bağımsız bölümlerin maliklerinde ise değişiklik olduğu görüldüğünden, 3, 4, 5, 8 ve 9 numaralı bağımsız bölümlerin yukarıda belirtilen tarihlerdeki maliklerini gösterir tedavüllü tapu kayıt suretlerinin Tapu Sicil Müdürlüğünden temin edilerek dosya içerisine konulmasından sonra inceleme yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 19.07.2010 gününde oybirliğiyle karar verildi.
