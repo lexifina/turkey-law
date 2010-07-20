@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2010/1089 E. , 2010/19784 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kastamonu 2. İcra Hukuk Mahkemesi
+TARİHİ : 10/11/2009
+NUMARASI : 2009/115-2009/470
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Herhangi bir belgedeki imza ve yazının, atfedildiği kişiye ait olup olmadığı hususunda yapılacak bilirkişi incelemesinin, konunun uzmanınca ve yeterli teknik donanıma sahip laboratuvar ortamında optik araç gereç yardımıyla Binoküler mikroskopla büyütülerek kıyaslama, ultraviole lambası ve ınfraded ışınları altında tahrifat, belgelerin arka yüzündeki yatık ışık verilerek Fülaj izi görüntüsü, alttan aydınlatmalı lambalarla imza kopyacılığı, grofolojik, grafometrik esaslar içerisinde milimetrik mukayeseli ölçümler ve belgelerin niteliğine göre gerekli değişiklik fenni metodlarla yapılması, bu alet ve yöntemlerle gerek incelemeye konu ve gerekse karşılaştırmaya esas belgelerdeki imza ve yazının tersim, seyir, baskı derecesi, eğim, doğrultu gibi yönlerden taşıdığı özelliklerin tam ve kuşkuya yer vermeyecek şekilde belirlenip karşılaştırılması; sonuçta, imza veya yazının atfedilen kişiye ait olup olmadığının, dayanakları gösterilmiş, tarafların, mahkemenin ve Yargıtay'ın denetimine elverişli bir raporla ortaya konulması, gerektiğinde karşılaştırılan imza veya yazının hangi nedenle farklı veya aynı kişinin eli ürünü olduklarını fotoğraf ya da diğer uygun görüntü teknikleriyle de desteklemesi şarttır. Hükme esas alınan bilirkişi raporunda kesin kanaatte bulunulması mümkün değildir; şeklindeki rapor hüküm kurmaya yeterli olmayıp uzman kişilerden yetkili rapor alınarak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi isabetsizdir.
+SONUÇ : Davacının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA), 20.07.2010 gününde oybirliğiyle karar verildi.
