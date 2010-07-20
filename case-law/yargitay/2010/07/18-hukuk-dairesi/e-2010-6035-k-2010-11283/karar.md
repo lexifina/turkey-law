@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/6035 E. , 2010/11283 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ... vd. aralarındaki müdahalenin önlenmesi davasına dair İzmir 1. Sulh Hukuk Mahkemesinden verilen 30.04.2009 günlü ve 2008/1189-2009/495 sayılı hükmün onanması hakkında Dairece verilen 15.03.2010 günlü ve 2009/10015-2010/3812 sayılı ilama karşı davalılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalılar vekilinin karar düzeltme dilekçesi ile birlikte tüm dosyanın yeniden incelenmesi sonucunda davacı yöneticinin anataşınmazda kat maliki olmaması, kat maliki kurulunca da el atmanın önlenmesine ilişkin böyle bir davayı açmak için kendisine verilmiş bir yetki de bulunmaması karşısında Kat Mülkiyeti Yasasının 35.maddesinde yöneticinin görev ve yetkileri belirlenmiş olup, bunlar arasında mülkiyet hakkının kullanılmasına bağlı olan ortak yere el atmanın önlenmesi davasını açma yetkisi ve görevi bulunmadığından, bu nitelikteki bir davayı yöneticinin açabilmesi için anataşınmazda kat maliki olması ya da bu konuda kendisine kat malikleri kurulunca özel yetki verilmesi gerekeceğinden, yerel mahkeme kararının açıklanan nedenlerle bozulması gerekirken onandığı bu kez yapılan incelemeden anlaşıldığından davalılar vekilinin karar düzeltme isteminin kabulüne, Dairemizin 15.03.2010 günlü ve 2009/10015-2010/3812 sayılı onama kararının kaldırılmasına yerel mahkeme kararının yukarıda açıklanan nedenler doğrultusunda BOZULMASINA, temyiz onama harcı ile karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 20.07.2010 gününde oybirliğiyle karar verildi.
