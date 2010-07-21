@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/427 E. , 2010/5715 K.
+
+"İçtihat Metni"...'ı tasarlayarak öldürmekten sanık ..., işbu suça yardımdan sanık ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (BAKIRKÖY) Sekizinci Ağır Ceza Mahkemesinden verilen 07/05/2009 gün ve 567/123 sayılı hüküm Yargıtay’ca incelenmesi C.Savcısı ile sanıklar müdafi taraflarından da istenilmiş, sanıklar duruşma da talep etmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanıklar hakkında duruşmalı, C.Savcısının temyizi üzerine incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in tasarlayarak insan öldürmek, sanık ...'un tasarlayarak insan öldürmeye yardım suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, takdire ilişkin cezalarını azaltıcı sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, C.Savcısının sanık ...'un da fail olarak cezalandırılması gerektiğine; sanıklar müdafilerinin temyiz dilekçesinde ve duruşmalı incelemede sübuta, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanıklara verilen ceza miktarı ve tutuklu kaldıkları süreye göre müdafilerinin tahliye taleplerinin reddine, 21/07/2010 gününde oybirliği ile karar verildi.
+21/07/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar ... ile ... müdafi Avukatlar , ... ... ile ...'in yokluklarında 22/07/2010 gününde usulen ve açık olarak anlatıldı.
