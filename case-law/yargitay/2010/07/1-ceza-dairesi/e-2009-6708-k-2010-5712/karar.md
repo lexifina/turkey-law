@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/6708 E. , 2010/5712 K.
+
+"İçtihat Metni"... ile ...'ı kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 02/12/2008 gün ve 590/356 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanığın duruşmaya müdafi göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1) 6136 sayılı Yasaya aykırılık suçundan kurulan hükümde, 5237 sayılı TCK.nun 53.maddesinin uygulanmasına hükmedilmemiş olması, 5237 sayılı TCK. uyarınca hükmedilen hapis cezasının yasal sonucu olduğundan bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanığın maktüller ... ve ...’ı kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan sanık müdafilerinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle kısmen re’sen de temyize tâbi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 21/07/2010 gününde oybirliği ile karar verildi.
