@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/2618 E. , 2010/5649 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/09/285042
+
+...'nu kasten öldürmeye teşebbüsten, hürriyeti tahditten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: öldürmeye teşebbüs suçundan açılan davanın TCK.102/4-104/2. maddeleri gereğince ortadan kaldırılmasına, hürriyeti nitelikli sınırlama suçundan 4616 sayılı Yasanın 1/4.maddesi uyarınca kamu davasının kesin hükme bağlanmasının ertelenmesine ilişkin (MUĞLA) İkinci Ağır Ceza Mahkemesinden verilen 08/07/2008 gün ve 254/175 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1)Sanık ... hakkında hürriyeti tahdit suçundan 4616 sayılı Yasa uyarınca verilen “Davanın kesin hükme bağlanmasının ertelenmesine” ilişkin karar, Dairemizce de benimsenen Ceza Genel Kurulu'nun 2005/11-119 Esas, 2006/15 Karar sayılı 07.02.2006 günlü kararı uyarınca CMK.nun 264-267 maddeleri de gözetilerek, itirazı kabil kararlardan olup, temyiz yeteneği bulunmadığından, sanık müdafinin bu suça yönelen itirazı mahallince değerlendirilmek üzere inceleme dışı bırakılmıştır.
+2)Yaralama suçundan kurulan hükümle ilgili incelemede,
+Toplanan deliller karar yerinde incelenip, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayininde ve yaralama suçunun tabi olduğu yasa hükmünde öngörülen cezanın tür ve süresine göre yargılama aşamasında 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde belirtilen dava zamanaşımı süresinin dolduğunun takdiri ile kamu davasının ortadan kaldırılmasına dair verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi ONANMASINA, 21/07/2010 gününde oybirliği ile karar verildi.
