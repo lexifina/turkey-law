@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/6949 E. , 2010/6253 K.
+
+"İçtihat Metni"
+Uyuşturucu madde ticareti yapmak ve kullanmak amacıyla uyuşturucu madde bulundurmak suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ankara 12. Ağır Ceza Mahkemesiyle Samsun 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle; adli ara verme nedeniyle CMK.nun 331. maddesi gereğince tutuklu ve acele işlere bakmakla görevli nöbetçi ceza heyetince incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Samsun 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 12. Ağır Ceza Mahkemesinin 25/05/2010 gün ve 2010/105 E. 2010/54 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/08/2010 tarihinde oybirliğiyle karar verildi.
