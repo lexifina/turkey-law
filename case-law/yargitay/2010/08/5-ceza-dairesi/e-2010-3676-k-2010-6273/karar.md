@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/3676 E. , 2010/6273 K.
+
+"İçtihat Metni"
+Hırsızlık suçundan sanık ...'ın yargılanması sırasında; ... 3. Asliye Ceza Mahkemesiyle Çatalca Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle; adli ara verme nedeniyle CMK.nun 331. maddesi gereğince tutuklu ve acele işlere bakmakla görevli nöbetçi ceza heyetince incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ... 3. Asliye Ceza Mahkemesi ile Çatalca Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK.nun 17. maddesi uyarınca müşterek görevli ağır ceza mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/08/2010 tarihinde oybirliğiyle karar verildi.
