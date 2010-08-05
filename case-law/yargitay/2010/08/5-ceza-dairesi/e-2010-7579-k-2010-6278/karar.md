@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/7579 E. , 2010/6278 K.
+
+"İçtihat Metni"
+Adalet Bakanlığından alınan Ceza İşleri Genel Müdürlüğü ifadeli B.03.0.CİG.0.00.00.03.104-6023-2010/10249/49871 sayılı yazılarına ilişkin olarak gönderilen yazı içeriğine göre Muğla 1. Ağır Ceza Mahkemesinin 2010/217 Esas sayısında kayıtlı kamu davasının CMK.nun 19/2. maddesi uyarınca kamu güvenliğinin sağlanması yönünden başka bir yer Ağır Ceza Mahkemesine nakli istemi ile evrak Yargıtay C.Başsavcılığının 05.08.2010 gün ve ND/2010/189741 sayılı yazısı ile Dairemize gönderilmekle; adli ara verme nedeniyle CMK.nun 331. maddesi gereğince tutuklu ve acele işlere bakmakla görevli nöbetçi ceza heyetince incelenerek gereği düşünüldü.
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki isteği yerinde görüldüğünden kamu güvenliği nedeniyle CMK.nun 19/2. maddesi uyarınca Muğla 1. Ağır Ceza Mahkemesinin 2010/217 esasında kayıtlı kamu davasının Eskişehir Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 05.08.2010 tarihinde oybirliğiyle karar verildi.
