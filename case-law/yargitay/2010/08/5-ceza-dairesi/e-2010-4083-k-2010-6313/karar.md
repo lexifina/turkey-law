@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/4083 E. , 2010/6313 K.
+
+"İçtihat Metni"
+Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanıklar ... ve ...'nın yargılanmaları sırasında; Marmaris 2. Asliye Ceza Mahkemesiyle ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle; adli ara verme nedeniyle CMK.nun 331. maddesi gereğince tutuklu ve acele işlere bakmakla görevli nöbetçi ceza heyetince incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Marmaris 2. Asliye Ceza Mahkemesinin 23.09.2009 gün ve 2009/313 E. 2009/278 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/08/2010 tarihinde oybirliğiyle karar verildi.
