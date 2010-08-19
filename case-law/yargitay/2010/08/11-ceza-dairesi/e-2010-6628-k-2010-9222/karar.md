@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/6628 E. , 2010/9222 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, Resmi Belgede Sahtecilik
+HÜKÜM : Sanığın, 5237 S.Y. nın 158/1-j-son, 62/1, 52/2. Maddelerine göre 2 yıl 6 ay hapis ve 5000 YTL APC ile cezalandırılmasına, 5237 S.Y. nın 158/1-j-son, 62/1, 52/2. Maddelerine göre 2 yıl 6 ay hapis ve 5160 YTL APC ile cezalandırılmasına, 5237 S.Y. nın 158/1-j-son, 62/1, 52/2. Maddelerine göre 2 yıl 6 ay hapis ve 6660 YTL APC ile cezalandırılmasına, 5490 S.Y.nın 67/1, 5237 S.Y.nın 43, 62/1. Maddeleri göre 6 ay 7 gün hapis cezası ile cezalandırılmasına.
+
+Adli ara verme nedeniyle CMK'nun 331. maddesi gereğince tutuklu ve acele işlere bakmakla görevli nöbetçi ceza heyetince incelenerek gereği görüşüldü.
+Ayrıntıları Yargıtay Ceza Genel Kurulu’nun 27.05.2008 gün ve 87/150 sayılı kararında da açıklandığı üzere; sanığın, elde ettiği sahte nüfus cüzdanı ile katılan ve mağdur bankalara başvurarak sahte kredi kartları alıp bu kartlardaki tüm limitleri kullandığının iddia olunması karşısında; eylemlerin sübutu halinde, suç tarihinde yürürlükte bulunan 5237 sayılı TCK.nun 245/2-3 ve 204/1. maddelerinde öngörülen “banka veya kredi kartlarının kötüye kullanılması” ve “resmi belgede sahtecilik” suçlarını oluşturacağı, bu suçlara ilişkin delillerin takdirinin alt dereceli asliye ceza mahkemesine ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, kazanılmış hakların saklı tutulmasına, 19.08.2009 gününde oybirliği ile karar verildi.
