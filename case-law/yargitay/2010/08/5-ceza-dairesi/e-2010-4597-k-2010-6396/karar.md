@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/4597 E. , 2010/6396 K.
+
+"İçtihat Metni"
+Bilişim sistemleri, banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle; adli ara verme nedeniyle CMK.nun 331. maddesi gereğince tutuklu ve acele işlere bakmakla görevli nöbetçi ceza heyetince incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 26.02.2010 gün ve 2009/135 E. 2010/23 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/08/2010 tarihinde oybirliğiyle karar verildi.
