@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/3825 E. , 2010/6448 K.
+
+"İçtihat Metni"
+6136 sayılı Kanuna aykırılık suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ankara 11. Ağır Ceza Mahkemesiyle ... 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle; adli ara verme nedeniyle CMK.nun 331. maddesi gereğince tutuklu ve acele işlere bakmakla görevli nöbetçi ceza heyetince incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Ankara 11. Ağır Ceza Mahkemesinin 2006/158 Esas sayılı dava dosyasının İstanbul 13. Ağır Ceza Mahkemesinin 2008/209 Esas sayılı dava dosyası ile birleştirildiğinin anlaşılmasına ve Ankara 11. Ağır Ceza Mahkemesinin gerekçesine göre ... 5. Asliye Ceza Mahkemesinin 19.06.2009 gün ve 2009/198 E. 2009/270 K. sayılı BİRLEŞTİRME kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/08/2010 tarihinde oybirliğiyle karar verildi.
