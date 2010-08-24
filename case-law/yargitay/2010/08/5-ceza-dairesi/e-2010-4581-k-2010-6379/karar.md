@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/4581 E. , 2010/6379 K.
+
+"İçtihat Metni"
+213 sayılı Yasaya muhalefet suçundan sanıklar ... ve ...'nun yargılanmaları sırasında; Gaziantep 6. Asliye Ceza Mahkemesiyle, Gaziantep 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle; adli ara verme nedeniyle CMK.nun 331. maddesi gereğince tutuklu ve acele işlere bakmakla görevli nöbetçi ceza heyetince incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Gaziantep 6. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Gaziantep 3. Ağır Ceza Mahkemesinin itirazı yerinde bularak kaldırılmasına karar verdiği, Gaziantep'te birden fazla Ağır Ceza Mahkemesi bulunduğu, bu kararın kanun yararına bozma yoluna başvurulup usulen kaldırılmadığı müddetçe bağlayıcı ve kesin nitelikte bulunduğu bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.08.2010 tarihinde oybirliğiyle karar verildi.
