@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/4696 E. , 2010/6370 K.
+
+"İçtihat Metni"
+Bakaya kalmak suçundan sanık ... Muruflu'nun yargılanması sırasında; Kadıköy 5. Sulh Ceza Mahkemesiyle ... 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle; adli ara verme nedeniyle CMK.nun 331. maddesi gereğince tutuklu ve acele işlere bakmakla görevli nöbetçi ceza heyetince incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, nüfusa kayıtlı olduğu yerin Kadıköy, Askerlik şubesinin ise ... adli yargı sınırları içerisinde olduğunun anlaşılmasına ve Kadıköy 5. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Sulh Ceza Mahkemesinin 30.06.2008 gün ve 2008/689 E. 2008/833 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/08/2010 tarihinde oybirliğiyle karar verildi.
