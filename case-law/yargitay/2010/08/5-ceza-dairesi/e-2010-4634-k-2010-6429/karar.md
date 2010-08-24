@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/4634 E. , 2010/6429 K.
+
+"İçtihat Metni"
+Kullanmak için uyuşturucu ve uyarıcı madde satın almak ve izinsiz olarak ateşli silah satmak suçlarından sanık ...'un yargılanması sırasında; Alaşehir Ağır Ceza Mahkemesiyle Alaşehir 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle; adli ara verme nedeniyle CMK.nun 331. maddesi gereğince tutuklu ve acele işlere bakmakla görevli nöbetçi ceza heyetince incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Alaşehir 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alaşehir Ağır Ceza Mahkemesinin 06.01.2010 gün ve 2009/353 E. 2010/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/08/2010 tarihinde oybirliğiyle karar verildi.
