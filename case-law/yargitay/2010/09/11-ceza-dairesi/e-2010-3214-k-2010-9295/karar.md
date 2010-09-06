@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/3214 E. , 2010/9295 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Avukatlar ve yöneticiler tarafından dolandırıcılık
+HÜKÜM : Sanık ...'nın vefat ettiğinin anlaşıldığından davanın düşürülmesine
+Sanık ...'nın beraatine
+
+I-Bozmaya uyulmak suretiyle yapılan yargılama sonunda, 07.05.2007 günü UYAP kanalı ile mernis üzerinden alınan güncellenmiş nüfus kayıt örneğinden sanık ...’nın 22.10.2005 tarihinde vefat ettiğinin anlaşılması nedeniyle kamu davasının 5237 sayılı TCK.nun 64. maddesi uyarınca düşürülmesi gerektiği mahkemece dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan, katılan vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle adı geçen sanık hakkında kurulan hükmün istem gibi ONANMASINA,
+II-Katılan vekilinin, sanık ... hakkında kurulan hükme yönelik temyiz itirazlarına gelince:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; bozmaya uyulmak suretiyle yapılan yargılama sonunda sanık ...’ya yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanığın sorgusunun yapıldığı 02.12.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen adı geçen sanık hakkındaki hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık ... hakkında “nitelikli dolandırıcılık” suçundan açılan kamu davasının gerçekleşen asli dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4. maddesi uyarınca istem gibi ORTADAN KALDIRILMASINA, 06.09.2010 gününde oybirliğiyle karar verildi.
