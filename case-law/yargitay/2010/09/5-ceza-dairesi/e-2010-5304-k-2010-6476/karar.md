@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5304 E. , 2010/6476 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...'in yargılanması sırasında; ... 1. Çocuk Mahkemesiyle Tuzla Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, aynı ağır ceza mahkemesi yargı çevreside bulunan ... 1. Çocuk Mahkemesi ile Tuzla Asliye Ceza Mahkemesi arasında meydana gelen olumsuz görev uyuşmazlığının çözüm yerinin CMK.nun 4/2. maddesi uyarınca müşterek görevli ağır ceza mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C. Başsavcılığına TEVDİİNE, 06.09.2010 tarihinde oybirliğiyle karar verildi.
