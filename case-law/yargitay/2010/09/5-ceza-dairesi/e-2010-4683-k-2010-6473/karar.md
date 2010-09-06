@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4683 E. , 2010/6473 K.
+
+"İçtihat Metni"Vergi Usul Kanunu'na muhalefet suçundan sanık ...'nun yargılanması sırasında; ... 1. Asliye Ceza Mahkemesiyle, Kadıköy 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 6. Asliye Ceza Mahkemesinin 17/09/2007 gün ve 2007/831 E. 2007/664 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/09/2010 tarihinde oybirliğiyle karar verildi.
