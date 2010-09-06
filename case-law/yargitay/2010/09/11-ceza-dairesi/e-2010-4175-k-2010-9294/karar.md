@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/4175 E. , 2010/9294 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, hizmet nedeniyle emniyeti suistimal
+HÜKÜM : 1) 765 sayılı TCK.nun 345, 80.maddeleri gereğince 1 yıl 2 ay hapis cezası
+2) 5237 sayılı TCK.nun 155/2, 52/2, 53/1 maddeleri gereğince 1 yıl hapis ve 2.000.00 YTL adli para cezası ve hapis cezasının infazı tamamlanıncaya kadar 53/1 maddesinde yazılan haklardan yoksunluk
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “özel evrakta sahtecilik” ile “hizmet nedeniyle emniyeti suistimal” suçlarının yasada gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabi oldukları, suç tarihlerinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında “özel evrakta sahtecilik” ile “hizmet nedeniyle emniyeti suistimal” suçlarından açılan kamu davalarının gerçekleşen dava zamanaşımları nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri gereğince istem gibi ORTADAN KALDIRILMASINA, 06.09.2010 gününde oybirliğiyle karar verildi.
