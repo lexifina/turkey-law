@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "15. Hukuk Dairesi",
+  "chamber_as_listed": "15. Hukuk Dairesi",
+  "esas_no": "2010/4510",
+  "karar_no": "2010/4393",
+  "decision_date": "2010-09-13",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=774337100",
+  "source_id": "774337100",
+  "source_sha256": "9fa1b479cb5d27cb0308a093ba7b5aa9c961d8f8b0eba9227b65747a72b53824",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:774337100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
