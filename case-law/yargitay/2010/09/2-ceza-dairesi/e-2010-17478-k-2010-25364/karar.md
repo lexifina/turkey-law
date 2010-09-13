@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2010/17478 E. , 2010/25364 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : MAHKUMİYET
+
+Dosya incelenerek gereği düşünüldü;
+7201 Sayılı Tebligat Kanununun 21.maddesi uyarınca, kendisine tebligat yapılacak kimse veya muhatap adına tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz ise tebligat evrakı o yerin muhtar veya ihtiyar heyeti azasından birine imza mukabilinde teslim edilip muhatabın kapısına ihtarname yapıştırılması, durumun muhatabın komşusuna bildirilmesi Tebligat Tüzüğü'nün 28 ve 30.maddeleri uyarınca ise, tebliğ memurunun adreste bulunmama, sebebini, bilmesi muhtemel komşu, yönetici, kapıcı,muhtar,ihtiyar kurulu veya meclis üyeleri, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp altını imzalatması, tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti veya meclisi azasından birine veyahut zabıta amir, veya memuruna imza mukabilinde teslim etmesi, Tüzüğe ekli 2 numaralı örneğe uygun olarak düzenlenen ihbarnameyi, gösterilen adresteki kapıya yapıştırması ve durumu, muhataba duyurmasını mümkünse en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirmesi gerektiği halde, katılan sanık ...'ya 7201 sayılı Tebligat Kanununun 21.maddesi uyarınca yapılan gerekçeli karar tebliği açıklanan şekilde yapılmadığından usulüne uygun olmadığı anlaşılmakla; gerekçeli kararın katılan sanık ...'ya usulüne uygun olara tebliği ile, tebligat ilmühaberi (alındı belgesi)ile birlikte verilmesi halinde, temyiz dilekçesi de eklenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE 13.09.2010 tarihinde oybirliğiyle karar verildi.
