@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/7231 E. , 2010/10521 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 124 ada 35 parsel sayılı 22626.13 m2 yüzölçümündeki taşınmaz, zeytinlik niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliğine dayalı olarak davalı adına tespit edilmiştir. Orman Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne, bilirkişi krokisinde (A1) harfi ile işaretli 1677.33 m2, (A2) harfi ile gösterilen 3290.27 m2, (B1) harfi ile gösterilen 2206.13 m2, (B2) harfi ile gösterilen 271.19 m2 ve (B4) harfi ile gösterilen 5053.32 m2'lik bölümlerinin orman niteliğinde Hazine, (B3) harfi ile gösterilen 10127.8 m2 ve (B5) harfi ile gösterilen 9707.73 m2'lik bölümlerinin tespit gibi davalı adına tesciline karar verilmiş, hüküm Orman Yönetimi ve davalı ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 1966 yılında seri bazında, hava fotoğrafı yöntemiyle orman kadastrosu yapılmış ve kesinleşmiştir. Daha sonra 1992 yılında yapılıp, 12/03/1998 tarihinde ilan edilerek kesinleşen 3302 Sayılı Yasa ile değişik 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın kısmen orman kadastrosu içinde, kısmen de orman kadastrosu dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 14/09/2010 gününde oybirliği ile karar verildi.
