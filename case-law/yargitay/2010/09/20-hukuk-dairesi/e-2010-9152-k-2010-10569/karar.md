@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/9152 E. , 2010/10569 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ve davalılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 186 ada 23 parsel sayılı 8945 m2 yüzölçümündeki taşınmaz, hızar atölyesi, ev ve tarla niteliğiyle belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tespit edilmiştir. Davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne, (C)=1312 m2 bölümünün aktif çay yatağı olması nedeniyle tesbit dışı bırakılmasına, (A)=7633 m2 bölümünün tespit gibi davalılar adlarına tapuya tesciline karar verilmiş, hüküm davacı Hazine ve davalılar vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 27.06.1996 tarihinde 3302 Sayılı Yasaya göre ilan edilip kesinleşen orman kadastrosu ile daha sonra 4999 Sayılı Yasaya göre yapılıp 01.08.2007 tarihinde ilan edilip kesinleşen fenni hataları düzeltme çalışması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi kurulu tarafından eski tarihli resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın (A) bölümünün orman sayılmayan yerlerden olduğu ve davalı yararına zilyedlikle mülk edinme koşullarının gerçekleştiği, (C) bölümünün ise çay yatağı olduğu saptanarak yazılı biçimde hüküm kurulmasında isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının gerçek kişilere yükletilmesine, Hazineden harç alınmasına yer olmadığına 15/09/2010 günü oybirliğiyle karar verildi.
