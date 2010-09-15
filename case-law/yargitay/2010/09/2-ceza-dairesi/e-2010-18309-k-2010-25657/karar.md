@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2010/18309 E. , 2010/25657 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Yokluğunda verilip kendisine 30.05.2008 tarihinde tebliğ edilen hükmü 1412 Sayılı CMUK.nun 310.maddesinde öngörülen "bir haftalık" yasal süreden sonra 9.6.2008 günü temyiz eden sanığın temyiz isteğinin aynı kanunun 317.maddesi uyarınca istem gibi REDDİNE, 15.09.2010 tarihinde oybirliğiyle karar verildi.
