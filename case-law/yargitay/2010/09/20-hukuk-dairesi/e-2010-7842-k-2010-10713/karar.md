@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/7842 E. , 2010/10713 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan ... ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi; ... Köyünde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasa hükümlerine göre yapılan orman kadastrosunun kısmi ilana çıkartıldığını, ancak dava dilekçesine ekli paftada 105 ada (b) ile gösterilen alanın orman sayılan yerlerden olduğu halde orman sınırları dışında bırakıldığını belirterek, bu alanın orman sınırları içine alınması ve orman niteliğiyle Hazine adına tescili isteğiyle Hazine ve Köy Tüzel Kişiliğine husumet yönelterek dava açmıştır. Daha sonra yapılan kültür arazilerinin kadastrosu sırasında dava konusu taşınmazların tespit tutanağı düzenlenip malik hanesi açık bırakılarak mahkemeye gönderilmiş, mahkemece; tutanak iktisabında zilyet olarak ismi yazılı kişi davaya dahil edilip taraf oluşturulduktan sonra; dava konusu yerlerden 105 ada 37, 61, 62, 64, 65, 130 ve 131 sayılı parseller bu dosyadan tefrik edilerek, 105 ada 38, 63 ve 132 parseller yönünden açılan davanın kabulü ile orman niteliğiyle Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalılardan ... ve ... tarafından 105 ada 132 nolu parsel yönünden temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve özellikle keşif sonucu düzenlenen bilirkişi raporunda, taşınmazın eylemli biçimde orman olduğu saptandığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 16/09/2010 gününde oybirliği ile karar verildi.
