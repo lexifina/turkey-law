@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2010/9655 E. , 2010/8968 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi (İş mah. sıfatıyla)
+
+Dosya içeriğine, temyizin kapsamına, uyuşmazlığın SGK'dan kaynaklanması na göre, temyiz inceleme görevi Yargıtay Yasası’nın 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 10.Hukuk Dairesine aittir.
+SONUÇ: Açıklanan nedenlerle, temyiz itirazlarının incelenmesi için dosyanın Yargıtay 10. Hukuk Dairesi Başkanlığına gönderilmesine 16/09/2010 gününde oybirliğiyle karar verildi.
