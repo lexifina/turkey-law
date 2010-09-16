@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/9839 E. , 2010/10679 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki orman sınırlamasına itiraz ve tapu iptali tescil davalarının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 131 ada 52, 125 ada 216, 130 ada 127, 122 ada 35 parsel sayılı sırasıyla 710000 m2, 5083100 m2, 451500 m2 ve 62043 m2 yüzölçümündeki taşınmazlar, orman niteliği ile belgesizden Hazine adına tesbit edilmiştir. Davacı ... taşınmazların babası Şakir Aysal'dan rızai taksimle kendisine miras kaldığını, Eylül 1985 tarih 102, 103 ve 106 nolu tapularla adına kayıtlı olduğunu, bu kısımların tapularının iptali ile adına tescili iddiasıyla dava açmıştır. Mahkemece, davanın reddine karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, tapu kaydına dayalı 10 yıllık süre içinde açılan orman sınırlamasına itiraza ve 3402 Sayılı Yasanın 12/3. maddesi gereğince açılan tapu iptali ve tesciline ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı içinde bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların orman sayılan yerlerden olduğu anlaşıldığı gibi tapu kaydılarının oluşumuna esas olan ve Hazine ve Köy Tüzelkişiliğinin taraf olduğu tescil ilamının bu davada taraf olmayan Orman Yönetimini bağlamayacağı gözönünde bulundurulurak yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 16/09/2010 gününde oybirliği ile karar verildi.
