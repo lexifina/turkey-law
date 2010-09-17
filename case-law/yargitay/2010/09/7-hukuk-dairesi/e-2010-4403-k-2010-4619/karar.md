@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/4403 E. , 2010/4619 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 08.03.2010 gün ve 2009/8289-2010/1200 E.K. sayılı ilamın tashihi karar yoluyla incelenmesi davacı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Temelsiz basit yapı niteliğindeki prefabrik deprem evi ve garaj bütünleyici parça, bir başka deyişle muhdesat olmayıp teferruat ve eklenti sayıldığından, her zaman için taşınmazdan ayrılabilir ve alınıp götürülebilir. Menkul niteliğindeki bu tür yapılar muhdesat tespiti davasına konu edilemez. Bu nedenlerle, yerinde olmayan Hukuk Usulü Muhakemeleri Kanununun 440.maddesi hükmüne uymayan karar düzeltme isteğinin REDDİNE, aynı kanunun 442.maddesi hükmünce 172,00 TL para cezasının karar düzeltme isteğinde bulunan davacı ...'tan alınmasına, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 17.09.2010 gününde oybirliği ile karar verildi.
