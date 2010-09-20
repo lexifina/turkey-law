@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4121 E. , 2010/6560 K.
+
+"İçtihat Metni"Görevi ihmal suçundan sanık ...'nin yargılanması sırasında; Derik Sulh Ceza Mahkemesiyle, Mardin 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Derik Sulh Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Mardin 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak kaldırılmasına karar verdiği, Mardin'de birden fazla Ağır Ceza Mahkemesi bulunduğu, bu kararın kanun yararına bozma yoluyla usulen kaldırılmadığı müddetçe bağlayıcı ve kesin olduğu bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
