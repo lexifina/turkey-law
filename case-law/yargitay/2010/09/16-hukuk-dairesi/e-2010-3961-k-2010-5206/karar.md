@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3961 E. , 2010/5206 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 8. İCRA MAHKEMESİ
+
+İİK’nun 345/a maddelesine muhalefet etmek suçundan suçundan sanıklar ..., ..., ... ve ... hakkında açılan davada müştekinin şikayet hakkının düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya, Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak; GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suçun oluşup oluşmadığının anlaşılabilmesi için öncelikle, İİK’nun 179.ve TTK’nun 324.maddesinde öngörülen koşullarda şirketin aktif ve pasif durumu belirlenerek sonucuna göre şirketin iflasının istenmesinin gerekip gerekmediği saptanmalıdır. Mahkemece borçlu şirkete ait ticari defterler ve bilançolar üzerinde bilirkişi incelemesi yaptırılarak sonucuna göre sanıkların hukuki durumlarının takdiri gerekirken, müşteki tarafa usulsüz olarak verilen kesin sürenin gereklerinin yerine getirilmediği gerekçesiyle şikayetin reddine karar verilmesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 20.09.2010 gününde oybirliğiyle karar verildi.
