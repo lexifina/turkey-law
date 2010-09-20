@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2010/10308 E. , 2010/15412 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 11.03.2010 gün ve 2009/18312 Esas - 2010/3735 Karar sayılı ilama karşı taraf vekilleri yönünden verilen dilekçelerle karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R –
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davada, mahkemece davanın kabulüne karar verilmiş, hüküm davalı idarenin temyizi üzerine Dairemiz bozulmuş, bozma kararına karşı taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Yapılan incelemede; taraflar arasında karardan sonra herhangi bir uzlaşmanın olmadığı anlaşıldığından, taraf vekillerinin karar düzeltme isteminin kabulüne, Dairemizin 11.03.2010 gün ve 2009/18312-2010/3735 sayılı bozma kararın kaldırılmasına karar verildikten sonra işin esasının incelenmesinde;
+Mahallinde yapılan keşif sonucu, taşınmazın dava tarihindeki bedelinin, ikisi teknik ve birisi de mahalli bilirkişiden oluşan üç kişilik bilirkişi kurulunca düzenlenen rapor ile tesbit edilmesi ve davalı idareden tahsiline karar verilmesi doğru olduğu gibi, el atılan taşınmaz, yol durumuna dönüştürüldüğünden, 4721 sayılı T.M.K’nun 999.maddesi uyarınca tapudan terkinine karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, Maltepe Belediye Başkanlığından aşağıda yazılı kalan onama harcının alınmasına, peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, taraflardan peşin alındığından karar düzeltme harçlarının alınmasına yer olmadığına, 20.09.2010 gününde oybirliğiyle karar verildi.
