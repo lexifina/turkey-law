@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4063 E. , 2010/6534 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...’nin yargılanması sırasında; Zonguldak 2. Ağır Ceza Mahkemesi ile Karadeniz Ereğli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Zonguldak 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, Karadeniz Ereğli 2. Asliye Ceza Mahkemesinin 30.03.2009 gün ve 2009/237 E. 2009/150 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
