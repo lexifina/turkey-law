@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/6724 E. , 2010/4748 K.
+
+"İçtihat Metni"
+1-Davalılar ... mirasçıları ..., ..., ..., ..., ..., ..., ..., ölü ... mirasçıları ..., ..., ..., ..., ... mirasçıları ..., ..., ..., ..., ... , ..., ... mirasçıları ..., ..., ..., ..., ..., ..., ... ile birleşen dosya davacısı davacı ... mirasçısı ...'ye 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği ile temyiz süresinin beklenilmesi,
+2-Tespite esas alınan Eylül 1301 tarih 7 sayılı sicilden gelen 17.02.1945 tarih 16 ve 11.03.1983 tarih 6 sayılı tapu kayıtları ile 1936 tarih 115 tahrir sayılı vergi kaydının kadastro tespiti sırasında hangi taşınmazlara revizyon gördüğünün Tapu Sicil Müdürlüğü ve Kadastro Müdürlüğünden ayrı ayrı sorularak davalı olup olmadıklarının tespit edilmesi ve dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.09.2010 gününde oybirliği ile karar verildi.
