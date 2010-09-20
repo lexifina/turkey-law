@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/228 E. , 2010/9401 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte özel evrak tanzimi
+HÜKÜM : 03/04/1998 tarihinde sahte evrak düzenlemek suçundan açılan kamu davasının 765 sayılı TCK 102/4. maddesi gereğince ortadan kaldırılmasına,2003 yılındaki sahtecilik suçundan beraatine..
+
+2003 yılında katılan adına sahte olarak ek emlak vergisi beyannamesi vermek suçundan elde edilen delillerin hükümlülüğüne yeter nitelik ve derecede bulunmadığı ve 5237 sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “özel evrakta sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu olay tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 03.04.1998 tarihinden hüküm tarihine kadar gerçekleştiği gerekçeleri gösterilerek mahkemece kabul ve taktir kılınmış olduğundan gerekçeleri gösterilerek mahkemece kabul ve taktir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sanığın “2003 yılında sahte ek emlak vergisi beyannamesi vermek” suçundan beraatine, “özel evrakta sahtecilik” suçundan açılan kamu davasının ise zamanaşımı nedeniyle ortadan kaldırılmasına dair hükümlerin istem gibi ONANMASINA, 20.09.2010 gününde oybirliğiyle karar verildi.
