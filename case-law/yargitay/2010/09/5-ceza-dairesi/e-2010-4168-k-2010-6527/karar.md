@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4168 E. , 2010/6527 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...’in yargılanması sırasında; Ankara 6. Ağır Ceza Mahkemesi ile Ankara 8. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Ankara 6. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Ankara 8. Asliye Ceza Mahkemesinin 20.01.2010 gün ve 2009/1088 E. 2010/6 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2010 tarihinde oybirliği ile karar verildi.
