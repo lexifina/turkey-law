@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/3382 E. , 2010/5798 K.
+
+"İçtihat Metni"
+...'u kasten öldürmekten sanık ...'in yapılan yargılanması sonunda: hükümlülüğüne ilişkin (BAKIRKÖY) Çocuk Ağır Ceza Mahkemesinden verilen 30/05/2008 gün ve 101/217 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1-Oluşa ve dosya içeriğine göre; olay tarihinde sanığın ısınmak amacıyla maktulün bulunduğu barakaya gittiği, maktülün “ayaklarını kırarım, s... ol git” diye sanığa bağırdığı, bu duruma kızan sanığın, maktulü bıçaklayarak öldürdüğü olayda; maktulden kaynaklanan haksız eylemin niteliği dikkate alındığında, haksız tahrikten dolayı 12 ila 18 yıl arasında hapis cezası öngören TCK.nun 29. maddesi uyarınca uygulama yapıldığı sırada, üst sınıra yakın bir ceza yerine, 15 yıl hapis cezasına hükmedilerek eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 20/09/2010 gününde oybirliği ile karar verildi.
