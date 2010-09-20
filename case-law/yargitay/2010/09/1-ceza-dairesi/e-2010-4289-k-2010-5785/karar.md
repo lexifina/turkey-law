@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/4289 E. , 2010/5785 K.
+
+"İçtihat Metni"
+...'nu tasarlayarak öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ..., işbu suça yardımdan sanık ...'in yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 23/10/2009 gün ve 76/342 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafi tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Hüküm, sanık ... müdafi tarafından temyiz edilmiş ise de, sanığın 26.10.2009 tarihli dilekçesi ile dosyanın onanmasına dair istemi Yargıtay Ceza Genel Kurulu’nun Dairemizce de benimsenen 05.02.2008 gün ve 2008/1-9-15 sayılı kararı uyarınca temyiz isteminden vazgeçme niteliğinde olduğundan, sanık ... müdafinin temyiz talebinin CMUK.nun 317. maddesi uyarınca reddiyle, re’sen temyize tabi sanık ...’ın nitelikli öldürmeye teşebbüs suçu ile sanık ... müdafinin temyizi yönünden yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve...nün suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların niteliklerini tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafinin sübuta, delillerin hatalı takdir edildiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 20/09/2010 gününde oybirliği ile karar verildi.
