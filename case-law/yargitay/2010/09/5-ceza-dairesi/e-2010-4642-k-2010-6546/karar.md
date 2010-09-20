@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4642 E. , 2010/6546 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...’in yargılanmaları sırasında; Bursa 3. Ağır Ceza Mahkemesi ile Orhangazi Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Orhangazi Asliye Ceza Mahkemesinin 11.06.2009 gün ve 2007/128 E. 2009/269 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
