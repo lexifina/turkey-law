@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3887 E. , 2010/6568 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'ın yargılanması sırasında; Mardin 2. Ağır Ceza Mahkemesiyle, Kızıltepe 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Kızıltepe 2. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Mardin 2. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, Mardin'de birden fazla Ağır Ceza Mahkemesi bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
