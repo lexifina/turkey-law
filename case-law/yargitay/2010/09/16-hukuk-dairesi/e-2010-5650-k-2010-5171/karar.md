@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/5650 E. , 2010/5171 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 111 ada 11 parsel sayılı 109938.63 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle ham toprak niteliği ile davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde satın alma, taksim, tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın yaklaşık 8500 metrekarelik bölümünün adına tespit edilen 111 ada 1 sayılı parsele eklenmek suretiyle, yaklaşık 6000 metrekarelik bölümünün de ayrı parsel altında adına tescilini talep etmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişme konusu 111 ada 11 sayılı parselin teknik bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 4969.93 metrekarelik bölümünün ve (B) harfi ile gösterilen 2815.25 metrekarelik bölümününün ayrı parseller altında davacı ... adına tesciline, kalan 102153.45 metrekarelik bölümünün tespit gibi tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.09.2010 gününde oybirliği ile karar verildi.
