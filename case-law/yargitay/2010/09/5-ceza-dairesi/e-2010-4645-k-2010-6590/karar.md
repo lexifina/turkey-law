@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4645 E. , 2010/6590 K.
+
+"İçtihat Metni"Yaralama, konut dokunulmazlığını ihlal suçlarından sanıklar ... ve ...'nin yargılanmaları sırasında; Hatay 2. Ağır Ceza Mahkemesiyle, Yayladağı Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Hatay 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yayladağı Asliye Ceza Mahkemesinin 08.10.2008 gün ve 2006/101 E. 2008/115 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
