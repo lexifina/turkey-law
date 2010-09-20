@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2009/2760 E. , 2010/11590 K.
+
+"İçtihat Metni"Dava, davalı işverenlere ait işyerinde geçirmiş olduğu kazanın işkazası olduğunun ve belirlenecek malüliyet oranına göre gelir bağlanması gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabul, kısmen reddine karar verilmiştir.
+Hükmün, davalılardan ..... Başkanlığı avukatı ile...... avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve....... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Hakimin son oturumda tutanağa yazdırıp tefhim ettiği karar, esas karar olup, sonradan yazılan gerekçeli kararın bu karara aykırı olmaması gerekir. Oysa son oturumda tefhim edilen kısa kararda kaza tarihinin, 24.09.2004 tarihi olduğu belirtildiği halde gerekçeli karar da 10.11.2004 tarihi olarak belirtilmiş olmakla kısa kararın gerekçeli karara aykırı olduğu açıkca anlaşılmaktadır. Öte yandan konuyla ilgili 10.04.1992 günlü ve 1991/7 Esas, 1992/4 Karar sayılı İçtihadı Birleştirme Kararı uyarınca bu aykırılığın giderilmesi suretiyle gerçeğe ve hukuka uygun bir karar verilmesi gereği açıktır. Mahkemece, bu maddi ve hukuki olgular gözetilmeksizin yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalılardan......Avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılardan Derhan Tekstil Konf.San.Tic.Ltd.Şti.'nden alınmasına, 20/09/2010 gününde oybirliğiyle karar verildi.
