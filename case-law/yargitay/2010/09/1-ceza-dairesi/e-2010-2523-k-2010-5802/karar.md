@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/2523 E. , 2010/5802 K.
+
+"İçtihat Metni"
+
+...'i kasten öldürmekten sanık ...'in bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Çocuk Ağır Ceza Mahkemesinden verilen 11.02.2010 gün ve 5/13 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi ve müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- Sanık ... hakkında mahkemece verilen 11.02.2010 gün ve 2010/5 esas 2010/13 karar sayılı hüküm yasal süresi içinde 18.02.2010 tarihinde sanık müdafi tarafından temyiz edilmiş ise de; sanık, 15.07.2010 tarihli dilekçeyle hükmü temyiz etmediğini ve onanmasını istediğinden, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05.02.2008 tarih ve 1-9/15 sayılı kararı uyarınca, bu talep temyiz isteminden vazgeçme olarak kabul edilmiş ve sanık yönünden katılanlar vekilinin temyizine hasren inceleme yapılmıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, katılanlar vekilinin eksik incelemeye, yaş nedeniyle azami hadden indirim yapılmasına, takdiri indirim uygulanmasına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 20.09.2010 gününde oybirliği ile karar verildi.
