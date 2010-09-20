@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/4220 E. , 2010/5757 K.
+
+"İçtihat Metni"
+...'ı kasten öldürmeye teşebbüsten sanık ..., silahla tehdit etmekten sanık ... ile adıgeçen sanık ...'ın yapılan yargılanmaları sonunda: sanık ...'ın hükümlülüğüne, sanıklar ..... ile .....ın silahla tehditten beraatlerine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 16.12.2009 gün ve 224/226 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ve sanık ... müdafi taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında kurulan 16.12.2009 tarihli hüküm, 17.12.2009 tarihli dilekçe ile sanık müdafi tarafından temyiz edilmiş ise de, sanıkça verilen ve hükmün onanmasını isteyen 23.12.2009 tarihli dilekçe, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05.02.2008 tarih ve 2008/1-9/15 sayılı kararı uyarınca, temyizden vazgeçme olarak kabul edildiğinden, sanık müdafinin temyiz talebinin CMUK.nun 317. maddesi uyarınca reddiyle, Cumhuriyet Savcısının sanıklar .... ve ....’ın silahla tehdit suçuna yönelen temyizi üzerine yapılan incelemede;
+Sanıklar ..... ve ... hakkında elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, Cumhuriyet Savcısının sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 20.09.2010 gününde oybirliği ile karar verildi.
