@@ -1,0 +1,15 @@
+(Kapatılan)15. Hukuk Dairesi 2010/3975 E. , 2010/4631 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, sözleşme dışı iş bedeli alacağının tahsili için yapılan ilâmsız icra takibine itirazın iptâli ve takibin devamı istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar davacı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davada yanlar arasında imzalanan 25 Eylül 2003 tarihli teknik şartname ve satış akdî ile davalıya satılan bağımsız bölüm ve ortak yerlerde sözleşme dışı yapılan imalâtın, davalı hissesine düşen kısmının bedeli için yapılan ilâmsız icra takibine itirazın iptâli talep edilmektedir. Taraflar arasında yapıldığı ileri sürülen işlerle ilgili yazılı sözleşme bulunmamaktadır. Davalı aşamalardaki savunmalarında bu konuda akdî ilişki bulunmadığını ileri sürmekle birlikte vekili 08.02.2008 tarihli beyan dilekçesinde müvekkilinin dava tarihi itibariyle davacıya 4.106,00 TL borçlu bulunduğunu kabul etmiştir. Verilen kısmı kabul kararı da davalı tarafça temyiz edilmediğinden yapıldığı ileri sürülen fazla imalâtların davalı yararına olduğu anlaşılmaktadır. Davacı ile davalı arasında satış sözleşmesinde öngörülen dışında imalât yapılmasına dair akdî ilişki bulunmaması halinde, bu imalâtı gerçekleştirdiğini ileri sürüp kanıtlayan davacı, yaptığı iş bedelini BK’nın 410 vd. maddeleri gereğince vekâletsiz işgörme hükümlerine göre davalıdan isteyebilir.
+Bu durumda mahkemece davacının davalıya ait bağımsız bölümde satış sözleşmesinde kararlaştırılanlar dışında gerçekleştirdiği imalâtlar ile ortak alanlarda davalının yararına yaptığı imalâtların BK’nın 410 vd. maddeleri hükümlerine göre; yapıldığı yıl mahalli piyasa rayiçlerine göre bedellerinin keşfe götürülüp mahallinde inceleme yapan inşaat bilirkişisinden alınacak ek raporla tesbit ve davacının ortak alanlardaki işler yönünden davalının payı oranında istemde bulunabileceği de göz önünde tutularak hesaplattırılması ve davalının kabul ettiği 4.106,00 TL’den az olmamak üzere hesaplanacak asıl alacak ve aleyhe temyiz olmadığından davacı yararına kesinleşen işlemiş faiz ile ihtar masrafı üzerinden davanın kabulü gerekirken eksik inceleme ve yanlış değerlendirme sonucu yazılı şekilde hüküm tesisi doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davacı yararına BOZULMASINA, fazla alınan temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 20.09.2010 gününde oybirliğiyle karar verildi.
