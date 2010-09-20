@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4160 E. , 2010/6528 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...’ın yargılanması sırasında; İzmir 2. Ağır Ceza Mahkemesi ile İzmir 12. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, İzmir 2. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen İzmir 12. Asliye Ceza Mahkemesinin 06.08.2009 gün ve 2009/734 E. 2009/649 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2010 tarihinde oybirliği ile karar verildi
