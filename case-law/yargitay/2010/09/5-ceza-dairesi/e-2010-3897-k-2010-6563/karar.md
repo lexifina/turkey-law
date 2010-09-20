@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3897 E. , 2010/6563 K.
+
+"İçtihat Metni"Hizmet nedeniyle emniyeti suistimal ve dolandırıcılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Gebze 4. Asliye Ceza Mahkemesiyle Çorlu 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu 2. Asliye Ceza Mahkemesinin 25.07.2008 gün ve 2008/346 E. 2008/572 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
