@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3792 E. , 2010/6569 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'ın yargılanması sırasında; Boyabat Ağır Ceza Mahkemesiyle, Boyabat Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Boyabat Asliye Ceza Mahkemesinin kararındaki gerekçeye göre ve Boyabat Ağır Ceza Mahkemesinin itiraz üzerine verdiği 2009/189 Değişik İş sayılı kararın zımni görevsizlik niteliğinde olması sebebiyle yapılan incelemede yerinde görülmeyen Boyabat Ağır Ceza Mahkemesinin 10.11.2009 gün ve 2009/189 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
