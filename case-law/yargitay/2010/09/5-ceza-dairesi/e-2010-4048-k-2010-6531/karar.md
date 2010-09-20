@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4048 E. , 2010/6531 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ...’ın yargılanması sırasında; Kızıltepe 1. Asliye Ceza Mahkemesi ile Mardin 2. Ağır Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Kızıltepe 1. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Mardin 2. Ağır Ceza Mahkemesinin 09.01.2008 gün ve 2008/5 E. 2008/1 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2010 tarihinde oybirliği ile karar verildi
