@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4158 E. , 2010/6607 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Bakırköy 10. Ağır Ceza Mahkemesiyle, Bakırköy 5. Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 5. Asliye Ceza Mahkemesinin 14.12.2009 gün ve 2009/1040 E. 2009/1085 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
