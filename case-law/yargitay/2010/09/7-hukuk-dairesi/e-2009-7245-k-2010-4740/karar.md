@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7245 E. , 2010/4740 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 116 ada 12 parsel sayılı 27058.43 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava konusu 116 ada 12 parsel sayılı taşınmaz üzerinde davacı ...'nun tespit tarihine kadar 3402 Sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen nizasız fasılasız 20 yıllık iktisap sağlayan süreye ulaşan ekonomik amacına uygun zilyetliğinin bulunmadığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ...'nun yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın hükmü temyiz eden davacıdan alınmasına, 20.09.2010 gününde oybirliği ile karar verildi.
