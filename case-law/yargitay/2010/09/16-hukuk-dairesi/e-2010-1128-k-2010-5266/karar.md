@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/1128 E. , 2010/5266 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 139 ada 1, 144 ada 25 ve 152 ada 147 parsel sayılı 1.871,27, 6.174,67 ve 4.068,98 metrekare yüzölçümündeki taşınmazlardan 139 ada 1 ve 152 ada 147 sayılı parseller kazandırıcı zamanaşımı zilyetliği ve hibe nedeniyle davalı ... adına, 144 ada 25 sayılı parsel aynı nedenlerle davalı ... ve ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde irsen intikal ve taksim yapılmadığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli parsellerin miras payı oranında davacı ... adına tesçiline, geriye kalan payların davalılar adına tesçiline, taşınmazlar üzerindeki muhdesatın davalılara ait olduğunun beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davalılar ... ve arkadaşları tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 20.09.2010 gününde oybirliği ile karar verildi.
