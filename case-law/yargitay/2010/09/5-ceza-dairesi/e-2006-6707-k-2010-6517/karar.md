@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2006/6707 E. , 2010/6517 K.
+
+"İçtihat Metni"Zimmet, resmi belgede sahtecilik ve güveni kötüye kullanma suçlarından sanık ...’nın yapılan yargılanması sonunda; eylemlerinin bütün olarak zimmet suçunu oluşturduğunun kabulüyle mahkümiyetine dair, Bolvadin Ağır Ceza Mahkemesinden verilen 14.09.2005 gün ve 2005/98 Esas, 2005/94 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+30.06.2000 günlü oturumda davaya katılmasına karar verilen; ...’e gıyabi hükmün tebliği ile tebligat parçasının verildiği takdirde temyiz dilekçesinin eklenmesinden sonra iade edilmesi için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
