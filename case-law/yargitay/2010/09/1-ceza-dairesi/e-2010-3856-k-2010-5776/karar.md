@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/3856 E. , 2010/5776 K.
+
+"İçtihat Metni"
+...'ı kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'in bozma üzerine yapılan yargılanması sonunda: öldürmekten hükümlülüğüne, izinsiz silah taşımaktan hükmün açıklanmasının geri bırakılmasına ilişkin (İSTANBUL) İkinci Çocuk Ağır Ceza Mahkemesinden verilen 17/09/2009 gün ve 92/265 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi ve müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1)Sanık hakkında 6136 sayılı kanuna aykırılık suçundan verilen, hükmün açıklanmasının geri bırakılmasına ilişkin karar itiraz yoluna tabi olup, temyiz kabiliyeti bulunmadığından merciince incelenmek üzere inceleme dışı bırakılmıştır.
+2)Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrik ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafinin yasal savunmaya, delillerin hatalı takdir edildiğine, haksız tahrikte indirim miktarına vesaireye yönelen, katılanlar vekilinin haksız tahrik nedeninin bulunmadığına, delillerin hatalı takdir edildiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 20/09/2010 gününde oybirliği ile karar verildi.
