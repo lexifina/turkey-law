@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4640 E. , 2010/6544 K.
+
+"İçtihat Metni"3167 sayılı Yasaya muhalefet ve dolandırıcılık suçlarından sanık ...’ın yargılanması sırasında; Balıkesir 2. Ağır Ceza Mahkemesi ile Balıkesir 2. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Balıkesir 2. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Balıkesir 2. Asliye Ceza Mahkemesinin 09.07.2009 gün ve 2006/934 Esas, 2009/661 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2010 tarihinde oybirliği ile karar verildi.
