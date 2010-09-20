@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2009/2920 E. , 2010/8891 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Gebze 2.Asliye Hukuk Mahkemesi’nce verilen 14.10.2008 tarih ve 2005/281 - 2008/498 sayılı kararın Yargıtayca incelenmesi davalılar tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirkete nakliyat rizikolarına karşı sigortalı emtianın davalı ...’ın malik, ...’un sürücüsü olduğu kamyonla taşındığı esnada çalındığını, 5.032,00 YTL hasar bedelinin sigortalıya ödendiğini ileri sürülerek, 5.032,00 YTL'nın ödeme tarihinden itibaren yasal faizi ile birlikte davalılardan tahsiline karar verilmesi talep ve dava edilmiştir.
+Davalı ..., dava konusu emtianın kendisine ait olan kamyon ile diğer davalı tarafından taşındığı sırada, diğer davalının evinin önünde park halindeyken çalındığını, kendisinin kusuru olmadığını savunarak, davanın reddini istemiştir.
+Davalı ..., günlerden Pazar olması sebebiyle aracı kilitleyerek evinin önüne park ettiğini, sabahleyin kamyonun çalındığını fark ettiğini, kusuru bulunmadığını savunmuştur.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, dava konusu olayın poliçe kapsamında kaldığı, araç malikinin kanundan kaynaklanan kusursuz sorumluluğunu kaldıracak istisnai karinelerin olayda bulunmadığı, davalı sürücünün kusurundan davalı araç malikinin sorumlu olduğu, davalıların zarardan birlikte sorumlu oldukları, teselsül hükümlerine göre kusursuz olan davacı tarafın zararın tamamını davalılardan talep edebileceği gerekçesiyle davanın kabulü ile 5.032,00 YTL'nın ödeme tarihinden itibaren yasal faizi ile birlikte davalılardan tahsiline karar verilmiştir.
+Kararı, davalılar temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalıların tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalıların bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 230,90 TL temyiz ilam harcının temyiz edenden alınmasına, 20.09.2010 tarihinde oybirliğiyle karar verildi.
