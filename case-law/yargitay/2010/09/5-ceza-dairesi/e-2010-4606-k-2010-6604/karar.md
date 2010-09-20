@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4606 E. , 2010/6604 K.
+
+"İçtihat Metni"Yaralama ve hakaret suçlarından sanıklar ... ve ...'ın yargılanmaları sırasında; İzmir 3. Ağır Ceza Mahkemesiyle, ... Sulh Ceza Mahkemesi arasında olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Sulh Ceza Mahkemesinin 16.04.2009 gün ve 2008/1120 E. 2009/326 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
