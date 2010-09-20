@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4619 E. , 2010/6543 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...’in yargılanması sırasında; Eskişehir 3. Asliye Ceza Mahkemesi ile Eskişehir 1. Ağır Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Eskişehir 1. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Eskişehir 3. Asliye Ceza Mahkemesinin 03.12.2009 gün ve 2008/577 E. 2009/1020 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2010 tarihinde oybirliği ile karar verildi.
