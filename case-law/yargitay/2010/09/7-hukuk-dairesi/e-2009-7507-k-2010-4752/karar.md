@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7507 E. , 2010/4752 K.
+
+"İçtihat Metni"Mahkemesi :Kadastro Mahkemesi
+
+Dava konusu 361 parsel sayılı taşınmazın tutanak aslı yada örneği dosyada bulunmamaktadır. Her ne kadar asıl dava dosyasının sel nedeniyle zayi olduğu göz önüne alınarak dava dosyası ihya edilmiş ise de tutanak aslı yada onaylı örneği dosyada bulunmadığından gerekli inceleme araştırma ve değerlendirme, bir başka deyişle yargı denetimi yapılamamıştır.
+Kadastro Müdürlüğüne yazılacak bir müzekkere ile dava konusu taşınmaza ait tutanak aslı, taşınmazın askı ilan cetveli ile gerekli kayıt ve belgeler üzerinde ilgililerce inceleme yapılarak parsel sayısı yüzölçümü ve tespit maliki yada maliklerini gösterecek biçimde askı ilan süresi içerisinde itiraz edenleri ve askı ilanın yapıldığı günleri gösterecek biçimde 361 parsel sayılı taşınmazın tutanak örneğinin ihya yoluyla düzenlettirilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.09.2010 gününde oybirliği ile karar verildi.
