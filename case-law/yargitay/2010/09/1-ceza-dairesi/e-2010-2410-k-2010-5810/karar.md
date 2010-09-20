@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/2410 E. , 2010/5810 K.
+
+"İçtihat Metni"
+...'ü hayati tehlike geçirecek şekilde silahla yaralamaktan sanık ...'ün yapılan yargılanması sonunda: hükümlülüğüne ilişkin (GİRESUN) Ağır Ceza Mahkemesinden verilen 27/10/2009 gün ve 124/242 sayılı hükme karşı temyiz isteminin reddine dair 04/12/2009 gün ve 124/242 sayılı kararın Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+27.10.2009 tarihinde sanık ... hakkında müdafinin yüzüne karşı tefhim olunan hükme yönelik olarak müdafinin 03.12.2009 tarihinde yapmış olduğu temyiz isteminin süre yönünden reddine dair Giresun Ağır Ceza Mahkemesince verilen 04.12.2009 tarihli 2009/124-242 sayılı ek kararda düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz isteminin reddine, mahkemece süreden sonra yapılan temyiz isteminin reddine karar verilirken uygulama maddesinin halen yürürlükte bulunan CMUK.nun 310-317. maddeleri yerine CMK.nun 296/1 maddesi olarak gösterilmesi yasaya aykırı ise de bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasındaki “CMK.nun 296/1 maddesi ibaresinin CMUK.nun 310-317 maddeleri” şeklinde değiştirilmesine karar verilmek suretiyle CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 20/09/2010 gününde oybirliği ile karar verildi.
