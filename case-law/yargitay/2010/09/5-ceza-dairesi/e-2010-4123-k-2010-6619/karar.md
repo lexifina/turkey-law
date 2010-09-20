@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4123 E. , 2010/6619 K.
+
+"İçtihat Metni"Hizmet nedeni ile güveni kötüye kullanma suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Konya 1. Ağır Ceza Mahkemesiyle, Kulu Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kulu Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 1. Ağır Ceza Mahkemesinin 08.12.2009 gün ve 2009/318 E. 2009/378 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
