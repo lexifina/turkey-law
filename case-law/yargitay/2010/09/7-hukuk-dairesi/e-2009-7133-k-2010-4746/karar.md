@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/7133 E. , 2010/4746 K.
+
+"İçtihat Metni"
+Dava konusu 118 ada 109 parsel sayılı taşınmaz ile güney sınırında Tepecik Köyü çalışma alanında kalan komşu taşınmazları bir arada gösteren kadastro çap örneğinin Kadastro Müdürlüğünden getirtilerek dosyaya konulması, buna göre belirlenen komşu parsellerin onaylı tutanak örneği ile varsa tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ilgili merciden ya da Devlet Arşivleri Genel Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek, dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.09.2010 gününde oybirliği ile karar verildi.
