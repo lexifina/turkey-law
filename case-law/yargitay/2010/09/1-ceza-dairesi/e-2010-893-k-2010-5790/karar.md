@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/893 E. , 2010/5790 K.
+
+"İçtihat Metni"
+...'yı kasten öldürmekten sanıklar ..., ... ve ...'in yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Altıncı Ağır Ceza Mahkemesinden verilen 27/04/2009 gün ve 420/83 sayılı hüküm resen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanıklar müdafileri tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık ... hakkında duruşmalı, diğer sanıkların duruşmaya müdafi göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıkların suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanıklar müdafinin temyiz dilekçesi ve duruşmalı incelemede sanıklar ... ve ... yönünden suçun sübut bulmadığına, suç niteliğine, ağır haksız tahrikin varlığına, sanık ... yönünden delillerin mahkumiyet için yeterli olmadığına, sanık ... müdafinin sübuta, eksik incelemeye vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 20/09/2010 gününde oybirliği ile karar verildi.
+20/09/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafi avukat ... ...'ün yokluğunda 23/09/2010 gününde usulen ve açık olarak anlatıldı.
