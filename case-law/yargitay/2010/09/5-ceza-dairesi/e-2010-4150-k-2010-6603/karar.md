@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4150 E. , 2010/6603 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ...'ın yargılanması sırasında; İstanbul 1. Ağır Ceza Mahkemesiyle, Şişli 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen doya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Şişli 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 1. Ağır Ceza Mahkemesinin 16.12.2009 gün ve 2009/396 E. 2009/477 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
