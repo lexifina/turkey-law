@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2010/684 E. , 2010/5783 K.
+
+"İçtihat Metni"
+
+...'yu kasten öldürmekten, ...'yu da öldürmeye teşebbüsten sanıklar ..., ..., ..., işbu suçlara katılmaktan sanıklar ..., ..., ..., ... ile ..., izinsiz silah taşımaktan adıgeçen sanıklar ..., ... ile ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine, adıgeçen sanık ...'nin ... ile ...'yu öldürmekten, ... ile ...'ı öldürmeye teşebbüsten, sanık ...'ın ...'yu öldürmekten, ..., ... ile ...'ı öldürmeye teşebbüsten, sanık ...'in ..., ..., ... ile ...'ı öldürmeye teşebbüsten, sanık ...'un öldürmekten, adıgeçen sanıklar ...ve ...'un atılı suçlardan, adıgeçen sanık ...'nin izinsiz silah taşımaktan beraatlerine ilişkin (İSKENDERUN) Ağır Ceza Mahkemesinden verilen 15.02.2008 gün ve 314/34 sayılı hükmün Yargıtay’ca incelenmesi sanıklar ... müdafileri, katılanlar vekili ve Cumhuriyet Savcısı taraflarından istenilmiş, sanıklar ...duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanıklar ...hakkında duruşmalı, sanık ..., katılanlar vekili ile C.Savcısının temyizleri üzerine incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Anayasa’nın 40/2, 1412 sayılı CMUK’nun halen yürürlükte olan 310. maddesi ile 5271 sayılı CMK’nun 231, 234 ve 34/2. maddelerine aykırı olarak, hüküm fıkrasında yasa yoluna başvuru şeklinin açıkça gösterilmediği görülmekle;
+Katılma istemi hakkında karar verilmemiş olan müşteki ...'a, CMK.nun 291. maddesi uyarınca “hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine yapılacak bir beyanla hükmü temyiz edebileceği”ni gösterir açıklamalı tebligatla birlikte
+gerekçeli kararın tebliği ile tebligatı gösteren belge ve verilirse temyiz dilekçesi ile bu durumda düzenlenecek ek tebliğname ile birlikte dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, 20.09.2010 gününde oybirliği ile karar verildi.
+20.09.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar ... ile ... müdafi Avukat ...’nın yokluğunda 23.09.2010 gününde usulen ve açık olarak anlatıldı.
