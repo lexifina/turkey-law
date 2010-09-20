@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4621 E. , 2010/6598 K.
+
+"İçtihat Metni"Yaralama suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; Ankara 2. Ağır Ceza Mahkemesiyle, Ankara 5. Sulh Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 5. Sulh Ceza Mahkemesinin 25.03.2010 gün ve 2009/587 E. 2010/609 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
