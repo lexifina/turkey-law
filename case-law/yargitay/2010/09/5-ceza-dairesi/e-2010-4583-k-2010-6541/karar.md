@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4583 E. , 2010/6541 K.
+
+"İçtihat Metni"Bilişim sistemleri kullanılmak suretiyle haksız çıkar sağlama suçundan sanık ...’ün yargılanması sırasında; İzmir 4. Ağır Ceza Mahkemesi ile İzmir 28. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, İzmir 4. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen İzmir 28. Asliye Ceza Mahkemesinin 15.05.2008 gün ve 2008/110 E. 2008/310 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2010 tarihinde oybirliği ile karar verildi
