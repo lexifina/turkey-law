@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3899 E. , 2010/6573 K.
+
+"İçtihat Metni"Güveni kötüye kullanma ve nitelikli dolandırıcılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 3. Asliye Ceza Mahkemesiyle, ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 02.03.2009 gün ve 2009/81 E. 2009/77 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
