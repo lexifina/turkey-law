@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/4132 E. , 2010/5814 K.
+
+"İçtihat Metni"
+
+...'ı kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'nın yapılan yargılanması sonunda: hükümlülüğüne ilişkin (ERZURUM) Birinci Ağır Ceza Mahkemesinden verilen 17/06/2009 gün ve 159/220 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1.Sanık ...'ın isminin gerekçeli karar başlığında "..." olarak yazılması mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+2.Toplanan deliller karar yerinde incelenip, sanığın öldürmeye teşebbüs ve 6136 sayılı Yasaya muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafinin sübuta, suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, 6136 sayılı Yasaya aykırılık suçundan hükmolunan adli para cezasının, karar tarihi itibari ile 5083 sayılı Kanunun 1. maddesi ile 01/01/2009 tarihinde yürürlüğe giren Bakanlar Kurulu'nun 04/04/2007 tarih ve 2007/11963 sayılı kararının 1. maddesi uyarınca Türk Lirası (TL) olarak belirlenmesi gerektiğinin gözetilmemesi yasaya aykırı ise de bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322 maddesinin tanıdığı yetkiye dayanılarak; "YTL" olarak belirlenen adli para cezasının "TL" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hüküm ile öldürmeye teşebbüs suçundan kurulan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 20/09/2010 gününde oybirliği ile karar verildi.
