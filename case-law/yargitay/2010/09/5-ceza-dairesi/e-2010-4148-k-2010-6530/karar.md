@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4148 E. , 2010/6530 K.
+
+"İçtihat Metni"Başkasına ait kimlik bilgilerini kullanma suçundan sanık ...'ın yargılanması sırasında; İstanbul 4. Asliye Ceza Mahkemesi ile ... 1. Asliye Ceza Mahkemesi arasında oluşan yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan İstanbul 4. Asliye Ceza Mahkemesi ile ... 1. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK.nun 17. maddesi uyarınca müşterek görevli Ağır Ceza Mahkemesi olduğundan, dosyanın incelenmeksizin gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
