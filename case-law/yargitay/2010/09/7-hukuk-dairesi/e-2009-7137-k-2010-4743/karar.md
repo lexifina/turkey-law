@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/7137 E. , 2010/4743 K.
+
+"İçtihat Metni"
+Dava konusu 135 ada 5 parsel sayılı taşınmazı ve bütün olduğu 135 ada 6 ve 7 parsel sayılı taşınmazları komşu Tepecik Köyü çalışma alanında kalan komşu taşınmazlarla bir arada gösteren kadastro çap örneğinin Kadastro Müdürlüğünden getirtilerek dosyaya konulması, buna göre belirlenen komşu parsellere ait onaylı tutanak örneği ile varsa tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ilgili merciden ya da Devlet Arşivleri Genel Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere dosyanın yerel mahkemesine İADESİNE, 20.09.2010 gününde oybirliği ile karar verildi.
