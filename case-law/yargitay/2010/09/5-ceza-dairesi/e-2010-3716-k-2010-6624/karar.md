@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3716 E. , 2010/6624 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'ın yargılanması sırasında; Gaziantep 3. Sulh Ceza Mahkemesiyle, Osmaniye 2. Sulh Ceza Mahkemesi arasında olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 3. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Osmaniye 2. Sulh Ceza Mahkemesinin 01.02.2006 gün ve 2005/115 E. 2006/19 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
