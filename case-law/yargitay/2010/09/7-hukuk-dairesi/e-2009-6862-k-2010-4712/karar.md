@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/6862 E. , 2010/4712 K.
+
+"İçtihat Metni"
+1-Dava konusu 121 ada 88 ve 91 parsel sayılı taşınmazların komşu taşınmazları olan 121 ada 86, 87, 89, 90, 92, 94 ve 95 parsel sayılı taşınmazlar ile bu taşınmazlardan sonra gelen kuzey, güney ve doğu sınırını kapsayan taşınmaz tespit edilerek komşu parsellere ait taşınmazların onaylı tutanak örneklerinin Tapu Sicil Müdürlüğünden, dava konusu ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması,
+2-Mahkemece adına tescil kararı verilen davalıların miras bırakanı ... ve mirasçıları adlarına aynı çalışma alanı içerisinde belgesizden tespit edilen taşınmazların kadastro tespit tutanak örnekleri ile kadastro sonucu oluşan tapu kayıtlarının Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.09.2010 gününde oybirliği ile karar verildi.
