@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/10825 E. , 2010/9404 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nun 204/1, 53/2-3 maddeleri gereğince 2 yıl 6 ay hapis cezası ve belirtilen sürelerde belirtilen haklardan yoksunluk
+
+Belgede sahtecilik suçlarında, belgenin aldatma yeteneğine sahip olup olmadığının tespiti hakime ait olup çok sayıda kişiyi kandıracak nitelikte bulunması halinde suçun oluştuğunun kabulü gerektiği ve suça konu nüfus cüzdanındaki sahteciliğin nüfus cüzdanı tahrif edilen kişiye ait nüfus kayıt örneği getirtilip, içeriği ile ilgili sorulara sanığın doğru yanıt verememesi nedeniyle ortaya çıktığı cihetle; dosyada mevcut “...” adına düzenlenmiş sahte nüfus cüzdanı üzerinde gerek mahkemesince gerekse Dairemizce yapılan incelemelerde; gerekli unsurları taşıdığının ve sahteliğin ilk bakışta anlaşılamayacak şekilde aldatma yeteneğin haiz olduğunun anlaşılması karşısında suçun sübuta erdiğini kabul eden mahkemenin takdirinde bir isabetsizlik görülmediğinden tebliğnamedeki aldatma yeteneği olmadığından bahisle sanığın beraatine karar verilmesi gerektiğine ilişen görüşe iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin nitelik ve derecesi ile azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın suçun unsurları itibariyle oluşmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 20.09.2010 gününde oybirliğiyle karar verildi.
