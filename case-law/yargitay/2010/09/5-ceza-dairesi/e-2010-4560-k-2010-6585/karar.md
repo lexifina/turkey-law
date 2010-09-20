@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4560 E. , 2010/6585 K.
+
+"İçtihat Metni"Yaralama suçundan sanıklar ... ve ...'in yargılanmaları sırasında; İzmir 1. Ağır Ceza Mahkemesiyle, İzmir 12. Asliye Ceza Mahkemesi arasında olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 1. Ağır Ceza Mahkemesinin 28.10.2009 gün ve 2009/379 E. 2009/320 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
