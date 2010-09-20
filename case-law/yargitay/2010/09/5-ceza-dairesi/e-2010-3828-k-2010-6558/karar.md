@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3828 E. , 2010/6558 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve hukuki alacağını tahsil etmek amacıyla yağma suçlarından sanık ...'in yargılanması sırasında; Karabük Ağır Ceza Mahkemesiyle, Çerkeş Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çerkeş Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karabük Ağır Ceza Mahkemesinin 12.01.2010 gün ve 2010/12 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
