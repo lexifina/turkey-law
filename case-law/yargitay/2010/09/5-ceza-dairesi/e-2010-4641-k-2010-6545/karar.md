@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4641 E. , 2010/6545 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...’ın yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesi ile Pendik 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Pendik 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 26.02.2010 gün ve 2010/73 E. 2010/22 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
