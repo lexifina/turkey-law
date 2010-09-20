@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3903 E. , 2010/6572 K.
+
+"İçtihat Metni"Yaralama suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Bitlis Ağır Ceza Mahkemesiyle, Ahlat Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ahlat Asliye Ceza Mahkemesinin kararındaki gerekçeye göre ve Bitlis Ağır Ceza Mahkemesinin itiraz üzerine verdiği 2010/74 Değişik İş sayılı kararın zımni görevsizlik niteliğinde olması sebebiyle yapılan incelemede yerinde görülmeyen Bitlis Ağır Ceza Mahkemesinin 08.02.2010 gün ve 2010/74 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
