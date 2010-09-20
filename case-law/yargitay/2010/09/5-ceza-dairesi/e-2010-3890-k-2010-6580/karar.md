@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3890 E. , 2010/6580 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ...'nın yargılanması sırasında; İzmir 4. Ağır Ceza Mahkemesiyle, İzmir 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, İzmir 4. Ağır Ceza Mahkemesinin 17.11.2009 gün ve 2009/398 Esas, 2009/244 Karar sayılı görevsizlik kararına karşı katılan vekilinin 04.01.2010 günlü dilekçesi ile itiraz ettiği cihetle dosyanın itiraz merciine gönderilerek talep hakkında bir karar alınması yerine, Dairemize gönderildiği ve bu itibarla henüz çözümlenmesi gereken bir uyuşmazlıktan söz edilemeyeceği anlaşılmakla incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
