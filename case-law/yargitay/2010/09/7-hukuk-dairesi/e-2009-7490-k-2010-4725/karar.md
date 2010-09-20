@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7490 E. , 2010/4725 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyize konu 101 ada 4 parsel sayılı 388.29 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı hazine zilyetlik yolu ile taşınmaz edinme koşullarının oluşmadığını öne sürerek dava açmıştır. Mahkemece davanın reddine, dava ve temyize konu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı hazine tarafından temyiz edilmiştir.
+Dava ve temyiz konusu 101 ada 4 parsel sayılı taşınmazın 3402 Sayılı Yasanın 16/A maddesinde tanımı yapılan köy hizmet mallarından olduğu, okul bahçesi niteliğiyle kullanıldığı, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 20.09.2010 gününde oybirliği ile karar verildi.
