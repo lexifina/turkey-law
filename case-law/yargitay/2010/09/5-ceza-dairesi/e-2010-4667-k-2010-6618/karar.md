@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4667 E. , 2010/6618 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanıklar ... ve ...'nin yargılanmaları sırasında; İzmir 6. Ağır Ceza Mahkemesiyle, Menderes Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Menderes Asliye Ceza Mahkemesinin 23.03.2009 gün ve 2008/208 E. 2009/392 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
