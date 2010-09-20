@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4606 E. , 2010/5230 K.
+
+"İçtihat Metni"MAHKEMESİ : İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanık ...’ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli teblignamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+İcra ve İflas Kanunu’nun “Beyanın Muhteviyatı” başlıklı 74. maddesindeki, “Mal beyanı, borçlunun gerek kendisinde ve gerek üçüncü şahıslar yedinde bulunan mal ve alacak ve haklarında borcuna yetecek miktarın nevi ve mahiyet ve vasıflarını ve her türlü kazanç ve gelirlerini ve yaşayış tarzına göre geçim membalarını ve buna nazaran borcunu ne suretle ödeyebileceğini yazı ile veya şifahen icra dairesine bildirmesidir.” Şeklindeki düzenleme dikkate alındığında, sanığın 13.8.2008 tarihli mal bildiriminde borcun ne şekilde ödeyeceğini belirtmemesi nedeniyle mal beyanının, İİK’nun 74. maddesinde düzenlenen şartları taşır nitelikte olduğunun kabulünün mümkün bulunmadığı gerekçesi yerine farklı gerekçe ile beraatine karar verilmesi isabetsiz ise de, sonucu itibariyle doğru olan hükmün istem gibi ONANMASINA, 20.09.2010 gününde oybirliğiyle karar verildi.
