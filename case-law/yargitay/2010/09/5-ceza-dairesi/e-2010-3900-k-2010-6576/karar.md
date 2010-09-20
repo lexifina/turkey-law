@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3900 E. , 2010/6576 K.
+
+"İçtihat Metni"İhaleye fesat karıştırma suçundan sanık ...'ın yargılanması sırasında; Susurluk Asliye Ceza Mahkemesiyle, Balıkesir 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Susurluk Asliye Ceza Mahkemesinin 19.06.2009 gün ve 2009/172 E. 2009/249 K. sayılı görevsizlik kararına karşı sanıklar ..., ... ve ...'nin 29.07.2009 günlü dilekçesi ile itiraz ettikleri cihetle dosyanın itiraz merciine gönderilerek talep hakkında bir karar alınması yerine, Dairemize gönderildiği ve bu itibarla henüz çözümlenmesi gereken bir uyuşmazlıktan söz edilemeyeceği anlaşılmakla incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
