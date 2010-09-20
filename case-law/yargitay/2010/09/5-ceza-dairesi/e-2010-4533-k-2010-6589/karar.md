@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4533 E. , 2010/6589 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ...'nun yargılanması sırasında; ... Ağır Ceza Mahkemesiyle, ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, ... 2. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre ve ... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 2009/829 Değişik İş sayılı kararın zımni görevsizlik niteliğinde olması sebebiyle yapılan incelemede yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 20.10.2009 gün ve 2005/182 E. 2009/498 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
