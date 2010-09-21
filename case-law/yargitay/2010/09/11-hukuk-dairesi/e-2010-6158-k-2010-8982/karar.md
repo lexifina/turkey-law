@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/6158 E. , 2010/8982 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İskenderun 1.Asliye Hukuk Mahkemesi’nce verilen 26.02.2008 gün ve 2007/1069 - 2008/19 sayılı kararı onayan Daire’nin 12.10.2009 gün ve 2008/6235 - 2009/10467 sayılı kararı aleyhinde davalılar vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkillerinin 08.02.2001 tarihi itibariyle İsdemir A.Ş.çalışanı olduklarını, Özelleştirme Yüksek Kurulu'nun 08.02.2001 tarihli kararı ile anılan şirketin kamuya ait % 100 hissesinin Erdemir A.Ş.'ne devrine, % 11'inin şirket çalışanlarına bedelsiz olarak dağıtılmasına karar verilip, hisselerin dağıtımına aracılık etmesi amacıyla davalı Vakfın kurulduğunu, ancak hisse dağıtımı için hatalı olarak "01.06.2002 tarihinde İsdemir A.Ş.'nde çalışma" şartının getirildiğini ileri sürerek, müvekkillerinin davalı ...Ş. tarafından işçilere dağıtılmak üzere diğer davalı Vakfa devredilen İsdemir A.Ş.'nin % 11 oranındaki bedelsiz hissesinden yararlanması gerektiğinin tespitini ve muarazanın giderilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemişlerdir.
+Mahkemece, davanın kabulüne dair verilen karar, davalılar vekillerinin temyiz istemi üzerine Dairemizce onanmıştır.
+Bu kez davalılar vekilleri karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekillerinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekillerinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 35,50 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 172,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 21.09.2010 tarihinde oybirliğiyle karar verildi.
