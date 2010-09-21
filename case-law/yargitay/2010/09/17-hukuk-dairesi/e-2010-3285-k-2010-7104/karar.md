@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2010/3285 E. , 2010/7104 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki istihkak davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davacı üçüncü kişi tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı 3.kişi vekili, Antalya 1.İcra Müdürlüğü’nün 2009/542 Esas sayılı dosyasında trafik kaydına haciz konulan, ... plakalı aracı noterde yapılan sözleşme ile hacizden önce 18.12.2008 tarihinde borçludan satın alındığını belirterek istihkak iddiasının kabulü ile haczin kaldırılmasına %40 tazminatın davalılardan tahsiline karar verilmesini istemiştir.
+Davalı alacaklı vekili, davanın reddini savunmuştur.
+Mahkemece toplanan delillere göre; 2918 sayılı KTK 20/d maddesi gereğince araç mülkiyetlerinin davacı 3. kişiye ait olduğu gerekçesiyle davanın kabulüne dava konusu araçlar üzerindeki haczin kaldırılmasına karar verilmiş; hüküm, davacı 3. kişi vekili tarafından temyiz edilmiştir.
+Dava İİK 96 ve devamı maddelerine dayanılarak açılmış 3.kişinin istihkak davasına ilişkindir.
+Kural olarak istihkak davalarında yargılama giderleri davada haksız çıkan tarafa yükletilir.(HUMK md.417) Dava kabul edilirse davacının yaptığı yargılama giderlerinin davalıdan alınarak davacıya ödenmesine karar verilir.Ancak HUMK'nun 418.maddesinde öngörülen koşulların oluşması halinde davada haklı çıkan taraf davayı kazanmasına karşın yargılama giderlerinden sorumlu tutulabilir.Davalının yargılama giderlerinden sorumlu tutulmaması için davanın açılmasına neden olmaması ve en geç ilk oturumda davayı kabul etmesi koşullarının birlikte oluşması gerekir. HUMK.Md.94/2) Somut olayda davalı alacaklı davaya karşı çıkmış ve yargılama sonunda davanın kabulüne karar verilmiştir. Bu durumda davalı alacaklının harç, vekalet ücreti ve yargılama giderlerinden sorumluğuna karar verilmesi gerekirken davacı üzerinde bırakılması ve vekalet ücretine hükmedilmemesi doğru değil bozma nedeni ise de bu yanlışlığın giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün harç vekalet ücreti ve yargılama gideri yönünden düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı 3.kişi vekilinin temyiz itirazlarının kabulü ile hükmün 2.bendindeki “...davacıdan tahsiline” ibaresinin çıkarılarak yerine “...davalı alacaklıdan tahsiline” ibaresinin yazılmasına, hükmün 3.bendinin tamamen çıkarılarak yerine “Davacı tarafından yapılan 296,30 TL yargılama gideri ile davacı lehine hükmedilen 2.455,00TL nisbi vekalet ücretinin davalı alacaklıdan tahsili ile davacıya verilmesine" tümcesinin yazılarak hükmün HUMK'nun 438/7 maddesi gereğince DÜZELTİLEREK ONANMASINA ve peşin alınan harcın istek halinde temyiz eden davacı 3.kişiye geri verilmesine 21.9.2010 gününde oybirliğiyle karar verildi.
