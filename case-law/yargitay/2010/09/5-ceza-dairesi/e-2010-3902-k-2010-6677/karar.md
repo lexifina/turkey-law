@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3902 E. , 2010/6677 K.
+
+"İçtihat Metni" Hırsızlık, mala zarar verme, işyeri dokunulmazlığını ihlal etme, hakaret ve tehdit suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Alaşehir Ağır Ceza Mahkemesi ile Eşme Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine Eşme Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alaşehir Ağır Ceza Mahkemesinin 07.01.2010 gün ve 2009/351 E. 2010/2 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
