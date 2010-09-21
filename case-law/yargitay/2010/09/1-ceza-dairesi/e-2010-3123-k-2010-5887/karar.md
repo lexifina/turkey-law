@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/3123 E. , 2010/5887 K.
+
+"İçtihat Metni"
+...'ı töre saikiyle öldürmekten ve izinsiz silah taşımaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (ERZİNCAN) Ağır Ceza Mahkemesinden verilen 15/09/2009 gün ve 102/91 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi ile müdahiller vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-Mahkemenin öldürme suçu yönünden bozmaya uyarak verdiği hükümde bir isabetsizlik görülmemiş, tebliğnamenin, suçun niteliğine ve sanık hakkında haksız tahrik hükmünün uygulanması gerektiğine ilişkin bozma öneren düşüncesine iştirak edilmemiştir.
+2-Toplanan deliller karar yerinde incelenip, sanığın öldürme ve 6136 sayılı Kanuna muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, bozmaya uyularak verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafinin suç vasfına, haksız tahrik hükmünün uygulanması gerektiğine; müdahil vekilinin takdiri indirim nedenlerinin bulunmadığına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+CMUK.nun 322 maddesindeki yetkiye dayanılarak,
+6136 sayılı Yasaya muhalefet suçu yönünden; Dairemizce de benimsenen 13/12/2005 tarih ve 2005/8-155, 2005/164 sayılı Yargıtay Ceza Genel Kurulunun kararı uyarınca temel cezanın 450 TL, TCK.nun 62 maddesi uygulamasıyla da 375 YTL'ye indirilmesine, karar verilmek suretiyle DÜZELTİLEN, kısmen resen de temyize tabi hükümlerin tebliğnamedeki düşünceye aykırı olarak ONANMASINA, 21/09/2010 gününde oybirliği ile karar verildi.
