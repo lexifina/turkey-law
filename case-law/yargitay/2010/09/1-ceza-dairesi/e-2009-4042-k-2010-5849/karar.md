@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/4042 E. , 2010/5849 K.
+
+"İçtihat Metni"...'i kasten öldürmeye teşebbüsten sanıklar ...ve ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (MUĞLA) İkinci Ağır Ceza Mahkemesinden verilen 16/09/2008 gün ve 4/220 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafileri taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'nin kasten insan öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin eksik soruşturmaya vesaireye; sanık ... müdafinin meşru savunma hükümlerinin uygulanması gerektiğine, lehe yasa hükümlerinin uygulanmadığına ve suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 21/09/2010 gününde oybirliği ile karar verildi.
