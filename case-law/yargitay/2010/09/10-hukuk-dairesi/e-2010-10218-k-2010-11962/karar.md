@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2010/10218 E. , 2010/11962 K.
+
+"İçtihat Metni"Dava, davalılardan işverene ait işyerinde geçen sigortalı çalışma sürelerinin tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan Kurum Avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve ...... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin, aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-Davacının davalı işyerinde çalışma olgusu belirlenmiş olmakla birlikte; mahkemece ücrete ilişkin kabul gerekçesi yeterince tartışılmamış ve mevcut deliller hüküm kurmaya yeterli bulunmamıştır. Bu tür davalarda işverenin kabulünün dahi tek başına hukuki bir sonuç doğurmayacağı göz önünde tutulmalı ve ücret konusunda; tespiti istenilen sürenin evvelinde ve sonrasında beyyine başlangıç sayılabilecek ödeme belgeleri ve sair bu nitelikte bir belge yoksa Hukuk Muhakemeleri Usulü Kanunun m.288 de yazılı sınırları taşan ücret alma iddialarında yazılı delil aranmalıdır. Zira, Hukuk Genel Kurulu’nun 2005/21-409 Esas, 2005/413 Karar sayılı kararlarında da belirtildiği gibi, Hukuk Usulü Muhakemeleri Kanunu’nun 288. maddesindeki yazılı sınırları aşan ücret alma iddialarının yazılı delille ispat edilmesi gerekir. Kesinleşen işçilik alacakları davası; son aylık kazanca ilişkin güçlü delil olup, tesbitine karar verilen sürenin tamamında asgari ücretin 2,526 katı sigorta primine esas kazançla çalıştığının tesbitine karar verilmiş olması, isabetsiz bulunmuştur.
+Mahkemece, açıklanan maddi ve hukuki olgular gözetilmeksizin, eksik araştırma ve inceleme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 21.09.2010 gününde oybirliğiyle karar verildi.
