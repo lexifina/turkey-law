@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4604 E. , 2010/6644 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan suçundan sanık ...'ın yargılanması sırasında; ... Ağır Ceza Mahkemesi ile Ürgüp Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen doya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine Ürgüp Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 14.12.2009 gün ve 2009/240 E. 2009/244 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
