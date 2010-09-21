@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3881 E. , 2010/6674 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Adana 1. Ağır Ceza Mahkemesiyle, Adana 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Adana 3. Ağır Ceza Mahkemesinin 2007/286 Esas sayılı dosyasının karar verilerek 26.08.2009 tarihinde kesinleşmiş olmasına, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına göre mevcut davaların BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Adana 1. Ağır Ceza Mahkemesinin 03.06.2009 gün ve 2008/98 E. 2009/280 K. sayılı birleştirme kararının kaldırılmasına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
