@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5315 E. , 2010/6640 K.
+
+"İçtihat Metni" Dolandırıcılık suçundan sanık ...’ın yargılanması sırasında; Ereğli Ağır Ceza Mahkemesi ile Ereğli 1. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Ereğli Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Ereğli 1. Asliye Ceza Mahkemesinin 13.12.2007 gün ve 2006/158 E. 2007/558 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2010 tarihinde oybirliği ile karar verildi.
