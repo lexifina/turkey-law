@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3836 E. , 2010/6668 K.
+
+"İçtihat Metni" Özel belgede sahtecilik suçundan sanık ...’ün yargılanması sırasında; ... 9. Ağır Ceza Mahkemesiyle Silivri Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Silivri 2. Asliye Ceza Mahkemesinin 13/05/2009 gün ve 2007/509 E. 2009/411 sayılı görevsizlik kararı ile dosyanın ... Ağır Ceza Mahkemesine gönderilmesine karar verildiği, ... 9. Ağır Ceza Mahkemesi ise 12/08/2009 gün ve 2009/194 E. 2009/149 K. sayılı yetkisizlik kararı ile dosyanın Silivri Ağır Ceza Mahkemesine gönderilmesine karşın, yetki ihtilafı oluşmadan dairemize gönderildiği anlaşıldığından, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
