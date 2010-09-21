@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4617 E. , 2010/6712 K.
+
+"İçtihat Metni" Kaçakçılıkla Mücadele Kanununa muhalefet ve resmi belgede sahtecilik suçlarından sanık ...’in yargılanması sırasında; İskenderun Ağır Ceza Mahkemesi ile İskenderun 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun Ağır Ceza Mahkemesinin 29/01/2010 gün ve 2010/20 E. 2010/36 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
