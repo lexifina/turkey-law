@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3733 E. , 2010/6696 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve hırsızlık suçlarından sanık ...’in yargılanması sırasında; Ankara 10. Ağır Ceza Mahkemesiyle Ankara 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 13. Asliye Ceza Mahkemesinin 23/12/2009 gün ve 2009/1079 E. 2009/1514 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
