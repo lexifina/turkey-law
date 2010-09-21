@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5303 E. , 2010/6702 K.
+
+"İçtihat Metni" Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanık ...’nin yargılanması sırasında; Diyarbakır 2. Ağır Ceza Mahkemesiyle Diyarbakır 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 2. Ağır Ceza Mahkemesinin 23.11.2009 gün ve 2008/426 E. 2008/361 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
