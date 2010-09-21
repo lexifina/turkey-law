@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5318 E. , 2010/6642 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve hırsızlık suçlarından sanık ...’ın yargılanması sırasında; Lüleburgaz 1. Asliye Ceza Mahkemesi ile Kırklareli Ağır Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Kırklareli Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Lüleburgaz 1. Asliye Ceza Mahkemesinin 04.12.2007 gün ve 2005/472 E. 2007/168 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2010 tarihinde oybirliği ile karar verildi.
