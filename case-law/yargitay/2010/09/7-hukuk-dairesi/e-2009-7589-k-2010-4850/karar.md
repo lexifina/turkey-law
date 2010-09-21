@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7589 E. , 2010/4850 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi. Gereği görüşüldü:
+Kadastro sırasında 107 ada 55 parsel sayılı 441,82 m² yüzölçümündeki taşınmaz ham toprak niteliği ile davalı hazine adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava konusu 107 ada 55 parsel sayılı taşınmaz üzerinde davacı ...‘ın tespit tarihine kadar 3402 sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen nizasız fasılasız 20 yıllık iktisap sağlayan süreye ulaşan ekonomik amacına uygun zilyetliğinin bulunmadığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ...’ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mansubu ile geriye kalan 27,81 TL harcın davacıdan alınmasına, 21.09.2010 gününde oybirliği ile karar verildi.
