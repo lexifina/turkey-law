@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/222 E. , 2010/6630 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoyma suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, ... 3. Ağır Ceza Mahkemesinden verilen 01.06.2009 gün ve 2007/316 Esas, 2009/181 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından 17.12.2009 tarihli tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık ve müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 21.09.2010 tarihinde oybirliğiyle karar verildi.
