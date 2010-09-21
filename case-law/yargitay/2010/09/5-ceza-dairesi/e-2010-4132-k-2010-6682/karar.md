@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/4132 E. , 2010/6682 K.
+
+"İçtihat Metni"Hırsızlık ve görevi yaptırmamak için direnme suçlarından sanıklar ..., ..., ... ve ...’in yargılanmaları sırasında; Didim(Yenihisar) 1. Asliye Ceza Mahkemesi ile ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 01.03.2010 gün ve 2010/228 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Didim (Yenihisar) 1. Asliye Ceza Mahkemesinin 09/03/2010 gün ve 2010/128 E. 2010/175 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
