@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7034 E. , 2010/4851 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 131 ada 47 parsel sayılı 13.500,37 m2 yüzölçümündeki taşınmaz tapu kaydına dayanılarak davalı ... adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi davalı adına tapuya tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davaya konu 131 ada 47 parsel sayılı taşınmazın kadastro tespitine esas alınan ve davalı ... adına kayıtlı 26.11.1945 tarih ve 40 sayılı tapu kaydının kapsamında kaldığı, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın davacı ...'dan alınmasına, 21.09.2010 gününde oybirliği ile karar verildi.
