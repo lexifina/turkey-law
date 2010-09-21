@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4685 E. , 2010/6666 K.
+
+"İçtihat Metni" Resmi belgede sahtecilik suçundan sanık ...’nin yargılanması sırasında; Adıyaman 2. Ağır Ceza Mahkemesi ile Besni Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adıyaman 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Besni Asliye Ceza Mahkemesinin 22.01.2008 gün ve 2007/430 E. 2008/14 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
