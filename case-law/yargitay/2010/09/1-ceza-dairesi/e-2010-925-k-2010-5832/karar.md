@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/925 E. , 2010/5832 K.
+
+"İçtihat Metni"
+....'yı kangütme saikiyle öldürmekten ve izinsiz silah taşımaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (Bakırköy) Yedinci Ağır Ceza Mahkemesinden verilen 06/05/2009 gün ve 63/105 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanığın duruşmaya müdafi göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 17/04/2007 gün ve 2007/1-32-97 sayılı kararı uyarınca verilen cezaların infaz aşamasında 765 sayılı TCK.nun 68 ila 77. maddelerindeki ilkelere göre toplanmasına karar verilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanık ...'in kan gütme saikiyle öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin eksik incelemeye, sübuta, kanıtların değerlendirilmesinde ve takdir hakkının kullanılmasında hata yapıldığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 21/09/2010 gününde oybirliği ile karar verildi.
