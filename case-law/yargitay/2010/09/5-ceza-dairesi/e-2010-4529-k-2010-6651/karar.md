@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/4529 E. , 2010/6651 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...’ın yargılanması sırasında Sinop Ağır Ceza Mahkemesi ile Ayancık Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Sinop Ağır Ceza Mahkemesinin itiraz üzerine verdiği 14.03.2008 gün ve 2008/68 sayılı değişik iş kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sinop Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Ayancık Asliye Ceza Mahkemesinin 23.01.2008 gün ve 2005/59 E. 2008/02 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
