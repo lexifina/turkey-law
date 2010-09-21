@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/3238 E. , 2010/5861 K.
+
+"İçtihat Metni"
+... ile ...'yu kasten öldürmeye teşebbüsten sanık ...'nın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (Konya/Ereğli) Ağır Ceza Mahkemesinden verilen 08/10/2009 gün ve 128/153 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’in mağdurlar ... ve ...’a karşı öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı tahrik derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık ... müdafinin suç vasfına, verilen cezanın fazla, haksız tahrik nedeni ile yapılan indirimin az olduğuna, taktiri indirim maddesinin uygulanması gerektiğine vesaireye yönelen, katılanlar vekilinin sanık hakkında haksız tahrik nedeni ile yapılan indirimin yersizliğine, verilen cezanın az olduğuna vesaireye ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında kurulan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 21/09/2010 günü oybirliği ile karar verildi.
