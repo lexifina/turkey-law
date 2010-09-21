@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5317 E. , 2010/6643 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...’ın yargılanması sırasında; Burdur Ağır Ceza Mahkemesi ile Bucak Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Bucak Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Burdur Ağır Ceza Mahkemesinin 04.03.2008 gün ve 2008/39 E. 2008/42 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA,dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2010 tarihinde oybirliği ile karar verildi
