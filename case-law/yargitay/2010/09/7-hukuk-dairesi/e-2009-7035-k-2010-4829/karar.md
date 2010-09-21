@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2009/7035 E. , 2010/4829 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 125 ada 34 parsel sayılı 7485,66 m2 yüzölçümündeki taşınmaz sıvat yeri olarak sınırlandırılmıştır. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak Hazine ve Sedille Köyü Tüzel Kişiliği aleyhine dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi sıvat yeri orta malı vasfıyla sınırlandırılarak, Sedille Köyü Tüzel Kişiliği yararına özel sicile kaydına karar verilmiş; hüküm, davalı hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 125 ada 34 parsel sayılı taşınmazın kamu malı niteliğinde sıvat yeri olduğu mahkemece toplanıp değerlendirilen delillerle belirlenmiştir.
+Hazine temyizi, taşınmazın sıvat yeri olarak sınırlandırılmasına ilişkin olmayıp, hükmün üçüncü fıkrasında yer alan "Sedille Köyü Tüzel Kişiliği yararına" bölümünün çıkartılması suretiyle hükmün düzeltilerek onanmasına yöneliktir.
+İddianın öne sürülüş biçimi, temyiz dilekçesinin kapsamı ve 3402 sayılı Kadastro Kanununun 16/B maddesi hükmü dikkate alınarak; hükmün üçüncü fıkrasında yer alan davaya konu, Sivas İli, Zara İlçesi, Sedille Köyü, Tekeli mevkii 125 ada 34 parsel sayılı 7485,66 m2 yüzölçümündeki taşınmazın tespit gibi sıvat yeri orta malı vasfıyla sınırlandırılarak cümlesinden sonra gelen "Sedille Köyü Tüzel Kişiliğinin yararına" bölümünün hüküm fıkrasından çıkartılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, 21.09.2010 gününde oybirliği ile karar verildi.
