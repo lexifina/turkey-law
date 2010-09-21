@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/10835 E. , 2010/9478 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartının kötüye kullanılması
+HÜKÜM : 5237 S TCK.nun 245/3, 62/1, 52/1-2, 53/1 mad.ri gereğince 3 yıl 4 ay hp. ve 5.000.00 YTL apc ile 53/1 maddede yazılı haklardan yoksunluk cezasına ilişkin hükmün temyizinin 05.01.2010 tarihli kararla reddi.
+
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 14.04.2009 gün 214/98 sayılı kararında açıklandığı üzere sanığın yokluğunda verilen kararda “ 7 gün içersinde” olarak gösterilen yasa yolu bildiriminde sürenin yanılgıya yol açacak biçimde başlangıcının gösterilmemesi nedeni ile sanığın 28.12.2009 havale tarihli dilekçesinin öğrenme üzerine süresinde verilen temyiz dilekçesi olarak kabulü gerektiği cihetle; mahkemenin temyiz isteminin reddine dair 05.01.2010 gün ve 302/172 sayılı ek kararı kaldırılarak yapılan incelemede, gereği görüşüldü:
+Yargıtay Ceza Genel Kurulu'nun 10.06.2008 gün ve 148/169 sayılı kararında da açıklandığı üzere, sorgu ve karar tarihleri itibariyle davanın görüldüğü yer mahkemesinin yargı çevresi dışında, başka bir suçtan hükümlü bulunduğu anlaşılan sanığın, 5271 sayılı CMK’nun 196. maddesi uyarınca bizzat mahkemede hazır bulundurulması suretiyle sorgusunun yapılması ve hükmün de yüzüne karşı verilmesi gerektiği gözetilmeden, istinabe yoluyla alınan sorgusuyla yetinilerek yokluğunda yargılamaya devamla yazılı şekilde hüküm kurulması suretiyle savunma hakkının kısıtlanması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, kazanılmış hakkın saklı tutulmasına 21.09.2010 gününde oybirliğiyle karar verildi.
