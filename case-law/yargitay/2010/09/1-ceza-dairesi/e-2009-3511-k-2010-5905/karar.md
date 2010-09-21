@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/3511 E. , 2010/5905 K.
+
+"İçtihat Metni"
+İzinsiz silah taşımaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Beşinci Ağır Ceza Mahkemesinden verilen 12/11/2008 gün ve 210/356 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'ın 6136 sayılı Yasaya muhalefet suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdiri cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan,sanık müdafinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 21/09/2010 gününde oybirliği ile karar verildi.
