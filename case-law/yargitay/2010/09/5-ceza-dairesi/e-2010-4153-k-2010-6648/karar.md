@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4153 E. , 2010/6648 K.
+
+"İçtihat Metni"Elde veya üstte taşınan eşyayı çekip almak suretiyle hırsızlık suçundan sanık ...'ın yargılanması sırasında; Diyarbakır 3. Ağır Ceza Mahkemesi ile Diyarbakır 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 3. Ağır Ceza Mahkemesinin 18.01.2010 gün ve 2010/1 E. 2010/23 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
