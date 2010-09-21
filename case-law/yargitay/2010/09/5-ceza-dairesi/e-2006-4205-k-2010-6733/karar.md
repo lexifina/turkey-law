@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/4205 E. , 2010/6733 K.
+
+"İçtihat Metni"Zimmet ve denetim görevini ihmal ederek zimmet neden olma suçlarından sanıklar ..., ..., ..., ..., ..., ... ve ...’un yapılan yargılanmaları sonunda; atılı suçlardan beraetlerine dair, İzmir 6. Ağır Ceza Mahkemesinden verilen 01.04.2005 gün ve 2001/132 Esas, 2005/74 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılanlar ..., ... ve ... vekili ile müşteki ... vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Suçtan zarar gören ...’ne izafeten vekilinin verdiği 18.06.2003 tarihli dilekçeyle kamu davalarına katılma isteminde bulunmuş olmasına rağmen mahkemece bu konuda CMUK.nun 366/2. (CMK.nun 238/3.) maddesi uyarınca olumlu ya da olumsuz bir karar verilmemesi,
+Kanuna aykırı, katılanlar vekili ile müşteki vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, esası incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nun 321. maddesi gereğince BOZULMASINA, 21.09.2010 tarihinde oybirliğiyle karar verildi.
