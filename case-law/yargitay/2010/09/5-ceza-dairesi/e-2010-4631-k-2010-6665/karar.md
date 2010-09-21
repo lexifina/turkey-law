@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4631 E. , 2010/6665 K.
+
+"İçtihat Metni" Sahte parayı dolaşıma sürme suçundan sanıklar ... ve ...’in yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesi ile Şarköy Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şarköy Sulh Ceza Mahkemesinin 01/10/2009 gün ve 2009/89 E. 2009/285 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
