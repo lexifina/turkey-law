@@ -1,0 +1,13 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/7602 E. , 2010/11616 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+...'nın 07.11.2008 gün ve 2007/470-2008/28 no'lu davaname ile ...'ın baba ve anne adının düzeltilmesi istenilmiş; Mahkemece davanın reddine karar verilmiş, hüküm Cumhuriyet Savcısı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyanın incelenmesinden, ... İlçe Nüfus Müdürlüğü'nün 12.09.2006 gün ve 2006/260 sayılı yazısı ile ... Cumhuriyet Başsavcılığından, kayden amca-yeğen oldukları halde evli olan ... ile ...'ın evliliklerinin Türk Medeni Yasası'nın 129'uncu maddesi gereğince iptali için gereğinin yapılması istendiği Cumhuriyet Başsavcılığı'nın 10.10.2006 gün ve 2006/1441-7 no'lu davanamesiyle ... Aile Mahkemesi sıfatıyla 1. Asliye Hukuk Mahkmesinde 16.03.1978 yılında evlenen ve kayden amca-yeğen olan ... ve ...'ın evliliklerinin butlanına karar verilmesi istemiyle dava açıldığı, yargılama sırasında ... ve ...'ın beyanlarından Necife'nin babası ...'ın kardeşi olmayıp amcası olduğu anlaşılmakla mahkemece Cumhuriyet Başsavcılığına yazılan 10.04.2007 günlü müzekkereye dayanılarak ...'in kaydının düzeltilmesi için 07.11.2008 gün ve 2007/470-2008/28 no'lu davanameyle bu davanın açıldığı anlaşılmaktadır. Mahkemece Cumhuriyet Savcılarının dava açma yetkilerinin kanunla düzenlendiği ve kanunla verilmemiş bir yetkiyi kullanarak dava açmalarının usul ve yasaya uygun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+5490 sayılı Nüfus Hizmetleri Kanunu'nun 36.maddesine göre, nüfus kayıtlarına ilişkin düzeltme davaları düzeltmeyi isteyen şahıslar ile resmi dairenin göstereceği lüzum üzerine Cumhuriyet Savcıları tarafından yerleşim yeri adresinin bulunduğu yerdeki görevli Asliye Hukuk Mahkemesinde açılır. Yasanın bu hükmüne
+göre, Cumhuriyet Savcıları ilgili resmi dairelerin gösterecekleri lüzum üzerine dava açabilirler. Somut olayda Nüfus Müdürlüğü'nce Cumhuriyet Savcılığı'na 12.09.2006 günü ihbarda bulunulması üzerine Aile Mahkemesi sıfatıyla Asliye Hukuk Mahkemesine evliliğin iptali için açılan davada ...'in kaydının düzeltilmesi için bu defa Mahkemenin Cumhuriyet Savcılığına yazdığı müzekkere ile bu dava açılmış olduğuna göre davaya bakılıp tüm deliller toplanıp oluşacak sonuca göre karar verilmesi gerekirken yerinde olmayan gerekçe ile davanın reddi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde ttulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 21.09.2010 gününde oybirliğiyle karar verildi.
