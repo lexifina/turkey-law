@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4761 E. , 2010/6637 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...’ün yargılanması sırasında; ... 28. Asliye Ceza Mahkemesi ile ... 3. Ağır Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, ... 28. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 26.03.2009 gün ve 2009/89 E. 2009/76 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/09/2010 tarihinde oybirliği ile karar verildi.
