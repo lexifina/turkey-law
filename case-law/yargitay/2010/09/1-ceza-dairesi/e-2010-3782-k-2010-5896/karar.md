@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/3782 E. , 2010/5896 K.
+
+"İçtihat Metni"
+İzinsiz silah taşımak suçundan ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak 6136 sayılı Kanunun 13/1, 59. Maddeleri gereğince hükümlülüğüne dair (KOCAELİ) İkinci Ağır Ceza Mahkemesinden verilen 13.11.2009 gün ve 310/329 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 6136 sayılı Yasanın 13/1, 765 sayılı TCK.nun 59. Maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu bozmaya uyularak kurulan hükümde düzeltme nedeni dışında isabetsizlik görülmediğinden, hükümlü müdafinin 647 sayılı Yasanın 4 ve 6. Maddelerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Uyarlama yargılaması niteliği itibariyle hükümlünün lehine olan yasanın belirlenmesine yönelik olup, hükümlü aleyhine yargılama giderine hükmedilemeyeceğinden, hüküm fıkrasında yer alan "aşağıda dökümü yapılan 18,00 TL. yargılama giderinin" ibaresinden sonra gelen "sanıktan tahsiline" ibaresinin çıkartılarak yerine "hazine üzerinde bırakılmasına" ibaresinin eklenmesine karar verilmek suretiyle CMUK.nun 322. Maddesinin verdiği yetkiye istinaden DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 21.09.2010 gününde oybirliği ile karar verildi.
