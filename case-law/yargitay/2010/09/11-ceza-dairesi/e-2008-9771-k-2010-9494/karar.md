@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/9771 E. , 2010/9494 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : BERAAT
+
+Yargıtay Ceza Genel Kurulu’nun 28.12.2004 gün ve 173/228 sayılı kararında da açıklandığı üzere, sanığın, bankanın maddi varlıklarından olan çeki kullanmak suretiyle dolandırıcılık suçunu işlediğinin iddia olunması karşısında; eylemin suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 504/3 ve sonradan yürürlüğe giren 5237 sayılı TCK.nun 158/1-f maddelerinde öngörülen banka aracı kılınmak suretiyle dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması, yasaya aykırı isede usul ekonomiside dikkate alınarak 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği
+anlaşılmakla yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık hakkında anılan suçtan açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 21.09.2010 gününde oybirliğiyle karar verildi.
