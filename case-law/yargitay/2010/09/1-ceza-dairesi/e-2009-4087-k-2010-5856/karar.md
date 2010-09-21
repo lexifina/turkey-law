@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/4087 E. , 2010/5856 K.
+
+"İçtihat Metni"
+...'u taammüden, ...'u taammüden ve kangütme saikiyle öldürmekten ve izinsiz silah taşımaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (AKŞEHİR) Ağır Ceza Mahkemesinden verilen 12.09.2008 gün ve 107/121 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi ile müdahil vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'ın maktuller ...'ı nitelikli öldürme ve 6136 sayılı Yasaya Muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, maktul ...'i öldürme suçunda cezayı azaltıcı tahrike ve takdire ilişen sebeplerinin nitelik ve derecesi, maktul ...'ı öldürme ve 6136 sayılı Yasaya Muhalefet suçları yönünden takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafinin bir sebebe dayanmayan, müdahiller vekilinin eksik incelemeye, tahrikin olmadığına, hücre cezasının teşdiden verilmesi gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 21.09.2010 gününde oybirliği ile karar verildi.
