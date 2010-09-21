@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/3510 E. , 2010/5836 K.
+
+"İçtihat Metni"
+..., ... ve ...'i tasarlayarak öldürmekten sanıklar ... ve ..., yağma suçundan sanık ...'in bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 18/09/2009 gün ve 246/346 sayılı hüküm re'sen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanıklar müdafileri taraflarından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'in maktuller ..., .... ve ....'yi nitelikli öldürme sanık ...'ın maktullere karşı yağma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafinin sübuta, TCK.nun 39.maddesinin şartlarının varlığına, takdiri indirimin uygulanması gerektiğine vesaireye ilişen ve yerinde görülmeyen temyiz itirizlarının reddiyle, öldürme suçları yönünden re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 21/09/2010 gününde oybirliği ile karar verildi.
