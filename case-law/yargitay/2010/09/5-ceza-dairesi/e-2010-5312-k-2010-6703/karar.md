@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5312 E. , 2010/6703 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanık ...’ın yargılanması sırasında; Kayseri 1. Ağır Ceza Mahkemesiyle Bünyan Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bünyan Asliye Ceza Mahkemesinin 30/10/2008 gün ve 2006/83 E. 2008/109 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
