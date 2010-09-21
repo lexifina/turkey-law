@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/4764 E. , 2010/6690 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'in yargılanması sırasında; Salihli Ağır Ceza Mahkemesiyle Salihli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Salihli Ağır Ceza Mahkemesinin itiraz üzerine verdiği 11.12.2009 gün ve 2009/1299 sayılı Değişik İş kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Salihli Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Salihli 2. Asliye Ceza Mahkemesinin 20.10.2009 gün ve 2009/20 E. 2009/418 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
