@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/12287 E. , 2010/9498 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Sanıkların ayrı ayrı beraatlerine dair.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen "pasaportta sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanıklar lehine olan sanık ... yönünden765 sayılı TCK.nun 102/4 .maddesinde öngörülen 5 yıllık asli dava zamanaşımının kesici son usuli işlem olan sanığın sorgusunun yapıldığı 11.03.2002, diğer sanık ... yönünden ise aynı Yasanın 102/4 ve 104/2.maddelerinde öngörülen dava zamanaşımının suçun işlendiği 23.02.2001 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve O yer C. Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında anılan suçtan açılan kamu davalarının gerçekleşen dava zamanaşımları nedeniyle, sanık ... yönünden 765 sayılı TCK.nun 102/4. maddesi, sanık ... yönünden ise aynı Yasanın 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 21.09.2010 gününde oybirliğiyle karar verildi.
