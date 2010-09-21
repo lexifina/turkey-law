@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5279 E. , 2010/6699 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...’nun yargılanması sırasında; ... 2. Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 2. Asliye Ceza Mahkemesinin 07.03.2008 gün ve 2008/57 E. 2008/157 K. sayılı görevsizlik kararına süresinde itiraz edildiği, itiraz ile ilgili bir karar verilmeksizin dosyanın Yargıtay’a gönderildiği, ... 2. Asliye Ceza Mahkemesinin görevsizlik kararının henüz kesinleşmediği anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesinin temini için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
