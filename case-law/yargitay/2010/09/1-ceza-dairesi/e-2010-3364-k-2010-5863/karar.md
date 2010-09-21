@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/3364 E. , 2010/5863 K.
+
+"İçtihat Metni"
+...'yı kasten öldürmeye teşebbüsten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (BATMAN) Ağır Ceza Mahkemesinden verilen 03/11/2009 gün ve 140/276 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-Öldürmeye teşebbüs suçundan sanığa verilen 12 yıl hapis cezasının 5237 sayılı TCK.nun 29 maddesi ile 1/3 oranında yapılan indirim sonucu 8 yıl hapis cezası üzerine, aynı yasanın 62.maddesinin uygulanması ile 6 yıl 8 ay sonuç hapis cezası yerine, 6 yıl 4 ay hapis olarak yanlış hesaplanması, CMUK.nun 326. maddesinin uygulanması ile sonuca etkili görülmediğinden ve aleyhe temyiz olmadığından bozma nedeni sayılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafinin sübuta, eksik incelemeye, delillerin mahkumiyete yeterli olmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında kurulan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 21/09/2010 gününde oybirliği ile karar verildi.
