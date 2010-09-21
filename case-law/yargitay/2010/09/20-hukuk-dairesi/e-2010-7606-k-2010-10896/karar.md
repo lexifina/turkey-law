@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/7606 E. , 2010/10896 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, ... Köyü 125 ada 7 parsel sayılı 10007,81 m2 yüzölçümündeki taşınmazın tapuda davalı adına kayıtlı olduğunu, taşınmazın eski tarihli belgelerde orman sayılan yerlerden olduğunu belirterek davalı adına olan tapu kaydının iptali ile Hazine adına tescili istemiyle dava açmıştır. Mahkemece, davanın kabulü ile dava konusu taşınmazın tapu kaydının iptali ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava, tapu kaydının iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 Sayılı Yasanın 4.maddesi gereğince orman sınırlandırması ve arazi kadastrosu yapılmış, 20.01.2005 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, hüküm fıkrasında taşınmazın niteliğinin belirtilmemesi Doğru değil ise de, bu husus hükmün bozulmasına ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasının birinci bendi çıkartılarak yerine; "davacının davasının kabulü ile dava konusu 125 ada 7 sayılı parselin tapu kaydının iptaline, orman niteliğiyle Hazine adına tapuya tesciline" cümlesinin yazılması suretiyle düzeltilmesine ve H.Y.U.Y.nın 438/7. maddesi gereğince hükmün düzeltilmiş bu haliyle ONANMASINA, aşağıda yazılı onama harcının gerçek kişiye yükletilmesine 21.09.2010 tarihinde oybirliği ile karar verildi.
