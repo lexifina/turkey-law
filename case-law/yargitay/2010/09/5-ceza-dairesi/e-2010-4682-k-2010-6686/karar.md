@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4682 E. , 2010/6686 K.
+
+"İçtihat Metni"Bilişim sisteminin kullanılması suretiyle hırsızlık suçundan sanık ...'nun yargılanması sırasında; Ankara 6. Ağır Ceza Mahkemesi ile Ankara 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göne, yerinde görülmeyen Ankara 6. Asliye Ceza Mahkemesinin 17.04.2008 gün ve 2008/235 E. 2008/413 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
