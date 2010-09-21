@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3843 E. , 2010/6709 K.
+
+"İçtihat Metni" Özel belgede sahtecilik suçundan sanıklar ... ve ...’ın yargılanmaları sırasında; Kahramanmaraş 2. Ağır Ceza Mahkemesiyle. Kahramanmaraş 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Kahramanmaraş 1. Asliye Ceza Mahkemesinin 23.06.2009 gün ve 2004/145 E. 2009/570 K. sayılı görevsizlik kararının itirazen Kahramanmaraş, 2. Ağır Ceza Mahkemesince incelenip kaldırılmış olmasına ve Kahramanmaraş'da birden fazla Ağır Ceza Mahkemesi bulunmasına göre ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
