@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7522 E. , 2010/4852 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... Belediyesi Tüzel Kişiliği tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 129 ada 191 parsel sayılı 6936 m2 yüzölçümündeki taşınmaz satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı, Karbasan Belediyesi Tüzel Kişiliği taşınmazın adına tapuya tescili talebiyle dava açmıştır. Mahkemece davanın reddine, taşınmazın tespit gibi davalı adına tapuya tesciline karar verilmiş; hüküm, davacı ... Belediyesi Tüzel Kişiliği tarafından temyiz edilmiştir.
+Dava ve temyize konu 129 ada 191 parsel sayılı taşınmaz üzerinde tespit tarihinde zilyet davalı ... yararına 3402 sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ... Belediyesi Tüzel Kişiliğinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın davacıdan alınmasına, 21.09.2010 gününde oybirliği ile karar verildi.
