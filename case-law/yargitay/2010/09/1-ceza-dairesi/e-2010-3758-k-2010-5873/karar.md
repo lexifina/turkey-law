@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/3758 E. , 2010/5873 K.
+
+"İçtihat Metni"
+...'i tasarlayarak öldürmekten ve izinsiz silah taşımaktan sanıklar ... ile ...'ın bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 22.12.2009 gün ve 450/504 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafi tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, takdiri cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanıklar müdafinin sanık ... yönünden sübuta, sanık ... için ağır tahrikin varlığına ve sair nedenlere ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+1- Sanıklar ... ve ...'ın tasarlayarak adam öldürme suçlarından kurulan ve resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA,
+2- Sanık ... ve ... hakkında 6136 sayılı Yasanın 13/1 maddesinden kurulan hükümler yönünden;
+6136 sayılı Yasaya Muhalefet suçunun 08.03.2003 tarihinde işlendiği dikkate alındığında, temyiz incelemesinin yapıldığı tarihe kadar 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımı süresinin geçtiği anlaşılmakla, hükmün BOZULMASINA, ancak bu husus yeniden yargılama gerektirmediğinden, CMUK.nun 322maddesine istinaden sanık hakkında 6136 sayılı Yasaya Muhalefet suçlarından açılan kamu davasının 765 sayılı Yasanın 102/4,104/2 maddeleri uyarınca zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 21.09.2010 gününde oybirliği ile karar verildi.
