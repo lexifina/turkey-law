@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4119 E. , 2010/6645 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve ...’un yargılanması sırasında; Çorum 3. Asliye Ceza Mahkemesi ile Çorum Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorum Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorum 3. Asliye Ceza Mahkemesinin 13.10.2009 gün ve 2008/377 E. 2009/619 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
