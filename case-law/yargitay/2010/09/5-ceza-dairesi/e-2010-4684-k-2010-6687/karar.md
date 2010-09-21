@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4684 E. , 2010/6687 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan suçundan sanık ...’in yargılanması sırasında; Bitlis Ağır Ceza Mahkemesiyle Bitlis Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bitlis Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bitlis Sulh Ceza Mahkemesinin 06/02/2008 gün ve 2007/163 E. 2008/30 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21.09.2010 tarihinde oybirliğiyle karar verildi.
