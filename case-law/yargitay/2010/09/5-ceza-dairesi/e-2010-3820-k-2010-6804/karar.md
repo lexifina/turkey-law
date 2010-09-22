@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3820 E. , 2010/6804 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanıklar ... ve ... İnşaat Turizm Sanayi ve Ticaret A.Ş.'nin yargılanmaları sırasında; Trabzon 2. Ağır Ceza Mahkemesiyle, Akçaabat Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Trabzon 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akçaabat Asliye Ceza Mahkemesinin 19.03.2009 gün ve 2008/105 E. 2009/121 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.9.2010 tarihinde oybirliğiyle karar verildi.
