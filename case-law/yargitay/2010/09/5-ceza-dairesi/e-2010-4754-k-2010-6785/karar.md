@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4754 E. , 2010/6785 K.
+
+"İçtihat Metni"Uyuşturucu madde kullanımını kolaylaştırmak, kullanmak için uyuşturucu ve uyarıcı madde kabul etmek suçlarından sanıklar ... ve ...'in yargılanmaları sırasında; Mardin 1. Ağır Ceza Mahkemesiyle, ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mardin 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 15.01.2010 gün ve 2010/31 E. 2010/21 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.09.2010 tarihinde oybirliğiyle karar verildi.
