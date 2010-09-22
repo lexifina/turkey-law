@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/890 E. , 2010/5975 K.
+
+"İçtihat Metni"
+
+...'i kasten öldürmekten, ...'i de kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'in bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (AKŞEHİR) Ağır Ceza Mahkemesinden verilen 01.05.2009 gün ve 188/72 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafinin temyiz dilekçesinde ve duruşmada eksik incelemeye, tahrik nedeniyle daha fazla indirim yapılması gerektiğine, teşdide, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), hükmolunan ceza miktarı ve tutuklulukta geçen süreye göre tahliye talebinin reddine, 22.09.2010 gününde oybirliği ile karar verildi.
+22.09.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafi Avukat ... ’ın yokluğunda 23.09.2010 gününde usulen ve açık olarak anlatıldı.
