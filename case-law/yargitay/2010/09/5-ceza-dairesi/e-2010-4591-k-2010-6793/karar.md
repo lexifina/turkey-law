@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4591 E. , 2010/6793 K.
+
+"İçtihat Metni"4926 sayılı Yasaya aykırılık suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; İskenderun Ağır Ceza Mahkemesiyle, İskenderun 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun 1. Asliye Ceza Mahkemesinin 24.11.2009 gün ve 2008/234 E. 2009/629 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.09.2010 tarihinde oybirliğiyle karar verildi.
