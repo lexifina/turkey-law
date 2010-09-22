@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2010/25737 E. , 2010/26275 K.
+
+"İçtihat Metni"Silâhla kasten yaralama suçundan sanık ... hakkında açılan kamu davasının 765 sayılı Türk Ceza Kanunu'nun 102/4. maddesi uyarınca ortadan kaldırılmasına dair (BEYKOZ) 2. Asliye Ceza Mahkemesinin 22/10/2009 tarihli ve 2009/756-733 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 23/06/2010 gün ve 2010/7773/41881 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 12/07/2010 gün ve 2010/165877 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, sanığın üzerine atılı suçun gerektirdiği cezanın tür ve miktarı nazara alındığında, suçun işlendiği 24/09/2005 tarihi ile hükmün verildiği 22/10/2009 tarihi arasında, suç tarihi itibarıyla yürürlükte bulunan 5237 sayılı Türk Ceza Kanunu'nun 66/1-e maddesinde öngörülen 8 yıllık zamanaşımı süresinin gerçekleşmediği gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+İddianamedeki sevk ve anlatıma, Yargıtay Kanunu'nun 14.maddesine göre kanun yararına bozma istemini inceleme görevi 3.Ceza Dairesine ait olduğundan, dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 22.09.2010 tarihinde oybirliğiyle karar verildi.
