@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4149 E. , 2010/6807 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İstanbul 1. Ağır Ceza Mahkemesiyle, Kdz-Ereğli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kdz-Ereğli 2. Asliye Ceza Mahkemesinin 20.8.2009 gün ve 2009/655 E. 2009/631 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.9.2010 tarihinde oybirliğiyle karar verildi.
