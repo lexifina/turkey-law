@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4760 E. , 2010/6783 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'nun yargılanması sırasında; Kastamonu Ağır Ceza Mahkemesiyle, Kastamonu Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kastamonu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kastamonu Sulh Ceza Mahkemesinin 29.12.2009 gün ve 2009/847 E. 2009/951 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.09.2010 tarihinde oybirliğiyle karar verildi.
