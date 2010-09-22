@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/7697 E. , 2010/10964 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 213 ada 91, 92 ve 94 parsel sayılı sırasıyla 1675 m2, 806 m2 ve 494 m2 yüzölçümündeki taşınmazlar, belgesizden zeytinli tarla niteliğiyle kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tesbit edilmiştir. Davacı Hazine, taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu parsellerin orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalılardan ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 1941 yılında 3116 Sayılı Yasaya göre yapılıp kesinleşen orman kadastrosu, 07.06.2002 tarihinde ilan edilip kesinleşen aplikasyon ve 2/B uygulaması ile 4999 Sayılı Yasaya göre yapılarak 28.02.2008 tarihinde ilan edilip kesinleşen fenni hataları düzeltme çalışması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi tarafından yörede henüz 4785 sayılı yasa hükümlerine göre yapılıp kesinleşen orman kadastrosu bulunmadığı gözetilerek yapılan araştırma inceleme sonunda, çekişmeli taşınmazların tamamının orman sayılan yerlerden olduğu, eğiminin % 22 olduğu, üzerinde taşlık, delicelik, meşelik bulunduğu, bu hali ile 3402 Sayılı Kadastro Kanununun 14 ve 17. maddelerine göre imar ve ihyaya dayalı zilyetlikle kazanmaya elverişli yerlerden olmadığı saptanarak yazılı biçimde hüküm kurulmasında isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 22.09.2010 günü oybirliğiyle karar verildi.
