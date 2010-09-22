@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4678 E. , 2010/6774 K.
+
+"İçtihat Metni"2911 sayılı Yasaya aykırılık suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Diyarbakır 5. Ağır Ceza Mahkemesiyle, Diyarbakır 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 2. Asliye Ceza Mahkemesinin 15.06.2007 gün ve 2003/1276 E. 2007/381 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.09.2010 tarihinde oybirliğiyle karar verildi.
