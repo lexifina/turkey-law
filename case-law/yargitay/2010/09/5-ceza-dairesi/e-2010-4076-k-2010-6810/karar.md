@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4076 E. , 2010/6810 K.
+
+"İçtihat Metni"Tehdit suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Düziçi Asliye Ceza Mahkemesiyle, Osmaniye 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Osmaniye'de birden fazla Ağır Ceza Mahkemesi bulunmakla, Düziçi Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Osmaniye 2. Ağır Ceza Mahkemesinin kararı kesin nitelikte olup, çözümü gereken bir ihtilaf doğmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.9.2010 tarihinde oybirliğiyle karar verildi.
