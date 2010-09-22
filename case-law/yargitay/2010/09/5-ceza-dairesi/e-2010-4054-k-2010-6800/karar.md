@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4054 E. , 2010/6800 K.
+
+"İçtihat Metni"Etkili eylem ve kavgada el uzatmak suçlarından sanıklar ... ve ...'in yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle, Pendik 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Pendik 3. Asliye Ceza Mahkemesinin 18.11.2008 gün ve 2004/585 E. 2008/802 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.9.2010 tarihinde oybirliğiyle karar verildi.
