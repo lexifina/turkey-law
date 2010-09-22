@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4107 E. , 2010/6802 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ...'ın yargılanması sırasında; ... Çocuk Mahkemesiyle, ... 2. Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, delilleri takdir ve suç niteliğini belirlemenin üst dereceli mahkemeye ait bulunmasına ve ... Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Çocuk Ağır Ceza Mahkemesinin 9.12.2009 gün ve 2009/42 E. 2009/7 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.9.2010 tarihinde oybirliğiyle karar verildi.
