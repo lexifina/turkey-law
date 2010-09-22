@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4585 E. , 2010/6792 K.
+
+"İçtihat Metni"2313 sayılı Yasaya aykırılık suçundan sanık ...'in yargılanması sırasında; Hatay 1. Asliye Ceza Mahkemesiyle, Hatay Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hatay Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 1. Asliye Ceza Mahkemesinin 04.11.2009 gün ve 2009/504 E. 2009/788 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.09.2010 tarihinde oybirliğiyle karar verildi.
