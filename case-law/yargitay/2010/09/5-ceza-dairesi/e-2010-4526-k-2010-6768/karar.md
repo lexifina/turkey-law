@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4526 E. , 2010/6768 K.
+
+"İçtihat Metni"Şartlı tehdit, nası ızrar suçlarından sanık ...'in yargılanması sırasında; Ordu Ağır Ceza Mahkemesiyle, Ordu 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ordu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ordu 2. Asliye Ceza Mahkemesinin 18.05.2007 gün ve 2004/220 E. 2007/270 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.09.2010 tarihinde oybirliğiyle karar verildi.
