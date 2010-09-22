@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/2162 E. , 2010/5972 K.
+
+"İçtihat Metni"Eşi ...'ı öldürmekten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KADIKÖY) İkinci Ağır Ceza Mahkemesinden verilen 11/08/2009 gün ve 205/193 sayılı hüküm re'sen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık müdafi ve müdahiller vekili taraflarından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafinin ve katılanlar vekilinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, resen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), hükmolunan ceza miktarı ve tutuklulukta geçen süreye göre tahliye talebinin reddine, 22.09.2010 gününde oybirliği ile karar verildi.
