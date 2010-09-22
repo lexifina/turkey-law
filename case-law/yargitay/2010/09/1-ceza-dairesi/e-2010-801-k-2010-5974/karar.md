@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/801 E. , 2010/5974 K.
+
+"İçtihat Metni"
+...'i kasten öldürmekten sanık ..., işbu suça yardımdan sanıklar ... ile ...'nin yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (İSTANBUL) Birinci Ağır Ceza Mahkemesinden verilen 06.07.2009 gün ve 247/302 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanıklar müdafi tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafinin temyiz dilekçesinde ve duruşmada eksik incelemeye, tahrik olduğuna, sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), hükmolunan ceza miktarı ve tutuklulukta geçen süreye göre tahliye talebinin reddine, 22.09.2010 gününde oybirliği ile karar verildi.
+22.09.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar ..., ... ve ... müdafi Avukat ...’ın yokluğunda 23.09.2010 gününde usulen ve açık olarak anlatıldı.
