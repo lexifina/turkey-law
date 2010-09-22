@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/731 E. , 2010/5965 K.
+
+"İçtihat Metni"
+...'i kasten öldürmekten sanık ...'nun yapılan yargılanması sonunda: hükümlülüğüne ilişkin (RİZE) Ağır Ceza Mahkemesinden verilen 20/05/2009 gün ve 258/124 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi ile müdahil vekili taraflarından istenilmiş, sanık müdafi duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık hakkında duruşmalı, müdahilin temyizi üzerine incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'in kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrik ve takdire ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafinin duruşmalı incelemede ve temyiz dilekçesinde vasfa, 5237 sayılı TCK.nun 25 ve 27/1 maddelerinin uygulanması gerektiğine, tahrik oranına vesair nedenlere, katılan vekilinin tahrikin varlığına, sair nedenlere ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 22/09/2010 gününde oybirliği ile karar verildi.
+22/09/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafi avukat ... ...'ın yokluğunda 23/09/2010 gününde usulen ve açık olarak anlatıldı.
