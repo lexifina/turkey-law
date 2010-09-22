@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3802 E. , 2010/6795 K.
+
+"İçtihat Metni"Cürüm işleyeni alenen övmek veya halkı kanuna uymamaya tahrik suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Diyarbakır 1. Ağır Ceza Mahkemesiyle, Diyarbakır 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen doya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Diyarbakır 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 6. Ağır Ceza Mahkemesinin 19.10.2004 gün ve 2004/111 E. 2004/214 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.09.2010 tarihinde oybirliğiyle karar verildi.
