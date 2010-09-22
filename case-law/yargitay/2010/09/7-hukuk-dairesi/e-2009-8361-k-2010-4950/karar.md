@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/8361 E. , 2010/4950 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 120 ada 21 parsel sayılı 2642,75 m² yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davacı ile birlikte paylı olarak davalı ... adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve paylaşmaya dayanarak dava açmıştır. Mahkemece davanın feragat nedeniyle reddine, dava konusu taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Hukuk Usulü Muhakemeleri Kanunu'nun 388. maddesinde mahkeme hükmünün hangi hususları ihtiva edeceği açıkça gösterilmiştir. Mahkemece verilen hükümde yer alması gereken hükmü veren hakim ile duruşmada hazır bulunan katibin ad ve soyadları ile sicil numaralarının karar başlığında gösterilmemesi isabetsiz, davacı ...'un temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan 82,80 TL harcın istek halinde davacıya iadesine, 22.09.2010 gününde oybirliği ile karar verildi.
