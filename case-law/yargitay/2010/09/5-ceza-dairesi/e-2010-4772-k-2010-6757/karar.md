@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4772 E. , 2010/6757 K.
+
+"İçtihat Metni"Taksirle ölüme ve yaralamaya neden olma suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ankara 20. Asliye Ceza Mahkemesiyle, Ankara 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 20. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 3. Ağır Ceza Mahkemesinin 05.02.2009 gün ve 2009/40 E. 2009/25 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.09.2010 tarihinde oybirliğiyle karar verildi.
