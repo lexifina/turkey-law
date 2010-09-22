@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4144 E. , 2010/6806 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'ın yargılanması sırasında; Diyarbakır 2. Ağır Ceza Mahkemesiyle, Diyarbakır 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 4. Asliye Ceza Mahkemesinin 7.7.2009 gün ve 2008/649 E. 2009/386 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.9.2010 tarihinde oybirliğiyle karar verildi.
