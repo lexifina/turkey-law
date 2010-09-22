@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4098 E. , 2010/6791 K.
+
+"İçtihat Metni"Tehdit, yaralama ve hakaret suçlarından sanık ...'ın yargılanması sırasında; Konya 5. Sulh Ceza Mahkemesiyle, Konya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Konya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 5. Sulh Ceza Mahkemesinin 11.03.2009 gün ve 2009/10 E. 2009/140 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.09.2010 tarihinde oybirliğiyle karar verildi.
