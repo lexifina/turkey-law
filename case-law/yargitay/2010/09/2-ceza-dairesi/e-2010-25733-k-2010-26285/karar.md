@@ -1,0 +1,5 @@
+2. Ceza Dairesi 2010/25733 E. , 2010/26285 K.
+
+"İçtihat Metni"Elektrik enerjisi hakkında hırsızlık suçundan sanık ...'ın, 765 sayılı Türk Ceza Kanunu'nun 491/ilk, 80, 522/1, 523, 647 sayılı Cezaların İnfazı Hakkında Kanun'un 4. maddeleri uyarınca 36 Türk lirası adlî para cezası ile cezalandırılmasına dair GAZİANTEP 8. Asliye Ceza Mahkemesinin 22/03/2010 tarihli ve 2009/253 esas, 2010/321 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 24.06.2010 gün ve 2010/7842-42084 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 12.07.2010 gün ve 2010/165872 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+GEREĞİ DÜŞÜNÜLDÜ:
+Hükümde belirtilen Gaziantep 12.Asliye Ceza Mahkemesinin 2007/628, 2008/554 sayılı, sanığın aynı eylemden mahkumiyetiyle sonuçlandığı açıklanan dava ile ilgili dosyanın eklenmesinden sonra kanun yararına bozma istemi incelenmek üzere, dosyanın mahkemesine iade edilmesi için Yargıtay C.Başsavcılığına gönderilmesine, 22.09.2010 tarihinde oybirliğiyle karar verildi.
