@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2010/28492 E. , 2010/26276 K.
+
+"İçtihat Metni"Tebliğname No : KYB - 2010/186842
+MAHKEMESİ :Akhisar 2. Sulh Ceza Mahkemesi
+TARİH VE NO :17/11/2008-2008/377E-2008/534K
+SUÇ :Basit yaralama suçu
+
+Basit yaralama suçundan sanık M.. İ..'nin, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-a, 62. (ikişer kez) maddeleri gereğince 5 ay (iki kez) hapis cezası ile cezalandırılmasına, 5237 sayılı Kanun'un 58/6. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasının infazından sonra denetimli serbestlik tedbiri uygulanmasına, aynı Kanun'un 51/1. maddesi gereğince cezaların ertelenmesine dair Akhisar 2. Sulh Ceza Mahkemesinin 17/11/2008 tarihli ve 2008/377 esas, 2008/534 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 26.07.2010 gün ve 2010/9346-49083 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 11.08.2010 gün ve 2010/186842 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre; sanığın tekerrüre esas alınan Akhisar 1. Sulh Ceza Mahkemesinin 12/12/2006 tarihli ve 2006/396 esas, 2006/794 sayılı kararı ile verilen 500 yeni Türk lirası adlî para cezasının hâlen yürürlükte olan 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun 305/1 fıkra 1. bent gereğince kesin olduğu ve aynı madde son fıkra uyarınca tekerrüre esas alınamayacağı gözetilmeden hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kesin nitelikte adli para cezasından ibaret önceki mahkumiyetin tekerrüre esas alınamayacağı gözetilmeyip, hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi nedeniyle kanun yararına bozma istemi yerinde görülmekle, (AKHİSAR) 2.Sulh Ceza Mahkemesinden verilip kesinleşen, 17.11.2008 gün ve 2008/377-534 sayılı kararın, 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesinin 4.fıkrasının (d) bendi uyarınca BOZULMASINA, hükümde yer alan, “TCK.'nın 58/6.maddesi gereğince cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ilişkin kısımların hüküm fıkrasından çıkarılmasına, hükmün diğer bölümlerinin aynen korunmasına, 22.09.2010 tarihinde oybirliğiyle karar verildi.
