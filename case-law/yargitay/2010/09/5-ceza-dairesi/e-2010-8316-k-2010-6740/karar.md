@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/8316 E. , 2010/6740 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma, dolandırıcılık, resmi belgede sahtecilik, ihaleye fesat karıştırmak, rüşvet almak ve vermek suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ankara 12. Ağır Ceza Mahkemesiyle, Ankara 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 12. Ağır Ceza Mahkemesinin 28.06.2010 gün ve 2010/126 E. 2010/68 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.09.2010 tarihinde oybirliğiyle karar verildi.
