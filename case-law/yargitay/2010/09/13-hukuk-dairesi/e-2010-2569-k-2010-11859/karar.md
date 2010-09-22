@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/2569 E. , 2010/11859 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca duruşmalı olarak temyiz edilmiş ise de miktar yönünden reddiyle incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalı şirket adına her türlü ihtilafın vekili olarak Afyon Mahkemeleri, İcra Daireleri ve C.Savcılığı’nda dava ve takipler yürüttüğünü, tümünde lehe sonuçlar aldığını, bir çok hukuki yardımlarda bulunduğunu, davalı ile arasında avukatlık ücret sözleşmesi yapılmadığını, Av.Kanununun 163/son maddesi gereğince asgari ücret tarifesi gereğince hakkettiği avukatlık ücretinin ödenmesi hususunu ... 14.Noterliğinden gönderdiği 1.11.2004 günlü ve 33268 sayılı ihtarnamesiyle talep etmesine rağmen kendisine bir ödeme yapılmadığını öne sürerek şimdilik 7.000.00 TL’nin, ıslah ile de toplam 11.862.00 TL avukatlık ücretinin muaccel olduğu 02.11.2004 gününden itibaren yasal ticari reeskont faiziyle birlikte tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece; davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+B.K.nun 101.maddesi uyarınca muaccel bir borcun borçlusu alacaklının ihtarı ile mütemerrit olur. Davacının dava açılmadan önce davalı şirketi usulüne uygun ihtar çekerek mütemerrit duruma düşürdüğü iddia ve ispat edilmemiştir. Bu nedenle davacı ancak dava tarihinden itibaren faiz talep edebilir. Mahkemece bu yön gözardı edilerek davacının davalı şirket ortakları olan şahıslar adına gönderdiği ihtarnamenin dedavalı temerrüde düşürdüğü kabul edilerek 02.11.2004 tarihinden itibaren faize hükmedilmesi usul ve yasaya aykırı olup bozma nedenidir.
+2010/2569-11859
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK.nun 438/7.maddesi gereğince hükmün düzeltilerek onanmasına karar verilmelidir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün 1 nolu bendin 1 nci satırındaki 02.11.2004 tarihinden, tarih ve sözlerinden sonra gelen kısmının silinerek yerine 7.000.000 TL'ye dava tarihi 8.11.2007 tarihinden itibaren 4.862.00 TL'ye ıslah tarihi olan 12.6.2009 tarihinden itibaren yasal faiz yürütülmek sureti ile davalıdan tahsili ile davacıya verilmesine söz; rakam ve tarihlerin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan 160.25TL temyiz harcının istek halinde iadesine, 22.9.2010 gününde oybirliğiyle karar verildi.
