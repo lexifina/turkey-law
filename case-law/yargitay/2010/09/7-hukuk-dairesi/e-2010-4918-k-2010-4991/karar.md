@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/4918 E. , 2010/4991 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 102 ada 11 parsel sayılı 3508,89 m2 yüzölçümündeki taşınmaz davacının miras bırakanı ... Ünlü'nün taşınmaz üzerindeki zilyetliğini 1982 yılında terkettiğinden söz edilerek tarla niteliğiyle davalı hazine adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın davacı ... ve paydaşları adına tapuya tesciline karar verilmiş; hüküm davalı hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 102 ada 11 parsel sayılı taşınmaz üzerinde tespit tarihinde zilyet davacı ... ve paydaşları yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı hazinenin temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 22.09.2010 gününde oybirliği ile karar verildi.
