@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/8320 E. , 2010/6741 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapmak veya sağlama suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ankara 12. Ağır Ceza Mahkemesiyle, Ankara 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 4. Ağır Ceza Mahkemesinin 14.5.2010 gün ve 2010/222 E. 2010/154 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.9.2010 tarihinde oybirliğiyle karar verildi.
