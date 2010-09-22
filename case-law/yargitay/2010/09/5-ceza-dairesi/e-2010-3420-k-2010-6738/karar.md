@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2010/3420 E. , 2010/6738 K.
+
+"İçtihat Metni"Zorla kaçırıp alıkoymak suçundan hükümlü ... hakkında 5237 sayılı TCK.nun uygulanıp uygulanamayacağı ile ilgili olarak Düzce Ağır Ceza Mahkemesinden bozma üzerine verilen 02/12/2008 gün ve 2008/185 Esas, 2008/230 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi hükümlü ve müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Ceza Genel Kurulunun 19/02/2008 gün ve 2008/346 Esas, 2008/25 sayılı kararı gereği, 5271 sayılı CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kurumu, 647 sayılı Yasanın 6. maddesindeki erteleme kurumuyla farklılığı ve doğuracağı sonuçlar yeni bir değerlendirme ve takdiri gerekli kılması nedeniyle “yeterli ve yasal gerekçe” gösterilmek suretiyle mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Kanuna aykırı, hükümlü ve müdafiin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nun 321. maddesi gereğince BOZULMASINA, 22.09.2010 tarihinde oybirliğiyle karar verildi.
