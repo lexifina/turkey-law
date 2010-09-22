@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3718 E. , 2010/6798 K.
+
+"İçtihat Metni"4926 Sayılı Yasaya aykırılık suçundan sanık ...'un yargılanması sırasında; ... Ağır Ceza Mahkemesiyle, Afşin Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afşin Asliye Ceza Mahkemesinin 15.07.2009 gün ve 2008/193 E. 2009/343 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.09.2010 tarihinde oybirliğiyle karar verildi.
