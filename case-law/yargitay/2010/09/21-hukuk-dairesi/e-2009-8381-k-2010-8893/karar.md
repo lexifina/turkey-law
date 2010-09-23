@@ -1,0 +1,22 @@
+(Kapatılan)21. Hukuk Dairesi 2009/8381 E. , 2010/8893 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, meslek hastalığı sonucu malüliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Davacı, meslek hastalığı nedeniyle uğradığı iş gücü kaybından dolayı maddi tazminat istemiştir.
+Mahkemece, Sosyal Sigorta Yüksek Sağlık Kurulu'nun davacının meslek hastalığının bulunmadığına ilişkin raporuna dayanılarak davanın reddine karar verilmiştir.
+Somut olayda 1978 doğumlu olan ve 2000 yılından itibaren pano ayak üretim ve hazırlık işçisi olarak tozlu ortamda çalışan davacının, Sosyal Sigorta Yüksek Sağlık Kurulu’nun 20.03.2009 tarihli raporunda meslek hastalığının bulunmadığına karar verilmiş, davacı yanca bu rapora itiraz edilmesine rağmen Mahkemece, Adli Tıp Kurumu'na gidilmeyerek dava reddedilmiştir.
+Bu yönüyle davanın yasal dayanağı 5510 sayılı Yasa'nın 95. maddesidir. Anılan maddeye göre, "Bu Kanun gereğince, yurt dışında tedavi için yapılacak sevklere, çalışma gücü kaybı, geçici iş göremezlik ödeneklerinin verilmesine ilişkin raporlar ile iş kazası ve meslek hastalığı sonucu meslekte kazanma gücü veya çalışma gücü kaybına esas teşkil edecek sağlık kurulu raporlarının usul ve esaslarını, bu raporları vermeye yetkili sağlık hizmeti sunucularının sahip olması gereken kriterleri belirlemeye, usulüne uygun olmayan sağlık kurulu raporu ve dayanağı tıbbî belgeleri düzenleyen sağlık hizmet sunucusuna iade edecek belirlenen bilgileri içerecek şekilde yeniden düzenlenmesini istemeye Kurum yetkilidir. Usulüne uygun sağlık kurulu raporu ve dayanağı tıbbî belgeler ile gerekli diğer belgelerin incelenmesiyle; yurt dışında tedavi için yapılacak sevklere, vazife malullük derecesini, iş kazası veya meslek hastalığı sonucu tespit edilen meslekte kazanma gücünün kaybına veya meslekte kazanma gücünün kaybı derecelerine ilişkin usulüne uygun düzenlenmiş sağlık kurulu raporları ve diğer belgelere istinaden Kurumca verilen karara ilgililerin itirazı halinde, durum Sosyal Sigorta Yüksek Sağlık Kurulunca karara bağlanır.
+Bu maddenin uygulanmasına ilişkin usûl ve esaslar, Sağlık Bakanlığı ile Kurumun birlikte çıkaracağı yönetmelikle düzenlenir. ) "Bu yasal düzenleme gereğince düzenlenen Sosyal Sigorta İşlemleri Yönetmeliğinin 40. maddesine göre de," Sigortalının çalıştığı işten dolayı meslek hastalığına tutulduğunun;
+a) Kurumca yetkilendirilen sağlık hizmet sunucuları (Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği'nin 5. ve geçici 2. maddesine göre Ankara, İstanbul ve Zonguldak’ta Sağlık Bakanlığı Meslek Hastalıkları Hastaneleri veya devlet üniversitesi hastaneleri) tarafından usulüne uygun olarak düzenlenen sağılık kurumu raporu ve dayanağı tıbbî belgelerin incelenmesi,
+b)Kurumca gerekli görüldüğü hallerde, işyerindeki çalışma şartlarını ve buna bağlı tıbbî sonuçlarını ortaya koyan denetim raporları ve gerekli diğer belgelerin incelenmesi, sonucu Kurum Sağlık Kurulu tarafından tespit edilmesi zorunludur.
+Kural olarak Yüksek Sağlık Kurulunca verilen karar Sosyal Güvenlik Kurumunu bağlayıcı nitelikte ise de, diğer ilgililer yönünden bir bağlayıcılığı olmadığından Yüksek Sağlık Kurulu Kararına itiraz edilmesi halinde inceleme Adli Tıp Kurumu, giderek Adli Tıp Kurumu Genel Kurulu aracılığıyla yaptırılmalıdır. Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu'nun 28.06.1976 günlü, 1976/6-4 sayılı Kararı da bu yöndedir.
+Mahkemece, davacının meslek hastalığının mevcudiyeti ve oranının saptanması açısından, Yüksek Sağlık Kurulu raporuna davacı yanca itiraz edildiğine göre, Adli Tıp Kurumu, giderek Adli Tıp Kurumu Genel Kurulu Genel Kurulu’ndan rapor alınması gerektiği açıktır.
+Mahkemece açıklanan bu maddi ve hukuki olgular gözetilmeksizin eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 23.09.2010 gününde oybirliğiyle karar verildi.
