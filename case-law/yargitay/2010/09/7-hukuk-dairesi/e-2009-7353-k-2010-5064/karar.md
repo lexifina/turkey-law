@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7353 E. , 2010/5064 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 133 ada 78 parsel sayılı taşınmaz tapu kaydına dayanılarak eşit paylarla davalılar ... ve ... adlarına tespit edilmiştir. Davacı hazine, dava konusu taşınmazın kanunları uyarınca devlete kalan yerlerden olduğunu ileri sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu 133 ada 78 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 133 ada 78 parsel sayılı taşınmazın kanunları uyarınca devlete kalan taşınmazlardan olmadığı, taşınmaz üzerinde tespit gününde davalılar ... ve ... yararına 3402 sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 23.09.2010 gününde oybirliği ile karar verildi.
