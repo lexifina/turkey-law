@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/3984 E. , 2010/6031 K.
+
+"İçtihat Metni"
+... ile ...'ı taammüden öldürmekten, ... ile ...'ı da yaralamaktan ve izinsiz silah taşımaktan sanık ...'nın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (GAZİANTEP) Üçüncü Ağır Ceza Mahkemesinden verilen 07/12/2007 gün ve 111/417 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi ve müdahil vekili taraflarından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Kasten insan öldürmek, kasten yaralamak ve 6136 sayılı Kanuna muhalefet suçlarından sanık ...’nın hükümlülüğüne ilişkin Gaziantep 3. Ağır Ceza Mahkemesinden verilen 07/12/2007 gün ve 111/417 sayılı hükmün temyizen incelemesi sonucu verilen, Dairemizin 04/06/2010 gün ve 2008/5984-4152 Karar sayılı ilamının 6136 sayılı Kanuna muhalefet suçundan kurulan hüküm ile ilgili bölümünde; yazıma ilişkin maddi hata sonucu; 765 sayılı Kanunun 59/2 maddesi uyarınca 1/6 oranında indirim yapılırken 366 YTL yerine, 370 YTL adli para cezası belirlendiği anlaşılmakla; 5320 sayılı Kanunun 8. maddesinin verdiği yetkiye dayanılarak, 765 sayılı Kanunun 59/2 maddesi uyarınca belirlenen “370 YTL adli para cezasının 366 YTL” olarak düzeltilmesine, hükümdeki sair yönlerin aynen korunmasına, 23/09/2010 gününde oybirliği ile karar verildi.
