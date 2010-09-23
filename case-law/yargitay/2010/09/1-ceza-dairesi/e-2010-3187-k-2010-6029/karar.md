@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2010/3187 E. , 2010/6029 K.
+
+"İçtihat Metni"
+
+... ...'yı kasten öldürmeye teşebbüsten sanıklar ..., ... ve ..., görevli memura direnmekten adıgeçen sanık ...'in bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Ağır Ceza Mahkemesinden verilen 16.10.2009 gün ve 68/286 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafileri taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1- Sanık ... hakkında mağdur ...’a yönelik yaralama suçundan verilen düşme kararına ilişkin, sanık müdafinin gerekçeye yönelik olmayan temyizinde, hukuki bir yararı bulunmadığından, bu suç yönünden kurulan hükme yönelik temyiz isteminin CMUK 317 maddesi uyarınca reddine karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ... müdafinin cezanın ertelenmesi gerektiğine, diğer sanık müdafilerinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddine,
+Ancak;
+Sanıkların 765 sayılı TCK.nun 456/2 maddesi kapsamında kalan yaralama ve sanık ...’in 765 sayılı TCK.nun 258/2 maddesi kapsamında kalan Görevli Memura Mukavemet suçlarına ilişkin cezaların nev’i ve miktarına göre, 10.02.2004 olan ilk mahkumiyet kararından sonra 16.10.2009 tarihinde verilen karara kadar zamanaşımını kesen bir neden bulunmadığı da anlaşılmakla, 765 sayılı TCK.nun 102/4 maddesinde öngörülen 5 yıllık zamanaşımı süresinin geçtiği anlaşılmakla, sanıklar müdafilerinin temyiz itirazları bu yönüyle yerinde görüldüğünden, hükümlerin tebliğnamedeki düşünce gibi (BOZULMASINA), ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK.nun 322. maddesinin tanıdığı yetkiye dayanılarak, zamanaşımı nedeniyle sanıklar hakkında açılan kamu davalarının 765 sayılı TCK.nun 102/4 ve 104/2 maddeleri uyarınca ORTADAN KALDIRILMASINA 23.09.2010 gününde oybirliği ile karar verildi.
