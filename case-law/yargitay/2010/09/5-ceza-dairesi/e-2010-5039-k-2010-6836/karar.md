@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5039 E. , 2010/6836 K.
+
+"İçtihat Metni" Nitelikli zimmet suçundan hükümlü ...’ün bozma üzerine yapılan yargılanması sonunda; lehe kabul edilen 765 sayılı TCK.ya göre verilip kesinleşen önceki hükmün aynen infazına dair, ... 2. Ağır Ceza Mahkemesinden verilen 20/11/2008 gün ve 2008/44 Esas, 2008/387 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığının 07/05/2010 günlü tebliğnamesi ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen 5327 sayılı Kanunun uygulanması talebinin reddine ve 765 sayılı TCK.ya göre verilip kesinleşen hükmün lehe olması nedeniyle aynen infazına dair karar usul ve kanuna uygun olduğundan yerinde görülmeyen hükümlü müdafiin temyiz itirazlarının reddiyle ONANMASINA, 23/09/2010 tarihinde oybirliğiyle karar verildi.
