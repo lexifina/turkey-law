@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/11267 E. , 2010/11109 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı dava dilekçesiyle; ... Köyünde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasa hükümlerine göre yapılan çalışmalarda orman alanlarının 05.09.2008 ila 06.10.2008 tarihleri arasında kısmi ilana çıkartıldığını, zilyetliklerinde olan taşınmazlarının 104 ada 1 nolu 4 Hektar 1243,58 m² yüzölçümüyle tespit edilen orman parseli içerisinde bırakıldığını belirterek yapılan tespitin iptaliyle taşınmazın adına tescilini istemiştir. Mahkemece; davanın kısmen kabulüne ve dava konusu 104 ada 1 parselin tespitinin iptali ile, ekli ... bilirkişi krokisinde (A2) ile gösterilen 2899,19 m², (E2) ile gösterilen 1002,842 m², (G2) ile gösterilen 489,400 m² ve (F) ile gösterilen 2218,862 m²'lik taşınmazın davacı adına, parselin kalan kısmının tespit gibi orman niteliğiyle tapuya tesciline karar verilmiş, hüküm davalılar Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava kısmi ilan süresi içerisinde açılan orman kadastrosuna itiraz davasıdır.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasayla değişik 4. maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada dava konusu taşınmazların temyize konu bölümlerinin orman sayılmayan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 23/09/2010 gününde oybirliği ile karar verildi.
