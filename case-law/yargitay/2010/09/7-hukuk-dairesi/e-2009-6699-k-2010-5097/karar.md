@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/6699 E. , 2010/5097 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 125 ada 6 parsel sayılı 367,32 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı hazine tapu kaydına dayanarak dava açmıştır. Mahkemece davanın reddine, 125 ada 6 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 125 ada 6 parsel sayılı taşınmazın davacı hazinenin tutunduğu 4.10.1935 tarih ve 32 sayılı tapu kaydı kapsamında kalmadığı, tespit gününde davalı taraf yararına 3402 sayılı Kadastro Kanununun 14. maddesinde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 23.09.2010 gününde oybirliği ile karar verildi.
