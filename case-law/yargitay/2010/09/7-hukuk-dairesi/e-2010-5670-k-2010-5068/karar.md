@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/5670 E. , 2010/5068 K.
+
+"İçtihat Metni"
+Dava konusu 103 ada 109 parsel sayılı taşınmaza komşu 103 ada 107 ve 116 parsel sayılı taşınmazların davalı olduğu bildirildiğinden Kadastro Mahkemesi'nin 2007/150 ve 2007/228 esas sayılı dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderine sebebiyet verilmeksizin eksikliklerin tam olarak yerine getirilmesi, aksi halde ilgili hakim hakkında Hakimler ve Savcılar Yüksek Kurulu’na ilgili kalem personeli hakkında o yer C.Başsavcılığına suç duyurusunda bulunulacağının gözönünde bulundurulması, eksikliklerin tümü yerine getirildikten sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 23.09.2010 gününde oybirliği ile karar verildi.
