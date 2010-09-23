@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/2634 E. , 2010/5044 K.
+
+"İçtihat Metni"
+Temyiz eden davacı tarafa mahkeme hükmünün tebliğ edildiğini gösteren belge ve temyiz harcının tahsil edildiğine dair harç makbuzu dosyada bulunmamaktadır. Tebliğ edilmiş ise tebliğ belgelerinin getirtilerek dosyaya konulması, aksi halde adı geçene mahkeme hükmünün 7201 sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun biçimde tebliği, temyiz süresinin beklenmesi, temyiz harcının tahsil edilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 23.09.2010 gününde oybirliği ile karar verildi.
