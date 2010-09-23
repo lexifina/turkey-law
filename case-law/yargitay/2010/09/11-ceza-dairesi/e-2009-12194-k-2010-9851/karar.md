@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2009/12194 E. , 2010/9851 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : 765 sayılı Yasanın 342/1, 80.maddelerince 2 sene 4 ay hapis cezası- TCK.nun 503/1, 61, 522.maddelerince 5 ay hapis ve 6.567 YTL.apc. TCK.nun 72.mad. 2 sene 9 ay hapis ve 6.567 YTL.apc.
+
+I)Sanığın “resmi belgede sahtecilik” suçundan mahkumiyetine dair hükme yönelik müdafiinin temyiz itirazlarının incelenmesinde;
+Ceza süresi nedeniyle koşulları bulunmadığından, 08.02.2008 tarihinde yürürlüğe giren 5278 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK. nun 231/5 maddesinden yararlanamayacağı anlaşılan sanık hakkında yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı nedenin nitelik ve derecesi, azaltıcı nedenlerin ise bulunmadığı takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II)Sanığın “dolandırıcılık” suçundan mahkumiyetine dair hükme yönelik müdafiinin temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin bir nedene dayanmayana ve yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Ayrıntıları Ceza Genel Kurulunun 28.12.2004 gün ve 2004/173-228 sayılı kararında açıklandığı üzere, sanığın bankanın maddi varlığı olan çekleri müştekiye vermeye kalkışmak suretiyle dolandırıcılığa teşebbüs suçunu işlediğinin iddia ve kabul olunmasına göre eylemin 765 Sayılı TCK’nun 504/3.(5237 Sayılı TCK. nun 158/1-f ) maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturduğunun gözetilmeden yazılı şekilde hüküm kurulması yasaya aykırı,
+
+Kabule göre de;
+5237 sayılı TCK.nun 7/2. maddesi gözetilerek; 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik CMK.nun 231. maddesi uyarınca "hükmün açıklanmasının geri bırakılmasının" takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, sonuç ceza miktarı itibariyle kazanılmış hakkın saklı tutulmasına, 23.09.2010 gününde oybirliğiyle karar verildi
