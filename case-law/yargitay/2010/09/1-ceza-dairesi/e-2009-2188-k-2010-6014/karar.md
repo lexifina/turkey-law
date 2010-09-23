@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/2188 E. , 2010/6014 K.
+
+"İçtihat Metni"
+...'ı kasten yaralamaktan sanık ...'nın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ÇORUM) Ağır Ceza Mahkemesinden verilen 22.04.2008 gün ve 59/150 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- 5237 sayılı TCK.nun 86/1, 86/3-e maddeleri ile 1 yıl 15 ay hapis cezası yerine 2 yıl 3 ay hapis cezasının belirlenmesi ve bu ceza miktarı üzerinden de mağdurun hayati tehlike geçirmesi nedeniyle aynı kanunun 87/1-d bendi gereğince bir kat artırıma gidilerek 2 yıl 30 ay yerine 4 yıl 6 ay hapis cezasına hükmedilmesi, netice cezanın 87/1-son 2. cümlesi gereğince 5 yıl olarak belirlenmesi karşısında sonuca etkili görülmemiş ve bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın kasten yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafinin suçun sübutuna, sanığın, beraatine karar verilmesi gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 23.09.2010 gününde oybirliği ile karar verildi.
