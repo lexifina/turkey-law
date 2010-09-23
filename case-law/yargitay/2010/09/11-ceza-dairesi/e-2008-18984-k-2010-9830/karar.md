@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/18984 E. , 2010/9830 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık suçunun vasfında değişiklikle görevi Kötüye Kullanma suçu
+HÜKÜM : 765 Sayılı TCK'nun 240/2, 59, 647 Sayılı Kanunun 4 ve 6. maddeleri uyarınca Erteli 1.080 YTL. Adli Para Cezası ve 5 Ay Süre ile Memuriyetten Yoksun Kılma Cezası
+
+5237 sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “görevi kötüye kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabii olduğu, suçun işlendiği tarihte yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 21.04.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekili ile sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 104/2. maddeleri gereğince ORTADAN KALDIRILMASINA, 23.09.2010 gününde oybirliğiyle karar verildi.
