@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/5611 E. , 2010/5385 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 114 ada 6 parsel sayılı 39261,17 metrekare yüzölçümündeki taşınmaz, tapu kaydı ve kazandırıcı zamanışım zilyetliği nedeniyle 1/4 payı ...ve 3/4 payı ... adına tespit edilmiştir. Davacı Hazine vekili, yasal süresi içinde 114 ada 5 parsel sayılı ve Hazine adına tespit edilen taşınmazın tapu kaydına göre eksik tespit edildiği ve eksik kısmın çekişmeli taşınmazda kaldığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli parselin uzman bilirkişi ek raporunda (A) ve (B) harfleri ile gösterilen bölümlerinin 114 ada 5 parsel sayılı taşınmaza eklenmek suretiyle Hazine adına, çekişmeli taşınmazın geri kalan bölümünün 1/4 payının ... ve 3/4 payının ... adına tesçiline karar verilmiş; hüküm, davacı Hazine vekili ile katılma yoluyla davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 23.09.2010 gününde oybirliği ile karar verildi.
