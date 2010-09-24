@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/3176 E. , 2010/5157 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 358 ada 45 parsel sayılı 1691,93 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı hazine taşınmazın devletin hüküm ve tasarrufu altında bulunan ve mera niteliğindeki yerlerden olduğunu öne sürerek dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın yaylak olarak sınırlandırılmasına ve özel siciline yazılmasına karar verilmiş; hüküm, davacı hazine tarafından yargılama giderine yönelik olarak temyiz edilmiştir.
+Davacı hazinenin temyiz isteği hükümden sonra ödediği 106,96 TL karar harcına yöneliktir. Mahkemece davanın kabulüne, 358 ada 45 parsel sayılı taşınmazın yaylak niteliği ile sınırlandırılmasına ve özel siciline yazılmasına, 106,96 TL harcın davalıdan tahsiline karar verildiğine göre; oluşturulan hükümde davacı hazine aleyhinde herhangi bir hukuksal durum yaratılmamıştır. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı hazinenin hükmü temyizde hukuksal yararı bulunmadığından temyiz inceleme isteğinin REDDİNE, 24.09.2010 gününde oybirliği ile karar verildi.
