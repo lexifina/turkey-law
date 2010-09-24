@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/5381 E. , 2010/5476 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay’ca incelenmesi istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu: GEREĞİ GÖRÜŞÜLDÜ:
+Davacılar vekili olduğunu bildirip karar tarihinden sonra 24.09.2009 tarihinde alınmış vekaletname ibraz eden avukat ...'ın vekaletnamesinde belirttiği davacılardan ..., ...,...ve...'in murisleri olan ölü davacı ... ... ile irs-nesep ilişkisini belirleyen belgeler dosya arasında bulunmamaktadır. Bu nedenle öncelikle...'dan en son tarihli veraset ilamının çıkartılarak dosya arasına alınması, davayı takip eden ölü ... mirasçılarının ayrı ayrı tespit edilerek öncelikle davacı asillere ölü iseler yasal mirasçılarına kararın tebliğ edilmesi, yargılamanın safahatı boyunca bir kısım davacıları temsilen duruşmalara katılan Avukat ... Hekim ..., ... ve ...'tan alınmış vekaletnamelerin evraka eklenmesi, Avukat ...'dan da müvekkillerinden kimler adına kararı temyiz ettiğine dair ayrıntılı beyan alınarak eksiklikler tamamlandıktan sonra temyiz incelemesine esas olmak üzere gönderilmesi amacıyla dosyanın mahalline GERİ ÇEVRİLMESİNE, 24.09.2010 oybirliği ile karar verildi.
