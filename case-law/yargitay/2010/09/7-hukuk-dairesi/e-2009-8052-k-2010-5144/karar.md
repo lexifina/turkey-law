@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/8052 E. , 2010/5144 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay’ca incelenmesi davacı ... tarafından istenilmekle temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, niteliği ve içeriği itibariyle taşınmaz üzerinde bulunan muhdesatın (evin) mülkiyetinin tespiti ve tapu kütüğünün beyanlar hanesine yazılması istemine ilişkindir.
+Kadastro sırasında davaya konu muhtesatın üzerinde bulunduğu 259 ada 1 parsel sayılı taşınmaz yaylak niteliği ile sınırlandırılmış, tutanağın edinme sebebi bölümünde taşınmaz üzerinde kişilere ait muhdesatlar bulunduğu belirtilmiş ise de bunlar tutanağın ve tapu kütüğünün beyanlar hanesinde gösterilmemiştir. Hal böyle olunca tutanağın edinme sebebi bölümünde yazılan bu ibarelerin herhangi bir hukuksal sonuç doğurmayacağı, davaya konu muhdesatın üzerinde bulunduğu taşınmazın yaylak olduğu, Mera Kanunu ile yaylakların işgalinin suç sayıldığı gözetildiğinde yaylaklar üzerindeki muhdesatlara yasallık sağlayacak şekilde tespit kararı verilemeyeceği kuşkusuzdur.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan 82.80 TL temyiz harcının mahsubu ile geriye kalan 8.25 TL harcın davacıdan alınmasına, 24.09.2010 gününde oybirliği ile karar verildi.
