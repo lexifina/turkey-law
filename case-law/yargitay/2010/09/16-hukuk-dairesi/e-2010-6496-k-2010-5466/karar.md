@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/6496 E. , 2010/5466 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında kazandırıcı zamanaşımı zilyetliği nedeni ile 173 ada 61 parsel sayılı 3552,46 m2 yüzölçümündeki taşınmaz, davalı ..., 173 ada 65 parsel sayılı 2740,90 m2 yüzölçümündeki taşınmaz, davalı ..., 173 ada 67 parsel sayılı 5090,88 m2 yüzölçümündeki taşınmaz, davalı ..., 173 ada 64 ve 66 parsel sayılı 1550,08 ve 2309,88 m2 yüzölçümündeki taşınmazlar ise davalı ... adına tespit edilmiştir. Davacı ... ve müşterekleri, yasal süresi içinde tapu kaydı, irsen intikal ve kazandırıcı zamanaşımı zilyedliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın 3402 sayılı Kadastro Kanunu'nun 28/2.maddesi gereğince açılmamış sayılmasına ve çekişmeli taşınmazların tespit gibi tesçillerine karar verilmiş; hüküm, davacı ... ve müşterekleri tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.09.2010 gününde oybirliği ile karar verildi.
