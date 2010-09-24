@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/2789 E. , 2010/5168 K.
+
+"İçtihat Metni"
+Davalılar ... ve ... vekili olarak hükmü temyiz eden Av....'in vekaletnamesi dosyada bulunmamaktadır. Vekaletname varsa, aslının yada onaylı örneğinin harçlandırılmış şekilde getirtilerek dosyaya konulması, vekaletname bulunmadığı takdirde durumun belgelendirilmesi, hükmün davalı asiller ... ve ...'a 7201 sayılı Kanuna uygun şekilde tebliğ edilmesi ve temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 24.09.2010 gününde oybirliği ile karar verildi.
