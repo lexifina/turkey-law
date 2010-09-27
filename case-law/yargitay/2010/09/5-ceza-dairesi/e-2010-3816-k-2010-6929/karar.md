@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3816 E. , 2010/6929 K.
+
+"İçtihat Metni" Nitelikli hırsızlık suçundan sanık ...’nun yargılanması sırasında; Mersin 3. Asliye Ceza Mahkemesiyle, Bingöl 1. Asliye Ceza Mahkemesi arasında oluşan yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Mersin 3. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Bingöl 1. Asliye Ceza Mahkemesinin 08.07.2008 gün ve 2008/305 E. 2008/226 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.09.2010 tarihinde oybirliğiyle karar verildi.
