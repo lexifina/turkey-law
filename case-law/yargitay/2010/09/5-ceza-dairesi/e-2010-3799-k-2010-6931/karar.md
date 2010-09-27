@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3799 E. , 2010/6931 K.
+
+"İçtihat Metni"5490 sayılı Yasaya muhalefet suçundan sanık ...’in yargılanması sırasında; Besni Asliye Ceza Mahkemesiyle, Adıyaman 1. Ağır Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Besni Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Adıyaman 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, Adıyaman da da birden fazla Ağır Ceza Mahkemesi bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.09.2010 tarihinde oybirliğiyle karar verildi.
