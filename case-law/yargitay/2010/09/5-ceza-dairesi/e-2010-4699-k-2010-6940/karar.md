@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4699 E. , 2010/6940 K.
+
+"İçtihat Metni" Genel güvenliğin kasten tehlikeye sokulması suçundan sanık ... (...)'ın yargılanması sırasında; Zonguldak 2. Ağır Ceza Mahkemesi ile Zonguldak 3. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Zonguldak 2. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Zonguldak 3. Asliye Ceza Mahkemesinin 14.04.2009 gün ve 2008/335 E. 2009/186 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.09.2010 tarihinde oybirliği ile karar verildi.
