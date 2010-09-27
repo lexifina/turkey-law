@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4639 E. , 2010/6925 K.
+
+"İçtihat Metni"Bilişim sistemleri kullanılarak haksız çıkar sağlama suçundan sanık ...’un yargılanması sırasında; Kocaeli 2. Ağır Ceza Mahkemesiyle, Gölcük 1. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Kocaeli 2. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Gölcük 1. Asliye Ceza Mahkemesinin 06.02.2008 gün ve 2005/576 E. 2008/84 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.09.2010 tarihinde oybirliğiyle karar verildi.
