@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4531 E. , 2010/6922 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yargılanması sırasında; Denizli 3. Ağır Ceza Mahkemesiyle, Denizli 2. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Denizli 3. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Denizli 2. Asliye Ceza mahkemesinin 14.09.2009 gün ve 2008/587 E. 2009/534 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.09.2010 tarihinde oybirliğiyle karar verildi.
