@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/9665 E. , 2010/11172 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 106 ada 3 ve 107 ada 2 parsel sayılı sırasıyla 1407,56 ve 1088,84 m2 yüzölçümündeki taşınmazlar, tarla niteliğiyle belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle "üzerindeki ev ve samanlıkların ...'ye ait olduğu" kadastro tutanaklarının beyanlar hanesine şerh verilerek davalılar adlarına tespit edilmiştir. Davacı ... Yönetimi, taşınmazların orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kabulüne, çekişmeli parsellerin tespitinin iptaline ve orman niteliğiyle Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm Orman Yönetimi tarafından beyanlar hanesindeki şerhe yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların, uzman orman bilirkişi tarafından resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada orman sayılan yerlerden olduğu anlaşılarak mahkemece davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; 6831 Sayılı Yasanın 17/1. maddeleri gereğince “Devlet ormanları içinde bu ormanların korunması, istihsal ve imarı ile alakalı olarak yapılacak her nevi bina ve tesisler müstesna olmak üzere; her çeşit bina ve ağıl inşası ve hayvanların barınmasına mahsus yerler yapılması ve tarla açılması, işlenmesi, ekilmesi ve orman içinde yerleşilmesi yasaktır.”. Bu cümleden, devlet ormanı olduğu belirlenen taşınmazların tapu kaydının beyanlar hanesine, gerçek kişiler yararına zilyetliğe ve muhdesata ilişkin şerh konulamaz. Açıklanan nedenle dava konusu taşınmazların orman niteliği ile tesciline karar verildiği halde, üzerine konulan muhtesata ilişkin şerhin kaldırılmaması usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde iadesine 27/09/2010 günü oybirliği ile karar verildi.
