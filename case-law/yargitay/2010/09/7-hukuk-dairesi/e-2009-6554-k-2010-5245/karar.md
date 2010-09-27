@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/6554 E. , 2010/5245 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... ve paydaşları tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava konusu 105 ve 107 parsel sayılı taşınmazların kadastro tespitinin kesinleştiği 28.8.1977 günü ve dava konusu 106 parsel sayılı taşınmazın kadastro tespitinin kesinleştiği 18.10.1975 günü ile davacı tarafından tapu iptali ve tescil davasının açıldığı 5.11.2004 günü arasında 3402 Sayılı Kadastro Kanununun 12/3 maddesinde öngörülen 10 yıllık hak düşürücü süre geçmiştir. Bu durumda yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Açıklanan nedenlerle davacı ... ve paydaşlarının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 78,85 TL harcın temyiz eden davacı ... ve paydaşlarından alınmasına, 27.09.2010 gününde oybirliği ile karar verildi.
