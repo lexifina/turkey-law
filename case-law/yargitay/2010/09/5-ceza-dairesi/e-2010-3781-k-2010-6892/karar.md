@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3781 E. , 2010/6892 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ...’ın yargılanması sırasında; ... 5. Ağır Ceza Mahkemesi ile ... 8. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, ... 8. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen ... 5. Ağır Ceza Mahkemesinin 26.10.2009 gün ve 2009/335 E. 2009/331 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2010 tarihinde oybirliği ile karar verildi.
