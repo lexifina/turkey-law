@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5305 E. , 2010/6945 K.
+
+"İçtihat Metni" Düzeltme ve cevap yazısının yayınlanmasına karar verilmesi talebi ile ... ... Gazetecilik Sanayi ve Ticaret Limited Şirketi’nin yargılanması sırasında; Adana 2. Sulh Ceza Mahkemesi ile Kayseri 3. Sulh Ceza Mahkemesi arasında oluşan yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Kayseri 3. Sulh Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Adana 2. Sulh Ceza Mahkemesinin 04.12.2009 gün ve 2009/2768 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2010 tarihinde oybirliği ile karar verildi.
