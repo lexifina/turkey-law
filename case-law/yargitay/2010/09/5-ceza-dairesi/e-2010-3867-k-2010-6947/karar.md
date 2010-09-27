@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3867 E. , 2010/6947 K.
+
+"İçtihat Metni" Bilişim sistemini kullanılmak suretiyle haksız çıkar sağlama suçundan sanık ...’un yargılanması sırasında; İstanbul 12. Asliye Ceza Mahkemesiyle, Şişli 1. Asliye Ceza Mahkemesi arasında oluşan yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan; İstanbul 12. Asliye Ceza Mahkemesi ile Şişli 1. Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yeri CMK.nun 17/1. maddesi uyarınca müşterek görevli Ağır Ceza Mahkemesi olduğundan, dosyanın incelenmeksizin gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.09.2010 tarihinde oybirliğiyle karar verildi.
