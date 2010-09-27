@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3822 E. , 2010/6916 K.
+
+"İçtihat Metni" Nitelikli hırsızlık, genel güvenliğin kasten tehlikeye sokulması, kasten yaralama ve 6136 sayılı Yasaya muhalefet suçlarından sanık ...’in yargılanması sırasında; Mardin 2. Ağır Ceza Mahkemesi ile Kızıltepe 1. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Mardin 2. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Kızıltepe 1. Asliye Ceza Mahkemesinin 10.03.2008 gün ve 2008/68 E. 2008/107 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.09.2010 tarihinde oybirliği ile karar verildi.
