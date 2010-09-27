@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4712 E. , 2010/6895 K.
+
+"İçtihat Metni"Dolandırıcılık, resmi belgede sahtecilik ve suç eşyasının satın alınması suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Çorum 2. Asliye Ceza Mahkemesi ile Çorum Ağır Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Çorum 2. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Çorum Ağır Ceza Mahkemesinin 26.03.2009 gün ve 2008/214 E. 2009/49 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2010 tarihinde oybirliği ile karar verildi.
