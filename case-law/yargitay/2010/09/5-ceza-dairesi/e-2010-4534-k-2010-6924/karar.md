@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4534 E. , 2010/6924 K.
+
+"İçtihat Metni" Dolandırıcılık suçundan sanık ...’nın yargılanması sırasında; Mersin 1. Ağır Ceza Mahkemesiyle, Mersin 8. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Mersin 1. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Mersin 8. Asliye Ceza Mahkemesinin 19.03.2009 gün ve 2009/21 E. 2009/222 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.09.2010 tarihinde oybirliğiyle karar verildi.
