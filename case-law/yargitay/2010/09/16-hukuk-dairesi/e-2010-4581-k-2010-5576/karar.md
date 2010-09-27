@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4581 E. , 2010/5576 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 11. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanıklar ... ve ...haklarında açılan davada İİK'nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Dairemize gönderilmiş olmakla inceleme raprou ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Borçlu şirketin ticaret sicilinde kayıtlı adresinde 16.01.2008 tarihinde yapılan haciz işlemi nedeniyle suçun işlendiğinden haberdar olan müştekinin 28/01/2008 tarihinde şikayetçi olduğu dikkate alındığında, şikayetinin İİK'nun 347.maddesinde öngörülen süreler içerisinde olduğu gözetilmeden, 16.01.2008 tarihinde yapılan haciz işleminin, hatalı olarak 16.01.2007 tarihinde yapıldığının kabul edilmesi nedeniyle 28.01.2008 tarihindeki şikayetin bir yıllık süre geçtikten sonra yapıldığı gerekçesiyle müştekinin şikayet hakkının düşürülmesine karar verilmesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 27.09.2010 gününde oybirliğiyle karar verildi.
