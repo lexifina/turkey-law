@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4528 E. , 2010/6930 K.
+
+"İçtihat Metni" Nitelikli dolandırıcılık suçundan sanık ...’ın yargılanması sırasında; Bursa 8. Asliye Ceza Mahkemesiyle, Bursa 5. Ağır Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Bursa 5. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Bursa 8. Asliye Ceza Mahkemesinin 21.04.2008 gün ve 2008/390 E. 2008/303 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.09.2010 tarihinde oybirliği ile karar verildi.
