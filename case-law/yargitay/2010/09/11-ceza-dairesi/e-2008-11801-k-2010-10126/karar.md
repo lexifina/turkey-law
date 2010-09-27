@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/11801 E. , 2010/10126 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı yasaya muhalefet
+HÜKÜM : BERAAT
+
+1-)Elde edilen delillerin sanığın, 2003 takvim yılında "sahte fatura düzenlemek" suçundan hükümlülüğe yeter nitelik ve derecede bulunmadığı mahkemece dosya içeriğine uygun olarak gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan, katılan hazine vekilinin soruşturma eksiğine ilişen ve yerinde Görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan anılan yılla ilgili hükmün istem gibi ONANMASINA,
+2-)Katılan vekilinin, 2001 ve 2002 takvim yıllarında "sahte fatura düzenlemek" suçlarından verilen beraat hükümlerine yönelik temyizine gelince;
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “2001 ve 2002 takvim yıllarında sahte fatura düzenlemek” suçlarının yasada gerektiği cezalarının türleri ve üst sınırları itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan idare vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 Sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 Sayılı CMUY.nın 321.maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322.maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında 2001 ve 2002 takvim yıllarında sahte fatura düzenlemek suçlarından açılan kamu davalarının 765 Sayılı TCK.nun 102/4 ve 104/2 maddeleri uyarınca ORTADAN KALDIRILMASINA, 27.09.2010 gününde oybirliğiyle karar verildi.
