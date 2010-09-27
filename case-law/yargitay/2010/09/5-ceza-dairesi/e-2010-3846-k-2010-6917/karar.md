@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3846 E. , 2010/6917 K.
+
+"İçtihat Metni"298 ve 5490 sayılı Yasalara muhalefet suçlarından sanık ...’nin yargılanması sırasında; Çankırı Ağır Ceza Mahkemesi ile Şabanözü Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Çankırı Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Şabanözü Asliye Ceza Mahkemesinin 22.07.2009 gün ve 2008/35 E. 2009/26 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.09.2010 tarihinde oybirliği ile karar verildi
