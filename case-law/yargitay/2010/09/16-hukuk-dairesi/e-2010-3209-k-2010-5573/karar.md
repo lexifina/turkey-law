@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3209 E. , 2010/5573 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 3. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet Hüseyin Sayar'ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GORUŞULDU:
+Sanığa isnat edilen suç ... 2.Ticaret Mahkemesinin 2005/219 Esas, 2006/299 sayılı Kararıyla borçlu şirketin iflasına karar verildiği 20.7.2006 tarihinden öncesinde işlenmesine rağmen, İİK'nun 347. maddesinde belirtilen üç aylık ve bir yıllık süreler geçtikten sonra 9.6.2008 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde beraatine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....beraatine" ifadesi çıkarılarak yerine "... İİK'nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün 5320 sayılı Kanun'un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK'un 322. Maddesi gereğince düzeltilerek ONANMASINA, 27.09.2010 gününde oybirliğiyle karar verildi.
