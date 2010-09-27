@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3886 E. , 2010/6909 K.
+
+"İçtihat Metni" 213 sayılı Yasaya muhalefet suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Yatağan Asliye Ceza Mahkemesi ile Muğla 1. Ağır Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Muğla 1. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Yatağan Asliye Ceza Mahkemesinin 11.09.2009 gün ve 2009/75 E. 2009/121 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2010 tarihinde oybirliği ile karar verildi.
