@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4753 E. , 2010/6943 K.
+
+"İçtihat Metni" Bakaya kalıp yedi gün içinde kendiliğinden gelmek suçundan sanık ...’un yargılanması sırasında; Mustafakemalpaşa Sulh Ceza Mahkemesi ile Bursa 5. Sulh Ceza Mahkemesi ve Kızıltepe Sulh Ceza Mahkemesi arasında oluşan yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Mustafakemalpaşa Sulh Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Kızıltepe Sulh Ceza Mahkemesinin 12.05.2009 gün ve 2008/245 E. 2009/114 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2010 tarihinde oybirliğiyle karar verildi.
