@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4155 E. , 2010/6907 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde satın almak suçundan sanık ...’in yargılanması sırasında; ... 2. Çocuk Ağır Ceza Mahkemesi ile ... 3. Çocuk Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, ... 2. Çocuk Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen ... 3. Çocuk Mahkemesinin 24.11.2009 gün ve 2009/505 E. 2009/462 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2010 tarihinde oybirliği ile karar verildi
