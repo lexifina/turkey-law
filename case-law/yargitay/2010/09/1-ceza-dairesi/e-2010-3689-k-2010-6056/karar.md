@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/3689 E. , 2010/6056 K.
+
+"İçtihat Metni"
+Kardeşi ...'ı kasten öldürmeye teşebbüsten, ...'ı kasten yaralamaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 18/09/2009 gün ve 250/204 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1-Sanığın, av tüfeğiyle 10-15 metre mesafeden hedef gözeterek yaptığı atışlarla mağdur ...’un göğüs ve kafa bölgesinden isabet kaydederek akciğerde harabiyete, hayati tehlike geçirmesine ve 25 gün iş ve gücüne engel olacak nitelikte yaralanmasına neden olduğu olayda; teşebbüs nedeniyle 13 yıldan 20 yıla kadar hapis cezası öngören TCK.nun 35. maddesi uygulanırken, meydana gelen zararın ağırlığı dikkate alınarak, cezanın üst sınıra yaklaşılarak belirlenmesi yerine 13 yıl olarak belirlenmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanık ...’ın suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafinin delillerin hatalı takdir edildiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin kısmen tebliğnamedeki düşünce gibi (ONANMASINA) 27/09/2010 gününde oybirliği ile karar verildi.
