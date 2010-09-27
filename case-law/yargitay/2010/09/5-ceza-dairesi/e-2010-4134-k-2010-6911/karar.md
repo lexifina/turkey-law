@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4134 E. , 2010/6911 K.
+
+"İçtihat Metni"213 sayılı Yasaya muhalefet suçundan sanık ...’in yargılanması sırasında; ... 5. Asliye Ceza Mahkemesi ile ... 6. Asliye Ceza Mahkemesi arasında oluşan yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, ... 5. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen ... 6. Asliye Ceza Mahkemesinin 28.03.2008 gün ve 2007/402 E. 2008/320 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2010 tarihinde oybirliği ile karar verildi.
