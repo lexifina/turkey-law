@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/6970 E. , 2010/5241 K.
+
+"İçtihat Metni"
+1-Dava konusu 139 ada 9 parsel sayılı taşınmaza komşu 139 ada 3, 4, 5, 6, 7, 8, 10, 11 ve 12 parsel sayılı taşınmazlara ait kesinleşme durumlarını gösterecek şekilde onaylı kadastro tutanak örnekleri, varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ise ilgili merciden yada Devlet Arşivleri Genel Müdürlüğünden,
+2-Dava konusu taşınmazın kuzeyinde bulunan Sason çayından sonra bulunan alandaki taşınmazların parsel numaraları belirlenerek kesinleşme durumlarını gösterecek şekilde onaylı tutanak örnekleri ve dayanağı belgelerinin Tapu Sicil Müdürlüğünden, vergi kayıtlarının ise ilgili merciden yada Devlet Arşivleri Genel Müdürlüğünden,
+3-Dava konusu taşınmaz ile komşu taşınmazları birlikte gösterecek şekilde geniş kapsamlı birleşik kadastro çap örneğinin Kadastro Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 27.09.2010 gününde oybirliği ile karar verildi.
