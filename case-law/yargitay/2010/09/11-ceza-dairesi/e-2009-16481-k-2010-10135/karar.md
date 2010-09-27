@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/16481 E. , 2010/10135 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte ikametgah ilmuhaberi tanzim etmek
+HÜKÜM : Lehe olduğu değerlendirilerek 765 sayılı TCK.nın 355, 647/4-6.mad.uyarınca 576 YTl adli para cezası ile cezalandırılmasına, cezanın ertelenmesine
+
+Yargıtay Ceza Genel Kurulu’nun 07.11.2006 gün ve 6/213, 07.07.2009 gün ve 81/196 sayılı kararlarında da açıklandığı üzere kararda 5271 sayılı CMK.nun 34/2 ve 232/6. maddelerine uygun olarak başvurulabilecek kanun yolu, başvuru şekli ve süresinin, tereddüt oluşturmayacak şekilde açık biçimde gösterilmediğinden sanık müdafiinin temyiz talebi süresinde kabul edilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Yasanın 9.maddeleri hükümleri karşısında; sanığa yüklenen “sahte ikametgah ilmuhaberi düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2.maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 13.02.2001 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 27.09.2010 gününde oybirliğiyle karar verildi.
