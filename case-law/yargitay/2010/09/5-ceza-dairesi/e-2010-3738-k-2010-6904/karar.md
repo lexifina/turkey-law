@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3738 E. , 2010/6904 K.
+
+"İçtihat Metni" Kullanmak için uyuşturucu madde bulundurmak suçundan sanık ...'ın yargılanması sırasında; İzmir 9. Ağır Ceza Mahkemesi ile İzmir 11. Sulh Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, İzmir 9. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen İzmir 11. Sulh Ceza Mahkemesinin 01.06.2009 gün ve 2009/367 E. 2009/491 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2010 tarihinde oybirliği ile karar verildi
