@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4735 E. , 2010/6942 K.
+
+"İçtihat Metni" Suç eşyasının satın alınması veya kabul edilmesi suçundan sanık ...’in yargılanması sırasında; Turgutlu 1. Asliye Ceza Mahkemesi ile Kula Asliye Ceza Mahkemesi arasında oluşan yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Kula Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Turgutlu 1. Asliye Ceza Mahkemesinin 15.01.2009 gün ve 2008/741 E. 2009/5 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.09.2010 tarihinde oybirliğiyle karar verildi.
