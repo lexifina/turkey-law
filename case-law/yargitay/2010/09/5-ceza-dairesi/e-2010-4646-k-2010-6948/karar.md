@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4646 E. , 2010/6948 K.
+
+"İçtihat Metni" 213 sayılı Yasaya muhalefet ve resmi belgede sahtecilik suçlarından sanıklar ... ve ...’in yargılanmaları sırasında; Salihli Ağır Ceza Mahkemesiyle, ... arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Salihli Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Salihli 2. Asliye Ceza Mahkemesinin 15.10.2009 gün ve 2007/349 E. 2009/404 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2010 tarihinde oybirliğiyle karar verildi.
