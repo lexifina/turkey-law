@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4140 E. , 2010/6894 K.
+
+"İçtihat Metni"Bilişim sistemleri kullanılarak haksız çıkar sağlama ve resmi belgede sahtecilik suçlarından sanıklar ... ve ...’ın yargılanmaları sırasında; İstanbul 1. Ağır Ceza Mahkemesi ile İstanbul 14. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, İstanbul 14. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen İstanbul 1. Ağır Ceza Mahkemesinin 02.12.2009 gün ve 2009/364 E. 2009/455 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2010 tarihinde oybirliği ile karar verildi.
