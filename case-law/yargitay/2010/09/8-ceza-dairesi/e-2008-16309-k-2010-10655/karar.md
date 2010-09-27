@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2008/16309 E. , 2010/10655 K.
+
+"İçtihat Metni" Hükümlü ... hakkında 5728 sayılı Kanunun 562. maddesi ile değişik 5271 sayılı Kanunun 231. maddesinin uygulanması hususundaki vaki talep üzerine yapılan inceleme sonunda: Yeniden değerlendirme yapılmasına yer olmadığına dair (GEBZE) 4. Asliye Ceza Mahkemesinden verilen 5.6.2008 gün ve 2006/1150 esas, 2007/405 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 19.11.2008 günü daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+5728 sayılı yasanın geçici 1. maddesi uyarınca kesinleşmiş ve infaz edilmekte olan hükümlere ilişkin hükmün açıklanmasının geri bırakılmasına yer olmadığına dair kararlar itiraza tabi olup, temyiz olanağı bulunmadığından hükümlünün kurulan hükme ilişkin başvurusu itiraz niteliğinde kabul edilerek bu konuda mahallinde itiraz merciince karar verilmesi mümkün görülmekle dosyanın incelenmeksizin mahalline iadesi için Yargıtay C.Başsavcılığına (TEVDİİNE), 27.9.2010 gününde oybirliğiyle karar verildi.
