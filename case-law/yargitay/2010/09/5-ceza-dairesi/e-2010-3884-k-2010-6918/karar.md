@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3884 E. , 2010/6918 K.
+
+"İçtihat Metni" Dolandırıcılık suçundan sanık ...’in yargılanması sırasında; Burhaniye Ağır Ceza Mahkemesi ile Ayvalık 2. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Ayvalık 2. Asliye Ceza Mahkemesinin 28.11.2006 gün ve 2006/127 Esas, 2006/139 Karar sayılı ve Burhaniye Ağır Ceza Mahkemesinin 22.02.2007 gün ve 2007/49 Esas, 2007/44 Karar sayılı görevsizlik kararları ile oluşan olumsuz görev uyuşmazlığını çözen Dairemizin 20.06.2007 gün ve 2007/6345 Esas, 2007/5075 sayılı kararı kesin nitelikte olup ortada çözümü gereken bir uyuşmazlık bulunmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.09.2010 tarihinde oybirliğiyle karar verildi.
