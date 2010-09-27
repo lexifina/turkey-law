@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4056 E. , 2010/6935 K.
+
+"İçtihat Metni" 6831 sayılı Yasaya muhalefet suçundan sanık ...’ın yargılanması sırasında; Samsun Çocuk Mahkemesiyle, Vezirköprü Sulh Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Samsun Çocuk Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Vezirköprü Sulh Ceza Mahkemesinin 11.09.2007 gün ve 2007/29 E. 2007/114 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2010 tarihinde oybirliği ile karar verildi.
