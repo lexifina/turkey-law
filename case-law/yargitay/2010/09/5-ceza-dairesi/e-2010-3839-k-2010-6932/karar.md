@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3839 E. , 2010/6932 K.
+
+"İçtihat Metni" 556 sayılı KHK.’ye muhalefet suçundan sanıklar ... ve ...’ın yargılanmaları sırasında; Ankara 3. Sulh Ceza Mahkemesi ile Ankara 2. Fikri ve Sınai Haklar Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Ankara 3. Sulh Ceza Mahkemesi ile Ankara 2. Fikri ve Sınai Haklar Ceza Mahkemesi arasında meydana gelen olumsuz görev uyuşmazlığının çözüm yerinin CMK.nun 4/2. maddesi uyarınca müşterek görevli Ağır Ceza Mahkemesi olduğundan, dosyanın incelenmeksizin gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.09.2010 tarihinde oybirliğiyle karar verildi.
