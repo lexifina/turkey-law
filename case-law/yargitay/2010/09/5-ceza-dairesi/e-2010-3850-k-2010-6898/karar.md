@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3850 E. , 2010/6898 K.
+
+"İçtihat Metni"Uyuşturucu ve uyarıcı madde imal ve ticareti suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İstanbul 12. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) ile ... 12. Ağır Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, İstanbul 12. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesiyle görevli) kararındaki gerekçeye göre yerinde görülmeyen ... 12. Ağır Ceza Mahkemesinin 02.04.2008 gün ve 2008/247 E. 2008/82 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2010 tarihinde oybirliği ile karar verildi
