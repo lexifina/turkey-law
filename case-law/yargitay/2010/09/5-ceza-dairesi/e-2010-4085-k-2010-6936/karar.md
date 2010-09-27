@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4085 E. , 2010/6936 K.
+
+"İçtihat Metni"2313 sayılı Yasaya muhalefet suçundan sanık ...'ın yargılanması sırasında; Mazıdağı Asliye Ceza Mahkemesiyle, Mardin 1. Ağır Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Mazıdağı Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Mardin 1. Ağır Ceza Mahkemesinin 04.12.2009 gün ve 2009/192 E. 2009/180 K. Sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.09.2010 tarihinde oybirliğiyle karar verildi.
