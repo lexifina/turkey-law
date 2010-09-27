@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/6828 E. , 2010/5603 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 106 ada 15, 111 ada 78, 79, 112 ada 77, 123 ada 5, 125 ada 11, 175 ada 7 parsel sayılı 6.661.72, 13.972,59, 8.431,78, 15.357,70, 21.271,22, 6.160,81 19.903,06 metrekare yüzölçümündeki taşınmazlar toprak tevzii çalışmaları sırasında Hazineye bırakılmaları nedeniyle davalı Hazine adına tespit edilmişlerdir. Davacı ... ve arkadaşları, yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tüm taşınmazlar için, davacı ... ise, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak 106 ada 15 sayılı parsel için dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın reddine ve çekişmeli parsellerin tespit gibi tesçillerine karar verilmiş; hüküm, davacı ... ve ... vekilleri tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 27.09.2010 gününde oybirliği ile karar verildi.
