@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/3891 E. , 2010/6910 K.
+
+"İçtihat Metni" 213 sayılı Yasaya muhalefet suçundan sanıklar ... ve ...’in yargılanmaları sırasında; Erzurum 3. Asliye Ceza Mahkemesi ile Erzurum 1. Ağır Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Erzurum 3. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Erzurum 1. Ağır Ceza Mahkemesinin 24.04.2009 gün ve 2008/23 E. 2009/119 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2010 tarihinde oybirliği ile karar verildi.
