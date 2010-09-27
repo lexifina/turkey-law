@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5308 E. , 2010/6946 K.
+
+"İçtihat Metni" İnfaz kurumuna veya tutukevine yasak eşya sokmak suçundan sanık ...’ın yargılanması sırasında; ... 15. Ağır Ceza Mahkemesi ile ... 1. Asliye Ceza Mahkemesi arasında oluşan görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, ... 15. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 05.10.2009 gün ve 2007/1314 Esas, 2009/959 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2010 tarihinde oybirliği ile karar verildi.
