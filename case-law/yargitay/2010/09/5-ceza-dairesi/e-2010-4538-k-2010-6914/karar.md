@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4538 E. , 2010/6914 K.
+
+"İçtihat Metni" 213 sayılı Yasaya muhalefet suçundan sanık ...’ın yargılanması sırasında; Düzce 2. Asliye Ceza Mahkemesiyle, ... 31. Asliye Ceza Mahkemesi arasında oluşan yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamedeki sevke ve olayın anlatılış biçimine, Düzce 2. Asliye Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen ... 31. Asliye Ceza Mahkemesinin 08.07.2009 gün ve 2009/646 E. 2009/599 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.09.2010 tarihinde oybirliğiyle karar verildi.
