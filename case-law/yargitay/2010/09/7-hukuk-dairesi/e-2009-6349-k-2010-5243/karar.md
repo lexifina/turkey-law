@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/6349 E. , 2010/5243 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 118 ada 19 parsel sayılı 15.084 m2 (miktar tashihi ile 90.084 m2) yüzölçümündeki taşınmaz belgesizden yasal sınır aşıldığı belirtilmek suretiyle davalı hazine adına tespit edilmiştir. Davacı ... tapu kaydına dayanarak tapu iptal ve tescil davası açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın tapu kaydının iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı hazine tarafından temyiz edilmiştir.
+Davacı ...’ın tutunduğu 10.2.1978 tarih ve 32 sicilden gelen 28.9.1981 tarih ve 70 sayılı tapu kaydı ve tescil haritasının dava konusu 118 ada 19 parsel sayılı taşınmazı kapsadığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle saptanmıştır. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile ilgili hükmün ONANMASINA, Harçlar Kanununun l3/j maddesi hükmünce hazineden ilam harcı alınmasına yer olmadığına, 27.09.2010 gününde oybirliği ile karar verildi.
