@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/1058 E. , 2010/6048 K.
+
+"İçtihat Metni"
+Kamu görevlisi ...'i öldürmekten ve izinsiz silah taşımaktan sanık ...'nun yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 17.06.2009 gün ve 23/102 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi ve müdahil vekili taraflarından istenilmiş, sanık duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafi göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1- 08.02.2008 tarihli Resmi Gazete yayımlanarak yürürlüğe giren 5728 sayılı Yasanın 156. Maddesiyle, 6136 sayılı Yasanın 13/1 maddesinde hürriyeti bağlayıcı ceza ile birlikte otuz günden yüz güne kadar adli para cezası öngörüldüğünden, tebliğnamedeki düzeltme düşüncesi benimsenmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafinin suç niteliğine, haksız tahrikin varlığına vesaireye, katılan vekilinin suçun tasarlanarak işlendiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, öldürme suçu yönünden resen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 27.09.2010 gününde oybirliği ile karar verildi.
