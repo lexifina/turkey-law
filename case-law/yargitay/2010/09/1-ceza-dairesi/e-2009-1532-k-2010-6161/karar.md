@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2009/1532 E. , 2010/6161 K.
+
+"İçtihat Metni"
+... ... 'i kasten öldürmekten, ...'i kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'ün yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BAKIRKÖY) Sekizinci Ağır Ceza Mahkemesinden verilen 27.05.2008 gün ve 379/235 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ve müdahiller vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1-a) Katılanlar vekilinin 6136 sayılı Yasaya aykırılık suçundan verilen hükmü temyize yetkisi bulunmadığından, bu suça ilişkin temyiz talebinin CMUK.nun 317. Maddesi uyarınca reddine karar verilmiştir.
+b) Tekerrüre esas sabıkası bulunan sanık hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hüküm yönünden; 5237 sayılı TCK.nun 58. Maddesinin uygulanıp uygulanmayacağının tartışılmaması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürme, öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı takdiri inidirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bozma sebebi dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin haksız tahrikin varlığına, mağdura karşı suç vasfının yaralama olduğuna vesaireye yönelen, katılanlar vekilinin takdiri indirim maddesinin uygulanmasının yersizliğine, verilen cezanın az olduğuna vesaireye ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+A) 6136 sayılı Yasaya aykırılık suçundan kurulan hükmün tebliğnamedeki düşünce gibi ONANMASINA,
+B) Kasten insan öldürme ve öldürmeye teşebbüs suçları yönünden;
+a) Mağdurun, sağ hemitoraks sağ meme başının 3 cm. Üzerinde, sırtta sağ scapula altında, sol lomber bölgede ve sol üst kadranda ön aksiller hatta olmak üzere dört ayrı yerinden kurşunla yaralandığı sağ scapula altındaki yaranın batına nafiz olduğu, mağdurun hayati tehlike geçirdiği olayda, meydana gelen zararın ağırlığı dikkate alınarak, teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezasını öngören TCK.nun 35. Maddesinin uygulamasında makul bir ceza verilmesi yerine 12 yıl hapis verilerek eksik ceza tayini,
+b) Sanığın, adli sicil kaydındaki Şişli 5. Asliye Ceza Mahkemesinin 1648-699 sayılı ilam örneği getirtilip incelenerek 5237 sayılı TCK.nun 58. Maddesinin uygulanıp uygulanmayacağının tartışılması gerektiğinin gözetilmemesi,
+Yasaya aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin tebliğnamedeki düşünce gibi (BOZULMASINA) 28.09.2010 gününde oybirliği ile karar verildi.
