@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2010/7938 E. , 2010/9343 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 2.Fikrî ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 2.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 26.06.2008 gün ve 2006/484-2008/165 sayılı kararı onayan Daire’nin 22.02.2010 gün ve 2008/11621-2010/1962 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanununun 5219 sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 2010 yılı için karar düzeltme sınırı 8.690.00 YTL'na yükseltilmiştir. 22.02.2010 tarihinde temyiz incelemesi yapılan davada davacı, 5.000.00 TL manevi tazminatın davalıdan tahsilini istemiş olup, mahkemece, davanın reddine dair verilen karar, davacılar vekilinin temyizi üzerine Dairemiz’ce onanmıştır. Karar düzeltme istemine konu miktar da, 5.000.00 TL olup, bu meblağ, temyiz inceleme tarihi itibariyle geçerli olan karar düzeltme sınırının altında olduğundan, davacılar vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcın isteği halinde karar düzeltme isteyene iadesine, 28.09.2010 tarihinde oybirliğiyle karar verildi.
