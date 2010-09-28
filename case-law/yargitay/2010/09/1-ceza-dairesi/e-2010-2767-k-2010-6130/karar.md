@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/2767 E. , 2010/6130 K.
+
+"İçtihat Metni"
+Adam öldürmek suçundan ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma yapılmaksızın uyarlama talebinin reddine dair (...) Beşinci Ağır Ceza Mahkemesinden verilen 26/09/2005 gün ve 134/165 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Hükümlü ...'in 16/11/2005 tarihli temyiz talebi üzerine, bu hükümlü hakkında kurulan hüküm yönünden yapılan incelemede;
+765 sayılı TCK uyarınca 22/06/2004 tarihinde hükümlü hakkında kurulan hüküm, müdahil vekili ve sanık müdafiilerinin temyizi üzerine, Yargıtay 1. Ceza Dairesince 5237 sayılı Yasa yürürlüğe girdikten sonra lehe yasa karşılaştırması yapılarak, 5237 sayılı Yasaya göre, 765 sayılı Yasanın lehe olduğunun kabul edilerek, 21/06/2005 tarihinde onanmak suretiyle kesinleştiği anlaşılmakla, 5252 sayılı Yasanın 9. maddesine aykırı şekilde, dosyanın tekrar ele alınarak, yeniden yapılan uyarlama sonucu kurulan 26/09/2005 tarihli hüküm hukuken yok hükmünde olduğundan, dosyanın incelenmeksizin, mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 28/09/2010 gününde oybirliği ile karar verildi.
