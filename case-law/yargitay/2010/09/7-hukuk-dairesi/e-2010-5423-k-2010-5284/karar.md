@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/5423 E. , 2010/5284 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 1073 ada 16 ve 17 parsel sayılı taşınmazlar, kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı taraf adına tespit edilmiştir. Hazine, taşınmazların devletin hüküm ve tasarrufu altında olan yerlerden olduğunu ileri sürerek dava açmıştır. Mahkemece davanın reddine, taşınmazların davalı taraf adına tapuya tesciline karar verilmiş; hüküm, davacı hazine tarafından temyiz edilmiştir.
+Dava konusu taşınmazlar üzerinde tespit gününde lehine tescil hükmü verilen davalı taraf yararına 3402 sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama, toplanan ve doğru olarak değerlendirilen delillerle saptanmıştır. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Harçlar Kanununun l3/j maddesi hükmünce hazineden ilam harcı alınmasına yer olmadığına, 28.09.2010 gününde oybirliği ile karar verildi.
