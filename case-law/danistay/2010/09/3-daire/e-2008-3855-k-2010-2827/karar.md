@@ -1,0 +1,21 @@
+3. Daire 2008/3855 E. , 2010/2827 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ÜÇÜNCÜ DAİRE
+Esas No : 2008/3855
+Karar No: 2010/2827
+
+Temyiz Eden : …
+Vekili : …
+Karşı Taraf : Hasan Tahsin Vergi Dairesi Müdürlüğü-İZMİR
+İstemin Özeti : Şirket aktifine kayıtlı arsa vasfındaki taşınmazın, arsa payı karşılığı sözleşme uyarınca müteahhide devredilmesi işleminin 5520 sayılı Kurumlar Vergisi Kanununun 5'inci maddesi kapsamında nitelendirilerek, elde edilen kazancın % 75'inin kurumlar vergisinden istisna tutulması gerektiği ihtirazi kaydıyla verilen Ekim 2006-Eylül 2007 özel hesap dönemine ait kurumlar vergisi beyannamesi üzerinden davacı adına tahakkuk ettirilen kurumlar vergisine karşı açılan davayı; 5520 sayılı Yasanın 5'inci maddesinin birinci fıkrasının (e) bendinde, kurumların en az iki tam yıl süreyle aktiflerinde yer alan taşınmazlarının satışından doğan kazancın % 75'inin kurumlar vergisinden istisna olduğu, istisnanın, satışın yapıldığı dönemde uygulanacağı ve kazancın istisnadan yararlanan kısmının, satışın yapıldığı yılı izleyen beşinci yılın sonuna kadar pasifte özel bir fon hesabında tutulacağı, satış bedelinin, satışın yapıldığı yılı izleyen ikinci takvim yılı sonuna kadar tahsilinin şart olduğu, istisna edilen kazancın, beş yıl içinde sermayeye ilave dışında herhangi bir şekilde başka bir hesaba nakledilen, işletmeden çekilen ya da dar mükellef kurumlarca ana merkeze aktarılan kısmı için zamanında tahakkuk ettirilmeyen vergilerin ziyaa uğramış sayılacağı kurala bağlanarak, 1 seri No'lu Kurumlar Vergisi Genel Tebliğinin 5.6.2.4.1. Bölümünde de söz konusu istisna uygulaması ile kurumların mali yapısının iyileştirilmesi amaçlandığından; para karşılığı olmaksızın yapılan devir, temlik gibi işlemler ile kat karşılığı arsa devrinde olduğu gibi bir mal veya hakkın, başka bir mal veya hak ile değiştirilmesini ifade edilen trampa işlemlerinin istisna kapsamına girmediği açıklamasına yer verildiği, davacı şirket tarafından 18.9.2000 tarihinde 650.000,00 TL bedelle iktisap edilen taşınmaz üzerine 23.1.2003 tarihli arsa payı karşılığı sözleşme uyarınca inşa edilen binadan (31) bağımsız bölümün müteahhit firma tarafından düzenlenen 31.5.2007 tarihli fatura ile davacıya verildiği, davacı tarafından da arsanın % 55 payının 4.5.2007 tarihli faturayla ve aynı bedel üzerinden müteahhit firmaya devredildiği anlaşılan olayda, söz konusu arsa payı devrinin istisna hükümlerinden yararlandırılması gerektiği iddia edilmekte ise de, şirket aktifine kayıtlı servet unsurunun biçim değiştirmesi şeklinde gerçekleşen trampa niteliğindeki işlemin, 5520 sayılı Yasanın 5'inci maddesinde öngörülen kurumun mali yapısını iyileştirme amacına yönelik doğrudan bir satış olarak kabul edilemeyeceği gerekçesiyle reddeden … Vergi Mahkemesinin … gün ve E:…, K:… sayılı kararının; aktife kayıtlı arsanın % 55'lik kısmının teslimi karşılığında (31) bağımsız bölüm alındığı ve bağımsız bölümlerin (26)'sının 10.073.786,36 TL'ye satıldığı, dolayısıyla kat karşılığı arsa teslimi suretiyle kurumun mali yapısının güçlendirildiği ileri sürülerek bozulması istenmiştir.
+Savunmanın Özeti : Temyiz isteminin reddi gerektiği savunulmuştur.
+Tetkik Hakimi : …
+Düşüncesi : Temyiz dilekçesinde ileri sürülen iddialar Vergi Mahkemesi kararının bozulmasını sağlayacak durumda bulunmadığından, temyiz isteminin reddi gerektiği düşünülmektedir.
+Savcı : …
+Düşüncesi : İdare ve vergi mahkemelerince verilen kararların temyizen incelenerek bozulabilmesi için, 2577 sayılı İdari Yargılama Usulü Kanununun 49'uncu maddesinin birinci fıkrasında belirtilen nedenlerin bulunması gerekmektedir.
+Temyiz dilekçesinde öne sürülen hususlar, söz konusu maddede yazılı nedenlerden hiçbirisine uymadığından, istemin reddi ile temyiz edilen Mahkeme kararının onanmasının uygun olacağı düşünülmektedir.
+TÜRK MİLLETİ ADINA
+Hüküm veren Danıştay Üçüncü Dairesince işin gereği görüşülüp düşünüldü:
+Dayandığı hukuki ve kanuni nedenlerle gerekçesi yukarıda açıklanan Vergi Mahkemesi kararı, aynı gerekçe ve nedenlerle Dairemizce de uygun görülmüş olup, temyiz istemine ilişkin dilekçede ileri sürülen iddialar sözü geçen kararın bozulmasını sağlayacak durumda bulunmadığından, temyiz isteminin reddine ve kararın onanmasına, davacıdan 492 sayılı Harçlar Kanununa bağlı (3) sayılı Tarife uyarınca … TL maktu harç alınmasına, 28.9.2010 gününde oybirliğiyle karar verildi.
