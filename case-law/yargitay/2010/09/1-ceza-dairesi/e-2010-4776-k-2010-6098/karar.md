@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/4776 E. , 2010/6098 K.
+
+"İçtihat Metni"
+...ı kasten öldürmekten, ...'ı da kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'nın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BANDIRMA) Ağır Ceza Mahkemesinden verilen 09/07/2008 gün ve 225/172 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafinin temyiz dilekçesinde ve duruşmalı anlatımında sanığın ceza ehliyetinin olmadığına, sanık hakkında haksız tahrik hükümlerinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen de resen temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 28/09/2010 gününde oybirliği ile karar verildi.
+28/09/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii avukat ...un yokluğunda 30/09/2010 gününde usulen ve açık olarak anlatıldı.
