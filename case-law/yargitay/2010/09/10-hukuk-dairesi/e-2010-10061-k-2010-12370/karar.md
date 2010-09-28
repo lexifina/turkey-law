@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/10061 E. , 2010/12370 K.
+
+"İçtihat Metni"verilen 11.06.2008 günlü ve 571/338 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün davalı.....ilanen tebliğinde ilan metninin 7201 sayılı Tebligat Kanununun 30. maddesi gereğince evrak muhteviyatının hulasası, tebliğin anlaşılabilecek şekilde mevzuunun yazılması yerine sadece davanın kısmen kabulüne şeklinde ifade edilmiş olması,hüküm altına alınan miktarın belirtilmemesi karşısında, karar içeriği aynen yerine getirilerek ve ilan metninin 7201 sayılı Tebligat Kanununun 30. maddesinde belirtilen içeriğe uygun olarak hazırlandıktan sonra bu metnin, askı ilanının yapılması, bunu gösterir tutanak düzenlenmesi, Tebligat Tüzüğünün 47, 48 ve 49. maddelerinde öngörülen süreler geçtikten sonra dosyanın Yargıtay incelemesine gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 28/09/2010 gününde oybirliğiyle karar verildi.
