@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2006/22777 E. , 2010/14545 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, hırsızlık malı satın almak
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Yakınanın konutunun etrafı çevrili bahçesine arka tekerleğini kilitleyerek bıraktığı motorsikleti çalıp, cami önüne götürerek arka tekerleğindeki kilidi kırarak çalıştıran sanık ...'nun eyleminin 765 sayılı TCY'nın 492/1. Maddesindeki suçu oluşturduğunun gözetilmemesi yasaya aykırı ise de, sanığın eylemine uyan 765 sayılı TCY'nın 492/1, 522, 55/3, 102/4. maddelerine göre, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCY'nın aynı suça uyan 142/1-b, 143/1, 31/3, 116/1-4, 31/3, 66/1-e, 66/2.maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3.madeleri ışığında, zamanaşımı bakımından 765 sayılı Yasa hükümlerinin sanık yararına olması nedeniyle anılan sanık yönünden; sanıklar ..., ... ve ... hakkında uygulanan aynı Yasanın 512/1 maddesindeki suç için öngörülen cezanın tür ve süresine göre aynı yasanın 102/4.maddesinde yazılı 5 yıllık sürenin hüküm tarihi ile inceleme tarihi, sanık ... yönünden de savunmasının alındığı 30.06.2005 tarihi ile inceleme tarihi arasında geçmiş bulunması,
+Bozmayı gerektirmiş, üst ve yerel Cumhuriyet Savcıları ile katılan ... ve sanıklar ..., ..., ... ve ... savunmanlarının temyiz itirazları ve tebliğnamedeki düşünce bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 Sayılı Yasanın 8/1.maddesi aracılığıyla 1412 sayılı CMUK’nun 322.maddesinin verdiği yetkiye dayanılarak sanıklar hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 28.09.2010 günü oybirliğiyle karar verildi.
