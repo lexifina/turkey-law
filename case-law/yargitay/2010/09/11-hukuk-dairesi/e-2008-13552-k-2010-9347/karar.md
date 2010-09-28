@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2008/13552 E. , 2010/9347 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki davadan dolayı İstanbul 7. Asliye Ticaret Mahkemesi’nce verilen 25.03.2008 gün ve 2006/853-2008/161 sayılı hükmün Yargıtayca incelenmesi taraf vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+1- Dosyaya sunulan bilgi ve belgelerin incelenmesinden, davalılar ... ve ... vekili Av....’nın 16.09.2008 tarihinde mahkemeye ulaşan dilekçe ile vekillikten istifa ettiği, istifa dilekçesinin müvekkillere tebliğ edilmediği, buna rağmen eksik temyiz harcının ve posta giderinin tamamlanması için Av....’ya meşruhatlı davetiye keşide edildiği ve davetiyenin 08.10.2008 tarihinde anılan vekile tebliğ edildiği anlaşılmıştır.
+Bu durumda istifası mahkemeye ulaşan vekile yapılan tebligat geçerli olmayacağından, davalılar ... ve ...’ye “vekillerinin istifa ettiğinin” bildirilmesi ve anılan davalılara ayrı ayrı “eksik temyiz harcını ve posta giderini tamamlamaları için HUMK’nun 434/3. maddesine uygun meşruhatı içerir davetiyelerin tebliğ edilmesi” için dosyanın mahalline geri çevrilmesi gerekmiştir.
+2- Yine Dairemizce davalı ... adına çıkarılan duruşma gününü bildirir çağrı tebligat belgesinin adı geçenin “adresten taşındığı” meşruhatı ile geri çevrildiği anlaşılmıştır. Bu durum karşısında mahkemece adı geçen davalının tebligata elverişli adresinin tespiti ile yeni bir duruşma günü verilebilmesi için gerekli tebligat pulunun (30.-)TL temin edilerek Dairemize gönderilmesi için dosyanın mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan eksikliklerin yeni bir yazışmaya meydan verilmeden mahkemece ayrı ayrı giderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.09.2010 tarihinde oybirliğiyle karar verildi.
