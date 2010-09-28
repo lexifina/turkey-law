@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/10849 E. , 2010/11340 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında 103 ada 231 parsel sayılı 227 hektar 0796,42 m2 yüzölçümündeki taşınmaz, orman niteliği ile Hazine adına tesbit ve tescil edilmiştir. Davacılar, tapu kaydı ve zilyetlik iddiasıyla ayrı ayrı tapu iptali ve tescil davası açmışlardır. H.Y.U.Y.’nın 45. maddesi gereğince davalar birleştirilmiştir. Mahkemece, dava konusu taşınmazların orman içi açıklığı olduğu ve zilyetlikle kazanılamayacağı gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman olarak sınırlandırılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın 6831 Sayılı Yasanın 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu ve bu tür yerlerin 15.07.2004 günlü Resmi Gazetede yayınlanan Orman Kadastro Yönetmeliğinin 26. maddesi gereğince orman olarak sınırlandırılmasının zorunlu olduğu, dayanılan tescil davası sonucu oluşan tapu kayıtlarının taşınmaza uymadığı, uysa bile bu davalarda taraf olmayan Orman Yönetimini bağlamayacağı belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 29/09/2010 gününde oybirliği ile karar verildi.
