@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5430 E. , 2010/6965 K.
+
+"İçtihat Metni"Rüşvet almak suçundan hükümlü ... hakkında 5237 sayılı TCK.nun uygulanıp uygulanmayacağı ile ilgili olarak Kahramanmaraş 1. Ağır Ceza Mahkemesinden bozma üzerine verilen 11.03.2009 gün ve 2008/447 Esas, 2009/95 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi hükümlü ve müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Bozmaya uyularak gereği yerine getirilmek ve gerekçesi gösterilmek suretiyle verilen 765 sayılı Kanunla kurulup kesinleşen hükmün lehe olması nedeniyle hükümlü yararına düzenleme içermeyen 5237 sayılı Yasaya göre yeniden karar verilmesine yer olmadığına dair hüküm usul ve kanuna uygun olduğundan yerinde görülmeyen hükümlü ve müdafiin temyiz itirazlarının reddiyle hükmün ONANMASINA, 28.09.2010 tarihinde oybirliğiyle karar verildi.
