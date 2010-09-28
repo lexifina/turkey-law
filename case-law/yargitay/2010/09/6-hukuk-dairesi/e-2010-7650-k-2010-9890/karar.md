@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2010/7650 E. , 2010/9890 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+KARAR TARİHİ :31.03.2009
+
+Davacı tarafından davalı aleyhine açılan kira alacağı davasında davanın kısmen kabulü ile 27.500 TL kira alacağının yasal faizi ile davalıdan tahsiline dair verilmiş bulunan yukarıda tarih ve numarası yazılı karar, Dairemizin 04.05.2010 gün ve 2009 / 12372 esas 2010 / 5485 karar sayılı ilamı ile onanmasına karar verilmiş idi. Bu kararın incelenerek düzeltilmesi davalı vekili tarafından istenilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı tarafından davalı aleyhine açılan kira alacağı davasının yapılan yargılaması sonucunda davanın kısmen kabulü ile 27.500 TL kira alacağının davalıdan tahsiline karar verilmesi üzerine hüküm davalı vekili tarafından duruşmalı olarak temyiz edilmiştir. Dava konusu edilen 28.400 TL kira alacağından 27.500 TL’sinin hüküm altına alınması karşısında değer itibariyle HMUK’nun 438 / 1 maddesi gereğince temyiz incelemesinin duruşmalı yapılması mümkün olup temyiz dilekçesine Yargıtay duruşması için giderler de eklendiği halde Dairemizce yapılan temyiz incelemesi sırasında davalının duruşmalı temyiz isteği konusunda bir karar verilmeden dosya üzerinden temyiz incelemesi yapılmış ise de bu kez davalının karar düzeltme istemi üzerine HMUK’nun 438. maddesi gereği niteliği itibariyle temyiz incelemesinin duruşmaya tabi olduğu anlaşıldığından davalı vekilinin karar düzeltme isteminin kabulü ile Dairemiz kararının kaldırılarak duruşmalı olarak temyiz incelemesi yapılmak üzere taraflara duruşma günü verilmesi gerekmiştir.
+SONUÇ: Davalı vekilinin karar düzeltme isteğinin kabulü ile Dairemizin 04.05.2010 gün ve 2009 / 12372 esas 2010 / 5485 karar sayılı onama ilamının kaldırılarak duruşmalı temyiz incelemesi yapılmak üzere dosyanın esasa kaydedilerek taraflara DURUŞMA GÜNÜ VERİLMESİNE 28.09.2010 tarihinde oybirliğiyle karar verildi.
