@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2008/13600 E. , 2010/6987 K.
+
+"İçtihat Metni" Zorla kaçırıp alıkoyma ve 6136 sayılı Kanuna muhalefet suçlarından sanık ...’in bozma üzerine yapılan yargılanması sonunda; atılı suçlardan mahkümiyetine dair, Isparta Ağır Ceza Mahkemesinden verilen 21.03.2008 gün ve 2007/307 Esas, 2008/58 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 28.09.2010 tarihinde oybirliğiyle karar verildi.
