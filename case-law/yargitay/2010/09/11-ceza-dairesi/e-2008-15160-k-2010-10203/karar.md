@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2008/15160 E. , 2010/10203 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Davanın zamanaşımı nedeniyle ortadan kaldırılmasına ve beraatine ilişkin
+
+I-Katılan vekilinin 1999 yılı ile ilgili "dolandırıcılık" suçundan kurulan hükme yönelen temyiz itirazlarının incelenmesinde:
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen dolandırıcılık suçunun türü ve üst sınırı itibariyle tabi olduğu 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği,28.09.2000 tarihinden hüküm tarihine kadar gerçekleştiği gerekçeleri gösterilerek mahkemece kabul ve taktir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II_Katılan vekilinin 2000 yılı ile ilgili dolandırıcılık suçundan kurulan beraat hükmüne yönelen temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında;sanığa yüklenen dolandırıcılık suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu; olay tarihinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK.nun 102/4 maddesinde öngörülen asli dava zamanaşımının kesici son işlem olan sanığın sorgusunun yapıldığı 02.02.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 maddesi uyarınca ORTADAN KALDIRILMASINA, 28.09.2010 gününde oybirliğiyle karar verildi.
