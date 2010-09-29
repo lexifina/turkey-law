@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/1133 E. , 2010/6194 K.
+
+"İçtihat Metni"
+...'ı kasten öldürmekten, ...'yı da yaralamaktan sanık ...'nün yapılan yargılanması sonunda: hükümlülüğüne ilişkin (İSTANBUL) Beşinci Ağır Ceza Mahkemesinden verilen 03/07/2009 gün ve 70/248 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanık müdafii taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık hakkında duruşmalı, C.Savcısının temyizi üzerine incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Anayasa'nın 40/2 ve 5271 sayılı CMK.nun 34/2 maddelerine aykırı şekilde hüküm fıkrasında yasa yoluna başvuru şeklinin gösterilmediği anlaşılmakla;
+Maktulden müdahiller ... ve ... ile 06/07/2007 tarihinde Ağır Ceza Mahkemesinde alınan beyanında şikayetçi olduğunu ifade eden mağdur ...'nın CMK.nun 234 ve 260 maddeleri uyarınca kararı temyize yetkisi bulunduğu anlaşılmakla, CMUK.nun 310 maddesi uyarınca hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na (TEVDİİNE), 29/09/2010 gününde oybirliği ile karar verildi.
+29/09/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii avukat ......,'nın yokluğunda 30/09/2010 gününde usulen ve açık olarak anlatıldı.
