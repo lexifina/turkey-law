@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2010/6396 E. , 2010/10005 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Küçükçekmece 2.İcra Mahkemesi
+KARAR TARİHİ :14.4.2010
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibi nedeniyle düzenlenen ödeme emrine davalı borçluların itiraz etmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması, tahliye ve tazminat isteminde bulunmuştur. Mahkemece davalı ... yönünden davanın kabulüne davalı ... Oto. Tur. San. Ve Ldt Şti. yönünden reddine karar verilmiş, karar davalılardan ... tarafından temyiz edilmiştir.
+Takipte dayanılan ve karara esas alınan 07.06.2007 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davacı 16.10.2009 tarihinde başlattığı icra takibinde 33.600 TL kira alacağı ve 241,64 TL işlemiş faiz olmak üzere toplam 33.841,64 TL’nin tahsilini istemiştir. Bu istek üzerine düzenlenen 13 örnek ödeme emri borçlulara tebliğ edilememiştir. İ.İ.K.’nun 269. Maddesinde ödeme emrinin tebliği üzerine borçlunun itiraz sebeplerini icra dairesine bildirmesi üzerine yasal ödeme süresi geçtikten sonra alacaklının merciden tahliye isteyebileceği öngörülmüştür. Borçlulara ödeme emri tebliği işlemi yapılmadığından, anılan maddedeki süreler işlemez. Borçluların haricen takibi öğrenip, icra dairesine itiraz etmesi, yasanın emredici hükümleri karşısında sonuca etkili değildir. Bu durumda alacaklı geçersiz olan ödeme emrine dayanarak itirazın kaldırılması ve tahliye isteminde bulunamayacağından davanın reddine karar vermek gerekirken yazılı şekilde istemin kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 29.9.2010 tarihinde oybirliğiyle karar verildi.
