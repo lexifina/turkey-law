@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/1004 E. , 2010/5342 K.
+
+"İçtihat Metni"
+Davaya konu 131 ada 10 parsel sayılı taşınmaza komşu 131 ada 8, 9, 12, 13, 14, 16, 17, 18 ve 20 parsel sayılı taşınmazlara ait kadastro tespit tutanağı örnekleri ve varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının yetkili mercilerden yada Devlet Arşivleri Genel Müdürlüğünden, davalı iseler dava dosyalarının mahkemesinden,
+2-131 ada 11 parsel sayılı taşınmazın Zonguldak 1. Asliye Hukuk Mahkemesinin 2007/188 E. sayılı dava dosyası ile davalı olduğu, bu nedenle malik hanesinin açık bırakıldığı belirlendiğine göre; Kadastro Mahkemesine aktarılan dava dosyasının getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.09.2010 gününde oybirliği ile karar verildi.
