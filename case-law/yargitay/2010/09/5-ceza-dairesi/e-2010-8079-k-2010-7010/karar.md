@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/8079 E. , 2010/7010 K.
+
+"İçtihat Metni"Devletin birliğini ve ülke bütünlüğünü bozma suçundan sanık ...'ın yargılanması sırasında; İzmir 10. Ağır Ceza Mahkemesiyle, Salihli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Salihli Ağır Ceza Mahkemesinin 27.06.2008 gün ve 1992/74 E. 2008/158 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.09.2010 tarihinde oybirliğiyle karar verildi.
