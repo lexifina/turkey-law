@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/8350 E. , 2010/7028 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurmak, izinsiz olarak ateşli silah ve mermileri ülkeye sokmak, imal etme, nakletme ve satma suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ankara 12. Ağır Ceza Mahkemesiyle, Ankara 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 2. Ağır Ceza Mahkemesinin 21.5.2010 gün ve 2010/213 E. 2010/143 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.09.2010 tarihinde oybirliğiyle karar verildi.
