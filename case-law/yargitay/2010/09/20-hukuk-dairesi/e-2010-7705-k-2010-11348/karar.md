@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/7705 E. , 2010/11348 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, dava dilekçesinde sınırlarını bildirdiği ... Beldesinde tescil harici bırakılan 60.000 m2 yüzölçümündeki taşınmazın kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu iddia ederek Medeni Yasanın 713. Maddesi hükmüne göre adlarına tescilini, Hazine de taşınmazın Hazine adına tescilini istemiştir. Mahkemece davacının davasının reddine, Hazinenin davasının kabulüne, 10.06.2009 tarihli krokide (A1), (A2) ve (B) bölümlerinin (64,918 m2) orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava Medeni Yasanın 713. Maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 21.03.1977 tarihinde ilan edilip kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 06.05.1988 tarihinde ilan edilerek dava tarihinde kesinleşen aplikasyon ve 2/B uygulaması vardır. Genel arazi kadastrosu işlemi 1985 yılında kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, çekişmeli taşınmazlardan (A1) ve (A2) bölümlerinin kesinleşen orman kadastro sınırları içinde kaldığı, (B) bölümünün ise orman içi açıklık niteliğinde olduğu gibi, aynı yere ilişkin olarak eski malik ... Elçi tarafından açılan ve davacı ...'nın da müdahil olduğu tescil davasının Seferihisar Asliye Hukuk Mahkemesinin 2000/81-231 sayılı kararıyla reddedildiği ve Dairenin 17.05.2005 gün 2916-6530 sayılı kararıyla onanarak kesinleştiği, bu nedenle yazılı şekilde karar verilmesinde isabetsizlik bulunmadığından, davacının yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 29.09.2010 gününde oybirliği ile karar verildi.
