@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/6869 E. , 2010/6244 K.
+
+"İçtihat Metni"
+...'i öldürmeye teşebbüsten sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ELAZIĞ) İkinci Ağır Ceza Mahkemesinden verilen 22.04.2009 gün ve 73/103 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ve sanık müdafii taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında kasten insan öldürmeye teşebbüs suçundan kurulan 22.04.2009 tarihli hüküm, 22.04.2009 tarihli dilekçe ile sanık müdafii tarafından temyiz edilmiş ise de, sanıkça verilen 25.05.2009 tarihli dilekçe ile hükmün onanmasını istediği ve 19.10.2009 tarihli dilekçe Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05.02.2008 tarih ve 2008/1-9/15 sayılı kararı uyarınca, temyizden vazgeçme olarak kabul edildiğinden, sanık yönünden müdafiinin temyiz talebinin CMUK.nun 317. maddesi uyarınca reddine karar verilmiş ve Cumhuriyet Savcısının temyizi üzerine yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanık ...’ın kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, Cumhuriyet Savcısının sanık hakkında haksız tahrik hükümlerinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında kurulan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 29.09.2010 günü oybirliği ile karar verildi.
