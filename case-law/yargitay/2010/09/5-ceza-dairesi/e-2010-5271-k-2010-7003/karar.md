@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5271 E. , 2010/7003 K.
+
+"İçtihat Metni"5607 sayılı Yasaya aykırılık ve resmi evrakta sahtecilik suçlarından sanık ...'ın yargılanması sırasında; İskenderun Ağır Ceza Mahkemesiyle, İskenderun 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun Ağır Ceza Mahkemesinin 29.01.2010 gün ve 2010/23 E. 2010/33 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.09.2010 tarihinde oybirliğiyle karar verildi.
