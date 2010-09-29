@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/1057 E. , 2010/6201 K.
+
+"İçtihat Metni"
+İşlemiş olduğu suçu gizlemek, delil ve emarelerini ortadan kaldırmak ve de kendilerini cezadan kurtarmak maksadıyla ...'nu öldürmekten, yağmaya teşebbüsten, hürriyeti tahditten sanıklar ... ile ...'nun yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Ağır Ceza Mahkemesinden verilen 26.05.2009 gün ve 159/101 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafi tarafından istenilmiş ve hüküm resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1- Sanıklar hakkında verilen cezaların toplanmasına karar verilmemiş ise de, bu hususta Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 17.04.2007 gün ve 2007/1-32-97 sayılı kararı uyarınca, 765 sayılı TCK.nun 68-77 maddelerindeki ilkelere göre infaz aşamasında duruşma açılarak her zaman karar verilmesi mümkün görüldüğünden bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'nın bir suçu gizlemek ve delillerini ortadan kaldırmak amacıyla kasten insan öldürmek, nitelikli yağmaya teşebbüs ve kişiyi hürriyetinden yoksun kılmak suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmediğinden, sanıklar müdafilerinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 29.09.2010 gününde oybirliği ile karar verildi.
