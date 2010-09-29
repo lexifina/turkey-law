@@ -1,0 +1,14 @@
+6. Ceza Dairesi 2006/20405 E. , 2010/14664 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-5252 sayılı Yasanın 9/3 maddesi uyarınca, sanıklar yararına olan hüküm, önceki ve sonraki kanunların ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağından, her iki Yasaya göre denetime olanak sağlayacak şekilde uygulanan Yasa maddeleriyle verilmesi gereken cezalar ayrı ayrı tespit edilip sonuç cezalar karşılaştırılarak, lehe olan yasa belirlenip uygulama yapılması gerekirken, yazılı biçimde uygulama yapılması,
+2-5237 sayılı TCY.nın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCY.nın 493/1-son. maddesinde yer alan suçun öğelerinin farklı olduğu, sanıkların, yakınana ait kilitli aracın camını kırdıktan sonra hırsızlık yaptıkları ve mağdurun şikayetçi olmadığının anlaşılması karşısında; suçun anahtarla ya da diğer bir aletin anahtar gibi kullanılarak kilit açmak suretiyle gerçekleştirildiğine ilişkin kanıtların neler olduğu karar yerinde gösterilip tartışılmadan, 5237 sayılı Yasanın 142/1-b maddesi yerine anılan yasanın 142/2-d maddesi ile uygulama yapılması,
+3-5237 sayılı TCK.nun 145.maddesindeki “malın değerinin azlığı” kavramının, 765 sayılı TCK.nun 522.maddesindeki “hafif” veya “pek hafif” ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliği bulunmadığı, “değerin azlığının” 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi, olayın özelliği ve sanığın kastı da gözetilmek suretiyle, daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerekiyorsa ceza vermekten vazgeçilebileceği ölçüdeki düşük değerler esas alınmak, yasal ve yeterli gerekçeleri de açıklanmak koşuluyla uygulanabileceği düşünülmeden, bu maddeye düzenleniş amacının dışında yorumlar getirilerek cezalardan indirim yapılması,
+4- Sanıkların eylemine uyan 765 Sayılı TCY.nın 493/1-son, 522/1, 59/1. maddelerine göre, 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCY.nın aynı suça uyan 142/1-b, 143/1, 62/1. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, 5237 sayılı Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında uygulamaya göre sanıklar yararına olan yasanın belirlenmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ... savunmanlarının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, CMUK 326/son maddesi uyarınca sanıkların caza süresi bakımından kazanılmış haklarının gözetilmesine, 29.09.2010 tarihinde oybirliği ile karar verildi.
