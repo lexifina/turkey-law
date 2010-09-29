@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/2414 E. , 2010/5381 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 123 ada 1, aynı ada 13, aynı ada 31, 134 ada 6, 125 ada 20 ve 116 ada 63 parsel sayılı sırası ile 1169,93 m2, 894,86 m2, 238,92 m2, 578,20 m2, 584,86 m2, 1864,91 m2 yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliğine dayanılarak ölü ... ... adına tespit edilmiştir. Davacı ... ... bağışlamaya, satın almaya, miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine dava konusu taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacı ... ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davacı ... 'nın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 29.09.2010 gününde oybirliği ile karar verildi.
