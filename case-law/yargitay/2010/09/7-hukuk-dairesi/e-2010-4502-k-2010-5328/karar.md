@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/4502 E. , 2010/5328 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen kararın ONANMASINA ilişkin olarak Daireden verilen 30/03/2010 gün ve 2009/2692-2010/1794 E.K. sayılı ilamın davacılar ... ve arkadaşları ile davalı ... Al tarafından tashihi karar yoluyla incelenmesi istenilmekle, dosya incelendi, gereği görüşüldü:
+1-Karar düzeltme isteğinde bulunan davalı ... Al aleyhindeki 31/12/2008 gün ve 2004/3-2008/5 sayılı karara karşı temyiz yoluna başvurmadığından sözkonusu mahkeme kararı davalı yönünden kesinleşmiştir. Bu nedenle dairenin Onama kararına karşı karar düzeltme isteğinde bulunamaz. Bu sebeplerle davalının karar düzeltme isteminin REDDİNE,
+2-Davacılar ... ve arkadaşlarının karar düzeltme istemine gelince: Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan Hukuk Usulü Muhakemeleri Kanununun 440.maddesi hükmüne uymayan karar düzeltme isteğinin REDDİNE, aynı kanunun 442.maddesi hükmünce 172 TL para cezasının karar düzeltme isteğinde bulunan davacılardan alınmasına, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 29.09.2010 gününde oybirliği ile karar verildi.
