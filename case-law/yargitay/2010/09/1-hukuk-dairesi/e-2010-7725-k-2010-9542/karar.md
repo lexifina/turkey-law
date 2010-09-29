@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2010/7725 E. , 2010/9542 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasındaki davadan dolayı Tuzla Asliye Hukuk Hakimliğinden verilen 30.09.2009 gün ve 996-943 sayılı hükmün Onanmasına ilişkin olan 27.01.2010 gün ve 13445-607 sayılı kararın düzeltilmesi süresinde davacı Hazine vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Karar düzeltme dilekçesinde yazılı nedenler HUMK’nun 440. maddesinde gösterilen dört halden hiçbirine uymamaktadır. Bu nedenle karar düzeltme isteğinin REDDİNE, davacı Hazineden harç alınmasına yer olmadığına, 29.09.2010 tarihinde oybirliğiyle karar verildi.
