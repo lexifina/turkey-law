@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/4146 E. , 2010/5329 K.
+
+"İçtihat Metni"
+Önceki tarihli iade kararı tam olarak yerine getirilmeden dosya dairemize gönderilmiştir. Davacı tarafın tutunduğu Temmuz 325 tarih 94, Ağustos 339 tarih 4 ve 5 sayılı tapu kayıtlarının ve ifraz haritalarının ilk tesis tarihinden itibaren tüm tedavülleri ile birlikte, kayıtların eski yazı olması nedeniyle uzman bilirkişi de görevlendirilmek suretiyle Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.09.2010 gününde oybirliği ile karar verildi.
