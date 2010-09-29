@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/8345 E. , 2010/7030 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ihraç etme suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İstanbul 12. Ağır Ceza Mahkemesiyle, ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 9.2.2010 gün ve 2010/66 E. 2010/18 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.9.2010 tarihinde oybirliğiyle karar verildi.
