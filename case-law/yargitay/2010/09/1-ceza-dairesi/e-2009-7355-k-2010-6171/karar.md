@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2009/7355 E. , 2010/6171 K.
+
+"İçtihat Metni"
+...'ı kasten öldürmeye teşebbüsten, ...'ı silahla yaralamaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (GAZİANTEP) Üçüncü Ağır Ceza Mahkemesinden verilen 05.03.2009 gün ve 188/88 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- Sanığın, mağdur ...’in hayati önemi olan vücut bölgesini hedef seçip, etkili mesafeden av tüfeği ile ateş ederek, sağ ön kol dorsalde 10x10 cm.lik kas ve kemiğe uzanan yaralanmaya, sağ ön kolda hayat fonksiyonlarını 4. derecede etkileyecek ulna ve radius parçalı kırığına yol açacak ve hayati tehlikeye neden olmayacak şekilde yaralayarak mağduru öldürmeye teşebbüs ettiği olayda; teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK’nun 35. maddesi ile yapılan uygulama sırasında, meydana gelen zararın ağırlığı dikkate alınarak makul bir ceza yerine, hiç isabet bulunmayan hallerde uygulanılabilecek şekilde 9 yıl hapis cezasına hükmolunması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2- a) Mağdur ...’i “öldürmeye teşebbüs” suçu yönünden,
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı haksız tahrik ve takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin meşru savunmaya, suç vasfına, tahrikin derecesine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA,
+b) Mağdur ...’yi “kasten yaralama” suçu yönünden,
+5728 sayılı Kanun’un 562. maddesi uyarınca değiştirilen 5271 sayılı CMK nun 231. maddesinde düzenlenen hükmün açıklanmasının geri
+bırakılmasında; ceza miktarının üst sınırının 2 yıla çıkartılması, soruşturulması ve kovuşturulması şikayete bağlı olan suçlarla ilgili sınırlandırmanın da kaldırılması nedeniyle yerel mahkemece yeniden değerlendirme yapılmasında zorunluluk bulunması ,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün tebliğnamedeki düşünceye aykırı olarak BOZULMASINA, 28.09.2010 gününde oybirliği ile karar verildi.
