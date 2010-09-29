@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/8208 E. , 2010/7017 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Büyükçekmece 1. Asliye Ceza Mahkemesiyle, Saray Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Saray Asliye Ceza Mahkemesinin 24.03.2010 gün ve 2010/53 E. 2010/121 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.09.2010 tarihinde oybirliğiyle karar verildi.
