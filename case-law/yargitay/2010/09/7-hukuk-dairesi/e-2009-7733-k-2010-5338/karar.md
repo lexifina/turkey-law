@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7733 E. , 2010/5338 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay’ca incelenmesi davalı hazine tarafından istenilmekle temyiz isteğinin süresinde olduğu anlaşıldı, dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 101 ada 195 parsel sayılı 16399,97 m2 yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olduğundan söz edilerek ham toprak niteliğiyle davalı hazine adına tespit edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 101 ada 195 parsel sayılı taşınmaz üzerinde tespit gününde lehine tescil hükmü verilen davacı taraf yararına 3402 Sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen zilyetlikle taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davalı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 29.09.2010 gününde oybirliği ile karar verildi.
