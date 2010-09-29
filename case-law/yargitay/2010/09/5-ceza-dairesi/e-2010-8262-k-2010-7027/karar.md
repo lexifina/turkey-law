@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/8262 E. , 2010/7027 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma ve üye olma suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Adana 8. Ağır Ceza Mahkemesiyle, Adana 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 7. Asliye Ceza Mahkemesinin 25.12.2009 gün ve 2009/1176 E. 2009/1181 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.9.2010 tarihinde oybirliğiyle karar verildi.
