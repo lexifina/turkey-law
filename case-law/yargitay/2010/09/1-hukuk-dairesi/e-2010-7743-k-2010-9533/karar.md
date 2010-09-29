@@ -1,0 +1,24 @@
+1. Hukuk Dairesi 2010/7743 E. , 2010/9533 K.
+
+"İçtihat Metni"
+MAHKEMESİ : KARACABEY ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 24/02/2010
+NUMARASI : 2007/133-2010/41
+
+Taraflar arasında görülen davada;
+Davacı, muristen intikal eden taşınmazların, kadastro işlemleri için kullanılmak üzere vekaletnameye ihtiyaç olduğunu bildiren davalı R.hile ile aldığı vekaletname kullanılarak diğer davalıya tapuda satış suretiyle devredildiğini, vekalet görevinin kötüye kullanıldığını ileriye sürerek, tapu iptal ve tescile karar verilmesini istemiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, iddianın kanıtlanamadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Karar, davacı vekilince süresinde temyiz edilmiş olmakla Tetkik Hakimi raporu okundu. Düşüncesi alındı. Dosya incelendi. Gereği görüşülüp, düşünüldü.
+Dava, vekalet görevinin kötüye kullanılması hukuksal nedenine dayalı tapu iptal ve tescil isteğine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Dosya içeriği ve toplanan deliller ile davacının bizzat çekişme konusu 10 parça taşınmazdaki paylarını 27.12.1985 tarihinde davalı E. satış suretiyle temlik ettiği, .parsel sayılı taşınmaz bakımından bir işlem yapılmadığı, .parça taşınmazla ise davacının kayden bir ilgisinin bulunmadığı saptanmak suretiyle anılan taşınmazlar yönünden davanın reddine karar verilmiş olmasında bir isabetsizlik yoktur. Davacının bu parsellere ilişkin temyiz itirazları yerinde değildir, reddine.
+Davacının, . ve . parseller yönünden temyiz itirazlarına gelince;
+Bilindiği üzere; Borçlar Kanununun temsil ve vekalet bağıtını düzenleyen hükümlerine göre, vekalet sözleşmesi büyük ölçüde tarafların karşılıklı güvenine dayanır. Vekilin borçlarının çoğu bu güven unsurundan, onun vekil edenin yararına ve iradesine uygun davranış yükümlülüğünden doğar.
+Borçlar Kanununda sadakat ve özen borcu, vekilin vekil edene karşı en önde gelen borcu kabul edilmiş ve 390/2 maddesinde "vekil, müvekkiline karşı vekaleti hüsnüniyetle ifa ile mükelleftir..." hükmüne yer verilmiştir. Bu itibarla vekil, vekil edenin yararına ve iradesine uygun hareket etme, onu zararlandırıcı davranışlardan kaçınma yükümlülüğü altındadır. Sözleşmede vekaletin nasıl yerine getirileceği hakkında açık bir hüküm bulunmasa veya yapılan işlem dış temsil yetkisinin sınırları içerisinde kalsa dahi vekilin bu yükümlülüğü daima mevcuttur. Hatta malik tarafından vekilin bir taşınmazın satışında, dilediği bedelle dilediği kimseye satış yapabileceği şeklinde yetkili kılınması, satacağı kimseyi dahi belirtmesi,ona dürüstlük kuralını, sadakat ve özen borcunu gözardı etmek suretiyle, makul sayılacak ölçüler dışına çıkarak satış yapma hakkını vermez. Vekil edenin yararı ile bağdaşmayacak bir eylem veya işlem yapan vekil değinilen maddenin birinci fıkrası uyarınca sorumlu olur.
+Öte yandan, vekil ile sözleşme yapan kişi Medeni Kanunun 3. maddesi anlamında iyi niyetli ise yani vekilin vekalet görevini kötüye kullandığını bilmiyor veya kendisinden beklenen özeni göstermesine rağmen bilmesine olanak yoksa, vekil ile yaptığı sözleşme geçerlidir ve vekil edeni bağlar. Vekil vekalet görevini kötüye kullansa dahi bu husus vekil ile vekalet eden arasında bir iç sorun olarak kalır, vekil ile sözleşme yapan kişinin kazandığı haklara etkili olamaz.
+Ne varki, üçüncü kişi vekil ile çıkar ve işbirliği içerisinde ise veya kötü niyetli olup vekilin vekalet görevini kötüye kullandığını biliyor veya bilmesi gerekiyorsa vekil edenin sözleşme ile bağlı sayılmaması, Medeni Kanunun 2. maddesinde yazılı dürüstlük kuralının doğal bir sonucu olarak kabul edilmelidir. Söz konusu yasa maddesi buyurucu nitelik taşıdığından hakim tarafından kendiliğinden (resen) göz önünde tutulması zorunludur. Aksine düşünce kötü niyeti teşvik etmek en azından ona göz yummak olur. Oysa bütün çağdaş hukuk sistemlerinde kötü niyet korunmamış daima mahkum edilmiştir. Nitekim uygulama ve bilimsel görüşler bu yönde gelişmiş ve kararlılık kazanmıştır.
+Somut olaya gelince; davacının 14.4.1981 tarihinde davalılardan R.vekil tayin ettiği ve vekilinde 26.5.2006 tarihinde 534 ve 3323 parsellerdeki davacı payını diğer davalı E.ye satış suretiyle temlik ettiği, davalı E.nin vekil R.eşi olduğu anlaşılmaktadır.
+Ne varki; .ve . parseller bakımından hükme yeterli araştırma yapıldığını söyleyebilme olanağı yoktur.
+Hal böyle olunca; yukarıda değinilen ilkeler çerçevesinde araştırma yapılarak tarafların tüm delillerinin toplanması, yerinde keşif yapılarak taşınmazların gerçek değerlerinin belirlenmesi ve sonucuna göre bir karar verilmesi gerekirken, eksik soruşturma ile yetinilip yazılı olduğu üzere hüküm kurulması doğru değildir.
+Davacının, değinilen hususa yönelik temyiz itirazı yerindedir. Kabulüyle, hükmün açıklanan nedenden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 29.9.2010 tarihinde oybirliğiyle karar verildi.
