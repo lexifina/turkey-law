@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/2413 E. , 2010/5380 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 158 ada 4 parsel sayılı 243,10 m² yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak sağlık ocağı niteliği ile davalı Tozköy Köyü Tüzel Kişiliği adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve şartlı bağışa dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 158 ada 4 parsel sayılı taşınmaz üzerinde tespit tarihinde zilyet davalı Tozköy Köyü Tüzel Kişiliği yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'nun yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 29.09.2010 gününde oybirliği ile karar verildi.
