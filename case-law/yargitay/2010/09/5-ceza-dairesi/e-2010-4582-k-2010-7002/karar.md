@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/4582 E. , 2010/7002 K.
+
+"İçtihat Metni"5188 sayılı Yasaya aykırılık suçundan sanık ...'ın yargılanması sırasında; Ankara 10. Sulh Ceza Mahkemesiyle, Şişli 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şişli 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 10. Sulh Ceza Mahkemesinin 2.12.2009 gün ve 2009/1644 E. 2009/1203 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.09.2010 tarihinde oybirliğiyle karar verildi.
