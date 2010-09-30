@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2010/1956 E. , 2010/6259 K.
+
+"İçtihat Metni"
+...'ı kasten öldürmekten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (İSTANBUL) Üçüncü Ağır Ceza Mahkemesinden verilen 16.06.2009 gün ve 94/233 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık müdafii ve müdahiller vekili taraflarından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-Sanığın 6136 sayılı Kanuna aykırılık suçundan verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar itiraz yoluna tabi olup temyiz kabiliyeti bulunmadığından, merciince incelenmek üzere inceleme dışı bırakılmıştır.
+2- Sanığın insan öldürme suçundan kurulan hükme yönelik yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ilişen cezayı azaltıcı sebebin derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan, katılan vekilinin haksız tahrik hükmünün uygulanmaması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+CMUK.nun 322 maddesinin tanıdığı yetkiye dayanılarak,
+Hapis cezasına mahkumiyetin kanuni sonucu olarak 5237 sayılı TCK.nun 53/1 maddesinin tatbiki sırasında 53/1-b maddesinde belirtilen "seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına dair hak yoksunluğunun uygulanmadığı anlaşıldığından; hüküm fıkrasının ilgili bölümündeki "mahkumiyetin yasal sonucu olarak sanığın; 5237 sayılı TCK.nun" ibaresinden sonra gelen "53/1-a-d-e" ibaresine "b" bendinin de eklenmesine karar verilmek suretiyle DÜZELTİLEN vesair yönleri usul ve yasaya uygun olan ve resen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 30.09.2010 gününde oybirliği ile karar verildi.
