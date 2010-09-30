@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/874 E. , 2010/6255 K.
+
+"İçtihat Metni"
+...'i kasten öldürmekten, ...'u bıçakla yaralamaktan ve izinsiz silah taşımaktan sanık ...'un yapılan yargılanması sonunda: hükümlülüğüne ilişkin (BAKIRKÖY) Dördüncü Ağır Ceza Mahkemesinden verilen 30/03/2009 gün ve 296/129 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanık müdafii taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1-Sanık hakkında mağdur ...'i yaralama suçundan uygulama yapılırken, cezanın önce TCK.nun 87/1-d maddesi gereğince 2 yıl 12 ay hapis olarak belirlendikten sonra aynı Kanunun 87/1-son 2. cümlesi gereğince 5 yıla çıkarılması gerekirken, TCK.nun 87/1-d maddesi gereğince doğrudan 5 yıl hapis cezası belirlenmesi sonuca etkili görülmediğinden, bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanığın maktul ...'i kasten öldürme ve mağdur ...'u kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliklerini tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, Cumhuriyet Savcısının haksız tahrik hükümlerinin uygulanması gerektiğine yönelen, sanık müdafiinin ise bir nedene yönelmeyen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 30/09/2010 gününde oybirliği ile karar verildi.
