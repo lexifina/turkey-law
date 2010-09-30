@@ -1,0 +1,11 @@
+(Kapatılan)15. Hukuk Dairesi 2010/1838 E. , 2010/4916 K.
+
+"İçtihat Metni"
+Davacı ... İnş.Turz.Tic.San.Ltd.Şti. ile davalı ... İnş.Tic.Turz.Ltd.Şti. arasındaki davadan dolayı Ankara 5. Asliye Ticaret Mahkemesince verilen 19.06.2008 gün ve 2007/268-2008/288 sayılı hükmü onayan Dairemizin 22.10.2009 gün ve 2008/7217-2009/5568 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava eser sözleşmesinden kaynaklanan alacak ile ilgili yapılan takibe itirazın iptâli talebine ilişkin olup mahkemece davanın kısmen kabulüne dair verilen kararın Dairemizce 22.10.2009 tarih 2008/7217 E. 2009/5568 K. sayılı kararıyla onanması üzerine davacı vekilince karar düzeltme talebinde bulunulmuştur.
+1-Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre davacının sair karar düzeltme talebinin reddi gerekmiştir.
+2-Davacı tarafından davalıya gönderilen 03.11.2006 tarihli ihtar ile ekli faturaya göre alacağın ödenmesi istenmiş olup bu ihtarın tebliği ile davalının temerrüde düşürüldüğü açıktır. Kaldı ki taraflar arasındaki sözleşmenin 5. maddesinde de bakiye iş bedelinin fatura tanzim tarihinden itibaren 15 günlük sürede ödenmesi kabul edilmiştir. Bu nedenle 03.11.2006 tarihli yazının tebliği ile sözleşmenin 5. maddesinde belirtilen 15 günlük sürenin eklenmesiyle bulunan 23.11.2006 tarihi ile takip tarihi olan 02.03.2007 arasında gerçekleşen faize hükmedilmesi gerekir. Mahkeme kararının birikmiş faize ilişkin ret kararı yerinde olmayıp kararın bozulması gerekir. Nevar ki Dairemizce zuhulen kararın onandığı anlaşılmakla davacının karar düzeltme talebinin kabulü ile onama kararının kaldırılması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacının sair karar düzeltme taleplerinin reddine 2. bent gereğince Dairemizin 22.10.2009 tarih, 2008/7217 E. 2009/5568 K. sayılı ilâmının kısmen kaldırılarak kararın BOZULMASINA, fazla alınan ve ödediği karar düzeltme peşin harcının istek halinde davacıya geri verilmesine, 30.09.2010 gününde oybirliğiyle karar verildi.
