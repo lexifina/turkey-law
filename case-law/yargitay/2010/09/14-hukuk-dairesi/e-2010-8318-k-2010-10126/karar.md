@@ -1,0 +1,16 @@
+(Kapatılan)14. Hukuk Dairesi 2010/8318 E. , 2010/10126 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 07.05.2008 gününde verilen dilekçe ile tapu iptali ve tescil, haciz şerhinin terkini istenmesi üzerine yapılan duruşma sonunda; davacının Ankara Sosyal Güvenlik İl Müdürlüğüne karşı açtığı davası yönünden karar verilmesine yer olmadığına, diğer davalılar yönünden kabulüne dair verilen 24.03.2010 günlü hükmün Yargıtayca incelenmesi davalı SGK vekili ve ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı 119 ada 1, 2, 3, 4, 5 ve 6 parsel sayılı taşınmazları davalılardan Çalış Belediyesi Tüzel Kişiliğinin ihtiyari aleni ihalesi sonucu ihalede satın aldığını, işlemin kesinleştiğini, bedellerini davalı belediyeye ödediğini, ancak tapuda tescil işlemi yapılmadığını, bu arada diğer davalılar lehine ihtiyati haciz ve tedbir kayıtları konduğunu taşınmazların takyitsiz olarak adına tescilini istemiştir.
+Davalılardan SGK, borçlu belediye ile uzlaşma komisyonunda anlaştıklarını, kayıtlardaki hacizlerin terkini için de tapu sicil müdürlüğüne başvurduklarını bildirmiş, kamu alacaklısı Hazine davanın reddini savunmuş, kayıt maliki davalı davacıya mülkiyeti geçirmeye hazır olduklarını belirtmiş, diğer davalılar savunmada bulunmamışlardır.
+Mahkemece dava kabul edilmiştir.
+Hükmü davalılardan SGK ve Hazine temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davalı SGK’nun bütün temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2010/8318-10126
+2- İcra ve İflas Kanununun 257 maddesine göre, ihtiyati haciz rehinle temin edilmemiş ve vadesi gelmiş borcun tahsili amacı ile uygulanır. Tapu kaydına işlenen ihtiyati haciz şerhi ile taşınmaza getirilen kısıtlamanın varlığı üçüncü kişilere duyurulmuş olur. İhtiyati tedbir ise, HUMK'nun 101 ile 103. maddelerinde düzenlenmiş, geçici nitelikte bir önlem olup taşınmazların rızaen üçüncü kişilere devir ve temlikinin önlenmesini sağlar. Kayıtlardaki bu tür kısıtlamalar daima alacaklı yararınadır. Türk Medeni Kanununun 705.maddesine göre taşınmaz mülkiyetinin kazanılması tescille olanaklıdır. Diğer taraftan aynı kanununun 1020.maddesi uyarınca tapu sicili herkese açıktır. Taşınmaz maliki tapu sicilinde görünürde malik olarak kim ise odur. Dolayısıyla taşınmaz malikinden hak ve alacaklı olanlar borçlunun mal varlığında bulunan taşınmaz mallara müracaat ederek alacağını tahsil etmek yetkisine sahiptir.
+Dava 7.5.2009 tarihinde açılmış olup kayıtlardaki tedbir ve haciz şerhleri bu tarihten önce başka bir deyişle mülkiyet davalı ... Belediyesinde iken ve onun borçlarından dolayı işlenmiştir. Davacı ise mülkiyeti hükümle daha sonra kazandığından haciz ve tedbir şerhlerinden sorumludur. Dolayısıyla kayıtlardaki haciz ve tedbir şerhlerinin kaldırılmasına olanak yoktur.
+Mahkemece yapılan bu saptamalar bir yana bırakılarak taşınmaz mülkiyetinin davacıya takyitler kaldırılmak suretiyle intikal ettirilmesi doğru olmadığından karar bozulmalıdır.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalı SGK'nun temyiz itirazlarının reddine, 2.bent uyarınca hükmün temyiz eden davalı kamu alacaklısı Hazine yararına BOZULMASINA, 8.10.2010 tarihinde oybirliği ile karar verildi.
