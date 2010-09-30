@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/8826 E. , 2010/10321 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : 213 sayılı VUK.nun 359/a-2, 765 sayılı TCK.nun 59.mad.5 ay hapis cezası, hükmün açıklanmasının geri bırakılmasına yer olmadığına dair karar
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine,incelenen dosya içeriğine göre sanık müdafisinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+213 sayılı Yasanın 359/a-2 maddesinin 5728 sayılı Yasanın 276. maddesi ile yapılan değişiklikten önceki halinde “hükmolunan hapis cezasının para cezasına çevrilmesinde hapis cezasının her bir günü için sanayi kesiminde çalışan 16 yaşından büyük işçiler için yürürlükte bulunan asgari ücretin bir aylık bürüt tutarının yarısının esas alınacağına” ilişkin hükmün,değişiklikten sonra maddede belirtilen hürriyeti bağlayıcı cezanın 5237 sayılı TCK’nın 52/2. maddesinde belirlenen miktarlar esas alınarak paraya çevrileceği dikkate alındığında, hükmün gerekçesinde; 01.06.2005 gün yürürlüğe giren 5252 Yasanın 9/3. maddesi uyarınca olay tarihinde yürürlükte bulunan ve daha sonradan yürürlüğe giren anılan değişiklik hükümleri olaya uygulanarak bulunacak sonuç cezaların karşılaştırılması suretiyle lehe olan hükmün belirlenmesi gerekirken, soyut ifadelerle sonraki değişikliğin sanık lehine olmadığından bahisle ve olayda uygulanma imkanı bulunmayan 647 sayılı Yasanın 4. maddesi gözetilerek yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 30.09.2010 gününde oybirliğiyle karar verildi.
