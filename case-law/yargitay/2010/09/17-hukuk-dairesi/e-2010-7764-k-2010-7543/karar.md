@@ -1,0 +1,12 @@
+(Kapatılan)17. Hukuk Dairesi 2010/7764 E. , 2010/7543 K.
+
+"İçtihat Metni"Mahkemesi :İcra Hukuk Mahkemesi
+
+Taraflar Arasındaki istihkak davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı üçüncü kişi tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı (üçüncü kişi) vekili, Tuzla İcra Müdürlüğü’nün 2007/3107 Esas sayılı dosyasında yazılan talimat uyarınca, Manavgat 2. İcra Müdürlüğü’nün 2008/246 Talimat sayılı dosyasında yapılan 03.04.2008 günlü hacze konu menkullerin davacıya ait olduğunu, borçlunun iki yıldır kayıp olması nedeni ile ödeme emrinin davacı tarafından alındığını,ancak borçlunun faaliyet adresinin haciz mahalli ile ilgisinin bulunmadığını, davacının iş yerini boş olarak kiraladığını, mahcuzların faturalarının bulunduğunu belirterek istihkak iddiasının kabulü ile haczin kaldırılmasına karar verilmesini istemiştir.
+Davalı (alacaklı) vekili, bu davada asıl icra müdürlüğünün bulunduğu yer icra hukuk mahkemesinin yetkili olduğunu,haczin ödeme emrinin tebliğ edildiği yerde yapıldığını ve evrak aramasında borçluya ait belgelerin ele geçtiğini,borçluya ait işletmenin alacaklıdan mal kaçırmak için üçüncü kişi tarafından işletildiğini belirterek davanın reddine karar verilmesi gerektiğini savunmuştur.
+Davalı (borçlu), usulüne uygun davetiye tebliğine rağmen duruşmalara katılmadığı gibi cevap da vermemiştir.
+Mahkemece toplanan delillere göre: “haczin ödeme emrinin tebliğ edildiği adreste yapılması nedeni ile İİK’nun 97/a maddesindeki mülkiyet karinesinin borçlu dolayısıyla alacaklı yararına bulunduğu, ispat yükü kendisine düşen üçüncü kişinin istihkak iddiasını kanıtlamaya elverişli delileri dosyaya sunamadığı, davacı ile borçlunun kardeş olduğu ve istihkak iddiasının alacaklıdan mal kaçırmak için danışıklı olarak ileri sürüldüğü “gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı üçüncü kişi vekili tarafından temyiz edilmiştir.
+Dava, üçüncü kişinin İİK’nun 96. vd. maddeleri uyarınca açtığı “istihkak” davası niteliğindedir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı (üçüncü kişi) ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda yazılı 17,15 TL peşin harcın onama harcına mahsubuna 30.9.2010 gününde oybirliğiyle karar verildi.
