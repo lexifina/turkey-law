@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/4331 E. , 2010/6260 K.
+
+"İçtihat Metni"
+Adam öldürmek ve izinsiz silah taşımak suçlarından (Hami oğlu) ... ve ... haklarında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun (Hami oğlu) ...'nin 82/a,j, 62, 6136 sayılı Yasanın 13/1, 59, ...'nın 82/a,j, 62. Maddeleri gereğince hükümlülüklerine dair (...) Birinci Ağır Ceza Mahkemesinden verilen 10.11.2009 gün ve 42/218 sayılı karar resen temyize tabi olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükme yönelik temyiz bulunmadığı ve ceza miktarı itibariyle resen de temyize tabi olmadığı anlaşılan hüküm inceleme dışı bırakılmıştır.
+Resen inceleme kapsamında kalan hükümlüler ... ve ... hakkında ...'ı öldürmek suçundan, hükümlü ... hakkında 765 Sayılı Türk Ceza Kanununun 450/4-10, 59, 31, 33. Maddeleri, hükümlü ... Kadir hakkında 65/son maddesi delaletiyle 450/4-10, 59, 31, 33 maddeleri uyarınca kurulup Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7/2. Maddesinin ve 5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi gereğince yeniden ele alınıp, lehe olan yasanın belirlenmesi sonucu kurulan hükümlerde isabetsizlik görülmemiş olduğundan, resen temyize tabi hükümlerin kısmen tebliğnamedeki düşünce gibi (ONANMASINA) 30.09.2010 gününde oybirliği ile karar verildi.
