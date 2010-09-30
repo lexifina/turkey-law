@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/6316 E. , 2010/7057 K.
+
+"İçtihat Metni"Zimmet, resmi artırma ve eksiltmeye hile ve fesat karıştırmak suçlarından sanıklar ..., ..., ..., ..., ... ve ...’un yapılan yargılanmaları sonunda; atılı suçlardan beraetlerine dair, Sakarya 2. Ağır Ceza Mahkemesinden verilen 26.12.2008 gün ve 2007/256 Esas, 2008/366 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi müşteki vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Kamu davasına usulen katılıp, katılan sıfatını almayan müşteki Belediye vekilinin hükmü temyize hakkı bulunmadığından temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nun 317. maddesi uyarınca REDDİNE, 30.09.2010 tarihinde oybirliğiyle karar verildi.
