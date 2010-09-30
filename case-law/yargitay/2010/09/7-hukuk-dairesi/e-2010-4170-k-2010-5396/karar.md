@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2010/4170 E. , 2010/5396 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, ... Spor Yelken ve Kürek Kulübü Derneği ... şubesinin T.M.K. 87/2 maddesi uyarınca kendiliğinden sona erdiğinin tespiti istemine ilişkindir. Davada hasım olarak derneğin ... şubesine izafeten kurucu üyeler gösterilmiştir.
+Mahkemece davanın reddine karar verilmiş ise de varılan sonuç davanın niteliğine, dosya içeriğine ve yasal düzenlemelere uygun düşmemiştir.
+5253 sayılı Dernekler Kanununun 2/h maddesinde dernek şubeleri, dernek faaliyetlerinin yürütülebilmesi için bir derneğe bağlı olarak açılan, tüzel kişiliği olmayan ve bünyesinde organları bulunan alt birim olarak tanımlanmıştır. Bu olgu gözetildiğinde, kanun ile derneklere şube açma imkanının tanınması ve dernek şubelerinin organlarının bulunması, şubelerin tüzel kişiliği bulunduğu şeklinde yorumlanamaz.
+Somut olaya gelince; dava, ... Spor Yelken ve Kürek Kulübü Derneği ... Şubesinin ilk genel kurul toplantısının kanunda öngörülen sürede yapılmamış olması ve zorunlu organlarını oluşturmaması nedeniyle dağıldığının tespiti istemiyle açılmıştır. Az yukarıda açıklanan hukuksal olgular gözetildiğinde, şubenin tüzel kişiliğinin ve dolayısıyla davada taraf olma ehliyetinin bulunmaması nedeniyle taraf teşkili sağlanmadığından mahkemece, dava dilekçesinin Dernek Merkezine tebliği sağlanarak tüzel kişiliğe haiz Dernek Merkezi tarafından Dernek Şubesinin savunulması ve delillerini ibraz olanağı tanınarak yargılamaya devam edilmesinin gerektiği kuşkusuzdur.
+Hal böyle olunca, tüzel kişiliği bulunmayan dernek şubesi aleyhine açılan davanın esasına girilerek yazılı biçimde karar verilmesi isabetsiz görüldüğünden hükmün BOZULMASINA, davacının esasa ilişkin temyiz itirazlarının şimdilik incelenmesine yer olmadığına, 30.09.2010 gününde oybirliği ile karar verildi.
