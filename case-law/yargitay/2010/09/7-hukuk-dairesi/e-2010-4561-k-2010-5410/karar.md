@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/4561 E. , 2010/5410 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 140 ada 5 parsel sayılı 4408,13 metrekare yüzölçümündeki taşınmaz ham toprak niteliğiyle davalı hazine adına tespit edilmiştir. Davacı ... tapu kaydına, miras yoluyla gelen hakka ve paylaşmaya dayanarak dava açmıştır. Mahkemece davanın kabulüne, 140 ada 5 parsel sayılı taşınmazın davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 140 ada 5 parsel sayılı taşınmazın davacı ...’nun tutunduğu, davalı hazinenin de taraf olduğu tescil davası sonucu oluşan 13.8.1953 tarih 7 sayılı tapu kaydı kapsamında kaldığı, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 30.09.2010 gününde oybirliği ile karar verildi.
