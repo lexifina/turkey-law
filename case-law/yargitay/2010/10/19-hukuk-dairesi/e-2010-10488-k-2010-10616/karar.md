@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/10488 E. , 2010/10616 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Mahkemesi
+
+- K A R A R -
+
+Uyuşmazlığın kefalet nedeniyle ödenen bedelin rücuen tahsili isteminden kaynaklanmasına ve tarafların sıfatına göre kararın temyiz incelemesi Dairemizin görevi dışındadır.
+
+SONUÇ : Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yüksek 13.Hukuk Dairesi Başkanlığına gönderilmesine, 01.10.2010 gününde oybirliğiyle karar verildi.
