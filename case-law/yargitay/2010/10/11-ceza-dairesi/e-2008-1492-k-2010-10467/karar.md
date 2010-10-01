@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2008/1492 E. , 2010/10467 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık,resmi evrakta sahtecilik.
+HÜKÜM : ...: 1- Dolandırıcılık eyleminden açılan davanın zaman aşımı nedeniyle ortadan kaldırılması 2- Sahtecilik eyleminden beraat.
+
+1- Dolandırıcılık suçundan kurulan hükmün temyizinde;
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK nun 102/4. ve 104/2 maddelerinde öngörülen dava zamanaşımı, suçun işlendiği tarihten hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle ortadan kaldırıldığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılanın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Resmi evrakta sahtecilik suçundan kurulan hükme yönelik temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; yüklenen "resmi belgede sahtecilik" suçunun suç tarihinden sonra yürürlüğe giren 5237 sayılı TCK.nun 204/1.maddesindeki cezasının türü ve üst sınırı itibariyle tabi olduğu ve sanık lehine olan aynı Kanunun 66/1-e ve 67. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılanın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 Sayılı TCK.nun 66/1-e, 67. maddeleri uyarınca DÜŞÜRÜLMESİNE, 01.10.2010 gününde oybirliği ile karar verildi.
