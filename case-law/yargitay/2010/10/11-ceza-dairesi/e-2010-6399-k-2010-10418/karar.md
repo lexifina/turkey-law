@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/6399 E. , 2010/10418 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Mahkumiyet
+
+1-Sanığın aşamalardaki savunmalarında Dershaneleri Ltd. Şt’nin kurucu ortağı ve aynı zamanda şirketi temsile yetkili kişi olduğunu, şirketin birçok il ve ilçede şubesinin bulunduğunu suça konu bononun şubesinde bizzat müşteki tarafından oradaki görevliler huzurunda imzalanarak alınmış olup o şubede kardeşinin görevli olduğunu, kendisinin bonoyu daha sonra gördüğünü savunmuş olması karşısında; gerçeğin kuşkuya yer vermeyecek şeklide belirlenmesi açısından; bononun düzenlenmesi sırasında hazır bulunan Beyoğlu şubesi çalışanları ile bu şubede görevli kardeşi tespit edilerek bononun ne şekilde düzenlendiği hususunda beyanları alınıp, imza mukayesesinde esas olarak kullanılmak üzere, katılanın suça konu senedin düzenlendiği iddia olunan 2000 yılı ve öncesi tarihlere ait imza örneklerini temini ile Adli Tıp Kurumu İhtisas Dairesinden rapor aldırılarak sanığın hukuki durumunun takdir ve tayini gerekirken, senedin takibe konulduğu tarihten de sonrasına ait imza örnekleri dikkate alınarak düzenlenmiş yetersiz bilirkişi raporuna itibar edilerek eksik soruşturmayla yazılı şekilde hüküm kurulması,
+2-Kabule göre de; ayrıntıları Yargıtay Ceza Genel kurulunun 22.12.2009 gün, Esas Karar sayılı ilamında açıklandığı üzere, adli sicil kaydına göre sabıkası bulunmayan sanık hakkında yasal ve yeterli gerekçe gösterilmeden, yasa metninin tekrarı niteliğinde soyut ifadeler ile ertelemeye ve 5237 sayılı Yasanın 231.maddesinin uygulanmasının yer olmadığına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebelerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 01.10.2010 gününde oybirliğiyle karar verildi.
