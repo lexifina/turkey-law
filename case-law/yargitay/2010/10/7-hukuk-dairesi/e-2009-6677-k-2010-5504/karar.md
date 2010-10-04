@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/6677 E. , 2010/5504 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 111 ada 18 parsel sayılı 6.157,44 m2 yüzölçümündeki taşınmaz tapu kaydına ve bağışlamaya dayanılarak davacı ..., davalı ... ve dava dışı Özcan Güven adına 1/3’er paylı olarak tespit ve tescil edilmiştir. Tespitten sonra dava dışı ..., dava konusu taşınmazdaki 1/3 payını kayden davacı ...’e devretmiştir. Davacı ..., tapu kaydına, miras yolu ile gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak davalı ...’in 1/3 payının iptali ile adına tapuya tescili istemiyle dava açmıştır. Mahkemece davanın kabulüne, dava konusu 111 ada 18 parsel sayılı taşınmazdaki davalı ...’in 1/3 payının iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava, dava konusu 111 ada 18 parsel sayılı taşınmazın davalı ... adına olan 1/3 payına yönelik tapu iptal ve tescil istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı ...’in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden harç alınmasına yer olmadığına, 04.10.2010 gününde oybirliği ile karar verildi.
