@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/244 E. , 2010/6326 K.
+
+"İçtihat Metni"
+...'i kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'nun yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KADIKÖY) Birinci Ağır Ceza Mahkemesinden verilen 09/04/2009 gün ve 316/118 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1) Sanık hakkında hükmolunan ceza miktarlarına göre, sanık müdafiinin duruşmalı inceleme isteminin CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+2) Oluşa ve dosya içeriğine göre, sanık ...'nin mağdur ...'ı omzundan, sağ ve sol bacağından tabanca ile yaralayarak hayati tehlike geçirmeksizin sol femurda kırık oluşturacak şekilde yaraladığı olayda, zarar ve tehlikenin ağırlığına göre, öldürmeye teşebbüs suçundan, TCK.nun 35. maddesi ile 12 yıl ceza tayin edilmesinde bir isabetsizlik görülmediğinden, tebliğnamedeki bu hususa yönelen eleştiri düşüncesi benimsenmemiştir.
+3) Toplanan deliller karar yerinde incelenip, sanığın öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, haksız tahrikin derecesine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına ve tutuklulukta geçen süreye göre sanık müdafiinin tahliye isteminin reddine, 04/10/2010 gününde oybirliği ile karar verildi.
