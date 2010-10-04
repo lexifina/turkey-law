@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2007/9805 E. , 2010/10547 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik,adli belge tanzimi sırasında görevli memura yalan beyanda bulunmak
+HÜKÜM : 765 S.Y.nın 343/2. maddesine göre mahkümiyet
+
+Suç tarihinden önce kasıtlı bir suçtan mahkumiyeti bulunması nedeniyle 5728 sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulama olanağı bulunmayan sanık hakkında, toplanan deliller karar yerinde incelenip, sanığa yüklenen “adli belge tanzimi sırasında görevli memura kimliği hakkında yalan beyanda bulunmak” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin nitelik ve dereceleri ile azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın cezanın paraya çevrilmesi gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle mahkûmiyet hükmünün istem gibi ONANMASINA, 04.10.2010 gününde oybirliğiyle karar verildi
