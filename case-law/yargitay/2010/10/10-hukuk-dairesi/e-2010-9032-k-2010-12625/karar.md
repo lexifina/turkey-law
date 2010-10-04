@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/9032 E. , 2010/12625 K.
+
+"İçtihat Metni" ... adına Av. ... ile.... arasındaki dava hakkında...... tarafından verilen 10.04.2008 günlü ve 516/160 sayılı hükmün, Dairemizin 15.03.2010 tarih ve 16554/3642 sayılı ilamı ile Düzeltilerek Onanmasına karar verilmişti. Davalı vekili tarafından maddi hatanın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanununun 8. maddesinin son fıkrası hükmüne göre, İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamaz. Öte yandan; Dairemiz kararında belirtilen, Anayasa Mahkemesinin iptal hükmü sonucu, dava tarihi itibarıyla yürürlükteki mevzuat ve içtihatlara uygun olarak açılan davanın, söz konusu iptal hükmü nedeniyle oluşan hukuksal duruma göre, kısmen reddine karar verilmesinde, tarafların sorumluluğunun bulunmaması karşısında; Dairemizin 15.03.2010 tarih ve ..../.... sayılı ilamına yönelik, davacı vekilinin karar düzeltme isteği niteliğini taşıyan başvurusunun reddi gerekir.
+SONUÇ: Yukarıda yazılı sebepten dolayı karar düzeltme talebinin REDDİNE, 04.10.2010 gününde oybirliğiyle karar verildi.
