@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/3793 E. , 2010/7139 K.
+
+"İçtihat Metni"
+Hukuki ilişkiye dayanan alacağını tahsil etmek amacıyla yaralama ve tehdit suçlarından sanık ...’nın yargılanması sırasında; ... 25. Asliye Ceza Mahkemesiyle ... 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine,iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 25. Asliye Ceza Mahkemesinin 2007/3220 Esas sayılı dava dosyası ile, ... 14. Ağır Ceza Mahkemesinin 2009/42 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 14. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.10.2010 tarihinde oybirliğiyle karar verildi.
