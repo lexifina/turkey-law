@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/1433 E. , 2010/6325 K.
+
+"İçtihat Metni"Yağma suçunu kolaylaştırmak maksadıyla ...'i öldürmekten, yağmadan ve izinsiz silah taşımaktan sanık ...'nin bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (BAKIRKÖY) Altıncı Ağır Ceza Mahkemesinden verilen 09/09/2009 gün ve 271/261 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesi ve duruşmalı incelemede sübuta, delillerin mahkumiyet için yeterli olmadığına, sanığın sübuta ve eksik incelemeye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA),ceza miktarına ve tutuklulukta geçen süreye göre sanık müdafiinin tahliye isteminin reddine, 04/10/2010 gününde oybirliği ile karar verildi.
+
+04/10/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... 'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii avukat ... 'in yokluğunda 07/10/2010 gününde usulen ve açık olarak anlatıldı.
