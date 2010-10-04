@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/4060 E. , 2010/6311 K.
+
+"İçtihat Metni"Adam öldürmek suçundan sanık olarak (Batman) Ağır Ceza Mahkemesince yapılan yargılanması sonunda, beraatine karar verilen ...'ın tutuklu kaldığı günler için 466 sayılı yasa uyarınca vaki tazminat isteği üzerine (MİDYAT) Ağır Ceza Mahkemesince yapılan incelemede; dosyada miktarı yazılı maddi-manevi tazminatın davalı hazineden alınarak adıgeçen davacıya ödenmesine dair ittihaz olunan 15/04/2010 gün ve 16/52 sayılı kararın Yargıtayca incelenmesi davalı hazine vekili ile davacı vekili taraflarından istenilmiş olduğundan dava dosyası Cumhuriyet Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1-Davalı hazine vekilinin tehir-i icra talebi hususunda mahallinde bir karar verilmesi mümkün görülmüştür.
+2-Toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olan kanaatine, takdirine ve dosya içeriğine göre, davacının tutuklu kaldığı günler için lehine yazılı miktarda maddi ve manevi tazminata hükmolunmasında yasaya aykırı bir husus bulunmadığından, davacı vekilinin maddi ve manevi tazminat miktarının az olduğuna vesaireye, davalı hazine vekilinin tayin edilen tazminat miktarının fazla olduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 04/10/2010 gününde oybirliği ile karar verildi.
