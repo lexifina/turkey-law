@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7617 E. , 2010/5500 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 101 ada 3612 parsel sayılı 24.131,42 m² yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altındaki yerlerden olduğundan söz edilerek ham toprak niteliği ile davalı hazine adına tespit edilmiştir. Davacı ... ve ... satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... ve ... tarafından temyiz edilmiştir.
+Davacı ... ve ...’in dava konusu 101 ada 3612 parsel sayılı taşınmaz üzerinde ekonomik amaca uygun zilyetliklerinin bulunmadığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlendiğine göre davanın reddine karar verilmesinde bir isabetsizlik bulunmamaktadır. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ... ve ...’in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın temyiz eden davacı ... ve ...’den alınmasına, 04.10.2010 gününde oybirliği ile karar verildi.
