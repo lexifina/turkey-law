@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7248 E. , 2010/5520 K.
+
+"İçtihat Metni"
+1-Dava konusu 215 ada 4 ve 9 parsel sayılı taşınmazların komşu taşınmazı olan 215 ada 5 parsel sayılı taşınmaza revizyon gören ve Toprak Tevzi çalışmaları sırasında 9 ada 2578 parsel sayı ile Şamil Uğurlu adına tespit edilen parsele uygulandığı belirtilen Ağustos 1959 tarih 229 sıra nolu tapu kaydının oluşumundan itibaren tüm gittilerini, iktisap sebeplerini de gösterecek şekilde onaylı örneklerinin,
+2-Toprak Tevzi çalışmaları sırasında ... adına belirtilen 6 ada 2566 sayılı parselden ifrazen oluşarak 2553 ve 2552 parsel sayılarını alan taşınmazlara uygulandığı belirlenen 20.11.1960 tarih 78 sıra nolu tapu kaydının da yine oluşumundan itibaren tüm gittileri ile birlikte onaylı örneklerinin,
+3-Yine aynı belirtmelik haritasında 11 ada 2576 parsel numarası ile ... adına gösterilen taşınmaza ait 23.05.1966 tarih 138 sıra nolu tapu kaydının tesisinden itibaren tüm gittileri ile birlikte onaylı örneklerinin getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 04.10.2010 gününde oybirliği ile karar verildi.
