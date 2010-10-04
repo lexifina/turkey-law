@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2008/3317 E. , 2010/10574 K.
+
+"İçtihat Metni"
+
+Sanık ... hakkında, MERSİN 4.Asliye Ceza Mahkemesi tarafından verilen 03.11.2003 gün ve Esas,Karar sayılı hükmün temyiz edilmeyerek kesinleştiği; diğer sanıklar vel’ın vaki temyizleri üzerine dosyanın Yargıtay Cumhuriyet Başsavcılığınca 5320 sayılı Yasanın 8/2 maddesince iade edilmesinin sanıklar ve ile ilgili olduğu ve hükümlü ... yönünden farklı bir yargılama usulü olan uyarlama yargılamasının yapılması gerektiği gibi, Yargıtay Ceza Genel Kurulunun 18.09.2007 gün 125-186 sayılı kararında da açıklandığı üzere ikisinin bir arada yargılanamayacağı gözetilmeden hükümlü ...’in da yargılamaya dahil edilerek hakkında yeniden kurulan hüküm hukuken geçersiz olup yok hükmünde olduğundan hükümlünün vaki temyiz isteğinin 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 317. maddesi uyarınca REDDİNE, lehe olan Yasanın belirlenmesi için gereğinin mahallinde takdir ve ifasına, 04.10.2010 gününde oybirliğiyle karar verildi.
