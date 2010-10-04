@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/6706 E. , 2010/5513 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 103 ada 11 ve 13 parsel sayılı taşınmazlar sırasıyla 2.782,93 m2 ve 2.349,66 m2 yüzölçümleriyle miras yolu ile gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ..., miras yolu ile gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava konusu taşınmazların miras bırakanı ... mirasçıları adına miras payları oranında tapuya tescili istemiyle dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın davacı ...’den alınmasına, 04.10.2010 gününde oybirliği ile karar verildi.
