@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/6940 E. , 2010/5745 K.
+
+"İçtihat Metni"MAHKEMESİ : EĞİRDİR İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanık ...'nin beraatine karar verilmiş; hüküm, yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanık ... Demirtaş savunmasında, kendisine ait ...plaka sayılı aracını Isparta 2.İcra Müdürlüğünün 2006/2523 Esas sayılı dosya borcunu ödemek için 17/12/2007 tarihinde sattığını belirtmiş ise de, bu dosya borcunu aracın satımından çok önce 06/03/2007 tarihinde toplam 6.378,55 TL ödeyerek kapattığının saptanması karşısında, bu yöndeki savunmasına itibar edilmemesi gerekir. Ancak, tapuda sanık adına kayıtlı herhangi bir taşınmazı bulunmamakla birlikte, Eğirdir Belediye Başkanlığından gelen cevabi yazıda, borçlu adına emlak kayıtlarının bulunduğu anlaşılmakla; taşınmazların değerlerinin, borcu karşılamaya yeterli olup olmadığı araştırılarak sonucuna göre sanığın hukuki durumunun tayin edilmesi gerekirken, eksik araştırma ile sanığın beraatine karar verilmesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 04.10.2010 gününde oybirliğiyle karar verildi.
