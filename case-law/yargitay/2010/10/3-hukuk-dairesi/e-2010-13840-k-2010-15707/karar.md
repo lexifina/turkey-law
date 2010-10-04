@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2010/13840 E. , 2010/15707 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava ve birleşen dava dilekçesinde fazlaya ilişkin hak saklı tutularak ıslah ile artırılan 1.750 TL alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın ve birleştirilen davanın kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
+Ancak, asıl dava ve birleştirilen davada; müddeabihin ıslah ile artırılan kısmına ıslah tarihinden itibaren faiz yürütülmesi gerekirken, dava tarihinden itibaren faiz yürütülmesine hükmedilmiş olması usul ve yasaya uygun değildir.
+Bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden, bu yöne ilişen temyiz itirazlarının kabulü ile hüküm fıkrasının 1 ve 2. bentlerinde yer alan “dava tarihinden itibaren” ifadesi çıkartılarak yerlerine ayrı ayrı “10 TL lik kısmının dava tarihinden itibaren, 1.740 TL lik kısmının ise ıslah tarihi olan 24.09.2007 tarihinden itibaren” ifadesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 04.10.2010 tarihinde oybirliği ile karar verildi.
