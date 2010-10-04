@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2007/20016 E. , 2010/15109 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Uyarlama isteminin reddine
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Konya 3.Asliye Ceza Mahkemesi’nin 29.06.2005 tarih ve 2005/189 müteferrik sayılı kararında, T.C.Anayasası’nın 40/2, 5271 sayılı CMK’nın 34/2, 232/6 ve 291.maddelerinde öngörülen yöntemlere uygun olarak temyiz yasa yoluna başvurulabileceğinin hükümde gösterilmediği, kanun yolu merciinin de yanlış belirtildiği ve bu nedenle hükümlünün temyiz başvurusunun süresinde olduğu kabul edilerek inceleme yapılmıştır.
+5252 sayılı Yasanın 9/3 maddesi uyarınca, 5237 sayılı TCK’nın uyarlanması istemi üzerine kurulan hükümlerin, Yargıtay Ceza Genel Kurulu’nun 27.12.2005 gün 3-162/173 ve 24.01.2006 gün 11-2005/136-2006/3 sayılı kararları ve Dairemizin uygulamalarına göre temyizi olanaklı bulunduğundan; Konya 3.Ağır Ceza Mahkemesi’nin 18.07.2005 gün,2005/1174 Değişik İş sayılı itirazın reddine ve Konya 1.Ağır Ceza Mahkemesi’nin 26.08.2005 gün,2005/706 Değişik İş sayılı itiraz üzerine yeniden karar verilmesine yer olmadığına ilişkin hukuki değerden yoksun bulunan kararları kaldırılarak yapılan incelemede:
+5252 sayılı Yasanın 9/3 maddesi uyarınca, hükümlü yararına olan hükmün, önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilerek, sonraki yasa ile suçun unsurlarının veya nitelikli hallerinin değiştirilmesi, 5237 sayılı TCK’nın 61. maddesindeki ölçütler dikkate alınarak temel cezanın belirlenmesi ve
+takdiri ile artırım ve indirim oranlarının saptanması, seçimlik cezalardan birinin tercihi ve seçenek yaptırımların ya da cezanın bireyselleştirilmesini gerektiren durumlarda duruşma açılarak hüküm kurulması gerektiği düşünülmeden, dosya üzerinde değerlendirme yapılarak “infazı yapılan hükümlülüklerin ele alınıp lehe yasa değerlendirilmesi yapılmasının mümkün olmayacağı” gerekçe gösterilmek suretiyle uyarlama istemine ilişkin dilekçenin reddine karar verilmesi,
+Bozmayı gerektirmiş,hükümlü ...’ın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen Konya 3.Asliye Ceza Mahkemesi’nin 29.06.2005 tarih ve 2005/189 müteferrik sayılı kararının açıklanan nedenle istem gibi BOZULMASINA, 04.10.2010 tarihinde oybirliğiyle karar verildi.
