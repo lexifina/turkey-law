@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2010/12489 E. , 2010/15592 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+Dava dilekçesinde 19.753,66 TL alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın İş Mahkemesinin görevine girdiği gerekçesi ile görev yönünden reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davada, davalının evlenmesine rağmen SSK'dan dul aylığı almaya devam ettiği ileri sürülerek 01.05.1994 tarihinden itibaren haksız olarak tahsil edilen 19753,66 TL'nin tahsili istenilmiştir.
+Mahkemece, 5510 sayılı yasanın 101. maddesi hükmüne göre İş Mahkemesinin alanına giren uyuşmazlık nedeniyle dosyanın anılan mahkemeye gönderilmesi kararı verilmiştir. Hükmün birinci fıkrasında kullanılan "görev yönünden reddine" ibarelerinin HUMK.nun görevi düzenleyen maddelerindeki görevsizlik anlamına gelmediği, 5510 sayılı yasanın anılan maddesi hükmü kapsamında işbölümü farklılığı nedeniyle verilen bir gönderme kararı olarak anlaşılmak gerektiği kuşkusuzdur.
+24.04.1967 gün ve 1966/12 esas-1967/3 sayılı İçtihadı Birleştirme Kararına göre, bu tür gönderme kararları tek başına temyiz edilemez ise de, böyle bir kararın niteliğine uygun düşmeyecek biçimde ancak nihai hükümlerde yer verilebilecek avukatlık ücretine hükmedilmiş olması halinde o kısım bağımsız olarak temyiz edilebilir.
+Mahkemece, yürürlükteki Avukatlık Asgari Ücret Tarifesinin 7/4 maddesine aykırı olarak işbölümü itirazının kabulü nedeniyle verilen gönderme kararı ile birlikte davalı yararına avukatlık ücreti tayini doğru görülmemiş ise de bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden bu yöne ilişen temyiz itirazlarının kabulü ile hükmün ikinci paragrafındaki vekalet ücretine ilişkin “davalı vekili için takdir edilen 500,00 YTL.avukatlık ücretinin davacıdan alınarak davalıya verilmesine” ifadeleri çıkartılarak hükmün düzeltilmesine ve hükmün düzeltilmiş bu şekliyle ONANMASINA, 04.10.2010 tarihinde oybirliği ile karar verildi.
