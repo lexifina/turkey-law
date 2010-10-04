@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/4792 E. , 2010/6324 K.
+
+"İçtihat Metni"...'ı taammüden öldürmekten sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 24/07/2008 gün ve 9/284 sayılı hüküm re'sen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Anayasanın 40/2 ve 1412 sayılı CMUK.nun 310. maddesi ile 5271 sayılı CMK.nun 34/2, 232/6 maddelerine aykırı şekilde hüküm fıkrasında yasa yoluna başvuru şeklinin gösterilmediği görülmekle ;
+Katılan ... vekiline 24.07.2008 tarihli hükmün CMUK.nun 310. maddesi uyarınca hükmün tebliğinden itibaren yedi gün içinden hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak kararın tebliğ edilmesi istendiği halde, katılan vekiline meşruhatı içerir gerekçeli kararın tebliğ edildiği görülmekle; Yargıtay ilamının dikkatlice okunduktan sonra, Katılan ... vekiline 24.07.2008 tarihli hükmün CMUK.nun 310. maddesi uyarınca tebliğinden itibaren yedi gün içinden hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belge ve verilirse temyiz dilekçesiyle ve bu halde ek tebliğiname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.10.2010 gününde oybirliği ile karar verildi.
