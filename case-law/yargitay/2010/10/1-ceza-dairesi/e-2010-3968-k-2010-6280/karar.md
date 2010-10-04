@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/3968 E. , 2010/6280 K.
+
+"İçtihat Metni"Adam öldürme ve öldürmeye teşebbüs suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 81/1, 29, 62, 53, 81, 35, 29, 62, 53.maddeleri gereğince hükümlülüğüne dair (GAZİANTEP) İkinci Ağır Ceza Mahkemesinden verilen 08/02/2008 gün ve 167/37 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında ... ’i öldürmek suçundan 765 sayılı TCK.nun 448, 51/1, 59/2.maddeleri, ...’i öldürmeye teşebbüs suçundan 765 sayılı TCK.nun 448, 62, 51/2, 59/2.maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu bozma üzerine kurulan hükümde kanuna aykırı cihet görülmediğinden hükümlü müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 04/10/2010 gününde oybirliği ile karar verildi.
