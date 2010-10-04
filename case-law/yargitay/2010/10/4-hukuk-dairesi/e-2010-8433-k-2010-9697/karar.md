@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/8433 E. , 2010/9697 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 11/02/2010 gün ve 2009/4154-2010/1165 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davalı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanunu’nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan aşağıdaki bendin kapsamı dışında kalan karar düzeltme istemleri reddedilmelidir.
+2-Diğer karar düzeltme istemine gelince; dava, haksız eylem nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiştir. Davalının temyizi üzerine karar Dairemizce onanmıştır. Davalı kararın düzeltilmesini istemiştir.
+4389 sayılı Bankalar Yasası'nın 14/5-c maddesi gereğince her türlü harçtan bağışık olan davalı ... Sigorta Fonu'nun karar harcı ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirken onanmış olduğu anlaşıldığından davalının karar düzeltme istemi kabul edilmeli, Dairemizin onama kararı kaldırılmalı, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince karar düzeltilerek onanmalıdır.
+SONUÇ: Hukuk Usulü Muhakemeleri Yasası'nın 440-442. maddeleri gereğince yukarıda (2) sayılı bentte gösterilen nedenlerle davalının karar düzeltme isteminin kabulü ile Dairemizin 11.02.2010 gün ve 2009/4154-2010/1165 sayılı onama kararının kaldırılmasına; hüküm fıkrasının harç alınmasına ilişkin 2 nolu bendinin tümden silinerek hüküm fıkrasından çıkartılmasına; öteki karar düzeltme istemlerinin ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA 04/10/2010 gününde oybirliğiyle karar verildi.
