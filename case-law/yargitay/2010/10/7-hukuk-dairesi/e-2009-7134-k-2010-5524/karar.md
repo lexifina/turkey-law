@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7134 E. , 2010/5524 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 101 ada 24, 37 ve 116 ada 3 parsel sayılı, sırasıyla 68359.87 m2, 189987.36 m2 ve 132584.11 m2 yüzölçümündeki taşınmazlar ham toprak niteliğiyle davalı hazine adına tespit edilmiştir. Davacı ... Tüzel Kişiliği davaya konu taşınmazların kadim mera olduğu iddiası ile dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazların mera olarak sınırlandırılmasına, özel siciline kaydına karar verilmiş; hüküm, davalı hazine tarafından temyiz edilmiştir.
+Dava konusu 101 ada 24, 37 ve 116 ada 3 parsel sayılı taşınmazların kamu malı niteliğinde mera olduğu mahkemece yapılan keşif, uygulama, dinlenen yerel bilirkişi, tanık sözleri, toplanıp değerlendirilen diğer delillerle saptanmıştır. Bu nedenler ve hüküm yerinde gösterilen diğer gerekçelere göre oluşturulan hükümde bir isabetsizlik bulunmadığından davalı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 04.10.2010 gününde oybirliği ile karar verildi.
