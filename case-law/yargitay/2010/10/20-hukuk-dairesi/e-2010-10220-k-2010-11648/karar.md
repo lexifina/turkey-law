@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/10220 E. , 2010/11648 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 130 ada 20 parsel sayılı 10297.18 m2 yüzölçümündeki taşınmaz, tarla niteliği ile belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit ve tescil edilmiştir. Davacı, taşınmazın eski tarihli memleket haritası, ... fotoğrafları ve amenajman planı ve halen eylemli duruma göre orman olduğu, tapu kaydının iptali ile orman niteliğiyle Hazine adına tescili iddiasıyla dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu parselin orman niteliğinde Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından vekalet ücreti ve yargılama giderleri yönünden temyiz edilmiştir.
+Dava, tapu iptali ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; dava kabul edildiği halde, kendisini vekille temsil ettiren davacı ... lehine vekalet ücreti takdir edilmemesi ve yargılama giderlerinin davacı üzerinde bırakılması doğru değil ise de; bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 3. paragrafındaki “Davanın mahiyeti gereği yargılama masraflarının davacı üzerinde bırakılmasına” cümlesinin kaldırılarak, bunun yerine “Davacı ... kendisini vekil ile temsil ettirmiş olduğundan Avukatlık Asgari Ücret Tarifesine göre 1000.00.-TL vekalet ücreti ile 644.40.-TL yargılama giderinin davalıdan alınarak davacıya verilmesine” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 04/10/2010 günü oybirliğiyle karar verildi.
