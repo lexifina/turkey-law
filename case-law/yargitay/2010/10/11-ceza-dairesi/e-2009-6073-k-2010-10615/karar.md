@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/6073 E. , 2010/10615 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle emniyeti suistimal
+HÜKÜM : 765 sayılı TCK.nun 510, 80, 522 md. 3 yıl 8 ay 6 gün hapis cezası
+
+Sanık hakkında asgari hadden uzaklaşılarak, ceza tayin edilmesi nedeniyle kararın gerekçe bölümünde; 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan 765 sayılı Yasa ile sonradan yürürlüğe giren 5237 sayılı Yasanın ilgili bütün hükümleri karşılaştırılarak,5237 sayılı yasa ile hüküm kurulması halinde hürriyeti bağlayıcı ceza yönünden daha fazla ceza verileceği gibi ayrıca adli para cezasına da hükmedilmesi gerekeceğinden bahisle 765 sayılı yasanın lehe olduğuna ilişkin mahkemenin kabulü karşısında tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Sanığa yüklenen hizmet nedeniyle güveni kötüye kullanma suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık ve müdafiinin suçsuz olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 05.10.2010 gününde oybirliğiyle karar verildi.
