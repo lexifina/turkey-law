@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2010/8375 E. , 2010/9709 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Bismil Asliye Hukuk Mahkemesi’nce verilen 11.07.2008 gün ve 2007/398 - 2008/386 sayılı kararı bozan Daire’nin 09.03.2010 gün ve 2009/8365 - 2010/2593 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanununun 5219 sayılı Kanun ile değişik 440/III-1. Maddesi uyarınca 2010 yılı için karar düzeltme sınırı 8.690.00 YTL'na yükseltilmiştir. 09.03.2010 tarihinde temyiz incelemesi yapılan davada, mahkemece, 5.000.00 TL'nın tahsiline dair verilen karar, davalı vekilinin temyizi üzerine Dairemiz’ce davalı yararına bozulmuştur. Karar düzeltme istemine konu bu miktar, temyiz inceleme tarihi itibariyle geçerli olan karar düzeltme sınırının altında olduğundan, davacı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 05.10.2010 tarihinde oybirliğiyle karar verildi.
