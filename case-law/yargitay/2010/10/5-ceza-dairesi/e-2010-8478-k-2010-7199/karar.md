@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/8478 E. , 2010/7199 K.
+
+"İçtihat Metni"
+Zimmet, suçtan kaynaklanan malvarlığı değerlerini aklama, suç işlemek amacıyla kurulan örgüte üye olmak suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Adana 6. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) ile Konya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 6. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) kararındaki gerekçeye göre, yerinde görülmeyen Konya 3. Ağır Ceza Mahkemesinin 22/01/2010 gün ve 2010/53 E. 2010/3 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05.10.2010 tarihinde oybirliğiyle karar verildi.
