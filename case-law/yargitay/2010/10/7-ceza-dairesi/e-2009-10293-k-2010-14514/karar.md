@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2009/10293 E. , 2010/14514 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı kanuna muhalefet
+HÜKÜM : Beraatine ve iadeye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Kararın niteliğine, suçun oluşması halinde gerektirdiği cezanın nevi ve miktarına göre, 21 Temmuz 2004 gün ve 25529 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5219 sayılı kanun ile değişik 1412 sayılı CMUK.nun 305.maddesi uyarınca hükmün temyizi kabil bulunmadığından 1412 sayılı CMUK.nun 317.maddesi uyarınca temyiz isteğinin REDDİNE, 05.10.2010 günü oybirliğiyle karar verildi.
