@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/8475 E. , 2010/7203 K.
+
+"İçtihat Metni"
+Uyuşturucu veya uyarıcı madde ticareti yapma ve kullanmak için uyuşturucu veya uyarıcı madde bulundurmak suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ankara 12. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) ile Ankara 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 8. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Ankara 12. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesiyle görevli) 16.7.2010 gün ve 2010/143 E. 2010/69 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05.10.2010 tarihinde oybirliğiyle karar verildi.
