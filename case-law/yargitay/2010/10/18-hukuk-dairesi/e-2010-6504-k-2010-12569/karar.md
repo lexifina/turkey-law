@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/6504 E. , 2010/12569 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava ve ıslah dilekçesinde, eğitim ve öğretim borcu olarak tahakkuk ettirilen 154.069,52 TL.nin 70.700,35 TL.lik kısmından borçlu olmadığının tespiti istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesi ile müvekkili ...’nun Deniz Harp Okulunda okurken akademik başarısızlık nedeniyle okulla ilişiğinin kesildiğini, adına 112.561,49 TL asıl ve 41.508,02 TL işlemiş faiz olmak üzere toplam 154.069,52 TL borç tahakkuk ettirildiğini ileri sürerek, bu borcun 70.700,35 TL’lik kısmından borçlu olmadığının tespitini istemiş; mahkemece davacının Deniz Harp Okulundaki eğitimi döneminde adına yapılan masraf kalemleri içerisinde bulunan personel ve amortisman giderlerinden de sorumlu olacağını kabul eden bilirkişi raporu doğrultusunda hüküm kurulmuş, karar davalı vekilince temyiz edilmiştir.
+Dava, 5401 Sayılı Askeri Öğrencilerden Başarı Göstermeyenler Hakkında Kanun’dan kaynaklanan eğitim ve öğretim alacağının tahsili istemine ilişkin olup, taraflar arasındaki uyuşmazlığın 30 Haziran 2010 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 6000 sayılı “Askeri Mahkemeler Kuruluşu ve Yargılama Usulü Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun”un 12. ve 13. maddeleriyle 5401 Sayılı Yasaya eklenen hükümler çerçevesinde değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmek üzere mahkeme hükmünün bozulması gerekmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 05.10.2010 gününde oybirliğiyle karar verildi.
