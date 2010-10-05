@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/685 E. , 2010/10607 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık-Resmi Belgede Sahtecilik(Suç vasfı değişikliği nedeniyle sahtecilik)
+HÜKÜM : Sahtecilik suçundan; 765 Sayılı TCK'nun 102/4, 104/2 maddeleri uyarınca kamu davasının zamanaşımı nedeni ile düşürülmesi,
+Dolandırıcılık suçundan; 765 Sayılı TCK'nun 102/4, 104/2 maddeleri uyarınca kamu davasının zamanaşımı nedeni ile düşürülmesi,
+
+5237 Sayılı Türk Ceza Kanununun 7 ve 5349 sayılı kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama şekli Hakkında Kanunun 9.maddeleri hükümleri karşısında; sanıklara yüklenen “dolandırıcılık” ve “resmi belgede sahtecilik” suçunun değişen vasfı nedeniyle "765 sayılı TCK'nun 356. madesine aykırılık" suçlarının kanunda gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi oldukları 765 Sayılı TCK. nun 102/4.maddesinde öngörülen asli dava zamanaşımının, suçların işlendiği tarihlerden iddianamenin düzenlendiği 03.03.2008 tarihine kadar gerçekleştiği ve kamu davasının anılan madde uyarınca ortadan kaldırılmasına karar verilmesi gerektiği gözetilmeden 765 sayılı TCK.nun 102/4 ve 104/2. ve CMK.nun 223/8 maddeleri gereğince düşürülmesine karar verilmesi ,
+Yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 sayılı Yasanın 8/1.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 322.maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan 765 sayılı TCK’nun 102/4 ve 104/2 ile “CMK.nun 223/8 maddeleri gereğince düşürülmesine” ibaresinin hüküm fıkralarından çıkartılıp, “asli dava zamanaşımı gerçekleştiğinden 765 Sayılı TCK. nun 102/4.maddesi uyarınca kamu davasının ortadan kaldırılmasına” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 05.10.2010 gününde oybirliği ile karar verildi
