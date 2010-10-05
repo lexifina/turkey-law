@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/8175 E. , 2010/12525 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalılar vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalılar vekili Av.... ile davacı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dava konusu ... köyü 2867 ve 2868 parsel numaralı taşınmazların imar planı içinde olup olmadıkları, imar planı içinde ise tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden, (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskun olup olmadığı, nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine mesafesi, beldenin gelişme istikametinde bulunup bulunmadığı hususlarının Belediye Başkanlığından sorularak alınacak cevap yazılarının dosyaya konulmasından,
+2-Dava konusu taşınmazın değerlendirilmesine emsal alınan 3909 ada 14 parsel numaralı taşınmazın 27.07.2004 tarihli alıcı-satıcı, satış bedeli ve miktarını gösterir tapu kaydı ile satış akit tablosunun Tapu Sicil Müdürlüğünden temin edilmesinden,
+3-Dava konusu 2867 ve 2868 parsel sayılı taşınmazların dava tarihi, emsal alınan 1814 ada 2 parsel ve 2013 ada 6 parsel sayılı taşınmazların incelenen satış tarihi itibarıyla İmar Yasası gereğince düzenleme görmüş imar parselleri olup olmadıklarının, imar parseli iseler düzenleme ortaklık payı olarak uygulanan indirim oranlarının Belediye İmar Müdürlüğünden istenilmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05.10.2010 gününde oybirliğiyle karar verildi.
