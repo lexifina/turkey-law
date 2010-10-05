@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/4787 E. , 2010/6384 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye teşebbüsten sanık ...'nun yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ALANYA) Birinci Ağır Ceza Mahkemesinden verilen 19/02/2008 gün ve 155/53 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Sanığın bıçak ile mağduru 8 yerinden yaralaması sonucu, batına nafiz ince barsak perferasyonu olacak, yaşamını tehlikeye sokacak ve basit tıbbi müdahale ile giderilemeyecek nitelikte yaralanmasına neden olduğu olayda, teşebbüs nedeni ile 9 ila 15 yıl arasında ceza öngören 5237 sayılı TCK.nun 35. maddesinin uygulanması sırasında, meydana gelen zararın ağırlığı dikkate alınarak alt ve üst sınırlar arasında makul bir ceza tayin edilmesi gerektiği gözetilmeden, 10 yıl hapis cezasına hükmedilerek eksik ceza tayini yasaya aykırı ise de, aleyhe temyiz bulunmadığından bu durumun bozma nedeni yapılmamasına,
+2- Toplanan deliller karar yerinde incelenip, sanık ...’nun adam öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrike ve takdire ilişen sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin meşru müdafaa şartlarının varlığına, tahrikin bulunduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi ONANMASINA, 05/10/2010 gününde oybirliği ile karar verildi.
