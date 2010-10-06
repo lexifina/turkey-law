@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2010/24706 E. , 2010/27617 K.
+
+"İçtihat Metni"
+
+Hakaret suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 125. maddesi uyarınca 90 gün adlî para cezası ile cezalandırılmasına, aynı Kanun'un 43. maddesi gereğince cezasının 1/4 oranında artırılarak 112 gün adlî para cezası ile cezalandırılmasına, 29. maddesi uyarınca 3/4, 62/1. maddesi gereğince 1/6 oranlarında indirilerek 23 gün adlî para cezası ile cezalandırılmasına, bu cezanın günlüğü 20 Türk lirasından 460 Türk lirası adlî para cezasına çevrilmesine ilişkin, ... Sulh Ceza Mahkemesinin 20/06/2007 tarihli ve 2006/298 esas, 2007/223 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 17.06.2010 gün ve 2010/7476-40111 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 05.07.2010 gün ve 2010/160821 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+GEREĞİ DÜŞÜNÜLDÜ:
+Hüküm tarihinde yürürlükte bulunan 5560 sayılı Yasa'nın 23.maddesi ile değişik Ceza Muhakemesi Kanunu'nun 231.maddesi uyarınca sanık hakkında, soruşturulması ve kovuşturulması şikayete bağlı hakaret suçundan, hükmün açıklanmasının geri bırakılıp bırakılmayacağının tartışılmadığı hususu da belirlenmiş olup, bu yönden de yasa yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 06.10.2010 tarihinde oybirliğiyle karar verildi.
