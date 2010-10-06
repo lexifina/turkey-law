@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/7944 E. , 2010/10706 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 345, 65/3, 80, 59, 647 sayılı Yasanın 4, 6 maddeleri uyarınca 1.050. Lira adli para cezasıyla cezalandırılmasıyla cezalandırılmasına ve ertelenmesine dair
+
+Lehe hükmün 765 sayılı TCK’nu ve 647 sayılı yasanın 4 ve 6. Maddeleri hükümleri uyarınca belirlenmesi ve 647 sayılı yasanın 4.maddesinde hapis cezasından çevrilmiş para cezalarına karşı kanun yollarının açık olduğunun belirtilmesi karşısında tebliğnamedeki temyiz isteğinin reddini isteyen düşünceye iştirak olunmamıştır.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında;sanığa yüklenen “özel belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu; olay tarihinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suçun işlendiği şikayetin yapıldığı 20.01.2003 tarihi ve öncesinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış,sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2.maddeleri uyarınca ORTADAN KALDIRILMASINA, 06.10.2010 gününde oybirliğiyle karar verildi.
