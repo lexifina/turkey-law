@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/8100 E. , 2010/11851 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ve davalılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 101 ada 34, 102 ada 63 parsel sayılı sırasıyla 6530 m2 ve 11.006 m2 yüzölçümündeki taşınmazlar, belgesizden tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tesbit edilmiştir. Davacı Hazine, taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kabulüne ve dava konusu parsellerin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı Hazine ve davalılar tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce 1981 yılında seri bazda yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1988 yılında yapılıp kesinleşen aplikasyon ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların 6831 Sayılı Yasanın 17/2. madde hükmüne göre orman içi açıklık niteliğinde orman sayılan yerlerden olduğu ve bu tür yerlerin 15.07.2004 günlü Resmi Gazetede yayınlanan Orman Kadastro Yönetmeliğinin 26. maddesi gereğince orman olarak sınırlandırılmasının zorunlu olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde olmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının gerçek kişilere yükletilmesine, Hazineden harç alınmasına yer olmadığına 06/10/2010 gününde oybirliği ile karar verildi.
