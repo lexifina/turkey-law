@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/8474 E. , 2010/7297 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik, dolandırıcılık, suç işlemek için örgüt kurmak suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ankara 11. Ağır Ceza Mahkemesiyle, Ankara 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Ankara 11. Ağır Ceza Mahkemesinin 2010/87 Esas sayılı dava dosyası ile, Ankara 6. Ağır Ceza Mahkemesinin 2010/304 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Ankara 11. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06.10.2010 tarihinde oybirliğiyle karar verildi.
