@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2009/6384 E. , 2010/6394 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten, ...'ı kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'nun bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (KAYSERİ) Birinci Ağır Ceza Mahkemesinden verilen 14/11/2008 gün ve 270/375 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekilleri taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-Katılanlar vekilinin 6136 sayılı Yasaya aykırılık suçundan verilen hükmü temyize yetkisi bulunmadığından, bu suça ilişkin temyiz talebinin CMUK.nun 317. maddesi uyarınca reddine karar verilmiştir.
+2-6136 sayılı Yasaya aykırılık suçu yönünden; adli sicil kaydında tekerrüre esas alınabilecek ilamların tümü, denetime olanak sağlaması yönünden dosyaya getirtilerek kesinleşme ve infaz tarihleriyle uyarlama yapılıp yapılmadığı da araştırılarak,sonucuna göre hüküm kurulması gerekirken eksik incelemeyle TCK.nun 58.maddesinin uygulanmamasına karar verilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+3-Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, tahrikin derecesine, yasal savunmaya, yasal savunma sınırının aşıldığına, takdire, 6136 sayılı yasaya aykırılık suçunda indirim yapılması gerektiğine, katılanlar vekilinin tahrik olmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+A)6136 sayılı Yasaya aykırılık suçundan kurulan hükmün tebliğnamedeki düşünce gibi (ONANMASINA),
+B)Kasten insan öldürme ve kasten insan öldürmeye kalkışma suçları yönünden;
+Adli sicil kaydında tekerrüre esas alınabilecek ilamların tümü, denetime olanak sağlaması yönünden dosyaya getirtilerek kesinleşme ve infaz tarihleriyle uyarlama yapılıp yapılmadığı da araştırılarak, sonucuna göre hüküm kurulması gerekirken eksik incelemeyle TCK.nun 58.maddesinin uygulanmamasına karar verilmesi,
+Yasaya aykırı olup, sanık müdafii ile katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (BOZULMASINA), hükmolunan ceza miktarı ve tutuklulukta geçen süreye göre tahliye talebinin reddine, 06/10/2010 gününde oybirliği ile karar verildi.
