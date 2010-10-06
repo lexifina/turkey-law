@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/8385 E. , 2010/7316 K.
+
+"İçtihat Metni"
+Yaralama suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Çorum 3. Asliye Ceza Mahkemesiyle, Çorum Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Çorum'da tek Ağır Ceza Mahkemesi bulunmakla; Çorum 3. Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran, Çorum Ağır Ceza Mahkemesinin kararının zımni görevsizlik niteliğinde olmasına ve Çorum 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorum Ağır Ceza Mahkemesinin 5.7.2010 gün ve 2010/765 Değişik İş. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06.10.2010 tarihinde oybirliğiyle karar verildi.
