@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/7680 E. , 2010/5586 K.
+
+"İçtihat Metni"
+1-Dava konusu 121 ada 34 parsel sayılı taşınmaza komşu 121 ada 97 parsel sayılı taşınmazın onaylı tutanak örneğinin,
+2-Davaya konu 122 ada 1 parsel sayılı taşınmazın kuzey sınırındaki ... Köyü Çalışma Alanında kalan komşularını gösterecek şekilde çap örneği Kadastro Müdürlüğünden getirtilip ada ve parsel numaraları belirlenecek komşu taşınmazlara ait kadastro tespit tutanağı örnekleri ve varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Devlet Arşivleri Genel Müdürlüğünden ve davalı ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.10.2010 gününde oybirliği ile karar verildi.
