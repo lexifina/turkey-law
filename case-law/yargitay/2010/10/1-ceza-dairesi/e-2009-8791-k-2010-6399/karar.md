@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/8791 E. , 2010/6399 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten sanıklar ... ile ... 'in yapılan yargılanmaları sonunda: ...'in hükümlülüğüne, ...'in beraatine ilişkin (ÇARŞAMBA) Ağır Ceza Mahkemesinden verilen 24/02/2009 gün ve 154/47 sayılı hükmün Yargıtay’ca incelenmesi sanık ... müdafii ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-... ve ...'ın katılan sıfatı bulunmadığından, katılanlar İskender ve ... vekilinin bu kişiler yönünden temyiz taleplerinin CMUK.nun 317.maddesi uyarınca reddine karar verilmiştir.
+2-Toplanan deliller karar yerinde incelenip, sanık ...’ın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin,tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ... hakkında elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin yasal savunmaya,yasal savunma sınırının aşıldığına vesaireye, katılanlar vekilinin tahrikin derecesine,sanık ...’nın suçunun sübutuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), hükmolunan ceza miktarı ve tutuklulukta geçen süreye göre tahliye talebinin reddine, 06/10/2010 gününde oybirliği ile karar verildi.
