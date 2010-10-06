@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2010/8260 E. , 2010/11890 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine, Orman Yönetimi ve davalılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 117 ada 21 ve 119 ada 1 parsel sayılı sırasıyla 3957,51 m2 ve 3432,55 m2 yüzölçümündeki taşınmazlar, tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle belgesizden davalılar adına tespit edilmiştir. Davacı Hazine, taşınmazların devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır. Orman Yönetimi, taşınmazların orman sayılan yerlerden olduğu iddiasıyla davaya müdahil olmuştur. Mahkemece davanın kısmen kabulüne, dava konusu 117 ada 21 sayılı taşınmazın kadastro tespitinin iptali ile orman niteliğiyle Hazine adına tesciline, 119 ada 1 sayılı parselin tespit gibi tesciline karar verilmiş, hüküm Orman Yönetimi, Hazine ve davalılar vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre orman sınırlandırması yapılmış, taşınmaz orman sınırları dışında bırakılmıştır.
+1) Müdahil Orman Yönetimi hükmü temyiz etmiş ise de, bir davada hükmü temyiz hakkının davanın taraflarına ait olduğu, yargılama sırasında dava ihbar edilen Orman Yönetiminin verdiği müdahale dilekçesini harçlandırarak H.Y.U.Y.’nin öngördüğü şekilde taraf sıfatını kazanmadığı anlaşıldığından temyiz dilekçesinin reddine karar vermek gerekmiştir.
+2) Davacı Hazine ve Davalılar vekilinin temyiz itirazları yönünden;
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın 117 ada 21 sayılı parselin orman sayılan, 119 ada 1 sayılı parselin orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişiler yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığından hükmün onanması gerekmiştir.
+SONUÇ: 1-Yukarıda birinci bentte açıklanan nedenlerle; Orman Yönetiminin temyiz dilekçesinin REDDİNE, peşin alınan temyiz harcının istek halinde iadesine,
+2-Yukarıda ikinci bentte açıklanan nedenlerle; Hazine ve davalılar vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda yazılı onama harcının davalılara yükletilmesine, Hazineden harç alınmasına yer olmadığına 06.10.2010 günü oy birliği ile karar verildi.
