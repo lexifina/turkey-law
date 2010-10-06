@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/5431 E. , 2010/5572 K.
+
+"İçtihat Metni"
+Davalılar ... ile ...'in anne, baba ve kardeşlerini gösterir nüfus aile kayıt tablosu getirtildikten sonra, bunların tümü hakkında 3402 sayılı Kadastro Kanununun 14/son maddesinde belirtiliği şekilde Kadastro Müdürlüğü, Tapu Sicil Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden ayrı, ayrı belgesiz zilyetlikten edindiği taşınmazların listesinin sorulması, belgesiz zilyetlikten edinilen taşınmazlar varsa bunların tutanak ve dayanakları kayıtlar da getirtilip dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.10.2010 gününde oybirliği ile karar verildi.
