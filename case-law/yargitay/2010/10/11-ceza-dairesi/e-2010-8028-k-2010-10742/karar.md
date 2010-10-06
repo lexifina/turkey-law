@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/8028 E. , 2010/10742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanık ...’a yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK. nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 27.10.2001 tarihinden, temyiz inceleme tarihine kadar gerçekleştiği, sanık ...’ın da Dairemizce tebliğnamenin tebliği amacıyla çıkartılan tebligata verilen cevap ve Uyap kanalıyla Mernis üzerinden temin edilen nüfus kayıt örneğine göre, hükümden sonra 22.09.2008 tarihinde vefat ettiği anlaşılmış ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden aynı yasanın 322 nci maddesinde öngörülen yetkiye dayanılarak sanık ... hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK. nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, sanık ... hakkındaki kamu davasının 5237 sayılı TCK.nun 64/1 ve 5271 sayılı CMK.nun 223/8. maddesi uyarınca DÜŞÜRÜLMESİNE, 06.10.2010 gününde oybirliğiyle karar verildi.
