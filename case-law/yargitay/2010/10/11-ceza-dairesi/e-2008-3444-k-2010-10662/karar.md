@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2008/3444 E. , 2010/10662 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik ve dolandırıcılık
+HÜKÜM : Sanıklar hakkında dolandırıcılık suçundan açılan kamu davasının 765 S. TCK. nun 102/4, 104/2. maddeleri gereği zamanaşımı nedeniyle ortadan kaldırılmasına,
+Sahtecilik suçundan ayrı ayrı 5237 s. TCK. nun 204/2, 43, 62, 53/1-2, 63. maddeleri gereği 4 yıl 2 ay hapis cezası ile cezalandırılmalarına dair.,
+
+Resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik sanıklar müdafiilerinin, dolandırıcılık suçundan kurulan zamanaşımı nedeniyle ortadan kaldırma kararına yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Hükmolunan hapis cezasının süresi itibariyle 5728 Sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanıklar hakkında bozma üzerine toplanan deliller karar yerinde incelenip "memurun resmi belgede sahtecilik" suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 5237 sayılı TCK. nun 7 ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK. nun hükümleri olaya uygulanarak lehe Yasa belirlenmiş, 5237 sayılı TCK. nun 7 ve 5252 sayılı Kanunun 9. maddeleri hükümleri karşısında, sanıklara yüklenen dolandırıcılık suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihi itibariyle yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4 ve 104/2.maddelerinde öngörülen dava zamanaşımının suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle ortadan kaldırıldığı gerekçeleri gösterilerek mahkemece kabul ve taktir kılınmış, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan sanıklar müdafiilerinin "sahtecilik" suçuna yönelik olarak delil bulunmadığına, suç unsurlarının oluşmadığına,
+
+soruşturmanın eksik yapıldığına, fazla ceza verildiğine, katılan vekilinin ise dolandırıcılık suçunda zamanaşımının dolmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 06.10.2010 gününde oybirliği ile karar verildi.
