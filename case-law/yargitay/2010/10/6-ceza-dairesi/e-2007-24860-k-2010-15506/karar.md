@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2007/24860 E. , 2010/15506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Ayrıntıları Ceza Genel Kurulunun 18.03.2008 günlü 2008/9-7-56 ve 13.05.2008 günlü 2008/10-101-113 sayılı kararlarında açıklandığı üzere, “kendisine zorunlu savunman atandığından sanığın haberdar edilmediği durumlarda, zorunlu savunmana yapılan tefhim veya tebliğ kendisine bağlanan hukuki sonuçlan doğurmaz. Bu durumda zorunlu savunman sanığın lehine gibi görünen bazı işlemler yapmış olsa; örneğin temyiz dilekçesi vermiş olsa dahi, hükmün sanığın kendisine de tebliğ edilmesi ve sanık tarafından temyiz dilekçesinin verilmesi halinde, temyiz isteminin kabul edilmesi gerektiğinin” anlaşılması karşısında; Yargıtay Cumhuriyet Başsavcılığının yeni yasaya göre değerlendirme yapılması için iadesi üzerine yapılan yargılama sonucu verilen 30/05/2007 günlü hüküm Mahkemenin istemi üzerine baro tarafından atanan savunman Av. ...’nin yüzüne karşı verilip, bu savunman tarafından temyiz edilmiş ise de; sanıklar ... ve ...’in atanan bu savunmandan haberdar olmadıklarının anlaşılmasına göre, sanıkların adı geçen avukatın temyizine onayları olup olmadığı sorulup ve anılan kararın, adı geçen sanıklara tebliğine ilişkin belgeye de dosya içerisinde rastlanılamadığından varsa eklenmesi, yoksa tebliği ile tebligat belgeleri ve sunarlarsa temyiz dilekçeleri de eklendikten ve bu konuda ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 06/10/2010 tarihinde oybirliğiyle karar verildi.
