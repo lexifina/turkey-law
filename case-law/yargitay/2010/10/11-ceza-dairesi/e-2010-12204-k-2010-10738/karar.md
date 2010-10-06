@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/12204 E. , 2010/10738 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka veya kredi kurumlarınca tahsis edilmemesi gereken krediyi sağlamak amacıyla dolandırıcılık, karapara aklamak yalan beyanda bulunmak fiillerinden geri verilme talebi
+HÜKÜM : Geri verilme talebinin kabul edilebilir olduğuna, nakti kefaletle tahliyesine dair.
+
+Yasal şartları oluşmadığından duruşmalı inceleme isteminin 5320 sayılı Kanunun 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK. nun 318. maddesi gereğince reddine karar verilip incelenerek gereği görüşüldü:
+Amerika Birleşik Devletleri Virginia – Loudoun Mahkemesi’ne hitaben düzenlenen 13 Temmuz 2009 gün ve 21184 sayılı iddianame ve aynı mahkemenin 14.07.2009 tarih ve 095329 sayılı yakalama müzekkeresi ile Virginia Eyalet Yasasının 18.2-514 (A), 18.2-515, 18.2-246.3(A), 18.2-246.3, 18.2-186 ve 18.2-95 maddeleri uyarınca sahtecilik, kara para aklamak ve kredi alabilmek için yalan beyanda bulunmak suçlarından hakkındaki tutuklama kararı nedeniyle iadesi talep edilen Diane ’nin, Türk Vatandaşı olmadığı, hakkında yabancı ülke mahkemesince verilmiş tutuklama kararının bulunduğu, iadeye konu suçların Türk Ceza Kanunu uyarınca da suç kabul edildiği, zamanaşımına ve affa uğramadıkları, siyasi ya da askeri suç niteliğinde olmadıkları, Türk Devletine ya da Türk Vatandaşına karşı işlemedikleri, suç yerleri itibariyle Türkiye’nin yargılama yetkisine giren suçlardan olmadıkları gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle Muğla 2. Ağır Ceza Mahkemesinden verilen 25.12.2009 gün ve 2009/351 Esas, 2009/385 Karar sayılı hükmün istem gibi ONANMASINA, 06.10.2010 gününde oybirliği ile karar verildi.
