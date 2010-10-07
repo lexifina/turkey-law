@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/4988 E. , 2010/5603 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... ve arkadaşları tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, mirasçılık belgesinin iptali istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre ceza davasında davalının aldığı mirasçılık belgesinin dayanağını oluşturan nüfus kayıtlarının davalı tarafından sahte olarak oluşturulduğu yönünde maddi bir belirleme bulunmaması, bu nedenle ceza mahkemesi kararının B.K. 53 maddesine göre hukuk hakimini bağlayıcı olmaması, davalı tarafından alınan mirasçılık belgesinin dayanağı olan nüfus kayıtlarının aksinin aynı güçte delil ile davacılarca kanıtlanamamasına göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından, davacılar ... ve arkadaşlarının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 3,05 TL temyiz harcının hükmü temyiz eden davacılardan alınmasına, 07.10.2010 gününde oybirliği ile karar verildi.
