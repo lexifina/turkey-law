@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7517 E. , 2010/5620 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... ve paydaşları tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 199 ada 2, 3 ve 216 ada 10 parsel sayılı, sırasıyla 3454,68 m², 3335,54 m² ve 2994,61 m² yüzölçümündeki taşınmazlardan 2 parsel sayılı taşınmaz, satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak, diğer taşınmazlar ise kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... ve paydaşları miras yoluyla gelen hakka ve satın almaya dayanarak dava açmışlardır. Mahkemece davanın reddine, 199 ada 2 ve 3, 216 ada 10 parsel sayılı taşınmazların tespit gibi davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... ve paydaşları tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ... ve paydaşlarının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın davacı taraftan alınmasına, 07.10.2010 gününde oybirliği ile karar verildi.
