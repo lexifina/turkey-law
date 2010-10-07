@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/8789 E. , 2010/12630 K.
+
+"İçtihat Metni"Davacı ... Genel Müdürlüğü ile davalı ... aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair Dörtyol Asliye Hukuk Mahkemesinden verilen 09.07.2009 günlü ve 2008/137-2009/502 sayılı hükmün bozulması hakkında Dairece verilen 03.05.2010 günlü ve 2010/4442-6734 sayılı ilama karşı, davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dava konusu taşınmazın bir bölümünün 1999 yılında ... Elektrik A.Ş. tarafından kamulaştırılması sonucunda taşınmaz malikinin açmış bulunduğu bedel arttırımı davasında taşınmazın arsa vasfında olduğunun tespit edildiği ve mahkemenin 2002/11 Esas-2003/291 Karar sayılı kararının 26.08.2003 günü kesinleştiği, davalı vekilinin karar düzeltme istemi üzerine yapılan inceleme ve tüm dosya kapsamından anlaşıldığından Dairemizin 03.05.2010 günlü 2010/4442 Esas-2010/6734 Karar sayılı bozma kararının kaldırılmasına,
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı fazla alınan temyiz peşin harcının istek halinde karar düzeltme isteyene iadesine, 07.10.2010 gününde oybirliğiyle karar verildi
