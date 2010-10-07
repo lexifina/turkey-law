@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2010/9306 E. , 2010/9855 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 24/04/2008 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın yargı yolu bakımından reddine dair verilen 26/04/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince; dava, haksız eylem nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesi reddedilmiş; karar, davacı tarafından temyiz olunmuştur.
+Yerel mahkeme kararı, delillerin toplanmasına yönelik ara kararının yerine getirilmesinden sonraki evre bakımından yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine ilişkindir. Bu durumda karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7/1. maddesi uyarınca davalı taraf yararına Tarifelere göre takdir edilecek ücret, ikinci kısmın ikinci bölümündeki miktarları geçemez.
+Yerel mahkemece, açıklanan bu düzenlemeye aykırı olarak davalı yan yararına fazla avukatlık ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının davalı yararına avukatlık ücreti takdirine ilişkin 4 nolu bendinde yer alan "…2.730,00…" biçimindeki sayı dizisi silinerek yerine "…1.000,00…" sayı dizisinin yazılmasına; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 07/10/2010 gününde oybirliğiyle karar verildi.
