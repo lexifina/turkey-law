@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/6926 E. , 2010/5631 K.
+
+"İçtihat Metni"
+Dava konusu 115 ada 72 parsel sayılı taşınmaza komşu olan 115 ada 68, 69, 73, 77 parsel sayılı taşınmazlar ile 115 ada 72 parsel sayılı taşınmazın kadastro tespit tutanağı içeriğinde sözü edilen 115 ada 70, 71, 74, 75, 76, 79, 80, 81, 82 ve 83, parsel sayılı taşınmazların kadastro tutanakları ve varsa dayanak kayıtlarının örneklerinin, davalı ise dava dosyalarının getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 07.10.2010 gününde oybirliği ile karar verildi.
