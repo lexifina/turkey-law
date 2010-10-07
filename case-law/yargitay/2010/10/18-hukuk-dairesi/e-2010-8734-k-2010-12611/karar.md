@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/8734 E. , 2010/12611 K.
+
+"İçtihat Metni"Davacılar ..., Meral Baylan ile davalı ... aralarındaki menfi tespit davasına dair Ankara 10. Asliye Hukuk Mahkemesinden verilen 07.10.2009 günlü ve 2008/365-2009/330 sayılı hükmün bozulması hakkında Dairece verilen 02.03.2010 günlü ve 2010/695-2010/3187 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairemizin bozma kararından sonra 30.06.2010 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 6000 sayılı "Askeri Mahkemeler Kuruluşu ve Yargılama Usulü Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un 12. ve 13.maddeleriyle 5401 sayılı Yasaya eklenen hükümlerinin somut olayda değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmesi gerekeceğinden davacı vekilinin karar düzeltme isteminin kabulüne, Dairenin 02.03.2010 gün ve 2010/695-3187 sayılı bozma kararının kaldırılmasına, yukarıda açıklanan husustan dolayı yerel mahkeme kararının BOZULMASINA, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 07.10.2010 gününde oybirliğiyle karar verildi.
