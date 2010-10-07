@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/7252 E. , 2010/5618 K.
+
+"İçtihat Metni"
+1954 yılında kadastro tespiti yapılan 126 parsel sayılı taşınmaz ve komşuları 113, 114, 127, 128, 129, 130 ve 139 parsel sayılı taşınmazları birarada gösterecek şekilde 1/1000 ölçekli kadastro paftası ile 2005 yılında yenileme ile oluşan 115 ada 2, 3, 4, 5, 6, 8; 116 ada 1 ve 113 ada 32 sayılı parselleri bir arada gösterecek şekilde 1/1000 ölçekli yenileme paftasının onaylı örneklerinin getirtilerek dosyasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 07.10.2010 gününde oybirliği ile karar verildi.
