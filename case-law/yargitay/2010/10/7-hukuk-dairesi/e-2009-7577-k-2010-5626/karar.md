@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/7577 E. , 2010/5626 K.
+
+"İçtihat Metni"
+Bursa Kültür ve Tabiat Varlıklarını Koruma Kurulunun 22.01.1988 tarih 358 sayılı kararı ile bu karara ait ölçekli haritanın, ayrıca bu ölçekli haritanın kadastro tespiti sırasında hangi parsellerin uygulandığı Bursa Kültür ve Tabiat Varlıkları Koruma Kurulundan sorularak alınacak cevabın, varsa bu uygulamaya ilişkin karar ve haritanın onaylı örneklerinin getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 07.10.2010 gününde oybirliği ile karar verildi.
