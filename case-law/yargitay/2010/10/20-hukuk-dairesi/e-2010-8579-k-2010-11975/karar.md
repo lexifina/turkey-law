@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/8579 E. , 2010/11975 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü, 118 ada 1 parsel sayılı 73244,23 m² yüzölçümündeki taşınmaz, orman niteliğiyle davalı Hazine adına tespit edilmiştir. Davacı, yaklaşık 80 yıldır zilyetliğinde bulunan taşınmazının ormanda bırakıldığı iddiasıyla dava açmıştır. Mahkemece; davanın reddine ve dava konusu parselin yeniden tespit gibi aynı vasıfla davalı Hazine adına tesciline karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, dava konusu taşınmazın zilyetlikle kazanılamayacak yerlerden olduğu belirlenerek mahkemece davanın reddi yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; Hazine tarafından aynı nedene dayanarak seri bazda birçok dava açıldığı ve 3402 Sayılı Yasanın 31/son maddesine göre davanın önemi, vekilin sarfettiği emek hak ve eşitlik kuralları gözönünde bulundurularak maktuen vekalet ücreti tayin ve takdiri gerekirken, Avukatlık Asgari Ücret Tarifesine göre fazla vekalet ücreti takdiri doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasında yer alan 5. bent kaldırılarak, bunun yerine 5. bent olarak "3402 Sayılı Yasanın 31/son maddesi gereğince takdir ve tayin olunan 250.00.-TL vekalet ücretinin davacıdan alınarak davalı Hazineye verilmesine” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 07/10/2010 günü oybirliğiyle karar verildi.
