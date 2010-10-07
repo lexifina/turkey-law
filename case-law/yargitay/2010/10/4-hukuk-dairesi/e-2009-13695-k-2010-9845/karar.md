@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2009/13695 E. , 2010/9845 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve ... Bileşim San ve Tic. Ltd. Şti aleyhine 11/05/2007 gününde verilen dilekçe ile yaralamalı trafik kazasından doğan maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 10/06/2009 günlü kararın Yargıtay’ca incelenmesi davalı ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince; dava trafik kazası nedeniyle yaralanmadan dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalılardan ... tarafından temyiz olunmuştur.
+Davacı dava dilekçesinde, kabul edilecek maddi tazminat istemine olay gününden, manevi tazminata ise dava gününden itibaren faiz yürütülmesini istemiştir. Hukuk Usulü Muhakemeleri Yasası'nın 74. maddesi gereğince yargıç, tarafların iddia ve savunmaları ile bağlı olup ondan fazlasına veya başka bir şeye karar veremez.
+Yerel mahkemece açıklanan yasal düzenleme gözetilmeyerek, kabul edilen manevi tazminata da olay gününden itibaren faiz yürütülmüş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının manevi tazminat takdirine ilişkin 1 nolu bendinde "…manevi tazminatın…" biçimindeki sözcüklerinden sonra yer alan “…kaza…” sözcüğü silinerek yerine “…dava…” sözcüğünün yazılmasına; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 07/10/2010 gününde oybirliğiyle karar verildi.
