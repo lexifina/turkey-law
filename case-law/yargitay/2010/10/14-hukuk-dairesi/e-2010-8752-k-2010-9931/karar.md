@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2010/8752 E. , 2010/9931 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 03.02.2010 gününde verilen dilekçe ile tapu kaydında baba ismi ve ıslah yoluyla doğum tarihi düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 29.04.2010 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, dava konusu 1116 parsel sayılı taşınmazın tapu kaydında murisi babası ...’nın, yazılmayan baba adının tapu kaydına eklenmesini ve doğum tarihinin ise 1899 olarak düzeltilmesini istemiş, mahkemece davanın kabulüne karar verilmiş, hükmü davalı idare vekili temyize getirmiştir.
+1-Yapılan yargılamaya, toplanan deliller ve dosya içeriğine göre davalı vekilinin sair temyiz itirazları yerinde görülmemiş reddi gerekmiştir.
+2- “Mülkiyet Hakkının Tescili” başlıklı Tapu Sicil Tüzüğünün 25.maddesinde kütükte bulunması zorunlu bilgiler; malikin adı, soyadı, baba adı, edinme nedeni, tarih ve yevmiye numarası olarak belirlenmiştir. Görülüyor ki; bunların arasında malikin doğum tarihi yer almamıştır. Dolayısıyla, tapu kütüğünde bulunması zorunlu olmayan nüfus bilgisinin ilavesi veya düzeltilmesi dava yoluyla istenemez. Şayet, tapunun tesciline dayanak yapılan işlemde düzeltimi gerektirir bir hata yapılmışsa, bu hatanın tüzüğün 87. maddesi uyarınca, ilgilisinin başvurusu üzerine o maddedeki koşullar araştırılarak, idarece düzeltilmelidir.
+Bu duruma göre, tapu kütüğüne doğum tarihinin ilavesi isteminin reddi gerekir ise de düşülen yanlışlık kararın bozularak yeniden yargılama yapılmasını gerektirmediğinden hükmün H.U.M.K. nun 438/VII. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca temyiz itirazının kabulü ile hüküm fıkrasının 1. bendinden “doğum tarihinin 1899 ” cümlesinin çıkartılarak, yerine bendin sonuna gelmek üzere “doğum tarihi düzeltilmesine ilişkin istemin reddine” cümlesinin yazılmasına, hükmün DÜZELTİLMİŞ ve değiştirilmiş bu şekli ile ONANMASINA, 07.10.2010 tarihinde oy birliği ile karar verildi
