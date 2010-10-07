@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2010/4846 E. , 2010/7915 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı ... şirketine kasko sigortalı müvekkiline ait aracın çalındığını, ihbara rağmen davalının araç bedelini ödemediğini belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 7.000 TL'nin dava tarihinden işleyecek yasal faizi ile davalıdan tahsilini talep etmiştir.
+Davalı vekili, davacı şirket yetkililerinin olaya ilişkin ifadelerinde akşam aracı parkettiklerinde kilitleyip kilitlemediğini hatırlamadıklarını, anahtarın araç üzerinde kaldığını beyan ettiklerini, hasarın teminat kapsamında olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile 7.000 TL'nin dava tarihinden işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava, kasko sigorta poliçesine (sözleşmesine) dayanılarak açılan tazminat istemine ilişkindir.
+TTK'nun 1269.maddesi uyarınca, malın rehin alan kimse o mal üzerindeki menfaatini kendi adına sigorta ettirebileceği gibi aynı yasanın 1270.maddesi hükmü gereğince bir başkasının da rehin konusu malın rehin alan hesabına ve onun lehine sigorta ettirmesi mümkündür. Böyle bir durumda, sigortalı durumda olan rehin hakkı sahibi olduğundan sigorta şirketinden tazminat talep etme hakkının da öncelikle ona ait olması gerekir ve sigorta ettiren, ancak sigortalı malın dain ve mürtehini olan ve lehine sigorta edilenin açık muvafakatını almak suretiyle sigortadan, şayet kendi menfaati de zedelendiği takdirde tazminat istemek hakkına sahip olur.
+Somut olayda dain ve mürtehin sıfatı bulunan dava dışı bankanın, tazminatın davacıya ödenmesine muvafakatı olup olmadığı konusu araştırılmamıştır. Bu durumda, mahkemece dain ve mürtehin sıfatı olan ... Bankası ... Şubesinin muvafakatı olup olmadığının araştırılması bankanın muvafakatı sağlandığı takdirde yargılama devam edilerek davanın sonuçlandırılması, aksi halde davanın aktif dava ehliyeti yokluğundan reddine karar verilmesi gerekirken yazılı olduğu biçimde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenle davalı Zurich Sigorta AŞ vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA, bozmanın niteliğine göre davalı vekilinin diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 7.10.2010 tarihinde oybirliğiyle karar verildi.
