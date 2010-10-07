@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2010/8167 E. , 2010/9877 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İzmir 3. Asliye Ticaret Mahkemesi’nce verilen 08.05.2010 gün ve 2006/686 - 2008/294 sayılı kararı bozan Daire’nin 22.03.2010 gün ve 2010/2827 - 2010/3154 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanununun 5219 sayılı Kanun ile değişik 440/III-1.maddesi uyarınca 01.01.2010 tarihinden sonra karar düzeltme sınırı 8.690 YTL'na yükseltilmiştir. 22.03.2010 tarihinde temyiz incelemesi yapılan davada davacı, 6.525,00 YTL üzerinden itirazın iptali ile takibin devamını talep etmiş, mahkemece, davanın kısmen kabulü ile toplam 6.523,00 YTL üzerinden takibin devamına karar verilmiş, karar davalı yararına bozulmuştur. Karar düzeltme istemine konu miktar 6.523,00 YTL olup, davalı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcın isteği halinde karar düzeltme isteyene iadesine, 07.10.2010 tarihinde oybirliğiyle karar verildi.
