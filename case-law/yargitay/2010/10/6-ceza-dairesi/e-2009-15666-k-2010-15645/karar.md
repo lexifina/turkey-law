@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2009/15666 E. , 2010/15645 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar vermek
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Hükmün açıklanmasının geri bırakılmasına ilişkin karara karşı, 5271 sayılı CMK.nun 231/12. maddesi uyarınca itiraz yolu açık olup, temyiz olanağı bulunmadığından, sanık savunmanının bu konudaki temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 317. maddesi uyarınca isteme aykırı olarak REDDİNE, 5271 sayılı Ceza Muhakemesi Yasasının 264/1. maddesi uyarınca, sanık yönünden yasa yoluna başvuruda mercide yanılma, haklarını ortadan kaldırmayacağından, aynı maddenin 2.fıkrasına göre itirazı incelemeye yetkili ve görevli mahkemeye iletilmek üzere dosyanın Yargıtay C.Başsavcılığına İADESİNE, 07/10/2010 tarihinde oybirliğiyle karar verildi.
