@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/8914 E. , 2010/12610 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... vd. aralarındaki alacak davasına dair Ankara 22. Asliye Hukuk Mahkemesinden verilen 17.12.2009 günlü ve 2009/130-419 sayılı hükmün düzeltilerek onanması hakkında Dairece verilen 11.05.2010 günlü ve 2010/3637-7315 sayılı ilama karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairemizin düzeltilerek onama kararından sonra 30.06.2010 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 6000 sayılı "Askeri Mahkemeler Kuruluşu ve Yargılama Usulü Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un 12. ve 13.maddeleriyle 5401 sayılı Yasaya eklenen hükümlerinin somut olayda değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmesi gerekeceğinden davalı vekilinin karar düzeltme isteminin kabulüne, Dairenin 11.05.2010 gün ve 2010/3637-7315 sayılı düzeltilerek onama kararının kaldırılmasına, yukarıda açıklanan hususlardan dolayı yerel mahkeme kararının BOZULMASINA, temyiz onama harcı ile karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 07.10.2010 gününde oybirliğiyle karar verildi.
