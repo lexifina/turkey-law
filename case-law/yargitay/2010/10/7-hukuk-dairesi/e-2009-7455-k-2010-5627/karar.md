@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7455 E. , 2010/5627 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava ve temyize konu 112 ada 8 parsel sayılı 4086.39 m2 yüzölçümündeki taşınmaz su deposu ve arsası niteliğiyle Kadastro Kanununun 16/A maddesi gereğince ... adına tespit edilmiştir. Davacı hazine taşınmazın devletin hüküm ve tasarrufundaki yerlerden olduğunu ileri sürerek dava açmıştır. Mahkemece davanın kabulüne, dava konusu 112 ada 8 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre dava ve temyize konu 112 ada 8 parsel sayılı su deposu ve arsası niteliğinde taşınmazın 3402 Sayılı Kadastro Kanununun 16/A maddesinde sözü edilen köy hizmet malı olduğunun anlaşılmış olmasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 07.10.2010 gününde oybirliği ile karar verildi.
