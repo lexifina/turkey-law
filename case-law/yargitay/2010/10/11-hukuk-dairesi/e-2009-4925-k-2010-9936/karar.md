@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2009/4925 E. , 2010/9936 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı Aydın 2.Asliye Hukuk Mahkemesi’nce verilen 27.02.2009 gün ve 2008/647-2009/12 sayılı hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava, davalı kooperatifin 24.8.2008 tarihli olağanüstü genel kurulunda alınan (2) nolu kararın iptali ve menfi tespit isteminden ibarettir. Mahkemece yukarda tarih ve numarası verilen karar ile dava kabul edilmiş, karar davalı kooperatif yetkililerince temyiz edilmiş olmakla dosya Dairemize gönderilmiş olup yerel mahkemenin 22.09.2010 tarihli yazısı ekinde gönderilen ve davacı vekili ile davalı yetkilisinin imzalarını taşıyan 22.09.2010 havale tarihli iki ayrı dilekçe ve dilekçelerin ekinde bulunan “sözleşmedir” başlıklı belge ile tarafların haricen anlaştıklarından bahisle davadan vazgeçtiklerini bildirdikleri gözlenmiştir.
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup temyiz aşamasında sunulan davadan vazgeçme dilekçesinin (dilekçelerinin) HUMK’nun 91 vd. maddeleri uyarınca sonuç doğurucu nitelikte olup olmadığının belirlenmesi ve sonucuna göre Yargıtay İBK’nun 11.4.1940 gün ve 70 sayılı ve HGK’nun 21.11.1981 gün ve 1981/2-551 sayılı kararları uyarınca bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme kararının BOZULMASINA, ödediği temyiz peşin harcın istek halinde temyiz edene iadesine, 08.10.2010 tarihinde oybirliğiyle karar verildi.
