@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/2178 E. , 2010/11075 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin iki ayrı fatura bedelinden dolayı davalıdan bakiye 20.406.-TL alacaklı olduğunu, borcun ödenmemesi üzerine başlatılan icra takibinin davalının haksız itirazı sonucu durduğunu, takipte istedikleri işlemiş faizden vazgeçtiklerini belirterek, asıl alacak üzerinden itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının müvekkiline 74.850.-TL karşılığında beş adet motosiklet satmayı taahhüt ettiğini, taraflar arasındaki bayilik sözleşmesi uyarınca müvekkilinin 25.000.-TL nakit parayı sipariş gününde ödediğini, bakiye miktardan 25.000.-TL için ise çek verildiğini, kalan 24.850.-TL'nin ise teslimatta ödeneceğinin kararlaştırıldığını, davacının üç motosikleti teslim ettiği halde, iki adedini teslim etmediğini, davacının buna göre müvekkilinden 10.000.-TL civarında fazladan tahsilat yaptığını bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, uyuşmazılğın sipariş sırasında davalı tarafından 25.000.-TL nakit ödeme yapılıp yapılmadığı noktasında toplandığı, sipariş formunda 08.02.2006 tarihinde 25.000.-TL'nin ön ödeme tutarı olarak peşin alındığının açıkca yazılı olduğu, ispat yükü kendisinde olan davacının bu paranın kendisine ödenmediğine dair yemin de teklif etmediği gerekçeleriyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 11.10.2010 gününde oybirliğiyle karar verildi.
