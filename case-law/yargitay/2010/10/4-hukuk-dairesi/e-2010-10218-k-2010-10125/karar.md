@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2010/10218 E. , 2010/10125 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı .... İletişim İnşaat Nakliye End. San ve Tic. Ltd. Şti aleyhine 08/12/2009 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; görevsizlik nedeniyle davanın reddine dair verilen 09/06/2010 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı vekilleri taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince; dava, haksız eylem nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, mahkemenin görevsizliği nedeniyle dava dilekçesi reddedilmiş; karar, taraflarca temyiz olunmuştur.
+Dava dilekçesi görev yönünden reddedilmiş olduğuna göre davada kendisini avukatı aracılığı ile temsil ettiren davalı yararına avukatlık ücreti takdir edilmesi gerekir.
+Yerel mahkemece açıklanan yönler gözetilmeyerek davacı yararına avukatlık ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının avukatlık ücreti takdirine ilişkin dördüncü paragrafında yer alan “…davalı kurumdan alınarak davacıya…” biçimindeki sözcük dizisinin silinerek yerine “…davacıdan alınıp davalıya…” sözcük dizisinin yazılmasına; davacının tüm, davalının öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine, peşin alınan harcın bundan mahsubuna ve temyiz eden davalıdan peşin alınan harcın istek halinde geri verilmesine 11/10/2010 gününde oybirliğiyle karar verildi.
