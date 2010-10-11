@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/3885 E. , 2010/6511 K.
+
+"İçtihat Metni"Adam öldürmeye teşebbüs ve izinsiz silah taşımak suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 81, 35, 62, 6136 sayılı Kanunun 13/1, 59. Maddeleri gereğince hükümlülüğüne dair (ERZURUM) Birinci Ağır Ceza Mahkemesinden verilen 26.06.2009 gün ve 78/287 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 Sayılı TCK.nun 448, 62, 59, 31, 33, 6136 sayılı Yasa'nın 13/1 ve TCK 59. maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı Türk Ceza Yasası'nın 7/2 ve 5252 Sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddesi gereğince yeniden duruşma açılarak yapılan uyarlama sonucu bozma üzerine kurulan hükümlerde bozma nedeni dışında isabetsizlik görülmediğinden, hükümlü müdafiinin suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+A) Hükümlü hakkında öldürmeye teşebbüs suçundan kurulan hükmün tebliğnamedeki düşünce gibi (ONANMASINA),
+B) Hükümlü hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hüküm yönünden;
+6136 sayılı Yasa'nın 13/1 ve 765 sayılı TCK.nun 59. maddelerine göre verilmiş ve kesinleşmiş hükmün 5237 sayılı TCK.nu ile kurulacak hükme göre lehe olduğu tespit edildiği takdirde, "uyarlama isteminin reddine" karar verilmesi gerektiği gözetilmeden, 765 sayılı TCK.nu ile kesinleşen hükmün yeniden kurulması,
+Bozmayı gerektirmiş olup, hükümlü müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA) 11.10.2010 gününde oybirliği ile karar verildi.
