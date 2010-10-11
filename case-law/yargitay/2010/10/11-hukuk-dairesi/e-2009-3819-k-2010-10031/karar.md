@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2009/3819 E. , 2010/10031 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Çatalca 2.Asliye Hukuk Mahkemesi’nce verilen 14.10.2008 tarih ve 2004/142 - 2008/648 sayılı kararın Yargıtayca incelenmesi davalı ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin dava dışı ...İplik San. A.Ş’nin hissedarı olduğunu, hissedarlardan ...’nın mirasçısı bulunduğunu, anılan hissedarın 12.11.2003 tarihinde öldüğünü, öncesinde akli melekelerini yitirdiğini, bu dönemde hisselerinin bazılarını devir ettiğinin ortaya çıktığını, davalılara da devir yaptığını, bunun müvekkilini yönetimden uzaklaştırmak amacıyla gerçekleştirildiğini, devirlerin hukuki temellerinin olmadığını ileri sürerek ve ıslah isteminde bulunarak, ...’nın akli melekelerinin bozulduğu dönemlerde hisse devir işlemlerinin hangi tarihlerde ve kimler arasında yapıldığının tespitine ve bu devirlerin iptaline karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemişlerdir.
+Mahkemece, iddia, savunma, toplanan kanıtlar ve tüm dosya kapsamına göre, dava dışı şirketin merkezi olan Hadımköy yerleşim yerinin 08.05.2008 gün ve 189 sayılı HSYK kararı ile Gaziosmanpaşa Asliye Hukuk Mahkemesi yargı alanına dahil edildiği, mahkemenin yetkili ve görevli olmadığı gerekçesiyle mahkemenin yetkisizliği nedeniyle dava dosyasının Gaziosmanpaşa Nöbetçi Asliye Hukuk Mahkemesine devrine, karar kesinleştiğinde ve talep halinde dosyanın anılan mahkemeye gönderilmesine karar verilmiştir.
+Kararı, davalı ... vekili temyiz etmiştir.
+Dosyadaki yazılara kararın dayandığı delillere gerektirici sebeplere göre, davalı ... vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 01,55 TL temyiz ilam harcının temyiz edenden alınmasına, 11.10.2010 tarihinde oybirliğiyle karar verildi.
