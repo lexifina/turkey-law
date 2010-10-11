@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/7952 E. , 2010/6495 K.
+
+"İçtihat Metni"...'i kasten öldürmekten, ...'i de öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'un yapılan yargılanması sonunda: hükümlülüğüne ilişkin (MUĞLA) İkinci Ağır Ceza Mahkemesinden verilen 27/01/2009 gün ve 470/06 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı, sanık müdafii ile müdahil vekili taraflarından istenilmiş, müdahil vekili duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1.Katılan ... vekilinin hak ve yetkisi olmadığından duruşmalı inceleme isteminin CMUK.nun 317. maddesi uyarınca reddine karar verilmiştir.
+2.Sanık ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükümde, 5237 sayılı TCK nun 53. maddesinde öngörülen güvenlik tedbirlerinin uygulanmasına karar verilmemiş ise de bu hususun infaz sırasında nazara alınması mümkün görülmüştür.
+3.Toplanan deliller karar yerinde incelenip, sanığın insan öldürme, öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve insan öldürme suçunda tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin yasal savunmaya, haksız tahrikin derecesine, Cumhuriyet Savcısının haksız tahrik bulunmadığına, katılan ... vekilinin haksız tahrik bulunmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA),11/10/2010 gününde oybirliği ile karar verildi.
