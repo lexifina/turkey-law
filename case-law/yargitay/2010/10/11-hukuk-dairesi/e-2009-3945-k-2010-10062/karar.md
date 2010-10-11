@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2009/3945 E. , 2010/10062 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava, alacak istemine ilişkin olup, davalı ortak değildir.
+Uyuşmazlığın niteliğine ve tarafların sıfatına göre,dosyanın temyiz incelemesi, Yüksek Yargıtay 3. Hukuk Dairesinin görevine girmektedir.
+SONUÇ : Yukarıdaki açıklanan nedenlerle, dosyanın görevli Yargıtay Yüksek 3. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 11.10.2010 tarihinde oybirliğiyle karar verildi.
