@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2010/12664 E. , 2010/11015 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLÜLER : ..., ...
+SUÇ : Kredi kartını kötüye kullanmak
+HÜKÜM : 1- Hükümlü ... hakkında: 5237 sayılı TCK.nun 245/1, 168/2, 52/2, 53/1, 58, 63.maddeleri gereğince 2 yıl 6 ay hapis ve 2.000 YTL adli para cezasıyla cezalandırılması ile belli hakları kullanmaktan yoksun bırakılmasına ilişkin hüküm
+2- Hükümlü ... hakkında: 5237 sayılı TCK.nun 245/1, 168/1, 62, 52/2, 63.maddeleri gereğince 6.000 YTL ve 540 YTL adli para cezasıyla cezalandırılmasına ilişkin hüküm
+
+Tefhim edilmekle hükmün esasını oluşturan kısa kararda yeralan tekerrür uygulamasının yazılmayan gerekçeli karara mahallinde eklenmesi mümkün görülmüş,765 sayılı TCK.nun 523 maddesinden farklı bir şekilde düzenlenen ve tazmin esası yerine pişmanlık esasına dayalı olarak kabul olunan,şahsa bağlı cezayı hafifletici nedenlerden olan 5237 sayılı TCK.nun 168.maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanabilmesi için sanığın bizzat pişmanlık duyarak hiç bir baskı altında kalmadan kendiliğinden zararı gidermesi gerekmekte olup soruşturma aşamasında diğer sanığın zararı gidermesine katkıda bulunmayan ve hükmün kesinleşmesinden sonra cezada indirimi sağlamak amacıyla diğer sanığa ödemede bulunan sanık hakkında yazılı şekilde uygulama yapılmasında bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak olunmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre hükümlü ... müdafii ile hükümlü ...’ın sair temyiz itirazlarının reddine; ancak:
+Hükmün kesinleşmesinden sonra yürürlüğe giren yasanın lehe olup olmadığının tespiti için yapılan uyarlama yargılamasına neden olmayan hükümlünün yargılama giderlerinden sorumlu tutulması yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı yasanın 8/1 maddesi gereğince uygulanması gereken 1412 Sayılı CMUY.nın 322.maddesinde öngörülen yetkiye dayanılarak düzeltilmesi mümkün olduğundan, hüküm fıkrasının yargılama giderlerine ilişkin bölümün çıkartılarak sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.10.2010 gününde oybirliğiyle karar verildi.
