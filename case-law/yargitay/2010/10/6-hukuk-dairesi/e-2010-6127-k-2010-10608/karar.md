@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2010/6127 E. , 2010/10608 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık,bir adet taşınmazdaki paydaşlığın giderilmesi istemine ilişkindir. Mahkemece davanın kabulüne, paydaşlığın satılarak giderilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir isabetsizlik bulunmamasına göre temyiz eden davalı vekilinin hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak mahkemece dava konusu taşınmazın satışı suretiyle paydaşlığın giderilmesine karar verilirken satıştan % 09,9 oranında ilam harcının tarafların hisseleri oranında bölüştürülüp alınmasına karar verilmesi gerekirken ilam harcı alınmamış olması doğru değil ise de, bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasına gerek görülmediğinden hüküm fıkrasına son fıkra olarak eklenmek üzere “satış bedeli üzerinden % 09,9 oranında ilam harcının taraflardan payları oranında alınmasına” ibaresinin eklenerek hükmün bu düzeltilmiş şekliyle HMUK’nun 438/son maddesi gereği DÜZELTİLEREK ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 17.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 11.10.2010 tarihinde oybirliğiyle karar verildi.
