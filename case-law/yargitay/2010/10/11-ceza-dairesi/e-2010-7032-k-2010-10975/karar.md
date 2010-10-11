@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/7032 E. , 2010/10975 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahtecilik
+HÜKÜM : 5237 sy. TCK.nun 204/1, 62, 51.mad.ge.erteli 1 yıl 8 ay hapis cezasına ilişkin
+
+Sanığın eyleminin; suç tarihinde yürürlükte bulunan 765 Sayılı TCK.nun 342/2 (5237 Sayılı TCK.nun 204/1-3) maddesine uyan “kanunen sahteliği ispat olunmadıkça muteber olan resmi evrakta sahtecilik” suçunu oluşturduğu gözetilmeden yazılı şekilde hüküm kurulması aleyhe temyiz bulunmadığından bozma sebebi yapılmamış ve bu nedenle CMK 231/5. maddesinin değerlendirilmesi için bozma isteyen tebliğnamedeki düşünceye iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş incelenen dosyaya göre verilen hükümde eleştiriler dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin suçun sabit olmadığına ve lehe hükümler uygulanmadığına ilişen yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 11.10.2010 gününde oybirliği ile karar verildi.
