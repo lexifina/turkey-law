@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2010/17067 E. , 2010/16107 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 527,34 liranın borçlu olmadığının tesbiti istenilmiştir. Mahkemece davanın iş mahkemesinde görülmesi gerektiğinden bahisle görevsizlik kararı verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Davada, 527,34 TL'nin davalıya borçlu bulunmadığının tesbiti istenilmiş, mahkemece, davanın iş mahkemesinin görev alanına girdiğinden bahisle görevsizlik kararı verilmiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine mahkemece, 22.01.2010 tarihli ek karar ile, davanın değeri itibariyle miktar olarak temyiz edilemeyen davalardan olup kesinlik sınırı içerisinde kaldığından bahisle temyiz talebinin reddine karar verilmiş, bu red kararı davacı tarafa 09.2.2010 tarihinde usulüne uygun olarak tebliğ edilmiş, davacı taraf tebliğ üzerine bu ek kararı temyiz etmemiş, 11.2.2010 tarihinde vermiş olduğu dilekçe ile hükmün kesinleştiğinden bahisle dosyanın iş mahkemesine gönderilmesini istemiş, bunun üzerine dosya ... 1.İş Mahkemesine tevzi edilmiş, ... 1.İş Mahkemesi de, 04.03.2010 tarihli 2010138 E-2010/63 K.sayılı kararı ile "... 9.Sulh Hukuk Mahkemesince verilen 22.1.2010 tarihli temyiz talebinin reddine ilişkin kararın görevsizliğine ilişkin olduğundan kesin olamayacağı, yanlış olarak dosyanın tevzi ile mahkemeye geldiğinden bahisle esası kapatılarak dosyanın tevzi bürosuna iadesine karar verilmiş, bürodan da dosya ilk yargılamayı yapan ve görevsizlik kararı veren ... 9.Sulh Hukuk Mahkemesine gönderilmiş, bu sefer de Sulh Hukuk Mahkemesince, 23.3.2010 tarihli ek karar ile, kararın görevsizliğine ilişkin olduğundan kesin olamayacağı, temyizi kabul olduğu gerekçesiyle önceki karardan dönülerek, re'sen dosya temyiz incelemesi için dairemize gönderilmiştir.
+HUMK 432/4 ve 5.maddelerine göre; şayet temyiz dilekçesi mahkemece kararın temyizi kabil olmadığı (miktar vs.) yönünden red edilmiş ise, bu red kararı ilgili tarafa tebliğinden itibaren 7 gün içerisinde temyiz edilebilir. Red kararı temyiz edilir ise, dosya temyiz incelemesi için Yargıtay'a gönderilir. Yargıtay'ca temyiz incelemesi yapılır.
+Red kararı temyiz edilmemiş ise, Dosya kesinleşmiş olur. Artık Yargıtay'ca temyiz incelemesi yapılamaz.
+Somut olayda, temyiz talebinin reddi kararı davacı tarafa usulüne uygun olarak tebliğ edilmiş olup, davacı taraf bu red kararını temyiz etmediğinden, kesinleşmiş olup, ilgili iş mahkemesine gönderilmesiyle yetinilmesi gerekirken, temyiz incelemesi için dairemize gönderilmesi yerinde değildir. Bu nedenle temyiz incelemesine yer olmadığına, dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.10.2010 gününde oybirliğiyle karar verildi.
