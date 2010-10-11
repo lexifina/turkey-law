@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2010/6525 E. , 2010/10591 K.
+
+"İçtihat Metni"MAHKEMESİ :Bodrum İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, itirazın kaldırılması ve temerrüt nedeni ile kiralananın tahliyesi istemine ilişkindir. Mahkemece davanın kabulüne, itirazın kaldırılmasına, takibin devamına, asıl alacak üzerinden % 40 icra tazminatının davalıdan tahsiline, temerrüt nedeni ile kiralananın tahliyesine karar verilmiş karar davalı vekili tarafından temyiz edilmiştir.
+Davacı alacaklı tarafından davalı borçlu aleyhine tahliye istemli olarak başlatılan icra takibine davalı borçlu tarafından itiraz edilmesi üzerine davacı alacaklı icra mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece istemin kabulüne karar verilmiş, karar davalı tarafından temyiz edilmiştir.
+1-)Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-)Davalı vekilinin tahliyeye yönelik temyiz itirazlarına gelince; davacı kiralayan 01.04.2008 başlangıç tarihli ve bir yıl süreli yazılı kira sözleşmesine dayalı olarak Bodrum 2.İcra Müdürlüğünün 2009/169 sayılı icra dosyasında düzenlenen takip talebinde “genel haciz yoluyla takip” yolunu seçmiş olup tahliye isteminde bulunmamıştır. Tahliye istemi bulunmadığı halde icra dairesince borçluya tahliye ihtarlı örnek 13 ödeme emri düzenlenerek gönderilmesi hukuki sonuç doğurmayacağından davacı-alacaklı tahliye isteminde bulunamaz.Bu durumda mahkemece anılan hususun kendiliğinden dikkate alınarak tahliye isteminin reddine karar verilmesi gerekirken, yazılı şekilde tahliyeye karar verilmesi doğru değilir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle kararın alacağa yönelik kısmının onanmasına, 2 nolu bentte açıklanan nedenle tahliye kısmının BOZULMASINA ve temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 11.10.2010 tarihinde oybirliğiyle karar verildi.
