@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/8374 E. , 2010/12063 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 104 ada 512 parsel sayılı 1040.98 m2 yüzölçümündeki taşınmaz, bahçe niteliği ile belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın reddine, çekişmeli parselin tesbit gibi davalı adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 30/06/2003 - 30/12/2003 tarihleri arasında ilan edilerek kesinleşmiştir.
+Somut olayda; yerel bilirkişi ve tanıklar çekişmeli taşınmazın ... Yaylasında bulunduğunu bildirmişler, eski tarihli haritalarda çekişmeli taşınmazın bulunduğu yer yine ... Yaylası olarak nitelendirilmesi yapılmak suretiyle harita üzerine yazılmıştır. H.Y.U.Y.'nın 238/2. maddesinin “Maruf ve Meşhur olan hususlar münazaalı sayılmaz.” hükmü gereğince dava konusu taşınmazın bulunduğu ... Yaylası sadece bölge halkı tarafından bilinmeyip, herkesin bildiği ve tanıdığı, yurt genelinde maruf yaylalardan olduğu, ne var ki Hazine tarafından bu konuda açılmış bir dava bulunmadığı gibi, bu istekle 3402 Sayılı Yasanın 26/D maddesi gereğince katılma isteğinde de bulunmadığı, bu olgu gözönünde bulundurularak resmi belge niteliğindeki eski tarihli memleket haritası, amenajman planı ve ... fotoğrafları ile dava nedeniyle kesinleşmiş olan orman kadastrosunun uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporlarıyla çekişmeli parselin orman sayılmayan yerlerden olduğu belirlenerek davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre, davacı ... Yönetiminin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine 11.10.2010 günü oybirliği ile karar verildi.
