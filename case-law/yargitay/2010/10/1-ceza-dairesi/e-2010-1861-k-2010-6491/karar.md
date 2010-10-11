@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/1861 E. , 2010/6491 K.
+
+"İçtihat Metni"...'ı olası kastla öldürmekten sanık ..., suç delillerini gizlemekten sanık ..., tehditten sanık ...'ın yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 12/06/2009 gün ve 412/196 sayılı hükmün Yargıtay’ca incelenmesi sanıklar İlker ile ... müdafii tarafından istenilmiş, sanık ... müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık ... hakkında duruşmalı, sanık ...'in temyizi üzerine incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Anayasa’nın 40/2, 1412 sayılı CMUK.nun halen yürürlükte olan 310. maddesi ile 5271 sayılı CMK.nun 231, 234 ve 34/2. maddelerine aykırı olarak, hüküm fıkrasında kanun yoluna başvuru şeklinin açıkça gösterilmediği anlaşılmakla;
+Müdahiller ... ile ...’e CMUK.nun 310 ve CMK.nun 291. maddeleri uyarınca hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 11/10/2010 gününde oybirliği ile karar verildi.
+
+11/10/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii avukat ... 'nin yokluğunda 14/10/2010 gününde usulen ve açık olarak anlatıldı.
