@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2010/8979 E. , 2010/10129 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vdl vekili Avukat ... tarafından, davalı ... ve Güneş Sigorta AŞ aleyhine 15/12/2003 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 06/06/2007 günlü kararın Yargıtay’ca incelenmesi davalı ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince; dava, trafik kazası nedeniyle yaralanmadan dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalılardan ... tarafından temyiz olunmuştur.
+Dava konusu olay nedeniyle, davalılardan Anadolu Güneş Sigorta AŞ tarafından davacıya 13.04.2004 günü 21.445,96 TL tazminat ödendiği, ödenen bu paranın güncelleştirilmeden destekten yoksun kalma tazminatından indirildiği anlaşılmaktadır.
+Sigorta şirketi tarafından yapılan ödemeyi tazminat hesabının yapıldığı günden önce alan davacılar, bu paranın tazminat hesabının yapıldığı güne kadar işleyen yasal faizi kadar kazanım sağlamış olacaklarından; zarar ve yararın denkleştirilmesi ilkesi gereğince, sigorta şirketi tarafından yapılan ödemenin, tazminat hesabının yapıldığı güne kadar geçen süreye ilişkin getirisinin yasal faiz ölçüsünde güncelleştirilip belirlenerek hesaplanan tazminattan indirilmesi gerekir.
+Yerel mahkemece, sigorta şirketi tarafından davacılara ödemenin yapıldığı 13.04.2004 günü ile destekten yoksun kalma tazminatının hesaplanmasına ilişkin bilirkişi raporunun düzenlendiği 13.11.2006 günü arasında geçen sürede, sigorta şirketinden alınan paranın getirisinin yasal faiz ölçüsünde güncelleştirilip belirlenmesi ve sigorta şirketi tarafından yapılan ödeme ile birlikte, hesaplanan destekten yoksun kalma tazminatından indirilmemiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle BOZULMASINA; öteki temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 11/10/2010 gününde oybirliğiyle karar verildi.
