@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2010/11505 E. , 2010/16178 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 12.493,22 TL alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı vasisi tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
+Ancak, davacı tarafından dosyaya sunulan 22.02.2008 tarihli makbuzda parayı alan kişinin imzası bulunmamakta olup, davacı tanığı sıfatıyla dinlenen ve ödemeyi yaptığı ileri sürülen fabrika müdürü de paranın davalıya değil ismini verdiği üçüncü bir şahsa ödendiğini beyan etmiştir. O halde; 22.02.2008 tarihli makbuz bedelinin davalı tarafından tahsil edildiği hususunun ispat edilemediği gözetilerek davanın kısmen kabulü gerekirken tümden kabulü doğru değildir. Öte yandan borçlunun, alacaklının ihtarı ile temerrüde düşürüleceği, davalının ise bu davadan önce herhangi bir ihtar ile temerrüde düşürülmediği gözetilmeden alacağın dava tarihi yerine müstahsil makbuz tarihlerinden itibaren işleyecek faiziyle birlikte tahsiline karar verilmiş olması da doğru değildir. Ne var ki bu hususların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm fıkrasının 2.bendinde yer alan "... 12.493,22 TL'nin müstahsil makbuz tarihlerinden ..." ibaresinin hükümden çıkartılarak, yerine "...8.000,00 TL'nin dava tarihinden ..." ibaresi yazılmak suretiyle hükmün düzeltilmesine, buna bağlı olarak 3.bendinde hükümden çıkartılarak yerine "Davacı tarafın yapmış olduğu 190,50 TL yargılama giderinin 127.00 TL'sının davalıdan alınarak davacıya verilmesine" bendinin yazılmasına, davacı vekili yararına hükmedilen 1.499,00 TL vekalet ücretinin de 4.bentten çıkartılarak yerine 960,00 TL rakamı yazılarak hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 724.85 TL bakiye temyiz harcının temyiz edene yükletilmesine, 11.10.2010 tarihinde oybirliği ile karar verildi.
