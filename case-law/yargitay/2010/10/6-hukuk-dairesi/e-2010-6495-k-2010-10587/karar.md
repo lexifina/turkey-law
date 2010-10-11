@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2010/6495 E. , 2010/10587 K.
+
+"İçtihat Metni"MAHKEMESİ :Küçükçekmece 2.İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava İİK.'nun 269/a maddesi gereğince kesinleşen icra takibine dayalı temerrüt nedeni ile kiralananın tahliyesi istemine ilişkindir. Mahkemece davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlunun yasal süresinde itiraz etmemesi üzerine davacı alacaklı icra mahkemesine başvurarak tahliye isteminde bulunmuştur. Mahkemece davanın reddine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
+Alacaklı tarafından davalı kiracı hakkında başlatılan icra takibinde, 01.11.2008 başlangıç tarihli ve iki yıl süreli yazılı kira sözleşmesi gereğince ödenmeyen 2009 yılı, Kasım, Aralık ve 2010 yılı Ocak ayları kira bedeli toplamı 1.650 TL kira alacağının tahsili ve tahliye istenmiştir. Borçlu ...'ya takip talebine uygun olarak düzenlenen örnek 13 ödeme emri 02.02.2010 tarihinde tebliğ edilmiştir. Davalı borçlu ödeme emrine itiraz etmemiştir. Bu durumda icra takibi kesinleşmiştir. Davacı kiralayanın başlatılan icra takibinin itiraz edilmeden kesinleşmesi üzerine İİK’nun 269/a maddesi gereği tahliye davası açmasında bir usulsüzlük bulunmamaktadır. Mahkemece, işin esası incelenerek sonucuna göre bir karar verilmesi gerekirken yazılı şekilde ödeme emri ve ödeme emri tebliğ evrakları bulunmadığından ve ayrıca duruşma yapılmaksızın evrak üzerinden davanın reddine karar verilmiş olması doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 11.10.2010 tarihinde oybirliğiyle karar verildi.
