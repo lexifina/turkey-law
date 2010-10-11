@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2010/9588 E. , 2010/11110 K.
+
+"İçtihat Metni"
+Davacı ...A.O. Vek.Av.... ... ile davalı ... ...vek.Av.... arasında görülen dava hakkında Kayseri Asliye Ticaret Mahkemesinden verilen 25.3.2009 gün ve 213-129 sayılı hükmün onanmasına ilişkin Dairemizin 13.5.2010 gün ve 5147-5996 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, peşin harcın istek halinde iadesine, 11.10.2010 gününde oybirliğiyle karar verildi.
