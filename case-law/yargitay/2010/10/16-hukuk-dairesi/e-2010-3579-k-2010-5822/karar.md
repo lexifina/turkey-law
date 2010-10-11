@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3579 E. , 2010/5822 K.
+
+"İçtihat Metni"MAHKEMESİ : AĞRI İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanıklar ..., ... ve ... haklarında açılan davanın İİK’nun 347 ve 349/5.maddeleri gereğince düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden,Yargıtay C.Başsavcılığının bozma istemli tebliğnamesi ile dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Müşteki tarafından aynı sanıklar ve aynı eylem nedeniyle daha önce açılmış davanın bulunduğunun anlaşılması karşısında davanın CMK’nun 223/7.fıkrası gereğince reddi yerine İİK’nun 347 ve 349/5.maddeleri gereğince müştekinin şikayet hakkının düşürülmesine karar verilmesi isabetsiz olduğundan hükmün CMUK’un 321.maddesi gereğince BOZULMASINA,ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Yasa’nın 322.maddesi uyarınca, hüküm fıkrasından “....İİK’nun 347 ve 349/5.fıkraları gereğince müştekinin şikayet hakkının düşürülmesine” kısmının çıkarılarak yerine "Açılan davanın CMK’nun 223/7.maddesi gereğince reddine” ifadesi yazılmak suretiyle düzeltilmesine ve düzeltilmiş şekliyle ONANMASINA, 11.10.2010 gününde oybirliğiyle karar verildi.
