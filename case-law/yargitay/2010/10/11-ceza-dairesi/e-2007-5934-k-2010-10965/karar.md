@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2007/5934 E. , 2010/10965 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Dolandırıcılık- Sahtecilik
+HÜKÜM : Beraat
+
+DGD başvuru sırasında ibraz edilen ve iştirak halinde malik olunan tapulu taşınmazda diğer maliklerin, taşınmazın kullanılmasına rıza gösterdiklerine ilişkin beyan ve imzalarını içeren suça konu "muvafakatnamenin" suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 355.maddesinde sayılan belgelerden olması nedeniyle, 5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9.maddeleri hükümleri karşısında; sanığa yüklenen "dolandırıcılık" ve "sahte muvafakataname düzenleyip kullanmak" suçlarının yasada gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 maddesinde öngörülen dava zamanaşımlarının, kesici son usuli işlem olan sanığın sorgusunun yapıldığı 03.10.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUY.nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının 765 Sayılı TCK.nun 102/4 maddesi uyarınca ORTADAN KALDIRILMASINA, 11.10.2010 gününde oybirliği ile karar verildi.
