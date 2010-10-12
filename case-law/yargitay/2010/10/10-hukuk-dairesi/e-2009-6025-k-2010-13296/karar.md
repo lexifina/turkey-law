@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2009/6025 E. , 2010/13296 K.
+
+"İçtihat Metni"Dava, davalılardan işverene ait işyerinde geçen sigortalı çalışma sürelerinin tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçe ile davanın kabulüne karar verilmiştir.
+Hükmün, davalılar avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalılar vekillerinin sair temyiz itirazlarının reddi gerekir.
+2- Davacı, 16.07.2007 tarihli dava dilekçesi ile, davalılardan işverene ait işyerinde, 01.07.2006 tarihinden itibaren çalıştığının tespitini istemiş; Mahkemece, davacının, 01.07.2006 – 10.08.2007 tarihleri arasında çalıştığının tespitine karar verilmiştir.
+Dava açmanın maddi hukuk ve usul hukuku bakımından sonuçları, Hukuk Usulü Muhakemeleri Kanununun 185, 187 ve 202.maddelerinde düzenlenmiştir. Usul hukuku bakımından bazı sonuçları kanunda açıkça yazılmış olmasına karşın, bazıları açıkça yazılı değildir. Yasada açıkça yazılı olmamakla birlikte dava açılmasının usul hukuku bakımından doğurduğu sonuçlardan biri de, “her davanın açıldığı tarihteki duruma göre karara bağlanmasıdır.” Hüküm, uyuşmazlığın başladığı tarihten davanın açıldığı tarihe kadar gerçekleşmiş olayları kapsar. Özel bir nedeni olmadıkça davadan sonraki olayları ve hakları kapsamaz, aksi halde Usulün 389.maddesinde öngörülen ilkelere aykırı olur. Yerleşik Yargıtay içtihatları da bu yöndedir.
+Mahkemece, dava tarihine kadar tespite karar verilmesi gerekirken, davadan sonraki sürenin de tespitine ilişkin yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu aykırılık yeniden yargılama yapılmasını gerektirmediğinden karar bozulmamalı, Hukuk Usulü Muhakemeleri Kanununun 438.maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın hüküm fıkrasında yer alan “10.08.2007” tarihinin silinerek, yerine, “16.07.2007” tarihinin yazılmasına ve kararın bu şekli ile DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılardan......... alınmasına, 12.10.2010 gününde oybirliğiyle karar verildi.
