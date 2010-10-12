@@ -1,0 +1,12 @@
+(Kapatılan)17. Hukuk Dairesi 2010/3354 E. , 2010/8103 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıya ait aracın müvekkili şirkete kasko sigortalı araca çarparak hasar verdiğini araçta meydana gelen hasar bedelinin sigortalıya ödendiğini, 4.150 TL tazminatın tahsili için yapılan icra takibine davalının itiraz ettiğini belirterek itirazın iptaline, takibin devamına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı duruşmalara katılmamış, savunma yapmamıştır.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre davalının itirazının iptali ile, takibin 4.150 TL asıl alacak ve 190 TL işlemiş faiz olmak üzere 4.340 TL üzerinden ve asıl alacağa takip tarihinden uygulanacak yasal faizi ile devamına, icra inkar tazminatı talebinin reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava TTK. 1301. maddesinden kaynaklanan itirazın iptali davasıdır İcra İflâs Yasası'nın 62/1. maddesi uyarınca "borçlu ödeme emrinin tebliğinden itibaren 7 gün içinde icra dairesine itirazını bildirmeye mecburdur" Aynı Yasanın 66/1. maddesine göre "müddeti içinde yapılan itiraz takibin durduracağı, itiraz müddetinde değilse alacaklının talebi üzerine icra müdürü takip muamelelerine alacağın tamamı için devam edeceği düzenlenmiştir.
+Dava konusu olayda davalı (borçlu)'ya ödeme emri 5.1.2008 tarihinde tebliğ edilmiş, borçlu 7 günlük itiraz süresinin geçtikten sonra 23.1.2008 tarihinde borca itiraz etmiştir Davalının icra takibine itirazı süresinde olmadığına göre davacı alacaklı İcra İflâs Kanunu 66. maddesi gereğince icra dairesinden takip muamelelerine devam edilmesini isteyebilir. Davalının süresinde yapılmayan itirazı nedeniyle icra takibi durmayacağından davacının itirazın iptali davası açmakta hukuki yararı bulunmadığı gözetilerek mahkemece davanın reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 12.10.2010 gününde oybirliğiyle karar verildi.
