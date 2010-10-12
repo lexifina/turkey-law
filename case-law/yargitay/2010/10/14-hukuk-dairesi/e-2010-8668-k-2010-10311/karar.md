@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2010/8668 E. , 2010/10311 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalılar aleyhine 26.02.2009 gününde verilen dilekçe ile taşınmaz satış vaadi sözleşmesine dayalı tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; dava dilekçesinin görev yönünden reddine dair verilen 25.03.2010 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Dava, satış vaadi sözleşmesine dayalı tapu iptali ve tescil istemine ilişkindir. 18.02.2009 tarihinde sulh hukuk mahkemesinde dava açılmış, mahkemece satış vaadine konu hissenin keşfen saptanan değeri itibariyle 14.07.2009 tarihinde görevsizlik kararı verilmiş, hüküm temyiz edilmeksizin kesinleşmiştir.
+Asliye Hukuk Mahkemesince, sözleşmedeki değere bakılarak görevsizlik kararı verilmiş, hükmü davacı temyiz etmiştir.
+Davada, 16.01.1990 tarihli satış vaadi sözleşmesine dayanılmıştır. Bu sözleşmede satışı vaat edilen dava konusu taşınmazın 5.000.000 TL (5.00 TL) değerinde olduğu yazılıdır. Yukarıda açıklandığı üzere, dava 18.02.2009 tarihinde açılmış ve mahkemeden hukuki himaye bu tarihte talep edilmiştir.
+492 sayılı Harçlar Kanununun 16.maddesi gereğince; müdahalenin men’i, tescil, tapu kayıt iptali gibi gayrimenkulün aynına taalluk eden davalarda, gayrimenkulün değeri nazara alınarak harç alınır. Mahkemelerin görevini düzenleyen HUMK’nun 1.maddesi gereğince de görev dava olunan şeyin değerine göre belirtilmiş ise görevli mahkemenin tespitinde
+davanın açıldığı gündeki değerin esas alınması gerekir. Diğer yandan, satış vaadi sözleşmesine dayalı davalar münhasıran sulh mahkemelerinin görevini tayin eden 8.madde kapsamında da değildir. Bütün bunların yanında gerek harç sorununun, gerekse görev hususunun kamu düzenine ilişkin olduğu tartışmasızdır. Böyle olunca mahkemenin görevi belirlenirken sözleşmede yazılı değere bakılmaksızın eldeki davanın gayrimenkulün aynına ilişkin tapu iptali ve tescil davası olduğu düşünülerek dava konusunun davanın açıldığı gündeki değeri keşfen belirlenip görevli mahkemeyi tayin etmek, şayet asliye hukuk mahkemesi görevli ise davayı esastan karara bağlamak gerekir. Yargıtay Hukuk Genel Kurulu’nun 29.3.2006 günlü ve 2006/14-91-115 sayılı kararı da bu doğrultudadır.
+Dairemizin yerleşik içtihatlarına aykırı biçimde görevsizlik kararı verilmesi doğru görülmemiş kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, 12.10.2010 tarihinde oybirliği ile karar verildi.
