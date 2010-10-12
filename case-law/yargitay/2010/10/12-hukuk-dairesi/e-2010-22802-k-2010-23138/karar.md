@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2010/22802 E. , 2010/23138 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 10. İcra Hukuk Mahkemesi
+TARİHİ : 11/03/2009
+NUMARASI : 2008/2007-2009/500
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 13.10.2009 tarih, 10245-18874 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Borçlular aleyhinde yapılan icra takibinde, Av.M.Y. borçlular vekili olarak bulunmuş, ihalesi yapılan gayrimenkule ilişkin 14.12.2007 tarihli kıymet takdiri raporunda, 20.02.2008 tarihinde borçlular vekili Av.M.Y.'na tebliğ edilmiştir. Av.M.Y.'nun 13.03.2008 havale tarihli dilekçesinde, borçluların vekilliğinden istifa etitğini bildirmesi üzerine, icra müdürlüğünce istifa dilekçesi borçlulara tebliğe gönderilmiştir. Bu istifa dilekçeleri borçlulara tebliğ edilememiş ve bila ikmal iade dönmüştür. Daha sonrada vekil istifasının borçlulara tebliğ için gerekli masraf ve adresleri dosyaya sunulmamıştır. İcra müdürlüğünce satış ilanı borçlu vekiline 25.06.2008 tarihinde tebliğ edilmiş ve 05.06.2008 tarihinde ihale usulüne uygun olarak gerçekleştirilmiştir.
+Avukatlık Kanunu'nun 41.maddesi ve HUMK'nun 68.maddesi gereğine, vekilin istifası asillere bildirilmediği sürece görevi devam eder (12.HD.29.03.2005 tarih ve 2005/3897 E., 2005/6568 K.). Feshi istenen gayrimenkulün ihalesine ilişkin satış ilanı da, dosyada halen görevi devam eden borçlular vekili Av.M.Y.'na 25.06.2008 tarihinde tebliğ edilmiştir. Yapılan ihalede herhangi bir usulsüzlük de bulunmadığından mahkeme kararının onanması gerekirken sehven bozulduğu anlaşıldığından, alacaklı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Alacaklı vekilinin karar düzeltme talebinin kabulü ile Dairemizin 13.10.2009 tarih ve 2009/10245 esas - 2009/18874 karar sayılı bozma ilamının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), HGK.nun 06.10.2010 tarih ve 2010/12-443 E.sayılı kararı uyarınca 17.15. TL onama harcının davalı vekilinden alınarak hazineye gelir yazılmasına, 12.10.2010 gününde oybirliğiyle karar verildi.
