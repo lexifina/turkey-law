@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/1920 E. , 2010/6555 K.
+
+"İçtihat Metni"Adam öldürmek ve yağma suçlarından ..., ... ve ... haklarında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1-h, 62, 149/1, 62, 31/3.maddeleri gereğince hükümlülüklerine dair (KAYSERİ) İkinci Ağır Ceza Mahkemesinden verilen 29/07/2009 gün ve 204/156 sayılı kararın Yargıtay’ca incelenmesi hükümlüler Adem ve Ekrem müdafiileri tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1-Hükümlüler hakkında verilen sonuç cezaların 765 sayılı TCK'nun 68-77. maddelerindeki ilkelere göre toplanmamasına karar verilmemiş ise de, infaz aşamasında karar verilmesi mümkün görülmüştür.
+2-Hükümlüler ..., ... ve ... haklarında 765 Sayılı TCK.nun 450/7,59,497/1,59,497/2,59.maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 sayılı TCK.nun 7 ve 5252 sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu kurulan hükümde kanuna aykırı cihet görülmediğinden hükümlüler ... ve ... müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 12/10/2010 günü oybirliği ile karar verildi.
