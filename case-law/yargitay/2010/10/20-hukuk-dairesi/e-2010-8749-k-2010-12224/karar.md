@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/8749 E. , 2010/12224 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi, ... İlçesi, ... Köyü 81 parsel sayılı 28.080 m2 yüzölçümündeki taşınmazın tapuda davalılar adına kayıtlı olduğunu, yörede 1988 yılında yapılan ve kesinleşen orman kadastrosu sınırları içinde kaldığını ve işlemin kesinleştiğini belirterek davalılar adına olan tapu kaydının iptali ile orman niteliğiyle Hazine adına tescili istemiyle dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu parselin 25.02.2009 tarihli fen bilirkişi rapor ve krokisinde (A) işaretli 12.369,57 m2’lik bölümünün tapu kaydının iptaline ve orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm Orman Yönetimi ve davalılar vekili tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalan taşınmazın tapu kaydının iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1988 yılında 6831 Sayılı Yasa hükümlerine göre yapılan ve kesinleşen orman kadastrosunda, dava konusu taşınmaz kısmen orman sınırları içinde bırakılmış, 1959 yılında yapılan arazi kadastrosunda ise kişiler adlarına özel mülk olarak tesbit ve yolsuz olarak tescil edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın (A) işaretli bölümünün tahdidin içinde, (B) işaretli bölümünün tahdidin dışında kalan yerlerden olduğu ve Kocaeli 1. Asliye Hukuk Mahkemesinin 1994/55-2008/175 sayılı kararının taraflar için HYUY’nın 237. Maddesi anlamında kesin hüküm oluşturduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere ayrı ayrı yükletilmesine 12/10/2010 gününde oybirliği ile karar verildi.
