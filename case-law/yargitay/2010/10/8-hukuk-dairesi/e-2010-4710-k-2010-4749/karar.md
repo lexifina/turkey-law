@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2010/4710 E. , 2010/4749 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali, Tescil ve Tazminat
+
+..., ......, birleşen dosya davacıları ... ve müşterekleri, ... ve müşterekleri ile ... ve müşterekleri, ...ve müşterekleri aralarındaki tapu iptali tescil ve tazminat davasının reddine dair ... Asliye Hukuk Mahkemesinden verilen 18.12.2009 gün ve 97/437 sayılı hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davacılar ... ve ... vekili, duruşmasız olarak incelenmesi ise birleşen dosya davacıları ... ve müşterekleri vekili taraflarından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 22.06.2010 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü taraflardan kimse gelmediği için incelemenin evrak üzerinde yapılmasına karar verildi. Temyiz isteğinin süresi içinde olduğu anlaşıldıktan sonra görülen eksikliklerin ikmali için 22.06.2010 tarihinde dosyanın mahalline iadesine karar verilmesini takiben eksiklik ikmal edilmemiş olmakla dosya yeniden incelendi gereği düşünüldü:
+
+K A R A R
+
+Kayseri 5. Asliye Hukuk Mahkemesinin 2004/129 Esas ve 2005/823 Karar sayılı hüküm dosyasının mahkemesinden getirtilerek dava dosyası arasına konulması için; Dairemizin 22.6.2010 tarih 2010/2393 Esas ve 2010/3427 Karar sayılı geri çevirme kararı ile dosya mahalline gönderilmiş ise de; 27.8.2010 tarihli dosya gönderme formunun altındaki açıklamada; geri çevirme kararına konu Kayseri 5.Asliye Hukuk Mahkemesinin sözü edilen dava dosyasının Kayseri 1. Asliye Hukuk Mahkemesinin 2004/332 Esas sayılı dava dosyası ile birlikte temyiz incelemesi için Dairemize gönderildiği belirtilmiş olup, karar gereğinin bu nedenle yerine getirilemediği anlaşılmıştır.
+Ne var ki; Dairemiz kayıtlarına göre, .... Asliye Hukuk Mahkemesinin 2004/ 332 Esas sayılı dava dosyası temyiz incelemesi yapılmak üzere Dairemizde bulunmakta ise de; anılan bu dosya arasında .... Asliye Hukuk Mahkemesinin 2004/129 Esas ve 2005/ 823 Karar sayılı hüküm dosyasının yer almadığı görülmüştür.
+Kayseri 5. Asliye Hukuk Mahkemesinin 2004/129 Esas ve 2005/823 Karar sayılı hüküm dosyasının titizlikle ve yeniden yazışmalara neden olunmaksızın mahal hakimince özellikle ilgilenilmek suretiyle araştırılarak nerede olduğunun belirlenmesi ve bulunduğu yerden getirtilerek dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere geri çevrilmesi için dosyanın yerel mahkemeye GÖNDERİLMESİNE, 12.10.2010 tarihinde oybirliğiyle karar verildi.
