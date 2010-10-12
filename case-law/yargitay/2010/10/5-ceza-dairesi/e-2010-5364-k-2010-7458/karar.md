@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/5364 E. , 2010/7458 K.
+
+"İçtihat Metni"
+Uyuşturucu ve uyarıcı madde ticareti yapma suçundan sanıklar ... ve ...’nun yargılanmaları sırasında; Sakarya 1. Ağır Ceza Mahkemesiyle, İstanbul 10. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Sakarya 1. Ağır Ceza Mahkemesinin 2008/333 Esas sayılı dava dosyası ile İstanbul 10. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesiyle görevli) 2009/191 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul 10. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12.10.2010 tarihinde oybirliğiyle karar verildi.
