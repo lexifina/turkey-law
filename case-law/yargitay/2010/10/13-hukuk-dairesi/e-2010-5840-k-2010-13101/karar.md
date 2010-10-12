@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/5840 E. , 2010/13101 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin yetkisizliğine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalıların murisinden 6.7.1999 tarihli harici sözleşme ile satın aldığı taşınmazın tapu devrinin yapılmadığını, satış bedeli olarak ödediği bedelin de iade edilmediğini ileri sürerek, ... olduğu 10.000 YTL’nin, denkleştirici adalet ilkesi gereğince karar tarihinde ulaştığı değerinin, reeskont faiziyle birlikte ödetilmesine karar verilmesini istemiştir.
+Davalılar, davada yetkili mahkemenin, ikametgahlarının bulunduğu ... Asliye Hukuk Mahkemesi olduğunu savunarak, davanın öncelikle yetkisizlik, kabul edilmediği takdirde ise esastan reddini dilemişlerdir.
+Mahkemece, davada yetkili mahkemenin, davalıların ikametgahlarının bulunduğu ... Asliye Hukuk Mahkemesi olduğu kabul edilerek yetkisizlik kararı verilmiş; hüküm, davacı tarafından temyiz edilmiştir. HUMK.nun 9. maddesi gereğince bir davada genel yetkili mahkeme, davalının ikametgahının bulunduğu yer mahkemesidir. Aynı kanunun 10. maddesinde sözleşmeden doğan davalar için, sözleşmenin ifa edildiği veya davalı ya da vekilinin dava tarihinde orada bulunması kaydıyla, sözleşmenin yapıldığı yer mahkemesinin de yetkili olduğu belirtilmiştir ki, bu da özel 2010/5840-13101yetkiye ilişkin bir düzenlemedir. Davacı, davasını özel veya genel yetkili mahkemelerden herhangi birinde açabilir. Dava, satış sözleşmesinden kaynaklanan alacak istemine ilişkin olup, Borçlar Kanununun 73. maddesine göre sözleşmeden doğan para borcu, sözleşmede aksi kararlaştırılmamışsa, alacaklının ödeme zamanındaki ikametgahında ödeneceğinden, alacaklı bu para borcunun ödenmesi için yetkili olan kendi ikametgahında da dava açabilir. O halde dava konusu olayda davacı alacaklı, sözleşmeden doğan alacağının ödetilmesi için kendi ikametgahı mahkemesinde dava açmış olup, mahkemenin davaya bakmakla yetkili olması nedeniyle, yetki itirazının reddiyle işin esasının incelenmesi gerekirken yazılı şekilde yetkisizlik kararı verilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacı yararına BOZULMASINA, peşin alınan 15.60 TL. temyiz harcının istek halinde iadesine, 12.10.2010 gününde oybirliğiyle karar verildi.
