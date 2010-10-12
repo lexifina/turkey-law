@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2010/2586 E. , 2010/8170 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki rücuan tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde, davalı tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkiline kasko sigorta poliçesi ile sigortalı aracın, davalının işleteni ve sürücüsü olduğu aracın neden olduğu kaza sonucunda hasar gördüğünü, hasar bedelinin sigortalıya ödendiğini ileri sürerek, ödenen tazminatın rücuan tahsili için yapılan icra takibine itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1-Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davalının aşağıdaki bent kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Dava, kasko sigorta sözleşmesinden kaynaklanan rücuan tazminat istemine ilişkindir. Sigortacı tarafından rücuan talep edilebilecek tazminat tutarı zarar görenin gerçek zararıdır, bu nedenle ancak yargılama sonucunda belirlenebilir. İİK’nun 67’nci maddesi uyarınca icra inkar tazminatına karar verilebilmesi için borçlunun itiraz ettiği alacağın likid bir alacak olması, yani belirli bir miktar
+alacak olması gerekir. O halde, somut olayda icra takibine konu alacak tazminata ilişkin olup, yargılamayı gerektirdiğinden likid kabul edilemez. Mahkemece icra inkar tazminatı talebinin reddine karar verilmesi gerekirken, kabulüne karar verilmesi doğru görülmemiş, kararın açıklanan nedenlerle bozulması gerekmiş ise de, bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün HUMK.nun 438/7. maddesi uyarınca aşağıda yazılı olduğu şekilde düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle, davalının diğer temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle, davalının temyiz itirazlarının kabulü ile hükmün, ikinci paragrafı tamamen hükümden çıkarılarak yerine “İcra inkar tazminatı isteminin reddine” ibaresinin eklenmesine, hükmün düzeltilmiş bu haliyle ONANMASINA ve aşağıda dökümü yazılı 254,53 TL kalan onama harcının temyiz eden davalıdan alınmasına 12.10.2010 gününde oybirliğiyle karar verildi.
