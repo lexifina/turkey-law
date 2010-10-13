@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/22268 E. , 2010/11131 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte özel evrak tanzimi, görevi ihmal
+HÜKÜM : Beraat
+
+Sanıklar ve’in katılanla birlikte ortağı oldukları şirketin 16.04.2003 tarihinde gerçekleşen genel kurul toplantısında, şirket yetkilisi sanık ...’ın katip olarak hazır bulunduğu, sanık ...’in ise Sanayi ve Ticaret İl Müdürlüğü tarafından hükümet komiseri olarak görevlendirildiği, katılanın anılan toplantıda hazır olmadığı halde adına imza atılarak hazirun cetvelinde sahtecilik yapıldığının iddia olunması, 06.12.2006 tarihli bilirkişi raporunda imzanın katılanın eli ürünü olmadığının belirtilip, soruşturma aşamasında tanık olarak bilgisine başvurulduğu halde, olayın aydınlandığından bahisle dinlenmesinden vazgeçilen sanıklar , ile katılanın kardeşi ve şirket ortağı ı’nın annesi ve kendisinin toplantıda bulunmadıklarını, katılanın da bu nedenle şikayetçi olduğunu ifade etmesi karşısında, gerçeğin kuşkuya neden olmayacak şekilde belirlenebilmesi açısından, katılan adına atılan imzanın sanıkların eli ürünü olup olmadığı araştırılıp, tanık’nın bilgisine başvurulması, hükümet komiseri olarak görevlendirilen sanık ... hakkında soruşturma izni alınması sağlanıp, kimlik kontrolü yapmasının zorunlu olup olmadığı tartışılarak sonucuna göre sanıkların hukuki durumlarının takdir ve tayini yerine yazılı şekilde eksik soruşturmayla hüküm kurulması,
+Yasaya aykırı, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 13.10.2010 gününde oybirliğiyle karar verildi.
