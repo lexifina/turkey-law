@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/5559 E. , 2010/7515 K.
+
+"İçtihat Metni"
+Suç işlemek amacıyla örgüt kurmak suçundan sanıklar ..., ... yargılanmaları sırasında; İzmir 23. Asliye Ceza Mahkemesiyle, İzmir 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden İzmir 23. Asliye Ceza Mahkemesinin 2007/565 Esas sayılı dava dosyası ile İzmir 2. Ağır Ceza Mahkemesinin 2008/147 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İzmir 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmek için Yargıtay C.Başsavcılığına TEVDİİNE, 13.10.2010 tarihinde oybirliğiyle karar verildi.
