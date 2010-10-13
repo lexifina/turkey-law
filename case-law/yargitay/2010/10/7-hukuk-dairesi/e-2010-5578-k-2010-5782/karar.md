@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2010/5578 E. , 2010/5782 K.
+
+"İçtihat Metni"Davacı ... adına ... İlçesi ... Köyünde belgesiz zilyetlikten taşınmaz tescil edilip edilmediğine ilişkin kesinleşmiş veya derdest dava dosyasının bulunup bulunmadığının Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden sorularak alınan cevabın dosya arasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.10.2010 gününde oybirliği ile karar verildi.
