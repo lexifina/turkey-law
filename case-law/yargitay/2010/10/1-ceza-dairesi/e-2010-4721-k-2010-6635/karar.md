@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2010/4721 E. , 2010/6635 K.
+
+"İçtihat Metni"...'i kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BANDIRMA) Ağır Ceza Mahkemesinden verilen 07/11/2007 gün ve 291/189 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-Kasten insan öldürmeye teşebbüs suçundan kurulan hüküm yönünden;
+Sanığın, mağduru sustalı bıçakla batın, göğüs ve sırt bölgelerinden toplam on bir isabetle ve bunlardan üçü müstakilen hayati tehlike geçirtecek, karaciğer, mide,on iki parmak bağırsağında kesi oluşturacak, solda pnömotoraksa neden olacak şekilde yaraladığı olayda, mağdurdaki zararın ağırlığı dikkate alındığında, teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK.nun 35 maddesinin uygulanması sırasında, üst sınırdan ceza tayin edilmesi gerekirken, 12 yıl hapis cezası verilmesi suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin tahrike vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA),
+3-6136 sayılı Kanuna muhalefet suçundan kurulan hüküm yönünden;
+Hüküm tarihinden sonra yürürlüğe giren 5728 sayılı Kanunun 562 maddesi ile değişik 5271 sayılı CMK.nun 231 maddesi uyarınca, sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün tebliğnamedeki düşünce gibi (BOZULMASINA), 13/10/2010 gününde oybirliği ile karar verildi.
