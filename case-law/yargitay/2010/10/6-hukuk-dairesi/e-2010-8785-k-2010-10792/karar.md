@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2010/8785 E. , 2010/10792 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Hükmün, davalılar ... ve ...'ya usulüne uygun tebliğ edilmediği gerekçesi ile Dairemizce geri çevrilmesine karar verilmiş ise de geri çevirme gerekleri yerine getirilmemiştir.
+7201 Sayılı Tebligat Kanununun 16, Tebligat Tüzüğünün 22.maddesine göre kendisine tebligat yapılacak kimse geçici olarak adresinde bulunmazsa tebligat kendisiyle birlikte oturan aile efradına yapılır. Tebligatın geçerliliği için tebligatı alacak aile efradının muhatapla birlikte oturması şarttır.Aynı Kanun’un 20,21 ve Tüzüğün 28.maddesi gereğince muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmaz iseler tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp imzalatması, imzadan çekinmeleri halinde de bu durumu yazıp imzalaması gerekir.
+Davalı ...'ye hüküm tebliğinde ne sebeple adreste bulunmadığı tevsik edilmediği gibi haber verilen komşu imzası da alınmadığından, davalı ...'ya aynı çatı altında olduğu anlaşılamayan kızına tebliğ edildiğinden usulüne uygun değildir.
+Bu durumda mahkemece, anılan davalılara hükmün yöntemine uygun olarak tebliği ile temyiz süresinin geçmesi beklenmesi, tebligatın usulüne uygun olup olmadığının titizlikle kontrol edilmesi ve ondan sonra gecikmeye yol açılmaksızın temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE,13.10.2010 tarihinde oybirliğiyle karar verildi.
