@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2009/6752 E. , 2010/5286 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve sayısı yazılı hüküm taraf vekillerince temyiz edilmiş, davalı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat .... Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, yap-işlet-devret sözleşmesinin feshi sebebiyle men’i müdahale ve ecrimisil istemine ilişkindir. Mahkemece davanın kısmen kabulüne dair verilen karar taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin tüm, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davalı kendisini vekille temsil ettirdiği ve ecrimisil talebinin bir kısmı reddedildiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 2. kısım ikinci bölüm uyarınca ve 12. maddesine göre daha az olamayacağından lehine 575,00 TL maktu vekâlet ücreti tayini gerekirken herhangi bir gerekçe gösterilmeksizin davalı vekili için vekâlet ücreti takdir edilmemesi doğru olmamıştır. Hüküm bu yönden bozulmalıdır. Nevar ki, yapılan bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davacı vekilinin tüm, davalı vekilinin diğer temyiz itirazlarının reddine, 2. bent gereğince kabulüyle mahkeme kararının hüküm kısmı 6. bendinin karar metninden çıkartılarak yerine “Reddolunan kısım üzerinden davalı vekilinin çalışması karşılığı daha az olamayacağından takdir olunan 575,00 TL vekâlet ücretinin davacıdan alınarak davalıya verilmesine” cümlesinin ilave edilmesine ve kararın değiştirilen bu şekliyle DÜZELTİLEREK ONANMASINA, 750,00 TL duruşma vekâlet ücretinin davacıdan alınarak Yargıtay duruşmasında vekille temsil olunan davalıya verilmesine, aşağıda yazılı bakiye 8,25 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 13.10.2010 gününde oybirliğiyle karar verildi.
