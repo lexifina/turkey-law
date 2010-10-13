@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/1578 E. , 2010/11275 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalı arasında yapılan sözleşmeye göre müvekkilinin davalıya 2 adet daireyi devretmesi karşılığında davalının profil boru teslim etmeyi üstlendiğini, müvekkilinin edimini yerine getirdiği halde davalının 120.461.14.-YTL'lik malı teslim edip 155.000.00.-YTL'lik malı teslim etmediğini, alacağın tahsili için yapılan icra takibinin davalının haksız itirazı nedeniyle durduğunu ileri sürerek itirazın iptaline, %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının çektiği ihtarnameye karşılık müvekkilinin cevabi ihtarında bakiye malın teslimi için teslim yerinin ve tarihinin bildirilmesinin istendiği halde davacının ihtarnamesinde belittiği süre dolmadan icra takibi yaptığını beyan ederek davanın reddini savunmuş %40 kötüniyet tazminatına karar verilmesini istemiştir.
+Mahkemece taraflar arasındaki sözleşmeye göre davalının malzemeleri 2007 Eylük ayı sonuna kadar teslim etmesinin kararlaştırıldığı halde davacının davalıya gönderdiği ihtarla 31.01.2008 tarihine kadar malların teslimini isteyerek teslim süresini uzattığı, davalının cevabi ihtarla malları teslime hazır olduğunu belirtmesine rağmen verilen süre dolmadan yani borçlunun temerrüdü gerçekleşmeden davacının 28.01.2008 tarihinde icra takibine giriştiği gerekçesiyle davanın ve davalının %40 tazminat isteminin reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 13.10.2010 gününde oybirliğiyle karar verildi.
