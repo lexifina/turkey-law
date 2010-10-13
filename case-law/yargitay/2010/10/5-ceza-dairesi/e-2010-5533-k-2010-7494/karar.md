@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/5533 E. , 2010/7494 K.
+
+"İçtihat Metni"
+Yaralama ve hürriyeti tahdit suçlarından sanık ... ve arkadaşlarının yargılanmaları sırasında; Anamur Asliye Ceza Mahkemesiyle, ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, ...'de tek Ağır Ceza Mahkemesi bulunduğundan; Anamur Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran ... Ağır Ceza Mahkemesinin kararı zımni görevsizlik niteliğinde olmakla ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Anamur Asliye Ceza Mahkemesinin 7.5.2009 gün ve 2004/206 E. 2009/609 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13.10.2010 tarihinde oybirliğiyle karar verildi.
