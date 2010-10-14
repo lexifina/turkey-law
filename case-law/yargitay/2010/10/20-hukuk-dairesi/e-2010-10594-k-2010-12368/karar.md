@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2010/10594 E. , 2010/12368 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... 02.07.2004 tarihli dilekçesine ekli krokide sınırlarını ve miktarını gösterdiği, Aşağıkaraman köyünde bulunan 272 m2 yüzölçümündeki taşınmazın genel kadastroda tapulama dışı bırakıldığını, çok uzun yıllardır. ... alanı olarak zilyet edildiğini, yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğunu, taşınmazın tapuya adına tescilini istemiştir. Mahkemece davanın KABULÜNE, Aşağıkaraman köyünde yer alan ve fen elemanı bilirkişi ... ... tarafından düzenlenen 08.11.2005 ünlü rapor ve krokide (A) ile gösterilen 271.64 m2 bölümün ... alanı olarak davacı ... adına tapuya tesciline karar verilmiş hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, arazi kadastrosunda tapulama dışı bırakılmış olan taşınmazın imar ihya ve kazandırıcı zamanaşımı zilyetliği nedeniyle tapuya tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1942 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1979 yılında yapılıp kesinleşen aplikasyon ve 1744 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2. madde uygulaması, 1988 yılında yapılıp dava tarihinden önce kesinleşen aplikasyon ve 2/B uygulaması vardır.
+Genel arazi kadastrosu 1963 yılında yapılmış, sonuçları 08.03.1966 ila 06.04.1966 tarihleri arasında ilan edilerek kesinleşmiş, dava tarihine kadar 20 yıldan fazla süre geçmiş, 2924 Sayılı Yasa hükümlerine göre 1996 yılında yapılan kadastro02.09.1996 ve 02.10.1996 tarihinde ilan edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacı yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 14/10/2010 gününde oybirliği ile karar verildi.
