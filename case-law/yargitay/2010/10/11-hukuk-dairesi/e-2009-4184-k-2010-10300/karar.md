@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2009/4184 E. , 2010/10300 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 8. Asliye Ticaret Mahkemesi’nce verilen 25.09.2008 tarih ve 2002/942-2008/534 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline Yangın Sigorta Poliçesi ile sigortalı işyerinin yanında bulunan davalıya ait işyerinde meydana gelen yangının sirayeti sonucunda oluşan hasar bedelini ödendiğini ileri sürerek, 3.629,00 TL'nın temerrüt faiziyle tahsiline karar verilmesi talep ve dava edilmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, yangının meydana geldiği binanın davalıya ait olmadığı, davalının binada kiracı olarak bulunduğu, yangının meydana gelmesinde kusuru, dikkatsizliği ve tedbirsizliği tespit edilemeyen davalının sorumluluğunun bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, Yangın Sigorta sözleşmesine dayalı rücuen tazminat istemine ilişkindir.
+Mahkemece, uyuşmazlığın çözümünün hakim tarafından bilinemeyen özel ve teknik bilgiyi gerektirdiği kabul edilerek HUMK' nun 275. maddesine uygun olarak uzman bilirkişiden rapor alınmış, daha sonra bu rapora itibar edilmeyerek, davalı yanın yangının meydana gelmesinde kusuru, dikkatsizliği ve tedbirsizliği bulunmadığı gerekçesiyle davanın reddine karar verilmiştir. Oysa, HUMK'nun 286.maddesinde belirtilen bilirkişinin rey ve mütaalasının hakimi bağlamıyacağı hükmü, hakimin bilirkişi raporunu serbestçe takdir edeceği, bilirkişi raporunu yeter derecede kanaat verici bulmazsa bilirkişiden ek rapor
+(HUMK 283.md.) alabileceği veya yeni bir bilirkişi incelemesi yaptırabileceği (HUMK 284.md.) şeklinde anlaşılmalıdır. Yoksa hakimin bir kez bilirkişiye gittikten sonra bundan dönerek uyuşmazlığın çözümünün hakimlik mesleğinin gerektirdiği hukuki ve mesleki bilgi ile çözümlenebileceği kabul edilemez. Kaldı ki, somut uyuşmazlığın çözümü de bilirkişinin rey ve mütaalasına başvurulmasını zorunlu kılar niteliktedir.
+Bu durumda, mahkemece alınan rapora vaki itirazlar da değerlendirilerek yeniden bilirkişi raporu alınmak suretiyle hasıl olacak sonuç çerçevesinde bir karar verilmesi gerekirken, yazılı şekilde karar verilmiş olması doğru olmamış ve kararın açıklanan nedenle davacı yararına bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 14.10.2010 tarihinde oybirliğiyle karar verildi.
