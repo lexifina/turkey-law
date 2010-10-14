@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/1255 E. , 2010/5953 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 190 ada 5 parsel sayılı 1035,07 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeni ile ölü ... ... adına tespit edilmiştir. Davacı ..., yasal süresi içinde, taşınmaz içerisinde ev, depo ve odunluğunun bulunduğu yerin babası ... ... tarafından kendisine verildiği ve kazandırıcı zamanaşımı zilyetliğine dayanarak bu bölümünün ifraz edilerek kendi adına tescili istemi ile, davacı ..., irsen intikal, kazandırıcı zamanaşımı zilyetliği ve paylaşma iddialarına dayanarak dava açmışlardır. Mahkemece, dava dosyaları birleştirilerek yapılan yargılama sonunda; davacı ...tarafından açılan davanın reddine, davacı ... tarafından açılan davanın kabulüne, 26.10.2009 tarihli bilirkişi rapor ve krokisinde (A1) harfi ile gösterilen bölümün davacı ... adına tesciline, (A2) harfi ile gösterilen bölümün tespit gibi tesciline karar verilmiş; hüküm, davacı ...ve davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.10.2010 gününde oybirliği ile karar verildi.
