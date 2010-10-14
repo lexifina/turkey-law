@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/1082 E. , 2010/11319 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Dava, İİK.nun 89/3.maddesi uyarınca açılmış menfi tespit istemine ilişkindir.
+Davalı vekili cevabında, dava dışı ...Yemekçilik Ltd.Şti. aleyhine kambiyo senetlerine özgü yolla icra takibi başlattıklarını, takibin kesinleşmesi üzerine borçlu şirketin alacaklı olduğu davacı şirkete İİK.nun 89/1.maddesi uyarınca 1.haciz ihbarnamesi gönderildiğini, davacı şirketin verdiği cevapla takip borçlusunun kendilerinden 15.4.2007 tarihi itibariyle 9.933.05.-YTL.alacaklı olduğunu açıkça kabul ettiğini, böylelikle takip borçlusunun davacı nezdindeki 9.933.05.-YTL.alacağı yönünden 1.haciz ihbarnamesi ve iş bu ihbarname ile bu miktar üzerindeki haczin kesinleştiğini, davacı iddialarının dayanaktan yoksun olduğunu savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre, 3.kişi davacı şirketin kendisine birinci haciz ihbarnamesi tebliğ edilmesi üzerine 14.3.2007 tarihinde verdiği dilekçe ile takip borçlusu ...Yemekçilik Tic.San. Ltd.Şti.ne tahakkuk etmiş, 9.933.05.-TL.borcu bulunduğunu bildirdiği, davacının borçlu olduğu miktarı açıkça belirten kabul ve ikrarı ile bağlı olduğu ve İİK.nun 89/3.maddesi gereğince bu borcun zimmetinde sayıldığı, aksi yönde bir delil bulunmadığı gerekçesiyle davanın reddine, İİK.nun 89/3.maddesi uyarınca dava konusu 9.933.-TL.borcun % 40'ına tekabül eden 3.973.00.-TL.tazminatın davacıdan tahsiline karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 14.10.2010 gününde oybirliğiyle karar verildi.
