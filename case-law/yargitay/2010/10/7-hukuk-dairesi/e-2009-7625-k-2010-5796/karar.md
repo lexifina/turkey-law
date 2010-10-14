@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/7625 E. , 2010/5796 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, temyiz isteminin süresinde olduğu anlaşıldı. Dosya incelendi. Gereği görüşüldü:
+Kadastro sırasında 118 ada 7 parsel sayılı 396,15 metrekare yüzölçümündeki taşınmaz arsa niteliğiyle davalı hazine adına tespit edilmiştir. Davacı ... satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın kabulüne, 118 ada 7 parsel sayılı taşınmazın davacı adına tapuya tesciline karar verilmiş; hüküm, davalı hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 118 ada 7 parsel sayılı taşınmaz üzerinde tespit gününde adına tescil kararı verilen zilyet davacı ... Yalçınkaya yararına 3402 sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 14.10.2010 gününde oybirliği ile karar verildi.
