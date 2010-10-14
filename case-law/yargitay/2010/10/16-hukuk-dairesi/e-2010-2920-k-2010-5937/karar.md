@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2920 E. , 2010/5937 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1975 yılında yapılan kadastro sırasında 242, 253, 254, 255 ve 256 parsel sayılı 14.462.750, 1.052.250, 428.000, 1.210.000 ve 630.750 m2 yüzölçümündeki taşınmazlar, mera olarak sınırlandırılarak tespit edilmiş ve sınırlandırılmaları 19.12.1975 tarihinde kesinleşmiştir. 267 parsel sayılı 43.250 m2 yüzölçümündeki taşınmaz ise irsen intikal, taksim, vergi kaydı, pay satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle 1/8'er paylarla ... ve ... ve ... ve ... adına tespit ve 12.11.1979 tarihinde tescil edilmiştir. Davacılar ... ve... ve ... ... ile ... vekili, 16.11.1984 tarihli dilekçe ile tapu kayıtlarına dayanarak sınırlandırma ve tapu kayıtlarının iptalleriyle davacılar adına tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar vekilleri tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.10.2010 gününde oybirliği ile karar verildi.
