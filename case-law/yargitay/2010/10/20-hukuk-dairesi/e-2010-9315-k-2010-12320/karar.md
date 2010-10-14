@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/9315 E. , 2010/12320 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 2009/8831-11062 sayılı 01.07.2009 günlü bozma kararında özetle: “Orman Yönetimi, çekişmeli taşınmazın bulunduğu yere ilişkin 1953 tarihli memleket haritasının bulunduğunu iddia ettiği halde mahkemece 1953 tarihli memleket haritası getirtilmeden orman bilirkişi kurulundan 1956 tarihli memleket haritasına göre rapor aldırılmış ve çekişmeli taşınmazın 1956 tarihli memleket haritasındaki konumuna göre karar verilmiştir. Orman bilirkişi kurulu tarafından düzenlenen ek raporda ise çekişmeli taşınmazın 1953 ve 1956 tarihli memleket haritalarındaki konumları belirlenmiş, 1953 tarihli memleket haritasına göre bir bölümü yeşil renkli ormanlık alanda işaretlenmiştir. Bu durumda; karara dayanak alınan uzman orman bilirkişi kurulu tarafından düzenlenen rapor çekişmeli yerin öncesinin orman niteliğini belirlemeye yeterli ve kanaat verici olmayıp, bu rapora dayanılarak hüküm kurulamaz. Mahkemece, çekişmeli taşınmazın bulunduğu yöreye ait en eski tarihli memleket haritası (1953 tarihli), hava fotoğrafları ve varsa amenajman planı ilgili yerlerden getirtilip, yeniden usulüne uygun keşif yapılması ve sonucuna göre karar verilmesi” gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra Orman Yönetiminin davasının reddine ve dava konusu parselin tespit gibi davalılar adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 sayılı yasa ile değişik 4. maddesine göre yapılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 14.10.2010 gününde oybirliği ile karar verildi.
