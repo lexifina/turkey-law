@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/12672 E. , 2010/11190 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Evrakta sahtecilik
+HÜKÜM : 765 sayılı TCY.nın 347, 59.maddeleri uyarınca erteli 150 YTL.adli para cezası
+
+Sanığın THK Çok Hafif Hava Araçları Okulu’na Fethiye Devlet Hastanesi’nce düzenlenmiş gibi suça konu 06.05.2002 tarihli sağlık kurulu raporunu ibraz ederek kaydını yaptırdığının iddia ve kabul olunması karşısında; fiilinin 765 sayılı TCK.nun 342/1.(5237 sayılı TCK.nun 204/1.) madde ve fıkrasında yaptırıma bağlanan memur olmayan kimsenin resmi belgede sahteciliği suçunu oluşturacağının gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Daha önce kasıtlı suçtan mahkumiyeti bulunması nedeniyle 5728 Sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK. nun 7. ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK. hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasa uygun bulunan hükmün istem gibi ONANMASINA, 14.10.2010 gününde oybirliğiyle karar verildi
