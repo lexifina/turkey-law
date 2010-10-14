@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2009/5667 E. , 2010/13724 K.
+
+"İçtihat Metni"Dava, Kuruma borcu olmadığının tespiti, davacı ......ün işçi ücretine konulan haczin kaldırılması, icra takibinin iptali, ödenen miktarların istirdadına karar verilmesi istemlerine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmün, davacılar vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve ..... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.Dosyadaki yazılara, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle; kesinleşmiş bulunan amme alacakları kapsamındaki alacaklar yönünden, 6183 Sayılı Amme Alacaklarının Tahsil Usulü Hakkındaki Kanunun 71. maddesine göre, işçi ücretlerinin kısmen haczinin mümkün bulunmasına göre, yerinde görülmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davacılardan alınmasına, 14.10.2010 gününde oybirliğiyle karar verildi.
