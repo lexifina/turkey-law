@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2008/20505 E. , 2010/10586 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle ölüme neden olma
+Hüküm : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda yüklenen suç açısından failin taksirinin bulunmadığı gerekçeleri gösterilerek, mahkemece kabul ve takdir kılınmış olduğundan, katılan'ın yerinde görülmeyen temyiz itirazlarının reddiyle, beraata ilişkin hükmün ONANMASINA, 14.10.2010 tarihinde oybirliğiyle karar verildi.
