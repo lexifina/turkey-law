@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2010/2758 E. , 2010/13711 K.
+
+"İçtihat Metni"....... arasındaki dava hakkında.....erilen 24/12/2009 günlü ve 1042/989 sayılı hükmün, davacı Kurum ve davalılardan ....... Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-) Yokluğunda verilen karar, aleyhine hüküm kurulan davalı .....yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432’nci maddesindeki prosedür işletildikten;
+2-) Davacı Kuruma yazı yazılarak; sigortalıya bağlanan gelirin başladığı tarihteki ilk peşin sermaye değeri ile sosyal yardım zammı tutarı sorulup açıklıkla belirlendikten, bu konuda dava dosyası içerisinde yer alan Kurum belgeleri arasındaki onay tarihi ile tutarlara ilişkin çelişkili bilgilerin nedenine yönelik açıklamalı cevap yazısı da eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklikler giderilip dosya geldikten sonra incelenmesine, 14.10.2010 gününde oybirliğiyle karar verildi.
