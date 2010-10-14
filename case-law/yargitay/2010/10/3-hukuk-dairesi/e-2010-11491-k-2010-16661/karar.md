@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2010/11491 E. , 2010/16661 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde site ortak alanına vaki elatmanın önlenmesi ile kal'i ve projeye uygun servis yolu açılması istenilmiştir. Mahkemece davanın kısmen kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davada, davacıya ait bağımsız bölümün de içinde bulunduğu bir kısım taşınmazlara ulaşımı sağlayan servis yolunun çiçeklik vs. yapılarak araç girişine kapatıldığı ileri sürülerek vaki müdahalenin men'i, kal ve projeye uygun araç yolu yapılması istenilmiş; mahkemece bilirkişi raporu doğrultusunda istemin kabulüne karar verilmiştir.
+Oysa, hükme esas alınan 7.5.2008 tarihli bilirkişi raporunda, onaylı vaziyet planında site içi araç yolundan itibaren davacıya ait 52 numaralı meskene kadar olan mesafenin takriben 1.20 m. ile 1.50 m.değişken genişlikte 55 m. mesafesi olduğu, bu genişliğin araç geçişine uygun olmadığı, bu nedenle yaya yolu olarak kullanıldığı vurgulanmış, D.iş tespit dosyasında da vaziyet planındaki yolların 3 mt. genişletilmesi halinde taşıt kullanımına elverişli olabileceği açıklanmış olup, bu uygulamanın onaylı projeye aykırılık oluşturup oluşturmadığı, yönetim planında öngörülen ilkelere uygun olup olmadığı tartışılmamış, bunların dışında imar mevzuatı açısından uygunluğu İmar Müdürlüğünden sorularak denetlenmemiştir. Eksik incelemeye dayalı hüküm kurulması bozmayı gerektirmiştir.
+Mahkemece yapılacak iş, dosyada mevcut bilirkişi rapor ve krokisi de gönderilerek imar müdürlüğünden imar mevzuatı açısından vaziyet planında rapor doğrultusunda değişiklik yapılıp yapılamayacağı sorulup cevabi yazıya göre bilirkişilerden siteye ait plan ve projeleri gözetip yönetim planı hükümlerini de değerlendirerek ek rapor temin edilip sonucuna göre hüküm kurulmalıdır.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 14.10.2010 tarihinde oybirliğiyle karar verildi.
