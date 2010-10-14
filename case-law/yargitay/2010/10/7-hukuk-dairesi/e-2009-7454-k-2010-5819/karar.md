@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/7454 E. , 2010/5819 K.
+
+"İçtihat Metni"
+Davacının tutunduğu 20.05.1956 tarih 20 sayılı tapu kaydının geldisi olan Şubat 1932 tarih 25 ve 36 sayılı, 20.5.1956 tarih 23 sayılı tapu kaydının geldisi olan Mart 1932 tarih 136 sayılı ve 20.5.1956 tarih 25 sayılı tapu kaydının geldisi olan Temmuz 1942 tarih 63 sayılı tapu kayıtlarının tüm geldi ve gittilerinin onaylı suretlerinin Tapu Sicil Müdürlüğünden 1932 tarih 130 sayılı tapu kaydı dayanağı olan iskan kayıtlarının getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 14.10.2010 gününde oybirliği ile karar verildi.
