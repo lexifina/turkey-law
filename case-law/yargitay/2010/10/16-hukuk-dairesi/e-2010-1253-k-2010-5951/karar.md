@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/1253 E. , 2010/5951 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 225 ada 10 parsel sayılı 1514,53 metrekare yüzölçümündeki taşınmaz, sahibi bilinemediğinden, 134 ada 421 parsel sayılı 8537.85 metrekare yüzölçümündeki taşınmaz ise devletin hüküm ve tasarrufu altındaki yerlerden olduğu belirtilmek sureti ile davalı Hazine adına tespit edilmişlerdir. Davacı ..., yasal süresi içinde, kazandırıcı zamanaşımı zilyetliğine ve 225 ada 10 sayılı parselin tamamının, 134 ada 421 sayılı parselin ise 80-100 metrekarelik bölümünün kendisine ait olduğu iddiasına dayanarak dava açmıştır. Mahkemece, yapılan yargılama sonunda davanın kabulüne, 225 ada 10 parsel sayılı taşınmazın tamamının ve 134 ada 421 parsel sayılı taşınmazın fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen bölümünün davacı adına tesciline, (B) harfi ile gösterilen bölümünün tespit gibi tesçiline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.10.2010 gününde oybirliği ile karar verildi.
