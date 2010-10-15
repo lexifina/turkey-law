@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/93 E. , 2010/5988 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 218 ada, 7 parsel sayılı 1484,41 metrekare yüzölçümündeki taşınmaz beyanlar hanesine davacının zilyet olduğu şerhi verilerek devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu, toprak komisyonunca köy yerleşim yeri olarak 29-L paftasında 527 parsel olarak sınırlandırılan yer içinde kaldığı, 1945 yılından evvel Hazine yeri olarak belirtilip, hali arazi olması nedeniyle, kerpiç ev, müştemilatı ve arsası niteliğinde 3402 sayılı Kanun'un 18. maddesi gereğince davalı Hazine adına tespit edilmiştir. Davacı ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli 218 ada 7 sayılı parselin davacı adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 15.10.2010 gününde oybirliği ile karar verildi.
