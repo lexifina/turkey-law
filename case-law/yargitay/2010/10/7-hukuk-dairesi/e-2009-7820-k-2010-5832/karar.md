@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/7820 E. , 2010/5832 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay’ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 101 ada 59 parsel sayılı 421,97 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davacı ... ve ... adına payları oranında tespit edilmiştir. Davacı ..., taşınmazın tamamının kendisine ait olduğunu; davacı hazine ise dava konusu taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu öne sürerek ayrı ayrı dava açmışlardır.
+Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda, davacı hazinenin davasının reddine, davacı ...’in davasının kabulüne, dava konusu taşınmazın davacı ... adına tapuya tesciline karar verilmiş; hüküm, davacı hazine tarafından temyiz edilmiştir.
+Dava konusu 101 ada 59 parsel sayılı taşınmaz üzerinde tespit gününde lehine tescil hükmü verilen davacı ... yararına 3402 sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 15.10.2010 gününde oybirliği ile karar verildi.
