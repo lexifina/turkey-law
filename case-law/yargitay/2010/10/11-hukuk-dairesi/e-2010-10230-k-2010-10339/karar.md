@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/10230 E. , 2010/10339 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Yozgat 2. Asliye Hukuk Mahkemesi’nce verilen 03.06.2008 gün ve 2008/74-2008/312 sayılı kararı bozan Daire’nin 04.05.2010 gün ve 2008/9910-2010/4913 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, ... grubu şirket yöneticilerinin, 1990'lı yıllardan itibaren yatırılan paranın istenildiği an geri verileceği ve yüksek faiz vaadi ile binlerce kişiden para topladığını müvekkilinden de Hisse Senedi Talep Formu başlıklı belge ile (30.000) DM tahsil edildiğini, davalıların Bankacılık Kanunu, TTK hükümleri ve SPK mevzuatına aykırı olarak aracılık faaliyetinde bulunup, hisse senetlerini Kurul Kaydına aldırmaksızın izinsiz olarak halka arz ettiklerini, yöneticilerin bu nedenle ve ayrıca defterleri usulsüz tutmaları nedeniyle mahkum olduklarını ileri sürerek bu şekilde hisse senedi satımı yapılamayacağının ve müvekkilinin ortak bulunmadığının tespiti ile yatırım ilişkisinin hükümsüzlüğüne ve yatırdığı paranın faizi ile tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, davanın reddine dair verilen karar, davacı vekilinin temyizi üzerine Dairemizce bozulmuştur.
+Bu kez davalılar vekili karar düzeltme talep etmiştir.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 35,50 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 172,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 15.10.2010 tarihinde oybirliğiyle karar verildi.
