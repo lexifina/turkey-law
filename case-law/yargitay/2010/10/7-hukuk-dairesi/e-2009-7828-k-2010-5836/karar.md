@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/7828 E. , 2010/5836 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay’ca incelenmesi davacı hazine tarafından istenilmekle temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi. Gereği görüşüldü:
+Kadastro sırasında 103 ada 2, 210 ada 6 ve 21 parsel sayılı sırasıyla 8230,63 m², 3616,90 m² ve 5162,13 m² yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar ..., ... ve ... adlarına payları oranında tespit edilmiştir. Davacı hazine, vergi kaydına dayanarak dava açmıştır. Mahkemece davanın reddine, taşınmazların tespit gibi davalılar adına tapuya tesciline karar verilmiş; hüküm, davacı hazine tarafından temyiz edilmiştir.
+Dava konusu 103 ada 2, 210 ada 6 ve 21 parsel sayılı taşınmazların davalılar ... ve paydaşlarının zilyetliğinde bulunduğu, taşınmazlar üzerinde zilyet davalılar yararına 3402 sayılı Kadastro Kanununun 14.maddesinde öngörülen taşınmaz edinme koşullarının gerçekleştiği, davacı hazinenin tutunduğu 1936 tarih 73, 88, 190, 191, 192, 194, 214 ve 215 tahrir sayılı vergi kayıtlarının dava konusu taşınmazları kapsamadığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Mahkemece bu olgular dikkate alınarak davacı hazinenin davasının reddine karar verilmesinde bir isabetsizlik bulunmadığından, davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 15.10.2010 gününde oybirliği ile karar verildi.
