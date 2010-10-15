@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/3783 E. , 2010/11372 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yetkisiz kimsenin vesikada sahteciliği
+HÜKÜM : Beraat
+
+1- Üst Cumhuriyet Savcısının yasal süresi geçtikten sonra vaki temyiz isteminin 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317.maddesi uyarınca REDDİNE,
+2-Katılan vekilinin temyiz itirazlarına gelince;
+Sanığın, gerçekte arazisi olmadığı ve tarimsal faaliyette bulunmadığı halde arazi beyan edip doğrudan gelir desteği aldığının iddia olunması karşısında; eylemin, suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 504/7 ve sonradan yürürlüğe giren 5237 sayılı TCK.nun 158/1-e maddelerinde öngörülen kamu kurumu aleyhine dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirilmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması yasaya aykırı ise de; 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9.maddeleri hükümleri karşısında; yüklenen suçun tabi olduğu suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 102/4 ve 104/2.maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus ncak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322.maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2.maddeleri uyarınca ORTADAN KALDIRILMASINA, 15.10.2010 gününde oybirliğiyle karar verildi.
