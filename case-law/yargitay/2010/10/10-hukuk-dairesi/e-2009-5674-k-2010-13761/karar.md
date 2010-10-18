@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2009/5674 E. , 2010/13761 K.
+
+"İçtihat Metni" (devredilen ....) adına Av.... ile.... arasındaki dava hakkında .... 1. İş Mahkemesinden verilen 24/03/2009 günlü ve 54/153 sayılı hükmün, davalı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Usulü Muhakemeleri Kanunun 489.maddesinin yollamada bulunduğu, aynı Kanunun 388.maddesindeki unsurları içerir şekilde yapılmadığı gibi, tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davacı Kuruma yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432.maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 18/10/2010 gününde oybirliğiyle karar verildi.
