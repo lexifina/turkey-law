@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/7330 E. , 2010/12576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... ve diğer davacılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacılar ... ve ... vekili dava dilekçesinde ... Köyü 923 parsel sayılı 13200 m2 yüzölçümündeki taşınmazın adlarına tapuda kayıtlı olduğunu, ne var ki bu taşınmazın kısmen güneybatı, güney ve güneydoğusunda yaklaşık 24 dönüm kadar yerin 923 parselle bir bütün olarak kullanıldığı halde tespit dışı bırakıldığını, 70-80 yıldır zilyetliklerinde olduğunu ve orman olmadığını belirterek adlarına tescili iddiasıyla dava açmıştır. Mahkemece davanın reddine karar verilmiş, hüküm davacı ... ve diğer davacılar vekili tarafından temyiz edilmiştir.
+Dava, Medeni Yasanın 713. maddesine göre tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1744 Sayılı Yasaya göre 28.10.1981 tarihine ilanı yapılıp kesinleşen orman kadastrosu ve 2. madde uygulaması ile daha sonra 3302 Sayılı Yasaya göre 22.02.1990 tarihinde ilanı yapılıp dava tarihinde kesinleşen 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve mahkemece hükme dayanak alınan krokide (K) harfi ile gösterilen bölümün tamamı ile (L) harfi ile gösterilen bölümün büyük bir kısmı Dairenin 05.10.2004 gün ve 2004/4179-9823 sayılı ilamı ile onanan Mersin 4. Asliye Hukuk Mahkemesinin 30.10.2002 tarih 1999/439-1092 karar sayılı dosyasında davacılar ...ve arkadaşlarının açtığı tescil davası sonunda davaları reddilerek kesinleşmiştir. Bu kez, aynı davacılar 08.12.2006 günlü dava dilekçeleri ile aynı yerlerle ilgili tescil davası açmışlarsa da davanın reddedildiği ve kesinleştiği tarihten yeni davanın açıldığı tarihe kadar 20 yıllık çekişmesiz kazanım süresinin dolmadığı belirlenip 19.01.2007 gün 2005/1 Esas 2007/1 Karar sayılı Y.İ.B. kararı da dikkate alınarak davacının davasının reddine karar verilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 18/10/2010 gününde oybirliği ile karar verildi.
