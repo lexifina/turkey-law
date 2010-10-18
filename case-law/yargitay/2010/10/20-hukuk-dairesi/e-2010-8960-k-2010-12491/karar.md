@@ -1,0 +1,15 @@
+(Kapatılan)20. Hukuk Dairesi 2010/8960 E. , 2010/12491 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davacı-davalı ... ve davalı ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+1) Dava konusu ... Köyü 273 ada 11 ve 218 ada 7 parsellere ait kadastro tutuanak asıllarının dosya içine konulması, davalı iseler dava dosyaları aslının,
+2) Bu dosya ile birleştirilip sonra tefrik edilen kadastro mahkemesinin 2009/81 Esas ve 2009/66 Esas sayılı dava dosyaları aslının,
+3) Dava Dosyasının, hükme esas alınan raporu düzenleyen ... ve orman bilirkişilerine verilerek keşif sırasında uygulandığı bildirilen orijinal-renkli (renkli fotokopi) memleket haritasının (parsel bazında değil, tüm pafta aktarılarak komşu parseller de görünecek şekilde 1/25000 ve 1/10000 ölçekli olarak gösterilmesi,) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritası ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine ablike edilmek suretiyle, çekişmeli taşınmazın konumunu ... parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı rapor kendilerinden alınarak,
+4) ... Köyü 273 ada 12, 10, 1 3106, 218 ada 9, 8 ve 6 parsellere ait kesinleşme şerhli kadastro tutanak önreklerinin Kadastro Müdürlüğünden istenmesi,
+5) ... Köyünde 1998 yılında yapıldığı anlaşılan orman kadastrosuna ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin,
+6) 5. bende cevap geldikten sonra dava dosyasının, raporları hükme dayanak yapılan orman ve ... bilirkişilerine verilerek; kesinleşmiş orman kadastrosu, varsa aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu 282 ada 42, 273 ada 11 ve 218 ada 7 parsellerin komşu parselleri ile beraber tahdit hattına göre konumunun gösterilmesi taşınmazın ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınıp,
+7) Dosya arasında bulunan fotoğraflar fotoğrafçı bilirkişiye verilerek hangi parsellere ait olduğunun arkasına yazılarak ayrı ayrı belirtilerek,
+bu dosya arasına konulması; ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi için dava dosyasının mahkemesine gönderilmesi gerekmiştir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın Yerel Mahkemeye Gönderilmesine 18/10/2010 günü oybirliği ile karar verildi.
