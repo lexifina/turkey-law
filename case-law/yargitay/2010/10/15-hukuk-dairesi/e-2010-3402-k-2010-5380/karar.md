@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2010/3402 E. , 2010/5380 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Birleşen 1998/707 Esas Sayılı davada davacı ... ile davalı ... Birleşen 1998/1188 Esas Sayılı davada davacı ... ile davalı ... Birleşen 2001/1489 Esas Sayılı davada davacı ... ile davalılar 1-..., 2-..., 3-..., 4-..., 5-..., 6- ..., 7-..., 8-..., 9-..., 10-... (...), 11-..., 12-..., 13-..., 14-..., 15-..., 16- ..., 17- ..., 18- ..., 19-... arasındaki davadan dolayı Küçükçekmece 2. Asliye Hukuk Hakimliğince verilen 16.06.2009 gün ve 2006/727-2009/347 sayılı hükmü onayan Dairemizin 11.02.2010 gün ve 2009/6344-2010/710 sayılı ilamı aleyhinde ... dışındaki birleşen 2001/1489 Esas sayılı davanın davalıları vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 200,00 TL para cezasının karar düzeltme isteyen davalı ..., ... ve ...'ya, 200,00 TL para cezasının karar düzeltme isteyen diğer davalılara yükletilmesine, fazla alınan karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalılara geri verilmesine, 18.10.2010 gününde oybirliğiyle karar verildi.
