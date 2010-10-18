@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/7020 E. , 2010/7577 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...’ün yargılanmaları sonunda; atılı suçtan mahkümiyetlerine ve hükümlerin açıklanmasının geri bırakılmasına dair, Şarkikaraağaç Asliye Ceza Mahkemesinden verilen 31.07.2008 gün ve 2007/138 Esas, 2008/184 sayılı kararın süresi içinde Yargıtay’ca incelenmesi katılanlar vekili ve C.Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında, kişiyi hürriyetinden yoksun kılma suçundan CMK.nun 231. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına dair kararın 5271 sayılı CMK.nun 231/12. maddesine göre itirazı kabil nitelikte olması nedeniyle 6008 sayılı Kanunun 7. maddesi ile CMK.nun 264. maddesi hükümleri de gözetilerek katılanlar vekili ve C.Savcısının temyiz dilekçesinin itiraz olarak değerlendirilip mahallinde merciince gerekli karar verilmek üzere dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2010 tarihinde oybirliğiyle karar verildi.
