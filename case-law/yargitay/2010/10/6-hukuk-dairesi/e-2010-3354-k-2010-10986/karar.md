@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2010/3354 E. , 2010/10986 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tazminat-kira alacağı davasına dair karar davalı ve davacı tarafından temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kiralanan taşınmazın hor kullanma, kira kaybı ve eski hale getirme bedeli istemine ilişkindir. Mahkemece, davanın kısmen kabulüne, 7.000-TL eski hale getirme ve 4.500-TL boya badana ücreti bedeli isteminin reddine, 4.000-TL kira kaybı ve 7.520-TL hor kullanma bedeli ile birlikte toplam 11.520-TL tazminatın davalıdan tahsiline karar verilmiş, hüküm davalı vekili tarafından süresinden sonra, davacı vekili tarafından ise süresinden sonra yapılan temyiz istemine katılma yolu ile 10 günlük süresi içinde temyiz edilmiştir.
+1-)Hüküm temyiz isteminde bulunan davalı vekiline 31.08.2009 tarihinde tebliğ olunmuş, hüküm 24.12.2009 tarihinde temyiz edilmiştir. Davalı vekilinin temyiz dilekçesi onbeş günlük yasal süre geçtikten sonra verilmiş olduğundan HUMK.nun 432/4.maddesi ve 01.06.1990 gün 1989/3, 1990/4 sayılı İçtihadı Birleştirme Kararı gereğince süresinde verilmeyen temyiz dilekçesinin REDDİNE,
+2-)Davacı vekilinin katılma yolu ile temyiz itirazlarına gelince; her ne kadar 15 günlük asli temyiz süresini kaçıran davacı tarafın HUMK 433/2 fıkrası uyarınca davalı tarafın temyiz dilekçesinin kendisine tebliğinden itibaren 10 gün içerisinde verdiği cevap dilekçesi ile katılma yoluyla temyiz yoluna başvurabileceği düşünülebilirse de davalı tarafın temyiz istemi yasal süreden sonra yapılmış olması nedeni ile geçerli kabul edilemeyeceğinden katılma yolu ile temyiz isteminin REDDİNE, 18.10.2010 tarihinde oybirliği ile karar verildi.
