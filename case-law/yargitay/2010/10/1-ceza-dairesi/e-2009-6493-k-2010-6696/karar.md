@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/6493 E. , 2010/6696 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 27/01/2009 gün ve 77/14 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, takdiri indirim nedeniyle 5237 Sayılı TCK.nun 62. maddesi uyarınca 1/6 oranında indirim yapılırken hesap hatası yapılarak 8 yıl 1 ay 15 gün hapis cezası yerine 8 yıl 2 ay 15 gün şeklinde fazla ceza tayin edilmesi yasaya aykırı olduğundan, sonuç hapis cezasının "8 yıl 1 ay 15 gün" şeklinde yazılması suretiyle CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 18/10/2010 gününde oybirliği ile karar verildi.
