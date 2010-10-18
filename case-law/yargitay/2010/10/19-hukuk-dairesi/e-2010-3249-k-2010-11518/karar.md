@@ -1,0 +1,15 @@
+(Kapatılan)19. Hukuk Dairesi 2010/3249 E. , 2010/11518 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+Davacı vekili, müvekkili ile davalı arasında davalı şirkete ait ...İletişim Merkezinin satışı hususunda sözleşme yapıldığını, sözleşme kapsamında davalıya verilen çeklerden 12.06.2008 tarihli, 30.000 USD bedelli çekin tahsilinin şarta bağlandığını, ancak şartın gerçekleşmediğini, buna ve gönderilen ihtarnameye rağmen davalı şirketin çeki iade etmediğini bildirerek dava konusu çek nedeniyle borçlu olmadıklarının tespitine, %40 tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı şirket temsilcisi, yetki itirazında bulunup taraflarına tanzim edilip verilmiş bulunan bir çek bulunmadığını, davada taraf olmadıklarını, davalı şirkete husumet yöneltilemeyeceğini bildirerek davanın reddini istemiştir.
+Mahkemece toplanan delillere göre, yetki itirazı süresinde yapılmadığından yetki itirazının reddine, davalı şirket temsilcisinin duruşmada alınan beyanı ile sözleşmenin davacı ile dava dışı 3.kişiler arasında yapılmış olmasına rağmen davalı şirket tarafından benimsendiği, davacı şirket tarafından düzenlenip verilen çekin davalı şirket adına davacıdan alındığı gerekçesiyle davalının husumet itirazının reddine, sözleşme konusu şartın gerçekleşmemesinde davacının kusurunun bulunmadığı, tamamen...nın kendi iç tasarrufundan kaynaklandığı gerekçesiyle davanın kabulüne, dava konusu çek nedeniyle davacının davalıya borçlu olmadığının tespitine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin öteki temyiz itirazlarının reddi gerekmiştir.
+2-Taraflar arasında imzalanan 12.02.2008 tarihli sözleşmenin son cümlesinde, 4 ay sonunda abone merkezinin stratejik lokosyon olmaması durumunda ...nın çıkaracağı ödemeyi davalı ...Ltd.Şti.’nin ödemeyi kabul ettiği, stratejik lokosyon gerçekleştiği takdirde 30.000 USD’lik çekin tahsilatının gerçekleşeceği şeklinde hüküm bulunmaktadır. Bu durumda mahkemece stratejik lokosyon olmaması halinde...dan bir ücret talep edilip edilmediğinin, talep edilmiş ise ödeme yapılıp yapılmadığı sorularak sonucuna göre bir karar verilmesi gerekir.
+
+Ayrıca, aynı çekle ilgili olarak İstanbul 1.Asliye Ticaret Mahkemesinin 2008/372 esas sayılı dosyasında da dava açıldığı bildirildiğinden, mahkemece bu dosyanın getirtilerek, gerektiğinde dosyanın birleştirilmesine karar verilmesi gerekip gerekmediği hususunun değerlendirilmemesi de doğru değildir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin öteki temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 18.10.2010 gününde oybirliğiyle karar verildi.
