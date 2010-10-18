@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/3477 E. , 2010/6707 K.
+
+"İçtihat Metni"İzinsiz silah taşımak suçundan ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak uyarlamaya yer olmadığına dair (...) İkinci Ağır Ceza Mahkemesinden verilen 02/11/2009 gün ve 177/310 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Hükümlü ...'in 6136 sayılı Kanunun 13/1,765 sayılı TCK.nun 59.maddeleri uyarınca kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu bozma üzerine kurulan hükümde isabetsizlik görülmediğinden, hükümlü müdafiinin cezanın ertelenmesi, zamanaşımı nedeniyle ortadan kaldırma kararı verilmesi gerektiğine vesaireye ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 18/10/2010 gününde oybirliği ile karar verildi.
