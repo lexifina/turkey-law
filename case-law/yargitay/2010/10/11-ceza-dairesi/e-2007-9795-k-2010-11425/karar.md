@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2007/9795 E. , 2010/11425 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanı , pasaport gibi belgelerde sahtecilik,dolandırıcılık,cürüm işlemek için çete oluşturmak.
+HÜKÜM : ...: 765 S.K 504/1,80,522/1,59/2,5237 S.K 158/1-e,43/1,62,53,765 S.K 313/1,313/4.mad. uyarınca 4 yıl 19 ay 23 gün hp ve 17.613.00 YTL apc,vekalet ücreti,maddi tazminat., ...: 765 S.K 504/1,80,522/1,59/2,313/1,313/4. mad. uyarınca 2 yıl 17 ay 3 gün hp ve 16.533.00 YTL apc,vekalet ücreti., ...: 765 S.K 504/1,80,522/1,59/2,504/1,80,522/1,59/2,5237 S.K 158/1-e,43/1,6253,765 S.K 313/1,313/4. mad. uyarınca 5 yıl 11 ay 3 gün hp ve 17.613.00 YTL apc., ...: 765 S.K 504/1,80,522/1,59/2,504/1,80,522/1,59/2,313/1,313/4,5237 S.K 158/1-e43/1,62,53. mad. uyarınca 4 yıl 19 ay 23 gün hp ve 17.613.00 YTL apc., ...: 765 S.K 504/1,80,522/1,59/2,313/1,313/4,59/2. mad. uyarınca 2 yıl 17 ay 3 gün hp ve 16.533.00 YTL apc.
+
+Sanıklar hakkında kurulan hükmün 26.12.2005 havale tarihli dilekçe ile katılan Akbank vekili tarafından da temyiz edilmiş olması ve 18.12.2007 gün ve 11./3006-64176 sayılı Yargıtay Cumhuriyet Başsavcılığı tebliğnamesinin sadece sanıklar müdafiilerinin temyizi hakkında görüş içerdiğinin anlaşılması karşısında; görüş içermeyen katılan Akbank vekilinin temyizi hakkında ek tebliğname düzenlenmek üzere dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 18.10.2010 gününde oybirliğiyle karar verildi.
