@@ -1,0 +1,18 @@
+(Kapatılan)21. Hukuk Dairesi 2009/9524 E. , 2010/10000 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacılar vekili tarafından duruşmalı olarak temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan ve temyiz konusu hükme ilişkin dava, Hukuk Usulü Muhakemeleri Kanununun 435/2. maddesinde sayılı ve sınırlı olarak gösterilen hallerden hiçbirine uymadığından Yargıtay incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Zararlandırıcı olaya maruz kalan davacılar murisi , olay günü işyerinde, pancar boşaltma sahasında dökülen pancarları el ile toplanması işinde çalışırken, aynı alanda çalışan iş makinasının geri manevrası sırasında araç altında kalarak oluşan iş kazası sonucu ölmüştür.
+İnsan yaşamının kutsallığı çevresinde işveren, işyerinde işçilerin sağlığını ve işgüvenliğini sağlamak için gerekli olanı yapmak ve bu husustaki şartları sağlamak ve araçları noksansız bulundurmakla yükümlü olduğu İş Kanununun 77.maddesinin açık buyruğudur.
+27.10.2008 günlü bilirkişi raporunda;işveren davalıya %50,iş makinası operatörü işçi ...’ın %10 ve muris işçinin de % 40 oranında kusurlu olduğu belirtilmiştir ise de bu raporun olaya ve oluşa uygun olmadığı rapor içeriğin de dahi asli kusurun yeterli önlemleri almayan işveren de olduğu, geri manevra yapan iş makinasının dikiz aynasının kırık olup geri ikaz sisteminin de çalışmadığının belirtildiği halde kusur dağılımının oluşa uygun belirlenmediği ortadadır.
+Gerçekten, hükme dayanak alınan bilirkişi raporunda; bilirkişiler, İş Kanununun 77.maddesinin öngördüğü koşulları gözönünde tutarak ve özellikle işyerinin niteliğine göre, işyerinde uygulanması gereken İş Sağlığı ve Güvenliği Yönetmeliğinin ilgili maddelerini incelemek suretiyle, işverenin, işyerinde alması gerekli önlemlerin neler olduğu, hangi önlemleri aldığı, hangi önlemleri almadığı, alınan önlemlere işçinin uyup uymadığı gibi hususlar ayrıntılı bir biçimde incelemek suretiyle kusurun aidiyeti ve oranı hiç bir kuşku ve duraksamaya yer vermeyecek biçimde saptamadıkları anlaşılmaktadır. Olay da asli kusurun iş yerinde yeterli önlemleri almayan işverende olduğu da açık iken rapor içeriği ile de çelişki yaratacak şekilde kusur oranlarının belirlenmesi karşısında esas alınan bu kusur raporunun, İş Kanununun 77.maddesinin öngördüğü koşulları içerdiği giderek hükme dayanak alınacak nitelikte olduğu söylenemez.
+Yapılacak iş; işçi sağlığı ve iş güvenliği konularında uzman bilirkişilere konuyu yeniden yukarıda açıklandığı biçimde inceletmek, verilen rapor dosyadaki bilgi ve belgelerle birlikte değerlendirilerek , sonuca göre karar vermekten ibarettir.
+Mahkemece bu maddi ve hukuki olgular gözönünde tutulmaksızın ve özellikle,inandırıcı güç ve nitelikte olmayan. 77.maddenin öngördüğü koşulları içermeyen kusur raporunu hükme dayanak almak suretiyle yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde,davacıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davacıların hesap raporuna yönelik temyiz itirazlarının incelenmesine şimdilik yer olmadığına, temyiz harcının istek halinde davacılara iadesine, 18.10.2010 .gününde oybirliğiyle karar verildi.
