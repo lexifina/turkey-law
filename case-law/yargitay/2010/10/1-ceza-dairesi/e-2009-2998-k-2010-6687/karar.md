@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/2998 E. , 2010/6687 K.
+
+"İçtihat Metni"İşlemiş oldukları suçu gizlemek, delil ve emarelerini ortadan kaldırmak ve de kendilerini cezadan kurtarmak maksadıyla ...'ı öldürmekten ve yağmadan sanıklar ... ile ...'nun yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (BAKIRKÖY) Çocuk Ağır Ceza Mahkemesinden verilen 09.11.2007 gün ve 4410/254 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii ile müdahiller vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, hazırlık beyanlarının baskı ile alındığına vesaireye, sanık ... müdafiinin bir nedene dayanmayan, katılanlar vekilinin yaş nedeniyle üst sınırdan ceza verilmesi gerektiğine, takdiri indirim nedeni bulunmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, öldürme suçu yönünden re’sen de incelemeye tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA),18.10.2010 gününde oybirliğiyle karar verildi.
