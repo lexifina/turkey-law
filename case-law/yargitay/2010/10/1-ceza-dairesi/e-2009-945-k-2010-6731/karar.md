@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/945 E. , 2010/6731 K.
+
+"İçtihat Metni"...'i tasarlayarak öldürmekten sanıklar ... ile ...'ın bozma üzerine yapılan yargılanmaları sonunda: ...'ın hükümlülüğüne, ...'ın beraatine ilişkin (BAKIRKÖY) Altıncı Ağır Ceza Mahkemesinden verilen 21/05/2008 gün ve 171/145 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanık ... müdafi taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'nin suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınarak sanık ...'in beraatine karar verilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin bir sebebe dayanmayan, Cumhuriyet Savcısının sanık ...'in öldürmeye azmettirmeden cezalandırılması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 18/10/2010 gününde oybirliği ile karar verildi.
