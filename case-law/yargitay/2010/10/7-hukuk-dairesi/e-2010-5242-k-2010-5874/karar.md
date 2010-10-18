@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/5242 E. , 2010/5874 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 125 ada 35 ve 36 parsel sayılı, sırasıyla 4157.93 m2 ve 4722.73 m2 yüzölçümündeki taşınmazlar miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak ayrı ayrı davalılar ... ve ... adlarına tespit edilmiştir. Davacı hazine 4753 sayılı Yasa uyarınca oluşturulan tapu kaydına dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı hazine tarafından temyiz edilmiştir.
+3402 sayılı Kadastro Kanununun 46/1. maddesi hükmünce koşullarının varlığı halinde bu nitelikteki taşınmazların zilyedi adına tespit ve tescil edileceği belirtilmiştir.
+Dava konusu 125 ada 35 ve 36 parsel sayılı taşınmazların hazineye ait 12.10.1963 gün 21 sayılı tapu kaydının kapsamı içinde kaldığı, ancak tapu kaydının oluşturulduğu güne kadar zilyet davalılar ... ve ... yararına kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle saptanmıştır. Bu nedenlerle davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan ilam harcı alınmasına yer olmadığına, 18.10.2010 gününde oybirliği ile karar verildi.
