@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/6574 E. , 2010/5893 K.
+
+"İçtihat Metni"
+Davacı tarafın tutunduğu 1289 tarih ve 137 sayılı yoklama tapu kaydının tesisinden itibaren tüm tedavülleri, varsa haritasının Tapu Sicil Müdürlüğü ile Tapu ve Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından,
+Dava ve temyize konu 142 ada 9 ve 10 parsel sayılı taşınmazlara komşu 142 ada 5, 6, 8, 12, 13 parsel sayılı taşınmazlar ile dava ve temyize konu 162 ada 12 parsel sayılı taşınmazın yakın çevresini oluşturan 162 ada 2 parsel sayılı taşınmaza ait kadastro tutanak örnekleri, varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Devlet Arşivleri Genel Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.10.2010 gününde oybirliği ile karar verildi.
