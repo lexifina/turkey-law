@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2009/4103 E. , 2010/10356 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Ankara Asliye 1.Ticaret Mahkemesi’nce verilen 31.12.2008 tarih ve 2008/272-2008/509 sayılı kararın Yargıtayca incelenmesi davalı tasfiye memurları tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının müvekkili ile aralarında yaptığı sözleşmeye aykırı davrandığını, bu nedenle üçüncü kişiye tazminat ödediğini, rucuan tahsili için yapılan icra takibinin itirazla durduğunu, itirazın iptali davası açıldığını, davalının sicilden terkin edildiğinin ortaya çıktığını, mahkemece ihyası için süre verildiğini ileri sürerek, davalı kooperatifin ihyasına karar verilmesini talep ve dava etmiştir.
+Davalı tasfiye memurları, davanın reddini istemiştir.
+Diğer davalı, davaya yanıt vermemiştir.
+Mahkemece, iddia, savunma, toplanan kanıtlar ve tüm dosya kapsamına göre, davacı ile ihyası istenen kooperatif arasında eser sözleşmesi imzalandığı, davacının kendine düşen binayı üçüncü kişiye sattığı, eksik ve hatalı işlerden dolayı aleyhine tazminat davası açıldığı, davacının, bu davayı kooperatife ihbar ettiği, üçüncü kişinin açtığı tazminat davasının kesinleştiği, davacının ödediği tazminatı rucuan tahsil amacıyla kooperatif aleyhine icra takibi başlattığı, itirazın iptali davası sırasında sicilden terkin edildiğinin ortaya çıktığı, tasfiyenin bu yönüyle tamamlanmadığı, davacının ihya talep etmede hukuki yararı olduğu gerekçesiyle davanın kabulüne, tasfiyesi kapatılmış olan ... Arsa ve Konut Yapı Kooperatifinin ihyasına karar verilmiştir.
+Kararı, davalı tasfiye memurları temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı tasfiye memurlarının tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı tasfiye memurlarının bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 01,55 TL temyiz ilam harcının temyiz eden davalı tasfiye memurlarından alınmasına, 18.10.2010 tarihinde oybirliğiyle karar verildi.
