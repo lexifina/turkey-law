@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/560 E. , 2010/11516 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili davalının, müvekkili bankadan kullandığı araç kredisi geri ödemelerini süresinde yapmaması üzerine başlattıkları takibin davalının itirazı üzerine durduğunu bildirerek itirazın iptaline, takibin devamına, %40 inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili kullanılan kredinin araç kredisi olup, 4077 Sayılı Tüketicinin Korunması Hakkında Kanun hükümlerine tabi olduğunu, davacının öncelikle rehnin paraya çevrilmesi yoluyla takip yapması gerektiğini, takibin muaccel olmayan bir alacağa yönelik olduğunu bildirerek davanın reddi ile %40 tazminatın davacıdan tahsiline karar verilmesini istemiştir.
+Mahkemece toplanan delillere göre, davalının davacı bankadan kullandığı araç kredisi geri ödemelerini ihlal edip borcunu zamanında ödemediği, her ne kadar ihtarname davalıya tebliğ edilememiş ise de, kredi sözleşmesinde kredinin geri ödenmemesi durumunda davacı bankanın hiçbir bildirime gerek kalmaksızın krediyi kat ederek kredi alan hakkında takipte bulunabileceğinin kararlaştırılmış olduğundan davacının davalı hakkında krediyi kat ederek icra takibinde bulunabileceği gerekçesiyle davanın kısmen kabulü ile itirazın 11.426.-TL üzerinden iptaline, takibin bu miktar asıl alacak üzerinden devamına, 4.500.-TL inkar tazminatının davalıdan, 800.-TL inkar tazminatının davacıdan tahsiline karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz edenlerden alınmasına, 18.10.2010 gününde oybirliğiyle karar verildi.
