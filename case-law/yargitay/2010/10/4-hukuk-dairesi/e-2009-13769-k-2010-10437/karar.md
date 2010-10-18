@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2009/13769 E. , 2010/10437 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Elektrik İnşaat İthalat İhracat Paz. San. ve Ticaret Ltd. Şti. vd aleyhine 17/01/2008 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 22/04/2009 günlü kararın Yargıtay’ca incelenmesi davalı ... Elektrik İnş. İth. İhr. Paz. San. Tic. Ltd. Şti. vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince; dava, haksız eylem nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalılardan ... Elektrik İnşaat İthalat İhracat Pazarlama Sanayi ve Ticaret Ltd Ş tarafından temyiz olunmuştur
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 12. maddesi uyarınca dava konusunun para veya para ile değerlendirilebilir olması durumunda avukatlık ücreti, Tarife’nin üçüncü kısmına göre nispi olarak belirlenir.
+Yerel mahkemece, davacının maddi tazminat isteminin reddedilen bölümü gözetilerek, davalı yararına yukarıda açıklanan Tarife gereğince avukatlık ücreti takdir edilmemiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası’nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasına 7 nolu bent olarak "7-Davanın reddedilen bölümü gözetilerek karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince hesap ve takdir edilen 575,00 TL avukatlık ücretinin davacıdan alınarak davalılardan ... Elektrik İnşaat İthalat İhracat Pazarlama Sanayi ve Ticaret Ltd Ş'ne verilmesine," biçimindeki tümcenin eklenmesine; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 18/10/2010 gününde oybirliğiyle karar verildi.
