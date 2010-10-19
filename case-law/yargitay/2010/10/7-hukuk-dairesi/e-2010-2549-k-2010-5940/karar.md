@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2010/2549 E. , 2010/5940 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı ....Şti. tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir.
+Mahkemece benimsenen delil tespiti dosyasındaki bilirkişi raporu doğrultusunda davanın kabulüne karar verilmiş ise de, yapılan araştırma ve soruşturma, toplanan deliller hüküm vermeye yeterli değildir.
+HUMK 275. maddesi hükmüne göre, çözümü özel veya teknik bir bilgiyi gerektiren konularda bilirkişi incelemesi yaptırılması gerekir. Davalı tarafça açıkça veya örtülü olarak kabul edilmiş olmadıkça, çözümü özel veya teknik bir bilgiyi gerektiren konularda davacı tarafça tek taraflı olarak yaptırılan delil tespiti sonucu düzenlenen rapor benimsenerek hüküm verilemez. Bu gibi hallerde mahkemece ayrıca haksız eylem sonucu oluşan gerçek zararın belirlenmesi açısından bilirkişi incelemesi yaptırılması zorunludur.
+Hal böyle olunca, mahkemece zarar miktarının belirlenmesi için bilirkişi incelemesi yaptırılması, bilirkişi raporu ile tespit bilirkişi raporu arasında çelişki meydana gelmesi halinde gerekirse üçüncü kez bilirkişi incelemesi yaptırılarak çelişkinin giderilmesi, daha sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna uygun bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması isabetsiz, davalı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin ödenen 197,60 TL harcın istek halinde davalı tarafa iadesine, 19.10.2010 gününde oybirliği ile karar verildi.
