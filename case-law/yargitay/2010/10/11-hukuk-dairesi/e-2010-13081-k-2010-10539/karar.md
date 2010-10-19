@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2010/13081 E. , 2010/10539 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı İncesu Asliye Hukuk Mahkemesi’nce verilen 01.05.2008 gün ve 2005/9 - 2008/80 sayılı hükmün duruşmalı olarak Yargıtayca incelenmesi taraf vekilleri tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dairemiz'in 01.06.2010 tarihli geri çevirme kararı üzerine dosya Dairemize gelmekle yapılan inceleme sonunda, asıl ve birleşen davada davalılardan ... mirasçıları vekili temyiz isteminden feragat ettiği, vekaletnamesinde feragate yetkili olduğu, bu durumda bunun temyiz isteminin duruşmalı yapılması isteminden de feragat sonucunu doğuracağı, ancak katılma yolu ile asıl davada davacılar vekilinin ve birleşen davada davacı ... vekilinin, asıl davada davalılardan ... vekilinin temyiz istemlerinin geçerliliğini koruduğu, katılma yolu ile temyizin asıl temyizden feragatdan etkilenmeyeceği anlaşılmakla, geri çevirme kararında giderilmeyen eksikliğin giderilmesi, yani ... vekili Av....'ye karar ve temyiz dilekçelerinin tebliğ edilmesi, bu avukatın ... mirasçıları vekiline verdiği yetki belgesi varsa, ibraz ettirilmesi ve bu durumda karar ve temyiz dilekçelerinin Av....'ye tebliğine gerek kalmadığının gözetilmesi, temyiz incelemesi duruşmalı olarak yapılmayacağından duruşma pul giderinin alınmaması bakımından dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 19.10.2010 tarihinde oybirliğiyle karar verildi.
