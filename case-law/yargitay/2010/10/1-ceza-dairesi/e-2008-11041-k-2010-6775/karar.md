@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2008/11041 E. , 2010/6775 K.
+
+"İçtihat Metni"... ile ... 'ü kasten yaralamaktan ve yağmaya teşebbüsten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BAKIRKÖY) İkinci Ağır Ceza Mahkemesinden verilen 05.03.2008 gün ve 22/53 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1- Dosya kapsamı ve gösterilen gerekçeye göre, mahkemenin, sanığın mağdurlar ... ve ... ...’a karşı eylemlerini “kasten yaralama” suçu olarak nitelendirmesinde bir isabetsizlik görülmemiş, tebliğnamenin sözkonusu eylemlerin “öldürmeye teşebbüs” suçunu oluşturduğuna ilişkin bozma öneren düşüncesine iştirak edilmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın mağdurlar ... ve ... ...’ı “gasp”, “kasten yaralama”; mağdurlar ... ve ...’yi “gasp” suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta ve takdiri indirim nedenlerinin bulunduğuna yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin kısmen tebliğnameye aykırı olarak ONANMASINA, 19.10.2010 gününde oybirliği ile karar verildi.
