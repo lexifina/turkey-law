@@ -1,0 +1,24 @@
+(Kapatılan)21. Hukuk Dairesi 2010/1785 E. , 2010/10168 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+
+1-Dosyadaki delillerle karardaki gerektirici nedenlere göre davalıların aşağıdaki bendin kapsamı dışında diğer temyiz itirazlarının reddi gerekmiştir.
+2-Dava davacıların yakınları olan sigortalının iş kazası sonucu ölümü nedeniyle uğradıkları maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Sigortalı ... Aktaş'ın iş kazası sonucu ölümü ile ilgili olayda ölen sigortalının kusursuz davalı işveren tarafın % 100 oranında kusurlu olduğu dosya içeriğinden anlaşılmaktadır.
+Borçlar Kanunu’nun 47. maddesi hükmüne göre hakimin özel halleri göz önünde tutarak manevi zarar adı ile sigortalıya verilmesine karar vereceği bir para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı’nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları tarafların sosyal ve ekonomik durumları paranın satın alma gücü, tarafların kusur durumu olayın ağırlığı olay tarihi gibi özellikleri göz önünde tutması, bunun yanında olayın işverenin sağlığı ve güvenliği önlemlerini yeterince alınmamasından kaynaklandığı da gözetilerek gelişen hukuktaki yaklaşıma da uygun olarak tatmin duygusu yanında caydırıcılık uyandıran oranda manevi tazminat takdir edilmesi gerektiği açıkça ortadadır. ( HGK 23.6.2004, 13/291-370)
+Bu ilkeler gözetildiğinde davacı anne ... ve baba ... için ayrı ayrı 35.000,00'er TL kardeş ... için yararına 7.000,00 TL manevi tazminata hükmedilmesi gerekirken anne ve baba için 60.000,00'er TL, Kardeş için 30.000,00 TL'sına hükmedilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının tümüyle silinerek yerine; "1-Davacı ...'ın maddi tazminat isteminin reddine, davalılar yararına avukatlık ücreti tayinine yer olmadığına,
+2-Davacıların manevi tazminat talebinin KISMEN KABULÜ ile, davacılar ... ile ...'a ayrı ayrı 35.000,00'er TL kardeş ... için 7.000,00 TL manevi tazminatın 24.7.2007 olay tarihinden itibaren yürütülecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsili ile davacılara ödenmesine, fazla talebin reddine,
+3-Alınması gereken 4.158,00 TL karar ve ilâm harcından peşin alınan 3.376,35TL harcın düşümüyle kalan 781,65 TL harcın davalılardan müştereken müteselsilen tahsili ile Hazineye gelir kaydına,
+4-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince hüküm altına alınan manevi tazminat miktarı üzerinden hesaplanan anne için 3.900,00 TL baba için 3.900,00 TL, kardeş için 840,00 TL avukatlık ücretinin davalılardan müştereken müteselsilen tahsili ile davacıya ödenmesine ,
+5- Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince ret edilen manevi tazminat miktarı üzerinden 3.900,00 TL avukatlık ücretinin davacı anne ve babadan ayrı ayrı alınarak 840,00 TL avukatlık ücretinin davacı kardeşten alınıp davalılara ödenmesine ,
+6-Davacı tarafından peşin olarak yatırılan 3.376,35 TL nispi 14,00 TL başvuru harcı olmak üzere toplam 3.339,35 TL harç giderinin davalılardan müştereken müteselsilen tahsili ile davacılara ödenmesine,
+7-Davacılar tarafından yapılan toplam 723,85TL yargılama giderinden kabul ve red oranına göre hesaplanan takdiren 218,00TL' sının davalılardan müştereken ve müteselsilen tahsili ile davacılara ödenmesine, kalan kısmın davacılar üzerinde bırakılmasına, ” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, aşağıda yazılı temyiz harcının temyiz edenlere yükletilmesine, 19.10.2010 gününde oybirliği ile karar verildi.
