@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/2017 E. , 2010/6772 K.
+
+"İçtihat Metni"...'yi kasten öldürmekten ve izinsiz silah taşımaktan sanık ..., suç delillerini gizlemekten sanık ...'ün yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (BAKIRKÖY) İkinci Ağır Ceza Mahkemesinden verilen 17.04.2008 gün ve 184/110 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’in “kasten öldürme” ve “6136 sayılı Kanuna Muhalefet”; sanık ...’ın “suç delillerini gizleme” suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin suçun niteliğine, haksız tahrikin varlığına, 6136 sayılı Kanuna Muhalefet suçu yönünden TCK’nun 50, 51, CMK’nun 231. maddelerinin uygulanması gerektiğine; sanık ... müdafiinin eksik soruşturmaya, suçun unsurlarının oluşmadığına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, kısmen resen de temyize tabi hükümlerin, tebliğnamedeki düşünce gibi ONANMASINA, 19.10.2010 gününde oybirliği ile karar verildi.
