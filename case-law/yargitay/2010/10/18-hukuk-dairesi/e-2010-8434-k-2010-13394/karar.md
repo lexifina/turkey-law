@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/8434 E. , 2010/13394 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Dava açılırken başlangıçta alınması gereken harcın alınmadığı belirlenmiştir. Bu nedenle davacı idareden alınması gereken başvurma harcı ve peşin harcın alınarak, alındığına ilişkin belgenin dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 19.10.2010 gününde oybirliğiyle karar verildi.
