@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/5564 E. , 2010/7620 K.
+
+"İçtihat Metni"
+Görevi yaptırmamak için direnme, 6136 sayılı Yasaya aykırılık, silahla tehdit mala zarar verme, hakaret, sahtecilik, korku, kaygı veya panik yaratacak tarzda ateş etmek suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Samsun 1. Ağır Ceza Mahkemesiyle, Samsun 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Samsun 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 5. Asliye Ceza Mahkemesinin 9.11.2009 gün ve 2009/536 E. 2009/870 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.10.2010 tarihinde oybirliğiyle karar verildi.
