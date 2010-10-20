@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2009/6729 E. , 2010/6854 K.
+
+"İçtihat Metni"...'yı kasten öldürmekten ve izinsiz silah taşımaktan sanık ..., işbu suça yardımdan ve izinsiz silah taşımaktan sanıklar ..., ... ve ...'nın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (MUĞLA) İkinci Ağır Ceza Mahkemesinden verilen 04/12/2008 gün ve 144/318 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri taraflarından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1-Suçtan doğrudan doğruya zarar görmeyen ve davaya katılma hakları bulunmayan ... ve ...’nın davaya katılmasına karar verilmesi sonuca etkili olmadığından bu katılanların isminin gerekçeli kararda mahallinde düzeltilmesi mümkün görülmüştür.
+2-Tekerrüre esas sabıkası bulunan sanık ... hakkında 5237 sayılı Yasanın 58.maddesinin uygulanması gerektiğinin düşünülmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+3-Oluşa, dosya içeriğine ve olayın yakın tanığı olan ...’ın beyanlarına göre; maktulden kaynaklanan ve sanıklara yönelen haksız tahrik oluşturacak her hangi bir söz ve davranış bulunmadığını kabul eden mahkemenin kabul ve takdirinde bir isabetsizlik bulunmadığından tebliğnamedeki bozma öneren düşünceye iştirak edilmemiştir.
+4-Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve dosya içeriğine göre suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin eksik incelemeye vesaireye, sanık ... müdafiinin suç kastının
+bulunmadığına vesaireye, sanıklar ... ve ... müdafiinin suça iştirak iradelerinin bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin kısmen tebliğnamedeki düşünceye aykırı olarak (ONANMASINA), 20/10/2010 gününde oybirliği ile karar verildi.
