@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2010/6560 E. , 2010/11192 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, üç adet taşınmazın paydaşlığının giderilmesine ilişkindir. Mahkemece davanın kabulüne karar verilmesi üzerine hüküm davalılardan ... tarafından temyiz edilmiştir.
+Dosya kapsamına,toplanan delillere,delillerin takdirinde bir isabetsizlik bulunmamasına göre temyiz eden davalının hükmün esasına ilişkin temyiz itirazları yerinde değildir.Ancak, 492 Sayılı Harçlar Yasası gereğince taşınmazların satış bedeli üzerinden %0 9,9 oranında nisbi karar harcı alınması gerekeceği gözönünde tutulmaksızın yazılı şekilde %09 oranında harç alınmasına karar verilmiş olması doğru değil ise de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında yarar görülmediğinden hüküm fıkrasının harçla ilgili bölümünün çıkarılarak yerine “satış bedeli üzerinden alınacak % 09,9 harcın payları oranında paydaşlardan alınmasına” ibaresinin eklenmek suretiyle hükmün HMUK’nun 438. maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekliyle ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 17.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 20.10.2010 tarihinde oybirliğiyle karar verildi.
