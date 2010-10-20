@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/5595 E. , 2010/7643 K.
+
+"İçtihat Metni"
+Uyuşturucu veya uyarıcı madde ticareti yapma suçundan sanıklar ... ve ...'un yargılanmaları sırasında; Sakarya 2. Ağır Ceza Mahkemesiyle, İstanbul 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, suç tarihleri ve dosyaların farklı bulunması nedeniyle dosyaların birleştirilmesinde yarar görülmemesine, her iki dosyada mevcut delillerin onaylı örneklerin getirtilmesi olanağı da nazara alındığında İstanbul 10. Ağır Ceza Mahkemesinin gerekçesine göre; Sakarya 2. Ağır Ceza Mahkemesinin 02.02.2010 gün ve 2009/290 E. 2010/20 K. sayılı birleştirme kararının kaldırılmasına, davaların her iki mahkemenin kendi dosyaları üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.10.2010 tarihinde oybirliğiyle karar verildi.
