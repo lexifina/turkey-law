@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2010/30601 E. , 2010/29025 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanununun 125/1-4,62/1,50,52.maddeleri gereğince 1.740,00 Türk Lirası adli para cezası ile cezalandırılmasına dair ... 1.Sulh Ceza Mahkemesinin 09/12/2009 tarihli ve 2008/703 esas, 2009/2597 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 06.09.2010 gün ve 2010/10457-54339 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 22.09.2010 gün ve 2010/216822 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, 5271 sayılı Ceza Muhakemesi Kanununun 231.maddesi uyarınca hükmün açıklanmasının geri bırakılması gerekip gerekmediği hususunun tartışılmamasında isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Hüküm tarihinde yürürlükte bulunan, 5728 sayılı Yasa’nın 562.maddesi ile değişik 5271 sayılı CMK.nun 231.maddesi uyarınca hükmolunan cezanın tür ve süresine göre hükmün açıklanmasının geri bırakılıp bırakılmayacağının tartışılmaması nedeniyle kanun yararına bozma istemi yerinde görüldüğünden, (...) 1. Sulh Ceza Mahkemesinden verilip kesinleşen 09.12.2009 gün ve 2008/703, 2009/2597 sayılı kararın, 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesinin 4.fıkrasının (b) bendi uyarınca BOZULMASINA, sonraki işlemlerin mahkemesince yerine getirilmesine, 20.10.2010 tarihinde oybirliğiyle karar verildi.
