@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/3811 E. , 2010/11718 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili davalının usulsüz su tükettiğini, borcun tahsili için yapılan icra takibine davalının itirazı üzerine takibin durduğunu, davalının itirazının iptali ile asıl alacağa icra takip tarihinden tahsil tarihine kadar geçecek her ay için yürürlükteki oranlarda yasal faize hükmedilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddine karar verilmesini istemiştir.
+Mahkemece, kaçak su tutanağının 29.05.2006 tarihinde tutulduğu, tutanak içeresinde 24.11.2005 tarihli ilk tutanağın da yer aldığı, kira kontratında söz konusu işyerinin 20.05.2006 kira başlangıç tarihi itibariyle İsmail Ekşi'den davalının kiraladığı, belirtilen yerin işyeri açma ve çalışma ruhsatının 23.01.2007 tarihi itibariyle ... Ltd.Şti adına düzenlendiğini, aynı yerde 20.05.2003 tarihi itibariyle çalışma izin belgesinin... Ltd.Şti.adına düzenlendiği, 05.06.2001 tarihli gıda üretim sertifikasının ...Gıda Ltd.Şti. adına düzenlendiği, tüm belgelerin incelenmesinde davalı şirketin dava konusu adreste 17.02.2006 tarihinde işe başladığı tarh dosyasının tetkikinden anlaşıldığı, bu nedenle 17.02.2006 tarihi davalının işyerinde işe başlama tarihi olarak mahkemece kabul edildiği, bu tarih baz alınarak yapılan hesaplamanın dosya kapsamına uygun olduğu, bu sebeple davacının bilirkişi raporuna itirazlarına itibar edilmeyerek davanın kısmen kabulüne, kısmen reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 20.10.2010 gününde oybirliğiyle karar verildi.
