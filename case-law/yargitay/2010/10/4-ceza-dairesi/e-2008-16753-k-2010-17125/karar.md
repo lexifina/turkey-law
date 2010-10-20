@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2008/16753 E. , 2010/17125 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Basın yoluyla hakaret
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Anayasanın 141, CYY.nın 34 ve 230. maddeleri uyarınca mahkeme kararlarının denetime de olanak verecek biçimde, iddia ve savunma dahil olmak üzere, kabule götüren tüm verileri, bu veriler hususunda mahkemece ulaşılan kanaati ve hükme dayanak yapılan yasa ve maddesini yansıtacak nitelikte gerekçe içermesi gerektiği gözetilmeden, CYY.nın 223/2. madde ve fıkrasında belirtilen hallerden hangisinin esas alındığı gösterilmeden ve yalnızca "eylemin ağır eleştiri sınırlarında" kaldığından söz edilmekle yetinilerek, gerekçeden yoksun olarak beraat kararı verilmesi,
+Yasaya aykırı ve katılan ... vekilinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden sair yönleri incelenmeksizin HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 20.10.2010 tarihinde oyçokluğuyla karar verildi.
+
+KARŞI OY :
+Mahkeme kararlarında gerekçe; iddia ve savunma çerçevesinde ileri sürülen deliller ile sonuç arasında kurulan bağdır. Bir başka ifade ile hakimin takdir hakkının akla, hukuka ve dosya içeriğine uygun olarak açıklanmasıdır.
+Anayasanın 141, 5271 CMK- 34/1, 223, 230. ve 232. maddeleri gereğince mahkeme kararlarının öncelikle davanın taraflarını, iddia ve savunma makamlarını ve daha sonra da kamuyu ikna edecek ve ... telkin edecek şekilde açık, istinaf ve temyiz denetimini olanaklı kılacak biçimde gerekçeli yazılması, gerekçelerde tutarlılık denetiminin sağlıklı bir şekilde yapılabilmesi açısından kararın dayandığı bütün verilerin ve bu verilerin tartışılması neticesinde mahkemenin ulaştığı sonuçların, reddedilen ve hukuka aykırı yöntemlerle elde edildiği kabul edilen delillerin açıkça gösterilmesi; iddia savunma ve tanık anlatımlarına ilişkin değerlendirmenin gerekçeye yansıtılması, sanığın suç oluşturduğu ... görülen fiili ile bunun yasal nitelendirilmesi, uygulanan yasa maddeleri, suçun işlendiği yer, tarih ve zaman dilimini ve başvurulacak kanun yolu ile süresini ve merciini ihtiva etmesi gerekmektedir. Bu ilke Dairemizce de ötedenberi kararlı bir biçimde savunulup titizlikle uygulanan bir husustur.
+Ancak; yasa koyucu beraat kararlarının gerekçesinin mahkumiyet kararlarıyla diğer kararlarda olduğu gibi mutlaka kapsamlı ve detaylı olması gerektiği hususunda bir zorunluk öngörmemiştir. Zaten bu husus beraat kararının özünden ve niteliğinden kaynaklanmaktadır. 5271 sayılı CMK-230/2. fıkrasına göre beraat kararlarının CMK- 223/2. fıkrasında gösterilen hallerden hangisine dayanıldığının gösterilmesi yeterlidir. Ankara 12. Sulh Ceza Mahkemesi beraat kararının gerekçesini "sanığın eyleminin suç teşkil etmediği, eleştiri sınırlarında kaldığı" hususuna dayandırmıştır ki bu gerekçe CMK- 223/2. fıkrasının (a) ve (c) bentlerinde öngörülen şekle uygun bir gerekçedir. Bu nedenle yerel mahkeme kararının gerekçeden yoksun olduğu yolundaki ... çoğunluk görüşüne katılmıyorum. 20.10.2010
