@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2008/19771 E. , 2010/10727 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 50/1-a, 52/1-2-4. maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Mağdurun zararının karşılanmaması ve uzlaşmanın sağlanamaması nedeniyle tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ve müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 20.10.2010 tarihinde oybirliğiyle karar verildi.
