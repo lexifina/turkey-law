@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2010/6788 E. , 2010/11188 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, temerrüt nedeniyle tahliye istemine ilişkindir. Mahkemece, istemin kabulüne karar verilmesi üzerine hüküm davalı tarafından temyiz edilmiştir.
+Davacı kiralayan tarafından 01.03.2008 başlangıç tarihli ve bir yıl süreli kira sözleşmesine dayalı olarak ... İcra Müdürlüğünün 2009/ 4179 sayılı icra dosyasında düzenlenen takip talebinde “genel haciz yoluyla takip” yolunu seçmiş olup tahliye isteminde bulunmamıştır. İ.İ.K’nun 58.’nci maddesinde takip talebinin neleri ihtiva etmesi gerektiği açıklanmıştır. İlamsız tahliye takibi genel haciz yoluyla yapılan takipten farksızdır.Ancak alacaklı kiralayan tarafından başlatılan icra takibi üzerine gönderilen ödeme emri nedeniyle alacaklının icra mahkemesinden tahliye isteminde bulunabilmesi için takip talebinde tahliye isteminin bulunması gerekmektedir.Tahliye istemi bulunmadığı halde icra dairesince borçluya tahliye ihtarlı 13 Örnek ödeme emri düzenlenerek gönderilmesi hukuki sonuç doğurmayacağından davacı alacaklı tahliye isteminde bulunamaz. Bu durumda mahkemece anılan hususun kendiliğinden dikkate alınarak tahliye isteminin reddine karar verilmesi gerekirken, yazılı şekilde tahliyeye karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 20.10.2010 tarihinde oybirliğiyle karar verildi.
