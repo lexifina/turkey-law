@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2008/13272 E. , 2010/10556 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Konya 3.Asliye Hukuk Mahkemesi’nce verilen 31.12.2007 tarih ve 2007/103-2007/529 sayılı kararın Yargıtayca incelenmesi duruşmalı olarak davacı vekili tarafından istenmiş olmakla, duruşma için belirlenen 19.10.2010 gününde davacı avukatı ... ile davalı avukatı ... gelip, temyiz dilekçesinin süresinde verildiği anlaşıldıktan ve duruşmada hazır bulunan taraf avukatları dinlenildikten sonra, duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakılmıştı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, Almanya Dortmund Asliye Hukuk Mahkemesi tarafından 20.12.2005 tarihinde 7 0 487/04 numaralı dosya ile verilen kararın ve masrafların tespitine ilişkin ek kararın tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini talep etmiştir.
+Mahkemece, iddia, savunma,toplanan kanıtlar ve tüm dosya kapsamına göre, söz konusu mahkemenin gıyapta verdiği dava ve tenfize konu kararın, doğrudan posta yolu ile tebliğ yoluna gidilmesi davalının savunma hakkını kısıtladığı gibi esasen MÖHUK.nun 38/c maddesi gereğince kamu düzenine aykırı da olduğu, kaldı ki MÖHUK.nun 34. maddesi gereğince ortada kesinleşmiş bir karar olduğundan söz edilemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir edilen 750,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine, aşağıda yazılı bakiye 03,15 TL temyiz ilam harcının temyiz edenden alınmasına, 20.10.2010 tarihinde oybirliğiyle karar verildi.
