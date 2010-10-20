@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/5650 E. , 2010/11664 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Davacı vekili tarafından hasımsız olarak açılan iflasın ertelenmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+İflasın ertelenmesi talebinde bulunan vekili, market, lokanta ve benzeri işlerle iştigal eden müvekkilinin ülkedeki genel ekonomik durgunluk nedeniyle borca batık hale geldiğini, iyileştirme projesinde öngörülen somut tedbirlerin uygulanmasıyla borca batıklıktan kurtulabileceğini belirterek müvekkilinin bir yıl süreyle iflasın ertelenmesine karar verilmesini talep etmiştir.
+Mahkemece, küresel kriz öncesi borca batık duruma düşen şirketin sermaye artırımı sağlamadan borca batıklıktan kurtulmasının mümkün olmadığı, iyileştirme projesinin dayanağı olan soda tesislerinin satışının gerçekleşmediği, arttırılan sermayenin ödenmediği, şirket ortağının ipotekli taşınmazının satışının sermaye artırımı olarak kabul edilemeyeceği, zira şirketin acilen nakit girişine ihtiyacı bulunduğu, ipotek alacaklısına giden paranın bu ihtiyacı karşılayamayacağı, şirketin ticari defterleri ile harcama belgelerini defalarca şirket vekiline tebliğ edilmesine rağmen kayyımlara vermediği, dolayısıyla kayyımın denetiminden kaçınıldığı, şirketin faaliyet gösterdiği yerin bir bölümünün satıldığı, diğer bir bölümünün kiraya verildiği, bu işlemlerde kayyıma bilgi verilmediği, şirketin faaliyette bulunmadığı, kazanç sağlamadığı sürece borçlarını ödeyemeyeceğinin açık olduğu belirtilerek iflasın ertelenmesi talebinin reddine, şirketin iflasına karar verilmiş, hüküm dilekçi şirket vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 20.10.2010 gününde oybirliğiyle karar verildi.
