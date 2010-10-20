@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2010/7957 E. , 2010/11286 K.
+
+"İçtihat Metni"MAHKEMESİ :Akadağmadeni İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında 1170.-TL kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibine davalının itiraz etmesi üzerine davacı icra mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece davacı davasını ispat edemediğinden itirazın kaldırılması, isteminin reddine ve kabul edilen alacak otuz günde ödenmediğinden tahliyeye karar verilmesi üzerine, karar davalı borçlu tarafından temyiz edilmiştir.
+Davacı alacaklı 06.04.2009 tarihinde başlatmış olduğu icra takibinde sözlü kira sözleşmesine dayanarak üç yıllık kira bedeli olarak 1170.-TL'nin tahsilini istemiştir. Davalı borçlu süresinde icra müdürlüğüne yapmış olduğu itirazında yıllık kira parasının 235.-TL olduğunu beyan etmiş ve otuz günlük yasal ödeme süresi içerisinde 17.04.2009 tarihinde icra müdürlüğüne 900.-TL ödemede bulunmuştur. Davacı iddiasını ispat edemediğinden ve takipte sözlü akde dayanıldığından davalının beyanına itibar edilerek yıllık kira parasının 235.-TL olduğunun kabulü gerekir. Davalı borçlu tarafından bu miktar süresinde ödendiğine göre mahkemece davanın reddi yerine yazılı şekilde karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 20.10.2010 tarihinde oybirliğiyle karar verildi.
