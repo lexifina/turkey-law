@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "6. Hukuk Dairesi",
+  "chamber_as_listed": "6. Hukuk Dairesi",
+  "esas_no": "2010/11751",
+  "karar_no": "2010/11106",
+  "decision_date": "2010-10-20",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1060789500",
+  "source_id": "1060789500",
+  "source_sha256": "570dea9141045909f5e1a3ff8382b7e7c9ccaf2be938d78f36dba1455ecb8269",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1060789500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
