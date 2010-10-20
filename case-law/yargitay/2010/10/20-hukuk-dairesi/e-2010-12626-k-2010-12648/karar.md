@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/12626 E. , 2010/12648 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 404 ada 16, 21 ve 22 parsel sayılı taşınmazlar, tarla niteliğinde kazandırıcı zamanaşımı zilyetilği nedeniyle davalılar adına tespit edilmiştir. Davacı ..., taşınmazların kendi zilyetliğinde olduğu iddiasıyla, müdahil Orman Yönetimi ise kısmen 1992 yılında yapılıp kesinleşen orman kadastro sınırları içinde kaldığı iddiasıyla dava açmışlardır. Mahkemece, Orman Yönetiminin davasının kabulüne, gerçek kişinin davasının reddine, dava konusu 16 sayılı parselin (A)=954 m2 bölümünün, 21 ve 22 sayılı parsellerin tamamının orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tespit tarihinden önce 21.05.1992 tarihinde ilan edilip kesinleşen orman kadastrosu vardır. Daha sonra 18.01.2007 tarihinde ilan edilip kesinleşen 4999 Sayılı Yasaynın 9. maddesi gereğince fenni hataların düzeltilmesi çalışması yapılmıştır.
+Toplanan deliller, uzman bilirkişi raporları ve tüm dosya kapsamından çekişmeli taşınmazlardan 404 ada 16 parselin (A) bölümü ile 21 ve 22 parsellerin tamamının yörede 1992 yılında yapılan orman kadastro çalışmasında orman sınırları içinde kaldığı ve orman sayılan yerlerden olduğu, orman niteliğindeki taşınmazlar üzerinde zilyetliğin söz konusu olamayacağı, 4999 Sayılı Yasa gereğince yüzölçümü ve fenni hataların düzeltilmesi çalışmasında bu bölümler orman sınırı dışında bırakılmışsa da bu çalışmanın hatalı yapıldığı, başlangıçta kesinleşen orman sınırları içindeki alanların hataen orman sınırları dışında bırakıldığı, 4999 Sayılı Yasa ile orman kadastro komisyonlarına orman sınırlarını değiştirme yetkisinin verilmediği belirlenerek yazılı şekilde karar verilmesinde isabetsizlik bulunmadığından davalının temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 20.10.2010 günü oybirliği ile karar verildi.
