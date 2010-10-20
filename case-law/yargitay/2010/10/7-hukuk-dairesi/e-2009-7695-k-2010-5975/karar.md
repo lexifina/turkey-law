@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/7695 E. , 2010/5975 K.
+
+"İçtihat Metni"
+Davalılar vekili ...'nin davalı ..., ... ve ...'dan alınmış vekaletnameleri dosyada bulunmamaktadır. Avukat ...'nin anılan davalılardan alınmış vekaletnameleri varsa aslının yada onaylı örneğinin harçlandırılmış şekilde getirtilerek dosyaya konulması, yoksa durum tutanak ile tespit edilerek hükmün davalılar ..., ... ve ...'a 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun olarak tebliği ile temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.10.2010 gününde oybirliği ile karar verildi.
