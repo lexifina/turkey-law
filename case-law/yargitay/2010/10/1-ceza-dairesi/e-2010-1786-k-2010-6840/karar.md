@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/1786 E. , 2010/6840 K.
+
+"İçtihat Metni"...'i kasten öldürmekten sanık ...'un yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ERCİŞ) Ağır Ceza Mahkemesinden verilen 22/06/2009 gün ve 108/154 sayılı hüküm re'sen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+765 sayılı TCK.nun 31.maddesi uyarınca sanık hakkında müebbeten kamu hizmetlerinden yasaklanmasına karar verilmesi gerekirken cezaya eşit bir süre kamu hizmetlerinden yasaklanmasına karar verilmesi aleyhe temyiz bulunmadığından bu hususta bozma yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanığın sübuta, sanık müdafiilerinin temyiz dilekçesinde ve duruşmalı incelemede usule, eksik incelemeye, sübuta, ağır tahrikin varlığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 20/10/2010 gününde oybirliği ile karar verildi.
+20/10/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ... 'ın yokluğunda 21/10/2010 gününde usulen ve açık olarak anlatıldı.
