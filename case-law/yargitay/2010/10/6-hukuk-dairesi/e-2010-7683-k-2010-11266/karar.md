@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2010/7683 E. , 2010/11266 K.
+
+"İçtihat Metni"MAHKEMESİ :Edirne İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında Aralık 2009 kira parası 1.360.TL'nin tahsili amacıyla tahliye istekli olarak başlatılan icra takibine davalının itiraz etmesi üzerine davacı icra mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece kiralanan yerin 6570 Sayılı Kanun kapsamı dışında kaldığı için örnek 14 ile takip yapılması gerektiğinden bahisle davanın reddine karar verilmesi üzerine karar davacı alacaklı tarafından temyiz edilmiştir.
+Davacı alacaklı 4.1.2010 tarihinde başlatmış olduğu icra takibinde 1.5.2004 başlangıç tarihli ve bir yıl süreli kira sözleşmesine dayanmıştır. Örnek 13 ihtarlı ödeme emri davalı borçluya 22.1.2010 tarihinde tebliğ edilmiş olup davalı süresinde icra müdürlüğüne yapmış olduğu itirazında borcunun bulunmadığını savunmuştur. Kiralananın 6570 Sayılı Kanuna tabi olup olmamasının örnek 13 ile yapılan icra takiplerinde önemi olmayıp örnek 13 ihtarlı ödeme emri ile kira alacağı ve tahliye istenebilir. Mahkemece işin esası hakkında karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 20.10.2010 tarihinde oybirliğiyle karar verildi.
