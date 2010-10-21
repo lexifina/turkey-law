@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/7470 E. , 2010/11648 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM :TCK 158/1-d, 52/2 maddeleri gereğince; 2 yıl 3 ay hapis ve 10.000 YTL adli para cezası.
+
+Hükmolunan ceza miktarı nedeniyle 5728 Sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanıklar hakkında toplanan deliller karar yerinde incelenip, sanıkların suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve indirici sebebin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Kanunun 9/3. maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK. hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenmiş, incelenen dosaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin sanığın suça katılmadığına, lehe hükmün hatalı belirlendiğine, fazla ceza verildiğine, taktiri indirim hükümlerinin uygulanmadığına, sanık ... müdafiinin suçun unsurlarının oluşmadığına, lehe yasanın hatalı belirlendiğine, takdiri indirim hükümlerinin uygulanmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün istem gibi ONANMASINA 21.10.2010 gününde oybirliğiyle karar verildi.
