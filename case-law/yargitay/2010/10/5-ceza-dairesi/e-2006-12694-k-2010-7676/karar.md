@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2006/12694 E. , 2010/7676 K.
+
+"İçtihat Metni"
+Zimmet ve sahte evrak düzenlemek suçlarından sanıklar ... ve ...’ün bozma üzerine yapılan yargılanmaları sonunda; ... hakkında sahtecilikten açılan davanın zamanaşımı nedeniyle düşürülmesine ve iki sanığın zimmet suçundan mahkümiyetlerine dair, Konya 1. Ağır Ceza Mahkemesinden verilen 27/10/2005 gün ve 2005/220 Esas, 2005/337 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanıklar müdafii ve katılanlar vekili tarafından istenilmiş ve sanıklar müdafiince incelemenin duruşmalı yapılması talep edilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığının 30/11/2006 günlü tebliğnamesi ile Daireye gönderilmekle 16.05.2007 Çarşamba saat 14.00'e duruşma günü tayin olunarak sanıklar müdafiine çağrı kağıdı gönderilmişti.
+Belli günde hakimler duruşma salonunda toplanarak Yargıtay C.Savcılarından ... hazır olduğu halde oturum açıldı.
+Yapılan tebligat üzerine sanıklar müdafiin gelmediği ve ayrıca bir talepte de bulunulmadığı anlaşılmakla Yargıtay C.Savcısının uygun görülen talep ve mütalaası dairesinde DURUŞMASIZ inceleme yapılmasına oybirliğiyle karar verilerek vaktin darlığına binaen dosyanın incelenmesi başka bir güne bırakılmıştı.
+Bugün dava evrakı incelenerek aşağıda yazılı karar ittihaz olundu.
+Mahkemece kurulan 28/05/2002 tarihli hükmün Dairemizin 26/05/2005 günlü kararıyla bozularak ortadan kalkmış olması karşısında CMK.nun 34 ve 230. maddelerine aykırı olarak iddia ve deliller tartışılıp mahkemenin kabulü, gerekçesi ile C.Savcısının esas hakkındaki mütalaası da gösterilmeden yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılanlar vekili ve sanıklar müdafiin temyiz itirazları yerinde görülmüş olduğundan esası incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 21/10/2010 tarihinde oybirliğiyle karar verildi.
