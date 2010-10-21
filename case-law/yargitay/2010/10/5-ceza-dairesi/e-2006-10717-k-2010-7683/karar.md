@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2006/10717 E. , 2010/7683 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ...'nun yapılan yargılanmaları sonunda; atılı suçtan beraetlerine dair, Rize Ağır Ceza Mahkemesinden verilen 09/02/2005 gün ve 2002/200 Esas, 2005/20 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi müdahil ... ..., müşteki ..., müşteki ... vekili Av. ... ... ile müdahil ... ... ve müştekiler vekilleri Av. ... ... tarafından istenilmiş olduğundan, dava evrakı Yargıtay C.Başsavcılığından 06/06/2005 günlü tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Müştekilerden ... ve ...'ün 23/10/2002 havale tarihli cezalandırmayı talep eden dilekçeleri ile müştekiler vekili Av.... ...’ın 08/10/2003 tarihli dilekçesi davaya katılma istemi mahiyetinde olduğu halde bu hususta bir karar verilmeden yazılı şekilde hüküm kurulması,
+Kanuna aykırı ve müdahil ... ..., müşteki ..., müşteki ... vekili Av. ... ... ile müdahil ... ... ve müştekiler vekilleri Av. ... ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 21/10/2010 tarihinde oybirliğiyle karar verildi.
