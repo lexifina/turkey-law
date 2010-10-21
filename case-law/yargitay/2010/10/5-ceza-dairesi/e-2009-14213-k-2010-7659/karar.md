@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/14213 E. , 2010/7659 K.
+
+"İçtihat Metni"
+Hayâsızca hareketlerde bulunma suçundan sanık ...’ün yapılan yargılanması sonunda; atılı suçtan mahkümiyetine ve hakkındaki hükmün açıklanmasının geri bırakılmasına dair, Ankara 1. Sulh Ceza Mahkemesinden verilen 10.04.2008 gün ve 2007/258 Esas, 2008/131 sayılı kararın süresi içinde Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında kurulan hükmün açıklanmasının geri bırakılmasına dair kararın 5271 sayılı CMK.nun 231/12. maddesi karşısında itiraza tabi olup temyizi mümkün bulunmadığından, CMK.nun 264. maddesi de gözetilerek temyiz isteğinin itiraz mahiyetinde kabulü ile merciince 25.07.2010 tarihinde yayımlanarak yürürlüğe giren 6008 sayılı Kanun hükümleri de nazara alınıp gerekli karar verilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.10.2010 tarihinde oybirliğiyle karar verildi.
