@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/7449 E. , 2010/5998 K.
+
+"İçtihat Metni"
+
+1-Dava konusu 123 ada 9 parsel sayılı taşınmazın tespit maliklerinden davalı ... ’a ait nüfus aile kayıt tablosunun ilgili Nüfus Müdürlüğünden getirtilmesi, sağ ise kendisine, ölmüş ise, davalı paydaşları dışında başka mirasçıları bulunup bulunmadığı belirlenerek bu mirasçılara 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği ve temyiz süresinin beklenilmesi,
+2-Aleyhindeki mahkeme hükmü davalı ...’a Tebligat Kanununun 21. maddesine göre tebliğ edilmiş ise de adı geçenin adreste bulunmama sebebi yazılmadığından yapılan tebligat geçersizdir. Bu nedenle adı geçen davalıya aleyhindeki mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun biçimde yeniden tebliği, temyiz süresinin beklenilmesi,
+3-Akçakoca Asliye Hukuk Mahkemesi’nin 2008/509- 2009/188 E.K.,2008/494- 2009/173 E.K., 2008/492-2009/171 E.K., 2008/501-2009/180 E.K., 2008/502-2009/181 E.K, 2008/507- 2009/186 E.K., 2008/497-2009/176 E.K., 2008/505-2009/184 E.K., 2008/499-2009/178 E.K., 2008/495-2009/174 E.K. sayılı dava dosyalarının getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.10.2010 gününde oybirliği ile karar verildi
