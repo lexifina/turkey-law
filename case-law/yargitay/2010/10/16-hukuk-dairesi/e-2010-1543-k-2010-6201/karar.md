@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/1543 E. , 2010/6201 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu olan 108 ada 11 ve 21 parsel sayılı 97776,12 ve 7629.39 metrekare yüzölçümündeki taşınmazlar, ... nahiyesinden bir kişiye ait olmakla birlikte kimliğinin belirlenememesi ve hak kaybına yol açılmaması amacıyla Hazine adına tespit edilmiştir. Davacı ... , yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların eşi ...mirasçıları adına tesçil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne ve çekişmeli 108 ada 11 parsel sayılı taşınmaz ile 108 ada 21 parsel sayılı taşınmazın bilirkişi raporunda (A) harfi ile gösterilen bölümünün ...(mirasçıları) adına tesçiline, geri kalan bölümlerinin tespit gibi tesçiline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.10.2010 oybirliği ile karar verildi.
