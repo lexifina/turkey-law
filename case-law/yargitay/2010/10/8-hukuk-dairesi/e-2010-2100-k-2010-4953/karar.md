@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2010/2100 E. , 2010/4953 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tescil
+
+... ve ... ile Hazine aralarındaki tescil davasının kısmen kabulüne ve kısmen reddine dair ... Asliye Hukuk Mahkemesinden verilen 29.12.2009 gün ve 199/900 sayılı hükmün Yargıtay'ca incelenmesi davalı Hazine vekili tarafından süresinde istenilmiş olmakla dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Davacılar vekili, dava konusu 833 ada 13 parsel kapsamında kalan yaklaşık 200 dönümlük taşınmaz bölümünün müvekkillerinin murisinden kaldığını ileri sürerek iptal ve tescile karar verilmesini istemiştir. Dosyadaki bilgi ve belgelere göre, davacıların miras bırakanları ölmüştür. Miras bırakanların ölüm tarihine göre terekesi elbirliği mülkiyeti hükümlerine tabi olup, taksim hakkında bir açıklama da yapılmamıştır. TMK.nun 701.maddesinde; “Kanun veya kanunda öngörülen sözleşmeler uyarınca oluşan topluluk dolayısıyla mallara birlikte malik olanların mülkiyeti elbirliği mülkiyetidir” şeklinde tanımlanmıştır. Elbirliği mülkiyetinde mirasçıların tereke malları üzerinde belli pay veya payları olmayıp hakları taşınmazın tamamı üzerine yayılmış olup terekenin tamamını kapsar. Aynı kanunun 702. maddesinde topluluk devam ettiği sürece tasarrufi işlemlerde tüm ortakların oy birliğiyle karar vermeleri gerektiği belirtilmiştir. Dava açmak da tasarrufi bir işlem olduğuna göre, mirasçılardan birisinin tek başına dava açması mümkün değildir. Başka bir anlatımla bir mirasçının elbirliği mülkiyeti hükümlerine tabi bir taşınmaz hakkında tek başına dava açma sıfat ve yetkisi bulunmamaktadır. Mirasçılardan birisinin açtığı dava diğer mirasçıların paylarını kapsamadığından ve aynı zamanda onlar adına da dava açılmadığından, davaya diğer mirasçıların katılması (olurlarının alınması) veya TMK.nun 640. maddesi uyarınca miras ortaklığına temsilci tayin edilmek suretiyle davaya devam edilmesi mümkün değildir. Davacıların böyle bir dava açma yetkisi bulunmadığından davanın reddine karar verilmesi gerekirken, bu husus gözden kaçırılarak işin esasına girilmek suretiyle yazılı şekilde davanın kabulüne karar verilmesi doğru görülmemiştir.
+Yukarıda açıklanan nedenlerle davalı Hazine vekilinin temyiz itirazlarının kabulü ile hükmün HUMK.nun 428.maddesi uyarınca BOZULMASINA, 21.10.2010 tarihinde oybirliğiyle karar verildi.
