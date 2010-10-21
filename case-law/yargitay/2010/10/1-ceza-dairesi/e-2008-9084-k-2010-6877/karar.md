@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2008/9084 E. , 2010/6877 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'un yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 15/04/2008 gün ve 123/151 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1) Sanığın sabıka kaydına ve dosya içeriğinde bulunan ilam örneğine göre, İstanbul 6.Ağır Ceza Mahkemesi'nin 21/04/1994 tarih ve 1993/98 esas, 1994/73 karar sayılı ilamı ile 765 sayılı TCK.nun 448,62,51/1,81/1,59.maddeleri gereğince neticeten 10 yıl hapis cezasının 29/04/1994 tarihinde kesinleştiğinin ve infazının ise yerine getirilmediğinin anlaşılması karşısında sanık hakkında TCK.nun 58.madde hükmünün uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni sayılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliklerini tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanığın eksik tahkikat yapıldığına yönelen, sanık müdafiinin bir nedene yönelmeyen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 21/10/2010 gününde oybirliği ile karar verildi.
