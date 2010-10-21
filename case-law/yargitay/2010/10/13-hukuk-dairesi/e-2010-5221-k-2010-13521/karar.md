@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/5221 E. , 2010/13521 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı yönetim, kat maliklerinin davalıdan satın aldıkları binada eksik ve ayıplı imalatların ortaya çıktığını, ileri sürerek, binaya ait ortak yerlerdeki eksik ayıplı imalat nedeni ile 40.361 TL alacağın dava tarihinden itibaren faizi ile davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile 32.208 TL.nin davalıdan tahsili ile davacı tarafa verilmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dava, Canbey Apartmanı Yönetim Kurulu Başkanlığı adına yöneticiler tarafından binalarındaki ortak bölümlerdeki ayıplı imalat ve eksik ... bedellerinin tahsiline ilişkindir. Diğer bağımsız bölüm maliklerinin, kat malikleri kurulu kararı ile de olsa yöneticiye yetki vermesi ve yöneticinin kat malikleri adına dava açması hukuken mümkün değildir. Bu şekilde açılan davaya muvafakat vererek taraf teşkili sağlanması da mümkün değildir. Bu tür davaların bizzat kat malikleri tarafından açılması gerekir. Ancak, aynı zamanda kat maliki de olan yöneticiler kendilerine ait bağımsız bölümdeki ayıplı imalat ve eksik ... bedeli ile ortak yerlerdeki eksik ... ve ayıplı imalatların bedelinden kendi bağımsız bölümüne tapudaki arsa payına düşen kısmın tahsilini talep edebilir. Hal böyle olunca mahkemece, kat maliki olan yöneticilerin sahip olduğu taşınmazlar nedeni ile hisselerine düşen bölümü yönünden arsa payı oranında talebe hakkının olduğu kabul edilmeli diğer hisseler yönünden davacı yöneticiliğin dava açma ehliyeti bulunmadığından, husumet nedeni ile davanın reddine karar verilmesi gerekir. Aksi düşüncelerle tüm taşınmazlar yönünden işin esası hakkında karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davalı yararına BOZULMASINA, peşin alınan 478l.30 TL. temyiz harcının istek halinde iadesine, 11.11.2010 gününde oybirliğiyle karar verildi.
