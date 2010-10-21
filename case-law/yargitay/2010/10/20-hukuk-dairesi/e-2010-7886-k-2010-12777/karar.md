@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/7886 E. , 2010/12777 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... köyü 279 ada 30 ve 295 ada 1 parsel sayılı sırasıyla 1573,68 m2 ve 1183,28 m2 yüzölçmündeki taşınmazlar, tarla niteliğiyle ... adına tesbit edilmiştir. Davacı Hazine, taşınmazların zilyetlikle edinilemeyecek taşlık ve ham toprak niteliğindeki yerlerden olduğu, tesbitlerinin iptali ve Hazine adına tescili iddiasıyla dava açmıştır. Mahkemece Hazinenin davasının KISMEN KABULÜNE, çekişmeli ... Köyü 279 ada 30 sayılı parselin fen biirkişi krokisinde (A) ile gösterilen 1192,76 m2 bölümünün tesbit gibi davalı adına tesciline, 279 ada 30 sayılı parselin en bilirkişi krokisinde (B) ile gösterilen 380,92 m2 bölümü ile 295 ada 1 sayılı parselin davacı Hazine adına tesbit gibi tesciline karar verilmiş, hüküm davacı Hazine tarafından 279 ada 30 sayılı parselin kroksinde (A) ile gösterilen 1192,76 m2 bölümüne ilişkin olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu 5304 sayılı yasa ile değişik 3402 Sayılı Yasanın 4/3. maddesi gereğince yapılıp, 14.06.2007 ila 13.07.2007 tarihinde yapılan askı ilanı sonunda kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, keşif sonucu ziraat yüksek mühendisi bilirkişi tarafından düzenlenen raporla temyize konu çekişmeli ... köyü 279 ada 30 sayılı parselin fen bilirkişi krokisinde (A) ile gösterilen 1192,76 m2 bölümünün devletin hüküm ve tasarrufu altındaki yerlerden olmadığı, tarla nitelikli tarım alanı olduğu, davalı yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek, Hazinenin bu bölüme ilişkin davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre, Hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 21.10.2010 gününde oybirliği ile karar verildi.
