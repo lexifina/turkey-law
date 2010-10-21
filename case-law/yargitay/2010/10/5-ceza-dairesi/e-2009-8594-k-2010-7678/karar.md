@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/8594 E. , 2010/7678 K.
+
+"İçtihat Metni"
+Alenen hayasızca vaz’u hakarette bulunma ve sövme suçlarından sanık ...’ın bozma üzerine yapılan yargılanması sonunda; sövme suçundan ceza tertibine yer olmadığına ve eyleminin sarkıntılık suçunu oluşturduğu kabul edilerek 765 sayılı TCK hükümlerine göre mahkümiyetine dair, Darende Sulh Ceza Mahkemesinden verilen 26.04.2007 gün ve 2007/39 Esas, 2007/55 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C. Başsavcılığının 29.05.2009 günlü tebliğnamesi ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, Yargıtay 2. Ceza Dairesince dosyanın esasının incelenerek bozma kararı verilmiş olmasına ve Yargıtay Kanunu’nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 2. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, incelenmeyen dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 21.10.2010 tarihinde oybirliğiyle karar verildi.
