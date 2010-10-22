@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7207 E. , 2010/6246 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay’ca incelenmesi istenilmekle, inceleme raporu ve dosyadaki belgeler okundu: GEREĞİ GÖRÜŞÜLDÜ:
+Temyiz edilen karar temyiz eden tarafa 24.08.2009 günü tebliğ edilmiş fakat söz konusu karar yasada öngörülen (HUMK. 432 ) 15 günlük süre geçtikten sonra 09.09.2009 tarihinde verilen dilekçe ile temyiz edilmiştir.
+Kuşkusuz Hukuk Usulü Muhakemeleri Kanunu'nun 2494 sayılı Kanun'la değiştirilen 432. maddesine göre, temyiz kanuni süre geçtikten sonra yapılır ise, temyiz isteminin reddine karar verme yetkisi hükmü veren mahkemeye aittir. Ne var ki Asliye Hukuk Mahkemelerince verilen kararların yasal süre geçtikten sonra temyiz edilmesi veya temyiz kabiliyetinin bulunmaması halinde dosyanın yerel mahkemece temyiz isteminin reddine karar verilmeden, Yargıtay'a gönderilmesi durumunda, Hukuk Usulü Muhakemeleri Kanunu'nun 2494 sayılı Kanun ile değişik 432/4. maddesine göre, bu konuda bir karar verilmek üzere, dosya mahalline geri çevrilmeden doğrudan doğruya Yargıtay'ca da temyiz isteminin reddine karar verilebileceği (01.06.1990 günlü ve 1989/3 Esas, 1990/4 Karar sayılı) Yargıtay İçtihadı Birleştirme Genel Kurulunca karara bağlanmıştır. Bu durumda gösterilen sebeple temyiz isteminin reddi gerekmekte olup temyiz dilekçesinin gösterilen sebeple REDDİNE, peşin alınan temyiz harcının istek halinde temyiz eden tarafa iadesine, 22.10.2010 gününde oybirliğiyle karar verildi
