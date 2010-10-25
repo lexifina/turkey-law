@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/4733 E. , 2010/6914 K.
+
+"İçtihat Metni"...'ın tasarlayarak öldürülmesi suçuna yardımdan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (MUŞ) Ağır Ceza Mahkemesinden verilen 19/12/2008 gün ve 66/371 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ve müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1) Aynı olay nedeniyle sanık ... hakkında 20.02.2007 tarihinde verilen mahkumiyet kararının Dairemizin 15.06.2009 gün ve 2008/887-3487 sayılı kararı ile onanarak kesinleştiği ve sanık ... ile ilgili dava dosyasının onaylı suretinin bu dosya arasına konulduğu anlaşılmakla, davaların birleştirilmesinde hukuki yarar bulunmadığından tebliğnamedeki bozma düşüncesi benimsenmemiştir.
+2) Toplanan deliller karar yerinde incelenip, sanığın tasarlayarak adam öldürmeye yardım suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrik ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin sübuta, delillerin hatalı takdir edildiğine vesaireye yönelen katılanlar Nisficihan ve İshak’ın suç vasfına, haksız tahrik bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), sanığa verilen cezanın miktarı ve tutuklu kaldığı süre dikkate alınarak tahliye talebinin reddine, 25/10/2010 gününde oybirliği ile karar verildi.
