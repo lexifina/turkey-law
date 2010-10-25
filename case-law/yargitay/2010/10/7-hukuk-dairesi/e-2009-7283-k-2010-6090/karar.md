@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/7283 E. , 2010/6090 K.
+
+"İçtihat Metni"
+Dava konusu 1 ada 406, 2 ada 51, 88, 3 ada 5 parsel sayılı taşınmazlar ile 1052 ada 2 parsel sayılı taşınmazın (2169 ada 1 ve 2170 ada 2 parsel sayılı taşınmazlara ifraz olmuş) kesinleşme durumunu gösteren onaylı tutanak örnekleri, haklarında kadastro tespitine itiraz davası açılmış ise, kesinleşme durumunu gösteren mahkeme ilamlarının Tapu Sicil Müdürlüğünden, davalı iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.10.2010 gününde oybirliği ile karar verildi.
