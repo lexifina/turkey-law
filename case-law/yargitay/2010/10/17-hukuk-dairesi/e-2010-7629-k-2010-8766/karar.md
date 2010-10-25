@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2010/7629 E. , 2010/8766 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün, süresi içinde davalı vekilince temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalının zorunlu mali sorumluluk sigortacısı olduğu araç sürücüsünün tam kusuru ile karıştığı trafik kazası sonucu, müvekkillerinin desteği ve araçta yolcu olan İmmahan Keklik’in vefat ettiğini belirterek, ıslah ile arttırılmış olarak eş ... için 65.308.70 TL, kızı Songül için 9.207.27 TL destekten yoksun kalma tazminatının, dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, gerçek destek zararından, kusura göre poliçe limiti ile sınırlı sorumlu olduklarını, davadan önce kendilerine başvuru yapılmadığını bildirerek, davanın reddini savunmuştur.
+Mahkemece, toplanan delillere, benimsenen bilirkişi raporuna ve kusur durumuna göre, davalı vekilinin hatır taşıması bulunduğuna ilişkin savunmayı, süresi geçtikten sonra rapora itirazında ileri sürmesine, bu konuda herhangi bir delil de sunulmadığından itibar edilemeyeceğine göre, davanın kabulü ile, davacı ... için 65.308.70 TL, Songül için 9.207.27 TL destekten yoksun kalma tazminatının, dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına, kardeş eşinin taşınması ücretsiz olsa da, ahlaki bir görevin ifası niteliğinde olup, hatır taşıması kabul edilemeyeceğine göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 3.293,05 TL kalan onama harcının temyiz eden davalı ... şirketinden alınmasına 25.10.2010 gününde oybirliğiyle karar verildi.
