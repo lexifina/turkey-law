@@ -1,0 +1,11 @@
+(Kapatılan)17. Hukuk Dairesi 2010/8554 E. , 2010/8753 K.
+
+"İçtihat Metni"MAHKEMESİ : Kartal Asliye 3. Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalı ... aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunmadığını ileri sürerek borçlunun dava konusu taşınmazdaki payını bölerek diğer davalılara satışına ilişkin tasarrufun iptaline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili davanın reddini savunmuştur.
+Mahkemece, davalılar arasında yapılan satışlarda bedel farkının bulunduğu, satışın iyiniyetli olmadığı, muvazaalı olduğu gerekçesiyle davanın kabulüne karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, 3. kişi...’ın borçlunun baldızı, Tahsin’in bacanağı ve ...’ın da adı geçenlerin oğlu olmasına, İİY'nın 278/1 maddesinde bu derece akrabalar arasında yapılan tasarrufların bağışlama hükmünde sayıldığının ve iptale tabi olduğunun öngörülmesine ayrıca 3.kişilerin bu akrabalıktan dolayı borçlu ...’in alacaklılarından mal kaçırmak ya da alacaklılarını ızrar kastı ile hareket ettiğini bilebilecek kişilerden olması nedeniyle de tasarrufların iptali gerekeceğine (İİY. 280/II) bunlardan başka yapılan tasarruflarda edimler arasında aşırı fark bulunmasına, İİY'nın 278/2 maddesinde edimler arasındaki aşırı farkın bağışlama hükmünde sayılıp yapılan tasarrufun iptale tabi olduğunun öngörülmesine, 3. kişiler tarafından
+taşınmazın tasarruf tarihindeki bilirkişilerce belirlenen gerçek değerinin ödendiğinin yasal ve inandırıcı delillerle kanıtlanamamasına, edimler arasında fahiş farkın bulunduğu hallerde 3. kişilerin iyi niyet iddiasının dinlenemeyeceğine, davadan sonra açılan menfi tespit davalarının reddedilmiş olmasına ve kararda yazılı diğer gerekçelere göre davalılar vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 734,40 TL kalan onama harcının temyiz eden davalılardan alınmasına 25.10.2010 gününde oybirliğiyle karar verildi.
