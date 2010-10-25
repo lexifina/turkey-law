@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/3938 E. , 2010/6088 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay’ca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 19.10.2010 günü belirlenen saatte temyiz eden ... ve arkadaşları vekili Av.... ve aleyhine temyiz istenilen ... vekili Av.... geldiler. Gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Dava, kesinleşmiş kadastroya karşı tapu kaydına dayalı tapu iptal ve tescil istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacılar ve katılanların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Yargıtay duruşmasında kendisini vekille temsil ettiren davalı taraf yararına takdir ve tespit olunan 750,00 TL vekalet ücretinin davacı taraftan alınarak davalı tarafa verilmesine, harç peşin alındığından yeniden alınmasına yer olmadığına, 25.10.2010 gününde oybirliği ile karar verildi.
