@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2009/7366 E. , 2010/14211 K.
+
+"İçtihat Metni"... ile 1-... adına Av.... 2-.....dına Av.... 3-.... arasındaki dava hakkında .... 6. İş Mahkemesinden verilen 01/04/2009 günlü ve 406/105 sayılı hükmün, davalılardan ..... Başkanlığı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine dava açılarak hüküm kurulan tasfiye halinde .....ticaret sicil kayıtlarından tasfiye memuru tesbit edilerek, yöntemince tebliğ edildikten ve temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurum vekilinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 25/10/2010 gününde oybirliğiyle karar verildi.
