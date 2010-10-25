@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/8309 E. , 2010/11767 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanığın 765 s. TCK. nun 503/1, 522. maddeleri gereği 2 yıl 2 ay 12 gün hapis ve 13.750.000.000 lira para cezası ile cezalandırılmasına dair.
+
+Adli Sicil Kaydından daha önce suç işlediği ve CMK’nun 231. maddesinden yararlanamayacağı anlaşılan sanık hakında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin anlaşmazlığın hukuki nitelikte olduğuna ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+31.01.2004 gün ve 25363 Sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 5083 sayılı “Türkiye Cumhuriyeti Devletinin Para Birimi Hakkında Kanun’un 2. maddesi gereğince para cezalarında bir Yeni Türk Lirasından sonraki sıfırların atılması ve 5252 Sayılı Yasanın 5. maddesi uyarınca adli para cezasına çevrilmesi gerektiğinin gözetilmemesi yasaya aykırı ise de; yeniden yargılama yapılmasını gerektirmeyen bu hususta 5320 Sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 Sayılı Yasanın 322. maddesi gereğince karar verilmesi mümkün bulunduğundan,sanığa 765 Sayılı TCK nun 503,522.maddeleri uyarınca hükmolunan 13.750.000.000 TL para cezasının 13.750 TL. olarak belirlenmesi ve sonuç para cezasının 5252 sayılı Yasanın 5. maddesi uyarınca adli para cezasına dönüştürülmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.10.2010 gününde oybirliği ile karar verildi.
