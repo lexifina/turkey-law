@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/7194 E. , 2010/7718 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...’in yapılan yargılanması sonunda; eyleminin görevi ihmal suçunu oluşturduğunun kabulü ile mahkümiyetine ve hükmün açıklanmasının geri bırakılmasına dair, ... 1. Ağır Ceza Mahkemesinden verilen 20.01.2009 gün ve 2007/334 Esas, 2009/21 sayılı Kararın süresi içinde itirazen incelenmesi katılan vekili tarafından istenilmiş, ... 2. Ağır Ceza Mahkemesinin 16.02.2009 gün ve 2009/161 Değişik İş sayılı kararı ile itirazın temyiz mahiyetinde olduğundan bahisle dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında, görevi ihmal suçundan CMK.nun 231. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına dair kararın 5271 sayılı CMK.nun 231/12. maddesine göre itirazı kabil nitelikte olması nedeniyle 6008 sayılı Kanunun 7. maddesi ile CMK.nun 264. maddesi hükümleri de gözetilerek katılan vekilinin itiraz dilekçesi hakkında mahallinde merciince gerekli karar verilmek üzere dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2010 tarihinde oybirliğiyle karar verildi.
