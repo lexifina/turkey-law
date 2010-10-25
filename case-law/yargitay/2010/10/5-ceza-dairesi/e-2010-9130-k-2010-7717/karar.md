@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/9130 E. , 2010/7717 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...’ın yapılan yargılanması sonunda; mahkümiyetine dair, Trabzon 1. Ağır Ceza Mahkemesinden verilen 16.04.2009 gün ve 2001/200 Esas, 2009/151 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Kamu davasına katılmasına karar verilen ... Konut Yapı Kooperatifi’nin yokluğunda verilen hükmün ... adına tebliğ edildiği, anılan şahsın tebliğ tarihinde halen kooperatif başkanı olup olmadığı araştırılıp, başkan olmadığının saptanması halinde CMK.nun 260. maddesi gereğince kanun yoluna başvurma hakkının bulunduğu nazara alınarak; yokluğunda verilen hükmün katılan kooperatife tebliği ve ayrıca Yargıtay C.Başsavcılığınca düzenlenen ekli tebliğnamenin sanık müdafiine tebliği ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2010 tarihinde oybirliğiyle karar verildi.
