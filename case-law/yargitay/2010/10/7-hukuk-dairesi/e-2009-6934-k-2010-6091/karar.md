@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/6934 E. , 2010/6091 K.
+
+"İçtihat Metni"
+1-Dava konusu 219, 223, 257, 258, 266 ve 267 parsel sayılı taşınmazlara komşu 216, 220 ve 222 parsel sayılı taşınmazlara ait kadastro tespit dayanakları K. Sani 38 ve 51 sayılı tapu kayıtlarının Tapu Sicil Müdürlüğünden getirtilmesi,
+2-Mahkeme hükmünün ... mirasçıları ... oğlu, 1926 doğumlu ..., ... kızı ..., ..., ... , ... mirasçıları ..., ..., ..., ..., ..., ... ve ..., ... mirasçısı ..., ... ve ... mirasçısı ..., ... mirasçısı ...’a tebliğ edildiğine dair tebliğ belgeleri dosya içerisinde bulunmamaktadır. Mahkeme hükmünün adı geçenlere tebliğ edilmiş ise, tebliğ belgelerinin dosya içerisine konulması, tebliğ edilmediğinin anlaşılması halinde 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliğ edilmesi, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.10.2010 gününde oybirliği ile karar verildi.
