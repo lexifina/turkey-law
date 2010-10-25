@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/9191 E. , 2010/7719 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...’ın yapılan yargılanması sonucunda; eyleminin emniyeti suistimal suçunu oluşturduğunun kabulü ile mahkümiyetine ve hükmün açıklanmasının geri bırakılmasına dair, Uşak Ağır Ceza Mahkemesinden verilen 12.06.2008 gün ve 2005/90 Esas, 2008/192 sayılı Kararın süresi içinde itirazen incelenmesi katılan vekili tarafından istenilmiş, Alaşehir Ağır Ceza Mahkemesinin 05.08.2008 gün ve 2008/690 Değişik İş sayılı kararı ile itirazın reddine karar verildikten sonra dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında, emniyeti suistimal suçundan CMK.nun 231. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına dair kararın 5271 sayılı CMK.nun 231/12. maddesine göre itirazı kabil nitelikte olduğu ve itiraz merciince de bir karar verilmiş olması nedeniyle dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE, 25.10.2010 tarihinde oybirliğiyle karar verildi.
