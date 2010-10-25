@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2009/6227 E. , 2010/14317 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Davacı, iş kazası sonucu sigortalının vefatı nedeniyle haksahiplerine bağlanan gelirlerden çılan ilk rücu davasından bakiye kusur farkından kaynaklanan kurum zararının 506 sayılı Yasanın 10. ve 26. maddeleri uyarınca tazminine karar verilmesini istemiştir.
+Mahkemece, ilamda belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraflar avukatlarınca temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz taleplerinin reddi gerekir.
+2- Dava konusu somut olayda; 506 sayılı Kanunun 10 ve 26. madde koşullarının gerçekleştiği, ilk rücu davasında %10’luk kusur karşılığına, gelirlerde meydana gelen artışları da içerir şekilde hükmolunduğu tartışmasızdır.
+Hukuk Genel Kurulu’nun 07.05.2008 tarih 2008/10-363 Esas, 2008/366 Karar sayılı kararında da belirtildiği şekilde, gelirlerde meydana gelen artışın ayrı bir olgu niteliğinde bulunduğu, önceki rücu davasında ilk peşin sermaye değerli gelirle birlikte artışlara da hükmedilmesinin ilk davada hüküm altına alınmayan kusur farkı nedeniyle kesin hüküm engeli oluşturmayacağı, ilk rücu davasında hükmolunan gelir artışlarının, kusur farkından kaynaklanan eldeki davada hükmolunacak rücu tazminatından mahsup edilmesine olanak bulunmadığı gözetilerek, sigortalıya yapılan masraflar ile bağlanan gelirin ilk peşin sermaye değerinin bakiye kusuruna isabet eden kısmı hesaplanarak, ilk davada hüküm altına alınmayan bölümünün kabulü gerekeceği gözetilmeden, artışları içeren gelir bağlama tablosunun ilk peşin değer olarak esas alınarak, ilk rücu davasında hükmolunan miktarın tamamının mahsup edilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı Kurum avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 25.10.2010 gününde oybirliğiyle karar verildi.
