@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/2360 E. , 2010/6920 K.
+
+"İçtihat Metni"Yağma suçunu kolaylaştırmak maksadıyla ...'ı öldürmekten, yağmadan ve konut dokunulmazlığını bozmaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne, konut dokunulmazlığını bozma suçundan ceza verilmesine yer olmadığına ilişkin (BAKIRKÖY) Birinci Çocuk Ağır Ceza Mahkemesinden verilen 10.07.2009 gün ve 299/326 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ve müdahil vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın insan öldürme ve nitelikli yağma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık hakkında konut dokunulmazlığını ihlal suçundan nitelikli yağma suçunun unsuru olması nedeniyle hüküm kurulmasına yer olmadığına karar verilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan, katılan vekilinin eksik incelemeye, suç vasfına, teşdit uygulanması gerektiğine, konut dokunulmazlığı suçunun oluştuğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 25.10.2010 gününde oybirliği ile karar verildi.
