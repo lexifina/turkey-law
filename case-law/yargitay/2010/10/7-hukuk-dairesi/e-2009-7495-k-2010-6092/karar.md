@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/7495 E. , 2010/6092 K.
+
+"İçtihat Metni"
+Dava konusu 893 parsel sayılı taşınmazın kuzeyindeki çaydan sonra gelen 246, doğusundaki yoldan sonraki 543, 847, 542, 539, 362, güney batısındaki 430 parsel sayılı taşınmazlara ait kesinleşme şerhi içeren kadastro tutanak örnekleri, varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Devlet Arşivleri Genel Müdürlüğünden, davalı iseler dava dosyalarının ilgili mahkemelerinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.10.2010 gününde oybirliği ile karar verildi.
