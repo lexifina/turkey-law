@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/6145 E. , 2010/6103 K.
+
+"İçtihat Metni"
+Önceki tarihli iade kararı tam olarak yerine getirilmeden dosya dairemize gönderilmiştir. 16.5.1969 tarihinde yapılan keşifte teknik bilirkişi olarak görev yapan ...'ün raporlu krokisi ile 27.6.1985 tarihinde yapılan keşifte görev alan teknik bilirkişi ...'ın 22.8.1985 tarihli raporuna ekli krokinin bulunduğu yerden, davalıların tutunduğu Temmuz 1321 tarih 3 nolu tapu kaydının dayanağı olarak belirtilen 11.3.1953 tarihli haritanın bulunduğu yerden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.10.2010 gününde oybirliği ile karar verildi.
