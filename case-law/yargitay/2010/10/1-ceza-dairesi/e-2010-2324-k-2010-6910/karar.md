@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/2324 E. , 2010/6910 K.
+
+"İçtihat Metni"Eşi ...'yı öldürmekten, genel güvenliği tehlikeye sokmaktan ve izinsiz silah taşımaktan sanık ...'nın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (DİNAR) Ağır Ceza Mahkemesinden verilen 20.01.2010 gün ve 30/11 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın nitelikli adam öldürme, genel güvenliğin kasten tehlikeye sokulması ve 6136 sayılı Kanuna aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin eksik soruşturmaya, suç vasfına, haksız tahrike vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de incelemeye tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 25.10.2010 gününde oybirliği ile karar verildi.
