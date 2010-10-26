@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2010/2289 E. , 2010/6936 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/65562
+MAHKEMESİ : (SİVAS) Birinci Ağır Ceza Mahkemesi
+TARİH VE NO :17/06/2009-144/73
+SUÇ :Kasten öldürmek
+
+O.. T..'i kasten öldürmekten sanıklar B.. S.. ile M.. K.., M.. K..'u yaralamaktan sanık K.. A.., işbu öldürme suçuna katılmaktan sanıklar M.. K.. ile M. F. S.'nın yapılan yargılanmaları sonunda: Bilal, Musa ve Kadir'in hükümlülüklerine, Murat ile Muhammet'in beraatlerine ilişkin (SİVAS) Birinci Ağır Ceza Mahkemesinden verilen 17/06/2009 gün ve 144/73 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı, sanıklar Bilal, Musa ve Kadir müdafiileri ile müdahiller vekili taraflarından istenilmiş, sanıklar Bilal ile Musa müdafii duruşma da talep etmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanıklar Bilal ve Musa hakkında duruşmalı, sanık Kadir, müdahiller ile C.Savcısının temyizleri üzerine incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Temyiz kapsamına göre; çocuğu kasten öldürme suçundan sanıklar Bilal ve Musa'nın cezalandırılmalarına, sanıklar Murat ve Muhammed Furkan'ın ise beraatlerine ilişkin hükümler ile kasten yaralama suundan sanık Kadir'in cezalandırılmasına ilişkin hükümle sınırlı olarak yapılan incelemede;
+Dairemizce de benimsenen Ceza Genel Kurulunun 20/10/2009 gün ve 2009/1-85/242, 08/062010 gün ve 2010/1-35/140 sayılı kararlarında açıklandığı üzere; sanıklardan birisinin savunulmasının diğer sanık yönünden savunmada zaafiyet yarattığı durumlarda sanıklar arasında menfaat uyuşmazlığı bulunduğunun kabulü gerektiğinden; somut olayda, aynı maktule yönelik birlikte suç işledikleri iddia olunan ve cezalandırılmasına karar verilen sanık Musa ile beraatine karar verilen kardeşi sanık Murat arasında menfaat uyuşmazlığı bulunduğu anlaşıldığı halde, sanıkların ayrı ayrı müdafiiler yerine aynı müdafii tarafından savunmalarının yapılması suretiyle 1136 sayılı Avukatlık Kanunu'nun 38/1 ve 5271 sayılı CMK.nun 152.maddelerine aykırı davranılması,
+Usule aykırı olup, sanıklar Bilal, Musa ve Kadir müdafiileri ile katılanlar vekili ve Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, sair cihatleri incelenmeksizin sanıklar Musa ve Murat hakkındaki kısmen re'sen de temyize tabi bulunan hükümlerin öncelikle bu nedenle, sanıklar Bilal, Muhammed Furkan ve Kadir hakkındaki kısmen re'sen de temyize tabi bulunan hükümlerin ise irtibat nedeniyle CMUK.nun 321.maddesi uyarınca tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA), sanıklar Bilal ve Musa hakkında hükmolunan cezaların miktarlarına ve tutuklulukta geçirdikleri sürelere göre müdafiilerinin tahliye istemlerinin reddine, 26/10/2010 gününde oybirliği ile karar verildi.
+26/10/2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı M.A.'nun huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar M.. K.. ve B.. S.. müdafii Avukatlar N. T. ile B.C.'un yokluklarında 04/11/2010 gününde usulen ve açık olarak anlatıldı.
