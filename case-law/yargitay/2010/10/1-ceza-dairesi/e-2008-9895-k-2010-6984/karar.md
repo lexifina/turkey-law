@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2008/9895 E. , 2010/6984 K.
+
+"İçtihat Metni"... Orak'ı kasten öldürmekten, ..., ... ile ...'ı kasten öldürmeye teşebbüsten, ..., ... 'ı da yaralamaktan, mala zarar vermekten ve izinsiz silah taşımaktan sanık ..., ...'i yaralamaktan sanıklar ..., ..., ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine, ...'un mala zarar vermekten beraatine ilişkin (BANDIRMA) Ağır Ceza Mahkemesinden verilen 22/02/2008 gün ve 220/35 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii ve müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Anayasa’nın 40/2, 1412 sayılı CMUK.nun halen yürürlükte olan 310. maddesi ile 5271 sayılı CMK.nun 231, 232/6, 234 ve 34/2. maddelerine aykırı olarak, hüküm fıkrasında kanun yoluna başvuru şeklinin açıkça gösterilmediği anlaşılmakla;
+Katılanlar ..., ... ile şikayetçiler ..., ... ve ...’e CMK.nun 291. maddesi uyarınca hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine bir beyanda bulunulması suretiyle temyiz isteminde bulunulabileceğini gösteren meşruhatlı bildirimde bulunularak, tebligatı gösteren belge ve verilirse temyiz dilekçesi ile ve bu halde ek tebliğname düzenlendikten sonra dosyanın Dairemize iadesi için mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 26/10/2010 gününde oybirliği ile karar verildi.
