@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/6901 E. , 2010/6126 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 127 ada 8 parsel sayılı 658,07 m² yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve paylaşmaya dayanarak taşınmazın kendisi ile ... adına tespiti istemiyle dava açmıştır. Yargılama sırasında hazine taşınmazın harman yeri olduğunu öne sürerek davaya katılmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın tespitinin iptaliyle, uzman bilirkişinin 10.08.2009 tarihli rapor ve krokisinde (A) harfiyle gösterilen 104,03 m² yüzölçümündeki bölümün 1/2'şer hisseyle aynı ada son parsel numarası verilerek Muhammed ve İzzet Karagül mirasçıları adına, (B) harfiyle gösterilen 554,04 m² yüzölçümündeki bölümün davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Yargılama sırasında hazine usule uygun olarak mevcut davaya katılmış, ancak mahkemece hazinenin istemiyle ilgili olumlu ya da olumsuz bir hüküm kurulmamıştır.
+Hazinenin davası hakkında olumlu olumsuz hüküm kurulmaması isabetsiz olup bu nedenle hazinenin temyiz itirazları yerinde görüldüğünden hükmün BOZULMASINA, bozma nedenine göre sair hususların incelenmesine şimdilik yer olmadığına, 26.10.2010 gününde oybirliği ile karar verildi.
