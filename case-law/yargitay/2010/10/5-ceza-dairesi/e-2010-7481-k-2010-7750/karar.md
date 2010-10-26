@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/7481 E. , 2010/7750 K.
+
+"İçtihat Metni"
+Zimmet ve özel belgede sahtecilik suçlarından sanık ...'ın yapılan yargılanması sonunda; atılı suçlardan mahkümiyetine ve hükümlerin açıklanmasının geri bırakılmasına dair, ... 1. Ağır Ceza Mahkemesinden verilen 20.03.2009 gün ve 2008/264 Esas, 2009/74 sayılı Kararın süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında verilen mahkümiyet hükümlerinin açıklanmasının geri bırakılmasına dair kararların CMK.nun 231/12. maddesi uyarınca itirazı kabil olup temyizi mümkün bulunmadığı cihetle CMK.nun 264. maddesi ve 6008 sayılı Yasa hükümleri de gözetilerek, sanık müdafii tarafından verilen temyiz dilekçelerinin itiraz mahiyetinde kabulü ile merciince değerlendirilmesi için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.10.2010 tarihinde oybirliğiyle karar verildi.
