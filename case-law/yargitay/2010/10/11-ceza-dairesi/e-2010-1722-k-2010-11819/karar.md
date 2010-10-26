@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/1722 E. , 2010/11819 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yetkisiz kimsenin vesikada sahteciliği
+HÜKÜM : 765 Sayılı TCK'nun 355 maddesi delaletiyle 356, 647 Sayılı Kanunun 4,6, TCK'nun 94 maddeleri uyarınca Erteli 450 YTL Adli Para Cezası
+
+Gerekçeli karar başlığında " 2002 yılı" olarak eksik yazılan suç tarihinin 3.12.2002 şeklinde mahkemesince düzeltilmesi mümkün görülmüştür.
+Sanığın, tarımsal faaliyette bulunduğu arazi miktarından fazla beyan ederek 2002 yılı Eylül ayında Kangal İlçe Tarım Müdürlüğüne başvurup bankayı aracı kılmak suretiyle haksız yarar sağladığının iddia olunması karşısında; suçun sübutu halinde fiilinin suç tarihinde yürürlükte bulunan 765 Sayılı TCK'nun 504/7 (5237 sayılı TCK'nun 158/1-e) maddesinde tanımlanan "kamu kurumu aleyhine dolandırıcılık" suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve değerlendirmede görevinin üst dereceli Ağır Ceza Mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekir ise de;
+5237 sayılı TCK'nun 7. ve 5252 sayılı Yasanın 9. madde hükümleri karşısında; sanığa yüklenen "dolandırıcılık" suçunun kanunda gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 3.12.2002 olan suç tarihinden temyiz inceleme gününe kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan (sair yönleri incelenmeyen) hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321.maddesi uyarınca BOZULMASINA, ancak; bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322.maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının vaki zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4 ve 104/2.maddeleri uyarınca ORTADAN KALDIRILMASINA, 26.10.2010 gününde oybirliğiyle karar verildi.
