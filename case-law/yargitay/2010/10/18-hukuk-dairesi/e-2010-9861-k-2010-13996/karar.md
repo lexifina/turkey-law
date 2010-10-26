@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/9861 E. , 2010/13996 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalı asil ... geldi. Davacı adına gelen olmadı. Gelen asilin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Dairenin bozma kararından önce tespit edilip idarece davalı adına bankaya yatırılan bedel ile bozma üzerine alınan rapora göre yeniden belirlenip hüküm altına alınan bedel arasındaki farkın (İdarece fazladan yatırılmış olan paranın) davalı tarafça varsa bankadan çekilmesine kadar işlemiş olan mevduat faiziyle birlikte davacı İdareye ödenmesine karar verilmesi gerektiğinin düşünülmemesi doğru değil ise de bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararın hüküm fıkrasının ikinci paragrafında yer alan "tespitine" sözcüğünden sonra gelmek üzere "İdarece fazla yatırılan 32.180,02TL'nin varsa bankadan çekilmesine kadar işlemiş olan mevduat faiziyle birlikte davalıdan alınarak davacıya ödenmesine” sözcükleri yazılarak hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 26.10.2010 gününde oybirliğiyle karar verildi.
