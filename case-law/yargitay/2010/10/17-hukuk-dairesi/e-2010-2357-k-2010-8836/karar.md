@@ -1,0 +1,11 @@
+(Kapatılan)17. Hukuk Dairesi 2010/2357 E. , 2010/8836 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde, davalı ... Büyükşehir Belediye Başkanlığı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalıların işleteni ve trafik sigortacısı olduğu aracın neden olduğu kaza sonucunda, müvekkillerinden ...’nin eşi, ...’ın babası olan ...’ın hayatını kaybettiğini ileri sürerek, ... için 1.000,00 TL, ... için 1.000,00 TL destekten yoksun kalma tazminatı ve ... için 60.000,00 TL, ... için 40.000,00 TL manevi tazminatın davalılardan sigorta şirketi maddi tazminattan poliçe limiti ile sınırlı sorumlu olmak üzere davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiş, ıslah dilekçesi ile, destekten yoksun kalma tazminatının davacı ... için 50.585,00 TL, ... için 11.143,00 TL olarak artırmıştır.
+Davalı ... vekili, davanın reddini istemiştir.
+Davalı ... Sigorta A.Ş vekili, davacılarının destek ihtiyacı içinde olduklarının kanıtlanması gerektiğini savunarak, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar Dairemiz tarafından, davacılara Sosyal Güvenlik Kurumu tarafından bağlanan aylığın hesaplanan tazminat tutarından mahsup edilmesi gerektiği gerekçesi ile bozulmuş, bozma ilamına uyan mahkemece, davanın kısmen kabulüne, davacı ... için 38.568,30 TL, ... için 2.692,45 TL destekten yoksun kalma tazminatının davalılardan ve ... için 30.000,00 TL, ... için 10.000,00 TL manevi tazminatın davalı ... Başkanlığından tahsiline karar verilmiş, hüküm, davalı ... Büyükşehir Belediye Başkanlığı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davalı ... Büyükşehir Belediye Başkanlığı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 3.728,75 TL kalan onama harcının temyiz eden davalı ... Büşükşehir Belediye Başkanlığından alınmasına 26.10.2010 gününde oybirliğiyle karar verildi.
