@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/9863 E. , 2010/10825 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Antalya Asliye 1.Ticaret Mahkemesi’nce verilen 20.06.2008 gün ve 2003/742-2008/352 sayılı kararı onayan Daire’nin 10.05.2010 gün ve 2008/13464-2010/5163 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalının müvekkil şirketin eski ortaklarından olduğunu, şirket mali müşavirinin çıkardığı mizana göre davalının şirkete borcu bulunduğunu ileri sürerek, 13.994.202.959 TL’nin temerrüt tarihinden itibaren reeskont oranındaki temerrüt faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davacı şirketin ... Yaşam A.Ş.’nin yetkili acentası olduğunu, ortaklıktan ayrıldıkları 31.07.1998 tarihine kadar eşi ile birlikte şirkette % 39 hisseye sahip bulunduklarını, davacı şirketten alacaklarını tahsil edemediklerini, açmış oldukları davaların devam ettiğini, borçlarının bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar, taraf vekillerinin temyiz istemi üzerine Dairemizce onanmıştır.
+Bu kez taraf vekilleri karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, taraf vekillerinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 35,50 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 172,00 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine’ye gelir kaydedilmesine, alınmadığı anlaşılan 35,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 172,00 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine’ye gelir kaydedilmesine, 26.10.2010 tarihinde oybirliğiyle karar verildi.
