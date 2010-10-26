@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2010/12191 E. , 2010/10824 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Bursa 1. Asliye Ticaret Mahkemesi’nce verilen 15.09.2009 gün ve 2009/3034-2009/3034 D.İş. sayılı kararı reddeden Daire’nin 05.07.2010 gün ve 2010/8996-2010/7872 sayılı kararı aleyhinde alacaklı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+2004 sayılı İİK.'nun 4949 Sayılı Kanun ile değişik 265. maddesi uyarınca borçlu, kendisi aleyhine verilen ihtiyati haciz kararına karşı yedi gün içinde mahkemeye müracaatla itiraz edebilir. İtiraz üzerine verilen karara karşı da temyiz yoluna başvurabilir. Ancak, Yargıtay'ın bu başvuru hakkında verdiği kararlar kesindir.
+Somut uyuşmazlıkta da alacaklı ... vekili tarafından ihtiyati haciz talebinde bulunulmuş, mahkemece talebin kabulüne karar verilmiş, bu kez borçlu HS Kumaşçılık Ltd. Şti. vekili tarafından anılan karara karşı itiraz edilmiş, yerel mahkemece itirazın kabulü ile ihtiyati haciz kararının kaldırılmasına karar verilmiş, işbu kararın da alacaklı ... vekili tarafından temyizi üzerine Dairemizce temyiz isteminin süre yönünden reddine karar verilmiştir.
+Bu kez, alacaklı ... vekili tarafından karar düzeltme isteminde bulunulmuşsa da, yukarıda açıklanan yasal düzenleme karşısında Dairemiz kararı kesin olduğundan, alacaklı ... vekilinin karar düzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle alacaklı Beyhan ... vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcın isteği halinde karar düzeltme isteyene iadesine, 26.10.2010 tarihinde oybirliğiyle karar verildi.
