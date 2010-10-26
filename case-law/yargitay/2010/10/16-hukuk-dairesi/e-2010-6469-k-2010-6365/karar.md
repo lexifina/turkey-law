@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/6469 E. , 2010/6365 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden müdahil ... ve Hazine vekili Avukat ... ile aleyhine temyiz istenilen ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içinde; ... ile ... ...'in tüm mirasçılarını gösterir nüfus kayıtları ile hükme esas alınan Kayseri 1. Sulh Hukuk Mahkemesi'nin 2004/2405 Esas, 2005/274 Karar sayılı veraset ilamı dosyası ve çekişmeli taşınmaza komşu 105 ada 4, 6, 7, 8 ve 9 parsel sayılı taşınmazlara ait kadastro tutanak örnekleri ile tespit dayanağı kayıt ve belgelerin onaylı suretleri bulunmamaktadır. Sözü edilen kayıt, belge ve dosyaların bulundukları yerlerden getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 26.10.2010 gününde oybirliğiyle karar verildi.
