@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2009/6462 E. , 2010/14460 K.
+
+"İçtihat Metni"Davacı, iş kazası sonucu sürekli işgöremezlik durumuna giren sigortalıya bağlanan gelirler ile yapılan ödemelerin 506 sayılı Yasanın 26. maddesii uyarınca tazminine karar verilmesini istemiştir.
+Mahkemece, ilamında belirtildiği üzere davanın kabulüne karar verilmiştir.
+Hükmün, taraflar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve .....tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanaklarından olan, 506 sayılı Kanunun 26.maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26.maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, buna ilişkin mahkemenin kabul gerekçesinde bir isabetsizlik ise de;
+Gelirin ilk peşin sermaye değerinin hatalı belirlenmesi usul ve yasaya aykırı olup bozma sebebidir.
+Ne var ki bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ:Hüküm fıkrasında yer alan "32.122,17 TL" ve "16.061,08 TL" miktarlarının silinerek yerleine sırasıyla "13.895,17 TL" ve "6.992,58 TL" yazılmalarına, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalıdan alınmasına, 26.10.2010 gününde oybirliğiyle karar verildi.
