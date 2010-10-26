@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/1313 E. , 2010/6387 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 108 ada 4, 111 ada 82 ve 90 parsel sayılı 1100.15, 1283.81 ve 1594.17 metrekare yüzölçümündeki taşınmazlar, Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tespit edilmişlerdir. Davacı tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan tescil davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır.Yargılama sırasında ... ve ..., satış senedi ve kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmışlardır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın kabulüne ve çekişmeli 108 ada 4, 111 ada 82 ve 90 parsel sayılı taşınmazların davalı ... adına tescillerine karar verilmiş; hüküm, davalı Hazine vekili ile müdahiller vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.10.2010 gününde oybirliği ile karar verildi.
