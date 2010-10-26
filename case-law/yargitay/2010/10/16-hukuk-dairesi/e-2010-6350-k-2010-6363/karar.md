@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/6350 E. , 2010/6363 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında kazandırıcı zamanaşımı zilyetliği nedeniyle, 211 ada 2 parsel sayılı 453,45 metrekare yüzölçümündeki taşınmaz ... ve müşterekleri, 211 ada 3 parsel sayılı 814,36 metrekare yüzölçümündeki taşınmaz ise Recep Yılmaz adına tespit edilmişlerdir. Davacı ..., yasal süresi içinde tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak kendi adına tespit edilen 211 ada 3 parsel sayılı taşınmazının bir bölümünün çekişmeli taşınmazlar içinde kaldığı iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit maliklerinin mirasçıları adına tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 26.10.2010 gününde oybirliği ile karar verildi.
