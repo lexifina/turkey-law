@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2010/6959 E. , 2010/8909 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki istihkak davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı üçüncü kişi ile davalı alacaklı tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı 3.kişi vekili, ... 3.İcra Müdürlüğünün 2008/1515 Esas sayılı dosyasından, davacı şirkete ait “...” isimli geminin seferden men edilmesine karar verildiğini belirterek, İİK”nun 96 ve devamı maddelerine dayalı olarak istihkak davasının kabulü ile anılan kararın kaldırılmasını istemiştir.
+Davalı alacaklı vekili, borcun “...” isimli gemiye tedarik edilen kumanya badelinden doğduğunu, TTK’nun 1235.maddesine göre gemi alacağının gemiyi takip edeceğini, borçlunun geminin ismini değiştirerek davacıya satılmış olmasının alacaklının haklarını etkilemeyeceğini, haksız açılan davanın reddi gerektiğini savunmuştur.
+Mahkemece, dava konusu geminin takip dayanağı ilamda adı geçen“...” isimli gemi olduğunu ve daha sonra satılarak isminin “...” olarak değiştirildiğini, ilamdaki alacağın gemiye tedarik edilen yiyecek bedelinin ödenmemesinden doğduğunu ve TTK’nun1235-1236. maddesine göre gemi borçlarından olduğundan gemiyi takip ettiğini, alacaklıya yasal rehin hakkı tanıdığından bahisle davanın reddine karar verilmiş; hüküm, davacı 3.kişi vekili ve lehe tazminat takdir edilmediğinden davalı alacaklı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve İİK’nun 97/13. Maddesinde belirtilen koşullardan teminat karşılığında takibin durması kararı verilmemesine göre davacı 3.kişi ve davalı alacaklı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanunun uygun bulunan hükmün ONANMASINA ve aşağıda dökümleri yazılı 1,55 TL kalan onama harcının temyiz eden davacı 3.kişiden alınmasına ve 2.785.80 kalan onama harcının temyiz eden davalı alacaklıdan alınmasına 26.10.2010 gününde oybirliğiyle karar verildi.
