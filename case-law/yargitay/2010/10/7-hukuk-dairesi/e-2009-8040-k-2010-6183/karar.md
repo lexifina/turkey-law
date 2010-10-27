@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/8040 E. , 2010/6183 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen doğan dava sonucunda verilen hükmün, Yargıtay’ca incelenmesi davacılar Sebahattin Özoğlu ve arkadaşları tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı taraf kendi adına tespit edilen dava dışı 111 ada 5 parsel sayılı taşınmazın sınırını oluşturan ve kadastro sırasında tutanağı düzenlenmeyen, bu nedenle yol niteliği ile kadastro dışı bırakılan taşınmaz bölümünü dava etmiştir.
+Kural olarak, tutanağı düzenlenmeyen taşınmazlar hakkında açılan davaların kadastro mahkemesinde görülmesi olanaksız, genel mahkemede çözümlenmesi zorunludur. Bu olgu kamu düzenine ilişkin olup istek olmasa da yargılamanın her aşamasında mahkemece resen gözetilmesi gerekir. Gerçekten davacı taraf, tespit gününde taşınmaz başında hazır bulunmak suretiyle uyuşmazlık çıkarıp tutanak düzenlettirmemiştir. Mahkemece bu olgular dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın davacılardan alınmasına, 27.10.2010 gününde oybirliği ile karar verildi.
