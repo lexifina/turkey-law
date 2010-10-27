@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2010/6202 E. , 2010/11695 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı elbirliği mülkiyetinin paylı mülkiyete çevrilmesi davasına dair karar davacılar tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık bir adet taşınmaz üzerindeki elbirliği mülkiyetinin paylı mülkiyete çevrilmesi istemine ilişkindir. Mahkemece, dava konusu taşınmazın değerinin Sulh Hukuk Mahkemesinin görevini aştığı gerekçesiyle mahkemenin görevsizliğine karar verilmiş, hüküm, davacılar vekili tarafından temyiz edilmiştir.
+TMK’nun 644. maddesi gereğince, bir mirasçı, terekeye dahil malların tamamı veya bir kısmı üzerindeki elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesi isteminde bulunduğu takdirde sulh hakimi, diğer mirasçılara çağrıda bulunarak belirleyeceği süre içinde varsa itirazlarını bildirmeye davet eder. Elbirliği mülkiyetinin devamını haklı kılacak bir itiraz ileri sürülmediği veya mirasçılardan biri belirlenen süre içinde paylaşma davası açmadığı takdirde, istem konusu mal üzerindeki elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesine karar verilir. Terekeye dahil diğer hakların ve alacakların paylar oranında bölünmesi hususunda da yukarıdaki hükümler uygulanır.
+Mahkemece, anılan yasa hükmü gereğince Sulh Hakimi görevli olduğundan işin esasına girilerek sonucuna göre bir karar vermek gerekirken, yazılı olduğu şekilde dava konusu taşınmazların değerine göre Asliye Hukuk Mahkemesi’nin görevli olduğundan bahisle görevsizlik kararı verilmesi doğru görülmemiş, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 27.10.2010 tarihinde oybirliğiyle karar verildi.
