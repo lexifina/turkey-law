@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2009/936 E. , 2010/7010 K.
+
+"İçtihat Metni"...'yi kasten öldürmekten ve izinsiz silah taşımaktan sanık ..., suç delillerini gizlemekten sanık ...'nin yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (UŞAK) Ağır Ceza Mahkemesinden verilen 27/03/2008 gün ve 353/97 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1-Sanık ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükümde, sonuç para cezasının 375 TL yerine, 360 TL olarak eksik tayin edilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2-Sanıklar ... ve ... müdafiilerinin temyiz talepleri üzerine yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde sanık ...'ın 6136 sayılı Yasaya aykırılık, sanık ...'nin suç delillerini gizlemek suçlarının niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bozma ve eleştiri nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, suç vasfına, ağır tahrik bulunduğuna, lehe hükümlerin uygulanması gerektiğine, sanık ... müdafiinin sübut bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+A)Sanık ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükümle, sanık ... hakkında suç delillerini gizlemek suçundan kurulan hükmün tebliğnamedeki düşünce gibi ONANMASINA,
+B)Sanık ... müdafiinin, sanık ... hakkında adam öldürme suçundan kurulan hükme yönelik diğer temyiz itirazlarına gelince;
+Maktul ... 28/08/1989 doğumlu olup, suç tarihinde 18 yaşını doldurmadığından, sanığın 5237 sayılı TCK.nun 82/1-e maddesi uyarınca cezalandırılmasına karar verilmesi gerekirken, suç vasfında hataya düşülerek yazılı şekilde 81/1 maddesi uyarınca hüküm kurulması,
+Yasaya aykırı olup, sanık müdafiinin diğer temyiz itirazları bu itibarla yerinde görüldüğünden, adam öldürme suçundan kurulan hükmün tebliğnamedeki düşünce gibi BOZULMASINA, aleyhe temyiz olmadığından hükmolunan ceza miktarı yönünden CMUK.nun 326/son maddesi uyarınca kazanılmış hakkı saklı kalmak kaydıyla 27/10/2010 gününde oybirliği ile karar verildi.
