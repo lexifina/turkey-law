@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/5605 E. , 2010/7797 K.
+
+"İçtihat Metni"
+Müessir fiil suçundan sanık ...'nun yargılanması sırasında; Çarşamba 1. Asliye Ceza Mahkemesiyle, Çarşamba Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çarşamba'da tek Ağır Ceza Mahkemesi bulunmakla; Çarşamba 1. Asliye Ceza Mahkemesinin görevsizlik kararı itirazen inceleyip kaldıran Çarşamba Ağır Ceza Mahkemesinin kararının zımni görevsizlik niteliğinde olduğundan ve Çarşamba 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çarşamba Ağır Ceza Mahkemesinin 22.12.2009 gün ve 2009/1147 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.10.2010 tarihinde oybirliğiyle karar verildi.
