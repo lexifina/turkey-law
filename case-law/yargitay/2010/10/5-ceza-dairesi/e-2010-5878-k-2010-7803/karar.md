@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/5878 E. , 2010/7803 K.
+
+"İçtihat Metni"
+Hırsızlığa teşebbüs, kasten yaralama ve sövme suçlarından sanıklar ... ve ...'in yargılanmaları sırasında; Bergama Asliye Ceza Mahkemesiyle, Bergama Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, Bergama'da tek Ağır Ceza Mahkemesi bulunmakla; Bergama Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Bergama Ağır Ceza Mahkemesinin kararı zımni görevsizlik niteliğinde olduğundan ve Bergama Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bergama Asliye Ceza Mahkemesinin 29.01.2009 gün ve 2005/533 E. 2009/65 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.10.2010 tarihinde oybirliğiyle karar verildi.
