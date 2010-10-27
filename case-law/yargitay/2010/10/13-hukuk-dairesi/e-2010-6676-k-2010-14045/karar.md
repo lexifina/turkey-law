@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/6676 E. , 2010/14045 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın açılmamış sayılmasına yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalıların murisi ile mandalina alım satımı konusunda sözleşme imzalandığını, bakiye 55.800 kg mahsulün teslim edilmediğini ileri sürerek alacağın tespiti ile faiziyle birlikte davalıdan tahsilini istemiştir.
+Bir kısım davalılar davanın reddini dilemişlerdir.
+Mahkemece, davacı vekili tarafından davalılar aleyhine açılan ... bu davanın, işlemden kaldırıldığı 03/11/2009 tarihinden itibaren üç aylık yasal süre içinde yenilenmediği, davacı vekili olduğunu bildiren Av.... tarafından 03/12/2009 tarihli yenileme dilekçesi verildiği, dilekçenin 17/12/2009 tarihinde mahkemeye geldiği, ekinde tebligat masrafı olmadığı, davacı vekilinin dosyada vekaletnamesinin ve vekillik sıfatının bulunmadığı, davanın müracaata bırakıldığı üç aylık süresi içinde geçerli bir yenileme talebi ile yenilenmediği gerekçesiyle davanın açılmamış sayılmasına karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacının 3.12.2009 tarihli dilekçesi ile süresinde yenileme talebinde bulunduğu anlaşılmaktadır. Mahkemece, davacı vekili olduğunu bildiren Av.... tarafından 03/12/2009 tarihli yenileme dilekçesi verildiği, dilekçenin 17/12/2009 tarihinde mahkemeye geldiği, ekinde tebligat masrafı olmadığı, davacı vekilinin dosyada vekaletnamesinin ve vekillik sıfatının bulunmadığı gerekçesiyle davanın açılmamış sayılmasına karar verilmiş ise de, davacı vekilinin temyiz dilekçe ekinde vekaletname harcının alındığına dair belgenin de aynı tarihli olduğu görülmektedir. O halde mahkemece, masraf ve vekaletnamenin ibrazı için süre verilerek, bu eksikliklerin giderilmesinin istenmesi gerekirken dosyanın işlemden kaldırılmasına ve akabinde davanın açılmamış sayılmasına karar verilmesi usul ve yasaya aykırıdır. Bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacı yararını BOZULMASINA, peşin alınan 17.15 TL. temyiz harcının istek halinde iadesine, 27.10.2010 gününde oybirliğiyle karar verildi.
