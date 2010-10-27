@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2010/7074 E. , 2010/11106 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Kamu malına zarar vermek ve görevi yaptırmamak için direnme suçlarından sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 152/1-a, 265/1. maddeleri uyarınca 1 yıl hapis, 6 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair, Tekirdağ 2. Asliye Ceza Mahkemesinin 29/12/2009 tarihli ve 2009/188-933 sayılı kararına yönelik itirazın reddine ilişkin, Tekirdağ 1. Ağır Ceza Mahkemesinin 15/01/2010 tarihli ve 2010/42 değişik iş sayılı kararı ile ilgili olarak;
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun 231/6-c maddesinde, "Suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hâle getirme veya tazmin suretiyle tamamen giderilmesi gerekir." şeklinde düzenlenen şartın sanık tarafından yerine getirilmediği nazara alındığında, hükmün açıklanmasının geri bırakılması koşullarından birisi oluşmadığı gibi, sanığın daha önce kasıtlı bir suçtan mahkûmiyetine ilişkin ilâmın adlî sicilden silinme koşullarının oluşmaması karşısında, itirazın kabulü yerine yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 08.04.2010 gün ve 3733-21920 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 20.04.2010 gün ve 2010/90440 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+
+Dosya incelenerek gereği düşünüldü:
+
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden ve hükmün açıklanmasının geri bırakılmasına ilişkin karara sanık müdafii itiraz etmişse de, aleyhe bozma yasağı temyiz yasa yolu bakımından geçerli olup itiraz yasa yolunda sözkonusu olamayacağı gözetilerek, Tekirdağ 1. Ağır Ceza Mahkemesinin 15.01.2010 tarih ve 2010/42 değişik iş sayılı kararının CMK’nın 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yapılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.10.2010 tarihinde oybirliğiyle karar verildi.
