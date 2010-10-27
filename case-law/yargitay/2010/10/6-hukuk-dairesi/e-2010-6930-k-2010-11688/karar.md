@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2010/6930 E. , 2010/11688 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davalılar ..., ... ve ...’e dava dilekçesi “... Panjur Tic. Ve San. ... Cad. ... ... – ... / İSTANBUL” adresinde tebliğ edilmiş olmasına rağmen karar “... Panjur Tic.San.Şirketi ... Cad. ... ... – ... / İSTANBUL” adresinde tebliğe çıkarılmış olup tebliğ edilemediğinden TK 35.maddeye göre tebligat yapılmış olduğu, ayrıca davalı ...’na dava dilekçesi “... Devlet Hastanesi” adresinde tebliğ edilmiş olmasına rağmen gerekçeli karar “... – İnebolu” adresine tebliğe çıkarılmış olup, tebliğ edilemediğinden bahisle TK 35.maddeye göre tebliğ edilmiş olduğu anlaşılmaktadır. Gerekçeli kararın tebliğe çıkarıldığı adreslerin adı geçen davalıların bilinen adresleri ile ilgisi olmadığı anlaşıldığından söz konusu kişilere bilinen adreslerine yeniden usulüne uygun şekilde gerekçeli karar tebliğ edilerek temyiz süresinin beklenilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE 27.10.2010 tarihinde oybirliğiyle karar verildi.
