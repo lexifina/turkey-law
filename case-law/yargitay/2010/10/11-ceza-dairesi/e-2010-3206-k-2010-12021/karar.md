@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/3206 E. , 2010/12021 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Temyiz isteminin reddine dair karar
+
+Yokluğunda verilen 01.11.2007 gün, Esas ve Karar sayılı hükmünün, sanığa 7201 sayılı Tebligat Kanununun 21. maddesine göre tebliğ edildiğine ilişkin mazbatada, adreste o anda kimse bulunmadığından Tebligat Kanunu’nun 21, Tüzüğün 30.maddesi gereğince tebligat evrakının mahalle muhtarına teslim edilerek 2 nolu haber kâğıdının kapıya yapıştırıldığı ve komşusunun bulunmadığı yazılı ise de, Tebligat Tüzüğün 30. maddesindeki usule göre tebliğ memurunun ayrıca, Tüzüğe ekli 2 numaralı örneğe uygun olarak düzenlenen ihbarnameyi, gösterilen adresteki kapıya yapıştırdıktan sonra durumu, muhataba duyurmasını mümkünse en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirmesi gerektiğinden, komşusu araştırılıp ismin ve imzası almaması nedeniyle söz konusu tebligatın anılan Yasanın 21 ve Tüzüğün 30. maddelerinde yazılı usullere aykırı olarak yapıldığı ve adı geçen sanık müdafiinin anılan hükmü öğrenme ile yasal süresi içinde temyiz ettiği kabul edilmekle, 19.12.2007 gün ve esas, 2007/460 ek karar sayılı temyiz isteminin reddi kararı kaldırılarak yapılan incelemede;
+Şikayetçinin inşaat malzemeleri satan sanıktan çimento, demir, tuğla gibi malzemeleri satın almak üzere anlaşıp 988 TL para vermesine karşılık, sanığın bu malzemeleri şikayetçiye vermemesine ilişkin fiilin alım satıma dayalı hukuki ihtilaf niteliği taşıdığı gözetilmeyerek yazılı şekilde hizmet nedeniyle emniyeti suistimal suçundan mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 27.10.20120 gününde oybirliği ile karar verildi.
