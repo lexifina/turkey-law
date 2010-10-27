@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2007/18964 E. , 2010/16596 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : 5237 S.Y.nın uygulanmasına yer olmadığına
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Hükümlü hakkında, Adana 4 Asliye Ceza Mahkemesinin 1442/1075 sayılı kararıyla hırsızlık suçundan verilen ve 09.09.2000 tarihinde kesinleşen para cezası mahkumiyeti bulunması nedeniyle, hükümden sonra 08.02.2008 tarih ve 26781 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren, 5728 sayılı Yasanın geçici madde: 1/1.fıkrası yollamasıyla, aynı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231/5-14. maddesindeki hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma olanağı bulunmadığı anlaşılmakla yapılan incelemede;
+5252 sayılı Yasanın 9/3. maddesi uyarınca hükümlü yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı gözetilerek, 5237 sayılı TCK.na göre de suç oluşturan eylem nedeniyle aynı Yasanın 61. maddesine uygun olarak temel cezanın ne şekilde saptanacağının belirlenmesi ve bireyselleştirmenin yapılması için duruşma açılmasının zorunlu bulunduğu gözetilmeden, dosya üzerinde yapılan inceleme sonucu yazılı şekilde karar verilmiş ise de; hükümlünün eylemine uyan 765 sayılı TCK.nun 493/1, 61, 522. maddelerine göre, 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun aynı suça uyan 142/1-b, 35; 116/1 ve 151/1. maddelerinde öngörülen özgürlüğü bağlayıcı cezanın türü, alt ve üst sınırları bakımından anılan Yasanın 7/2, 5252 sayılı Yasanın 9/3. maddeleri ışığında; 765 sayılı Yasa hükümleri uyarınca kurulan hükmün sanık yararına olduğu anlaşılmakla yapılan temyiz incelemesinde;
+Dosya içeriğine, kararın dayandığı gerekçeye ve hakimin takdirine göre hükümlü ...’in temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan kararın istem gibi ONANMASINA, 27.10.2010 tarihinde oybirliği ile karar verildi.
