@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/12845 E. , 2010/13176 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi katılan Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 117 ada 11 parsel sayılı 5.703,69 m2 yüzölçümündeki taşınmaz, senetsiz ve belgesizden tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiş, itirazsız kesinleşmiştir. Davacı ... Yönetimi, çekişmeli taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Hazine, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu savıyla davaya katılmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline, tapu kütüğünün beyanlar hanesine “... Dağı Milli Parkı sınırları içinde kalmaktadır” şerhinin yazılmasına karar verilmiş, hüküm katılan Hazine tarafından vekalet ücreti yönünden temyiz edilmiştir.
+Dava, tapu iptali ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 3402 Sayılı Yasanın 4. maddesine göre yapılıp sonuçlandırılan ancak ilan edilmediği için kesinleşmeyen orman kadastrosu vardır.
+Katılan Hazinenin temyiz itirazları, vekalet ücretine yönelik olup Hazine duruşmalarda kendisini vekil ile temsil ettirdiği ve davasının kabulüne karar verildiği halde vekalet ücreti takdir edilmemiştir. Ancak, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple hükmün 4 numaralı bölümünün sonuna “Katılan Hazine kendisini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir edilen 540.-TL nisbi vekalet ücretinin davalı ...’dan alınarak Hazineye verilmesine” cümlesinin yazılması suretiyle düzeltilmesine, ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 27.10.2010 günü oybirliğiyle karar verildi.
