@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2010/4683 E. , 2010/9095 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespite ilişkin davada ... 2.Tüketici ve ... 7.Asliye Ticaret Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, düzenlenen genel kredi sözleşmesinden dolayı alınan taşıt kredisi nedeniyle hakkında yapılan icra takibinde belirtilen miktar kadar borçlu olmadığının tespiti istemine ilişkindir.
+... 2. Tüketici Mahkemesince, taraflar arasındaki genel kredi sözleşmesinin ticari unvan ve ad altında imzalanmış olması nedeniyle görevsizlik kararı verilmiştir .
+... 7. Asliye Ticaret Hukuk Mahkemesi ise, davalı banka tarafından Genel Kredi sözleşmesi kapsamında davacıya ve taşıt kredisi kullandırıldığı, kredi sözleşmesine konu davacı adına trafik kaydı oluşturulan binek tipi otomobili davacının özel amaçlarla edinmiş olduğu, uyuşmazlık konusu taşıt kredisinin 4077 sayılı Tüketicinin Korunması Hakkındaki Kanunun 10. maddesinde tanımlanan tüketici kredisi kapsamında kaldığı belirtilerek görevsizlik yönünde hüküm kurulmuştur.
+4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Kredi veren ise, mevzuatları gereği nakit kredi vermeye yetkili
+olan banka özel finans kuruluşu ve finansman şirketlerini ifade eder. Tüketici de, bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut olayda, davalı banka ile yapılan genel kredi sözleşmesi kapsamında kullanılan taşıt kredisiyle satın alınan ve davacı adına trafik kaydı oluşturulan binek tipi otomobilin davacının özel amaçları için edinilmiş olduğu ve uyuşmazlığın konusu olan taşıt kredisinin 4077 sayılı Tüketicinin Korunması Hakkındaki Kanunun 10. maddesinde tanımlanan tüketici kredisi niteliğinde olduğu anlaşıldığından uyuşmazlığın ... 2.Tüketici Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; HUMK.’nun 25. ve 26. maddeleri gereğince ... 2.Tüketici Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 28.10.2010 gününde oybirliğiyle karar verildi.
