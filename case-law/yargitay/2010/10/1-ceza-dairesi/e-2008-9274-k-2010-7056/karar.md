@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2008/9274 E. , 2010/7056 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten sanık ...'ün yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BEYOĞLU) Birinci Ağır Ceza Mahkemesinden verilen 11.12.2007 gün ve 342/331 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik soruşturmaya, meşru savunmaya, ağır haksız tahrikin varlığına vesaireye, katılan vekilinin suç vasfının tasarlayarak öldürme olduğuna, takdiri indirim nedeni uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, resen de temyize tabi hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 28.10.2010 gününde oybirliği ile karar verildi.
