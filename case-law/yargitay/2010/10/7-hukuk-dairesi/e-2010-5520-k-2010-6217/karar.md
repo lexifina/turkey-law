@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/5520 E. , 2010/6217 K.
+
+"İçtihat Metni"
+Mahkemece, Dairemizin 13.5.2010 gün ve 2009/6327- 2010/2997 E.K. sayılı iade kararı tam olarak yerine getirilmemiştir.
+Mahkeme gerekçesinde ve fen bilirkişisi Oktay Ural’ın raporunda belirtilen Görele ilçesi ... mahallesinde kain 252 ada 2, 262 ada 2, 253 ada 28 ve 263 ada 9 parsel sayılı taşınmazlara ait edinme sebeplerini ve kesinleşme tarihlerini gösterecek şekilde tespit tutanak suretleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Devlet Arşivleri Genel Müdürlüğünden, dava konusu iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 28.10.2010 gününde oybirliği ile karar verildi.
