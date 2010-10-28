@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/9098 E. , 2010/7054 K.
+
+"İçtihat Metni"...'i kasten öldürmekten sanık ...'un yapılan yargılanması sonunda: hükümlülüğüne ilişkin (İSTANBUL) Birinci Ağır Ceza Mahkemesinden verilen 23/02/2009 gün ve 204/67 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1)Katılan vekilinin yüzüne karşı 23/02/2009 tarihinde verilen hükmü, yasal süresinden sonra 11/03/2009 havale tarihli dilekçeyle temyiz ettiği anlaşıldığından, temyiz isteminin CMUK.nun 317 maddesi uyarınca reddine karar verilmiştir.
+2)Sanığın, birlikte yaşadığı maktuleyi ruhsatsız tabanca ile ateş etmek suretiyle öldürdüğü olayda, maktuleden sanığa yönelmiş ve tahrik hükümlerinin uygulanmasını gerektirir haksız bir hareketin bulunmadığının anlaşılması karşısında, sanık hakkında öldürme suçundan kurulan hükümde TCK.nun 29 maddesi uyarınca indirim yapılarak eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+3)Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, takdire ve eleştiri nedeni saklı kalmak kaydıyla tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin vasfa, sanığın ceza ehliyetinin bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 28/10/2010 gününde oybirliği ile karar verildi.
