@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2009/5607 E. , 2010/14604 K.
+
+"İçtihat Metni"Dava, trafik-iş kazası sonucu ölen sigortalının hak sahibine bağlanan gelirler ile yapılan harcamadan oluşan Kurum zararının rücuan tahsili istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve........tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağını oluşturan 506 sayılı Kanun’un 26’ncı maddesindeki halefiyet ilkesi uyarınca, Kurumun rücu alacağı; hak sahiplerinin tazmin sorumlularından isteyebileceği maddi zarar (Tavan) miktarı ile sınırlı iken, Anayasa Mahkemesi’nin, 21.03.2007 gün ve 26649 sayılı Resmi Gazetede yayınlanan 23.11.2006 gün ve E:2003/10, K:2006/106 sayılı kararı ile 26.maddedeki “…sigortalı veya hak sahibi kimselerin işverenden isteyebilecekleri miktarla sınırlı olmak üzere…” bölümünün Anayasaya aykırılık nedeniyle iptali sonrasında, Kurumun rücu hakkının, yasadan doğan kendine özgü ve sigortalı ya da hak sahiplerinin hakkından bağımsız basit rücu hakkına dönüşmüş olması karşısında, ilk peşin değerli gelirlerin; tazmin sorumlularının kusuruna isabet eden miktarıyla sınırlı şekilde hüküm kurulması gereğine karşın, gelirlerdeki artışları da içerir şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+Anılan aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı, Hukuk Usulü Muhakemeleri Kanunu’nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının ilk satırına “Davanın” kelimesinden sonra gelmek üzere “KISMEN” kelimesinin eklenmesine,
+Hüküm fıkrasının birinci bendinde yer alan “40.380,14” rakamı silinerek, yerine “38.486,09” rakamının, “40.507,97” rakamı silinerek, yerine, “38.613,92” rakamının yazılmasına,
+Hüküm fıkrasının ikinci bendinde yer alan “2.187,45” rakamı silinerek, yerine, 2.085,15” rakamının yazılmasına,
+Hüküm fıkrasının üçüncü bendinde yer alan “4.340,00” rakamı silinerek, yerine, “4.161,39” rakamının yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temiyz harcının temyiz eden davalıdan alınmasına, 28.10.2010 gününde oybirliğiyle karar verildi.
