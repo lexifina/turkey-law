@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/4260 E. , 2010/7055 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten ve hakaretten sanık ...'nın yapılan yargılanması sonunda: öldürme suçundan hükümlülüğüne, hakaretten beraatine ilişkin (SİNOP) Ağır Ceza Mahkemesinden verilen 08.10.2008 gün ve 69/99 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- 5237 sayılı TCK.nun 131/2 maddesindeki "mağdur, şikayet etmeden önce ölürse, ölenin ikinci dereceye kadar üstsoy ve altsoyu, eş veya kardeşleri tarafından şikayette bulunulabilir" hükmü, gözönüne alındığında tebliğnamedeki maktulün oğlu olan katılanın, hakaret suçundan katılmaya ve hükmü temyize yetkisi bulunmadığına yönelen düşünceye iştirak edilmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanığın hakaret suçu yönünden elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin tahrikin derecesine vesaireye yönelen, katılanlar vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, beraat ve mahkumiyet hükümlerinin kısmen tebliğnamedeki düşünce gibi (ONANMASINA) 28.10.2010 gününde oybirliği ile karar verildi.
