@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2009/6578 E. , 2010/14746 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Dava, 506 sayılı Kanun kapsamında hizmet tespiti istemine ilişkindir.
+Mahkeme, davanın reddine karar vermiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki belgeler değerlendirildikten sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesi uyarınca davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesidir. Anılan Kanunun 6. maddesinde ifade edildiği üzere, “sigortalı olmak hak ve yükümünden kaçınılamaz ve vazgeçilemez.” Anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin davalar, kamu düzenine ilişkin olduğundan, özel bir duyarlılık ve özenle yürütülmesi zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde re’sen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Davacının, 15.05.1999 – 15.12.2003 tarihleri arasında kesintisiz olarak çalıştığını ileri sürdüğü işyeri bir kamu kuruluşu olan ...... Belediyesidir. Kamu kuruluşlarında çalışanların kayıtlara geçirilmesi ve her türlü yapılan işlerin, ücret ödemelerinin belgelere dayandırılması asıldır.
+Açıklanan çerçevede eldeki davada; davacının, çalışmasının gerçekliğiyle, süresinin belirlenebilmesi amacıyla, öncelikle getirtilerek, mümkün olmazsa mahallinde incelenmesi gereken ücret ödeme bordrolarına göre, dava konusu dönemde davacının Kuruma bildirilmesi gereken çalışma gün sayısıyla, Kuruma bildirilen çalışma gün sayısı arasında eksiklik olup olmadığı belirlendikten sonra yapılacak değerlendirme sonucuna göre karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde karar verilmiş olması, usûl ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 01.11.2010 gününde oybirliğiyle karar verildi.
