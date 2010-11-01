@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2008/15334 E. , 2010/12504 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük ve müsadere
+
+Gereği görüşülüp düşünüldü:
+
+Sanığın üzerine atılı suç için yasa maddesinde öngörülen cezanın üst sınırına ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerine göre, davanın tabi olduğu 7 yıl 6 aylık zamanaşımı süresinin suç ve inceleme tarihleri arasında dolduğu anlaşılmakla hükmün CMUK.nun 321. maddesi gereğince (BOZULMASINA), bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322 ve 765 sayılı TCK.nun 102/5. madde ve fıkraları gereğince sanık hakkındaki kamu davasının zamanaşımı nedeniyle CMK.nun 223.maddeleri de gözetilerek (DÜŞÜRÜLMESİNE), 1.11.2010 gününde oybirliğiyle karar verildi.
