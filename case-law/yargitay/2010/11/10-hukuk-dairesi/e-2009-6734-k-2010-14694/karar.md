@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2009/6734 E. , 2010/14694 K.
+
+"İçtihat Metni".. adına Av. ... ile 1-....... adına Av. ... 2-... arasındaki dava hakkında ...... İş Mahkemesi'nden verilen 06.01.2009 günlü ve 628/7 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, davalı ...'e yapılan tebligatın usulüne uygun olmadığı anlaşıldığından, öncelikle, adres araştırması yapılarak davalının tesbit edilecek adresine Tebligat Kanunu hükümlerine uygun olarak tebligat çıkartılmalı, tüm aramalara ve tebligatlara rağmen adresi tesbit edilemediği takdirde yöntemince ilanen tebliği ile, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum avukatının temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 01/11/2010 gününde oybirliğiyle karar verildi.
