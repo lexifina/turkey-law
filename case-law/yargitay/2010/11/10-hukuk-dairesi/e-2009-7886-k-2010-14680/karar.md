@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2009/7886 E. , 2010/14680 K.
+
+"İçtihat Metni"... adına Av.... ile ... (devredilen ...) adına ....aralarındaki dava hakkında .....verilen 25/12/2008 günlü ve 865/679 sayılı hükmün, temyizen incelenmesi taraflar avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Asıl hükmü temyiz eden ancak daha sonra temyiz talebinden vazgeçme nedeniyle mahkemece ek olarak verilen temyiz talebinin reddine ilişkin kararın, asıl hükmü temyiz eden davalı Kurum Avukatına tebliğ edilmediği anlaşıldığından davalı Kurum Avukatına yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 01/11/2010 gününde oybirliğiyle karar verildi.
