@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2009/7633 E. , 2010/14793 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ..... adına Av. ... ve ... ile arkadaşları arasındaki dava hakkında..... Mahkemesi tarafından verilen 12.12.2007 günlü ve 1580/828 sayılı hükmün temyizen incelenmesi davalı Kurum Avukatı ile davalı ... tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Davalı .... mirasçılarından ..... yokluğunda verilen hükmün, aleyhine hüküm kurulan davalılara 7201 sayılı kanun 16. maddesi uyarınca yapılan tebliği, usulüne uygun yapılmadığından geçersizdir.
+Ayrıca davalılardan .....gıyabi hükmün tebliğ edildiğine ilişkin tebliğ belgesinin dosyasında bulunmadığı anlaşılmaktadır.
+Mahkemece, davalılar .....yokluklarında verilen hükmün; 7201 sayılı kanun 28. maddesinde belirtilen usule göre tespit edilecek adreslerine yöntemince tebliğ edilerek, adresleri tespit edilemediği takdirde 7201 sayılı Tebligat Kanununda düzenlenen diğer tebliğ yollarına başvurularak, usulünce tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, ayrıca davalı .... hüküm tebliğ edilmiş ise, tebliğ belgesinin dosyasına konulmasından, tebliğ edilmemiş ise hükmün yöntemince tebliğ edilerek, yukarıda açıklanan prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 01/11/2010 gününde oybirliğiyle karar verildi.
