@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/10144 E. , 2010/13386 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili, ... Köyü 484 ada 1 parsel sayılı 8456,91 m² yüzölçümündeki taşınmazın, 1992 yılında yapılıp kesinleşen orman kadastro sınırları içinde olduğu halde, 2007 yılında 4999 Sayılı Yasaya göre yapılan çalışmalarda orman sınırlarına uyulmadığını ve 30.04.2007 tarihinde kesinleşen arazi kadastrosunda da orman sınırları daraltılacak şekilde gerçek kişi adına tapu kaydı oluştuğunu bildirerek, davalı adına kayıtlı tapunun iptalini istemiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre; dava kesinleşen orman sınırı içinde kalan tapu kaydının iptali istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 21.05.1992 tarihinde ilan edilip kesinleşen orman kadastrosu vardır. Daha sonra 18.01.2007 tarihinde ilan edilip kesinleşen 4999 Sayılı Yasanın 9. maddesi gereğince fenni hataların düzeltilmesi çalışması yapılmıştır.
+Toplanan deliller, uzman bilirkişi raporları ve tüm dosya kapsamından çekişmeli taşınmazın yörede 1992 yılında yapılan orman kadastro çalışmasında orman sınırları içinde kaldığı ve orman sayılan yerlerden olduğu, orman niteliğindeki taşınmazlar üzerinde zilyetliğin söz konusu olamayacağı, özel mülkiyete konu olmayacak yerlerden olduğu, 4999 Sayılı Yasa gereğince yüzölçümü ile fenni hataların düzeltilmesi çalışmasının hatalı yapıldığı ve kesinleşen orman sınırları içindeki alanların orman sınırları dışında bırakıldığı, ancak 4999 Sayılı Yasa ile orman kadastro komisyonlarına orman sınırlarını değiştirme yetkisinin verilmediği gözönüne alınarak mahkemece kurulan hükümde bir isabetsizlik bulunmadığından davacının temyiz itirazlarının reddi ile hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 01/11/2010 günü oybirliği ile karar verildi.
