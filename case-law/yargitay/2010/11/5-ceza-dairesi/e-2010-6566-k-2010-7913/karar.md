@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/6566 E. , 2010/7913 K.
+
+"İçtihat Metni"
+Hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Yalova 2. Asliye Ceza Mahkemesiyle, ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine göre her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla davaların birlikte yürütülmesinde yarar görüldüğünden Yalova 2. Asliye Ceza Mahkemesinin 2008/576 Esas sayılı dava dosyası ile ... 1. Asliye Ceza Mahkemesinin 2008/1091 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 1. Asliye Ceza Mahkemesi dosyası üzerinde yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C. Başsavcılığına TEVDİİNE, 01.11.2010 gününde oybirliğiyle karar verildi.
