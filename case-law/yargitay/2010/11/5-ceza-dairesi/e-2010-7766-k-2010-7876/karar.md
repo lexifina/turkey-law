@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/7766 E. , 2010/7876 K.
+
+"İçtihat Metni"
+5682 sayılı Kanuna aykırılık suçundan sanık ... ve arkadaşlarının yargılanmaları sırasında; ... Sulh Ceza Mahkemesiyle, ... 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; sanıklar hakkında açılan kamu davasının, ... 1. Sulh Ceza Mahkemesince suça bakmanın ... Sulh Ceza Mahkemesinin yetkisine girdiği iddiasıyla yetkisizlik kararı verildiği, ... Sulh Ceza Mahkemesince suça bakmanın Saray (Van) Sulh Ceza Mahkemesinin yetkili olduğuna dair yetkisizlik kararı verilerek uyuşmazlığın çözümü için dosyanın Dairemize gönderildiği anlaşılmış ise de; Saray Sulh Ceza Mahkemesince bir karar verilmemiş olduğu, ortada çözümü gereken yetki uyuşmazlığının henüz doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.11.2010 tarihinde oybirliğiyle karar verildi.
