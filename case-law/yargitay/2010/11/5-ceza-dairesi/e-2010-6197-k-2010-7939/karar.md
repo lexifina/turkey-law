@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/6197 E. , 2010/7939 K.
+
+"İçtihat Metni"
+Yaralama, tehdit ve 6136 sayılı Kanuna muhalefet suçlarından sanıklar ... ve ...’ün yargılanmaları sırasında; Fethiye 1. Asliye Ceza Mahkemesiyle Fethiye Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Fethiye Ağır Ceza Mahkemesi kararındaki gerekçeye göre ve Fethiye Ağır Ceza Mahkemesinin itiraz üzerine verdiği 2010/123 Değişik İş sayılı kararın zımni görevsizlik niteliğinde olması sebebiyle yapılan incelemede yerinde görülmeyen Fethiye 1. Asliye Ceza Mahkemesinin 20/10/2009 gün ve 2008/99 E. 2009/596 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/11/2010 tarihinde oybirliğiyle karar verildi.
