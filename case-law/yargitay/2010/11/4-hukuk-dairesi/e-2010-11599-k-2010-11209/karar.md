@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2010/11599 E. , 2010/11209 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğeri vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 03/12/2004 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 24/03/2010 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili, davalı ... ve ... müdahil ... ... Sigorta A.Ş vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-... ... Sigorta A.Ş davada ihbar olunan konumunda olup, aleyhinde hüküm kurulmadığı gibi usulüne uygun şekilde davaya katılmamış olduğundan davada taraf sıfatı yoktur. Bu sebeple temyiz dilekçesinin reddine karar vermek gerekmiştir.
+2-Davalılar, ... ile ...’ın temyizlerine gelince; dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazları reddedilmelidir.
+SONUÇ: Yukarıda (1) sayılı bentte gösterilen nedenlerle ihbar olunan ... ... Sigorta AŞ'nin temyiz dilekçesinin reddine, (2) sayılı bentte gösterilen nedenlerle davalılar, ... ile ...’ın temyiz itirazlarının reddiyle kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılar ... ve ...'a yükletilmesine,peşin alınan harçların bundan mahsubuna ve ... müdahil ... ... Sigorta'dan peşin alınan harcın istek halinde geri verilmesine 01/11/2010 gününde oybirliğiyle karar verildi.
