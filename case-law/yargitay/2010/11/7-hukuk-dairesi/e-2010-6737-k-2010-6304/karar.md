@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/6737 E. , 2010/6304 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 104 ada 30 parsel sayılı 24343.09 m2 yüzölçümündeki taşınmaz satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı hazine 2510 sayılı kanun gereğince oluşturulan tapu kaydına dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı hazine tarafından temyiz edilmiştir.
+Dava konusu 104 ada 30 parsel sayılı taşınmazın davacı hazinenin tutunduğu 10.05.1946 gün 195 sayılı tapu kaydı kapsamında kalmadığı, taşınmaz üzerinde tespit tarihinde zilyet davalı ... yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 01.11.2010 gününde oybirliği ile karar verildi.
