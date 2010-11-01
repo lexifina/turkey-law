@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/8429 E. , 2010/6278 K.
+
+"İçtihat Metni"
+1-Mahkeme hükmünün davalı ... ... mirasçıları ...mirasçısı ...’e tebliğ edildiğine dair tebliğ belgeleri dosya içerisinde bulunmamaktadır. Mahkeme hükmünün adı geçenlere tebliğ edilmiş ise, tebliğ belgelerinin dosya içerisine konulması, tebliğ edilmediğinin anlaşılması halinde 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliğ edilmesi, temyiz süresinin beklenilmesi,
+2-Temyize cevap dilekçeleri ile temyize gelen davalı ... temyiz harcı alınmadığı anlaşıldığından, bu eksikliğin giderilmesi ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu’nun 434/3. maddesi gereğince işlem yapılması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.11.2010 gününde oybirliği ile karar verildi.
