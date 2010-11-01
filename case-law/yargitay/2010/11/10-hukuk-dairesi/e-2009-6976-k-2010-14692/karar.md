@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2009/6976 E. , 2010/14692 K.
+
+"İçtihat Metni"..... adına Av.... ile..... arasındaki dava hakkında..... verilen 11/03/2009 günlü ve 496/177 sayılı hükmün, taraflar Avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava konusu zararlandırıcı sigorta olayında yaralanan ve %16,2 oranında sürekli iş göremez duruma giren sigortalının 01.08.2008 tarihinde kontrol muayene kaydının sonucunun ve sürekli iş göremezlik oranının kesinleşip kesinleşmediğinin davacı Kurumdan sorularak verilecek cevabın eklenmesinden ve .... sayılı dava dosyasının incelenmek üzere celbi ve eklenmesinden sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı ve davalı A.Ş.'in temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 01/11/2010 gününde oybirliğiyle karar verildi.
