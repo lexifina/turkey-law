@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2010/11635 E. , 2010/12579 K.
+
+"İçtihat Metni" 6136 sayılı Ateşli Silâhlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'a aykırılık suçundan sanık ...'ın anılan Kanun'un 13/1, 647 sayılı Cezaların İnfazı Hakkında Kanun'un 4, 765 sayılı Türk Ceza Kanunu'nun 72. maddeleri gereğince 1.925.000 Türk lirası ağır para cezası ile cezalandırılmasına dair Silifke Asliye Ceza Mahkemesinin 19.2.1993 tarihli ve 1992/397 esas, 1993/28 sayılı kararına ilişkin adlî sicil arşiv kaydının silinmesine dair (SİLİFKE) 1. Asliye Ceza Mahkemesinin 31.12.2009 tarihli ve 2009/270 müteferrik sayılı kararını kapsayan dosyası ile ilgili olarak;
+
+5352 sayılı Adlî Sicil Kanunu'nun geçici 2. maddesi 2. fıkrasında "Birinci fıkra gereğince işlem yapılarak arşive alınan kayıtlar hakkında, 3682 sayılı Kanun'un 8 inci maddesinde öngörülen sürelerin dolduğu veya ertelenmiş olan hükmün esasen vaki olmamış sayıldığı hallerde bu tarih esas alınarak, Anayasanın 76 ncı maddesi ve özel kanunlarda sayılan suç ve mahkûmiyetler dışındaki kayıtlar için ilgilinin, Cumhuriyet başsavcılığının veya Adlî Sicil ve İstatistik Genel Müdürlüğünün talebi üzerine hükmü veren mahkemece veya talep edenin bulunduğu yer asliye ceza mahkemesince arşiv kaydının silinmesine karar verilir." şeklindeki düzenleme karşısında sanığın eyleminin 6136 sayılı Kanun'un 7. maddesi kapsamında kaldığı ve 5352 sayılı Kanunun geçici 2. maddesinin 2. fıkrası uyarınca mahkûmiyet hükmünün arşiv kaydından çıkarılmasının mümkün olmadığı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 19.8.2010 gün ve 51882 sayılı Kanun Yararına Bozma istemine atfen Yargıtay C.Başsavcılığından 3.9.2010 gün ve KYB-2010/204505 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi:
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+
+Yürürlükten kaldırılan 3682 sayılı Adli Sicil Kanununun 8. ve 9., 5352 sayılı Adli Sicil Kanununun geçici 2. ve 6136 sayılı Kanunun 7. maddesi hükümleri karşısında, hükümlünün 6136 sayılı Yasaya aykırılık suçundan verilen mahkumiyet hükmüne ilişkin arşiv kaydının silinmesine karar verilemeyeceğinin gözetilmemesi,
+
+Yasaya aykırı ve Adalet Bakanlığının Kanun Yararına Bozma istemine dayalı Yargıtay C.Başsavcılığının ihbarname içeriği bu nedenle yerinde görülmekle Silifke 1. Asliye Ceza Mahkemesinin 31.12.2009 gün ve 2009/270 Müt. sayılı kararının CMK.nun 309. maddesi gereğince (BOZULMASINA), müteakip işlemlerin mahallinde yapılmasına, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay C.Başsavcılığına tevdiine, 2.11.2010 gününde oybirliğiyle karar verildi.
