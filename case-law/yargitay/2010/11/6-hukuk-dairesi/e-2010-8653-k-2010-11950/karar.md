@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2010/8653 E. , 2010/11950 K.
+
+"İçtihat Metni"MAHKEMESİ :Ankara 3.İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava tahliye taahhüdüne dayalı olarak yapılan icra takibine itirazın kaldırılması ve kiralananın tahliyesi isteğine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+HUMK.’nun 389. maddesi hükmüne göre, verilen karar ile taraflara yüklenen borç ve haklar açık ve tereddüde yer bırakmayacak şekilde yazılmalıdır. Mahkemece, hükme esas alınan gerekçeler hukuka ve özellikle dosya içeriğine uygun olmak zorundadır.
+Olayımızda; davacı vekili dava dilekçesinde, davalının müvekkiline ait taşınmazda kiracı olup, davalı hakkında Ankara 6. İcra Müdürlüğünün 2009/19134 Esas sayılı dosyası ile tahliye taahhüdüne dayalı olarak icra takibi başlattıklarını, davalının takibe itiraz ettiğini belirterek, tahliye taahhüdüne dayalı olarak başlatılan icra takibine itirazın kaldırılması ve kiralananın tahliyesi isteğinde bulunmuştur. Bu durumda açılan dava İİK.’nun 272. ve 275. maddelerine dayalı itirazın kaldırılması isteği olup mahkemece bu talep ve kanun hükümleri çerçevesinde somut olay değerlendirilip sonucuna göre bir karar verilmesi gerekirken, açılan davanın İİK.’nun 269/c maddesi uyarınca itirazın kaldırılması ve tahliye isteği olarak kabul edilerek dosya içeriğine uygun olmayan gerekçe ile kabulüne karar verilmesi hatalı olduğundan kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre davalı vekilinin sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 2.11.2010 tarihinde oybirliğiyle karar verildi.
