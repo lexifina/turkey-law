@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/5393 E. , 2010/12304 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan kimse gelmemiş olduğundan incelemenin dosya üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin tarım ürünleri pazarlaması yaptığını, davalıya satılıp teslim edilen ürün bedelinin bakiyesinin ödenmediğini, tahsili amacıyla girişilen icra takibinin itiraz üzerine durduğunu belirterek, itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının ayıplı çıkan malları sebebiyle bakiye fatura bedeli olan 6.944.80.-Euro’dan, 3.944.80.-Euro’luk kısmından feragat edildiğini bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan deliller ve bilirkişi raporuna göre, davalı tarafın icra dairesine yaptığı itiraz dilekçesi ile takip konusu alacağın 3.000.-Euro kısmını kabul ettiği ve 26.09.2008 tarihinde icra dosyasına yatırdığı, taraflara itiraz edilmeyen 30.05.2008 tarihli yazıda davacının alacağın 3.944.80.-Euro’luk kısmından feragat ettiği, bu durumda davalının davacıya herhangi bir borcunun kalmadığı gerekçesiyle davanın reddine, feragat edildiği halde icra takibine konu edilen 3.944.80.-Euro’nun harca esas diğeri 8.838.72.-TL.nin % 40’ı olan tazminatın, takibinde kötüniyetli olduğu kabul edilen davacıdan alınarak davalıya verilmesine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 02.11.2010 gününde oybirliğiyle karar verildi.
