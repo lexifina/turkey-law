@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2009/5631 E. , 2010/6349 K.
+
+"İçtihat Metni"
+1-Birleşen davanın davacısı ...’a kısmen aleyhindeki mahkeme hükmünün tebliğ edildiğine dair tebligat belgesi dosyada bulunmamaktadır. Tebliğ edilmiş ise tebliğ evrakının dosyaya eklenmesi, aksi takdirde aleyhindeki mahkeme hükmünün 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun şekilde adı geçene tebliği, temyiz süresinin beklenmesi,
+2-Davacıların tutunduğu 14.06.1995 tarih ve 2 sayılı tapu kaydının ilgili Tapu Sicil Müdürlüğünden getirtilmesi,
+3-Dava konusu 402 ada 108 parsele doğuda komşu 402 ada 4 parsel sayılı taşınmaza uygulanan 5.5.1992 tarih ve 4 sayılı, yine doğuda komşu 402 ada 3 parsel sayılı taşınmaza uygulanan 3.1.1994 tarih ve 5 sayılı tapu kayıtlarının ilk oluştuğu günden itibaren tedavüllü tapu kayıt örneklerinin ilgili Tapu Sicil Müdürlüğünden getirtilmesi,
+4-Dava konusu taşınmaza güneydeki yoldan sonra komşu 402 ada 92, 93, 97 ve 119 parsel sayılı taşınmazların kadastro tutanak örnekleri ile varsa dayanak tapu kayıtlarının Tapu Sicil müdürlüğünden, vergi kayıtlarının ilgili merciden yada Devlet Arşivleri Genel Müdürlüğü'nden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 02.11.2010 gününde oybirliği ile karar verildi.
