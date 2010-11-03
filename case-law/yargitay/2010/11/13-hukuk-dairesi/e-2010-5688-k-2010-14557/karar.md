@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/5688 E. , 2010/14557 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki ayıplı mal davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde ... A.Ş. avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, davalı ....’den 29.12.2005 tarihli fatura ile araç satın aldığını, Temmuz 2007 tarihinde araçla kaza yaptığını, aracı tamir ettirirken komple boyalı olduğunun ortaya çıktığını, yaptırdığı tespit sonucu aracın boyasının her tarafının normalin üzerinde olduğunun anlaşıldığını, araçta gizli ayıp bulunduğunu ileri sürerek sözleşmenin feshi ile 32.738,01 YTL fatura bedelinin yasal faiziyle birlikte davalılardan tahsilini istemiştir.
+Davalı ...., davanın reddini dilemiş, diğer davalı ....ise davaya cevap vermemiştir.
+Mahkemece,bozma ilamına uyularak aracın fatura bedeli olan 32.738,01 YTL’den indirim yapılarak 28.809.45 YTL’nin aracın teslim tarihi 20.07.2009 tarihinden yasal faiziyle davalılardan müştereken ve müteselsilen tahsiline, karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen sair temyiz itirazlarının reddine.
+2-Davacı, dava dilekçesinde faiz isteminde bulunmuş olmasına karşın bozmadan önceki yerel mahkeme kararında faiz talebinin reddine karar verilmiştir. Kararı davacı temyiz etmemiş davalının temyizi üzerine dairece hükmün esasa ilişkin nedenlerle bozulmasından sonra, bozma kararına uyulması ile davalı yararına usuli kazanılmış hak oluşması nedeniyle mahkemece bozmadan sonra hükmedilen bedele faiz yürütülmesi usul ve yasaya aykırı olup, bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK.’nun 438/7. maddesi gereğidir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle “Hüküm” başlıklı kısmının birinci bendinde yazılı bulunan “ bu miktar üzerinden 20.07.2009 tarihinden itibaren yasal faiz işletilmesine,” sözlerinin çıkarılmasına hükmün düzeltilmiş ve değiştirilmiş bu şekliyle ONANMASINA, peşin alınan 17.15 TL. temyiz harcının istek halinde iadesine, 3.11.2010 gününde oybirliğiyle karar verildi.
