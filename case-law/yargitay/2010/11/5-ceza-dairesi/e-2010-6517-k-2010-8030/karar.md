@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/6517 E. , 2010/8030 K.
+
+"İçtihat Metni"
+Yağma suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İstanbul 1. Çocuk Ağır Ceza Mahkemesiyle, İstanbul 2. Çocuk Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianame olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla birlikte dava konusu olayların şikayetçilerinin farklı olması nedeniyle davaların birlikte yürütülmesinde yarar görülmediğinden İstanbul 1. Çocuk Ağır Ceza Mahkemesinin 23.10.2009 günlü 2008/376 E. 2009/244 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.11.2010 tarihinde oybirliğiyle karar verildi.
