@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/7712 E. , 2010/8002 K.
+
+"İçtihat Metni"
+Nitelikli dolandırıcılık suçundan sanıklar ..., ... ve ...'ın yapılan yargılanmaları sırasında; İstanbul 4. Ağır Ceza Mahkemesi ile İstanbul 2. Ağır Ceza Mahkemesi arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, İstanbul 2. Ağır Ceza Mahkemesinin birleştirmeye muvafakat vermeme gerekçesine göre davaların birlikte yürütülmesinde yarar görülmediğinden İstanbul 4. Ağır Ceza Mahkemesinin 2009/194 Esas sayılı dava dosyası ile, İstanbul 2. Ağır Ceza Mahkemesinin 2008/393 Esas sayılı dava dosyalarının BİRLEŞTİRİLMELERİNE YER OLMADIĞINA, İstanbul 4. Ağır Ceza Mahkemesinin 26.01.2010 gün, 2009/194 E. 2010/11 K. sayılı birleştirme kararının KALDIRILMASINA, davaların ayrı ayrı kendi esasları üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.11.2010 tarihinde oybirliğiyle karar verildi.
