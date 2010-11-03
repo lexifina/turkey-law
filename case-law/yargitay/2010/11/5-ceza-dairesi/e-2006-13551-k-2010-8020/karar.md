@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/13551 E. , 2010/8020 K.
+
+"İçtihat Metni"
+Denetim görevini ihmal ederek zimmete neden olma suçundan sanıklar ..., ..., ..., ..., ..., ... ve ... ’ın yapılan yargılanmaları sonunda; beraetlerine dair, ... 1. Asliye Ceza Mahkemesinden verilen 24.10.2005 gün ve 2004/388 Esas, 2005/1286 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklara isnat olunan suçun yasa maddesinde öngörülen cezasının tür ve tutarına nazaran 765 sayılı TCK.nun 102/4. maddesinde belirlenen 5 yıllık asli zamanaşımına tabi olduğu, kararın verildiği 24.10.2005 tarihiyle inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından 5237 sayılı TCK.nun 7/2 ile 5320 sayılı Yasanın 8/1. maddesi gözetilmek suretiyle hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanıklar hakkında açılan kamu davasının aynı Yasanın 322 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 03.11.2010 tarihinde oybirliğiyle karar verildi.
