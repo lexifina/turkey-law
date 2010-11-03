@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/6476 E. , 2010/8033 K.
+
+"İçtihat Metni"
+Uyuşturucu madde ticareti yapmak suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Bursa 5. Ağır Ceza Mahkemesiyle, Mustafakemalpaşa Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Mustafakemalpaşa Sulh Ceza Mahkemesinin 28.04.2008 gün ve 2007/783 E. 2008/404 K. sayılı ilamıyla mahkemenin görevsizliğine dair karara sanık ... müdafii Av. ...’in 29.04.2008 günlü, sanık ...’ın ise 26.06.2008 günlü dilekçesiyle itiraz edildiği anlaşılmış olup, CMK.nın 5/2. maddesi uyarınca mahkemenin görevsizliğine dair verilen kararın itirazı mümkün olduğu cihetle, itiraz ile ilgili bir karar verilmeksizin dosyanın Yargıtay’a gönderildiği, görevsizlik kararının henüz kesinleşmediği anlaşıldığından, mahallinde merciince değerlendirilip gerekli karar verilmek üzere dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE, 03.11.2010 tarihinde oybirliğiyle karar verildi.
