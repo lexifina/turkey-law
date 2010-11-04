@@ -1,0 +1,7 @@
+(Kapatılan)20. Hukuk Dairesi 2010/12473 E. , 2010/13698 K.
+
+"İçtihat Metni"MAHKEMESİ:Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davalılardan ... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için; Dava dosyasının yapılan incelemesinde; 2007/85 esas üzerinden yürütülen dava 21/07/2007 tarihinde 2007/34 esas sayılı dosya üzerinden yürütülen dosya ile birleştirilmesine ve yargılamanın 2007/34 esas sayılı dosya üzerinden yürütülmesine karar verildiği anlaşılmıştır ancak dosya dairemize 2007/34 ve 85 esas sayılı olarak değil 2007/177 esas sayılı olarak gönderilmiştir. Dosya arasında 2007/34 ve 2007/177 esas sayılı dosyaların dava dilekçeleri de bulunmamaktadır. Ayrıca 2007/85 ve 2007/34 esas sayılı dosyaların 2007/177 esas sayılı dosya ile birleştiğine dair bir bilgi de dosyada mevcut değildir. Mevcut durumda temyiz incelemesine gönderilen dosya veya dosyaların kapsamı tam olarak anlaşılamamıştır. Belirtilen bu durumun açıklanması ve birleştirilmesine karar verilen 2007/34 esas sayılı dosyanın ve 2007/177 esas sayılı dosyanın dava dilekçesinin dosya arasına alınması,Ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi için dava dosyasının mahkemesine gönderilmesi gerekmiştir.SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın Yerel Mahkemeye Gönderilmesine 04/11/2010 günü oybirliği ile karar verildi.
