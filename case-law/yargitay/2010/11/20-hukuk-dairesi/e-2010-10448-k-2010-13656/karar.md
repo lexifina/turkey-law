@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/10448 E. , 2010/13656 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı dava dilekçesinde; sınırlarını bildirdiği ... Köyünde bulunan taşınmazın, tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiş, Orman Yönetimi, taşınmazın orman niteliğiyle Hazine adına tescili istemiyle davaya katılmıştır. Mahkemece; davacının davasının reddine, davalılar Hazine ve Orman Yönetiminin davalarının kabulü ile 13.01.2010 günlü ... bilirkişi krokisinde (A) ile gösterilen 1706,52 m² yüzölçümündeki taşınmazın, orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava, Medeni Yasanın 713. maddesi hükmüne göre taşınmazın tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1960 yılında yapılan arazi kadastrosu sırasında taşınmaz çamlık, taşlık ve çalılık olarak tescil harici bırakılmıştır. Bölgede orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve yörede 1960 yılında yapılan arazi kadastrosu sonucunda düzenlenen kadastro paftasında ve ayrıca memleket haritasında çekişmeli taşınmazın bulunduğu alanın çevresindeki devlet ormanları ile birlikte orman olarak tespit dışı bırakıldığı, zaman içerisinde taşınmaz üzerindeki orman örtüsünün kaldırılmış olmasının o yerin orman niteliğini kaybettiği anlamına gelmeyeceği ve taşınmazın zilyetlikle kazanılmasın da mümkün olmadığı, Hukuk Genel Kurulunun 24.10.2001 gün 2001/8-964-751 ve 13.02.2002 gün 2008/8-183-187 sayılı kararları ile orman olarak tespit harici bırakılan yerler orman kadastrosunun kesinleştiği güne kadar orman sayılacağından sürdürülen zilyetliğe değer verilemeyeceği göz önünde bulundurularak davacının davasının reddine, davalılar Hazine ve Orman Yönetiminin davalarının kabulüne karar verilmesinde bir isabetsizlik bulunmadığından, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 04.11.2010 gününde oybirliği ile karar verildi.
