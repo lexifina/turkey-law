@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2009/8323 E. , 2010/6405 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Taraflar arasındaki uyuşmazlık 2859 Sayılı Tapulama ve Kadastro Paftalarının Yenilenmesi Hakkındaki Kanunun uygulamasından kaynaklanmaktadır.
+2859 Sayılı Yasanın yenileme yenilemenin esasları başlıklı dördüncü maddesi; “Yenileme yalnız teknik çalışmaları kapsar. Tapu siciline geçmiş veya geçmemiş mülkiyet ve mülkiyete ilişkin haklar inceleme konusu yapılamaz.
+Yenileme işlemi sırasında ilk kadastro ve tapulamanın tahdit ve tespit ettiği parsel sınırlarına itibar olunması esas alınır.
+Parselin zemindeki sınırları değişmemiş ise ölçümleme sonunda yeni bulunan değerler aynen kabul edilir.
+Parselin zemindeki sınırları değişmiş veya işaretsiz ise ilk kadastro veya tapulamanın pafta ve fenni belgelerinden yararlanarak sınırlar tespit edilir.
+Parsel sınırlarının tespit edilememesi halinde yol, dere ve benzeri tabii ve suni tesislerle çevrili parseller topluluğu bir bütün olarak ele alınır. Bu topluluk içindeki parsellerin konumu dikkate alınarak yüzölçümü farklılıkları her bir parselin sicilindeki yüzölçümü ile orantılı olarak bütün parsellere dağıtılmak suretiyle dengelenir. Bu işlemler sırasında parseller içindeki mevcut daimi yapı ve tesislerin aynı parsel içerisinde bırakılması, hak sahiplerinin birbirleri ile uyuşmazlık çıkarmadan kabullendikleri yerleşme biçimlerinin olduğu gibi muhafazası gözönünde bulundurulur. Bu topluluk içindeki sınırları değişmemiş parseller dengelemeye dahil edilmeyip haklarında üçüncü fıkra hükmü uygulanır” şeklinde düzenlenmiştir.
+Somut olayda mahkemece dengeleme ölçüleri esas alınarak hüküm kurulmuştur. Yukarıdaki hukuksal olgular dikkate alındığında mahkemece 7.11.2008 tarihli teknik bilirkişi krokisinde ilk tesis kadastrosu sınırlarını gösterir sarı renkli çizgilerin esas alınması gerekirken dengeleme sınırlarını gösterir yeşil çizgilerin esas alınması isabetsiz, davacı ...'ın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde ilgilisine iadesine, 04.11.2010 gününde oybirliği ile karar verildi.
