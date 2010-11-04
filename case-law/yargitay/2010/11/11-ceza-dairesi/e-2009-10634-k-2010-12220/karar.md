@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/10634 E. , 2010/12220 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Emniyeti suistimal (suç vasfındaki vaki değişiklik nedeniyle hırsızlık)
+HÜKÜM : 1- Sanık ... hakkında 5237 sayılı TCK'nun 141/1 maddesi gereğince 1 yıl hapis, 2- Sanık ... hakkında 5237 sayılı TCK'nun 141/1, 647 sayılı K.nun 4 ve 6 maddeleri gereğince erteli 440.00 YTL AD.P.C.
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; bozmaya uyulmak suretiyle yapılan yargılama sonunda, suç vasfındaki vaki değişiklik nedeniyle sanıklara yüklenen “hırsızlık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 07.06.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, üst Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen dava zamanaşımları nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 4.11.2010 gününde oybirliğiyle karar verildi.
