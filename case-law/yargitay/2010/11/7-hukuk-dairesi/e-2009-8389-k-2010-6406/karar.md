@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/8389 E. , 2010/6406 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava ve temyize konu 120 ada 1 ve 2 parsel sayılı sırasıyla 297.21 m² ve 909.76 m² yüzölçümündeki taşınmazlar satınalmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... miras hakkına ve paylaşmaya dayanarak dava açmıştır. Mahkemece davanın kısmen kabulüne kısmen reddine, dava konusu 120 ada 1 parsel sayılı taşınmazın tespitinin iptaliyle davacı ... adına, 120 ada 2 parsel sayılı taşınmazın ise tespit gibi davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın kısmen kabulüne karar verilmesinde bir isabetsizlik bulunmadığından davacı ...'nın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA,peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın davacıdan alınmasına, 04.11.2010 gününde oybirliği ile karar verildi.
