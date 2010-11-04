@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2006/13212 E. , 2010/8102 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanıklar ..., ... ve ...’ın yapılan yargılanmaları sonunda; eylemleri görevi ihmal olarak değerlendirilerek zamanaşımı nedeniyle kamu davasının ortadan kaldırılmasına dair, Tokat Ağır Ceza Mahkemesinden verilen 03/10/2005 gün ve 2004/60 Esas, 2005/193 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılan vekili ile sanıklar müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Atılı suçun Türkiye Ziraat Bankası A.Ş.ne karşı işlendiğinin iddia edilmesine, 4603 sayılı Yasanın 1/5. maddesi hükmüne, suç tarihine, iddianamedeki sevk maddelerine, temyizin kapsamına ve Yargıtay Kanununun 14. maddesine göre, inceleme görevinin Yüksek 7. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, esası incelenmeyen dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 04/11/2010 tarihinde oybirliğiyle karar verildi.
