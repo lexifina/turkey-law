@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/6525 E. , 2010/8094 K.
+
+"İçtihat Metni"
+Taksirle ölüme neden olmak suçundan sanıklar ..., ... ve ...’in yapılan yargılanmaları sırasında; Adana 3. Asliye Ceza Mahkemesiyle, Adana 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Adana 3. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Adana 5. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kararın CMK.nun 271/4. maddeleri uyarınca kesin olarak kaldırılmasına karar verdiği, bu kararın kanun yararına bozma yoluna başvurulup usulen kaldırılmadığı müddetçe bağlayıcı ve kesin nitelikte bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının henüz doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesinin temini için Yargıtay C.Başsavcılığına TEVDİİNE, 04.11.2010 tarihinde oybirliğiyle karar verildi.
