@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2009/9739 E. , 2010/7236 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/09/246249
+
+...'yı olası kastla öldürmekten ve ...'yı da taksirle yaralamaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 07.04.2009 gün ve 355/132 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Sanık müdafiinin duruşma talebinin süresinden sonra gerçekleştiğinden CMUK 318 maddesi uyarınca reddine karar verilmiştir.
+2- Sanık hakkında mağdur ...'a yönelik taksirle yaralama suçundan kurulan mahkumiyet hükmü yönünden;
+07.10.2009 gün ve 27369 sayılı Resmi Gazetede yayınlanan Anayasa Mahkemesinin 23.07.2009 tarih ve 2006/65 esas, 2009/114 karar sayılı kararı ile; 1412 sayılı CMUK.nun 2789 sayılı Yasanın 1. maddesi ile değiştirilen 305. maddesinin 2. fıkrasının, 3842 sayılı Yasanın 28. maddesi ile değiştirilen (1) numaralı bendinin iptaline karar verilmesi ve iptal hükmünün inceleme tarihi itibariyle yürürlükte bulunması karşısında, belirtilen hükme yönelik temyiz incelemesi yapılıp yapılamayacağı hususu ön mesele olarak görüşülmüş, yapılan değerlendirme sonucunda; adı geçen sanık hakkında hükmolunan para cezasının miktarı itibariyle hüküm tarihinde yürürlükte bulunan 21.07.2004 tarihli 5219 sayılı Kanunla değişik CMUK’nun 305/1 maddesi uyarınca kesin nitelikte olup temyizi mümkün olmadığından, sanık müdafii ve katılan vekilinin temyiz istemlerinin CMUK’nun 317. maddesi uyarınca reddine üye ...'nin (Anayasa Mahkemesi’nin iptal kararı bir yıl sonra yürürlüğe gireceği de belirtilerek Resmi Gazete’nin 07.10.2009 gün ve 27369 sayılı sırasında yayımlanmış olup, 07.10.2010 tarihinde de bir yıllık süre dolmuş olduğundan,
+TEBLİĞNAME : 1-B/09/246249
+inceleme tarihinde iptal kararı yürürlüğe girdiğinden, temyiz incelemesinin de sanık lehine olduğunun kabulünün gerekmesi karşısında temyiz incelemesinin yapılması gerektiği yönünde) karşı görüşü ve oyçokluğu ile karar verilmiş ve belirtilen hükümler inceleme dışı bırakılmıştır.
+3- Sanık hakkında maktule ...'e yönelik olası kastla öldürme suçundan kurulan hükümle ilgili temyiz incelemesinde;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma kararına uyularak verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfının taksirle öldürme olduğuna vesaireye, katılan vekilinin suç vasfının kasten öldürme olduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, resen de temyize tabi hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 04.11.2010 gününde oybirliği ile karar verildi.
