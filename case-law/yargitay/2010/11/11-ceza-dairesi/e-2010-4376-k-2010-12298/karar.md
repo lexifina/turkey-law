@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/4376 E. , 2010/12298 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : 5237 S TCK'nun 204/1,43/2,62 mad.göre 2 yıl 1 ay hpc , cezanın infazı tamamlanıncaya kadar 53/1-a-b-c-d-e mad. Haklardan yoksun bırakılmasına
+
+Ayrıntıları Ceza Genel Kurulunun 28.12.2004 gün ve 2004/173-228 sayılı kararında açıklandığı üzere;sanığın müştekinin çalınan çeklerine keşideci imzasını sahte atıp 9 adetini ciro ederek üçüncü şahıslara verdiğinin ve yine 0040074 nolu çeki hakkında beraat hükmü kurulan diğer sanık ..’a ciro ederek adı geçen tarafından müşteki aleyhine icra takibi yapılarak kullanıldığının, bu suretle müteselsilen resmi belgede sahtecilik ve dolandırıcılık suçlarını işlediğinin iddia olunması karşısında; yüklenen resmi belgede sahtecilik suçu yanında dolandırıcılık suçunun 765 sayılı TCK.nun 504/3 (5237 Sayılı Türk Ceza Kanununun 158/1-f) maddesinde öngörülen bankanın maddi varlığı olan çek vasıta kılınarak nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına dair delilleri taktir ve tartışmanın üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla eylemlerinin bir bütün halinde resmi belgede sahtecilik suçunu oluşturacağı kabul edilerek yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 Sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, ceza miktarı yönünden kazanılmış hakkının saklı tutulmasına 05.11.2010 gününde oybirliği ile karar verildi.
