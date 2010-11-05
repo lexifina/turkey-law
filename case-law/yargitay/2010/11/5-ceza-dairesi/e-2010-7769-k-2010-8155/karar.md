@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/7769 E. , 2010/8155 K.
+
+"İçtihat Metni"
+Kasten yaralama ve ruhsatsız silah taşımak suçlarından sanık ...'in yapılan yargılanması sırasında; Eğirdir Asliye Ceza Mahkemesiyle, Isparta Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, Eğirdir Asliye Ceza Mahkemesinin kararındaki gerekçeye göre ve Isparta Ağır Ceza Mahkemesinin itiraz üzerine verdiği 2009/684 Değişik İş sayılı kararının zımni görevsizlik niteliğinde olması sebebiyle yapılan incelemede yerinde görülmeyen Isparta Ağır Ceza Mahkemesinin 21.05.2009 gün ve 2009/684 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05.11.2010 tarihinde oybirliğiyle karar verildi.
