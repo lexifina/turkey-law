@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2009/14760 E. , 2010/8211 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve suçluyu kayırma suçlarından sanıklar ... ve ...’nin yapılan yargılanmaları sonunda; sanık ...’ın kişiyi hürriyetinden yoksun kılma suçundan mahkümiyetine, sanık ...’in suçluyu kayırma suçundan verilen hükmün açıklamasının geri bırakılmasına dair, Ünye Asliye Ceza Mahkemesinden verilen 12.06.2008 gün ve 2006/331 Esas, 2008/417 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi;
+Sanık ... hakkında CMK.nun 231. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına dair karar itirazı kabil kararlardan olup, temyiz yeteneği bulunmadığı anlaşıldığından sanık müdafiin temyiz istemi CMK.nun 264. maddesi hükmüne göre itiraz niteliğinde kabul edilip gerekli karar merciince mahallinde verilmek üzere, incelemenin diğer sanık hakkında kurulan hüküm ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Evlenmenin cinsel amaçda taşıması nedeniyle tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle hükmün ONANMASINA, 08.11.2010 tarihinde oybirliğiyle karar verildi.
