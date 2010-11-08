@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2010/2548 E. , 2010/7278 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/72694
+
+Çocuk yaştaki ...'ı kan gütme saikiyle öldürmekten, ...'ı tasarlayarak kan gütme saikiyle öldürmekten, ...'ı da tasarlayarak gün gütme saikiyle öldürmeye teşebbüsten sanıklar ... ile ...'un yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Ağır Ceza Mahkemesinden verilen 22/10/2009 gün ve 390/317 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri taraflarından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıklar Hakkı ve ...’in on sekiz yaşından küçük maktul ...’ı kan gütme saikiyle öldürme, maktul ...’yı tasarlayarak kan gütme saikiyle öldürme ve mağdur ...’ı tasarlayarak kan gütme saikiyle öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, takdire ilişen cezayı azaltıcı indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, yasal savunmaya, haksız tahrike vesaireye yönelen, sanık ... müdafiinin sübuta, yasal savunmaya yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+1)Sanık ...’nın yaşı küçük maktul ...’ı kan gütme saikiyle öldürme, maktul ...’yı tasarlayarak ve kan gütme saikiyle öldürme, mağdur ...’ı tasarlayarak ve kan gütme saikiyle öldürmeye teşebbüs suçları ile sanık ...’in mağdur ...’ı tasarlayarak ve kan gütme saikiyle öldürmeye teşebbüs suçundan kurulan ve kısmen re’sen de incelemeye tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA),
+TEBLİĞNAME : 1-B/2010/72694
+2)Sanık ...’in yaşı küçük maktul ...’ı kan gütme saikiyle öldürme ve maktul ...’yı tasarlayarak ve kan gütme saikiyle öldürme suçları yönünden; sanığın yaşının maktul ...’ın öldürüldüğü 11.11.2006 tarihinde 15 yıl 9 ay 7 gün ve maktul ...’nın öldürüldüğü 10.10.2007 tarihinde 16 yıl 8 ay 5 gün olduğu gözetilerek, 18 yıldan 24 yıla kadar hapis cezası öngören 5237 sayılı TCK.nun 31/3. maddesi uyarınca yapılan uygulama sırasında, alt ve üst sınırlar arasında makul bir ceza tayini yerine, gerekçesi gösterilmeden her iki suçtan da yazılı şekilde en üst sınırdan ceza tayini,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden re’sen de incelemeye tabi hükümlerin tebliğnamedeki düşünce gibi (BOZULMASINA), 08/11/2010 gününde oybirliği ile karar verildi.
