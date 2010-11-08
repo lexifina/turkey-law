@@ -1,0 +1,27 @@
+(Kapatılan)21. Hukuk Dairesi 2009/10748 E. , 2010/11124 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Davacı, 15. Basamakta iken satın aldığı 19. basamağa yükseltilmesi nedeniyle alması gereken yaşlılık aylığı miktarının tespiti ile maaş farklarının ödenmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava, davacıya sigortalılık başlangıçı, hizmet süresi ve ödediği primler gözetilerek aylık bağlanması gereken basamağın belirlenip ödenmesi gereken yaşlılık aylığı tutarının tesbiti ile aylık maaş farklarının faiziyle davalı Kurumdan tahsili istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Taraflar arasındaki uyuşmazlığın yasal dayanağı 1479 sayılı Kanunun 4447 sayılı kanunla değişik 36. 50., geçici 11., 12. maddeleridir.
+1479 sayılı Kanunun, 4447 sayılı Kanunla değişik 36. maddesi 1.1.2000 tarihinden sonra sigortalı olanlara bağlanacak yaşlılık aylığını, 4447 sayılı Kanunla getirilen geçici 11. maddesinde ise 1.1.2000 tarihinden önce sigortalı olup da 1.1.2000 tarihinden sonra sigortalılığı devam eden sigortalılara bağlanacak yaşlılık aylığının koşulları düzenlenmiştir. Adı geçen geçici 11. maddede " Bu kanunun yürürlüğe girdiği tarihten önce sigortalı olanlara bağlanacak yaşlılık aylığı;
+a) Sigortalının, aylık başlangıç tarihindeki toplam sigortalılık süresi esas alınarak, bu kanunun yürürlük tarihinden önce bulunduğu gelir basamağının aylık başlangıç tarihinde yürürlükte bulunan gelir tablosundaki değer üzerinden, bu kanunun yürürlük tarihinden önceki hükümlere göre hesaplanan aylığının, bu kanunun yürürlüğe girdiği tarihe kadar geçen sigortalılık süresinin toplam sigortalılık süresine orantılı olarak hesaplanan tutarı ile,
+b) Sigortalının, bu kanunun yürürlük tarihi ile aylık başlangıç tarihi arasında aylar itibariyle prim ödediği gelir basamaklarının bu basamaklardaki prim ödeme süreleri de dikkate alınarak, aylık başlangıç tarihinde yürürlükte bulunan gelir basamakları üzerinden hesaplanacak ağırlıklı ortalamasının, aylık başlangıç tarihindeki toplam sigortalılık süresi esas alınmak suretiyle bu kanunun 36. maddesinin 2. fıkrasına göre bulunacak aylık bağlama oranı üzerinden hesaplanan aylığın, bu kanunun yürürlük tarihinden sonra geçen sigortalılık süresinin toplam sigortalılık süresine orantılı olarak hesaplanan tutarın toplamıdır. Bu şekilde hesaplanan aylık, bu kanunun 36. maddesinin 3. fıkrasına göre artırılır. 2. fıkraya göre bağlanacak aylık, sigortalının aylık başlangıç tarihindeki toplam sigortalılık süresi esas alınarak, bu kanunun yürürlük tarihinden önce bulunduğu gelir basamağı üzerinden bu kanunun yürürlük tarihinden önceki hükümlere göre hesaplanan aylığının, bu kanunun yürürlük tarihi ile aylık başlangıç tarihi arasında geçen takvim yılları için, her yılın Aralık ayına göre Devlet İstatistik Enstitüsü tarafından açıklanan en son temel yıllı kentsel yerler tüketici fiyatları endeksindeki değişim oranı kadar artırılmış tutarından az olamaz." hükmü düzenlenmiştir.
+-/-
+
+-2-
+
+1479 sayılı Kanun'un 4447 sayılı Kanunla değişik 50. maddesinde de " Bu kanuna göre sigortalıların ödeyecekleri primler ve bağlanacak aylıkların hesabında 24 basamaklı gelir tablosu uygulanır. Tabloda yer alan gelir basamakları her yıl Nisan ayında ilk olarak bir önceki yılın Aralık ayı ile ondan önceki yılın Aralık ayına göre Devlet İstatistik Enstitüsü tarafından açıklanan en son temel yıllı kentsel yerler tüketici fiyatları endeksindeki değişim oranları kadar, ikinci olarak bir önceki yılın gayri safi yurt içi hasıla sabit fiyatlarla gelişme hızları kadar artırılarak belirlenir." hükmü getirilmiştir.
+Somut olayda davacının, 1479 sayılı Yasa'nın geçici 11. maddesi uyarınca yaşlılık aylığının 1.1.2000 öncesi ve sonrası dönemine ilişkin hesaplanmasında mahkemece alınan bilirkişi raporunda davacıya 19. basamaktan yaşlılık aylığı bağlanması gerektiğine ilişkin tesbit doğru ise de davacının 19. Basamaktan ödenen aylığının noksan olduğu iddia edildiği halde mahkemece bu yönde bir inceleme yapılmaksızın sonuca gidilmiş olması isabetsiz olmuştur.
+Yapılacak iş, konusunda uzman üç kişilik bir bilirkişi heyeti teşekkül ettirilerek, yukarıda yapılan açıklamaların ışığı altında 1479 sayılı Kanuna 4447 sayılı Yasayla getirilen geçici 11. maddesi ilkeleri doğrultusunda 1.1.2000 öncesi ve sonrasına ilişkin a ve b aylıklarının denetime olanak verecek şekilde ayrıntılı olarak hesaplattırılması, yine 1479 sayılı Kanunda yapılan düzenlemelerle yaşlılık aylığı bağlanmasında en son 1.7.2003 tarihli gelir tablosunun kullanılması gerektiğinin yasa hükmü altına alındığı hususu da gözardı edilmeksizin, buna göre davacının 19. basamağa göre alması gereken yaşlılık aylığının hakkaniyete uygun şekilde hesaplattırılmak ve çıkacak sonuca göre bir karar vermek gerekmektedir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın yetersiz bilirkişi raporu ile hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 08.11.2010 gününde oybirliği ile karar verildi.
