@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2009/5273 E. , 2010/11374 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Beyoğlu 1. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 19.03.2009 tarih ve 2008/357-2009/94 sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili, müvekkilleri murisinin Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigorta Poliçesi ile sigortalı aracın sürücü olduğunu, 04.05.2005 tarihinde meydana gelen tek taraflı kaza sonucu murisin öldüğünü, davalının poliçe teminatını ödememesi üzerine başlattıkları takibin, davalının haksız itirazı ile durduğunu ileri sürerek itirazın iptalini ve %40 icra inkar tazminatının tahsilini talep ve dava etmiştir.
+Davalı vekili, poliçe teminatının gerçekleşmesi için, taşımanın şehirlerarası bir taşıma olması gerektiği halde kazanı şehirler arası yolcu taşıma esnasında olmadığını ve murisin 8/8 oranındaki kusuru karşısında davacıların tazminat talebinin reddinin gerektiğini savunarak, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne ilişkin olarak verilen kararın temyizi üzerine Dairemizce, kazanın şehirler arası taşıma esnasında meydana gelip gelmediğinin tespit edilmesinin gerektiği gerekçesiyle bozulması sonrasında, bozma kararına uyan yerel mahkemece yeniden yapılan yargılamada, şehirler arası taşıma yapılmadığı ve taşımaya ilişkin bir görevin ölen sürücü tarafından ifası esnasında kazanın meydana gelmediği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacılar vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 01,55 TL temyiz ilam harcının temyiz edenden alınmasına, 08.11.2010 tarihinde oybirliğiyle karar verildi.
