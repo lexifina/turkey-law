@@ -1,0 +1,14 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/10709 E. , 2010/14767 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : ... Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, tapu iptali, arsa paylarının düzenlenmesi, depoların ortak alan olarak belirlenmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacılar vekili; davalı adına "8 adet depo ve özel depo" niteliği ile kayıtlı bulunan 1 nolu bağımsız bölümün tapu kaydının iptali ile arsa paylarının diğer bazı bağımsız bölümlerin arsa payına ilave edilmesi ve bu depoların ortak yer olarak belirlenmesini istemiş, mahkemece davanın kabulüne karar verilmiştir.
+Dosya içerisindeki bilgi ve belgeler ile bilirkişi raporlarının incelenmesinde; gerek tapudan gönderilen 04.07.1964 tarih ve 3886 sayılı, gerekse Belediyeden gönderilen 09.12.1964 tarih 7802 sayılı projelerinde anataşınmazın üçüncü bodrum katında dava konusu depoların gösterildiği, 18.10.1966 tarihinde kat mülkiyetine geçilirken Tapu Sicil Müdürlüğüne verilen tüm kat maliklerinin birlikte düzenleyip imzaladıkları bağımsız bölüm listesinde üçüncü bodrum katta ... adına depolar için 8/100 arsa payı verildiği 13.07.1965 tarihli yapı muayene raporunda da üçüncü bodrum kattaki bu depolardan söz edildiği, kat mülkiyetine geçilmek üzere Tapu Sicil Müdürlüğüne verilen 18.10.1966 tarihli kat mülkiyetine geçilme istemini içeren tüm maliklerin imzaladığı dilekçede de üçüncü bodrum katta 1 nolu bağımsız bölüm olarak 8/100 arsa paylı deponun gösterildiği, keza 18.10.1966 tarihli akit tablosunda da (resmi senet) üçüncü bodrum kattaki ortak yerlerin tek tek sayıldığı, bunların kapıcı dairesi, kömürlük, sığınak, sığınak mutfağı ve duşu olarak gösterildiği ve depoların ortak yerler içerisinde sayılmadığı, bunların akit tablosunun üçüncü sayfasında arsa payı verilerek yukarıda belirtildiği şekilde (1) nolu bağımsız bölüm olarak yazıldığı anlaşılmaktadır. Kat Mülkiyeti Yasası 4. ve 6 maddelerine göre de ortak yerler arasında sayılmayan ve ortak yer olduğuna dair bir kayıt bulunmayan, eklenti olarak da gösterilmeyen depolara arsa payı verilip bağımsız bölüm niteliği kazandırılmış olması yasaya uygundur. Bu durumda (1) numaralı bağımsız bölümün depo niteliği ile arsa payı da verilmek suretiyle davalı adına tapuya tescil edildiği, ortak yer olarak gösterilmediği halde davalının mülkiyet hakkını ortadan kaldırır şekilde bu bağımsız bölümün tapusunun iptali ile arsa paylarının diğer bağımsız bölümlere eklenmesine karar verilmiş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 08.11.2010 gününde oybirliğiyle karar verildi.
