@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4570 E. , 2010/6451 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 8. İCRA MAHKEMESİ
+
+Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarar uğratmak kastiyle ticari işletmenin borçlarını kısmen veya tamamen ödememesi suçundan sanık ...'ün beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ :
+Sanığa isnat edilen suç İİK'nun 333/a maddesinde, "Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticari işletmenin borçlarını kısmen veya tamamen ödemeyerek alacaklıları zarara soktukları takdirde" cezalandırılma öngörüldüğüne göre, takibin kesinleştiği tarih itibariyle borçlunun borcu ödeme gücüne sahip olup olmadığı hususunun saptanabilmesi için şirkete ait ticari defterler ve banka hesapları üzerinde bilirkişi incelemesi yaptırılarak sonucuna göre sanığın hukuki durumunun takdir edilmesi gerekirken eksik araştırma ile beraatine karar verilmesi isabetsiz olduğundan, temyiz itirazları bu itibarla yerinde görülmekle, hükmün istem gibi BOZULMASINA, 08.11.2010 gününde oybirliğiyle karar verildi.
