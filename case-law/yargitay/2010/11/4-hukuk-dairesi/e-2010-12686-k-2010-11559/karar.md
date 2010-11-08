@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2010/12686 E. , 2010/11559 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı TC Orman Bakanlığı vekili Av. ... tarafından, davalılar ... ve ... aleyhine 19/03/2004 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda davanın kabulüne ilişkin olarak verilen 26.06.2009 günlü kararın süresi içinde temyiz edilmemesi nedeni ile davalıların temyiz istemlerinin reddine dair verilen 12.08.2010 günlü kararın Yargıtayca incelenmesi davalılar tarafından istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Kararı temyiz eden davalılara kararın tebliğ edildiği tarih ile temyiz dilekçesinin mahkemeye verildiği tarih arasında yasada öngörülen temyiz süresi geçmiştir. Mahkemece bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine, peşin alınan harcın bundan mahsubuna 08/11/2010 gününde oybirliğiyle karar verildi.
