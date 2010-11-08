@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2010/7576 E. , 2010/8170 K.
+
+"İçtihat Metni"
+Zimmet ve görevi kötüye kullanma suçlarından sanık ...'ın yapılan yargılanması sonunda; atılı suçlardan mahkümiyetine dair, Balıkesir 1. Ağır Ceza Mahkemesinden verilen 08.06.2007 gün 2004/121 Esas, 2007/277 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Zimmet suçundan kurulan hükmün incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olanak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak;
+Tarım Kredi Kooperatifinde muhasebeci olarak görev yapan, kooperatifin yönetici ve denetçisi sıfatı da bulunmayan sanık hakkında TCK.nun 53/5. maddesinin uygulanmasına karar verilmesi; kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Yasanın 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan hüküm fıkrasındaki 5237 sayılı TCK.nun 53/5. maddesinin uygulanmasına ilişkin bölümün çıkartılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+Görevi kötüye kullanma suçundan verilen hükme yönelik temyiz itirazlarına gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazlarının reddine,
+Ancak;
+Sanığın işlediği iddia ve kabul edilen görevi kötüye kullanma suçuna 765 sayılı Yasanın 240. maddesinde öngörülen cezaların üst sınırı itibariyle aynı kanunun 102/4 ve 104/2 maddelerinde belirlenen yedi yıl altı aylık asli ve ilave zamanaşımına tabi olduğu, suç ve inceleme tarihleri arasında bu sürenin gerçekleştiği anlaşıldığından hükmün 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 08.11.2010 tarihinde oybirliğiyle karar verildi.
