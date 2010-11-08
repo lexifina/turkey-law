@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/8242 E. , 2010/6474 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 141 ada 4 parsel sayılı 5437.52 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir .Davacı ... tapu kaydına dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Davacı ...'ın tutunduğu 15.11.1982 gün 14 sayılı tapu kaydının dava konusu 141 ada 4 parsel sayılı taşınmazı kapsamadığı gibi taşınmaz üzerinde tespit tarihinde zilyet davalı ... yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen harcın mahsubu ile geriye kalan 8,25 TL harcın davacıdan alınmasına, 08.11.2010 gününde oybirliği ile karar verildi.
