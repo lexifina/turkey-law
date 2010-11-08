@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2009/15126 E. , 2010/11494 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı Hazine aleyhine 28/04/2008 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 25/12/2008 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince; dava, kıyı kenar çizgisi içinde kalan taşınmazın davacı adına oluşturulmuş olan tapu kaydının iptal edilmesinden dolayı uğranılan maddi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalı tarafından temyiz olunmuştur.
+Somut olayın özelliklerine, zararın haksız eylemden değil karşılıklı hak ve adaletin korunması ilkesinden kaynaklanmasına göre, taşınmazın gerçek değerinin karşılanması gerekmez.
+Yerel mahkemece, açıklanan nedenlerle tazminat tutarından uygun bir indirim yapılmamış olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince, davalının 5.000,00 YTL maddi tazminat ile sorumlu tutulması suretiyle, kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının maddi tazminat tutarına ilişkin ilk paragrafında yer alan “…6.736,50.-…” biçimindeki sayı dizisi silinerek yerine “…5.000,00…” sayı dizisinin yazılmasına; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA 08/11/2010 gününde oybirliğiyle karar verildi.
