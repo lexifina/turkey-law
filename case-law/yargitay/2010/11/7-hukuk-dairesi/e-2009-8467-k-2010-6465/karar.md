@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/8467 E. , 2010/6465 K.
+
+"İçtihat Metni"
+1-Mahkeme hükmünün katılan ..., davalı ..., ... ve davacı ...’un vekili av. ...’e tebliğ edildiğine dair tebliğ belgeleri dosya içerisinde bulunmamaktadır. Mahkeme hükmünün katılan ..., davalı ..., ... ve davacı ...’un vekili Av. ...’e karar tebliğ edilmiş ise, tebliğ belgelerinin dosya içerisine konulması, tebliğ edilmediğinin anlaşılması halinde ise 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliğ edilmesi, temyiz süresinin beklenilmesi,
+2-Davacı ...’un tutunduğu Ağustos 291 tarih ve 113 sayılı tapu kayıt maliki Uzun ... oğlu ...a ait veraset belgesi veya verasete esas aile nüfus kayıt örneğinin ilgilisinden temini ile dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 08.11.2010 gününde oybirliği ile karar verildi.
