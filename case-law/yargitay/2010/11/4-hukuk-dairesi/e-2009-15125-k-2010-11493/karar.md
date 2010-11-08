@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2009/15125 E. , 2010/11493 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... Belediye Başkanlığı aleyhine 12/01/2009 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 21/07/2009 günlü kararın Yargıtay’ca incelenmesi davalı temsilcisi tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kanalizasyonun taşması nedeniyle taşınmazda oluşan maddi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalı tarafından temyiz olunmuştur.
+Dosya içeriğinden, davalı Belediye Başkanlığı'nın sorumluluğu altında bulunan kanalizasyon kanalının bağlı olduğu fosseptik kuyusunun taşarak davacıların taşınmazına zarar verdiği anlaşılmaktadır. Davacı, idarenin sorumluluğundaki kanalın gerekli bakım ve gözetimi yapmamasından dolayı zarara uğradığını ileri sürerek belediyenin hizmet kusuru niteliğindeki eylemine dayandığına göre bu tür isteklerin, 2577 sayılı İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince idari yargı yerinde tam yargı davası olarak ileri sürülmesi gerekir.
+Yerel mahkemece açıklanan yönler gözetilerek, yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddedilmesi gerekirken, işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; bozma nedenine göre davalının öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 08/11/2010 gününde oybirliğiyle karar verildi.
