@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4814 E. , 2010/6455 K.
+
+"İçtihat Metni"MAHKEMESİ : KARŞIYAKA 1. İCRA MAHKEMESİ
+
+Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticari işletmenin borçlarını kısmen veya tamamen ödememesi suçundan sanık ...'nın İİK'nun 333/a, TCK'nun 62/1, 52/2.maddeleri gereğince 5 ay hapis ve 1000.00 TL adli para cezasıyla cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suç İİK’nun 333/a maddesinde, “Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticari işletmenin borçlarını kısmen veya tamamen ödemeyerek alacaklıları zarara soktukları takdirde” cezalandırma öngörüldüğüne göre, takibin kesinleştiği tarih itibariyle borçlunun borcu ödeme gücüne sahip olup olmadığı bilirkişi marifetiyle saptanarak buna göre sanığın hukuki durumunun tayin edilmesi gerekirken, takibin kesinleştiği tarih itibarıyla borçlunun ödeme gücüne sahip olup olmadığını belirtmekten uzak yetersiz bilirkişi raporu esas alınarak sanığın cezalandırılmasına karar verilmesi,
+Kabule göre de; hapis cezası asgari hadden tayin edildiği halde, adli para cezasının asgari hadden uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+İsabetsiz olduğundan, temyiz itirazları bu itibarla yerinde görülmekle, hükmün istem gibi BOZULMASINA, 08.11.2010 gününde oybirliğiyle karar verildi.
