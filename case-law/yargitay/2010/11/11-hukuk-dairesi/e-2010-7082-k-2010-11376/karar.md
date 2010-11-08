@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/7082 E. , 2010/11376 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Ankara 7. Asliye Ticaret Mahkemesi’nce verilen 25.12.2008 tarih ve 2007/132-2008/488 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalıların Türkiye Halk Bankasının yöneticileri ve personeli olduklarını, görev yaptıkları süre içinde dava dışı Yakın Tekstil Ltd.Şti’ne usulsüz kredi kullandırmak suretiyle bankanın zarara uğramasına sebebiyet verdiklerini, kredi karşılığı alınan teminatların yetersiz olması nedeniyle banka alacağının karşılanmadığını, alacağının 026.08.1997 tarihinde 272.740,66 TL olarak tasfiye olunacak alacaklar hesabına aktarıldığını ileri sürerek, banka zararı olarak toplam 80.645,16 TL’nın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemişlerdir.
+Mahkemece verilen görevsizlik kararın Dairemizce bozulması sonrasında, bozma kararına uyan yerel mahkemece yeniden yapılan yargılamada, bilirkişi raporu ve dosya kapsamına göre, kredi kullandırılan dava dışı firma için olumsuz istihbarat bilgisi verilmediği, kredi miktarının üzerinde teminat alındığı, bankacılığın risk taşıyan işlemler olduğu, bankacılık mevzuatı ve uygulamalarına aykırı işlemleri bulunmadığından davalıların sorumluluklarını gerektiren bir durumun olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 4743 sayılı Yasa’nın 6. maddesinin B/4 bendi gereğince, Halk Bankası yargı harçlarından muaf olduğundan, harç alınmasına mahal olmadığına, 08.11.2010 tarihinde oybirliğiyle karar verildi.
