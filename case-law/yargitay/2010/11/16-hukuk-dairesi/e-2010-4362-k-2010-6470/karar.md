@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4362 E. , 2010/6470 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 3. İcra Mahkemesi
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanıklar ..., ... ve ... haklarında açılan davada İİK’nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine karar verilmiş; hüküm, yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+İİK’nun 347.maddesindeki; "üç aylık" ve "bir yıllık" süreler içerisinde şikayette bulunulmasına yönelik düzenleme yargılanabilme koşuludur. Sanıklar hakkında yargılama yapılabilmesi için öncelikle fiilin öğrenildiği tarihten itibaren üç ay ve her halde fiilin işlendiği tarihten itibaren bir yıllık süre içerisinde şikayette bulunulması gerekmektedir. Sanıklara isnat edilen suçun işlendiğinden 11.6.2007 ve 13.8.2007 tarihlerinde yapılan haciz işlemleri nedeniyle haberdar olan müştekinin İİK'nun 347. maddesinde belirtilen üç aylık süre geçtikten sonra 9.6.2008 tarihinde şikayette bulunması nedeniyle şikayet hakkının düşürülmesine karar verilmesinde bir isabetsizlik bulunmamakla hükmün isteme aykırı olarak ONANMASINA, 08.11.2010 gününde oybirliği ile karar verildi.
