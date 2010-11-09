@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2008/7101 E. , 2010/8282 K.
+
+"İçtihat Metni"
+Zimmet ve görevi ihmal suçlarından sanık ...’in yapılan yargılanması sonunda; atılı suçlardan beraetine dair, Burdur Ağır Ceza Mahkemesinden verilen 29.11.2006 gün ve 2005/44 Esas, 2006/347 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle zimmet suçundan verilen beraet hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+Görevi ihmal suçundan kurulan hükmün temyiz incelemesine gelince;
+Görevi ihmal suçu için kanunda öngörülen cezanın üst sınırı itibariyle 765 sayılı TCK.nun 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımına tabi olduğu, sanığın sorgusunun yapıldığı 05.04.2005 tarihinden itibaren zamanaşımını kesen bir işlemin olmadığı, inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, hükmün 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 09.11.2010 tarihinde oybirliğiyle karar verildi.
