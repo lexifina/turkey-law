@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/6151 E. , 2010/8275 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanıklar ... ve ...'nin yargılanmaları sırasında; Silivri 2. Asliye Ceza Mahkemesiyle, Silivri Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Silivri 2. Asliye Ceza Mahkemesi görevsizlik kararını itirazen inceleyip kaldıran Silivri Ağır Ceza Mahkemesinin kararının Silivri'de tek Ağır Ceza Mahkemesi bulunduğundan zımni görevsizlik niteliğinde olmasına ve Silivri 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri Ağır Ceza Mahkemesinin 03.05.2010 gün ve 2010/301 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09.11.2010 tarihinde oybirliğiyle karar verildi.
