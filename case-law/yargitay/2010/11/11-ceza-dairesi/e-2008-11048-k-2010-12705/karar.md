@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/11048 E. , 2010/12705 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 sayılı TCK.nın 504/3, 80, 522, 59, 40. maddeleri gereği 2 şer yıl 5 er gün hapis ve 119.840 ar YTL adli para cezası
+
+Dolandırıcılık suçunda unsur olan hileli davranışların gerçek kişiye yöneltilmesi ve aldatılarak onun veya başkasının zararına olarak, kendisine veya başkasına bir yarar sağlanması gerekmektedir. Sanıkların fikir ve eylem birliği içersinde sahte kredi kartları ile gerçekte bir alışveriş yapılmadığı halde sanıklar ... ve ...’ün işyerindeki üyesi oldukları bankalara ait POS cihazlarından silip çekmek suretiyle haksız kazanç sağladıklarının iddia ve kabul olunduğu somut olayda gerçek kişiye yöneltilen hileli bir davranışta bulunmadığından dolandırıcılık suçunun yasal unsurlarının oluşmadığı sanıkların eylemlerinin sübutu halinde kartları kopyalanan banka sayısınca suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 525/b-2 sonradan yürürlüğe giren 5237 sayılı TCK.nun 245/3. maddesindeki suçları oluşturacağı ve 5252 sayılı Yasanın 9/3. maddesi uyarınca her iki Yasanın ilgili bütün hükümleri somut olaya uygulanarak, ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe yasanın belirlenmesi gerektiği gözetilmeden, uygulamalı karşılaştırma yapılmadan ve suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması,
+Yasaya aykırı, O yer C. Savcısı, sanıklar ..., ... müdafileri ve sanıklar ..., ...’ün temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 09.11.2010 gününde oybirliğiyle karar verildi.
