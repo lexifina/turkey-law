@@ -1,0 +1,13 @@
+(Kapatılan)17. Hukuk Dairesi 2010/5513 E. , 2010/9667 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde, davacı vekili ve davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+Davacı vekili, müvekkiline ait aracın davalıların işleteni ve sürücüsü olduğu aracın çarpması sonucunda hasar gördüğünü ileri sürerek, 11.286,38 TL maddi tazminatın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, davalı ...'ın araç işleteni olmadığı gerekçesi ile bu davalı yönünden davanın reddine, davalı ... aleyhine açılan davanın kısmen kabulü ile, 8.464,79 TL maddi tazminatın davalılardan müteselsilen tahsiline karar verilmiş, hüküm davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+1-Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davalı ... vekilinin yerinde görülmeyen tüm, davacı vekilinin aşağıdaki bent kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.2918 sayılı Karayolları Trafik Kanunu'nun 20/d bendinde, motorlu araçların satış ve devirlerinin Noterliklerde yapılacağı öngörülmektedir. Ancak böyle bir satış ve devir işlemi araç üzerindeki mülkiyet hakkını devre elverişlidir. Anılan yasa maddesinde belirtilen türden resmi bir satış ve devir işlemi yapılmaksızın, satış işlemine dayalı olarak işleten sıfatının ve araç üzerindeki mülkiyet hakkının devredildiğinin kabulü mümkün değildir. Mahkemece, anılan düzenleme gözardı edilerek, resmi bir satış sölzeşmesi bulunmaksızın davalı ...'ın aracı diğer davalıya sattığının ve bu nedenle işeten sıfatının kalmadığı gerekçesi ile bu davalı yönünden davanın reddine karar verilmesi doğru görülmemiştir.
+SONUÇ:Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı ... vekilinin tüm ve davacı vekilinin diğer temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine ve aşağıda dökümü yazılı 485,65 TL kalan onama harcının temyiz eden davalı ...'tan alınmasına 9.11.2010 gününde oybirliğiyle karar verildi.
