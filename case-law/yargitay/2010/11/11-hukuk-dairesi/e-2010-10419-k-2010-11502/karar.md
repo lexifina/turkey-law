@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2010/10419 E. , 2010/11502 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Edirne 1.Asliye Hukuk Mahkemesi’nce verilen 15.07.2008 gün ve 2007/230 - 2008/208 sayılı kararı bozan Daire’nin 12.04.2010 gün ve 2008/12531 - 2010/4042 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2010 tarihinden sonra karar düzeltme sınırı (8.690) TL’na yükseltilmiştir. 12.04.2010 tarihinde temyiz incelemesi yapılan davada şimdilik (6.000) TL’nın tahsili istenmiş, mahkemece davanın faiziyle birlikte (5.444,47) TL üzerinden kısmen kabulüne dair tesis edilen hüküm davalı vekilince temyiz edilmiş ve Dairemizce bozulmuştur. Bu kez davacı vekilince karar düzeltme isteminde bulunulmuşsa da, karar düzeltme istemine konu edilen miktar, (8.690) TL’dan az olduğundan, davacı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 09.11.2010 tarihinde oybirliğiyle karar verildi.
