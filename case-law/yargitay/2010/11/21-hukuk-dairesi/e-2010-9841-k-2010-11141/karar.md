@@ -1,0 +1,12 @@
+(Kapatılan)21. Hukuk Dairesi 2010/9841 E. , 2010/11141 K.
+
+"İçtihat Metni"
+Davacı ... vekili Avukat ... ile davalılar Sosyal Güvenlik Kurumu vekili Avukat Neslihan Günlü VS. aralarındaki tespit davası hakkında Ankara 6. İş Mahkemesinden verilen 2.6.2010 gün ve 1100-255 sayılı hükmün davalılar vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+K A R A R
+
+Nispi harca tabi davalarda, hükmü temyiz eden davalının ilam harcının 1/4'nü peşin olarak yatırması gerekir. (10.5.1965 gün ve 1/1 sayılı İçtihadı Birleştirme Kararı) Öte yandan 06.06.2008 gün ve 26898 mükerrer sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 5766 sayılı Kanunun 11. maddesi ile 492 sayılı Harçlar Kanununda değişiklik gereğince 06.06.2008 tarihinden itibaren Yargıtay’a yapılacak temyiz başvurularından ayrıca temyiz yoluna başvurma harcı alınacaktır.
+Temyiz eden davalılardan Başkent Üniversite Rektörlüğü vekilinin temyiz dilekçesi 03.06.2010 tarihinde, yasal süresi içinde, temyiz esas defterine kaydedilmiş ise de, davalının yüksek öğretim kurumu olduğundan harca tabi olmadığı kabul edilerek peşin temyiz harcı ile temyiz başvuru harcı alınmaksızın dosyanın temyiz incelemesine gönderildiği anlaşılmaktadır.
+2547 sayılı Yasa’nın 56. maddesinin Devlet Bütçesine dâhil olan katma bütçeli Devlet Üniversitelerini kapsamasına davalı vakıf üniversitesinin genel-katma bütçeye dâhil olmadığının açıkça belli olmasına göre, davalı Üniversiteden peşin temyiz harcı ve temyiz yoluna başvuru harcının alınmasının gerekli olduğu ortadadır. Yargıtay Hukuk Genel Kurulunun 2002/12–1101 Esas, 2002/1113 sayılı kararları da bu doğrultudadır.
+Öte yandan 21.5.1985 gün ve 1984/ 5 esas 1985/1 sayılı Y.İ.B.K.’da harca tabi olmasına rağmen hesap edilip ilgilisinden alınmadan temyiz esas defterine kaydedilen temyiz dilekçeleri hakkında da HUMK’nun 434/3 maddesinde öngörülen eksik harç ödenmesi ile ilgili işleminin kıyasen uygulanması ve bu durumda temyiz isteminin temyiz defterine kaydedildiği tarihte yapılmış sayılması gerektiği açıklanmıştır.
+Yukarıda açıklanan nedenlerle davalılardan Başkent Üniversite Rektörlüğü'ne eksik harçları ikmal etmesi için H.U.M.K’ nun 434.maddesi uyarınca mehil verilmesi, süresi içinde harçlar ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harçlar yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 09.11.2010 gününde oybirliğiyle karar verildi
