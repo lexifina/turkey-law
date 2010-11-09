@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/7830 E. , 2010/8253 K.
+
+"İçtihat Metni"
+Suç işlemek amacıyla örgüt kurma, üye olma, 6136 sayılı Yasaya muhalefet, tehdit, tefecilik ve kasten yaralama suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İstanbul 10. Ağır Ceza Mahkemesiyle, Körfez 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, delillerin takdir ve münakaşası ile suç vasfının tayininin üst dereceli mahkemeye ait bulunmasına ve Körfez 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 10. Ağır Ceza Mahkemesinin 02.06.2010 gün ve 2010/240 E. 2010/202 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09.11.2010 tarihinde oybirliğiyle karar verildi.
