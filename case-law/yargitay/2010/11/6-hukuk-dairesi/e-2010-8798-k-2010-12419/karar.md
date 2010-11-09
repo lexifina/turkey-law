@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2010/8798 E. , 2010/12419 K.
+
+"İçtihat Metni"MAHKEMESİ :Yozgat İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibine itiraz edilmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması, kiralananın tahliyesi ve icra inkar tazminatı isteminde bulunmuştur. Mahkemece istemin kabulüne karar verilmesi üzerine karar davalı tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere temyiz olunan kararda gösterilen yazılı gerekçelere göre davalının alacağa yönelik temyiz itirazları yerinde değildir.
+2-Davalının tahliyeye yönelik temyiz itirazlarına gelince; takibe dayanak icra dosyasında bulunan örnek 13 ödeme emrinde yedi günlük itiraz süresi ve otuz günlük ödeme sürelerinin yazılmadığı görülmüştür. İİK.'nun 269/1 maddesinin göndermesiyle olayımızda uygulanması gereken Borçlar Kanunu'nun 260. maddesi hükmü uyarınca temerrüt nedeniyle tahliyeye karar verilebilmesi için istenen kira parasının verilen otuz günlük sürede ödenmemiş bulunması ve ihtarnamede verilen süre içerisinde kira parasının ödenmemesi halinde akdin feshedileceğinin açıkça belirtilmesi gerekir. Yasal koşulları içermeyen ödeme emrinin geçerli bir ödeme emri olduğu kabul edilemez.Karar bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda 1 nolu bentte yazılı nedenlerle alacağa yönelik hüküm kısmının ONANMASINA, 2 nolu bentte yazılı nedenlerle davalının temyiz itirazlarının kabulü ile kararın tahliyeye ilişkin kısmının BOZULMASINA, onanan kısım için temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 9.11.2010 tarihinde oybirliğiyle karar verildi.
