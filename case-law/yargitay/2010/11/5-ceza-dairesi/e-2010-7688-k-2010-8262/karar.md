@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/7688 E. , 2010/8262 K.
+
+"İçtihat Metni"
+Kasten yaralama ve hakaret suçlarından sanıklar ... ve ...'un yargılanmaları sırasında; Biga Asliye Ceza Mahkemesiyle, Çanakkale Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, mağdur sanık ...'un 12.01.2009 günlü tanık Ümit Karakuş'un 10.01.2009 günlü beyanlarında sanık ...'in tanık Ümit'in olaya müdahalesi üzerine eylemine son verdiğinin belirtilmesine göre suç vasfının tayin ve takdirinin üst dereceli Ağır Ceza Mahkemesine ait bulunmasına ve Biga Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çanakkale Ağır Ceza Mahkemesinin 06.01.2010 gün ve 2009/513 E. 2010/3 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09.11.2010 tarihinde oybirliğiyle karar verildi.
