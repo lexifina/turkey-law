@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/6951 E. , 2010/8279 K.
+
+"İçtihat Metni"
+Nitelikli dolandırıcılık suçundan sanıklar ... ve ... haklarında yapılan yargılanmaları sırasında; Adana 9. Asliye Ceza Mahkemesiyle, Adana 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Adana 1. Ağır Ceza Mahkemesi tarafından verilen 30.10.2009 gün ve 2009/378 Esas, 2009/456 Karar sayılı görevsizlik kararına karşı sanık ... tarafından süresinde itiraz edildiği, CMK.nun 5/2. maddesine göre adli yargı içerisindeki mahkemeler bakımından verilen görevsizlik kararlarının itirazı kabil kararlardan olması ve itiraz konusundan merciince bir karar verilmemiş olması nedeniyle Adana 1. Ağır Ceza Mahkemesinin görevsizlik kararının kesinleşmediği, bu nedenle ortada çözümü gereken görev uyuşmazlığı henüz oluşmadığından, vaki itiraz konusunda merciince karar verilmek üzere dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09.11.2010 tarihinde oybirliğiyle karar verildi.
