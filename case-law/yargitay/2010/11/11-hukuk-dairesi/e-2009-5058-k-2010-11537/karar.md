@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2009/5058 E. , 2010/11537 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Bolvadin Asliye Hukuk Mahkemesi’nce verilen 21.01.2009 tarih ve 2007/341 - 2009/11 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkillerinin LİKİTGAZ ve MİLANGAZ markaları ile sıvılaştırılmış petrol gazı dolum, satış ve dağıtım faaliyetinde bulunduğunu, davalının bayi olmadığı halde müvekkillerine ait markaları taşıyan tüpleri ticari amaçla bulundurarak piyasaya sunduğunun ortaya çıktığını ileri sürerek, davalı eylemlerinin marka hakkına tecavüz ve haksız rekabet teşkil ettiğinin tespiti ile men’ini, tüplerin toplatılmasını, ıslah ile artırılmış olarak toplam 4.456,50 YTL maddi ve 5000 YTL manevi tazminatın temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalının deposunda bulunan davacılara ait LİKİTGAZ ve MİLANGAZ markalı tüpler nedeniyle davalının eyleminin markaya tecavüz ve haksız rekabet teşkil ettiği, bu nedenle davacının maddi ve manevi zararının olduğu gerekçesiyle, haksız rekabetin tesbit ve menine, 4.456,50 YTL maddi ve 3.750 YTL manevi tazminatın temerrüt faizi ile birlikte davalıdan tahsiline ve hükmün ilanına karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 422.76 TL temyiz ilam harcının temyiz edenden alınmasına, 09.11.2010 tarihinde oybirliğiyle karar verildi.
