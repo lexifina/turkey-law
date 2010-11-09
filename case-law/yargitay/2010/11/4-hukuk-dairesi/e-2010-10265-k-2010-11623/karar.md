@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2010/10265 E. , 2010/11623 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 04/12/2008 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 10/06/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılar ... ve Bağımsız Gaz. Yay. A.Ş vekili, duruşmasız olarak da davacı vekili taraflarından süresi içinde istenilmekle, daha önceden belirlenen 09/11/2010 duruşma günü için yapılan tebligat üzerine temyiz eden davalılar vekili Av. ... ile karşı taraftan davacı vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve temyiz eden davacı yararına takdr olunan 750,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 297,00 TL'sinin temyiz eden davalılar Bağımsız Gaz. Yay. A.Ş ve ...'a, 17,15 TL'sinin de temyiz eden davacıya yükletilmesine ve peşin alınan harçların bundan mahsubuna 09/11/2010 gününde oybirliğiyle karar verildi.
