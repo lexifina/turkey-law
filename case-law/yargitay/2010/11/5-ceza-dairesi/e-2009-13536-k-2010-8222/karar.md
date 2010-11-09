@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2009/13536 E. , 2010/8222 K.
+
+"İçtihat Metni"
+Sarkıntılık ve söz atma suçlarndan sanık ...’in yapılan yargılanması sonunda; atılı suçlardan mahkümiyetine dair, Bursa 10. Asliye Ceza Mahkemesinden verilen 09.04.2008 gün ve 2003/1029 Esas, 2008/467 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanık müdafii ve katılanlar vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan sarkıntılık ve söz atma suçlarının takibi şikayete bağlı olup katılanlar vekilinin temyiz aşamasında mahkemeye sunduğu 02.05.2008 günlü dilekçesinde sanık hakkındaki şikayetinden vazgeçtiğini beyan ettiğinden, öncelikle katılanlara şikayetten vazgeçme hususu, sanığa da vazgeçmeyi kabul edip etmediği sorulup, sonucuna göre 5237 sayılı TCK.nun 73. maddesi de gözetilerek mahkemesince bir karar verilmesi lüzumu,
+Bozmayı gerektirmiş, katılanlar vekili ve sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden esası incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 09.11.2010 tarihinde oybirliğiyle karar verildi.
