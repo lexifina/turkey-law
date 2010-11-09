@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2008/10770 E. , 2010/7299 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/08/218919
+
+Bir suçu gizlemek veya bir suçun delillerini gizlemek yada yakalanmamak amacıyla ...'yı öldürmekten ve yağmadan sanık ..., suçu bildirmeme ve suç eşyasının satın alınması veya kabul edilmesi suçlarından sanıklar ... ile ...'in yapılan yargılanmaları sonunda: ...'ın hükümlülüğüne, adıgeçen sanıklar ... ile ...'in beraatlerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 25/02/2008 gün ve 194/33 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’in yağma amaçlı insan öldürme ve yağma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre sanıklar Samiye ve ... haklarında elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış beraatlarına dair verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, eylemin tek olduğuna vesaireye yönelen, katılan vekilinin sanık .... ve ... haklarında verilen beraat kararının yersizliğine, sanık ...’in asli fail olduğuna vesaireye ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık ... hakkında verilen kısmen resen de temyize tabi bulunan mahkumiyet hükümleri ile sanıklar ... ve ... hakkında verilen beraat hükümlerinin tebliğnamedeki düşünce gibi (ONANMASINA), 09/11/2010 gününde oybirliği ile karar verildi.
