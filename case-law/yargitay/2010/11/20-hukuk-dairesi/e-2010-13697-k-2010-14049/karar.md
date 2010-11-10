@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/13697 E. , 2010/14049 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+1957 yılında yapılan kadastro sırasında .... Köyü 195 parsel sayılı 18.720m2 yüzölçümündeki taşınmaz Şubat 1294 yoklama tarih 186 sıra nolu tapu kaydı uygulanarak tarla niteliği ile ... Sivri adına tespit edilmiş, daha sonra Kadastro Müdürlüğünce düzenlenen 21.1.2003 tarihli değişiklik beyannamesi ile 1151, 1152 ve 1153 parsellere ifraz edilmiştir. 1153 parsel sayılı 11.395 m2 yüzölçümündeki taşınmaz tarla niteliği ile davalılar ... ve ... adlarına tapuda kayıtlıdır. Davacı Hazine; 1153 parsel sayılı taşınmazın orman ağaçları ile kaplı, eylemli biçimde orman olduğundan tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline karar verilmesi istemiyle dava açmıştır. Mahkemece, davanın kısmen kabulüne, dava konusu taşınmazın fen bilirkişi tarafından düzenlenen krokili raporda (A) ile işaretlene 460,96 m2 yüzölçümlü bölümünün tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 1942 yılında 3116 Sayılı Yasa hükümlerine yapılıp kesinleşen orman kadastrosu, 1957 yılında genel arazi kadastrosu, 23.1.1981 tarihinde ilan edilerek kesinleşen sınırlaması yapılmamış yerlerde orman kadastrosu, aplikasyon ve 2. madde uygulaması, 03.07.1989 tarihinde ilan edilerek kesinleşen sınırlaması yapılmamış yerlerde orman kadastrosu, aplikasyon ve 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, bilirkişi krokisinde (A) işaretli bölümün 1989 yılında kesinleşen orman sınırları içinde, kalan bölümün ise orman sınırları dışında kaldığı belirlendiğinden yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 10/11/2010 gününde oybirliği ile karar verildi.
