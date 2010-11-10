@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/291 E. , 2010/6550 K.
+
+"İçtihat Metni"
+1-Dava konusu 107 ada 10 parsel sayılı taşınmazı batı ve güney yönünde ....,Köyü çalışma alanında kalan komşu taşınmazlar ile bir arada gösteren kadastro pafta örneğinin Kadastro Müdürlüğünden getirtilmesi,
+2-Getirtilen pafta örneğine göre sözü edilen komşu taşınmazların ada ve parsel numaraları belirlenerek bu parsellerin onaylı tutanak örnekleri ile varsa dayanakları tapu kayıtlarının Tapu Scil Müdürlüğünden, vergi kayıtlarının ilgili merciilerinden yada Devlet Arşivleri Genel Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 10.11.2010 gününde oybirliği ile karar verildi.
