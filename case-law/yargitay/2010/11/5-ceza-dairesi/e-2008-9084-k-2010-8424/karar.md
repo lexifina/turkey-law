@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2008/9084 E. , 2010/8424 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...'ın bozma üzerine yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Rize Ağır Ceza Mahkemesinden verilen 10/12/2007 gün ve 2006/220 Esas, 2007/285 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi;
+Ceza Genel Kurulunun 12.02.2008 günlü 2007/9-230 Esas, 2008/23 sayılı kararı gereğince sonuç ceza miktarı nedeniyle sanık müdafiin duruşmalı inceleme talebinin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+CMK.nun 2/e, 158/1 ve 160. maddelerine ve Ceza Genel Kurulunun dairemizce de benimsenen 17.06.2006 gün 2006/5-165-213 sayılı kararına göre; soruşturmanın, “kanuna göre yetkili mercilerce suç şüphesinin öğrenilmesinden iddianamenin kabulüne kadar geçen evreyi” ifade ettiği ve soruşturmanın Cumhuriyet Başsavcılığı veya kolluk makamlarınca suçun işlendiğinin öğrenilmesiyle başladığı dikkate alınarak, sanığın, Cumhuriyet Başsavcılığına yapılan ve 09.07.2002 tarihinde havale edilen suç duyurusundan önce zimmetine geçirdiği parayı tamamen iade ettiği anlaşıldığından cezasından 5237 sayılı TCK.nun 248/1. maddesi uyarınca 2/3 yerine aynı Kanunun 248/2 maddesi gereğince 1/2 oranında indirim yapılması sonucu fazla ceza tayini,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi gereğince BOZULMASINA, 10.11.2010 tarihinde oybirliğiyle karar verildi.
