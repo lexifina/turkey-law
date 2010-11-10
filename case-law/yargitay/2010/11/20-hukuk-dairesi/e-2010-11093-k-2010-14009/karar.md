@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/11093 E. , 2010/14009 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali tescil ve elatmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, ... İli, Merkez, ...Mahallesi 779 ada 62 parsel sayılı 1673,90 m² yüzölçümündeki taşınmazın, tapuda davalı ... adına koruluk vasfıyla kayıtlı olduğunu, yörede 64 numaralı Orman Kadastro Komisyonu tarafından 2007 yılında 6831 Sayılı Yasa gereği Orman Kadastrosu ve 2/B uygulama çalışması yapıldığını, çekişmeli taşınmazın 2007 yılında yapılan ve kesinleşen orman kadastrosu sınırları içinde kaldığını belirterek davalı ... adına koruluk niteliği ile kayıtlı olan tapu kaydının iptali ve orman niteliği ile Hazine adına tescilini istemiştir. Mahkemece,davanın kabulüne ve ... Merkez, Kirazlıdere Mahallesi, Cilt:6, Sayfa:513, Cinsi: koruluk olan 1673,90 m² yüzölçümündeki davalı ... Hazinesi adına kayıtlı 779 ada 62 parsel sayılı taşınmazın tapusunun iptali ile, orman vasfıyla hazine adına kayıt ve tesciline, dava konusu taşınmazın iyi niyetli üçüncü kişilere devir ve temlikini ve üzerinde aynı hak tesisini önlemek için tapu kaydına konulan ihtiyati tedbir şerhinin karar kesinleşinceye kadar devamına ve karar kesinleşinceye kadar davalının dava konusu taşınmaza vaki müdahalesinin men'ine karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosu sınırları içinde kalan tapu kaydının iptali, tescili ve elatmanın önlenmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 04/10/2006 tarihinde ilanı yapılıp kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın orman tahdidi içinde kalan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 10/11/2010 gününde oybirliği ile karar verildi.
