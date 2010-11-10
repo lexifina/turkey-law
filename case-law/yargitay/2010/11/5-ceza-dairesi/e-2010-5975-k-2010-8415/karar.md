@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/5975 E. , 2010/8415 K.
+
+"İçtihat Metni"
+Taksirle ölüme neden olma suçundan sanıklar ..., ... ve ...'ın yargılanmaları sırasında; Muğla 1. Ağır Ceza Mahkemesiyle, Ortaca Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Ortaca Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen Muğla 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak, görevsizlik kararının CMK.nun 271/4. maddeleri uyarınca kesin olarak kaldırılmasına karar verdiği, bu kararın kanun yararına bozma yoluna başvurulup usulen kaldırılmadığı müddetçe bağlayıcı ve kesin nitelikte bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının henüz doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesinin temini için Yargıtay C.Başsavcılığına TEVDİİNE, 10.11.2010 tarihinde oybirliğiyle karar verildi.
