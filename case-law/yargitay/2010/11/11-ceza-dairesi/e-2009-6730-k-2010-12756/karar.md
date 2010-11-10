@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/6730 E. , 2010/12756 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : PTT banka veya kamu kurumlarını kul.dolandırıcılık
+HÜKÜM : 5237 s.y. TCk.nın 158/1-f, 43, 62, 52, 53 mad. Ge.2 yıl 1 ay hapis ve 14.320 YTL adli para cezası-yine aynı uygulama maddelerine göre ikinci kez 2 yıl 1 ay hapis ve 3.500 YTL adli para cezasına ilişkin
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen "dolandırıcılık" suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi oldukları, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 05.05.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 10.11.2010 gününde oybirliği ile karar verildi.
