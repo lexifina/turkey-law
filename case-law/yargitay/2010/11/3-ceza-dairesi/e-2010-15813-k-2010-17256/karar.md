@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2010/15813 E. , 2010/17256 K.
+
+"İçtihat Metni"
+Silâhla kasten yaralama suçundan sanık ... hakkında açılan kamu davasının 765 sayılı Türk Ceza Kanunu'nun 102/4. maddesi uyarınca ortadan kaldırılmasına dair Beykoz 2. Asliye Ceza Mahkemesinin 22/10/2009 tarihli ve 2009/756-733 sayılı kararına karşı Adalet Bakanlığının 23.06.2010 tarih ve 41881 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 27.07.2010 tarih ve 2010/165877 sayılı tebliğnamesi, Yargıtay 2. Ceza Dairesinin 22.9.2010 tarih ve 2010/25737-2010/26275 sayılı kararıyla Dairemize gönderilmekle incelendi.
+Mezkur İhbarnamede;
+Dosya kapsamına göre, sanığın üzerine atılı suçun gerektirdiği cezanın tür ve miktarı nazara alındığında, suçun işlendiği 24/09/2005 tarihi ile hükmün verildiği 22/10/2009 tarihi arasında, suç tarihi itibarıyla yürürlükte bulunan 5237 sayılı Türk Ceza Kanunu'nun 66/1-e maddesinde öngörülen 8 yıllık zamanaşımı süresinin gerçekleşmediği gözetilmeden yazılı şekilde karar Verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK'nın 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü;
+Dosyanın incelenmesinde; suç tarihinin 24.09.2005, İddianame tarihinin 27.05.2009, karar tarihinin 22.10.2009 olduğu anlaşıldığından, sanığa yüklenen suçun gerektirdiği cezanın kanunda belirtilen türü ve üst sınırına göre; dava 5237 sayılı TCK’nın 66/3 maddesi uyarınca 15 yıllık zamanaşımı süresine tabi olduğu anlaşıldığından kanun yararına bozma isteminin kabulüne karar vermek gerekmiştir.
+Buna göre;
+Adalet Bakanlığı’nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden Beykoz 2. Asliye Ceza Mahkemesinin 22/10/2009 tarihli ve 2009/756-733 sayılı kararının 5271 sayılı Ceza Muhakemesi Kanununun 309/4-c maddesi uyarınca aleyhe sonuç doğurmamak üzere kanun yararına BOZULMASINA,dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.11.2010 gününde oybirliğiyle karar verildi.
