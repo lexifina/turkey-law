@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/5369 E. , 2010/12732 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Belgede Sahtecilik
+HÜKÜM : ...: 765 Sayılı TCK'nun 355, 59/2, 94, 647 Sayılı Kanunun 6. maddeleri uyarınca Erteli 1 Ay 20 Gün Hapis ve 117 YTL Adli Para Cezası, ...: 765 Sayılı TCK'nun 350/1-3, 80, 59/2, 51/1-3-7 maddeleri uyarınca Erteli 11 ay 20 Gün Hapis Cezası
+
+5237 sayılı TCK. nun 7 ve 5252 sayılı Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen sahte nüfus cüzdanı ve pasaport kullanmak, şehadetnamede sahtecilik suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihlerinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK. nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği sanık ... yönünden 04.07.2001, sanık ... yönünden 01.12.2001 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK. nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 10.11.2010 gününde oybirliğiyle karar verildi.
