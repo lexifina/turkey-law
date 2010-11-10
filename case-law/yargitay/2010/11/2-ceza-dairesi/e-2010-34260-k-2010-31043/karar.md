@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2010/34260 E. , 2010/31043 K.
+
+"İçtihat Metni"
+
+Bıçakla müessir fiil suçundan sanık ... hakkında yapılan yargılama sonucunda, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına dair, (BAKIRKÖY) 3. Çocuk Mahkemesinin 13/03/2008 tarihli ve 2007/659 esas, 2008/342 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 29/09/2010 gün ve 2010/11329/59785 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 21/10/2010 gün ve 2010/255742 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. fıkrasında yer alan "Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabilir." şeklindeki düzenleme nazara alındığında, öncelikle mahkemece anılan Kanun'un 232/6. maddesi uyarınca denetime imkân verecek biçimde bir hüküm kurulması gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma istemi yerinde görüldüğünden (BAKIRKÖY) 3.Çocuk Mahkemesinden verilip kesinleşen 13.03.2008 gün ve 2007/659, 2008/342 sayılı kararın, 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesinin 4.fıkrasının (a) bendi uyarınca BOZULMASINA, sonraki işlemlerin mahkemesince yerine getirilmesine, 10.11.2010 tarihinde oybirliğiyle karar verildi.
