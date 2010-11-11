@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2531 E. , 2010/6548 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 227 ada 6 parsel sayılı 1000 metrekare yüzölçümündeki taşınmaz, 09.12.1957 tarih 12 numaralı tapu kaydı nedeniyle Hazine adına; 227 ada 7 parsel sayılı 1281.49 m2 yüzölçümündeki taşınmaz Toprak Tevzi Komisyonunca köy yerleşim yeri olarak belirlenen 527 parsel sayılı alanda kaldığı açıklanarak ve aynı ada 6 parsel sayılı taşınmaza uygulanan tapu kaydının "Hazine" okuması nedeniyle Hazine adına tespit edilmiş; 227 ada 6 parsel sayılı taşınmaza ait tutanağın beyanlar hanesinde zilyedinin İbrahim oğlu ... olduğu belirtilmiştir. Davacı ... oğlu ..., yasal süresi içinde satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli parsellerin davacı İbrahim oğlu ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 11.11.2010 gününde oybirliği ile karar verildi.
