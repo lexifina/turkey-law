@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2009/14371 E. , 2010/11733 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Av. ... tarafından, davalı ... aleyhine 29/05/2008 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 19/06/2009 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Öteki temyiz itirazına gelince; dava, haksız eylem nedeniyle kişilik haklarına saldırıdan dolayı uğranılan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istem reddedilmiş; karar, davacı tarafından temyiz olunmuştur.
+Davacının manevi tazminat istemine dayanak yaptığı olaylardan birisi, davalının davacıya “sen provokatörsün, sen konuşma” biçiminde hakaret ettiği iddiasıdır. Yerel mahkemece bu istek zamanaşımı nedeniyle reddedilmiştir.
+Borçlar Yasası'nın 60/2 maddesi gereğince zarara yol açan eylemin, aynı zamanda suç sayılan bir eylemden doğmuş olması durumunda olayda uygulanacak zamanaşımı süresi, o suçun bağlı olduğu (uzamış) ceza zamanaşımı süresidir. Davalıya yöneltilen eylem kanıtlanması durumunda 5237 sayılı Türk Ceza Yasası'nın 125. maddesinde tanımlanan hakaret suçunu oluşturacağından uygulanacak ceza zamanaşımı süresi, aynı Yasası'nın 66/1-e maddesi uyarınca 8 yıldır. Eldeki dava ise yasal düzenlemelere göre zamanaşımı süresi geçmeden açılmıştır.
+Yerel mahkemece açıklanan yönler gözetilerek, davalının zamanaşımı savunmasının reddiyle işin esası incelenip varılacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan gerekçeyle, yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; öteki temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 11/11/2010 gününde oybirliğiyle karar verildi.
