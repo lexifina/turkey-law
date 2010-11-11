@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/6490 E. , 2010/8456 K.
+
+"İçtihat Metni"
+2863 sayılı Yasaya aykırılık suçundan sanıklar ... ve ...'nin yargılanmaları sırasında; Bakırköy 5. Asliye Ceza Mahkemesiyle, Bakırköy 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve her iki mahkeme arasında doğan görev uyuşmazlığının çözümüne ilişkin Dairemizin 8.8.2006 tarih, 2006/8321-6601 sayılı merci tayini kararının kesin ve uyulmasının zorunlu bulunmasına ve Bakırköy 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 5. Ağır Ceza Mahkemesinin 03.03.2008 gün ve 2006/230 E. 2008/74 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11.11.2010 tarihinde oybirliğiyle karar verildi.
