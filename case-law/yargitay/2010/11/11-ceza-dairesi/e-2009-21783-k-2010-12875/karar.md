@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/21783 E. , 2010/12875 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 sayılı TCk.nun 503/1, 59/2, 72 maddeleri (ile 647 sayılı K.nun 4 maddesi) gereğince 2.675,00 YTL adli para cezası
+
+Suçun finans kurumunun maddi varlığı olan çek kullanılmak suretiyle işlendiğinin iddia ve kabul olunması karşısında, sanığın eyleminin 765 sayılı TCK.nun 504/3.maddesine (5237 sayılı TCK m.158/f) uygun olup olmadığı ve delilleri değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde karar verilmesi yasaya aykırı ise de usul ekonomisi gözetilerek;
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Yasanın 9.madde hükümleri karşısında; sanığa yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımı, 30.01.2002 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiğinden sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde verilen yetkiye dayanılarak sanık hakkındaki kamu davasının vaki zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 11.11.2010 gününde oybirliği ile karar verildi.
