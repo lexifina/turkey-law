@@ -1,0 +1,5 @@
+(Kapatılan)16. Hukuk Dairesi 2010/1318 E. , 2010/6518 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında Hanak Kadastro Mahkemesi'nin 2007/132 esas sayılı dosyanın yapılan yargılaması sonunda mahkemenin 06.07.2009 tarihli kararıyla 2007/132 Esas sayılı dosyanın 2007/131 Esas sayılı dosyası ile birleştirilmesine karar verilmiştir. Mahkemenin 2007/131 Esas sayılı dosyasında yapılan yargılama sonunda verilen karar temyiz edilmekle Dairemizin 2010/1319 Esas sırasına kayıt edilmiştir. Bu kaydın kalemde yapılması sırasında, 2007/131 Esas sayılı dosyanın ekinde bulunan ve 06.07.2009 tarihli birleştirme kararı ile 2007/131 Esas sayılı dosya ile birleştirilmesine karar verilen 2007/132 Esas sayılı dosyanın sehven Dairemizin 2010/1318 sayılı Esasına kaydedildiği anlaşılmıştır. Hal böyle olunca; Dairemizin 2010/1318 sırasında kayıtlı Esasın tetkiksiz kapatılmasına ve bu Esasta kayıtlı dosya ve eklerinin Dairemizin 2010/1319 Esas sayılı dosyasının içine konulmasına, 11.11.2010 gününde oybirliği ile karar verildi.
