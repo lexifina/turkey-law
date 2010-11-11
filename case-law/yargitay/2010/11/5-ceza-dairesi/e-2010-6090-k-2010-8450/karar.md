@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/6090 E. , 2010/8450 K.
+
+"İçtihat Metni"
+Ruhsatsız silah, mermi taşıma, bulundurma, yaralamaya teşebbüs ve silahla ateş etmek suçlarından sanık ... ...'ın yargılanması sırasında; Trabzon 2. Ağır Ceza Mahkemesiyle, Trabzon 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, suç niteliğini belirlemek, delillerin taktiri ve değerlendirilmesi görevinin üst dereceli mahkemenin görevinde bulunmasına ve Trabzon 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Trabzon 2. Ağır Ceza Mahkemesinin 23.05.2008 gün ve 2008/99 E. 2008/72 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11.11.2010 tarihinde oybirliğiyle karar verildi.
