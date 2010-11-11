@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/58 E. , 2010/6600 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 103 ada 123 ve 127 parsel sayılı sırasıyla 16100,76 metrekare ve 3949,64 metrekare yüzölçümündeki taşınmazlar tapu kaydına dayanılarak davalı ... adına tespit edilmiştir. Davacı hazine dava konusu taşınmazların devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu taşınmazların davacı hazinenin temliki ile oluşan davalı tarafa ait 20.1.1937 tarih 203 ve 884 sayılı tapu kayıtlarının kapsamında kaldıkları, davacı hazinenin satışı ile taşınmazlarda kayda dayalı bir hakkının kalmadığı, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 11.11.2010 gününde oybirliği ile karar verildi.
