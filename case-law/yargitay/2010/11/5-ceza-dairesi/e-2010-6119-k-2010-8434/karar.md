@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/6119 E. , 2010/8434 K.
+
+"İçtihat Metni"
+Terör örgütünün propagandasını yapmak suçundan sanık ...’ın yapılan yargılanması sırasında; İzmir 8. Ağır Ceza Mahkemesi (CMK.nun 250. maddesi ile görevli) ile Bodrum 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, suç tarihi 21.03.2008 itibariyle sanığın 15 yaşı içinde olmasına, 6008 sayılı Yasanın 8. maddesi hükmüne ve İzmir 8. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre yerinde görülmeyen Bodrum 1. Asliye Ceza Mahkemesinin 26.02.2010 gün ve 2010/313 E. 2010/201 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11.11.2010 tarihinde oybirliğiyle karar verildi.
