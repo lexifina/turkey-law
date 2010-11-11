@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/9969 E. , 2010/11610 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 12. Asliye Ticaret Mahkemesi’nce verilen 04.06.2008 gün ve 2007/591-2008/285 sayılı kararı bozan Daire’nin 20.04.2010 gün ve 2008/11634-2010/4248 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, taraflar arasındaki 11.12.2002 tarihli sözleşme ile müvekkilinin davalıya ait 20.000 ton emtianın taşınması işini üstlendiğini, davalı idare 01.04.2004 tarihli yazısıyla 11.03.2004 tarihinde sözleşmenin sona erdiğini belirttiğinden müvekkili şirkete 14.395.840 kg taşıma yaptırıldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 5.604.160 kg eksik taşıtmadan kaynaklanan 3.000,00 TL müspet ve 17.000,00 TL menfi zararın temerrüt faiziyle davalıdan tahsilini istemiş, 09.06.2005 tarihli dilekçe ve 06.10.2005 tarihli ıslah dilekçesi ile dava dilekçesinde maddi hata yapıldığını belirterek taleplerini 17.000,00 TL müspet ve 3.000,00 TL menfi zarar olarak düzeltmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulü ile 17.000,00 TL müspet zararın davalıdan tahsiline karar verilmiş, davalı vekilince temyiz edilen karar Dairemizin 20.04.2010 tarihli kararında yazılı gerekçeyle davalı yararına bozulmuştur.
+Bu kez davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre ve taraflar arasındaki dosyalardaki kar marjının değerlendirilecek bulunmasına göre davacı vekilinin karar düzeltme isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin REDDİNE, alınması gereken 35,50 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 172,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 11.11.2010 tarihinde oybirliğiyle karar verildi.
