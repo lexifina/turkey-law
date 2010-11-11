@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/6460 E. , 2010/12868 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bankayı aracı kılmak suretiyle kredi kartı ile dolandırıcılık
+HÜKÜM : 5237 sayılı TCY.nın 158/1-f, 43, 62, 53. maddeleri gereği 2 yıl 1 ay hapis ve 1.820 YTL adli para cezası
+
+5237 Sayılı TCK:nun 43. maddesinin uygulanması sırasında 2 sene 6 ay yerine 2 sene hapis cezası yazılması bilahare 5237 Sayılı TCK.nun 62. maddesinin verilmesi gereken ceza üzerinden doğru olarak uygulanması nedeniyle mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Sanıkların; mağdura ait kredi kartını haksız bir şekilde ele geçirip değişik işyerlerinden alışveriş yapmaktan ibaret eylemlerinin 5237 sayılı T.C.K.nun 245/1, 43 maddelerine uygun bulunması nedeniyle 765 sayılı T.C.K.nun 504/3, 80, 522. maddeleriyle 5237 sayılı T.C.K.nun 245/1, 43 maddelerinin birbirleriyle karşılaştırılması suretiyle lehe olan kanunun tespiti yerine 158/1-f maddesiyle karşılaştırılarak 158/1-f, 43,62 maddelerle yapılan uygulamanın lehe kabulüyle yazılı şekilde eksik ceza tayini isabetsizliği aleyhe temyiz olmadığından bozma sebebi yapılmamıştır,
+Hükmolunan ceza miktarı itibariyle 5728 sayılı Yasa ile değişik 5271 sayılı CMK.nun 231.maddesinin uygulanma olanağı bulunmayan sanıklar hakkında toplanan deliller karar yerinde incelenip, yüklenen dolandırıcılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebep takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, lehe yasa belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanıklar müdafisinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA 11.11.2010 gününde oybirliğiyle karar verildi.
