@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/10695 E. , 2010/14061 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki orman ve arazi kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi, Burhan Köyünde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. madde hükümlerine göre yapılan orman kadastrosunda orman alanlarının kısmi ilana çıkartıldığını, dilekçeye ekli memleket haritasında 41 ile gösterilen alanın orman sayılan yerlerden olduğu halde orman sınırları dışında bırakıldığını belirterek, Hazine ve köy tüzelkişiliğine husumet yönelterek açtığı davada bu alanın orman niteliğiyle Hazine adına tescilini istemiştir. Yapılan keşif sırasında dava konusu edilen yerin bir kısmının yol olarak bırakıldığı anlaşıldığından kadastro mahkemesince bu bölüm hakkında 3402 Sayılı Yasanın 26/son bendi gereğince görevsizlik kararı verilmiş, dosyanın gönderildiği Asliye Hukuk Mahkemesi tarafından da taşınmazın değeri gözetilerek Sulh Hukuk Mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiştir. Mahkemece; davanın kabulüne ve Burhan Köyü 300 ada 1 ve 301 ada 1 nolu taşınmazlar arasında kalan krokide yol olarak gösterilen 1039,67 m² bölümün orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman ve arazi kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükümlerine göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 11.11.2010 gününde oybirliği ile karar verildi.
