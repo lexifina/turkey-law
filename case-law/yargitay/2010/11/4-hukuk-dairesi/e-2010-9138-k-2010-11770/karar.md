@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/9138 E. , 2010/11770 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 19/02/2007 gününde verilen dilekçe ile üyelikten çıkarma kararının iptalinin istenmesi üzerine mahkemece yapılan yargılama sonunda; verilen kararın dairece bozulması üzerine bozmaya uyularak davanın reddine dair verilen 11/05/2010 günlü kararın Yargıtay’ca incelenmesi davacı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, ... üyeliğinden çıkarma kararının iptali istemine ilişkindir. Yerel mahkemece istem reddedilmiş; karar davacı tarafından temyiz olunmuştur.
+Yerel mahkemenin ilk kararı Dairemizce; davanın ... Ana Sözleşmesi'nde belirtilen düzenlemelere uygun olarak açılıp açılmadığının araştırılması ve bu sözleşme gözetilerek uyuşmazlığın çözümlenmesi gerektiği belirtilerek, eksik inceleme gerekçesiyle bozulmuş; yerel mahkemece bozmaya uyularak ... Ana Sözleşmesi'nin 10. maddesi gereğince dava konusu edilen 06.01.2007 günlü Yönetim Kurulu kararının ilk genel kurulda kesin karara bağlanmadığı saptanmış ise de, aynı madde gereğince yönetim kurulu kararının davacıya tebliğ edilip edilmediği ve tebliğ edilmemişse üç ay içerisinde yargı yerinde iptal davası açılıp açılmadığı ve buna bağlanan sonuçlar yönünden inceleme yapılmamıştır.
+Yerel mahkemece bozmaya uyulduğuna göre, Dairemiz bozma kararında belirtilen konularda gerekli araştırma yapılıp sonucuna göre bir karar verilmesi gerekirken, bozma kararının gereği yerine getirilmeden, eksik incelemeyle yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle davacı yararına BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 11/11/2010 gününde oybirliğiyle karar verildi.
