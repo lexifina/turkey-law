@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/18239 E. , 2010/12839 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : 765 Sayılı TCY. nın 510, 522, 59/2, 647 S.Y. nın 4, 5, 6. maddeleri gereğince 3.150 YTL. adli para cezasına, taksitlendirmeye ve ertelemeye dair.
+
+Hükmün gerekçe bölümünde; sanığın suçun işlenmesiyle katılanın uğradığı zararı karşılamamış olması nedeniyle koşulları bulunmadığından hükmün açıklanmasının geri bırakılmasına karar verilemeyeceğinin kabul edilmesi karşısında tebliğnamede yer verilen düşünceye iştirak olunmamıştır.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan katılan vekilinin 5237 sayılı TCK’nun 155/2 maddesinin uygulanması gerektiğine, cezanın ertelenemeyeceğine, temel cezanın eksik tayin edildiğine, 765 Sayılı TCY. nın 522. maddesi uyarınca cezanın artırılmasına karar verilirken eksik artırım yapıldığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 11.11.2010 gününde oybirliğiyle karar verildi
