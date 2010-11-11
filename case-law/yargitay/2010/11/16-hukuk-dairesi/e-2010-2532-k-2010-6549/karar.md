@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2532 E. , 2010/6549 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 198 ada 1 parsel sayılı 7687.72 metrekare yüzölçümündeki taşınmaz, Toprak Tevzi Komisyonunca köy yerleşim yeri olarak belirtilen 527 parsel sayılı taşınmazın sınırları içinde kaldığı, 1945 yılından önce Hazine yeri olduğu, 1948 yılında devlet tarafından yerleşim yeri olarak belirlendiği ve bu nedenlerle kazandırıcı zamanaşımı zilyetliği ile edinilemeyeceği açıklanarak 3402 sayılı Kadastro Kanunu’nun 18. maddesi gereğince Hazine adına tespit edilmiş, tutanağın beyanlar hanesinde zilyedinin ... oğlu ... ve ... kızı ... olduğu belirtilmiştir. Davacılar ... ve ..., yasal süresi içinde satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişmeli parselin eşit paylarla davacılar ... ve ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 11.11.2010 gününde oybirliği ile karar verildi.
