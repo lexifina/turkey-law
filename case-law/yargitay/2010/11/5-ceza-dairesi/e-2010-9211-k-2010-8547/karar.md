@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/9211 E. , 2010/8547 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya muhalefet suçundan sanıklar ... ve ...'in yapılan yargılanmaları sırasında; Mardin 1. Ağır Ceza Mahkemesiyle, Mardin 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Mardin 1. Ağır Ceza Mahkemesi tarafından birleştirme konusunda muvafakat alınmadığı gibi Mardin 2. Ağır Ceza Mahkemesinin 2010/6 Esas sayılı dosyasının karara çıktığından bahisle ara kararı ile birleştirme işleminin yapılması için, usulüne uygun şekilde bir birleştirme kararı verilmeden dosyanın gönderildiği ve bu aşamada ortada çözümü gereken birleştirme uyuşmazlığının henüz doğmadığının anlaşılmasına göre, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.11.2010 tarihinde oybirliğiyle karar verildi.
