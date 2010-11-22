@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3560 E. , 2010/6744 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 7. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanıklar ... San.Dış Tic.ve Paz.Ltd.Şti., ... Tekstil Giyim San.ve Tic.Ltd.Şti., ... Tekstil San.ve Dış Tic.Ltd.Şti, ... Örme Kumaş Konf.Teks.ve Dış Tic.Ltd.Şti'nin ayrı ayrı beraatlerine, ...Tekstil Ürünleri ve ...İth.İhr.San. ve Tic.Ltd.Şti.hakkında açılan davanın tefrikine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+Gerçeğe aykırı beyanda bulunma suçuna yönelik kurulan hükmün temyiz incelemesi sonunda;
+Şikayet dilekçesinde borçlu tüzel kişiliği temsil eden şirket yetkililerinin isminin belirtilmediği, tüzel kişiliğin şikayeti halinde şikayet dilekçesinde gösterilmeyen kişilerin araştırılmasına ve cezalandırılmasına yasal imkan bulunmaması nedeniyle İİK’nun 345.maddesi gereğince davanın reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi yasaya aykırı olduğundan hükmün CMUK’nun 321.maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasından “...Diğer sanıkların tümünün ayrı ayrı beraatlerine” kısmının çıkarılarak, aynı Yasanın 322.maddesi uyarınca, “şikayet dilekçesinde borçlu tüzel kişiliği temsil eden şirket yetkilisinin ismen belirtilmemiş olması nedeniyle İİK’nun 345.maddesi gereğince davanın reddine” ifadesi yazılmak suretiyle hükmün düzeltilerek ONANMASINA,
+Tazminat istemine yönelik hükmün temyiz incelemesi sonunda ise;
+Müşteki vekili şikayet dilekçesinde tazminat talebinde de bulunduğu halde bu konuda olumlu veya olumsuz bir karar verilmemesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 22.11.2010 gününde oybirliğiyle karar verildi.
