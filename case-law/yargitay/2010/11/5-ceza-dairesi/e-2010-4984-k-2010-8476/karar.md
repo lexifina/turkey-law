@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/4984 E. , 2010/8476 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Tekirdağ 1. Ağır Ceza Mahkemesinden verilen 27.11.2008 gün ve 2008/26 Esas, 2008/201 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ile birlikte suçu işledikleri iddia olunan ... hakkında zimmet suçunu işlediği iddia edilerek açılan davada Tekirdağ 1. Ağır Ceza Mahkemesince 07.03.2008 gün ve 1997/74 Esas, 2008/40 Karar sayılı ilamı ile mahkümiyet kararı verildiği ve vaki temyiz üzerine Dairemizin 02.11.2009 gün ve 2009/950 Esas, 2009/12158 Karar sayılı ilamı ile eksik inceleme gerekçesi ile bozulduğunun anlaşılması karşısında suç tarihi ve tarafları yönünden irtibatlı olan davaların birleştirilmesinden sonra delillerin birlikte değerlendirilip sonucuna göre karar verilmesi lüzumu,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22.11.2010 tarihinde oybirliğiyle karar verildi.
