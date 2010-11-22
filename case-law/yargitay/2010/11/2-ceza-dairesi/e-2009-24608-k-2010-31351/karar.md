@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2009/24608 E. , 2010/31351 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Kumar oynanması için yer ve imkan sağlama
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında hükmolunan cezanın TCK.nun 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına ve erteli hapis cezasının TCK.nun 51/7. maddesi uyarınca aynen ve tamamen infazına karar verilmesi nedeniyle hükmün temyizinin mümkün olduğu belirlenerek yapılan incelemede;
+Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından, hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan, 5271 sayılı CMK.nun 231/6. maddesinin (a) bendinde yazılı “kasıtlı bir suçtan mahkum olmama” koşulunun bulunmaması nedeniyle, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği anlaşılmakla;
+Sanık hakkında hükmolunan adli para cezalarının taksitle ödenmesine karar verilirken uygulanan kanun ve maddesinin gösterilmemesi, karar içeriğinden taksitlendirmenin 5237 Sayılı TCK.nun 52/4. maddesi uyarınca yapıldığı anlaşıldığından bozma nedeni yapılmamış ve yapılan duruşmaya, toplanan delillere, mahkemenin soruşturma sonuçlarına uygun oluşan kanaat ve takdirine göre, diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1)-Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin hangi cezalarda ve ne şekilde uygulanacağı 5275 Sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanunun 108. maddesinde düzenlenmiştir. Bu madde hükümlerine göre mükerrirlere özgü infaz rejiminin ağırlaştırılmış müebbet hapis, müebbet hapis ve süreli hapis cezalarında uygulanabileceği, adli para cezasına mahkumiyet halinde uygulanmasının mümkün olmadığı gözetilmeden sanık hakkında hükmolunan cezanın 5237 sayılı TCK.nun 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+
+2)-5237 sayılı TCK.nun 51/7. maddesi uyarınca hükümlünün denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine denetim süresi içinde işlenen kasıtlı suça ilişkin hüküm kesinleştikten sonra karar verilmesi gerektiği gözetilmeden denetim süresi içinde kasıtlı bir suçtan kurulan hükümle birlikte erteli hapis cezasının tamamen ve aynen infazına karar verilmesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 1412 Sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA),ancak bu aykırılığın aynı kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan;
+Sanık hakkında hükmolunan cezanın 5237 sayılı TCK.nun 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına ve Ardahan Sulh ceza Mahkemesinin 04.10.2006 tarih ve 2006/192-261 esas karar sayılı ilamı ile hükmedilen erteli 5 ay hapis cezasının TCK.nun 51/7. maddesi uyarınca aynen ve tamamen infazına ilişkin bölümlerin hükümden çıkartılmasına, karar verilmek suretiyle;
+Diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 22.11.2010 gününde oybirliği ile karar verildi.
