@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/5093 E. , 2010/6757 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 8. İcra Mahkemesi
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanık ...'in beraatine karar verilmiş; hüküm, yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREGI GÖRÜŞÜLDÜ:
+Mahkemece yapılan yargılama sonucunda, "...şikayet dilekçesinde borçlu tüzel kişiliği temsil eden yetkili ismi ile sicil kaydında belirtilen yetkili isminin farklı olması.." gerekçesiyle sanığın beraatine karar verilmiş ise de, müşteki vekili 30.10.2009 tarihli temyiz dilekçesinde borçlu şirket merkezinin Kırıkhan/Hatay'da olduğunu, ...'da şubesinin bulunduğunu, Ticaret Sicil Memurluğunca isim benzerliği bulunan bir başka şirketin yetkililerinin bildirildiğini iddia etmesi karşısında; Kırıkhan/Hatay Ticaret Sicil Memurluğundan borçlu şirketin kayıtlı olup olmadığı, kayıtlı ise şirket yetkililerinin kimler olduğu araştırılarak sonucuna göre, sanığın hukuki durumunun takdir edilmesi gerektiğinden sanığın beraatine karar verilmesi isabetsiz olmakla hükmün istem gibi BOZULMASINA, 22.11.2010 gününde oybirliği ile karar verildi.
