@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/8093 E. , 2010/8489 K.
+
+"İçtihat Metni"
+Silahla yaralama, tehdit, konut dokunulmazlığını ihlal ve mala zarar verme suçlarından sanık ... hakkında yapılan yargılama sırasında; Banaz Asliye Ceza Mahkemesiyle, Uşak Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, kanıtların değerlendirilmesi ve suç vasfının tayini görevinin üst dereceli mahkemeye ait bulunmasına göre ve Banaz Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Uşak Ağır Ceza Mahkemesinin 31.12.2009 gün ve 2009/1144 Değişik İş sayılı GÖREVSİZLİK mahiyetinde görülen kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.11.2010 tarihinde oybirliğiyle karar verildi.
