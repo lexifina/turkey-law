@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2010/7344 E. , 2010/8483 K.
+
+"İçtihat Metni"
+Zimmet suçundan hükümlü ...’nın bozma üzerine hakkında 5237 sayılı TCK.nun uygulanıp uygulanmayacağı ile ilgili olarak Gaziantep 2. Ağır Ceza Mahkemesinden verilen 13.02.2009 gün ve 2008/186 Esas, 2009/60 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi hükümlü müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+04.07.2006 tarih ve 2006/10-128 Esas, 2006/177 sayılı Yargıtay Ceza Genel Kurulu kararında da vurgulandığı üzere; uyarlama yargılaması sırasında yapılan yargılama giderlerinden sorumlu tutulamayacak olan hükümlüden kesinleşme öncesindeki yargılama giderlerinin tahsil edilebilmesi bakımından, verilen yeni kararda bu sorumluluğunun saptanması ve kesinleşen önceki hükümdeki yargılama giderleri ile vekalet ücretinin infazda doğabilecek kuşku ve duraksamaları gidermek üzere uyarlama hükmünde de aynen gösterilmesi gerektiğinin düşünülmemesi,
+Suçun 5237 sayılı Yasanın 53/1-a maddesindeki yetkinin kötüye kullanılması suretiyle işlenmesine rağmen kamu görevlisi olan sanık hakkında aynı Yasanın 53/5. madde ve fıkrası gereğince cezanın infazından sonra başlamak üzere, hükmolunan cezanın yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, hükümlü müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22.11.2010 tarihinde oybirliğiyle karar verildi.
