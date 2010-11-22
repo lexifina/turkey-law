@@ -1,0 +1,7 @@
+(Kapatılan)17. Hukuk Dairesi 2010/6137 E. , 2010/9921 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar ... ve ... arasındaki dava hakkında Adana Asliye 5. Hukuk Mahkemesinden verilen 31/03/2009 gün ve 2008/1 Esas ve 2009/140 Karar sayılı hükmün Dairenin 17/11/2009 gün ve 2009/7834 Esas ve 2009/7597 Karar sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde davalılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+1- Davalı ...’ın karar düzeltme isteminin incelenmesinde; yerel mahkeme kararı, davalı ... vekiline 9.7.2009 tarihinde tebliğ edilmiş, temyiz dilekçesi ise HUMK'nun 432 maddesinde belirtilen 15 günlük yasal süre geçirilerek 27.7.2009 tarihinde temyiz defterine kaydedildiğinden temyiz dilekçesinin (talebinin) reddine karar verilmiş olduğu ve tarihler ile sürelerin doğru hesaplandığı anlaşılmakla hükmün esası hakkında karar düzeltme isteminde bulunma hakkı olmadığından isteminin REDDİNE,
+2- Davalı ...’in karar düzeltme isteminin incelemisne gelince; dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HYUY’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 172,00 TL para cezasının davalılardan alınarak Hazineye gelir kaydettirilmesine ve peşin harcın karar düzeltme harcına mahsubuna 22.11.2010 tarihinde oybirliğiyle karar verildi.
