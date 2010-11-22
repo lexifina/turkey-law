@@ -1,0 +1,8 @@
+(Kapatılan)20. Hukuk Dairesi 2010/10420 E. , 2010/14283 K.
+
+"İçtihat Metni"MAHKEMESİ . Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 29.06.2009 gün ve 8770-10937 sayılı bozma kararında özetle: "Yeşilkaya Köyü 101 ada 333 parselin paftasındaki ve memleket haritasındaki konumuna göre 6831 Sayılı Yasanın 17/2. maddesi kapsamında olduğu ve orman niteliği ile Hazine adına tesciline karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu Yeşilkaya Köyü 101 ada 333 parselin orman niteliğinde Hazine adına tapuya tesciline karar verilmiş, hüküm davacı Orman Yönetimi tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna ve 3402 Sayılı Yasanın 31/3. maddesi gereğince davacı lehine 575.00.-TL vekalet ücreti takdir edilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 22/11/2010 gününde oybirliği ile karar verildi.
