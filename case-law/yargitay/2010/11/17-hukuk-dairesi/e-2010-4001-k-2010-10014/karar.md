@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2010/4001 E. , 2010/10014 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+-K A R A R-
+Nisbi Harca tabi davalarda temyiz eden davalının ilam harcının 1/4'nü peşin olarak yatırması gerekir.(10.05.1965 gün ve 1/1 sayılı İçtihatı Birleştirme Kararı) İstihkak davalarının kabul edilmesi halinde alınması gereken nispi karar ilam harcı ve buna bağlı olarak hesaplanacak temyiz harcı alacak miktarı ile dava konusu mahcuzların değeri karşılaştırılarak düşük olan değer üzerinden hesaplanır. Somut olayda dava kabul edilmiş olmakla alacak miktarı daha düşük olduğundan alınması gerekli karar ilam harcı peşin yatırılan harcın mahsubu ile bakiye 739.78 TL,nispi temyiz harcı ise 257,94 TL'dir. Mahkemece daha yüksek olan mahcuzların değeri üzerinden hesaplanan temyiz harcıyla ilgili olarak 16.11.2009 tarihli muhtıranın hatalı olduğu anlaşıldığından davalı 3.kişi vekiline eksik bakiye 190.74 TL nisbi temyiz harcını yatırması için HUMK'nun 434.maddesi uyarınca mehil verilmesi, süresi içinda harç ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE 23.11.2010 gününde oybirliğiyle karar verildi.
