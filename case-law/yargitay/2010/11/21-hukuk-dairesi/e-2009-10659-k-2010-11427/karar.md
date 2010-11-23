@@ -1,0 +1,21 @@
+(Kapatılan)21. Hukuk Dairesi 2009/10659 E. , 2010/11427 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dava 12.01.2007 tarihinde meydana gelen iş kazası sonucu bedensel zarara uğrayan sigortalının maddi ve manevi zararının giderilmesi istemine ilişkindir.
+Mahkemece davanın husumet yokluğu nedeniyle reddine karar verilmişse de eksik inceleme ve araştırma ile bu sonuca varıldığı anlaşılmaktadır.
+Sosyal Güvenlik Kurumu tarafından karşılanmayan zararın ödetilmesine ilişkin davalarda (tazminat davaları) öncelikle haksız zenginleşmeyi ve mükerrer ödemeyi önlemek için Kurum tarafından sigortalıya bağlanan gelirin peşin sermaye değerinin tazminattan düşülmesi gerektiği Yargıtay’ın oturmuş ve yerleşmiş görüşlerindendir. Diğer yandan, sigortalıya bağlanacak gelir ve hükmedilecek tazminatın miktarını doğrudan etkilemesi nedeniyle, işçide oluşan meslekte güç kayıp oranının hiçbir kuşku ve duraksamaya yer vermeksizin kesin olarak saptanması gerekir.
+5510 sayılı Yasa’nın 13.maddesinde “iş kazasının 4.maddesinin birinci fıkrasının (a) bendi ile 5.madde kapsamında bulunan sigortalılar bakımından, bunları çalıştıran işveren tarafından, o yer yetkili kolluk kuvvetlerine derhal ve Kuruma en geç kazadan sonraki üç işgünü içinde iş kazası ve meslek hastalığı bildirgesi ile doğrudan ya da taahhütlü posta ile bildirilmesinin zorunlu olduğu, iş kazasının işverenin kontrolü dışındaki yerlerde meydana gelmesi halinde iş kazasının öğrenildiği tarihten başlayacağı, Kuruma bildirilen olayın iş kazası sayılıp sayılmayacağı hakkında bir karara varılabilmesi için gerektiğinde, Kurumun denetim ve kontrol ile yetkilendirilen memurları tarafından veya bakanlık iş müfettişleri vasıtasıyla soruşturma yapılabileceği” bildirilmiştir.
+Öte yandan, 5510 sayılı Yasa’nın 18.maddesinde Kurumca yetkilendirilen hekim veya sağlık kurullarından istirahat raporu alınmış olması şartıyla; iş kazası nedeniyle iş göremezliğe uğrayan sigortalıya her gün için geçici iş göremezlik ödeneği verileceği, 19. maddesinde iş kazası sonucu oluşan hastalık ve özürler nedeniyle Kurumca yetkilendirilen sağlık hizmeti sunucularının sağlık kurulları tarafından verilen raporlara istinaden Kurum Sağlık Kurulunca meslekte kazanma gücü en az %10 oranında azalmış bulunduğu tespit edilen sigortalıya sürekli iş göremezlik geliri bağlanacağı bildirilmiştir.
+Somut olayda iş kazası olduğu iddia olunan olayın Sosyal Güvenlik Kurumuna bildirilmediği anlaşılmaktadır. Kurumca sigortalıya gelir bağlanabilmesi için öncelikle zararlandırıcı olayın iş kazası niteliğince olup olmadığının tespiti ön sorundur
+İş kazasının tespiti ile ilgili ihtilaf Sosyal Güvenlik Kurumunun hak alanını doğrudan ilgilendirmekte olup tazminat davasında Kurum taraf değildir.
+Yapılacak iş; davacıya iş kazasını Sosyal Güvenlik Kurumuna ihbarda bulunmak, olayın Kurumca iş kazası olarak kabul edilmemesi halinde Sosyal Güvenlik Kurumuna ve hak alanını etkileyeceğinden işveren ve Kurum aleyhine “iş kazasının tespiti” davası açması için önel vermek, tespit davasını bu dava için bekletici sorun yaparak çıkacak sonuca göre, olayın Kurumca iş kazası olduğunun kabul edilmesi halinde ise davacıya Kuruma müracaat ederek sürekli iş göremezlik oranının belirlenmesi önel vermek, olayın iş kazası olduğunun ve sürekli iş göremezlik oranının tespitinden sonra davalıların işveren veya işveren vekili olup olmadıkları giderek somut uyuşmazlığın çözümünde iş mahkemesinin görevli bulunup bulunmadığı değerlendirilerek sonuca göre bir karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 23.11.2010 gününde oybirliğiyle karar verildi.
