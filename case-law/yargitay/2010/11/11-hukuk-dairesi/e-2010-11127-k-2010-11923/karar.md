@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2010/11127 E. , 2010/11923 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İzmir 1. Asliye Ticaret Mahkemesi’nce verilen 29.12.2006 gün ve 2003/703-2006/749 sayılı kararı onayan Daire’nin 23.03.2010 gün ve 2008/11990-2010/3188 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 Sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2010 tarihinden sonra karar düzeltme sınırı (8.690) TL.’na yükseltilmiştir. 23.03.2010 tarihinde temyiz incelemesi yapılan davada (8.519,17) TL.’nın tahsili istenmiş, mahkemece davanın reddine dair tesis edilen hüküm, davacı vekilince temyiz edilmiş ve Dairemizce onanmıştır. Bu kez davacı vekilince karar düzeltme isteminde bulunulmuşsa da, karar düzeltme istemine konu edilen miktar, (8.690) TL.’ndan az olduğundan, davacı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcın isteği halinde karar düzeltme isteyene iadesine, 23.11.2010 tarihinde oybirliğiyle karar verildi.
