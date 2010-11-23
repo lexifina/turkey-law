@@ -1,0 +1,8 @@
+(Kapatılan)20. Hukuk Dairesi 2010/9687 E. , 2010/14342 K.
+
+"İçtihat Metni"MAHKEMESİ:Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, .Köyü 121 ada 74 parsel sayılı 1040.91 m2 yüzölçümündeki taşınmaz, çalılık niteliğinde Hazine adına tespit edilmiştir. Orman Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kabulüne, çekişmeli taşınmazın tespitinin iptali ile orman niteliğinde Hazine adına tesciline karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir. Dava, kadastro tespitine itiraza ilişkindir. Çekişmeli taşınmazın bulunduğu yerin bir bölümünde ilk kez 14 numaralı orman kadastro komisyonunca 1980 yılında orman kadastrosu yapılarak kesinleşmiş, bir bölümü ise çalışma alanı dışında bırakılmıştır. Daha sonra 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılıp temyize konu davanın varlığı nedeniyle kesinleşmeyen aplikasyon ve 2/B madde uygulamaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve özellikle keşif sonucu düzenlenen bilirkişi raporunda, taşınmazın eylemli biçimde orman olduğu saptandığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 23.11.2010 gününde oybirliği ile karar verildi.
