@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2010/3996 E. , 2010/6633 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava taşınmaz üzerinde bulunan muhdesatın aidiyetinin tespiti ile tapu kaydına şerh verilmesi istemine ilişkindir.
+Mahkemece davanın kısmen kabulüne, taşınmaz üzerinde bulunan iki katlı binanın ikinci katının davacılar tarafından yaptırıldığının tespitine, şerh isteminin reddine karar verilmiş ise de aidiyet tespiti yönünden varılan sonuç yasal düzenlemelere uygun düşmemiştir.
+Toplanan delillerden davacıların paydaş olmadığı taşınmaz hakkında davalı tarafça açılan el atmanın önlenmesi ve ecri misil talepli dava nedeniyle görülen davanın açıldığı anlaşılmaktadır.
+Aidiyet tespiti davaları kendine özgü davalardan olup dava sonucunda istihsal edilecek ilamın icra ve infaz kabiliyeti bulunmamaktadır. Bunun doğal sonucu olarak bu davaların uygulama alanı sınırlıdır. Taşınmaz üzerinde bulunan muhdesat yönünden derdest ortaklığın giderilmesi davası ya da kamulaştırma işlemi bulunmadığı takdirde bu dava görülemez. Kural olarak, öğretide ve yerleşik Yargıtay uygulamasında eda davası açılmasının mümkün olduğu hallerde, tespit davası açılmasında hukuki yararın bulunmadığı kabul edilmiştir.
+Bu hukuksal olguların ışığı altında duraksamasız belirtmek gerekirse hukuki yarar dava koşuludur.
+Somut olaya gelince; dava konusu taşınmaz hakkında yapılan bir kamulaştırma işlemi veya açılmış bir ortaklığın giderilmesi davası bulunmadığı, tespit davası açılabilmesine imkan tanıyan HUMK 567 ve Kamulaştırma Kanununun 19.maddesi hükmünün somut olayda uygulanmasına imkan olmadığı gözetildiğinde, davacının tespit davası açmakta hukuki yararının olmadığı kuşkusuzdur.
+Hal böyle olunca; mahkemece hukuki yarar bulunmadığı gerekçesiyle davanın tümüyle reddine karar verilmesi gerekirken, işin esası incelenerek yazılı şekilde hüküm kurulması isabetsiz, davalı ...’ün temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre de sair yönlerin incelenmesine şimdilik yer olmadığına, peşin ödenen 491,90 TL harcın istek halinde davalı tarafa iadesine, 23.11.2010 gününde oybirliği ile karar verildi.
