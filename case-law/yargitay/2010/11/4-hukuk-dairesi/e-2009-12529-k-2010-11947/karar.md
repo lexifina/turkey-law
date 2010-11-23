@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2009/12529 E. , 2010/11947 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Merkez İlçe Tarımsal Süt Üreticileri Birliği adına ... aleyhine 20/08/2007 gününde verilen dilekçe ile Genel Kurul kararının iptali istenmesi üzerine yapılan yargılama sonunda; Mahkemece ispat edilemeyen davanın reddine dair verilen 24/07/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 23/11/2010 duruşma günü için yapılan tebligat üzerine taraflardan kimsenin gelmediği görüldü, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle mahkeme gerekçesinde husumet konusu da davanın reddi nedeni olarak gösterilmiş ise de açıklanan husus neticeye etkili olmayıp karar sonuç itibariyle doğru olduğuna göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine23/11/2010 gününde oybirliğiyle karar verildi.
