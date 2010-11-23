@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2010/11300 E. , 2010/11890 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Balıkesir 1. Hukuk Mahkemesi’nce verilen 16.06.2008 gün ve 2007/244-2008/249 sayılı kararı reddeden Daire’nin 05.04.2010 gün ve 2010/3520-2010/3768 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı ortak ile davalı kooperatif arasında üyelik ilişkisine dayalı davanın reddine dair verilen mahkeme ilamı, davacı vekiline 07.08.2008 günü tebliğ edilmiş ve hüküm, HUMK'nun 432. maddesinde öngörülen 15 günlük yasal temyiz süresi geçirildikten sonra, 08.09.2008 tarihinde temyiz edilmiştir. Dairemizce, 01.06.1990 gün ve 1989/3 esas, 1990/4 sayılı Yargıtay İçtihatları Birleştirme Kararında, süresinden sonra yapılan temyiz istemleri hakkında Yargıtay tarafından da bir karar verilebileceği öngörüldüğünden, davacı vekilinin HUMK'nun 432/4 maddesi uyarınca, temyiz isteminin süre yönünden reddine karar verilmiştir.
+Davacı vekili,karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 35,50 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 172,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 23.11.2010 tarihinde oybirliğiyle karar verildi.
