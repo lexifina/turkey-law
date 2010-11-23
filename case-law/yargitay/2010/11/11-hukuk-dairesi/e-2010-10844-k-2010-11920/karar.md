@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/10844 E. , 2010/11920 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Adana 2. Asliye Ticaret Mahkemesi’nce verilen 14.10.2008 gün ve 2003/477-2008/420 sayılı kararı bozan Daire’nin 24.05.2010 gün ve 2008/14123-2010/5738 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkillerinin davalı şirketin ortağı bulunduklarını, 31.03.2003 tarihli genel kurulda kar payı dağıtılmasına karar verildiğini, karara uygun şekilde birinci taksit kâr payını aldıklarını, ikinci taksitin ödenmediğini, tahsili için yapılan icra takibinin itirazla durduğunu, şirkete el konulması sonrasında yönetim kurulu kararı ile kar payının ödenmesinin ertelenmesine karar verildiğinin bildirildiğini, yönetimin böyle bir hakkının bulunmadığını, şirkete el konulmasının ortağın sorunu olmadığını, alacağın muaccel olduğunu ileri sürerek, itirazın iptaline, takibin devamına ve %40 inkar tazminatı ödenmesine karar verilmesini talep ve dava etmiştir.
+Davalı şirket vekili, davanın reddini istemiştir.
+Mahkemece, davanın kabulüne dair verilen karar, davalı vekilinin temyiz istemi üzerine Dairemizce bozulmuştur.
+Bu kez taraf vekilleri karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre ve davacılar tarafından ortağı bulundukları davalı şirkete kar payı alacağının tahsili amacıyla husumet yöneltilmesinde bir usulsüzlük bulunmamasına göre, taraf vekillerinin yerinde görülmeyen tüm karar düzeltme itirazlarının reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin tüm karar düzeltme itirazlarının REDDİNE, alınması gereken 35,50' şer TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 172,00' şer TL para cezasının karar düzeltilmesini isteyenlerden alınarak Hazine’ye gelir kaydedilmesine, 23.11.2010 tarihinde oybirliğiyle karar verildi.
