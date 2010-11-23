@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2010/8947 E. , 2010/12731 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye-alacak davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, temerrüt nedeniyle kiralananın tahliyesi ve alacak istemine ilişkindir.
+Mahkemece, kısa kararda davanın kabulüne ve kiralananın tahliyesine karar verildiği halde, gerekçeli hükümde kiralananın tahliyesi ile alacağa karar verildi.
+Bu durumda kısa karar ile gerekçeli karar çelişkili bulunmaktadır.
+10.4.1992 gün, 1991/7-1992/4 sayılı Yargıtay İçtihadı Birleştirme Kararı gereğince kısa kararla gerekçeli kararın çelişkili olması bozma nedeni oluşturur. Bu durumda mahkemece yapılacak iş önceki kararla bağlı olmaksızın çelişkiyi kaldırmak kaydı ile yeni bir karar vermekten ibarettir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile H.U.M.K.nun 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair hususların incelenmesine şimdilik yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 23.11.2010 tarihinde oybirliğiyle karar verildi.
