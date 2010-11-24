@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/9005 E. , 2010/8662 K.
+
+"İçtihat Metni"
+Rüşvet almaya teşebbüs suçundan sanık ... ...’nun yapılan yargılanması sonunda; atılı suçtan beraetine dair, Yozgat Ağır Ceza Mahkemesinden verilen 17.06.2005 gün ve 2004/226 Esas, 2005/83 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Müştekinin kızını ameliyat etmek için sanığın 200 TL istediğini Yozgat Devlet Hastanesi Başhekimliğine verdiği 06.09.2004 günlü şikayet dilekçesi içeriğinde bahsetmemesi ve dosya kapsamına göre suçun işlendiğine ilişkin kesin ve yeterli delillerin bulunmaması itibariyle rüşvet suçundan bahsedilemeyeceği gibi aynı hastanede birden fazla KBB uzmanının bulunması ve müştekinin kızının acilen ameliyat edilmesini gerektiren hayati bir rahatsızlığının bulunmadığı da nazara alınarak olayda icbar da olmadığından cebri irtikap suçundan da söz edilemeyeceğinden tebliğnamede ki bozma isteyen düşünceye iştirak edilmemiştir.
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraet hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen O Yer C.Savcısının temyiz itirazlarının reddiyle hükmün ONANMASINA, 24.11.2010 tarihinde oybirliğiyle karar verildi.
