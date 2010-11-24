@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/7829 E. , 2010/8622 K.
+
+"İçtihat Metni"
+Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama, suç işlemek amacıyla örgüt kurmak suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Gönen Asliye Ceza Mahkemesiyle, Bandırma Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, Bandırma'da tek Ağır Ceza Mahkemesi bulunduğundan; Gönen Asliye Ceza Mahkemesinin kararını itirazen inceleyip kaldıran Bandırma Ağır Ceza Mahkemesinin kararının zımni görevsizlik niteliğinde olmasına ve Bandırma Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gönen Asliye Ceza Mahkemesinin 05.11.2009 gün ve 2009/141 E. 2009/395 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.11.2010 tarihinde oybirliğiyle karar verildi.
