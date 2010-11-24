@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/222 E. , 2010/6658 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davalı hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi. Gereği görüşüldü:
+Kadastro sırasında dava konusu 152 ada 21 parsel sayılı 1373,83 m² yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak ve ölü olduğu tutanağın beyanlar hanesinde gösterilmek suretiyle ...oğlu... adına tespit edilmiştir. Davacı ... miras bırakanı... oğlu...'ın baba adının tutanağın malik hanesi bölümünde hatalı olarak "..." yazıldığını ileri sürerek malik hanesinin "... oğlu..." olarak düzeltilmesi istemiyle dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın malik hanesinde...'ın "..." olarak gösterilen baba adının "..." olarak düzeltilmesine karar verilmiş; hüküm, davalı hazine tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.11.2010 gününde oybirliği ile karar verildi.
