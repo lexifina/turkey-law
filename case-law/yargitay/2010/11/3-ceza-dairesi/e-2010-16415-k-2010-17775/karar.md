@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2010/16415 E. , 2010/17775 K.
+
+"İçtihat Metni"
+Müessir fiil suçundan sanık ... Kapıkıran'ın 765 sayılı Türk Ceza Kanunu'nun 456/4, 457/1. maddeleri gereğince 2.026.666 Türk lirası ağır para cezası ile cezalandırılmasına dair Malatya 1. Asliye Ceza Mahkemesinin 19/01/2000 tarihli ve 1998/266 esas, 2000/42 sayılı kararına karşı Adalet Bakanlığının 17.06.2010 tarih ve 40194 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 05.07.2010 tarih ve 2010/160832 sayılı tebliğnamesi, Yargıtay 2. Ceza Dairesinin görevsizlik kararıyla Dairemize gönderilmekle incelendi.
+Mezkur İhbarnamede;
+Kayden 13/04/1982 doğumlu olup, suçun işlendiği 01/04/1998 tarihinde 18 yaşını ikmal etmediği anlaşılan sanık hakkında tayin olunan cezadan, 765 sayılı Türk Ceza Kanunu'nun 55/3. maddesi gereğince indirim yapılmamış bulunulmasında isabet görülmediğinden bahisle 5271 sayılı CMK'nın 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü;
+Adalet Bakanlığı’nın kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden Malatya 1. Asliye Ceza Mahkemesinin 19/01/2000 tarihli ve 1998/266 esas, 2000/42 sayılı kararının Ceza Muhakemesi Kanununun 309.maddesinin 4.fıkrasının (d) bendi uyarınca BOZULMASINA, bozma kapsamına göre sanığa verilen cezadan (456/4 ve 457/1) 765 sayılı TCK’nın 55/3 maddesi uyarınca takdiren 1/3 oranında indirimle sanığın sonuç olarak (1) TL adli para cezası ile cezalandırılmasına, hükümdeki diğer hususların aynen bırakılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.11.2010 gününde oybirliğiyle karar verildi.
