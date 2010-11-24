@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/7921 E. , 2010/13277 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Sanıkların 765 sayılı TCK.nun 64/1. maddesi delaletiyle 342/1, 80. maddeleri gereğince 4 Yıl 8 Ay Hapis Cezası ile cezalandırılması, 5237 sayılı TCK.nun 53/1. maddesindeki haklardan cezanın infazı süresince yoksun bırakılmasına, sanık ... Genç hakkında 765 sayılı TCK.nun 40. maddesinin uygulanması
+
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “resmi belgede sahtecilik” suçunun 1.6.2005 tarihinde yürürlüğe giren ve lehe olan 5237 sayılı TCK:nun 204/1 maddesindeki cezasının türü ve üst sınırı itibariyle tabi olduğu, aynı yasanın 66/1-e ve 67/4 maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafiilerinin temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 Sayılı CMUY.nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasının gerektirmeyen bu hususta 1412 Sayılı CMUK.nun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 Sayılı TCK.nun 66/1-e ve 67/4 maddeleri uyarınca DÜŞÜRÜLMESİNE, 24.11.2010 gününde oybirliğiyle karar verildi.
