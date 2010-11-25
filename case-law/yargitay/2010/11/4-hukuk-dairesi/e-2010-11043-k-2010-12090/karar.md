@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/11043 E. , 2010/12090 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı... vdl vekili Avukat ... tarafından, davalı ... aleyhine 30/04/2010 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 16/06/2010 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle desteğin ölümünden dolayı uğranılan maddi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istem zamanaşımı nedeni ile reddedilmiş; karar, davalı tarafından temyiz edilmiştir.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 12. maddesi uyarınca dava konusunun para veya para ile değerlendirilebilir olması durumunda avukatlık ücreti, Tarife’nin üçüncü kısmına göre nispi olarak belirlenir.
+Yerel mahkemece, davacıların maddi tazminat istemlerinin tümden reddedildiği gözetilerek, davalı yararına yukarıda açıklanan Tarife gereğince nispi avukatlık ücreti takdir edilmemiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası’nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenlerle hüküm fıkrasının davalı yararına avukatlık ücreti takdirine ilişkin dördüncü paragrafında yer alan “…1.000,00…” biçimindeki sayı dizisinin silinerek yerine “…4.375,00…” sayı dizisinin yazılmasına; kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 25/11/2010 gününde oybirliğiyle karar verildi.
