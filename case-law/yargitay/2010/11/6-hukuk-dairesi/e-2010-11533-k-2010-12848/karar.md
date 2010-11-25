@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2010/11533 E. , 2010/12848 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılar tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, dört parça taşınmazda ortaklığın giderilmesi istemine ilişkin olup, mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir isabetsizlik bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davalılar vekilinin 18 parsel sayılı taşınmaza yönelik temyiz itirazlarına gelince; Dava, borçlu ortağın alacaklısı tarafından açılan ortaklığın giderilmesi istemine ilişkindir. Davacı ... dava konusu dört taşımaz hakkında dava açtığı halde birleşen davanın davacısı 2, 3, ve 19 parsel sayılı taşınmazlara ilişkin dava açmış olup 18 parsel sayılı taşınmaza ilişkin dava açmamıştır. Davacı ...’in açmış olduğu dava HUMK 409 maddesi gereğince açılmamış sayılmasına karar verildiğine göre dava konusu edilen ve satışına karar verilen 18 parsel sayılı taşınmaz hakkında açılan bir dava bulunmamaktadır. Mahkemece bu parsel yönünden davanın reddine karar verilmesi gerekirken yazılı şekilde ortaklığın giderilmesine karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı 2, 3 ve 19 parsel sayılı taşınmazlara yönelik temyiz itirazlarının reddi ile hükmün bu taşınmazlara yönelik kısmının ONANMASINA, 2 nolu bentte yazılı nedenlerle 18 parsel sayılı taşınmaza yönelik temyiz itirazlarının kabulü ile hükmün bu taşınmaza yönelik kısmının BOZULMASINA ve onanan kısım için taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 13.10.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 25.11.2010 tarihinde oybirliğiyle karar verildi.
