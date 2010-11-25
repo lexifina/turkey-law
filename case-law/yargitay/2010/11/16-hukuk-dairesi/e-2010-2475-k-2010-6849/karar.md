@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2475 E. , 2010/6849 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 116 ada 2 parsel sayılı 228.363,34 metrekare yüzölçümündeki taşınmaz, ... Köyünün kadim merası olması ve kadastro komisyonunca belirlenen mera alanı sınırları içinde kalması nedeniyle orta malı mera olarak sınırlandırılarak tespit edilmiştir. Davacı ... oğlu ..., yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın 116 ada 3 parselin devamı olan bir bölümünün adına tescili istemiyle; davacı ... oğlu ..., yasal süresi içinde irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın adına tescili istemiyle ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davaların reddine ve çekişmeli parselin mera olarak sınırlandırılarak özel siciline kaydedilmesine karar verilmiş; hüküm, davacılar ... ile ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 25.11.2010 gününde oybirliği ile karar verildi.
