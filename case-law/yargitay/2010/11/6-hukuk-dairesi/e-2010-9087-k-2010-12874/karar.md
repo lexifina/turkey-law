@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2010/9087 E. , 2010/12874 K.
+
+"İçtihat Metni"MAHKEMESİ :Bakırköy 4.İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu aleyhine tahliye istemli olarak başlatılan icra takibine davacı alacaklı tarafından itiraz edilmesi üzerine davacı alacaklı icra mahkemesinden itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece istemin kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1-Tarafların karşılıklı iddia ve savunmalarına dayandıkları belgelere göre davalının tahliyeye ilişkin temyiz itirazları yerinde değildir.
+2-Davalının itirazın kaldırılmasına ilişkin temyiz itirazlarına gelince; davacı alacaklı 5.10.2009 tarihinde davalı aleyhine başlattığı icra takibi ile aylık 200 TL'den 15.7.2008 tarihinden 15.9.2009 tarihine kadar ödenmeyen 15 aylık kira bedeli 3.000.TL ile işlemiş faizinin tahsilini istemiştir. Borçluya ödeme emri 25.1.2010 tarihinde tebliğ edilmiştir.Borçlunun icra müdürlüğündeki itiraz dilekçesi ve temyiz dilekçesine eklediği banka dekontuna göre 15.1.2010 tarihinde ödeme emri tebliğinden önce bankaya ödediği 2.400 TL'nin 15.7.2009-15.7.2010 arası 1 yıllık kira açıklamasıyla ödendiği bu ödemenin takip konusu aylardan 2009 yılı 7,8, ve 9.ayları da kapsadığı nazara alınmadan 3.000 TL'den takibin devamına karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda 1.bentte yazılı nedenle davalının tahliyeye yönelik temyiz itirazının reddi ile tahliyeye ilişkin karar kısmının ONANMASINA, 2.bentte yazılı nedenle davalının temyiz itirazının kabulü ile itirazın kaldırılmasına ilişkin karar kısmının BOZULMASINA ve onanan kısım için temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 25.11.2010 tarihinde oybirliğiyle karar verildi.
