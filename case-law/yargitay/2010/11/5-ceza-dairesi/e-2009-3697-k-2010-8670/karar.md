@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2009/3697 E. , 2010/8670 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...'ın bozma üzerine yapılan yargılanması sonunda; 765 sayılı TCK hükümlerinin lehe kabulü ile mahkümiyetine dair, Çanakkale 2. Asliye Ceza Mahkemesinden verilen 20.07.2007 gün ve 2007/200 Esas, 2007/289 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığının 13.02.2009 günlü tebliğnamesi ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülemeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hükümden sonra 08.02.2008 tarihinde yayınlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, mahkemece sabıka kaydı getirtilerek, varsa sabıkasının silinme koşullarının oluşup oluşmadığı ve uyarlama yapılıp yapılmadığı araştırılıp sonucuna göre hüküm açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılması lüzumu,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25.11.2010 tarihinde oybirliğiyle karar verildi.
