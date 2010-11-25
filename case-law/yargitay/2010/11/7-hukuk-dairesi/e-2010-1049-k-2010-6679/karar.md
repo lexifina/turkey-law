@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/1049 E. , 2010/6679 K.
+
+"İçtihat Metni"
+Davacı ...’a aleyhindeki mahkeme hükmünün 7201 Sayılı Tebligat Kanununun 21.maddesi hükmü uyarınca yapılan tebligatta adı geçenin adreste bulunmama sebebi yazılmadığı gibi komşu adı da bulunmadığından tebligatın usulüne uygun olmadığı anlaşılmaktadır. O halde adı geçene aleyhindeki mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun biçimde tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.11.2010 gününde oybirliği ile karar verildi.
