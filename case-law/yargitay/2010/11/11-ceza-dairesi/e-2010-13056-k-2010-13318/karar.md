@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2010/13056 E. , 2010/13318 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık-Sahtecilik
+HÜKÜM : 1-...'a karşı işlediği suçundan:
+a-Sahtecilik suçundan:TCK 204/1, 43, 62, 53/1-a,b,d,e maddeleri gereğince; 2 yıl 1 ay hapis cezası ve yasada sayılı haklardan yoksun bırakılmasına.
+b-Dolandırıcılık suçundan:TCK 158/1-d-e, 62, 53/1-a,b,d,e, maddeleri gereğince; 2 yıl 6 ay hapis ve 1.660.00 TL adli para cezası ve yasada sayılı haklardan yoksun bırakılmasına.
+
+1- Toplanan deliller karar yerinde incelenip, sanığa yüklenen Mağdurlar ... ve ... ile katılanlar ..., ve ...’e karşı “dolandırıcılık” ve tüm katılanlar ve mağdurlara karşı “resmi belgede sahtecilik” suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıflarının tayin, cezaları arttırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre anılan suçlardan verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanığın tek suç olup fazla ceza verildiğine,lehe hükümlerin uygulanmadığına,C.Savcısının mütalaada belirtilen hususlara kısmen aykırı karar verildiğine,katılan kurum vekilinin lehe hükümlerin uygulanmaması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Katılan ...e yönelik “dolandırıcılık” suçundan kurulan hükme yönelik sanık, C.Savcısı ve katılan kurum vekilinin temyize gelince:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık, C.Savcısı ile katılan kurum vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine;ancak:
+Sanığın diğer mağdur ve katılanlara karşı işlediği dolandırıcılık suçlarında haksız menfaatin miktarı aynı olup bu suçlardan dolayı hapis cezasının yanında hükmolunan temel adli para cezası 100 birim gün olarak tayin olunduğu halde katılan Kadriye 'ye yönelik dolandırıcılık suçundan hükmolunan temel adli para cezasının 32 birim gün olarak eksik tayini,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8. maddesi uyarınca uygulanması gereken 1412 sayılı Yasanın 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, hüküm fıkrasındaki 5237 sayılı TCK.nun 158/1-d,e maddesi gereğince belirlenen temel adli para cezasının 100 güne, aynı yasanın 62.maddesi uyarınca verilen ceza 1/6 oranında indirilerek 83 güne, 5237 sayılı TCK.nun 52. maddesi uyarınca günlüğü 20 TL’den hesaplanarak belirlenen sonuç adli para cezasının da 1660.00 TL’ye çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.11.2010 gününde oybirliği ile karar verildi.
