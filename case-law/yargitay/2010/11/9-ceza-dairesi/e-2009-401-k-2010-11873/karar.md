@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2009/401 E. , 2010/11873 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+
+Sanıklara atılı taksirle yaralama suçu için 765 sayılı TCK'nın 459/2. maddesinde belirlenen cezanın süresi itibariyle, suç tarihinde yürürlükte olan 765 sayılı TCK'nın 102/4. maddesinde öngörülen zamanaşımının, sanıkların sorgularının yapıldığı 30.12.2004 tarihi ile inceleme tarihleri arasında gerçekleştiği anlaşılmakla, hükmün BOZULMASINA, CMUK'nın 322. maddesi uyarınca sanıklar hakkındaki davanın zamanaşımı nedeniyle DÜŞMESİNE, 25.11.2010 tarihinde oybirliği ile karar verildi.
