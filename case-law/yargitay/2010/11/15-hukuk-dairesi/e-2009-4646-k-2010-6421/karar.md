@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2009/4646 E. , 2010/6421 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve sayılı hüküm taraf vekillerince temyiz edilmiş, davalı-k.davacı ... vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacılar vekili Avukat ... ile davalı vekili Avukat ... .... Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Asıl dava ve birleşen dava ile birleşen davadaki karşı dava kat karşılığı inşaat sözleşmesinden kaynaklanan tazminat talebine ilişkin olup mahkemece asıl, birleşen dava ve karşı davanın kısmen kabulüne dair verilen karar taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin tüm, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Davacı arsa sahibi tarafından açılan birleşen davada 500,00 TL kira kaybı ile 6.500,00 TL eksik kusurlu iş bedelinin davalıdan tahsili istenmiş, daha sonra ıslah ile kira talebi 1.895,00 TL eksik iş bedeli 13.985,00 TL’ye çıkarılmış mahkemece eksik işler için 13.985,00 TL’nin dava ve ıslah tarihinden faizi ile tahsiline karar verilmiş, kabul edilen 1.895,83 TL kira kaybı için faize hükmedilmemiştir. Kararın bu nedenle bozulması gerekir ise de bu yanlışlığın giderilmesi yeniden yargılama yapılmasına ihtiyaç göstermediğinden kararın HUMK'nın 438/VII. maddesi gereği düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalının tüm, davacının sair temyiz itirazlarının reddine, 2. bent uyarınca mahkeme kararının hüküm fıkrasının 2 nolu bende 4. satırında bulunan “bedelinin” kelimesinden sonra gelmek üzere “500,00 TL’lik kısmının dava, 1.395,00 TL’sinin 16.03.2009 ıslah tarihinden itibaren ticari faizi ile” kelime, tarih ve rakamlarının eklenmesine, hükmün değiştirilmiş bu haliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye 98,45 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, fazla alınan temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 25.11.2010 gününde oybirliğiyle karar verildi.
