@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/973 E. , 2010/6678 K.
+
+"İçtihat Metni"
+1-Dava konusu 125 ada 29 parsel sayılı taşınmaza uygulanan T.Sani 1307 Yoklama ve 170, 171 sayılı, 9.4.1948 tarih, 33 ve 34 sayılı, 30.4.1948 tarih, 144 ve 145 sayılı, 7.7.1971 tarih, 3 ve 4 sayılı tapu kayıtlarının ilk oluştuğu tarihten itibaren tüm tedavülleriyle birlikte Tapu Sicil Müdürlüğünden ve Tapu Kadastro Genel Müdürlüğünden,
+2-Ölü oldukları belirtilmek suretiyle adlarına tespit yapılan dava konusu 125 ada 29 parsel sayılı taşınmazın tespit malikleri... oğulları ...oğlu ...’nin verasete esas nüfus aile kayıt tablolarının ilgili Nüfus Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.11.2010 gününde oybirliği ile karar verildi.
