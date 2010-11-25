@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/8159 E. , 2010/8666 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik suçundan sanık ...'in yargılanması sırasında; İskenderun 2. Asliye Ceza Mahkemesiyle, Şanlıurfa 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmasına ve davaların birlikte yürütülmesinde yarar görülmesine göre İskenderun 2. Asliye Ceza Mahkemesinin 2007/706 Esas sayılı dava dosyası ile Şanlıurfa 5. Asliye Ceza Mahkemesinin 2009/103 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE ve yargılamanın Şanlıurfa 5. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/11/2010 tarihinde oybirliğiyle karar verildi.
