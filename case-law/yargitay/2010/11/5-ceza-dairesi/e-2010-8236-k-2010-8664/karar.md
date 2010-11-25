@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/8236 E. , 2010/8664 K.
+
+"İçtihat Metni"
+Sahtecilik ve dolandırıcılık suçlarından sanık ...'un yargılanması sırasında; Bakırköy 10. Ağır Ceza Mahkemesiyle, Bakırköy 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Bakırköy 10. Ağır Ceza Mahkemesinin 2009/179 Esas sayılı dava dosyası ile, Bakırköy 3. Ağır Ceza Mahkemesinin 2005/40 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Bakırköy 3. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/11/2010 tarihinde oybirliğiyle karar verildi.
