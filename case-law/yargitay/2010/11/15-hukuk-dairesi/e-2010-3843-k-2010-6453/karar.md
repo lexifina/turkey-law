@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2010/3843 E. , 2010/6453 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, çek iptâli, iş sahibi şirket tarafından açılan karşı dava tazminat, birleştirilen Ankara 4. Asliye Ticaret Mahkemesi’nin 2000/356 Esas sayılı davası borçlu olunmadığının tespiti, birleştirilen Ankara 3. Asliye Ticaret Mahkemesi’nin 2000/1018 Esas sayılı dosyası iş bedelinin ödenmeyen kısmının tahsili istemleri ile açılmış, mahkemece birleştirilen Ankara 3. Asliye Ticaret Mahkemesi’nin 2000/1018 Esas sayılı davasının kısmen kabulüne, diğer davaların reddine karar verilmiş, karar taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı ve karşı davanın davacısı iş sahibi şirketin tüm, yüklenici şirketin aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddi gerekmiştir.
+2-Çek iptâli ve borçlu olmadığının tespiti (menfi tespit) davalarına konu teşkil eden 03.05.2000 keşide tarihli 3.000,00 TL değerindeki çekin teminat çeki olduğu uyuşmazlık konusu değildir. Taraflar arasındaki ilişki sona erdiğine göre, iş sahibi şirketin istemekte haklı olduğu 04.04.2005 tarihli bilirkişi raporunda belirtilen ifaya ekli ceza miktarı ile zarar miktarı toplamı kadar yüklenici şirketin borçlu olduğu düşünülüp, kalan miktar yönünden çek iptâli ve borçlu olmadığının tespiti (menfi tespit) davalarının kabulüne karar verilmesi ve sonucuna göre hüküm kurulması gerekirken, yazılı şekilde bu davaların da tamamen reddine karar verilmesi doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalı ve karşı davacı iş sahibi şirketin tüm, davacı ve karşı davalı yüklenici şirketin sair temyiz itirazlarının reddine, 2. bent uyarınca hükmün temyiz eden davacı-karşı davalı ... Makine Kazan A.Ş. yararına BOZULMASINA, aşağıda yazılı bakiye 98,65 TL temyiz ilam harcının temyiz eden davalı-k.davacı ... Tur Turz.A.Ş.den alınmasına, fazla alınan temyiz peşin harcının istek halinde temyiz eden davacı-k.davacı ... Makine Kazan San.A.Ş.ye geri verilmesine, 25.11.2010 gününde oybirliğiyle karar verildi.
