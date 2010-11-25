@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/1048 E. , 2010/6683 K.
+
+"İçtihat Metni"
+1-Dava konusu 101 ada 691 parsel sayılı taşınmaza komşu 101 ada 1 parsel sayılı taşınmazın tutanak örneği ve varsa dayanağı tapu kaydının Tapu Sicil Müdürlüğünden, vergi kaydının Devlet Arşivleri Genel Müdürlüğünden, dava konusu ise dava dosyasının mahkemesinden,
+2-Davacı adına aynı çalışma alanı (....,Köyü) içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla başkaca taşınmaz mal tespit ya da tescil edilip edilmediği Tapu Sicil Müdürlüğünden sorulup saptanmalı, bu şekilde tespit edilen taşınmazların bulunması halinde sözü edilen taşınmazların kesinleşme tarihlerini gösterecek şekilde tespit tutanak suretleri ile varsa dayanağı belgelerin, davalı iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.11.2010 gününde oybirliği ile karar verildi.
