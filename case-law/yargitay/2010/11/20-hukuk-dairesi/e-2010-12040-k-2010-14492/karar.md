@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/12040 E. , 2010/14492 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında,...i Köyü 143 ada 2 ve 198 ada 4 parsel sayılı sırasıyla 80 Hektar 2297,31 m² ve 2 hektar 840,11 m² yüzölçümündeki taşınmazlar belgesizden orman niteliğiyle davalı Hazine adına, aynı yer 198 ada 69 parsel sayılı 4388,70 m² yüzölçümündeki taşınmaz belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğiyle davacı ... adına tespit edilmişlerdir. Davacılar dava dilekçesiyle; 143 ada 2 nolu taşınmazın yaklaşık 30 dönümlük, 198 ada 4 nolu taşınmazın yaklaşık 10 dönümlük kısımlarını köy senedi ile satın alarak zilyetliklerinde bulundurdukları iddiasıyla dava açmışlardır. Mahkemece; davanın reddine ve dava konusu 143 ada 2 ve 198 ada 4 parsel parsellerin yeniden tespit gibi aynı vasıfla davalı Hazine adına, 198 ada 69 parsel sayılı taşınmazın tespit gibi davacı ... adına tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların orman sayılan yerlerden olduğu anlaşıldığına ve davacılar yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluşmadığı belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 25/11/2010 gününde oybirliği ile karar verildi.
