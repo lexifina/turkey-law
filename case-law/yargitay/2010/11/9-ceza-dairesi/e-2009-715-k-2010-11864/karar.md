@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2009/715 E. , 2010/11864 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Mala zarar verme
+Hüküm : 5237 sayılı TCK'nın 152/1-a, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 53/1-c maddesindeki hak yoksunluğunun aynı maddenin 3. fıkrası hükmü uyarınca, koşullu salıverilme tarihine kadar olabileceğinin gözetilmemesi,
+Kanuna aykırı olup hükmün bu nedenle BOZULMASINA, bu hususun yeniden yargılama yaıplmaksızın CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının hak yoksunluğunu düzenleyen paragrafının sonuna "5237 sayılı TCK'nın 53/1-c maddesindeki hakları kullanmaktan aynı maddenin 3. fıkrası uyarınca koşullu salıverilme tarihine kadar yoksun bırakılmasına" cümlesinin ilavesi suretiyle, diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 25.11.2010 tarihinde oybirliğiyle karar verildi.
