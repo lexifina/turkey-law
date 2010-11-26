@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2010/15273 E. , 2010/13616 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 1- Zamanaşımı nedeniyle ortadan kaldırma
+2- 213 sayılı VUK 359/b-1, 360, 765 sayılı TCY 59 maddeleri uyarınca 7 ay 15 gün hapis cezası (her iki sanık için)
+
+1- Sanıklar hakkında 2000 takvim yılında sahte fatura düzenlemek ve kullanmak suçlarından kurulan zamanaşımı nedeniyle ortadan kaldırma hükmüne yönelik temyiz itirazlarında;
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen suçların yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu suç tarihleri itibariyle yürürlükte bulunan ve sanıklar lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımı, suçların işlendiği tarihten hüküm tarihine kadar gerçekleştiğinden kamu davalarının vaki zamanaşımı nedeniyle ortadan kaldırıldığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2- Sanıklar hakkında 2001 takvim yılında sahte fatura düzenlemek suçundan kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarına gelince;
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; yüklenen suçun tabi olduğu, suç tarihinde yürürlükte bulunan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık ..., Sanık ... müdafii ile katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 26.11.2010 gününde oybirliği ile karar verildi.
