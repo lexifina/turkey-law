@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/8371 E. , 2010/8732 K.
+
+"İçtihat Metni"
+2863 sayılı Yasaya muhalefet suçundan sanıklar ... ve ...'nın yargılanmaları sırasında; Çatalca Asliye Ceza Mahkemesiyle, Bakırköy 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine Bakırköy 5. Ağır Ceza Mahkemesinin 23.03.2005 günlü celsesinde sanık ...'nın savunmasının alınmış olmasına, CMK.nun 18/2. maddesinin amir hükmüne ve Çatalca Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 1. Asliye Ceza Mahkemesinin 24.12.2008 gün ve 2008/459 E. 2008/979 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.11.2010 tarihinde oybirliğiyle karar verildi.
