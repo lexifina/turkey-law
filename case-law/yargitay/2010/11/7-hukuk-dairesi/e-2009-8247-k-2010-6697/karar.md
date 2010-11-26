@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/8247 E. , 2010/6697 K.
+
+"İçtihat Metni"
+1-Asliye Hukuk Mahkemesinden aktarılan davanın davalıları ....,...,....,vs.’e mahkeme hükmünün tebliği gerektiği halde, bu şahıslara mahkeme hükmünün tebliğine dair tebliğ belgeleri dosyada bulunmadığından, mahkeme hükmü bu şahıslara tebliğ edilmiş ise tebliğe dair belgelerin dosyaya konulması, tebliğ edilmediğinin belirlenmesi halinde ise 7201 sayılı Tebligat Kanunu ve Nizamnamesine göre usulüne uygun tebliği, temyiz süresinin beklenmesi,
+2-Dava konusu 965 parsel sayılı taşınmaza komşu 489, 490, 962 ve 976 parsel sayılı taşınmazlara ait onaylı tutanak örnekleri ve varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ise Devlet Arşivleri Genel Müdürlüğünden getirtilerek dosya içine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 26.11.2010 gününde oybirliği ile karar verildi.
