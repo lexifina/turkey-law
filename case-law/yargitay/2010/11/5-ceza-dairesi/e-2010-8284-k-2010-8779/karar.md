@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/8284 E. , 2010/8779 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve gümrük kaçakçılığı suçlarından sanıklar ..., ..., ... ve ...'ın yapılan yargılanmaları sırasında; Bakırköy 1. Ağır Ceza Mahkemesi ile Bakırköy 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Bakırköy 1. Ağır Ceza Mahkemesinin 2007/190 Esas sayılı dava dosyası ile Bakırköy 5. Ağır Ceza Mahkemesinin 2004/138 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Bakırköy 1. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.11.2010 tarihinde oybirliğiyle karar verildi.
