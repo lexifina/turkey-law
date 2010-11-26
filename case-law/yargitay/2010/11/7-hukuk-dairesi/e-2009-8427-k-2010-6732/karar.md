@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2009/8427 E. , 2010/6732 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 112 ada 41 parsel sayılı 1166,06 m2 yüzölçümündeki taşınmaz satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... dava konusu taşınmazın ortak miras bırakanları ...’tan kaldığını ve paylaşılmadığını öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi davalı ... adına tapuya tesciline karar verilmiş; hüküm davacı ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 112 ada 41 parsel sayılı taşınmazın tarafların ortak miras bırakanı ...’tan kalmadığı önceki maliki ...., tarafından 3.şahıstan satın alındığı ve 20.10.1995 tarihinde davalı ...'a satılarak zilyetliğinin devredildiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen diğer delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre, davacı ...’ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın hükmü temyiz eden davacı ...’tan alınmasına 26.11.2010 gününde oybirliği ile karar verildi.
