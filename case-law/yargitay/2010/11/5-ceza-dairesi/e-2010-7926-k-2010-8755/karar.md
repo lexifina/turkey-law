@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/7926 E. , 2010/8755 K.
+
+"İçtihat Metni"
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ...'in yapılan yargılanması sırasında; Tekkeköy Asliye Ceza Mahkemesiyle, Bafra Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bafra Asliye Ceza Mahkemesinin 14.04.2010 gün 2010/293 Esas ve 2010/289 Karar sayılı ilamıyla mahkemenin yetkisizliğine dair karara sanık müdafii tarafından 14.05.2010 havale tarihli dilekçeyle itiraz edildiği anlaşılmış olup, CMK.nun 18/3. maddesi uyarınca mahkemenin yetkisizliğine dair verilen kararın itirazı mümkün olduğu cihetle, itiraz ile ilgili bir karar verilmeksizin dosyanın Yargıtay'a gönderildiği, yetkisizlik kararının henüz kesinleşmediği ve bu suretle ortada çözümü gereken yetki ihtilafının henüz doğmadığı anlaşıldığından, mahallinde merciince değerlendirilip gerekli karar verilmek üzere dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE, 26.11.2010 tarihinde oybirliğiyle karar verildi.
