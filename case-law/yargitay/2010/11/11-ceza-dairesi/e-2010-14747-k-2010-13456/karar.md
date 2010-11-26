@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/14747 E. , 2010/13456 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Sanığın, 2003 takvim yılında "sahte fatura kullanarak" vergi kaçakçılığı suçunu işlediğinin iddia olunması karşısında; suç tarihi ve iddianamenin düzenlendiği 13.12.2004 tarihinde yürürlükte bulunan 213 sayılı VUK.nun 359/b-1 madde ve fıkrasında yaptırıma bağlanan "sahte fatura kullanmak" suçundan açılan davaya bakma görevinin ağır ceza mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak 5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen "sahte fatura kullanmak" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 maddesinde öngörülen asli dava zamanaşımının, kesici son işlem sanığın sorgusunun yapıldığı 10.03.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiğinden yeniden yargılama yapılmasını gerektirmeyen bu hususta usul ekonomisi de gözetilerek CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan sanık hakkındaki kamu davasının vaki zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 maddesi uyarınca ORTADAN KALDIRILMASINA, 26.11.2010 gününde oybirliği ile karar verildi.
