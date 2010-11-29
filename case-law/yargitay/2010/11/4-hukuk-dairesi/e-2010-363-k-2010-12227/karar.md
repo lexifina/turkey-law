@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2010/363 E. , 2010/12227 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve....vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 21/04/2008 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/10/2009 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davalılar ... ile T. Medya Yatırım San. Tic. AŞ vekili, duruşmasız olarak incelenmesi de davacılar vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne ve miktar itibariyle duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 17.15 TL'sinin davacılara, 297.00 TL'sinin de temyiz eden davalılara yükletilmesine peşin alınan harçların bunlardan mahsubuna 29/11/2010 gününde oybirliğiyle karar verildi.
