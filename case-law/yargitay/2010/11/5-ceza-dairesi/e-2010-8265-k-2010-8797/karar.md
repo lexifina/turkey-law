@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/8265 E. , 2010/8797 K.
+
+"İçtihat Metni"
+Hayati tehlikeye neden olacak şekilde silahla kasten yaralama, 6136 sayılı Kanun'a muhalefet, sövme, korku ve panik yaratacak biçimde ateş etme, basit yaralama ve saldırgan sarhoşluk suçlarından sanıklar ... ve arkadaşları haklarında yapılan yargılanmaları sırasında; Malatya 2. Ağır Ceza Mahkemesiyle, Malatya 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, Malatya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Malatya 3. Asliye Ceza Mahkemesinin 30.12.2009 gün ve 2004/433 E. 2009/936 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.11.2010 tarihinde oybirliğiyle karar verildi.
