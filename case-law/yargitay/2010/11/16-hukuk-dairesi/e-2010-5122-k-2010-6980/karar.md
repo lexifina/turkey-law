@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/5122 E. , 2010/6980 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 5. İcra Mahkemesi
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanıklar ... ve ...'nun ayrı ayrı beraatlerine karar verilmiş; hüküm, yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle dosya daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+Hazır bulunduğu 28.03.2006 tarihli oturumda ertelendiğini öğrendiği 13.06.2006 tarihli duruşmaya gelmediği gibi kendisini vekil ile de temsil ettirmeyen müştekinin İİK’nun 349.maddesi gereğince şikayet hakkının düşürülmesine karar verilmesi gerekirken, sanıkların ayrı ayrı beraatlerine karar verilmesi yasaya aykırı olduğundan hükmün CMUK’nun 321.maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Yasa’nın 322.maddesi uyarınca, hüküm fıkrasından "....sanıkların beraatlerine" kısmının çıkarılarak yerine "İİK’nun 349.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün isteme uygun olarak düzeltilerek ONANMASINA, 29.11.2010 gününde oybirliği ile karar verildi.
