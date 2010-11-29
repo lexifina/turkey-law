@@ -1,0 +1,15 @@
+(Kapatılan)20. Hukuk Dairesi 2010/11175 E. , 2010/14640 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı mirasçısı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü 101 ada 205 parsel sayılı 896,85 m2 yüzölçümündeki taşınmaz, senetsizden kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahemece davanın kabulüne ve dava konusu parselin orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalı mirasçısı ... tarafından temyiz edilmişitr.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. Maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+Mahkemece verilen karar usul ve yasaya aykırıdır. Şöyleki; çekişmeli taşınmazın tespit maliki ... oğlu ...'ın davadan önce 25.08.1997 tarihinde öldüğü dosya arasında bulunan vukuatlı aile nüfus kayıt tablosundan anlaşılmaktadır. Kadastro Hakimi 3402 Sayılı Yasanın 29/3. maddesinin son cümlesi uyarınca “Dava sırasında, davalının davadan önce öldüğünün anlaşılması halinde davaya mirasçıları aleyhine devam edilir” hükmü uyarınca tebligat giderleri ileride haksız çıkacak taraftan alınmak üzere suçüstü ödeneğinden karşılanarak, ölü kişinin tüm mirasçılarına dava dilekçesi ve duruşma gününü bildirir davetiye tebliğ edilip, delil ve belgeleri istenerek yargılama yapılıp sonuçlandırması gerekirken ...'ın mirasçılarının yokluğunda yargılama yapılıp yazılı şekilde sonuçlandırılması doğru değildir.
+Yasal ayrıcalıklar dışında yargılamayı yürüten hakim davanın taraflarını dinlemeden veya iddia ve savunmalarını yapmak üzere yasal şekil ve şartlara göre çağırmadan, delilleri toplayıp hüküm veremez (Anayasanın 36. ve HYUY’nın 73. maddeleri). 3402 Sayılı Yasanın 29/3. maddesinin son cümlesi ve HYUY’nın 73. maddelerine aykırı şekilde ...'ın mirasçılarına dava dilekçesi ve duruşma günü tebliğ olunup taraf teşkili sağlanmadan Anayasa ile güvence altına alınan savunma hakkı kısıtlanarak ...'ın mirasçılarının yokluğunda toplanan delillere göre aleyhlerinde hüküm kurulmuştur. Hal böyle
+olunca; ...'ın tüm mirasçılarına usulüne uygun şekilde dava dilekçesi ve duruşma gününü bildirir davetiye tebliğ edilerek, taraf teşkili sağlanıp sonucuna göre bir karar vermek gerekirken, noksan inceleme ile yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; ... mirasçılarından ...'un temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer konuların bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde yatırana iadesine 29.11.2010 günü oybirliğiyle karar verildi.
