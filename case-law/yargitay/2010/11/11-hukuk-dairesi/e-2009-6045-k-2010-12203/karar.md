@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2009/6045 E. , 2010/12203 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 25.11.2008 tarih ve 2006/381-2008/298 sayılı kararın Yargıtayca incelenmesi davalı TPE vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 176355 nolu 06,19 sınıflarda tescilli 'ADOPEN' ibaresi ile 2003/13979 nolu 06, 19, 20 sınıflarda tescilli 'ADOPEN AKDENİZ' ibareli marka tescillerinin bulunduğunu, davalının ise 'ODAPEN' ibaresini 19, 35 sınıflar yönünden tescil için başvurduğunu, YİDK yaptıkları itirazın reddedildiğini, oysa markaların benzer olduğunu, iltibas tehlikesinin bulunduğunu ileri sürerek, YİDK kararının iptalini, markanın hükümsüzlüğünü, haksız rekabetin önlenmesini, davalı markasının sicilden terkinini, hükmün ilanını talep ve dava etmiştir.
+Davalı TPE vekili, davacı markası ile davalı başvurusu arasında benzerlik olmadığını savunarak, davanın reddini istemiştir.
+Davalı Fırat Plastik Kauçuk San.ve Tic.A.Ş. vekili, müvekkilinin markası ile davacı markası arasında benzerlik olmadığını, iltibas tehlikesinin bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davacı markası ile davalı markasının 556 KHK 7/1-b, 8/1-b, 8/4 maddesi anlamında 19.sınıf ve 35/8 alt sınıf yönünden benzer olduğu, iltibas tehlikesinin bulunduğu, davalının marka tescil
+başvurusu sonuçlanmadan 'ODAPEN' ibaresini fiilen kullanmaya başladığı, bu durumun haksız rekabet teşkil ettiği, ayrıca 8/3,8/5 maddelerine göre de davalı başvurusunun 19.sınıf yönünden tescile engel bulunduğu gerekçesiyle, davanın kısmen kabulüne, YİDK kararının 19.sınıfın tüm alt grupları ve 35/8 alt sınıfta yer alan mal ve hizmetler yönünden kısmen iptaline, kısmen hükümsüzlüğüne, tecavüzün ve haksız rekabetin önlenmesine, hükmün ilanına karar verilmiştir.
+Kararı, davalı TPE vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı TPE vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı TPE vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 01,55 TL temyiz ilam harcının temyiz edenden alınmasına, 29.11.2010 tarihinde oybirliğiyle karar verildi.
