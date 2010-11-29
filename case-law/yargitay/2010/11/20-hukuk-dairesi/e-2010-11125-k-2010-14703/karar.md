@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/11125 E. , 2010/14703 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... köyü 102 ada 5 parsel sayılı 274,02 m2 yüzölçümündeki taşınmaz, bahçe vasfıyla belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı adına tespit edilmiştir. Davacı Hazine, taşınmazın ... niteliğinde devletin hüküm ve tasarrufu altında olan yerlerden olduğu iddiası ile dava açmıştır. Mahkemece davanın kabul nedeni ile kabulüne 102 ada 5 parselin ... vasfı ile sınırlandırılarak özel sicile kaydına ve avukatlık ücret tarifesi gereğince hesaplanan 1000.-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı ... tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, mahkemece davanın açılmamış sayılması yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; dava kadastro tespitine itiraz davası niteliğinde olduğundan 3402 Sayılı Yasanın 31/3. maddesi gereğince davalı lehine vekalet ücretine hükmedilmesi gerekirken vekalet ücretinin Avukatlık ücret tarifesi esas alınarak belirlenmiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasının 3. bendinin tamamen kaldırılarak bunun yerine, “3402 Sayılı Yasanın 31/3. maddesi gereğince davalı Hazine lehine taktir olunan 150.-YTL vekalet ücretinin davacıdan tahsili ile davalı tarafa verilmesine ” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 29.11.2010 günü oybirliği ile karar verildi.
