@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/79 E. , 2010/6797 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 169 ada 3 parsel sayılı 1.507,54 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... ve paydaşları adına paylı olarak tespit edilmiştir. Davacı ... miras yolu ile gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil davası açmıştır. Yargılama sırasında davalı taraf tapu kaydına da dayanmıştır. Mahkemece davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava konusu 169 ada 3 parsel sayılı taşınmaz üzerinde davacı ... yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleşmediği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ...’in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın temyiz eden davacı ...’den alınmasına, 29.11.2010 gününde oybirliği ile karar verildi.
