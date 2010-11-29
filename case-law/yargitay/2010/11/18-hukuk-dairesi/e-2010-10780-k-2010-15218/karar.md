@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/10780 E. , 2010/15218 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, site aidat bedelinin gecikme tazminatıyla birlikte toplam 2.471,13 TL'nin davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Dava konusu sitenin ada ve parsel numaraları taraf vekillerinin bilgisine başvurularak tespit edilip sözü edilen sitenin üzerinde kurulduğu parsel ya da parsellerde kat mülkiyeti veya kat irtifakı kurulup kurulmadığı, bir ya da birden fazla parsel üzerinde olup olmadığı, birden fazla parsel üzerinde bulunuyorsa Kat Mülkiyeti Yasası'nda 5711 sayılı Yasayla yapılan değişiklikle toplu yapı yönetimine geçilip geçilmediği, geçilmişse tarihi, 5711 sayılı Yasa ile değişik Kat Mülkiyeti Yasası'nın 66. ve 67. maddeleri gereğince toplu yapıyı oluşturan imar parselleri ve ortak yerlerin tapuda birbirleriyle bağlantıları sağlanmak suretiyle irtibatlandırılıp irtibatlandırılmadığı Tapu Sicil Müdürlüğünden sorularak ilgili belgelerinin dosya içerisine konulmasından,
+2-Davacı vekili mahkeme kararını, (davalı vekilinin temyiz dilekçesinin tebliği üzerine) temyiz etmiş ise de, dilekçenin süresinde temyiz defterine kaydının yapıldığını gösteren ve ayrıca ödenmesi gereken harcın alındığına dair belge ya da bilgi dosya içerisinde bulunmamaktadır.
+Sözkonusu dilekçenin süresinde temyiz defterine kaydedilmediğinin ve harcının yatırılmadığının inceleme sonucu anlaşılması halinde keyfiyetin tutanakla tespit edilip başkaca işlem yapılmadan; süresinde kayıt yapılmış ve harcı da alınmışsa kayıt tarihi bildirilmekle birlikte harcın alındığına dair belgenin dosyasına konulması ve dosyanın temyiz incelemesi yapılmak üzere gönderilmesi, deftere kaydı yapılmış ve ancak temyiz harcı alınmamışsa HUMK.nun 2494 Sayılı Kanun ile değiştirilen 434.maddesinin 3.fıkrası uyarınca gerekli tebligat yapılarak harcın süresinde tamamlanmasından,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 29.11.2010 gününde oybirliğiyle karar verildi.
