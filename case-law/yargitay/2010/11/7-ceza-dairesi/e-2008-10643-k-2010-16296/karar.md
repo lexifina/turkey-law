@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2008/10643 E. , 2010/16296 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 2863 Sayılı Yasaya Aykırılık
+HÜKÜM : Sanıkların hükümlülüklerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi olan 01.11.2001 itibariyle temyiz inceleme gününde sanıklar yararına hükümler içeren 765 sayılı TCK.nun 102/4 ve 104/2.maddelerinde öngörülen zamanaşımı süresi tahakkuk etmiş bulunduğundan hükmün BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, dava konusu tarihi eserlerin gereği için müzeye teslimine, 29.11.2010 gününde oybirliğiyle karar verildi.
