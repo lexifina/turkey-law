@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8343 E. , 2010/6947 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... vs. tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, mahkeme kararında belirtilip, Yargıtay ilamında benimsenen gerektirici sebeplere ve esasen çekişmeli taşınmazın kayıt miktar fazlası olarak Hazine adına hükmen tescil edildiği, davacıların dayandığı kayıtlar değişebilir sınırlı olup, kapsamlarının miktarı ile geçerli olduğu, değişebilir sınır yönünde bulunan çekişmeli yerin zilyetlikle kazanılmasının mümkün bulunmadığı gibi, Hazine tarafından açılan elatmanın önlenmesi davasının açıldığı tarihe kadar kayıt miktar fazlası yönünden zilyetlikle iktisap süresinin dolmadığı belirlendiğine göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun'un 442.maddesi uyarınca 172.00.TL para cezası ile 35.50 TL red harcının karar düzeltme isteğinde bulunanlardan alınmasına 29.11.2010 gününde oybirliği ile karar verildi.
