@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/7093 E. , 2010/6796 K.
+
+"İçtihat Metni"
+Dairemizin 16.9.2009 tarihli eksik iade kararı ile dava konusu 153 ada 12 parsel sayılı taşınmazın davalı olduğu Taşköprü Kadastro Mahkemesinin 2005/19 E. sayılı dava dosyasının dosya içerisine konulması istenmiş ve 2005/19 E. sayılı dava dosyası dosya içerisine alınmış ise de; anılan dosyanın birleştirildiği Taşköprü Kadastro Mahkemesinin 2005/20 E. sayılı dava dosyasının dosya içerisine konulmadığı anlaşılmıştır.
+Bu nedenle, Taşköprü Kadastro Mahkemesinin 2005/20 E. sayılı dava dosyası ile bu dosyanın da başka dosyalar ile birleşmiş olması halinde bu dosyaların da belirlenerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.11.2010 gününde oybirliği ile karar verildi.
