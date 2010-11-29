@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/11110 E. , 2010/14700 K.
+
+"İçtihat Metni"MAHKEMESİ:Kadastro Mahkemesi
+
+Traflar arasındaki kadastroı tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve müdahil Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 179 ada 9 parsel sayılı 1423,59 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiası ile dava açmıştır. Mahkemece davanın kısmen kabulü ile 179 ada 9 parsel sayılı taşınmazın (B) ile gösterilen 1255,84 m2’lik kısmının orman vasfı ile Hazine adına tapuya tesciline fazlaya ilişkin talebin reddine karar verilmiş; hüküm davacı ... Yönetimi ve müdahil davacı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 5304 Sayılı yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; dava konusu 179 ada 9 parsel sayılı taşınmasın tamamına davalı olup tespit tutanağı itirazlı gözüktüğü halde taşınmazın sadece (B) ile gösterilen 1255,84 m2’lik kısmına yönelik hüküm kurulmuş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasına “(A) ile gösterilen ve fenni bilirkişi tarafından yüzölçümü 167,75 m2 olarak tespit edilen kısmın tespit gibi davalılar adına tapuya kayıt ve tesciline” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 29/11/2010 günü oybirliği ile karar verildi.
