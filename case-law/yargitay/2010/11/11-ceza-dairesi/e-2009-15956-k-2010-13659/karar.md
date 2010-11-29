@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2009/15956 E. , 2010/13659 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 S TCK.nun 204/1,62/1 mad göre 1 yıl 8 ay hp, 53/1-2 mad.de sayılan hakları kullanmaktan infaz tamamlanıncaya kadar yoksun bırakılmasına,
+
+Hükmolunan cezanın süresine göre koşulları oluşmadığından, katılan vekilinin incelemenin duruşmalı yapılması isteminin, 5320 Sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 Sayılı CMUY.nın 318.maddesi uyarınca reddine karar verilerek yapılan incelemede gereği görüşüldü;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekili ile sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+1-)Resmi belgede sahtecilik suçunun cezası, 765 Sayılı TCK.nun 342/1 maddesinde 2 yıldan 8 yıla kadar hapis, 5237 Sayılı TCK.nun 204/1 maddesinde ise 2 yıldan 5 yıla kadar hapis olmasına rağmen, temel cezanın alt sınırdan tayini halinde, 5237 Sayılı TCK.nun 53. maddesinde düzenlenen ve hapis cezasına mahkumiyetinin kanuni sonucu olarak uygulanan güvenlik tedbirlerinin 765 Sayılı Kanunda bulunmaması nedeniyle lehe olduğu gözetilmeden, üst sınırına göre 5237 Sayılı TCK.nun lehe olduğunun kabulüyle yazılı şekilde hüküm kurulması yasaya aykırı,
+2-)Sanığın adli sicil kaydındaki mahkumiyetlerine ilişkin karar örnekleri (kesinleşme ve infaz tarihlerini içerir şekilde) getirtilip incelenerek, silinme koşullarının oluşup oluşmadığı değerlendirilip, silinme koşullarının oluştuğunun anlaşılması halinde hükümden önce 08.02.2008 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5728 Sayılı Yasanın 562.maddesiyle değişik CMK.nun 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekili ile sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 29.11.2010 gününde oybirliğiyle karar verildi.
