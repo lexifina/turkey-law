@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/8129 E. , 2010/8931 K.
+
+"İçtihat Metni"
+Fuhşa aracılık suçundan sanıklar ... ve ...'nın yargılanmaları sırasında Osmancık Asliye Ceza Mahkemesiyle, Çorum Ağır Ceza Mahkemesi arasında olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Çorum Ağır Ceza Mahkemesinin birleştirmeye muvafakat verilmeme gerekçesine göre davaların birlikte yürütülmesinde yarar görülmediğinden Osmancık Asliye Ceza Mahkemesinin 2009/152 Esas sayılı dava dosyası ile, Çorum Ağır Ceza mahkemesinin 2009/28 Esas sayılı dava dosyalarının BİRLEŞTİRİLMELERİNE YER OLMADIĞINA, Osmancık Asliye Ceza Mahkemesinin 30.09.2009 gün ve 2009/152 E. 2009/191 K. sayılı birleştirme kararının kaldırılmasına, davaların ayrı ayrı kendi esasları üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.11.2010 tarihinde oybirliğiyle karar verildi.
