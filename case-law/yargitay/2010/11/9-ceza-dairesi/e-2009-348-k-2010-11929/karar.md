@@ -1,0 +1,9 @@
+9. Ceza Dairesi 2009/348 E. , 2010/11929 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+
+Yapılan yargılama sonunda yüklenen suç açısından sanığın taksirinin bulunmadığı gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, beraata ilişkin hükmün ONANMASINA, 29.11.2010 tarihinde oybirliği ile karar verildi.
