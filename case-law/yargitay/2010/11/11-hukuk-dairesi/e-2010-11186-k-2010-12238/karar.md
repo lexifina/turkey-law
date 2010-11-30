@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2010/11186 E. , 2010/12238 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Aliağa Asliye Hukuk Mahkemesi’nce verilen 29.05.2008 gün ve 2005/517 - 2008/207 sayılı kararı onayan Daire’nin 05.04.2010 gün ve 2008/12971 - 2010/3709 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 Sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2010 tarihinden sonra karar düzeltme sınırı (8.690) TL’na yükseltilmiştir. 05.04.2010 tarihinde temyiz incelemesi yapılan davada toplam (13.150,74) TL’nın tahsili istenmiş, mahkemece toplam (8.193,02) TL üzerinden davanın kısmen kabulüne dair tesis edilen hüküm, taraf vekillerince temyiz edilmiş ve Dairemizce onanmıştır. Bu kez davacı vekilince karar düzeltme isteminde bulunulmuşsa da, karar düzeltme istemine konu edilen miktar, (8.690) TL’ndan az olduğundan, davacı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcın isteği halinde karar düzeltme isteyene iadesine, 30.10.2010 tarihinde oybirliğiyle karar verildi.
