@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2010/11273 E. , 2010/12237 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 2. Tüketici Mahkemesi’nce verilen 24.10.2008 gün ve 2007/340 - 2008/557 sayılı kararı bozan Daire’nin 14.06.2010 gün ve 2009/2066 - 2010/6850 sayılı kararı aleyhinde davacının tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 Sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2010 tarihinden sonra karar düzeltme sınırı (8.690) TL’na yükseltilmiştir. 14.06.2010 tarihinde temyiz incelemesi yapılan davada (1.900) TL’nın tahsili istenmiş, mahkemece davanın kabulüne dair tesis edilen hüküm, davalı vekilince temyiz edilmiş ve Dairemizce bozulmuştur. Bu kez davacının karar düzeltme isteminde bulunulmuşsa da, karar düzeltme istemine konu edilen miktar, (8.690) TL’ndan az olduğundan, davacının karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcın isteği halinde karar düzeltme isteyene iadesine, 30.11.2010 tarihinde oybirliğiyle karar verildi.
