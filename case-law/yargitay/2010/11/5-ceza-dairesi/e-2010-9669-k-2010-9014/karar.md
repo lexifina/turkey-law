@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/9669 E. , 2010/9014 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...'in yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Tarsus 1. Sulh Ceza Mahkemesinden bozma üzerine verilen 22.03.2006 gün ve 2005/510 Esas, 2006/70 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa isnat olunan suçun tabi olduğu Yasa maddelerinde öngörülen cezanın tür ve tutarına nazaran 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık asli ve ilave zamanaşımına tabi olduğu, suç tarihi olan 26.11.2002 ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Yasanın 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davasının aynı Yasanın 322 ve CMK.nun 223/8. maddeleri uyarınca zamanaşımı nedeniyle DÜŞMESİNE, 30.11.2010 tarihinde oybirliğiyle karar verildi.
