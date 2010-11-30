@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2008/11014 E. , 2010/16355 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 2863 Sayılı Yasaya Aykırılık
+HÜKÜM : Hükümlülüğüne
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükümden sonra 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanunla, özel nitelikte olan 2863 sayılı Kanunda getirilen köklü değişikliklerin ve ceza sisteminin lehe hükümlerinin bütün halinde değerlendirilmesi sonucu 5237 sayılı Türk Ceza Kanunun 7. maddesi dikkate alınarak sanık lehine uygulanması gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün sair yönleri incelenmeksizin BOZULMASINA, 30.11.2010 günü oybirliğiyle karar verildi.
