@@ -1,0 +1,7 @@
+(Kapatılan)20. Hukuk Dairesi 2010/14612 E. , 2010/14855 K.
+
+"İçtihat Metni"MAHKEMESİ:Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, Ilıcalı Köyü 127 ada 2 parsel sayılı 1112,82 m2 yüzölçümlü taşınmazlar belgesizden ... kargir ev niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tespit edilmiştir. Davacı Hazine, taşınmazın Hazine arazisi olduğunu, 1978 yılında tespiti yapılarak ilişkili deftere kaydının yapıldığını, davalının o tarihten beri ecrimisil ödediğini belirterek dava açmıştır. Mahkemece davanın reddi ile dava konusu taşınmazın tespit gibi tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir. Dava, kadastro tespitine itiraza ilişkindir.Çekişmeli taşınmazın bulunduğu yerde 3116 Sayılı Yasa uyarınca orman kadastrosu yapılmış, 08.06.1947 tarihinde kesinleşmiştir. 2005 yılında 3402 Sayılı Yasanın 4. maddesi gereğince aplikasyon işlemi yapılmıştır.İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 30/12/2010 gününde oybirliği ile karar verildi.
