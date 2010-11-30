@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/8019 E. , 2010/9031 K.
+
+"İçtihat Metni"
+Arşiv kaydının silinmesi talebinin reddine dair karara itiraz üzerine yapılan inceleme sırasında; Ankara 4. Ağır Ceza Mahkemesi ile Ankara 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Ankara 4. Ağır Ceza Mahkemesinin 27.04.2010 gün ve 2010/97 Değişik İş sayılı kararına yapılan itirazı inceleyen Ankara 5. Ağır Ceza Mahkemesinin itirazı yerinde bularak, CMK. 271/4. maddesi uyarınca kesin olarak kaldırılmasına karar verdiği, bu kararın kanun yararına bozma yoluna başvurulup usulen kaldırılmadığı müddetçe bağlayıcı ve kesin nitelikte bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının henüz doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.11.2010 tarihinde oybirliğiyle karar verildi.
