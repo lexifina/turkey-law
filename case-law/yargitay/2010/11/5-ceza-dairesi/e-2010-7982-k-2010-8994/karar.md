@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/7982 E. , 2010/8994 K.
+
+"İçtihat Metni"
+Hırsızlık suçundan sanıklar ... ve ...’in yapılan yargılanmaları sırasında; Ağrı 1. Asliye Ceza Mahkemesiyle, Ağrı 2. Asliye Ceza Mahkemesi arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Ağrı 1. Asliye Ceza Mahkemesinin 2009/477 Esas sayılı dosyasının Ağrı 2. Asliye Ceza Mahkemesinin 2009/540 Esas sayılı dosyası ile birleştirilmesi talebine bu mahkemece 16.12.2009 tarihli yazı ile muvafakat verilmesi üzerine Ağrı 1. Asliye Ceza Mahkemesi tarafından dosyaların birleştirilmesine ve yargılamanın Ağrı 2. Asliye Ceza Mahkemesinin dosyası üzerinden yürütülmesine karar verildiği, Ağrı 2. Asliye Ceza Mahkemesi tarafından verilmiş bir karşı birleştirme kararı bulunmadığı, bu itibarla henüz ortada çözümü gereken bir birleştirme ihtilafı doğmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.11.2010 tarihinde oybirliğiyle karar verildi.
