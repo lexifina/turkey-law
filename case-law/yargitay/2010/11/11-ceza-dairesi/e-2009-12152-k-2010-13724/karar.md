@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/12152 E. , 2010/13724 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik-pasaport, hüviyet ve belgede sahtecilik-Resmi Mercilere Yalan Beyanda Bulunmak
+HÜKÜM : 765 s.y. TCK.nın 342/1, 80, 59/2.mad.ge. 1 yıl 11 ay 20 gün hapis cezası- TCK.nın 350/3, 59/2, 647 s.y. 4.mad.ge 1.800 YTL adli para cezası- 5237 sy. TCK. 206/1, 43, 62/1, 52 mad.ge 100 YTL adli para cezasına ilişkin
+
+Sanığın vekâletnameli müdafileri Av. ve Av. ’ın dosya içersinde çekildiklerine dair bir beyan veya dilekçeleri bulunmadığı halde çekildiklerinden bahisle, baro tarafından görevlendirilen, sanığın atandığından haberdar olmadığı zorunlu müdafiinin huzurunda sanık ve adı geçen vekâletnameli müdafilerin yokluğunda hükmün kurulduğu, hükmün adı geçen sanık müdafilerine ve atanan zorunlu müdafiin temyiz dilekçesinin sanığa tebliğ olunmadığı, her ne kadar sanığa gerekçeli kararın tebliği yapılmış ise kararda müdafii olarak vekâletnameli müdafilerinin adının yazılı bulunduğu anlaşılmakla; gerekçeli kararın ve Yargıtay C. Başsavcılığı’nın 14.05.2009 gün ve sayılı tebliğnamesinin sanığın vekâletnameli müdafilerinden birine ve atanan zorunlu müdafiinin temyiz dilekçesinin ise sanığa tebliğ olunarak belgeleri ile verilmesi halinde temyiz dilekçelerinin eklenerek iadesi için dosyanın mahalline gönderilmek ve bu dilekçeler ile ilgili olarak ek tebliğname düzenlenmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 30.11.2009 gününde oybirliği ile karar verildi.
