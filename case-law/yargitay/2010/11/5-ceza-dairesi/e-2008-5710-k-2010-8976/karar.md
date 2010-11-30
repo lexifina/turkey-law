@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2008/5710 E. , 2010/8976 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...’ın yapılan yargılanması sonunda; atılı suçtan beraetine dair, Giresun 1. Sulh Ceza Mahkemesinden verilen 03.05.2006 gün ve 2004/845 Esas, 2006/184 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi katılan tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Şikayetçinin, tüm aşamalarda tespite konu telefon dışında kendisine ait birden fazla GSM telefonundan ve babasına ait sabit telefon hattından müteaddit defalar arandığını ifade etmesi nazara alınarak kullandığı diğer telefonlara ait suç tarihini kapsayan dökümler getirtilerek sanık tarafından aranıp aranmadığı tesbit edildikten sonra sanığın sonradan gönderdiği mesajların içerikleri de dikkate alınarak suçun sübutu ve sanığın hukuki durumunun tayin ve takdiri gerekirken eksik soruşturmaya dayanılarak yazılı şekilde beraet kararı verilmesi,
+Kanuna aykırı, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/l. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 30.11.2010 tarihinde oybirliğiyle karar verildi.
