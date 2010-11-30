@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2010/10153 E. , 2010/13115 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 14.12.2009 gününde verilen dilekçe ile ipoteğin fekki istenmesi üzerine yapılan muhakeme sonunda; davanın kabulüne dair verilen 14.04.2010 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle, tayin olunan 30.11.2010 günü için yapılan tebligat üzerine temyiz eden davalı vekili Av.... ile karşı taraftan davacı vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriği ile özellikle tüm dosya kapsamından 18.05.2007 ve 03.1.2008 tarihli ipotek akitlerinin davacının davalı şirketten alacağı hammaddelerin teminatını teşkil etmek üzere tesis edildiğinin anlaşılmasına, davalı şirket tarafından davacıya emtia teslimi yapılmamış olmasına göre davalının bütün temyiz itirazlarının reddi ile, usul ve yasaya uygun hükmün ONANMASINA, 750,00 TL Yargıtay duruşma vekalet ücretinin davalıdan alınarak davacıya verilmesine, aşağıda yazılı onam harcının temyiz edene yükletilmesine, 30.11.2010 tarihinde oybirliği ile karar verildi.
