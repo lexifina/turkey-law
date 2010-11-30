@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/7916 E. , 2010/8967 K.
+
+"İçtihat Metni"
+İşkence yapmak suçundan sanık ... ve ...’ın yargılanmaları sırasında; İstanbul 6. Ağır Ceza Mahkemesiyle, İstanbul 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden İstanbul 6. Ağır Ceza Mahkemesinin 2006/80 esas sayılı dava dosyası ile İstanbul 7. Ağır Ceza Mahkemesinin 2008/496 esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul 6. Ağır Mahkemesi’nin 2006/80 sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.11.2010 gününde oybirliğiyle karar verildi.
