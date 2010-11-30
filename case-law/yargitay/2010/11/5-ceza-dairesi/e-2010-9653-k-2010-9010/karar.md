@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/9653 E. , 2010/9010 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine ve hükmün açıklanmasının geri bırakılmasına dair, Antalya 2. Ağır Ceza Mahkemesinden verilen 11.03.2009 gün ve 2008/87 Esas, 2009/129 sayılı kararın süresi içinde Yargıtay’ca incelenmesi sanık müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında zimmet suçundan verilen mahkümiyet hükmünün açıklanmasının geri bırakılmasına dair kararın CMK.nun 231/12. maddesi uyarınca itirazı kabil olup temyizi mümkün bulunmadığı, sanık müdafiin temyiz istemi ve katılan vekilinin itirazının CMK.nun 264. maddesi gereğince Antalya 3. Ağır Ceza Mahkemesinin 10.04.2009 gün ve 2009/368 Değişik İş sayılı kararı ile reddine karar verildiğinden, incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.11.2010 tarihinde oybirliğiyle karar verildi.
