@@ -1,0 +1,8 @@
+(Kapatılan)20. Hukuk Dairesi 2010/14523 E. , 2010/14859 K.
+
+"İçtihat Metni"MAHKEMESİ:Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 201 ada 74 parsel sayılı 1530,55 m2 yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle belgesizden tarla niteliği ile davalı adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın ... Asliye Hukuk Mahkemesinin 05.04.1977 tarih ve 1972/272-1977/126 sayılı kararı ile orman sınırları içine alındığı iddiasıyla dava açmıştır. Mahkemece, davanın reddi ile dava konusu taşınmazın tespit gibi tesciline karar verilmiş, hüküm Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.Çekişmeli taşınmazın bulunduğu yerde 6831 Sayılı Yasa uyarınca orman kadastrosu seri bazda yapılmış, 13.01.1971 tarihinde ilan edilerek kesinleşmiştir. İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın kesinleşmiş orman kadastrosu dışında kalan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 30/11/2010 gününde oybirliği ile karar verildi.
