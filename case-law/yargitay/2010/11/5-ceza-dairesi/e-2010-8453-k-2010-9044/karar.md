@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/8453 E. , 2010/9044 K.
+
+"İçtihat Metni"
+Konut dokunulmazlığını ihlal, mala zarar verme ve yağma suçlarından sanık ...’in yargılanması sırasında; Mersin 3. Ağır Ceza Mahkemesince irtibat dolayısıyla dosyaların Mersin 2. Ağır Ceza Mahkemesinin 2006/184 Esas sayılı dosyası içinde birleştirilmesine dair karar Yargıtay C.Başsavcılığınca daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Mersin 3. Ağır Ceza Mahkemesince dosyaların birleştirilmesine dair karar verilmesinin ardından dosyanın Mersin 2. Ağır Ceza Mahkemesi yerine sehven Yargıtay’a gönderilmiş olduğu ve ortada incelenmesi gerekli bir uyuşmazlığın bulunmadığı, esasen Yargıtay Cumhuriyet Başsavcılığının 01.09.2010 gün ve Ya-2010/202324 sayılı yazısı ile dosyanın mahalli mahkemesine iadesi için Mersin Cumhuriyet Başsavcılığına hitaben üst yazı yazılmış ise de dosyanın bu kez Yargıtay C.Başsavcılığınca sehven dairemize gönderildiği anlaşıldığından dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.11.2010 tarihinde oybirliğiyle karar verildi.
