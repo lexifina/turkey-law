@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2008/8342 E. , 2010/7647 K.
+
+"İçtihat Metni"
+İşlemiş oldukları suçu gizlemek, delil ve emarelerini ortadan kaldırmak ve de kendilerini cezadan kurtarmak maksadıyla ... ...'i öldürmekten, yağmadan ve izinsiz silah taşımaktan sanıklar ..., ..., ... ... ve ...'nın yapılan yargılanmaları sonunda: ... ve ...'in hükümlülüklerine, ... ile ...'ın beraatlerine ilişkin (KAHRAMANMARAŞ) Birinci Ağır Ceza Mahkemesinden verilen 05.12.2007 ... ve 367/527 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii ile müdahiller vekili taraflarından istenilmiş, müdahiller vekili duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Müdahillerin yetkisi bulunmadığından vekillerinin duruşmalı inceleme istemlerinin CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanıklar İbahim ... ve ...'nın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanıklar ... ve ... ... hakkında açılan davalarda elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin sübuta vesaireye, müdahiller vekillerinin beraat eden sanıklar yönünden sübuta, mahkum olan sanıklar yönünden takdiri indirim maddesinin uygulanmasının isabetsizliğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA 01.12.2010 gününde oybirliği ile karar verildi.
