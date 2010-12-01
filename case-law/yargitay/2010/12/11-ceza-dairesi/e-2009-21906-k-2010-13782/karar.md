@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/21906 E. , 2010/13782 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur Olmayan Kimsenin Resmi Belgede Sahteciliği, Nitelikli Dolandırıcılık
+HÜKÜM : Memur Olmayan Kimsenin Resmi Belgede Sahteciliği suçundan; Sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle 5237 Sayılı TCK'nun 66/1-e, 67/4 maddeleri uyarınca düşürülmesi,
+Nitelikli Dolandırıcılık suçundan; Sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle 765 Sayılı TCK'nun 102/4, 104/2 maddeleri uyarınca ortadan kaldırılması
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri uyarınca; sanıklara yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK. nun 102/4. ve 104/2 maddelerinde öngörülen dava zamanaşımının, Ekim 1994 olan suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle ortadan kaldırıldığı, "resmi evrakta sahtecilik" suçunun ise 01.06.2005 tarihinde yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK'nun 204/1 maddesindeki cezasının miktarına göre tabi olduğu aynı kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının düşürülmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılanlar vekillerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 01.12.2010 gününde oybirliği ile karar verildi.
