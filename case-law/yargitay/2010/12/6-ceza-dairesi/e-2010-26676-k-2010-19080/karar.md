@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2010/26676 E. , 2010/19080 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını bozmak
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Ceza Genel Kurulunun 23.12.2008 gün ve 2008/6-258-240 sayılı kararlarında da vurgulandığı üzere; hüküm ve kararlarda, başvurulacak yasa yolu, süresi, başvuru yapılacak merci ile başvuru şeklinin açıkça belirtilmesi zorunlu olduğu, bunlardan birisinin veya birkaçının kararda gösterilmemiş olması ya da yanlış gösterilmesi; 2709 sayılı Türkiye Cumhuriyeti Anayasası’nın 40/2, 5271 sayılı CYY’nın 34/2, 231/3, 232/6 ve 40. maddelerine açıkça aykırılık oluşturacağından ve yapılan tefhim ve tebliği geçersiz kılacağı, hakkında verilen mahkumiyet kararını temyiz etmeyen sanık ...'nın yüzüne karşı tefhim edilen 18/06/2008 günlü kararda; hükme karşı yasa yolları açıklanırken “Dair sanıkların yüzüne karşı tebliğ/tefhim tarihinden itibaren 7 gün içerisinde Yargıtayca incelenecek temyiz kanun yolu açık olmak üzere karar verildi.” biçiminde temyiz süresinin başlama tarihi yanıltıcı şekilde gösterilip, başvurabileceği makamlar ve başvuru şekli gösterildiğinden, tefhimin (tebliğin) geçersiz olduğunun anlaşılması karşısında; sanık ...'ya anılan karara karşı; temyiz yasa yoluna başvuru süresinin, tebliğ tarihinden itibaren başlayacağı, başvurabilecekleri makamlar ve başvuru şeklini gösterir biçimde açıklamalı olarak yöntemine göre tebligat yapılıp, buna ilişkin belgeler ve sunarsa temyiz dilekçesi de eklendikten ve hükmün temyizi halinde, adı geçen sanık yönünden de tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesinin sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 01/12/2010 tarihinde oybirliğiyle karar verildi.
