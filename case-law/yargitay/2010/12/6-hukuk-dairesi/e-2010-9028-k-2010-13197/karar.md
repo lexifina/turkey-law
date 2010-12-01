@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2010/9028 E. , 2010/13197 K.
+
+"İçtihat Metni"MAHKEMESİ :Şişli 1. İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davacı ve davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında Şubat 2009 kira parası 4500.-TL'nin tahsili amacıyla başlatılan icra takibine davalı borçlunun itiraz etmesi üzerine davacı icra mahkemesinden itirazın kaldırılması isteminde bulunmuştur. Mahkemece Şubat 2009 kirasının taşınmazın tahliye edildiği 12.02.2009 tarihine kadar oniki gün karşılığı 1800.-TL asıl alacak üzerinden itirazın kaldırılmasına ve takip tarihinden itibaren %09 yasal faiz uygulanmasına, %40 oranında icra inkar tazminatının davacıya verilmesine reddedilen 2700.-TL'nin %40 oranında icra inkar tazminatının davalıya verilmesine karar verilmesi üzerine karar davacı tarafından alacak ve aleyhe verilen icra inkar tazminatı yönünden davalı tarafından kira alacağı yönünden temyiz edilmiştir.
+İ.İ.K.nun 4949 Sayılı Kanunla değiştirilen 363.maddesinin 1.fıkrasının son cümlesi ve İ.İ.K.na 4949 Sayılı Kanunla eklenen Ek madde 1 uyarınca yeniden değerleme oranı nazara alınarak uyuşmazlık konusu değerin karar tarihi itibariyle (4.030.-TL’yi) geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur. Bu nedenle temyiz dilekçesinin REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 1.12.2010 tarihinde oybirliğiyle karar verildi.
