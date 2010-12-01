@@ -1,0 +1,15 @@
+1. Ceza Dairesi 2009/7849 E. , 2010/7667 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2009/178059
+
+...'i kasten öldürmekten, yağma ve uyuşturucu ticareti yapmaktan, silahlı suç örgütü kurmaktan ve yönetmekten ve izinsiz silah taşımaktan sanık ..., işbu suçlara yardımdan sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine, ... ..., ..., ... ve ...'un örgüt üyesi olma suçu dışındaki suçlardan, ..., ... ve ...'in örgüt üyesi olma ve öldürme suçları dışındaki, ...'ın örgüt üyesi olma, öldürme ve izinsiz silah taşıma suçları dışındaki, ...'in örgüt üyesi olma ve öldürme suçları dışındaki, ...'ın yağma ve uyuşturucu maddesi ticareti yapmadan, ... ve ...'in yağma, uyuşturucu ticareti yapma ve izinsiz silah taşıma suçundan, ...'in yağma ve uyuşturucu ticareti yapmaktan, ...'ın öldürmeye yardım, yağma, uyuşturucu ticareti yapma ve izinsiz silah taşımaktan beraatlerine ilişkin (ANKARA) Onbirinci Ağır Ceza Mahkemesinden verilen 07/05/2009 ... ve 185/158 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı, ve sanıklar müdafii taraflarından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Sanıklar ..., ..., ..., ..., ..., ... ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... müdafiileri ve Cumhuriyet Savcısının temyiz talebleri üzerine; sanıklar ..., ... ve ... hakkında suç işlemek amacıyla örgüt kurmak, adam öldürme ve 6136 sayılı Yasaya aykırılık, sanıklar ..., ..., ..., ... ..., ... ve ... hakkında suç işlemek amacıyla örgüt
+.../...
+TEBLİĞNAME : 1-B/2009/178059
+
+kurmak ve adam öldürme, sanıklar ..., ..., ..., ..., ..., ... ve ... hakkında suç işlemek amacıyla örgüt kurmak suçlarından kurulan hükümler yönünden yapılan incelemede;
+a) Sanıklar ..., ..., ..., ..., ..., ... ve ...'a Kırıkkale Ağır Ceza Mahkemesinin 26.02.2007 tarih ve 2007/37-37 esas ve karar sayılı görevsizlik kararı okunmadan savunmalarının alınması suretiyle CMK.nun 191/3-b maddesine aykırı davranılması,
+b) Dairemizce de benimsenen Ceza Genel Kurulunun 20.10.2009 ... ve 2009/1-85/242 sayılı kararında açıklandığı üzere, sanıklardan birisinin savunulmasının diğer sanık yönünden savunmada zaafiyet yarattığı durumlarda sanıklar arasında menfaat uyuşmazlığı bulunduğunun kabulü gerektiğinden; aynı suçtan yargılanan sanıklar ... ..., ..., ..., ... ve ...; sanıklar ... ve ...; sanıklar ... ve ...; sanıklar ... ve ... arasında menfaat uyuşmazlığı bulunduğu anlaşıldığı halde, sanıkların ayrı ayrı müdafiiler yerine savunmalarının aynı müdafiiler tarafından yaptırılması suretiyle CMK’nun 152 ve Avukatlık Kanunun 38. maddelerine aykırı davranılması,
+Usule aykırı olup, sanıklar müdafiileri ve Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, diğer yönlerden incelenmeksizin, kısmen re'sen de temyize tabi bulunan 06.05.2009 ve 07.05.2010 tarihli hükümlerin CMUK.nun 321. maddesi uyarınca tebliğnamedeki düşünce gibi BOZULMASINA, 01.12.2010 gününde oybirliği ile karar verildi.
