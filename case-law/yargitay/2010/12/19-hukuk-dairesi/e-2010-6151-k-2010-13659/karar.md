@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2010/6151 E. , 2010/13659 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+Tarih : 17.2.2010
+Nosu : 50-47
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı vek.Av....'ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, müvekkilinin dava dışı ... Gıda Tic.A.Ş.ye genel kredi sözleşmesine istinaden kullandırdığı krediye davalının 30.12.1999 tarihli protokol ile kefil olduğunu, alacağın tahsili amacıyla yapılan takibin vaki itiraz üzerine durduğunu belirterek itirazın iptaline, takibin devamına, davalının alacağın % 40'ı oranında icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin davacı ile dava dışı ... Gıda A.Ş. arasındaki Genel Kredi Sözleşmesinde imzasının bulunmadığını 30.12.1999 tarihli borç tasfiye protokolünde müvekkile ait fındık fabrikasına ipotek konulması koşuluyla kefil olduğunu, ancak ipotek tesis edilmediğinden protokolün hükümsüz kaldığını, bu nedenle protokolün eki olan kefaletin de hükümsüz kaldığını belirterek davanın reddini savunmuştur.
+Mahkemece, kefalet ilişkisinin dayanağı olan 30.12.1999 tarihli protokolde öngörülen ek ipotek verilmesine dair şartın gerçekleşmemesi nedeniyle protokolün geçersiz hale geldiği, davalının bu şartın gerçekleşmesini önleyici bir davranışının da ispatlanamadığı, ipotek tesisine ilişkin vaadin de resmi şekle tabi olup, protokolde bu şekil şartına da uyulmadığı ve geçersiz olduğu, dolayısıyla kefaletin de geçersiz hale geldiği belirtilerek davanın reddine oyçokluğuyla karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA,vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 750.TL Avukatlık vekalet ücretinin davacıdan alınarak davalıya verilmesine, 1.12.2010 gününde oybirliğiyle karar verildi.
