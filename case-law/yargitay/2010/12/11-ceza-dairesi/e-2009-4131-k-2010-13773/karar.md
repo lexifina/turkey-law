@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/4131 E. , 2010/13773 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 S.K 503/1,522.mad. uyarınca 1yıl 2 ay hp ve 9100.00 YTL apc
+
+Suçun, bankanın maddi varlığı olan çekler kullanılmak suretiyle işlendiğinin iddia olunması karşısında, sanığın eyleminin TCK.nun 504/3.maddesine uygun olup olmadığı ve delilleri değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken , yargılamaya devamla yazılı şekilde karar verilmesi
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 Sayılı CMUK.nun 321 maddesi uyarınca istem gibi BOZULMASINA, ancak 5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK. nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımı, 30.11.2000 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiğinden yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün bulunduğundan sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2 maddeleri gereğince ORTADAN KALDIRILMASINA, 01.12.2010 gününde oybirliğiyle karar verildi.
