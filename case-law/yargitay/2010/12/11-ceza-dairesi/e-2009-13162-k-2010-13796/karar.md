@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/13162 E. , 2010/13796 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık (suç vasfında vaki değişiklik nedeniyle "karşılıksız çek düzenlemek")
+HÜKÜM : 3167 sayılı Yasanın 4814 sayılı Yasa ile değişik 16, 16/3 maddeleri uyarınca 1.350.000.000 TL adli para cezası ve 2 yıl süre ile bankalarla çek hesabı açtırmasının yasaklanmasına
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; "nitelikli dolandırıcılık" suçunun değişen suç vasfına göre sanığa yüklenen "karşılıksız çek keşide etmek" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nın 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 11.06.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 01.12.2010 gününde oybirliği ile karar verildi.
