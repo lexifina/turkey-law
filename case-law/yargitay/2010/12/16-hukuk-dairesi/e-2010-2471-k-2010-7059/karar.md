@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2471 E. , 2010/7059 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Tarafların iddia ve savunmaları ile ilgili tüm delillerinin sorulup dosya içine getirtilmesi, ortak miras bırakandan kalan ve bu davaya konu olmayan diğer tüm taşınmazlara ait tutanak örnekleri ve varsa dayanaklarını oluşturan kayıtların getirtilip incelenmesi, çekişmeli taşınmazlar başında keşif yapılarak yerel bilirkişi ve taraf tanıklarından taraflar arasında geçerli bir paylaşmanın olup olmadığı ile miras bırakının sağlığında çekişmeli taşınmazları davalılar veya babalarına bağışlayıp bağışlamadığının sorulup saptanması ve ulaşılacak sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda çekişmeli taşınmazların tespit gibi tespit malikleri adına tesçillerine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 02.12.2010 gününde oybirliği ile karar verildi.
