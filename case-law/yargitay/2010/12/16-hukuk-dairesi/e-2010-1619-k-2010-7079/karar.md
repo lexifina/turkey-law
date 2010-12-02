@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/1619 E. , 2010/7079 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 110 ada 3 parsel sayılı 130,57 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece, yapılan yargılama sonunda davanın reddine, 128 ada 3 sayılı parselin tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin sair temyiz itirazları yerinde değildir. Ancak, hüküm fıkrasının 2. bendinde 128 ada 3 parsel hakkında hüküm kurulmuş olup dosyada dava konusu edilen taşınmazın 110 ada 3 parsel olduğu ve ada numarasının yanlış yazıldığı anlaşılmıştır. Mahkemece dava konusu olmayan parsel hakkında hüküm kurulması isabetsiz olup bozma nedeni ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının 2. bendinin 1. satırındaki "128" ibaresinin "110" olarak düzeltilmesine ve hükmün düzeltilmiş bu şekli ile ONANMASINA, 02.12.2010 gününde oybirliği ile karar verildi.
