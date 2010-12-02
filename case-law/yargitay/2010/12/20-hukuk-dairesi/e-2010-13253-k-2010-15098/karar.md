@@ -1,0 +1,18 @@
+(Kapatılan)20. Hukuk Dairesi 2010/13253 E. , 2010/15098 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVACILAR : ORMAN YÖNETİMİ- ...
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... köyü ... mevki 391 ada 32 parsel sayılı 3956,50 m2 yüzölçümündeki taşınmaz ... Kızı ... ...’ın 20 yılı aşkın süreden beri eklemeli zilyetliğindeyse de, sit alanı içinde kaldığından söz edilerek, 2863 Sayılı Yasanın 11 ve 3402 Sayılı Yasanın 18. maddesi gereğince Hazine adına tesbit edilmiştir. ... yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu, tesbitin iptali ile adına tapuya tescili, Davacı ... Yönetimi ise taşınmazın orman sayılan yerlerden olduğunu, tesbitinin iptalini ve orman niteliğiyle Hazine adına tapuya tescili iddiasıyla dava açmışlar, Mahkemenin Orman Yönetiminin davasının reddine ilişkin 15.11.2007 gün ve 2006/442-439 sayılı kararı Dairenin 18.06.2009 gün ve 2009/8005-10305 sayılı kararı ile, ... taraından açılan davanın reddine ilişkin Mahkemenin 24.11.2008 gün ve 2007/64-848 sayılı kararı da, Dairenin 18.06.2009 gün ve 2009/8001-10304 sayılı kararı ile davaların birleştirilmesi gereğine değinilerek bozulmuştur. Mahkemece bozma kararına uyularak davalar birleştirildikten sonra, ... korkmazın davasının REDDİNE, Orman yönetiminin davasının ise KABULÜNE, çekişmeli ... Köyü 391 ada 32 sayılı parselin tesbitinin iptaline ve Orman Niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1966 yılında seri bazında yapılıp 11.10.1968 tarihinde ilan edilen ve 11.01.1969 tarihinde kesinleşen orman tahditi, 1981 yılında yapılıp 13.5.1982 tarihinde ilan edilerek itirazsız yerlerde 13.05.1983 itirazlı yerlerde orman kadastro komisyonunca yapılan inceleme ve verilen kararın 30.07.1982 tarihinde ilandan sonra 30.07.1983 tarihinde kesinleşmiş, sınırlandırması yapılan ormanların aplikasyonu ve 6831 Sayılı Yasanın, 1744 Sayılı Yasa ile değişik 2. madde uygulaması, 1991 yılında yapılan aplikasyon ve 6831 Sayılı Yasanın 3302 Sayılı Yasa ile değişik 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve taşınmazın bulunduğu köyde seri bazda yapılan orman kadastrosunda bu yerin niteliğinin araştırılmadığı, resmi belgelere dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırma sonucu verilen bilirkişi raporunda, çekişmeli taşınmazın 6831 Sayılı Yasanın 17/2.maddesi kapsamında orman içi açıklığı niteliğinde, yüksek eğimli, üzerinde orman bitki örtüsü bulunan ve ... muhafaza
+
+-2-
+2010/13253-15098
+
+karakteri taşıyan yerlerden olduğu, bu tür yerlerin 6831 Sayılı Yasanın 1/J maddesinin karşı kavramından ve 15/7/2004 tarihli Resmi Gazetede yayınlanan Orman Kadastro Yönetmeliğinin 23/p, 26/a-h ve j maddeleri gereğince orman sayılacağı ve orman sınırı dışında bırakılmış olsa dahi, aynı yönetmeliğin 26/2. maddesi hükmü gereği taşınmazın orman niteliğini ortadan kaldırmayacağına ve Hukuk Genel Kurulunun 15.11.2000 gün ve 2000/20-1663/1694 sayılı kararı da gözönünde bulundurularak karar verildiğine göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 02/12/2010 gününde oybirliği ile karar verildi.
