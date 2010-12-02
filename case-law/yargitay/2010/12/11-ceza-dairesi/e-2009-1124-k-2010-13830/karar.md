@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2009/1124 E. , 2010/13830 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 Sayılı VUK.na Muhalefet
+HÜKÜM : ...: 4369 sayılı Yasanın 14. maddesi ile değişik 213 sayılı VUK.nun 359/b-1 maddesi ile TCK.nun 59 maddesi ve 647 s. K.nun 6. maddesi gereğince 15 ay hapis cezası ve erteleme, ...: 4369 sayılı Yasanın 14. maddesi ile değişik 213 sayılı VUK.nun 359/b-1 maddesi ile TCK.nun 59 maddesi ve 647 s. K.nun 6. maddesi gereğince 15 ay hapis cezası ve erteleme
+
+Sanıklar hakkında yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1-Zararın ağırlığı, fatura sayısı, suçun işlenmesindeki özellikler ve kastın yoğunluğu dikkate alınarak temel cezaların alt sınır aşılarak belirlenmesi ve sanıkların aynı takvim yılında farklı tarihlerde birden fazla sahte fatura düzenlediklerinin anlaşılmış olması karşısında, haklarındaki cezaların zincirleme suç hükümleri gereğince arttırılması gerektiğinin gözetilmemesi,
+2-Suç ve karar tarihlerinde yürürlükte bulunan 213 sayılı Vergi Usul Kanununun 359/b maddesine göre, 2003 yılında sahte fatura düzenlemek suçundan tayin olunan temel hürriyeti bağlayıcı cezalardan hangisinin sanıklar lehine olduğu belirlendikten sonra 5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca, suç tarihinde yürürlükte bulunan 765 sayılı Yasa ile sonradan yürürlüğe giren 5237 sayılı Yasanın ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe Yasanın tespit edilmesi ve bu karşılaştırmaların kararın gerekçe bölümünde yapılması gerektiğinin gözetilmemesi,
+3-Gerekçeli karar başlığındaki suç tarihinin “31.12.2003” yerine sadece “2003 YILI” olarak gösterilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, 02.12.2010 gününde oybirliği ile karar verildi.
