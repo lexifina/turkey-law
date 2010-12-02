@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2010/14957 E. , 2010/19780 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde 6666 lira ödemenin faiz ve masraflarla birlikte davalı taraftan geri tahsili istenilmiştir. Mahkemece davanın konusu kalmadığından karar verilmesine yer olmadığı cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı gerekçelere ve özellikle dairemize bozma kararına uyularak, bozma doğrultusunda yargılama yapılarak hüküm kurulmuş olmasına göre sair temyiz itirazlarının reddi gerekmiştir.
+Ancak, her dava açıldığı tarihteki koşullara göre değerlendirilerek hükme bağlanır. Bir taraf, dava açıldığı andaki mevzuata ve içtihat durumuna göre davasında haklı olup da, dava açıldıktan sonra yürürlüğe giren (geçmişe etkili) yeni bir yasa hükmü ya da yeni bir içtihat gereğince davayı kaybederse, davada haksız çıkmış olmasına rağmen, yargılama giderlerinden sorumlu tutulamaz (Bk.Prof.Dr.Baki Kuru, Hukuk Usulü Muhakemeleri C.5, sh.5338). Böylece, 4.9.1957 gün ve 4/16 sayılı YİBK uyarınca yargılama gideri mahiyetinde olan avukatlık ücreti de sorumluluk kapsamında değerlendirilemez.
+Somut olayda da işbu dava; 1.11.2006 tarihinde açılmış ve mahkemesince davacı haklı bulunarak 10.5.2007 tarihinde kabul yönünde hüküm kurulmuş, hükmün temyizi üzerine temyiz aşamasında yürürlüğe giren 17.4.2008 gün ve 5754 sayılı yasa kapsamında konusuz kalmıştır. Bu durumda, davacı Hazine'nin dava tarihinde davasında haklı olduğu anlaşıldığına ve temyiz aşamasında yürürlüğe giren 5754 sayılı yasa gereğince dava konusuz kaldığına göre, davacının yargılama giderlerinden ve dolayısı ile avukatlık ücretinden sorumlu tutulmaması gerekirken davalı lehine avukatlık ücretine hükmedilmesi doğru görülmemiştir.
+Bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden hüküm fıkrasında yer alan "Tarifesine göre takdir olunan 1.000 TL vekalet ücretinin davacıdan tahsili ile davalıya verilmesine" cümlesinin karar metninden çıkartılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 2.12.2010 tarihinde oybirliği ile karar verildi.
