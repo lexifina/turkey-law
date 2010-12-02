@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/11493 E. , 2010/12360 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Yozgat 2. Asliye Hukuk Mahkemesi’nce verilen 09.09.2008 gün ve 2008/409-2008/428 sayılı kararı bozan Daire’nin 24.05.2010 gün ve 2009/18-2010/5798 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, Essen Asliye Mahkemesi'nce 28.02.2007 tarihinde davalı hakkında 25.717,98 EURO ve mahkeme masraflarına ilişkin 2.267,44 EURO'yu faiziyle birlikte ödemesine karar verildiğini, kararın taraflara tebliğ edilerek 24.09.2007 tarihinde kesinleştiğini ileri sürerek, anılan kararın MÖHUK'nun 34 vd. maddeleri uyarınca tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, olayda MÖHUK'nun 38.maddesinde belirtilen tenfiz şartlarının bulunmadığını, zira kamu düzenine ilişkin ve kesin bir yetki kuralı olan HUMK'nun 17.maddesi uyarınca Yozgat Mahkemeleri'nin yetkili bulunduğunu, dava konusu kararın gıyapta verildiğini ve müvekkilinin savunma hakkına uyulmadığını bildirerek, davanın reddini istemiştir.
+Mahkemece yabancı mahkeme kararının tenfizine karar verilmiş, davalı vekilince temyiz edilen karar Dairemizin 24.05.2010 tarih ve 2009/18 E, 2010/5798 K sayılı kararında yazılı gerekçeyle davalı yararına bozulmuştur.
+Bu kez davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 35,50 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 172,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 02.12.2010 tarihinde oybirliğiyle karar verildi.
