@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/1692 E. , 2010/7085 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 210 ada 31 parsel sayılı 649,98 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle eşit paylar ve iki katlı kargir ev ve fındık bahçesi niteliği ile davalılar ... ve ... adlarına tespit edilmiştir. Davacılar ... ve müşterekleri, yasal süresi içinde taşınmaz ve üzerindeki binanın ortak miras bırakanları ... 'den intikal ettiği ve mirasçılar arasında paylaşım yapılmadığı iddiasına dayanarak dava açmışlardır. Mahkemece, yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli taşınmazın kadastro tespitinin iptali ile ... mirasçıları adına miras payları oranında tesçiline, taşınmaz üzerinde bulunan evin davalılar ... ve ...’e ait olduğunun beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 02.12.2010 gününde oybirliği ile karar verildi.
