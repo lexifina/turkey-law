@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/15616 E. , 2010/15801 K.
+
+"İçtihat Metni".....
+
+İnceleme konusu karar, Sulh Hukuk Mahkemesince karara bağlanan sigorta şirketinin rücuan tazminat isteğine ilişkin olup, dosyanın Yargıtay 3.Hukuk Dairesine GÖNDERİLMESİNE, 02/12/2010 gününde oybirliğiyle karar verildi.
+......
