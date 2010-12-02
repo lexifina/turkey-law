@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/8064 E. , 2010/15015 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı gerçek kişi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü Merkez 151 ada 3 parsel sayılı 735,91 m2 yüzölçümündeki taşınmaz, tarla niteliğiyle ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... ... adına tesbit edilmiştir. Davacı Hazine, taşınmazın 200 m2 yüzölçümündeki bölümünün devletin hüküm ve tasarrufu altındaki yerlerden olduğu, tesbitinin iptali ve 3402 Sayılı Yasanın 18/1 Maddesi gereğince Hazine adına tapuya tescili iddiasıyla dava açmıştır. Mahkemece davanın kabulüne, çekişmeli parselin ... bilirkişi krokisinde (B) ile gösterilen 333,47 m2 yüzölçmündeki bölmünün tesbitinin iptaline ve aynı adanın son parsel numarası verilmek suretiyle tesbitteki vasfıyla Hazine, (A) ile gösterilen 1202,34 m2 yüzölçümündeki bölümünün ise davalı adına tapuya tesciline karar verilmiş, hüküm davalı gerçek kişi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1967 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra dava tarihinde kesinleşen aplikasyon ve 1744 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2. madde uygulaması ve 1988 ila 1990 yıllarında yapılıp 08.07.1991 tarihinde ilan edilerek dava tarihinde kesinleşmemiş olan aplikasyon, sınırlandırması yapılmamış ormanların kadastrosu ve 2896 ve 3302 Sayılı Yasalar ile değişik 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve kesinleşmiş orman kadastrosu ile eski tarihli memleket haritası, amenajman planı ve ... fotoğraflarının uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporuyla çekişmeli parselin ... bilirkişi korkisinde (B) ile gösterilen 333,47 m2 bölümünün, öncesi kayılık iken iş makinesi ile ... düzeltildiği ve ... serildiği, zilyetlikle edinilecek yerlerden olmadığı belirlenerek, bu bölüme ilişkin davanın kabulüne ... verilmesinde isabetsizlik bulunmadığına göre, davalı tarafın yerinde görülmeyin tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz eden gerçek kişiye yükletilmesine 02/12/2010 günü oybirliği ile karar verildi.
