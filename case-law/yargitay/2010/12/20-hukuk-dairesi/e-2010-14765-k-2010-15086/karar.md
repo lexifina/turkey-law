@@ -1,0 +1,19 @@
+(Kapatılan)20. Hukuk Dairesi 2010/14765 E. , 2010/15086 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+MUTERİZ DAVACILAR: ... VE ARK.
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... vekili ile davalılar Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... köyü Merkez Mevkii 147 ada 1 parsel sayılı 1249,19 m2 yüzölçümündeki taşınmaz tek katlı kargir ev ve bahçesi niteliğiyle ... zilyetliğinde olduğun ancak, 2. Asliye Hukuk Mahkemesinin 1990/217 esasta davalı olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tesbit edilmiştir. 2. Asliye Hukuk Mahkemesinde davacı ... tarafından davalı sıfatıyla Hazine, Orman Yönetimi ve Köy tüzel kişiliği aleyhine, çekişmeli taşınmazın Medeni Yasanın 713. Maddesi hükümlerine göre tapuya tescili istemiyle açılan dava ile ... ... çocukları ..., M. ... ..., ..., ... ... mirasçıları ve mirasçılarından ..., ... ... Mirasçıları terekesi mümessili ... tarafından davalı Hazine, Orman Yönetimi ve köy tüzel kişiliği ile ... taraf gösterilerek, tescil davasına konu taşınmazın Temmuz 1969 gün ve 63,64 ve Şubat 1962 tarih 4 sıra numaralı tapu kaydı kapsamında kaldığından, tapu maliki mirasçıları adına tescili istemiyle açtıkları davalar birleştirilip, Marmaris 2. Asliye Hukuk Mahkemesinin 13.06.2008 gün ve 2008/206-27 sayılı görevsizliğe ilişkin kararının kesinleşmesiyle, dava dosyası 3402 Sayılı Yasanın 27. Maddesi gereğince Kadastro Mahkemesine gönderilmiştir. Mahkemece ...’ın davasının KABULÜNE, diğer davaların REDDİNE, çekişmeli ... köyü 147 ada 1 sayılı parselin ... adına tapuya tesciline karar verilmiş, hüküm davalılar Orman Yönetimi ve Hazine tarafından esasa, davacı ... vekili tarafından da avukatlık ücreti ve yargılama giderlerine ilişkin hükmüler yönünden temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tesbitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1967 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra dava tarihinde kesinleşen aplikasyon ve 1744 sayılı yasa ile değişik 6831 sayılı yasanın 2. madde uygulaması ve 1988 ila 1990 yıllarında yapılıp 08.07.1991 tarihinde ilan edilerek dava tarihinde kesinleşmemiş olan aplikasyon, sınırlandırması yapılmamış ormanların kadastrosu ve 2896 ve 3302 sayılı yasalar ile değişik 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve kesinleşmiş orman kadastrosu ile eski tarihli memleket haritası, amenajman planı ve ... fotoğraflarının uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporuyla
+-2-
+2010/14765-15086
+
+çekişmeli parselin öncesi ve eylemli turumu itibariyle orman sayılan yerlerden olmadığı, davacı ... yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek, ...’ın davasının kabulüne ve taşınamzın adına tapuya tesciline, yasal hasım durumundaki Hazine ve Orman Yönetiminin yargılama giderleri ve avukatlık ücretine mahkum edilemeyeceği, diğer müteriz davacıların davalarının reddine karar verilmişse de, davaları red edilen bu kişiler tapuya dayandıkları ve asıl hasımları Hazine olduğundan, zilyetliğe dayanan ... ile hasım olmayacakları, Hazine ve Orman Yönetiminin ise kararı yararlarına avukatlı ücretine hükmedilmesi gereğiyle temyiz etmedikleri gözetilerek, davacı ... yararına avukatlık ücreti ve yargılama giderlerine hükmedilmemesinde yasaya aykırı bir yön bulunmadığına göre, Hazine, Orman Yönetimi ve ...’ın yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimi ve gerçek kişiye ayrı ayrı yükletilmesine, Hazineden harç alınmasına yer olmadığına 02.12.2010 günü oybirliği ile karar verildi.
+
+...
