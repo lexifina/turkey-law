@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/15495 E. , 2010/15798 K.
+
+"İçtihat Metni".......
+
+İnceleme konusu karar, sigorta şirketinin rücuan tazminat isteğine ilişkin olup, dosyanın Yargıtay 17.Hukuk Dairesine GÖNDERİLMESİNE, 02/12/2010 gününde oybirliğiyle karar verildi.
+.....
