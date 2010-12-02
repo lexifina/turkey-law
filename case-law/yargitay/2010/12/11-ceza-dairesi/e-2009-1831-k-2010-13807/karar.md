@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/1831 E. , 2010/13807 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz Kalmış Senedi Tahsile Koymak-Karşılıksız Çek Düzenlemek
+HÜKÜM : ...: 765 sayılı TCK.nun 509/1, 59/2, 647 sayılı Yasanın 4, TCK. 72. maddeleri gereğince 960.- YTL Adli Para Cezası ile cezalandırılması, ...: CMK.nun 223/2-b maddesi gereğince sanığın beraatine ilişkin
+
+1-5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanık ...’a yüklenen “karşılıksız çek düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nın 102/4. maddesinde öngörülen asli dava zamanaşımının,kesici son işlem olan 11.11.2003 sorgu tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nın 321 maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nın 102/4. maddesi gereğince ORTADAN KALDIRILMASINA,
+2-Katılan sanık ... hakkında “bedelsiz kalan senedi tahsile koymak” suçundan kurulan mahkumiyet hükmüne yönelik müdafiin temyiz itirazlarına gelince:
+Sanığa yüklenen suçun şikayete tabi olması karşısında 5271 sayılı CMK. nun 253, 254. maddeleri uyarınca uzlaşma hükümlerinin öncelikle uygulanması gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 02.12.2010 gününde oybirliğiyle karar verildi.
