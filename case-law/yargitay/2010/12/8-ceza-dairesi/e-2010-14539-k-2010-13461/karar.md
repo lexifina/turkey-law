@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2010/14539 E. , 2010/13461 K.
+
+"İçtihat Metni" Ruhsatsız ateşli silah taşımak suçundan sanık ...'ın, 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun'un 13/1, 5237 sayılı Türk Ceza Kanunu'nun 62. maddeleri gereğince 10 ay hapis ve 375,00 Türk Lirası adli para cezası ile cezalandırılmasına, sanığa verilen hapis cezanın 5237 sayılı Kanun'un 51. maddesi uyarınca ertelenmesine dair (KÜÇÜKÇEKMECE) 4. Asliye Ceza Mahkemesinin 11.2.2009 tarihli ve 2005/104 esas, 2009/50 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, suç tarihinin 16.1.2005 olduğu dikkate alındığında, ertelemenin daha lehe olan 647 sayılı Cezaların İnfazı Hakkında Kanun'un 6. maddesi uyarınca hapisle birlikte para cezasına da uygulanması gerektiği gözetilmeden yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 14.10.2010 gün ve 63390 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 1.11.2010 gün ve KYB-2010/270482 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi:
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Suç tarihinin 16.1.2005 olması ve 647 sayılı Yasanın 6. maddesi uyarınca hapis cezası ile birlikte para cezasının da ertelenebileceği gözönünde bulundurulduğunda, 765 sayılı TCK.nun ve 647 sayılı Yasanın 5237 sayılı TCK.nuna göre dosya lehe olduğu gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı ve Adalet Bakanlığının Kanun Yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden Küçükçekmece 4. Asliye Ceza Mahkemesinin süresi içinde itiraz edilmeksizin kesinleşen 11.2.2009 gün, 2005/104 esas, 2009/50 sayılı kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), müteakip işlemlerin mahkemesince yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 2.12.2010 gününde oybirliği ile karar verildi.
