@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/4243 E. , 2010/13834 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 s. TCK'nın 342/1,59/2,40 maddeleri gereğince 1yıl 8 ay hapis cezası
+
+Suç tarihinden önce kasıtlı suçlardan dolayı kesinleşmiş mahkûmiyet hükümlerinin bulunması nedeniyle hakkında 5728 sayılı Yasa ile değişik 5271 sayılı CMK.nun 231. maddesinin uygulanma olanağı bulunmayan sanıkla ilgili olarak bozmaya uyulmak suretiyle yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı Türk Ceza Kanununun hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosya içeriğine göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin suçun sübuta ermediğine ve lehe yasa hükümlerinin uygulanması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hakkında hükmün istem gibi ONANMASINA, 02.12.2010 gününde oybirliğiyle karar verildi.
