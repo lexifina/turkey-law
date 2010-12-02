@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/12202 E. , 2010/13849 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişi hüviyet veya sıfatına ilişkin yalan beyanda bulunma-Pasaport, hüviyet ve belgede sahtecilik
+HÜKÜM : 765 sy TCK.nın 343/2,59/2,647 SY 4 mad göre 900 YTL apc, TCK'nın 350/3,59/2,647 SY 4 mad göre 1.800 YTL apc-TCK'nın 72 mad göre 2700 YTL apc
+
+5237 sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “yalan beyanda bulunmak ve sahtecilik” suçlarının yasada gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabii oldukları, suçların işlendiği tarihte yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçların işlendiği 26.02.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 104/2. maddeleri gereğince ORTADAN KALDIRILMASINA, 02.12.2010 gününde oybirliğiyle karar verildi.
