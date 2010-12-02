@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/4982 E. , 2010/7707 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/179037
+
+...'i kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: öldürmeye teşebbüsten hükümlülüğüne, izinsiz silah taşımaktan hükmün açıklanmasının geri bırakılmasına ilişkin (ALAŞEHİR) Ağır Ceza Mahkemesinden verilen 17/02/2010 ... ve 257/25 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1) Sanık hakkında 6136 sayılı Kanuna muhalefet suçundan açılan dava ile ilgili olarak yapılan yargılama sonucunda "5271 sayılı CMK.nun 231/5.maddesi gereğince hükmün açıklanmasının geri bırakılmasına karar verilmiş olduğundan", 23/01/2008 ... ve 5728 sayılı Kanunun 562.maddesi ile değişik 5271 sayılı CMK.nun 231/12.maddesi gereğince hükmün açıklanmasının geri bırakılmasına ilişkin karar temyizi ... olmayıp, itiraz yasa yoluna tabi bulunduğundan, mahallince değerlendirme yapılmak üzere, dosyanın incelenmeksizin mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2) Toplanan deliller karar yerinde incelenip, sanığın kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebebin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanığın bir nedene yönelmeyen, sanık müdafiinin meşru savunmaya yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), sanığın tutuklulukta kaldığı süre, hükmolunan ceza miktarı dikkate alındığında sanık müdafiinin tahliye talebinin reddine, 02/12/2010 gününde oybirliği ile karar verildi.
