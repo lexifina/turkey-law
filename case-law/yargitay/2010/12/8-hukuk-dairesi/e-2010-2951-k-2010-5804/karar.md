@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2010/2951 E. , 2010/5804 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali Ve Tescil
+
+... ile Hazine aralarındaki tapu iptali ve tescil davasının kısmen kabulüne ve kısmen reddine dair Ulukışla Asliye Hukuk Mahkemesinden verilen 25.03.2010 gün ve 223/63 sayılı hükmün Yargıtay’ca incelenmesi davalı Hazine vekili tarafından süresinde istenilmiş olmakla dosya incelendi gereği düşünüldü:
+KARAR
+
+Davacı vekili, Hazine adına tapuda kayıtlı bulunan 137 ada 610 nolu parselden 96000 m2 yüzölçümündeki taşınmaz bakımından davalı Hazinenin tapu kaydının iptali ile vekil edeni adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
+Davalı Hazine temsilcisi, davanın reddine karar verilmesini savunmuştur.
+Mahkemece, davanın kısmen kabulüne, teknik bilirkişi Osman Özmen tarafından düzenlenen 23.03.2010 havale tarihli rapor ekinde sunulan krokide A harfiyle gösterilen 35288,24 m2 yüzölçümlü taşınmaz bakımından 137 ada 610 nolu parselin tapu kaydının iptali ile aynı adanın son parsel numarasıyla davacı adına tapuya kayıt ve tesciline karar verilmesi üzerine; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava, kazanmayı sağlayan zilyetlik, muristen intikal ve paylaşım hukuki sebeplerine dayalı olarak TMK.nun 713/1 ve 3402 sayılı Kadastro Kanununun 14. maddesi gereğince açılan mülkiyetin aktarılmasına ilişkin tapu iptali ve tescil davasıdır.
+Mahkemece, yazılı gerekçeyle davanın kabulüne karar verilmiş ise de, hükme esas alınan teknik bilirkişinin rapor ve krokisi TMK.nun 713/7.fıkrasına uygun olarak düzenlenmediği anlaşılmıştır. Bu haliyle hükmün infazında duraksama söz konusudur. Krokide dava konusu ve kabulüne karar verilen taşınmaz bölümü 137 ada 610 nolu parselin çapı üzerinde işaretlenmemiş, bağımsız bir parselmiş gibi krokisi hazırlanmıştır. Parselle bağlantısı olmadığı açıktır. Bu bakımdan yeniden yapılacak keşifte taşınmazın 137 ada 610 nolu parsel içerisindeki konumu gözetilerek ve koordinatları saptanarak ölçekli raporun alınması gerekmektedir. TMK.nun 713/7. fıkrasında “Kararda, tescili istenen taşınmazın niteliği, yeri, sınırları ve yüzölçümü belirtilir ve karara, uzmanlarca düzenlenen teknik bilgileri içeren krokisi de eklenir” denilmektedir. Anılan fıkra uyarınca kroki kararın eki durumundadır. Bu nedenle kabulüne karar verilen 35288,24 m2’lik yerin ait olduğu 137 ada 610 parselin geometrik krokisi içerisinde konumu ve koordinatları saptanarak ölçeği de belirtilerek hükme ve tapuda infaza esas olunacak raporun alınması, ondan sonra hükmün
+kurulması gerekmektedir. Hükme esas alınan Osman Özmen’e ait 23.03.2010 havale tarihli rapor bu bakımdan infazda duraksama yaratmaktadır. Davalı Hazine vekilinin diğer yönlere ilişkin temyiz itirazları ise yerinde bulunmamıştır.
+Davalı Hazine vekilinin temyiz itirazları sadece teknik bilirkişinin krokisinin yetersiz bulunması nedeniyle kabulüne, yerel mahkeme hükmünün açıklanan nedenlerle TMK.nun 713/7. fıkrasına uygun rapor ve krokinin alınması bakımından BOZULMASINA 02.12.2010 tarihinde oybirliğiyle karar verildi.
