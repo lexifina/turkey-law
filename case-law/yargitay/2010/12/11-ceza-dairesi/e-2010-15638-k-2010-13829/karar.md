@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/15638 E. , 2010/13829 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 213 SY 359/b-1,TCK 80,59/1. 71/1
+
+5275 sayılı Kanunun 98/1. maddesinde, mahkûmiyet hükmünün yorumunda veya çektirilecek cezanın hesabında duraksama olursa, cezanın kısmen veya tamamen yerine getirilip getirilemeyeceği ileri sürülürse duraksamanın giderilmesi veya yerine getirilecek cezanın belirlenmesi için hükmü veren mahkemeden karar isteneceği ve anılan Kanunun 101/3. maddesinde ise, Bölge Adliye Mahkemesi veya Yargıtay’dan başka mahkemeler tarafından verilmiş olan bu karara karşı itiraz yoluna gidilebileceğinin hükme bağlandığının anlaşılması karşısında, Bakırköy 3. Ağır Ceza Mahkemesinin, sanık hakkında verilen mahkûmiyet kararının kesinleştirme süreci içersinde dava zamanaşımı dolduğu gerekçesi ile açılan kamu davasının 765 sayılı Yasanın 102/4 ve 104/2. maddeleri gereğince ortadan kaldırılmasına yönelik Cumhuriyet Savcısı tarafından yapılan talebin, Mahkemenin 29.11.2004 tarihli mahkûmiyet kararı ile dosyadan el çekmiş olduğundan re’sen dosyayı ele alarak dava zamanaşımı dolduğundan bahisle yeniden hüküm kurulamayacağı gerekçesi ile reddine dair Mahkemenin 10.01.2008 gün ve 2008/7 değişik iş sayılı kararına karşı Cumhuriyet Savcısının Bakırköy 4. Ağır Ceza Mahkemesi nezdinde itirazda bulunduğu cihetle, gereğinin yapılması için dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.12.2010 gününde oybirliğiyle karar verildi.
