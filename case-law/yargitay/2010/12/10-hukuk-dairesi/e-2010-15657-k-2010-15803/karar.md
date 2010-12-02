@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/15657 E. , 2010/15803 K.
+
+"İçtihat Metni"...
+
+İnceleme konusu karar, işçilik alacaklarından kaynaklanan icra takibine yapılan itirazın iptali isteğine ilişkin olup, dosyanın Yargıtay 9.Hukuk Dairesine GÖNDERİLMESİNE, 02/12/2010 gününde oybirliğiyle karar verildi.
+.....
