@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/799 E. , 2010/13823 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Bilişim hırsızlığı
+HÜKÜM : Beraatine ilişkin
+
+Yargıtay Ceza Genel Kurulu’nun 20.02.2007 gün, 46/39 ve 29.05.2007 gün, 114/113 sayılı kararlarında da açıklandığı üzere, 5271 sayılı CMK.nun 232. maddesinin 6. fıkrası uyarınca, hüküm fıkrasında kanun yollarına başvurma olanağı bulunup bulunmadığı, başvuru olanağı varsa süresi ve merciinin tereddüte yer vermeyecek şekilde açıkça gösterilmesinin gerektiği, aynı Kanunun 34. maddesinin 2. fıkrasında da, kararlarda başvurulabilecek kanun yolu, süresi, süre başlangıcı, mercii ve şekillerinin gösterilmesinin zorunlu olduğu, yerel mahkeme kararında ise, kanun yoluna başvuru şekilleri ile başvuru süresinin ne zaman işlemeye başlayacağı hususunun açıkça gösterilmediği ve yokluğunda verilen hükmün, katılan ...’a, aynı Yasanın 232/6 ve 34/2. maddeleri uyarınca, başvurulabilecek kanun yolu, mercii, başvuru süresi, şekilleri ve sürenin ne zaman işlemeye başlayacağı hususları gösterilmek suretiyle usulüne uygun olarak tebliğ olunduğuna dair dosyada belgeye rastlanmadığından, tebligat yapılmışsa belgesinin dosyaya konulması, aksi halde anılan şekilde usulünce tebligatın yapılması ve buna dair belge ile verilmesi halinde adı geçen katılanın temyiz dilekçesinin eklenerek iadesi için dosyanın mahalline gönderilmek ve bu dilekçe ile ilgili olarak ek tebliğname düzenlenmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 02.12.2010 gününde oybirliğiyle karar verildi.
