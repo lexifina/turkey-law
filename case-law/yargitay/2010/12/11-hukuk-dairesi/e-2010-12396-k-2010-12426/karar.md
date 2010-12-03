@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2010/12396 E. , 2010/12426 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın Gebze 3. Asliye Hukuk Mahkemesi’nce verilen 2008//57-2008/201 sayılı, davanın reddine ve müdahillik talebinin de reddine dair kararını temyiz eden davacılar vekili ve müdahale talep edenler vekillerinin temyiz itirazlarının reddine ve hükmün onanmasına dair Daire’nin 17.06.2010 gün 2008/12063-2010/7049 sayılı kararına karşı davacılar vekili karar düzeltme istemekle, dosya için düzenlenen rapor, tutanaklar, belgeler okundu, gereği görüşülüp düşünüldü:
+Davaya davalı şirket yanında fer' i müdahale talebinde bulunanlar vekilinin müdahale talebi mahkemece reddedilmiş, bu kararı müdahil olmak isteyenler vekilinin temyizi üzerine temyiz itirazları reddedilip, davacılar vekilinin de temyiz itirazları reddedilerek hüküm onanmıştır. Davacılar vekilinin karar düzeltme istemi üzerine dosya Dairemize gönderilmiş ise de, Dairemizin onama ilamının müdahale talebinde bulunanlar vekiline tebliğine dair tebligat evrakı dosyada bulunmamaktadır. Temyiz itirazları reddedilen, müdahale talebinde bulunanlar vekiline onama ilamının tebliği ile tebligat belgesinin dosyaya eklendikten ve yasal karar düzeltme süresi de geçtikten sonra Dairemize gönderilmesi için dosyanın geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda belirtilen noksanlık giderildikten sonra Dairemize gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 03.12.2010 tarihinde oybirliğiyle karar verildi.
