@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2010/14471 E. , 2010/12447 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Karşıyaka Asliye Ticaret Mahkemesi’nce verilen 03.06.2009 gün ve 2007/109 - 2009/150 sayılı kararı bozan Daire’nin 16.03.2010 gün ve 2009/10679 - 2010/2897 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davacı kooperatifin müdürü, yönetim kurulu başkan ve üyeleri olan davalıların görev yaptıkları dönemde usulsüz harcamalar yaptıkları, gerçek dışı faturalarla işlem yapıp haksız kazanç elde ettiklerini ve kooperatifi zarara uğrattıklarını ileri sürerek ıslah yoluyla artırılanla birlikte toplam 89.642 YTL'nın faiziyle birlikte tahsiline karar verilmesini talep etmiştir.
+Davalılar vekili, dava şartlarının bulunmadığını, müvekkilerince yapılan işlemlerde bir usulsüzlük olmadığını, belirterek davanın reddini savunmuştur.
+Mahkemenin uyduğu bozma kararı doğrultusunda davanın kısmen kabulüne dair verdiği kararının Dairemizce davalılar yararına bozulması üzerine bu kez taraf vekilleri karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, taraf vekillerinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 35,50 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 172,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 03.12.2010 tarihinde oybirliğiyle karar verildi.
