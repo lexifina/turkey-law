@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/7022 E. , 2010/13926 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Cürüm İşlemek İçin Teşekkül Oluşturmak ve Teşekküle Katılmak-Dolandırıcılık-Sahtecilik-Bilişim
+HÜKÜM : 1-...: 765 sayılı TCK.nun 504/3, 80, 522, 59. maddeleri gereğince 2 Yıl 3 Ay 6 Gün Hapis ve 12.994.- YTL Adli Para Cezası ile cezalandırılması, 647 sayılı Yasanın 5. maddesi uyarınca taksit uygulanması,
+2-...: 765 sayılı TCK.nun 313/1, 59. maddeleri gereğince 10 Ay Hapis Cezası ile cezalandırılması,
+
+21.08.2003 tarihli iddianame ile açılan davadan haberdar edilen ve 10.03.2003 tarihli oturumda söz konusu iddianame yönünden davaya katılmasına karar verilen Yapı Kredi Bankası vekilinin şikayeti üzerine ayrıca yapılan soruşturma neticesinde sanık ... hakkında 02.12.2003, sanıklar ..., ... ve ... haklarında ise 08.12.2004 tarihli iddianameler ile adı geçen banka aleyhine dolandırıcılık suçu işlendiği iddiası ile kamu davalarının açılarak, inceleme konusu Aydın 1. Ağır Ceza Mahkemesi’nin 2003/250 Esas sayılı dosya ile birleştirilmesine karar verilmesinden sonra katıldığı 03.04.2007 tarihli oturumda “önceki iddialarımızı tekrar ederiz” şeklindeki şikayetlerinin devam ettiğine dair beyanı karşısında; CMK.nun 234. maddesindeki hakları hatırlatılıp söz konusu iddianameler ile açılan davalara da katılmak isteyip istemediği sorulmadan yargılamaya devamla yazılı şekilde hüküm kurulmak suretiyle anılan yasanın 238/2. madde ve fıkrasına aykırı davranılması,
+Yasaya aykırı, o yer C.Savcısı, katılan-şikayetçi Yapı Kredi Bankası vekili, sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ... müdafileri ile sanık ...’in temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 06.12.2010 gününde oybirliğiyle karar verildi.
