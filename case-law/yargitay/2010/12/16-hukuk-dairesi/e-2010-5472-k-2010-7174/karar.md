@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/5472 E. , 2010/7174 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 8. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'nın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden dosya Yargıtay C.Başsavcılığının düzeltilerek onama istemli tebliğnamesiyle, Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suçun işlendiğinden 10.2.2009 tarihinde yapılan haciz işlemi sırasında haberdar olan müştekinin, İİK'nun 347.maddesinde düzenlenen üç aylık süre geçtikten sonra 3.8.2009 tarihinde şikayetçi olduğunun anlaşılması karşısında, müştekinin şikayet hakkının düşürülmesi yerine, yazılı şekilde sanığın beraatine karar verilmesi isabetsiz olduğundan hükmün BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanığın beraatine" ifadesi çıkartılarak yerine "....İİK'nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün 5320 sayılı Kanun'un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK'nun 322. maddesi gereğince istem gibi düzeltilerek ONANMASINA, 06.12.2010 gününde oybirliği ile karar verildi.
