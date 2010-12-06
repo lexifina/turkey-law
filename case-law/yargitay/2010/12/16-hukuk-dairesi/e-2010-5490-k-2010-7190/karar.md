@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/5490 E. , 2010/7190 K.
+
+"İçtihat Metni"MAHKEMESİ : ADANA 1. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanık ...'ün İİK'nun 331, TCK'nun 52.maddeleri gereğince 6 ay hapis ve 1.800.00 TL adli para cezasıyla cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+1- Şikayet dilekçesinde, alacaklısını zarara uğratmak kastiyle alacaklı banka lehine rehinli bulunan ... plaka sayılı aracının hacizden önce ön lastiklerini, motorunu, şanzımanını, arka kasasını, şaft milini ve motor beynini sökerek değerini düşürdüğü iddia edilmiş ise de; sanığın yetkilisi olduğu şirkete ait bir çok aracın her biri üzerine ayrı ayrı çok sayıda haciz konulmuş olup, bunlardan sadece bir tanesi hakkında parçaların söküldüğünün iddia edilmesi ve diğer taraftan bu şekilde yapılan haciz sırasında aracın terkedilmiş bir halde ve kapıları açık olarak bulunmuş olması ve anılan parçaların sanık tarafından söküldüğüne yönelik delil elde edilememesi karşısında sanığın beraati yerine cezalandırılmasına karar verilmesi,
+2- Kabule göre; Hapis cezası asgari hadden tayin edildiği halde, aynı gerekçeyle adli para cezasının asgari hadden ayrılmak suretiyle belirlenerek ceza tayininde çelişkiye düşülmesi,
+İsabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün kısmen istem gibi BOZULMASINA, 06.12.2010 gününde oybirliğiyle karar verildi.
