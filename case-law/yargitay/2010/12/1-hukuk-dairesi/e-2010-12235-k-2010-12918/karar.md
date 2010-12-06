@@ -1,0 +1,21 @@
+1. Hukuk Dairesi 2010/12235 E. , 2010/12918 K.
+
+"İçtihat Metni"
+MAHKEMESİ : KOZAN 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 23/06/2010
+NUMARASI : 2009/413-2010/393
+
+Taraflar arasında görülen davada;
+Davacı, ortak miras bırakanları M. K.’un mirastan mal kaçırmak amacıyla kayıt maliki olduğu . ada, ..parsel, .ada, ..parsel ve . ada, ..parsel sayılı taşınmazları, oğlu H..’e devrini sağlayabilmek için emanetçi C. A.’ya satış yoluyla temlik ettiğini, yapılan işlemin muvazaalı olduğunu ileri sürerek, tapu kaydının iptali ile payları oranında mirasçılar adına tescili isteğinde bulunmuştur.
+Davalı, gerçek satış yapıldığını, muvazaalı temlik iddiasının yazılı belge ile kanıtlanması gerektiğini, alım gücü olduğunu, rayiç değeri üzerinden bedeli karşılığında satın aldığını belirterek, davanın reddini savunmuştur.
+Mahkemece; iddianın kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacı tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+Dava; muris muvazaası hukuksal nedenine dayalı tapu iptal ve tescil isteğine ilişkindir.
+Mahkemece; davanın reddine karar verilmiştir.
+Davada ileri sürülen iddianın içeriğine göre; miras bırakanın yapmış olduğu temliklerin mirasçıdan mal kaçırma amaçlı ve muvazaalı olduğu belirtilmek suretiyle terekeye (tüm mirasçılara) iade isteğinde bulunulduğu açıktır. Miras bırakanın ölüm tarihine göre terekesi el birliği mülkiyetine tabi olduğundan davada tüm mirasçıların yer alması ya da terekenin temsili asıldır.
+Eldeki davada, taraflar dışında miras bırakanın başkaca mirasçılarının bulunduğu veraset ilamı ile sabittir. O halde terekenin davada temsil edildiği söylenemez.
+Elbirliği (İştirak) halinde mülkiyet, yasa veya yasada belirtilen sözleşmeler uyarınca aralarında ortaklık bağı bulunan kişilerin, bu ortaklık nedeniyle bir mala veya hakka birlikte malik olma durumudur.
+Medeni Kanunun 701-703 maddelerinde düzenlenen bu tür mülkiyetin ( ortaklığın ) tüzel kişiliği olmadığı gibi eşya üzerinde ortaklardan herbirinin doğrudan doğruya bir hakkı da yoktur. Mülkiyet bir bütün olarak ortaklardan tümüne aittir. Başka bir anlatımla ortaklık tasfiye oluncaya kadar ortaklardan birinin ayrı mal veya hak sahipliği bulunmayıp, hak sahibi ortaklıktır. Değinilen mülkiyet türünde malikler mülkiyet payları ayrılmadığından paydaş değil, ortaktır. Bu kural, Medeni Kanunun 701 maddesinde (... Kanun ve kanunda öngörülen sözleşmeler uyarınca oluşan topluluk dolayısıyla mallara birlikte malik olanların mülkiyeti, elbirliği mülkiyetidir. Elbirliği mülkiyetinde ortakların belirlenmiş payları olmayıp her birinin hakkı, ortaklığa giren malların tamamına yaygındır.) biçiminde açıklanmıştır. Elbirliği (İştirak) halinde mülkiyetin bu özelliği itibariyle ortaklar arasında zorunlu dava arkadaşlığı bulunmaktadır. Şayet yasa veya elbirliği (iştirak) halinde mülkiyeti oluşturan anlaşmada ortaklık adına hareket etme yetkisinin kime ait olacağı belirtilmemişse, ortaklığın tasfiyesini isteme hakkı dışındaki tüm işlemlerde ortakların (iştirakçilerin) oybirliği ile karar almaları ve birlikte hareket etmeleri zorunluluğu vardır. Medeni Kanunun 702/2 maddesi bu yönde açık hüküm getirmiştir. Ancak, açıklanan kural yargısal uygulamada kısmen yumuşatılmış bir ortağın tek başına dava açabileceği, nevarki, davaya devam edebilmesi için öteki ortakların olurlarının alınması veya miras şirketine atanacak temsilci aracılığı ile davanın sürdürülmesi gerektiği kabul edilmiştir. (ll.l0.982 tarih l982/3-2 sayılı İçtihadı Birleştirme Kararı) Nitekim bu görüş bilimsel alanda da aynen benimsenmiştir.
+Somut olayda, elbirliği ( iştirak) halinde mülkiyet söz konusu olup, dava dışı ortaklar bulunmaktadır.
+Hal böyle olunca, davaya katılmayan ortakların davaya olurlarının alınması ya da miras şirketine Medeni Kanunun 640. mad. uyarınca atanacak temsilci aracılığı ile davanın sürdürülmesi gerekirken, davanın görülebilirlik koşulu gözardı edilerek yazılı olduğu üzere davanın esası hakkında hüküm kurulması doğru değildir.
+Davacının temyiz itirazı yerindedir. Kabulüyle hükmün sair nedenler incelenmeksizin şimdilik açıklanan nedenlerden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 06.12.2010 tarihinde oybirliğiyle karar verildi.
