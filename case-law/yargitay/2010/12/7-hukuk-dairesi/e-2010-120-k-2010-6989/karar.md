@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2010/120 E. , 2010/6989 K.
+
+"İçtihat Metni"Dava konusu 101 ada 130 ve 509 parsel sayılı taşınmazlara komşu 101 ada 128, 129, 132, 508 ve 510 parsel sayılı taşınmazlara ait onaylı kesinleşme şerhini içeren kadastro tutanak örnekleri, varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Devlet Arşivleri Genel Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.12.2010 gününde oybirliği ile karar verildi.
