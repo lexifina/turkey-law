@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/5467 E. , 2010/7169 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 1. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanık ...'nın beraatine karar verilmiş hüküm, yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+1- Atılı suçun oluşması için alacaklının alacağını alamadığını ispatlaması da yeterli olup, aciz belgesi alınmasının zorunlu olmadığı gözetilmeksizin bu gerekçe ile sanığın beraatine karar verilmesi,
+2- Şikayet dilekçesinde alacaklısını zarara uğratmak kastiyle verasette iştirakli olarak kayıtlı bulunan ... 407 parsel sayılı taşınmazdaki hissesini 461.54 TL. bedelle kardeşine sattığını iddia ederek sanığın İİK'nun 331.maddesi ile cezalandırılması talep edilmiş ise de; şikayete konu İzmir 23.İcra Müdürlüğünün 2008/6122 Esas sayılı dosyası içerisinde sanığın üzerine tam hisse ile kayıtlı .... Köyü 123 ada 63 sayılı hacizli taşınmazı ile hacizli ... plaka sayılı aracının bulunduğunun anlaşılması karşısında, söz konusu taşınmazlar ile aracın değerleri ile üzerindeki hacizli dosyaların takip miktarları belirlenerek, anılan taşınmazlar ile aracın değerinin üzerindeki hacizli dosya alacaklarını karşıladıktan sonra bu dosya borcu yönünden alacaklıyı tatmin edebilecek miktarda bir paranın kalıp kalmayacağı tespit edilerek, sonucuna göre sanığın hukuki durumunun tayin edilmesi gerektiği gözetilmeden eksik inceleme ile sanığın beraatine karar verilmesi,
+İsabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 06.12.2010 gününde oybirliğiyle karar verildi.
