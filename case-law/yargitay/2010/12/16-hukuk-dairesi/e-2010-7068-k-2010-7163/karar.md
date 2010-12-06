@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7068 E. , 2010/7163 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 6. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'nun beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, dosya Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle, Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Ziyapaşa Vergi Dairesi Müdürlüğünün 15.10.2009 tarihli yazısından, sanığın 30.4.2008 tarihinde re'sen ticareti terk ettirildiği saptanmış olup, müşteki vekilinin ise İİK.nun 347. maddesinde düzenlenen üç aylık ve her halde bir yıllık süreler geçtikten sonra 4.9.2009 tarihinde şikayetçi olduğunun anlaşılması karşısında, müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken,yazılı şekilde karar verilmesi isabetsiz olduğundan hükmün BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanığın beraatine" ifadesi çıkarılarak yerine "....İİK'nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün 5320 sayılı Kanun'un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK'nun 322. maddesi gereğince düzeltilerek ONANMASINA, 06.12.2010 gününde oybirliği ile karar verildi.
