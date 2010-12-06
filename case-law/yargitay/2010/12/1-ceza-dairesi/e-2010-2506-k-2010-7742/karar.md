@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2010/2506 E. , 2010/7742 K.
+
+"İçtihat Metni"
+...'ı birlikte kasten öldürmekten sanıklar ... ve ..., işbu suça katılmaktan sanık ...'nun yapılan yargılanmaları sonunda: ... ve ...'nin hükümlülüklerine, ...'ın CMK.nun 223/2-e maddesi gereğince beraatine ilişkin (DENİZLİ) Birinci Ağır Ceza Mahkemesinden verilen 28.04.2009 ... ve 342/172 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi C.Savcısı, sanık ... müdafii ve müdahil vekili taraflarından da istenilmiş, sanık ... müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Oluşa, dosya içeriğine ve gerekçeye göre; sanıklar ... ve ...'nun maktül ...'i öldürme suçlarının nitelendirilmesinde ve sanık ...'nun öldürme suçundan cezalandırılmasına yeterli nitelikte kesin kanıt bulunmadığından beraatine karar verilmesinde isabetsizlik görülmediğinden, tebliğnamedeki sanıklar ..., ... ve ...'ın tasarlayarak öldürme suçundan cezalandırılmaları gerektiğine yönelen bozma düşüncesi benimsenmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'nun kasten öldürme suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, sanık ...'in suçunda cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi, sanık ...'nin suçunda cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, sanık ...'nun öldürme suçu ile ilgili olarak elde edilen delillerin mahkumiyete yeter nitelik ve derecede bulunmadığından beraatine karar verilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş bulunduğundan, sanık ... müdafiinin eksik incelemeye, sübuta, suç vasfına,
+
+tahrikin varlığına vesaireye, müdahil vekilinin sanık ... yönünden tahrik ve takdiri indirim hükmünün, sanık ... yönünden takdiri indirim hükmünün uygulanmaması gerektiğine, sanık ...'ın öldürme suçunun sübut bulduğuna vesaireye, Cumhuriyet Savcısının sanık ...'ın suçunda sübut bulunduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanıklar hakkında kurulan hükümlerin ONANMASINA 06.12.2010 gününde oybirliğiyle karar verildi.
