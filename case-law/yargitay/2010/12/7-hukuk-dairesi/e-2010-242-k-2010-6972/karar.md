@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/242 E. , 2010/6972 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava konusu 13266 parsel sayılı taşınmaz üzerinde tespit gününde davacı ... yararına 3402 sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleşmediği, davacının taşınmaz üzerinde zemini ekonomik amacına uygun olarak kullanmak koşuluyla iktisap sağlayan süreye ulaşan zilyetliğinin bulunmadığı mahkemece toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan temyiz harcının mahsubu ile geriye kalan 8.25 TL harcın davacı taraftan alınmasına, 6.12.2010 gününde oybirliği ile karar verildi.
