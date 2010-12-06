@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2010/8764 E. , 2010/9314 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sonunda; sanık ...'nın mahkümiyetine, sanık ...'ın ise beraetine dair, ... 2. Ağır Ceza Mahkemesinden verilen 06.12.2005 gün ve 2005/313 Esas, 2005/402 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi O Yer C.Savcısı ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ...'ya isnat olunan 765 sayılı TCK.nun 202/2. maddesinde düzenlenen zimmet suçunun alt sınırı itibariyle 5 yıldan fazla hapis cezasını gerektirmesi karşısında; CMK.nun 150/3. maddesi uyarınca müdafii hazır bulunmadan ve 151/1. madde uyarınca işlem yapılarak müdafiin hazır bulunması sağlanmadan yazılı şekilde hüküm kurularak savunma hakkının kısıtlanması,
+Fotokopiden oluşan onaysız hazırlık soruşturması evrakına dayanılarak yazılı şekilde mahkümiyet ve beraet hükmü kurularak 5271 sayılı CMK.nun 169. maddesine aykırı davranılması,
+1163 sayılı Kooperatifler Yasasının 2, 3 ve 7. maddelerinde açıklandığı üzere bir kooperatifin düzenlenecek ana sözleşmesi noterce onaylanıp, Sanayi ve Ticaret Bakanlığından alınacak izinden ve Ticaret Siciline tescil edildikten sonra tüzel kişilik kazanacağı ve ancak tüzel kişilik kazanmış kooperatiflerin yönetim kurulu başkan ve üyelerinin kamu görevlisi gibi cezalandırılmaları mümkün bulunmasına göre; kooperatifin tüzel kişilik kazanıp kazanmadığı, kazandı ise hangi tarihte kazandığı, yönetim kurulu üyelerinin kimler olduğu, hangi tarihlerde görev yaptıkları araştırılmadan hüküm kurulması,
+Kanuna aykırı ve O Yer C.Savcısı ile sanık ... müdafiin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 06.12.2010 tarihinde oybirliğiyle karar verildi.
