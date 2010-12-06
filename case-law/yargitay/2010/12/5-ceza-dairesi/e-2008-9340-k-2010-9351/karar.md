@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2008/9340 E. , 2010/9351 K.
+
+"İçtihat Metni"
+
+Sarkıntılık suçundan sanıklar ... ve ...’ın yapılan yargılanmaları sonunda; atılı suçtan bereatlerine dair, ... 1. Sulh Ceza Mahkemesinden verilen 13.07.2006 gün ve 2004/1107 Esas, 2006/359 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklara isnat olunan sarkıntılık suçunun 765 sayılı TCK.nun 421/2. maddesinde öngörülen cezanın tutarına nazaran aynı Yasanın 102/4. maddesinde belirlenen 5 yıllık asli zamanaşımına tabi olduğu, sorgu tarihleri olan 06/09/2004 ve 30/11/2004 ile inceleme günü arasında bu sürenin gerçekleştiği, zamanaşımını kesen başka işlem de bulunmadığı anlaşılmakla 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Yasanın 8/1. maddesi de gözetilmek suretiyle hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanıklar hakkında açılan kamu davalarının aynı Yasanın 322 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞÜRÜLMESİNE, 06/12/2010 tarihinde oybirliği ile karar verildi.
