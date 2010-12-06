@@ -1,0 +1,20 @@
+10. Hukuk Dairesi 2009/7851 E. , 2010/16062 K.
+
+"İçtihat Metni"........
+
+Davacı, davalılardan işverene ait işyerinde 29.04.2001-15.04.2008 tarihleri arasında kesintisiz olarak çalıştığının tespitine karar verilmesini istemiştir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı ... Başkanlığı avukatı ve diğer davalı tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... Dündar tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı, 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı.....geçiş hükümlerini içeren Geçici 7. maddesi gereğince 506 Sayılı Yasanın 79/10. maddesidir. Anılan Yasanın 6. maddesinde ifade edildiği üzere “sigortalı olmak hak ve yükümünden kaçınılamaz ve feragat edilemez.” Anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi karşısında, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin davaların, kamu düzenine ilişkin olduğu, bu nedenle özel bir duyarlılık ve özenle yürütülmesinin zorunlu ve gerekli bulunduğunun gözetilmesi zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde re’sen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Çalışma olgusunun her türlü delille ispatı mümkün ise de; Mahkemece eksik araştırma ve inceleme ile davacının dava konusu dönemde davalı işverene ait fırın işyerinde çalıştığına hükmedilmesi isabetli bulunmamıştır.
+Davacının çalışmasının gerçekliği, işin ve işyerinin kapsam ve niteliğiyle süresinin belirlenebilmesi amacıyla; davacının sürekli çalışma iddiasının, re’sen kanıt toplanabileceği yönü de gözetilerek araştırılması; dava konusu dönemde davalı işyerinden veya başka bir işyerinden davacı adına verilen işe giriş bildirgesi ve herhangi bir hizmet bildiriminin bulunmadığı, davalı işverene ait 1006311 ve 1015659 sicil numaralı iki farklı fırın işyeri bulunduğu ve davacının temizlikçi olarak çalıştığı iddia edildiğine göre; işyerinde davacının günün tamamında çalışmasını gerektirecek ölçüde temizlik işinin bulunup bulunmadığı, davacının başkaca hangi işlerde ve iki işyerinden hangisinde çalıştığı belirlenmeli, bordro tanıklarının beyanları arasındaki çelişki nedenleri açıklattırılarak çelişkiler giderilmeli, gerektiğinde davacının çalıştığı iddia olunan işyerinin kayıtlı çalışanları re’sen dinlenmeli Kuruma bildirim yapılmayan dava konusu dönemde davacı ile birlikte çalışan ve işverenin
+./..
+
+-2-
+
+bordrolarında kayıtlı kişiler ile, gerektiğinde, aynı yörede komşu veya benzeri işleri yapan başka işverenler ve bu işverenlerin çalıştırdığı bordrolara geçmiş kişiler saptanarak bilgi ve görgülerine başvurulmalı, bunun dışında sigortalının kayıtlarda gözükmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği ya da bildirim dışı kaldığı hususu gereğince araştırılmalı; tespiti istenen dönemde davalı işyerinde Kurum müfettişlerince inceleme yapılıp yapılmadığı sorulmalı, inceleme yapılmışsa belgeler getirtilmeli; yargılama sürecinde dinlenen tanık anlatımlarının değerlendirilmesinde, işyerinin kapsamı, kapasitesi ve niteliği nazara alınmalı, böylece bu konuda gerekli tüm soruşturma yapılarak uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip, deliller hep birlikte değerlendirilip takdir edilerek varılacak sonuç uyarınca bir karar verilmelidir.
+Mahkemece açıklanan maddi ve hukuki ilkeler gözetilmeksizin eksik araştırma ve inceleme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı ... Başkanlığı avukatı ve diğer davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek hâlinde davalılardan ...'a iadesine, 06.12.2010 gününde oybirliği ile karar verildi.
+
+.....
