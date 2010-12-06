@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2010/8315 E. , 2010/13338 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, 2 adet taşınmazın paydaşlığının giderilmesi istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş, hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir usulsüzlük bulunmamasına, taşınmazın cinsi, yüzölçümü, pay oranları, paydaş sayısı, imar yasası ve mevzuatı uyarınca aynen taksim edilemeyeceğinin anlaşılmasına, göre temyiz eden davalının hükmün esasına ilişkin temyiz itirazları yerinde değildir.
+Ancak hüküm fıkrasında satış bedelinin tapu ve mirasçılık belgesindeki payları oranında paydaşlara dağıtımına karar verilmesi ile yetinilmesi gerekirken “borçlu ... hissesine düşecek payın Gaziantep İcra Müdürlüğü'nün 1999/391 sayılı takip dosyasına gönderilmesi” şeklinde infaza yönelik hüküm kurulması doğru değil ise de bu yanlışlığın düzeltilmesi için yeniden yargılama yapılmasında fayda görülmediğinden hüküm fıkrasının 3.bendinden bu kısmın çıkarılarak hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 17.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına 6.12.2010 tarihinde oybirliğiyle karar verildi.
