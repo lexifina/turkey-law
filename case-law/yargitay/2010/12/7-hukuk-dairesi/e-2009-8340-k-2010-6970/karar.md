@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2009/8340 E. , 2010/6970 K.
+
+"İçtihat Metni"Davacıların dava dilekçesinde belirttikleri 60, 117, 118, 184, 191, 193, 198, 220 ve 221 parsel sayılı taşınmazlara ait tutanak örneklerinin Tapu Sicil Müdürlüğünden, dava konusu ise dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmemeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.12.2010 gününde oybirliği ile karar verildi.
