@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/8439 E. , 2010/9433 K.
+
+"İçtihat Metni"
+
+Belgede sahtecilik ve güveni kötüye kullanma suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesi ile ... 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 8. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen ... 3. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kararın CMK. 271/4. maddeleri uyarınca kesin olarak kaldırılmasına karar verdiği, bu kararın kanun yararına bozma yoluna başvurulup usulen kaldırılmadığı müddetçe bağlayıcı ve kesin nitelikte bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının henüz doğmadığı anlaşıldığından incelenmeyen dosyanın HSYK.nun 08.06.2010 gün ve 536 sayılı kararı uyarınca ... 8. Asliye Ceza Mahkemesinin kapatılması ve görülmekte olan dava ve işlerinin O yer Asliye Ceza Mahkemelerine eşit olarak devredilmesi gözetilerek mahalline gönderilmesinin temini için Yargıtay C.Başsavcılığına TEVDİİNE, 07.12.2010 tarihinde oybirliğiyle karar verildi.
