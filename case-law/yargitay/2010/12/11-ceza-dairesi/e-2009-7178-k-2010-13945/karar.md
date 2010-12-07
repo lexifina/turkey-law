@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/7178 E. , 2010/13945 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : 765 SK 504/1, 59/2, 5237 SK 158/1-f, 43, 62, 52, 53/1, 765 SK 504/1, 80, 59/2, 765 SK 504/1, 522, 59/2, 765 SK 504/1, 61, 522, 59/2, 765 SK 504/1, 61, 522, 59/2, 72.mad.uyarınca 2 yıl 30 ay 12 gün hp YTL apc, 2 yıl 1 ay hp ve 2000.00 YTL apc
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen "nitelikli dolandırıcılık" ve "dolandırıcılığa teşebbüs" suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi oldukları, suç tarihlerinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımlarının, suçların işlendiği 2001 yılı Haziran ve Temmuz aylarından temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımları nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 07.12.2010 gününde oybirliği ile karar verildi.
