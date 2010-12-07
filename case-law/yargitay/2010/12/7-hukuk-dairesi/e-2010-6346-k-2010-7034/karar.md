@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/6346 E. , 2010/7034 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 30.03.2010 gün ve 2009/7797-2010/1751 E.K. sayılı ilamın tashihi karar yoluyla incelenmesi davacı ... tarafından istenilmekle,dosyadaki belgeler okundu. Gereği görüşüldü:
+Hukuk Usulü Muhakemeleri Kanununun 5219 sayılı Kanunla değiştirilen 440/III-1 maddesi hükmünce miktar ve değeri Yargıtay kararının verildiği gün itibarıyla karar düzeltmeye esas parasal sınır olan 8.690,00 TL den az olan davalarla ilgili onama ve bozmaya ilişkin Yargıtay kararına karşı karar düzeltme yoluna gidilemez. Belli edilen değer 8.690,00 TL’nin altındadır. Bu nedenle, davacı ...’nun karar düzeltme isteminin REDDİNE, peşin ödenen 35,50 TL harcın istek halinde davacıya iadesine, 07.12.2010 gününde oybirliği ile karar verildi.
