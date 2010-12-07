@@ -1,0 +1,10 @@
+9. Ceza Dairesi 2008/21896 E. , 2010/12263 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Kabahat : 4857 sayılı İş Kanununa aykırılık
+İtiraz Tarihi : 02.02.2007
+Hüküm : Davanın reddine
+
+Dosya incelenerek gereği düşünüldü:
+
+Ceza Genel Kurulunun Dairemizce de benimsenen 12.10.2010 gün ve 2010/9-161-191 sayılı kararında da belirtildiği gibi, Mahkemece verilen davanın reddi kararı suçla ilgili yapılan yargılama sonucu verilmiş bir karar olmadığı bu nedenle CMK'nın 223/10. maddesi kapsamında yasa yolu açısından hüküm sayılamayacağı ve itiraza tabi olup temyizi mümkün bulunmadığından temyiz incelemesine yer olmadığına, gereği merciince yerine getirilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 07.12.2010 tarihinde oybirliğiyle karar verildi.
