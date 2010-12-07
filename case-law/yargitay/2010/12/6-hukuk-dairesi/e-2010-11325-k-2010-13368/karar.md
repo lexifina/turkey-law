@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2010/11325 E. , 2010/13368 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı önalım davasına dair kararın temyiz incelemesi duruşmalı olarak davalı tarafından süresi içinde istenilmekle gün tayin edilerek taraflara gönderilen davetiyelerin tebliğ edilmesi üzerine belli günde davalı vekili gelmedi.Davacılar vekili Av.... geldi. Söz alan davacı vekili tarafların aralarında anlaşması üzerine davalı temyiz isteminden feragat etmiştir. Feragat doğrultusunda karar verilmesini istiyorum dedi dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Hüküm her ne kadar davalı ... vekili tarafından 26.4.2010 tarihinde temyiz olunmuş ise de bu kez davalı vekilinin temyiz talebinden feragat ettiğini belirtir 1.7.2010 günlü hakim havaleli dilekçesi ile işbu temyiz isteminden feragat ettiği görüldüğünden davalı ...’ın feragat sebebiyle temyiz isteminin REDDİNE, Yargıtay duruşması için kendisini vekille temsil ettiren davacılar yararına takdir olunan 825 TL vekalet ücretinin davalıdan alınarak davacılara verilmesine ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine 7.12.2010 tarihinde oybirliğiyle karar verildi.
