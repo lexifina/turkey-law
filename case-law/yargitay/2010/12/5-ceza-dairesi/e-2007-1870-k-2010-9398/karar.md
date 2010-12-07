@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2007/1870 E. , 2010/9398 K.
+
+"İçtihat Metni"
+
+Sarkıntılık suçundan sanık ...’nun bozma üzerine yapılan yargılanması sonunda; açılan kamu davasının şikayetin yasal sürede yapılmadığından bahisle düşürülmesine dair, Bünyan Sulh Ceza Mahkemesinden verilen 06.12.2005 gün ve 2005/64 Esas, 2005/129 Karar sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dosya Yargıtay C.Başsavcılığının tebliğnamesiyle daireye gönderilmekle incelendi;
+CGK.nun 07.11.2006 gün ve 2006/213-229 sayılı kararında ayrıntısı açıklandığı üzere; CMK.nun 34/2, 231/2 ve 232/6. maddeleri gereğince kararda başvurulacak yasa yolu, süresi, mercii ve başvuru şeklinin açıkça gösterilmesi gerektiği, aksi halde aynı Yasanın 40. maddesi uyarınca eski hale getirme nedenlerinin oluşacağı, 06.12.2005 günlü kararda ise başvuru şekillerinin gösterilmeyerek anılan hükümlere aykırı davranıldığı, bu itibarla sanık müdafiin 16.01.2006 günlü temyiz isteminin süresinde olduğunun kabulü ile işin esasının incelenmesine karar verildikten sonra gereği düşünüldü:
+Sanık müdafiin temyizinin; düşme kararına değil iddianameye konu edilmeyen diğer eylemleri nedeniyle sanık hakkında Cumhuriyet Savcılığına suç ihbarında bulunulmasına yönelik olduğu ve bunun da temyizi kabil kararlardan olmadığı anlaşıldığından temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nun 317. maddesi uyarınca REDDİNE, 07.12.2010 tarihinde oybirliğiyle karar verildi.
