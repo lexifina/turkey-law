@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2010/14953 E. , 2010/12637 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki davadan dolayı Kadıköy 2. Asliye Ticaret Mahkemesi’nce verilen 09.04.2007 gün ve 2002/1208 - 2007/213 sayılı hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Davalılardan ..., ... adlarına ayrı ayrı çıkarılan duruşma gününü bildirir l8.05.2010 tarihli duruşma gününü bildirir çağrı tebligat belgesinde adı geçenlerin “halen Kartal Kapalı Cezaevinde haklarında bir yıldan fazla hüküm olup, vasi atama kararı gelmediği “meşruhatları ile geri çevrildiği, yine davalılardan duruşma günü tebliğ edilemeyen ( ..., ...) 'da “adreste tanınmıyor “ meşruhatları ile çağrı tebliğat belgelerinin geri çevrildi anlaşılmakla, yukarıda bahis olunan bu hususlar hakkında Dairemizin 20.05.2010 gün ve 2010-1966 Esas-2010/ 5624 sayılı kararı ile adı geçenlerden ..., ... hakkında vasi tayin edilmesine ilişkin kararların birer suretinin dosyaya eklenmesi ve vasilerinin adresinin tespiti ile yine adı geçen davalılardan ..., ...'unda ayrı ayrı adres tespitlerinin yapılması isteği ile dosyanın geri çevrilmesine karar verilmiş ise de; mahkemenizce yukarı da bahis olunan eksiklikler (davalılardan ... ve ...'un yeni adreslerinin tespit edilmesi) 'ne ilişkin eksikliğin giderilmeden dava dosyası Dairemize gönderilmiştir.
+Bu nedenle aynı hususların bir daha geçikmeye sebebiyet vermemesi için adı geçen davalılar hakkında gerekli adres araştırmasının yaptırıldıktan sonra dosyanın Dairemize gönderilmesi için dosyanın ikinci kez mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın mahalline GERİ ÇEVRİLMESİNE, 07.12.2010 tarihinde oybirliğiyle karar verildi.
