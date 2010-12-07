@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2008/12731 E. , 2010/13983 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği, dolandırıcılık
+HÜKÜM : ...: 765 Sayılı TCK'nun 342/1,80,59 maddeleri gereğince 1 yıl 11 ay 10 gün hapis cezası ile cezalandırılmasına,
+...: Beraat, ortadan kaldırma
+
+1- 5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanık ...'a yüklenen “resmi evrakta sahtecilik” suçunun sanık lehine olan 5237 Sayılı TCK nun 204/1. maddesinde öngörülen cezasının miktarına göre tabi olduğu aynı kanunun 66/1-e ve 67/4 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 22.09.1998 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 Sayılı TCK. nun 66/1-e ve 67/4. maddeleri uyarınca DÜŞÜRÜLMESİNE
+2-Sanık ... müdafiinin beraat hükmüne yönelen temyizine gelince
+Sanık müdafiinin "sahtecilik" suçundan kurulan beraat hükmü nedeniyle vekalet ücreti verilmesi gerektiğine ilişkin temyiz istemiyle sınırlı olarak yapılan incelemede gereği görüşüldü:
+1136 sayılı Kanun'un 168 ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13.maddesinin 5.fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322.maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki hükmün (3) numaralı fıkrasından sonra gelmek üzere; "sanığın kendisini vekil ile temsil ettirdiği anlaşıldığından, temyiz inceleme tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre 2.000 TL vekalet ücretinin hazineden alınarak sanığa verilmesine" fıkrasının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 07.12.2010 gününde oybirliğiyle karar verildi.
