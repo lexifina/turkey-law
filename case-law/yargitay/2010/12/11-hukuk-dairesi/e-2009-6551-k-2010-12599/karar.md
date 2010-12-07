@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2009/6551 E. , 2010/12599 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İskenderun 1.Asliye Hukuk Mahkemesi’nce verilen 16.12.2008 tarih ve 2008/211 - 2008/448 sayılı kararın Yargıtayca incelenmesi davalılar vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin çalışanı bulunduğu İsdemir A.Ş.’nin davalı ...Ş.’ye devri ile ilgili olarak Özelleştirme Yüksek Kurulu’nca şirketin %11 payının çalışanlarına bedelsiz olarak dağıtılması kararı alındığı ve bu amaçla davalı vakfın kurulduğunu, ancak bu konuda çıkarılan yönetmelikte hisse senetlerine sadece 01.06.2002 tarihinde İsdemir’de çalışanların hak kazanacağı hükmüne yer verilerek müvekkillerinin yararlandırılmadığını ileri sürerek, muarazanın giderilmesini ve bedelsiz hisselerden müvekkillerinin de hak sahibi olduğunun tesbitini talep ve dava etmişlerdir.
+Davalılar vekilleri ayrı ayrı, davanın husumet ve esastan reddini istemişlerdir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davacının 8.2.2001 tarihinde ve sonrasında taşeron işçisi statüsünde İsdemir A.Ş.’de çalıştığı, ancak bu durumda olan kişilerin aslında İsdemir A.Ş.’nin işçisi oluklarına ilişkin kesinleşmiş adli ve idari yargı kararlarının bulunduğu, bu nedenle taşeron işçi statüsündeki davacının da 8.2.2001 tarihinde İsdemir A.Ş. çalışanı olduğu gerekçesiyle davanın kabulüne ve davacının hisse devir sözleşmesinde belirtilen %11 bedelsiz intifa senedinden yararlanma haklarının bulunduğunun tespitine karar verilmiştir.
+Kararı, davalılar vekilleri ayrı ayrı temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalılar vekillerinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 01,55 TL temyiz ilam harcının temyiz eden davalılardan ayrı ayrı alınmasına, 07.12.2010 tarihinde oybirliğiyle karar verildi.
