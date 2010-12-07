@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2010/143 E. , 2010/7016 K.
+
+"İçtihat Metni" Davacının tutunduğu 28.08.1939 tarih 11 sayılı tapu kaydının tüm tedavülleriyle birlikte Tapu Kadastro Genel Müdürlüğünden ve varsa dayanak belgeleriyle birlikte Tapu Sicil Müdürlüğünden yeniden istenerek dosya içerisine alınması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 07.12.2010 gününde oybirliği ile karar verildi.
