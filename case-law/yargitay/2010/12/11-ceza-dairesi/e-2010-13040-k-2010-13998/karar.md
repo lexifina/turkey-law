@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/13040 E. , 2010/13998 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık-Sahtecilik
+HÜKÜM : Beraat
+
+21.06.2008 günlü iddianamede sahtecilik suçuna dayanak olan belge, 15.12.1998 tarihli “Zeytinburnu Vergi Dairesinin mükellef kaydı bulunduğuna” ilişkin yazısı olduğu bu belgenin sahte olduğunun saptanarak tüm işlemlerin iptal edildiği ve sanığın emeklilik hakkını elde edemediği anlaşılmakla gerekçeli karar başlığındaki suç tarihinin 15.12.1998 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen “resmi belgede sahtecilik” suçunun, 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun 204. maddesindeki cezasının miktarına göre tabi olduğu ve sanık lehine olan aynı Kanunun 66/1-e maddesinde öngörülen 8 yıllık, dolandırıcılık suçu yönünden ise suç tarihinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 maddesinde öngörülen 5 yıllık asli dava zamanaşımlarının;suç tarihi olan 15.12.1998 den iddianamenin düzenlendiği 21.06.2008 tarihine kadar gerçekleştiği gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş bulunduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan, sanık hakkındaki resmi belgede sahtecilik suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e maddesi uyarınca DÜŞÜRÜLMESİNE,dolandırcılık suçu yönünden ise 765 Sayılı TCK.nun 102/4 maddesi uyarınca ORTADAN KALDIRILMASINA, 07.12.2010 gününde oybirliğiyle karar verildi.
