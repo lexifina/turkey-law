@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/6373 E. , 2010/7052 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 31.05.2010 gün ve 2009/5866-3293 E.K. sayılı ilamın tashihi karar yoluyla incelenmesi davacı tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Hukuk Usulü Muhakemeleri Kanunun 3l56 sayılı Kanunla değişik 442/2. maddesi hükmünce karar düzeltme yoluna başvurma süresi l5 gündür. Karar düzeltme isteyene ilamın tebliğ edildiği 04.08.2010 gün ile karar düzeltme dilekçesinin mahkemeye verildiği 06.09.2010 gün arasında yasada öngörülen l5 günlük süre geçmiştir. Bu itibarla tashihi karar isteyenin süre yönünden karar düzeltme isteminin REDDİNE, peşin alınan 35,50 TL harcın istek halinde davacı tarafa iadesine, 08.12.2010 gününde oybirliği ile karar verildi.
