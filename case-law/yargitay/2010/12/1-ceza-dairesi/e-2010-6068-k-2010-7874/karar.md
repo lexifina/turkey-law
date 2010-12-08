@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2010/6068 E. , 2010/7874 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/255103
+
+...'ı kasten öldürmeye teşebbüsten, ...'ü yaralamaktan, genel güvenliği kasten tehlikeye sokmaktan, mala zarar vermekten ve izinsiz silah taşımaktan sanık ..., ... ...'ı yaralamaktan, genel güvenliği kasten tehlikeye sokmaktan ve izinsiz silah taşımaktan sanık ..., korku, panik yaratacak şekilde ... etmekten sanık ...'nün yapılan yargılanmaları sonunda: ... ile ...'ın hükümlülüklerine, sanık ...'nün beraatine ilişkin (ANTALYA) Birinci Ağır Ceza Mahkemesinden verilen 04.03.2008 ... ve 187/87 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanıklar ... ve ... müdafii tarafından istenilmiş, sanık ... duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık ... hakkında duruşmalı, diğer sanığın temyizi üzerine incelendi ve aşağıdaki karar tesbit edilmiştir.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten insan öldürmeye teşebbüs, kasten yaralamak, 6136 sayılı Kanuna Muhalefet, genel güvenliğin kasten tehlikeye sokulması ve mala zarar vermek; sanık ...'ın kasten yaralamak, 6136 sayılı Kanuna Muhalefet ve genel güvenliğin kasten tehlikeye sokulması suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezalarını azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanık ... hakkında elde edilen delillerin, hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek, mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmediğinden, Cumhuriyet Savcısının, sanık ...'nün üzerine atılı suçun sübuta erdiğine, sanık ...'ın kasten yaralamak eyleminde suç vasfına, genel güvenliği kasten tehlikeye sokmak suçlarından beraati gerektiğine; sanık ... müdafiinin sübuta, tahrike vesaireye; sanık ... müdafiilerinin temyiz dilekçesinde ve duruşmalı incelemede sübuta, suç vasfına, tahrik ve takdiri indirim sebebinin uygulanması gerektiğine, .../...
+
+adam öldürmeye teşebbüs suçunda cezanın teşdiden verilmesinin yersizliğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 08.12.2010 gününde oybirliği ile karar verildi.
+
+08.12.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'nun huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukatlar ... ... ve ... ...’un yokluklarında 09.12.2010 gününde usulen ve açık olarak anlatıldı.
