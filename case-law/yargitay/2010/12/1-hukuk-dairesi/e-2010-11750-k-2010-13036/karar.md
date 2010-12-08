@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2010/11750 E. , 2010/13036 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ELATMANIN ÖNLENMESİ, ECRİMİSİL
+
+Taraflar arasındaki davadan dolayı Ankara 5. Asliye Hukuk Hakimliğinden verilen 16.04.2008 gün ve 2006/289-2008/135 sayılı hükmün Onanmasına ilişkin olan 02.06.2010gün ve 5127-6292 sayılı kararın düzeltilmesi süresinde davacılar vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+
+-KARAR-
+
+Karar düzeltme dilekçesinde yazılı nedenler HUMK’nun 440. maddesinde gösterilen dört halden hiçbirine uymamaktadır. Bu nedenle karar düzeltme isteğinin REDDİNE, davacılardan usulün 442/3. maddesi ve 4421 Sayılı Yasa gereğince takdiren 172.00.-' er TL. para cezası ile 35.50.-TL. red harcının alınarak Hazineye gelir kaydına, 8.12.2010 tarihinde oybirliğiyle karar verildi.
