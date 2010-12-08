@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2008/18451 E. , 2010/16734 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 1918 sayılı kanuna muhalefet
+HÜKÜM : TCK.nun 102/4 ve 104/2.maddeleri uyarınca kamu davasının ortadan kaldırılmasına ve müsadereye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 30.01.2008 gün ve 2004/26275 esas, 2008/493 karar sayılı ilamıyla, müsadereyi içeren kararın ilgililere tebliğinden sonra dosyanın iadesinin istenmesi üzerine kararın bütün aramalara rağmen tebligatın yapılamadığından söz edilerek Resmi Gazete yoluyla ilanen yapılmak suretiyle dosya iade edilmiştir.
+7201 sayılı Tebligat Kanunu'nun 29.maddesinde, "ilan alakalının ıttılaına en emin bir şekilde vasıl olacağı umulan ve varsa ayrıca tebliği çıkaran merciin bulunduğu yerde intişar eden birer gazetede yapılır" hükmü mevcut olup bu düzenleme karşısında, kolayca ulaşma ve tebligatı öğrenme olanağını kısıtlayan Resmi Gazete yoluyla yapılan ilanen tebligatın usulüne uygun bulunmadığı dikkate alınıp; öncelikle, 29.4.2006 gün ve 26153 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5490 sayılı Nüfus Hizmetleri Kanununun "elektronik ortamda ulusal adres veri tabanının oluşturulması, nüfus kayıtları ile adres bilgilerinin ilişkilendirilmesi ... "ni amaçlayan hükümleri doğrultusunda, müsaderesine karar verilmiş anılan otomobiller bakımından ilgililerin kayıtlı olduğu nüfus müdürlüklerinden adreslerinin araştırılması, tespiti halinde belirlenen adreslerinde gıyabi kararın tebliğ edilmesi, aksi halde Tebligat Kanunun anılan hükümlerine uygun şekilde tebliğinden sonra iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcığılığına TEVDİİNE, 08.12.2010 günü oybirliğiyle karar verildi.
