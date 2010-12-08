@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/1184 E. , 2010/14010 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka ve kredi kurumlarını dolandırmak-sahte nüfus cüzdanı düzenlemek
+HÜKÜM : ...: 1-Etibank'ı dolandırmaktan,ehe olduğu değerlendirilerek,765 sayılı TCK'nın 504/1,522/1,59.mad.uyarınca 1 yıl 11 ay 10 gün hapis,2527 YTL adli para cezası ile cezalandırılmasına,
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanık ...’ya yüklenen dolandırıcılık ve sanık Memhuh Çanga’ya yüklenen üç ayrı bankaya yönelik dolandırıcılık ve nüfus cüzdanında sahtecilik suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımlarının suçların işlendikleri nisan – 2000 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin istem gibi 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak gerçekleşen zamanaşımı nedeniyle sanıklar ... ve Memhuh Çanga hakkındaki kamu davalarının 765 Sayılı TCK. nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 08.12.2010 gününde oybirliği ile karar verildi.
