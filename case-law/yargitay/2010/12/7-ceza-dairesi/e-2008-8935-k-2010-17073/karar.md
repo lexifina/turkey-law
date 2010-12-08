@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2008/8935 E. , 2010/17073 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 4389 sayılı yasaya aykırılık
+HÜKÜM : Sanık ...'ın hükümlülüğüne, diğer sanığın beraatine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle sanık ... hakkında kurulan hükmün istem gibi ONANMASINA,
+II- Sanık ... müdafıinin temyizi ile katılan vekilinin bu sanığa yönelik temyizine gelince;
+Kararın niteliğine ve hükmolunan hürriyeti bağlayıcı cezanın süresine nazaran sanık müdafıinin duruşmalı inceleme isteğinin reddine,
+Mudi Alpaslan Yılmaz'ın bankaya müracaatı ile birlikte hesabında bulunması gereken paranın mevcut olmayıp, hesabının ödeme nedeniyle kapatıldığını öğrenmesi üzerine mudinin bankaya verdiği 18.12.2002 tarihli şikayet dilekçesinde konunun soruşturulmasını ve hesapta bulunması gereken paranın kendisine ödenmesini istediği, banka müfettişinin olayla ilgili yaptığı inceleme ve soruşturma sonucunda mudiye ait hesaptaki paranın Yılmaz Alpaslan ismini içeren sahte kimlik ile çekilmiş olduğu ve ödeme işlemlerinin sanık tarafından gerçekleştirildiğine ilişkin 6.1.2003/5 gün ve sayılı soruşturma raporunun düzenlenip evrakta sahtecilik ve bankanın dolandırıldığı tespitiyle soruşturma yapılması için Cumhuriyet Savcılığına suç duyurusunda bulunulması üzerine yapılan soruşturma sonucunda; sanık hakkında kamu davasının açıldığı cihetle, dosya kapsamına ve sanığın aşamalardaki savunmalarına göre mudi Alpaslan Yılmaz hesabının kapatılması ve paranın ödenmesi işlemleri sanık ... tarafından gerçekleştirilmiş ise de sanık ...'in eksik belge ile gelen kişinin kimlik bilgilerini gereken özeni göstermeyerek yeterli şekilde tetkik etmeden mudi yerine gelen kişiye ödemeyi yaptığı ancak bu paranın sanık ... tarafından mal edinildiğine ilişkin savunmasının aksine bir delilin elde edilemediği gibi ödemeyi bilerek yaptığına dair delil bulunmadığı ve sanığın başka bir eylemi
+gerçekleştirdiğinin de saptanmadığı nazara alınıp, aşamalarda değişmeyen aynı mahiyetteki savunmalarına ve dosya kapsamına göre isnat edilen suçu işlediğine dair yeterli delil bulunmayan sanığın beraati yerine, yazılı şekilde mahkumiyetine karar verilmesi
+Yasaya aykırı, sanık müdafıi ve katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün isteme aykırı olarak BOZULMASINA, 08.12.2010 günü oybirliğiyle karar verildi.
