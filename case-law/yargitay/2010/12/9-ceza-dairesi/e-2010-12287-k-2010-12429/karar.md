@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2010/12287 E. , 2010/12429 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Mala zarar verme suçundan sanık ...'in 5237 sayılı Türk Ceza Kanunu'nun 151/1, 52/2. maddeleri gereğince 200 yeni Türk lirası adlî para cezası ile cezalandırılmasına dair İnegöl 2. Asliye Ceza Mahkemesinin 23/07/2008 tarihli ve 2007/461 esas, 2008/528 sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, sanığın 07/05/2007 tarihinde müşteki ...'ye karşı işlediği iddia edilen mala zarar verme suçundan dolayı İnegöl 1. Asliye Ceza Mahkemesinin 24/10/2007 tarihli ve 2007/289-677 sayılı ilamıyla beraatine karar verildiği hâlde, aynı eylem nedeniyle mükerrer açılan davanın reddine karar verilmesi gerektiği gözetilmeden yazılı şekilde mahkûmiyet hükmü kurulmasında isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 03.03.2010 gün ve 9336 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 23.03.2010 gün ve 60836 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına nazaran yerinde görüldüğünden, İnegöl 2. Asliye Ceza Mahkemesinin 23.07.2008 tarih ve 2007/461-2008/528 sayılı kararının CMK’nın 309. maddesi uyarınca BOZULMASINA, mala zarar verme suçundan açılan mükerrer davanın REDDİNE, hükmün diğer kısımlarının aynen bırakılmasına, dosyanın gereği için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.12.2010 tarihinde oybirliğiyle karar verildi.
