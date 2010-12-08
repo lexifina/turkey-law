@@ -1,0 +1,22 @@
+Hukuk Genel Kurulu 2010/17-596 E. , 2010/641 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İzmir 3. Asliye Ticaret Mahkemesi
+TARİHİ : 17/05/2010
+NUMARASI : 2010/178-2010/280
+
+Taraflar arasındaki “tasarrufun iptali” davasından dolayı yapılan yargılama sonunda; İzmir 3.Asliye Ticaret Mahkemesince davanın reddine dair verilen 03.02.2009 gün ve 2008/602 E.- 2009/20 K. sayılı kararın incelenmesi davacı vekili tarafından istenilmesi üzerine, Yargıtay 17.Hukuk Dairesinin 03.11.2009 gün ve 2009/6292 E.- 2009/7100 K. sayılı ilamı ile;
+(...Davacı vekili, davalılardan S.... D... ’un müvekkiline olan borcu nedeniyle hakkında icra takibi yaptıklarını; ancak, borçlunun alacaklılardan mal kaçırma amacı ile annesinden kendisine kalan mirası reddettiğini öne sürerek, mirasın reddine ilişkin tasarrufun iptali ile kendilerine cebri icra yetkisi tanınmasını talep etmiştir.
+Davalılardan Ş..., R..., S...ve S... F.... İ.... davanın reddini savunmuşlar, diğer davalı S.... D... cevap vermemiştir.
+Mahkemece koşulları oluşmayan davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Mahkemece davanın reddine karar verilmiş ise de yapılan araştırma ve inceleme hüküm vermeye yeterli bulunmamaktadır. Davacı vekili dava dilekçesinde müvekkilinin davalılardan S.... D.... ’dan olan alacağı için hakkında icra takibi başlattıklarını, alacağın bir kısmını tahsil ettiklerini, alacaklarının büyük bir kısmını ise tahsil edemediklerini, borçlu davalının aciz halde olduğunu; ancak, borçlunun annesinden kalan mirası, alacaklılardan mal kaçırma amacı ile reddettiğini öne sürerek İzmir 4. Sulh Hukuk Mahkemesinin 2008/831-891 sayılı dosyası üzerinden yapılan mirasın reddine dair tasarrufun iptalini ve kendilerine cebri icra yapma yetkisi verilmesini talep etmiştir. Mahkemece iptale tabi bir tasarrufun bulunmaması; ayrıca, mirasın reddinin iptaline dair bir davanın da açılmaması nedeniyle davanın reddine karar verilmiştir. Dava dilekçesi içeriğinden davacının talebinin ne olduğu ve hangi yasa maddesi uyarınca iptal istediği yeterince açık olmadığı görülmektedir. Talep sonucu açık değilse, HUMK. nun 75/2 maddesi uyarınca mahkemenin davacı tarafa talep sonucunu açıklattırması gerekir. Bu madde hükmünde, “hakim müphem ve mütenakız gördüğü iddia ve sebepler hakkında izahat isteyebilir” denilmekte ise de bunu sadece hakime tanınan bir yetki şeklinde değil, aynı zamanda hakime verilen bir görev olarak anlamak gerekir. Somut olayda mahkemece davacının isteğinin ne olduğunun açık ve net bir şekilde belirlenmesi için açıklama yapılmasına izin verilmeden davanın reddine karar verilmiştir. Bu durumda mahkemece davacı tarafa HUMK.nun 75/2 maddesi uyarınca davacı tarafın isteğinin ne olduğu, davayı İİK.nun 277 ve devamı maddelerine dayalı tasarrufun iptali davası mı yoksa Medeni Kanunun 617. maddesine dayalı mirasın reddinin iptali davası olarak mı açtıklarının açık ve net bir şekilde açıklattırılması, ondan sonra taraf delillerinin toplanması ve hasıl olacak sonuca göre bir karar verilmesi gerekirken, yazılı olduğu üzere davanın reddine karar verilmiş olması doğru bulunmadığı gibi kabule göre de Medeni Yasanın öngördüğü koşullar oluşmadan mirasın reddine dair işlemin terekenin açılmasıyla borçlunun aktifine geçecek olan mal, para vs. değerlerin karşılıksız olarak diğer mirasçılara geçişini sağlayacak oluşundan, koşullarının varlığı halinde İİK.nun 277 ve devamı maddeleri uyarınca iptale konu olabilecek tasarruflardan olduğu halde mirasın reddi işleminin iptale tabi bir tasarruf olarak kabul edilmemesi de doğru bulunmamıştır...)
+gerekçesiyle bozularak dosya yerine geri çevrilmekle yeniden yapılan yargılama sonunda; mahkemece önceki kararda direnilmiştir.
+
+TEMYİZ EDEN: Davacı vekili
+
+HUKUK GENEL KURULU KARARI
+
+Hukuk Genel Kurulu’nca incelenerek direnme kararının süresinde temyiz edildiği anlaşıldıktan ve dosyadaki kâğıtlar okunduktan sonra gereği görüşüldü:
+Tarafların karşılıklı iddia ve savunmalarına, dosyadaki tutanak ve kanıtlara, bozma kararında açıklanan gerektirici nedenlere göre, Hukuk Genel Kurulu’nca da benimsenen Özel Daire bozma kararına uyulmak gerekirken, önceki kararda direnilmesi usul ve yasaya aykırıdır.
+Bu nedenle direnme kararı bozulmalıdır.
+SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı HUMK. un 429.maddesi gereğince BOZULMASINA, istek halinde temyiz peşin harcının geri verilmesine 08.12.2010 gününde, oybirliği ile karar verildi.
