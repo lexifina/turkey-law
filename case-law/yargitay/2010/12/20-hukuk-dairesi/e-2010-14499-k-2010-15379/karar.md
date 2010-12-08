@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/14499 E. , 2010/15379 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü 142 ada 1 parsel sayılı 12195 m2 yüzölçümündeki taşınmaz, belgesizden fındık bahçesi niteliğinde kazandırıcı zamanaşımı zilyetliği nedeniyle davalı adına tesbit edilmiştir. Davacı ..., taşınmazın öncesi itibariyle orman olduğu, daha sonra Hazine adına orman sınırı dışına çıkarıldığı ve zilyetlikle kazanılacak yerlerden olmadığı iddiasıyla dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu parselin Hazine adına tesciline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 3116 Sayılı Yasaya göre 1994 yılında seri bazda yapılıp kesinleşen orman kadastro çalışmaları ile 1975 yılında 1744 Sayılı Yasaya göre yapılıp dava tarihinde kesinleşen aplikasyon ve 2. madde uygulaması vardır.
+Mahkemece çekişmeli taşınmazın 1948 yılında kesinleşen orman kadastro sınırları içinde kaldığı ve 1975 yılında da orman niteliğini yitirmesi nedeniyle hazine adına orman sınırları dışına çıkarıldığı , öncesi orman olan ve bu niteliğini kaybetmesi nedeniyle orman sınırları dışına çıkarılan taşınmazların 27.01.2009 tarihli Resmi Gazetede yayınlanarak aynı gün yürürlüğe giren 5831 Sayılı Yasanın 5. Maddesiyle, 6831 Sayılı Yasaya eklenen Ek 10. Maddesi uyarınca, Orman Yasasının 20.06.1973 tarih ve 1744 Sayılı Yasayla değişik 2. Maddesi, 23.09.1983 tarihli 2896 ve 05.06.1986 tarihli 3302 Sayılı Yasalarla değişik 2. Madde 1. Fıkra (B) bendi uygulamalarına göre çıkarma işleminin kesinleştiği tarihten itibaren kazandırıcı zamanaşımı yolu ile iktisap edilemeyeceği ve hazine adına tescil edileceği, davalı her ne kadar Asliye Hukuk Mahkemesinin 09.06.1970 gün ve 57-149 sayılı tescil kararına dayanmışsa da,taşınmazın belgesizden tespit gördüğü, sözü edilen tescil kararı ve krokisinin mahkemece temin edilemediği gibi, davalının da ibraz edemediği , bu nedenlerle ... şekilde karar verilmesinde isabetsizlik bulunmadığına göre davalının temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yüketilmesine 08.12.2010 günü oybirliği ile karar verildi.
