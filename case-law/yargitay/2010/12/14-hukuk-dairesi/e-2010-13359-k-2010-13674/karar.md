@@ -1,0 +1,13 @@
+(Kapatılan)14. Hukuk Dairesi 2010/13359 E. , 2010/13674 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 04.06.2009 gününde verilen dilekçe ile elatmanın önlenmesi ve kal istenmesi üzerine yapılan duruşma sonunda; mahkemenin görevsizliğine dair verilen 03.03.2010 günlü hükmün Yargıtayca incelenmesi davacı ve davalı vekilleri tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+Davacı ..., davalının kıyı kenar çizgisi içinde Devletin hüküm ve tasarrufu altındaki yere büfe, çardak yapmak ve şemsiye, şezlong koymak suretiyle tecavüzde bulunduğunu belirterek elatmanın önlenmesi ve kal istemiştir.
+Mahkemece, görevsizlik kararı verilmiş, hükmü her iki taraf temyize getirmiştir.
+HUMK’nun 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Yasa ile değişik 8/1 maddesi uyarınca sulh hukuk mahkemesi değeri 7080.00 TL ye kadar olan davalara bakmakla görevlidir. 492 sayılı Harçlar Kanununun 16.maddesince “müdahalenin men’i, tescil, tapu kayıt iptali gibi gayrimenkulün aynına taalluk eden davalarda, gayrimenkulün değeri nazara alınarak” harç alınır. Mahkemelerin görev konusunu düzenleyen HUMK’nun 1.maddesi gereğince de görev dava olunan şeyin değerine göre belirtilmiş ise görevli mahkemenin tespitinde davanın açıldığı gündeki değerin esas tutulması gerekir. Bütün bunlar dışında gerek harç sorununun, gerekse görev hususunun kamu düzenine ilişkin olduğu tartışmasızdır. Böyle olunca mahkemenin görevi belirlenirken dava konusunun davanın açıldığı gündeki değeri keşfen belirlenerek görevli mahkemeyi tayin etmek gerekir.
+Somut olayda, davacı elatmanın önlenmesi ve kal isteminde bulunmuştur. Mahkemece mahallinde yapılan keşif sonucu alınan bilirkişi raporunda belirtilen tecavüzlü yapıların değeri ile kal değeri olan 15.000.00 TL değer esas alınarak görevsizlik kararı verilmiştir. Elatmanın önlenmesi ve kal istemli davalarda mahkemenin görevi dava konusu yerin ve kal’ine karar verilecek muhdesatın dava tarihindeki değerine göre belirlenir.
+Görev hususu kamu düzenine ilişkin olduğundan mahkemece, keşif yapılarak dava konusu taşınmazın zemin değeri ve kal’i istenen muhdesatın değeri de saptanmak suretiyle dava konusunun değeri açıklığa kavuşturulduktan sonra ya görevsizlik kararı verilmeli ya da işin esası incelenmelidir. Hatalı değer tespiti ile görevsizlik kararı verilmesi doğru görülmediğinden hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, peşin yatırılan temyiz harcının istek halinde yatıran tarafa iadesine, 09.12.2010 tarihinde oybirliği ile karar verildi.
