@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/10574 E. , 2010/14043 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : 765 sayılı TCK'nun 356, 647 sayılı Yasanın 4. maddeleri gereğince 1.620-YTL adli para cezası ile cezalandırılması, 647 sayılı yasanın 5. maddesi uyarınca taksit uygulaması
+
+Sanığın motorlu araç trafik belgesinde sahte araç muayene işlemi yapması eyleminin, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 350. maddesinde öngörülen “ruhsatnamede sahtecilik” suçu yerine aynı Yasanın 356. maddesinde öngörülen “şahadetnamede sahtecilik” suçuna uyduğundan bahisle yazılı şekilde eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Suç tarihinden önce kasıtlı suçlardan dolayı kesinleşmiş mahkûmiyet hükümlerinin bulunması nedeniyle hakkında 5728 sayılı Kanun ile değişik 5271 sayılı CMK.nun 231. maddesinin uygulanma olanağı bulunmayan sanıkla ile ilgili olarak toplanan deliller karar yerinde incelenip, sanığa yüklenen “sahtecilik” suçunun sübutu kabul, oluş, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun sanık lehine olduğunu kabul eden mahkemenin takdirinde ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiilerinin suçun sübuta ermediğine ve lehe yasa hükümlerinin uygulanması gerektiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 09.12.2010 gününde oybirliği ile karar verildi.
