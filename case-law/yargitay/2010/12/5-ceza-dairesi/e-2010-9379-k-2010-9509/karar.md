@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/9379 E. , 2010/9509 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma, nitelikli yağma ve bu suçlara iştirakten sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Karabük Ağır Ceza Mahkemesiyle, ... 11. Ağır (CMK.nun 250. maddesi ile görevli) Ceza Mahkemesi arasında olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayların anlatılış biçimine, her iki mahkemenin dava dosyaları arasında şahsi, hukuki ve fiili irtibat bulunduğunun anlaşılmasına göre davaların birlikte yürütülmesinde yarar görüldüğünden Karabük Ağır Ceza Mahkemesinin 2007/142 Esas sayılı dava dosyası ile, ... 11. Ağır (CMK.nun 250. maddesi ile görevli) Ceza Mahkemesinin 2009/89 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, yargılamanın ... 11. Ağır (CMK.nun 250. maddesi ile görevli) Ceza Mahkemesinin 2009/89 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09.12.2010 tarihinde oybirliğiyle karar verildi.
