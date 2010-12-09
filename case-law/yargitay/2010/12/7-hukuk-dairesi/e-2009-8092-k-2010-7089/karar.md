@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/8092 E. , 2010/7089 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 105 ada 157 parsel sayılı 7.283.410,65 m² yüzölçümündeki taşınmaz mera olarak sınırlandırılmıştır. Davacı ... tapu kaydına dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın mera olarak sınırlandırılmasına ve özel siciline yazılmasına karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ...'nun yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın davacıdan alınmasına, 09.12.2010 gününde oybirliği ile karar verildi.
