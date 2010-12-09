@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2010/7016 E. , 2010/7076 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava; TMK'nun 87/4. maddesi gereğince üst üste iki olağan genel kurul toplantısının yapılmadığı iddiasına dayalı derneğin kendiliğinden sona erdiğinin tespiti istemine ilişkindir.
+Mahkemece; davalı derneğin en son 03.04.2003 tarihinde yaptığı olağan genel kurul toplantısından sonra yapması gereken 2005 ve 2007 yıllarına ilişkin olağan genel kurul toplantılarının dernek tüzüğünde belirtilen Şubat aylarında yapmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Davalı derneğin tüzüğünün 8.maddesine göre olağan genel kurul toplantılarının 2 yılda bir Şubat ayında yapılması gerekmektedir.
+TMK'nun 87/4. maddesine göre olağan genel kurul toplantısının iki defa üst üste yapılmaması durumunda dernek kendiliğinden sona erer.
+Somut olayda davalı derneğin olağan genel kurul toplantılarının 24.5.2005, 25.5.2007 ve 25.5.2009 tarihlerinde yapıldığı dosyada mevcut tutanaklardan anlaşılmaktadır. Dernek tüzüğünde her ne kadar olağan genel kurul toplantılarının Şubat ayında yapılması öngörülmüş ise de; TMK'nun 87/4. maddesinde genel kurul toplantılarının hiç yapılmamış olması dağılma nedeni olarak kabul edilmiştir. O halde gecikmeli olarak yapılan olağan genel kurul toplantıları derneğin kendiliğinden dağılmış sayılması nedeni olarak kabul edilemez.
+O halde, davanın reddine karar verilmesi gerekir iken, delillerin takdirinde yanılgıya düşülerek yazılı gerekçeyle davanın kabulüne karar verilmesi doğru görülmemiş, davalı derneğin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA, peşin ödenen harcın istek halinde davalıya iadesine, 09.12.2010 gününde oybirliği ile karar verildi.
