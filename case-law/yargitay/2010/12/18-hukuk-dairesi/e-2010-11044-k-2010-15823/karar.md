@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/11044 E. , 2010/15823 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ... vd. aralarındaki alacak davasına dair Ankara 23. Asliye Hukuk Mahkemesinden verilen 29.09.2009 günlü ve 2008/388-2009/294 sayılı hükmün onanması hakkında Dairece verilen 22.06.2010 günlü ve 2010/6522-2010/9460 sayılı ilama karşı davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Karar düzeltme istemi üzerine dosyanın yeniden incelenmesi sonucunda; davaya konu alacağın bir kısmının 5401 sayılı Yasa ile birlikte 4566 sayılı Harp Okulları Kanunu'ndan kaynaklanan eğitim ve öğretim alacağının tahsili istemine ilişkin olup, Dairemizin bozma kararından sonra 30.06.2010 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 6000 sayılı "Askeri Mahkemeler Kuruluşu ve Yargılama Usulü Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun"un 35. maddesiyle 4566 sayılı Yasaya eklenen hükümlerinin somut olayda (Hava Harp Okulu'na girişte düzenlenen yüklenme senedi yönünden) değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmesi gerektiği anlaşıldığından, bu konuya ilişkin olarak karşı davalı vekilinin karar düzeltme isteminin kabulüne, Dairenin 30.03.2010 günlü ve 2010/2467 Esas 2010/4961 Karar sayılı bozma kararına bu hususun diğer bozma sebeplerinin yanında (3) nolu bozma maddesi olarak eklenmesine, temyiz peşin harcı ile 35,50TL. karar düzeltme red harcının istek halinde düzeltme isteyene iadesi, 09.12.2010 gününde oybirliğiyle karar verildi.
