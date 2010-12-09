@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/14361 E. , 2010/14088 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 S TCK.nun 204/1,204/3,43/1 ve 63 mad göre 3 yıl 1 ay 15 gün hpc (TCK.nun 53/1 ve 58/6 mad.si)
+
+Toplanıp karar yerinde gösterilen delillere göre, sanığa yüklenen zincirleme şekilde resmi belgede sahtecilik suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçları denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddine,ancak;
+Ayrıntıları Ceza Genel Kurulu’nun 30.05.2006 gün ve 2006/5-147-149 sayılı kararında açıklandığı üzere;suç tarihinin ve tekerrüre esas alınan hükümlülüğün 01.06.2005 tarihinden önce olması ve 5237 sayılı TCK’nın lehe olduğunun kabul edildiği durumlarda anılan yasanın 58. maddesindeki koşulların oluşmadığının gözetilmemesi
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan "5237 sayılı TCK’nun 58. maddesinin uygulanmasına" ilişkin bölüm çıkartılarak, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.12.2010 gününde oybirliğiyle karar verildi
