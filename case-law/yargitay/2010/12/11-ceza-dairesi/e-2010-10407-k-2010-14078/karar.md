@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/10407 E. , 2010/14078 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Red
+
+Gerekçeli karar başlığında yanlış gösterilen suç tarihinin, katılanın beyanına göre en aleyhe kabulle paranın yatırıldığı tarih olan “31.12.1998” olarak mahallinde düzeltilmesi mümkün görülmüştür.
+1-Sanıklar hakkında katılan ...'e karşı dolandırıcılık suçundan açılan kamu davasının, aynı sanıklar hakkında Konya 3. Ağır Ceza Mahkemesinin 2003/270 esas sayılı dosyası üzerinden karar verildiği ve bu davanın mükerrer açıldığı nedeniyle CMK.nun 223/7. maddesi gereğince reddine karar verilmiş ise de; Konya 3 Asliye Ceza Mahkemesinin 2003/270 esasına kayıtlı davanın katılan ve müştekileri arasında katılan ...'in bulunmadığı ve davanın mükerrer açılmadığı, yargılamaya devamla deliller değerlendirilerek karar verilmesi gerekirken açılan davanın CMK.nun 223/7 maddesi gereğince reddine karar verilmesi,
+2-5237 sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabii olduğu, suçun işlendiği tarihte yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 maddesinde öngörülen 5 yıllık asli dava zamanaşımının, suçun işlendiği en aleyhe kabulle 31.12.1998 tarihinden ilk kesici işlem olan iddianamenin düzenlendiği 3.4.2007 tarihine kadar gerçekleştiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA,ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 maddesi gereğince ORTADAN KALDIRILMASINA, 09.12.2010 gününde oybirliğiyle karar verildi.
