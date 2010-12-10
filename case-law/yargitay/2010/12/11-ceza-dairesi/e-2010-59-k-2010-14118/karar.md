@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/59 E. , 2010/14118 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 5237 SY.nın 157/1,52/2 mad göre 1 yıl hp ve 100 YTL apc
+
+Suçun, bankanın maddi varlığı olan çek kullanılmak suretiyle işlendiğinin iddia olunması karşısında, sanığın eyleminin 765 sayılı TCK.nun 504/3 (5237 sayılı TCK.nun 158/1-f) maddesine uygun olup olmadığı ve delilleri değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde karar verilmesi yasaya aykırı ise de, usul ekonomisi gözetilerek;
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımı, 30.04.2000 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiğinden sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde verilen yetkiye dayanılarak sanık hakkındaki kamu davasının vaki zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4. ve 104/2 maddeleri uyarınca ORTADAN KALDIRILMASINA, 10.12.2010 gününde oybirliği ile karar verildi.
