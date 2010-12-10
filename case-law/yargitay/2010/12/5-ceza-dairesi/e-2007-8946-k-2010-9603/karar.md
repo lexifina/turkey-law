@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2007/8946 E. , 2010/9603 K.
+
+"İçtihat Metni"
+
+Sarkıntılık ve tehdit suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sonunda; sanık ...'nin tehdit, sanık ...'nın ise sarkıntılık suçlarından mahkümiyetlerine dair, ... Sulh Ceza Mahkemesinden verilen 27.12.2005 gün ve 2005/306 Esas, 2005/636 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklara isnat olunan suçların tabi olduğu yasa maddesinde öngörülen cezanın tür ve tutarına nazaran 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık asli ve ilave zamanaşımına tabi olduğu, suç tarihi olan 24.05.2002 ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2 ile 5320 sayılı Yasanın 8/1. maddeleri gözetilmek suretiyle hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, sanıklar hakkında açılan kamu davalarının aynı Yasanın 322 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞMESİNE, 10.12.2010 tarihinde oybirliğiyle karar verildi.
