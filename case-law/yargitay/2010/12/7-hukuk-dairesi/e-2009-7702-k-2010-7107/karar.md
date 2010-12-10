@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/7702 E. , 2010/7107 K.
+
+"İçtihat Metni"Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtay'ca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava konusu taşınmazın kadastro tespitinin kesinleştiği 05.02.1999 günü ile davacı tarafından tapu iptali ve tescil davasının açıldığı 03.06.2009 günü arasında 3402 Sayılı Kadastro Kanununun 12/3 maddesinde öngörülen 10 yıllık hak düşürücü süre geçmiştir. Bu durumda yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Açıklanan nedenlerle davacının temyiz itirazları yerinde görülmediğinden reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın davacı taraftan alınmasına, 10.12.2010 gününde oybirliği ile karar verildi.
