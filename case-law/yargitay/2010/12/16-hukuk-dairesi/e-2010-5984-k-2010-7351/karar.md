@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2010/5984 E. , 2010/7351 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 10. İCRA MAHKEMESİ
+
+İİK’nun 333/a, 337/a, 345/a maddelerine muhalefet etmek suçlarından sanıklar ... ve ...’in ayrı ayrı beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama ve bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklardan ... hakkında İİK’nun 333/a, 337/a ve 345/a maddelerine muhalefet etmek suçlarına yönelik kurulan hükmün temyiz incelemesi sonucunda;
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK.’nun 366. maddesi uyarınca istem gibi ONANMASINA,
+Sanık ... hakkında İİK’nun 333/a ve 337/a maddelerine muhalefet etmek suçlarına yönelik hükmün temyiz incelemesi sonucunda;
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK.’nun 366. maddesi uyarınca istem gibi ONANMASINA,
+Sanık ... hakkında İİK’nun 345/a maddesine muhalefet etmek suçuna yönelik kurulan hükmün temyiz incelemesi sonucunda;
+Sanığa isnat edilen suçun oluşup oluşmadığının anlaşılabilmesi için öncelikle, İİK’nun 179. ve TTK’nun 324.maddelerinde öngörülen koşullarda şirketin aktif ve pasif durumu belirlenerek sonucuna göre şirketin iflasının istenmesinin gerekip gerekmediği saptanmalıdır. Mahkemece borçlu şirkete ait ticari defterler, bilançolar ve banka hesapları üzerinde bilirkişi incelemesi yaptırılarak sonucuna göre sanığın hukuki durumunun takdiri gerekirken, şirketin aktif ve pasif durumunu belirlemekten uzak, denetime elverişli bulunmayan İzmir 1.Asliye Ticaret Mahkemesinin 2007/794 Esas sayılı dosyası için aldırılan yetersiz bilirkişi raporu hükme dayanak yapılmak suretiyle sanığın beraatine karar verilmesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 13.12.2010 gününde oybirliğiyle karar verildi.
