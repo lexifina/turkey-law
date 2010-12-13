@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/5922 E. , 2010/7363 K.
+
+"İçtihat Metni"MAHKEMESİ : EYÜP İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanıklar ... ve ...'nun ayrı ayrı beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden Yargıtay C.Başsavcılığının düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suç 24.5.2005 tarihinde işlenmesine rağmen müştekinin, İİK'nun 347.maddesinde düzenlenen üç aylık ve her halde bir yıllık süreler geçtikten sonra 12.12.2007 tarihinde şikayetçi olduğunun anlaşılması karşısında, müştekinin şikayet hakkının düşürülmesi yerine yazılı şekilde sanıkların beraatlerine karar verilmesi isabetsiz olduğundan hükmün BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanıkların beraatlerine" ifadesi çıkarılarak yerine "....İİK’nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün 5320 sayılı Kanun’un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’nun 322. maddesi gereğince istem gibi düzeltilerek ONANMASINA, 13.12.2010 gününde oybirliği ile karar verildi.
