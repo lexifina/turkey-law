@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/12707 E. , 2010/15760 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişi mirasçıları vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin bozma kararında özetle: “...Her ne kadar bilirkişi ve tanıklar taşınmazın öncesinin orman olmadığını, üzerinde imar ve ihyayı gerektirecek nitelikte maki ve benzeri bitki örtüsünün bulunmadığını, taşınmazları davacı bizzat kendisi emek ve para sarfederek çalılıkları kesip taşlarını temizleyerek tarım arazisi haline getirdiğini ve 30-40 yıldır kullandığını ifade etmişler ise de, halen orman kadastrosunun yapılmadığı bu yerde orman kadastrosunun yapıldığı tarihe kadar yukarıda açıklanan nedenlerle orman sayılacağı tartışmasız olan bu taşınmazların üzerindeki orman bitki örtüsü yok edilmiş olsa dahi, salt orman toprağının orman sayılan yer olduğu ve zilyetlikle ormandan ... kazanma olanağı sağlayan 3402 Sayılı Yasanın 45. maddesinin ilgili fıkraları Anayasa Mahkemesinin 01.06.1988 gün ve 31/13 E.K., 14.03.1989 gün 35/13 E.K. gün 13.06.1989 gün ve 7/25 E.K. sayılı kararları ile iptal edilmiş olduğundan bu yollarla ormandan yer kazanılamayacağı, ancak orman kadastrosu yapılıp da tahdit dışında bırakılırsa zilyetlikle iktisabının mümkün olacağı, (H.G.K. 12.05.2004 gün ve 2004/8-242/292 S.K.) fakat bu takdirde de tahdit dışında bırakılma tarihinden itibaren 20 yıllık kazandırıcı zamanaşımı süresinin dolması gerekeceği, davaya konu taşınmazların öncesi orman olup bu niteliğini koruduğu sıradaki zilyetliğe değer verilemeyeceği, Kaldı ki; çekişmeli taşınmazlar belediye imar planı sınırları içinde olup, 3402 Sayılı Yasanın 17/2. maddesi gereğince zilyeklikle dahi kazanılamayacağı anlaşılmakla davanın reddine karar verilmesi gerekirken ... şekilde hüküm kurulması usul ve yasaya aykırıdır.” gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın reddine karar verilmiş, hüküm davacı gerçek kişi mirasçıları vekili tarafından temyiz edilmiştir.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edenlere yükletilmesine 13/12/2010 gününde oybirliği ile karar verildi.
+
+...
