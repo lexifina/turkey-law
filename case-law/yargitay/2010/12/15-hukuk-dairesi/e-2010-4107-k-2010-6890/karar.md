@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2010/4107 E. , 2010/6890 K.
+
+"İçtihat Metni"
+
+Davacı ... ile davalılar ... vs. arasındaki davadan dolayı Didim Asliye Hukuk Hakimliğince verilen 25.04.2005 gün ve 1997/107-2005/237 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Davacı ... ile davalılardan ... arasında adi ortaklık ilişkisi bulunmaktadır. Daha önce ...’ın ... aleyhine açtığı adi ortaklık payına dayalı tapu iptâli tescil davasının mahkemece reddine karar verilmiş, Didim Asliye Hukuk Mahkemesi’nin 1996/322 E. 2003/18 K. sayılı dava dosyasının Yargıtay Yüksek 13. Hukuk Dairesi’nce 22.03.2004 günü onanması sırasında, adi ortaklığın feshi, tasfiyesi ve uğradığı zararın tazmini için ayrıca dava açılabileceği belirtilmiştir. Bu dosyada da ... adi ortaklık hissesine mahsuben alacak isteminde bulunmuş, ölümü üzerine dava mirasçıları tarafından sürdürülmüştür.
+... ile ... arasındaki adi ortaklığın feshinin Didim Asliye Hukuk Mahkemesi’nin 1996/231 E. 1998/105 K. sayılı dosyasında dava konusu yapıldığı, mahkemece adi ortaklık sözleşmesinin feshine karar verildiği, bu kararın da temyiz edilmeksizin kesinleştiği belirlenmiştir.
+Adi ortaklık ilişkisinin sona erdirilmesine ilişkin Didim Asliye Hukuk Mahkemesi’nin 1996/231 E. 1998/105 K. sayılı dava dosyasında ... adi ortaklık payı hakkında istekte bulunmadığından bu dava açılmış ve dava dilekçesinde adi ortaklık hissesine mahsuben alacak isteminde bulunulduğu açık şekilde bildirilmiştir.
+Davacı tarafın bu dosyadaki istemi eser sözleşmesine dayalı olmayıp, adi ortaklık ilişkisinden kaynaklandığından ve adi ortaklık da verilen fesih kararıyla son bulmuş olduğundan, ortaklık payına dayanılarak açılan bu alacak davasının yargılaması sonucunda verilen kararın temyiz incelemesini yapmak görevi Yargıtay Yüksek 13. Hukuk Dairesi’ne aittir. Ancak anılan Yüksek Daire tarafından da gönderme kararı verildiğinden, temyiz incelemesi yapmakla görevli Dairenin belirlenmesi için dosyanın Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu’na gönderilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Dairenin belirlenmesi için Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu’na GÖNDERİLMESİNE, 13.12.2010 gününde oybirliğiyle karar verildi.
