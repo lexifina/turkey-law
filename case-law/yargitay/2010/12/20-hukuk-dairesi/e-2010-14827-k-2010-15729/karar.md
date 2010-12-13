@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2010/14827 E. , 2010/15729 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALI-KARŞI
+
+Taraflar arasındaki elatmanın önlenmesi ve taşınmaz üzerindeki muhtesatın kal-i ile tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne, duruşma isteminin pul yokluğundan reddine karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı Hazine, ... İlçesi Özdere Beldesinde bulunan ve devletin hüküm ve tasarrufu altında olan ve 2/B uygulaması ile Hazine lehine orman sınırları dışına çıkarılan tahminen 9000 m2 yüzölçümündeki taşınmazın davalı ... tarafından işgal edildiğini, davalının taşınmaza vaki el atmasının önlenmesiyle üzerindeki yapıların kal’ini ve taşınmazın Hazine adına tapuya tescili talebi ile dava açmıştır. Mahkemece davanın kabulü ile 8165 m2 yüzölçümündeki taşınamazın Hazine adına tapuya kayıt ve tesciline, beyanlar hanesine 2/B maddesi uyarınca orman sınırları dışına çıkarılmıştır ve üzerindeki 30 adet zeytin ağaçı ... tarafından dikilmiştir şerhinin yazılmasına, davalının elatmasının önlenmesine, raporda sayıları ve yaşları ... 30 adet zeytin ağacı dışındaki zirai ve inşai muhtesatların masrafı davalıdan alınmak sureti ile kal’ine karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava; elatmanın önlenmesi-taşınmaz üzerindeki muhtesatın kal’i ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 1949 yılında 3116 Sayılı Yasa hükümleri gereğince yapılan orman tahdidi, 16.08.1975 tarihinde ilan edilerek kesinleşen aplikasyon ve 1744 Sayılı Yasa ile değişik 2. madde uygulaması ile 09.05.1986 ve 24.06.1994 tarihlerinde ilan edilerek kesinleşen aplikasyon ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın 31.12.1981 tarihinden önce bilim ve ... bakımından orman niteliğini yitirdiği ve 2/B madde koşullarını taşıyan yerlerden olması nedeni ile Hazine adına orman sınırları dışına çıkarıldığı, bu tür yerlerin zilyetlikle kazanılması mümkün olmadığı anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 13/12/2010 günü oybirliği ile karar verildi.
