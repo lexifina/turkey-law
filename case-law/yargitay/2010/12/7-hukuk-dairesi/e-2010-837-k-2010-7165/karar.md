@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/837 E. , 2010/7165 K.
+
+"İçtihat Metni"Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacılar ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Taraflar arasındaki uyuşmazlık ortak sınıra yöneliktir. Davacı, ortak sınır yerinin, kadastro tespiti sırasında belirlenen mevcut sınır olmadığı iddiasını ispat edememiştir. Bu nedenler ve hükümde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacılar ... ve ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL harcın hükmü temyiz eden davacı taraftan alınmasına, 13.12.2010 gününde oybirliği ile karar verildi.
