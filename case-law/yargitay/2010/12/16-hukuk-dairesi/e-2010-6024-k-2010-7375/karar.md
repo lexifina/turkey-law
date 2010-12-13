@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/6024 E. , 2010/7375 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 1. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanıklar ... ve ...’in ayrı ayrı beraatlerine karar verilmiş; hüküm, yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Balçova Vergi Dairesi Müdürlüğü'nün 26.12.2007 tarihli yazısından sanığın 10.4.2005 tarihinde re'sen ticareti terk ettirildiği, müştekinin İİK'nun 347. maddesinde belirtilen üç aylık ve her halde bir yıllık süreler geçtikten sonra 28.4.2006 tarihinde şikayette bulunması nedeniyle şikayet hakkının düşürülmesi yerine yazılı şekilde beraatlerine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....beraatlerine" ifadesi çıkarılarak, yerine "....İİK’nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün 5320 sayılı Kanun’un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’nun 322. maddesi gereğince kısmen istem gibi düzeltilerek ONANMASINA, 13.12.2010 gününde oybirliği ile karar verildi.
