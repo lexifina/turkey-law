@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/6923 E. , 2010/7406 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 143 ada 25, 27, 29, 34, 42; 144 ada 3; 145 ada 1 ve 147 ada 17 parsel sayılı 6.500, 2.018,14, 3.700, 31.240,15, 8.611,07, 32,01, 325,44 ve 219,65 metrekare yüzölçümündeki taşınmazlardan, 143 ada 34 sayılı parsel satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına, 145 ada 1 sayılı parsel irsen intikal, taksim, mirasçılar arası pay satışı nedeniyle davacı ... ve davalı ...'nun da aralarında bulunduğu ... mirasçıları adına, 143 ada 25, 27, 29, 42; 144 ada 3 ve 147 ada 17 sayılı parseller, tapu kaydı, harici ifraz, taksim, irsen intikal ve mirasçılar arası pay satışı nedeniyle davacı ... ile davalı ... ve arkadaşları adına tespit edilmişlerdir. Davacı ..., yasal süresi içinde harici satın alma ve tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazların tespit gibi tesçiline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 13.12.2010 gününde oybirliği ile karar verildi.
