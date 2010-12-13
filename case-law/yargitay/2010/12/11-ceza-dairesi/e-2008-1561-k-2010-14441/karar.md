@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/1561 E. , 2010/14441 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 213 S.K 359/b-1,765 S.K 80.mad. uyarınca 2 yıl 4 ay hp,vekalet ücreti.
+
+Hükmolunan ceza miktarı nedeniyle 5728 sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulama olanağı bulunmayan sanıklar hakkında, toplanan deliller karar yerinde incelenip, sanıklara yüklenen “2004 takvim yılında sahte fatura düzenlemek” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı sebebin nitelik ve dereceleri ile azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık ...’ın soruşturmanın eksik yapıldığına ve suçun unsurları itibariyle oluşmadığına, sanık ... .... müdafiinin bir sebebe dayanmayan ve katılan vekilinin ise soruşturmanın eksik yapıldığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle mahkumiyet hükmünün istem gibi ONANMASINA, 13.12.2010 gününde oybirliğiyle karar verildi.
