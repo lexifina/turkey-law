@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2010/390 E. , 2010/7178 K.
+
+"İçtihat Metni" Davacı hazine adına tespit edilen ve hazinenin uygulanan tapu kaydına göre eksik tespit edildiğini öne sürdüğü 122 ada 19 parsel sayılı taşınmaza komşu 122 ada 15, 16, 17, 18, 20 ve 24 parsel sayılı taşınmazlara ait onaylı tutanak örneklerinin, dava konusu ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.12.2010 gününde oybirliği ile karar verildi.
