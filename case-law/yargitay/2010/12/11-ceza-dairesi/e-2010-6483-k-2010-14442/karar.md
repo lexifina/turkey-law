@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/6483 E. , 2010/14442 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 466 SY'ya Göre Tazminat Talebi
+HÜKÜM : 10.500,00 YTL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte ve 1.250 YTL vekalet ücretinin davalıdan alınarak davacıya verilmesi ile 1.040 YTL vekalet ücretinin davacıdan alınarak davalıya verilmesi,
+
+Davalı ... vekilinin tehir-i icra talebi hakkında mahallince gereğinin taktir ve ifası mümkün görülmüş, mahkemece manevi tazminat miktarının davacının sosyal ve ekonomik durumu, yüklenen suçun niteliği ve tutuklu kaldığı süre nazara alınarak sebepsiz zenginleşmeye neden olmayacak şekilde hükmolunması karşısında tebliğnamedeki tazminat miktarının az olduğuna ilişen bozma düşüncesine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre davacı vekilinin hükmedilen tazminat miktarının düşük olduğuna, davalı vekilinin ise eksik inceleme yapıldığına ve vekalet ücretinin eksik hükmolunduğuna ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Yargıtay C.G.K'nun 13.3.2007 gün ve 2007/8-2, 63 sayılı kararına göre, haksız tutuklamadan kaynaklanan tazminat davalarında davalı lehine avukatlık ücreti ödenebilmesinin sadece davanın "tamamen reddi" halinde olanaklı bulunduğu dikkate alınmadan yazılı şekilde davalı lehine vekalet ücretine hükmolunması,
+Yasaya aykırı ise de; yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasından "reddedilen miktar üzerinden hesap edilen ve davacı için hükmedilen vekalet ücretinden fazla olamayacağından 1.140 YTL vekalet ücretinin de davacıdan alınarak kendisini vekille temsil ettiren davalıya verilmesine" şeklindeki paragrafın çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.12.2010 gününde oybirliğiyle karar verildi.
