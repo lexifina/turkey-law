@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2009/9456 E. , 2010/16388 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+Dava, davalılara ait işyerinde 1994 yılı Nisan ayından 2004 yılı Mayıs ayına kadar kesintisiz çalışmış olduğunun tesbiti istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde isteğin kısmen kabulüne karar vermiştir.
+Hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Yasanın geçici 7/1. maddesi hükmünde “Bu Kanunun yürürlük tarihine kadar 17/07/1964 tarihli ve 506 sayılı, 02/09/1971 tarihli ve 1479 sayılı, 17/10/1983 tarihli ve 2925 sayılı, bu Kanunla mülga 17/10/1983 tarihli ve 2926 sayılı, 08/06/1949 tarihli ve 5434 sayılı Kanunlar ile 17/07/1964 tarihli ve 506 sayılı Kanunun geçici 20 nci maddesine göre sandıklara tâbi sigortalılık başlangıçları ile hizmet süreleri, fiilî hizmet süresi zammı, itibarî hizmet süreleri, borçlandırılan ve ihya edilen süreler ve sigortalılık süreleri tabi oldukları Kanun hükümlerine göre değerlendirilirler” düzenlemesinin yer alması ve genel olarak Kanunların geriye yürümemesi (geçmişe etkili olmaması) kuralı karşısında davanın yasal dayanağının 506 sayılı Kanun, giderek 79. madde olduğu kabul edilmelidir.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davacı vekilinin temyiz itirazlarının reddi gerekir.
+2-Davalılar vekillerinin temyizine gelince;
+Davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesi olup, bu tür sigortalı hizmetlerin saptanmasına ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır.
+Davacı, davalı iş yerinde otobüs işletmeciliği ve bilet komisyonculuğu işinde çalıştığını belirtmişse de, davalı işverenler davacının, şehir içi minübüsü çalıştırdığı, yine......plakalı minübüste ..... isimli otobüs işletmelerinde şehir içi servislerinde çalıştığını belirttiğine göre, bu hususlar üzerinde durulmalı, Emniyet müdürlüğünden ehliyet bilgileri ve dava edilen tarihleri içeren davacıya ait ceza tutanaklarısorulmalı, ayrıca davacının,....sigortalılığının bulunup bulunmadığı araştırılmalı, o dönemde sigortalı ile birlikte çalışan ve işverenin bordrolarında kayıtlı kişilerin tanık sıfatıyla somut bilgi ve görgülerine başvurulmalı, böylece bu konuda yeterli ve gerekli tüm soruşturma yapılarak uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip; deliller hep birlikte değerlendirilip takdir edilerek varılacak sonuç uyarınca bir karar verilmelidir.
+Mahkemece, açıklanan maddi ve hukuki esaslar gözetilmeden yanılgılı değerlendirme ile yazılı biçimde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 13.12.2010 gününde oybirliğiyle karar verildi.
