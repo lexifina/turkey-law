@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2010/1203 E. , 2010/12808 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 2. Asliye Hukuk Mahkemesi’nce verilen 02/04/2009 tarih ve 2008/308-2009/114 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin taraf olduğu izale-i şuyu davası sonunda dava konusu taşınmazın satış bedelinin davalı bankanın Ankara Adliye Sarayı Şubesine yatırıldığını, mahkemece müvekkiline ödenmesine karar verilen 117.045,08 TL’nı tahsil amacıyla bankaya giden müvekkiline, "ödeme yapıldığını" ve parasını çektiğinin, söylenildiğini, banka personelinin gereken dikkat ve özeni göstermemesi sebebiyle yanlış kişiye ödeme yapıldığını ileri sürerek, 117.045,08 TL'nin en yüksek banka mevduat faizi ile birlikte tahsilini talep ve dava etmiştir.
+Davalı vekili, davacıya ait 116.167,24 TL’nin 23.03.2007 tarihinde ibraz ettiği vekaletname ve sürücü belgesine göre ... adlı kişiye ödendiğini, şube personelinin vekaletnameyi düzenleyen noterlikle görüşme yapıp teyit alarak ödeme yaptığını savunarak, davanın reddini istemiştir.
+İhbar olunan Noter ... vekili, müvekkilinin kusur ve sorumluluğunun bulunmadığını, müvekkilinin kimlik bilgilerine göre ...'dan ...'e verilmiş vekaletnameyi düzenlediğini, vekaletnamede bir sahtelik olmadığını beyan etmiştir.
+Mahkemece, tüm dosya kapsamına göre, bankaların güven müesseseleri olup, ödeme yaparken ödeme yapılan kişi ve vekili hakkında tüm gerekli araştırmaları yapmak ve hesaptaki parayı buna göre ödemek zorunda olduğu, yanlış kişiye ödenen 116.167,24 TL’dan sorumlu olduğu gerekçesiyle davanın kısmen kabulü ile bu miktarın yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, alınmadığı anlaşılan 6.900,34 TL temyiz harcının temyiz eden davalı ...'dan alınmasına, 13.12.2010 tarihinde oybirliğiyle karar verildi.
