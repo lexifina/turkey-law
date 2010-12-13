@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/5996 E. , 2010/7399 K.
+
+"İçtihat Metni"MAHKEMESİ : ADANA 5. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanıklar ..., ...., ... ve ... haklarında açılan davada cezalandırılma istemlerinin reddine karar verilmiş; hüküm, yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suçun unsurlarıyla birlikte oluşmadığının anlaşılması halinde sanıkların ayrı ayrı beraatlerine karar verilmesi gerekirken, yazılı şekilde cezalandırılmaları isteminin reddine karar verilmesi isabetsiz olduğundan hükmün BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanıkların cezalandırılmaları isteminin reddine" ifadesi çıkarılarak, yerine "....sanıkların isnat edilen suçtan ayrı ayrı beraatlerine" ifadesi yazılmak suretiyle hükmün 5320 sayılı Kanun’un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’nun 322. maddesi gereğince istem gibi düzeltilerek ONANMASINA, 13.12.2010 gününde oybirliği ile karar verildi.
