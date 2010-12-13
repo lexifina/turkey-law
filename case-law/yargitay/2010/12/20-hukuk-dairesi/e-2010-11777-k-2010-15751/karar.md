@@ -1,0 +1,19 @@
+(Kapatılan)20. Hukuk Dairesi 2010/11777 E. , 2010/15751 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, ... Köyünde 5304 Sayılı Yasayla değişik 3402 Sayılı Yasanın 4. maddesi gereğince orman sınırlandırılması yapıldığını ve ekli krokide 116 ve 117 numarası ile gösterilen kısımların orman sınırları dışında bırakıldığını oysa taşınmazların orman sayılan yerlerden olduğunu bildirerek orman sınırları içine alınması ve orman vasfı ile hazine adına tescili talebi ile dava açmıştır. Birleştirilen mahkemenin 2006/145 esas sayılı dava dosyası ile 114 ada 1, 2006/362 esas sayılı dosyası ile 132 ada 1, 2006/146 esas sayılı dava dosyası ile 115 ada 1 parsellerin orman sayılan yerlerden olduğu iddiası ile dava açmıştır Yapılan inceleme sonucunda 116 ve 117 numaralı bölmeler içinde 132 ada 1, 114 ada 1 ve 115 ada 1 parseller ile kadastro sırasında yol olarak gösterilen bir kısım yerin kaldığı anlaşılmıştır. Kadastro sırasında ... Köyü 115 ada 1 parsel sayılı 609424,79 m2 yüzölçümündeki taşınmaz ham ... niteliği ile Hazine adına, 114 ada 1 parsel sayılı 2145880,70 m2 yüzölçümündeki taşınmaz ham ... niteliği ile Hazine adına, 132 ada 1 parsel sayılı 46821,22 m2 yüzölçümündeki taşınmaz tarla vasfı ile belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak köy tüzel kişiliği adına tespit edilmiştir. Mahkemece davanın reddine 132 ada 1, 114 ada 1 ve 115 ada 1 parsellerin tespit gibi tespit malikleri adına, 101 ada 1 parselin tespit gibi orman vasfı ile hazine adına tapuya tesciline karar verilmiş; hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, orman kadastrosuna ve kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 5403 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış çekişmeli taşınmaz orman sınırları dışında bırakılmıştır.
+1- Çekişmeli 132 ada 1 parsel sayılı taşınmazın uzman orman bilirkişi kurulu tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada ibreli orman ağacı rumuzu da bulunan yeşil orman alanı içinde kaldığı ve çekişmeli taşınmazın dört tarafının 101 ada 1 nolu orman parseli ile çevrili orman içi açıklık niteliğinde olduğu anlaşıldığından 132 ada 1 parselin orman vasfı ile hazine adına tapuya kayıt ve tesciline karar verilmesi gerekirken aksi düşünce ile ... şekilde hüküm kurulması usul ve yasaya aykırıdır.
+2- Çekişmeli 115 ada 1 ve 114 ada 1 parsel sayılı taşınmazların uzman orman bilirkişi kurulu tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada (A) ile gösterilen kısımlarının ibreli orman
+
+-2- 2010/11777 - 15751
+
+ağacı rumuzu da bulunan yeşil orman alanı içinde kaldığı anlaşıldığından bu kısımların yüzölçümleri hesaplatılarak 115 ada 1 ve 114 ada 1 nolu parsellerden ifrazi ile bu kısımların orman vasfı ile Hazine adına kalan kısımların tespit davalılar adına tapuya kayıt ve tesciline karar verilmesi gerekirken aksi düşünce ile ... şekilde hüküm kurulması usul ve yasaya aykırıdır.
+3- Çekişmeli 115 ada 1 ve 114 ada 1 parseller arasında kadastroca yol olarak bırakılan kısım bulunmakta olup mahkemece bu kısma yönelik olarak olumlu veya olumsuz bir karar verilmemiş olması ve Karayolları Genel Müdürlüğünün davaya dahil edilmemiş olması usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde yatırana iadesine 13/12/2010 günü oybirliği ile karar verildi.
