@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/5216 E. , 2010/14471 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 s. TCK'nın 342/1 maddesi delaleti ile aynı yasanın 347,59 ve 647 s.y.nın 4,6 maddeleri gereğince Erteli 1 YTL adli para cezası
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen değişen suç vasfı nedeniyle 765 sayılı TCK.nun 347..maddesine aykırılık suçunun yasada gerektirdiği cezasının tür ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 30.07.1999 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri gereğince ORTADAN KALDIRILMASINA, 13.12.2010 gününde oybirliği ile karar verildi.
