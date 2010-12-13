@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2010/3208 E. , 2010/7163 K.
+
+"İçtihat Metni" Dava konusu 109 ada 1 sayılı parselin kuzey ve batı sınırında komşu olan ... çalışma alanına ait geniş çaplı birleşik kroki ile komşu parsellerin belirlenmesi ve komşu parsellere ait kadastro tutanaklarının ve varsa dayanak belgelerinin Kadastro Müdürlüğü ve Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.12.2010 gününde oybirliği ile karar verildi.
