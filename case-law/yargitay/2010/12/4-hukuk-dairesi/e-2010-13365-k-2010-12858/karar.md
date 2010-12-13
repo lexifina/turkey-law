@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/13365 E. , 2010/12858 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 04/07/2005 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin görevsizliğine dair verilen 24/06/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince karar verilmiş olmasına göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince; yerel mahkeme kararı, delillerin toplanmasına yönelik ara kararının yerine getirilmesinden sonraki evre bakımından görevsizliğe ilişkindir. Bu durumda karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 7/1. maddesi uyarınca davalı taraf yararına Tarifelere göre takdir edilecek avukatlık ücreti, ikinci kısmın ikinci bölümündeki tutarı geçemez.
+Yerel mahkemece, açıklanan bu düzenlemeye aykırı olarak davalı yan yararına fazla avukatlık ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının maddi tazminat istemi yönünden davalı yararına avukatlık ücreti takdirine ilişkin üçüncü paragrafında yer alan "…7.300 TL nisbi…" biçimindeki sayı ve sözcük dizisinin silinerek yerine "…1.000,00 TL maktu…" sayı ve sözcük dizisinin yazılmasına; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 13/12/2010 gününde oybirliğiyle karar verildi.
