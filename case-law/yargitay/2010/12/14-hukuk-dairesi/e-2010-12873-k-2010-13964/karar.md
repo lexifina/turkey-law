@@ -1,0 +1,14 @@
+(Kapatılan)14. Hukuk Dairesi 2010/12873 E. , 2010/13964 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 01.05.2000 ve müdahiller tarafından 26.09.2003 gününde verilen dilekçeler ile cins tashihi, kat irtifakının kurulması ve tapu iptali tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 20.03.2009 günlü hükmün Yargıtayca incelenmesi davacı ve müdahil davacılar tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, davalı yüklenici ... ile arsa malikleri ... .... ve ... arasında düzenlenen arsa payı karşılığı inşaat sözleşmesi gereğince 506 ada 4 ve 5 sayılı parsellerde inşaa edilecek binadaki B Blok 6 numaralı bağımsız bölümün yükleniciden 03.11.1995 tarihli sözleşme ile temlik alındığı iddiası ile açılan kişisel hakka dayalı mülkiyet aktarımı istemine ilişkindir.
+Davaya 26.09.2007 tarihli dilekçeleri ile müdahil olarak katılan davacılar dava konusu taşınmazda satın almış oldukları bağımsız bölümlere isabet eden arsa paylarının adlarına tescili isteğinde bulunmuşlardır.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davacı ve müdahil davacılar temyiz etmiştir.
+4822 sayılı Kanununla değişik 4077 sayılı Tüketicinin Korunması Hakkındaki Kanununun 3.maddesi (c) bendi ile konut ve tatil amaçlı taşınmaz mallar da Tüketicinin Korunması Kanunun kapsamına alınmıştır. Dava konusu taşınmaz konut niteliğindedir. Anılan yasanın (e) bendindeki tanıma göre tüketici: bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek veya tüzel kişiyi, (f) bendindeki tanıma göre de satıcı: kamu tüzel kişileri dahil olmak üzere ticari veya mesleki faaliyetler kapsamındaki tüketiciye mal sunan gerçek veya tüzel kişileri ifade eder. 4077 sayılı Tüketicinin Korunması Hakkındaki Kanununun 23.maddesi hükmüne göre de, bu kanun uygulaması ile ilgili çıkacak her türlü ihtilaflara tüketici mahkemelerinde bakılması gerekir.
+Somut olayda da; davacı tüketici yüklenicinin temlikine dayalı tapu iptali ve tescil isteğinde bulunduğundan o yerde ayrı bir tüketici mahkemesi varsa çekişmenin tüketici mahkemesinde görülmesi aksi halde davaya tüketici mahkemesi sıfatıyla bakılması yasadan kaynaklanan zorunluluktur. Mahkemece kamu düzeninden olan görev hususu re’sen gözetilerek yukarıda yazılı olduğu şekilde işlem yapılması yerine çekişmenin esasının incelenip hükme bağlanması doğru olmamış, bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin yatırılan temyiz harcının istek halinde yatıranlara iadesine, 14.12.2010 tarihinde oybirliği ile karar verildi.
