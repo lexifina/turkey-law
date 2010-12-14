@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/3762 E. , 2010/7195 K.
+
+"İçtihat Metni"492 sayılı Harçlar Kanunu hükümlerine göre yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemler yapılamaz. Harcın hiç veya eksik yatırılması halinde mahkemece ilgilisine harcın tamamlatılması, müteakip işlemlerin daha sonra yapılması gerekir.
+Davalının karar düzeltme harcını yatırdığını kanıtlamaya yarar harç makbuzu dosya içinde bulunmamaktadır.
+Bu itibarla, davalı taraf karar düzeltme harcını yatırmış ise buna ilişkin harç makbuzunun dosya içine konulması, harç yatırılmamış ise davalı tarafa muhtıra gönderilerek verilecek uygun süre içinde karar düzeltme harcının yatırılmasının ve harç makbuzunun dosya içine konulmasının sağlanması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra karar düzeltme incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 14.12.2010 gününde oybirliği ile karar verildi.
