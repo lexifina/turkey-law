@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2010/28410 E. , 2010/33544 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Kasten yaralama
+HÜKÜM : Temyiz isteminin REDDİ
+
+Dosya incelenerek gereği düşünüldü;
+Yokluğunda verilen ve 19.03.2008 tarihinde usulüne uygun olarak tebliğ edilen temyiz isteminin reddine dair ek kararı 1412 Sayılı CMUK'un 315/2. maddesinde öngörülen bir haftalık yasal süreden sonra 28.03.2008 tarihinde temyiz eden sanığın temyiz isteminin aynı kanunun 317.maddesi gereğince REDDİNE, 14.12.2010 gününde oybirliğiyle karar verildi.
