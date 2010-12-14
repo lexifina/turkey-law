@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/9728 E. , 2010/14480 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : ...: 5237 sayılı TCK.nun 64/1. maddesi uyarınca ölüm nedeniyle kamu davasının düşürülmesi, ..., ...: Beraat
+
+1-Katılanlar vekilinin, sanık ... hakkında “dolandırıcılık” suçundan verilen “vefat nedeniyle kamu davasının TCK’nun 64/1 maddesi uyarınca düşürülmesine” dair hükme yönelik temyiz itirazının incelenmesinde;
+Dosyaya intikal eden Sakarya Merkez Nüfus Müdürlüğünün 31.07.2006 tarihli nüfus kaydına göre sanık ...’in 28.12.2004 tarihinde vefat ettiği anlaşıldığından hakkındaki kamu davasının TCK.nun 64/1 maddesi uyarınca düşürülmesine karar verilmesi gerektiği mahkemece dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan katılanlar vekilinin yerinde görülmeyen temyiz itirazının reddiyle anılan hükmün istem gibi ONANMASINA,
+2- Katılanlar vekilinin, sanıklar ... ve ... haklarında “dolandırıcılık” suçundan verilen “beraat” kararına yönelik temyiz itirazlarının incelenmesine gelince;
+5237 Sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Kanunun 9. madde hükümleri karşısında; sanıklara yüklenen “dolandırıcılık ” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, 1996-1998 olan suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılanlar vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımları nedeniyle 765 sayılı TCK.nun 102/4. ve 104/2 maddeleri uyarınca istem gibi ORTADAN KALDIRILMASINA, 14.12.2010 gününde oybirliği ile karar verildi.
