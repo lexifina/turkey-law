@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2010/14731 E. , 2010/16638 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+Dava, iş kazası sonucu sürekli iş göremez durumuna giren sigortalıya bağlanan gelirler ile yapılan ödemelerin 506 sayılı Yasanın 10 ve 26. maddeleri uyarınca tazminine karar verilmesini istemiştir.
+Mahkemece, ilamında belirtildiği şekilde davalılardan ... hakkındaki davanın reddine, diğer davalı hakkındaki davanın kabulüne karar verilmiştir.
+Hükmün, davacı ile davalılardan .... avukatları tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle, davanın 506 sayılı Yasanın 10. ve 26. maddelerine dayanılarak açılmasına, bu durumda mahkemece her iki maddede öngörülen koşulların oluşup oluşmadığının araştırılıp saptanmasının gerekmesine, her iki madde koşullarının oluştuğunun tespiti halinde Dairemizin yerleşmiş görüşüne göre 10.maddenin, uygulama önceliğinin bulunmasına, somut olayda 26.madde koşullarının gerçekleşmiş olduğu sübuta ermiş ise de, 9 ve 10. madde koşullarının oluşup oluşmadığının araştırılmamasındaki isabetsizliğin, iş bu davadaki talep ve hükmolunan miktar itibariyle sonuca etkisinin bulunmamasına, 10. madde koşullarının gerçekleşip gerçekleşmediğinin ileride açılacak rücu davalarında incelenmesinin mümkün olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz eden davalılardan .......n alınmasına, 14.12.2010 gününde oybirliğiyle karar verildi.
