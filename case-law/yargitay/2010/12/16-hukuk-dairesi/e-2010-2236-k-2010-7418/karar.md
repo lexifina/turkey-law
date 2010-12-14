@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2236 E. , 2010/7418 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 173 ada 26 parsel sayılı 4425.14 metrekare yüzölçümündeki taşınmaz, Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tesbit edilmiştir. Davacı tarafından davalı aleyhine Asliye Hukuk Mahkemesinde açılan tapu iptali ve tescil davası davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın kabulüne ve çekişmeli 173 ada 26 parsel sayılı taşınmazın davacı adına tesçiline karar verilmiş; hüküm, davalı mirasçılarından ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davalı tapusu tesisine kadar davacı yararına zilyetlikle mülk edinme koşullarının gerçekleştiği belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.12.2010 gününde oybirliği ile karar verildi.
