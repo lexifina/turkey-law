@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2010/11757 E. , 2010/12936 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Adana 2. Asliye Ticaret Mahkemesi’nce verilen 14.10.2008 gün ve 2007/79-2008/452 sayılı kararı onayan Daire’nin 01.07.2010 gün ve 2009/1655- 2010/7743sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı şirketin Adana Dünya FM radyosunun sahibi olduğunu, 03.05.2004 günlü radyo yayınında gündemle ilgili gazete haberlerinin okunması sırasında “Ülkede Özgür Gündem” gazetesinde yer almayan haberlerin varmış gibi anlatılmak suretiyle kamuoyunun yanıltıldığını, davalı şirketin konusu suç teşkil eden yayın faaliyeti nedeniyle TTK’nun 274 ncü maddesi uyarınca feshinin gerektiğini ileri sürerek, davalı şirketin feshine karar verilmesini talep ve dava etmiştir.
+Davalı temsilcisi, davanın yasal dayanaktan yoksun olduğunu savunarak, reddini istemiştir.
+Mahkemece, bozmaya uyularak okunan haberin ve yorum şeklinin basın özgürlüğü kapsamında kaldığı, davaya konu yayının basın hak ve yükümlülüklerine aykırı bir durum oluşturmadığı, davalı şirketin kanuna, esas sözleşmeye ve kamu düzenine aykırı işlem ve faaliyetlerde bulunduğu hususunun kanıtlanamadığı sonucuna varılarak, davanın reddine karar verilmiş, kararın davacı vekili tarafından temyizi üzerine Dairemizin 01.07.2010 tarihli kararı ile mahkeme kararı onanmıştır.
+Davacı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, davacı ... yargı harç ve cezalardan muaf olduğundan, harç ve ceza alınmasına mahal olmadığına, 26.11.2010 tarihinde oybirliğiyle karar verildi.
