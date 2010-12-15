@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/7139 E. , 2010/14535 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka ve kredi kurumlarını dolandırmak
+HÜKÜM : TCK'nun 158/1-f maddesine göre 7 ay 15 gün hapis 160 YTL apc
+
+Sanığın, ATM’den para çekmek isteyen mağdur ...’a yardımcı olabileceğini söyleyerek bankamatik kartını alıp ATM cihazına yerleştirdiği, mağdurun kendisinin kart şifresini girip cihazdan parayı almasından sonra para ve kartı çantasına koyduğu sırada olay yerine banka görevlisinin geldiğini gören sanığın olay yerinden kaçmaya başladığı iddia ve kabul olunmasına göre; sanığın şifre ile buna bağlı olarak parayı almaya yönelik belli bir boyuta erişen hileli davranışlarda bulunulmaması, şikayetçinin şifresini girdikten sonra ATM’nin verdiği parayı almak için herhangi bir harekette bulunduğunun ileri sürülmemesi karşısında savunmanın aksini gösterir kuşkudan uzak yeterli kanıt bulunmadığı gözetilmeden sanığın geçmişi, Bursa’ya gelen grup içinde yer alan sanığın ATM önündeki başka mağdurlara ait kartların şifrelerini öğrenip bankamatik kartlarını el çabukluğuyla üçüncü kişilerin bankamatik kartları ile değiştirmek ve mağdurların hesaplarından paraları çekmek suçlarını işlediği, bu olaydaki amacının da mağdur ...’a ait kartı başka bir kart ile değiştirmek olduğu, güvenlik görevlisi geldiğinden suçu gerçekleştiremeden yakalandığından bahisle varsayımlara dayalı olarak yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 Sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 15.12.2010 gününde oybirliğiyle karar verildi.
