@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/15996 E. , 2010/15934 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+VASİ ADAYI : ...
+KISITLI ADAYI : ... ...
+
+- K A R A R -
+
+Dava dosyası yargı yeri belirlenmesi amacıyla Yargıtay’a gönderilmiştir.
+26.01.2009 gün ve 1 sayılı Yargıtay Başkanlar Kurulu Kararı gereğince 02.02.2009 tarihinden itibaren Yargıtay’a intikal eden Yargı yeri belirlenmesine ilişkin davaların inceleme görevi Yüksek 17. Hukuk Dairesine verilmiş olduğundan dosyanın anılan Daire Başkanlığına gönderilmesine 15.12.2010 günü oybirliği ile karar verildi.
