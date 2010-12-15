@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/6024 E. , 2010/7251 K.
+
+"İçtihat Metni"Taraflar arasında görülen dava sonucunda verilen kararın BOZULMASINA ilişkin olarak daireden verilen 19.11.2009 gün ve 2009/7175-5343 E.K. sayılı ilamın davacı ... mirasçısı ... tarafından karar düzeltme yoluyla incelenmesi istenilmekle, dosya incelendi, gereği görüşüldü:
+Hukuk Usulü Muhakemeleri Kanunun 3l56 sayılı Kanunla değişik 442/2. maddesi hükmünce karar düzeltme yoluna başvurma süresi l5 gündür. Karar düzeltme isteyene ilamın tebliğ edildiği 15.05.2010 günü ile karar düzeltme dilekçesinin mahkemeye verildiği 04.06.2010 günü arasında yasada öngörülen l5 günlük süre geçmiştir. Bu itibarla tashihi karar isteyenin süre yönünden karar düzeltme isteminin REDDİNE, peşin alınan 35,50 TL red harcının istek halinde davacı ...'a iadesine, 15.12.2010 gününde oybirliği ile karar verildi.
