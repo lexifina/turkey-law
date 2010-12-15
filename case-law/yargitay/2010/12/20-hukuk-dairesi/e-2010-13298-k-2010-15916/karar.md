@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/13298 E. , 2010/15916 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi dahili davalı TEİAŞ vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı Hazine, ... Beldesi 3497 parsel sayılı 1155,00 m2 yüzölçümündeki taşınmazın tapuda davalı adına kayıtlı olduğunu, yörede 1989 yılında yapılan 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkartılıp işlemin kesinleştiğini belirterek davalı adına olan tapu kaydının iptali ile Hazine adına tescili istemiyle dava açmıştır. Mahkemece; davanın kabulüne ve Zonguldak ili, ... beldesi, 3497 parsel sayılı taşınmazın tapu kaydının iptali ile Orman Yasasının 2/B maddesi gereğince Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm dahili davalı TEİAŞ vekili tarafından temyiz edilmiştir.
+Dava, kesinleşen orman kadastrosu sınırları içinde kalıp nitelik kaybı nedeniyle Hazine adına orman rejimi dışına çıkartılan taşınmazın tapu kaydının iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1973 yılında 6831 Sayılı Yasa hükümlerine göre yapılan ve kesinleşen orman kadastrosunda taşınmaz orman sınırları içine alınmış, 1989 yılında yapılan 2/B uygulaması ile dava konusu taşınmaz Hazine adına orman sınırları dışına çıkartılmıştır. 1965 yılında yapılan arazi kadastrosunda ise kişi adına özel mülk olarak tesbit ve tescil edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın kesinleşen 2/B madde alanında kaldığı belirlenerek tapu kaydının iptaline ve Hazine adına tesciline karar verilmesinde bir isabetsizlik bulunmadığı, kararda tapu kaydında T.E.K. lehine bulunan irtifak hakkının iptali ile ilgili herhangi bir hüküm bulunmadığından dahili davalı TEİAŞ Genel Müdürlüğünün aleyhine bir durum bulunmadığı gibi, irtifak ... ile ilgili olarak gerekirse Hazineden her zaman talepte bulunabileceğine göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 15/12/2010 gününde oybirliği ile karar verildi.
