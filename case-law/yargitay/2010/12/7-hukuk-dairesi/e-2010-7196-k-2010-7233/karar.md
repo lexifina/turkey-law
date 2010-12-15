@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/7196 E. , 2010/7233 K.
+
+"İçtihat Metni" Dava kadastro tespitine itiraz davasıdır. Dava konusu taşınmazın sınırında orman bulunduğundan orman araştırmasının yapılması gerekmektedir. Hazine davada taraftır.
+Davanın açıklanan bu nitelendirmesine göre, 2797 sayılı Yargıtay Yasasının 14. maddesi uyarınca temyiz incelemesi Yüksek (20). Hukuk Dairesine ait bulunmaktadır. Her ne kadar anılan dairece, dosya aidiyet kararı ile dairemize gönderilmiş ise de bu kararın davanın niteliğine dayalı olmayıp, daha önce dairemizce verilen iade kararı nedeniyle dosyanın yanlışlıkla Yüksek (20). Hukuk Dairesine gönderilmiş olduğunun tespiti nedeniyle verilmiş bir karar olduğu anlaşılmakla, dosyanın ilgisi yönünden anılan Daire Başkanlığına SUNULMASINA, 15.12.2010 gününde oybirliği ile karar verildi.
