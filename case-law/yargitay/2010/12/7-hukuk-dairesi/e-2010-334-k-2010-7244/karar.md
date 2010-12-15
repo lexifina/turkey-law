@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2010/334 E. , 2010/7244 K.
+
+"İçtihat Metni" Dava konusu 134 ada 69, 70, 71, 72, 89, 107, 110, 113, 114, 115, 206, 211 ve 212 parsel sayılı taşınmazların yenileme kadastrosu sonucu oluşan tutanak asılları ile varsa dayanak belgelerinin ilgili Kadastro Müdürlüğünden, tutanaklar devredilmiş ise Tapu Sicil Müdürlüğünden, davalı ise dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.12.2010 gününde oybirliği ile karar verildi.
