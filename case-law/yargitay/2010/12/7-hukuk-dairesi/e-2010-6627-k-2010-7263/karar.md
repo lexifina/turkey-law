@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2010/6627 E. , 2010/7263 K.
+
+"İçtihat Metni" Dava konusu 142 ada 20 parsel sayılı taşınmaza komşu ve dosyada mevcut kadastro tutanak suretlerine göre itirazlı oldukları anlaşılan, aynı ada 18, 19, 21, 25 parsel sayılı taşınmazların dava dosyalarının getirtilerek dosya arasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra karar düzeltme incelemesi yapılmak üzere dairemize gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 15.12.2010 gününde oybirliği ile karar verildi.
