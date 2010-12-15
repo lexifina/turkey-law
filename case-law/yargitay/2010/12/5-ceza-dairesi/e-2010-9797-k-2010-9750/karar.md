@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/9797 E. , 2010/9750 K.
+
+"İçtihat Metni"
+
+İdari para cezasına itiraz üzerine ... Yemek Gıda Sanayi ve Tic. Ltd. Şti.'nin yargılanması sırasında; ... 3. Sulh Ceza Mahkemesiyle, ... 7. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5747 sayılı Büyükşehir Belediyesi Sınırları İçerisinde İlçe Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkındaki Kanunun geçici 3/3. maddesinde teşkilatlanma tamamlanıncaya kadar yeni kurulan ilçelerde merkezi idarelere ait her türlü iş ve işlemler ile idari ve adli davalar ve bunlara ilişkin bütün iş ve işlemlerin mevcut bağlılık durumuna göre yürütüleceğinin öngörülmesine, Bayraklı ilçesinin teşkilatlanma tarihinin 30.7.2008 olmasına ve ... 7. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Sulh Ceza Mahkemesinin 1.9.2008 gün ve 2008/456 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15.12.2010 tarihinde oybirliğiyle karar verildi.
