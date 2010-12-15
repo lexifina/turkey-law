@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2009/6577 E. , 2010/12966 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Kadıköy 4. Asliye Ticaret Mahkemesi’nce verilen 11.11.2008 tarih ve 2007/328-2008/704 sayılı kararın Yargıtayca incelenmesi taraf vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olup dava konusu meblağ 12.680 TL’nın altında bulunduğundan HUMK’nun 3156 sayılı Kanun ile değişik 438. maddesi gereğince duruşma isteğinin reddiyle tetkikatın evrak üzerinde yapılmasına karar verilerek dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı nezdinde bulunan internet ve kredili mevduat hesabından bilgisi dışında internet üzerinden ilgisiz kişilere havaleler yapıldığını ileri sürerek, 12.552,00 TL'nın temerrüt faiziyle tahsiline karar verilmesini istemiştir.
+Davalı vekili, müvekkiline isnad edilebilecek kusurun bulunmadığnı savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davacının internet şifresini verdiğine dair delil bulunmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+1- Davalı vekilinin temyiz dilekçesi, davacı vekiline 27.03.2009 günü tebliğ edilmiş olup, hüküm davacı vekili tarafından HUMK'nun 433. maddesinde öngörülen 10 günlük yasal temyiz süresi geçirildikten sonra, 08.04.2009 tarihinde katılma yolu ile temyiz edilmiştir.
+01.03.1990 gün ve 1989/3 Esas, 1990/4 Karar sayılı Yargıtay İçtihatları Birleştirme Kararında, bu gibi hallerde Yargıtay tarafından da bir karar verilebileceği öngörüldüğünden, davacı vekilinin temyiz isteminin HUMK'nun 432/4. maddesi uyarınca reddine karar vermek gerekmiştir.
+2- Davalı vekilinin temyiz istemine gelince; Dava dosyası içerisindeki bilgi ve bilgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazlarının reddi ile kararın onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenle, davacı vekilinin temyiz isteminin REDDİNE, 2 nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda yazılı bakiye 01,55 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, aşağıda yazılı bakiye 575,60 TL temyiz ilam harcının ise temyiz eden davalıdan alınmasına, 15.12.2010 tarihinde oybirliğiyle karar verildi.
