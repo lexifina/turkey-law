@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2010/9607 E. , 2010/14368 K.
+
+"İçtihat Metni"Davacı Sistem Yapı İnş.ve Tic.AŞ.vs. tarafından hasımsız olarak açılan iflasın ertelenmesi davası hakkında Kadıköy 1.Asliye Ticaret Mahkemesinden verilen 3.6.2010 gün ve 544/365 sayılı dosyanın mahkemece Dairemize gönderilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+
+Hukuk ve Ticaret Mahkemelerinin Yazı İşleri Yönetmeliğinin 53,VIII hükmü uyarınca, “Gecikmelerden ve dava dosyalarının noksan olarak veya alaka veya münasebeti olmayan temyiz dairelerine gönderilmesinden Hâkim veya Reis, vazifeli memurlar ile Kalem Şefi veya Muavini mesuldür.” Avrupa İnsan Hakları Sözleşmesinin “adil yargılanma hakkı”na ilişkin 6’ncı maddesinde öngörülen “davanın makul süre içinde görülmesi” kavramının zorunlu içeriğinden birisi de hiç şüphe yok ki dosyaların süresinde temyiz incelemesi için Yargıtay’a eksiksiz gönderilmesidir. Bu nedenle hem iç hukuk açısından hem de Türkiye’nin taraf olduğu uluslararası anlaşmalar açısından uyuşmazlığın kesin hükümle sonuçlanmasına değin tüm süreçlerin titizlikle ve hızlı bir şekilde gerçekleştirilmesi bu işle görevli olanların sorumluluğu altındadır. Bu temel ilke ve değerlendirme çerçevesinde temyiz incelemesi için gönderilen dosyada aşağıdaki eksiklikler tespit edilmiştir:
+1-Hukuk Usulü Muhakemeleri Kanunu'nun 433,III hükmü uyarınca Yargıtay’a gönderilecek dosyaların ve eklerinin dizi listesinin hazırlanması zorunludur. Bu nedenle temyiz edilen dosyaların dizi pusulası ile Yargıtay’a gönderilmesi ve anılan kanun hükmünün uygulanmasında gerekli özenin gösterilmesi, aksi davranışların devamının ilgililerin sorumluluklarını gerektirebileceği üzerinde durulmalıdır.
+2-Dosya içeriğinde temyiz dilekçeleri ile temyiz harçlarının yatırıldığına dair makbuzlar bulunmamaktadır.
+SONUÇ:Yukarıda açıklanan nedenlerle dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 15.12.2010 gününde oybirliğiyle karar verildi.
