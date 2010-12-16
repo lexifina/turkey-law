@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2009/8230 E. , 2010/7285 K.
+
+"İçtihat Metni"Davacı Vakfın tutunduğu 1936 tarih 2565 sayılı vergi kaydının yüzölçümünü açık bir şekilde gösteren örneğinin Özel İdare Müdürlüğünden, bulunamadığı takdirde Devlet Arşivleri Genel Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 16.12.2010 gününde oybirliği ile karar verildi.
