@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/14002 E. , 2010/16746 K.
+
+"İçtihat Metni"... adına Av.... ile....ı adına Av.... aralarındaki dava hakkında ..... 1.Asliye Hukuk (İş) Mahkemesinden verilen 23/02/2010 günlü ve 207/53 sayılı hükmün davacı ve davalı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dairemizin 01.07.2010 gün ve 5764/9756 sayılı geri çevirme ilamında yazılı olmasına karşın, yokluğunda verilen karar davacı vekiline tebliğ edilmeden dosyanın Dairemize gönderildiği anlaşılmaktadır. Bu nedenle, anılan ilamda belirtilen tebliğ işlemine ilişkin prosedürler yerine getirildikten sonra gönderilmek üzere dosyanın yerel mahkemesine yeniden GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine, 16.12.2010 gününde oybirliğiyle karar verildi.
