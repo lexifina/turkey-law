@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2010/17721 E. , 2010/20744 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 3.995.01 TL alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı tarafından temyiz edilmiştir. Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
+Ancak, 2022 Sayılı Yasanın 5. maddesi “Bu Kanuna göre aylığa hak kazanmak üzere düzenlenen belgelerin gerçeğe uymadığı tespit edildiği takdirde, ödenen aylıklar %50 fazlası ile geri alındığı gibi, belgeleri düzenleyen ve kullananlar hakkında ayrıca genel hükümlere göre ceza kovuşturması yapılır.” şeklinde olup, sonradan ortaya çıkacak değişikliklerde bildirim yükümlülüğüne uymayanlara da % 50 artış şartının uygulanacağına dair düzenleme bulunmadığından, ilgilinin maaş almaya hak kazanmasından sonra SSK’na bağlı çalışmaya başlamasını bildirmediği gerekçesiyle kanuna uygun olmayacak şekilde, Yönetmeliğin 23. maddesinden bahisle istirdadına karar verilen alacağın % 50 oranında artırılması doğru olmadığı gibi, davalının davadan önce temerrüde düşürülmediği nazara alınmadan faizin ödeme tarihinden başlatılması da doğru değilse de, bu hususların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün 1. fıkrasından “2.663,34 TL'sinin ödeme tarihlerinden itibaren, 1.331,67 TL'sinin de” söz ve rakamları çıkartılarak düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA 16.12.2010 tarihinde oybirliğiyle karar verildi.
