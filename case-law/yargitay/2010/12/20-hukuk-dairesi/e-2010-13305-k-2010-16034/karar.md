@@ -1,0 +1,18 @@
+(Kapatılan)20. Hukuk Dairesi 2010/13305 E. , 2010/16034 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, ... Köyünde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi gereğince orman sınırlandırılması yapıldığını, taşınmazların orman sınırlandırması sırasında 1994 ila 2006 ve 2101 ila 2111 OTS noktaları ile orman sınırları dışında bırakıldığının, taşınmazın orman sayılan yerlerden olduğunu, orman sınırlandırılmasının iptali ile taşınmazın orman sınırları içine alınmasını ve orman niteliği ile Hazine adına tescilini talep etmiştir. Genel arazi kadastrosu sırasında ... Köyü 116 ada 2 parsel 8850 m2, 116 ada 3 parsel 280 m2, 110 ada 3 parsel 3380 m2, 110 ada 4 parsel 1359 m2 ve 111 ada 1 parsel 567 m2 yüzölçümü ile 2007/116 esas sayılı dava dosyasında davalı olduğu bildirilerek malik hanesi boş bırakılarak sınırlandırılmıştır. Birleşen mahkemenin 2008/4-35 sayılı dosyasında Orman Yönetimi 110 ada 1 ve 2, 111 ada 2 ve 3 sayılı parsellerin orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüyle 13/08/2010 tarihli rapor ve krokide 110 ada 3, 116 ada 2 parsel sayılı taşınmazların (B) harfiyle işaretli bölümleriyle 116 ada 3 ve 110 ada 4 parsel sayılı taşınmazların tespitlerinin iptaliyle orman niteliğiyle hazine adana tesciline, 110 ada 3 parselin (A) harfi ile işaretli bölümünün ... oğlu ..., 116 ada 2 parselin (A) harfi ile işaretli bölümünün ... oğlu ... ve 111 ada 1 parselin ... Köyü adına tapuya kayıt ve tesciline. Birleşen 2008/4-35 sayılı dosyasında açılan davanın kısmen kabulüne 14/10/2008 tarihli rapor ve krokide 110 ada 1 parselin (A), 110 ada 2 parselin (H) 111 ada 2 parselin (C), 111 ada 3 parselin (F) harfiyle işaretli bölümlerinin tespitlerinin iptaliyle orman niteliğiyle Hazine adana tesciline, 110 ada 1 parselin (B), 110 ada 2 parselin (G) 111 ada 2 parselin (D), 111 ada 3 parselin (f) harfiyle işaretli bölümlerinin tespit gibi tescillerine karar verilmiş; hüküm davacı ... Yönetimi tarafından reddedilen kısımlara yönelik temyiz edilmiştir.
+Dava, orman kadastrosuna itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış ve çekişmeli taşınmaz orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli 110 ada 3, 116 ada 2, 110 ada 1 ve 2, 111 ada 2 ve 3 sayılı parsellerin kısmen orman sayılan - kısmen orman sayılmayan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır.
+-2-
+2010/13305-16034
+
+Çekişmeli 111 ada 1 sayılı parselin ise % 30-35 eğimli üzerinde 20-22 yaşlarında çam ağaçları ve çalılar ile kaplı eylemli orman niteliğinde olup bu parsele yönelik davanın kabulüne karar verilmesi gerekirken reddine karar verilmesi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı ... Yönetiminin 110 ada 3, 116 ada 2, 110 ada 1 ve 2, 111 ada 2 ve 3 sayılı parsellere yönelik temyiz itirazlarının reddi ile hükmün bu parsellere ilişkin bölümünün ONANMASINA,
+111 ada 1 sayılı parsele yönelik temyiz itirazlarının kabulü ile hükmün bu parsellere ilişkin bölümünün BOZULMASINA 16.12.2010 günü oybirliği ile karar verildi.
