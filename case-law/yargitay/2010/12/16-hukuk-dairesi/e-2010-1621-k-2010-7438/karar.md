@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/1621 E. , 2010/7438 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 232 ada 22, 281 ada 280 ve 325 parsel sayılı 7101.79, 11345.18 ve 21458.30 metrekare yüzölçümündeki taşınmazlar, Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tespit edilmişlerdir. Davacı ...'ın davalı ... aleyhine Asliye Hukuk mahkemesinde açtığı ve ...'un davacı yanında katıldığı el atmanın önlenmesi davası, davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle görevsizlik kararı verilerek Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyaları birleştirilerek yapılan yargılama sonunda katılan davacının davasının reddine, davacı ...’ın davasının kabulüne, dava konusu taşınmazların ... mirasçıları adlarına miras payları oranında tesçillerine karar verilmiş; hüküm, katılan davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 16.12.2010 gününde oybirliği ile karar verildi.
