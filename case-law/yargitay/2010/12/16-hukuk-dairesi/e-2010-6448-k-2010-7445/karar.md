@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/6448 E. , 2010/7445 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 6 ada 49 parsel sayılı 6206 metrekare yüzölçümündeki taşınmaz, tapu kaydı nedeniyle davalılar ... ve ... adlarına eşit paylarla tespit edilmiştir. Davacı Hazine, Asliye Hukuk Mahkemesinde taşınmazın tapu kaydından 692 metrekare fazla tespit edildiği ve kayıt miktar fazlasının Hazineye ait olduğu iddiasına dayanarak dava açmıştır. Asliye Hukuk Mahkemesince dava konusu taşınmazın tutanakta davalı olarak görüldüğü ve bu nedenle görevli mahkemenin Kadastro Mahkemesi olduğu belirtilerek görevsizlik kararı verilip, dosya Kadastro Mahkemesine gönderilmiştir. Kadastro Mahkemesince yapılan yargılama sonunda davanın kısmen kabulüne, fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 345 metrekarelik bölümünün davacı Hazine adına tesçiline, kalan bölümün tespit gibi davalılar adına tesçiline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 16.12.2010 gününde oybirliği ile karar verildi.
