@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/1000 E. , 2010/13153 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 01/08/2005 gününde verilen dilekçe ile haksız eylem nedeniyle yaralanan dava dışı polis memuruna 2330 sayılı nakdi tazminat ve aylık bağlanması hakkında yasa gereğince ödenen nakdi tazminatın haksız eylem sorumlusu olan davalıdan alınmasının istenmesi üzerine mahkemece yapılan yargılama sonunda; istemin kabulüne ilişkin 26/02/2008 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davacının nakdi tazminat ödemesini gerektiren haksız eylem 01.01.2003 günü gerçekleşmiş, davacı idare ise 05.05.2005 günlü Nakdi Tazminat Komisyonu kararı ile 2330 sayılı Yasa gereğince yaralanan dava dışı görevliye nakdi tazminat ödemiştir.
+Haksız eylem nedeniyle oluşan zarar olay gününde gerçekleşmiş olduğundan, davalının sorumlu tutulacağı tazminat tutarı da olay günündeki verilere göre belirlenmelidir. 2330 sayılı Yasa'nın 3. maddesinde yaralanan görevliye ödenecek tazminatın karar günündeki en yüksek devlet memuru aylığı esas alınarak hesaplanacağı belirtilmekte ise de, buna göre hesaplanıp ödenen nakdi tazminatın tamamı davalıya rücu edilemez. Davacı idarenin, davalıdan kaynaklanmayan nedenlerle daha geç nakdi tazminat ödemesi, bu yüzden artan tazminat tutarından davalının sorumlu tutulmasını gerektirmez.
+Yerel mahkemece açıklanan olgular gözetilerek, davalının sorumluluğunun olay günündeki verilere ve bu bağlamda olay günündeki katsayılara göre belirlenmesi gerekirken, karar gününde yürürlükte bulunan katsayılara göre hesaplanan tutar üzerinden istemin kabul edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 16/12/2010 gününde oybirliğiyle karar verildi.
