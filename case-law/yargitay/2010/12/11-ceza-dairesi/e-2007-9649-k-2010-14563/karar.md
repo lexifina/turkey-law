@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2007/9649 E. , 2010/14563 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun sahte resmi evrak tanzimi.
+HÜKÜM : Beraat.
+
+İddianame,ek takipsizlik kararı, Yargıtay 7.Ceza Dairesinin 16.03.2004 günlü ortadan kaldırma kararı,sahtecilik konusu manifesto ve eki faturalar ile tartı fişlerinin tanzim tarihleri ile tüm dosya kapsamından suçun 1995 yılında işlenip en son suç tarihinin 23.08.1995 olduğunun anlaşılması karşısında gerekçeli karar başlığındaki anılan tarihin suç tarihi olarak mahallinde düzeltilmesi mümkün görülmüştür.
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen “memurun resmi belgede sehtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK. nun 102/3 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK.nun 321 maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/3 ve 104/2 maddeleri gereğince ORTADAN KALDIRILMASINA, 16.12.2010 gününde oybirliğiyle karar verildi.
