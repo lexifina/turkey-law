@@ -1,0 +1,25 @@
+(Kapatılan)20. Hukuk Dairesi 2010/13449 E. , 2010/16017 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 2008/16314-18300 sayılı 23.12.2008 günlü bozma kararında özetle: “mahkemece yapılan araştırma, inceleme ve uygulamanın hükme yeterli olmadığı, 6831 Sayılı Yasanın 11/1. maddesinde "orman kadastro komisyonlarınca sınırlama ve 2. maddeye göre orman sınırları dışına çıkarma işlemlerine karşı .... hak sahibi gerçek ve tüzel kişilerin altı aylık askı ilan süresi içinde kadastro mahkemesinde itiraz edebilecekleri" hükmü gereği davacının "hak sahipliğinin" araştırılmadığı, yeniden yapılacak keşifle Kadastro Yasasının 14. maddesinde ... diğer koşulların yanında niteliğinin, imar ihya edildiğinin ve üzerinde sürdürülen zilyetliğin, başlangıç ve süresinin, kullanılıp kullanılmadığının ve tasarruf sınırlarının ne olduğunun takdiri delil olan yerel bilirkişi ve tanık sözleri yanında, gerçeğin bir resmi olan en eski tarihli ... fotoğrafı ile gerçeğin modeli olan memleket haritaları ile orman kadastrosunun yapıldığı tarihten 15-20 yıl önce en az iki zamanda birbirini izleyen bindirmeli olarak çekilen çiftli ... fotoğrafları ve bu fotoğrafların yorumlanması ile üretilen memleket haritaları ve standart topografik fotogrametri yöntemi ile düzenlenen kadastro haritalarının, özellikle ön bindirmeli çekilen ve birbirini izleyen streoskopik çift ... fotoğraflarının streoskop aletiyle ve üç boyutlu olarak incelenip kesin olarak belirlenmesi, dava konusu taşınmazların orman sayılmayan yerlerden olması ya da orman kadastrosunun yapıldığı tarihe kadar 20 yıldan fazla süre geçmesi o yerin kişiler adına tescili için yeterli olamayacağından bu şekilde yapılacak inceleme sonucu dava konusu yerlerin;
+1) Orman sayılan yerlerden veya 3402 Sayılı Yasanın 16. maddesinde belirtilen özel mülkiyete tabi olmayacak, kamu mallarından olduğunun belirlenmesi,
+2) Kamu hizmetine tahsis edilmiş olduğunun anlaşılması,
+3) İl, İlçe ve kasabaların nazım veya uygulamalı imar planlarının kapsadığı alanlarda kaldığının saptanması,
+4) Orman kadastrosunun yapıldığı tarihten 20 yıl önce çekilmiş ... fotoğrafları ve bu fotoğraflardan üretilmiş memleket haritaları veya fotogometri yöntemiyle düzenlenen kadastro paftalarında zilyet ve tasarruf edilmeyen yerlerden olduğunun anlaşılması,
+5) Orman kadastrosunun yapıldığı tarihe kadar 20 yıllık zilyetlik süresinin geçmemiş olması (H.G.K.’nun 22/03/1995 gün 1994/8-873-216 ve 19/02/1997 gün 1996/8-768-100 ve 24/09/1997 gün 1997/20-372-718 ve 18/02/1998 gün 1998/8-15-129 sayılı kararları),
+6) O yerde orman kadastrosu kesinleşmiş olsun olmasın, taşınmazların 6831 Sayılı Yasanın 17/2. ve Orman Kadastrosunun Uygulaması Hakkındaki Yönetmeliğin 26/a. Maddeleri kapsamında orman içi açıklık konumunda bulunması (H.G.K.nun 10.12.1997 gün 1997/20-830-1034 ve 17.12.1997 gün 1997/20-808-1039 ve 22.10.2003 gün 2003/20-665 - 614 ve 11.10.2004 gün 2004/7-531-582 sayılı kararları ile orman içi açıklıkların zilyetlikle
+
+-2-
+2010/13449-16017
+
+kazanılamayacağı kabul edilmiştir.) hallerinde, özel ve tüzel kişiler adlarına özel mülk niteliğiyle tapuya tescil edilemeyeceğinden başka bir araştırmaya gerek olmadan kişilerin davasının reddine karar verilmesi, yukarıda ... koşulların somut olayda bulunmaması halinde, taşınmazların öncesinin ne olduğu, imar-ihya yapılmışsa hangi tarihte başlanılıp bitirildiği, kimden kime kaldığı, zilyetliğin ne zaman başlayıp nasıl sürdürüldüğü ve ekonomik amacına uygun olup olmadığı, maddi olaylara dayalı ve ayrıntılı olarak, taşınmazlar başında dinlenecek yerel bilirkişiler ile taraf tanıklarından sorulmalı, yerel bilirkişi ve tanık sözlerinin doğruluğu yukarıda belirtilen ve gerçeğin kendisi olan belgelere dayalı olarak düzenlenecek bilirkişi kurulu raporuyla denetlenmesi, bundan sonra toplanan delillerin tümü birlikte değerlendirilerek sonucuna göre bir karar verilmesi” gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın reddine ve teknik bilirkişi raporlarında 1 nolu bölüm olarak gösterilen 8970,36 m², 2 nolu bölüm olarak gösterilen 2850,83 m² ve 3 nolu bölüm olarak gösterilen 22594,58 m²'lik dava konusu alanların tamamının orman sınırları içinde bırakılmasına karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava, 6831 Sayılı Yasanın 11. maddesi uyarınca 6 aylık süre içinde açılan orman kadastrosuna itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde 15.12.2005 tarihinde ilan edilerek kesinleşmeyen orman kadastrosu ve 2/B madde uygulaması vardır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 16/12/2010 gününde oybirliği ile karar verildi.
+
+...
