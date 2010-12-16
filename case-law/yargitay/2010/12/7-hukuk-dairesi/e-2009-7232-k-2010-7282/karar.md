@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/7232 E. , 2010/7282 K.
+
+"İçtihat Metni" 1-Davacı ... adına tespit edilen taşınmaz bulunup, bulunmadığının Tapu Sicil Müdürlüğünden sorularak tespiti, bulunduğu takdirde onaylı tespit tutanak örneği ile tapu kayıtlarının Tapu Sicil Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden,
+2-722 ada 2 ila 28 ve 724 ada 12 parsel sayılı taşınmazların onaylı tespit tutanak örnekleri ile tutanakları kesinleşmiş ise tapu kayıtlarının Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 16.12.2010 gününde oybirliği ile karar verildi.
