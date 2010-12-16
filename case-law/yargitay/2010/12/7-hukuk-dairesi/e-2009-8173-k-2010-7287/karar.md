@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2009/8173 E. , 2010/7287 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ve arkadaşları tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, hükmüne uyulan bozma kararı çerçevesinde işlem yapılması, hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulmasına, dava konusu taşınmazların 1. derece arkeolojik sit alanı içinde kaldığının da belirlenmiş olmasına göre davacı ... ve arkadaşlarının yerinde görülmeyen temyiz itirazlarının reddi ile daire bozma kararı gereğine uygun bulunan hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 8,25 TL. harcın davacı ... ve arkadaşlarından alınmasına, 16.12.2010 gününde oybirliği ile karar verildi.
