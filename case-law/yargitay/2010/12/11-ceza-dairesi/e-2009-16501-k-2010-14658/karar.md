@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/16501 E. , 2010/14658 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle emniyeti suistmal
+HÜKÜM : 765 S TCK'nın 102/4 ve 104/2 mad göre zamanaşımı nedeniyle, 4616 sayılı kanunun 1/4 ve 5271 sayılı CMK.nın 223/8 mad. Uyarınca kamu davasının DÜŞÜRÜLMESİNE,
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; yüklenen “hizmet nedeniyle güveni kötüye kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 14.07.1998 tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle ortadan kaldırılması yerine, “düşürülmesine” karar verilmesi yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1 maddesi uyarınca uygulanması gereken 1412 Sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasında “… 4616 Sayılı Kanunun ¼ maddesi ve 5271 Sayılı CMK’nun 223/8 maddeleri gereğince “düşürülmesine” ibaresinin çıkartılıp, yerine “ortadan kaldırılmasına” ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA 16.12.2010 gününde oybirliğiyle karar verildi.
