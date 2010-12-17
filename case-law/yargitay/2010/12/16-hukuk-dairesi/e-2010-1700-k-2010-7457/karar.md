@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/1700 E. , 2010/7457 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 101 ada 79 ve 80 parsel sayılı taşınmazlara komşu olan 101 ada 73, 78, 81, 359 ve 381 parsel sayılı taşınmazlar ile 101 ada 79 parselin doğusunda bulunan taşınmazların kadastro tespitlerinin kesinleşme durumlarını gösterir şekilde onaylı tutanak örnekleri ile varsa dayanak belgelerinin, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, şayet davalı iseler düzenlenecek dosya inceleme tutanaklarının, temyiz incelemesi için Yargıtay’a gönderilmiş iseler onaylı karar örneklerinin ve 101 ada 79 parseli doğusunda bulunan komşu taşınmazlarla birlikte gösterir birleşik krokinin,
+2- Çekişmeli 101 ada 80 parselin tespitine esas 20.01.1937 tarih 182 sıra numaralı ve 101 ada 79 parselin tespitine esas 09.04.1969 tarih, 1369, 1374, 1375 ve 1377 sıra numaralı tapu kayıtlarının ilk tesislerinden itibaren hudutlarını da gösterir şekilde tüm tedavülleri, oluşum belgeleri, ifraza ilişkin belgeler ve ifraz haritasının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 17.12.2010 gününde oybirliğiyle karar verildi.
