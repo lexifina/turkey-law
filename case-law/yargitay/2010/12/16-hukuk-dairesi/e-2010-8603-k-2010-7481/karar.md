@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8603 E. , 2010/7481 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen tenkis davası sonucunda verilen hükmün Yargıtay’ca incelenmesi istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu: GEREĞİ GÖRÜŞÜLDÜ:
+Davacı; miras bırakanı olan ...'nın ölüm tarihinin 18.08.2001 olduğunu, murisin noterde 17.09.1999 tarihinde yaptığı vasiyetname ile tüm mal varlığını davalıya bıraktığını, saklı payına tecavüz edildiğini belirterek saklı payına vasiyetname ile tecavüz edilen miktarın davalıdan tahsil edilerek kendisine verilmesini talep etmiştir. Davalı; dava konusu taşınmazların babasının parası ile alındığını, babası yurt dışında olduğundan, kendisinin ise yaşı küçük olduğundan taşınmazların muris üzerine yapıldığını, davanın reddini savunmuştur. Mahkemece yapılan yargılama sonunda davanın kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının 5.320.00 TL'sinin temyiz eden davalıya, 17.15 TL'sinin de temyiz eden davacıya yükletilmesine peşin alınan harçların bundan mahsubuna 17.12.2010 gününde oybirliği ile karar verildi.
