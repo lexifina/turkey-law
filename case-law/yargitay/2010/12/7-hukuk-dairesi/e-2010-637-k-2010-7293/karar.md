@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/637 E. , 2010/7293 K.
+
+"İçtihat Metni" 1-Dava konusu 156 ada 5 parsel sayılı taşınmazın kadastro öncesi ... Köy Tüzel Kişiliği tarafından davalının bayii ...’ya satışı ile ilgili yapılan tahkikat evrakının İl Özel İdare Müdürlüğünden,
+2-Dava konusu 156 ada 5 parsel sayılı taşınmazın kadastro öncesi ... Köyü Tüzel Kişiliği tarafından satışına Kaymakamlık Makamınca izin verilip verilmediğinin ... Kaymakamlılığından sorularak tespiti, izin verildiğinin tespiti halinde, izinle ilgili evrakın getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.12.2010 gününde oybirliği ile karar verildi.
