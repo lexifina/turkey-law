@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/6110 E. , 2010/8156 K.
+
+"İçtihat Metni"
+
+... ..., ... ..., ... ..., ... ..., ... ..., ... ..., ... ..., ... ... ile ... ...'ı tasarlayarak öldürmekten, ... ... ve ... ...'i de öldürmeye teşebbüsten sanık ..., işbu öldürme ve öldürmeye teşebbüs suçlarına yardımdan sanıklar ..., ... ile ...'nin yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (ANKARA) Üçüncü Ağır Ceza Mahkemesinden verilen 15/12/2009 ... ve 209/380 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+İddianamedeki sevk ve nitelemeye, sanıklar ..., ..., ... ve ... ile birlikte aynı olaylara katıldıkları iddiası ile haklarında dava açılan bir kısım sanıklar hakkında öldürme, öldürmeye teşebbüs, yağma suçlarından verilen kararların temyiz incelemesi yapılarak Yargıtay Yüksek 11. Ceza Dairesi tarafından incelenerek 18.02.2002 tarih ve 10689-1318 sayılı, 17.04.2008 tarih ve 9253-2929 sayılı, 08.07.2010 tarih ve 2010/2315-8180 sayılı ilamlar ile sonuçlandırıldığından, 3953 sayılı Kanun gereğince Askeri Yargıtay’dan gönderilen dava ve işler ile aynı kanun gereğince adli yargı merciilerine devredilen dava ve işler ile ilgili verilen kararları inceleme görevinin Yargıtay Yüksek 11.Ceza Dairesinin görevine girdiğinden, Yargıtay Kanununun 14. maddesi uyarınca Dairemizin GÖREVSİZLİĞİNE, 20.10.2010 tarih ve 2010/245578 sayılı tebliğname ile 04.11.2010 tarihinde Dairemize tevdi olunan dosyanın görevli daireye gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı’na TEVDİİNE, 17/12/2010 gününde oybirliği ile karar verildi.
