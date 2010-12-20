@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2009/7221 E. , 2010/16864 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... 2-.... adına Av. ... arasındaki dava hakkında .... 2.İş Mahkemesi'nden verilen 25.03.2009 günlü ve 198/113 sayılı hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davada, davalı ...'ü vekil olarak temsil ve hükmü temyiz eden Avukatlar ... ile..... anılan davalı tarafından verilmiş usulüne uygun vekaletname veya yetki belgesi aslı yada onaylı örneği dosya içerisinde bulunmamaktadır.
+Hal böyle olunca, öncelikle anılan avukatlardan kesin süre içeren muhtıra ile vekaletname/yetki belgesi ibrazı istenmeli, vekaletname/yetki belgesi ibrazı halinde aynen; ibraz edilmemesi halinde ise, gıyabî hükmün, davalı asil ...'e yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 20.12.2010 gününde oybirliğiyle karar verildi.
