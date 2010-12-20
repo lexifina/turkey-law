@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2010/673 E. , 2010/7385 K.
+
+"İçtihat Metni"Dava konusu 119 ada 1, 2, 3 ve 127 ada 1 ve 2 parsel sayılı taşınmazlara komşu 119 ada 4, 5, 118 ada 14, 17, 19, 20, 24, 25, 27, 29, 32, 112 ada 3 ve 127 ada 8 ve 9 parsel sayılı taşınmazların kesinleşme şerhini içeren kadastro tutanak örnekleri, varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Devlet Arşivleri Genel Müdürlüğünden getirtilerek dosya içerisine konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.12.2010 gününde oybirliği ile karar verildi.
