@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2010/5637 E. , 2010/17156 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 5237 sayılı kanuna muhalefet
+HÜKÜM : Beraatlerine, hükümlülüklerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükmolunan cezanın nevi ve miktarına göre sanıklar müdafiilerinin duruşmalı temyiz inceleme talebinin REDDİNE,
+Davası tefrik edilen sanık ... A.Ş.de muhasebeci olarak çalıştığı, sanık ...'ın ... Bursa Şubesi müdürü, sanık ...'ın pazarlama sorumlusu ve müdür yardımcısı, sanıklar ... ve ...'ın müdür yardımcıları, diğer sanıkların ise banka personeli olup sanık Siraç'ın şirketin birinci derece yetkilisi olduğuna dair düzenlediği ve noterde onaylattığı sahte şirket yönetim kurulu kararını ilgili banka şubesine ibraz ederek banka görevlisi olan sanıklarla birlikte şirket kaşelerini kullanarak şirket adına kredi sözleşmesi tanzim edip anılan kredileri önce şirket hesabına aktarmak ve daha sonra bu hesaplardaki paraları usulsüz bankacılık işlemleri ile kendi hesaplarına aktararak işbirliği içinde hareket etmek suretiyle bankayı zarara uğratmaktan ibaret eylemlerinin sübutu halinde nitelikli zimmet suçunu oluşturduğu ve dosya arasında bulunan Bursa Cumhuriyet Başsavcılığının 25.10.2001 tarihli tefrik kararı ile cürüm işlemek için teşekkül oluşturmak, Bankacılık Yasasına muhalefet ve Görevi Kötüye Kullanmak suçlarından sanıklar hakkında dava açılıp açılmadığı dava açılmış ise bu dava ile birleştirilerek dava açılmamış ise hazırlık soruşturması ile birlikte bilgi ve belgelerin celbedildikten sonra sanıkların hukuki durumlarının değerlendirilmesi gerekirken yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanıklar ..., ... ve ... müdafiileri ile katılanlar vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca hükmün BOZULMASINA, 20.12.2010 günü oybirliğiyle karar verildi.
