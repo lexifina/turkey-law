@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2281 E. , 2010/7590 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı taraf dayanağı olan 16.08.1948 tarih 30, 11.10.1948 tarih 63, 03.11.1949 tarih 9, 26.11.1951 tarih 134 nolu tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin mahalli Tapu Sicil Müdürlüğü ile Tapu ve Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından celbi ile dosya içerisine konulması,
+2- Davacı taraf dayanağı olan 16.08.1948 tarih 30, 11.10.1948 tarih 63, 03.11.1949 tarih 9, 26.11.1951 tarih 134 nolu tapu kayıtlarının Kadastro sırasında revizyon görüp görmediklerinin belirlenmesi, revizyon görmüş iseler revizyon gördükleri parsellerin kadastro tespitlerinin kesinleşip kesinleşmediğinin araştırılarak bu parsellere ait onaylı tutanak örneklerinin ve mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile Yargıtay denetiminden geçenlerle ilgili Yargıtay Kararlarının onaylı örneklerinin,
+3- Çekişmeli taşınmazlara komşu 21.08.1965 tarih 92, 21.08.1965 tarih 93, 14.03.1939 tarih 42, 20.11.1959 tarih 116, 20.11.1959 tarih 117, 28.8.1950 tarih 850 nolu tapu kayıtlarının tesislerinden itibaren tüm tedavüllerinin mahalli Tapu Sicil Müdürlüğü ile Tapu ve Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından celbi ile dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.12.2010 gününde oybirliğiyle karar verildi.
