@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/994 E. , 2010/13196 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 27/09/2006 gününde verilen dilekçe ile trafik kazası nedeniyle yaralanmadan ve aracın hasarlanmasından dolayı uğranılan maddi ve manevi zararın ödetilmesinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 29/09/2009 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince; Dava, haksız eylem nedeniyle tazminat istemine ilişkindir. Dava konusu olayda davalının %75, davacının ise %25 oranlarda kusurlu bulundukları anlaşıldığı halde hesaplanan maddi tazminat tutarından davacının kusuru oranında indirim yapılmamış olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/son maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasının maddi tazminat tutarına ilişkin 2 nolu bendinde yer alan “…1.196,00-…” biçimindeki sayı dizisinin silinerek yerine “…897,00...” sayı dizisinin yazılmasına; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 20/12/2010 gününde oybirliğiyle karar verildi.
