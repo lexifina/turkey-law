@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/11026 E. , 2010/16946 K.
+
+"İçtihat Metni"... (devredilen ...) adına Av. ... ile ...... adına Av. ... .... 2-... arasındaki dava hakkında .... verilen 25.11.2008 günlü ve 68/193 sayılı hükmün, davacı ve davalılardan ..... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya içeriğinde mevcut gelir tablosunun okunaksız olması, sigortalıya gelir bağlama kararının ise dosya içeriğinde bulunmaması nedeniyle sözkonusu belgelerin celbi için dosya geri çevrilmiş ise de, celbedilen gelir tablosunun yine okunaksız olduğu anlaşılmakla, tekrar yazışmaya meydan verilmeksizin gelir tablosunun yeniden celbi ile dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum ve davalılardan ....vekillerinin temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 20.12.2010 gününde oybirliğiyle karar verildi.
