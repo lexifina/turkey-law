@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7217 E. , 2010/7550 K.
+
+"İçtihat Metni"MAHKEMESİ : ADANA 4. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'in beraatine karar verilmiş; hüküm, yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+14.05.2009 tarihinde borçlunun adresinde yapılan haciz sırasında düzenlenen tutanaktan alacaklının haciz mahallinde hazır olup olmadığı anlaşılamamaktadır. Şikayetin İİK'nun 347.maddesinde düzenlenen süreler içerisinde yapılmış olması yargılanabilme şartıdır. Dolayısıyla mahkemece haciz zaptında hazurun sıfatıyla imzası bulunan ...'ın alacaklı tarafla ilgisi araştırılarak, sonucuna göre şikayetin süresinde yapılıp yapılmadığı tespit edildikten sonra sanığın hukuki durumunun takdir edilmesi gerekirken, şikayetin süresinde yapılıp yapılmadığına ilişkin denetime olanak vermeyecek şekilde hüküm tesisi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün isteme aykırı olarak BOZULMASINA, 20.12.2010 gününde oybirliğiyle karar verildi.
