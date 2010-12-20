@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2010/17507 E. , 2010/30581 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Saruhanlı İcra Hukuk Mahkemesi
+TARİHİ : 09/03/2010
+NUMARASI : 2010/9-2010/13
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), 17.15. TL onama harcı peşin alındığından başkaca harç alınmasına yer olmadığına, 20/12/2010 gününde oybirliğiyle karar verildi.
