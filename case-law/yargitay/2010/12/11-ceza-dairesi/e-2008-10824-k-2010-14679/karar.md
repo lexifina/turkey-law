@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/10824 E. , 2010/14679 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz kalmış senedi tahsile koymak
+HÜKÜM : 765 Sayılı TCK'nun 509/1,72, 647 SK'nun 4,6 maddeleri gereğince neticeten 1.153 YTL adli para cezası ile cezalandırılmasına, cezanın ertelenmesine, 1.000 YTL manevi tazminatın suç tarihinden itibaren yasal faiziyle sanıktan alınarak katılana verilmesine
+
+1-Yüklenen “bedelsiz kalan senedi tahsile koymak” suçunun soruşturulması ve kovuşturulması şikayete bağlı olması nedeniyle, 5271 sayılı CMK.nun 254. maddesinin yollaması ile aynı Yasanın 253. maddesi uyarınca, 26.07.2007 gün ve 26594 sayılı Resmî Gazete yayımlanarak aynı tarihte yürürlüğe giren Ceza Muhakemesi Kanununa Göre Uzlaştırmanın Uygulanmasına İlişkin Yönetmelik’te belirtilen usullere uygun olarak, sanık ve/veya yetkili müdafiine ya da katılan ve/veya yetkili vekiline, bizzat veya açıklamalı tebligat ya da istinabe yoluyla, uzlaşmanın mahiyeti ve uzlaşmayı kabul veya reddetmenin hukukî sonuçları anlatılmak suretiyle uzlaşma teklifinde bulunulması ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması, yasaya aykırı,
+2-Hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK.nun 231. ve TCK. nun 7/2. maddeleri gereğince, sanık hakkında “hükmün açıklanmasının geri bırakılması”nın takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 20.12.2010 gününde oybirliğiyle karar verildi.
