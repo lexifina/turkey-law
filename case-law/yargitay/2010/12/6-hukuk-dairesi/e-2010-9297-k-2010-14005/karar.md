@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2010/9297 E. , 2010/14005 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı tarafından temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, bir adet taşınmazdaki ortaklığın giderilmesi istemine ilişkindir. Mahkemece davanın kabulüne ilişkin olarak verilen karar temyiz isteminde bulunan davalı asile 05.05.2010 tarihinde tebliğ olunmuş, gerekçeli karar sonrası vekil olan davalı vekili tarafından temyiz dilekçesi sekiz günlük yasal süre geçirildikten sonra 17.05.2010 tarihinde verilmiş olduğundan mahkemece 17.05.2010 tarih 2009/383-1979 sayılı ek karar ile süre yönünden temyiz isteminin reddine karar verilmiştir. Mahkemenin temyiz isteminin reddi kararı davalı vekiline 27.05.2010 tarihinde tebliğ edilmesine karşın bu karara ilişkin temyiz dilekçesi HUMK’nun 432/5. maddesi gereğince yasal yedi günlük temyiz süresi geçirildikten sonra 04.06.2010 tarihinde verilip kaydettirildiğinden davalı vekilinin temyiz isteminin süre yönünden REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 20.12.2010 tarihinde oybirliğiyle karar verildi
