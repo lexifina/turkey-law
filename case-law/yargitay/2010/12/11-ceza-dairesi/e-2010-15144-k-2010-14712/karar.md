@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/15144 E. , 2010/14712 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 sayılı TCK.nun 342/1.maddesi gereğince 2 yıl hapis cezası ile bu hükmün temyizine dair talebin 16/09/2009 tarihli ek kararla redd
+
+Sanığın, yokluğunda verilen hükmün kendisine usulünce tebliğ olunmadığını beyan ile temyiz talebinde bulunduğu anlaşılmakla 5320 sayılı Yasanın 8/1.maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 311.maddesi uyarınca eski hale getirme talebiyle birlikte temyiz talebinde de bulunulması halinde, inceleme mercii Yargıtay'ın ilgili dairesi olduğundan mahkemenin hukuki dayanaktan yoksun olan 16.09.2009 gün ve 2008/53 Esas ve 2009/169 Karar sayılı ek kararı kaldırılarak yapılan incelemede gereği görüşüldü.
+Sanığın yokluğunda kurulan hükümde başvurulabilecek yasa yolunun ne olduğu, mercii ve süresinin açık biçimde gösterildiği her ne kadar başvuru şekli gösterilmemiş ise de ayrıntıları Yargıtay Ceza Genel Kurulu'nun 17.03.2009 gün ve 269/65 sayılı kararında açıklandığı üzere temyiz süresi ile ilgili olarak herhangi bir eksiklik veya yanılgıya neden olabilecek bir ifade bulunmadığından bu durumun eski hale getirme nedeni de oluşturmayacağı kaldı ki hükmün sanığa başvuru şeklinin de gösterildiği "meşruhatlı davetiye ile tebliğ olunduğu" anlaşılmakla tebliğnamedeki temyizin süresinde olduğunun kabulü gerektiğine ilişen düşünceye iştirak olunmamıştır.
+Sanığın yokluğunda verilip 08.06.2009 tarihinde meşruhatlı olarak usulüne uygun olarak tebliğ olunan hükmü, 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'unun 310.maddesinde öngörülen bir haftalık yasal süre geçtikten sonra mercide yanılgı sureti ile 15.09.2009 havale tarihli dilekçesi ile temyiz ettiği anlaşıldığından yerinde görülmeyen eski hale getirme ve temyiz isteminin aynı Yasanın 317.maddesi uyarınca REDDİNE, 21.12.2010 gününde oybirliğiyle karar verildi.
