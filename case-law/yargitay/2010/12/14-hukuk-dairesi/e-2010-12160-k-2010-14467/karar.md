@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2010/12160 E. , 2010/14467 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 18.04.2007 gününde verilen dilekçe ile hasılat kira sözleşmesinden kaynaklanan alacak istenmesi üzerine bozmaya uyularak yapılan muhakeme sonunda; davanın kabulüne dair verilen 20.07.2010 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalılar vekili tarafından istenilmekle, tayin olunan 21.12.2010 günü için yapılan tebligat üzerine temyiz eden davacılar vekili Av.... ile karşı taraftan davacılar vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriği ile özellikle hasılat kirasından kaynaklanan uyuşmazlıklarda kira bedelinin ödendiği hususunu kiracının kanıtlaması gerekmesine, bilirkişi raporları arasında net gelir tutarları bakımından fark bulunmakta ise de çekişmenin kısmi davaya ilişkin bulunmasına ve farklılığın ilerde açılacak davada giderilebileceğine, hüküm altına alınan miktara göre davalıların bütün temyiz itirazların reddi ile usul ve yasaya uygun hükmün ONANMASINA, 825,00 TL Yargıtay duruşma vekalet ücretinin davalılardan alınarak davacılara verilmesine, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, 21.12.2010 tarihinde oybirliği ile karar verildi.
