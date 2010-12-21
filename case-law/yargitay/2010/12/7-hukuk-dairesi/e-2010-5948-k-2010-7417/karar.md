@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/5948 E. , 2010/7417 K.
+
+"İçtihat Metni"Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 01.06.2010 gün ve 2010/1809-3320 E.K. sayılı ilamın tashihi karar yoluyla incelenmesi davalı ... Genel Müdürlüğü tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Taraflar arasında tutanak tarihinde sözleşme bulunmaması, davanın haksız fiilden kaynaklanması, davacı tarafın kendi taşınmazından kuyu suyu çıkarttığının ve davalı idarenin kanalizasyon şebekesinden yararlanmadığının belirlenmiş olması gözetildiğinde Dairemizce verilen kararda bir isabetsizlik bulunmamaktadır.
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan Hukuk Usulü Muhakemeleri Kanununun 440.maddesi hükmüne uymayan karar düzeltme isteğinin REDDİNE, aynı kanunun 442.maddesi hükmünce 172 TL. para cezasının karar düzeltme isteğinde bulunandan alınmasına, red harcı peşin alındığından yeniden alınmasına yer olmadığına, 21.12.2010 gününde oybirliği ile karar verildi.
