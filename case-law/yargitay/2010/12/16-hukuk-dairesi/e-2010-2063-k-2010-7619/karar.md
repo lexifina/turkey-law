@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2063 E. , 2010/7619 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan, dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; Duruşma için belli edilen 02.02.2010 gün ve saatte taraflardan gelen olmadığı görülerek evrak üzerinde inceleme yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 02.02.2010 tarih 2009/8746 Esas, 2010/ 516 Karar sayılı geri çevirme kararında sözü edilen pafta haritası ile 149 ve 151 parseli çevreleyen tüm taşınmazlara ait kadastro tutanak örnekleri gönderilmemiştir. Bu nedenlerle;
+1- Çekişmeli 219 ada 149 parsel sayılı taşınmazla birlikte dava dışı 219 ada 151 parsel sayılı taşınmazı ve kadastro tutanaklarında sözü edilen 219 ada 35 ve 36 parsel sayılı taşınmazları ve bu taşınmazları dıştan çevreleyen bütün taşınmazları bir arada gösterir pafta haritası örneğinin mahalli Tapu Sicil Müdürlüğü'nden istenmesi,
+2- Dava dışı 219 ada 35 ve 36 parsel sayılı taşınmazlara ait kadastro tutanak örnekleri ile 151 parsel sayılı taşınmazın dosya içinde bulunmayan tüm komşu taşınmazlarına ait kadastro tutanak örneklerinin, çekişmeli 149 parsel sayılı taşınmazın kuzeyindeki yoldan sonra gelen taşınmazlara ait kadastro tutanak örneklerinin ve varsa tespitlerine esas alınan kayıt ve belgelerin (tüm tesis ve tedavülleri ile birlikte) bulundukları yerlerden getirtilerek dosya arasına konulması, yukarıda yazılı eksiklikler tamamlandıktan sonra temyizen incelenmek üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 21.12.2010 gününde oybirliğiyle karar verildi.
