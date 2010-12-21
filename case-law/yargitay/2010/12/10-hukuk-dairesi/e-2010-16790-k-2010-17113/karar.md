@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2010/16790 E. , 2010/17113 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Davacı ... adına Av. ... ile ......adına Av. ... aralarındaki dava hakkında.......verilen 18.03.2009 günlü ve 1113/160 sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, Dairemizin 05.10.2010 tarih ve 6022/12972 sayılı ilamı ile Bozulmasına karar verilmişti. Yerel Mahkemece Bozma kararında davacı adının sehven..... davacı Avukatının adının Yener Yazgın, davalı Kurum Avukatının adının ise...... olarak yazılmasına ilişkin hatanın düzeltilmesi istenilmiş olmakla, dosya incelendi gereği konuşulup düşünüldü.
+Davacı, davacı vekili ve davalı Kurum vekilinin adlarının Dairemizin yukarıda belirtilen Bozmaya ilişkin ilamında farklı yazılmış olduğu anlaşılmış olmakla, maddi hataya dayalı bozma kararının düzeltilmesi gerektiği sonucuna varılmıştır.
+SONUÇ: Dairemizin 05.10.2010 tarih ve 6022/12972 sayılı Bozma ilamının karar başlığında yazılı ..... adına......." sözcükleri silinerek yerine "... adına Av. ..." sözcüklerinin, davalı Kurum vekili olarak "...." sözcüklerinin silinerek "Av. ..." sözcüklerinin; yerel mahkeme numaraları olarak "360-181" rakamları silinerek "1113-160" rakamlarının yazılmasına, bozma ilamımızdaki maddi hatanın bu şekilde DÜZELTİLMESİNE, 21.12.2010 gününde oybirliğiyle karar verildi.
