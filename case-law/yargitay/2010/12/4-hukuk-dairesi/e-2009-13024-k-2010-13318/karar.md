@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2009/13024 E. , 2010/13318 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... (...) vekili Avukat ... tarafından, davalı ... aleyhine 22/05/2007 gününde verilen dilekçe ile manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 21/07/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili, duruşmasız olarak incelenmesi de davacı vekili taraflarından süresi içinde istenilmekle, daha önceden belirlenen 21/12/2010 duruşma günü için yapılan tebligat üzerine temyiz eden davalı vekili Avukat ... ile karşı taraftan davacı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve temyiz eden davacı yararına takdir olunan 825.00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 594.00 TL'sinin davalıya, 17.15 TL'sinin de davacıya yükletilmesine ve peşin alınan harçların bunlardan mahsubuna 21/12/2010 gününde oybirliğiyle karar verildi.
