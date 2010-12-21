@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2010/12848 E. , 2010/13317 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 06/09/2007-11/08/2008 gününde verilen dilekçe ile faiz alacağının istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın zamanaşımı nedeniyle reddine ilişkin 29/06/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 21/12/2010 duruşma günü için yapılan tebligat üzerine temyiz eden davacı adına gelen olmadı, karşı taraftan davalı bakanlık vekili Avukat ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dava, sonradan ...'na devredilmiş olan SSK Hastanesi'ndeki tedavi hatası nedeniyle uğranılan maddi tazminatın faizinin ödetilmesi istemine ilişkindir.
+Görev konusu kamu düzenine ilişkin olup ileri sürülmese bile yargılamanın her aşamasında mahkemelerce kendiliğinden gözetilir ve görevsiz olduğu kanısına varırsa görevsizlik kararı verir.
+..., bir kamu tüzel kişiliği olup kamu kuralları çerçevesinde işlerini yürüten hastanelerin eylem ve işlemleri de kamusal nitelikteki kamu hizmeti kavramı içerisinde değerlendirilir. Dava konusu olayın ileri sürülüş ve gerçekleşme biçimine göre, davanın anılan davalıya yöneltilmesinin nedeni de kendisine bağlı hastanenin hizmet kusuru nedeniyle zarara uğranıldığı iddiasıdır. Davalı idarenin hizmet kusurundan ... tam yargı davası niteliğindeki davaları görüm ve çözüm yeri ise 2577 sayılı İdari Yargılama Usul Yasası’nın 2/1-b maddesi gereğince idari yargı yeridir.
+Yerel mahkemece açıklanan yönler gözetilerek, mahkemenin görevsizliği nedeniyle dava dilekçesinin reddedilmesi gerekirken, işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 21/12/2010 gününde oybirliğiyle karar verildi.
