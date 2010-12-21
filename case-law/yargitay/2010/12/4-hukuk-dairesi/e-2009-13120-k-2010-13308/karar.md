@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2009/13120 E. , 2010/13308 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı-birleşen dosya davalısı ... ... mirasçıları vekili Avukat ... tarafından, davalı-birleşen dosya davacısı ... ... Yay. Eğt. Danışmanlık aleyhine 01/01/2006 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece asıl davanın kısmen kabulüne, birleşen davanın reddine dair verilen 02/07/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili ve duruşmasız olarak incelenmesi de davalı vekilince süresi içinde istenilmekle, daha önceden belirlenen 21/12/2010 duruşma günü için yapılan tebligat üzerine taraflardan kimsenin gelmediği görüldü, süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten sonra dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 17.15 TL'sinin davacı-karşı davalılara, 314,15 TL'sinin de davalı-karşı davacılara yükletilmesine ve peşin alınan harçların bunlardan mahsubuna 21/12/2010 gününde oybirliğiyle karar verildi.
