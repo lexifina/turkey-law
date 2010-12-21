@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2010/13081 E. , 2010/21163 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde fazlaya dair hak saklı tutularak 205.509,24 lira alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Islah dilekçesi ile müddeabihin 262.402,49 TL'ye yükseltilmiştir. Mahkemece davanın kabulüne dair verilen hükmün temyiz incelemesinin duruşmalı olarak yapılması davalılar vekili tarafından istenilmekle; taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden Davalılar vek.Av ... geldi. Aleyhine temyiz olunan Davacı vek.Av.... geldi. Gelen vekillerin sözlü açıklamaları dinlendikten sonra işin incelenerek karara bağlanması için saat 14.00’e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, sair temyiz itirazları yerinde değildir.
+Ancak, davalı taraf dava tarihinden önce temerrüde düşürülmüş değildir. Mahkemece, hükmedilen alacağa dava tarihinden geçerli faiz yürütülmesi gerekirken ödeme tarihinden itibaren faiz işletilmesi doğru görülmemiştir. Bundan ayrı, davalı taraf tacir olmadığına göre avans faizine hükmedilmiş olması da doğru görülmemiştir.
+Bu hususların düzeltilmesi yeniden yargılamayı gerektirmediğinden, bu yönlere ilişen temyiz itirazlarının kabulü ile hükmün birinci maddesindeki "ödeme tarihinden itibaren avans faizi ile birlikte" ifadesinin çıkarılarak yerine "dava tarihinden itibaren yasal faizi ile birlikte" ifadesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 21.12.2010 tarihinde oybirliği ile karar verildi.
