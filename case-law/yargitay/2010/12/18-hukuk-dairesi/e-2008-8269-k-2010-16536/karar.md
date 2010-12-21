@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2008/8269 E. , 2010/16536 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasası'nın 38. maddesine göre tapu iptali ve tescil istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Dosya içerisinde davalılar ..., ..., ...., ....,... ve ... adına davacı vekilinin temyiz dilekçesinin tebliğ edildiğine dair tebliğ belgelerine rastlanmamış olup, adı geçen davalılara davacı vekilinin temyiz dilekçesinin tebliğine ilişkin belgeler temin edilerek dosya içerisine konulması, tebliğ edilmemiş ise tebliğinin sağlanması ile temyiz süresi de beklenmesinden,
+2-Dava konusu taşınmazda kadastro işlemi yapılmış ise buna dair kadastro tutanağının bir suretinin Kadastro Müdürlüğünden temin edilmesinden,
+3-Dava konusu taşınmazın maliki ... oğlu ... adına tapu kaydı mahkeme kararı ile hükmen oluştuğundan bununla ilgili kesinleşmiş mahkeme kararının onaylı örneğinin ilgili mahkemesinden getirtilmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.12.2010 gününde oybirliğiyle karar verildi.
