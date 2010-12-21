@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/7328 E. , 2010/7421 K.
+
+"İçtihat Metni"Mahkememizin 21.09.2010 tarih, 2009/7483 Esas 2010/4842 Karar sayılı iade kararı tam olarak yerine getirilmemiştir.
+Davalıların tutunduğu T.Sani 1940 tarih 24 sayılı tapu kaydının geldisi olan Eylül 1294 tarih, 461 sayılı tapu kaydı tüm tedavülleriyle birlikte Tapu Kadastro Genel Müdürlüğünden getirtilmediği gibi Tapu Sicil Müdürlüğünden getirtilen tapu kaydında da Kasım 1948 tarih, 27 sayılı tapu kaydı ve gitti kayıtları bulunmamaktadır. Dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.12.2010 gününde oybirliği ile karar verildi.
