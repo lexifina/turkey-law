@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3442 E. , 2010/7622 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tesbitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 02.02.2010 gün ve saatte temyiz edenlerden ... vekili Avukat ... ile Hazine vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 206 ada 71 parsel sayılı 821,11 metrekare yüzölçümündeki taşınmaz, sit alanı içinde kalması nedeniyle Maliye Hazinesi adına tespit edilmiştir. Davacı, yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi Hazine adına tesçiline, taşınmaz içerisinde bulunan ağaçların davalıya ait olduğunun kütüğün beyanlar hanesinde gösterilmesine karar verilmiş; hüküm, davacı vekili ile muhdesata ilişkin olarak davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, vekalet ücreti takdirine yer olmadığına 21.12.2010 gününde oybirliği ile karar verildi.
