@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2010/15773 E. , 2010/22043 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının davalı ... yönünden reddine, davalı ... yönünden kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi davalı ... vekili tarafından verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 21.12.2010 günü temyiz eden davalı ... vekili Av. ... ile aleyhine temyiz olunan davacı vekili Av....'in yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden aleyhine temyiz olunan davalı ... vekilinin yokluğunda duruşmaya başlanarak temyiz isteminin süresinde olduğu görülüp, davacı vekili ve davalı ... vekilinin sözlü açıklamaları dinlendikten sonra, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dosyada bulunan kanıt ve belgelerden; davacının paydaş olduğu 2031 ada, 78 parsel sayılı taşınmazda 2981 sayılı Yasanın 10/B maddesi gereğince yapılan uygulama nedeniyle davacıya 9387 ada, 22 parsel sayılı taşınmazdan, 3194 sayılı Yasanın 18. maddesi gereğince yapılan imar uygulaması sonucunda 4560 ada, 3 parsel sayılı taşınmazdan pay verildiği anlaşılmıştır. Bu nedenle;
+1-Söz konusu imar uygulamalarına ilişkin şuyulandırma cetvelleri ilgili Belediye Başkanlığı İmar Müdürlüklerinden celbedildikten,
+2-Son yapılan imar uygulamasının Bursa 2. İdare Mahkemesinin 2006/2316-2766 sayılı kararı gereğince iptali nedeniyle, oluşan tapu kayıtlarının iptali ile geri dönüşümlerinin yapıldığı iddia edildiğinden, davacıya hisse verilen 4560 ada, 3 parsele ilişkin tapu kaydının iptal edilip edilmediği ve geri dönüşümlerinin yapılıp yapılmadığı hususu ilgili Tapu Sicil Müdürlüğünden sorulup, buna ilişkin bilgi ve belgeler getirtildikten,
+3-Davacı tarafından davaya konu imar uygulamasının iptaline yönelik dava açılıp açılmadığı davacıdan sorulup, açılmışsa buna ilişkin belgeler ilgili mahkemesinden getirtilip dosyaya konulduktan,
+4-Davalı idarece dava konusu taşınmaz ve çevresinde yeni imar uygulaması yapıldığı belirtildiğinden, bu husus davalı idarelerden sorularak, varsa bununla ilgili belgeler getirtilip, eğer yeni imar uygulaması yapılmış ve kesinleşmişse buna ilişkin tapu kayıtları ilgili Tapu Sicil Müdürlüğünden istenildikten,
+5-Bursa 6. Asliye Hukuk Mahkemesinin 2008/220 Esas, 2008/301 Esas, 2008/302 Esas ve 2008/291 Esas sayılı dava dosyaları mahkemesinden getirtildikten,
+Sonra, birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.12.2010 gününde oybirliğiyle karar verildi.
