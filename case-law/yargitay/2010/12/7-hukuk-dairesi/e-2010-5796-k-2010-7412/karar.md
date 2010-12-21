@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/5796 E. , 2010/7412 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen kararın BOZULMASINA ilişkin 06.10.2009 gün ve 2009/2668-4156 E.K. sayılı ilamın karar düzeltme yoluyla incelenmesi davalı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Hukuk Usulü Muhakemeleri Kanununun 5219 sayılı Kanunla değiştirilen 440/111-1 maddesi hükmünce miktar ve değeri Yargıtay kararının verildiği gün itibarıyla karar düzeltmeye esas parasal sınır olan 8.510,00 TL'den az olan davalarla ilgili onama ve bozmaya ilişkin Yargıtay kararına karşı karar düzeltme yoluna gidilemez. Belli edilen değer (8.246,55 TL) bu miktarın altındadır. Bu nedenle, davalı tarafın karar düzeltme isteminin REDDİNE, peşin ödenen 32,30 TL harcın istek halinde ilgiliye iadesine, 21.12.2010 gününde oybirliği ile karar verildi.
