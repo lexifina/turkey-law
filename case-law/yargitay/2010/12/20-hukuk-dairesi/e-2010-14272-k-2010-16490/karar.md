@@ -1,0 +1,16 @@
+(Kapatılan)20. Hukuk Dairesi 2010/14272 E. , 2010/16490 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali tescil ve elatmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... İdaresi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, ... Köyü 1079 ve 1080 parsel sayılı sırasıyla 6450,00 m² ve 15250,00 m² yüzölçümündeki taşınmazların tapuda davalılar adına kayıtlı olduğunu, yörede 64 numaralı Orman Kadastro Komisyonu tarafından yapılan 6831 Sayılı Yasa gereği orman kadastrosu ve 2/B uygulama çalışmasının 15/02/2007 tarihinde askı ilanına çıkarak kesinleşmiş olduğunu ve çekişmeli 1079 ve 1080 sayılı parsellerin kesinleşen orman kadastrosu sınırları içinde kaldığını belirterek, taşınmazın davalılar adına olan tapu kaydının iptali ile orman niteliğiyle Hazine adına tescilini ve elatmanın önlenmesini istemiştir. Mahkemece davanın kabulüne ve Amasya Merkez, ... Köyü, 1079 ve 1080 parsel sayılı taşınmazların tapu kaydının iptali ile parsellerin orman vasfı ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı ... İl Özel İdaresi vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosu sınırları içinde kalan tapu kaydının iptali, tescili ve elatmanın önlenmesi istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 15/02/2007 tarihinde ilanı yapılıp kesinleşen orman kadastrosu ve 2/B uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve 6831 Sayılı Orman Yasasının 7. maddesi “Devlet ormanları ile evvelce sınırlaması yapılmış olup da herhangi bir nedenle orman sınırları dışında kalmış ormanların, orman kadastrosu ve bu ormanların içinde ve bitişiğinde bulunan her çeşit taşınmaz malların ormanlarla müşterek sınırının tayini ve tesbiti orman kadastro komisyonları tarafından yapılır.” hükmü gereğince yapılıp kesinleşen orman kadastrosu ve 2/B madde uygulamasına ait harita ve tutanaklar ile arazi kadastrosu paftasının uzman orman ve ... bilirkişisi tarafından uygulanması sonucu, dava konusu taşınmazın 2007 yılında yapılıp kesinleşen orman kadastrosu sınırları içinde kaldığı, davacı; genel arazi kadastrosundan önceki hukuki sebeplere değil, kadastrodan sonraki hukuki nedene dayanarak iptal ve tescil istediğinden, somut olayda 3402 Sayılı Yasanın 12/3. maddesi hükümlerinin uygulanma olanağının bulunmadığı, orman kadastrosunun kesinleşmesiyle taşınmaz kamu malı
+-2-
+2010/14272 - 16490
+
+niteliğini kazandığı ve mülkiyet hakkının Hazineye geçtiği, bu nedenle mahkeme kararının yenilik doğuran (inşai) mülkiyet hakkını sona erdiren bir hüküm olmayıp, mevcut durumu saptayıp hukuksallaştıran, açıklayıcı (ihzari) bir hüküm olduğu, bu tür kayıtlarda T.M.Y.'nın 1023. (E.M.Y. 931-İsviçre M.Y.974) maddesindeki "iyi niyetle edinme" kuralının da uygulanamayacağı, belirlenerek kaydın iptaline karar verilmesinde bir isabetsizlik bulunmadığına göre, davalının temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 22/12/2010 günü oybirliğiyle karar verildi.
