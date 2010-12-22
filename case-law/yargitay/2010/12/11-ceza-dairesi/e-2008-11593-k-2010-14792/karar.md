@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2008/11593 E. , 2010/14792 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik-Dolandırıcılık
+HÜKÜM : a.765 SK 342/1, 80, 59/2 m. uyarınca 2 yıl 11 ay hapis.
+b.TCK 158/1-e-f, 43, 168, 62, 52, 53/1 m. uyarınca 1 yıl 15 gün hapis ve 3000 YTL apc.
+
+Sanık müdafiinin vaki duruşmalı inceleme isteminin hükmolunan cezaların süresine göre koşulları bulunmadığından 5320 sayılı yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 318. maddesi gereğince REDDİNE karar verilip incelenerek gereği görüşüldü.
+I-Sanığın dolandırıcılık suçundan mahkümiyetine dair hükme yönelik müdafiinin temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; yüklenen suçun tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, en son suçun işlendiği 08.05.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA,
+II-Sanığın resmi belgede sahtecilik suçundan mahkümiyetine dair hükme yönelik müdafiinin temyiz itirazlarına gelince;
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 22.12.2010 gününde oybirliğiyle karar verildi.
