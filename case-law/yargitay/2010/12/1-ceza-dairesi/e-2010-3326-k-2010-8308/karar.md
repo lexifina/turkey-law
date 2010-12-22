@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/3326 E. , 2010/8308 K.
+
+"İçtihat Metni"
+...'nu tasarlayarak öldürmekten, ...'ı müstakil faili belli olmayacak şekilde silahla yaralamaktan ve izinsiz silah taşımaktan sanıklar ..., ... ve ...'nun bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (ADANA) Dördüncü Ağır Ceza Mahkemesinden verilen 10.11.2009 ... ve 268/363 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanıklar müdafiileri tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıklar ..., ... ve ...'in tasarlayarak insan öldürmek, kasten yaralamak ve 6136 sayılı Kanuna Muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezalarını azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafiilerinin temyiz dilekçesinde ve duruşmalı incelemede, sübuta, suç vasfına, tahrike, takdiri indirim maddesinin uygulanmamasının yersizliğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 22.12.2010 gününde oybirliği ile karar verildi.
+
+22.12.2010 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'nun huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar ..., ... ile ... müdafii Avukatlar ... ... ve ... ...’nin yokluklarında 23.12.2010 gününde usulen ve açık olarak anlatıldı.
