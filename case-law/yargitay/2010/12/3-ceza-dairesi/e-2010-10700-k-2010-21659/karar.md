@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2010/10700 E. , 2010/21659 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine, cezasının teciline dair.
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Hükmün açıklanmasının geri bırakılması kurumuna ilişkin uygulama esasları ve koşullarının belirlendiği Yargıtay Ceza Genel Kurulu'nun 03.02.2009 tarih 2008/11-250 E., 2009/13 sayılı kararında "suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tamamen giderilmesinde zarar yönünden, kanaat verici basit araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği" ilkesinin beninsenmesi karşısında; katılan idarenin dosyaya yanasıyan bir zararın bulunmadığı gözetilmeden "zarar giderilmediği" işgale konu evin müsaderesine karar verildiği gözetilmeden "suçtan önceki hale getirilmediği" gerekçesiyle sanık hakkında CMK' nın 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair hususlar incelenmeksizin hükmün bu sebepten dolayı BOZULMASINA, 22.12.2010 gününde oybirliğiyle karar verildi.
