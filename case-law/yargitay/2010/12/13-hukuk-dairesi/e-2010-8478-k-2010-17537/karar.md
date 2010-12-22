@@ -1,0 +1,10 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/8478 E. , 2010/17537 K.
+
+"İçtihat Metni"
+
+... vekili avukat ... ile 1-... 2-... vekili avukat ......3...Tur T.A.Ş vekili avukat ... 4-... 5-... aralarındaki dava hakkında Manavgat 2.Asliye Hukuk Mahkemesinden (Tüketici Mahkemesi Sıfatıyla) verilen 12.1.2010 gün ve 179-14 sayılı hükmün davalı ... avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+K A R A R
+Davacı,davalı ... Tur A.ş ye ait otelde tatilini yapmakta iken ,su sporlarından sorumlu diğer davalıların gözetiminde bindiği Bananada meydana gelen kaza nedeni ile yaralandığını ,olay nedeni ile zarara uğradığını ileri sürerek 2000 TL manevi ,1000 TL maddi tazminatın davalılardan tahsili isteminde bulunmuş,mahkemece 12.01.2010 tarihinde davanın kısmen kabulü ile 273,86 TL maddi tazminat ile 500 TL manevi tazminatın olay tarihihden faizi ile davalılardan müteselsilen tahsiline karar verilmiş ,hüküm davalılardan ... tarafından temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2010 tarihinden itibaren 1.430.00 YTL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davalı tarafından temyiz edilen bölüm karar tarihi itibariyle 1.430,00 YTL yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427 maddesinin 2.fıkrası gereğince davalı temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, 22.12.2010 gününde oybirliğiyle karar verildi.
