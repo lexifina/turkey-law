@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/279 E. , 2010/7428 K.
+
+"İçtihat Metni"1-Dava ve temyize konu 62 ada 8 parsel sayılı taşınmazın tutanak aslının, davalı ise derdest veya kesinleşmiş dava dosyasının getirtilerek dosyasına eklenmesi,
+2-Dava konusu 62 ada 8 parsel sayılı taşınmazın komşuları aynı ada 42, 43, 47 ve 58 parsel sayılı taşınmazların onaylı tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ilgili merciinden ya da Devlet Arşivleri Genel Müdürlüğünden, dava konusu ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 22.12.2010 gününde oybirliği ile karar verildi.
