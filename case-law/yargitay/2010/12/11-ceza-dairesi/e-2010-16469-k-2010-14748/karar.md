@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/16469 E. , 2010/14748 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 Sayılı TCK.nun 503/1, 647 S.Y.nın 4 ve TCK.nun 72. mad.ce 3.190 YTL A.P.C.
+
+Sanığın iş takipçiliği yaptığı ve şikayetçiye emekli edeceğini söyleyip, parasını almak suretiyle dolandırdığı iddia ve kabul olunmasına göre eylemin temas ettiği hüküm tarihinde yürürlükte bulunan 5237 Sayılı TCK.nun 158/1-i. maddesinde öngörülen suçu oluşturup oluşturmayacağına ilişkin delilleri takdir ve tartışmasının üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 5237 sayılı TCK. nun 7 ve 5252 sayılı Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen dolandırıcılık suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK. nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 30.10.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiğinden, yeniden yargılama yapılmasını gerektirmeyen bu hususta usul ekonomisi de gözetilerek CMUK. nun 322. maddesi uyarınca karar verilmesi mümkün bulunduğundan sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK. nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 22.12.2010 gününde oybirliği ile karar verildi.
