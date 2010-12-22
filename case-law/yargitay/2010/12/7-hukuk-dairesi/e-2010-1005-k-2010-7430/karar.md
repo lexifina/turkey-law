@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/1005 E. , 2010/7430 K.
+
+"İçtihat Metni"Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 131 ada 15 parsel sayılı 484,52 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı hazine, kesinleşmiş mahkeme kararına dayanarak ve taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu, edinme koşullarının gerçekleşmediğini öne sürerek dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın davacı hazine adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, davalının keşif tutanağında taşınmazın hazineye ait olduğunu kabul etmiş bulunmasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan 82,60 TL harcın mahsubu ile geriye kalan 8,45 TL harcın davalıdan alınmasına, 22.12.2010 gününde oybirliği ile karar verildi.
