@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2008/17800 E. , 2010/14386 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Hükümlülük ve erteleme
+
+Gereği görüşülüp düşünüldü:
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen kanıtlara, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya münderecatına göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi (ONANMASINA), 22.12.2010 gününde oybirliğiyle karar verildi.
