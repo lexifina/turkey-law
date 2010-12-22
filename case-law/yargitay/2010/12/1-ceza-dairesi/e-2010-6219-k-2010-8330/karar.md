@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2010/6219 E. , 2010/8330 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/274538
+
+...'yi kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne, ...'yi öldürmeye teşebbüsten beraatine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 26/09/2007 ... ve 174/281 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1) Sanık ... hakkında kurulan 26.09.2007 tarihli hüküm, 27.09.2007 tarihli dilekçe ile sanık müdafii tarafından temyiz edilmiş ise de, sanıkça verilen ve hükmün onanmasını isteyen 22.12.2009 ve 27.10.2010 tarihli dilekçeler, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05.02.2008 tarih ve 2008/1-9/15 sayılı kararı uyarınca, temyizden vazgeçme olarak kabul edildiğinden, sanık müdafiinin temyiz isteminin CMUK.nun 317.maddesi uyarınca REDDİNE karar verilmiştir.
+2) Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanığın mağdur ...’yi öldürmeye teşebbüs suçu yönünden elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan müdahiller vekilinin kasten insan öldürme suçu yönünden suç vasfına, kasten insan öldürmeye teşebbüs suçu yönünden sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tâbi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 22/12/2010 gününde oybirliği ile karar verildi.
