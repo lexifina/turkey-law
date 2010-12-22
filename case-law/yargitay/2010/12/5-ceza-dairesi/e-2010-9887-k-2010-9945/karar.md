@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/9887 E. , 2010/9945 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, tehlikeli maddeleri izinsiz olarak bulundurma ve korku kaygı panik yaratacak tarzda patlayıcı madde kullanmak suçlarından sanık ...'ın yargılanması sırasında; ... 5. Ağır Ceza Mahkemesiyle, ... 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğnamesiyle daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 5. Ağır Mahkemesinin 24.06.2010 gün ve 2010/170 E. 2010/487 K. sayılı birleştirme kararının suç sayısı dikkate alınarak KALDIRILMASINA, ... 5. Ağır Ceza Mahkemesinin 2010/170 Esas sayılı dava dosyası ile, ... 14. Ağır Ceza Mahkemesinin 2010/33 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 5. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.12.2010 tarihinde oybirliğiyle karar verildi.
