@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/3318 E. , 2010/14865 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Emniyeti kötüye kullanma
+HÜKÜM : Sanıkla katılanın kardeş olup,suç tarihinde aynı çatı altında oturmalarından dolayı,5237 sayılı TCK'nın 167/1.maddesi yollamasıyla,223/4.mad.uyarınca sanık hakkında ceza verilmesine yer olmadığına.
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine göre, katılan vekilinin yerinde görülmeyen sair itirazlarının reddine; ancak:
+Sanığa hakkında aynı konutta beraber yaşadığı kardeşi katılan ...’na karşı “güveni kötüye kullanma” suçunu işlediği iddiası ile açılan kamu davasında, 5237 sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; suç tarihinde yürürlükte olan ve lehe bulunan 765 sayılı TCK.nun 524 maddesinin 1. fıkrasının 2. bendindeki “fail hakkında takibat icra olunmaz” emredici hükmü gereğince, sanık hakkında takibat icrasına yer olmadığına karar verilmesi gerekirken yargılamaya devamla “5237 sayılı TCK.nun 167/1. maddesi delaletiyle CMK.nun 223/4. maddesi uyarınca sanık hakkında ceza verilmesine yer olmadığına” dair hüküm kurulması,
+Yasaya aykırı, ise de yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasında yer alan “… 5237 sayılı TCK.nun 167/1. maddesi delaletiyle CMK 223/4. maddesi uyarınca sanık hakkında ceza verilmesine yer olmadığına” cümlesinin çıkartılarak “sanık hakkında 765 sayılı TCK.nun 524 maddesinin 1. fıkrasının 3. bendi uyarınca TAKİBAT İCRASINA YER OLMADIĞINA, 23.12.2010 gününde oybirliğiyle karar verildi.
