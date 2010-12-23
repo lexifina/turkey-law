@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/558 E. , 2010/8373 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2009/290679
+
+... ...'ı olası kastla yaralamaktan ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 01/07/2009 ... ve 136/280 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Hükmolunan cezaların miktarlarına göre sanık müdafiilerinin duruşmalı inceleme istemlerinin CMUK.nun 318. maddesi uyarınca reddine karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanığın Olası Kasıtla Yaralama ve 6136 sayılı Yasaya Aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiilerinin sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle; olası kasıt hükmünün tatbikinde uygulama maddesinin 5237 sayılı TCK.nun 21/2.maddesi yerine aynı yasanın 22/3.maddesi olarak gösterildiği anlaşıldığından, hüküm fıkrasının ilgili bölümündeki “22/3” ibaresinin “21/2” olarak değiştirilmesine karar verilmek suretiyle CMUK.nun 322. Maddesinin tanıdığı yetkiye dayanılarak DÜZELTİLEN, diğer yönleri usul ve yasaya uygun olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanık hakkında hükmolunan ceza miktarına ve tutuklulukta geçirdiği süreye göre müdafiilerinin tahliye isteminin reddine, 23/12/2010 gününde oybirliği ile karar verildi.
