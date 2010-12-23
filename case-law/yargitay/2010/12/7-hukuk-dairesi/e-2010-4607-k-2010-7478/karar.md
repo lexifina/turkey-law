@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2010/4607 E. , 2010/7478 K.
+
+"İçtihat Metni"İzmir 1.Sulh Hukuk Mahkemesinin 2009/524-498 E.K. sayılı, yine İzmir 4.Sulh Hukuk Mahkemesinin 2004/321-2638 E.K. sayılı ile İzmir 4.Sulh Hukuk Mahkemesinin 2004/1778-3128 E.K. sayılı dava dosyalarının temin edilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 23.12.2010 gününde oybirliği ile karar verildi.
