@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/9199 E. , 2010/7662 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu 110 ada 18, 112 ada 58, 130 ada 18, 144 ada 29, 145 ada 204 parsel sayılı 1424.60, 394.32, 497.62, 2427.30, 5324.16 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına, 140 ada 8 parsel sayılı 237.54 metrekare yüzölçümündeki taşınmaz aynı nedenle ve eşit paylarla davalı ... ve ... adlarına tespit edilmiştir. Davacı ..., yasal süresi içinde kendi adına tespit edilen 110 ada 19, 144 ada 28, 145 ada 203 sayılı parsellerin yüzölçümünün 110 ada 18, 144 ada 29 ve 145 ada 204 sayılı parsellerle eşit olması gerektiği, 112 ada 58, 130 ada 18 sayılı parseller ile 140 ada 8 sayılı parseldeki 1/2 ... payının eşit olarak adlarına yazılması gerektiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu taşınmazların tespit gibi tesçillerine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 23.12.2010 gününde oybirliği ile karar verildi.
