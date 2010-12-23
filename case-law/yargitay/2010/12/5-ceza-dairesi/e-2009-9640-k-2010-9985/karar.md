@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2009/9640 E. , 2010/9985 K.
+
+"İçtihat Metni"KARAR
+
+Yetkili olmadığı bir iş için yarar sağlama suçundan sanık ... 'ın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Ankara 19. Asliye Ceza Mahkemesinden verilen 28.02.2006 gün ve 2004/1040 Esas, 2006/160 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan ...vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesinin iade kararı ile daireye gönderilmekle incelenerek gereği düşünüldü:
+19.01.2005 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren Kamu Kurum ve Kuruluşlarına Ait Birimlerin Sağlık Bakanlığı'na Devrine dair 5283 sayılı Yasa hükümlerine göre, ...Hastanelerinde çalışan personelin Sağlık Bakanlığı bünyesine dahil edildiği, nitekim bu Yasanın 4/c maddesine göre de; "Sağlık hizmeti sunan personel ile ilgili açılmış ve açılacak davaların (Sağlık Bakanlığı) husumeti ile yürütüleceği" hükmü ve ayrıca 16.05.2006 tarihinde kabul edilen 5502 Sosyal Güvenlik Kurumu Kanunu'nun geçici 1. maddesi ile; SSK, Bağ-Kur ve T.C Emekli Sandığının; merkez ve taşra teşkilatlarının kadroları ile kadrolarında görev yapan memur ve işçileri, her türlü mal varlığı ile alacakları, borçları, iştirakleri ve dosyaları ile birlikte, bu kurumların leh ve aleyhine açılmış davaların Sosyal Güvenlik Kurumuna devredildiği ve bu sebeple anılan Kuruluşların tüzel kişiliklerinin sona erdiğine dair yapılan düzenlemeler karşısında; CMK.nun 260/1. maddesi uyarınca kamu davasından haberdar edilmemiş olupta katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek sanıklar hakkındaki iş bu davalardan dolayı müdahil olma hak ve yetkisi bulunan Sağlık Bakanlığı, Sosyal Güvenlik Kurumu ve Maliye Bakanlığı'nın davadan haberdar edilip, hükmün tebliğ edildiğini gösteren bilgi ve belgeler ile verildiği takdirde ayrıntılı temyiz dilekçelerinin eklendikten sonra iadesi için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 23.12.2010 tarihinde oybirliğiyle karar verildi.
+
+Aslı Gibidir. BAŞKAN
+Yz.İş.Müdürü ...
+...
