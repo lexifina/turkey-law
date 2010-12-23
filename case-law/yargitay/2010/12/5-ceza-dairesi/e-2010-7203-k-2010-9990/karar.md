@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2010/7203 E. , 2010/9990 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan hükümlü ... hakkında 5237 sayılı TCK.nun lehe hükümlerinin uygulanıp uygulanmayacağı ile ilgili olarak Kastamonu Ağır Ceza Mahkemesinden bozma üzerine verilen 07.05.2009 tarih ve 2009/19 Esas, 2009/114 Karar sayılı hükmün Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Yargıtay Ceza Genel Kurulu’nun dairemizce de benimsenen 07.04.2006 gün ve 2006/10-128-177 sayılı kararında da açıklandığı üzere; infazda doğabilecek kuşku ve duraksamaları gidermek üzere kesinleşen hükümdeki ücreti vekalet, şahsi hak ve yargılama giderlerinin uyarlama hükmünde de aynen gösterilmesi gerektiğinin gözetilmemesi yasaya aykırı olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi gereğince BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden, aynı Yasanın 322. maddesi uyarınca, hüküm fıkrasından “1250,00 TL maktu ücreti vekaletin sanıktan tahsili ile katılan kooperatife verilmesine” ilişkin kısım çıkartılarak yerine “52,50 TL maktu vekalet ücretinin sanıktan alınıp katılan kooperatife verilmesine” ibarelerinin yazılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 23.12.2010 tarihinde oybirliğiyle karar verildi.
