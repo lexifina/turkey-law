@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2008/12525 E. , 2010/17125 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 677 Sayılı Kanuna Aykırılık
+HÜKÜM : Hükümlülüğüne
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 98. ve 101.maddeleri uyarınca infaz aşamasında verilen kararların itirazı kabil olduğundan, mercide yanılmadan yararlanacak başvuru hakkında karar verilmek üzere dosyanın incelenmeksizin itiraz merciine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.12.2010 tarihinde oybirliği ile karar verildi.
