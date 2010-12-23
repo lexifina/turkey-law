@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/7633 E. , 2010/14835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte özel evrak tanzimi
+HÜKÜM : Lehe olduğu değerlendirilerek 765 sayılı TCK.nın 345, 80, 647/6.mad.uyarınca 1 er yıl 2 şer ay hapis cezasıyla cezalandırılmalarına, cezanın ertelenmesine
+
+1-Sanıklar ...,... hakkında mahkemenin 11.03.2005 gün ve 1999/89 Esas, 2005/116 Karar sayılı ilk hükmü ile verilen mahkumiyet kararının temyiz edilmeyerek kesinleştiği anlaşılmakla, diğer sanıklar... ve ....nin vaki temyizleri üzerine dosyanın Yargıtay C. Başsavcılığınca iade edilmesinden sonra sanıklar ...,...,. ve ...’in de yargılamaya dahil edilerek haklarında yeniden kurulan hüküm hukuken geçersiz olup yok hükmünde olduğundan sanıklar ... müdafii ile sanıklar ...,... ve ...’ın vaki temyiz isteklerinin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 317. maddesi uyarınca REDDİNE,
+2- Sanıklar .... ve..... hakkında kurulan mahkumiyet hükmüne yönelik sanıklar müdafiinin temyiz itirazlarına gelince:
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen “özel evrakta sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK. nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının,12.05.1999 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş
+olduğundan sair yönleri incelenmeksizin hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK.nun 321 maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2 maddeleri gereğince ORTADAN KALDIRILMASINA, 23.12.2010 gününde oybirliğiyle karar verildi.
