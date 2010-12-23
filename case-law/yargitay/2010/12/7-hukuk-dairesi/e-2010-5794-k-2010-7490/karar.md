@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/5794 E. , 2010/7490 K.
+
+"İçtihat Metni" 1-... İlçesi, 470 pafta eski 2578 yeni 778 ada 2 parsel sayılı 1492,39 m²'lik arsa niteliğindeki taşınmazın kadastro tespit tutanağı ve belgeleri ile kadastro tespitine esas alınan tapu kaydının oluştuğu tarihten itibaren tüm tedavüllerinin Tapu Sicil Genel Müdürlüğünden,
+2-Zeytinburnu Asliye 1.Hukuk Mahkemesinin Yargıtay bozma öncesi 2006/151-2006/329 E.K. Sayılı ilamına konu dava dosyasının veya onaylı suretinin ilgili mahkemesinden getirtilerek dosyasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 23.12.2010 gününde oybirliği ile karar verildi.
