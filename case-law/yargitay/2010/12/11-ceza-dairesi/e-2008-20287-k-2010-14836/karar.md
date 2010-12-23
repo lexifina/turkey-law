@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/20287 E. , 2010/14836 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıkların ayrı ayrı 5237 s. TCK. nun 158/e, 62/1, 52/2, 51, 53. maddeleri gereği 1 yıl 8 ay hapis ve 2.000,00 ytl apc ile cezalandırılmasına, belli hakları kullanmaktan yoksun bırakılmasına ve ertelmeye dair.
+
+Sanıklar müdafiinin duruşmalı inceleme isteminin hükmolunan cezaların türü ve süresine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 318. maddesi uyarınca reddine oybirliğiyle karar verildikten sonra, incelenerek gereği görüşüldü:
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK. nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, Eylül, Ekim, Aralık 2000, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK.nun 321 maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2 maddeleri gereğince ORTADAN KALDIRILMASINA, 23.12.2010 gününde oybirliğiyle karar verildi.
