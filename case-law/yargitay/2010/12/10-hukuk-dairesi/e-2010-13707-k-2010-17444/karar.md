@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2010/13707 E. , 2010/17444 K.
+
+"İçtihat Metni"... adına .... ile ... (devredilen .... adına Av. ... ., arasındaki dava hakkında ..... 1. İş Mahkemesince verilen 07.07.2010 günlü ve 250/435 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının 10.07.1988 - 20.12.1997 tarihleri arasındaki kalan....sigortalılık süresi üzerinden, tahsis talep tarihi itibariyle prim borcu bulunup bulunmadığının davalı Kurumdan (devredilen... Müd.) sorulması ve yine davacının davalı Kurumda bulunan ( ..... Gen.Müd.) sicil dosyalarının onaylı örneklerinin getirtilmesinden sonra gelen yazı cevapları eklenerek dosyanın gönderilmesi için, dava dosyasının mahalli mahkemesine GERİ ÇEVRİLMESİNE, 23.12.2010 gününde oybirliğiyle karar verildi.
