@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/2993 E. , 2010/7452 K.
+
+"İçtihat Metni" 1-Tespit maliki ... mirasçıları ... ve ...’a aleyhlerindeki mahkeme hükmü tebliğ edilmiş ise de yapılan tebligatlar 7201 Sayılı Tebligat Kanununun 21.maddesi ile Tüzüğün 28. ve 30. maddeleri dikkate alındığında geçersizdir. Adı geçenlerin tebliğe elverişli adresleri belirlendikten sonra aleyhlerindeki mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Tüzüğüne uygun biçimde tebliği,
+2-...’ın verasete esas nüfus aile kayıt tablosunun ilgili Nüfus Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 23.12.2010 gününde oybirliği ile karar verildi.
