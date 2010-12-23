@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/1020 E. , 2010/13378 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... Karakök aleyhine 24/04/2006 gününde verilen dilekçe ile trafik kazası nedeniyle yaralanmadan dolayı uğranılan manevi zararın ödetilmesinin istenmesi üzerine mahkemece yapılan yargılama sonunda; istemin bir bölümünün kabulüne ilişkin 16/02/2007 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Yanlar arasındaki yargılamanın 16.02.2007 günlü son oturumunda öngörülmediği halde; sonradan yazılan gerekçeli kararda "2- Küçük ... ... ... için açılan davanın Kısmen Kabul Kısmen Reddi ile; 3.000,00 YTL manevi tazminatın davalıdan alınarak davacılar Şerafettin ve Ayten’ e olay tarihi olan 01/08/2005 tarihinden işleyecek yasal faizi ile birlikte ödenmesine, Fazlaya ilişkin İstemin Reddine" karar verilmiş ve böylece kısa kararla gerekçeli karar arasında açık bir çelişki ortaya çıkmıştır.
+Böyle bir durumun bozma nedeni oluşturacağına ve bozmadan sonra yerel mahkemenin önceki kısa kararla bağlı olmaksızın çelişkiyi giderme koşuluyla vicdani kanaatine göre karar verebileceğine, Yargıtay İçtihadı Birleştirme Kurulu’nca 10.04.1992 gün ve 7/4 sayıyla karar verilmiştir. O halde yerel mahkemece yapılacak iş önceki kısa kararla bağlı olmaksızın; kısa karara uygun olarak gerekçesini yeniden düzenlemek veya gerekçeye uygun nitelikte yeni bir kısa karar oluşturmak ve bu şekilde kısa kararla gerekçeli karar arasındaki çelişkiyi gidermektir.
+Yerel mahkemece kısa kararla gerekçeli karar arasındaki çelişkinin giderilmesi için kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; bozma nedenine göre öteki temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 23/12/2010 gününde oybirliğiyle karar verildi.
