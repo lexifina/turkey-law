@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2010/17727 E. , 2010/21485 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 10,00 lira ıslah ile 1.750,00 lira alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Ancak, tarafların sıfatına göre; hükmedilen alacağın yasal faizi ile birlikte tahsiline karar verilmesi gerekirken, TÜFE oranında faizi ile birlikte tahsiline şeklinde hüküm kurulmuş olması usul ve yasaya aykırı olup, doğru değil ise de; bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden bu yöne ilişen temyiz itirazlarının kabulü ile hükmün birinci maddesindeki "işleyecek yasal faizi geçmemek üzere TÜFE oranına göre hesap edilerek faizi ile birlikte "ifadesinin çıkartılarak yerine "değişen oranlarda yasal faizi ile birlikte (TÜFE oranlarını aşmamak üzere)" ifadesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 23.12.2010 tarihinde oybirliği ile karar verildi.
