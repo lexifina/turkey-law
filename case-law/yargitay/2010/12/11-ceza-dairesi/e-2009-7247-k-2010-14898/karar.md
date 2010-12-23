@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/7247 E. , 2010/14898 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Ptt, banka veya kamu kurumlarını kullanarak dolandırıcılık
+HÜKÜM :1-Sanık ...; 765 s. TCK'nın 504/3,80,522,81/1-3 ve müktesep hakkı nedeniyle 1 yıl 2 ay 1 gün ve 74 YTL adli para cezası, 2-Sanık ...; 765 s. TCK'nın 504/3,80,522 ve müktesep hakkı nedeniyle 1 yıl 2 ay ve 70 YTL adli para cezası
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında;sanıklara yüklenen “dolandırıcılık” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu; olay tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının suçun işlendiği 31.8.1999 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2 maddeleri uyarınca ORTADAN KALDIRILMASINA, 23.12.2010 gününde oybirliği ile karar verildi.
