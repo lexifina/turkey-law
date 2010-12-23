@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2007/1649 E. , 2010/10043 K.
+
+"İçtihat Metni"KARAR
+
+Söz atma ve basit müessir fiil suçlarından sanık ...’in bozma üzerine yapılan yargılanması sonunda; atılı suçlardan mahkümiyetine dair, Eşme Sulh Ceza Mahkemesinden verilen 29.09.2006 gün ve 2005/429 Esas, 2006/275 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi O Yer Cumhuriyet Savcısı ve sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C. Başsavcılığından tebliğname ile daireye gönderilmekle incelendi.
+Anayasa mahkemesinin, 07.10.2009 tarih ve 27369 sayılı resmi gazetede yayımlanan 23.07.2009 gün ve 2006/65 Esas, 2009/114 sayılı kararı ile iki milyar liraya kadar (iki milyar dahil) para cezalarına dair hükümlerin temyiz olunamayacağına ilişkin 1412 sayılı CMUK.nun 305. maddesinin 3842 ve 5219 sayılı yasalar ile değişik (1) numaralı bendinin anayasaya aykırı olması nedeniyle iptaline ilişkin kararı 07.10.2010 tarihi itibariyle yürürlüğe girmiş olmakla birlikte, Ceza Genel Kurulunun Dairemizce de benimsenen 21.06.2005 gün ve 61/82 sayılı kararında vurgulandığı üzere, hükmün temyiz edilebilir olup olmadığını belirleme bakımından hüküm tarihindeki yasal düzenlemenin dikkate alınması gerektiğinden, hüküm tarihinde yürürlükte bulunan CMUK.nun 305/1. maddesi gereğince cezanın miktarına göre kesin olan hükmün temyizi kabil olmadığından sanık müdafiin müessir fiil suçundan kurulan hükme yönelik temyiz isteminin 5320 sayılı yasanın 8/1. maddesi de gözetilerek CMUK.nun 317. maddesi uyarınca REDDİYLE incelemenin söz atma suçundan kurulan hükümle sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanığa atılı söz atma suçunun kanunda öngörülen cezasının üst sınırı itibariyle 765 sayılı TCK.nun 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık asli ve ilave zamanaşımına tabi olduğu, suç tarihi 06.02.2002 ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 23.12.2010 tarihinde oybirliğiyle karar verildi.
+
+Aslı Gibidir. BAŞKAN
+Yz.İş.Müdürü ...
+...
