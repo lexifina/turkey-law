@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3400 E. , 2010/7694 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 488 ada 27 parsel sayılı 2211,82 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazın devletin hüküm ve tasarrufu altında bulunan dere yatağı ve ham toprak niteliğindeki yerlerden olduğu ve zilyetlikle mülk edinme koşullarının oluşmadığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın kadastro tespitinin iptali ile davacı Hazine adına tesçiline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dava ve temyize konu 488 ada 27 parsel sayılı taşınmazın davalı tarafın tutunduğu tapu ve vergi kaydının kapsamında kalmadığı, davalının taşınmaz üzerinde zemini ekonomik amacına uygun olarak kullanmak koşuluyla iktisap sağlayan süreye ulaşan zilyetliğinin bulunmadığı mahkemece toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, 24.12.2010 gününde oybirliğiyle karar verildi.
