@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2009/8051 E. , 2010/7495 K.
+
+"İçtihat Metni"1-Temyiz eden davacılar ... ve arkadaşları vekili Av....'in vekaletnamesi ile karar tebliğine dair tebligat parçası dosyada bulunmamaktadır. Av....'e ait vekaletname ile vekile yapılan karar tebliğine dair tebligat parçasının dosyaya konulması, Av.... tarafından vekaletname ibraz edilmediği takdirde hükmün 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak davacılar ... ve arkadaşlarına tebliği ve temyiz süresinin beklenilmesi,
+2-Bulancak Asliye Hukuk Mahkemesinin 1955/73-1962/77 E.K., 1963/571-1965/520 E.K. ve 1971/573-517 E.K. sayılı dava dosyalarının mahkemesinden getirtilerek dosyaya konulması,
+3-Davalılar ..., ... ve ...'nun verasete esas nüfus kayıtlarının ilgili Nüfus Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 24.12.2010 gününde oybirliği ile karar verildi.
