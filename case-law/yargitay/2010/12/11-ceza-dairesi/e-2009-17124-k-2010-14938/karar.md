@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2009/17124 E. , 2010/14938 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Beraat
+
+1-Sanık ... hakkında hükmün temyizinde;
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; yüklenen suçun tabi olduğu, suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 102/4 maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanın sorgusunun yapıldı 21.11.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4. maddesi uyarınca ORTADAN KALDIRILMASINA,
+2-Sanık ... Böyter hakkındaki hükme yönelik temyiz itirazlarına gelince;
+Yargıtay Ceza Genel Kurulunun 02.10.2001 gün, 212-197 sayılı kararı ile uyum gösteren diğer Genel Kurul ve Daire kararlarında açılandığı üzere, Ceza Yargılama Yasasında mahkemeye gelmemiş sanık hakkında duruşma yapılamayacağına ilişkin temel kuralın istisnalarından biri olarak öngörülen 1412 sayılı CMUK.nun 223/son (5271 sayılı CMUK.nun 193/2) maddesinin beraat kararı yönünden dosya kapsamına göre ilk bakışta eylemin suç oluşturmayacağının anlaşılması hali ile sınırlı olarak uygulama yerinin mevcut olduğu, sanığın sorgusu yapılmadan mevcut kanıtlar tartışılarak delil takdiri suretiyle beraat kararı verilmesinin mümkün bulunmadığı gözetilmeden, sorgusu yapılmayan sanığın delil takdirine girilmek suretiyle beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 Sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 24.12.2010 gününde oybirliği ile karar verildi.
