@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/17545 E. , 2010/15082 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Yargıtay Ceza Genel Kurulu'nun 28.12.2004 gün ve 173/228 sayılı kararında da açıklandığı üzere; sanığın, bankanın maddi varlıklarından olan çeki kullanmak suretiyle dolandırıcılık suçunu işlediklerinin iddia olunması karşısında; eylemin suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 504/3 ve karar tarihinde yürürlükte bulunan 5237 sayılı TCK.nun 158/1-f maddelerinde öngörülen banka aracı kılınmak suretiyle dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli ağır ceza mahkemesine ait olduğu gözetilip görevsizlik Kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün bu sebepten 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak 5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Yasanın 9. madde hükümleri karşısında; sanığa yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2.maddelerinde öngörülen dava zamanaşımı, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiğinden yeniden yargılama yapılmasını gerektirmeyen bu hususta usul ekonomisi de gözetilerek CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, sanık hakkındaki kamu davasının vaki zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2.maddeleri uyarınca ORTADAN KALDIRILMASINA, 24.12.2010 gününde oybirliği ile karar verildi.
