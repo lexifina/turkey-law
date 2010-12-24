@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2010/15860 E. , 2010/22472 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atma davasında hüküm altına alınan ve ödenen bedelin, sebepsiz zenginleşme hükümlerine göre davalıdan tahsili istemine ilişkin dava ile kamulaştırmasız el atma davasında ödenen yargılama gideri ve vekalet ücretinin davacı- karşı davalı idareden tahsili istemine ilişkin karşı davadan dolayı yapılan yargılama sonunda: Davanın kabulüne, karşı davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı-karşı davacı vekili yönünden verilen dilekçe ile istenilmiş ancak miktar yönünden kesinlik sınırının altında kaldığından bahisle bu istem reddedilmiş, ret kararı yine davalı-karşı davacı vekili tarafından temyiz edilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atma davasında hüküm altına alınan ve ödenen bedelin, sebepsiz zenginleşme hükümlerine göre davalıdan; karşılık dava ise kamulaştırmasız elatma davasında ödenen yargılama gideri ve vekalet ücretinin davacı- karşı davalı idareden tahsili istemlerine ilişkindir.
+Mahkemece, davacı-karşı davalı idarenin açtığı davanın kabulüne, davalı-karşı davacının davasının ise reddine karar verilmiş, hüküm davalı-karşı davacı vekili tarafından temyiz edilmiş, mahkemece miktar yönünden kesinlik sınırının altında kalması nedeniyle temyiz dilekçesinin reddine karar verilmiş, bu ret kararı kamulaştırmasız el atma davasında ödenen yargılama gideri ve vekalet ücreti yönünden davalı-karşı davacı vekilince temyiz edilmiştir.
+Reddine karar verilen bedelin tamamı, karar tarihinde yürürlükte bulunan HUMK.nun 427. maddesi uyarınca 1.400,00 liradan az olup, kesin olduğundan, yazılı şekilde karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı-karşı davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 24.12.2010 gününde oybirliğiyle karar verildi.
