@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/11155 E. , 2010/15143 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yetkisiz kimsenin vesikada sahteciliği
+HÜKÜM : Mahkumiyet
+
+Kabul edilebilir bir başvuruda kanun yolunun veya merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmayacağı, Yargıtay İçtihadı Birleştirme Genel Kurulunun 22.01.1962 gün, 2/1 ve Yargıtay Ceza Genel Kurulunun 16.12.1997 gün, 310/320 ve 05.02.2008 gün 266/13 sayılı kararlarında da açıklandığı üzere, ilgililerin temyiz dilekçelerinde, başvuru tarihinde yürürlükte bulunan 5271 sayılı CMK.nun 264.maddesinin uygulanması gerektiği, açıklanan hüküm uyarınca ilgililerin yasa yolu merciinde yanılgıya düşürülmeleri halinde başvuru hakları ortadan kalkmayacağı gibi, karar veya hükümde yasa yolunun veya merciin yanlış olarak gösterilmesi nedeniyle de başvuru haklarının ortadan kalkmayacağı, sanığın yokluğunda verilen 22.11.2006 gün ve 2005/1253 esas, 2006/1313 sayılı kararda temyiz süresinin hükmün açıklanmasından itibaren başlayacağı belirtilmesi suretiyle sanığın yanıltılarak 5271 sayılı CMK.nun 232.maddesine aykırı biçimde hüküm kurulduğu anlaşılmakla Yargıtay Cumhuriyet Başsavcılığının red isteyen görüşüne iştirak edilmediğinden, sanığın temyizinin süresinde olduğu kabul edilerek, yapılan incelemede gereği görüşüldü.
+Hükümden sonra 08.02.2008 günlü Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren ve 5728 sayılı Yasanın 562. maddesiyle değişik CMK. nun 231 ve TCK. nun 7/2. maddeleri uyarınca “hükmün açıklanmasının geri bırakılması”nın takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 24.12.2010 gününde oybirliği ile karar verildi.
