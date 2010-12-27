@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/6401 E. , 2010/7790 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Davacı taraf dayanağı olan tapu kayıtları ile vergi kaydının usulünce mahalline uygulanması, teknik bilirkişiye uygulanan kayıtların kapsamını belirtir ve keşfi takibe imkan verir kroki düzenlettirilmesi, uzman ziraat mühendisi kurulundan arazinin niteliğini belirtir rapor alınması, kayıtların revizyon gördüğü parsel miktarı da hesaba katılarak kapsamının belirlenmesi, taşınmazın öncesinin mera olmadığı ve meraya doğru genişletilmediği belirlendiğinde her müşterek malikin ayrı ayrı 100 dönüm yeri zilyetlikle iktisap edebileceğinin düşünülmesi" gereğine değinilmiştir. Mahkemece bozmaya uyularak yapılan yargılama sonunda çekişmeli parselin davacılar ... ve arkadaşları adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 27.12.2010 gününde oybirliği ile karar verildi.
