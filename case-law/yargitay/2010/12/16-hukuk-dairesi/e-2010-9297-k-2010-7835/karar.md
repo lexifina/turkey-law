@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/9297 E. , 2010/7835 K.
+
+"İçtihat Metni"MAHKEMESİ : ÇAYCUMA İCRA MAHKEMESİ
+
+Hükmen teslim edilen taşınmaza tekrar el atmak suçundan sanık ...’ün 765 sayılı TCK’nun 309/1.maddesi gereğince kazanılmış haklar saklı kalmak kaydıyla 3.600.00 TL adli para cezasıyla cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-ortadan kaldırma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat olunan hükmen teslim edilen taşınmaza tekrar elatmak suçu için hükmedilebilecek cezanın nev’i ve miktarına göre, suç tarihi itibarıyla yürürlükte bulunan ve sanığın lehine olan 765 sayılı TCK.’nun 102/4 ve 104/2. maddelerinde öngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı süresine tabidir. Suçun işlendiği tarihten itibaren inceleme tarihine kadar zamanaşımı süresinin gerçekleştiği anlaşılmakla sair yönleri incelenmeksizin hükmün İİK.nun 366. maddesi gereğince BOZULMASINA, 1412 sayılı CMUK.nun 322/1, TCK.nun 102/4 ve 104/2. maddeleri gereğince davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 27.12.2010 gününde oybirliğiyle karar verildi.
