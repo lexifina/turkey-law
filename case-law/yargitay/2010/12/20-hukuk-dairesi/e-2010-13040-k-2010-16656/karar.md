@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/13040 E. , 2010/16656 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 116 ada 30 parsel sayılı 54313.70 m2 yüzölçümündeki taşınmaz, Şubat 1988 tarih 2 nolu tapu kaydı ile davalı adına tespit ve tescil edilmiştir. Davacı ... Yönetimi, taşınmazın 18308.79 m2'lik kısmının orman olduğu, bu kısım tapu kaydının iptali ile orman niteliğiyle Hazine adına tescili iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu parselin krokide (A)=18308.79 m2'lik kısmının tapu kaydının iptali ile orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm ... tarafından temyiz edilmiştir.
+Dava, 3402 Sayılı Yasanın 12/3. maddesi gereğince açılan orman iddiasına dayalı tapu iptali ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın kısmen orman sayılan yerlerden olduğu, dava konusu taşınmazın tespite esas alınan Şubat 1988 tarih 2 nolu tapu kaydı asliye hukuk mahkemesinin 1984/624-485 Sayılı Mesaha Tashihi kararı ile yüzölçümünün 18308.79 m2'den 103350 m2'ye çıkarıldığı, bu dosyada Orman Yönetimi taraf olmadığından bu kararın Orman Yönetimini bağlamayacağı gözönünde bulundurularak yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 27/12/2010 gününde oybirliği ile karar verildi.
