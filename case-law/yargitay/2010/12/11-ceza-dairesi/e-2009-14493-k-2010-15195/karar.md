@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/14493 E. , 2010/15195 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Beraat
+
+Sanık ... ....dosya içerisinde bulunan Malatya 1. Ağır Ceza Mahkemesinin 08.09.2005 gün ve 2005/123 talimat no ile sorgusu yapıldığı cihetle tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen “dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 Sayılı TCK. nun 102/4. maddesinde öngörülen beş yıllık asli dava zamanaşımının, sanıkların savunmalarının alındığı tarih dosyadan tespit edilemese de 2004/145 nolu dosyada sanıkların sorgularından sonra dosyanın ayrılmasına karar verilip 2005/476 esas nolu dosyada tensibin yapıldığı 25.12.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin, 5320 Sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının, gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 maddesi uyarınca ORTADAN KALDIRILMASINA, 27.12.2010 gününde oybirliğiyle karar verildi.
