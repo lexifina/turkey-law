@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2010/13715 E. , 2010/13568 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+
+Suçu ve suçluyu övmek suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 215, 62. maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesine göre hükmün açıklanmasının geri bırakılmasına, sanığın 5 yıl süre ile denetime tâbi tutulmasına dair Erzurum 2. Ağır Ceza Mahkemesinin 04/05/2010 tarihli ve 2010/194-164 sayılı kararı ile ilgili olarak;
+Tüm dosya kapsamına göre, sanığın yasadışı örgüt üyeliği suçundan mülga 765 sayılı Türk Ceza Kanunu'nun 125, 59/2. maddeleri uyarınca Erzincan Devlet Güvenlik Mahkemesinin 17/10/1991 tarihli ve 1991/171-222 sayılı kararıyla müebbet hapis cezası ile cezalandırılmasına karar verildiği ve sanığın daha önce kasıtlı bir suçtan mahkûmiyetinin bulunması karşısında, 5271 sayılı Kanun'un 231. maddesinin uygulanması için gerekli şartlar mevcut olmadığı halde, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 06.08.2010 gün ve 50112 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 01.09.2010 gün ve 195073 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdii kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+CMK'nın 38. maddesi hükmü karşısında; duruşmasız olarak verilen kararın Cumhuriyet savcısına verilmesi suretiyle tebliği gerektiği, bu nedenle de kararın henüz kesinleşmediği anlaşıldığından kanun yararına bozma isteminin REDDİNE, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.12.2010 tarihinde oybirliğiyle karar verildi.
