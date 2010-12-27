@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/13062 E. , 2010/16720 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 264 ada 11 parsel sayılı 2183,94 m2 yüzölçümündeki taşınmaz, ham ... niteliği ile belgesizden Hazine adına tesbit edilmiştir. Davacı, taşınmazın zilyetliğinde bulunan tarla olduğunu ve kazandırıcı zamanaşımı zilyetliği yoluyla adına tescili iddiasıyla dava açmıştır. Keşif sırasında davacının dava ettiği yerin 264 ada 11 parsel olmayıp, 145 ada 1 nolu orman parseli içinde kalan ve krokide (A) ile gösterilen yer olduğu anlaşıldığından, 145 ada 1 parselin tutanak aslı dosyaya getirtilerek, yargılamaya bu parsel üzerinden devam edilmiştir. Mahkemece davanın reddine ve dava konusu parsellerin tespit gibi 264 ada 11 parselin ham ..., 145 ada 1 parselin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı içinde bırakılmıştır.
+Davacının dava konusu ettiği yerin 145 ada 1 nolu orman parseli içinde olduğu ve dört tarafının ormanla çevrili olduğu, bu tür yerlerin orman sayılmasa bile 6831 Sayılı Yasanın 17/2. Maddesi ve 15.07.2004 tarihli Resmi Gazetede yayınlanan Orman Kadastro Yönetmeliğinin 26/a maddesi gereğince orman olarak sınırlandırılmasının zorunlu olduğu gözönünde bulundurularak davanın reddine karar verilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 27/12/2010 gününde oybirliği ile karar verildi.
