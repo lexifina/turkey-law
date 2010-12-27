@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2010/7235 E. , 2010/13312 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle ölüme neden olma
+Hüküm : TCK'nın 455/1-son, 2918 sayılı Kanunun 118. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+765 sayılı TCK'nın 455/1. maddesinde tanımlanan suç için öngörülen cezanın süresi itibariyle, anılan Kanunun 102/4 ve 104/2. maddelerinde belirlenen zamanaşımının, suç ve inceleme tarihleri arasında gerçekleştiği anlaşıldığından, hükmün BOZULMASINA, CMUK'nın 322. maddesine istinaden davanın zamanaşımı nedeniyle DÜŞMESİNE, 27.12.2010 tarihinde oybirliğiyle karar verildi.
