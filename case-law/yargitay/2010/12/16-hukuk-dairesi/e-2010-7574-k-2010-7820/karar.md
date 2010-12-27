@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7574 E. , 2010/7820 K.
+
+"İçtihat Metni"MAHKEMESİ : ÜMRANİYE 1. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...’in beraatine karar verilmiş hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığı’nın bozma istemli tebliğnamesi ile dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak; GEREĞİ GÖRÜŞÜLDÜ:
+Hazır bulunduğu 15.09.2009 tarihli oturumda yargılamanın 24.11.2009 tarihine bırakıldığından haberdar olan müştekinin, bu tarihteki duruşmaya gelmediği gibi, kendisini bir vekil ile de temsil ettirmediği anlaşılmakla açılan davada İİK’nun 349.maddesi gereğince müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, sanığın beraatine karar verilmesi yasaya aykırı olduğundan hükmün CMUK’nun 321.maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Yasa’nın 322.maddesi uyarınca, hüküm fıkrasından "....sanığın beraatine" kısmı çıkarılarak yerine "İİK’nun 349.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi eklenmek suretiyle hükmün kısmen istem gibi düzeltilerek ONANMASINA, 27.12.2010 gününde oybirliğiyle karar verildi.
