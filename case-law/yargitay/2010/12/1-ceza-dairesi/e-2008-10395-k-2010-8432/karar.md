@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2008/10395 E. , 2010/8432 K.
+
+"İçtihat Metni"
+...'i kasten öldürmekten, ...'yı kasten öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 08.05.2008 ... ve 41/216 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Sanık müdafiinin süresinden sonra yapmış olduğu duruşmalı inceleme talebinin CMUK.nun 318.maddesi uyarınca REDDİNE karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürme ve kasten insan öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin suçların vasfına, yasal savunma koşullarının oluştuğuna, 27.maddenin uygulanması gerektiğine, tahrikin ağır boyutta olduğuna, cezaların teşdiden tayininin hatalı olduğuna vesaireye ilişen, mağdur-müdahil ve maktülden-müdahiller vekilinin delillerin takdirinde hata yapıldığına, tahrikin bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tâbi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarı ve tutuklulukta kalınan süre nazara alınarak sanık müdafiinin tahliye talebinin reddine, 27.12.2010 gününde oybirliği ile karar verildi.
