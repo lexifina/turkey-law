@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/5404 E. , 2010/8430 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/228001
+
+...'yi kasten birlikte öldürmekten sanıklar ... ile ...'in yapılan yargılanmaları sonunda; Hükümlülüklerine ilişkin (İSTANBUL) Dördüncü Ağır Ceza Mahkemesinden verilen 26.10.2007 ... ve 88/330 sayılı hükmün Yargıtay’ca incelenmesi sanıklar vekili tarafından istenilmiş, sanık ... duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle:sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1- Cumhuriyet Savcısının esas hakkındaki mütalaayı vermesinin ardından, sanık ...’den esas hakkında savunması, müdafiinden esas hakkında savunması ve sanıktan son sözünün sorulduğu, ardından sanık ...’dan esas hakkında savunması, müdafiinden esas hakkında savunması ve sanıktan son sözünün sorulduğu ve hüküm kurulduğu, sanık ...’e son sözünün sorulmasından sonra sanık hakkında esaslı işlem yapılmadığı, sadece sanık ... ve müdafiinden savunma ve son sözün sorulduğu anlaşılmakla, tebliğnamedeki bozma isteyen düşünce benimsenmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...’nın kasten insan öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin hafifletici sebeplerin uygulanması gerektiğine yönelen, sanık ... müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle re’sen de temyize tâbi bulunan hükümlerin kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 27.12.2010 gününde oybirliği ile karar verildi.
