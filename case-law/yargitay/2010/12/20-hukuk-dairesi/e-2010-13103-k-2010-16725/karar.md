@@ -1,0 +1,9 @@
+(Kapatılan)20. Hukuk Dairesi 2010/13103 E. , 2010/16725 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Gen.Müd. tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı Hazine, davalı adına tarla niteliği ile tapuda kayıtlı bulunan ... Beldesi 4001 parsel sayılı 915 m2 yüzölçümlü taşınmazın, yörede 25/04/1989 tarihinde ilan edilerek kesinleşen 2/B sınırları içinde kaldığını, davalı adına olan tapu kaydının iptali ile Hazine adına tescilini istemiştir. Mahkemece davanın kabulüne, çekişmeli parselin tapu kaydının iptaline, 6831 Sayılı Yasanın 2/B maddesi gereğince Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı ... Gen.Müd. tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen 2/B sınırları içinde kalan taşınmazın, tapu kaydının iptal ve tesciline ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve dava konusu taşınmazın orman sınırı içinde iken irtifak hakkı kurulduğu, ormanlarda irtifak hakkının nasıl kurulacağının 6831 Sayılı Yasanın 17. Maddesinde gösterildiği, yasada belirtilen yöntemle irtifak hakkı kurulmadığından Orman Yönetimini bağlamayacağı, dosyadaki resimlere göre taşınmaz orman niteliğinde ise de 2/B madde uygulaması ile Hazine adına orman sınırı dışına çıkartıldığından, davalı kurumun taşınmazın yeni maliki olacak Hazine ile yeni bir irtifak sözleşmesi yapılabileceği anlaşıldığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 27/12/2010 gününde oybirliği ile karar verildi.
