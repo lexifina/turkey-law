@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/17340 E. , 2010/15213 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 213 sayılı Yasaya muhalefet
+HÜKÜM : Mahkumiyet
+
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 30.06.2009 gün, 5-81/196 sayılı kararında gösterildiği üzere; sanığın yokluğunda verilen hükümde yasa yoluna başvuru süresinin başlangıcının gösterilmediği, bu nedenle temyizin süresinde kabul edilmesi gerektiği cihetle, temyiz isteminin reddine dair 22.04.2009 günlü ek karar kaldırılarak 23.10.2008 günlü hüküm incelenip gereği görüşüldü.
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen 2001 yılında "sahte fatura düzenlemek" ve "kullanmak" suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi olduğu, suçların işlendiği tarihlerde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımlarının, suçların işlendiği tarihlerden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri gereğince ORTADAN KALDIRILMASINA, sanık başka suçtan tutuklu ya da hükümlü değilse derhal salıverilmesi için Yargıtay Cumhuriyet Başsavcılığına yazı yazılmasına, 27.12.2010 gününde oybirliği ile karar verildi.
