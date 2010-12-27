@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/1940 E. , 2010/7785 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Tavzihe ilişkin 31.07.2009 tarihli mahkeme kararının temyiz eden ... ve arkadaşları vekili ile davalı ... vekiline tebliğine ilişkin dosyada bir belge veya bilgi bulunmamaktadır. Var ise tebliğ belgesinin eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması, tebligat yapılmamışsa durumun bildirilmesi, tebligat yapılmış ve temyiz süresi geçirilmişse Hukuk Usulü Muhakemeleri Kanunu'nun 432/4-5.madde hükümleri uyarınca işlem yapılması, aksi halde temyiz incelemesi yapılmak üzere gönderilmesi,
+2- Beykoz 1. Asliye Hukuk Mahkemesi'nin 31.07.2009 tarihli Kararı ile 01.04.2009 tarihinde tavzih talep eden davacılar ... ve arkadaşlarının, Beykoz 1. Asliye Hukuk Mahkemesi'nin 29.01.2007 tarih 1978/163 Esas, 1980/84 sayılı Kararının tavzihine ilişkin tavzih kararı ile günü yazılı olmayan, hakim ve katip imzası olmayan Temmuz 2009 tarihli Beykoz 1. Asliye Hukuk Mahkemesi'nin 29.01.2007 tarih 1978/163 Esas, 1980/84 sayılı Kararının tavzihine ilişkin tavzih kararı ile çelişmekte olup, aynı talep hakkındaki bu iki kararın çelişkili olmasının nedeni de açıklanarak günü yazılı olmayan karardaki hakim ve katip imzaları eksikliklerinin giderilmesi,
+3- Beykoz 1. Asliye Hukuk Mahkemesi'nin 2009/400 Esas sayılı dava dosyasının bulunduğu yerden getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesike GERİ ÇEVRİLMESİNE, 27.12.2010 gününde oybirliğiyle karar verildi.
