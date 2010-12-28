@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/6832 E. , 2010/7861 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan, dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; Duruşma için belli edilen 08.06.2010 gün ve saatte taraflardan gelen olmadığı görülerek evrak üzerinde inceleme yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 195 ada 6 parsel sayılı 1.900,54 metrekare yüzölçümündeki taşınmaz, tapu kaydı nedeniyle davacı ... , 195 ada 7 parsel sayılı 360,20 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve 195 ada 5 parsel sayılı 2.723,57 metrekare yüzölçümündeki taşınmaz ise kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve arkadaşları adına tespit edilmiştir. Davacı, yasal süresi içinde 195 ada 5, 6 ve 7 parsellerin tamamının kendisine ait tapu kaydı kapsamında olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve 195 ada 5, 6 ve 7 parsel sayılı taşınmazların tespit gibi tesçillerine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.12.2010 gününde oybirliği ile karar verildi.
