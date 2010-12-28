@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2442 E. , 2010/7853 K.
+
+"İçtihat Metni"MAHKEMESİ : AFŞİN KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 25.12.2007 gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen ..., ..., ... ve ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1) Afşin Kadastro Mahkemesinin 1991/111 Esas sayılı dosyası, temyiz incelemesinde bulunulduğundan söz edilerek gönderilememiş ise de UYAP üzerinden yapılan incelemede anılan dosyanın temyiz incelemesinin Dairemizde yapıldığı ve hükmün bozularak dosyanın mahalline iade edildiği anlaşılmaktadır. Önceki tarihli geri çevirme kararımız uyarınca sözü edilen dosyanın incelenip iade edilmek üzere işbu dosyaya eklenmesi,
+2) 25.12.2007 tarihli geri çevirme kararımız üzerine gönderilen nüfus kayıtları ile dosyadaki bilgilerin incelenmesi sonucunda tarafların kök murisi Haceli'nin 1932 tarihinde öldüğü, eşleri ... ile ...'in ise kendisinden sonra öldükleri anlaşılmaktadır. Dosya içinde ... ve ... mirasçılarını (anne, baba, kardeş ve füruları) gösterir nüfus kayıtları bulunmamaktadır. Nüfus kayıtlarının bulundukları yerlerden getirtilerek dosya içine konulması,
+Yukarıda sözü edilen eksiklikler tamamlandıktan sonra temyizen incelenmek üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.12.2010 gününde oybirliğiyle karar verildi.
