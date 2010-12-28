@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/9655 E. , 2010/15223 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 1-Sanık ... hakkında;A)Müşteki .....'ya yönelik;5237 Sayılı TCK.nun 158/1-e, 168/1 ve 52/2 mad.ce 9 ay 10 gün H.C ve 4.660 TL A.P.C.
+
+I- 13.10.2009 tarihinde sanık ... ve müdafiinin yüzüne karşı usulüne uygun biçimde tefhim olunan mahkumiyet hükümlerinin, yasal süresi geçtikten sonra 12.4.2010 havale tarihli dilekçe ile sanık tarafından temyiz olunduğu anlaşılmakla; vaki temyiz isteminin 5320 sayılı yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317.maddesi uyarınca REDDİNE,
+II- Sanık ... müdafiinin katılan "Yusuf Ziya Çınar'a karşı dolandırıcılık" suçundan verilen "mahkumiyet" hükmüne yönelen temyiz itirazının incelenmesine gelince:
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği Temmuz - Ağustos 2002 tarihinden hüküm tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 28.12.2010 gününde oybirliği ile karar verildi.
