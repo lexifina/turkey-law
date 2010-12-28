@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/8772 E. , 2010/10051 K.
+
+"İçtihat Metni"
+
+Zimmet, dolandırıcılık, hizmet nedeniyle emniyeti suistimal ve görevi kötüye kullanma suçlarından sanık ...’in yapılan yargılanması sonunda; hizmet nedeniyle emniyeti suistimal suçundan mahkümiyetine, diğer suçlardan beraetine dair, Salihli Ağır Ceza Mahkemesinden verilen 11.09.2007 gün ve 2006/251 Esas, 2007/159 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanık müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık müdafiin hükmü temyiz ettikten sonra 24.01.2008 tarihli dilekçe ile istifa ettiğinin anlaşılması karşısında, öncelikle istifa dilekçesinin sanığa tebliği, sanığın kendisine bir müdafii seçmemesi durumunda ise isnat olunan nitelikli zimmet suçunun cezasının alt sınırı nazara alınarak CMK.nun 150/2 ve 3. fikraları uyarınca yargılamanın her aşamasında savunmaya muhtaç olan sanığa zorunlu müdafii atanıp, Yargıtay C.Başsavcılığınca düzenlenen tebliğnamenin ve ek tebliğnamenin atanacak müdafie tebliği ile tebellüğ belgelerinin ve verildiği takdirde cevap dilekçesinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.12.2010 tarihinde oybirliğiyle karar verildi.
