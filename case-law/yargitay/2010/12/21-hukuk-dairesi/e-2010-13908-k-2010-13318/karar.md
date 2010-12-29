@@ -1,0 +1,10 @@
+(Kapatılan)21. Hukuk Dairesi 2010/13908 E. , 2010/13318 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+K A R A R
+Yargıtay 21.ci Hukuk Dairesinin İş Bölümü alanı, özel Kanunlarda başkaca hüküm bulunmadığı taktirde, "Yargıtay Kanunu" nun 14'ncü maddesiyle sınırlıdır. Anılan madde hükmünde ise, Dairemizin hasren 506 ve 1479 sayılı Yasalardan doğan uyuşmazlıklara ilişkin olarak İş Mahkemelerinden verilen hüküm ve kararları inceleyeceği öngörülmüştür.
+Davacı 3.kişi Tavas Vergi Dairesi tarafından borçlu hakkında 6183 sayılı Yasaya göre yapılan takip nedeniyle mülkiyeti kendisine ait dava konusu malların üzerine konulan haczin kaldırılmasını istemiştir.
+6183 sayılı Yasaya göre yapılan icra takiplerine dayalı istihkak davalarının aynı Yasanın 68. maddesi hükmü gereği dava değerine göre Sulh Hukuk veya Asliye Hukuk Mahkemesinde görülmesi gerekir. Görev konusu kamu düzeni ile ilişkin bulunduğundan Hakimin bu hususu yargılamanın her aşamasında görevi nedeniyle resen gözönünde bulundurması zorunludur.6183 sayılı Yasa uyarınca yapılan icra takiplerinden kaynaklanan istihkak davalarına dava değerine göre Sulh veya Asliye Hukuk Mahkemesince karar verilmesi halinde temyiz incelemesi yüksek 15.Hukuk Dairesine ait olmakla birlikte inceleme konusu karar Tavas İcra Mahkemesince verilmiş olup Yargıtay Başkanlar Kurulunun 26.01.2009 tarih ve 1 sayılı kararı ile temyiz incelemesi 21.Hukuk Dairesi tarafından yapılmakta olan İcra Mahkemeleri tarafından genel hükümler çerçevesinde verilen istihkak davasına ilişkin kararların temyiz incelemesinin 02.02.2009 tarihinden geçerli olmak üzere 17.Hukuk Dairesince yapılmasına karar verildiğinden temyiz inceleme görevi yüksek 17.Hukuk dairesine aittir.
+Ne varki;17.inci Hukuk Dairesi 21.10.201 gün ve 2010/4701 E 2010/8563 K sayılı ilamı ile 15.Huhuk dairesinin görevli olduğunu ,15.Hukuk Daireside 1.12.2010 gün ve 2010/6817 E,2010 /6618 K sayılı kararı ile Dairemizin görevli olduğundan bahisle görevsizlik kararı vermiş bulunduğundan oluşan olumsuz görev uyuşmazlığının çözümlenmesi için dosyanın Yargıtay Yüksek Birinci Başkanlığına gönderilmesine 29.12.2010 gününde oybirliği ile karar verildi.
