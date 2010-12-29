@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3407 E. , 2010/7917 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 1070 ada 4 parsel sayılı taşınmazın kuzeyinde bulunan ... Köyü kadastro çalışma alanında yer alan taşınmazların kadastro paftası getirtilerek komşu parsellerin ada ve parsel numaraları tespit edilip birleşik krokiye işlenerek bu parsellere ait kadastro tespit tutanaklarının kesinleşme durumlarını gösterir şekilde onaylı tutanak örnekleri ile varsa dayanak belgelerinin, tutanakları kesinleşmiş ise kadastro sonucu oluşan tapu kayıtlarının, hükmen kesinleşenler varsa mahkeme ilamlarının onaylı örneklerinin, davalı iseler düzenlenecek dosya inceleme tutanaklarının, temyiz incelemesi için Yargıtay’a gönderilmiş iseler onaylı karar örnekleri ile,
+2- 21.11.1951 tarih ve 68 sıra nolu tapu kaydının dayanağı olan Ahlat Sulh Hukuk Mahkemesinin 28.9.1951 tarih 1951/34 Esas ve 1951/78 Karar sayılı dava dosyasının mahkemesinden getirtilerek dava dosyasına konulması, dava dosyasının bulunamaması halinde ise Ahlat Sulh Hukuk Mahkemesinin 1951/78 sayılı Kararı ve tapunun dayanağı olan tesçil krokisinin onaylı örneğinin Tapu Sicil Müdürlüğünden getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.12.2010 gününde oybirliğiyle karar verildi.
