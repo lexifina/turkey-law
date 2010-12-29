@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2496 E. , 2010/7903 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 138 ada 47 parsel sayılı 7.157,99 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğinde davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde çekişmeli taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu, kazandırıcı zamanaşımı zilyetliği ile kazanılamayacağı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabul kısmen reddi ile; çekişmeli taşınmazın kadastro tespitinin iptali ile, fen bilirkişisinin rapor ve krokisinde (B) harfi ile gösterilen 5.000 metrekarelik bölümün aynı adada ayrı bir parsel numarası verilerek tarla niteliğinde davacı Hazine adına tesciline, aynı rapor ve krokide (A) harfi ile gösterilen 2.157, 99 metrekarelik bölümün tesbit gibi tesçiline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 29.12.2010 gününde oybirliği ile karar verildi.
