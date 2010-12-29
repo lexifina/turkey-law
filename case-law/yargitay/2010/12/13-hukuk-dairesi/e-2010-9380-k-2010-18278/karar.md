@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/9380 E. , 2010/18278 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, maliki bulunduğu taşınmazı 11.02.2008 tarihli harici alım ve satım protokolü ile davalıya sattığını, satış bedelinin davalı tarafından ödenmediği gibi satış bedeline güvenerek oturduğu dairede yaptığı yapım ve dekarosyon masraflarını da ödemek zorunda kaldığını zarara uğradığını, davalının sözleşmeyi ifa etmemesi nedeniyle sözleşmede kararlaştırılan cezai şart ile ev için yaptığı dekarosyon masraflarının tahsili için başlattığı icra takibine vaki itirazın iptali ile %40 icra inkar tazminatına karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece davanın kısmen kabulüne, cezai şart alacağı olarak 20.000 TL yönünden davalının itirazının iptaline takibin devamına, fazlaya ilişkin taleplerin reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dava, tapulu taşınmazın "alım satım ve komisyon Protokolü sözleşmesi" başlıklı adi senetle satışının kararlaştırılmasından kaynaklanmaktadır. Bir taşınmaz malın veya payının mülkiyetinin başkasına devri ya da devir vaadini öngören sözleşmelerin geçerli sayılması BK 213, Tapu Kanunu 26. madde ve TMK 706. madde uyarınca resmi şekilde yapılmasına bağlıdır. Burada öngörülen şekil, sözleşmenin geçerlik koşulu olup, kamu düzenine ilişkindir ve doğrudan gözönünde tutulur. Taraflar arasındaki 11.02.2008 tarihli sözleşme resmi şekilde düzenlenmemiş bulunduğundan hukuken geçerli değildir. Geçerli olmayan taşınmaz satış sözleşmesine dayanılarak cezai şart da istenemez. Zira cezai şart asıl borca ilişkin feri haklardandır. Asıl borç hükümsüz olunca, cezai şart da hükümsüzdür. Taraflar ancak verdiklerini haksız iktisap kuralları uyarınca geri isteyebilirler. Mahkemece geçersiz sözleşmeye dayanılarak istenen cezai şartın reddine karar verilmesi gerekirken davanın kabulüne karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davalı yararına BOZULMASINA, peşin alınan 270.00 TL. temyiz harcının istek halinde iadesine, 28.12.2010 gününde oybirliğiyle karar verildi.
