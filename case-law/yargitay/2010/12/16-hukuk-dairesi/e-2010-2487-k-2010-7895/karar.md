@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2487 E. , 2010/7895 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 118 ada, l parsel sayılı, 496,68 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliğinden söz edilerek, iki katlı kargir ev ve kargir garaj ve bahçe niteliğinde davacı ile davalı adlarına 1/2'şer hisseli olarak tespit edilmiştir. Davacı, yasal süresi içinde taşınmazın tamamının kendisine ait olduğu, davalı adına yapılan 1/2 hissenin de adına tespitinin gerektiğini ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabul kısmen reddi ile; çekişmeli taşınmazın fen bilirkişisinin rapor ve krokisinde (A) harfi ile gösterilen 410,628 metrekarelik bölümünün kadastro tespitinin iptali ile davacı ... adına tesçiline, aynı rapor ve krokide (B) harfi ile gösterilen 86,046 metrekarelik bölümün tespit gibi tesçiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 29.12.2010 gününde oybirliği ile karar verildi.
