@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2607 E. , 2010/7883 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 194 ada 99 parsel sayılı 1230334,43 metrekare yüzölçümündeki taşınmaz, malikinin kim olduğu tesbit edilemeyip, kimse tarafından mülkiyet iddiasında bulunulmadığından, hali arazi niteliğinde davalı Hazine adına tesbit edilmiştir. Davacılar, yasal süresi içinde kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kısmen kabul kısmen reddi ile; fen bilirkişisinin 09.09.2007 tarihli rapor ve krokisinde (A) harfi ile gösterilen 28917,92 metrekarelik bölümün kadastro tespitinin iptali ile bu alanın ifraz edilerek aynı adanın son parsel numarası verilerek davacılar ... ve ... mirasçıları adlarına miras hisseleri oranında tesciline, aynı rapor ve krokide geriye kalan 1201416,51 metrekarelik bölümün ise tespit gibi tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 29.12.2010 gününde oybirliği ile karar verildi.
