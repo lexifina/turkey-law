@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2010/8730 E. , 2010/14514 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı önalım davasına dair karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, önalım hakkına dayalı tapu iptal ve tescil istemine ilişkindir. Mahkemece, davanın açılmamış sayılmasına karar verilmiş, hüküm davalı vekili tarafından vekalet ücretine hasren temyiz edilmiştir.
+Davacı vekili, dava dilekçesinde önalım hakkı nedeniyle davalı adına olan tapu kaydının iptali ile davacı adına tescilini istemiştir. Davalı vekili davanın reddini savunmuştur. Mahkemece, davanın açılmamış sayılmasına karar verildiğine göre, kendisini vekille temsil ettiren davalı yararına Avukatlık Asgari Ücret Tarifesinin 7.maddesi uyarınca vekalet ücreti takdiri gerekirken, bu hususun gözardı edilmesi doğru değilse de, bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasına “kendini vekille temsil eden davalı yararına 1.000,00 TL maktu vekalet ücreti takdiri ile davacıdan alınarak davalıya verilmesine” ibaresinin eklenmek sureti ile hükmün HUMK.nun 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 29.12.2010 tarihinde oybirliğiyle karar verildi.
