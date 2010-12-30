@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/12478 E. , 2010/17084 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü ... mevki 257 ada 3 Parsel sayılı 720,50 m2 yüzölçümündeki taşınmaz, zeytinlik niteliğiyle ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... ... ve ... ... adına tesbit edilmiştir. Davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğunu, zilyetlikle edinilemeyeceğini Hazine adına tapuya tescilini istemiştir. Mahkemece davanın kabul nedeniyle KABULÜNE karar verilmiş, hüküm davacı Hazine tarafından vekalet ücreti ve yargılama giderlerine ilişkin olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1966 yılında yapılıp 11.10.1968 tarihinde ilan edilen ve 11.01.1969 tarihinde kesinleşen orman tahditi, 1981 yılında yapılıp 13.5.1982 tarihinde ilan edilerek itirazsız yerlerde 13.05.1983, itirazlı yerlerde ise 30.07.1982 tarihinde ilan edilip, 30.07.1983 tarihinde kesinleşmiş, sınırlandırması yapılan ormanların aplikasyonu, orman kadastrosu ve 6831 sayılı yasanın, 1744 Sayılı Yasa ile değişik 2. madde uygulaması, 1991 yılında 3302 Sayılı Yasa hükümlerine göre yapılan aplikasyon ve 6831 Sayılı Yasanın 2/B madde uygulaması mevcuttur.
+İncelenen dosya kapsamına kararın dayandığı gerekçeye ve davac gerçek kişilerin feragatı nedeniyle davalarının reddine, yine davalı gerçek kişinin kabulü nedeniyle Hazine davasının kabulüne karar verilmesinde isabetsizlik bulunmadığından, davalı Hazinenin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 30/12/2010 günü oybirliği ile karar verildi.
