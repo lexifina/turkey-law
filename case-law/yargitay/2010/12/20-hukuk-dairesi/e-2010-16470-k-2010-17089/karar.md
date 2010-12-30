@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/16470 E. , 2010/17089 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyünde yapılan kadastroda, kazandırıcı zamanaşımı zilyetliği nedeniyle 197 ada 1 ve 3 parsel sayılı sırasıyla 25950 m2 ve 1386,68 m2 yüzölçümündeki taşınmazlar, ..., 197 ada 2 parsel sayılı 5106.93 m2 yüzölçümündeki taşınmaz, ..., 197 ada 4 parsel sayılı 14997 m2 yüzölçümündeki taşınmaz ise ölü ... adlarına tesbit edilmiştir. Davacı Hazine, taşınmazların orman içi açıklık olduğu, özel mülkiyete konu teşkil edemeyeceği, tesbitlerinin iptali ve orman niteliğiyle Haine adına tapuya tescili iddiasıyla dava açmıştır. Mahkemece, taşınmazların orman kadastrosu sınırları dışında olduğu ve orman bütünlüğünü bozmadığı gerekçesiyle davanın reddine ve dava konusu parselin tespit gibi tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1969-1970 yıllarında seri usulle ... Devlet ormanında yapılıp, 10.06.1970 tarihinde ilan edilerek dava tarihinden önce kesinleşmiş olan orman kadastrosu bulunmaktadır.
+İncelenen dosya kapsamına kararın dayandığı gerekçeye ve orman kadastro tutanak ve haritalarının uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporuyla çekişmeli parsellerin kesinleşmiş orman kadastrosu sınırları dışında bırakıldığı davalılar yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının gerçekleştiği belirlenerek davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre, davacı Hazinenin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 30/12/2010 günü oybirliği ile karar verildi.
