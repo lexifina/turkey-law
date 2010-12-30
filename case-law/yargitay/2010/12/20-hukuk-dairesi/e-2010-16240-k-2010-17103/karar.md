@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/16240 E. , 2010/17103 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm Orman Yönetimi ile Hazine ve ... ve Orman Bakanlığı vekilleri tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için; Yargıtay’ca incelenmesine gerek görülen; bir kısmı belgelerin getirtilmesi için dava doyası daha önce üç kez yerel mahkemeye iade edilmiş ancak istenen belgeler tamamlanamamıştır.
+Temyiz incelemesinin ve dolayısıyla yargılamanın geciktirilmemesi için istenen belgeler mahkeme hakiminin denetimi ve gözetiminde ilgili yönetimlerden araştırılarak, duruma uygun müzekkereler yazılmak ve gerekli belgeler getirtilme suretiyle dosya tamamlanmalıdır, aksine durumun ilgililerin yasal sorumluluğunu gerektireceği bilinmelidir.
+Orman Kadastro tutanaklarında 145 ila 150 numaralı orman sınır noktalarının tesisine ilişkin çalışma tutanaklarında, 920 sayılı parselin bulunduğu yer tarif edilirken, Gezici Arazi Kadastro Mahkemesinin 1959/239 Esas 1960/61 sayılı kararı ile orman olduğu belirlenen yer tabiri kullanıldığı ve dosyaya getirtilen krokide 920 sayılı parselin üzerinde 905 rakamının üzeri çizildiğinden eski numarasının 905 olabileceği gözetilerek, 905 sayılı parselin kadastro tesbit krokisi ile kadastro tesbitine esas alınan tapu ve vergi kayıtları ve hükmen kesinleşmiş ise ilgili hüküm dosyası, 920 ve 905 (önceki sayısı 905 parsel olabilir) sayılı parsellerin orman sınırları içinde bırakılmasına esas olan, ... Gezici arazi kadastro mahkemesinin 1959/239 E. 1960/61 K. ve 1959/241 E. 1960/63 sayılı kararı ile 905 parselle ilgili kararının tapu sicil dosyasından ya da orman kadastro ve arazi kadastro komisyonlarından ayrı ayrı getirtilerek mevcut ise orman kadastro dosyaları ve kadastro sırasında uygulanan mahkeme kararları dosyalarından araştırılarak, kesinleştirme şerhli onaylı örnekleri getirtilip dosyasına eklenmelidir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere dosyanın Yerel Mahkemeye Gönderilmesine 30/12/2010 günü oybirliği ile karar verildi.
