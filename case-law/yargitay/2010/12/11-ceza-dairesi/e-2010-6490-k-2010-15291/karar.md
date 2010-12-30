@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2010/6490 E. , 2010/15291 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi evrakta sahtecilik, dolandırıcılık
+HÜKÜM : 765 Sayılı TCK'nun 342/1, 59/2. md.1 yıl 8 ay hapis cezası, 765 sayılı TCK'nun 510,552/1,59/2, 647 Sayılı Yasanın 4. maddesi 1.300 YTL a.p.c.
+
+1- Dolandırıcılık suçundan kurulan hükme yönelik temyiz incelemesinde:
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; değişen suç vasfına göre sanığı yüklenen "hizmet nedeniyle emniyeti suistimal"suçunun yasada gerektirdiği cezanın türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 21.5.2001 tarhinden temyiz inceleme tarhine kadar gerçekleştiği anlaşılmış sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK'nun 102/4. ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA.
+2-Resmi evrakta sahtecilik suçundan kurulan hükme yönelik temyiz itirazlarına gelince; yapılan yargılamaya toplanan kanıtlara, hükmün dayandığı gerekçe ve takdire göre yerinde görülmeyen sair itirazların reddine, ancak,
+Hükümden sonra 08.02.2008 günlü 26781 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK'nun 231. maddesi gereğince, "hükmün açıklanmasının geri bırakılması'na karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 30.12.2010 gününde oybirliğiyle karar verildi.
