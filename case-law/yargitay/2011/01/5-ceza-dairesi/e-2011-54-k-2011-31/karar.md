@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/54 E. , 2011/31 K.
+
+"İçtihat Metni"Yayın yoluyla yasadışı terör örgütünün propagandasını yapmak ve terör örgütünün basın açıklamasını yayınlamak suçlarından hükümlü ...'in uyarlama yargılanması sırasında; İstanbul 14. Ağır Ceza Mahkemesiyle, ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, yüklenen suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 14. Ağır Ceza Mahkemesinin 04.06.2010 gün ve 2010/72 E. 2010/113 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11.01.2011 tarihinde oybirliğiyle karar verildi.
