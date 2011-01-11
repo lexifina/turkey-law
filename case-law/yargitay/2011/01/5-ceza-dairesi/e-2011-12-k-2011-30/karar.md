@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/12 E. , 2011/30 K.
+
+"İçtihat Metni"Kasten öldürmeye teşebbüs, nitelikli yağmaya teşebbüs, kasten yaralama, 6136 sayılı Yasaya aykırılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İstanbul 13. Ağır Ceza Mahkemesiyle, Beyoğlu 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 13. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beyoğlu 2. Ağır Ceza Mahkemesinin 13.05.2010 gün ve 2010/124 E. 2010/142 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11.01.2011 tarihinde oybirliğiyle karar verildi.
