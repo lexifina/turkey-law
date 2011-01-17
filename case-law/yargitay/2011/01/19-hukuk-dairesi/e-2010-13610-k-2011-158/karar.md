@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13610 E. , 2011/158 K.
+
+"İçtihat Metni"Davacı 1-... Kimya San.ve Tic.AŞ.vek.Av.... 2-... Amb.San.ve Tic.Ltd.Şti.vek.Av.... 3-... ... Kimya Tic.Ltd.Şti. ile davalı 1-... Kimya Tic.Ltd.Şti.vek.Av.... ... 2-... Teks.San.ve Tic.Ltd.Şti. 3-... İnş.Metal Ürün.ve Kimyevi Mad.Paz.Ltd.Şti. aralarındaki menfi tespit davası hakkında ... 4.Asliye Ticaret Mahkemesinden verilen 02.10.2009 gün ve 294/530 sayılı hükmün davalılardan ... Kimya Şti. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dairemizin 20.09.2010 günlü geri çevirme kararıyla davalılardan ....Ltd.Şti.'nin iflasına karar verilip verilmediğinin araştırılarak ve iflas kararı kesinleşmiş ise temyize konu mahkeme kararının iflas idaresine tebliği ile kesinleşmiş karardan bir suretin gönderilmesi istenmiş olup sadece kesinleşmiş karardan bir suretin gönderildiği ancak iflas idaresine tebligatın yapılmadığı anlaşılmıştır.
+Dairemizin çevirme kararları gereğinin titizlikle yerine getirilmesi ve temyize konu kararın iflas idaresine tebliğ edildikten ve yasal süreler beklendikten sonra yeniden gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 17.01.2011 gününde oybirliğiyle karar verildi.
