@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/98 E. , 2011/8 K.
+
+"İçtihat Metni"Kamu görevlisi ...'ı öldürmeye teşebbüsten ve işyeri dokunulmazlığını bozmaktan sanık ...'in bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 23/06/2009 gün ve 13/266 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin usule, eksik incelemeye, suç vasfına, tahrikin varlığına, 5237 sayılı TCK.nun 35 maddesi uygulamasında fazla ceza verildiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanık hakkında verilen ceza miktarına ve tutuklulukta geçen süreye göre sanık müdafiinin tahliye isteminin reddine 17.01.2011 gününde oybirliği ile karar verildi.
