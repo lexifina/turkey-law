@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2009/12713 E. , 2011/35 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Sanığın, 765 s.y.nın 342/1, 80, 522, 59/2.maddelerine göre 1 yıl 11 ay 10 gün hapis cezası ile cezalandırılmasına
+
+1) 5237 sayılı TCK.nun 43.maddesinde, suç tarihinde yürürlükte olan 765 sayılı TCK.nun 80.maddesinden farklı olarak "değişik zamanlarda" denilmesi karşısında; aynı anda gerçekleşen fiillerde zincirleme suça ilişkin hükümlerin uygulanma olanağı bulunmadığından, sanığın suça konu 2 adet sahte çeki ciro ederek katılana vermek suretiyle kullanması eyleminde, dava konusu çeklerin aynı anda mı yoksa farklı zamanlarda mı katılana verildiği hususu açıklığa kavuşturularak, suça konu çeklerin aynı anda düzenlenip verildiğinin anlaşılması halinde; olayda 765 sayılı Yasanın aksine, 5237 sayılı Yasanın zincirleme suça ilişkin hükmünün uygulanamayacağı göz önüne alınıp buna göre kararın gerekçe bölümünde; 5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca suç tarihinde yürürlükte bulunan 765 sayılı Yasa ile sonradan yürürlüğe giren 5237 sayılı Yasanın ilgili bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbirleriyle karşılaştırılması suretiyle lehe Yasanın tespiti gerektiği gözetilmeden eksik inceleme sonucu 765 sayılı TCK.nun lehe olduğundan bahisle yazılı şekilde hüküm kurulması,
+Yasaya aykırı,
+2) Hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231. ve TCK.nun 7/2. maddeleri uyarınca, sanık hakkında "hükmün açıklanmasının geri bırakılmasının" takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 17.01.2011 gününde oybirliğiyle karar verildi.
