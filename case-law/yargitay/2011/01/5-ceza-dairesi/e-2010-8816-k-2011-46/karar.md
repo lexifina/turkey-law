@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/8816 E. , 2011/46 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ... ve ...'in bozma üzerine yapılan yargılanmaları sonunda; atılı suçtan mahkümiyetlerine dair, Konya 3. Ağır Ceza Mahkemesinden verilen 14.10.2009 gün ve 2009/275 Esas, 2009/268 Karar sayılı hükümlerin süresi içinde Yargıtay'ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Tayin edilen cezaların tür ve miktarına nazaran sanıklar müdafiilerin duruşma isteğinin CMUK.nun 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Bozmaya uyularak gereği yerine getirilmek delilleri takdir ve gerekçeleri gösterilmek suretiyle kurulan hükümler usul ve kanuna uygun olduğundan yerinde görülmeyen sanıklar müdafiilerin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 17.01.2011 tarihinde oybirliğiyle karar verildi.
