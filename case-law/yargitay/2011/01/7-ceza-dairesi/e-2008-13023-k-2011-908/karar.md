@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2008/13023 E. , 2011/908 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul 1.Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 Sayılı Yasaya Aykırılık
+HÜKÜM : Sanık hakkında açılan kamu davasının 5846 sayılı kanunun 75 ve CMK.nun 223/8.maddeleri uyarınca şikayet yokluğu nedeniyle düşürülmesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın yetkilisi olduğu ... isimli mağazada yapılan tespitte ...'in ... isimli müzik eserinin işyeri içerisinde hak sahibinin izni olmaksızın yayınlandığının belirlenmesi sonucunda hakkında 5846 sayılı Fikir ve Sanat Eserleri Kanununun suç ve karar tarihinde yürürlükte bulunan 72/1-3-c maddesinin uygulanması istemiyle dava açılmış; anılan kanunun 18.maddesine göre mali hakları kullanma yetkisinin münhasıran eser sahibine ait olup, yayımcının ancak eserin sahibi ile yapacağı sözleşmeye göre mali hakları kullanabileceği, yasanın 52.maddesine göre ise mali haklara dair sözleşme ve tasarrufların yazılı olması ve konuları olan hakların ayrı ayrı gösterilmesinin şart olduğu cihetle; müdahil meslek birliği ...'nin şikayet hakkının belirlenmesi açısından, dava konusu esere ilişkin; eser sahipleriyle ... MUSIC PUBLISHING ve bu firmayla da ... arasında mali hakların devir ve taahhüt sözleşmelerinin getirtilerek müştekinin ...'nin şikayet hakkını haiz olup olmadığı belirlenip sonucuna göre bir karar verilmesi gerekirken, eksik soruşturmayla yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı yasanın 8/ı.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 17.01.2011 günü oybirliğiyle karar verildi.
