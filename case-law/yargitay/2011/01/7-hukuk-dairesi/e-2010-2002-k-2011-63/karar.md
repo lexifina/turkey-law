@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/2002 E. , 2011/63 K.
+
+"İçtihat Metni"
+1-Davacı ...'nın tutunduğu Ocak 1957 tarih ve 133 sayılı tapu kaydının haritası ile geldisi olan Dede Sultan Efendi Vakfı Defterinin 757 sayılı kaydının Tapu Sicil Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından,
+2-Dava konusu 111 ada 31 parsel sayılı taşınmazın yetkili idari merciler tarafından 4753 ve 5618 sayılı Yasalar uyarınca mera olarak tahsis edilip edilmediği Özel İdare Müdürlüğünden, 4342 sayılı Yasa uyarınca mera tahsisi yapılıp yapılmadığı Mülki Amirlikten sorularak tespiti, mera tahsis işlemi yapılmış ise mera tahsisi ile ilgili tahsis kararı, askı ilanı, kesinleşme tarihi ve haritaları getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.01.2011 gününde oybirliği ile karar verildi.
