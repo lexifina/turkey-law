@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/2034 E. , 2011/66 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 101 ada 73 parsel sayılı 6.704,48 m² yüzölçümündeki taşınmaz mezarlık niteliği ile ... adına tespit edilmiştir. Davacı Hazine, dava konusu taşınmazın devletin hüküm ve tasarrufu altında olan yerlerden olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 171 ada 73 parsel sayılı taşınmazın 3402 Sayılı Kadastro Kanununun 16/A maddesi hükmünde öngörülen ve köy hizmet mallarından sayılan faal köy mezarlığı olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı Hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA, hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 17.01.2011 gününde oybirliği ile karar verildi.
