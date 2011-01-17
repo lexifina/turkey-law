@@ -1,0 +1,15 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/13113 E. , 2011/194 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, 55.675,96 TL eğitim ve öğretim alacağının sarf tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, davalı ...’ın Kara Harp Okulunda öğrenciyken okulla ilişiğinin kesildiğini, adına faiz hariç 55.675,96 TL borç tahakkuk ettirildiğini, askeri lise yüklenme senedinde personel ve amortisman giderlerinin bulunmaması nedeniyle sorumlu olmadığını, ancak Harp Okulu yüklenme senedinde ise bulunduğu için sorumlu olduklarını, diğer davalıların ise kefil olduğunu ileri sürerek adlarına tahakkuk ettirilen 55.675,96 TL alacağın sarf tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini istemiş; mahkemece davalıların Kara Harp Okulunda gördüğü eğitimi nedeniyle personel ve amortisman giderlerinden de sorumlu olacağını belirten bilirkişi raporu doğrultusunda hüküm kurulmuştur.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Askeri Okullara Alınan Öğrenciler İle Silahlı Kuvvetler Hesabına Fakülte Ve Yüksek Okullarda Okuyan Öğrenciler İçin Yüklenme Senedi Düzenlenmesine Ve Bu Okullardan Çeşitli Sebeplerle Ayrılacak Öğrencilere Veya Kefillerine Ödettirilecek Tazminata Dair Yönetmelik hükümlerine uygun olarak düzenlenen ve dosya içerisinde bulunan yükümlünün harp okulunda eğitimi başlarken verilmiş bulunan Antalya 4. Noterliğince düzenlenmiş 19.09.2005 gün ve 29740 yevmiye numaralı yüklenme senedinde, yükümlünün okulla ilişiğinin kesilmesi halinde ödeyeceği harp okulu dönemine ait masraflar içerisinde personel ve amortisman gideri de sayılmış ise de; 30.06.2010 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6000 sayılı Askeri Mahkemeler Kuruluşu Ve Yargılama Usulü Kanunu İle Bazı Kanun Ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un 35. maddesiyle 4566 sayılı Harp Okulları Kanunu'nun
+38. maddesinin üçüncü fıkrasında yapılan değişiklikle personel ve amortisman giderlerinin bundan böyle yükümlünün tazminatının hesabında dikkate alınmayacağı öngörülmüştür. Bu durum karşısında; yükümlüye Harp Okulu eğitimi sırasında yapılan masraflar içerisinde yer alan personel ve amortisman giderinden sorumlu tutulmaması gerekirken bu kalem masraflardan da sorumlu tutan bilirkişi raporuna göre hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 17.01.2011 gününde oybirliğiyle karar verildi.
