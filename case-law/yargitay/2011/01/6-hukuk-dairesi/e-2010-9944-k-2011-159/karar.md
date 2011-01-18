@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2010/9944 E. , 2011/159 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, iktisap ve işyeri ihtiyacı nedeniyle kiralananın tahliyesi istemine ilişkindir. Mahkemece istemin kabulüne karar verilmesi üzerine hüküm davalı tarafından temyiz edilmiştir.
+Davacı, dava dilekçesinde, davalının kiracı olarak bulunduğu dükkanı kendi işyeri ihtiyacı nedeniyle satın aldığını, ihtiyaç nedeniyle davalıya ihtar keşide ettiğini belirterek, davalının yeni iktisap ve işyeri ihtiyacı nedeniyle kiralanandan tahliyesini istemiştir. Davalı, ihtiyacın samimi olmadığını, ihtarname tebliğinden sonra taraflar arasında sözlü kira sözleşmesi yapıldığını ve davanın reddini savunmuştur.
+6570 Sayılı Yasa kapsamına giren bir taşınmazı iktisap eden kimse dilerse eski malik ile kiracı arasında yapılmış sözleşmeye dayanarak sözleşmenin sonunda, dilerse Yasanın 7/d maddesinde öngörülen sürelerden yararlanarak ihtiyaç nedeniyle tahliye davası açabilir. Yeni malikin bu seçeneklerden hangisi yararına ise onu tercih etme hakkı vardır. 6570 sayılı Yasanın 7/d maddesine dayanması halinde yeni malikin iktisap günü de dahil olmak üzere iktisap tarihinden itibaren bir (1) ay içinde kiralananı satın aldığını ve ihtiyacı olduğunu kiracıya bildirmesi ve yine iktisaptan itibaren iktisap günü dahil altı (6) ayın sonunda dava açması gerekir. Davanın altı ayın sonunda hemen açılması şart olmayıp sözleşme sonuna kadar açılması mümkündür. Ancak iktisabı izleyen bir ay içerisinde ihtar tebliği zorunlu olup bunun sonradan giderilmesi mümkün değildir.
+6570 sayılı Yasanın 7/d maddesine göre açılacak davada tahliyeye karar verilebilmesi için ihtiyacın varlığının kanıtlanması gerekir.
+Olayımıza gelince; davacı, kiralananı 2.10.2009 tarihinde satın almış, iktisap ve ihtiyacını bildiren ihtarnameyi 23.10.2009 tarihinde tebliğ ettirmiş ve davayı satın alma tarihinden itibaren 6 aylık süre geçmeden 1.4.2010 tarihinde açmıştır. Mahkemece davanın süre yönünden reddine karar verilmesi gerekirken yazılı şekilde kabulüne karar verilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 18.1.2011 tarihinde oybirliğiyle karar verildi.
