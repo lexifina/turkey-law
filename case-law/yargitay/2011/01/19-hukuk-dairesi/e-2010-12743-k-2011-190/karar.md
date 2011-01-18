@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/12743 E. , 2011/190 K.
+
+"İçtihat Metni"Davacı ... Matbaacılık San.A.Ş. Vek.Av.....ile davalı ... Teks.San.Tic.A.Ş. Vek.Av.Aslıhan Turan arasında görülen dava hakkında ... 14.Asliye Ticaret Mahkemesinden verilen 11.5.2009 gün ve 724-343 sayılı hükmün onanmasına ilişkin Dairemizin 11.5.2010 gün ve 9362-5882 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle 11.4.2008 tarihli protokol ile dava konusu icra takip dosyası borcu ile ilgili olarak borçlunun tamamen ibra edilmiş olmasına göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, 38.20.-TL harç ve takdiren 185.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 18.1.2011 gününde oybirliğiyle karar verildi.
