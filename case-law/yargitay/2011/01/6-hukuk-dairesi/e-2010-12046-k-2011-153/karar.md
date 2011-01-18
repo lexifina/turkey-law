@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2010/12046 E. , 2011/153 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı önalım davasına dair kararın temyiz incelemesi duruşmalı olarak davalılar tarafından süresi içinde istenilmekle gün tayin edilerek taraflara gönderilen davetiyelerin tebliğ edilmesi üzerine belli günde davalılar vekili Av.... ve davacı vekili Av.... geldiler. Hazır bulunanların sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, önalım hakkına konu edilen payın iptali ile davacı adına tesciline ilişkindir. Mahkemece davanın kabulüne karar verilmesi üzerine hüküm davalılar vekili tarafından temyiz edilmiştir.
+Davalılar vekili her ne kadar temyiz dilekçesinde temyiz incelemesini yapacak Yargıtay Dairesi Kurulu’nu ret etmiş ise de Yargıtay Kanunu’nun 39 / 3 maddesi hükmü gereği daire ve kurulların toplantılarını engelleyen toplu ret istemleri dinlenemeyeceğinden davalılar vekilinin kurulun reddi isteminin reddine oybirliği ile karar verilip dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, bozma gereklerine uygun şekilde karar verilmiş olmasına ve delillerin takdirinde de bir isabetsizlik bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna ve bozma gereklerine uygun olan hükmün ONANMASINA, Yargıtay duruşması için kendisini vekille temsil ettiren davacı yararına takdir olunan 825 TL vekalet ücretinin davalılardan alınarak davacıya verilmesine ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına, 18.1.2011 tarihinde oybirliğiyle karar verildi.
