@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/1227 E. , 2011/127 K.
+
+"İçtihat Metni"
+Mahkeme hükmü ile davasının reddine karar verilen ...’ın dava konusu 111 ada 62 parsel sayılı taşınmaza yönelik davası varsa, dava dilekçesinin dosya içerisine konulması, 111 ada 62 parsel sayılı taşınmaza ait tespit tutanağında taşınmazın 2005/1493 Esas sayılı dosyasında davalı olduğu bildirildiğinden, söz konusu dosyanın karara çıkmışsa kesinleşmiş karar örneğinin, karara çıkmamışsa dava dosyasının getirtilerek dosya içerisine alınması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.01.2011 gününde oybirliği ile karar verildi.
