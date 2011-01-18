@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2010/6647 E. , 2011/92 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde taraf verillerince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili,müvekkiline ait aracın davalı şirkete kasko sigorta poliçesi ile sigortalı olduğunu, aracın meydana gelen tek taraflı kazada hasar gördüğünü, sigorta şirketi tarafından aracın tam hasarlı kabul edildiğini, 28.300 TL teklif edilmesine rağmen ödenmediğini belirterek bu miktarın tahsili için yapılan icra takibinre davalının itiraz ettiğini belirterek itirazın iptali ile takibin devamına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini tahsilini talep etmiştir.
+Davalı vekili, davacıya ait aracın değerinin 28.000 TL olarak belirlendiğini, sovtaj bedelinin mahsup edilmesi gerektiğini belirterek davanın reddini savunmuştur.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulü ile; İstanbul 9.İcra Müdürlüğü’nün 2008/6775 sayılı takip dosyasına yapılan itirazın kısmen iptaline,takibin 10.355,93 TL üzerinden devamına, asıl alacak 10.200 TL'na takip tarihinden yasal faiz uygulanmasına, aracın davacıya teslimine, icra inkar tazminatı talebinin reddine karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ... şirketi vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi gerekmiştir.
+2- Davacı vekilinin temyiz itirazları yönünden; Dava, kasko sigortası poliçesinden kaynaklanan alacağın tahsili istemine ilişkindir. Taraflar arasında geçerli Kasko Sigorta Poliçesi Genel Şartlarının 3.3.1.2.maddesi hükmü uyarınca "onarım masrafları, sigortalı taşıtın rizikonun gerçekleştiği tarihteki değerini aşar ya da taşıt onarım kabul etmez ise taşıt tam hasara uğramış sayılır. Bu durumda değeri tamamen ödenen araç ve aksamı, talep ettiği takdirde sigortacının malı olur" hükmü öngörülmüştür.
+Buna göre, davalı ... şirketi meydana gelen hasar bedelini tamamen poliçe limitleri içerisinde ödeme yükümlülüğü altında olup, sigortalı araç hurdasını sigorta ettirenin kendisine verilmesi istenmedikçe, sigortacı tarafından davacı ... ettirenin uhdesinde bırakıp, hurda bedelini tazminattan düşmesi olanaklı değildir. Zira, kasko sigortasında amaç zarar bedelinin tamamen karşılanmasıdır. Davacı sigortalıda aracın hurdasını istememiştir.
+Bu durumda, mahkemece belirlenen aracın değerinden sovtaj bedeli düşülmeden tazminata hükmetmek gerekirken, yazılı şekilde araç hurdasının davacı sigortalıya bırakılarak hurda bedelinin tazminattan düşülmesine karar verilmesi doğru görülmemiştir.
+SONUÇ; Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve aşağıda dökümü yazılı 475,34 TL kalan onama harcının temyiz eden davalıdan alınmasına, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 18.1.2011 gününde oybirliğiyle karar verildi.
