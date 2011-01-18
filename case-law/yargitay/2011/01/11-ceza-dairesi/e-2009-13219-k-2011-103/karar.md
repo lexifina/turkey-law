@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2009/13219 E. , 2011/103 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka aracı kılınmak suretiyle kamu kurumu aleyhine dolandırıcılık
+HÜKÜM : 5237 sayılı TCK.nun 158/1-e-f mad.delaletiyle 158/1-son, 43/1 ve 62.mad.ce 4 yıl 4 ay 15 gün h.c.ve 20.857 YTL.apc.(ayrıca TCK.nun 52/4 ve 53.mad.)
+
+Yapılan yargılamaya, toplanan kanıtlara gerekçe ve takdire göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, Ancak;
+1-Sanığın, malüllük aylığı almakta iken vefat eden annesinin maaşını ölümle geçersiz hale gelen vekaletnameye dayanarak Ziraat Bankası ilgili şubesinden 22.05.1997 tarihinden 22.08.2003 tarihine kadar almaya devam etmesinden ibaret eyleminin, bankanın ödeme yeri olduğu dolandırıcılık suçunda vasıta kılınmadığı cihetle, zincirleme biçimde 765 sayılı TCK.nun 504/7 (5237 sayılı TCK.nun 158/1-e) maddesinde öngörülen kamu kurum ve kuruluşlarının zararına olarak nitelikli dolandırıcılık suçunu oluşturduğu, lehe yasanın anılan yasa hükümlerinin karşılaştırılması suretiyle belirlenmesi gerektiği ve 765 sayılı TCK uyarınca tayin olunan nisbi adli para cezasının zincirleme suç hükümleri ile arttırılamayacağı, 5377 sayılı Yasa ile değişik 5237 sayılı TCK.nun 158/1-son cümle maddesinin sanık aleyhine olduğundan değişikliğin yürürlüğe girdiği 08.07.2005 tarihinden önce işlenen suçlarda uygulanamayacağı gözetilmeden, suç vasfında yanılgıya düşülerek uygulanma yeri bulunmayan yasa maddeleri karşılaştırma yapılmak suretiyle yazılı şekilde hüküm kurulması,
+2-Suçtan doğrudan zarar görmeyen şikayetçi Ziraat Bankasının davaya katılmasına ve lehine vekalet ücretine hükmolunması,
+3-5271 sayılı CMK gereğince soruşturma ve kovuşturma makamlarının istemi üzerine baro tarafından görevlendirilen müdafiiye ödenen ücretin yargılama giderlerinden sayılmasına olanak sağlayan 5560 sayılı Yasa ile değişik 5320 sayılı Yasanın 13.maddesinin yürürlüğe girdiği 19.12.2006 tarihinden önce görevlendirilen müdafiiye yapılacak ödemenin sanığa yüklenemeyeceğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca istem gibi BOZULMASINA, 18.01.2011 gününde oybirliği ile karar verildi.
