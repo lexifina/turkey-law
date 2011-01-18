@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/11876 E. , 2011/234 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, vakfın dağılması ve yöneticilerinin görevden alınmaları istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı vakıf başkanı tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde davalı asiller ..., Doğan Kaplansever ve ... ile temyiz eden davalı asil ... ve aleyhine temyiz olunan davacı Vek.Av.... geldiler. Gelen vekil ve asillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dava, Türk Medeni Yasası Hükümlerine Göre Kurulan Vakıflar Hakkında Tüzük'ün 23. maddesinin birinci fıkrasının (f) bendine göre, müfettiş tarafından istenilen belge, kayıt ve defterleri göndermekten veya talep edilen bilgileri vermekten kaçınan vakıf idarecilerinin görevden alınmalarına ilişkin olup, dava açıldıktan sonra 27.02.2008 tarihinde yürürlüğe giren 5737 Sayılı Vakıflar Yasasının 11. maddesi, Genel Müdürlükçe yapılan tebligata rağmen bu Yasa uyarınca istenen beyanname, bilgi ve belgeleri zamanında vermeyen vakıf yönetimine her bir eylem için beşyüz Türk Lirası idari para cezası verileceği, 10. maddesinin birinci fıkrasının (f) bendinde ise 11. madde uyarınca iki defa idari para cezası alan vakıf yöneticilerinin mahkemece görevden alınabileceği hükme bağlanmıştır. Mahkemece yukarıda sözü edilen ve davanın devamı sırasında yürürlüğe giren 5737 Sayılı Vakıflar Yasasının 10.maddesi gereğince öncelikle görevden alınması istenilen vakıf yöneticileri hakkında idari işlem uygulanacağından davanın reddine karar verilmesi, gerekirken, yöneticilerin görevden alınmalarına karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 18.01.2011 gününde oybirliğiyle karar verildi.
