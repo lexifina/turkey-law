@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2010/7698 E. , 2011/114 K.
+
+"İçtihat Metni"Davacı ... Kimya Ltd. Şti. ile davalı İdeal Çevre Tek. Arıtma Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 20.11.2008 gün ve 649-201 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Taraflar arasındaki uyuşmazlık ticari satış sözleşmesinden kaynaklanmış olduğu gerekçesiyle, yerel mahkeme kararının temyiz incelemesi görevi Yargıtay Yüksek 19. Hukuk Dairesi'ne ait olduğundan Dairemizin 2010/6062 Esas 2010/5523 Karar sayılı ilâmıyla dava dosyasının anılan Daireye gönderilmesine karar verilmiş olduğu halde; Yargıtay 19. Hukuk Dairesince verilen 2010/13667 Esas ve 2010/14582 Karar sayılı ilâm ile kararın temyiz incelemesini yapmakla Dairemizin görevli olduğu gerekçesiyle dava dosyasının Dairemize gönderilmesine karar verilmiştir. Az yukarıda sayısı belirtilen Dairemizce verilen kararda; yanlar arasındaki akdî ilişkinin Borçlar Kanunu 355. maddesinde tanımlanan eser sözleşmesi niteliğinde olmadığı; taşınır mal satımına ilişkin ticari satış sözleşmesi olduğu açıklandığı gibi; gerekçeli kararında nitelendirilip açıklandığı üzere yerel mahkemede uyuşmazlığın doğduğu sözleşmenin satım sözleşmesi olduğu kabul edilmiştir. Bu sebeplerle, dosyanın temyiz incelemesini yapmakla Yargıtay Yüksek 19. Hukuk Dairesi görevlidir. Açıklanan nedenlerle gereğinin takdiri için dava dosyasının Hukuk Daireleri Başkanlar Kuruluna gönderilmesine karar verilmesi gerekmiştir.
+SONUÇ: Dava dosyasının Hukuk Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 19.01.2011 gününde oybirliğiyle karar verildi.
