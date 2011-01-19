@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2008/14975 E. , 2011/267 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanıkların mahkumiyetine dair.
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1-Mağdur ...hakkında Kahramanmaraş Devlet Hastanesi Adli Tıp Kliniği tarafından düzenlenen 13.07.2005 tarihli raporda mağdurda kafa solda 3 cm, çene altta 3 cm künt cisimle yapıldığı düşünülen,dudakları düzgün olmayan kesi ve yanda 6. ve 7. kotlarda fraktür saptandığının,yüz sınırları içerisinde saptanan lezyonun yüzde sabit iz niteliğinde olup olmadığının olay tarihinden 6 ay sonra yapılacak muayene sonucunda belirlenebileceğinin bildirilmiş olması üzerine aynı hastanenin plastik cerrahi bölümü tarafından düzenlenen 11.04.2006 tarihli raporda mağdurda meydana gelen yumuşak doku yaralanmasının basit tıbbi müdahele ile giderilebilir nitelikte olduğunun belirtilmiş olmasına göre kafa soldaki yaralanmanın niteliği belirlenerek sonucuna göre sanık ... yönünden suç vasfının takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi,
+2-Mağdurların alkol aldıkları sırada yanlarına gelen sanıklarla aralarında başlayan tartışma akabinde meydana gelen olayda ilk haksız hareketin kimden kaynaklandığı hususunda mağdurlar ve sanıklar ifadeleri arasındaki açık çelişki karşısında olayın tarafsız tanığının bulunmadığı da gözetilerek,ilk haksız hareketin kimden kaynaklandığı tesbite çalışılıp sanıklar yönünden haksız tahrik hükümlerinin uygulama alanın denetime olanak verecek ve ayrıntılı şekilde kararda tartışılıp değerlendirilerek sonucuna göre karar verilmesi gerekirken soyut ve mağdurların olayın oluşuna sebebiyet vermedikleri gerekçesi ile yazılı şekilde hüküm kurulması,
+3-TCK’nun 53. maddesi ile uygulama yapılırken sanığın hangi haklardan ne kadar süre ile yoksun bırakıldığının karar yerinde gösterilmemesi
+Bozmayı gerektirmiş,Sanık ... müdafii ve sanık ...’nun temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten BOZULMASINA,19.01.2011gününde oybirliğiyle karar verildi.
