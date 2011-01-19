@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/9897 E. , 2011/198 K.
+
+"İçtihat Metni"213 sayılı Yasaya aykırılık suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Mardin 2. Ağır Ceza Mahkemesiyle, Kızıltepe 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Mardin 2. Ağır Ceza Mahkemesinin görevsizlik kararına sanık vekilinin 3.11.2008 günlü dilekçe ile vaki itirazı hakkında Mardin 1. Ağır Ceza Mahkemesinin karar verilmesine yer olmadığına denmiş ve Mardin 2. Ağır Ceza Mahkemesi kararının henüz kesinleşmediğinden itiraz hakkında karar verilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.1.2011 tarihinde oybirliğiyle karar verildi.
