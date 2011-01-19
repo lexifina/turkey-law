@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/9869 E. , 2011/165 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı müdahale suretiyle haksız çıkar sağlama suçundan sanık ...'in yargılanması sırasında; Beyoğlu 9. Asliye Ceza Mahkemesiyle, ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Beyoğlu 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Asliye Ceza Mahkemesinin 14.12.2009 gün ve 2009/917 E. 2009/26 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.01.2011 tarihinde oybirliğiyle karar verildi.
