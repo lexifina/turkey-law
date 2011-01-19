@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/9912 E. , 2011/217 K.
+
+"İçtihat Metni"Yaralama, tehdit ve hakaret suçlarından sanıklar ... ve ...'ın yargılanmaları sırasında; ... 2. Sulh Ceza Mahkemesiyle, ... Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı ağır ceza mahkemesi yargı çevresinde bulunan ... 2. Sulh Ceza Mahkemesi ile ... Sulh Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK.nun 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.1.2011 tarihinde oybirliğiyle karar verildi.
