@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/2889 E. , 2011/164 K.
+
+"İçtihat Metni"
+1-Dava konusu 154 ada 40 parsel sayılı taşınmaz ile kuzey sınırında bulunan (Kadastro krokisinde 154 ada 43 parsel, uzman bilirkişi raporunda 154 ada 51 parsel olarak belirtilen) taşınmazı birlikte gösteren geniş kapsamlı kadastro paftasının,
+2-Dava konusu 154 ada 40 parsel sayılı taşınmazın kuzey sınırında yer alan ve parsel numarası belirlenecek olan komşu parsel ile 154 ada 51 parsel sayılı taşınmazların onaylı tutanak örneklerinin, varsa dayanak tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ilgili mercîden ya da Devlet Arşivleri Genel Müdürlüğünden, davalı ise dava dosyalarının, kesinleşmiş ise kesinleşme şerhi verilmiş karar örneklerinin mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.01.2011 gününde oybirliği ile karar verildi.
