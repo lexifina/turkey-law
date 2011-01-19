@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/9935 E. , 2011/149 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ...'in yargılanması sırasında; Gaziantep 2. Ağır Ceza Mahkemesiyle, Gaziantep 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 9. Asliye Ceza Mahkemesinin 21.07.2009 gün ve 2007/611 E. 2009/1038 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.01.2011 tarihinde oybirliğiyle karar verildi.
