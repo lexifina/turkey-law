@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/9967 E. , 2011/130 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık, adam öldürmeye teşebbüs suçlarından hükümlü ...'nün fazla yattığı sürenin daha önceki cezasından mahsubuna ilişkin olarak yargılanması sırasında; İzmir 7. Ağır Ceza Mahkemesiyle, Susurluk Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Susurluk Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 7. Ağır Ceza Mahkemesinin 08.04.2010 gün ve 2005/216 E. 2006/227 Ek K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.01.2011 tarihinde oybirliğiyle karar verildi.
