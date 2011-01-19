@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11444 E. , 2011/131 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak, silahlı terör örgütü kurmak ve üye olmak suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Diyarbakır 4. Ağır Ceza Mahkemesiyle, Adana 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 6. Ağır Ceza Mahkemesinin 11.06.2010 gün ve 2010/160 E. 2010/192 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.01.2011 tarihinde oybirliğiyle karar verildi.
