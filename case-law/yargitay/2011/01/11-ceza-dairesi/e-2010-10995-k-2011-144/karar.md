@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/10995 E. , 2011/144 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte özel evrak tanzimi, hizmet nedeniyle emniyeti suistimal, tehdit
+HÜKÜM : Davaların zaman aşımı nedeniyle düşürülmesi
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen "hizmet nedeniyel güveni kötüye kullanma", "özel evrakta sahtecilik" ve "tehdit" suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi oldukları, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiğinden anılı suçlardan açıla kamu davalarının ortadan kaldırılması yerine 5271 sayılı CMK.nun 223/8.maddesi gereğince düşürülmesine karar verilmesi yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan "...CMK.nun 223/8 maddesi uyarınca DÜŞÜRÜLMESİNE, bölümünün çıkartılarak yerine ".... Ortadan kaldırılmasına" denilmek suretiyle sair yönleri incelenmeyen usul ve yasaya uygun hükmün DÜZELTİLEREK ONANMASINA, 19.01.2011 gününde oybirliğiyle karar verildi.
