@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2010/12894 E. , 2011/240 K.
+
+"İçtihat Metni"Davacı ... A.Ş. Vek.Av.... Kahvecioğlu ile davalı ... Sayı vd. Vek.Av.... aralarındaki sıra cetveline itiraz davası hakkında ... İcra Mahkemesinden verilen 10.9.2009 gün ve 25-170 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Şikâyet olunan ... vekilince yerel mahkeme hükmünün temyizen incelenmesine ilişkin dilekçe üzerinde temyiz defterine kaydolunduğuna ilişkin bir bilgi ve temyiz harcının yattığına ilişkin belgeye rastlanılamamıştır. Temyiz dilekçesi verilirken dilekçenin ilgili deftere kaydı ve gerekli harç ve giderlerin tamamının yatırılması gerektiği hususu Hukuk Usulü Muhakemeleri Kanunu'nun 434/son maddesinin amir hükmü olup, anılan madde çerçevesinde inceleme yapılması; deftere kayıt mevcutsa harcın maddede gösterildiği şekilde tamamlatılması için gereğinin ifası;
+Bu işlemlerin ikmalinden sonra heyetçe incelenmesine gerek görülen Uzunköprü İcra Müdürlüğü’nün 2007/2484 ve 2007/2506 sayılı takip dosyalarının asıllarının ya da okunaklı, dizi pusulasına bağlanmış, düzenli ve onaylı birer suretlerinin eklenerek gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 19.1.2010 gününde oybirliğiyle karar verildi.
