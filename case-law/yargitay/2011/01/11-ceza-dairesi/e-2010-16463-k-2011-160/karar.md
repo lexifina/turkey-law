@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2010/16463 E. , 2011/160 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık-Sahtecilik
+HÜKÜM : Sanık ..., Sanık ... Beyazıt: 1- Sahtecilik suçundan: TCK 204/1, 62, 53/1-a,b,d,e maddeleri gereğince; 2 yıl 1 ay hapis ve yasada sayılı haklardan yoksun bırakılmasına,
+2- Dolandırıcılık suçundan; TCK 157/1, 168/2, 52/2, 53/1-a,b,d,e maddeleri gereğince; 8 ay 10'ar gün hapis ve 1660'ar YTL adli para cezası ve yasada sayılı haklardan yoksun bırakılmasına
+
+1- Dolandırıcılık suçundan sanıklar hakkında kurulan mahkumiyet hükümlerine yönelik sanıklar müdafiilerinin temyiz itirazlarının incelenmesinde;
+5237 Sayılı TCK.nun 7. ve 5252 Sayılı Kanunun 9.maddeleri hükümleri karşısında; sanıklara yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 05.11.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA,
+2- Resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik sanıklar müdafiilerinin temyiz itirazlarına gelince;
+5252 sayılı Kanunun 9/3 maddesi uyarınca; suç tarihinde yürürlükte olan 765 sayılı TCK ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun olaya ilişkin tüm hükümleri ayrı ayrı uygulanarak ortaya çıkan sonuçlar kararın gerekçe bölümünde denetime olanak verecek şekilde somut olarak gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasanın belirlenmesi yerine, uygulamalı karşılaştırma yapılmadan yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 19.01.2011 gününde oybirliği ile karar verildi.
