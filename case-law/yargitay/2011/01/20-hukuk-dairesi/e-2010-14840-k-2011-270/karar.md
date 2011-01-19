@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/14840 E. , 2011/270 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki tutanağın beyanlar hanesinde gösterilen muhdesat ve zilyetlik şerhine itiraz. davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı, 02/07/2010 tarihli dava dilekçesiyle ... İlçesi, ... Köyünde 6831 Sayılı Orman Yasasının ek 4. maddesi gereğince yapılan kadastro tespiti sırasında, Hazine adına tespit edilen ... köyü, 121 Ada 97, 122 ada 15, 38 ve 51 parsel numaralı, sırasıyla 1231,27 m2, 7193,41 m2, 2152,50 m2 ve 1612,68 m2 yüzölçümlü taşınmazların beyanlar hanesinde gösterilen fındık ağaçlarının sahibi ve taşınmazın fiilen kendi kullanımında olmasına rağmen davalının zilyetliğinde gösterildiğini belirterek, fiili kullanım durumunun hatalı yazıldığı iddiasıyla taşınmazın beyanlar hanesindeki muhdesat şerhinin iptali ve düzeltilmesi istemiyle dava açmıştır. Mahkemece, davanın kabulüne ve ... İlçesi, ... köyü 121 ada 97, 122 ada 38 ve 51 nolu parsellerin Kadastro tespit tutanağının beyanlar hanesinin kullanıcı kısmının iptali ile beyanlar hanesine “Bu parsel üzerindeki fındık ağaçları 1970 doğumlu ... oğlu ...’in kullanımında olup halen kendisine aittir” şeklinde şerh düşülmesine, ... Köyü 122 ada 15 nolu parselin kadastro tespit tutanağının beyanlar hanesinin kullanıcılar kısmında yer alan 1963 doğumlu ... İbaresinin iptali ile bu kısmın 1970 doğumlu ... olarak düzeltilmesine karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Hazine adına orman sınırları dışına çıkarılan yerlerin 5831 Sayılı Yasa ile 3402 Sayılı Yasaya eklenen ek 4. maddesi gereğince yapılan kadastro tespiti sırasında, tutanağın beyanlar hanesinde gösterilen muhdesat ve zilyetlik şerhine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce yapılan orman kadastrosu ve 2/B uygulamasının hangi tarihlerde yapıldığı dosya kapsamından anlaşılamamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 19/01/2010 gününde oybirliği ile karar verildi.
