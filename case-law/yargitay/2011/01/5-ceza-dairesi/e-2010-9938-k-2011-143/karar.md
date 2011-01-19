@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/9938 E. , 2011/143 K.
+
+"İçtihat Metni"Yaralama ve hakaret suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İzmir 11. Sulh Ceza Mahkemesiyle, ... 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, İzmir 11. Sulh Ceza Mahkemesinin 25.01.2010 gün 2009/2346 E. 2010/61 K. sayılı kararına 01.02.2010 günlü dilekçe ile yasal sürede yapılan itiraz hakkında bir karar verilmemiş olmakla henüz bu kararın kesinleşmediği anlaşıldığından itiraz hakkında bir karar verilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.01.2011 tarihinde oybirliğiyle karar verildi.
