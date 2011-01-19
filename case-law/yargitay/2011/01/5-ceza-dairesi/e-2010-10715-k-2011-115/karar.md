@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/10715 E. , 2011/115 K.
+
+"İçtihat Metni"Müstehcen içerikli yayın bulundurmak suçundan sanık ...'in bozma üzerine yapılan yargılanması sonunda; atılı suçtan beraetine dair, Selçuk Asliye Ceza Mahkemesinden verilen 03.06.2010 gün ve 2010/36 Esas, 2010/153 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Bozma üzerine kurulan 03.06.2010 gün ve 2010/36 Esas, 2010/153 sayılı beraet hükmünün O Yer C.Savcısı tarafından temyiz edilmesine karşın, Yargıtay C.Başsavcılığınca bu konuda tebliğname düzenlenmediği ve görüş bildirilmediği anlaşılmakla, sözü edilen noksanlığın ikmali ile iade edilmek üzere incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 19.01.2011 tarihinde oybirliğiyle karar verildi.
