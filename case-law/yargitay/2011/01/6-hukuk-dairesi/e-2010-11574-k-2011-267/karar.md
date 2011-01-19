@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2010/11574 E. , 2011/267 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davacı ve müdahil tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava bir adet taşınmaz paydaşlığının giderilmesi istemine ilişkindir. Mahkemece taşınmazın satılarak paydaşlığın giderilmesine karar verilmiş, hüküm davacı ve katılma isteminde bulunan ... Sanayi Gazları Tic Ltd Şti. vekili tarafından temyiz edilmiştir.
+Davadan feragat, hüküm kesinleşinceye kadar davanın her aşamasında mümkündür. Esas hakkında karar verilmesinden sonra davadan feragat edilmesi halinde bu durumun mahkemece ele alınarak sonuca gidilmesi gerekir. Öte yandan ortaklığın giderilmesi davalarının her iki taraf yararına sonuçlar doğuran özelliği sebebiyle, davacının feragatinin hükme esas alınabilmesi için davalıların da davanın devamını istememiş ve feragate itirazları olmadığını bildirmiş olmaları icabeder.
+Davacı, temyiz aşamasında verdiği 13.08.2010 tarihli dilekçede, davadan feragat ettiğini açıklamış olup davalılardan ... de, davacının feragatini kabul ettiğini 07.12.2010 havale tarihli dilekçe ile bildirmiştir. Bu itibarla mahkemece, davacının temyiz aşamasında bildirdiği feragat dilekçesi ile ilgili olarak öteki davalılara diyeceklerini sorması ve sonucuna göre bir karar verilmesi gerektiğinden hükmün bozulması gerekmiştir.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre müdahale talebinin reddine ilişkin karara yönelik temyiz isteminde bulunan ... Sanayi Gazları Ltd Şti’nin temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 19.1.2011 tarihinde oybirliğiyle karar verildi.
