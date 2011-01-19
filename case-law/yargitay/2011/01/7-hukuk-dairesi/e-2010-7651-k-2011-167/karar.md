@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/7651 E. , 2011/167 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 136 ada 8 parsel sayılı 194,21 m2 yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliğine dayanılarak eşit paylarla davacı ... ile davalılar ... ve .... adlarına tespit edilmiştir. Davacı ... tapu kaydına, satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın tamamının adına tescili istemi ile dava açmıştır. Mahkemece davanın kısmen kabulüne, dava konusu taşınmazın 1/2 payının davacı ... adına, 1/2 payının davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere ve temyiz edenin sıfatına göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'nun yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 19.01.2011 gününde oybirliği ile karar verildi.
