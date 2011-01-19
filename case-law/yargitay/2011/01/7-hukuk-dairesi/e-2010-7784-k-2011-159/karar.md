@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2010/7784 E. , 2011/159 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava konusu 58 ada 117 parsel sayılı taşınmazın Kadastro Mahkemesinin 2006/1463 Esas sayılı dosyasında da davalı olduğu ve davanın derdest olduğu mahkemece toplanıp değerlendirilen deliller ve duruşma tutanaklarına yansıyan bilgi ve belgelerden anlaşılmaktadır.
+Öğretide ve uygulamada kararlılık kazanan görüşlere göre, davalardan biri hakkında verilecek hükmün diğer davanın ya da davaların sonucunu etkileyeceğinin anlaşılması halinde, davalar arasında fiili ve hukuki irtibatın varlığının kabulü gerekir. Hal böyle olunca, aynı taşınmaz hakkındaki davaların birlikte çözümlenmesi zorunludur. Bu olgu sağlıklı bir sonuca varmanın, dava ekonomisine uymanın temel koşullarındandır.
+O halde, mahkemece sağlıklı bir sonuca varılabilmesi için öncelikle uyuşmazlığın saptanan niteliği de dikkate alınarak aynı taşınmaz ya da taşınmazlar hakkında açılan dava dosyaları HUMK'un 45 ve onu izleyen maddeleri uyarınca yöntemine uygun şekilde birleştirilmeli, bundan sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek, sonucuna göre bir hüküm kurulmalıdır.
+Mahkemece bu olgular gözardı edilerek işin esası hakkında yazılı şekilde hüküm kurulması isabetsiz, davalı Hazine'nin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenlerine göre de sair yönlerin incelenmesine şimdilik yer olmadığına, 19.01.2011 gününde oybirliği ile karar verildi.
