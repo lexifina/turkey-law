@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13826 E. , 2011/256 K.
+
+"İçtihat Metni"Davacı ... ... Hizm.A.Ş.vek.Av.... ile davalı ... (... Teks.Mob.İnş.Taah.İth.İhr.San ve Tic.Ltd.Şti.) vek.Av.... aralarındaki kayıt kabul davası hakkında ... Asliye Ticaret Mahkemesinden verilen 27.01.2010 gün ve 333-42 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+1- Tebligat Kanunu’nun 11 inci maddesi uyarınca vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Davalı ... yargılamada kendini Av. ... ve Av....’le temsil ettirmiş, ne var ki karar vekil yerine ... memuru M. ...’e 20.10.2010 günü tebliğ edilmiştir.
+Kararın temyizi ise vekaletnamesi bulunmayan Av. ... tarafından İcra ve İflâs Kanunu'nun 164 üncü maddesinde belirtilen on günlük yasal süreden sonra yapılmıştır.
+Bu durumda mahkemece yasaya uygun biçimde vekile yapılmış bir tebligat bulunup bulunmadığı, bu tebligata göre temyiz isteminin süresinde olup olmadığı hususları kayıtlar üzerinden araştırılarak tutulacak tutanağın ve temyiz eden kimsenin vekaletnamesinin eklenmesi; gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432/IV üncü maddesi çerçevesinde işlem yapılması;
+2- Temyiz isteminin süresinde ve usulüne uygun olduğunun anlaşılması halinde de iflasa ilişkin kesinleşme şerhli mahkeme kararı ve sıra cetvelinin ilan bilgileri ile davacı yanca masraf avansı verilip verilmediğine ilişkin bilgiye rastlanamadığından,
+Sıra cetvelinin hangi tarihlerde hangi gazetelerde yayınlandığı (İİK.m.166) ve davacının kayıt başvurusu sırasında tebliğe elverişli adres göstererek tebliğ masrafı için avans verip vermediği (m.223) hususları iflas müdürlüğünden sorulmalı ve alınacak cevabi yazı ile birlikte iflas kararının kesinleşme şerhli bir sureti de eklenerek dosya Dairemize gönderilmelidir.
+SONUÇ: Dosyanın yukarıda yazılı işlemlerin yapılması ve temyiz isteminin süresinde olduğunun anlaşılması halinde eksiklikleri giderilerek Dairemize gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, 19.01.2011 gününde oybirliğiyle karar verildi.
