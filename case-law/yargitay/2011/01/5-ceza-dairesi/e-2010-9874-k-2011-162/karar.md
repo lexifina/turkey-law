@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/9874 E. , 2011/162 K.
+
+"İçtihat Metni"Vergi Usul Kanununa aykırılık suçundan sanık ...'in yargılanması sırasında; Antalya 2. Ağır Ceza Mahkemesiyle, Kemer Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kemer Asliye Ceza Mahkemesinin 17.02.2009 gün ve 2007/212 E. 2009/86 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.01.2011 tarihinde oybirliğiyle karar verildi.
