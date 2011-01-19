@@ -1,0 +1,14 @@
+(Kapatılan)19. Hukuk Dairesi 2010/12980 E. , 2011/245 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılardan ... vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, dava dışı borçlu ...’a ait taşınmazın satışından sonra düzenlenen sıra cetvelinde birinci, ikinci ve dördüncü sırada yer alan alacakların muvazaalı olduğunu ileri sürerek bunların cetvelden çıkartılmasını ve beşinci sırada bulunan müvekkiline ait takip dosyasının birinci sıraya alınmasına karar verilmesini talep ve dava etmiştir.
+Davalı ... vekili alacağı temlik ettiklerini, kendilerine husumet düşmeyeceğini;
+Davalı ... vekili alacağı temlik aldıklarını ve ispat yükünün davacıda olduğunu,
+Davalı ... vekili araç alım satımından doğan alacağın bonoya bağlandığını ve takibin 3 yıldan beri sürdürüldüğünü bildirerek davanın reddi gerektiğini savunmuşlardır.
+Mahkemece davalı ... hakkındaki davanın husumetten reddine, davalı ...’in alacağını ispatlayamadığı; diğer davalı ...’in ise iddia ettiği araç devirlerini Karayolları Trafik Kanunu’na uygun biçimde yaptığını belgeleyemediği gerekçesiyle davanın kabulüne, sıra cetvelinin iptaline, davacının aleyhinde dava açmadığı ... AŞ.nden sonra ve davalılardan önce gelmesi suretiyle yeniden sıra cetveli düzenlenmesine karar verilmiş; hüküm davalı ... vekili tarafından temyiz edilmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ... vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen diğer temyiz itirazlarının reddi gerekmiştir.
+2- Hukuk Usulü Muhakemeleri Kanunu'nun 388.maddesine göre hüküm sonucu kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların birer birer, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekir. Sıra cetveline itirazın bir dava olarak mahkemece incelenmesi halinde sıra cetvelinin iptaline değil davalıya isabet eden payın davacıya, alacağı nispetinde verilmesi ve varsa artan kısmın davalıya bırakılmasına karar verilir. Mahkemece bu yönün gözden kaçırılarak sıra cetvelinin iptaline ve davacının dördücü sıradan sonra ve birinci sıradan önce gelmesi suretiyle infazı mümkün olmayacak şekilde hüküm kurulması bozmayı gerektirmiştir.
+SONUÇ: Yukarıda 1 sayılı bentte açıklanan nedenle davalı vekilinin diğer temyiz itirazlarının REDDİNE, 2 sayılı bentte açıklanan nedenle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 19.01.2011 gününde oybirliğiyle karar verildi.
