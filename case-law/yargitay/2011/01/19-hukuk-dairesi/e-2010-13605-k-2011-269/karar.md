@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13605 E. , 2011/269 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı ile davalılardan Hazine vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+1- Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalı hazine vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddi gerekmiştir.
+2- Davacı vekilinin temyiz itirazlarına gelince, mahkemece davanın kısmen kabulüne dair verilen 26.04.2007 günlü karar davalılar vekilince temyiz edilmesi üzerine, dairemizin 05.10.2009 günlü kararı ile davalıların harçtan sorumlu tutulmalarının doğru olmadığı gerekçesiyle bozulmuştur.
+Mahkemece bozma ilamına uyularak verilen kararda davacının harçtan sorumlu tutulduğu görülmüştür. Davanın reddi hariç harç daima davalıya yükletilir (HUMK.417.md) . Davanın kısmen kabulüne karar verildiğinden davacı yanın harçtan sorumlu tutulması yanlış ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK.nun 438/7.maddesi uyarınca hükmün düzeltilerek onanması uygun görülmüştür.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı hazine vekilinin temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile yerel mahkemenin 10.06.2010 günlü kararının hüküm fıkrasının 1. bendinin son satırında yer alan “...tutulmamasına...” sözcüğünden sonra gelen “...ve davacının sorumlu tutulmasına” sözcükleriyle 2. bendin karardan çıkartılmasına, 2. bent olarak “davacı tarafça yatırılan 193.90 TL peşin harcın hüküm kesinleştiğinde ve talep halinde davacıya iadesine” cümlesinin yazılmasına ve yerel mahkeme hükmünün düzeltilmiş bu şekliyle ONANMASINA, davacının peşin harcının istek halinde iadesine, 19.1.2011 gününde oybirliğiyle karar verildi.
