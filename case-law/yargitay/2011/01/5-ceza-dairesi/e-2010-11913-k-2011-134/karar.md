@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11913 E. , 2011/134 K.
+
+"İçtihat Metni"Suç işlemek için örgüt kurmak, örgüte üye olmak, hırsızlık, mala zarar verme, rüşvet vermek ve konut dokunulmazlığını bozmak suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ankara 12. Ağır Ceza Mahkemesiyle, Çankırı Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çankırı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 12. Ağır Ceza Mahkemesinin 01.09.2010 gün ve 2010/96 E. 2010/92 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.01.2011 tarihinde oybirliğiyle karar verildi.
