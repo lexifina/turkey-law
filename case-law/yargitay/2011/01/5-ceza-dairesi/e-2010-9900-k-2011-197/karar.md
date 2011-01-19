@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/9900 E. , 2011/197 K.
+
+"İçtihat Metni"İnfaz kurumuna yasak eşya sokmaya teşebbüs suçundan sanık ...'in yargılanması sırasında; Salihli 1. Asliye Ceza Mahkemesiyle, Alaşehir 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Salihli 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Alaşehir 2. Asliye Ceza Mahkemesinin 5.5.2008 gün ve 2007/578 E. 2008/173 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.1.2011 tarihinde oybirliğiyle karar verildi.
