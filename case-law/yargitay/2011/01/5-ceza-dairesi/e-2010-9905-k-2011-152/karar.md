@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/9905 E. , 2011/152 K.
+
+"İçtihat Metni"Bakaya kalmak suçundan sanık ...'nın yargılanması sırasında; ... Sulh Ceza Mahkemesiyle, Karapınar Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karapınar Sulh Ceza Mahkemesinin 04.06.2007 gün ve 2007/164 E. 2007/222 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.01.2011 tarihinde oybirliğiyle karar verildi.
