@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/5610 E. , 2011/305 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince hernekadar duruşmalı olarak temyiz edilmiş ise de, miktar itibariyle bu istemin reddi ile incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin taşınmazında 01.10.2000 tarihinden itibaren kiracı olarak bulanan davalı şirketin kira bedellerini ödemediğini, toplam 15.000.-YTL alacağın tahsili için yapılan icra takibinin davalının haksız itirazı nedeniyle durduğunu ileri sürerek itirazın iptaline, %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin taşınmazı 30.07.2005 tarihinde tahliye ettiğini, kira bedelinin 01.10.2000 tarihinden itibaren ödenmediği iddiasının hayatın olağan akışına uygun olmadığını beyan ederek davanın reddini savunmuş, %40 tazminata karar verilmesini istemiştir.
+Mahkemece benimsenen bilirkişi raporu doğrultusunda davacının ..., Siteler, ... Sok.No.96/2’de bulunan taşınmazında 01.03.2002 başlangıç tarihli kira sözleşmesi ile davalının kiracı olarak bulunduğu, 01.08.2005 tahliye tarihine kadar geçen 41 aylık süre için toplam 6.150,00.-TL kira bedelini davacıya ödemediği gerekçesiyle davalının ... 18.İcra Müdürlüğünün 2005/7430 sayılı dosyasında yaptığı itirazın kısmen iptaline, 6.150,00.-TL alacağa takip tarihinden itibaren %12 oranını aşmamak üzere değişen oranlarda yasal faiz işletilerek takibin devamına, tarafların %40 tazminat taleplerinin reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillere gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 19.01.2011 gününde oybirliğiyle karar verildi.
