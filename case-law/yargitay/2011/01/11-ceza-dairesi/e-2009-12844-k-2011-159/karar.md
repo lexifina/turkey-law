@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2009/12844 E. , 2011/159 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği ve dolandırıcılık
+HÜKÜM : 765 S TCK 342/1 mad göre 2 yıl hpc
+5237 S TCK 157/1,53/1 mad göre 1 yıl hp ve 50 gün apc, hak yoksunluğu
+
+1-Resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Daha önce kasıtlı suçlardan kesinleşmiş mahkumiyetleri bulunması nedeniyle 5728 Sayılı Yasa ile değişik CMK.nun 231.maddesinin uygulanma olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 5237 sayılı TCK.nun 7 ve 5252 sayılı Kanunun 9/3 maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK.nun hükümleri olaya uygulanarak lehe Yasa belirlenmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin soruşturmanın eksik yapıldığına, suç unsurlarının oluşmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II-Dolandırıcılık suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarına gelince:
+5237 Sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen dolandırıcılık suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 09.02.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4. ve 104/2 maddeleri uyarınca ORTADAN KALDIRILMASINA, 19.01.2011 gününde oybirliği ile karar verildi.
