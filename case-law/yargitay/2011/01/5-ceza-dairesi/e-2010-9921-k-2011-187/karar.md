@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/9921 E. , 2011/187 K.
+
+"İçtihat Metni"Korku, kaygı veya panik oluşturabilecek şekilde patlayıcı madde kullanmak ve 2911 sayılı Kanuna aykırılık suçlarından sanık ...'in yargılanması sırasında; ... 2. Çocuk Ağır Ceza Mahkemesiyle, ... 3. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Çocuk Mahkemesinin 25.1.2010 gün ve 2010/78 E. 2010/16 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19.1.2011 tarihinde oybirliğiyle karar verildi.
