@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/1995 E. , 2011/155 K.
+
+"İçtihat Metni"
+Dava konusu 113 ada 353 parsel sayılı taşınmazın tespiti, ölü olduğu beyanlar hanesinde belirtilmek suretiyle ... oğlu 06.09.1964 doğumlu Vahdettin Burulday adına yapılmış ise de; nüfus kaydına dosyada rastlanamamıştır. Mahkemece, anılan kişinin tüm mirasçılarını gösterecek şekilde aile nüfus kayıt tablosunun ve mükerrer bir kayıt bulunup bulunmadığına ilişkin hususların ilgili Nüfus Müdürlüğü'nden sorulup saptanarak gelen yazı cevabının dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 19.01.2011 gününde oybirliği ile karar verildi.
