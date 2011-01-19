@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/6770 E. , 2011/282 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili banka ile davalı şirket arasında akdedilen Kısa Vadeli İhracat Kredi Sigorta Poliçesine istinaden davalı şirketin vadeli ihracat bedeli alacağını sigortalattığını, davalının tahakkuk eden sigorta prim borcunu zamanında ödemediğini, alacağın tahsili için girişilen icra takibine davalının itiraz ettiğini, takibin durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, cevap dilekçesi ibraz etmemiş, 27.03.2009 tarihli celsede süresinde mahkemenin yetkisine itirazda bulunarak yetkili mahkemenin ... Asliye Ticaret Mahkemesi olduğunu beyan etmiştir.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, öncelikle davalının yetki itirazına ilişkin olarak dava konusu sigorta sözleşmesi ile ... Mahkemelerinin yetkili kılındığından HUMK’nun 22.maddesi gereğince yetki itirazının yerinde olmadığı, davalının ihracatından dolayı yurt dışındaki muhtelif ülke firmalarından alacağını sigorta ettirmiş olduğu, 2007 yılının 12.ayı ile 2008 yılının 6.ayı arasındaki dönemde, davalı borçlu şirketin alacaklı bankaya 10.954,05 TL borçlu olduğu, davalının 25.10.2008 tarihinde temerrüde düştüğü, talep edilen faiz miktarının yerinde olduğu gerekçesiyle davanın kabulü ile itirazın iptaline, takibin devamına ve icra inkar tazminatına karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 19.01.2011 gününde oybirliğiyle karar verildi.
