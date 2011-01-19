@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/5231 E. , 2011/142 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahte özel evrak tanzimi
+HÜKÜM : 765 s. TCK'nın 102/4.104/2 maddeleri gereğince Düşme
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9.maddeleri hükümleri karşısında; değişen suç vasfına göre sanıklara yüklenen "özel evrakta sahtecilik" suçunun işlendiği tarihin belgenin en son kullanıldığı 22.09.2009 olup, bu suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4 ve 104/2.maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar dolmadığı, ancak zamanaşımını kesen son işlem olan sanıkların savunmalarının alındığı 25.04.2000 ve 27.09.2000 tarihlerinden hüküm tarihine kadar TCK.nun 102/4.maddesinde öngörülen 5 yıllık asli dava zamanaşımı süresinin gerçekleşmesi nedeniyle kamu davasının ortadan kaldırılması gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılanlar vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322.maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4.maddesi uyarınca ORTADAN KALDIRILMASINA, 19.01.2011 gününde oybirliğiyle karar verildi.
