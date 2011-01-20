@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/1760 E. , 2011/183 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... Belediyesi Tüzel Kişiliği tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 359 ada 3 parsel sayılı 95.14 m² yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... Belediyesi Tüzel Kişiliği, dava konusu taşınmazın 30 m² yüzölçümündeki bölümünün adına tescili istemiyle dava açmıştır. Mahkemece davanın reddine, 359 ada 3 parsel sayılı taşınmazın tespit gibi davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... Belediyesi Tüzel Kişiliği tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ... Belediyesi Tüzel Kişiliği'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL temyiz harcının davacı taraftan alınmasına, 20.01.2011 gününde oybirliği ile karar verildi.
