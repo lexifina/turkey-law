@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13246 E. , 2011/392 K.
+
+"İçtihat Metni"Davacı ... vek.Av. ... ile davalı ... vek.Av.... arasında görülen dava hakkında ... Asliye Hukuk Mahkemesinden verilen 21.5.2009 gün ve 307-294 sayılı hükmün temyiz edilmemiş sayılmasına ilişkin Dairemizin 13.7.2010 gün ve 72-8829 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle dosya içerisinde posta giderinin başka yerden gönderildiğine ilişkin bir belge ve kayıt bulunmamasına ve kaldıki HUMK'nun 434/3.maddesinde açıklanan sürenin postaya verme süresi olmayıp, mahkeme veznesine yatırma süresi olmasına göre Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, 2.70.-TL harç ve takdiren 185.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 20.1.2011 gününde oybirliğiyle karar verildi.
