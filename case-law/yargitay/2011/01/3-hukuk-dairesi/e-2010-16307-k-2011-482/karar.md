@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2010/16307 E. , 2011/482 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 2.500 TL alacağın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Temyiz eden tarafın ödemesi gereken harcın alındığına dair belge dosyasında bulunmadığı gibi temyiz dilekçesinde harç pulları da yapıştırılmamıştır.
+Temyiz eden taraftan harç alınmışsa buna ait belgenin dosyasına konulması ve dosyanın temyiz incelemesi yapılmak üzere gönderilmesi, temyiz harcı alınmamışsa hüküm tarihine göre harcın yatırıldığı tarihte temyiz yapılmış sayılacağından H.U.M.K.nun 2494 sayılı kanun ile değiştirilen 432 ve 434. maddelerine göre, temyiz kanuni süresi geçtikten sonra yapılmışsa gerekli kararın verilmesi ve bu hüküm temyiz edilirse gönderilmesi için dosyanın mahalline İADESİNE, 20.1.2011 günü oybirliğiyle karar verildi.
