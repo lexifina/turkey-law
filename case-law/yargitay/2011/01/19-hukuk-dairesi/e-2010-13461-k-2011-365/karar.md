@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13461 E. , 2011/365 K.
+
+"İçtihat Metni"Davacı-karşı davalı ... İnş.Taah.Tes.San.Tic.Ltd.Şti.vek.Av.... ile davalı-karşı davacı ... Tes.Paz.Paz.Ltd.Şti.vek.Av.... davalı: ... Teknik Plastik Boru ve Elamnları San.Tic.A.Ş vek.Av..... arasında görülen dava hakkında ... 1.Asliye Ticaret Mahkemesinden verilen 12.06.2009 gün ve 377-269 sayılı hükmün bozulmasına ilişkin Dairemizin 15.07.2010 gün ve 10533-9047 sayılı ilamına karşı davalı-karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle bozma ilamındaki gerekçenin birleşen davayı da kapsamasına göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan davalı-karşı davacı vekilinin karar düzeltme isteminin REDDİNE, 2.70.-TL harç ve takdiren 185.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 20.01.2011 gününde oybirliğiyle karar verildi.
