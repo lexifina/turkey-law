@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/9460 E. , 2011/444 K.
+
+"İçtihat Metni"1-... vekili avukat ... ile 1-... vekili avukat ... 2-..., ..., ..., ..., ..., ..., ..., Dahili Davalılar 1-... 2-... aralarındaki dava hakkında Türkoğlu Asliye Hukuk Mahkemesinden verilen 13.10.2010 gün ve 127-244 sayılı hükmün davalılar avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Mahkeme kararı davalılar ...,... ve ...’ya Tebligat Kanununun 35. maddesine göre tebliğ edilmiştir. Tebligat Kanununun 10. maddesinde “Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır.” hükmü düzenlenmiştir.Adı geçen davalılara dosya kapsamında mevcut, bilinen en son adreslerinde usul ve yasaya uygun karar tebliği yapılmamış olup doğrudan Tebligat Kanununun 35.maddesine göre yapılan tebligatlar usul ve yasaya aykırıdır. Anılan yasa hükmü de dikkate alınarak mahkeme kararının davalılar ...,... ve ...’ya Tebligat Yasası hükümlerine uygun olarak tebliğ edilmesi ve temyiz süresi geçirildikten sonra iadesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.1.2011 gününde oybirliğiyle karar verildi.
