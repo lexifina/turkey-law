@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/6330 E. , 2011/420 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ipoteğin terkini davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkiline ait taşınmazın dava dışı ... Temizlik Güvenlik Ltd.Şti.nin davalı bankadan aldığı kredilerin teminatı olarak ipotek ettirildiğini, adı geçen dava dışı şirketin tüm kredi borcunun ödenmesine rağmen davalı bankanın dava konusu ipoteği terkin etmediğini, bu nedenle dava açma zarureti doğduğunu belirterek, ipoteğin kaldırılmasını talep ve dava etmiştir.
+Davalı banka vekili, davacının verdiği 31.8.2005 tarihli ipotek resmi senedinin şartlar kısmının 1.maddesinde ipoteğin dava dışı ... Ltd.Şti.nin kefalet borçlarını da kapsadığının belirtildiği, dava dışı ... Ltd.Şti.nin yine dava dışı ... Temizlik Gıda Ltd.Şti.nin müvekkili bankadan aldığı kredinin kefili olduğunu ve bu kredi borcunun halen devam ettiğini bu nedenle de ipoteğin terkin edilmediğini, açılan davanın haksız olduğunu öne sürerek reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda, davacı ile davalı banka arasında imzalanan ipotek sözleşmesinde, ipoteğin, dava dışı ... Temizlik Ltd.Şti.nin her türlü doğmuş ve doğacak asıl ve kefalet borçlarının teminatı olduğu hususunun hüküm altına alındığı ... Ltd.Şti.nin kefil olduğu dava dışı borçlu ... Temizlik Gıda Ltd.Şti.nin kredi borcunun halen ödenmediği, bu nedenle ipoteğin teminat yükümlülüğünün halen devam ettiği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 20.1.2011 gününde oybirliğiyle karar verildi.
