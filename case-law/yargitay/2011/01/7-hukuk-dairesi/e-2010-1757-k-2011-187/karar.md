@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/1757 E. , 2011/187 K.
+
+"İçtihat Metni"
+Dava ve temyize konu 321 ada 47 parsel sayılı taşınmaza, doğu sınırında komşu bulunan Fakılar Köyü kadastro çalışma alanı içinde kalan taşınmazların ada ve parsel numaraları belirlenerek, tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Devlet Arşivleri Genel Müdürlüğünden, dava konusu iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.01.2011 tarihinde oybirliği ile karar verildi.
