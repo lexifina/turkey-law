@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2008/4802 E. , 2011/912 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Haksız rekabet
+HÜKÜM : Sanık ... hakkında emirlere muhalefet suçundan açılan kamu davasının TCK'nun 102/5,104/2 maddeleri uyarınca ortadan kaldırılmasına, diğer sanıkların hükümlülüklerine ve ertelemeye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Sanık ... müdafiinin 765 sayılı TCK'nun 526.maddesine aykırılık suçundan verilen hükme yönelik temyizine göre yapılan incelemede;
+Bulundurulması bizatihi suç teşkil etmeyen markasız üç adet tüpün sanığa iadesine karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden CMUK'nun 322.maddesi uyarınca, bulundurulması bizatihi suç teşkil etmeyen markasız üç adet tüpün sanığa iadesine karar verilmesi ve sair kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, oybirliğiyle,
+II - Sanıklar ..., ... ve ... hakkında haksız rekabet suçundan TTK'nun 64. maddesine aykırılık suçundan verilen hükmün incelenmesinde;
+Hükmolunan cezanın nevi ve miktarına ve iadesine karar verilen eşyaların bilinen değerine göre 21 Temmuz 2004 gün ve 25529 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5219 sayılı kanunun 3/B maddesi ile değişik 1412 sayılı CMUK.nun 305/1 ve 5219 sayılı kanunun 2/A-c maddesi ile değişik 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 427.maddelerine göre hükmün temyizi kabil bulunmadığından 5320 sayılı yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 317.maddeleri uyarınca sanıklar ..., ... ve ... müdafilerinin temyiz talebinin REDDİNE, 20.1.2011 günü oyçokluğuyla karar verildi.
+KARŞI OY
+Her ne kadar Yargıtay Ceza Genel Kurulunun 2.5.1994/97-126; 19.9.2006/180-195; 21.6.2005/61-82 ve 24.3.2009/237-71 gün ve sayılı kararlarında belirtildiği üzere, hükmün temyiz edilebilir olup olmadığının hüküm tarihindeki yasal düzenlemeler dikkate alınmak suretiyle belirlenmesinin gerektiği savunulabilirse de; Anayasa Mahkemesinin 7.10.2010 tarihinde yürürlüğe giren 23/072009 tarihli ve 2006/65-2009/114 sayılı kararıyla 1412 sayılı CMUK.nun 305/1.maddesindeki temyiz edilebilirliğe sınır getirilmesine ilişkin kuralın iptal edilmesi nedeniyle iptal kararının yürürlüğe girdiği anda yürürlüğe giren usul kuralı nedeniyle temyiz yeteneğinin belirlenmesinin gerekmesi ve inceleme tarihindeki 1412 sayılı yasanın 305.maddesine göre mahkumiyet kararlarının temyiz edilebilirliği bakımından sınır bulunmadığından ve inceleme tarihine göre kararın verilebilecek cezanın nevi ve miktarına bakılmaksızın temyiz edilebilir olduğunu düşündüğümüzden sayın çoğunluğun kararına katılmamaktayız.
