@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/8772 E. , 2011/495 K.
+
+"İçtihat Metni"Kosgeb vekili avukat ... ile ... Besicilik Et ve Et Ürünleri Gıda San. Ltd. Şti aralarındaki dava hakkında ... 9. Asliye Ticaret Mahkemesinden verilen 24.9.2009 gün ve 249-475 sayılı hükmün taraflar avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Mahkeme kararının davalı vekiline tebliğine ilişkin tebligat parçasının incelenmesinde; tebligat belgesi üzerinde, “ Muhatabın işe gittiğini, aynı işyerinde daimi çalıştığını beyan eden ehil yetkili işçisi ... imzasına tebliğ edilmiştir. Tarih: 21.12.2009 ” yazılı olmasına rağmen, aynı tebligat parçasında ... ’ün imzasının altında 18.12.2009 tarihinin yazılı bulunduğu ve bu itibarla kararın davalı tarafa hangi tarihte tebliğ edildiği hususunda tereddüt oluştuğundan, kararın davalı tarafa hangi tarihte tebliğ edildiğinin ilgili posta idaresinden de sorularak buna ilişkin belgenin eklenmesi ve dosyanın tekrar temyiz incelemesi yapılmak üzere dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.1.2011 gününde oybirliğiyle karar verildi.
