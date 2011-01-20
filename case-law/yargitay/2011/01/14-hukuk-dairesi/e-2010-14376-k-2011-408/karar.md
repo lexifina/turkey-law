@@ -1,0 +1,10 @@
+(Kapatılan)14. Hukuk Dairesi 2010/14376 E. , 2011/408 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar, arasındaki tapu iptali tescil davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 08.07.2010 gün ve 2010/6979-7977 sayılı ilamiyle onanmasına karar verilmişti. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KARAR
+HUMK’nun 440/III-1 maddesi uyarınca miktar veya değeri 9.350 TL den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin kararlara karşı karar düzeltme yoluna gidilemez.
+Somut olayda da, dava değeri 9.350 TL den az olduğuna göre ilamımıza karşı anılan madde uyarınca karar düzeltme yoluna gitme olanağı yoktur.
+Bu nedenlerle, karar düzeltme istemini içeren dilekçenin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan gerekçelerle, karar düzeltme istemini içeren dilekçenin REDDİNE, peşin alınan harçların geri verilmesine, 20.01.2011 tarihinde oybirliği ile karar verildi.
