@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2009/365 E. , 2011/184 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : ..., ...: Beraat
+...: 765 sayılı TCY'nın 504/7, 80, 522/1, 59/2 md.leri uyarınca erteli 7 ay 23 gün hapis ve 35 YTL adli para cezası
+
+I-5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklar ... ve ...’e yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, sanıkların sorgularının yapıldığı 16.09.2004 ve 24.06.2005 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen adı geçen sanıklar hakkındaki hükümlerin bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar ... ve ... hakkında “nitelikli dolandırıcılık” suçundan açılan kamu davalarının gerçekleşen asli dava zamanaşımları nedeniyle 765 sayılı TCK.nun 102/4. maddesi uyarınca ORTADAN KALDIRILMASINA,
+II-Sanık ... müdafiinin, adı geçen sanık hakkında kurulan mahkûmiyet hükmüne yönelik temyiz itirazlarına gelince:
+Hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren ve sanık lehine sonuç doğuran 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231. maddesi gereğince, sanık ... hakkında “hükmün açıklanmasının geri bırakılması”na karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen adı geçen sanık hakkındaki hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince istem gibi BOZULMASINA, 20.01.2011 gününde oybirliğiyle karar verildi.
