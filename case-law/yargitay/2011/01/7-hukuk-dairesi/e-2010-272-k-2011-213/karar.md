@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/272 E. , 2011/213 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Yerel mahkemece oluşturulan karar tarihine göre Hukuk Usulü Muhakemeleri Kanununun 3156 sayılı Kanunla değişik 432/1 maddesi hükmünce temyiz yoluna başvurma süresi 15 gündür. Temyiz eden davacı ... vekili ...'e hükmün tebliğ edildiği 10.04.2008 günü ile temyiz dilekçesinin mahkemeye verildiği 6.7.2008 günü arasında yasada öngörülen 15 günlük yasal süre geçmiştir. 01.03.1990 gün ve 3/4 sayılı Yargıtay İçtihatları Birleştirme Kararı uyarınca süresinden sonra yapılan temyiz istemleri hakkında yerel mahkemece red kararı verilebileceği gibi Yargıtay tarafından da temyiz isteminin reddine karar verilebileceği açıklandığından davacı tarafın temyiz isteminin süre yönünden REDDİNE, peşin alınan 82,80 TL temyiz harcının istek halinde davacı tarafa iadesine, 21.01.2011 gününde oybirliği ile karar verildi.
