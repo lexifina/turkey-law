@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/17140 E. , 2011/207 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 213 s.y.ya muhalefet
+HÜKÜM : Sanığın, 213 S.Y.nın 359/b-1, 765 S.Y.nın, 80, 59/2 maddelerine göre 2 kez 17 gün 15 gün hapis cezası ile cezalandırılmasına ilişkin kararda temyiz isteminin reddi
+
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 30.06.2009 gün, 5-81/196 sayılı kararında gösterildiği üzere sanığın yokluğunda verilen hükümde, yasa yoluna başvuru süresinin başlangıcının usulüne göre uygun olarak gösterilmediği, bu nedenle sanık müdafiinin temyizinin süresinde kabul edilmesi gerektiği cihetle; temyiz isteminin reddine ilişkin ek karar kaldırılarak incelenip gereği görüşüldü;
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; yüklenen suçların tabi oldukları suç tarihlerinde yürürlükte bulunan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçların işlendiği tarihlerden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 21.01.2011 gününde oybirliği ile karar verildi.
