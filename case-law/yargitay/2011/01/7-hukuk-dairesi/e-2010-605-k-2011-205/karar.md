@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/605 E. , 2011/205 K.
+
+"İçtihat Metni"1-Dava konusu 101 ada 211 parsel sayılı taşınmazla ilgili dava dilekçesi dosya içinde bulunmadığından, dava dilekçesi tefrik edilen dosyalardan araştırılıp temin edilerek dosya içine konulmasına,
+2-Mahkemece tefrik kararı verilen 101 ada 209, 210, 218 ve 106 ada 218, 220 ve 222 parsellerin davalı oldukları sırasıyla 2009/145, 143, 141, 147, 146, 144 esas sayılı dava dosyaları getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.01.2011 gününde oybirliği ile karar verildi.
