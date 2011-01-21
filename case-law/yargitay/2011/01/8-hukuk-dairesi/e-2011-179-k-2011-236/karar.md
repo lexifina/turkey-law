@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2011/179 E. , 2011/236 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Mülkiyetin tespiti
+
+K A R A R
+
+Taraflar arasındaki uyuşmazlık kooperatif devir sözleşmesinden kaynaklanan mülkiyetin tespiti istemine ilişkin bulunduğundan 2797 sayılı Yargıtay Kanununun 14. maddesi gereğince, hükme yöneltilen temyiz itirazlarını inceleme görevi Yüksek Yargıtay (11.) Hukuk Dairesine ait olmakla gereği için dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE, 21.01.2011 tarihinde oybirliğiyle karar verildi.
