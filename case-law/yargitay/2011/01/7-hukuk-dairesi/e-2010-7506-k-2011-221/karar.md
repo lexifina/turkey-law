@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/7506 E. , 2011/221 K.
+
+"İçtihat Metni"
+282 ada 18 ve 282 ada 17 parsel sayılı taşınmazlar iskanen oluşan tapu kayıtlarına dayanılarak tespit edilmiştir. 282 ada 18 parsel sayılı taşınmaza uygulanan 22.2.1933 tarih 245 ve 8.10.1933 tarih 16 sayılı tapu kayıtları ile 282 ada 17 parsele uygulanan 1940 tarih 16, 1943 tarih 22 sayılı tapu kayıtlarının dayanağı iskan kayıtları ve haritasının onaylı örneklerinin ilgili yerlerden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.01.2011 gününde oybirliği ile karar verildi.
