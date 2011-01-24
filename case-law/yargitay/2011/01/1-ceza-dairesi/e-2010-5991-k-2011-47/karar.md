@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/5991 E. , 2011/47 K.
+
+"İçtihat Metni"...'u kasten öldürmekten, ...'yı da kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'nin bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KARŞIYAKA) İkinci Ağır Ceza Mahkemesinden verilen 02.03.2010 gün ve 4/65 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın kasten adam öldürme ve öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve öldürmeye teşebbüs suçu nedeniyle tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, suçların vasfına, yasal savunmaya, kasten insan öldürme suçunda haksız tahrikin varlığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 24.01.2011 gününde oybirliği ile karar verildi.
