@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/3098 E. , 2011/73 K.
+
+"İçtihat Metni"Kastın aşılması suretiyle ...'i öldürmekten sanık ...'nin yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BAKIRKÖY) Sekizinci Ağır Ceza Mahkemesinden verilen 10/06/2008 gün ve 219/261 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Sanığın adli sicil kaydına göre; Silivri Sulh Ceza Mahkemesi’nin 21.03.2005 tarih 44-323 sayılı ilamı ile 765 sayılı TCK.nun 421/2, 647 sayılı Yasanın 4 ve 6. maddeleri uyarınca aldığı 2.079,00 TL. para cezasının suç tarihi olan 26.04.2007'den önce 17.06.2005 tarihinde kesinleştiğinin anlaşılması karşısında, tekerrür nedeniyle 5237 sayılı TCK.nun 58. maddesinin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Oluşa, dosya içeriğine ve gösterilen gerekçeye göre; suçun kastı aşan yaralama sonucu öldürme olarak nitelendirilmesinde isabetsizlik görülmediğinden, tebliğnamedeki, suç vasfının bilinçli taksirle öldürme olduğuna yönelen bozma düşüncesi benimsenemiştir.
+3- Toplanan deliller karar yerinde incelenip, sanık ...’in suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin yetersiz gerekçeye, suç niteliğine, tahrik nedeniyle indirim yapılması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünceye aykırı olarak ONANMASINA, 24 / 01 / 2011 gününde oybirliği ile karar verildi.
