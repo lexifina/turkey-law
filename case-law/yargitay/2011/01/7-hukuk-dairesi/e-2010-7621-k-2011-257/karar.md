@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2010/7621 E. , 2011/257 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı ..., Hazine adına tespit yapılan 2276 parselin tapulu taşınmazı olduğuna dayanarak dava açmıştır. Kadastro Müdürlüğü Düziçi İlçesi Ellek Beldesinde askı ilanına çıkartılan 2364 parselden başlayan 3135 parsel de son bulan taşınmazlar olduğu 2276 parsel sayılı taşınmazın tutanağı bulunmadığını bildirmiştir.
+Mahkemece davacının davasının 3402 sayılı Yasanın 28/2 maddesi uyarınca davanın açılmamış sayılmasına karar verilmiş; hüküm, vekalet ücretine yönelik olarak davalı Hazine tarafından temyiz edilmiştir.
+Davalı Hazine'nin temyizi yargılama giderlerinden sayılan vekalet ücretine yöneliktir. Davanın niteliği ve önemi dosya içeriği ile 3402 sayılı Kadastro Kanununun 31 ve 36. maddesi gereğince davalı vekilinin sarfettiği emek ve mesaisi dikkate alındığında takdiren 500 TL vekalet ücretinin hüküm altına alınması gerekir.
+Davalı Hazine'nin temyiz itirazları bu nedenlerle yerinde ise de yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden hüküm fıkrasına 5 numaralı bent olarak "davalı kendisini vekille temsil ettirdiğinden Kadastro Kanununun 31. maddesi uyarınca takdiren 500 TL vekalet ücretinin davacıdan alınarak davalı Hazine'ye verilmesine" sözlerinin yazılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, hüküm düzeltilerek onandığından ve Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.01.2011 gününde oybirliği ile karar verildi.
