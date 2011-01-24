@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/6337 E. , 2011/26 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten sanık ..., işbu suça yardımdan sanık ...'nin yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (SEYDİŞEHİR) Ağır Ceza Mahkemesinden verilen 09.09.2009 gün ve 115/119 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in kasten öldürme, sanık ...'nin kasten öldürmeye yardım suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, sanık ...'in suçu yönünden cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi, sanık ...'in suçu yönünden cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmediğinden, sanık ... müdafiinin meşru müdafaa şartlarının varlığına, tahrik nedeni ile yapılan indirimin az olduğuna vesaireye, sanık ... müdafiinin sübuta, gerekçenin yeterli olmadığına vesaireye yönelen, müdahiller vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanıklar hakkında kurulan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına ve tutukluluk süresine göre sanık ...'in tahliye isteminin reddine 24.01.2011 gününde oybirliği ile karar verildi.
