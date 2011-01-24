@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/2041 E. , 2011/297 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtayca duruşmalı olarak incelenmesi istenilmiş ve isteğin süresinde olduğu anlaşılmış ise de duruşma masrafları yatırılmadığından duruşma isteminin reddine, dosyanın duruşmasız olarak incelenmesine karar verildi. Gereği görüşüldü:
+Davacı ...'ın temyizi mahkemece iki ayrı davanın birleştirilmesi ile ilgili hükme ilişkindir. Kural olarak 1086 sayılı HUMK.nun 48. maddesi hükmü uyarınca, aynı mahkemede görülmekte olan davalar yönünden verilmiş birleştirme ve ayırma hususundaki kararlar hakkında; ancak, hükümle birlikte temyiz yoluna gidilebilir. Bu itibarla davacı ...’ın, HUMK.un 432/4. bendine göre temyiz isteminin mahkemece reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ...’ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 24.01.2011 gününde oybirliği ile karar verildi.
