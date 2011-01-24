@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/7773 E. , 2011/298 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : CMK 296/1 m.temyiz talebinin reddine dair
+
+Hükümlü hakkında düzenlenen 09.05.2010 tarihli tebliğnamenin başlık bölümünde incelenecek kararın Aydın 1.Ağır Ceza Mahkemesinin 13.06.2005 tarihli kararı olduğu, uygulamanın temyiz isteminin reddine ilişkin bulunduğu, 06.01.2009 tarihinde tebellüğ edilip 07.01.2009 günü temyiz edildiğinin bildirildiği halde tebliğnamenin görüş içeren bölümünde Aydın 2.Ağır Ceza Mahkemesinin 14.11.2008 gün, 2008/1108 değişik iş sayılı itirazın reddine ilişkin kararının kesin olması nedeniyle temyiz isteminin reddine karar verilmesi talep edildiği cihetle, dosya içeriğine göre 1. Ağır Ceza Mahkemesinin 15.10.2008 gün, 2008/1127 Değişik İş sayılı kararına yönelik itiraz üzerine aynı yer 2.Ağır Ceza Mahkemesince 14.11.2008 gün, 2008/1108 değişik iş sayılı karar ile itirazın reddine karar verilmiş, bu karara yönelik temyiz istemi ise 1.Ağır Ceza Mahkemesinin 15.12.2008 gün, 2004/180 Esas, 2005/209 sayılı ek karar ile reddolunmuş ve 15.12.2008 günlü anılan ek karara yönelik 07.01.2009 tarihli dilekçe ile vaki temyiz istemi üzerine dosya Yargıtay C.Başsavcılığına gönderilmiş olup tebliğname temyiz istemine konu 15.12.2008 tarihli ek karara ilişkin bir görüş içermediğinden ek tebliğname düzenlenmek üzere dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 24.01.2011 gününde oybirliği ile karar verildi.
