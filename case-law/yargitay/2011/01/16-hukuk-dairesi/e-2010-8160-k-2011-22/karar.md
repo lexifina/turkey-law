@@ -1,0 +1,5 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8160 E. , 2011/22 K.
+
+"İçtihat Metni"MAHKEMESİ :AĞIR CEZA MAHKEMESİ
+
+İİK’nun 311, 331, 332.maddelerine muhalefet etmek suçlarından sanıklar ... ve İlker Karahüseyin haklarında C.Savcılığına yapılan şikayet üzerine,14.1.2010 gün ve 2009/2716 soruşturma 2010/3 nolu karar ile C.Başsavcılığın görevsizliğine dair karara yapılan itiraz sonucunda, itiraza konu kararın kovuşturmaya yer olmadığı mahiyetinde olmaması nedeniyle karar verilmesine yer olmadığına karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının tetkiksiz iade istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:Keşan C.Başsavcılığının 14.1.2010 gün ve 2009/2716 soruşturma, 2010/3 nolu kararına karşı, Kırklareli Ağır Ceza Mahkemesince verilen karar kesin nitelikte bulunduğundan, temyiz yasa yolu incelemesine tabi bulunmayan dosyanın incelenmeksizin mahalline İADESİNE, 24.01.2011 gününde oybirliğiyle karar verildi.
