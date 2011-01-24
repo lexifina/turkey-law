@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2010/18083 E. , 2011/681 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava, taraflar arasındaki sözleşme ilişkisinden kaynaklanan alacağa ilişkindir.
+Davanın bu niteliğine göre inceleme görevi Yargıtay 13.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 13.Hukuk Dairesine gönderilmesine, 24.01.2011 gününde oybirliğiyle karar verildi.
