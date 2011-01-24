@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/15810 E. , 2011/311 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 213 sayılı Yasanın 359/b-1, 765 sayılı TCK.nun 59/2, 5237 sayılı TCK.nun 53/1, 647 sayılı Yasanın 6.maddeleri uyarınca 15 ay hapis cezasıyla cezalandırılmasına, hak kullanımından yoksun bırakılmasına ve ertelenmesine dair
+
+İddianamede iki ayrı takvim yılında “sahte fatura düzenlemek” suçlarıyla ilgili dava açılmış olmasına göre, suça konu sahte faturaların düzenlendiği her yıl için 213 Sayılı Vergi Usul Kanunun 359/b-1 ve TCK’nun 80. maddeleri uyarınca ayrı ayrı iki kez hüküm kurulması gerekirken yazılı şekilde tek uygulama yapılması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, 5237 sayılı TCK. nun 7 ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca lehe yasa belirlendikten sonra CMK nun 231. maddesinin uygulanmama gerekçesi de gösterilerek verilen hükümde eleştirilen husus dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin soruşturmanın eksik yapıldığına, fazla ceza verildiğine ilişen ve yerinde görülmeyen temyiz itirazlarının reddine ancak:
+Sanık hakkında lehe olan 765 Sayılı TCK. nun 59.ile 647 sayılı yasanın 6. maddelerinin uygulanmış bulunmasına göre 765 sayılı TCK. nunda yer almayıp, 5237 Sayılı TCK.nu uyarınca hükmolunan hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanabilen 5237 Sayılı Yasanın 53. maddesinin de tatbiki suretiyle karma uygulama yapılması,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki 5237 Sayılı TCK. nun 53. maddesinin uygulanmasına ilişkin kısmın çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.01.2011 gününde oybirliği ile karar verildi.
