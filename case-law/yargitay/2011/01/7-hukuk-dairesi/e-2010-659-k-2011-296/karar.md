@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/659 E. , 2011/296 K.
+
+"İçtihat Metni"
+Dava konusu taşınmazların bulunduğu kadastro çalışma alanı içerisinde davacı ...’ın miras bırakanı olan babası ... ..., dedesi ... ve bayii ... ... adına kayıtsız ve belgesizden taşınmaz mal tespit ya da tescil edilip edilmediği Tapu Sicil Müdürlüğü, Kadastro Müdürlüğü ve Hukuk Mahkemeler Yazı İşleri Müdürlüğünden ayrı ayrı sorularak tespiti, varsa tespit tutanaklarının onaylı örneklerinin Tapu Sicil Müdürlüğünden, tescil dosyasının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 24.01.2011 gününde oybirliği ile karar verildi.
