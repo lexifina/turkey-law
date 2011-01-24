@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2010/18685 E. , 2011/835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 14.07.2010 gün ve 2010/8488 Esas - 2010/14639 Karar sayılı ilama karşı davacılar vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+-K A R A R-
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davada, mahkemece davanın kabulüne dair verilen hüküm, davalı idare vekilinin temyizi üzerine Dairemizce; dava konusu taşınmaza el atıldığı tarihin belirlenmesi ve 04.11.1983 tarihinden önce el atıldığının anlaşılması halinde tarafların 5999 sayılı Yasa uyarınca uzlaşma yoluna gitmeyi isteyip istemedikleri yönünden bozulmuş, bu karara karşı davacı vekili, dava konusu taşınmaza 1983 tarihinden sonra el atıldığını ve idare ile uzlaşma yoluna gitmeyeceğini belirterek belgeler sunmuş olduğundan, karar düzeltme isteminin kabulüne, Dairemizin 14.07.2010 gün ve 2010/8488-14639 sayılı Bozma kararının kaldırılmasına karar verildikten sonra işin esasının incelenmesinde;
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahallinde yapılan keşif sonucu, taşınmazın dava tarihindeki bedelinin, ikisi teknik ve birisi de mahalli bilirkişiden oluşan üç kişilik bilirkişi kurulunca düzenlenen rapor ile tespit edilmesi ve davalı idareden tahsiline karar verilmesi doğru olduğu gibi, el atılan taşınmaz, yol durumuna dönüştürüldüğünden, 4721 sayılı T.M.K’nun 999.maddesi uyarınca tapudan terkinine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davacıdan peşin alınan karar düzeltme harcının istenildiğinde iadesine davalı idareden aşağıda yazılı kalan onama harcının alınmasına, peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine, 24.01.2011 gününde oybirliğiyle karar verildi.
