@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2010/14098 E. , 2011/539 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı Boğaziçi Elektrik Dağıtım AŞ vekili Avukat ... tarafından, davalı ... aleyhine 12/08/2009 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 05/10/2010 günlü kararın Yargıtay’ca incelenmesi davacı ve davalı vekilleri taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince; dava, indirimli tarife uygulanması nedeniyle ödenen paranın rücu yolu ile alınması istemine ilişkindir.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 12. maddesi uyarınca dava konusunun para veya para ile değerlendirilebilir olması durumunda avukatlık ücreti, Tarife’nin üçüncü kısmına göre nispi olarak belirlenir.
+Yerel mahkemece, davacının isteminin zamanaşımı nedeniyle reddedildiği gözetilerek, davalı yararına yukarıda açıklanan Tarife gereğince nispi avukatlık ücreti hesap ve takdir edilmesi gerekirken, maktu avukatlık ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası’nın 438/7. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle hüküm bölümünün davalı yararına avukatlık ücreti takdirine ilişkin 4 nolu bendinde yer alan "...1.000,00..." biçimindeki sayı dizisinin silinerek yerine "...2.556,24..."sayı dizisinin yazılmasına; davacının tüm, davalının öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine 24/01/2011 gününde oybirliğiyle karar verildi.
