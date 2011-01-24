@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7538 E. , 2011/3 K.
+
+"İçtihat Metni"MAHKEMESİ : ADANA 1. İCRA MAHKEMESİ
+
+Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticarî işletmenin borçlarını kısmen veya tamamen ödememesi suçundan sanık ... hakkında açılan davanın İİK’nun 347 ve 349.maddeleri gereğince düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suç İİK’nun 333/a maddesinde, “Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticarî işletmenin borçlarını kısmen veya tamamen ödemeyerek alacaklıları zarara soktukları takdirde” şeklinde düzenlenerek cezalandırma öngörüldüğüne göre, takibin kesinleştiği tarih itibariyle borçlu şirketin borcu ödeme gücüne sahip olup olmadığı bilirkişi marifetiyle saptanarak, borcu ödeme gücüne sahip olduğunun belirlenmesi halinde, bu kez ödeme emrinde verilen süredeki son günün suç tarihi olarak kabulü ile buna göre şikayetin süresinde yapılıp yapılmadığı, sonucuna göre bu defa delil durumuna göre sanığın hukuki durumunun takdiri yerine eksik inceleme ile yazılı şekilde karar verilmesi,
+Kabule göre de; İİK’nun 347.maddesi gereğince şikayet hakkının düşürülmesi yerine,davanın düşürülmesine karar verilmesi,
+İsabetsiz olduğundan temyiz itirazları yerinde görülmekle hükmün istem gibi BOZULMASINA, 24.01.2011 gününde oybirliğiyle karar verildi.
