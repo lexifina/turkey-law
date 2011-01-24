@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/709 E. , 2011/311 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurma, tefecilik, santaj ve hakaret suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İstanbul 13. Ağır Ceza Mahkemesiyle, Bursa 10. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 13. Ağır Ceza Mahkemesinin 17.8.2010 gün ve 2010/162 E. 2010/178 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.1.2011 tarihinde oybirliğiyle karar verildi.
