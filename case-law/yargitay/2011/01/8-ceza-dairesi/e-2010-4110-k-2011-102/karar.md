@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2010/4110 E. , 2011/102 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, suç işlemek amacıyla kurulan örgütü yönetme, üye olma, dolandırıcılık, nitelikli hırsızlık ve mühürde sahtecilik
+HÜKÜM : Sanıklar ..., ..., ..., ..., ... ve ...'ın suç işlemek amacıyla kurulan örgüte üye olma ve resmi belgede sahtecilik suçlarından hükümlülüklerine;
+sanıklar ... ve ...'un nitelikli hırsızlık ve suç işlemek amacıyla kurulan örgüte üye olma suçlarından hükümlülüklerine; sanık ... nun nitelikli hırsızlık suçundan hükümlülüğüne; sanık ...'nin suç işleme amacıyla kurulan örgütü yönetme, resmi belgede sahtecilik, nitelikli hırsızlık ve dolandırıcılık suçlarından hükümlülüğüne; sanık ...'ün resmi belgede sahtecilik, suç işlemek amacıyla kurulan örgüte üye olma ve mühürde sahtecilik suçlarından hükümlülüğüne;
+sanıklar ... ve ...'in resmi belgede sahtecilik suçundan hükümlülüklerine; sanık ...'nın suç işlemek amacıyla kurulan örgüte üye olma, resmi belgede sahtecilik ve dolandırıcılık suçlarından hükümlülüğüne; sanık ...'in suç işlemek amacıyla kurulan örgütü yönetme ve resmi belgede sahtecilik suçlarından hükümlülüğüne ve müsadereye
+Gereği görüşülüp düşünüldü:
+
+Sanık ... ve müdafiinin yokluğunda karar verilmiş olmakla birlikte gerekçeli kararın sanık müdafii yerine sanığa tebliğ edildiği ve yokluğunda karar verilen sanık ... müdafiinin ise müdafiilik görevinin sona erdiğini bildirerek iadesi üzerine ve Yargıtay Cumhuriyet Başsavcılığı'nın bu nedenle gerekçeli kararın bizzat sanığa tebliği için dosyayı mahkemesine iade etmiş olmasına karşın yeniden sanık müdafiine tebligat yapılmış olması müdafiinin aynı nedenle tebligatı iade ettiği gözetilerek gerekçeli kararın sanık ... müdafii Av. ... ile sanık ...'a tebliğ edilerek, alındı belgesinin ve verilir ise gerekçeli temyiz dilekçesinin içerisine konmasından sonra dosyanın iade edilmek üzere mahalline gönderilmesi için incelenmeksizin Yargıtay C.Başsavcılığına (TEVDİİNE), 24.1.2011 gününde oybirli- ğiyle karar verildi.
