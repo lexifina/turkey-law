@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/9035 E. , 2011/598 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali-tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalılara ait taşınmazı 17.8.2000 Tarihli gayrimenkul satış vaadi sözleşmesi ile satın aldığını, tapu kaydının tarafına verilmediğini ileri sürerek tapu kaydının iptali ile adına tasciline karar verilmesini istemiş, bilahare verdiği ıslah dilekçesi ile taşınmazın davalılarca açılan izale-i Şuyu davası sonucunda satışına karar verildiğini belirterek davalıların payına düşen bedellerin tahsiline karar verilmesini istemiştir.
+Davalılar, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, davalılara ait taşınmazı 17.8.2000 Tarihli gayrimenkul satış vaadi sözleşmesi ile satın aldığını, tapu kaydının tarafına verilmediğini ileri sürerek tapu kaydının iptali ile adına tasciline karar verilmesini istemiş, bilahare verdiği ıslah dilekçesi ile taşınmazın davalılarca açılan izale-i Şuyu davası sonucunda satışına karar verildiğini belirterek, davalıların payına düşen bedellerin tahsili istemi ile eldeki davayı açmıştır. Mahkemece, davacının dava tarihi itibariyle hakkının doğmadığını belirterek, davanın reddine karar verilmiştir. Davacının gayrimenkul satış vaadi sözleşmesi ile satın aldığı, taşınmaz devrinin tarafına yapılmadığı açık oulp davalılarca İzale-i Şuyu davası açılmakla satış vaadinden doğan yükümlülüklerini yerine getirmeyecekleri anlaşılmaktadır. Öyle olunca davacı taşınmazın dava tarihindeki rayiç bedelini isteyebilir. Taşınmazın İzale-i Şuyu davası sonucunda satışa çıkarılması davacının rayiç bedel istemisine engel değildir. Mahkemece mahallinde keşif yapılarak bilirkişi marifetiyle taşınmazın dava tarihindeki rayiç bedelinin tespit edilerek sonucuna uygun karar verilmesi gerekirken aksi düşüncelerle yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA, peşin alınan 15.60 TL. temyiz harcının istek halinde iadesine, 24.1.2011 gününde oybirliğiyle karar verildi.
