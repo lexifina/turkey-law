@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/219 E. , 2011/101 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 135 ada 27 ve 191 ada 4 parsel sayılı 628,18 ve 37.141,39 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ... ve ... adına tespit edilmiştir. Davacı ... Köyü Tüzel Kişiliği temsilcisi, yasal süresi içinde çekişmeli taşınmazların köye ait olduğu iddiasına dayanarak 135 ada 27 ve 191 ada 4 sayılı parsele yönelik dava açmıştır. Yargılama sırasında Hazine 191 ada 4 sayılı parselin devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda Köy Tüzel Kişiliğinin davasının reddine, müdahil Hazinenin davasının kısmen kabulü ile 191 ada 4 sayılı parselin fen bilrkişi raporunda (A) harfi ile gösterilen bölümünün davacı Hazine adına ham toprak niteliği ile tesçiline, taşınmazın geriye kalan bölümünün tespit gibi tesçiline karar verilmiş; hüküm, davacı ... Köyü Tüzel Kişiliği temsilcisi ile müdahil Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.01.2011 gününde oybirliği ile karar verildi.
