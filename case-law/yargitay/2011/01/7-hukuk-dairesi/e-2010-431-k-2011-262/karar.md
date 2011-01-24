@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/431 E. , 2011/262 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 139 ada 9 parsel sayılı 4940,38 m2 yüzölçümündeki taşınmaz miras yoluyla gelen hakka, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı .... adına tespit edilmiştir. Askı ilan süresinde davacı hazine tapu ve vergi kayıtlarına dayanarak taşınmazın kanunları uyarınca devlete kalan taşınmazlardan olduğunu, bu nedenle zilyetlikle edinme koşullarının oluşmadığını öne sürerek dava açmıştır. Mahkemece davacının davasının reddine, dava konusu taşınmazın tespit gibi davalı adına tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Hukuk Usulü Muhakemeleri Kanununun 388. maddesinde mahkeme hükmünün hangi hususları ihtiva edeceği açıkca gösterilmiştir. Mahkemece verilen hükümde yer alması gereken davalının ad ve soyadının karar başlığında gösterilmemesi isabetsiz, davacı Hazine'nin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenlerine göre de sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, 24.01.2011 gününde oybirliği ile karar verildi.
