@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7239 E. , 2011/18 K.
+
+"İçtihat Metni"MAHKEMESİ : AKHİSAR İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanık ... hakkında açılan davanın İİK’nun 347 ve 349.maddeleri gereğince düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suç, 2004 sayılı İİK’nun 331.maddesinde düzenlenmiş olup, aynı maddenin 6.fıkrasında "bu suçlar alacaklının şikayeti üzerine takip olunur" yine anılan Kanun’un 349.maddesinde muhakeme usulüne yer verilmiş olup, buna göre şikayetin dilekçe ile veya şifahi beyanla icra mahkemesine yapılacağı, öte yandan 1 Haziran 2005 tarihinde yürürlüğe giren 5358 sayılı Kanun’un 18.maddesiyle değişik 2004 sayılı İcra ve İflas Kanunu’nun 346.maddesinin "son" fıkrasına göre de “Bu bapta yer alan suçlarla ilgili davalara icra mahkemesinde bakılır" hükümleri karşısında, sanığa yöneltilen suç hakkında iddianame ile dava açılmasının gerekmediği, icra mahkemesine verilecek dilekçe ile veya şifahi beyanla yargılamaya başlanacaktır.
+Dosyanın incelenmesinden şikayetin 30.11.2006 tarihinde Cumhuriyet Savcılığına yapıldığı, bu durumda yanlış merciye verilen dilekçenin hak kaybına yol açmayacağı dikkate alındığında şikayetin varlığı ve süresinde olduğunun kabulü gerekmesi karşısında, farklı gerekçelerle sanık hakkında açılan davanın İİK’nun 349.maddesi gereğince düşürülmesine karar verilmesi,
+Kabule göre de; İİK’nun 347 ve 349.maddeleri gereğince şikayet hakkının düşürülmesi yerine davanın düşürülmesine karar verilmesi,
+İsabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün isteme uygun olarak BOZULMASINA, 23.01.2011 gününde oybirliğiyle karar verildi.
