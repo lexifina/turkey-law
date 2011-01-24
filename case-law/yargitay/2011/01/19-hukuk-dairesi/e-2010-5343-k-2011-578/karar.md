@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/5343 E. , 2011/578 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının akdedilen sözleşmeden doğan edimlerini yerine getirmemesi üzerine hesabın kat edildiğini, bankanın müzayaka halinde olması nedeniyle hesaba fazla tahakkuk ettirilen faizin bankaca iptal edildiğinden hesabın eksi bakiyeye ulaştığını, borcun ödenmesi için başlatılan takibin davalının itirazı ile durduğunu bildirerek haksız itirazın iptaline, takibin devamına, %40 tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin, davacıya herhangi nam altında bir borcu bulunup bulunmadığını hatırlamadığını, daha önce hiçbir ihtar göndermeyen davacının olaydan 5 yıl sonra alacak talep edip, fahiş faiz talep etmesinin iyiniyet kuralları ile bağdaşmadığını bildirerek davanın reddini istemiştir.
+Mahkemece toplanan delillere ve bilirkişi raporuna göre, davanın gabine dayalı itirazın iptali davası olup Borçlar Kanunu’nun 21/2.maddesi gereğince zarar gören tarafın diğer tarafa yapılan işlem ile bağlı olmadığını, bir yıl içinde bildirirse işlemin hükümsüz olacağı, gabin neticesinde ödendiği ileri sürülen faizin davalıya 15.03.2001 tarihine kadar ödendiği, davalının parasını 16.03.2001 tarihinde bankadan çektiği, dosya içeriğine göre hükümsüzlük bildiriminde bulunulması gereken 1 yıllık süre içinde böyle bir bildirimde bulunulmadığı gerekçesiyle hak düşürücü süre nedeniyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 24.01.2011 gününde oybirliğiyle karar verildi.
