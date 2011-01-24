@@ -1,0 +1,16 @@
+(Kapatılan)20. Hukuk Dairesi 2010/14137 E. , 2011/534 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+D. DAVALILAR : ... VE ARK.
+
+Taraflar arasındaki orman kadastrosuna ve kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine ve dahili davalılardan ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... Yönetimi, ... Köyünde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasa hükümlerine göre yapılan çalışmalarda, ... ada 1 sayılı parselin orman niteliği ile sınırlandırılıp Hazine adına tespit tutanağı düzenlenerek, 30 günlük kısmi ilana çıkartıldığını, bu orman parseline bitişik ve ekli haritada gösterilen alanın da orman sayılan yerlerden olduğu halde, orman alanı dışında bırakıldığını ileri sürerek bu alanın orman sınırları içine alınarak orman niteliği ile Hazine adına tapuya tescilini istemiş, davaya konu yer hakkında ... ada 67 parsel numarası verilerek ve kadastro mahkemesinde orman kadastrosuna itiraz davasına konu olduklarından söz edilerek malik hanesi açık bırakılıp kadastro tespit tutanağı düzenlenerek 3402 Sayılı Yasanın 5. maddesi gereğince mahkemeye gönderilmiş, tespit malikleri de davaya dahil edilerek davaya devam edilmiş ve taşınmaza tutanak düzenlenmeden dava açıldığından davanın reddine karar verilmiş ve hüküm davacı ... Yönetimi tarafından temyiz edilmekle, Yargıtay 20. Hukuk Dairesinin 25.09.2008 gün 2008/7580-12000 sayılı bozma kararı ile "3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4/3. maddesi uyarınca yapılan orman kadastrosunda 6831 ve 3402 Sayılı Yasa hükümleri iç içe birlikte uygulandığından orman sınırları dışında bırakılan taşınmazlar hakkında 3402 Sayılı Yasanın 26/4. maddesi gereğince henüz olumlu tespit tutanağı ve haritası düzenlenmemiş olmakla birlikte orman olmadığı konusunda "olumsuz harita ve tutanak düzenlendiği" kabul edilip, 6831 Sayılı Yasanın 11/1. maddesi gereğince kadastro mahkemesinin görevi (yetkisi) başlayacağı kabul edilip işin esasına girilmesi, daha sonra tutanak düzenlenlendiğinde tespit maliki de davaya dahil edilip yargılamaya devam edilmesi" gereğine değinilmiştir. Mahkemece bozmaya uyularak davanın KABULÜNE, dava konusu ... ada 67 sayılı parselin krokide orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalı Hazine ve dahili davalılardan ... tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastrosuna ve kadastro tespitine itiraza ilişkindir.
+
+-2- 2010/14137 - 2011/534
+
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince yeniden yapılan keşifte dinlenen uzman orman bilirkişi tarafından düzenlenen raporda çekişmeli taşınmazın memleket haritası ve hava fotoğraflarında orman sayılan yerlerden olduğu anlaşıldığına göre yerine görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının gerçek kişiye yükletilmesine, Hazineden harç alınmasına yer olmadığına 24/01/2011 gününde oybirliği ile karar verildi.
