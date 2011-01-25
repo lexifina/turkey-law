@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/11318 E. , 2011/852 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, maliki olduğu ... plaka sayılı aracını 03.11.2005 tarihinde davalı şirketin işlettiği “... ' de” konaklarken otelin park yerine bıraktığını, aynı tarihte otelin çöp taşıma işlerinde kullanılan traktörün park halindeki aracına çarparak 12.000 Euro'luk zarara neden olduğunu, zararın tazmini amacıyla davalı hakkında Bodrum 2. İcra Müdürlüğünün 2006/153 Esas sayılı takip dosyası ile girişilen icra takibine davalının haksız ve yersiz itiraz ettiğini belirterek itirazın iptali ile inkâr tazminatına hükmedilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 2. maddesinde “Bu kanunun,birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiş, yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise mal veya hizmeti, ticari veya mesleki 2010/11318 2011/852
+olmayan amaçlarla edinen, kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut uyuşmazlıkta taraflar arasındaki ilişkinin 4077 sayılı yasa kapsamında kaldığı anlaşılmaktadır.
+4077 sayılı yasanın 23. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında re’sen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Mahkemece ayrı bir tüketici mahkemesi varsa görevsizlik kararı verilmesi yok ise davaya tüketici mahkemesi sıfatıyla bakılarak karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nedenine göre tarafların temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Temyiz olunan kararın (1) nolu bentte gösterilen nedenle BOZULMASINA, (2) nolu bentte gösterilen nedenle, tarafların temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde iadesine, 25.1.2011 gününde oybirliğiyle karar verildi.
