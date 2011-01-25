@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2010/12842 E. , 2011/669 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 4.Asliye Ticaret Mahkemesi’nce verilen 13.03.2008 gün ve 2005/559 - 2008/114 sayılı kararı onayan Daire’nin 31.05.2010 gün ve 2009/309 - 210/6165 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili tarafından taşıma rizikolarına karşı sigortalanan dava dışı sigortalıya ait 7 palet 1917 kg emtianın davalı taşıyıcı tarafından Amerika’dan Türkiye’ye taşınması sırasında varma yerine 6 palet 1517 kg. olarak teslim edildiğini, eksik teslim edilen emtea bedelinin sigortalıya ödendiğini ileri sürerek, şimdilik (10.000) TL’nın, daha sonra ıslah dilekçesiyle toplam (40.197,99) TL’nın davalıdan rücuen tahsilini talep ve dava etmiştir.
+Davalı vekili, emteanın alıcısına tam ve eksiksiz olarak teslim edildiğini savunarak, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar, davacı vekilinin temyiz istemi üzerine Dairemizce onanmıştır.
+Bu kez davacı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve dava konusu emteanın satımına dair faturada satılan malların toplam (488) adet olduğunun açıkça belirtilmiş bulunmasına, her ne kadar davacı tarafından sunulan ve Esenboğa Gümrük Müdürlüğü’nce düzenlenen 27.01.2005 tarihli gümrük varış beyannamesinden, emteanın varma yerinde alıcısına toplam (1.517) kg olarak teslim edildiği sonucu ortaya çıkıyorsa da yine aynı belgede teslim edilen mal adedinin (488) olduğunun açıkça belirtilmesine, bu durum karşısında davacının sigorta ettirenine eksik mal teslim edildiği iddiasının kanıtlanamamış bulunmasına göre, davacı vekilinin yerinde görülmeyen tüm karar düzeltme itirazlarının reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin yerinde görülmeyen tüm karar düzeltme itirazlarının REDDİNE, aşağıda yazılı bakiye 02,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca takdiren 185.00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 25.01.2011 tarihinde oybirliğiyle karar verildi.
