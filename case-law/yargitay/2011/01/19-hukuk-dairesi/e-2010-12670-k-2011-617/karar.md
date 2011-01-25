@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/12670 E. , 2011/617 K.
+
+"İçtihat Metni"Davacı ... Ulus.Nak.Tic.AŞ. ile müdahiller 1-...Kiralama AŞ.vek.Av.... 2-....vek.Av.... 3-... Fin.AŞ.vek.Av.... arasında görülen dava hakkında ... 2.Asliye Ticaret Mahkemesinden verilen 21.10.2019 gün ve 468/275 sayılı hükmün bozulmasına ilişkin Dairemizin 21/06/2010 gün ve 143/7842 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle iflasın ertelenmesi talebi üzerine müdahale veya itiraz edenlerin verilen kararı temyiz edebilecek olmalarına göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, 02.70.-TL harç ve takdiren 185.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 25.01 .2011 gününde oybirliğiyle karar verildi.
