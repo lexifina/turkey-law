@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/513 E. , 2011/79 K.
+
+"İçtihat Metni"...'i kasten öldürmekten sanık ..., işbu suça yardımdan sanık ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (BAKIRKÖY) Sekizinci Ağır Ceza Mahkemesinden verilen 17.06.2008 gün ve 166/273 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin sanık ... yönünden meşru savunma veya meşru savunmada sınırın aşılmasına ilişkin hükümlerin uygulanması gerektiğine, suç vasfına, tahrikin derecesine, sanık ... yönünden sübutun bulunmadığına vesaireye; Cumhuriyet savcısının sanık ...’ın suça 5237 sayılı TCK.nun 37/1.maddesi kapsamında fail olarak katıldığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tâbi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 25/01/2011 gününde oybirliği ile karar verildi.
