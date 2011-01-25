@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/23349 E. , 2011/340 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 765 SK 342/1.mad.uyarınca 2 yıl hp 5237 SK 158/1-f, 35/2, 52, 53.mad.uyarınca 6 ay hp ve 500 TL apc
+
+Kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için ilgili kambiyo senedinin Türk Ticaret Kanununda öngörülen bütün unsurlarını taşıması gerekli olup Yargıtay İBK.nun 14.12.1992 tarih ve 1/5 sayılı kararında da açıklandığı üzere 6762 sayılı TTK.nun 692/5.maddesi gereğince çeklerde bulunması zorunlu olan keşide yerinin bir duraksamaya meydan vermeyecek biçimde açık ve anlaşılır olması gerekmektedir.
+Somut olayda, suça konu çekin "G.tepe" biçiminde gösterilen keşide yerinin anlaşılabilir bir idari birim adını ifade etmemesi nedeniyle özel belge niteliğinde bulunduğu ve dolandırıcılık suçunda kullanılması nedeniyle 765 sayılı TCK.nun 79.maddesi uyarınca daha ağır cezaya gerektiren suçtan tek bir cezaya hükmolunması gerektiği gözetilmeden ayrıca suça konu çekin hangi tarihte bankaya ibraz olunduğu belirlenip suç tarihinin kuşkuya yer vermeyecek biçimde belirlenmeden, tümden sahte olan çekin gerçek çekler ile arasında bulunan farklılıklar kodlama biçiminde yazılan hesap numarasının başka bir şube ve kişiye ait olduğu da nazara alınarak gerek sahtecilik gerekse dolandırıcılık suçu yönünden aldatıcılık niteliğinin bulunup bulunmadığı yeterince tartışılmadan yazılı şekilde sanığın resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından mahkumiyetlerine karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazlarının bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca istem gibi BOZULMASINA, 25.01.2011 gününde oybirliği ile karar verildi.
