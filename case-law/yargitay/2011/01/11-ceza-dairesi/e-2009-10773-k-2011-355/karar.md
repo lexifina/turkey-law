@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/10773 E. , 2011/355 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hüviyet cüzdanı, pasaport gibi belgelerde sahtecilik, başkasının yerine cezaevine girmek
+HÜKÜM : 765 s.k.350, 59, 284, 59, 71 mad.uyarınca 10'ar ay 25'er gün hp
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9.maddeleri karşısında; sanıklara yüklenen "sahte nüfus cüzdanı kullanmak ile düzenlemek" ve "başkasının yerine cezevine girmek" suçuna iştirak" suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi oldukları suç tarihlerinde yürürlükte bulunan ve sanıklar lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımlarının, suçların işlendiği 14.09.2001-04.10.2001 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar ve müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımları nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 25.01.2011 gününde oybirliği ile karar verildi.
