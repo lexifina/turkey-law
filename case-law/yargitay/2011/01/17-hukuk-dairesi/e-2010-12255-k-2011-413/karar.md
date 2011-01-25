@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2010/12255 E. , 2011/413 K.
+
+"İçtihat Metni"Davacı 3.kişi ...ile davalı alacaklı ... Bank AŞ, borçlu ... LPG Gaz Yay. Dağ. İn. Nak. Gıda ve İlçe Mad. Paz. San. Tic. Ltd. Şti aralarındaki dava hakkında ... 6.İcra Hukuk Mahkemesinden verilen 8.6.2009 gün ve 2009/617-2009/916 sayılı hükmün Dairenin 17.6.2010 gün ve 2010/1243-5587 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı alacaklı tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve HUMK’nun 94/2 madde koşullarının somut olayda gerçekleşmemiş bulunduğundan, yargılama giderinin davalı alacaklı üzerinde bırakılmasının yerinde olmasına göre HUMK’nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE.aynı yasanın 442.maddesi uyarınca 185,00 TL para cezasının davalı alacaklıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 2,70 TL kalan red harcının karar düzeltme isteyen davalı alacaklıdan alınmasına 25.01.2011 tarihinde oybirliğiyle karar verildi.
