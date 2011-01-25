@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/1577 E. , 2011/333 K.
+
+"İçtihat Metni"
+Dava konusu 102 ada 38 parsel sayılı taşınmazın komşuları olan 102 ada 1, 39, 40, 82, 34, 35, 36, 37, dava konusu 102 ada 7 parsel sayılı taşınmazın komşuları olan 102 ada 4, 6, 8, dava konusu 102 ada 86 parsel sayılı taşınmazın komşuları 102 ada 85, 42, 43, 89, 11, 75, dava konusu 102 ada 76 parsel sayılı taşınmazın komşuları olan 102 ada 84, 83, 25, 24, 23 parsel sayılı taşınmazların onaylı tutanak örnekleriyle varsa dayanak kayıtlarının getirtilerek dosya içerisine alınması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.01.2011 gününde oybirliği ile karar verildi.
