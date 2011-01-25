@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2010/12594 E. , 2011/375 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+-K A R A R-
+
+İstihkak davaları nispi harca bağlı davalardandır. Dava kabul edilmişse nihai kararda alınmasına karar verilen nispi karar ve ilam harcının 1/4'ü temyiz edenden temyiz harcı olarak peşin alınır. (10.05.1965 gün ve 1/1 sayılı İçtihatı Birleştirme Kararı) 23.11.2010 tarihli geri çevirme kararında temyiz eden davalının temyiz harç ve giderlerini yatırmadığı sadece 40,00 TL posta masrafı yatırdığı bu durumda davalıya temyiz harç ve giderlerini ikmal etmesi için HUMK'nun 434.maddesi uyarınca mehil verilmesi, süresi içinde harç ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi istenmiştir.Davalının iade kararından sonra 17.12.2010 tarihinde temyiz harcı olarak 91,05 TL maktu harç yatırdığı anlaşılmaktadır. Davalı Banka harçtan muaf olmadığından yatırması gereken temyiz harcı 3.885,06 TL karar ilam harcının 1/4 (917,26TL) olduğundan davalıya bu miktar temyiz harç ve giderlerini ikmal etmesi için HUMK'nun 434.maddesi uyarınca mehil verilmesi, süresi içinde harç ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE 25.01.2011 gününde oybirliğiyle karar verildi.
