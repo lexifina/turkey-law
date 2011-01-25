@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2010/12861 E. , 2011/674 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Şişli 1. Asliye Hukuk Mahkemesi’nce verilen 19.06.2008 gün ve 2002/1095-2008/304 sayılı kararı onayan Daire’nin 14.06.2010 gün ve 2009/853-2010/6836 sayılı kararı aleyhinde davalılar Victuar ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 Sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2010 tarihinden sonra karar düzeltme sınırı (8.690) TL’na yükseltilmiştir. 14.06.2010 tarihinde temyiz incelemesi yapılan asıl ve birleşen davalarda toplam (8.168,79) TL’nın tahsili istenmiş, mahkemece asıl ve birleşen davaların kabulüne dair tesis edilen hüküm davalılar Victuar ve ... vekilince temyiz edilmiş ve Dairemizce onanmıştır. Bu kez davalılar Victuar ve ... vekilince karar düzeltme isteminde bulunulmuşsa da, karar düzeltme istemine konu edilen miktar, (8.690) TL’ndan az olduğundan, davalılar Victuar ve ... vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalılar Victuar ve ... vekilinin karar düzeltme dilekçesinin REDDİNE, aşağıda yazılı bakiye 02,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca takdiren 185.00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 25.01.2011 tarihinde oybirliğiyle karar verildi.
