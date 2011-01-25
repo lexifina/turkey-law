@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2009/13431 E. , 2011/613 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı TC Ziraat Bankası A.Ş ve T. Halk Bankası A.Ş Mensupları Emekli ve Yardım Sandığı vekili Avukat ... tarafından, davalı Tasfiye Halinde T. Emlak Bankası A.Ş aleyhine 24/11/2006 gününde verilen dilekçe ile alacak istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kabulüne dair verilen 16/07/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 25/01/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davalı vekili Av. ... ile karşı taaftan davacı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davacı yararına takdir olunan 825,00 TL duruşma avukatlık ücretinin temyiz eden davalıya yükletilmesine 25/01/2011 gününde oybirliğiyle karar verildi.
