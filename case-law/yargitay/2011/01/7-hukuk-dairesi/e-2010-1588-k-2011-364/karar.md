@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/1588 E. , 2011/364 K.
+
+"İçtihat Metni"
+1- Dava konusu 123 ada 7, 125 ada 1, 126 ada 8 ve 103 ada 1 parsel sayılı taşınmazların tutanak aslı ve dayanağı belgelerin Kadastro Mahkemesinin 2007/448 esas sayılı dosyasında davalı olduğuna dair şerh verdirildikten sonra Tapu Sicil Müdürlüğünden,
+2- Dava konusu 115 ada 48 ve 49 parsel sayılı taşınmazlara komşu 103 ada 1, 115 ada 34 ve 43 parsel sayılı taşınmazların tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ilgili merciinden ya da Devlet Arşivleri Genel Müdürlüğünden, dava konusu iseler dava dosyalarının mahkemesinden,
+3- 23.06.2009 tarihli tutanakta, dava konusu 127 ada 137 ve 126 ada 8 parsel sayılı taşınmazlar ile ilgili olduğu belirtilen Sarız Kadastro Mahkemesinin 2007/444, 447, 465 ve 478 Esas sayılı dava dosyalarının merciinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 26.01.2011 gününde oybirliği ile karar verildi.
