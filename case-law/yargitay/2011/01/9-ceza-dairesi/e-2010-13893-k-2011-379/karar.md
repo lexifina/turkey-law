@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2010/13893 E. , 2011/379 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Devletin birliğini ve bütünlüğünü bozma, 6136 sayılı Kanuna aykırılık, Patlayıcı madde bulundurma, Askeri tesisleri tahrip
+Hüküm : TCK'nın 302/1, 62, 53/1-2-3, 58/9, 307/1 (2 kez), 3713 sayılı Kanunun 5, TCK'nın 62/1, 53/1-2-3, 58/9, 63, 6136 sayılı Kanunun 13/2, 3713 sayılı Kanunun 5, TCK'nın 62/1, 52/2-4, 53/1-2-3, 58/9, 63, 174/1-2, 43, 62/1, 52/2-4, 58/9, 63. maddeleri gereğince mahkumiyet
+
+Sanık müdafiine yöntemine uygun olarak tebligat yapıldığı halde duruşmaya gelmediği ve bir mazeret de bildirmediğinden duruşmasız olarak yapılan inceleme sonunda gereği düşünüldü:
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın üyesi bulunduğu silahlı terör örgütünün, Devletin birliğini bozma ve ülke topraklarından bir kısmını Devlet idaresinden ayırma amacına yönelik olarak vahamet arz eden olayları gerçekleştirdiği, sanığın sübutu kabul olunan eylemlerinin amaç suçun işlenmesi doğrultusundaki örgütsel bağlılık ile ülke genelindeki organik bütünlüğüne göre, amacı gerçekleştirme tehlikesi yaratabilecek nitelikte olduğu belirlenip, kovuşturma sonuçlarına uygun şekilde suçun vasfı tayin edilmiş, 6136 sayılı Kanuna aykırılık, Askeri eşyayı tahrip etme, patlayıcı madde bulundurma suçlarının sübutu kabul edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosya kapsamına göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddi ile kısmen re'sen de temyize tabi olan hükmün ONANMASINA, 26.01.2011 tarihinde oybirliğiyle karar verildi.
