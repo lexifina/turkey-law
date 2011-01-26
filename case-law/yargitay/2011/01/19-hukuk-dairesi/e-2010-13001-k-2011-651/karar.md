@@ -1,0 +1,9 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13001 E. , 2011/651 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Davacı vekili tarafından hasımsız olarak açılan iflasın ertelenmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+İflasın ertelenmesi talebinde bulunan vekili, araç kiralama alanında faaliyet gösteren müvekkili şirketin ekonomik krizin etkisiyle borca batık hale geldiğini, sunulan iyileştirme projesinde öngörülen tedbirlerin uygulanması halinde borca batıklıktan kurtulmasının mümkün olduğunu belirterek müvekkili şirketin iflasının bir yıl süreyle ertelenmesini talep etmiştir.
+Mahkemece iflasın ertelenmesini talep eden şirketin borca batık olduğu, sunulan projenin esas itibarıyla alınacak tedbir kararından yararlanmak suretiyle icra takiplerinden korunmaya amaçladığı, şirketin düşük özkaynak ve büyük oranda yabancı kaynak kullanarak faaliyette bulunması nedeniyle piyasadaki olumsuzluklardan kolay etkilenir hale geldiği, şirket ortaklarının 225.000 TL sermaye borçlarını 4 yıldır ödemedikleri, projenin ciddi ve inandırıcı olduğunun kabulü için öncelikle ortakların sermaye koyma borçlarını ödemeleri gerektiği belirtilerek, iflasın ertelenmesi talebinin reddine, şirketin iflasına karar verilmiş, hüküm iflas erteleme talebinde bulunan vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 26.1.2011 gününde oybirliğiyle karar verildi.
