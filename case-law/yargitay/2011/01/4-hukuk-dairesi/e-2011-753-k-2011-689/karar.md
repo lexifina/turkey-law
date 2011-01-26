@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2011/753 E. , 2011/689 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, hasımsız olarak 15/12/2010 gününde verilen dilekçe ile tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin yetkisizliğine dair verilen 15/12/2010 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davacı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne ve Hukuk Usulü Muhakemeleri Yasası’nın 438/2 maddesi uyarınca yetkisizlik kararlarının temyiz incelemesi duruşmalı olarak yapılamayacağından davacının duruşma istemi reddedilerek tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, delil tespiti istemine ilişkin olup Kars 1. Asliye Ceza Mahkemesi'nin 2003/52 Esas sayılı dosyasında yüklenicilik (müteahhitlik) yaptığının söylendiğini belirten davacı, Kars ilinde yüklenicilik mesleğini yapmadığının tespitini istemiştir. Yerel mahkemece davacının Elazığ ili Alacakaya ilçesi nüfusuna kayıtlı olup halen dava dilekçelerinde gösterdiği Diyarbakır ilinde oturduğundan mahkemenin yetkisizliği nedeni ile dava dilekçesinin reddine karar verilmiştir.
+Hukuk Usulü Muhakemeleri Yasası'nın 187/2. maddesi gereğince, kamu düzenine ilişkin olmayan konularda yetki itirazı, ilk itiraz olarak esasa yanıt süresi içinde ileri sürülebilir. Yetkinin kamu düzenine ilişkin olmadığı durumlarda, mahkeme yetkili olup olmadığına kendiliğinden karar veremez.
+Eldeki dava hasımsız olarak açılmış olup kamu düzeni ile ilgili olmayan dava hakkında mahkemece kendiliğinden yetkisizlik kararı verilemez. Kanıt tespiti niteliğindeki davalar en az giderle ve en çabuk nerede yerine getirilebilir ise o yer mahkemesinde açılabilir.
+Yerel mahkemece açıklanan yönler gözetilerek, işin esası incelenip varılacak sonuca göre bir karar verilmesi gerekirken, yerinde olmayan gerekçeyle ve yasal düzenlemelere aykırı olarak, mahkemenin yetkisizliği nedeniyle dava dilekçesinin reddedilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 26/01/2011 gününde oybirliğiyle karar verildi.
