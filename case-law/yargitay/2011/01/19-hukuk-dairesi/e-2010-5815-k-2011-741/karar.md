@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/5815 E. , 2011/741 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili banka ile davalılardan ... Radyo Televizyon Yayıncılık AŞ arasında akdedilen genel kredi sözleşmelerinde diğer davalılarında kefil olarak yer aldıklarını, kredi borçlarının ödenmemesi üzerine, aleyhlerine girişilen takibe davalıların itirazları sonucu takibin durduğunu belirterek, itirazın iptali takibin devamı ve % 40 oranında icra inkar tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddi gerektiğini savunmuş ve % 40 oranında tazminatın davacıdan tahsilini istemiştir.
+Mahkemece benimsenen bilirkişi raporu doğrultusunda davacı yanca kanıtlanan davanın kısmen kabulüyle tahsilde tekerrür olmamak üzere davalıların takibe yönelik itirazlarının kısmen iptaline, takibin 14.489.72 USD üzerinden 11.992.50 USD asıl alacağı takip tarihinden itibaren % 12 oranında temerrüt faizi yürütülmek suretiyle % 5 gider vergisi ile BK’nun 83.maddesi kapsamında ve 266.500 USD mer’i teminat mektup bedelinin faiz getirmeyen bir hesapta deposunu teminen talepnamedeki diğer koşullarla devamına, fazla istemin reddine, nakdi alacak üzerinden takip tarihindeki kur tutarından hesaplanan 6.800.31 TL % 40 oranındaki icra inkar tazminatının davalılardan tahsiline karar verilmiş, hüküm davalılar vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 26.1.2011 gününde oybirliğiyle karar verildi.
