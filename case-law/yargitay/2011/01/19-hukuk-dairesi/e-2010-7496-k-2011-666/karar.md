@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/7496 E. , 2011/666 K.
+
+"İçtihat Metni"Davacı ...vek.Av.... ile davalı 1-... İnş ve Tic.A.Ş. 2-... mirasçıları ... ... vs. aralarındaki istirdat davası hakkında ... 2.Asliye Ticaret Mahkemesinden verilen 08.02.2010 gün ve 797-18 sayılı hükmün davalılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av....'i müdahil TMSF vek.Av.... ile davalılar vek.Av.... ile davalı ... mirasçısı olduğunu söyleyen... ...'nun gelmiş olmalarıyla duruşmaya başlanarak hazır bulunanların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dosya gönderme formuna göre Dairemize gönderildiği belirtilen 2009/797 E, 2010/18 K. sayılı iki klasör ana dosyanın bir klasörü ile ... 6. İcra Müdürlüğünün 2004/8304 sayılı dosya ve fotokopisi bulunan ikinci klasörünün olmadığı anlaşıldığından, tespit edilen bu eksikliklerin tamamlanmasından sonra birlikte gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 26.01.2011 gününde oybirliğiyle karar verildi.
