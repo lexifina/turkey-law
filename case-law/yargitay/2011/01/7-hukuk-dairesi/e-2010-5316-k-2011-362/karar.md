@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2010/5316 E. , 2011/362 K.
+
+"İçtihat Metni"Mahkemesi :Kadastro Mahkemesi
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 101 ada 109 parsel sayılı 1630,61 m2 yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine, aynı ada 91 parsel sayılı 561,66 m2 yüzölçümündeki taşınmaz satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına, aynı ada 90 ve 103 parsel sayılı sırası ile 55,93 m2 ve 4905,65 m2 yüzölçümündeki taşınmazlar ise satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... ve paydaşları adına tespit edilmiştir. Davacı Hazine, 101 ada 91 ve 109 parsel sayılı taşınmazların tamamına, aynı ada 90 ve 103 parsel sayılı taşınmazlardaki davalı ... payına yönelik olarak, taşınmazların devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu, edinme koşullarının gerçekleşmediğini öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 101 ada 90, 91, 103 ve 109 parsel sayılı taşınmazlar üzerinde tespit tarihinde zilyet davalı ... yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.01.2011 gününde oybirliği ile karar verildi.
