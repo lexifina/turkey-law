@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/865 E. , 2011/377 K.
+
+"İçtihat Metni"Hırsızlık ve yağma suçlarından sanıklar ... ve ...'nın yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle, ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine suç niteliğini belirlemek, delillerin takdiri ve değerlendirilmesi görevinin üst dereceli mahkemeye ait bulunmasına ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 02.03.2010 gün ve 2010/30 E. 2010/39 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.01.2011 tarihinde oybirliğiyle karar verildi.
