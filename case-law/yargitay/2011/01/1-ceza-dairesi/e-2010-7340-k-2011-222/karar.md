@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/7340 E. , 2011/222 K.
+
+"İçtihat Metni"...'yı kasten öldürmeye teşebbüsten, ...'i de yaralamaktan sanık ..., işbu öldürmeye teşebbüs suçuna yardımdan sanık ...'un yapılan yargılanmaları sonunda: ...'nın hükümlülüğüne, Ayaş'ın beraatine ilişkin (GAZİANTEP) Birinci Ağır Ceza Mahkemesinden verilen 07/04/2008 gün ve 47/99 sayılı hükmün Yargıtay’ca incelenmesi sanık ... müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'nın, mağdur-katılan ...'i öldürmeye teşebbüs ve mağdur-katılan ...'i kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliklerini tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanık ...'ın mağdur-katılan ...'i kasten öldürmeye teşebbüs suçunda elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, katılan vekilinin sanık ... hakkında haksız tahrik hükümlerinin uygulanmaması, sanık ...'ın mahkumiyetine karar verilmesi gerektiğine, sanık ... ve müdafiinin meşru savunmanın varlığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 27.01.2010 gününde oybirliği ile karar verildi.
