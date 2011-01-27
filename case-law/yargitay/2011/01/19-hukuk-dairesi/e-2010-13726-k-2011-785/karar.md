@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13726 E. , 2011/785 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin daha önce işçi olarak çalıştığı dava dışı ... Sigorta Aracılık Hiz.A.Ş’nin yetkilisi ... ...’ya işten ayrıldıktan sonra olası zararların teminat olmak üzere ismi, imzası, vade tarihi, bedeli yazılı ancak lehtarı yazılı olmayan bono verdiğini, işten ayrıldığı sırada borcu bulunmadığı halde senedin iade edilmediğini, davalı ile dava dışı anılan şirket arasında ilişki bulunduğu halde davacının davalı ile bir ilişkisi bulunmadığını, senedin davalı eline nasıl geçtiğinin bilinmediğini, ancak davalının lehtar olarak yer alıp, senedin poliçe bedelini ödemeye yönelik olarak düzenlendiği belirtilen senetle aleyhe icra takibine giriştiğini, müvekkilinin davalıya borcu bulunmadığı gibi, davalı yanca davacı lehine bir poliçenin de düzenlenmediğini ileri sürerek davalıya borçlu olunmadığının tespitine, bononun iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, bonodaki imzanın inkar edilmediğini, dava dışı şirketle müvekkilinin ilgisi bulunmadığını, iddianın yazılı belge ile kanıtlanması gerektiğini bildirerek davanın reddini istemiştir.
+Mahkemece, dava konusunun kambiyo senedi olduğu, davacının imza inkarında bulunmadığı, senet metninin rızası hilafına doldurulduğu iddiasını belge ile kanıtlayamadığı, davalı yanın teklif olunan yemini kabul ve eda ettiği gerekçesiyle kanıtlanamayan davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 27.01.2011 gününde oybirliğiyle karar verildi.
