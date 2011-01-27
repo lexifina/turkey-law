@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/7402 E. , 2011/387 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılmak suçundan sanık ...'ın yapılan yargılanması sonunda; mahkümiyetine dair, ... Çocuk Mahkemesinden verilen 06/05/2008 gün ve 2008/80 Esas, 2008/306 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından 14/11/2008 günlü tebliğname ve Yargıtay Yüksek 8. Ceza Dairesinin 2008/16271 Esas ve 2010/10213 sayılı görevsizlik kararıyla daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün tebliğname gibi ONANMASINA, 27/01/2011 tarihinde oybirliğiyle karar verildi.
