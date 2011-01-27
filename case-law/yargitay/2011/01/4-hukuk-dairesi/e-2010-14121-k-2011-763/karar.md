@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2010/14121 E. , 2011/763 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı Boğaziçi Elektrik Dağ. A.Ş Genel Müdürlüğü vekili Avukat ... tarafından, davalı ... aleyhine 12/08/2009 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın zamanaşımı nedeniyle reddine dair verilen 05/10/2010 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre davacının temyiz itirazları reddedilmelidir.
+2-Davalının temyiz itirazına gelince; dava, davacının dava dışı şirkete ödediği indirimli tarife uygulamasından kaynaklanan bedelin rücu yolu ile alınması istemine ilişkindir. Davalının zamanaşımı def’i üzerine yerel mahkemece istem zamanaşımı nedeniyle reddedilmiş ve davalı taraf yararına maktu avukatlık ücreti takdir edilmiştir.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 12. maddesi uyarınca dava konusunun para veya para ile değerlendirilebilir olması durumunda avukatlık ücreti, Tarife’nin üçüncü kısmına göre nispi olarak belirlenir.
+Yerel mahkemece, davacının isteminin zamanaşımı nedeniyle reddedildiği gözetilerek, davalı yararına yukarıda açıklanan Tarife gereğince nispi avukatlık ücreti hesap ve takdir edilmesi gerekirken, maktu avukatlık ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası’nın 438/7. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenlerle, hüküm fıkrasının davalı yararına avukatlık ücreti takdirine ilişkin 4 nolu bendinde yer alan “...1.000,00...” biçimindeki sayı dizisi silinerek yerine “...1.725,65...” sayı dizisinin yazılmasına; davacının temyiz itirazlarının ilk bentteki nedenlerle reddi ile kararın davalı yararına düzeltilmiş bu biçiminin ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine 27/01/2011 gününde oybirliğiyle karar verildi.
