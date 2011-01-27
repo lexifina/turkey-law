@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11743 E. , 2011/379 K.
+
+"İçtihat Metni"Hırsızlık, mala zarar vermek ve konut dokunulmazlığının ihlali suçlarından sanıklar ... ve ...'in yargılanmaları sırasında; Çankırı 2. Asliye Ceza Mahkemesiyle Ankara 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çankırı 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Ankara 9. Asliye Ceza Mahkemesinin 18.03.2010 gün ve 2010/212 E. 2010/267 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.01.2011 tarihinde oybirliğiyle karar verildi.
