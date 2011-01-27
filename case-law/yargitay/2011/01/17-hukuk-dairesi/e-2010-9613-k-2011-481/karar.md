@@ -1,0 +1,16 @@
+(Kapatılan)17. Hukuk Dairesi 2010/9613 E. , 2011/481 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı tarafa zorunlu mali sorumluluk sigortası ile sigortalı araç sürücüsünün kusurlu hareketi ile meydana gelen kazada davacının desteğinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak 7.600 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı ... şirketi vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kısmen kabulü ile, 6.932,46 TL nin dava tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir. Hükme esas alınan aktüerya raporunda, davacının ölen desteğinin 53 yaşında olup bakiye 18 yılının olduğu, davacı eşin ise 50 yaşında olup bakiye 21 yılının olduğu belirtildikten sonra desteğin daha önce öleceği ve bu nedenle 18 yıl üzerinden destek hesaplaması yapılması gerektiği gözden kaçırılarak aktif ve pasif dönem ayrımı da yapılmaksızın toplam 21 yıl üzerinden destek zararı hesaplaması yapılması, doğru görülmemiştir.
+3-Yine Mahkemece hükme esas alınan 6.4.2010 tarihli bilirkişi raporunda davalı tarafından 13.6.2009 tarihinde davacıya ödenen 18.771 TL destekten yoksun kalma tazminatı
+güncelleme yapılmadan hesaplanan tazminattan mahsup edilmiştir.
+Sigorta şirketi tarafından yapılan ödemeyi destekten yoksun kalma tazminatı hesabı yapılmadan önce alan davacı, hesap tarihine kadar geçen süre nedeni ile aldıkları paranın yasal faizi kadar kazanım elde etmişlerdir. Destekten yoksun kalma tazminatı bu hesaplamanın yapıldığı gündeki verilere göre hesaplanmalıdır.
+Bu durumda, zarar ve yararın denkleştirilmesi ilkesi gereğince, davacıya yapılan sigorta ödemesinin, ödeme günü ile destekten yoksun kalma tazminatının hesaplandığı güne kadar geçen süredeki işlemiş yasal faizi de hesaplanarak, ödeme tutarı ile birlikte hesaplanan destekten yoksun kalma tazminatından indirilmesi gerekir.Yerel mahkemece açıklanan yönler gözetilerek bu konularda bilirkişiden ek rapor alınmalıdır. Eksik inceleme ile yazılı olduğu üzere karar verilmiş olması isabetli değildir.
+SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2 ve 3 numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 27.1.2011 gününde oybirliğiyle karar verildi.
