@@ -1,0 +1,3 @@
+7. Hukuk Dairesi 2010/1263 E. , 2011/381 K.
+
+"İçtihat Metni"Davaya konu 787 ada 6, 791 ada 4, 795 ada 19, 823 ada 6 ve 7, 887 ada 4 parsel sayılı taşınmazların tespit tutanak asılları ile dava konusu iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 27.01.2011 gününde oybirliği ile karar verildi.
