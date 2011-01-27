@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/9964 E. , 2011/378 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... Çocuk Mahkemesiyle Çorlu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Çocuk Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Çorlu 1. Asliye Ceza Mahkemesinin 06.09.2007 gün ve 2006/533 E. 2007/394 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.01.2011 tarihinde oybirliğiyle karar verildi.
