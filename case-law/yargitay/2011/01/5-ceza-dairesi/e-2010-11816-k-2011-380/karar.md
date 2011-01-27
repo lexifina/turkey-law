@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11816 E. , 2011/380 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ... ve ...'in yargılanmaları sırasında; Çankırı 1. Asliye Ceza Mahkemesiyle, Ankara 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çankırı 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 9. Asliye Ceza Mahkemesinin 18.03.2010 gün ve 2010/210 E. 2010/269 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27.01.2011 tarihinde oybirliğiyle karar verildi.
