@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/119 E. , 2011/233 K.
+
+"İçtihat Metni"... ile ...'ü kasten öldürmekten sanık ...'ın yapılan yargılanması sonunda: hükümlülüğüne ilişkin (BAKIRKÖY) İkinci Ağır Ceza Mahkemesinden verilen 29/11/2007 gün ve 114/315 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi C.Savcısı tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1) Oluşa ve dosya içeriğine göre, maktul ...'ın tahrik oluşturduğu kabul edilen ve süreklilik gösterdiği anlaşılan haksız hareketleri nedeniyle TCK.nun 29.maddesi uyarınca yapılan indirimin makul olduğu anlaşıldığından, tebliğnamedeki bozma düşüncesi benimsenmemiştir.
+2) Toplanan deliller karar yerinde incelenip, sanığın maktuller ... ve ...'a yönelik kasten öldürme suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların niteliklerini tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, Cumhuriyet Savcısının, sanığın maktul ...'a yönelik eylemi yönünden haksız tahrikte indirim oranına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re'sen de temyize tabi hükümlerin kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 27/01/2011 gününde oybirliği ile karar verildi.
