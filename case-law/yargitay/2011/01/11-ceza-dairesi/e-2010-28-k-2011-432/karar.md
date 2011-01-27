@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/28 E. , 2011/432 K.
+
+"İçtihat Metni"
+
+Görevli memura etkin direnme suçundan sanıklar ..., ..., ... ve ...'ın yapılan yargılamaları sonunda: Mahkûmiyetine dair ŞİŞLİ 10. Asliye Ceza Mahkemesinden verilen 01.04.2008 gün ve 2007/549 Esas, 2008/310 Karar sayılı hükmün Yargıtay’ca incelenmesi sanık ... ile sanıklar ..., ... ve ... müdafii tarafından istenilmiş olduğundan, Yargıtay Cumhuriyet Başsavcılığının bozma isteyen 24.01.2009 tarihli tebliğnamesi ile Yargıtay 4.Ceza Dairesine gönderilen dava evrakı, aynı Dairenin 07.12.2009 gün ve 2290/19823 sayılı görevsizlik kararı ile dairemize gönderilmekle, incelenerek gereği görüşüldü:
+Her ne kadar sanık ... hakkında ayrıca "resmi belgeyi bozma" suçundan ek iddianame ile kamu davası açılmış ise de, adı geçen sanık hakkında bu suçla ilgili olarak herhangi bir temyiz davası bulunmadığı anlaşılmış olup, tüm sanıklar hakkında 765 sayılı TCK.nun 258/1.maddesinde öngörülen görevli memura etkin direnme suçundan açılan kamu davalarından kurulan mahkumiyet hükümlerine yönelik temyiz davalarının incelemesini yapma görevinin de, Yüksek Yargıtay 4.Ceza Dairesine ait bulunduğundan Dairemizin görevsizliğine karar verilmesi gerektiği sonucuna varılmıştır.
+Açıklanan nedenlerle Dairemizin GÖREVSİZLİĞİNE, daha önce görevsizlik kararı veren yüksek Yargıtay 4.Ceza Dairesi ile Dairemiz arasında doğan görev uyuşmazlığının giderilmesi için dosyanın Yargıtay Ceza Daireleri Başkanlar Kuruluna gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.01.2011 gününde oybirliğiyle karar verildi.
