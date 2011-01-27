@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/2229 E. , 2011/378 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 158 ada 3 parsel sayılı 8525,36 m² yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı Hazine dava konusu taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu öne sürerek Hazine adına tescili veya mera olarak sınırlandırılması istemiyle dava açmıştır. Mahkemece davanın reddine, 158 ada 3 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 158 ada 3 parsel sayılı taşınmazın davalı tarafın tutunduğu 21.7.2003 tarih ve 1928 yevmiye numaralı tapu kaydı ve haritası kapsamında kaldığı, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 27.01.2011 gününde oybirliği ile karar verildi.
