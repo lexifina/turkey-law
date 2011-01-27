@@ -1,0 +1,5 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/19310 E. , 2011/944 K.
+
+"İçtihat Metni"... Bakanlığına izafeten ... Muhakemat Müdürlüğü vekili avukat ... ile ... Optik ve Kozmetik ürün. San. Ltd. Şti aralarındaki dava hakkında ... 1. Asliye Ticaret Mahkemesinden verilen 23.6.2009 gün ve 991-449 sayılı hükmün davacı avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+K A R A R
+Dairemizin 16.9.2010 günlü 2010/2910-11619 sayılı ilamı ile mahkeme kararı ve davacının temyiz dilekçesinin davalının dosya kapsamında bilinen en son adresi olan “... Sk. ... No:1/13 .../...” adresin tebliğe çıkarılması için dosyanın mahalline geri çevrilmesine karar verilmiş olup mahkemece davalıya bahsi geçen adreste doğrudan Tebligat Kanununun 35. maddesine göre tebliğ yapılmıştır. Yapılan tebliğ işlemi usul ve yasaya aykırıdır. Bu nedenle mahkeme kararı ile davacının temyiz dilekçesi Tebligat Yasası hükümlerine uygun olarak tebliğ edilerek ve yasal süreler geçirildikten sonra iadesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.1.2011 gününde oybirliğiyle karar verildi.
