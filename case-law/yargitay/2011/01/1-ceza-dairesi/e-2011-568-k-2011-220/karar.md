@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/568 E. , 2011/220 K.
+
+"İçtihat Metni" ... ile ... 'ı taammüden ayrı ayrı öldürmekten sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 10.01.2008 gün ve 173/1 sayılı hüküm resen temyize tabi olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1-a) Sanık hakkında tasarlayarak öldürme suçundan verilen müebbet hapis cezalarının Yargıtay Ceza Genel Kurulu'nun 17.04.2007 tarih ve 2007/1-32-97 sayılı kararı gözetilerek 765 sayılı TCK.nun 70 maddesi uyarınca toplanmasına karar verilmesi gerektiği halde bu konuda bir karar verilmemiş ise de infaz aşamasında mahkemesinden her zaman karar alınması mümkün görüldüğünden, tebliğnamedeki bu hususa ilişen bozma düşüncesi benimsenmemiştir.
+b) Hükmün verildiği 10.01.2008 tarihli duruşmaya katılan Cumhuriyet Savcısının bir önceki duruşmaya katılan Cumhuriyet Savcısı tarafından verilen mütalaaya zımmen katıldığının anlaşılması ve savcılığın bölünmez bir bütün olması karşısında, tebliğnamedeki Cumhuriyet Savcısından yeniden mütalaa alınması gerektiği nedenine dayalı bozma düşüncesi benimsenmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'in tasarlayarak öldürme suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmediğinden, ceza miktarı itibariyle resen temyize tabi bulunan hükümlerin (ONANMASINA) 27.01.2011 gününde oybirliği ile karar verildi.
