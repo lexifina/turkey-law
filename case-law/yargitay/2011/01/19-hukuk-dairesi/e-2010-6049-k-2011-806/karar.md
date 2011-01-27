@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2010/6049 E. , 2011/806 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı banka vekili, müvekkili banka ile davalı arasında Kredi Kartı Üyelik Sözleşmesi imzalandığını, bu sözleşmeye istinaden davalıya kredi kartı verilerek kredi kullandırıldığını fakat harcamalardan doğan borcun ödenmemesi üzerine hesabın kat edildiğini, borcun tahsili için davalı aleyhine girişilen icra takibine davalının süresinde itirazı üzerine takibin durduğunu ileri sürerek itirazın iptaline, takibin devamına ve % 40 tazminata hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalı ..., takibin dayanağı olan kredi kartı sözleşmesi altındaki imzanın kendisine ait olmadığını ileri sürerek davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, iddia, savunma ve benimsenen bilirkişi raporu doğrultusunda takibin dayanağı olan kredi kartı sözleşmesi altındaki imzanın davalıya ait olduğu, davalının bu nedenle itirazında haksız olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı tarafça temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Her ne kadar dava konusu kredi kartı sözleşmesindeki imzanın davalı kart hamiline ait olduğu bilirkişi raporu ile saptanmış ise de davalı itirazında borca itiraz ettiğini açıkça belirttiğinden davacının alacaklı olduğu miktarın uzman bilirkişi aracılığıyla banka kayıtları üzerinde yaptırılacak incelemeye göre tespit edilip, davalının 5915 Sayılı Kanun ile 5464 Sayılı Kanun'a eklenen geçici 5.maddesi uyarınca yeniden yapılandırma talebinde bulunup bulunmadığı da araştırılarak varılacak uygun sonuç dairesinde bir karar vermek gerekirken eksik inceleme sonucu yazılı şekilde hüküm kurulması doğru değildir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, (2) nolu bentte belirtilen sebeplerle hükmün temyiz eden davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 27.01.2011 gününde oybirliğiyle karar verildi.
