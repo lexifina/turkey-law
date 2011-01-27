@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/15135 E. , 2011/469 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sigorta bedeli almak için dolandırıcılık
+HÜKÜM : TCK 158/1-k,35/2,52/2,53/1-a,b,d,e mad göre 6 ay hp ve 20 YTL apc,yasaya sayılı haklardan yoksun bırakılmasına
+
+Dolandırıcılık suçunda, sağlanan haksız menfaatin pek fahiş olması halinde cezanın artırılması gerektiğine ilişkin 765 sayılı Yasanın 522. maddesine benzer bir düzenlemenin 5237 sayılı Yasada yapılmayıp bu hususun anılan yasanın 61/1-e maddesi uyarınca, temel cezanın tayininde nazara alınması gerekirken alt sınırdan ceza tayin edilmesi karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Suçtan önce kasıtlı bir başka suçtan mahkûmiyeti bulunması nedeniyle 5728 sayılı Yasayla değişik CMK. nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.01.2011 gününde oybirliğiyle karar verildi.
