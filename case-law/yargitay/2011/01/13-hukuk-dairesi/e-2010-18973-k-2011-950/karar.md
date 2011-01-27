@@ -1,0 +1,6 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/18973 E. , 2011/950 K.
+
+"İçtihat Metni"... vekili avukat ... ile 1-... 2-... İlet. Taah Ltd. Şti. vekili avukat ... aralarındaki dava hakkında Kumluca Asliye Hukuk Mahkemesinden verilen 21.5.2009 tarih ve 76-245 sayılı hükmün Dairenin 22.2.2010 tarih ve 2009/11765-2010/2144 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalılar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+Taraflar arasındaki alacak davasının yapılan yargılaması sonucunda ilamda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine dair verilen hükmün davalılar tarafından duruşmalı olarak temyiz edilmesi üzerine Dairemizce zuhulen duruşma istemi reddedilerek temyiz incelemesi yapılmak suretiyle hükmün onanmasına karar verildiği anlaşılmakla dairemiz onama kararının kaldırılmasına ve dosyanın duruşma günü tayini için yeniden kaleme tevdiine karar vermek gerekmiştir.
+SONUÇ:Açıklanan nedenle davalıların maddi hatanın düzeltilmesi ve duruşma günü tayini talebinin kabulüne, Dairemizin 22.2.2010 tarih ve 2009/11765 esas 2010/2144 karar sayılı kararının kaldırılmasına, duruşma günü tayini için dosyanın kaleme tevdiine, 27.01.2011 gününde oybirliğiyle karar verildi.
