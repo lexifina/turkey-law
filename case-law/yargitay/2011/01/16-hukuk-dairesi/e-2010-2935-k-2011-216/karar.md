@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2935 E. , 2011/216 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 132 ada 187 parsel sayılı taşınmaza komşu olan 132 ada 191 parsel sayılı taşınmaza ait onaylı kadastro tutanağı örneğinin; varsa tesisine esas belgeler ve tesisinden itibaren tüm tedavülleri ile kadastro tespitine esas olan kayıtlarının; kadastro tespiti kesinleşmişse, tespit sonrası oluşmuş sicil kaydının getirtilerek dosya içine konulması,
+2- Çekişmeli 132 ada 187 parsel sayılı taşınmaza komşu olan 132 ada 186 ve 188 parsel sayılı taşınmazların kadastro tespitlerinin dayanağını oluşturan tapu kayıtlarının tesislerine esas onaylı ilam örnekleri, tesçil krokileri ile tesislerinden itibaren tüm tedavülleriyle yapılan uygulamayı denetlemeye olanak verir şekilde düzgün ve okunabilir şekilde getirtilerek dosya içine konulması,
+3- Davalı tarafından dosyaya sunulmuş Digor Sulh Hukuk Mahkemesinin 06.11.1967 tarih, 1966/117 Esas, 1967/182 sayılı ilam örneğinde davacı olarak görünen ... oğlu ... ...'e ait aile nüfus kaydının getirtilerek dosya içine konulması,
+4- Davalı tarafından dosyaya sunulmuş Digor Sulh Hukuk Mahkemesinin 06.11.1967 tarih 1966/117 Esas, 1967/182 sayılı ilamının 5. sırasında yazılı Kortiköy Mevkili taşınmazın tapuya tesçili ile oluşmuş tapu kaydının tesisinden itibaren tüm tedavülleriyle getirtilerek dosya içine konulması; belirlenecek bu tapu kaydının kadastro çalışmaları sırasında herhangi bir taşınmaza uygulanıp uygulanmadığı araştırılarak, uygulanmışsa uygulandığı taşınmaza ait onaylı kadastro tutanağı örneği ve kadastro sonucu oluşmuş sicil kaydının getirtilerek dosya içine konulması,
+5- Çekişmeli 132 ada 187 parsel sayılı taşınmaza komşu olan 132 ada 97, 186 ve 188 parsel sayılı taşınmazlarla ilgili kadastro tespitlerinin kesinleşip kesinleşmediği araştırılarak, kesinleşmiş taşınmazların tespit sonrası oluşmuş tapu veya ortamalları sicil kayıtlarının getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 27.01.2011 gününde oybirliğiyle karar verildi.
