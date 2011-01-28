@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11281 E. , 2011/412 K.
+
+"İçtihat Metni"Yoklama kaçağı suçundan sanık ...'in yargılanması sırasında; ... 2. Sulh Ceza Mahkemesiyle, Kadıköy 5. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, ididanamede olayın anlatılış biçimine, nüfusa kayıtlı olduğu Kadıköy Askerlik şubesinin ... adli yargı sınırları içerisinde olduğunun anlaşılmasına ve Kadıköy 5. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Sulh Ceza Mahkemesinin 19.04.2010 gün ve 2010/610 E. 2010/341 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.01.2011 tarihinde oybirliğiyle karar verildi.
