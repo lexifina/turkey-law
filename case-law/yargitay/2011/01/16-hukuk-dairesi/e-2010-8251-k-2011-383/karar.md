@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8251 E. , 2011/383 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 10. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ....Dan.Teks.Koz.Bil.İnş.Petrol Ür.San.ve Tic.Ltd.Şti.'nin beraatine karar verilmiş hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığı'nın düzeltilerek onama istemli tebliğnamesi ile dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞLÜDÜ:
+Şikayet dilekçesinde borçlu tüzel kişiliği temsil eden şirket yetkilisinin isminin belirtilmediği, tüzel kişiliğin şikayeti halinde şikayet dilekçesinde gösterilmeyen kişilerin araştırılmasına ve cezalandırılmasına yasal imkan bulunmaması nedeniyle İİK'nun 345.maddesi gereğince davanın reddi yerine yazılı şekilde beraatine karar verilmesi yasaya aykırı olduğundan hükmün CMUK'nun 321.maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasından "...beraatine" kısmının çıkarılarak, yerine aynı Yasanın 322.maddesi uyarınca, "şikayet dilekçesinde borçlu tüzel kişiliği temsil eden şirket yetkilisinin isminin belirtilmemiş olması nedeniyle İİK'nun 345. maddesi gereğince davanın reddine" ifadesi yazılmak suretiyle hükmün istem gibi düzeltilerek ONANMASINA, 31.01.2011 gününde oybirliğiyle karar verildi.
