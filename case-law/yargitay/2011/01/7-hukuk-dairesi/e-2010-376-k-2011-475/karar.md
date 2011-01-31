@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/376 E. , 2011/475 K.
+
+"İçtihat Metni"
+Dava konusu 105 ada 4 parsel sayılı taşınmaza komşu aynı ada 3 ve 7 parsel sayılı taşınmazların kadastro tespit tutanak örneklerinin ve varsa dayanağı tapu kayıtları ile kesinleşmiş iseler kadastro sonucu oluşan tapu kayıtlarının Tapu Sicil Müdürlüğünden ve kesinleşmiş ilam örneklerinin Mahkemesinden, dayanak vergi kayıtlarının ilgili merciinden ya da Devlet Arşivleri Genel Müdürlüğü'nden, davalı iseler dava dosyalarının Mahkemesinden getirtilerek dosya içerisine konulması, dosyanın bizzat Mahkeme Hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 31.01.2011 gününde oybirliği ile karar verildi.
