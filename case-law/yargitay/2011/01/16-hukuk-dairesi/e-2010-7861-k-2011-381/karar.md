@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7861 E. , 2011/381 K.
+
+"İçtihat Metni"MAHKEMESİ : İZMİR 6. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ :
+Sanığa isnat edilen suçun işlendiğinden 09.01.2008 tarihinde yapılan haciz işlemi sırasında haberdar olan müştekinin, İİK'nun 347.maddesinde düzenlenen üç aylık süre geçtikten sonra 16.06.2008 tarihinde şikayetçi olduğunun anlaşılması karşısında, müştekinin şikayet hakkının düşürülmesi yerine yazılı şekilde beraatine karar verilmesi isabetsiz olduğundan hükmün BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "...sanığın beraatine" ifadesi çıkarılarak yerine "...İİK'nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün 5320 sayılı Kanun'un 8.maddesi ile yürürlükte olan 1412 sayılı CMUK'nun 322.maddesi gereğince istem gibi düzeltilerek ONANMASINA, 31.01.2011 gününde oybirliğiyle karar verildi.
