@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/3737 E. , 2011/269 K.
+
+"İçtihat Metni"Güvenlik görevlisi ...'i yaptığı görevinden dolayı öldürmeye teşebbüsten, ...'nu da kasten yaralamaktan ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 03/12/2009 gün ve 102/244 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın adam öldürmeye teşebbüs, kasten silahla yaralama ve 6136 sayılı kanuna aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, cezayı azaltıcı takdire ilişen sebeplerin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde suç vasfına, haksız tahrike, lehe hükümler uygulanmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 31/01/2011 gününde oybirliği ile karar verildi.
+31/01/2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... 'nun huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ... 'ın yokluğunda 03/02/2011 gününde usulen ve açık olarak anlatıldı.
