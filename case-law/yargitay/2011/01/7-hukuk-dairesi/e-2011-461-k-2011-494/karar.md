@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/461 E. , 2011/494 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 139 ada 9 parsel sayılı 8.411,40 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davacı ... adına tespit edilmiştir. Kadastro tespitinden önce davacı ... tarafından davalı Hazine ve Karameşe Köyü Tüzel Kişiliği aleyhine Asliye Hukuk Mahkemesinde açılan tescil davası görevsizlik kararı ile Kadastro Mahkemesine aktarılmıştır. Mahkemece, davanın kabulüne, dava konusu taşınmazın davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Dava konusu 139 ada 9 parsel sayılı taşınmaz üzerinde aktarılan dava gününde davacı ... yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen zilyetlikle taşınmaz edinme koşullarının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 31.01.2011 gününde oybirliği ile karar verildi.
