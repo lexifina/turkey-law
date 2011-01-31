@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8252 E. , 2011/382 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 10. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ... İnşaat Turizm Gıda Temizlik Ürün. San. ve Tic. Ltd. Şti.'nin beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ :
+Şikayet dilekçesinde borçlu tüzel kişiliği temsil eden şirket yetkililerinin isminin belirtilmediği, tüzel kişiliğin şikayeti halinde şikayet dilekçesinde gösterilmeyen kişilerin araştırılmasına ve cezalandırılmasına yasal imkan bulunmaması nedeniyle İİK'nun 345.maddesi gereğince davanın reddine karar verilmesi gerekirken, yazılı şekilde karar verilmesi yasaya aykırı olduğundan hükmün CMUK'nun 321.maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasından "... beraatine" kısmının çıkarılarak yerine aynı Yasanın 322.maddesi uyarınca, "şikayet dilekçesinde borçlu tüzel kişiliği temsil eden şirket yetkilisinin isminin belirtilmemiş olması nedeniyle İİK'nun 345.maddesi gereğince davanın reddine" ifadesi eklenmek suretiyle hükmün istem gibi düzeltilerek ONANMASINA, 31.01.2011 gününde oybirliğiyle karar verildi.
