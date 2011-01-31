@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/573 E. , 2011/500 K.
+
+"İçtihat Metni"
+Elbistan Asliye 2. Hukuk Mahkemesinin 21.6.2006 tarih ve 2006/238-247 E.K. sayılı mesaha tashihi ile ilgili mahkeme hükmünün davacı ..., davalı hazine, Tapu Sicil Müdürlüğü, Çiftlikkale Köyü Tüzel Kişiliği, ..., ...., ... ve ... ....’a 7201 sayılı Tebligat Kanunu ve Nizamnamesine göre usulüne uygun tebliği, temyiz süresinin beklenmesi, hükmün kesinleşmesinden sonra dava dosyası ile birlikte gönderilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 31.01.2011 gününde oybirliği ile karar verildi.
