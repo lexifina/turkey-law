@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7865 E. , 2011/378 K.
+
+"İçtihat Metni"MAHKEMESİ : BAKIRKÖY 1. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...'ün beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle, dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Kocamustafapaşa Vergi Dairesi Müdürlüğünün 22.2.2010 tarihli yazısı ile, sanığın 31.7.2004 tarihinde ticareti terk ettirildiğinin bildirilmesi, müşteki vekilinin ise İİK'nun 347.maddesinde düzenlenen üç aylık ve her halde bir yıllık süreler geçtikten sonra 26.01.2010 tarihinde şikayetçi olduğunun anlaşılması karşısında, müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde karar verilmesi isabetsiz olduğundan hükmün BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanığın beraatine" ifadesi çıkarılarak yerine "....İİK’nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün 5320 sayılı Kanun’un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’nun 322. maddesi gereğince düzeltilerek ONANMASINA, 31.01.2011 gününde oybirliği ile karar verildi.
