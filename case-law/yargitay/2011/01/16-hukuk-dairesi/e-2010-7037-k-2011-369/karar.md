@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/7037 E. , 2011/369 K.
+
+"İçtihat Metni"MAHKEMESİ : BAKIRKÖY 3. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...’ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma talepli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Şikayet dilekçesiyle ... Tekstil San.ve Dış Tic. Ltd. Şti yetkilisi ...’ın ticareti terk hükümlerine aykırı davranışı nedeniyle İİK’nun 337/a maddesi gereğince cezalandırılması talep edilmiştir. 08.09.2009 tarihli İstanbul Ticaret Sicil Memurluğu yazısına göre borçlu ... Tekstil Sanayi ve Dış Tic. Limited Şirket yetkilisinin sanık ... olduğu bildirilmiş ise de, hangi tarihten itibaren bu görevi yürüttüğünün belirtilmemesi nedeniyle suç tarihi itibariyle şikayetli ...'ın şirket yetkilisi olup olmadığının saptanamaması dikkate alındığında, bu eksikliğin giderilmesi yerine dava dışı ... Tekstil San. Tic. Ltd. Şti. yetkilisinin adı geçen sanık olmadığı gerekçesiyle beraatine karar verilmesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 31.01.2011 gününde oybirliğiyle karar verildi.
