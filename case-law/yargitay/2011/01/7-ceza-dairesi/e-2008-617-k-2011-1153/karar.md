@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2008/617 E. , 2011/1153 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+... Elektrik Makine Yapı Malzemeleri Sıhhi Tesisat Sanayi ve Ticaret Limited Şirketi adına 04.12.1997- 13.03.1998 tarihleri arasında tescilli toplam 8 adet gümrük çıkış beyannamesi ile yapılmış gözüken elektrik malzemeleri ihracatı işlemlerinin gerçek bir mal alışverişine dayanmadığı, işlemlerin sahte faturalar kullanılıp yurtdışındaki paravan alıcı firmalar ile bağlantı kurularak gerçekte bir ihracat yapılmadığı halde, hayali ihracat yoluyla, devletten haksız vergi iadesi alındığı, keza ihracat bedellerine ilişkin düzenlenmiş döviz alım belgelerinin de sahte olduğu iddiası ile sanıklar hakkında teşekkül oluşturmak suretiyle kaçakçılık suçundan dava açıldığı cihetle, ihracatçı firmanın davaya konu gümrük çıkış beyannameleri ile gerçekleştirdiği ihracatlara ait taahhüt hesabının fiktif işlemlerle gerçekleşip gerçekleşmediğine ilişkin adı geçen şirket hakkında 1567 sayılı yasanın 3/b maddesine aykırılıktan dava açılıp açılmadığı araştırılıp, aynı eylem nedeniyle firma ortağı ve yetkilisi bulunan sanıklar hakkında mahkemenin 2005/123 esasında kayıtlı sahtecilik suçundan açılan kamu davasının neticesi de araştırılarak sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerektiği gözetilmeden eksik araştırmaya dayalı olarak yazılı şekilde hüküm tesisi,
+Yasaya aykırı, müdahil idare vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 31.01.2011 gününde oybirliğiyle karar verildi.
