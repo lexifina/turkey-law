@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/877 E. , 2011/470 K.
+
+"İçtihat Metni"
+1-Dava konusu 26 parsel sayılı taşınmaz Asliye Hukuk Mahkemesinde davalı olduğundan söz edilerek malikhanesi açık bırakılmak suretiyle tespit edildiğinden 1.8.1986 tarihli tensip tutanağı ve uzman bilirkişi Alaattin Atmaca tarafından düzenlenen 6.6.2002 tarihli rapordaki açıklamalarda dikkate alınarak aktarılan dosyanın Mahkemesinden getirtilerek dosyaya konulması,
+2-Davacılardan ...’ın dosyadaki tapu kayıtlarından ve tapulama tutanaklarından da yararlanılarak açık kimliğinin tespiti ile aleyhindeki mahkeme hükmünün sağ ise kendisine değilse yasal mirasçılarına 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun şekilde tebliği, temyiz süresinin beklenilmesi
+3-Davacılardan ...’ın 1.5.2002 tarihinde, eşi ...’ın ise 18.5.2002 tarihinde füru (altsoyu) olmaksızın öldükleri dikkate alınarak ...’ın mirasçılarının tespiti ile aleyhindeki mahkeme hükmünün mirasçılarına tebliği ve temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 31.01.2011 gününde oybirliği ile karar verildi.
