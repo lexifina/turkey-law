@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2010/15047 E. , 2011/932 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 05.03.2007 gününde verilen dilekçe ile tahsis hakkına dayalı müdahalenin önlenmesi istenmesi üzerine yapılan duruşma sonunda; bozma ilamına uyularak davanın hak düşürücü süre geçmesi nedeniyle reddine dair 22.07.2010 tarihli karara karşı davacı ... vekilinin temyiz isteğinin süre geçmiş olması nedeniyle HUMK'nun 432/1, 4. maddesi gereğince reddine dair verilen 14.10.2010 günlü hükmün Yargıtayca incelenmesi davacı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Hüküm, temyiz eden davacı vekiline 16.08.2010 tarihinde tebliğ edilmiştir. HUMK'nun 177.maddesi gereğince temyiz süresinin bitimi adli tatile rastladığı takdirde tatilin bittiği günden itibaren yedi gün uzatılmış sayılacağından temyiz süresi 13 Eylül 2010 tarihinde sona erecektir. Davacı vekili hükmü en son bu tarihte temyiz etmesi gerekirken temyiz süresini geçirerek 16.09.2010 harç tarihli dilekçesi ile temyiz ettiğinden mahkemece bu yön saptanmak suretiyle verilen temyiz isteminin reddine ilişkin kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 31.01.2011 tarihinde oybirliği ile karar verildi.
