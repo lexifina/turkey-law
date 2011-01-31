@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/6508 E. , 2011/256 K.
+
+"İçtihat Metni"Yağma suçunu kolaylaştırmak maksadıyla ... 'ü öldürmekten sanık ..., yağmadan sanık ...'in bozma üzerine yapılan yargılanması sonunda: Hükümlülüklerine ilişkin (İSTANBUL) Üçüncü Ağır Ceza Mahkemesinden verilen 05.04.2010 gün ve 189/99 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanıklar müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'nun yağma amacıyla öldürme, sanık ...'in yağma suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmediğinden, sanık ... müdafiinin sanığın kazanılmış hakkının korunmadığına, takdiri indirim hükmünün uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık ... hakkında öldürme, sanık ... hakkında yağma suçundan kurulan ceza miktarı itibariyle re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 31.01.2011 gününde oybirliğiyle karar verildi.
