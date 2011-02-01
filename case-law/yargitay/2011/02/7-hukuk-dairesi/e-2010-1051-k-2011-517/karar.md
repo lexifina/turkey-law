@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/1051 E. , 2011/517 K.
+
+"İçtihat Metni"
+Dava konusu olduğu belirtilen 120 ada 182 parsel sayılı taşınmazın tutanak aslının da davalı şerhi düşülerek dosya içerisine alınması, dava konusu 120 ada 181 ve 182 parsel sayılı taşınmazların komşuları olan 120 ada 145, 183 parsel sayılı taşınmaz tutanaklarının onaylı örnekleri ile varsa dayanağı kayıtların, 120 ada 182 parsel sayılı taşınmazın doğusundaki komşu parsel ya da parseller belirlenerek tutanak örnekleri ile varsa dayanak kayıtlarının getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.02.2011 gününde oybirliği ile karar verildi.
