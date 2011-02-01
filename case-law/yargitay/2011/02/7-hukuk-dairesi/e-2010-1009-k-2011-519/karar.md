@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/1009 E. , 2011/519 K.
+
+"İçtihat Metni"
+Dava konusu 2334, 2335, 2336, 2337, 2338 parsel sayılı taşınmazlara komşu 2532, 2529, 2527 parsel sayılı taşınmazların tespitlerinin kesinleşip kesinleşmediği ve varsa dava dosyalarının, 2528 parsel sayılı taşınmazın hükmen tescil edildiği anlaşıldığından, dava dosyasının getirtilerek dosya içerisine alınması, davacı tarafın dayandığı tapu kayıt suretleri Tapu Sicil Müdürlüğüne gönderilip, kaydın tasdikli olup olmadığının sorulması, ayrıca aynı tapu kaydının sureti eklenip Tapu Kadastro Genel Müdürlüğünden de kayıtların getirtilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.02.2011 gününde oybirliği ile karar verildi.
