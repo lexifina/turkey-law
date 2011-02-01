@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2010/10470 E. , 2011/998 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet bağımsız bölümün ortaklığın giderilmesi istemine ilişkindir. Mahkemece, ortaklığın satış suretiyle giderilmesine karar verilmesi üzerine hüküm, davalı tarafından temyiz edilmiştir.
+Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak mahkemece satış bedelinin 23.2.2010 tarihli bilirkişi kurulu raporundaki tevzi tablosu oranları üzerinden hissedarlara ödenmesine karar verilmesi doğru değil ise de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasından satış bedelinin dağıtılmasına ilişkin 3 nolu bendin çıkarılarak yerine "satış bedelinin tapu kaydındaki paylar oranında taraflara ödenmesine" ibaresinin eklenmek suretiyle hükmün HUMK.'nun 438. maddesi uyarınca düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 17.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 1.2.2011 tarihinde oybirliğiyle karar verildi.
