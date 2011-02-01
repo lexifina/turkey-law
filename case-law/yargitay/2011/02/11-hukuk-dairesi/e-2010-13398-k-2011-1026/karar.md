@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2010/13398 E. , 2011/1026 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 1. Asliye Ticaret Mahkemesi’nce verilen 11.06.2008 gün ve 2006/665-2008/320 sayılı kararı onayan Daire’nin 24.05.2010 gün ve 2009/311-2010/5770 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1.maddesi uyarınca 2010 yılı için karar düzeltme sınırı 8.690.00 YTL.sına yükseltilmiştir. 24.05.2010 tarihinde temyiz incelemesi yapılan davada davacı, fazlaya ilişkin haklarını saklı tutarak, 3.221.80 TL.nın davalıdan tahsilini istemiş ise de, fazlaya ilişkin saklı tuttuğu hakka ilişkin miktarı dava dilekçesinde göstermediği gibi, hükme esas bilirkişi raporunda da, fazlaya ilişkin miktar belirlenmiş değildir.Mahkemece,davanın reddine dair verilen karar, davacı vekilinin temyizi üzerine Dairemiz’ce onanmıştır. Karar düzeltme istemine konu miktar da, 3.221.80 TL olup,bu meblağ,temyiz inceleme tarihi itibariyle geçerli olan karar düzeltme sınırının altında olduğundan, davacı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme dilekçesinin REDDİNE, davacı TMSF harçtan muaf olduğundan bu konuda karar verilmesine yer olmadığına, 01.02.2011 tarihinde oybirliğiyle karar verildi.
