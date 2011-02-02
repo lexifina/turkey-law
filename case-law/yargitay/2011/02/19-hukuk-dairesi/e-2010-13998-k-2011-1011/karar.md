@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13998 E. , 2011/1011 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+Tarih : 10.9.2009
+No : 242-529
+Davacı vekili tarafından hasımsız olarak açılan iflasın ertelenmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+İflasın ertelenmesi talebinde bulunan vekili, işlediği kumaşların pazarlamasını yapan müvekkili şirketin ekonomik kriz nedeniyle borca batık hale geldiğini, sunulan iyileştirme projesinde öngörülen tedbirlerin uygulanması halinde borca batıklıktan kurtulabileceğini belirterek şirketin iflasının bir yıl süreyle ertelenmesini talep etmiştir.
+Mahkemece, bilirkişi raporunda belirlendiği üzere şirket ortağının şahsi borcuna karşılık düzenlediği bonolarda şirketi kefil gösterdiği, bu bonolarla ilgili olarak yapılan haciz sonucunda satılan mahcuzların satışından doğan 1.292.075 TL zararın ortaklar hesabına ortağın borcu olarak yazılması veya bu zarardan dolayı ortağın şirkete borçlu olması gerekirken, şirkete ait mahcuzların satış bedelinin dönem zararı olarak kayıtlara geçirildiği, şirketin kefil olduğu bonoların şirkete haciz uygulandığı sırada mali durumunun yeterli olmasına rağmen bedellerinin ödenmediği, takiplerde aynı dönemde borçların ödenmesi yerine şirket ortağına aktarma işleminin iyiniyetli sayılamayacağı, bu rakamların öz sermayeye eklenmesi halinde şirketin borca batık olmadığı belirtilerek iflasın ertelenmesi isteminin reddine karar verilmiş, hüküm iflas erteleme talebinde bulunan vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 2.2.2011 gününde oybirliğiyle karar verildi.
