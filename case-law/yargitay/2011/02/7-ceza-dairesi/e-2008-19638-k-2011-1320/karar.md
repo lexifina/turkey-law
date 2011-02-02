@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2008/19638 E. , 2011/1320 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 2863 Sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülüklerine, müsadereye ve iadeye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Davadan haberdar edilmeyen ancak kararın tebliği üzerine hükmü temyiz eden ...'nın müdahale istemi konusunda karar verilmesinin gerekmesi,
+2-Hükümden sonra 08.02.2008 tarihli Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562.maddesi ile değişik 5271 sayılı Yasanın 231.maddesi uyarınca hükmün açıklanmasının geri bırakılması uygulamasının olanaklı hale gelmesi ve bu maddenin 6.fıkrasına 25.07.2010 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6008 sayılı Yasanın 7.maddesi ile bir cümle eklenmesi karşısında, 5237 sayılı TCK.nın 7.maddesi gözetilerek, hükmün açıklanmasının geri bırakılmasının yasal koşullarının oluşup oluşmadığının mahkemesince saptanarak sonucuna göre uygulama yapılması zorunluluğu,
+Bozmayı gerektirmiş, müşteki vekili ile sanıklar ..., ... ve ... müdafiilerinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün sair yönleri incelenmeksizin 5320 sayılı yasanın 8.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nın 321.maddesi uyarınca istem gibi BOZULMASINA, 02.02.2011 günü oybirliğiyle karar verildi.
