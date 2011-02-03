@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/762 E. , 2011/1060 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Gaz. ve Mat. A.Ş ve diğerleri aleyhine 27/06/2002 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/10/2010 günlü kararın Yargıtay’ca incelenmesi davacı ... davalılar vekilleri taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle yayın tarihi ile karar tarihi arasında geçen süre gözetildiğinde karar özetinin yayınlanması istemi yönünden olumlu veya olumsuz bir karar verilmemiş olması sonucuna etkili görülmediğine göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılıra yükletilmesine, peşin alınan harcın bundan mahsubuna 03/02/2011 gününde oybirliğiyle karar verildi.
