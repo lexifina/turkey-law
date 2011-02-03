@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/73 E. , 2011/574 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de gözönünde bulundurulduğunun anlaşılmasına göre davacı ...’ın yerinde görülmeyen temyiz itirazlarının REDDİNE,
+2-Davacı ...’in temyiz inceleme isteğine gelince; dava ve temyize konu 116 ada 6 parsel sayılı taşınmaz üzerinde tespit gününde davacı ... yararına 3402 sayılı Kadastro Kanununun 46/1 ve 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleşmediği, davacının taşınmaz üzerinde zemini ekonomik amacına uygun olarak kullanmak koşuluyla iktisap sağlayan süreye ulaşan zilyetliğinin bulunmadığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacılar ... ve ...’in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan temyiz harcının mahsubu ile geriye kalan 15,10 TL harcın temyiz eden davacılardan ayrı ayrı alınmasına, 03.02.2011 gününde oybirliği ile karar verildi.
