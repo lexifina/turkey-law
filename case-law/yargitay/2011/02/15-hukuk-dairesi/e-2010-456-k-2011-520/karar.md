@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2010/456 E. , 2011/520 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanmış olup cezai şart alacağının tahsili istemine ilişkindir. Mahkemece davanın reddine dair verilen karar davacı vekilince temyiz edilmiştir.
+Yanlar arasında imzalanan 24.06.2006 tarihli ... Merkez ... Köyü Şehit ... İlköğretim Okulunun on derslik yapım işine ait anahtar teslimi götürü bedel sözleşmesinin gecikme halinde alınacak cezalar başlıklı 10.2.1 maddesinde idarece verilen süre uzatımı hariç iş zamanında bitirilmediği takdirde geçen her takvim günü için yüklenicinin hakedişinden sözleşme bedelinin onbinde altısı oranında gecikme tazminatı kesileceği kararlaştırılmıştır. Bu maddedeki ceza BK 158/II. maddesinde düzenlenen ifaya ekli ceza olup kural olarak sözleşmenin feshi halinde istenemez. Ancak aynı sözleşmenin 26. maddesinde taahhüdün yerine getirilmemesi ve işin süresinde bitirilmemesi hallerinde ihale dökümanında belirlenen oranda gecikme cezası uygulanmak üzere idarenin en az 20 gün süreli ve nedenleri açıkça belirtilen ihtarına rağmen aynı halin devam etmesi durumunda sözleşmenin feshedileceği, teminatların gelir kaydedileceği ve hesabın genel hükümlere göre tasfiye edileceği belirtilmiştir. Sözleşmenin bu maddesindeki 20 günlük süre feshedilemeyen süre olup bu süre içinde gecikme cezasının uygulanacağı da kabul edildiğinden davacı iş sahibinin feshedilemeyen bu 20 günlük süre ile ilgili olarak gecikme tazminatı istemesi mümkündür. Somut olayda da bu 20 günlük süre geçtikten çok sonra sözleşme feshedilmiştir.
+Bu durumda mahkemece konusunda uzman bilirkişiden az yukarıda sözedilen sözleşme hükümleri ve 3 nolu hakedişten gecikme karşılığı 6 gün ceza kesintisi yapıldığı da dikkate alınmak suretiyle feshedilmeyen süre ile sınırlı olarak davacı iş sahibinin istemekte haklı olduğu ceza miktarı konusunda rapor alınıp değerlendirilmek suretiyle davanın sonuçlandırılması gerekirken yanlış değerlendirme sonucu davanın tümden reddi doğru olmamış kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA, fazla alınan temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 03.02.2011 gününde oybirliğiyle karar verildi.
