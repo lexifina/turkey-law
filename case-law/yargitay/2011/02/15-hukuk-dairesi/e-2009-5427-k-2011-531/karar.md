@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2009/5427 E. , 2011/531 K.
+
+"İçtihat Metni" Davacı ... ile davalılar 1-...Dostları Yapı Kooperatifi Tüzel Kişiliğini izafeten Müdür ...2-...3-... 4-... 5-...l birleşen 2001/251 esas sayılı davada davacı ... ile davalılar 1-...2-... vs. arasındaki davadan dolayı Anamur Asliye Hukuk Hakimliğince verilen 10.10.2008 tarih ve 2001/249-2008/526 sayılı hükmün duruşmalı olarak temyizen tetkiki davalılar ... ve İclal Tuğrul ile birleşen... ve ... vs. vekillerince istenmiş olmakla duruşma için tayin edilen günde davalı asil ... geldi. Davacı vekili ile diğer davalılar vekilleri gelmedi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı asil dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+İncelenmesine gerek görüldüğünden, ... ilçesi, ... mahallesi 246 ada 18, 21, 23 ve 24 parsel numaralı taşınmazların ilk tesisinden itibaren tüm intikâllerini gösterir şekilde tapu kayıtlarının bu parsellerde kat irtifakı ve kat mülkiyeti kurulmasına ilişkin tüm belge örneklerinin, kat irtifakı ve kat mülkiyeti kurulduktan sonra oluşan tüm bağımsız bölümlerin intikâllerini de gösterir şekilde tapu kayıtlarının ve intikallere ilişkin akit tablosu örneklerinin ilgili tapu sicil müdürlüğünden getirtilerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 03.02. 2011 gününde oybirliğiyle karar verildi.
