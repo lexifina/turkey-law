@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/18968 E. , 2011/1574 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili avukat ... ile davacı vekili avukat ...'nın gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, kendisinin sahibi olduğu ...Ecza Deposu Ltd.Şti.’nin aldığı ilaçlara karşılık davalıya ait ... Eczacılık Ltd.Şti.’ne toplam 111.000TL tutarındaki çekleri verdiğini, alınan ilaçların bozuk ve ayıplı çıkması üzerine Bakanlıkça toplatılması nedeniyle davalı ile şahıslar olarak 17.1.2003 tarihli protokolü düzenlediklerini, protokol gereğince davalıya toplam 30.000TL tutarında 12 adet bono ve kendisine ait ... plakalı aracı verdiği halde davalının çekleri iade etmediğini, bu durumda araç bedeli ve bonolardan dolayı borçlu olmadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere davalıya 50.000TL borçlu olmadığının tespiti ve bonolar ve aracın iadesini, mümkün olmazsa bonoların bedeli olan 30.000TL ve araç bedeli olan 20.000TL’nin faiziyle birlikte davalıdan tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece davanın kısmen kabulü ile davacının davalıya toplam 50.000TL tutarındaki çeklerden dolayı borçlu olmadığının tespitine dair talebinin reddine, davacı tarafından davalıya verilen bonoların iptaline, araç bedeli olan 21.000TL’nin dava tarihinden itibaren işleyecek reeskont
+2010/18968-2011/1574
+faiziyle birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-Davacı, protokol kapsamında davalıya verdiği kendisine ait ... plakalı aracın bedelinin davalıdan tahsilini istemiş, mahkemece bilirkişi raporu ile belirlenen araç bedelinin davalıdan tahsiline hükmolunmuştur. Davaya konu ... plakalı aracın dava tarihi itibariyle ve halen davacı adına trafik sicilinde kayıtlı olduğu dosya kapsamındaki bilgi ve belgelerden anlaşılmaktadır. Aracın mülkiyeti davalıya devredilmediğine göre her zaman davalıdan geri alınabilir. Öyle olunca mahkemece davacının araç bedelinin tahsiline ilişkin talebinin reddine karar verilmesi gerekirken yanlış değerlendirme ile yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının birinci bendin kapsamı dışında kalan sair temyiz itirazlarının reddine, ikinci bent gereğince temyiz edilen kararın davalı yararına BOZULMASINA, 825,00 TL duruşma avukatlık parasının davacıdan alınarak davalıya ödenmesine, peşin alınan 689.00 TL. temyiz harcının istek halinde iadesine, 3.2.2010 gününde oybirliğiyle karar verildi.
