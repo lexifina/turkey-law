@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2010/11190 E. , 2011/1211 K.
+
+"İçtihat Metni"MAHKEMESİ :Çarşamba İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından 5.250 TL kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibine davalının itiraz etmesi üzerine davacı icra mahkemesinden tahliye isteminde bulunmuştur. Mahkemece itirazın kaldırılmasına, tahliye isteğinin feragat nedeniyle reddine, 5.250 TL'nin %40 oranında icra inkar tazminatı olan 2.100 TL'nin davacıya verilmesine karar verilmesi üzerine karar davalı borçlu tarafından temyiz edilmiştir.
+Davacı alacaklı 15.12.2009 tarihinde başlatmış olduğu icra takibinde sözlü kira sözleşmesine dayanarak aylık 150 TL'den 2007, 2008 yılları kira parası ile 2009 yılının Ocak ayından Kasım ayına kadar ödenmeyen kira parası toplamı 5.250 TL'nin tahsilini istemiştir. Davalı borçlu süresinde icra müdürlüğüne yapmış olduğu itirazında borcunun bulunmadığını savunmuş, geçerli bir ödeme belgesi ibraz edememiştir. Davacı 10.2.2010 tarihli dava dilekçesi ile tahliye isteminde bulunmuş olup 26.3.2010 tarihli ıslah dilekçesi ile de itirazın kaldırılmasını istemiştir.İtirazın kaldırılması isteği yeni bir dava olup mevcut davaya Islah yolu ile yeni bir dava eklenmesi mümkün değildir. Bu durumda geçerli bir itirazın kaldırılması istemi olmadığından mahkemece itirazın kaldırılmasına karar verilmesi doğru değildir.
+SONUÇ:Yukarıda yazılı nedenlerle davalının temyiz itirazlarının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 3.2.2011 tarihinde oybirliğiyle karar verildi.
