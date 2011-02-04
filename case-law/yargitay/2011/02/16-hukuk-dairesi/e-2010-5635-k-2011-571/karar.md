@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/5635 E. , 2011/571 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 133 ada 31, 134 ada 21, 22, 147 ada 55 ve 56 parsel sayılı 848.38, 4256.28, 1202.00, 1284.05 ve 1615.83 metrekare yüzölçümündeki taşınmazlar, Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tespit edilmişlerdir. Davacı ... tarafından davalı ... ve arkadaşları aleyhine Asliye Hukuk Mahkemesinde açılan tapu iptali ve tesçil davası çekişmeli taşınmazlar hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın feragat nedeniyle reddine, çekişmeli taşınmazların tespit gibi tesçillerine karar verilmiş; hüküm, davalılardan ... tarafından temyiz edilmiştir.
+Hükmü temyiz eden davalı ...’e kararın birinci kez tebliğ edildiği 09.02.2010 tarihi ile temyiz tarihi olan 18.05.2010 tarihleri arasında HUMK'nun 432/1.maddesinde öngörülen temyiz süresinin geçtiği belirlenmiştir. Adı geçen davalıya 18.05.2010 tarihinde ikinci kez yapılan tebligat hukuki sonuç doğurmayacağından Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu'nun 01.06.l990 tarih l989/3 Esas ve l990/4 sayılı kararı ile Hukuk Usulü Muhakemeleri Kanunu'nun 432/4.maddesi gereğince davalı ...’in temyiz isteminin süre yönünden REDDİNE, 04.02.2011 gününde oybirliğiyle karar verildi.
