@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/1109 E. , 2011/631 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... ve arkadaşları tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyize konu 103 ada 53 parsel sayılı 1343.91 m2 yüzölçümündeki taşınmaz miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanılarak eşit paylarla davacılar ..., ... ile ... mirasçıları olan davalılar ... ve arkadaşları adlarına tespit edilmiştir. Davacılar ... ve ... tapu kaydına, miras yoluyla gelen hakka dayanarak dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın ... mirasçıları adlarına tapuya tesciline karar verilmiş, hüküm; davalılar ... ve arkadaşları tarafından yargılama giderleri ve vekalet ücretine yönelik temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davalılar ... ve arkadaşlarının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 15,10 TL harcın hükmü temyiz eden davalılardan alınmasına, 04.02.2011 gününde oybirliği ile karar verildi.
