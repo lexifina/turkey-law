@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2009/1357 E. , 2011/1065 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Muhafaza Görevini kötüye kullanmak
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede , başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- 765 sayılı TCY.nın 276.maddesinde yer verilen yedieminlik yükümlülüğüne aykırılık suçunun hareket öğeleri; "resmen teslim olunan •••malları kendisinin veya başkasının menfaati için saklar, sahibine veya başkasına verir veya tebdil veya lazım gelenlere teslimden imtina ederse" biçiminde tamamlanmış ve seçenekli ve dolayısıyla bağlı hareketli bir suç tipi olarak düzenlenmiştir. Aynı suçu "muhafaza görevini kötüye kullanma" başlığı altında düzenleyen 5237 sayılı Yasanın 289.maddesinde ise hareket öğesi; "•••teslim olunan •••mal üzerinde teslim amacı dışında tasarrufta bulunan kişi" sözcükleriyle ifade edilerek serbest hareketli bir suç olarak düzenlenmiş ve suçun; "teslim amacı dışında tasarrufta bulunma" anlamına gelen herhangi bir hareketle işlenebileceği kabul edilmiştir. Madde gerekçesinde teslim amacı dışında tasarrufta bulunma eylemlerine örnek olarak: satılması, başkasına verilmesi gibi amaçla bağdaşmayan davranışlar gösterilmiştir. Teslim amacı dışında tasarrufta bulunulması biçimindeki eylemler, verilen örneklerde olduğu gibi mal üzerinde tasarruf amaçlı eylemli davranışlar olmalıdır. Bu nedenle, malın teslim alındığı şekliyle muhafaza edildiğinin saptanması koşuluyla, salt satış yerine götürmeme biçimindeki eylemler teslim amacı dışında tasarrufta bulunma niteliğinde kabul edilemeyecektir.
+Açıklanan yasal hükümler uyarınca, yedieminin malı muhafaza ettiği yerde teslim etmekle yükümlü bulunması ve incelenen dosyada. sanığın hacizli malı başkasına verme, ortadan kaldırma, satma, rehnetme veya adresine gelinip istenildiğinde eylemli olarak teslim etmeme gibi davranışlarla TCY.nın 289/1. maddesinde öngörülen teslim amacı dışında tasarrufta bulunulması durumunda suçun oluşacağı gözetilerek; söz konusu hacizli malın teslim edildiği gibi usulüne uygun olarak muhafaza edilip edilmediğinin ARAŞTIRILMASI ve muhafaza edildiğinin belirlenmesi halinde1 sanığın beraatine. tersi durumda ise hükümlülüğüne karar verilmesi gerekirken eksik inceleme ile beraat hükmü kurulması.
+
+2-Dosya içinde bulunan icra tutanağı, yedi emin senedi gibi bir kısım belgelerin denetime olanak sağlanması açısından aslı ya da onaylı örneklerinin dosyaya getirtilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ve Oyer C.Savcısı ile Katılan vekilinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 07/02/2011 tarihinde oybirliğiyle karar verildi.
