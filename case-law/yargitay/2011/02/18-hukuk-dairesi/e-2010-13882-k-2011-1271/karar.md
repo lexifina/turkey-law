@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/13882 E. , 2011/1271 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, ortak yere el atmanın önlenmesi ve 6.000 TL ecrimisil istenilmiştir. Mahkemece görevsizlik kararı verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde; dava konusu anataşınmazın 30 numaralı bağımsız bölümün maliki olan davalının, ortak alanlara müdahale edip çay ocağı kurarak etrafını çevirdiğini ileri sürerek davalının site ortak alanına yapmış olduğu tecavüzün önlenmesini, 6.000 TL ecrimisilin kendisinden tahsilini istemiş, mahkemece davanın 634 sayılı Kat Mülkiyeti Yasası'ndan kaynaklanan men'i müdahale ve ecrimisil davası olduğu gerekçesiyle görev yönünden davanın reddine karar verilmiştir.
+634 sayılı Kat Mülkiyeti Yasası'nın Ek 1. maddesine göre bu kanunun uygulanmasından doğacak her türlü anlaşmazlık Sulh Hukuk Mahkemesinde çözümlenir. Her ne kadar temeli kat mülkiyetine dayanmış olsa bile ecrimisile ilişkin taleplerin kat mülkiyetinden kaynaklanmadığı, ecrimisile konu alacağın değeri dikkate alınarak genel hükümlere göre sonuçlandırılması gerektiği Yargıtay'ın kararlılık kazanmış uygulamalarında kabul edilmektedir. Bu duruma göre mahkemece kat mülkiyetinden kaynaklanan müdahalenin men'i istemi konusunda dosya tefrik edilip görevsizlik kararı verilerek tefrik dosyasının görevli ve yetkili Sulh Hukuk Mahkemesine gönderilmesi, ecrimisil ile ilgili davanın değeri dikkate alınarak Asliye Hukuk Mahkemesinde görülmesi ve taraf teşkili sağlanıp işin esasına girilerek toplanacak deliller doğrultusunda karar verilmesi gerektiğinin düşünülmemesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 07.02.2011 gününde oybirliğiyle karar verildi.
