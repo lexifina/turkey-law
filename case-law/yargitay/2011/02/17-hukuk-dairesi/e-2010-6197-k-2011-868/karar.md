@@ -1,0 +1,19 @@
+(Kapatılan)17. Hukuk Dairesi 2010/6197 E. , 2011/868 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün, süresi içinde davacılar vekili ile davalı ... Sigorta A.Ş. vekilince temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, müvekkillerinin malik ve sürücüsü oldukları aracın, davalıların malik, sürücü ve kasko sigortacısı oldukları araç ile çarpışması sonucu hasarlandığını, olayda davalı sürücünün kusurlu bulunduğunu belirterek, hasar bedeli ve araç mahrumiyeti olmak üzere toplam 4.305.25 TL’nın, kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalı ... Sancar vekili ile davalı ..., davanın reddini savunmuştur.
+Davalı ... Sigorta A.Ş., duruşmaya gelmemiş ve davaya cevap vermemiştir.
+Mahkemece, toplanan delillere, benimsenen bilirkişi raporuna ve tarafların kusur durumuna göre, davanın kısmen kabulüne, 1.077.00 TL’nın, kaza tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, fazla istemin reddine karar verilmiş; hüküm, davacılar vekili ile davalı ... Sigorta A.Ş. vekilince temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkin olup, davalı ..., zarara neden olan aracın ihtiyari mali sorumluluk sigortacısıdır.
+Motorlu Kara Taşıt Araçları İhtiyari Mali Sorumluluk Sigortası Genel Şartları’nın 1. maddesine göre, sigortacı, zorunlu mali sorumluluk sigortası poliçe limitinin dışında (üstünde) kalan miktardan başlayıp, ihtiyari mali sorumluluk sigortası teminat limitine kadar sorumludur. Dosya içerisinde davalı tarafa ait aracın zorunlu mali sorumluluk sigortasına ilişkin poliçe mevcut olmayıp, davalı ... şirketinin düzenlediği kasko ve ihtiyari mali sorumluluk poliçesi bulunmaktadır.
+Bu durumda mahkemece, öncelikle aracın kaza tarihi itibariyle zorunlu mali sorumluluk sigortası poliçesinin mevcut olup olmadığı araştırılmalı, varsa örneği getirtilmeli, teminat limiti belirlenmelidir. Şayet araç için zorunlu mali sorumluluk sigorta poliçesi hiç yapılmamış ise, modeli ve yaşına göre Hazine Müsteşarlığı'nca kaza tarihindeki tespit edilen limiti esas alınmalıdır.
+Hal böyle olunca; tespit edilen gerçek zararın öncelikle zorunlu mali sorumluluk sigortası poliçesi limiti içinde kalıp kalmadığının belirlenmesi, kalıyorsa davanın reddine; gerçek zarar, ... limitini aşıyorsa, o zaman ihtiyari mali sorumluluk sigortası poliçesi limitiyle sınırlı olarak davalının sorumluluğuna karar verilmesi gerekirken, eksik inceleme ile yazılı biçimde hüküm kurulması doğru görülmemiştir.
+3-Bozma neden ve şekline göre, davalı ... Sigorta A.Ş. vekilinin diğer temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacılar vekilinin bütün temyiz itirazlarının reddine; (2) nolu bentte açıklanan nedenlerle, davalı ... Sigorta A.Ş. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, (3) nolu bentte açıklanan nedenlerle, davalı ... Sigorta A.Ş vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, ve aşağıda dökümü yazılı 1,25 TL kalan harcın temyiz eden davacılardan alınmasına, peşin alınan harcın istek halinde temyiz eden davalı ... Sigorta A.Ş'ye geri verilmesine 7.2.2010 tarihinde oybirilğiyle karar verildi.
