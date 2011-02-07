@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2009/7012 E. , 2011/500 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi evrakta sahtecilik (suç vasfında değişiklik nedeniyle şehadetnamede sahtecilik) Dolandırıcılık
+HÜKÜM : Sanığın, dolandırıcılık suçundan beraatine,
+Sahtecilik suçundan 765 s.TCK.nun 356, 80, 647 SK.nun 4, maddeleri gereği 2.430.00 YTL apc ile cezalandırılmasına dair
+
+1-Katılanlar vekillerinin sanık hakkında “nitelikli dolandırıcılık” suçundan kurulan beraat hükmüne yönelik temyiz itirazlarının incelenmesinde;
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK.nun 102/4. maddesinde öngörülen 5 yıllık asli dava zamanaşımının, kesici son usuli işlem olan sanığın sorgusunun yapıldığı 13.05.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılanlar vekillerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4.maddesi uyarınca ORTADAN KALDIRILMASINA,
+2-Katılanlar vekilleri ile sanık müdafiinin resmi belgede sahtecilik suçunun değişen vasfına göre “şahadetnamede sahtecilik” suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+5237 sayılı TCK.nın 7/2. maddesi gözetilerek; 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik CMK.nın 231. maddesi uyarınca "hükmün açıklanmasının geri bırakılmasının" takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılanlar vekilleri ile sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 07.02.2011 gününde oybirliğiyle karar verildi.
