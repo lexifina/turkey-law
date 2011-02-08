@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/16468 E. , 2011/586 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Atatürk'ün hatırasına alanen hakaret, Cumhuriyeti ve Devletin Emniyet Kuvvetlerini Tahkir ve Tezyif
+HÜKÜM : 1- 5816 sayılı K.nun 1/1 maddesi ve 5237 sayılı TCK.nun 62.maddeleri gereğince 10 ay hapis cezası
+2- 5237 sayılı TCK.nun 301/2, 62, 53/1-3 maddeleri gereğince 5 ay hapis cezası ve belirtilen sürelerde belirtilen haklardan yoksunluk
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Kanunun 9.÷madde hükümleri karşısında; sanığa yüklenen "Türkiye Cumhuriyeti kanunlarını alenen tahkir ve tezyif etmek", "Devletin askeri veya emniyet teşkilatını alenen aşağılamak" ve "Atatürk'ün hatırasına alenen hakaret" suçlarının yasalarında gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabi oldukları, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımlarının, 26.09.2002 olan suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve o yer C.Savcısı ile sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde verilen yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımları nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 08.02.2011 gününde oybirliği ile karar verildi.
