@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/12580 E. , 2011/1392 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı dava dilekçesinde, nüfus kaydında "Mehri" olan adının "Mihriban" olarak değiştirilmesini istemiş, mahkemece davanın kabulüne karar verilmiş, hüküm Cumhuriyet Savcısı tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Hüküm fıkrasında davacının doğum tarihinin hatalı yazılması doğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm fıkrasının ilk paragrafındaki "12.11.1991" tarihi yerine "11.12.1991" yazılmak suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, 08.02.2011 gününde oybirliğiyle karar verildi.
