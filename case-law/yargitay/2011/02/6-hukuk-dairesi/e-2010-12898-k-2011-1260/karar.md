@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2010/12898 E. , 2011/1260 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına ve taraflar adına kayıtlı ve paydaş sayısı ve pay oranına göre aynen bölünmesi mümkün olmayan bağımsız bölüm nitelikli taşınmazın satışı suretiyle paydaşlığın giderilmesine karar verilmesinde bir usulsüzlük olmamasına., taşınmaza satış aşamasında yeniden değer takdir edilebileceğine, satış bedeli üzerinden alınması gereken % 0 9.9 harcın hüküm kısmında % 0,099 olarak gösterilmesinin yerinde her zaman düzeltilmesi mümkün yazım hatasından kaynaklandığının anlaşılmasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 17.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 8.2.2011 tarihinde oybirliğiyle karar verildi.
