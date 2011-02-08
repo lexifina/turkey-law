@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2010/11533 E. , 2011/496 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanık ...’ın yapılan yargılanması sonunda; eyleminin görevi kötüye kullanma suçunu oluşturduğunun kabulü ile mahkümiyetine dair, ... Ağır Ceza Mahkemesinden verilen 21.12.2005 gün ve 2004/456 Esas, 2005/496 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi;
+Sanık müdafiin duruşmalı inceleme talebinin, sanığa tayin olunan cezanın miktarı nazara alınarak 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nun 318. maddesi uyarınca reddiyle incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Oluşa uygun olarak sanığın işlediği kabul edilen görevi kötüye kullanma suçunun tabi olduğu 765 sayılı TCK.nun 240. maddesinde öngörülen cezaların tür ve tutarına nazaran aynı Yasanın 102/4. maddesinde belirtilen 5 yıllık asli zamanaşımına tabi olduğu, zamanaşımını kesen son işlem mahkümiyet kararının verildiği 21.12.2005 tarihinden itibaren inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Yasanın 8/1. maddesi gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 08.02.2011 tarihinde oybirliğiyle karar verildi.
