@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/14459 E. , 2011/676 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : 765 s.y.TCK'nın 504/3,522,59/2,81/1 mad.ge.7 ay 15 gün hapis ve 28 YTL adli para cezasına ilişkin.
+
+Sanığın, şikayetçiye ait kredi kartıyla alışveriş yapmak suretiyle menfaat temin etmekten ibaret eyleminin 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK nun 245/1. maddesinde düzenlenen “banka veya kredi kartlarının kötüye kullanılması” suçunu oluşturduğu ve suç tarihinde eylemine uyan 765 sayılı T.C.K.nun 504/3. maddeleriyle 5237 sayılı TCK.nun 245/1. maddelerinin birbirleriyle karşılaştırılması suretiyle lehe olan kanunun uygulanması gerekirken, uygulama yeri bulunmayan 5237 sayılı TCK nun 158/1-f maddesiyle yapılan karşılaştırmadaki isabetsizlik TCK.nun 245.maddesinde öngörülen cezanın daha ağır olması nedeniyle bozma nedeni yapılmamıştır.
+Suçtan önce kasıtlı bir başka suçtan mahkumiyeti bulunması nedeniyle hakkında 5728 sayılı Yasayla değişik CMK. nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı ve artırıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 765 sayılı TCK.nun lehe olduğu belirlenerek sonucuna göre karar verilmiş incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 09.02.2011 gününde oybirliği ile karar verildi.
