@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/8986 E. , 2011/674 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişi hüviyet veya sıfatına ilişkin yalan beyanda bulunma
+HÜKÜM : 5237 s TCK'nın 206,63 maddeleri gereğince 3 ay hapis cezası
+
+Sanığın adli tahkikat sırasında gerçekte var olan kişinin kimlik bilgilerini kullanmak suretiyle kimliği hakkında resmi mercilere yalan beyanda bulunmak olarak belirlenen eyleminin 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanunun 268/1 maddesi aracığıyla 267/1. maddesi kapsamında düzenlendiği, sanığın bildirdiği kimlik bilgilerinin gerçekte var olmayan kişiye ait olduğunun anlaşılması durumunda anılan kanunun 206/1. maddesi kapsamında değerlendirilmesi gerekeceği, bu nedenle sanığın eylemine uyan 765 sayılı Kanunun 343/2 maddesi ile 5237 sayılı Kanunun 267/1 maddesinin karşılaştırılması suretiyle lehe olan kanunun uygulanması gerekirken sanığın eylemine uymayan 5237 sayılı TCK.nun 206. maddesinin uygulanması aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Suçtan önce kasıtlı bir başka suçtan mahkûmiyeti bulunması nedeniyle hakkında 5728 sayılı Yasayla değişik CMK. nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 09.02.2011 gününde oybirliği ile karar verildi.
