@@ -1,0 +1,5 @@
+4. Ceza Dairesi 2010/22674 E. , 2011/1318 K.
+
+"İçtihat Metni"
+Hakaret suçundan şüpheli Avukat ... hakkında İstanbul Cumhuriyet Başsavcılığınca düzenlenen 02.02.2010 tarihli ve 2010/6318 soruşturma, 2010/2776 Esas, 2010/184 sayılı iddianame üzerine, kovuşturma açılmasına yer olmadığına dair İstanbul 5.Ağır Ceza Mahkemesinin 02.03.2010 tarihli ve 2010/52 dosya, 2010/57 sayılı kararına karşı itirazın reddine ilişkin Beyoğlu 4.Ağır Ceza Mahkemesinin 19.03.2010 tarihli ve 2010/486-486 değişik iş sayılı kararının Adalet Bakanlığınca 16.7.2010 gün ve 47174 sayılı yazı ile yasa yararına bozulmasının istenmesi üzerine Yargıtay Cumhuriyet Başsavcılığının 12.08.2010 gün ve 180435 sayılı tebliğnamesiyle dava dosyası Daireye gönderilmekle incelendi:
+İddianamede açıklanan eyleme, Yargıtay Yasasının 14.maddesine ve temyizin kapsamına göre, işin incelenmesi Yüksek 2.Ceza Dairesinin görevine girdiğinden, dosyanın ilgili daireye sunulmak üzere, Yargıtay C.Başsavcılığına gönderilmesine, 09.02.2011 gününde oybirliğiyle karar verildi.
