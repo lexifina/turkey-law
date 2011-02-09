@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/22762 E. , 2011/646 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen "dolandırıcılık" suçlarının yasada gerektirdiği cezalarının türleri ve üst sınırları itibariyle tabi oldukları, sanık ... yönünden suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK.nun 102/4 maddesinde öngörülen 5 yıllık asli dava zamanaşımının, adı geçen sanığın sorgusunun yapıldığı 23.06.2005, sanık ... yönünden suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımlarının, suçun işlendiği 16.07.2003 tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılanın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen adı geçen sanıklar hakkındaki hükümlerin 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında açılan kamu davalarının gerçekleşen dava zamanaşımları nedeniyle, sanık ... yönünden 765 Sayılı TCK.nun 102/4, sanık ... yönünden aynı Yasanın 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 09.02.2011 gününde oybirliği ile karar verildi.
