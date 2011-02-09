@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/18429 E. , 2011/666 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Yüklenen dolandırıcılık suçunun kamu kurumu olan İcra Müdürlüğü vasıta kılınmak suretiyle işlendiğinin iddia ve kabul olunması karşısında, fiilin 765 Sayılı TCK. nun 504/3 (5237 Sayılı TCK. nun 158/1-d) maddesinde öngörülen suçu oluşturup oluşturmadığına ilişkin delilleri takdir ve tartışmanın üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, ancak 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; yüklenen dolandırıcılık suçunun tabi olduğu suç tarihinde yürürlükte bulunan ve sanıkların lehine olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanıkların sorgularının yapıldığı tarihlerden temyiz inceleme tarihine kadar gerçekleşmesi nedeniyle 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4. maddesi uyarınca ORTADAN KALDIRILMASINA, 09.02.2011 gününde oybirliği ile karar verildi.
