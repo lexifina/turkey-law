@@ -1,0 +1,18 @@
+(Kapatılan)14. Hukuk Dairesi 2011/334 E. , 2011/1431 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 28.12.2009 gününde verilen dilekçe ile ipoteğin kaldırılması istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 22.09.2010 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+Davacı, 15 sayılı parselde paydaş olduğunu, taşınmazın tapu kaydı üzerinde davalılardan ... yararına 04.01.1964 tarihli ve 41.000,00 TL tutarında karz ipoteği şerhi bulunduğunu, borcun ödendiğini, ipotek nedeniyle borçlu bulunulmadığının tespitini veya ipotek tutarının depo edilmesi koşuluyla kaldırılmasını talep etmiştir.
+Davalılar, savunmada bulunmamıştır.
+Mahkemece, ipotek tutarı olan 0.41 TL’nin depo edilmesi nedeniyle ipoteğin terkinine karar verilmiştir.
+Hükmü, davalılardan ... temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davalının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Somut olayda; incelenen ve ipotek aktinin çerçevesini tayin eden resmi akit tablosu içeriğinden ipoteğin, 41.000,00 TL için tesis edildiği görülmektedir. Açıklanan bu niteliğe göre ipotek, kesin borç (karz) ipoteğidir. 04.01.1964 tarihli ipotek akit tablosunda “ipoteğin akit tarihinden itibaren birinci derecede bir yıl müddetli olduğu, borcun vadesinde ödenmemesi halinde kanuni faizle icra masraflarının borçluya ait olacağı” yazılıdır. Buna göre alacaklı, 04.01.1965 gününden sonra sözleşme faizini de talep edebilir. Gerçekten, Türk Medeni Kanununun 875. maddesine göre kesin borç (karz) ipoteği, anapara yanında, gecikme faizini ve icra takibi yapılmışsa takip masraflarını da güvence altına alır. Alacaklı, ipoteğin fekki için anaparanın dışında takip masraflarını ve geçen günlerin faizlerini de isteyebileceğinden, ipoteğin kaldırılmasına ancak anaparanın, gecikme faizinin, icra takibi yapılmışsa takip giderlerinin ödenmesi halinde karar verilebilir. Taşınmaz malikinin ödeme iddiası varsa bu iddianın da yazılı delille kanıtlanması zorunludur.
+Ancak, borçlu anapara ipotek miktarından bir kısmını ödemiş veya depo etmişse yine de davanın reddi gerekir ise de, “çoğun içinde az da vardır” kuralı uyarınca Tapu Sicil Tüzüğünün 31/son maddesi hükmüne göre ipotek bedelinden ödenen bölümün kütüğün düşünceler sütununda gösterilmesi gerekir.
+Bütün bu açıklamaların sonucu doğrultusunda mahkemece yapılması gereken iş; ipotek, kesin borç (karz) ipoteğine ilişkin bulunduğundan, taraflardan alacaklının ipoteğin paraya çevrilmesi yoluyla icra takibi yapıp yapmadığını sorup saptamak, icra takibi varsa bu dosyayı getirtmek, resmi akit tablosundaki sözleşme hükümlerini gözetmek suretiyle alacaklının anapara dışında isteyebileceği gecikme faizi ile icra takibi yapılmışsa takip giderlerini gerek görülürse bilirkişiye hesaplatmak, bunların toplamını alacaklıya ödenmek üzere davacıya depo ettirmek, eksiksiz depo edilirse ipotek şerhini terkin etmek, kısmen ödeme yapılırsa davanın reddine karar verilmekle beraber ödenen bölümün kütüğün düşünceler sütununda gösterilmesine karar vermek olmalıdır.
+Değinilen yönler gözetilmeden eksik inceleme ve araştırmayla kurulan hüküm açıklanan bütün bu nedenlerle bozulmalıdır.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, hükmün 2.bentte yazılı nedenlerle davalı yararına BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 10.02.2011 tarihinde oybirliği ile karar verildi.
