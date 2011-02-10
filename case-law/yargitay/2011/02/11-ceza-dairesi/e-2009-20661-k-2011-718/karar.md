@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/20661 E. , 2011/718 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : 5237 S TCK'nun 158/1-f,43 ve 52/2 mad göre 2 yıl 6 ay hpc ve 5.000 YTL apc
+
+Sanığın şikayetçiye ait kredi kartını rızası dışında ele geçirip birden fazla işyerinden alışveriş yapmak suretiyle menfaat temin etmekten ibaret eyleminin 765 sayılı TCK’nın 504/3,80 ve 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nın 245/1,43/1. maddelerindeki suçu oluşturduğu gözetilerek her iki yasa maddelerinin karşılaştırılması suretiyle lehe yasanın belirlenmesi gerekirken karşılaştırmanın 5237 sayılı TCK’nın 158/1-f maddesi ile yapılması 245/1. maddesindeki cezanın asgari haddinin, uygulanması gereken 765 sayılı TCK’nın 504/3. maddesine göre açıkça sanığın aleyhine olup 5237 sayılı TCK’nın 158/1-f maddesindeki ceza miktarının ise kazanılmış hak teşkil ettiği ve 5237 Sayılı TCK’nun 61.maddesi uyarınca dolandırıcılık suçlarından elde edilen haksız menfaatin miktarı gözetilerek hapis cezasının alt sınırdan ayrılarak belirlenmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanıp karar yerinde gösterilen delillere, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 10.02.2011 gününde oybirliği ile karar verildi
