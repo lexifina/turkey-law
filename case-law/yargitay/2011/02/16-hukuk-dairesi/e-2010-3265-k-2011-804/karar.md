@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3265 E. , 2011/804 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli 123 ada 2 parsel sayılı taşınmazı komşu ... Köyü sınırları içinde kalan taşınmazlar ve 123 adanın yollardan sonra gelen komşu taşınmazlar ile birlikte gösteren geniş sınırlı birleşik pafta örneğinin getirtilerek dosya içine konulması,
+2- Getirtilecek geniş sınırlı birleşik pafta örneğine göre 123 adaya tüm yönlerden sınır olan bütün komşu taşınmazlara ait (komşu ... Köyü çalışma alanı içinde kalan taşınmazlar da dahil olmak üzere) onaylı kadastro tutanağı örneklerinin, varsa tesislerinden itibaren tüm tedavülleri ile kadastro tespitlerinin dayanaklarını oluşturan kayıtlarının ve kadastro tespitleri kesinleşmişse oluşan tapu sicil veya ortamalları sicil kayıtlarının getirtilerek dosya içine konulması,
+3- Çekişmeli taşınmaza komşu olan 123 ada 1, 3 ve 4 parsel sayılı taşınmazlara ait onaylı kadastro tutanağı örneklerinin, varsa tesislerinden itibaren tüm tedavülleri ile kadastro tespitlerinin dayanaklarını oluşturan kayıtlarının ve kadastro tespitleri kesinleşmişse oluşan tapu sicil veya ortamalları sicil kayıtlarının getirtilerek dosya içine konulması,
+4- ... oğlu ... adına kayıtlı ... Köyü ... Mevki 447 ve 448 tahrir numaralı vergi kayıtlarının özel idare müdürlüğünden getirtilerek dosya içene konulması; bu vergi kayıtlarının kadastro sırasında herhangi bir taşınmaza uygulanıp uygulanmadıkları kadastro ve tapu sicil müdürlüklerinden sorulup saptanarak uygulanmışlarsa, uyguladıkları taşınmazlara ait onaylı kadastro tutanağı örnekleri ile kadastro tespiti sonrasında oluşmuş tapu sicil kayıtlarının getirtilerek dosya içine konulması; bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 10.02.2011 gününde oybirliğiyle karar verildi.
