@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/4951 E. , 2011/730 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle emniyeti suistimal
+HÜKÜM : Sanığın 5237 sayılı Yasanın 155/2, 52 ve 53....göre 3 yıl hapis ve 15000 YTL.apc.ile cezalandırılmasına
+
+Daha önce kasıtlı bir suçtan mahkum olması ve ceza miktarı nedeniyle koşulları bulunmadığından, 08.02.2008 tarihinde yürürlüğe giren 5278 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK. nun 231/5 maddesinden yararlanamayacağı anlaşılan sanık hakkında yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı nedenlerin bulunmadığı takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin cezanın fazla olduğuna, takdiri indirim nedenlerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 10.02.2011 gününde oybirliğiyle karar verildi.
