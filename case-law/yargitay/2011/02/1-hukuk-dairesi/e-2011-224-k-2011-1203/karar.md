@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2011/224 E. , 2011/1203 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : MUARAZANIN ÖNLENMESİ
+Taraflar arasında görülen davada;
+Davacılar, kayden malik oldukları 956 ada 1029 parsel zemin kat 32 bağımsız bölüm nolu depolu dükkanla ilgili davalı ... tarafından, tadilat projesine uygun hale getirilmesi yönünde ihtarname gönderildiğini, oysa kat irtifakı tesisine esas mimari projenin geçerli olup, tapu siciline tescil edilmeyen tadilat projesinin mülkiyet hakkını ortadan kaldıramayacağı gibi geçerli de olmayacağından anılan ihtarnamenin haklı sebebi ve yasal dayanağının bulunmadığını ileri sürerek çekişmenin giderilmesini istemişlerdir.
+Davalı, ortada idari işlem bulunduğundan öncelikle davanın görev yönünden reddi gerektiğini, çekişmeli taşınmazla ilgili proje tadilatının yapı kooperatifi muracaatıyla yapılmış olup,proje müellifinin ve taşınmaz malikinin de muvakatının bulunduğunu, yapının fiili kullanımının tadilat projesine uygun olarak oluştuğunu,idarenin tadilat projelerinin tescilini düzenleme ve denetleme gibi yetki ve görevinin bulunmadığını, ihtarname tadilat projesi esas alınarak düzenlenmiş olup, ihtara uyularak dükkanın tadilat projesine uygun hale getirilmesi gerektiğini belirterek , davanın reddini savunmuştur.
+Mahkemece, tadilatlı mimari projenin bütün kat maliklerinin istemi üzerine yapıldığı, bu durumda davalı belediyeye husumet yöneltilmesinin yerinde olmadığı, kaldı ki, deponun davacıya ait dükkan içinde kalmasının, yetersiz sığınarak alanı nedeniyle binanın mimari tadillat projesine göre teknik yöndende uygun olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde duruşma istemli temyiz edilmiş olmakla; Tetkik Hakimi ...'in raporu okundu, düşüncesi alındı. Dosya incelendi, duruşma isteği değerden reddedildi,gereği görüşülüp, düşünüldü.
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacıların temyiz itirazı yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 1,25 .-TL. bakiye onama harcının temyiz eden davacılardan alınmasına, 10.02.2011 tarihinde oybirliğiyle karar verildi.
