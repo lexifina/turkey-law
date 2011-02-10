@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/9947 E. , 2011/555 K.
+
+"İçtihat Metni"
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ...'nın yargılanması sırasında; ... 4. Asliye Ceza Mahkemesiyle, ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5747 sayılı Büyükşehir Belediyesi Sınırları İçerisinde İlçe Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkındaki Kanunun geçici 3/3. maddesinde teşkilatlanma tamamlanıncaya kadar yeni kurulan ilçelerde merkezi idarelere ait her türlü iş ve işlemler ile idari ve adli davalar ve bunlara ilişkin bütün iş ve işlemlerin mevcut bağlılık durumuna göre yürütüleceğinin öngörülmesine, Ataşehir ilçesinin teşkilatlanma tarihinin 16.1.2009 olmasına ve ... 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 12.6.2009 gün ve 2009/1352 E. 2009/1172 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.2.2011 tarihinde oybirliğiyle karar verildi.
