@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2010/13050 E. , 2011/1242 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ERDEMLİ 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 24/02/2010
+NUMARASI : 2009/259-2010/103
+
+Taraflar arasındaki davadan dolayı Erdemli 2.Asliye Hukuk Hakimliğinden verilen 24.02.2010 gün ve 2009/259 esas - 2010/103 sayılı hükmün bozulmasına ilişkin olan 22.06.2010 gün ve 4150-7366 sayılı kararın düzeltilmesi süresinde davacı vekili tarafından istenilmiş olmakla, dosya incelendi gereği görüşülüp düşünüldü:
+Dava, çekişmeli taşınmazın devletin hüküm ve tasarruf altındaki yerlerden olduğu ve zilyetlikle edinme koşullarının oluşmadığı ididalarına dayalı, tapu iptali ve tecsil ile elatmanın önlenmesi isteklerine ilişkin olup, davanın kabulüne dair yerel mahkeme kararının temyizi üzerine Dairece işin esası bakımından davanın reddi gerektiği ve yargılama giderleri yönünden daire kararında gösterilen gerekçelerle hüküm bozulmuştur.
+Ancak, 19.1.2011 tarihinde yürürlüğe giren 6099 Sayılı Yasa ile 3402 Sayılı Kadastro Kanununun 36.maddesine eklenen 36/A maddesinde; aynen;"... kadastro işlemi ile oşulan tespit ve kayıtların iptali için Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekalet ücreti dahil, yargılama giderine hükmolunmaz" hükmü derpiş edilmiştir. Buna göre, hangi halde, davalı tarafın avukatlık ücreti ve yargılama giderlerinden sorumlu tutulamayacağı duraksamaya yer bırakmayacak şekilde ortaya konulmuş, ancak somut olayda olduğu gibi davanın yasa gereğince reddedilmesi halinde davada kendisini vekille temsil ettiren davalı yararına avukatlık ücreti verilip verilmeyeceği yönünde bir düzenlemeye yer verilmemiştir.
+O halde, Dairenin 22.06.2010 tarih, 2010/4150 Esas ve 2010/7366 sayılı kararının yargılama giderleriyle ilgili bozma gerekçesinin karardan çıkartılmasına, 6099 Sayılı Yasa hükümleri çerçevesinde yerel mahkemece irdeleme ve değerlendirme yapılarak davalı yararına avukatlık ücreti tayinine yer olup olmadığı üzerinde durularak gerekçeleri de açıklanmak suretiyle bir hüküm kurulması için yerel mahkemenin 24.2.2010 gün ve 2009/259 Esas - 2010/103 sayılı kararının bu gerekçe ilave edilmek suretiyle BOZULMASINA, sair karar düzeltme isteleri HUMK'nun 440.maddesi hükmü gereğince yerinde görülmediğinden REDDİNE, 10.02.2011 tarihinde oybirliğiyle karar verildi.
