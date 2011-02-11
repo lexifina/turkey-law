@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2011/1743 E. , 2011/1595 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+Dava, 14.10.1976 tarihli zilyetliğin devrine ilişkin harici satış senedine dayalı tapu iptali ve tescil istemine ilişkin olup, 2797 sayılı Yargıtay Kanununun 14.maddesi gereğince temyiz incelemesi 8.Hukuk Dairesine ait bulunmaktadır.
+Yukarıda belirtilen nedenle dosyanın görevli sözü edilen Yüksek Daire Başkanlığına gönderilmesine, 11.02.2011 tarihinde oybirliği ile karar verildi.
