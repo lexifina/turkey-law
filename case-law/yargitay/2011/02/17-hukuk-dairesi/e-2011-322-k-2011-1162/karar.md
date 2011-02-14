@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2011/322 E. , 2011/1162 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı borçlu ... aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçlunun, dava konusu taşınmazını davalı gelini Fatoş’a satışına ilişkin tasarrufun iptalini talep ve dava etmiştir.
+Davalılar vekili davanın reddini savunmuştur.
+Mahkemece, taşınmazın satışı ile haciz tarihi arasında 2 yıldan daha uzun bir süre olduğu gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dava İİK’nın 277 vd. maddelerine dayalı tasarrufun iptali istemine ilişkindir.
+Borçlunun aciz ya da iflasından önce yaptığı iptale tabi tasarrufları üç grup altında ve İİK.nun 278, 279 ve 280. maddelerinde düzenlenmiştir. Ancak bu maddelerde iptal edilebilecek bütün tasarruflar sınırlı olarak sayılmış değildir. Kanun, iptale tabi bazı tasarruflar için genel bir tanımlama yaparak hangi tasarrufların iptale tabi olduğu hususunun tayinini hakimin takdirine bırakmıştır (İİK.md.281 ). Bu yasal nedenle de davacı tarafından İİK.nun 278, 279 ve 280. maddelerden birine dayanılmış olsa dahi mahkeme bununla bağlı olmayıp diğer maddelerden birine göre iptal kararı verebilir ( Y.H.G.K.25.11.1987 Tarih, 1987/15-380 Esas ve 1987/872 Karar sayılı ilamı ).
+Mahkemece İİK’nın 278. maddesi uyarınca yapılan tasarrufun, haciz veya aciz yahut iflastan evvelki iki sene içinde kalmadığı gerekçesi ile davanın reddine karar verilmiş ise varılan sonuç dosya kapsamına uygun düşmemektedir.
+İİK’nın 280/I fıkrasında malvarlığı borçlarına yetmeyen bir borçlunun, alacaklılarına zarar verme kastıyla yaptığı tüm işlemler, borçlunun içinde bulunduğu mali durumun ve zarar verme kastının, işlemin diğer tarafınca bilindiği veya bilinmesini gerektiren açık emarelerin bulunduğu hallerde iptal edilebileceği ancak işlemin gerçekleştiği tarihten itibaren beş yıl içinde borçlu aleyhine haciz veya iflas yoluyla takipte bulunulmuş olması gereğine işaret edilmiştir. Somut olayda tasarruf borçlu tarafından gelini olan ...’a yapılmış olup davalı ..., borçlunun alacaklıdan mal kaçırma kastını ya da alacaklıyı ızrar kastını bilebilecek durumdadır. Hal böyle olunca davanın kabulüne karar vermek gerekirken yazılı gerekçelerle davanın reddine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 14.02.2011 tarihinde oybirliği ile karar verildi.
