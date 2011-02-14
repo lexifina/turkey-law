@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/15596 E. , 2011/992 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı Yerel Mahkemece verilen hüküm davalılar vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Yargıtayca temyiz incelemesi yapılabilmesi için;
+1) İncelenmesine gerek görülen ve çekişmeli taşınmazın bulunduğu yörede 3116 Sayılı Yasaya göre 1945-1946 yıllarında yapılan ilk orman kadastrosuna ilişkin çalışma tutanakları ile Resmi Gazete ilan tutanağının ve ilk tahdit haritasının orijinal fotokopi örneğinin ve 1744 Sayılı Yasaya göre 17 Numaralı Orman Kadastro Komisyonu tarafından 1979 yılında yapılan aplikasyon ve 2. Madde uygulamalarına ilişkin tahdit haritasının ve çekişmeli 99 parsel ile çevresinde komşu olan 83, 84, 85, 86, 87, 98, 100, 101, 102, 103, 104, 121 ve 340 sayılı parsellere en yakın 135, 140, 141, 142, 143, 144, 145, 146, 147 ve 148 orman tahdit sınır noktaları ile yine 2040, 2041, 2042 ve 2043 orman tahdit sınır noktaları ile çevrili 2. madde noktasını gösterir aplikasyon ve 2/B haritasının orijinalinden çekilmiş onaylı renkli fotokopi örneğinin orman işletme müdürlüğünden,
+2) ... Köyü 84 ila 98, 99, 100, 101, 102, 103 ve 104 sayılı parseller ve çevresini gösteren kadastro paftasının orijinal fotokopi örneğinin kadastro müdürlüğünden getirtilmesi,
+3) Yukarıda 1 ve 2 numaralı bentlerde istenen ilk tahdit haritası ile aplikasyon ve 2/B madde haritaları ve kadastro paftası getirtildikten sonra dava dosyasının, raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; kesinleşmiş orman kadastrosu, varsa aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınması,
+Ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi için dava dosyasının mahkemesine gönderilmesi gerekmiştir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın Yerel Mahkemeye Gönderilmesine 14.02.2011 günü oybirliği ile karar verildi.
