@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/15068 E. , 2011/889 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 Sayılı TCK'na göre yapılan değerlendirme neticesinde sonuç cezada değişiklik olmadığından önceden verilen 03,02,1998 tarih ve 1994/199-1998/23 Esas ve Karar sayılı ilamın infaz edilmesine, hükümlünün bir daha suç işlemeyeceği yönünde kanaat vermediğinden cezanın ertelenmesine yer olmadığına
+
+1-5252 sayılı Yasanın 9/3.maddesi uyarınca; yeni bir inceleme ve araştırma yapılmasını gerektirmeyen fiilin suç olmaktan çıkarılması, ceza sorumluluğunun kaldırılması, takdir hakkının kullanılmaması, suçun yasal unsurlarında bir değişiklik yapılmaması hallerinde evrak üzerinde karar verilebileceği bunun dışında kalan hallerde ise duruşma açılarak suç tarihinde yürürlükte bulunan 765 sayılı TCK. ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK.nun olaya ilişkin tüm hükümleri uygulanıp cezaların şahsileştirilmesi ve sonucuna göre lehe yasanın tespiti gerektiği cihetle ağır hapis cezasının 5252 sayılı Yasanın 6. maddesi uyarınca hapis cezasına dönüştürüldüğü ve hükümlü hakkında cezanın ertelenmesine yer olmadığına karar verilmek suretiyle takdir hakkının da kullanıldığı gözetilmeden yazılı şekilde evrak üzerinde karar verilmesi, Yasaya aykırı,
+2-Hükümden sonra, 08.02.2008 günlü 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik 5271 sayılı CMK.nun 231. ve TCK. nun 7/2. maddeleri gereğince, hükümlü hakkında “hükmün açıklanmasının geri bırakılması”nın takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, hükümlü müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca istem gibi BOZULMASINA, 14.02.2011 gününde oybirliğiyle karar verildi.
