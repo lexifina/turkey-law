@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/11439 E. , 2011/679 K.
+
+"İçtihat Metni"
+
+Suç işlemek için kurulan örgüte üye olmak ve nitelikli dolandırıcılık suçlarından sanık ...'ın yargılanması sırasında ... 2. Ağır Ceza Mahkemesiyle, ... 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; sanık hakkında açılan kamu davasının ... 2. Ağır Ceza Mahkemesince ... 6. Ağır Ceza Mahkemesinin 2009/190 Esas sayılı dosyası ile birleştirilmesine karar verildiği, ancak dosyanın ... 7. Ağır Ceza Mahkemesine gönderildiği, bu Mahkemeninde görevsizlik kararı vererek merci uyuşmazlığının çözümü için dava dosyasının dairemize gönderdiği anlaşılmış ise de; ... 2. Ağır Ceza Mahkemesinin birleştirme kararına yönelik olarak, ... 6. Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karar bulunmadığı uyuşmazlığın ... 2. Ağır Ceza Mahkemesi ile ... 6. Ağır Ceza Mahkemesi arasında olduğu anlaşıldığından ortada çözümü gereken birleştirme uyuşmazlığının henüz doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14.02.2011 tarihinde oybirliğiyle karar verildi.
