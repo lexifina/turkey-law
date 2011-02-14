@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2010/6469 E. , 2011/772 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Sitesi Konut Yapı Kooperatifi arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 27.12.2007 gün ve 2006/367-2007/321 sayılı hükmün Yargıtayca duruşmalı olarak incelenmesi davalı vekili tarafından istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava ve birleşen dava tazminat istemleriyle açılmış, mahkemece davaların kabulüne karar verilmiş, karar davalı kooperatif vekili tarafından temyiz edilmiştir.
+Dosya içerisinde bulunan Yargıtay 11. Hukuk Dairesi’nin 26.09.1994 gün, 1994/1601 Esas, 1994/6766 Karar sayılı onama ilâmında davacı ile diğer arsa sahiplerinin arsa vermek suretiyle taşınmaz üzerinde kurulan davalı kooperatife üye oldukları kabul edilmiştir. Aynı görüş, Yargıtay 11. Hukuk Dairesi’nin 20.02.2001 gün 2001/111 Esas, 2001/1462 Karar sayılı ilâmında da tekrarlanmıştır.
+Bu durumda davacı kooperatif ortağı, davalı ise kooperatiftir. Uyuşmazlık kooperatif ile ortağı arasında olduğundan dosyanın temyiz incelemesini yapma görevi Yargıtay Yüksek 11. Hukuk Dairesi’ne aittir. Davacı ve diğer arsa sahipleri tarafından kooperatif aleyhine daha önce açılan davaların temyiz incelemesinin de Yargıtay Yüksek 11. Hukuk Dairesi’nce yapıldığı görülmektedir.
+Bazı kanunlarda değişiklik yapılmasına ilişkin 6110 Sayılı Kanun 14 Şubat 2011 tarihinde Resmi Gazete’nin 27846 sayılı nüshasında yayınlanarak yürürlüğe girmiştir. Sözkonusu Kanunun, 2797 Sayılı Kanun’un 14. maddesinde değişiklik yapan 8. maddesinin (f) bendinde “Bir dava dosyasının incelenerek eksikliklerinin giderilmesinden sonra geri çevrilmesi için mahkemesine gönderilmesi veya duruşmasının yapılmış olması o dosyanın görevli daireye gönderilmesine engel teşkil etmez.” düzenlemesine yer verilmiştir. Bu düzenleme karşısında Yargıtay Yüksek Başkanlar Kurulu’nun duruşması yapılan dosyanın başka bir daireye gönderilmesini engelleyen kararının da uygulama imkânı kalmamaktadır.
+Bu durumda davacı kooperatif ortağı ile davalı kooperatif arasındaki uyuşmazlık sonucu mahkemece verilen kararın temyiz incelemesini yapma görevi Yargıtay Yüksek 11. Hukuk Dairesi’ne ait olduğundan, dosyanın anılan Daireye gönderilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yargıtay Yüksek 11.Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 14.02.2011 gününde oybirliğiyle karar verildi.
