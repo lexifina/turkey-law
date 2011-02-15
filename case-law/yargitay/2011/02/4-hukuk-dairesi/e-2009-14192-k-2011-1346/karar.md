@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2009/14192 E. , 2011/1346 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 06/10/2003 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 20/10/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 15/02/2011 duruşma günü için yapılan tebligat üzerine taraflardan kimsenin gelmediği görüldü, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü
+Dava, trafik kazası nedeniyle yaralanmadan dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkin olup yerel mahkemece istemin bir bölümünün kabulüne karar verilmiştir.
+Hukuk Usulü Muhakemeleri Yasası’nın 73. maddesi gereğince; yasanın belirlediği ayrık durumlar dışında yargıç, iki tarafı usulüne uygun olarak çağırmadan, iddia ve savunmalarını yasal koşullara uygun olarak bildirmeleri için davet etmeden karar veremez.
+Yerel mahkemece açıklanan yasal düzenleme gözetilerek, davacının yargılama sırasında verdiği 17.07.2009 günlü ıslah dilekçesi davalı yana tebliğ ettirilip varılacak sonuca göre bir karar verilmesi gerekirken, savunma hakkı kısıtlanarak yapılan yargılama ile yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki yönlerin incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 15/02/2011 gününde oybirliğiyle karar verildi.
