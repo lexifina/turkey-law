@@ -1,0 +1,19 @@
+(Kapatılan)17. Hukuk Dairesi 2010/7829 E. , 2011/1169 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacı vekili, müvekkiline ait aracın davalı şirkete kasko sigorta poliçesi ile sigortalı olduğunu, aracın otoparkta geri geri giderken başka bir araca çarparak hasarlandığını hasar bedelinin sigorta şirketi tarafından ödenmediğini belirterek 4.500 TL. tazminatın reeskont faizi ile davalıdan tahsilini talep etmiştir.
+Davalı vekili, davacıya ait araç ile kaza yaptığı belirtilen diğer aracın hasarlarının uyumsuz olduğu, olayın belirtilen yer ve şekilde meydana gelmediğini, davanın reddini savunmuştur.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre;davacının davasının ispat edememesi nedeniyle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, kasko sigortası sözleşmesinden kaynaklanan tazminat istemine ilişkindir.
+Mal sigortası türünden olan kasko sigorta sözleşmeleri gerek kuruluşlarında, gerek devamı sırasında ve gerekse rizikonun gerçekleşmesi aşamasındaki ihbar yükümlülükleri bakımından iyiniyet esasına dayalı sözleşme türlerindendir.
+Kasko Sigortası Genel Şartlarının A/1 maddesine göre, gerek hareket gerekse durma halinde iken sigortalının veya aracı kullananın iradesi dışında araca ani ve harici etkiler neticesinde sabit veya hareketle bir cismin çarpması veya aracın böyle bir cisme çarpması, müsademesi, devrilmesi, düşmesi, yuvarlanması gibi kazalar ile üçüncü kişilerin
+kötüniyet ve müziplikle yaptıkları hareketler, aracın yanması, çalınması veya çalınmaya teşebbüs sonucu oluşan maddi zararların bu tür sigortanın teminat kapsamında olduğu anlaşılmaktadır.
+Diğer taraftan, TTK. 1282. maddesi uyarınca, sigortacı, geçerli bir sigorta ilişkisi kurulduktan sonra oluşan rizikolardan sorumlu olduğu gibi aynı Yasanın 1281. maddesi hükmüne göre, kural olarak rizikonun teminat dışında kaldığına ilişkin iddianın sigortacı tarafından kanıtlanması gerekmektedir. Olayın sigortalının ihbar ettiği şekilde değil de, sigortacının iddia ettiği şekilde gerçekleşmesi halinde ise, bu oluş şeklinin Kasko Sigortası Genel Şartlarının A.5.maddesinde sayılan teminat dışında kalan hallerden olması gerekmektedir.
+İlkeler yukarıda anlatılan şekilde olmakla birlikte, sigortalı, Kasko Poliçesi Genel Şartlarının B.1.5 maddesi ve TTK. 1292/3. maddesi uyarınca rizikonun gerçekleştiğine dair doğru ihbar mükellefiyetini kasten yerine getirmez veya iyiniyet kurallarına açıkça aykırı şekilde sigorta teminatı dışında kalan bir hususu sanki bu oluşan riziko teminat içinde kalmış gibi ihbar edildiği somut delillerle kanıtlanılırsa, ispat külfeti yer değiştirip sigortalıya geçer.
+Somut olay incelendiğinde, davacı kazadan sonra kazaya karışan diğer araç maliki ile birlikte kaza tutanağı düzenlenmiştir. Ancak mahkemece alınan bilirkişi raporunda araçların hasarlarının birbirine uygun olmadığı anlaşılmıştır.Bu nedenle maddi vakıanın ispatı ve araçta oluşan hasarların teminat içinde kaldığı hususunun davacı sigortalı tarafından ispatlanması gerekmektedir. (HGK 10.12.1997 gün ve 1997/11-772-1043; HGK 16.12.1998 gün ve 1998/11-872-905; HGK 22.12.2010 gün ve 2010/17-655-688 sayılı ilamları)
+Açıklanan nedenlerle sigortalının rizikonun kasko sigortası teminatı kapsamında bulunduğunu ispat edememesi nedeniyle dosya içerisindeki yazılara, kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin
+yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1,25 TL kalan harcın temyiz eden davacıdan alınmasına 15.2.2011 gününde oybirliğiyle karar verildi.
