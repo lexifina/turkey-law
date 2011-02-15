@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/7464 E. , 2011/732 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün BOZULMASINA ilişkin olarak daireden verilen 25.05.2010 gün ve 2010/2119-3126 E.K. sayılı ilamın tashihi karar yoluyla incelenmesi davalı ... İnş.Enerji Ltd.Şti. tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Zarar kalemlerinden olan ve somut olayda koşulları oluşan işletme zararı (gelir kaybı) tazminatına hükmedilmesinde hukuka aykırılık bulunmadığı gözetildiğinde, dairemizce verilen kararda bir isabetsizlik bulunmamaktadır.
+Karar düzeltme nedeni olarak ileri sürülen sair yönler ise daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan Hukuk Usulü Muhakemeleri Kanununun 440.maddesi hükmüne uymayan karar düzeltme isteğinin REDDİNE, aynı kanunun 442.maddesi hükmünce 185,00 TL para cezasının karar düzeltme talebinde bulunandan alınmasına, peşin alınan red harcının mahsubu ile fazla alınan 71,20 TL'nin istek halinde karar düzeltme talebinde bulunan davalı tarafa iadesine, 15.02.2011 gününde oybirliği ile karar verildi.
