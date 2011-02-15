@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/5347 E. , 2011/724 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi asıl davanın davacısı-birleşen davanın davalısı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Asıl dava taşınmaz üzerinde bulunan ağaç ve bina niteliğindeki muhdesatların aidiyetinin tespiti, birleşen dava ise ecri misil istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre, asıl davada dava konusu bina(ev) niteliğindeki muhdesatın davacı tarafça tek başına meydana getirilmediğinin belirlenmesinde, yine birleşen davada ecri misil bedeline hükmedilmesinde bir isabetsizlik bulunmayıp az yukarıda adı geçen davacı-davalının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen harcın mahsubu ile eksik ödenen 336,59 TL harcın temyiz edenden alınmasına, 15.02.2011 gününde oybirliği ile karar verildi.
