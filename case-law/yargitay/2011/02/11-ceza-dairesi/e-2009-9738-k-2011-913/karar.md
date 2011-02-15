@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/9738 E. , 2011/913 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 sayılı TCY'nın 503/1, 522/1, 59 md.leri uyarınca 1 yıl 3 ay hapis ve 10.702 YTL adli para cezası
+
+I-Sanık Ayhat Katipoğlu'nun yüzüne karşı tefhim olunan 18.03.2004 gün ve 2003/857 Esas, 2004/259 Karar sayılı mahkumiyet hükmünün yasal süresi içinde temyiz edilmediğinden kesinleştiği dosya kapsamından anlaşılmakla; Yargıtay C.Başsavcılığının 15.08.2005 tarihli "iade" işlemi sonrasında 2005/975 nolu esasa kaydedilen dosyanın tensibine adı geçenin de "sanık sıfatıyla" dahil olunarak uyarlama yargılaması yapılıp Ayhat Katipoğlu hakkında yeniden hüküm tesisi hukuki değerden yoksun bulunduğu cihetle; Ayhat Katipoğlu adına görevlendirilen müdafii İlyas Susmaz'ın 3.10.2006 havale tarihli dilekçesiyle vaki; Ayhat yönünden "hukuken yok sayılan" 3.10.2006 tarihli karara yönelen temyiz isteminin 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317.maddesi uyarınca REDDİNE,
+II-Sanıklar ... müdafii ile ... adına görevlendirilen müdafiinin adı geçen sanıklar hakkında 3.10.2006 tarihinde verilen mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesine gelince:
+Yargıtay C.G.K.'nın 18.3.2008 gün ve 7/56 sayılı kararında açıklandığı üzere; kendisine zorunlu müdafii atandığından haberdar olmayan sanık ...'e yokluğunda verilen gerekçeli kararın tebliğ edildiğine dair belgeye rastlanılmadığından varsa dosyaya konulması aksi takdirde gerekçeli kararın ve sonradan görevlendirilen müdafiinin temyiz dilekçesinin sanık ...'ye usulüne uygun biçimde tebliği ile tebellüğ (alındı) belgesinin verilmesi halinde sanığa ait temyiz dilekçesinin de eklenerek iadesinin temini amacıyla mahalline iletilmek üzere dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 15.02.2011 gününde oybirliğiyle karar verildi.
