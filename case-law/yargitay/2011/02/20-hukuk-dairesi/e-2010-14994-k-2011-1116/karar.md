@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/14994 E. , 2011/1116 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 233 ada 15-16 parsel sayılı 530,58 m2 ve 209,13 m2 yüzölçümündeki taşınmazlar, sınır ihtilafı nedeniyle Sulh Hukuk Mahkemesinde davalı olduğundan söz edilerek yüzölçümü açık bırakılmak suretiyle 16 sayılı parsel ..., 15 sayılı parsel ... adına tespit edilmiştir. Sulh Hukuk Mahkemesinde davacı ... tarafından ... aleyhine açılmış olan meni müdahale davası kadastro mahkemesine devredilmiştir. Dava Orman Yönetimine ihbar edilmiştir. Mahkemece davanın reddi ile 15 sayılı parselin 530,58 m2, 16 sayılı parselin 209,13 m2 yüzölçümü ile tapuya tesciline karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz istemine ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman olarak sınırlandırılmıştır.
+İncelenen dosya kapsamına, toplanan kanıtlara ve kararın dayandığı gerekçeye göre, mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmamaktadır. Ancak, dava konusu taşınmazlar hakkında sicil oluşturulmaması doğru değil isede, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasının 2. Bendinde yer alan tapuya kayıt ve tesciline cümlesinden önce "... adına", 3. Bendinde yer alan tapuya kayıt ve tesciline cümlesinden önce "... adına" cümlesinin yazılması suretiyle düzeltilmesine, bu hükmün H.Y.U.Y.'nın 438/7. Maddesi gereğince düzeltilmiş bu şekliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 15/02/2011 gününde oybirliği ile karar verildi.
