@@ -1,0 +1,16 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/647 E. , 2011/1881 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim giderinden kaynaklanan 3.998,12 YTL alacağın 09.08.2006 tarihinden itibaren faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde; davalının astsubay olarak görev yapmakta iken 14.05.2006 tarihinde kendi isteğiyle ilişiğinin kesildiğini, bu nedenle davalının kalan mecburi hizmetine karşılık gelen 3.998,12 YTL alacağın 09.08.2006 tarihinden itibaren faiziyle tahsilini istemiş, mahkemece; alınan bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+926 sayılı Türk Silahlı Kuvvetleri Personel Yasası’nın 68.maddesinin dördüncü fıkrasında; uzman jandarmalardan astsubay nasbedilenler hariç olmak üzere kendi nam ve hesabına fakülte, yüksek okul veya meslek yüksek okullarını bitirenlerden bu madde hükümlerine göre astsubay nasbedilenler, astsubay nasbedilmelerini müteakip atandıkları görevlerde bir yıllık deneme (adaylık) süresine tâbi tutulurlar. Bunlardan atandıkları görevde bir yıllık deneme süresi sonunda Türk Silâhlı Kuvvetlerine uyum sağlayamayan veya astsubaylığa engel hali görülenler ile deneme süresinin bitimine kadar kendi istekleri ile ayrılmak isteyenlerin Türk Silâhlı Kuvvetlerinden ilişikleri kesilir ve aldıkları aylıklar dışında Devlet tarafından bunlara yapılan masraflar, kanunî faizleriyle birlikte kendilerinden tahsil olunur hükmüne yer verilmiştir.
+Dosya içersinde bulunan bilgi ve belgelerden; davalının 01.01.2000 ile 06.08.2003 tarihleri arasında Kocaeli Üniversitesi Meslek Yüksek Okulunda okuduğu, 19.04.2004 ile 30.08.2004 tarihleri arasında Astsubay Anlayışı Kazandırma Eğitimi gördüğü, daha sonra 2004-2005 yılları arasında Astsubay ... görerek 30.08.2005 tarihinde göreve başladığı, 14.05.2006 tarihinde de bir yıllık deneme süresi içersinde ayrılmak istemesi nedeniyle de 926 sayılı Yasa’nın 68.maddesi hükmü uyarınca ilişiğinin kesildiği anlaşılmıştır.
+Yukarıda açıklandığı üzere 926 sayılı Yasa’nın 68.maddesi hükmü uyarınca ilişiği kesilen davalının bir yıllık deneme süresinin 8 ay 14 gününü yerine getirdiği, 3 ay 16 gününü ise yerine getirmediği anlaşılmıştır. Mahkemece, davalının yerine getirmediği 3 ay 16 günlük hizmet süresine göre borcunun hesap ettirilip hüküm altına alınması gerekirken, bilirkişinin sadece 14 günlük hizmet borcunun kaldığı düşüncesiyle yükümlünün borcunu eksik hesap eden raporuna göre hüküm kurulması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 15.02.2011 gününde oybirliğiyle karar verildi.
