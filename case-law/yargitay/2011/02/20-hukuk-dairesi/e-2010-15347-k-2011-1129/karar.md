@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/15347 E. , 2011/1129 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ORMAN KADASTROSUNU İPTALİ davasının yapılan yargılaması sonunda kurulan 05/02/2009 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davacı ... vekili tarafından istenilmekle, tayin olunan 08/06/2010 günü için yapılan tebligat üzerine, duruşmalı temyiz eden davacı ... vekili Avukat ... geldi, karşı taraftan davalı ... YÖNETİMİ vekili Avukat ... geldi, başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra, gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Daha sonra dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+Davacı, maliki olduğu ... İlçesi ... Köyü ... mevkiindeki 951 parsel sayılı tapulu taşınmazının, orman olmadığı halde yörede yapılan orman kadastrosu sırasında orman sınırı içine alınmasının hatalı olduğunu ileri sürerek orman sınırlandırmasının iptalini istemiştir. Mahkemece davanın REDDİNE karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 6831 Sayılı Yasanın 11. maddesine göre 10 yıllık süre içinde tapuya dayalı orman kadastrosunun iptaline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 10.07.1998 tarihinde ilan edilen orman kadastrosu bulunmaktadır.Genel arazi kadastrosu işlemi 1953 yılında yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 15/02/2011 gününde oybirliği ile karar verildi.
