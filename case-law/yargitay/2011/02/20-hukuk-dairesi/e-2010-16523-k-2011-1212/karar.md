@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/16523 E. , 2011/1212 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, 28/04/2008 tarihli dava dilekçesinde sınırlarını bildirdikleri ... Köyünde, ... baraj kamulaştırma planında 279 parsel numarası verilen taşınmazın ormanla ilgisinin bulunmadığını, davacının zilyedliğinde olduğunu ve henüz kamulaştırma yapılmadığını bildirerek davacı adına tescilini istemiştir. Mahkemece davanın kabulü ile 06/03/2009 tarihli ... bilirkişi raporunda 529 m2 yüzölçümündeki taşınmazın orman sayılmayan, ancak su altında kalan yer olduğu belirlenerek mülkiyetinin davacıya ait olduğunun tespitine karar verilmiş, hüküm Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. Maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce orman kadastrosu yapılmamıştır. Baraj kamulaştırması nedeniyle 2001 yılında kısmi arazi kadastrosu yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve davacı yararına 3402 Sayılı Yasanın 14. maddesinde ... kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz eden Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 16/02/2011 gününde oybirliği ile karar verildi.
