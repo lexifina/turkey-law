@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2010/11367 E. , 2011/1497 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına ve dava konusu edilen bağımsız bölümlerin her birinin aynen paylaşımlarının mümkün olup olmadığının ayrı ayrı değerlendirilmesinin gerekmesine, kat mülkiyetine tabi bağımsız bölümlerin aynen taksimi mümkün bulunmadığından satışı suretiyle ortaklığın giderilmesine karar verilmesinde bir usulsüzlük olmamasına ve dava konusu edilen taşınmazların 176 ada 2 parsel sayılı taşınmazda bulunan 12,13 ve 14 numaralı bağımsız bölümler olduğunun anlaşılmasına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 17.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 16.2.2011 tarihinde oybirliğiyle karar verildi.
