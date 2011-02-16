@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2008/17936 E. , 2011/1840 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair.
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Mahkemece, sanık hakkında TCK’nın 53. maddesi uyarınca hürriyeti bağlayıcı cezanın kanuni sonucu olan hak yoksunluklarının uygulanmasına karar verilmesinin yeterli olduğu, hak yoksunluğunun uygulanma sürelerinin madde metninde açıkça belirtilmesi karşısında tebliğnamenin 1 nolu bozma düşüncesine, yine kararda sanık hakkında haksız tahrik hükümlerinin uygulanmama gerekçesinin gösterildiği, yapılan değerlendirmenin dosya kapsamına ve oluşa uygun olması karşısında tebliğnamenin 3 nolu bozma düşüncesine iştirak edilmemiştir.
+5275 sayılı Ceza ve Güvenlik ve Tedbirlerinin İnfazı Hakkında kanunun 108. maddesinin 4, 5 ve 6. fıkralarına göre, denetim süresini belirleme ve gerektiğinde uzatma görevi, hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek olan mahkemeye ait olup, mahkumiyet hükmünde, mükerrir olan sanık hakkında 5237 sayılı TCK’nın 58/7 maddesi gereğince mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi ile yetinilmesi gerekirken, denetimli serbestlik süresinin belirlenmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, Ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’nın 322. maddesi gereğince, hüküm fıkrasının TCK’nın 58. maddesi ile ilgili paragrafının “Gaziantep 3. Ağır Ceza Mahkemesinin 25.2.2003 tarih ve 2003/43 esas, 2003/46 sayılı kararıyla verilen 1 yıl 8 ay hapis cezasının, 4.3.2003 tarihinde kesinleştiği, cezanın 27.07.2004 tarihinde infaz edildiği, suç tarihi itibarıyla sanığın mükerrir olduğu anlaşıldığından TCK’nın 58/6-7
+maddeleri uyarınca sanığa verilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından itibaren denetimli serbestlik tedbirinin uygulanmasına” şeklinde değiştirilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 16.02.2011 gününde oybirliğiyle karar verildi.
