@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/814 E. , 2011/872 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olmak, anayasayı ihlal, öldürme ve patlayıcı madde bulundurmak suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 10. Ağır Ceza Mahkemesiyle, ... 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dosyasının sanıklarının suç tarihlerinin ve eylemlerinin farklı bulunmasına göre; dosyaların birleştirilmesinde fiili ve hukuki yarar görülmemesine, her iki dosyadaki mevcut delillerin onaylı örneklerinin getirtilmesi olanağı da nazara alınarak, ... 10. Ağır Ceza Mahkemesinin gerekçesine göre; ... 9. Ağır Ceza Mahkemesinin 21.10.2010 gün ve 2007/24 E. 2010/195 K. sayılı birleştirme kararının KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.2.2011 tarihinde oybirliğiyle karar verildi.
