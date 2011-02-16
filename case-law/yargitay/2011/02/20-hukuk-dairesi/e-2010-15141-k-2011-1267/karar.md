@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/15141 E. , 2011/1267 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi dahili davalı ... Yönetimi ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 132 ada 14 parsel sayılı 15000 m² yüzölçümlü taşınmaz belgesizden, 148 ada 6 parsel sayılı 7808 m² yüzölçümündeki taşınmaz, Ağustos 1957 tarih Cilt 16, Sahife 67 Sıra no 24 sayılı tapu kaydı ile hazine adına ve beyanlar hanesinde ...'ın zilyetliğinde olduğu belirtilerek, 119 ada 1 parsel sayılı 1528 m² yüzölçümündeki taşınmaz, 08.11.1977 tarih Cilt 36, Sayfa 73, Sıra no 4 sayılı tapu kaydı nedeniyle ... adına tesbit edilmiştir. Davacı, kazandırıcı zamanaşımı iddiasıyla Hazineye karşı dava açmıştır. Yargılama sırasında ... davaya dahil edilmiştir. Mahkemece davanın reddine ve dava konusu 119 ada 1 parselin ..., 148 ada 6 parselin bahçe niteliği ile Hazine, 132 ada 14 parselin 2/B niteliği ile Hazine adına tesciline ve 132 ada 14 parselin beyanlar hanesinde ... mirasçılarının zilyetleklerinin gösterilmesine karar verilmiş, hüküm Orman Yönetimi ve Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli 119 ada 1 ve 146 ada 6 nolu parseller orman alanı dışında, 132 ada 14 parsel ise 2/B madde uygulama sahası içinde bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve Hazine tarafından beyanlar hanesinde ... şerhe yönelik bir davası bulunmadığından mahkemece de beyanlar hanesindeki şerhlerle birlikte tespit ve tescile karar verilmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 16/02/2011 gününde oybirliği ile karar verildi.
