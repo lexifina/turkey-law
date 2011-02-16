@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/10164 E. , 2011/903 K.
+
+"İçtihat Metni"
+
+İmar kirliliğine neden olmak suçundan sanık ...'un yargılanması sırasında; ... 15. Asliye Ceza Mahkemesiyle, ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5747 sayılı Büyükşehir Belediyesi Sınırları İçerisinde İlçe Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkındaki Kanunun geçici 3/3. maddesinde teşkilatlanma tamamlanıncaya kadar yeni kurulan ilçelerde merkezi idarelere ait her türlü iş ve işlemler ile idari ve adli davalar ve bunlara ilişkin bütün iş ve işlemlerin mevcut bağlılık durumuna göre yürütüleceğinin öngörülmesine, Bayraklı ilçesinin teşkilatlanma tarihinin 30.07.2008 olmasına ve ... 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Asliye Ceza Mahkemesinin 15.09.2008 gün ve 2008/657 E. 2008/607 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.02.2011 tarihinde oybirliğiyle karar verildi.
