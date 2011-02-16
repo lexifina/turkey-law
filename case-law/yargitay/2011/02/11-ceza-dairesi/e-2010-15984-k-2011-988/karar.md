@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/15984 E. , 2011/988 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi özel belgede sahtecilik, banka veya kredi kartlarının kötüye kullanılması, dolandırıcılık
+HÜKÜM : TCK.nun 204/1, 43/1,62/1,53/1 mad uyarınca 4'er yıl 2'şer yıl hp, hak yoksunluğu, TCK.nun 245/3,43/1, 62/1, 53/1 ( 3'er kez ) mad uyarınca 4'er yıl 2 'şer yıl hp, hak yoksunluğu ( 3'er kez ), TCK.nun 158/1-e-son, 62/1, 52/2, 53/1, 52/4 mad uyarınca 2'şer yıl 6'şar ay hp ve 4000.00'er TL apc, 20 taksitte tahsili, hak yoksunluğu, TCK.nun 157/1, 62/1, 52/2, 53/1, 52/4 mad uyarınca 1'er yıl 3'er ay hp ve 2000.00 'er TL apc, 10 taksitte tahsili, hak yoksunluğu, tutukluluğun devamı, vekalet ücreti.
+
+Yokluğunda verilen hükmün, 29.05.2009 gün ve 2008/60 sayılı ek iddianame ile sanıklara yüklenen dolandırıcılık suçundan doğrudan doğruya zarar gören, CMK.nun 234 maddesi uyarınca duruşma gününden haberdar edilmeyen aynı yasanın 260. maddesi gereğince hükmü temyiz etme hakkı bulunan mağdur ... Telekom A.Ş. Genel Müdürlüğü’ne, yokluğunda verilen kararın tebliğ edildiğine ilişkin belgeye rastlanılmadığından varsa belgesinin dosyaya konulması, aksi halde usulünce tebligat yapılarak belgesi ile verilmesi halinde temyiz dilekçesinin eklenerek iadesi için mahalline gönderilmek ve temyiz edildiği takdirde bu dilekçe ile ilgili olarak ek tebliğname düzenlenmek üzere dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 16.02.2011 gününde oybirliğiyle karar verildi.
