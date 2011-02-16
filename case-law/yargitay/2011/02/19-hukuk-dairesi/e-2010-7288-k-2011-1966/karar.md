@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2010/7288 E. , 2011/1966 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Mahkemesi
+Tarih : 13.06.2008
+No : 373-383
+
+Taraflar arasındaki ipoteğin fekki-maddi manevi tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin taşınmazı üzerinde oğlu dava dışı ...’ın kullandığı ticari kredinin teminatı olarak davalı banka lehine ipotek tesis edildiğini, ticari kredi sözleşmesinden kaynaklanan borç tamamen ödendikten sonra ipoteğin kaldırılmasının bankadan talep edildiğini, davalı bankanın önce ipoteğin fekkini kabul etmişken daha sonra dava dışı ...’in Kredi Kartı Üyelik Sözleşmesinden kaynaklanan borcunun bulunduğu gerekçesiyle taşınmaz üzerindeki ipoteği kaldırmadığını, müvekkilinin bu durumdan olumsuz olarak etkilendiğini ileri sürerek taşınmaz üzerindeki ipoteğin fekkine, 450 YTL maddi, 5.000,00.-YTL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili ile davacının oğlu ... arasında yapılan Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesini müşterek borçlu ve müteselsil kefil olarak imzalayan davacının oğlu ...’in müvekkili bankaya karşı doğmuş ve doğacak borçlarının teminatı olarak taşınmazı üzerinde ipotek tesisini kabul ettiğini, ancak davacının oğlu ...’in Kredi Kartı Üyelik Sözleşmesinden kaynaklanan borcunu ödememesi nedeniyle taşınmaz üzerindeki ipoteğin kaldırılmadığını beyan ederek davanın reddini savunmuştur.
+Mahkemece benimsenen bilirkişi raporu doğrultusunda taşınmaz üzerindeki ipoteğin dava dışı ...’ın davalı bankaya karşı doğmuş ve doğacak tüm borçlarının teminatı olarak verildiği, dava dışı ...’in Kredi Kartı Üyelik Sözleşmesinden doğan borçlarının bulunması nedeniyle davalı bankanın ipoteğin fekki için onay vermekten vazgeçtiği, dava dışı ...’ın davalı bankaya olan borçlarının ödenmemesinden dolayı ipoteğin kaldırılmamasında hukuka aykırı bir durumun bulunmadığı, davalı bankanın ipoteğin fekkine onay vermekten vazgeçmesi nedeniyle davacının maddi ve manevi zarara uğramadığı gerekçesiyle davacının ipoteğin fekki ile maddi ve manevi tazminat taleplerinin reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 16.02.2011 gününde oybirliğiyle karar verildi.
