@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/10024 E. , 2011/960 K.
+
+"İçtihat Metni"
+
+Olası kastla adam öldürmeye teşebbüs, genel güvenliğin kasten tehlikeye sokulması ve 6136 sayılı Kanuna muhalefet suçlarından sanıklar ... ve ...’nün yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesiyle, ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçları ile mağdurlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, iddianame ve suç tarihleri de gözetilerek ... 3. Ağır Ceza Mahkemesinin 2007/316 Esas sayılı dava dosyası ile, ... 1. Ağır Ceza Mahkemesinin 2010/74 Esas sayılı dava dosyasının BİRLEŞTİRİLMESİNE, davanın ... 1. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2011 tarihinde oybirliğiyle karar verildi.
