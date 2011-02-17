@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2010/13986 E. , 2011/1609 K.
+
+"İçtihat Metni"MAHKEMESİ :Antalya 2.İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlunun yasal süresinde itiraz etmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması, takibin devamı ve tahliye isteminde bulunmuştur. Mahkemece davanın kabulüne karar verilmesi üzerine karar davalı tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller Mahkemece takdir edilerek karar verilmiş olmasına göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davalının icra tazminatına yönelik temyiz itirazlarına gelince; İ.İ.K.68/son maddesi gereğince “itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu,talebin aynı nedenlerle reddi halinde alacaklı diğer tarafın talebi üzerine yüzde kırktan aşağı olmamak üzere tazminata mahkum edilir.” Mahkemece davacı alacaklı lehine icra tazminatına karar verilmiş ise de davacının dava dilekçesinde ve yargılama aşamasında icra tazminatı talebi bulunmamaktadır. Bu nedenle talep aşılarak davacı lehine icra tazminatı verilmesi doğru değildir.
+SONUÇ; Yukarıda 1 nolu bentte açıklanan nedenlerle tahliye ve alacağa ilişkin kararın ONANMASINA, 2 nolu bentte açıklanan nedenlerle davalının icra tazminatına ilişkin temyiz itirazlarının kabulü ile kararın icra tazminatına hasren BOZULMASINA, onanan kısım için aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 17.2.2011 tarihinde oybirliğiyle karar verildi.
