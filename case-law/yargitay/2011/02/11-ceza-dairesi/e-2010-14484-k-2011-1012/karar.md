@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/14484 E. , 2011/1012 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 s.K.503/1, 80, 522/1, 72, 647 s.K. 4-5-6. ...uy. 1374.00 TL.apc, 4 taksitte tahsili, sanık ...'ın cezasının ertelenmesi
+
+Yargıtay Ceza Genel Kurulu’nun 07.11.2006 gün ve 6/213 sayılı kararında açıklandığı gibi, 18.10.2007 günlü kararda, 5271 sayılı CMK.nun 34/2 ve 232/6. maddelerinde belirtilen şekilde başvurulabilecek kanun yolunun başvuru süresinin başlama tarihi, şüpheye yol açmayacak surette açık biçimde gösterilmediğinden sanıklar ... ve ...’nin temyiz talepleri süresinde kabul edilerek, sanıklar ..., ..., ... ile ...’nin temyiz itirazlarının incelenmesinde,
+5237 sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen dolandırıcılık suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabii olduğu, suçun işlendiği tarihte yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 20.03.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıkların temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 ve 104/2. maddeleri gereğince ORTADAN KALDIRILMASINA, 17.02.2011 gününde oybirliğiyle karar verildi.
