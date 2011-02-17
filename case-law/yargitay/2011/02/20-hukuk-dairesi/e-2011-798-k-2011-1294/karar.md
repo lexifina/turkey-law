@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/798 E. , 2011/1294 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki elatmanın önlenmesi ve tazminat davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi dava dilekçesiyle; davalıların Devlet ormanından açma yaparak faydalanmaları nedeniyle ... Sulh Ceza Mahkemesinin 1994/55-1999/165 sayılı dosyası ile yargılandıklarını, ancak ceza davasının TCK 102/4 madde zamanaşımı nedeniyle ortadan kaldırıldığını belirterek, davalıların dava konusu yere el atmalarının önlenmesini ve idarenin zararının tazminini istemiştir. Mahkemece; davanın kabulüne ve bilirkişi raporunda kırmızı ile taralı 2091 m² lik alana davalıların el atmalarının önlenmesine, 6.728,221 TL. nin yasal faiziyle davalılardan tahsiline karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+Dava, orman niteliğinde olan taşınmaza el atmanın önlenmesi ve tazminat istemine ilişkindir.
+Dosyadaki belgelerden Yukarı Şahinler Köyünde 2007 yılında arazi kadastrosu çalışmalarına başlanıldığı, dava konusu yerler hakkında 111 ada 3, 4, 5, 6, 7, 9,10, 11 ve 12 ile 110 ada 1 ve 2 parsel numarası ile tutanak düzenlendiği anlaşılmaktadır. 3402 Sayılı Yasanın 26/4. maddesi gereği “kadastro mahkemesinin yetkisi (görevi) her taşınmaz mal hakkında kadastro tutanağının düzenlendiği günde başlar.”hükmü gereğince öncelikle kamu düzenine ilişkin olan görev konusu mahkemece resen göz önüne alınarak davanın görev yönünden reddine karar verilmesi, dosyanın görevli kadastro mahkemesine gönderilmesi gerekirken, ... şekilde hüküm kurulması isabetsizdir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalıların temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer konuların incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde yatıranlara iadesine 17.02.2011 günü oybirliği ile karar verildi.
