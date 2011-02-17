@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2010/1819 E. , 2011/1972 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair,
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+08.02.2008 tarihinde yürürlüğe giren 5728 Sayılı Kanunla, özel nitelikte olan 6831 Sayılı Orman Kanununda getirilen köklü değişikliklerin ve ceza sisteminin lehe hükümlerinin bütün halinde değerlendirme sonucu 5237 Sayılı Türk Ceza Kanunun 7. maddesi dikkate alınarak sanık lehine uygulanması hususu tartışılmaksızın yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün başkaca yönleri incelenmeksizin BOZULMASINA, 17.02.2011 gününde oybirliğiyle karar verildi.
