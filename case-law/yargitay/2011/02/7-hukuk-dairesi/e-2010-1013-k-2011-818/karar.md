@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/1013 E. , 2011/818 K.
+
+"İçtihat Metni"
+Davacı ... (...) Tereke temsilcisi ... vekili Av....'in vekaletnamesi dosyada bulunmamaktadır. Vekaletname varsa aslının ya da onaylı örneğinin harçlandırılmış şekilde getirtilerek dosyaya konulması, aksi halde davacı ... (...) Tereke temsilcisi ...'e aleyhindeki mahkeme hükmünün 7201 sayılı Tebligat Kanunu ve Tüzüğü uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.02.2011 gününde oybirliği ile karar verildi.
