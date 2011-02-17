@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/876 E. , 2011/946 K.
+
+"İçtihat Metni"
+
+Yağma, hırsızlık, kasten yaralama, ruhsatsız ateşli silahlarla mermileri satın alma veya taşıma veya bulundurma, ızrar ve tehdit suçlarından sanıklar ..., ..., ..., ..., ..., ..., ..., ... ve ...'nın yargılanmaları sırasında; ... 15. Ağır Ceza Mahkemesiyle, ... 14. Ağır Ceza Mahkemesi (CMK.nun 250. maddesi ile görevli) arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, Yargıtay Ceza Genel Kurulu'nun 23/02/2010 gün ve 2009/8-151 Esas, 2010/38 sayılı Kararına ve ... 14. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) kararındaki gerekçeye göre, yerinde görülmeyen ... 15. Ağır Ceza Mahkemesinin 20/12/2010 gün ve 2010/387 E. 2010/304 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, (incelemenin mahiyetine göre sanık ...'ın tahliye isteminin mahallince incelenip karara bağlanmasına) dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/02/2011 tarihinde oybirliğiyle karar verildi.
