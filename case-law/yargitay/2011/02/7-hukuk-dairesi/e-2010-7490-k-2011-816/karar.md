@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/7490 E. , 2011/816 K.
+
+"İçtihat Metni"
+Dava ve temyize konu 113 ada 28 parsel sayılı taşınmaza komşu 113 ada 27 parsel sayılı taşınmazın 4753 sayılı yasaya göre düzenlenen belirtmelik tutanağında 518 belirtme sayılı taşınmaza uygulandığı görülen 1936 tarih ve 159 nolu vergi kaydının Devlet Arşivleri Genel Müdürlüğünden, Eylül 1317 tarih ve 76 sayılı tapu kaydının ilk oluştuğu tarihten itibaren tüm tedavülleriyle birlikte Tapu Sicil Müdürlüğünden ve Tapu Kadastro Genel Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.02.2011 gününde oybirliği ile karar verildi.
