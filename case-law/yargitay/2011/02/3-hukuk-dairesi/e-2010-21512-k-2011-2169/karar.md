@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2010/21512 E. , 2011/2169 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Uyuşmazlık, eser sözleşmesine ilişkindir.
+Davanın bu niteliğine göre inceleme görevi Yargıtay 15.Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 15.Hukuk Dairesine gönderilmesine, 17.02.2011 gününde oybirliğiyle karar verildi.
