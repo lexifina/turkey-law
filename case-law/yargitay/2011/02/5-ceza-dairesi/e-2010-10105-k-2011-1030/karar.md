@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/10105 E. , 2011/1030 K.
+
+"İçtihat Metni"
+
+Kasten yaralama, 6136 sayılı Kanuna muhalefet, suç delillerini gizleme, kişiyi hürriyetinden yoksun kılma, taksirle yaralama ve trafik güvenliğini tehlikeye sokma suçlarından sanıklar ..., ... ve ...'un yapılan yargılanmaları sırasında; Kastamonu Ağır Ceza Mahkemesi ile Tosya Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine göre ve Kastamonu ilinde tek Ağır Ceza Mahkemesi bulunmakla; Tosya Asliye Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Kastamonu Ağır Ceza Mahkemesinin kararının zımni görevsizlik niteliğinde olmasına ve Tosya Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kastamonu Ağır Ceza Mahkemesinin 08.09.2009 gün ve 2009/577 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18.02.2011 tarihinde oybirliğiyle karar verildi.
