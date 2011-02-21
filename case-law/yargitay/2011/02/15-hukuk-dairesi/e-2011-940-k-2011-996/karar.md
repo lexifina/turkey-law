@@ -1,0 +1,8 @@
+(Kapatılan)15. Hukuk Dairesi 2011/940 E. , 2011/996 K.
+
+"İçtihat Metni"
+Davacı ... ... Müdahil davacı ... ... ile davalı SS ...Küçük Esnaf San.Toplu İşyeri Yapı Kooperatifi arasındaki davadan dolayı Milas 1. Asliye Hukuk Hakimliğince verilen 05.03.2008 gün ve 2004/419-2008/56 sayılı hükmü onayan Dairemizin 11.09.2009 gün ve 2008/4155-2009/4643 sayılı ilamı aleyhinde davacı ile müdahil davacı tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+Davacı ... ... ve müdahil davacı ... ... ile davalı SS ...Küçük Esnaf Sanayi Toplu İşyeri Yapı Kooperatifi arasındaki davanın yargılaması sonucu Milas 1. Asliye Hukuk Mahkemesince verilen 2004/419 Esas ve 2008/56 sayılı hükmü onayan Dairemizin 2008/4155 esas 2009/4643 karar sayılı ilâmı aleyhinde davacı ile müdahil davacı tarafından karar düzeltilmesi isteminde bulunulmuş ve Dairemizin 24.11.2010 gün, 2010/3049 Esas ve 2010/6386 sayılı ilâmıyla karar düzeltilmesi istemlerinin reddine karar verilmiş olduğu halde; davacı ... ... ve müdahil davacı ... ... tarafından 19.01.2011 tarihli dilekçe ile tekrar karar düzeltme isteminde bulunulmuş ise de, HUMK'nın 442/I. maddesi gereğince aynı ilâm aleyhine bir defadan fazla karar düzeltilmesi istenemeyeceğinden anılan davacılarca verilen karar düzeltilmesine ilişkin dilekçenin reddi gerekmiştir.
+SONUÇ:Davacı ... ... ve müdahil davacı ... ... tarafından verilen 19.01.2011 tarihli karar düzeltme istemine ilişkin dilekçenin REDDİNE, ödedikleri karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davacı ... ... ile müdahil davacı ... ...'ye geri verilmesine 21.02.2011 gününde oybirliğiyle karar verildi.
