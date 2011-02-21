@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/5459 E. , 2011/916 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca temyizen incelenmesi davacı ... Telekom vekili tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava haksız fiilden kaynaklanan tazminat istemine ilişkindir.
+Davacı ... Telekom A.Ş.'nin temyizi yargılama giderlerinden sayılan vekalet ücretine yöneliktir.
+Davalılar arasındaki sözleşme hükümlerinde davalı İSKİ Genel Müdürlüğüne işin yapımı sırasında diğer davalıyı kontrol ve denetleme yetkisi tanındığına göre; davalı İSKİ Genel Müdürlüğünün adam çalıştıran sıfatı ile, diğer davalı ... İnşaat Şirketi'nin de taşeron firma olarak meydana gelen zarardan dolayı müteselsil sorumlulukları bulunmaktadır. Yargılama sırasında da borcun tamamı davalılar tarafından ödenerek davacının davada haklı olduğu kabul edilmiştir. Hal böyle olunca davalı İSKİ Genel Müdürlüğü yararına vekalet ücretine hükmedilmemesi gerektiği kuşkusuzdur. Davacının temyiz itirazları bu nedenle yerinde ise de yanılgının giderilmesi yargılamanın tekranını gerektirmediğinden hüküm fıkrasının 3 numaralı bendinde ki “davalı İSKİ kendisini vekille temsil ettirdiğinden 275 YTL ücreti vekaletin davacıdan alınarak davalı İSKİ tarafına verilmesine” sözlerinin hüküm yerinden çıkartılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, hüküm düzeltilerek onandığından harç alınmasına yer olmadığına, peşin alınan harcın istek halinde ilgilisine iadesine, 21.02.2011 gününde oybirliği ile karar verildi.
