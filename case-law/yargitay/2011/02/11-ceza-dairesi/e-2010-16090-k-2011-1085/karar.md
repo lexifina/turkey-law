@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/16090 E. , 2011/1085 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Hükümlüye 19/06/2001 gün ve 2000/126 Esas, 2001/277 karar sayılı hüküm ile 213 sayılı Yasanın 359/b-1.mad.uyarınca tayin edilen 3 yıl ağır hapis cezasının 5252 sayılı Yasanın 6/1.mad.uy.ağır hapis cezası hapis cezasına çevrilerek, diğer kısımları muhafaza edilmek suretiyle aynen infazına dair
+
+Hükmolunan ceza miktarı nedeniyle hakkında 5728 sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulama olanağı bulunmayan hükümlü hakkında, yapılan duruşmaya, mahkemenin kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine göre, önceki mahkumiyet hükmünün kesinleşmesinden sonra 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece duruşma açılarak önceki 765 sayılı Yasa uyarınca hükmolunan ceza ile uygulanması gereken 5237 Sayılı yasa hükümlerinin olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe kanun belirlenip sonucuna göre hüküm kurulmuş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan hükümlü müdafiinin bir sebebe dayanmayan temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 21.02.2011 gününde oybirliğiyle karar verildi.
