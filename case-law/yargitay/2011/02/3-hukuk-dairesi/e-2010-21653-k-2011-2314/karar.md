@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2010/21653 E. , 2011/2314 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde takibe itirazın iptaliyle %40 tazminatın masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Dava dilekçesinde; davalı Blok yönetimine ait ortak yerlerden olan otoparkdaki ve bahçedeki aydınlatmanın genel aydınlatma direklerinden haricen ve abonesiz olarak hat çekilmesi suretiyle sağlanarak kaçak elektrik kullanıldığından dolayı davalı yönetim hakkında icra takibi yapıldığını, davalının haksız itirazı üzerine takibin durduğunu ileri sürerek itirazın iptali ile %40 icra inkar tazminatının davalıdan tahsilini talep etmiştir.
+Mahkemece, davacı tarafça hem icra takip talebinde, hem de itirazın iptali davasındaki dava dilekçesinde kişi ismi belirtilmeden doğrudan blok yönetimine karşı dava açıldığı, talebin haksız fiilden kaynaklandığı, taraflar arasında abonelik sözleşmesinin de bulunmadığı, blok yönetimi tüzel kişiliğinin olmadığı ve taraf ehliyetine sahip bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava konusu yer ... İli Beylikdüzü'nde bulunan Büyükşehir Uydukenti Sitesi olarak adlandırılan çok sayıda bloktan oluşan bir sitedir. Site yönetim planının blok yöneticisinin görevleri başlıklı 51/b maddesinde; "Kat malikleriyle diğer ilgili kişilerin ortak yerler ve şeylerin kullanılmasından doğan borç ve yükümlülüklerine veya kendi bağımsız bölümlerinin kullanılması hakkındaki sınırlama ve kayıtlamalara aykırı davranışları önlemek, bu konuda yasa, bu yönetim planı ve diğer düzenlemelerle belirlenen tedbirleri almak, uygulamaları yapmak, aykırılıkları tesbit etmek ve düzeltmek üzere gereken gözetim ve denetim işlerini görmek" olarak belirlenmiştir.
+Yönetim planında öngörülen görevlerin yapılması konusunda yönetim kurulu tüm kat maliklerini temsil edebilir. Site yöneticisi de, yönetim planı hükümlerine göre kat maliklerinin vekilidir. Kat Mülkiyeti Kanununun 35.maddesinde yöneticinin görevleri ayrı ayrı gösterilmiş olup, bu görevler ana gayrimenkulün yönetimi ile ilgilidir. Kaçak elektrik kullanımından dolayı da yöneticiye karşı dava açılabilir. Bu nedenle davalı blok yönetiminin davada taraf ehliyeti bulunduğundan uyuşmazlığın esasına girilerek sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile davanın reddi doğru görülmemiş bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 21.02.2011 tarihinde oybirliğiyle karar verildi.
