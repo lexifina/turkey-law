@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/1106 E. , 2011/938 K.
+
+"İçtihat Metni"
+Dava ve temyize konu taşınmazlara komşu 104 ada 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 244, 245, 246, 247, 254, 255, 256, 257, 258, 259, 260 ila 300 parsel sayılı taşınmazların kadastro tespit tutanak örneklerinin ve varsa dayanağı tapu kayıtları ile kesinleşmiş iseler kadastro sonucu oluşan tapu kayıtlarının Tapu Sicil Müdürlüğünden ve kesinleşmiş ilam örneklerinin mahkemesinden, dayanak vergi kayıtlarının Özel İdare Müdürlüğünden, davalı iseler dava dosyalarının mahkemesinden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.02.2011 gününde oybirliği ile karar verildi.
