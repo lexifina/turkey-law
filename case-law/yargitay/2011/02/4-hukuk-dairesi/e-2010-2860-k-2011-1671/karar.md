@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/2860 E. , 2011/1671 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vdl vekili Avukat ... tarafından, davalı ... aleyhine 31/10/2008 gününde verilen dilekçe ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 03/12/2009 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davacılar, sahibi oldukları taşınmaza, davalı tarafından hafriyat malzemesi döküldüğünü ileri sürerek, davalının eski hale getirme bedeli ile sorumlu tutulmasını istemişlerdir. Yerel mahkemece istem kabul edilmiş; karar, davalı tarafından temyiz olunmuştur.
+Yerel mahkemece benimsenen 13.05.2009 günlü kadastro teknisyeni bilirkişi raporunda; taşınmazın doğusundaki çıkmaz yola toprak-hafriyat malzemesi döküldüğü ve taşınmazın zemininden 5 ile 7 metre yükseltilmek suretiyle kullanılamaz hale getirildiği; ancak, keşif gününde belirgin hafriyat çukuru veya malzemesi görülemediği belirtildiği halde ziraat mühendisi bilirkişi tarafından düzenlenen 20.05.2009 günlü raporda; taşınmazın öncesinin tarım arazisi niteliğinde olduğu, komşu parsellerden anlaşıldığı kadarıyla ve gözlem itibariyle geçmişte taşınmazda hafriyat malzemesi kalıntılarının olduğu; ancak, miktarının tespit edilemeyeceği belirtilmiştir. Anılan raporlar açıklanan bu nitelikleri itibariyle çelişkili olup hüküm verilebilmesi için yeterli görülmemiştir.
+Yerel mahkemece açıklanan olgu gözetilerek, aralarında jeoloji mühendisi bilirkişinin de bulunduğu bir bilirkişi kurulu oluşturulup dava konusu taşınmaz üzerinde yeniden keşif yapılarak zarar oluşup oluşmadığı ve varsa kapsamı belirlendikten sonra varılacak sonuca göre bir karar verilmesi gerekirken, çelişkili raporlara göre yazılı biçimde karar verilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenlerle BOZULMASINA 21/02/2011 gününde oybirliğiyle karar verildi.
