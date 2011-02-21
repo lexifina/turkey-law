@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/15131 E. , 2011/1395 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 152 ada 1, 152 ada 10 ve 152 ada 21 parsel sayılı sırasıyla 3854,21 m2, 3754,45 m2 ve 2896,09 m2 yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliğine dayanarak davalılar adlarına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla, davacılar ... ..., ... ve ... kök muris ... Koruçu’dan kaldığı iddiası ile dava açmışlardır. Mahkemece ... ... ve ...’nin davasının sıfat yokluğundan reddine, ...’ın davasının reddine, Orman Yönetiminin davasının kısmen kabulü ile 152 ada 21 parselin tamamı ile 152 ada 1 parselin (A) ile gösterilen 795,25 m2’lik kısmının orman vasfı ile Hazine adına, 152 ada 10 parselin tamamı ile 152 ada 1 parselin kalan kısmın tespit gibi davalı ... Kırucu adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından 152 ada 1 ve 10 parsellere yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli 152 ada 10 parselin orman sayılmayan, 152 ada 1 parselin kısmen sayılan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 21/02/2011 günü oybirliği ile karar verildi.
