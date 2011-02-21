@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/14142 E. , 2011/2135 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki baba adının düzeltilmesi davasına dair Silivri 1.Asliye Hukuk Mahkemesinden verilen 04.12.2007 günlü ve 2006/43-2007/645 sayılı hükmün onanması hakkında Dairece verilen 05.10.2010 günlü ve 2010/8319-12549 sayılı ilama karşı, davalılardan hazine vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+
+Davalı ... vekilinin karar düzeltme istemi üzerine dosya ve eklerinin yeniden incelenmesi sonucunda; davada baba adının değiştirilmesi istenilen ...'in nüfus kaydında baba adının "Kasım" olduğu, Türk vatandaşlığına geçiş beyannamelerinde de (tutunaklar) baba adının "Kasım" olarak yazıldığı, ... Başkonsolosluğundaki kayıtların tahrip olması nedeniyle ...'e ait baba adını gösteren başkaca kayıt bulunamadığı anlaşıldığından Sabriye'nin baba adının "..." olduğuna ilişkin davacı iddiasını destekleyen başkaca bir kayıt ve delil bulunamadığından ispat olunamayan davanın reddine karar verilmesi gerekirken yazılı olduğu şekilde salt tanık beyanlarına dayanılarak davanın kabulüne karar verildiği bu kez yapılan incelemeden anlaşıldığından davalı ... vekilinin karar düzeltme isteminin kabulüne, Dairemizin 05.10.2010 gün ve 2010/8319- Esas, 2010/12549 karar sayılı onama kararın kaldırılmasına ve mahkeme kararının yukarıda açıklanan nedenle BOZULMASINA, 21.02.2011 gününde oybirliğiyle karar verildi.
