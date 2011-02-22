@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/10489 E. , 2011/1160 K.
+
+"İçtihat Metni"
+
+Kasten yaralama ve yasal hakların kullanılmasını engellemek suçundan sanık ... ve ...'ın yapılan yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle, Çatalca Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5747 sayılı Büyükşehir Belediyesi Sınırları İçerisinde İlçe Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkındaki Kanunun geçici 3/3. maddesinde teşkilatlanma tamamlanıncaya kadar yeni kurulan ilçelerde merkezi idarelere ait her türlü iş ve işlemler ile idari ve adli davalar ve bunlara ilişkin bütün iş ve işlemlerin mevcut bağlılık durumuna göre yürütüleceğinin öngörülmesine, Arnavutköy ilçesinin teşkilatlanma tarihinin 01.01.2009 olmasına ve ... 1. Asliye ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çatalca Asliye Ceza Mahkemesinin 02.07.2008 gün ve 2008/364 E. 2008/404 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.02.2011 tarihinde oybirliğiyle karar verildi.
