@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2010/14181 E. , 2011/1769 K.
+
+"İçtihat Metni"MAHKEMESİ :Kocaeli 2.İcra Mahkemesi
+
+Dava, kesinleşen icra takibi nedeniyle kiralananın tahliyesi istemine ilişkin olup, mahkemece davanın kabulü ile kiralananın tahliyesine karar verilmiş, davalı vekilinin 07.06.2010 günlü temyiz dilekçesi aynı gün temyiz defterine kayıt edilmiştir. Mahalli mahkemece temyiz harcının yasal on günlük temyiz süresi geçtikten sonra 08.06.2010 tarihinde mahkeme veznesine yatırıldığından, 14.06.2010 tarihinde davalı vekilinin temyiz isteminin reddine karar verilmiştir. İş bu kararın davalı vekiline tebliğ edilmesi üzerine süresinde yapılan temyiz istemi üzerine dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Karar, davalı vekiline 27.05.2010 tarihinde tebliğ edilmiştir. Temyiz dilekçesi yasal on günlük süre içerisinde 07.06.2010 gününde temyiz defterine kayıt edildiğinden temyiz isteminin süresinde olduğunun kabulü gerekir. Bu nedenle mahalli mahkemenin 14.06.2010 günlü ek kararının bozularak kaldırılmasına karar verilip dosyanın esasına ilişkin davalı vekilinin temyiz itirazları incelendi.
+Tarafların karşılıklı iddia ve savunmalarına dayandıkları belgelere temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun kararın ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 22.02.2011 tarihinde oybirliğiyle karar verildi.
