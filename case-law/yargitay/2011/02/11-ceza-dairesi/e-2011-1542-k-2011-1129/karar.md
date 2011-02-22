@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/1542 E. , 2011/1129 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : 5237 S.K 204/1,62,53. mad. uyarınca 2 yıl 1 ay hp,hak yoksunluğu.
+
+Sanıkların, sahte çek düzenlemesi eylemlerinin suç tarihinde yürürlükte bulunan 765 sayılı Yasanın 342/1. maddesinde ve suç tarihinden sonra yürürlüğe giren 5237 Sayılı Yasanın 204/1. maddesinde öngörülen resmi belgede sahtecilik suçunu oluşturacağı tespit edilerek yapılan uygulamaya göre; temel cezanın belirlenmesinde asgari hadden uzaklaşılacağı mahkemece kabul olunması halinde, alt ve üst sınırlar arasındaki oranlar esas alınarak tayin olunması gerektiği halde 765 saylı TCK.nın 342/1 maddesinde cezanın 2 yıldan 8 yıla kadar hapis ve 5237 sayılı TCK.nun 204/1. maddesine göre ise cezanın 2 yıldan 5 yıla kadar hapis cezası olduğu gözetilmeden her iki yasaya göre 2 yıl 6 ay hapis cezası verilmesinde takdirde hata olduğu ve 765 Sayılı Kanunda yer almayıp, 5237 Sayılı TCK.nun 53. maddesinde düzenlenen ve hapis cezasına mahkumiyetin kanuni sonucu olarak uygulanan güvenlik tedbirlerinin bulunması itibariyle 5237 Sayılı Yasanın aleyhe olduğu gözetilmeden cezaların üst sınırlarından söz edilerek 5237 Sayılı Yasaya göre hüküm kurulması,
+Yasaya aykırı, sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 22.02.2011 gününde oybirliğiyle karar verildi.
