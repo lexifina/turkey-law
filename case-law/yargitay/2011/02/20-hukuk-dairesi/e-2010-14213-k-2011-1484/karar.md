@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/14213 E. , 2011/1484 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki ORMAN KADASTROSUNA İTİRAZ davasının yapılan yargılaması sonunda kurulan 29/2/2008 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davacı ... VE ... vekili tarafından istenilmekle, tayin olunan 09/07/1009 günü için yapılan tebligat üzerine davacı ... VE ... vekili avukat ... geldi, karşı taraftan davalı ... YÖNETİMİ vekili avukat ... ve davalı HAZİNE vekili avukat ... geldi, başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra, gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Daha sonra dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+Yargıtayca temyiz incelemesi yapılabilmesi için,
+1) ... Yangı Köyü 446, 466 ve ... Mahallesi 10 ada 12 ve 15 sayılı parsellere revizyon gören ... köyü 1289 yoklama tarih 371-372 numaralı , Mayıs 1335 tarih 65 numaralı, ... 1928 (1929 da olabilir) 7 numaralı, Şubat 1931 tarih 75 numaralı, Mayıs 1932 tarih 4 numaralı, Şubat 1934 tarih 7 numaralı, ... 1940 tarih 3 ve 4 numaralı (Hükümet konağının yanması nedeniyle yandığından bu kayıtlar mahallinde sonradan tesis edildiğinden bu kayıtlar da eklenmek suretiyle), Tapu Kadastro Genel Müdürlüğünden ilk oluştuğu günden itibaren tüm gittileri ile birlikte istenerek dosyaya eklenmesi,
+2) Kadastro Müdürlüğüne yazılacak yazıya ... KÖYÜ, 10 ada 13 parsel hakkında olduğu belirtilerek 1966/201 esas sayılı dava dosyasının (öncesinde 10 ada 13 parselin tutanak aslının bulunduğu dosyanın 966/234 esas sayılı dosya olduğu ve bu dosyaya gönderilen 1966/234 sayılı dava dosyasının 1966/201 esas sayılı dosya ile birleştirildiği anlaşılmakla) Kadastro Müdürlüğünden istenerek bu dosyaya eklenmesi
+Ayrıca, dava dosyasının da H.Y.U.Y.’nın 433/3. maddesi ve Hukuk Mahkemeleri Yazı İşleri Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi için dava dosyasının mahkemesine gönderilmesi gerekmiştir.
+SONUÇ: Değinilen eksiklikler giderilmek üzere, dosyanın Yerel Mahkemeye Gönderilmesine 22/2/2011 günü oybirliği ile karar verildi.
