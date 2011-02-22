@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/6990 E. , 2011/966 K.
+
+"İçtihat Metni"
+Aleyhindeki hükmün temyiz eden davacı vekiline tebliğini gösteren belge dosyada bulunmadığından temyizin yasal sürede olup olmadığı denetlenememektedir.
+Hal böyle olunca; hüküm davacı vekiline tebliğ edilmiş ise tebliğ belgesinin getirtilerek dosyaya konulması, tebliğ edildiği halde tebliğ belgesi bulunamıyor ise bu işe ait kayıtlar üzerinde gerekli inceleme yapılarak ilgiliye hangi günde tebliğ yapıldığının belirlenmesi, durumun belgelendirilmesi, tebliğ edilmemiş ise hükmün davacı vekiline 7201 sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun şekilde tebliği, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 22.02.2011 gününde oybirliği ile karar verildi.
