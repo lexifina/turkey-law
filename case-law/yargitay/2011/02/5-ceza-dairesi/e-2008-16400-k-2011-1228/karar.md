@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2008/16400 E. , 2011/1228 K.
+
+"İçtihat Metni"
+
+Basit zimmet suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sonunda; atılı suçtan mahkümiyetlerine dair, ... 1. Ağır Ceza Mahkemesinden verilen 18.04.2006 gün ve 1997/199 Esas, 2006/165 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklara isnat olunan ve mahkemece de dosya kapsamına uygun olarak oluşu kabul edilen basit zimmet suçunun tabi olduğu yasa maddesinde öngörülen cezanın tür ve tutarına nazaran 765 sayılı TCK.nun 102/3 ve 104/2. maddelerinde belirlenen 15 yıllık asli ve ilave zamanaşımına tabi olduğu, sanıkların zimmetine konu olan hesap döneminin bitiş tarihi olarak tespit edilen suç tarihi 31.12.1995’den inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2 ile 5320 sayılı Yasanın 8/1. maddeleri gözetilmek suretiyle hükümlerin CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanıklar hakkında açılan kamu davalarının aynı Yasanın 322. ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı sebebiyle ayrı ayrı DÜŞMESİNE, 22.02.2011 tarihinde oybirliği ile karar verildi.
