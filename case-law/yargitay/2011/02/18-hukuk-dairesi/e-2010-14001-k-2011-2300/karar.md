@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/14001 E. , 2011/2300 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, onaylı mimari projeye aykırılığın giderilmesi istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı vekili Av.... ile aleyhine temyiz olunan davacı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+634 Sayılı Kat Mülkiyeti Yasası'nın 33. maddesi gereğince onaylı mimari projeye aykırılıkların giderilmesi için davalıya makul bir süre verilmesi gerektiğinin gözetilmemesi, Kat Mülkiyeti Yasası'nın uygulanmasından ... ve konusu doğrudan para alacağı olmayan davalarda, yargı harçlarının maktu tarifeler üzerinden hesaplanıp hükmedilmesi gerektiği düşünülmeden, nispi tarifelere göre alınması doğru değil ise de bu yanılgıların giderilmesi yeniden yargılamayı gerektirmediğinden gerekçeli kararın hüküm fıkrasının 1 nolu bendinin ikinci paragrafının devamına "davalıya 30 gün süre verilmesine” cümlesinin eklenmesine, 3 nolu paragrafının metinden çıkarılmasına yerine ”maktu ilam harcı olarak 17,15TL alınmasına, fazladan alınan harcın istem halinde yatırana iadesine” tümcesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, Yargıtay duruşmasında vekille temsil edilen davalı yararına takdir edilen 825,00 TL. vekalet ücretinin davacıdan alınarak davalı tarafa verilmesine, aşağıda yazılı bakiye onama harcının temyiz edene yükletilmesine, 22.02.2011 gününde oybirliğiyle karar verildi.
