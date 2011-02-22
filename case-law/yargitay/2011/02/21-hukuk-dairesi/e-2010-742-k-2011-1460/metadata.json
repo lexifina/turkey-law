@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "21. Hukuk Dairesi",
+  "chamber_as_listed": "21. Hukuk Dairesi",
+  "esas_no": "2010/742",
+  "karar_no": "2011/1460",
+  "decision_date": "2011-02-22",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=824938500",
+  "source_id": "824938500",
+  "source_sha256": "b7ac59aeac91f90f4952b63c63edd65bb9aa2d18f01db2a4f4334f3e98a860dd",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:824938500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
