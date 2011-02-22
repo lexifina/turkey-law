@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2010/7149 E. , 2011/1482 K.
+
+"İçtihat Metni"Davacı ... AŞ ile davalılar ... ve ... aralarındaki dava hakkında ... 2.Asliye Hukuk Mahkemesinden verilen 23.12.2008 gün ve 2007/349 2008/407 sayılı kararı ile davalı ... yönünden davanın reddine, davalı ... yönünden kabulüne dair verilen karar davalı ... vekili ve davacı ... vekilinin temyiz istemi üzerine Dairenin 25.1.2010 gün ve 2009/6459 2010/338 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre HYUY’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 185,00 TL para cezasının davalı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 2,70 TL kalan red harcının karar düzeltme isteyen davalı ...'dan alınmasına 22.2.2011 tarihinde oybirliğiyle karar verildi.
