@@ -1,0 +1,16 @@
+(Kapatılan)19. Hukuk Dairesi 2010/8430 E. , 2011/2235 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Mahkemesi
+Tarih : 10.09.2009
+No : 100-261
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkiline ait işyerini 1 yıl süre ile davalı şirkete aylık kira bedeli 1.250.-TL’den 15.03.2006 tarihinde kiraya verdiğini, yazılı tahliye taahhüdüne dayanarak başladığı takibe davalının itirazı sonucu açılan davada davalının taşınmazdan tahliyesine karar verildiğini, davalının taşınmazı boşaltarak anahtarı icra dairesine bıraktığını 18.12.2007 tarihinde resen öğrendiğini, ödenmeyen kira alacakları, hor kullanımdan oluşan zararı, tamir günlerine ait zarar ile cezai şart istemi için girişilen takibe davalının itiraz ettiğini ileri sürerek davalının kısmi itirazının iptalini talep ve dava etmiştir.
+Davalı vekili, anahtarları 10.08.2007 tarihinde icra dairesine teslim ettiğini, müvekkilinden masraf ve harç istenmediğini, davacının 4 ay sonra anahtarı teslim almasının dürüstlük kuralı ile bağdaşmadığını, müvekkilinin boşalttığı taşınmazın altında davacının işyeri olduğunu, tahliyeden haberi olmamasının mümkün olmadığını belirterek, icra dosyasında kabul ettiği 536.-TL’yi yatırdığını beyanla davanın reddini istemiştir.
+Mahkemece, dosya kapsamı, kira sözleşmesi ve bilirkişi raporuna göre, davalının mecurun anahtarını icra dosyasına teslim etmiş olması ve BK.nun 44.maddesi dikkate alınarak 2 aylık kira parasından ve 540.-TL hor kullanım bedelinden sorumlu olduğu gerekçesiyle davanın kısmen kabulüne, takibe konu toplam 3.040.-TL asıl alacak için yapılan itirazın iptaline, takibin bu miktar üzerinden devamına, fazla istemin ve inkar tazminatı talebinin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Davacının temyiz itirazları yönünden; davacı kiralayan, icra takibinde Ağustos 2007-18.12.2007 tarihleri arasındaki kira bedelini ve diğer talepleri istemiştir. 04.05.2009 tarihli bilirkişi raporunda davalı tarafından taşınmazın boşaltılarak anahtarın davacı tarafından 18.12.2007 tarihinde icra müdürlüğünden teslim alınmasına göre, davacının 18.12.2007 tarihinde, ittila kesbettiği gerekçesiyle 4 ay 17 günlük kira bedelini isteyebileceğini belirtmiştir. Mahkeme ise, davalı kiracıyı BK.nun 44.maddesini dikkate alarak iki aylık kira bedelinden sorumlu tutarak hüküm kurmuştur.
+Somut olayımızda anahtar teslim tarihine kadar davacının kira bedelini istemekte haklı olduğu için BK.nun 44. maddesine göre indirim yapılamaz.
+Öte yandan 15.03.2006 kira başlangıç tarihli kira sözleşmesinin 6.maddesindeki “kira bedellerinden herhangi biri geç ödendiğinde kiracı, kiralayana o anda geçerli olan kira bedelinin yarısı kadar cezai tazminat ödeyecektir.” hükmüne göre davacının istek kalemlerinden olan cezai tazminatın da tartışılmaması yanlıştır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA, bozma nedenine göre davacının diğer, davalının tüm temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde iadesine, 22.02.2011 gününde oybirliğiyle karar verildi.
