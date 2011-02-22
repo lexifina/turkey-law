@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2010/21548 E. , 2011/1454 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 5. İcra Hukuk Mahkemesi
+TARİHİ : 29/12/2009
+NUMARASI : 2009/4301-2009/3356
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 07.06.2010 tarih, 7031-14070 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+İflasın ertelenmesi davasında Kadıköy 3.Asliye Ticaret Mahkemesi’nin verdiği 07.08.2009 tarihli ihtiyati tedbir kararında “…HUMK’nun 101 ve devamı maddeleri ile İİK’nun 179a-b maddelerindeki sınırlamalar dikkate alınmak sureti ile davacı borçlu aleyhindeki 6183 Sayılı Kanuna göre yapılan takipler de dahil olmak üzere, açılmış ve açılacak tüm icra takiplerinin ihtiyati tedbir yoluyla durdurulmasına, İİK’nun 206.maddesine göre 1.sırada yer alan alacaklar için ihtiyati tedbirin uygulanmamasına, taşınır, taşınmaz veya ticari işletme rehni ile temin edilmiş alacaklılar tarafından açılmış veya açılacak icra takipleri yönünden ise, sadece muhafaza tedbirlerinin uygulanmasının ve rehinli malın satışının ihtiyati tedbir yoluyla durdurulmasına, üçüncü şahıslar tarafından davacı lehine verilen ipotek ve rehinlerin paraya çevrilmesine ilişkin takiplerin ve davacı lehine kefalet verenler aleyhindeki takiplerin ihtiyati tedbir kapsamı dışında tutulmasına” karar verildiği, alacaklının ise bu tarihten sonra 14.12.2009 tarihinde ipoteğin paraya çevrilmesi yolu ile icra takibine başladığı görülmektedir.
+Takip konusu 14.10.2005 tarihli ipotek belgesine göre taşınmaz maliki olan üçüncü kişi konumundaki A.K 'nın borçlu şirket lehine limit ipoteği tesis ettiği anlaşılmaktadır.
+Yukarıda belirtilen ihtiyati tedbir kararında üçüncü kişilerce verilen ipoteklerin paraya çevrilmesine ilişkin takiplerin ihtiyati tedbir kapsamı dışında tutulmasına karar verildiğinden, şikayet konusu takip ihtiyati tedbir kapsamı dışında kalmaktadır.
+Bu nedenlerle mahkeme kararının birinci bendinde yazılı “…takibe konu icra dosyasında muhafaza tedbirlerinin uygulanmamasına ve satışın durdurulmasına” karar verilmesi isabetsiz olup, kararın bu yönden bozulması gerekirken onandığı anlaşılmakla alacaklı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 07.06.2010 tarih ve 2010/7031 E, 2010/14070 K. sayılı onama kararının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 22.02.2011 gününde oybirliğiyle karar verildi.
