@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2010/8258 E. , 2011/1483 K.
+
+"İçtihat Metni"Davacı ... AŞ ile davalılar ... Tur. San. ve Dış Tic. AŞ., ... ve Hüseyin Kızılarslan aralarındaki dava hakkında ... 8.Asliye Hukuk Mahkemesinden verilen 10.6.2008 gün ve 2005/276 2008/151 sayılı kararı ile davanın kısmen kabulüne dair verilen karar davacı vekili ve davalı ... Tur. San. ve Dış Tic. AŞ vekilinin temyiz istemi üzerine Dairenin 23.1.2010 gün ve 2009/5013 2010/1454 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı Antik Tur. San. ve Dış Tic. AŞ. vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre HYUY’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 185,00 TL para cezasının davalı ... Tur. San. ve Dış Tic. AŞ.'nden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 2,70 TL kalan red harcının karar düzeltme isteyen davalı ... Tur. San. ve Dış Tic. AŞ'nden alınmasına 22.2.2011 tarihinde oybirliğiyle karar verildi.
