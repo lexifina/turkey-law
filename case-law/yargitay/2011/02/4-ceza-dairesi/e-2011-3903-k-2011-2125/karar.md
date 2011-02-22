@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2011/3903 E. , 2011/2125 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : İnfaz kurumuna veya tutukevine yasak eşya sokmak, iftira, uyuşturucu madde bulundurmak
+HÜKÜM : Hükümlülük
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre Anayasanın 40/2, 5271 sayılı CYY.'nın 232/6. ve 291. maddeleri uyarınca yasa yoluna başvuru şekli ve başvuru yapılacak merciinin açıkça gösterilmemesi, gerekçeli karar tebliğlerinin Tebligat Tüzüğünün 28 ve Tebligat Yasasının 35. maddeleri hükümlerine aykırı olarak yapılması karşısında, sanıklar ... ile ...'ın temyiz başvurularının öğrenme tarihlerinden itibaren süresinde yapıldığı ve kesinleştirme işleminin usulüne uygun yapılmadığı kabul edilerek dosya görüşüldü:
+Temyiz süresinin geçmesi nedeniyle Yerel Mahkemenin sanık ...'ün temyiz isteğinin reddine ilişkin kararına karşı yapılan itiraz anılan gerekçeyle yerinde görüldüğünden, RED KARARININ KALDIRILMASI suretiyle işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Anayasanın 141, 5271 sayılı CYY.'nın 34, 230 ve 289/1-g maddeleri uyarınca mahkeme kararlarının sanıkları, mağdurları, C. Savcısını ve herkesi inandıracak ve Yargıtay denetimine olanak verecek biçimde olması ve Yargıtay'ın gerekçelerle tutarlılık denetimini yapması ve bu açıdan gerekçelerde disiplin işlemini yerine getirmesi için kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddianamenin, savunma ve tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması ve mahkemece ulaşılan vicdani kanının açıklanması gerekirken, gerekçeden yoksun hükümler kurulması,
+2- Kabule göre de; Sanıkların kovuşturma evresinde iftiralarından dönmeleri karşısında, haklarında 765 sayılı TCY.'nın 285/son maddesinin uygulanması gerektiğinin gözetilmemesi,
+Yasaya aykırı ve sanıklar ... ve ...'ün temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, sanık ... hakkında usulüne uygun kesinleşmeyen hükmün infaza verildiği anlaşıldığından, ileride mağduriyetine neden olunmaması için tahliyesine, sanık başka suçtan tutuklu ya da hükümlü değil ise derhal tahliyesi için Yargıtay C. Başsavcılığına müzekkere yazılmasına, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 22.02.2011 tarihinde oybirliğiyle karar verildi.
