@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/5944 E. , 2011/1241 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resme belgede sahteciliği
+HÜKÜM : 5237 sayılı TCK 204/1, 62, 53/1 maddelerine göre 1 yıl 8 ay hapis cezası, hak yoksunluğu,
+5237 sayılı TCK 157/1, 35/2, 62/2, 52, 53/1-2 maddelerine göre 2 ay 15 gün hapis, 1.240 YTL adli para cezası, hak yoksunluğu
+
+Ayrıntıları Ceza Genel Kurulunun 28.12.2004 gün ve 2004/173-228 sayılı kararında açıklandığı üzere;sanığın yüklenen dolandırıcılık suçunu bankanın maddi varlığı olan sahte çek kullanarak işlemeye kalkıştığının iddia ve kabul olunması karşısında;fiilinin 765 Sayılı TCK. nun 504/3 (5237 Sayılı Türk Ceza Kanununun 158/1-f) maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturacağının gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Daha önce kasıtlı suçtan mahkumiyeti bulunması nedeniyle 5728 Sayılı Yasa ile değişik CMK. nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasıfları tayin, cezayı azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK. nun 7. ve 5252 sayılı Kanunun 9/3. maddeleri uyarınca uygulanması gereken 765 ve 5237 sayılı TCK. hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime olanak verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe Yasa belirlenmiş, incelenen dosyaya göre verilen hükümlerde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin eksik soruşturma yapıldığına, sübutun bulunmadığına, ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükümlerin istem gibi ONANMASINA, 23.02.2011 gününde oybirliğiyle karar verildi.
