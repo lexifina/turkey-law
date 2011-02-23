@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/1040 E. , 2011/1583 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... İlçesi, ... Köyü, ... Mevkii 105 ada 42 parsel sayılı 919.15 m² yüzölçümündeki taşınmazın sahibi bilinmediği nedeniyle tarla niteliğiyle davalı Hazine adına tespit edilerek, tapuya kaydedilmiştir. Davacı vekili; davacı yararına eklemeli kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu iddiasıyla tapu kaydının iptali ile davacı adına tescilini istemiştir. Mahkemece; davanın kabulü ile ... İli, ... İlçesi, ... Köyü 105 ada, 42 parsel sayısı ile davalı Hazine adına kayıtlı taşınmazın tapu kaydının iptali ile davacı adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptal ve tescile ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tespit tarihinden önce 08/08/2002 tarihinde askı ilanı yapılarak 09/02/2003 tarihinde kesinleşen orman kadastrosu ve 2/B madde uygulama çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın orman tahdidi dışında, orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 Sayılı Yasanın 14. maddesinde ... kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 23/02/2011 gününde oybirliği ile karar verildi.
