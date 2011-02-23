@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/526 E. , 2011/1608 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar, 03.05.2007 tarihli dilekçelerinde sınırlarını bildirdikleri ... Kasabası, ... Mahallesinde bulunan taşınmazın tapuda kayıtlı olmadığını, imar-ihya ve kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu iddia ederek Medeni Yasanın 713. Maddesi hükmüne göre adlarına tescilini istemişlerdir. Mahkemece davanın kabulü ile 04.11.2008 tarihli krokide (A)=3633 m2 yüzölçümündeki taşınmazın davacılar adına tapuya tesciline karar verilmiş, hüküm davalılardan Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. Maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden sonra 27.12.1988 tarihinde ilan edilip kesinleşen orman kadastrosu ve 2/B uygulaması vardır. Genel arazi kadastrosu işlemi 28.04.1980 tarihinde kesinleşmiştir. Çekişmeli taşınmaz bu çalışmada çalılık olarak tespit harici bırakılmıştır
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacılar yararına 3402 Sayılı Yasanın 14. maddesinde ... kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 23.02.2011 gününde oybirliği ile karar verildi.
