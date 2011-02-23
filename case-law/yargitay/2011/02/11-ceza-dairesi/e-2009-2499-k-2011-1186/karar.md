@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/2499 E. , 2011/1186 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte özel evrak tanzimi
+HÜKÜM : Sanığın 765 s. TCK. nun 345. maddesi gereği 1 yıl hapis cezası ile cezalandırılmasına dair.
+
+Şikayetçi tarafından imzalanarak boş olarak verilen senedin sanık tarafından, “tanzim tarihi” ve “ödeme günü” gibi eksik unsurları tamamlanıp takibe konularak kullanıldığının anlaşılması karşısında, sanığın eyleminin suç tarihinde yürürlükte bulunan 765 Sayılı TCK.nun 509/1 maddesindeki “açığa atılan imzanın kötüye kullanılması” suçunu oluşturacağı, bu suçun da yasada gerektirdiği cezasının tür ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 23.02.2011 gününde oybirliğiyle karar verildi.
