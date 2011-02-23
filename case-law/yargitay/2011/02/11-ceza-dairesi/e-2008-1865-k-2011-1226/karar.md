@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/1865 E. , 2011/1226 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 Sayılı TCK'nun 342/ 1. md. 2 yıl hapis cezası,
+
+Ayrıntıları Ceza Genel Kurulunun 14.07.2009 gün ve 2009/163 esas, 2009/202 sayılı kararında açıklandığı üzere; sanık hakkında kurulan mahkûmiyet hükmünün hukuki bir sonuç doğurmamasını ifade eden ve doğurduğu sonuçlar itibariyle karma bir özelliğe sahip bulunan "hükmün açıklanmasının geri bırakılması" kurumu, denetim süresi içinde kasten bir suçun işlenmemesi ve yükümlülüklere uygun davranılması halinde, geri bırakılan hükmün ortadan kaldırılarak kamu davasının 5271 sayılı CMK’nın 223. maddesi uyarınca düşürülmesi sonucunu doğurduğundan, bu niteliğiyle sanık ile devlet arasındaki cezai nitelikteki ilişkiyi sona erdiren düşme nedenlerinden birisini oluşturmaktadır. Koşullu bir düşme nedeni olan “hükmün açıklanmasının geri bırakılması” müessesesi, objektif koşulların varlığı halinde mahkemece, diğer kişiselleştirme hükümlerinden önce ve re’sen değerlendirilerek, uygulanması yönünde kanaate ulaşıldığı takdirde, hiçbir isteme bağlı olmaksızın öncelikle uygulanmak zorunda olup sanığın kabahat nevinden sabıkası bulunduğu ve objektif koşul yönünden bir engel bulunmadığı cihetle;tebliğnamedeki düşünceye iştirak edilmemiştir.
+Hükümden sonra, 8.2.2008 günlü Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 5728 sayılı Yasanın 562.maddesiyle değişik CMK.nun 231 ve TCK.nun 7/2. maddeleri uyarınca "hükmün açıklanmasının geri bırakılmasının" takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş,sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepden dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 23.02.2011 gününde oybirliği ile karar verildi.
