@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/16485 E. , 2011/1153 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yarar sağlamak maksadıyla bilgileri otomatik işleme tabi tutmuş bir sistemi değiştirme
+HÜKÜM : Sanığın, 5237 sayılı Yasanın 244/4, 52/2.mad.göre 2 yıl hapis ve 200 YTL.apc.ile cezalandırılmasına
+
+5237 Sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; bozmaya uyularak yapılan yargılama sonunda sanığa yüklenen "bilişim" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 25.09.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün istem gibi 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında "bilişim" suçundan açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca istem gibi ORTADAN KALDIRILMASINA, 23.02.2011 gününde oybirliği ile karar verildi.
