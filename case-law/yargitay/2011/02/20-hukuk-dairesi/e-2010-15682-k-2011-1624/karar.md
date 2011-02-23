@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2010/15682 E. , 2011/1624 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+1955 yılında yapılan kadastro sırasında Deniztepesi Köyü 33 parsel sayılı 415.600 m2 yüzölçümündeki taşınmaz, Nisan 1955 tarih 1 sıra nolu tapu kaydı uygulanarak tarla niteliği ile ... adına tespit edilmiştir.Hazine ve gerçek kişilerin açtıkları dava ... Tapulama Mahkemesinin 20.06.1975 gün 1966/237-1975/153 sayılı kararıyla kısmen kabul edilerek taşınmazın 230.000 m2 yüzölçümlü bölümü ... Top ve ortakları adlarına, (C) ve (B) ile işaretlenen sırasıyla 20.150 m2 -128.800 m2 yüzölçümlü kesimleri Hazine adına tesciline karar verilmiş, temyiz üzerine Yargıtay 7. Hukuk Dairesince onanarak 04.02.1977 tarihinde kesinleşmiştir. 33 parselin 128.800 m2 yüzölçümlü kesimi ifraz edilerek 126 parsel numarasıyla tarla niteliği ile Hazine adına tescil edilmiştir.
+Davacı ... Yönetimi, 126 parsel sayılı taşınmazın Devlet Ormanları sınırları içinde kaldığından tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline karar verilmesi istemiyle dava açmıştır. Mahkemece, davanın kısmen kabulüne, dava konusu taşınmazın bilirkişiler tarafından düzenlenen krokili raporda (A1), (A2) ve (A3) ile işaretlenen kesimlerinin tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline karar verilmiş , hüküm davacı ve davalı tarafından temyiz edilmiştir.
+Dava, kesinleşen tahdit içinde kalan taşınmazın tapu kaydının iptali ve tescil niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 23.07.1993 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 23/02/2011 gününde oybirliği ile karar verildi.
