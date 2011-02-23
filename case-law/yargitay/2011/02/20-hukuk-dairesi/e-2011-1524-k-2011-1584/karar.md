@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/1524 E. , 2011/1584 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi dava dilekçesiyle, ... Köyü 105 ada 10 parsel sayılı taşınmazın, tapuda davalılar adına kayıtlı olduğunu, 89 numaralı orman kadastro komisyonunun orman tahdit çalışmalarında ve orman Amenajman haritalarında dava konusu parselin devlet ormanı olduğu savıyla davalılar adına oluşan tapunun iptali ile dava konusu taşınmazın orman niteliği ile Hazine adına tesciline karar verilmesini istemiştir. Mahkemece, davalı ...’a karşı açılan davanın taraf sıfatı yokluğu nedeniyle reddine, davalı ...’a karşı açılan davanın ise sübut bulmadığı gerekçesiyle reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman iddiasına dayalı tapu iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 sayılı yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli taşınmaz orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosu, eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişiler yararına 3402 Sayılı Yasanın 14. maddesinde ... kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 23/02/2011 gününde oybirliği ile karar verildi.
