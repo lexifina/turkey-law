@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/16199 E. , 2011/1250 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 syl. TCK.Md.342/1, 59 gereğince 1 yıl 8 ay hapis cezası, hükmün açıklanmasının geri bırakılmasına yer olmadığına dair karar
+
+Suça konu iki adet çekin sahte olarak düzenlenip aynı anda katılana verilmesinden ibaret olayda, suç tarihinde yürürlükte bulunan 765 Sayılı TCK.nun 80.maddesi koşullarının oluştuğu gözetilmeden, 5252 Sayılı Yasanın 9/3. maddesi uyarınca lehe yasa belirlenirken 765 Sayılı Yasanın 342/1 ve 59. maddeleri ile 5237 Sayılı TCK. nun 204/1, 62 maddeleri karşılaştırılmak suretiyle hükmolunan sonuç cezaların eşit olması nedeniyle 5237 Sayılı TCK. nun 53. maddesindeki hak yoksunluğu nazara alınarak 765 Sayılı TCK. nu uyarınca hüküm kurulması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 23.02.2011 gününde oybirliğiyle karar verildi.
