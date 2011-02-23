@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/35 E. , 2011/1020 K.
+
+"İçtihat Metni"Hasımsız olarak görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 28.10.2010 gün ve 2010/4061-6199 E.K. sayılı ilamın tashihi karar yoluyla incelenmesi davacı Türkiye Vakıflar Bankası T.A.O tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan Hukuk Usulü Muhakemeleri Kanununun 440.maddesi hükmüne uymayan karar düzeltme isteğinin REDDİNE, aynı kanunun 442.maddesi hükmünce 185,00 TL para cezasının ve Harçlar Kanunu uyarınca peşin alınan red harcının mahsubu ile geriye kalan 2,70 TL harcın karar düzeltme isteğinde bulunandan alınmasına, 23.02.2011 gününde oybirliği ile karar verildi.
