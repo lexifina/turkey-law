@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/15853 E. , 2011/1739 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı 12/04/2010 tarihli dava dilekçesi ile ... Köyünde 2010 yılında 3402 Sayılı Yasanın Ek 4. maddesi uyarınca yapılan kadastro sırasında kesinleşmiş orman kadastro sınırlarının yanlış uygulandığı, 236 sayılı parselin batısında takriben 16 dönüm, 809 sayılı parselin doğusunda takriben 13 dönüm, 759 ila 765 sayılı parsellerin takriben birer dönüm yüzölçümündeki bölümünün 2/B madde uygulamasına konu edilmediği iddiasıyla işlemin iptaliyle 1964 yılında yapılan tapulamanın ilk haline dönülmesine karar verilmesini talep etmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Kadastro Yasasının ek 4. maddesine göre yapılan kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde dava tarihinden önce 1946 yılında yapılıp kesinleşen orman kadastrosu bulunmaktadır. Daha sonra 1985 yılında yapılıp 1988 yılında ilan edilerek dava tarihinde kesinleşen aplikasyon ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazların 1946 yılında yapılıp kesinleşen orman kadastrosu sınırları içerisinde bulunduğu 1985 yılında yapılarak, 1988 yılında kesinleşen 2/B madde uygulamasında da orman sınırları içerisinde bırakıldığı ve davacı tarafından da orman sınırları içerisinde bırakılan bu yerlerin 2/B maddesi gereğince orman sınırları dışına çıkarılması için Orman Yönetimini zorlayıcı nitelikteki davanın dinlenme olanağı bulunmadığı gözetilerek ... şekilde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 24/02/2011 gününde oybirliği ile karar verildi.
