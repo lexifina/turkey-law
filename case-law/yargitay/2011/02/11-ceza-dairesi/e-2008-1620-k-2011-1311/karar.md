@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2008/1620 E. , 2011/1311 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Sanık ...: ölüm nedeniyle davanın düşürülmesine
+Diğer sanıkların Beraatlerine
+
+I)Sanık ...’in 07.04.2004 tarihinde vefat ettiği dosyada bulunan 01.02.2006 tarihli nüfus kaydından anlaşılmakla, kamu davasının 5237 sayılı TCK.nun 64/1.maddesi uyarınca düşürülmesi gerektiği mahkemece dosya içeriğine uygun olarak gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan, katılan vekilinin kararın usul ve yasaya aykırı olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün istem gibi ONANMASINA,
+II)5237 sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklar ..., ... ve ...’ye yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabii olduğu, suçun işlendiği tarihte yürürlükte bulunan ve lehe olan 765 sayılı TCK’nun 102/4 maddesinde öngörülen asli dava zamanaşımının, kesici son işlem sanıkların sorgularının yapıldığı tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nun 102/4 maddesi gereğince ORTADAN KALDIRILMASINA, 24.02.2011 gününde oybirliğiyle karar verildi.
