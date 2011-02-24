@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/7248 E. , 2011/1029 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi İhbar Eden ... tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Bir dava sonucu verilen hükmü hukuki yarar bulunması koşulu ile ancak davanın tarafları ile varsa asli müdahil temyiz edebilir. Davada taraf olmamasına rağmen feri müdahilin de yanında davaya katıldığı taraf ile birlikte hükmü temyiz edebileceği, yine davanın tarafı olmadığı halde aleyhine hüküm oluşturulan üçüncü kişilerin de temyiz haklarının bulunduğu kuşkusuzdur.
+Somut olaya gelince; dava ... İl Dernekler Müdürlüğü'nün ihbarı üzerine davalı ...'nin kendiliğinden sona erdiğinin tespiti istemiyle Karşıyaka C.Başsavcılığınca açılmıştır. İhbar eden valilik yargılama sırasında davaya müdahil olarak katılmadığı gibi mahkemece verilen hükümde taraf olarak da gösterilmemiş, aleyhine bir hüküm de oluşturulmamıştır. Bu ve az yukarıda açıklanan hukuksal olgu dikkate alındığında ihbar olunan konumundaki valiliğin verilen hükmü temyiz ... bulunmadığı kuşkusuzdur. Bu nedenle hükmü temyiz ... bulunmayan dava dışı ... il Dernekler Müdürlüğü'nün temyiz inceleme isteğinin REDDİNE, hükmü temyiz eden harçtan muaf olduğundan harç alınmasına yer olmadığına, 24.02.2011 gününde oybirliği ile karar verildi.
