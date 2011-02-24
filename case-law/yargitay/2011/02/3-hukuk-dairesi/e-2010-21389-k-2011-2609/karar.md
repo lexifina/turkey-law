@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2010/21389 E. , 2011/2609 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde komşu bina üzerinde bulunan baz istasyonunun kaldırılması istenilmiştir. Mahkemece görevsizliğine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 1.25 TL bakiye temyiz harcının temyiz edene yükletilmesine, 24.02.2011 günü oybirliğiyle karar verildi.
