@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/2256 E. , 2011/1068 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 118 ada 65 parsel sayılı 13152.47 m2 yüzölçümündeki taşınmaz tapu kaydına dayanılarak davalı Hazine adına tespit edilmiş, beyanlar hanesinde davacı ...’ın zilyetliğinde olduğu gösterilmiştir. Davacı ... tapu kaydına, miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın kabulüne, 118 ada 65 parsel sayılı taşınmazın davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Dava konusu 118 ada 65 parsel sayılı taşınmazın Hazine'nin temliki ile oluşan davacı tarafa ait 7.11.1933 tarih 16 sayılı sicilden gelen 20.2.1965 tarih 49 sayılı tapu kaydının kapsamında kaldığı, davalı Hazine'nin satışı ile taşınmazda kayda dayalı bir hakkının kalmadığı, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 25.02.2011 gününde oybirliği ile karar verildi.
