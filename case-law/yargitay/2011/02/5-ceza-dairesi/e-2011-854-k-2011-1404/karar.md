@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/854 E. , 2011/1404 K.
+
+"İçtihat Metni"
+Görevi kötüye kullanmak suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sonunda; mahkümiyetlerine dair, Ankara 3. Ağır Ceza Mahkemesinden verilen 14.10.2008 gün ve 2008/299 Esas, 2008/314 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanıklar müdafiileri ve katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesinin görevsizlik kararı ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Temyizin kapsamına, iddianamedeki sevke, hükmün içeriğine, 4. Ceza Dairesinin bozma ilamı ile davanın benimsenmiş olmasına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 4. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, daha önce görevsizlik kararı veren Yüksek 4. Ceza Dairesi ile dairemiz arasında doğan görev uyuşmazlığının giderilmesi için dosyanın Ceza Daireleri Başkanlar Kurulu'na gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 25.02.2011 tarihinde oybirliğiyle karar verildi.
