@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/211 E. , 2011/2744 K.
+
+"İçtihat Metni"Davacı ... Cumhuriyet Başsavcılığı ile davalı ... Müdürlüğü ve ... arasındaki davada Gaziosmanpaşa 1.Asliye Hukuk Mahkemesince verilen ve Yargıtay’ca incelenmeksizin kesinleşmiş bulunan 03.07.2008 günlü ve 2008/210-2008/303 sayılı kararın yürürlükteki hukuka aykırı olduğu savıyla Yargıtay Cumhuriyet Başsavcılığının 16.12.2010 gün ve Hukuk-2010/302001 sayılı yazısıyla kanun yararına temyiz edilerek bozulması istenilmiş olmakla, dosyadaki tüm kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+HUMK.nun 427. maddesinin altıncı fıkrasına göre; kesin olarak verilen hükümlerle niteliği bakımından yürürlükteki hukuka aykırı bir sonucu ifade eden ve Yargıtay'ca incelenmeksizin kesinleşmiş bulunan hükümler için kabul edilmiş bir kanun yoluna, kanun yararına temyiz yolu denilmektedir. Bu yola başvurulması halinde hükmün bozulması, sonuca etkili bulunmamaktadır.
+Somut olaya gelince; Gaziosmanpaşa Cumhuriyet Başsavcılığının 28.04.2008 günlü davanamesi ile aynı yer 1. Asliye Hukuk Mahkemesine açılan yaş düzeltme davasında nüfusta 07.03.1993 doğumlu olan ...'ın doğum tarihinin 1989 olarak düzeltilmesi istenmiş, mahkemece alınan sağlık kurulu raporunda 08.04.2008 tarihi itibariyle adı geçenin 17 yaş ile uyumlu olduğu bildirilmiştir. Mahkemece ayrıca bu konuda son başvuru mercii olan Adli Tıp Kurumundan rapor alınmadan sağlık kurulu raporu ile nüfus aile kayıt tablosunun birbirini doğruladığı gerekçesiyle davanın reddine karar verilmiştir.
+Mahkeme bu kararı ile her ne kadar eksik inceleme ile hüküm kurmuş ise de kanun yararına bozma yoluna başvurulabilecek nitelikte yürürlükteki yasalara açıkça aykırılık teşkil eden bir karar vermemiştir. Yasalara mutlak şekilde muhalefet edilmedikçe yazılı emir üzerine bozma kararı verilemez.
+Açıklanan nedenlerle Cumhuriyet Başsavcılığının tebliğnamesinin REDDİNE, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 28.02.2011 gününde oybirliğiyle karar verildi.
