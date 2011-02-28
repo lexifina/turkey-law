@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/2099 E. , 2011/1122 K.
+
+"İçtihat Metni"
+1-Tarafların ortak miras bırakanı ... ...’a ait veraset belgesinin davacı ... ve ...’den temini veraset belgesi bulunmadığı takdirde veraset belgesine esas aile nüfus kayıt örneğinin Nüfus Müdürlüğünden,
+2-Tarafların ortak miras bırakanı ... ... ve mirasçıları adına ... Köyü ve ... Köyü’nde tespit gören taşınmazlara ait onaylı tutanak örekleri Tapu Sicil Müdürlüğünden, davalı iseler dava dosyalarının ilgili mahkemesinden,
+3-Dava dışı 108 ada 3, 11, 12, 109 ada 3, 116 ada 2, 3, 52 parsel sayılı taşınmazlara ait onaylı tutanak örneklerinin Tapu Sicil Müdürlüğünden, davalı iseler dava dosyalarının ilgili mahkemesinden,
+4-Tarafların ortak miras bırakanı ... ...’ın mirasçıları ... ve ... tarafından ... Köyü’ndeki üçüncü kişi olan ...’e satıldığı, ... tarafından gelini ...’a bağışlandığı öne sürülen taşınmazların tespiti ile bunlara ait onaylı tutanak örneklerinin Tapu Sicil Müdürlüğünden, davalı iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosya içine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 28.02.2011 gününde oybirliği ile karar verildi.
