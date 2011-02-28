@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2010/17452 E. , 2011/3358 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazlar bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekilleri yönünden verilen dilekçelerle istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmazlar bedelinin tahsili istemine ilişkindir
+Mahkemece, dava konusu taşınmazlara el atılmasından itibaren 20 yıllık hak düşürücü süre geçtiğinden, Kamulaştırma Kanununun 38. maddesi uyarınca davanın reddine karar verilmiş, hüküm, taraf vekillerince temyiz edilmiştir.
+Yapılan incelemede; dava konusu taşınmazlara 1969 ve 1981 yıllarında el atıldığı anlaşılmıştır.
+30.06.2010 tarihinde yürürlüğe giren 5999 sayılı Yasa ile 2942 sayılı Kanuna eklenen Geçici 6. madde ile;
+“Kamulaştırma işlemleri tamamlanmamış veya kamulaştırması hiç yapılmamış olmasına rağmen 09.10.1956 tarihi ile 04.11.1983 tarihi arasında fiilen kamu hizmetine ayrılan veya kamu yararına ilişkin bir ihtiyaca tahsis edilerek üzerinde tesis yapılan taşınmazlara veya kaynaklara kısmen veya tamamen veyahut irtifak hakkı tesis etmek suretiyle malikin rızası olmaksızın fiili olarak el konulması sebebiyle, bu maddenin yürürlüğe girmesinden önce tazmin talebiyle dava açmış olanlar; bu madde hükümlerine göre uzlaşma yoluna gitmeyi isteyip istemediklerini bu maddenin yürürlüğe girmesinden itibaren üç ay içinde idareye ve mahkemeye verecekleri dilekçeler ile bildirebilirler. Uzlaşma talebi üzerine, uzlaşma görüşmelerinin neticesine kadar dava bekletilir; uzlaşılamaması halinde, uzlaşmazlık tutanağının mahkemeye sunulmasından sonra davaya devam edilir.” hükmü getirilmiş olduğu ve davacı tarafın uzlaşma için başvurmadığı anlaşıldığından, işin esasına girilerek sonucuna göre;
+Karar verilmek üzere taraf vekillerinin temyiz itirazları doğrultusunda hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 28.02.2011 gününde oybirliğiyle karar verildi.
