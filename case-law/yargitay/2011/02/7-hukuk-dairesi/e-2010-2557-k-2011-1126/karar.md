@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2010/2557 E. , 2011/1126 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak tespit dışı bırakılan yolun bir bölümünün adına tapuya tescili istemiyle dava açmıştır. Mahkemece dava dilekçesinin görev nedeni ile reddine, karar kesinleştikten sonra dava dosyasının görevli Bayındır Sulh Hukuk Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Uzman bilirkişi ... ... ve ... tarafından düzenlenen 21.12.2009 tarihli rapor ve eki haritada (A) harfi ile gösterilen bölümün kadastro tespiti sırasında tutanağının düzenlenmediği ve yol olarak tespit dışı bırakıldığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Kural olarak tutanağı düzenlenmeyen taşınmazlar hakkında açılan davaların Kadastro Mahkemesinde görülmesi olanaksız, Genel Mahkemede çözümlenmesi zorunludur. Bu olgu kamu düzenine ilişkin olup istek olmasa da yargılamanın her aşamasında mahkemece resen gözetilmesi gerekir. Mahkemece tespit dışı bırakılan dava konusu yerle ilgili görevsizlik kararı verilmesinde bir isabetsizlik bulunmamaktadır.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ...’in yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 11,55 TL harcın davacı ...’den alınmasına, 28.02.2011 gününde oybirliği ile karar verildi.
