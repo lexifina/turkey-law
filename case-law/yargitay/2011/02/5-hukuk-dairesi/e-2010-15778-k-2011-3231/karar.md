@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2010/15778 E. , 2011/3231 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki imar uygulaması sırasında bulunduğu yerde korunamayan yapı ve kamulaştırmasız el atılan zemin bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+1-Dava konusu taşınmaz ile, hükme esas alınan bilirkişi raporunda kıyasi emsal alınan, ... Köyü 851 Ada 10 parsel, ... Köyü 852 Ada 5 parsel, ... Köyü 968 Ada 6 parsel, ... Köyü 2566 Ada 30 parsel sayılı taşınmazların, bulundukları yerleri, dava konusu taşınmaza olan uzaklıkları, bulvar, ana cadde, sokakta olup olmadıkları, hükümet konağı, belediye, hastane, okul vb. yerlere olan uzaklıklarının fen bilirkişisince imar paftasında işaretlettirilerek,
+2-Dava konusu taşınmazın değerlendirme tarihi; hükme esas alınan bilirkişi raporunda somut emsal kabul edilen ... Köyü 851 Ada 10 parsel, v Köyü 852 Ada 5 parsel, ... Köyü 968 Ada 6 parsel, Kirazlı Köyü 2566 Ada 30 parsel sayılı taşınmazların, bilirkişilerce değerlendirmeye esas alınan satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parselleri mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parselleri mi olduklarının ilgili Belediye İmar Müdürlüğü ile Tapu Sicil Müdürlüğünden ayrı ayrı sorularak,
+3-Değerlendirme tarihi olan 2007 yılında, dava konusu taşınmaz ile hükme esas alınan bilirkişi raporunda emsal kabul edilen Bağcılar Köyü 851 Ada 10 parsel, Bağcılar Köyü 852 Ada 5 parsel, Bağcılar Köyü 968 Ada 6 parsel, Kirazlı Köyü 2566 Ada 30 parsel sayılı taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m2 değerlerinin, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden araştırılarak,
+Alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 28.02.2011 gününde oybirliğiyle karar verildi.
