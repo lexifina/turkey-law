@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2009/9411 E. , 2011/2010 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İskenderun 2. Asliye Hukuk Mahkemesi’nce verilen 04.05.2009 tarih ve 2008/342-2009/59 sayılı kararın Yargıtayca incelenmesi davalılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili asıl ve birleşen davalarda, müvekkillerinin Özelleştirme Yüksek Kurulu’nun 08.02.2001 tarihli, 2001/08 sayılı İsdemir A.Ş. hisselerinin Erdemir A.Ş.’ye devrine ilişkin kararın alındığı tarihte İsdemir A.Ş.’de çalıştığını, devir kararının 10 ncu maddesinde İsdemir A.Ş.’nin % 11’lik hissesinin bedelsiz olarak çalışanlara dağıtılacağının hüküm altına alınmış olduğunu, alınan karar uyarınca müvekkillerinin bu haktan yararlandığını, ancak davalılar tarafından müvekkillerinin kapsam dışı tutulduğunu ileri sürerek, davalı ...Ş.tarafından davalı Vakfa devredilen bedelsiz hisselerden müvekkillerinin de hak sahibi olduklarının tespitini talep ve dava etmişlerdir.
+Davalılar vekilleri ayrı ayrı, davanın husumet ve esastan reddini istemişlerdir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, bir kısım davacıların 08.02.2001 tarihinde ve sonrasında İsdemir A.Ş.’de çalışıyor oldukları, bir kısım davacıların taşeron işçisi statüsünde oldukları, ancak bu durumda olan kişilerin aslında İsdemir A.Ş.’nin işçisi oluklarına ilişkin kesinleşmiş adli ve idari yargı kararlarının bulunduğu, bu nedenle taşeron işçi statüsündeki davacıların da 08.02.2001 tarihinde İsdemir A.Ş. çalışanı oldukları gerekçesiyle asıl ve birleşen davaların kabulü ile davacıların hisse devir sözleşmesinde geçen intifa senedinden yararlanma hakkı olduğunun tespitine karar verilmiştir.
+Kararı, davalılar vekilleri ayrı ayrı temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalılar vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 02,80 TL temyiz ilam harcının temyiz eden davalılardan ayrı ayrı alınmasına, 28.02.2011 tarihinde oybirliğiyle karar verildi.
