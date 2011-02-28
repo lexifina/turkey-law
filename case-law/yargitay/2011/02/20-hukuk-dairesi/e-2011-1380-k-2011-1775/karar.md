@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/1380 E. , 2011/1775 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve Belediye Başkanlığı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyü 181 ada 63 ve 64 parsel sayılı taşınmazların tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, davanın kabulüne, dava dilekçesinde sınırları ... 03.08.2009 tarihli krokide 181 ada 63 parsel 7237.14 m2 ve 181 ada 64 parsel 9324.50 m2 taşınmazların davacı ... adına tapuya tesciline, 63 parselle ilgili krokide (A)=252 m2'lik kısma yönelik davanın feragat nediniyle reddine karar verilmiş, hüküm davalılar Hazine ve Belediye Başkanlığı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medeni Yasanın 713. maddesi hükmü uyarınca tapusuz olan taşınmazların tesciline ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce 05/12/1990 tarihinde ilanı yapılıp kesinleşen orman kadastrosu ve 2/B uygulaması bulunmaktadır. Genel arazi kadastrosu işlemi ise 1972 yılında yapılmış ve sonuçları 05/10/1972 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre çekişmeli taşınmazların taraflar arasında daha önce görülüp sonuçlanan orman sınırlamasına itiraz davası sonucu orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacı yararına 3402 sayılı yasanın 14. maddesinde ... kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edenlere yükletilmesine 28/02/2011 gününde oybirliği ile karar verildi.
