@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11429 E. , 2011/1484 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Saray (...) Asliye Ceza Mahkemesiyle, Çorlu Ağır Ceza Mahkemesi arasında oluşan olumsuz zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Saray (...) Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu Ağır Ceza Mahkemesinin 24.09.2010 gün ve 2010/1130 Değişik İş GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
