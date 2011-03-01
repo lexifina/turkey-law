@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/1004 E. , 2011/1100 K.
+
+"İçtihat Metni"
+... i kasten öldürmekten sanıklar ... ve ..., izinsiz silah taşımaktan adı geçen sanık ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 07/10/2008 gün ve 103/288 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında 6136 sayılı Yasaya aykrılık suçundan bozma öncesi kurulan 05.10.2006 tarihli hüküm temyiz kapsamı dışında kalarak kesinleştiğinden, bu suç yönünden sanık müdafiinin temyiz isteminin CMUK.nun 317 maddesi uyarınca reddine karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanık ...'in kasten insan öldürme, sanık ...'nın kasten insan öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin eksik incelemeye, meşru savunma hükümlerinin uygulanması gerektiğine, delillerin değerlendirilmesinde ve suç vasfının belirlenmesinde hata yapıldığına vesaireye; sanık ... ve müdafiinin usule, eksik soruşturmaya, sübuta, lehe yasa hükümlerinin uygulanmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanıklar hakkında hükmolunan cezaların miktarlarına ve tutuklu kaldıkları sürelere göre sanıklar müdafiinin tahliye isteminin reddine 01.03.2011 gününde oybirliği ile karar verildi.
