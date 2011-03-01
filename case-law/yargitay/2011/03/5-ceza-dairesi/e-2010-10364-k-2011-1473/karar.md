@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/10364 E. , 2011/1473 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'un yargılanması sırasında; Denizli 3. Ağır Ceza Mahkemesiyle, Çorlu Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu Ağır Ceza Mahkemesinin 14.10.2009 gün ve 2009/398 E. 2009/283 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
