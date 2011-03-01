@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2011/701 E. , 2011/2618 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, davacının murisinin, muvazzaf askerlik hizmeti sırasında kullandığı hava değişim sürelerinin de askerlik borçlanması hesabında toplam hizmete dahil edilmesi istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde, bozma üzerine, davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dairemizin 15.10.2009 gün ve 10733-15631 sayılı bozma ilamında, 506 sayılı Kanunun 60/F maddesi gereğince tanınmış askerlik borçlanması hakkının kullanılmasında, 1111 sayılı Askerlik Kanununun 78/1. maddesindeki düzenleme gereğince, askerlikte geçen hava değişim sürelerinin üç aydan fazlasının borçlanılamayacağı belirtilmiş ve mahkemece bozmaya uylmasına karar verilmiş ise de bozma gereğinin yerine getirilmediği anlaşılmaktadır. Zira, davacının murisi ...’ın, 24.10.1962-20.1.1964 tarihleri arasında askerlik yaptığı, bu süre içinde 22.5.1963-05.7.1963 ve 07.7.1963-05.01.1964 tarihleri arasında hava değişimi aldığı, ilgili Askerlik Şubesi tarafından buna göre yaklaşık 7,5 aylık hava değişim süresinin 4,5 aylık süresinin askerlikten sayılmadığının bildirildiği belirgin olmasına karşın, bozma sonrası tesis edilen hükümde, toplam askerlik süresi içinde kurumca üç aylık hava değişim süresi de gözetilerek borçlanılabileceği kabul edilen 10 ay 11 günlük süre dışında, üç ay daha askerlik borçlanması hakkı bulunduğu kabul edilmiştir.
+Açıklanan tüm bu maddi ve hukuksal olgular dikkate alınmaksızın yanılgılı değerlendirme ile hüküm kurulmuş olması isabetsizdir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 01.3.2011 gününde oybirliğiyle karar verildi.
