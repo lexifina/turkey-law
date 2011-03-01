@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11715 E. , 2011/1536 K.
+
+"İçtihat Metni"Kullanmak amacı ile uyuşturucu madde bulundurmak suçundan sanık ...'ın yargılanması sırasında; ... Ağır Ceza Mahkemesi ile Didim (Yenihisar) Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Didim (Yenihisar) Sulh Ceza Mahkemesinin 01.04.2010 gün ve 2009/884 E. 2010/340 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
