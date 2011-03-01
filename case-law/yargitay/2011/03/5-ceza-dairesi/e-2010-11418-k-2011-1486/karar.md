@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11418 E. , 2011/1486 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ...'nun yargılanması sırasında; Bursa 2. Ağır Ceza Mahkemesiyle, Mustafakemalpaşa Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mustafakemalpaşa Sulh Ceza Mahkemesinin 2.12.2009 gün ve 2009/529 E. 2009/1037 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 1.3.2011 tarihinde oybirliğiyle karar verildi.
