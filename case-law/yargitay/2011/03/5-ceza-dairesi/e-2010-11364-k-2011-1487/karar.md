@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11364 E. , 2011/1487 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'ın yargılanması sırasında; İzmir 7. Ağır Ceza Mahkemesiyle, İzmir 10. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 10. Sulh Ceza Mahkemesinin 9.3.2010 gün ve 2009/1151 E. 2010/205 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 1.3.2011 tarihinde oybirliğiyle karar verildi.
