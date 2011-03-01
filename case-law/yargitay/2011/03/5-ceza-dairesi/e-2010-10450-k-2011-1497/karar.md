@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/10450 E. , 2011/1497 K.
+
+"İçtihat Metni" Sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve ...’ın yargılanmaları sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+... 3. Ağır Ceza Mahkemesinin 24.06.2010 gün ve 2010/183 E. 2010/96 sayılı görevsizlik kararına süresinde katılan vekili tarafından ... 1. Ağır Ceza Mahkemesine itiraz edildiği, itiraz ile ilgili bir karar verilmeksizin dosyanın Yargıtay’a gönderildiği, ... 3. Ağır Ceza Mahkemesinin görevsizlik kararının henüz kesinleşmediği anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesinin temini için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
