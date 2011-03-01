@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/10415 E. , 2011/1494 K.
+
+"İçtihat Metni" Sahtecilik suçundan sanıklar ... ve ...’nün yapılan yargılanmaları sırasında; Mudanya Asliye Ceza Mahkemesi ile ... 31. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, talimatla sanıkların savunmalarının alınmış olmasına, CMK.nun 18/2. maddesinin amir hükmüne ve ... 31. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mudanya Asliye Ceza Mahkemesinin 10.12.2009 gün ve 2009/366 E. 2009/400 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
