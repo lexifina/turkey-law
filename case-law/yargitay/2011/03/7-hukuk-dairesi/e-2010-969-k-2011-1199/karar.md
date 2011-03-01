@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/969 E. , 2011/1199 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 116 ada 48 parsel sayılı 5815,21 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olup, mülkiyetin de Hazine'ye ait olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava ve temyiz konusu 116 ada 48 parsel sayılı taşınmazın 3402 sayılı yasanın 16/A maddesinde tanımı yapılan köy hizmet mallarından olduğu, okul ve uygulama bahçesi niteliğiyle kullanıldığı, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 01.03.2011 gününde oybirliği ile karar verildi.
