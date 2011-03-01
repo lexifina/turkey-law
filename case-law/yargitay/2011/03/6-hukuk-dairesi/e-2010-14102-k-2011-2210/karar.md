@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2010/14102 E. , 2011/2210 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, 3 parsel No’lu taşınmazın paydaşlığının giderilmesi istemine ilişkindir. Mahkemece davanın kabulü ile dava konusu edilen taşınmazın satışı suretiyle paydaşlığın giderilmesine karar verilmesi üzerine hüküm davalı ... Hazinesi vekili tarafından temyiz edilmiştir.
+Dosya kapsamına,toplanan delillere,mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir usulsüzlük bulunmamasına , taşınmaza satış aşamasında yeniden değer takdir edilebileceğine göre temyiz eden davalı ... Hazinesi vekilinin hükmün esasına ilişkin temyiz itirazları yerinde değildir.Ancak 492 Sayılı Harçlar Yasası’nın 13 / j maddesi gereğince hazine harçtan muaf olduğu halde harçla yükümlü tutulması doğru değil ise de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden hüküm fıkrasından harçla ilgili kısmın kaldırılarak yerine “ satış bedeli üzerinden alınacak % 09.9 harcın davalı ... hissesine düşen kısım çıkarıldıktan sonra geri kalan harcın payı oranında davacıdan alınmasına” ibaresinin eklenmesi suretiyle hükmün HMUK’nun 438. maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekliyle ONANMASINA1.3.2011 tarihinde oybirliğiyle karar verildi.
