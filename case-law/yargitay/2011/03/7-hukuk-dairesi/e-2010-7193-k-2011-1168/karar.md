@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/7193 E. , 2011/1168 K.
+
+"İçtihat Metni"
+Davalılar ... ve ... hakkındaki mahkeme hükmünün Av....’a tebliğ edildiği ne var ki adı geçen davalıların Av....’u vekil tayin edip etmedikleri anlaşılamamaktadır. Adı geçen avukatın davalılar adına düzenlenmiş vekaletnamesi varsa aslı yada onaylı örneğinin getirtilerek harçlandırılmış biçimde dosyaya konulması, aksi takdirde aleyhlerindeki mahkeme hükmünün davalılar ... ve ...’e 7201 sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.03.2011 gününde oybirliği ile karar verildi.
