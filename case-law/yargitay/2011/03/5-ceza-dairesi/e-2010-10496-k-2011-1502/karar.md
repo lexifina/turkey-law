@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/10496 E. , 2011/1502 K.
+
+"İçtihat Metni"5846 sayılı Yasaya muhalefet suçundan sanık ...’ın yapılan yargılanması sırasında; İstanbul 3. Çocuk Mahkemesi ile ... 3. Çocuk Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 3. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Çocuk Mahkemesinin 26.01.2010 gün ve 2010/77 E. 2010/35 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
