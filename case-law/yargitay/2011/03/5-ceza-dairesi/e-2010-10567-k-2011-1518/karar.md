@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/10567 E. , 2011/1518 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma, hürriyeti tahdit ve tehdit suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Diyarbakır 3. Ağır Ceza Mahkemesiyle, Diyarbakır 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 6. Asliye Ceza Mahkemesinin 29.04.2010 gün ve 2010/265 E. 2010/379 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
