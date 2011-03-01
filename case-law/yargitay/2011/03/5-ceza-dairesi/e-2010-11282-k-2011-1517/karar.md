@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11282 E. , 2011/1517 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; İstanbul 10. Asliye Ceza Mahkemesiyle, Sakarya 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 4. Asliye Ceza Mahkemesinin 18.01.2010 gün ve 2010/79 E. 2010/8 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
