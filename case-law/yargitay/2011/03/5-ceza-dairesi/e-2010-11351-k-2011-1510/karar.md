@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11351 E. , 2011/1510 K.
+
+"İçtihat Metni"İrtikap, görevi kötüye kullanma ve sarkıntılık suçlarından sanıklar ... ve ...'nın yargılanmaları sırasında; Mersin 2. Ağır Ceza Mahkemesiyle, Mersin 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 2. Ağır Ceza Mahkemesinin 07.04.2010 gün ve 2010/29 E. 2010/141 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
