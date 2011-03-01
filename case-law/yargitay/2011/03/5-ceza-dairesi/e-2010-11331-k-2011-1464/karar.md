@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11331 E. , 2011/1464 K.
+
+"İçtihat Metni"Silahla tehdit ve 6136 sayılı Kanuna muhalefet suçlarından sanıklar ..., ..., ..., ... ve ...’in yargılanmaları sırasında; Erciş Ağır Ceza Mahkemesi ile Erciş Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Erciş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erciş Asliye Ceza Mahkemesinin 02.04.2010 gün ve 2007/372 E. 2010/162 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
