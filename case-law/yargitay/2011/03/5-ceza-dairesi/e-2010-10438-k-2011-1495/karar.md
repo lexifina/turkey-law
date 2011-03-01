@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/10438 E. , 2011/1495 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Tokat Ağır Ceza Mahkemesiyle, Tokat 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tokat Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat 1. Asliye Ceza Mahkemesinin 15.12.2009 gün ve 2009/437 E. 2009/483 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 1.3.2011 tarihinde oybirliğiyle karar verildi.
