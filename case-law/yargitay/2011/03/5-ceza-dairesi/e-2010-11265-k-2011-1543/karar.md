@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11265 E. , 2011/1543 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'un yargılanması sırasında; Sarıkamış Asliye Ceza Mahkemesiyle, ... Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Sarıkamış Asliye Ceza Mahkemesi kararındaki gerekçeye göre ve ... Ağır Ceza Mahkemesinin itiraz üzerine verdiği 2008/585 Değişik İş sayılı kararın zımni görevsizlik niteliğinde olması sebebiyle yapılan incelemede yerinde görülmeyen ... Ağır Ceza Mahkemesinin 05.12.2008 gün ve 2008/585 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
