@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11352 E. , 2011/1459 K.
+
+"İçtihat Metni"Kaçıkçılıkla Mücadele Kanunu ile İspirto ve İspirtolu İçkiler İnhisarı Kanununa muhalefet suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Mersin 1. Asliye Ceza Mahkemesi ile Mersin 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine ve iddianamede olayın anlatılış biçimine ve Mersin 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 1. Asliye Ceza Mahkemesinin 11.05.2010 gün ve 2010/452 E. 2010/524 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
