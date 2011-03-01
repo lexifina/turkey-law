@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2010/14166 E. , 2011/2244 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, bir adet taşınmazın ortaklığının giderilmesine ilişkindir. Mahkemece davanın kabulü ile taşınmazın satışı suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Her ne kadar mahkemece, tapu sicilinde arsa olarak gözüken taşınmazın cins tashihinin satış aşamasından önce yapılmasına ve 492 Sayılı Harçlar Yasası’nın mükerrer 138. maddesinin sonuna eklenen fıkra gereğince 31.12.2009 günlü resmi gazetede yayınlanan Harçlar Yasası’nın Genel Tebliğinin 1 sayılı tarifesinin karar ve ilam harcı bölümünde belirtildiği gibi taşınmazın satış bedeli üzerinden (binde)%09,9 harç alınması gerekeceği göz önünde tutulmaksızın yazılı şekilde %0,09 harç alınmasına karar verilmesi doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasından 3. ve 4. fıkranın kaldırılarak yerine “satış bedeli üzerinden %09.9 oranında alınacak harcın payları oranında taraflardan alınmasına” ibaresinin eklenmek sureti ile hükmün HUMK.nun 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA 1.3.2011 tarihindeoybirliğiyle karar verildi.
