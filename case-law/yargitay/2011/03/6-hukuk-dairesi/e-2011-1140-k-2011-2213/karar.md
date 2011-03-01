@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/1140 E. , 2011/2213 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibine davalı borçlu tarafından kısmen itiraz edilmesi üzerine davacı alacaklı icra mahkemesine başvurarak takibin kesinleşen kısmı için tahliye isteminde bulunmuştur. Mahkemece istemin kabulüne karar verilmiş, karar davalı borçlu tarafından temyiz edilmiş, mahkemece kararın kesin olması nedeniyle temyiz talebinin reddine karar verilmesi üzerine, davalı tarafından ret kararı yasal süresinde temyiz edilmiştir.
+Mahkemece davalının temyiz istemi İİK.'nun 363/1.maddesi gereğince kararın kıymet yönünden kesin olduğundan söz edilerek reddedilmiş ise de dava takibin kesinleşen kısmı nedeniyle tahliye istemine ilişkin olup mahkemece istemin kabulüne ve kiralananın tahliyesine karar verilmiş olduğuna göre tahliyeye ilişkin bu kararın temyizi kabil olması nedeniyle yerel mahkemenin 29.4.2010 tarih 2009/170 esas 2010/140 karar sayılı ek kararının bozularak kaldırılmasına oybirliği ile karar verilip, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Tarafların karşılıklı iddia ve savunmalarına dayandıkları belgeye, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan kararın ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 1.3.2011 tarihinde oybirliğiyle karar verildi.
