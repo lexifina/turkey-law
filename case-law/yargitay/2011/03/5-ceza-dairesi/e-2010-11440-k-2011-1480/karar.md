@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11440 E. , 2011/1480 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyanda bulunma suçundan sanık ...’un yapılan yargılanması sırasında; İpsala Sulh Ceza Mahkemesi ile ... 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan İpsala Sulh Ceza Mahkemesi ile ... 1. Sulh Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK.nun 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
