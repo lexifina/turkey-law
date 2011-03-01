@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/10504 E. , 2011/1474 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'un yargılanması sırasında; Polatlı Asliye Ceza Mahkemesiyle, Zonguldak 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Zonguldak 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Polatlı Asliye Ceza Mahkemesinin 20.01.2010 gün ve 2009/157 E. 2010/45 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
