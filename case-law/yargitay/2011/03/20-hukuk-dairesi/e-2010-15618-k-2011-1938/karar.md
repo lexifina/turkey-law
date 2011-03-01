@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2010/15618 E. , 2011/1938 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Beldesi 190 ada 21, 192 ada 6-7, 196 ada 12-32-43 ve 125 ada 14 parsel sayılı taşınmazlar, Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tesbit edilmiştir. Asliye Hukuk Mahkemesinde davacı ... tarafından Hazine ve ... Belediyesi aleyhine açılmış olan tescil davası kadastro mahkemesine devredilmiştir. Mahkemece, davacı ... Yılmazın davasının feragat nedeniyle reddine, müdahil davacı ...’in davasının feragat nedeniyle kısmen reddine, 190 ada 21 sayılı parselin bağ niteliği ile Hazine adına tapuya tesciline, 192 ada 6-7-12-43 ve 125 ada 14 sayılı parsel ile 192 ada 32 sayılı parselin (A) işaretli 16.000 m2’lik bölümünün payları oranında ... mirasçıları adına tapuya tesciline, 32 sayılı parselin (B) işaretli 76470 m2’lik bölümünün orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve temyize konu 192 ada 32 sayılı parselin (A) işaretli bölümünün dayanak tapu kaydı kapsamında kaldığı ve orman sayılan yerlerden olmadığı, diğer parsellerin ise eski tarihli memleket haritaları ve hava fotoğraflarında orman sayılmayan yerlerden olduğu ve adlarına tescile karar verilen kişiler yararına 3402 Sayılı Yasanın 14-17. Maddelerinde belirtilen zilyetlik koşullarının oluştuğu anlaşıldığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 01/03/2011 günü oybirliği ile karar verildi.
