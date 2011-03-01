@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11283 E. , 2011/1466 K.
+
+"İçtihat Metni"Petrol Piyasası Kanunu’na muhalefet suçundan sanık ...’ın yargılanması sırasında; Diyarbakır 2. Ağır Ceza Mahkemesi ile Diyarbakır 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 1. Asliye Ceza Mahkemesinin 22.12.2009 gün ve 2008/62 E. 2009/771 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
