@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2009/14338 E. , 2011/2543 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+Dava, davalılardan işverene ait işyerinde geçen sigortalı çalışma sürelerinin tesbiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davalıların Avukatları tarafından temyiz edilmesi üzerine, kısa karar tefhiminin yetersiz olduğu, buna göre davalıların temyizlerinin süresinde bulunduğu gözetilerek, Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+1- Davacı için, davalılardan işverene ait işyerinde geçen ve tesbitine karar verilen çalışma dönemlerinden, 01.07.2001 – 01.08.2001 tarihleri arası süre 30 gün olduğu halde, hüküm fıkrasında 390 gün olarak yazılmış olması, usul ve yasaya aykırıdır.
+2- Harç, davada haksız çıkan tarafa yüklenir. Dava açılırken peşin ödenen harcın davacı üzerinde bırakılmış olması, temyiz edenin sıfatına göre bozma konusu yapılmamıştır. Ne ki; Harçlar Kanunu gereği, karar tarihine göre alınması gereken 15,60 TL harçtan, peşin ödenen 13,10 TL harç düşüldüğünde, eksik olan 2,50 TL karar ve ilam harcının, davalılardan işverenden alınarak hazineye irat kaydına kararı verilmesi gerekirken, davalının harçtan muaf olduğu belirtilerek, harç alınmasına yer olmadığına karar verilmiş olması, usul ve yasaya aykırı olup,bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi, yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+S O N U Ç:Hüküm fıkrasının sigortalılık süresine ilişkin birinci bendinin 12. satırında yazılı “390” rakamları silinerek, yerine, “30” rakamlarının; harca ilişkin ikinci bendinde yazılı cümle silinerek yerine, “Davalılardan Kurumun harçtan muaf olduğu gözetilerek, karar tarihi itibariyle eksik alınan 2,50 TL karar ve ilam harcının, davalılardan işverenden alınarak, hazineye irat kaydına” cümlesinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz harcının davalılardan ...... alınmasına, 01.03.2011 gününde oybirliğiyle karar verildi.
