@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11663 E. , 2011/1513 K.
+
+"İçtihat Metni"Güveni kötüye kullanmak suçundan sanık ...'in yargılanması sırasında; Dalaman Sulh Ceza Mahkemesiyle, Kocaeli 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Dalaman Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 1. Sulh Ceza Mahkemesinin 03.02.2010 gün ve 2010/45 E. 2010/39 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
