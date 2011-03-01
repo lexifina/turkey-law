@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11712 E. , 2011/1478 K.
+
+"İçtihat Metni"Tehdit, yaralama ve hakaret suçlarından sanıklar ..., ... ve ...'un yapılan yargılanmaları sırasında; Vezirköprü Asliye Ceza Mahkemesiyle, Vezirköprü Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Vezirköprü Asliye Ceza Mahkemesi ile Vezirköprü Sulh Ceza Mahkemesi arasında meydana gelen olumsuz görev uyuşmazlığının çözüm yerinin CMK.nun 4/2. maddesi uyarınca müşterek yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01.03.2011 tarihinde oybirliğiyle karar verildi.
