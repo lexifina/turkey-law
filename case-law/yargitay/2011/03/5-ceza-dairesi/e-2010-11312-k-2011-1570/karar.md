@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11312 E. , 2011/1570 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçlarından sanık ...'ın yargılanması sırasında; Ankara 12. Asliye Ceza Mahkemesiyle, Ankara 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 5. Ağır Ceza Mahkemesinin 9.7.2010 gün ve 2010/280 E. 2010/215 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 2.3.2011 tarihinde oybirliğiyle karar verildi.
