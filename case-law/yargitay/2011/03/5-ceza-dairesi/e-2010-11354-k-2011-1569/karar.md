@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11354 E. , 2011/1569 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Mersin 2. Ağır Ceza Mahkemesiyle, Mersin 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 2. Ağır Ceza Mahkemesinin 21.5.2010 gün ve 2010/254 E. 2010/203 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 2.3.2011 tarihinde oybirliğiyle karar verildi.
