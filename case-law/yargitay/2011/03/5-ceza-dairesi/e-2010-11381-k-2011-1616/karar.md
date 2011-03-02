@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11381 E. , 2011/1616 K.
+
+"İçtihat Metni"5682 sayılı Pasaport Kanununa muhalefet suçundan sanıklar ..., ..., ... ve ... haklarında yapılan yargılama sırasında; Van 1. Sulh Ceza Mahkemesi ile Sarıyer Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 1. Sulh Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen Sarıyer Sulh Ceza Mahkemesinin 23.11.2009 gün ve 2009/1014 E. 2009/1275 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
