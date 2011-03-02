@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11744 E. , 2011/1630 K.
+
+"İçtihat Metni"Bilişim sistemi verilerini değiştirmek suçundan sanık ... hakkında yapılan yargılama sırasında; Şanlıurfa 3. Ağır Ceza Mahkemesi ile Suruç Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Suruç Asliye Ceza Mahkemesinin 22.12.2009 gün ve 2009/366 E. 2009/609 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
