@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11664 E. , 2011/1595 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ordu Ağır Ceza Mahkemesiyle, Gölköy Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ordu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gölköy Asliye Ceza Mahkemesinin 15.01.2010 gün ve 2010/7 E. 2010/2 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
