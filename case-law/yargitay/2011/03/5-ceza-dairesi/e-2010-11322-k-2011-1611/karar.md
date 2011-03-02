@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11322 E. , 2011/1611 K.
+
+"İçtihat Metni"Bilişim sistemi verilerini değiştirmek suçundan sanıklar ... ile ... haklarında yapılan yargılama sırasında; Ankara 8. Asliye Ceza Mahkemesi ile Şişli 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şişli 9. Asliye Ceza Mahkemesinin 03.06.2010 gün ve 2010/521 E. 2010/606 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
