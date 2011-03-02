@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11311 E. , 2011/1571 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılığa teşebbüs suçlarından sanık ...'ın yargılanması sırasında; Çorlu Ağır Ceza Mahkemesiyle, Çorlu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu Ağır Ceza Mahkemesinin 22.2.2010 gün ve 2010/63 E. 2010/31 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 2.3.2011 tarihinde oybirliğiyle karar verildi.
