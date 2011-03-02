@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11289 E. , 2011/1631 K.
+
+"İçtihat Metni"Başkasına ait kimlik veya kimlik bilgilerini kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Iğdır 2. Asliye Ceza Mahkemesi ile Çorlu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu 1. Asliye Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen Iğdır 2. Asliye Ceza Mahkemesinin 29.03.2010 gün ve 2010/66 E. 2010/180 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
