@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11266 E. , 2011/1573 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve ...'in yargılanmaları sırasında; Kastamonu Ağır Ceza Mahkemesiyle, Tosya Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tosya Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kastamonu Ağır Ceza Mahkemesinin 15.10.2008 gün ve 2008/197 E. 2008/304 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 2.3.2011 tarihinde oybirliğiyle karar verildi.
