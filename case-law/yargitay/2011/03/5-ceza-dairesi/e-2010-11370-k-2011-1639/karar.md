@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11370 E. , 2011/1639 K.
+
+"İçtihat Metni"Bilişim sistemi verilerini değiştirerek menfaat temin etmek suçundan sanık ... hakkında yapılan yargılama sırasında; Kastamonu 1. Asliye Ceza Mahkemesi ile ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kastamonu 1. Asliye Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Asliye Ceza Mahkemesinin 13.11.2009 gün ve 2009/161 E. 2009/3 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
