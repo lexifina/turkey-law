@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11721 E. , 2011/1626 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Gaziantep 2. Ağır Ceza Mahkemesi ile Gaziantep 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 18. Asliye Ceza Mahkemesinin 25.03.2010 gün ve 2010/99 E. 2010/294 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
