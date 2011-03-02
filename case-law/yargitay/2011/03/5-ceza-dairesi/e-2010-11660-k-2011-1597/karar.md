@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11660 E. , 2011/1597 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanıklar ... ve ...'in yargılanmaları sırasında; Eskişehir 1. Ağır Ceza Mahkemesiyle, Eskişehir 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Eskişehir 1. Ağır Ceza Mahkemesinin 26.05.2010 gün ve 2010/159 Esas, 2010/196 Karar sayılı görevsizlik kararına katılan vekilinin 18.06.2010 günlü dilekçe ile vaki itirazı hakkında inceleme yapılmamış olup görevsizlik kararı kesinleşmediğinden itiraz hakkında karar verilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
