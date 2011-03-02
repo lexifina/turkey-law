@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11319 E. , 2011/1645 K.
+
+"İçtihat Metni"Dolandırıcılık ve resmi evrakta sahtecilik suçlarından sanıklar ... ile ... haklarında yapılan yargılama sırasında; Ankara 6. Ağır Ceza Mahkemesi ile Ankara 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 4. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Ankara 6. Ağır Ceza Mahkemesinin 07.07.2010 gün ve 2010/302 E. 2010/281 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
