@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11678 E. , 2011/1577 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nin yargılanması sırasında; ... 5. Asliye Ceza Mahkemesiyle, ... 35. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 35. Asliye Ceza Mahkemesinin 4.3.2010 gün ve 2009/1042 E. 2010/260 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 2.3.2011 tarihinde oybirliğiyle karar verildi.
