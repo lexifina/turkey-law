@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11674 E. , 2011/1620 K.
+
+"İçtihat Metni"Dolandırıcılık ve resmi evrakta sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında, İstanbul 3. Ağır Ceza Mahkemesi ile Şanlıurfa 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 3. Ağır Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 2. Ağır Ceza Mahkemesinin 29.01.2010 gün ve 2009/272 E. 2010/35 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
