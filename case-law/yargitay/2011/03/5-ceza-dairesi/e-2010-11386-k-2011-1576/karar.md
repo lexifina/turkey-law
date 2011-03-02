@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/11386 E. , 2011/1576 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'in yargılanması sırasında; Sivas 1. Ağır Ceza Mahkemesiyle, Ulaş Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Sivas 1. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 26.5.2010 gün ve 2010/476 Değişik İş sayılı kararın, Hakimler ve Savcılar Yüksek Kurulu'nun 23.10.2009 gün ve 461 sayılı kararı ile Sivas 2. Ağır Ceza Mahkemesinin faaliyeti durduğulduğundan zımni grevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ulaş Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 1. Ağır Ceza Mahkemesinin 26.5.2010 gün ve 2010/476 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 2.3.2011 tarihinde oybirliğiyle karar verildi.
