@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11672 E. , 2011/1600 K.
+
+"İçtihat Metni"Sahtecilik suçundan sanık ...'ın yargılanması sırasında; Gaziantep 1. Ağır Ceza Mahkemesiyle, Gaziantep 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 1. Ağır Ceza Mahkemesinin 05.05.2010 gün ve 2010/87 E. 2010/203 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
