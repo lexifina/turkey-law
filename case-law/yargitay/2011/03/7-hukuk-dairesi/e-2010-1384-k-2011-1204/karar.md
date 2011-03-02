@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/1384 E. , 2011/1204 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 228 ada 5 parsel sayılı 543,55 m² yüzölçümündeki taşınmaz tapu kaydına, miras yoluyla gelen hakka, paylaşmaya, satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak, Kadastro Komisyonunca taşınmaz üzerindeki iki katlı binanın ... ile ...'ye ait olduğu tutanağın beyanlar hanesinde gösterilmek suretiyle davacı ... adına tespit edilmiştir. Davacı ... satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak beyanlar hanesindeki şerhe yönelik dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın iki katlı kargir ev ve bahçesi niteliği ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava, tutanağın beyanlar hanesinde yazılı şerhe yöneliktir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere davaya konu taşınmaz üzerindeki muhdesatın davacı adına meydana getirildiğinin belirlenmiş olmasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı ...'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın davalıdan alınmasına, 02.03.2011 gününde oybirliği ile karar verildi.
