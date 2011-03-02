@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11378 E. , 2011/1615 K.
+
+"İçtihat Metni"Dolandırıcılık, resmi belgenin düzenlenmesinde yalan beyan ve tebligat memuruna muhatap hakkında yalan beyan suçlarından sanıklar ..., ... ve ... haklarında yapılan yargılama sırasında, ... 8. Ağır Ceza Mahkemesi ile Küçükcekmece 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 9. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen ... 8. Ağır Ceza Mahkemesinin 01.04.2010 gün ve 2010/114 E. 2010/126 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
