@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11310 E. , 2011/1644 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesi ile ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Asliye Ceza Mahkemesinin 03.06.2010 gün ve 2010/218 E. 2010/359 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
