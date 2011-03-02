@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11421 E. , 2011/1617 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ..., ..., ... ve ... haklarında yapılan yargılama sırasında; Muğla 1. Asliye Ceza Mahkemesi ile Muğla 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 1. Asliye Ceza Mahkemesinin görevsizlik kararındaki gerekçeye göre, yerinde görülmeyen Muğla 2. Ağır Ceza Mahkemesinin 18.03.2010 gün ve 2005/88 E. 2010/96 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
