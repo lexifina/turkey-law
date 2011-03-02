@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11301 E. , 2011/1641 K.
+
+"İçtihat Metni"5682 sayılı Pasaport Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Van 1. Sulh Ceza Mahkemesi ile ... 5. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 1. Sulh Ceza Mahkemesinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Sulh Ceza Mahkemesinin 24.11.2009 gün ve 2009/973 E. 2009/1016 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02.03.2011 tarihinde oybirliğiyle karar verildi.
