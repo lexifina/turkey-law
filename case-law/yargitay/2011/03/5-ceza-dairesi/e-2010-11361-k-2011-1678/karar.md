@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11361 E. , 2011/1678 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...’nin yargılanması sırasında; Kadıköy 6. Asliye Ceza Mahkemesi ile Kadıköy 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 1. Ağır Ceza Mahkemesinin 27.05.2010 gün ve 2009/333 E. 2010/149 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.03.2011 tarihinde oybirliğiyle karar verildi.
