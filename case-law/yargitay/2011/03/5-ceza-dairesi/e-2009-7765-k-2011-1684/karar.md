@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2009/7765 E. , 2011/1684 K.
+
+"İçtihat Metni"Sarkıntılık suçlarından sanık ...'ın yapılan yargılanması sonunda; atılı suçlardan mahkümiyetine dair, Tefenni Asliye Ceza Mahkemesinden verilen 17.01.2008 gün ve 2007/31 Esas, 2008/5 Karar sayılı hükümlerin süresi içinde Yargıtay'ca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın 23.01.2008 tarihinde verdiği temyiz dilekçesinde gerekçeli kararın kendisine tebliğini istediği halde tebliğ edilmediği anlaşıldığından, gerekçeli kararın sanık müdafiine tebliği ile tebellüğ belgesinin ve verildiği takdirde gerekçeli temyiz dilekçesinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.03.2011 tarihinde oybirliğiyle karar verildi.
