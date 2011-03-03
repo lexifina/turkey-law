@@ -1,0 +1,15 @@
+(Kapatılan)19. Hukuk Dairesi 2011/594 E. , 2011/2859 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, taraflar arasındaki akdi ilişkide müvekkilinin davalıya faturaya dayalı mal sattığını, davalının bakiye 4.256.71.-TL.borcunu ödemediğini, girişilen icra takibine itiraz ettiğini belirterek, itirazın iptaline, takibin devamına, % 40'tan az olmamak üzere tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, yetkili mahkemenin davalının ikametgahı yeri olan Çarşamba Mahkemesi olduğunu bildirerek yetki itirazında bulunduğu gibi icra takibine konu borcun öncesinde muhtelif zamanlarda banka aracılığı ile ödendiğini ileri sürerek davanın reddi ile tazminata karar verilmesini istemiştir.
+Mahkemece, davalının yetki itirazının B.K.nun 73 ve HUMK.nun 10.maddeleri gereğince reddine, iddia, savunma, icra dosyası, davacının kapanış onaması olmayan defterlerinin incelenmesi ile düzenlenen bilirkişi raporu, davalının defterlerini ibraz etmemesinin defterlerinde davacı lehine kanıtların bulunmuş sayılacağı hususunun benimsenmesi, davalı ödemelerinin hangi borca mahsuben yapıldığının anlaşılamaması, davacı şirket yetkilisinin defter yeminine göre davalının irsaliyeli faturalarda belirtilen malları teslim almakla birlikte bedelini ödediğini ispat edememesine göre davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Davacı yan faturaya dayalı mal satımından doğan bakiye alacağın tahsili istemiyle giriştiği icra takibine vaki itirazın iptalini talep etmektedir. Davacı-alacaklının ticari defterlerinin noter kapanış tasdiklerinin bulunmadığı hükme esas alınan bilirkişi raporu içeriği ile sabittir. Bu durumda davacının ticari defterlerinin lehine delil teşkil etmeyeceği açıktır. Anılan raporda davacı aleyhine delil teşkil eden defterlerinde 5.922.88.-TL.ve 395.01.-TL. “Kasadan” kayıtlı alacak kalemlerinin gösterilmiş olduğu anlaşılmaktadır.
+Açıklanan bu yönler gözetildiğine hükme esas alınan bilirkişi raporu yeterli olmadığı gibi, Yargıtay denetimine de elverişli değildir.
+Yapılması gereken iş, üç kişilik bilirkişi heyetinden yeniden usulüne uygun ve Yargıtay denetimine elverişli rapor alınıp, varılacak uygun sonuca göre bir karar verilmesinden ibarettir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde iadesine, 3.3.2011 gününde oybirliğiyle karar verildi.
