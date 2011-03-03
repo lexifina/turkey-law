@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11335 E. , 2011/1697 K.
+
+"İçtihat Metni"Sistemi engelleme, bozma, verileri yok etme veya değiştirme suçundan sanık ...'ın yargılanması sırasında; Kastamonu 2. Asliye Ceza Mahkemesiyle, Gebze 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Yüksek Yargıtay 11. Ceza Dairesi uygulamalarına ve Kastamonu 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 1. Asliye Ceza Mahkemesinin 31/12/2009 gün ve 2009/1278 E. 2009/980 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/03/2011 tarihinde oybirliğiyle karar verildi.
