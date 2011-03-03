@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/14772 E. , 2011/2232 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ...tarafından, davalı... Kaynak Suları San. Tur. ve Tic. AŞ ve diğerleri aleyhine 21/12/2000-09/10/2002 gününde verilen dilekçe ile asıl ve birleşen davada desteğin trafik kazasından kaynaklanan ölümü nedeniyle tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 08/06/2010 günlü kararın Yargıtay’ca incelenmesi davalılardan İSKİ Genel Müdürlüğü, Hamidiye Kaynak Suları San. Tur ve Tic. AŞ ve ... vekilleri tarafından istenilmekle süresinde olduğu anlaşılan davalı İSKİ Genel Müdürlüğü temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre davalılardan İSKİ Genel Müdürlüğü’nün temyiz itirazları reddedilerek kararın ona yönelik bölümü onanmalıdır.
+2-Diğer davalılar... Kaynak Suları Sanayi Turizm ve Ticaret AŞ ile ...’un temyiz itirazına gelince; davalılardan... Kaynak Suları Sanayi Turizm ve Ticaret AŞ ile ... vekili Avukat ... 16.02.2011 günlü dilekçe ile temyizden feragat ettiğinden, feragat nedeniyle temyiz dilekçelerinin reddine karar verilmelidir.
+SONUÇ: Temyiz olunan kararın yukarıda (1) sayılı bentte gösterilen nedenle davalılardan İSKİ Genel Müdürlüğü yönünden ONANMASINA; diğer davalılar... Kaynak Suları Sanayi Turizm ve Ticaret AŞ ile ...’un temyiz dilekçesinin reddine ve aşağıda yazılı onama harcının temyiz eden davalı İSKİ Genel Müdürlüğüne yükletilmesine ve temyiz eden diğer davalılardan peşin alınan harcın istek halinde geri verilmesine 03/03/2011 gününde oybirliğiyle karar verildi.
