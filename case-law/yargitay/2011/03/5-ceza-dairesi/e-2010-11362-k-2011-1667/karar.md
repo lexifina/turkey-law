@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11362 E. , 2011/1667 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...’nun yargılanması sırasında; Sakarya 3. Asliye Ceza Mahkemesi ile Sakarya 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sakarya 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 2. Ağır Ceza Mahkemesinin 04.05.2010 gün ve 2010/103 E. 2010/108 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.03.2011 tarihinde oybirliğiyle karar verildi.
