@@ -1,0 +1,22 @@
+1. Hukuk Dairesi 2011/868 E. , 2011/2495 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ALAŞEHİR 2. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 20/05/2010
+NUMARASI : 2010/66-2010/169
+
+Taraflar arasında görülen davada;
+Davacı, kayden paydaşı olduğu 4 parsel sayılı taşınmaza komşu 3 parsel maliki davalıların taşkın bina yapmak suretiyle müdahale ettiklerini ileri sürerek, elatmanın önlenmesi ve yıkım isteğinde bulunmuştur.
+Davalılar, G. ve R., davanın reddini savunmuşlardır.
+Diğer davalılar, yanıt vermemişlerdir.
+Mahkemece, davalı G.yönünden elatmanın önlenmesi isteğinin kabulüne, yıkım isteğinin reddine, diğer davalılar yönünden taşınmazı kullanmadıkları gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacı ve davalı G.vekilleri tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi .raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+Dava, çaplı taşınmaza elatmanın önlenmesi ve yıkım isteğine ilişkin olup, mahkemece, çekişmeli 256 ada 4 parsel sayılı taşınmaza davalı G.tarafından haklı ve geçerli bir nedeni olmaksızın, bilirkişi rapor ve krokisinde gösterildiği şekilde, müdahale edildiği gözetilmek ve kayda üstünlük tanımak suretiyle elatmanın önlenmesine karar verilmiş olmasında bir isabetsizlik bulunmamaktadır. Davalı G.’in bu yöne değinen temyiz itirazları yerinde değildir. Reddine;
+Davacının temyiz itirazlarına gelince; çekişme konusu 4 parsel sayılı taşınmazda davacının kayden paydaş bulunduğu, bu parselin imarla oluştuğu, davalıların miras bırakanı ile dava dışı Belediye adına kayıtlı 3 parsel sayılı taşınmaz ile 4 parsel sınırında bulunan taş duvarın imar uygulaması sonucu 4 parsel içerisinde kaldığı imar sonrası da taş duvar üzerine ahır olarak kullanılan muhtesat yapıldığı anlaşılmaktadır.
+Bilindiği üzere; yasal ayrıcalıkların dışında ayrılmaz parçanın (mütemmim cüz'ün) mülkiyeti ve buna bağlı olarak tasarruf hakkı üzerinde bulunduğu arza bağlıdır. Bu husus M.K.nun 684. maddesinde açıkça vurgulanmıştır. Ne varki, yürürlükten kalkmış olan 6785 sayılı yasanın l605 sayılı yasa ile değişik 42/c ve halen yürürlükte bulunan 3l94 sayılı imar yasasının l8. Maddelerinde özel hükümler getirilmek suretiyle ayrılmaz parça (mütemmim cüz) olan yapı ile arz arasındaki hukuki ilişki kesilmiş bazı durumlarda yapı, üzerinde bulunduğu yerin malikinden başkasına bırakılarak imar parsellerinin oluşturulabileceği öngörülmüştür. Böylece yapıların bedelleri ilgili parsel sahiplerince yapı sahibine ödenmediği veya aralarında bu yönde bir anlaşma yapılmadığı yada ortaklığın giderilmesi davası açılmadığı sürece bu yapıların ömürlerini dolduruncaya kadar eski sahiplerine kullanma imkanı sağlanmıştır. Yapı tanımı da 3l94 sayılı imar yasasının 5. maddesinde yapılmıştır.
+Öte yandan, zeminin maliki olan kişinin taşınmazı bizzat kullanma yetkisi sınırlanmış, ayrılmaz parça (mütemmim cüz) durumunda olan yapı üzerinde tasarruf etme gücü özel yasa ile kısıtlanmıştır.
+298l Sayılı Yasanın 3290 sayılı yasa ile değişik l0/c maddesi de aynı doğrultuda hüküm getirmiştir.
+Gerçekten bir kimse kendisine veya yasanın himaye ettiği bir hakka dayanarak üçüncü bir şahsa ait bir taşınmaz üzerine ayrılmaz parça (mütemmim cüz) niteliğinde yapı inşa etmiş imar uygulaması sonucu bu yer davacıya ait imar parseli içerisinde kalmış ise, kendi arzu ve iradesi dışında idari kararla oluşan bir durum söz konusu olduğundan kusurlu sayılamaz. İşte bu nedenle yukarıda değinildiği gibi yasa koyucu imar parseli malikine karşı yapı sahibini koruma zorunluluğunu duymuştur.
+Somut olayda, çekişmeli taşınmazdaki tecavüzlü durumun 3194 Sayılı Yasanın 18.maddesi uygulaması ile oluştuğu saptanmış, ancak imar öncesi yapılan duvarın yukarıda değinilen ilkeler çerçevesinde korunması gerekli ayrılmaz parça (mütemmim cüz) niteliğinde olup olmadığı belirlenmemiştir. Ayrıca imar sonrası taşkın olarak yapılan ahır vasfındaki muhtesatın yapımında iyiniyetten bahsedilemeyeceği gibi korunmasını gerektirir bir durumun bulunmadığı da sabittir.
+O halde, ahırın bedel takdir edilmeksizin, duvarında yukarıda değinilen özellikte olduğu saptanır ise belirlenecek kaim bedeli depo ettirilerek davalılara ödenmesi suretiyle yıkımına karar verilmesi gerekirken aksine düşüncelerle yazılı olduğu şekilde hüküm kurulması doğru değildir.
+Davacının, temyiz itirazları değinilen yönler itibariyle yerindedir. Kabulü ile hükmün açıklanan nedenlerden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 03.3.2011 tarihinde oybirliğiyle karar verildi.
