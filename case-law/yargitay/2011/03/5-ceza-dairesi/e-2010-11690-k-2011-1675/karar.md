@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11690 E. , 2011/1675 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...’un yargılanması sırasında; ... 5. Asliye Ceza Mahkemesi ile Şişli 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şişli 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Asliye Ceza Mahkemesinin 20.05.2009 gün ve 2009/1532 E. 2009/546 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.03.2011 tarihinde oybirliğiyle karar verildi.
