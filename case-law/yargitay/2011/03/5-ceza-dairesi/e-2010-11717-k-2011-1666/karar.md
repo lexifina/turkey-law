@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11717 E. , 2011/1666 K.
+
+"İçtihat Metni"Karşılıksız çek düzenleme suçundan sanık ...’in yargılanması sırasında; ... 5. Sulh Ceza Mahkemesi ile Biga Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Biga Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 5. Sulh Ceza Mahkemesinin 10.02.2010 gün ve 2010/141 E. 2010/72 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.03.2011 tarihinde oybirliğiyle karar verildi.
