@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2011/1325 E. , 2011/1217 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, gaip kişiyi temsilen kayyum sıfatıyla Denizli Defterdarlığı tarafından açılmış mirasçılık belgesinin iptali davasıdır. Mahkemece; davanın reddine karar verilmiş ise de varılan sonuç dosya içeriğinde toplanan delillere ve usul hükümlerine uygun düşmemiştir.
+Mirasçılık belgesi verilmesi veya iptali istemine ilişkin davalar miras bırakanın mirasçıları, mirasçıları yoksa son mirasçı sıfatıyla Hazine ya da mahkemece yetki verilmek koşuluyla üçüncü kişiler tarafından açılabilir.
+Dava dosyası ve eklerinin incelenmesinde; davacı Denizli Defterdarlığının Denizli Sırakapılar Kaşıkçıkırı mevki 86 pafta, 508 ada, 48 parsel sayılı taşınmazın 144/5760 pay sahibi ... İsmail’e mahkemece yönetim kayyımı olarak atandığı, bu taşınmaza ilişkin açılan ortaklığın giderilmesi davasının da imar uygulaması sonucunda taksim yapıldığı gerekçesiyle konusuz kaldığına karar verildiği anlaşılmıştır.
+Hal böyle olunca, davacı Denizli Defterdarlığı'nın dava açması için mahkemelerden yetki almadığı gibi, kayyımlığının da sona erdiğinden, aktif dava ehliyeti bulunmaması nedeniyle davanın reddine karar verilmesi gerekirken; işin esasına girilerek karar verilmesi isabetsizdir. Ancak bu yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden gerekçesi yanlış, sonucu doğru olan hükmün bu değişik gerekçeyle ONANMASINA, davacı taraf harçtan muaf olduğundan harç alınmasına yer olmadığına, 03.03.2011 gününde oybirliği ile karar verildi.
