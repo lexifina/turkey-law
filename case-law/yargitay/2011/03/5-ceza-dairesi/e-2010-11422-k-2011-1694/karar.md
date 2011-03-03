@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11422 E. , 2011/1694 K.
+
+"İçtihat Metni"Hırsızlık ve bilgileri otomatik işleme tabi tutmuş bir sistemi kullanarak kendisi lehine hukuka aykırı yarar sağlamak suçlarından sanık ...'ın yargılanması sırasında; Çorum Ağır Ceza Mahkemesiyle, Çorum 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Çorum Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorum 3. Asliye Ceza Mahkemesinin 26/01/2010 gün ve 2005/227 E. 2010/34 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/03/2011 tarihinde oybirliğiyle karar verildi.
