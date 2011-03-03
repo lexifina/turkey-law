@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11337 E. , 2011/1696 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanık ...'ın yargılanması sırasında; ... Çocuk Ağır Ceza Mahkemesiyle, ... 1. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, delillerin değerlendirilmesi ve suç vasfını tayin görevinin üst dereceli mahkemeye ait bulunmasına ve ... 1. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Çocuk Ağır Ceza Mahkemesinin 24/08/2010 gün ve 2010/227 E. 2010/254 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/03/2011 tarihinde oybirliğiyle karar verildi.
