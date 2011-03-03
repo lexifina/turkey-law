@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/1796 E. , 2011/1249 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava ve temyize konu 138 ada 2, 3, 4 ve 5 parsel sayılı taşınmazlar, kadastro sırasında gerçek kişi adına tespit ve tescil edilmiş, Hazine tarafından kesinleşen kadastroya karşı süresinde açılan dava sonucunda taşınmazın “YAYLAK” niteliği ile 3402 Sayılı Kadastro Kanununun 16/B maddesi hükmü uyarınca sınırlandırılmasına karar verilerek sicil oluşturulmuştur. Davacı ... İdaresi taşınmazların “Ramazan oğlu, ... bey oğlu ... Vakfiyesi” sınırları içerisinde kaldığını öne sürerek dava açmıştır. Mahkemece davacının davasının reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescil istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere ve her ne kadar taşınmazlar geniş kapsamlı vakfiye sınırları içerisinde ise de, vasfının vakıf olmayıp, yaylak olarak belirlenmiş olmasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ... Müdürlüğünün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 15,10 TL harcın hükmü temyiz eden davacıdan alınmasına, 03.03.2011 gününde oybirliği ile karar verildi.
