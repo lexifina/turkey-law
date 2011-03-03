@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2010/11808 E. , 2011/2408 K.
+
+"İçtihat Metni"MAHKEMESİ : İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Alacaklı ... vekili tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılmış olan icra takibine davalı borçlu tarafından itiraz edilmemesi nedeni ile icra takibi kesinleştiğinden davacı ... ve ... vekili süresinde İcra Mahkemesine başvurarak temerrüt nedeni ile kiralananın tahliyesini istemiştir. Mahkemece istemin kabulüne karar verilmesi üzerine karar davalı borçlu tarafından temyiz edilmiştir.
+... 3. İcra Müdürlüğünün 2010/6540 Esas sayılı takip dosyasında,alacaklı ... vekili tarafından başlatılan icra takibine davalı borçlunun itiraz etmemesi nedeni ile icra talebinin kesinleştiği, davanın ise ... ve ... vekili tarafından açıldığı, İİK 269/a maddesi “ Borçlu itiraz etmez, ihtar müddeti içinde kira borcunu da ödemezse ihtar müddetinin bitim tarihini takip eden altı ay içinde alacaklının talebi üzerine icra mahkemesince tahliyeye karar verileceğini” düzenlendiği madde içeriğine göre kira alacağı nedeni ile başlatılan icra takibi sonucunda kira borcunun ödenmemesi halinde dava hakkının alacaklıya ait olduğu anlaşılmıştır. Dava, takibi başlatan ... tarafından açılmadığına göre mahkemece davanın husumet nedeni ile reddine karar verilmesi gerekirken bu husus göz ardı edilerek yazılı şekilde karar verilmesi doğru değildir.
+Karar bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 3.3.2011 tarihinde oybirliğiyle karar verildi.
