@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11419 E. , 2011/1680 K.
+
+"İçtihat Metni"Karşılıksız çek keşide etmek suçundan sanık ...’ın yargılanması sırasında; Samsun 5. Asliye Ceza Mahkemesi ile Samsun 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Samsun 5. Asliye Ceza Mahkemesinin 21.04.2010 gün ve 2009/1259 E. 2010/299 K. sayılı görevsizlik kararının itirazen Samsun 2. Ağır Ceza Mahkemesince incelenip kaldırılmış olmasına ve Samsun’da birden fazla Ağır Ceza Mahkemesi bulunmasına göre ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.03.2011 tarihinde oybirliğiyle karar verildi.
