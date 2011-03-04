@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11673 E. , 2011/1743 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'ın yapılan yargılanmaları sırasında; ... Ağır Ceza Mahkemesi, ... 11. Ağır Ceza Mahkemesi, ... 10. Asliye Ceza Mahkemesi, Silivri 2. Asliye Ceza Mahkemesi, ... 3. Asliye Ceza Mahkemesi ve İstanbul 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev/yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri 2. Asliye Ceza Mahkemesinin 21.04.2009 gün ve 2009/220 E. 2009/340 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2011 tarihinde oybirliğiyle karar verildi.
