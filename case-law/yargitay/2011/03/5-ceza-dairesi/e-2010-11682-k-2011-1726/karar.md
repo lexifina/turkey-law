@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11682 E. , 2011/1726 K.
+
+"İçtihat Metni" Sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve ...’nin yapılan yargılanmaları sırasında; İskenderun Ağır Ceza Mahkemesiyle, Dörtyol 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Dörtyol 2. Asliye Ceza Mahkemesinin 24.11.2009 gün ve 2009/335 E. 2009/381 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2011 tarihinde oybirliğiyle karar verildi.
