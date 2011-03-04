@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/10559 E. , 2011/1735 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ...'ın yapılan yargılanması sırasında; Şanlıurfa 2. Ağır Ceza Mahkemesiyle, Suruç Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Suruç Asliye Ceza Mahkemesinin 22.12.2009 gün ve 2009/387 E. 2009/617 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2011 tarihinde oybirliğiyle karar verildi.
