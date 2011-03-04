@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/10560 E. , 2011/1727 K.
+
+"İçtihat Metni"Sistemi engelleme, bozma, verileri yok etme veya değiştirme suçundan sanık ...'ın yargılanması sırasında; Şanlıurfa 2. Ağır Ceza Mahkemesiyle, Suruç Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Suruç Asliye Ceza Mahkemesinin 22.12.2009 gün ve 2009/367 E. 2009/610 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2011 tarihinde oybirliğiyle karar verildi.
