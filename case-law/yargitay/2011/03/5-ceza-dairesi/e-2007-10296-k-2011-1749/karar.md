@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2007/10296 E. , 2011/1749 K.
+
+"İçtihat Metni"Devlet alım satımına fesat karıştırma suçundan sanıklar ..., ... ve ...’nun yapılan yargılanmaları sonunda; atılı suçtan beraetlerine dair, Osmaniye 1. Ağır Ceza Mahkemesinden verilen 07.12.2006 gün ve 2006/88 Esas, 2006/397 Karar sayılı hükümlerin süresi içinde Yargıtay'ca incelenmesi katılan vekili ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraet hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekili ve sanık ... müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 04.03.2011 tarihinde oybirliğiyle karar verildi.
