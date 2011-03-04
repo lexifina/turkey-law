@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11348 E. , 2011/1720 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'in yargılanmaları sırasında; Şanlıurfa 2. Ağır Ceza Mahkemesiyle, Beyoğlu 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beyoğlu 1. Ağır Ceza Mahkemesinin 01.04.2010 gün ve 2010/104 E. 2010/92 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2011 tarihinde oybirliğiyle karar verildi.
