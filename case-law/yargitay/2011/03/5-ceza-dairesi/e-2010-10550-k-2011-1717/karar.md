@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/10550 E. , 2011/1717 K.
+
+"İçtihat Metni"Dolandırıcılık ve sahtecilik suçlarından sanık ...'nin yargılanması sırasında; Kırklareli Ağır Ceza Mahkemesiyle, Lüleburgaz 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Lüleburgaz 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırklareli Ağır Ceza Mahkemesinin 05.10.2010 gün ve 2010/280 E. 2010/228 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2011 tarihinde oybirliğiyle karar verildi.
