@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/809 E. , 2011/1034 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle 109 ada 28 parsel sayılı 5626,28 metrekare yüzölçümündeki taşınmaz davalı ..., 109 ada 29 parsel sayılı 13469,28 metrekare yüzölçümündeki taşınmaz ise davalı ... adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde çekişmeli taşınmazların mera bütünlüğünü bozdukları iddiasına dayanarak mera olarak sınırlandırılmaları istemi ile dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 109 ada 28 parsel sayılı taşınmazın kadastro tespitinin iptali ile davacı Hazine adına tesçiline, 109 ada 29 parsel sayılı taşınmaz hakkındaki davanın reddine, fenni bilirkişi raporunda (A) harfi ile gösterilen bölümünün ayrı bir parsel numarası verilerek çayır niteliği ile, (B) harfi ile gösterilen bölümünün ise tespit gibi davalı ... adına tesçiline karar verilmiş; hüküm davacı Hazine vekili ve davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 04.03.2011 gününde oybirliği ile karar verildi.
