@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11360 E. , 2011/1708 K.
+
+"İçtihat Metni"Sistemi engelleme, bozma, verileri yok etme veya değiştirme suçundan sanık ...'ın yapılan yargılanması sırasında; Kadıköy 8. Asliye Ceza Mahkemesiyle, Tuzla Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tuzla Asliye Ceza Mahkemesinin 14.04.2009 gün ve 2008/2068 E. 2009/434 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2011 tarihinde oybirliğiyle karar verildi.
