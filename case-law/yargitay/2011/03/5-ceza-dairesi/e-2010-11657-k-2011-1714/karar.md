@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11657 E. , 2011/1714 K.
+
+"İçtihat Metni"Sahtecilik ve dolandırıcılık suçlarından sanık ...'in yapılan yargılanması sırasında; Ankara 3. Ağır Ceza Mahkemesiyle, Bitlis Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bitlis Ağır Ceza Mahkemesinin 16.08.2010 gün ve 2010/243 E. 2010/204 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2011 tarihinde oybirliğiyle karar verildi.
