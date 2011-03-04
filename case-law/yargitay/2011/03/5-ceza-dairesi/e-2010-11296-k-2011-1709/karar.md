@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11296 E. , 2011/1709 K.
+
+"İçtihat Metni"Sistemi engelleme, bozma, verileri yok etme veya değiştirme suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Çorlu 1. Asliye Ceza Mahkemesiyle, Beyoğlu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beyoğlu 1. Asliye Ceza Mahkemesinin 25.12.2009 gün ve 2009/1154 E. 2009/331 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2011 tarihinde oybirliğiyle karar verildi.
