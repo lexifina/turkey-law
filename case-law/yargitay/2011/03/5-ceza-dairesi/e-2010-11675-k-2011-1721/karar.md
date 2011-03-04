@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11675 E. , 2011/1721 K.
+
+"İçtihat Metni"Sistemi engelleme, bozma, verileri yok etme ve değiştirme suçundan sanık ...'in yargılanması sırasında; İstanbul 5. Asliye Ceza Mahkemesiyle, Şişli 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan İstanbul 5. Asliye Ceza Mahkemesi ile Şişli 11. Asliye Ceza Mahkemesi arasında meydana olumsuz yetki uyuşmazlığının çözüm yerinin CMK.nun 17. maddesi uyarınca müşterek görevli Ağır Ceza Mahkemesi olduğundan, dosyanın incelenmeksizin gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2011 tarihinde oybirliğiyle karar verildi.
