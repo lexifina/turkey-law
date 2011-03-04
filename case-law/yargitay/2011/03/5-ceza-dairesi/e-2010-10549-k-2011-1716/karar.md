@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/10549 E. , 2011/1716 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'in yargılanmaları sırasında; Konya 3. Ağır Ceza Mahkemesiyle, Konya 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 6. Asliye Ceza Mahkemesinin 11.03.2010 gün ve 2010/54 E. 2010/274 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2011 tarihinde oybirliğiyle karar verildi.
