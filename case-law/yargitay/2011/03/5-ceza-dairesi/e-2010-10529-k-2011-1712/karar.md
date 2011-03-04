@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/10529 E. , 2011/1712 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'ın yargılanması sırasında; Sivas 1. Ağır Ceza Mahkemesiyle, Ulaş Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Sivas 1. Ağır Ceza Mahkemesinin itiraz üzerine verdiği 21.06.2010 gün 2010/609 D.İş sayılı kararın Hakimler ve Savcılar Yüksek Kurulu'nun 23.10.2009 gün ve 461 sayılı kararı ile Sivas 2. Ağır Ceza Mahkemesinin faaliyeti durdurulduğundan zımmi görevsizlik kararı niteliğinde olduğu nazara alınarak yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ulaş Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 1. Ağır Ceza Mahkemesinin 21.06.2010 gün ve 2010/609 D.İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2011 tarihinde oybirliğiyle karar verildi.
