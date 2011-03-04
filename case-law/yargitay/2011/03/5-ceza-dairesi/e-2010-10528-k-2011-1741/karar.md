@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/10528 E. , 2011/1741 K.
+
+"İçtihat Metni"Dolandırıcılık ve sahtecilik suçlarından sanıklar ...'in yapılan yargılanmaları sırasında; Sivas 1. Ağır Ceza Mahkemesiyle, Kangal Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Kangal Asliye Ceza Mahkemesince verilen 19.03.2010 gün ve 2010/47 E. 2010/30 K. sayılı GÖREVSİZLİK kararına karşı sanık tarafından itiraz kanun yoluna başvurulması üzerine Sivas 1. Ağır Ceza Mahkemesinin 25.05.2010 gün, 2010/455 Değişik İş sayılı kararı ile itirazın reddine karar verildiği, kararın bu şekilde kesinleştiği, ortada çözümü gereken bir görev uyuşmazlığının bulunmadığı anlaşılmakla; dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.03.2011 tarihinde oybirliğiyle karar verildi.
