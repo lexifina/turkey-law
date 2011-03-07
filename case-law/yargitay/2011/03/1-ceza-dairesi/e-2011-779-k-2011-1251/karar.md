@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/779 E. , 2011/1251 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/ 2011/6506
+
+Adam öldürmek, yağma ve izinsiz silah taşımak suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1-h, 148/1,62. maddeleri gereğince hükümlülüğüne, izinsiz silah taşımaktan yeniden karar verilmesine yer olmadığına dair (KAYSERİ) İkinci Ağır Ceza Mahkemesinden verilen 23/06/2010 gün ve 25/306 sayılı hükmün Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 765 sayılı TCK.nun 450/7, 59, 495/1, 522, 59, 6136 sayılı Kanunun 13/1, 765 sayılı TCK.nun 59. maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu bozma üzerine kurulan hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, hükümlü müdafinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, 5335 Sayılı Kanunun 22.maddesiyle 5083 Sayılı Kanunun 2.maddesine eklenen yasa uyarınca "1-TL." nin altındaki tutarlar dikkate alınmayacağından ve ağır para cezaları 5252 sayılı Kanunun 5.maddesiyle adli para cezasına dönüştürüldüğünden 6136 sayılı Kanuna muhalefet suçundan tayin olunan "118.638.000-TL. ağır para cezası" nın hükümden çıkarılıp yerine " 117-TL. adli para cezası" ibaresinin yazılmasına, karar verilmek suretiyle CMUK.nun 322.maddesindeki yetkiye istinaden DÜZELTİLEN, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 07/03/2011 gününde oybirliği ile karar verildi.
