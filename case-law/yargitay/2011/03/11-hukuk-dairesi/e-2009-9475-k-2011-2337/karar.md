@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2009/9475 E. , 2011/2337 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada KDZ Ereğli 2. Asliye Hukuk Mahkemesi’nce verilen 12.02.2009 tarih ve 2008/215 - 2009/98 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkil sigorta şirketine iş yeri sigorta poliçesiyle sigortalı oyuncak dükkanında üst kattan gelen suların hasara neden olduğunu, üst katta davalıya ait marketin bulunduğunu, hasar bedelinin sigortalıya ödendiğini, hasardan davalının sorumlu olduğunu ileri sürerek 6.691 TL'nın ödeme tarihi olan 19.02.2008 tarihinden itibaren yasal faiziyle davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin AVM'de kiracı olarak bulunduğunu, tesisatın bina sahibine ait olduğunu, hasarın kendilerinden rücu edilemeyeceğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, keşifte gösterilen yerin davalının iç tesisatına ait olmadığı, tesisatın mülkiyetinin AVM'nin mülkiyetinde olduğu, davalıya rücu edilemeyeceği gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, iş yeri sigortasından kaynaklanan rücuan alacak istemine ilişkindir.
+Mahkemece, hasara neden olan tesisatın AVM’nin mülkiyetinde olduğu gerekçesiyle, davanın reddine karar verilmiş ise de dosya içerisinde bulunan 01.04.2008 tarihli yazıda, davalı marketin iç tesisatının kendisi tarafından yapıldığı, AVM’nin hasara uğrayan tesisatla ilgisinin olmadığı belirtilmiş, yine 21.11.2007 tarihli günlük olay tutanağında ise davalı marketin alt kısmında bulunan sigortalı oyuncak dükkanının üst kısmından su aktığı, akan suyun davalı marketin şarküteri reyonundaki tesisatın patlamasından kaynaklandığı belirtilmiştir.
+Bu itibarla, hasara konu yere ilişkin tesisat projeleri, buna ilişkin olarak Belediye’den alınan ruhsatlar, tesisatın yapımına ilişkin sözleşmeler getirtilerek, gerektiğinde içerisinde AVM’lerde bina maliki-kiracı ilişkisini bilen bir uzmanında bulunduğu bilirkişi heyetinden, mecurun AVM’den ne şekilde teslim alındığı, hasarın nereden kaynaklandığı, hangi tesisatın hasara neden olduğu, bu tesisatın bina maliki mi yoksa kiracı davalı market tarafından mı yaptırıldığı, kimin sorumluluğunda bulunduğu, bina malikinin sorumluluğunda ise hasarın davalı marketin olağan kullanımından mı yoksa kötü kullanımından mı kaynaklandığı hususları açıklığa kavuşturularak, neticesine göre karar vermek gerekirken, yazılı gerekçelerle hüküm tesisi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 07.03.2011 tarihinde oybirliğiyle karar verildi.
