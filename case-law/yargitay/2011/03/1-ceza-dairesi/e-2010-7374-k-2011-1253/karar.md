@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/7374 E. , 2011/1253 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/252961
+
+...'ı kasten öldürmekten sanık ...'ün yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (MUĞLA) İkinci Ağır Ceza Mahkemesinden verilen 17.09.2009 gün ve 137/258 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında kurulan 17.09.2009 tarihli hüküm, 18.09.2009 tarihli dilekçe ile sanık müdafii tarafından temyiz edilmiş ise de, sanıkça verilen ve hükmün onanmasını isteyen 18.09.2009 tarihli dilekçe, sanığın dilekçe tarihi itibariyle onsekiz yaşını doldurmuş olması nedeniyle Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 05.02.2008 tarih ve 2008/1-9/15 sayılı kararı uyarınca temyizden vazgeçme olarak kabul edildiğinden, sanık müdafiinin temyiz talebinin CMUK.nun 317 maddesi uyarınca reddiyle, katılan ... vekili ile katılan ...'in temyizi üzerine yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanık ...'ün öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike, yaş küçüklüğüne ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, katılan ... vekilinin haksız tahrikin bulunmadığına, TCK.nun 31/3 ve 62 maddeleri uyarınca cezada indirim yapılmaması gerektiğine vesaireye, katılan ...'in eksik soruşturmaya, suç vasfına, haksız tahrikin bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün kısmen tebliğnamedeki düşünce gibi (ONANMASINA) 07.03.2011 gününde oybirliği ile karar verildi.
