@@ -1,0 +1,20 @@
+(Kapatılan)17. Hukuk Dairesi 2010/11643 E. , 2011/2001 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı borçlu Hakkı ve davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı borçlu Hakkı aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçlunun, dava konusu bir taşınmazını davalı ...’ye satışı ve bu davalının taşınmazı içindeki eşyalarla birlikte kiralamasına, bir taşınmazını davalı ...’a, otomobilini davalı ...’a satışına ayrıca davalı kardeşi Cevdet’e borçlanarak maaşına haciz koydurmasına ilişkin tasarrufların iptalini talep ve dava etmiştir.
+Davalılar davanın reddini savunmuştur.
+Mahkemece, tasarrufların borçlu tarafından muvazaalı olarak yapıldığı gerekçesi ile davanın kabulüne karar verilmiş; hüküm, davalı borçlu Hakkı ve davalı ... tarafından temyiz edilmiştir.
+Dava, İİK.277 ve devamı maddelerine dayanılarak açılmış tasarrufun iptali istemine ilişkindir.
+İcra ve İflas Kanununun 277 ve izleyen maddelerinde düzenlenen tasarrufun iptali davalarında amaç, borçlunun haciz yada iflasından önce yaptığı ve aslında geçerli olan bazı tasarrufların geçersiz ya da "iyiniyet kurallarına aykırılık" nedeniyle alacaklıya karşı sonuçsuz kalmasını ve dolayısıyla o mal üzerinden cebri icraya devamla alacağın tahsilini sağlamaktır.
+Davacı, iptal davası sabit olduğu takdirde, tasarruf konusu mal üzerinde cebri icra yolu ile hakkını almak yetkisini elde eder ve tasarruf konusu taşınmaz mal ise, davalı üçüncü şahıs üzerindeki kaydın düzeltilmesine gerek olmadan o taşınmazın haciz ve satışını isteyebilir (İİK.md.283/1). Bu yasal nedenle iptal davası, alacaklıya alacağını tahsil olanağını sağlayan, nisbi nitelikte yasadan doğan bir dava olup; tasarrufa konu malların aynı ile ilgili değildir.
+İcra ve İflas Kanununu 282. maddesi gereğince iptal davaları borçlu ve borçlu ile hukuki muamelede bulunan veya borçlu tarafından kendilerine ödeme yapılan kimseler ile bunların mirasçıları aleyhine açılır. Ayrıca, kötüniyetli üçüncü şahıslar hakkında da iptal davası açılabilir.
+Borçlunun aciz ya da iflasından önce yaptığı iptale tabi tasarrufları, üç grup altında ve İİK.nun 278, 279 ve 280. maddelerinde düzenlenmiştir. Ancak, bu maddelerde iptal edilebilecek bütün tasarruflar, sınırlı olarak sayılmış değildir. Kanun, iptale tabi bazı tasarruflar için genel bir tanımlama yaparak hangi tasarrufların iptale tabi olduğu hususunun tayinini hakimin takdirine bırakmıştır ( İİK.md.281 ). Bu yasal nedenle de, davacı tarafından İİK.nun 278, 279 ve 280.maddelerden birine dayanılmış olsa dahi, mahkeme bununla bağlı olmayıp, diğer maddelerden birine göre iptal kararı verebilir (Y.H.G.K.25.11.1987 Tarih, 1987/15-380 Esas ve 1987/872 Karar sayılı ilamı). Genel olarak borçlunun iptal edilebilecek tasarrufları, alacaklılarından mal kaçırılmasına yönelik olarak yapılan ivazsız veya aciz halinde yapılan tasarruflar ile alacaklılarına zarar verme kastıyla yapılan tasarruflardır.
+Tasarrufun iptali davasının açılması koşullarından birisi de davacının gerçek bir alacağının bulunmasıdır. Somut olayda davalı borçlu tarafından açılan menfi tespit davasının yargılaması sonunda verilen red kararı Yargıtay 13. H.D’nin 2009/10922 Esas ve 2009/12982 Karar sayılı ilamı ile bozulmuş olup borcun kaynağı gösterilen belgenin yeniden bilirkişi heyetine tevdiinden sonra bir hüküm kurulması gereğine işaret edilmiştir. Hal böyle olunca davalı borçlu tarafından 07/02/2005 tarihinde açılan menfi tespit davasının sonucunun beklenmesi ve ondan sonra bir karar verilmesi yerine yazılı şekilde davanın kabulüne karar verilmesi isabetli değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı borçlu Hakkı ve davalı ...’un temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı borçlu Hakkı ve davalı ...'a geri verilmesine 07.03.2011 tarihinde oybirliği ile karar verildi.
