@@ -1,0 +1,17 @@
+1. Hukuk Dairesi 2011/1675 E. , 2011/2552 K.
+
+"İçtihat Metni"
+MAHKEMESİ : PAZAR(RİZE) ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 29/03/2010
+NUMARASI : 2010/75-2010/155
+
+Taraflar arasında görülen davada;
+Davacı Hazine, davalının kayden malik olduğu çekişmeli 106 ada, 1 parsel sayılı taşınmazın kıyı kenar çizgisi içinde kaldığını, devletin hüküm ve tasarrufu altında kalan yerlerin özel mülkiyete konu olamayacağını ileri sürerek kıyı kenar çizgisi içinde kalan kısmın tapu kaydının iptal, terkini, elatmanın önlenmesi ve yıkıma karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Davanın hak düşürücü süreden reddine ilişkin karar Dairece; “… çekişmeli bölümün kıyıda kaldığı ve dava tarihinde davacı hazinenin davasında haklı olduğu anlaşıldığına göre tüm yargılama giderlerinden ve avukatlık ücretinden davalının sorumlu tutulması” gereğine değinilerek bozulmuş, mahkemece bozmaya uyularak yapılan yargılama sonunda davanın kabulün karar verilmiştir.
+Karar, davacı tarafından süresinde temyiz edilmiş olmakla; Tetkik Hâkimi . . raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+Dava; 3621 sayılı Kıyı Yasası’ndan kaynaklanan tapu iptali ve taşınmazın sicil kaydının kütükten terkini isteğine ilişkin olup yerel mahkemenin önceki kararı ile 14.03.2009 tarihinde yürürlüğe giren ve kesin hüküm halini almamış eldeki davalara da uygulanması öngörülen 3402 sayılı Kadastro Yasası’nın 12/3 maddesi hükmüne bazı ilave hükümler getiren 5841 sayılı Yasa düzenlemeleri gözetilmek suretiyle davanın hak düşürücü süreden reddine ilişkin yerel mahkeme kararı benimsenmiş ve bu yönü itibariyle önceki karar kesinleşmiş ancak her davanın açıldığı tarihteki koşullara tabi olacağı ilkesi gözetilmek suretiyle yargılama giderleri ve 1957 tarih, 6/17 sayılı İçtihadı Birleştirme Kararı uyarınca bu giderlerden sayılan avukatlık ücreti bakımından karar bozulmuş, mahkemece bozmaya uyularak davalı tarafın yargılama giderlerinden sorumlu tutulmasına karar verilmiştir.
+Gerçekten de bozma kararına uyulmuş olmakla tarafları yararına usulü kazanılmış hak oluştuğuna göre bozma ilamında değinilen hususlar gözetilerek gerekli karar ittihazı zorunlu hale gelir. Mahkemece bozma kararında değinildiği şekilde yazılı olduğu üzere hüküm kurulmuş ise de 19.01.2011 tarihinde yürürlüğe giren ve 3402 sayılı Kadastro Yasası’nın 36. maddesi hükmüne ilave (36/A md. ) edilen 16. maddesi hükmünde “kadastroya dayalı işlemlerden dolayı açılacak davalar neticesinde davalı taraf davayı kaybetse dahi yargılama giderlerinden ve bu giderlerden sayılan avukatlık ücretinden sorumlu tutulamayacağı “ hükmü öngörülmüş, 17. maddesi ile de anılan hükmün uygulanma zamanı infaz aşamasına kadar uzatılmıştır.
+Hemen belirtilmelidir ki; yürürlüğe giren Yasa hükmünün geçmişe şamil olarak uygulanması öngörüldüğünde anılan bu husus kazanılmış hakkın istisnasını teşkil eder. Nitekim anılan 6099 sayılı Yasanın eldeki davalara da uygulaması gerektiği gözetildiğinde somut olayda hazine yararına usulen kazanılmış bir haktan sözetme olanağı yoktur. Esasen kararın davalı tarafından temyiz edilmemiş olması da neticeye etkili değildir.
+Hal böyle olunca; 6099 sayılı Yasa hükümleri gözetilmek suretiyle bir değerlendirme yapılarak yargılama giderleri ve avukatlık ücreti konusunda bir karar verilmek üzere hüküm bozulmalıdır.
+Davacı hazinenin temyiz itirazları yerindedir. Kabulüyle hükmün açıklanan nedenlerden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA,07.03.2011 tarihinde oybirliğiyle karar verildi.
