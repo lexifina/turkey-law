@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2010/4974 E. , 2011/1314 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/177282
+
+Yağma suçunu kolaylaştırmak maksadıyla ...'i öldürmekten, yağmadan ve izinsiz silah taşımaktan sanık ...'in bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Ağır Ceza Mahkemesinden verilen 21.01.2010 gün ve 117/9 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık hakkında duruşmalı, müdahillerin temyizi üzerine incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Katılanların, 6136 sayılı Yasaya Aykırılık suçundan kurulan hükmü temyize yetkileri bulunmadığından, katılanlar vekilinin bu suçtan kurulan hükme yönelik temyiz isteminin CMUK.nun 317.maddesi uyarınca reddine karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanığın Yağma Suçunun İşlenmesini Kolaylaştırmak Amacıyla Öldürme, Nitelikli Yağma ve 6136 sayılı Yasaya Aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ve müdafiilerinin temyiz dilekçelerinde ve duruşmalı incelemede eksik incelemeye, sanığın ceza ehliyetinin bulunmadığına, suçların vasıflarına, lehe yasa hükümlerinin uygulanmadığına, katılanlar vekilinin takdiri indirim hükmünün uygulanmasının yersizliğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tâbi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 08.03.2011 gününde oybirliği ile karar verildi.
+
+08.03.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... 'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avuka....’nın yokluğunda 10.03.2011 gününde usulen ve açık olarak anlatıldı.
