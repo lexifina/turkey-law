@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11369 E. , 2011/1814 K.
+
+"İçtihat Metni"Yaralama suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; Seydişehir Asliye Ceza Mahkemesiyle, Seydişehir Ağır Ceza Mahkemesi arasında oluşan olumsuz zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Seydişehir Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Seydişehir Ağır Ceza Mahkemesinin 21.05.2010 gün ve 2010/672 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08.03.2011 tarihinde oybirliğiyle karar verildi.
