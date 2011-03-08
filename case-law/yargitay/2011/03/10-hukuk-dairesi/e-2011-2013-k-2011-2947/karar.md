@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/2013 E. , 2011/2947 K.
+
+"İçtihat Metni"... adına Av.... ile 1-... adına Av.... 2-... 3-... aralarındaki dava hakkında ... Mahkemesinden verilen 29/06/2010 günlü ve 268/432 sayılı hükmün, davalılardan ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, davalılardan ...'a’a 7201 sayılı Tebligat Kanununun 35. maddesine göre tebliğ edildiği, oysa dava dilekçesinin ilanen tebliğ edildiği anlaşılmakla;
+Anılan davalıya gıyabi hükmün 7201 sayılı Tebligat Kanununun 28. maddesine göre tebliği,aynı Kanunun 29. maddesince mahkeme ilan tahtasına asılması yoluyla da ilan edilmesi ve bunu gösterir tutanak düzenlenmesi, Tebligat Tüzüğünün 47 ve 49. maddelerinde öngörülen süreler geçtikten sonra dosyanın Yargıtay incelemesine gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davalılardan ...'nün temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 08/3/2011 gününde oybirliğiyle karar verildi.
