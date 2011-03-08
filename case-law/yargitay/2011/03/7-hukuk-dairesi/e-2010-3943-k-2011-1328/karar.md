@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2010/3943 E. , 2011/1328 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ...Ş. tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş ise de, yapılan araştırma ve soruşturma hüküm vermeye yeterli değildir.
+Hukukumuzda gerçek zarar ilkesi geçerlidir. Zarar gören ancak haksız fiil nedeniyle uğradığı gerçek zararını haksız fiil sorumlularından isteyebilir.
+Somut olaya gelince, dosya içeriğinden alacak olarak istenilen bedelin bir bölümünün davacının kendi çalıştırdığı işçilere ve araç sürücülerine ödediği ücretler ile araçların yakıt giderlerine, bir başka deyişle genel idare giderlerine ilişkin olduğu anlaşılmaktadır. Mahkemece bilgisine başvurulan bilirkişi raporunda az yukarıda açıklanan hukuksal olgular göz ardı edilerek, zarar kalemleri sıralanırken genel idare giderlerine yer verilerek hesaplamaya dâhil edilmiş, mahkemece de benimsenen bu rapor doğrultusunda karar verilmiştir. Davacı kurumun onarım giderleri belgelerinde belirtilen miktarlar doğru kabul edilerek, eksik araştırma ve soruşturma ile hüküm verilemez.
+Hal böyle olunca, yukarıda açıklanan maddi ve hukuki olgular dikkate alınarak, hasarın giderilmesi için özel olarak işçi tutup çalıştırma veya harcama yapma söz konusu ise bunların kanıtlanması için davacı tarafın delilleri sorulup saptanmalı, bu konudaki gösterilecek deliller toplanmalı, özel olarak işçi tutup çalıştırıldığının ve harcama yapıldığının kanıtlanması halinde gerekirse bu yönden de zararın hesaplanması için yeniden bilirkişi incelemesi yaptırılarak rapor alınmalı, davacı tarafın isteyebileceği gerçek zarar miktarı duraksamasız belirlendikten sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir hüküm verilmelidir.
+Mahkemece böylesine bir araştırma ve soruşturma yapılmaksızın yazılı şekilde hüküm kurulması doğru görülmemiş, davalının temyiz itirazının bu yönden kabulüne karar vermek gerekmiştir.
+SONUÇ :Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA, peşin ödenen harcın istek halinde davalıya iadesine, 08.03.2011 gününde oybirliği ile karar verildi.
