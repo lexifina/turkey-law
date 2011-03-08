@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/428 E. , 2011/1807 K.
+
+"İçtihat Metni" Nitelikli zimmet ve resmi belgede sahtecilik suçlarından sanık ...’ın yapılan yargılanması sonunda; atılı suçlardan mahkümiyetine dair, Erzurum 3. Ağır Ceza Mahkemesinden verilen 24.06.2009 gün ve 2008/272 Esas, 2009/131 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 08.03.2011 tarihinde oybirliğiyle karar verildi.
