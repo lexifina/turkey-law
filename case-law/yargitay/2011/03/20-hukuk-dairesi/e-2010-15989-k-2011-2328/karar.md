@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/15989 E. , 2011/2328 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki 2/B uygulaması ile orman sınırları dışına çıkarılan taşınmazda bulunan kullanım durumuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Didim İlçesi ... Beldesi 226 ada 1 ve 2 parsel sayılı taşınmazlar, 3402 Sayılı Yasaya 5831 Sayılı Yasayla eklenen ek 4 maddesi gereğince yapılan kadastro çalışmalarında tarla niteliğiyle Hazine adına tespit edilmiştir. Davacı, 09.08.2010 havale tarihli dilekçesi ile dava konusu taşınmazın kendi kullanımında olduğundan tutanakların iptalini ve adına tutanaklarda yer verilmesini talep etmiştir. Mahkemece davanın husumet yokluğundan reddine karar verilmiş, hüküm davacı gerçek kişi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B uygulaması ile orman sınırları dışına çıkarılan taşınmazlarda bulunan kullanım durumuna itiraza ilişkindir.
+Kural olarak; kadastro davaları lehine tespit ya da kadastro komisyonlarınca adlarına tescile karar verilen gerçek veya tüzel kişilere karşı açılır. Dava, tutanağın beyanlar hanesine dava konusu taşınmazın kendi kullanımında olduğunun şerh verilmesi talebi ile açılan kullanım kadastro tespitine itiraz davası niteliğindedir. Davanın saptanan bu niteliğine göre husumetin tespit maliki olan hazineye yöneltilmesi zorunludur. Ancak; davacı, dava dilekçesinde kadastro müdürlüğünü taraf göstererek dava açmıştır. Davacının asıl dava etmek istediğinin kadastro müdürlüğü değil Hazine olduğu belirgin olup yargılama sırasında kadastro müdürlüğü Hazine vekili tarafından temsil edilmiş bulunmaktadır ve ortada belirgin bir biçimde temsilde yanılma hali bulunduğundan bu durumun mahkemece resen gözetilmesi ve davanın usulünce gerçek hasma yönlendirilmesi için davacı yana olanak sağlanması, çekişmeli taşınmaza ait tutanak aslının dosya arasına getirtilmesi gerekirken aksi düşünce ile yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır (HGK.2010/7-70-86 sayılı kararı).
+SONUÇ : Yukarıda açıklanan nedenlerle; davacı gerçek kişinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde yatırana iadesine 08/03/2011 günü oybirliği ile karar verildi.
