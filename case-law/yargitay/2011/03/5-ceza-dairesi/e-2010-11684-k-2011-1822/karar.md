@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11684 E. , 2011/1822 K.
+
+"İçtihat Metni"Tehdit, sövme ve yaralama suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Elmalı Ağır Ceza Mahkemesiyle, Finike Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Finike Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elmalı Ağır Ceza Mahkemesinin 08.03.2010 gün ve 2010/118 E. 2010/91 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08.03.2011 tarihinde oybirliğiyle karar verildi.
