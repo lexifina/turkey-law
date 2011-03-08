@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2009/8438 E. , 2011/1339 K.
+
+"İçtihat Metni"
+TEBLİĞNAME : 1-B/09/200202
+
+... ile ...'yu ayrı ayrı kasten öldürmekten ve izinsiz silah taşımaktan sanık ..., işbu öldürme suçlarına azmettirmekten sanık ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (KONYA) İkinci Ağır Ceza Mahkemesinden verilen 17.12.2008 gün ve 386/341 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanıklar müdafii ve müdahil vekili taraflarından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Katılanın, sanık ...'in 6136 sayılı Kanuna Muhalefet suçundan davaya katılma ve kararı temyiz etme hak ve yetkisi bulunmadığından, katılan vekilinin 6136 sayılı Kanuna Muhalefet suçuna yönelik temyiz isteminin, CMUK.nun 317 maddesi uyarınca reddine karar verilmiştir.
+2- Oluşa ve dosya içeriğine göre, tutanak mümzileri olan tanıklar ... ve ... tarafından doğrulanan maktule ...'in hastanede ifadesini içeren 13.11.2007 tarihli tutanağa göre "sanık ...'in sanık ...'e vur öldür bunları demesi üzerine sanık ...'in kendisine ve maktul ...'a ateş ettiğine" dair beyanı dikkate alındığında, mahkemenin, sanık ...'in eylemlerini maktuller Ferhat ve Ayşen'i kasten öldürmeye azmettirmek olarak nitelendirmesinde bir isabetsizlik görülmemiş olduğundan, tebliğnamedeki sanık ...'in eylemlerinin maktulleri öldürmeye yardım olduğuna yönelik bozma düşüncesi benimsemiştir.
+3- Sanık ... hakkında maktuller ... ve ...'i kasten öldürmek ve 6136 sayılı Kanuna Muhalefet, sanık ... hakkında maktuller ....ve ...'i kasten öldürmeye azmettirmek suçlarından kurulan hükümlerin incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, tahrikin varlığına, eksik incelemeye, delillerin hatalı değerlendirilmesine vesaireye yönelen, sanık ... müdafiinin sübuta vesaireye yönelen, katılan vekilinin takdiri indirim hükümlerinin uygulanmasına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi hükümlerin tebliğnamedeki düşünceye kısmen uygun olarak (ONANMASINA), sanıkların suçlarının niteliği, verilen ceza miktarları ve tutuklulukta geçirdiği süre dikkate alındığında taleplerinin reddine 08.03.2011 gününde oybirliği ile karar verildi.
