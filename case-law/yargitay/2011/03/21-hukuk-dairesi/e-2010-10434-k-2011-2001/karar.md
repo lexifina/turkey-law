@@ -1,0 +1,21 @@
+(Kapatılan)21. Hukuk Dairesi 2010/10434 E. , 2011/2001 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle 26.231.64-TL davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi taraf vekilince istenilmesi ve davacı vekilince de duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 08.03.2011 Salı günü tayin edilerek taraflar çağrı kağıdı gönderilmişti. Duruşma günü davacı vekili Avukat ... ile karşı taraf adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü, ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere, temyizin kapsamı ve temyiz nedenlerine göre davalının tüm, davacının aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava 04.12.2002 tarihinde meydana gelen iş kazası sonucu % 5,30 oranında sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi tazminat istemine ilişkindir.
+Mahkemece davacının hesaplanan zararından Borçlar Kanununun 43.maddesi gereğince % 40 oranında indirim yapılmak suretiyle maddi tazminat istemi ile manevi tazminat isteminin kısmen kabulüne karar verilmiş ve bu karar süresinde taraf vekillerince temyiz edilmiştir.
+Yerel mahkemenin manevi tazminatın takdirine ilişkin kararı isabetlidir. Maddi tazminatın belirlenmesi sırasında takdiri indirime gidilmesi yerinde ise de indirim oranının yüksek belirlenmesi isabetli olmamıştır. Tarafların hal ve mevkiine, kusur oranlarına, olayın oluşuna ve olay tarihinden itibaren yürütülecek yasal faiz ile birlikte hükmedilen tazminat miktarına göre; olayda, Borçlar Kanununun 43. maddesi gereğince %15 oranında bir indirime gidilmek gerekirken % 40 oranında indirime gidilmek suretiyle maddi tazminatın noksan belirlenmesi usul ve yasaya aykırı olmuştur.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden H.U.M.K.’nun 438/7. maddesi uyarınca hüküm bozulmamalı davacının temyiz nedenlerine göre kesinleşen yönler gözetilerek düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının tümüyle silinerek yerine;
+“1-Borçlar Kanununun 43. maddesi gereğince takdiren %15 oranında bir indirim uygulanmak suretiyle 25.828,16- maddi tazminat ile takdiren 8.000,00-TL manevi tazminat olmak üzere toplam 33.828,16-TL tazminatın olay tarihi olan 04.12.2002 tarihinden itibaren işletilecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazla maddi ve manevi tazminat talebinin reddine,
+2-Alınması gereken 2.009,39-TL ilam harcından peşin alınan 598,40-TL’nin indirimi ile kalan 1.410,99-TL ilam harcının davalıdan tahsili ile Hazine’ye gelir kaydına,
+3-Davacı tarafından başvurma ve peşin harç olmak üzere yatırılan toplam 611,50-TL harç giderinin davalıdan tahsili ile davacıya verilmesine,
+4-Reddedilen ve kabul edilen miktarlar nazara alınarak, davacı tarafça yapılan toplam 588,30-TL yargılama giderinden takdiren 495,00-TL’nin davalıdan alınarak davacıya verilmesine, kalan kısmın davacı üzerinde bırakılmasına,
+5-Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre, avukat ile temsil edilen davacı yararına hüküm altına alınan maddi tazminat miktarı üzerinden 2.928,82-TL, manevi tazminat miktarı üzerinden 1.000,00-TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine,
+6- Hüküm tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre, avukat ile temsil edilen davalı yararına reddedilen maddi tazminat miktarı üzerinden 1.000,00-TL manevi tazminat miktarı üzerinden 1.000,00-TL avukatlık ücretinin davacıdan alınarak davalıya verilmesine,” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA, davacı yararına takdir edilen 825.00-TL duruşma Avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz edenler yükletilmesine,
+08.03.2011 gününde oybirliği ile karar verildi.
