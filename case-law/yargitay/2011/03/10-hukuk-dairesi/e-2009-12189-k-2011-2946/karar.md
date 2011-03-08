@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2009/12189 E. , 2011/2946 K.
+
+"İçtihat Metni".... adına Av. ... ile .... adına Av. ..... adına Av. ... 6-... adına Av. ... 7-... 8-... adına Av. ... arasındaki dava hakkında .... Mahkemesi'nden verilen 17.02.2009 günlü ve 1565/69 sayılı hükmün, davalılardan ...., ..., ... ve ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün, aleyhine hüküm kurulan, davalılardan ..... tebliğine ilişkin tebligat parçasının, tebliğ tarihini tereddüte mahal vermeyecek şekilde gösterir aslı veya okunaklı örneğinin taraflardan celbi ile eklendikten sonra gönderilmek üzere dava dosyasının mahalline GERİ ÇEVRİLMESİNE, davalılardan ..... ..., ... ve ... vekillerinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 08/03/2011 gününde oybirliğiyle karar verildi.
