@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/249 E. , 2011/2467 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı ... ve diğeri vekili Avukat ... tarafından, davalı ... aleyhine 19/06/2008 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 22/07/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili, duruşmasız olarak incelenmesi de davalı vekili taraflarından süresi içinde istenilmekle, daha önceden belirlenen 08/03/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ... ile karşı taraftan davalı kurum vekili Avukat ...e geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş, hüküm taraflarca temyiz edilmiştir.
+14.02.2011 gün ve 27846 sayılı Resmi Gazete'de yayımlanıp aynı gün yürürlüğe giren 6110 sayılı Yasa ile değişik Yargıtay Yasası'nın 14/f bendi gereğince "Bir dava dosyasının... duruşmasının olması o dosyanın görevli daireye gönderilmesine engel teşkil etmez."
+Uyuşmazlığın taraflar arasındaki taşıma sözleşmesinden kaynaklanması, mahkemece davanın niteliğinin bu şekilde kabul edilmiş bulunması ve yeni düzenlemeler gözetildiğinde temyiz inceleme görevi Yargıtay 11. Hukuk Dairesine aittir.
+SONUÇ: Açıklanan nedenlerle, temyiz itirazlarının incelenmesi için dosyanın Yargıtay 11. Hukuk Dairesi Başkanlığına gönderilmesine 08/03/2011 gününde oybirliğiyle karar verildi.
