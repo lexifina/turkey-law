@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/10554 E. , 2011/1820 K.
+
+"İçtihat Metni"Müessir fiil suçundan sanıklar ... ve ...'in yargılanmaları sırasında; Çorlu 1. Asliye Ceza Mahkemesiyle, Çorlu Ağır Ceza Mahkemesi arasında oluşan olumsuz zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorlu 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu Ağır Ceza Mahkemesinin 09.11.2009 gün ve 2009/427 E. 2009/336 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08.03.2011 tarihinde oybirliğiyle karar verildi.
