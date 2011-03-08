@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2010/4307 E. , 2011/1320 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ve davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dava haksız fiilden kaynaklanan tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre davalının tüm, davacının ise aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları yerinde değildir.
+2-Davacı tarafın kurulan hükme ve hükmedilen tazminat miktarına yönelik temyiz itirazlarına gelince, mahkemece davanın kısmen kabulüne karar verilmiş ise de, oluşturulan hüküm davanın niteliğine, yasal düzenlemelere uygun düşmemiştir.
+Haksız fiilden kaynaklanan alacaklarda, talep halinde haksız fiilin meydana geldiği tarihten itibaren faize hükmedilmesi gerekir.
+Somut olaya gelince, davacı icra takibinde, asıl alacak ve işlemiş faiz olmak üzere toplam alacağın tahsilini talep etmiştir. Bilgisine başvurulan bilirkişi raporunda, davacının asıl alacağı ve işlemiş faizi ayrı ayrı hesaplanmış, mahkemece bu rapor doğrultusunda sadece asıl alacağa yönelik itirazın iptaline karar verilmiştir. Ne var ki, mahkemece icra takibine konu edilmesine rağmen işlemiş faize hükmedilmemiştir.
+Hal böyle olunca, yukarıda açıklanan maddi ve hukuki olgular dikkate alınarak, asıl alacak ve işlemiş faiz toplam miktarı üzerinden itirazın iptaline, takibin devamına imkân verecek şekilde hüküm oluşturulması gerekirken, yazılı şekilde hüküm kurulması doğru olmamış, davacının temyiz itirazının bu yönden kabulüne karar vermek gerekmiştir.
+SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının tüm ve davacının sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenle kararın davacı yararına BOZULMASINA, peşin ödenen 103,20 TL harcın mahsubu ile eksik ödenen 120,82 TL harcın davalı taraftan alınmasına, peşin ödenen harcın istek halinde davacıya iadesine, 08.03.2011 gününde oybirliği ile karar verildi.
