@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11735 E. , 2011/1811 K.
+
+"İçtihat Metni"Yaralama suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle, ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 02.06.2010 gün ve 2010/202 E. 2010/168 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08.03.2011 tarihinde oybirliğiyle karar verildi.
