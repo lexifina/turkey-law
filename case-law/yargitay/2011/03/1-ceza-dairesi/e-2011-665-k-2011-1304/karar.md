@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2011/665 E. , 2011/1304 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/324840
+
+...'i kasten öldürmeye teşebbüsten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne, izinsiz silah taşımaktan hükmün açıklanmasının geri bırakılmasına ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 14/09/2010 gün ve 249/421 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ve müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-a) Katılan ...'in, sanığın 6136 sayılı Kanuna muhalefet suçundan davaya katılma ve kurulan hükmü temyiz etme hak ve yetkisi bulunmadığından, katılan vekilinin sanık hakkında 6136 sayılı Kanuna muhalefet suçundan kurulan hükmün açıklanmasının geri bırakılmasına ilişkin hükme yönelik temyiz isteminin; CMUK.nun 317.maddesi uyarınca reddine karar verilmiştir.
+b) Sanık hakkında 6136 sayılı Kanuna muhalefet suçundan kurulan hükümle ilgili olarak sanık müdafiinin temyiz isteminin, 23/01/2008 gün ve 5728 sayılı Kanunun 562.maddesi ile değişik 5271 sayılı CMK.nun 231/12.maddesi uyarınca hükmün açıklanmasının geri bırakılmasına ilişkin karar, temyizi kabil olmayıp, itiraz yasa yoluna tabi bulunduğundan, mahallince değerlendirme yapılmak üzere incelenmeksizin mahkemesine iadesine karar verildi.
+2) Sanık ... hakkında kasten insan öldürmeye teşebbüs suçundan kurulan hükümle sınırlı olarak yapılan temyiz incelemesinde;
+Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmadan sonra kurulan hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir nedene dayanmayan, katılan vekilinin cezaların yetersizliğine, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 08/03/2011 gününde oybirliği ile karar verildi.
