@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2010/223 E. , 2011/2477 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... Sig. Türk A.Ş ve diğerleri aleyhine 11/01/2008 gününde verilen dilekçe ile tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 29/06/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili, duruşmasız olarak incelenmesi de davalılar ... ve Es-Ticaret İth. İhr. ve San. Ltd. Şti. vekili taraflarından süresi içinde istenilmekle, daha önceden belirlenen 08/03/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ... geldi, karşı taraftan davalılar adlarına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle maddi tazminat isteminin tamamı kabul edildiğine göre ayrıca defin giderine hükmedilmemesi sonuca etkili olmadığından tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 18,40 TL'sinin davacılara, 2.835,00 TL'sinin de temyiz eden davalılar ... ve Es-Ticaret İth. İhr. San. Ltd. Şti.'ne yükletilmesine ve peşin alınan harçların bundan mahsubuna 08/03/2011 gününde oybirliğiyle karar verildi.
