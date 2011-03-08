@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2010/12648 E. , 2011/2732 K.
+
+"İçtihat Metni"MAHKEMESİ :Lüleburgaz İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağı nedeniyle tahliye istekli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine borçlu tarafından itiraz edilmemesi üzerine davacı alacaklı icra mahkemesine başvurarak tahliye isteminde bulunmuştur. Mahkemece isteminin kabulüne karar verilmesi üzerine karar davalı tarafından temyiz edilmiştir.
+Alacaklı vekili tarafından kiracı borçlunun kira borcunu ödemediğinden bahisle icra takibi başlatıldığı, davalıya gönderilen örnek 13 no'lu ihtarlı ödeme emrinin davalı borçluya 08.07.2010 tarihinde tebliğ edildiği ve bu ödeme emri ile borçluya 30 günlük süre verildiği anlaşılmıştır. İ.İ.K.269/1 maddesi göndermesi ile Borçlar Kanunu’nun 260. Maddesi gereğince 30 günlük ödeme süresinin dolması beklenmeden alacaklı tarafından icra mahkemesinden tahliye isteminde bulunulamaz. Alacaklı vekili tarafından 30 günlük ödeme süresi dolmadan 13.07.2010 tarihinde icra mahkemesinden tahliye isteminde bulunmuştur. Bu nedenle tahliye isteminin reddine karar verilmesi gerekirken yazılı şekilde tahliyeye karar verilmesi bozmayı gerektirmiştir.
+SONUÇ; Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 08.03.2011 tarihinde oy birliğiyle karar verildi.
