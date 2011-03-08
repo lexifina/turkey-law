@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2010/11968 E. , 2011/2730 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı ...-... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Uyuşmazlık, bir adet taşınmazın paydaşlığının giderilmesine ilişkindir. Mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm bir kısım davalılar vekili tarafından temyiz edilmiştir.
+Paydaşlığın giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, taraflar için benzer sonuçlar doğuran davalardır. Bu davalarda davalı da davacı gibi aynı haklara sahiptir.
+Paydaşlığın giderilmesi davasını ortaklardan biri veya bir kaçı diğer paydaşlara karşı açar. Davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlanmalıdır. Bu şekilde taraf teşkili sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; dava konusu edilen 7288 ada 1 No’lu parselin paydaşlarından ..., ..., ..., ..., ..., ...’in adreslerinin temin edilememesi üzerine kendilerine Tebligat Kanunu’nun 29/2 ve Tebligat Tüzüğü’nün 47 / 2 maddeleri gereği ilanen tebligat yapılmıştır. Davalılardan ... ve ...’e dava dilekçesi ve duruşma gününü bildirir usulüne uygun tebligat yapılmamıştır. Mahkemece davalılara dava dilekçesi ve duruşma gününü bildirir usulüne uygun tebligat yapıldıktan sonra, işin esası hakkında bir karar verilmesi gerekirken, taraf teşkili sağlanmadan yazılı şekilde hüküm tesisi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre bu aşamada sair temyiz itirazlarının incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 8.3.2011 tarihinde oybirliğiyle karar verildi.
