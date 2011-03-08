@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11297 E. , 2011/1817 K.
+
+"İçtihat Metni"Yaralama ve 6136 sayılı Yasaya muhalefet etme suçlarından sanıklar ... ve ...'nin yargılanmaları sırasında; Erciş Asliye Ceza Mahkemesiyle, Erciş Ağır Ceza Mahkemesi arasında oluşan olumsuz zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Erciş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erciş Asliye Ceza Mahkemesinin 14.05.2010 gün ve 2008/586 E. 2010/245 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08.03.2011 tarihinde oybirliğiyle karar verildi.
