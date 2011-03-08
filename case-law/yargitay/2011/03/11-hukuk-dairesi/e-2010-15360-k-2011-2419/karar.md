@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2010/15360 E. , 2011/2419 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Ankara 9. Asliye Ticaret Mahkemesi’nce verilen 28.12.2007 gün ve 2001/806 - 2007/597 sayılı kararı onayan Daire’nin 04.12.2009 gün ve 2008/7066 - 2009/12441 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı tarafından sigortalanan müvekkili döviz bürosunda 15.03.1999 tarihinde gerçekleşen hırsızlık nedeniyle oluşan zararın ödenmemesi üzerine alacak davası açılmak zorunda kalındığını, 160.000,00 TL asıl alacak için davanın kabul edildiğini ve tazminatın rizikodan 33 ay sonra tahsil edilmesiyle müvekkilinin dövizi kullanamamasından doğan gelir kaybının ve davalının edimini zamanında ifa etmemesi nedeniyle BK.'nun105. maddesi uyarınca temerrüt faizini aşan munzam zararının oluştuğunu ileri sürerek, 375.000,00 TL’nin tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, hırsızlığa ve sigorta poliçesine konu emtianın davalının döviz bürosunda işlettiği döviz olduğu, buna göre de davacı zararının karşılanabilmesi için çalınan döviz miktarının aynen iadesinin ve iade anına kadar oluşan kar mahrumiyetinin tazminin istenebileceği, ancak davacı tarafça bu kar kaybının ispatlanamadığı, icra dosyasındaki ödeme tarihine göre temerrüt faiziyle karşılanamayan döviz tutarı olan 100.153,00 USD’nin TL karşılığının munzam zarar olarak istenebileceği gerekçesiyle davanın kısmen kabulüne, 143.005,00 TL’nın tahsiline dair tesis karar, taraf vekillerinin temyizi üzerine sigorta hukukuna ilişkin uyuşmazlıklarda munzam zararın ‘ikame değer esasına’ göre belirlenmesinde bir yanlışlık bulunmadığı vurgusu da yapılarak Dairemizce onanmıştır.
+Davalı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 02,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca takdiren 185.00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 08.03.2011 tarihinde oybirliğiyle karar verildi.
