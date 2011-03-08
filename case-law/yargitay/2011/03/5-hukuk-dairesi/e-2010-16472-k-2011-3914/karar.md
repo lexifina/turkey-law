@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2010/16472 E. , 2011/3914 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tesbiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tesbiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiş, hüküm davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelerden; dava konusu taşınmaz maliki ...'in Suriye uyruklu olduğu anlaşılmıştır.
+15.06.1927 tarihinde yürürlüğe giren Suriye Uyruklularının Gayrimenkulleri Hakkında 1062 sayılı Kanuna dayanılarak çıkarılan Bakanlar Kurulunun 13.01.1939 gün ve 2/17317 sayılı kararı ile Suriye ve Lübnan uyruklulara ait taşınmazların başkalarına devir ve ferağı yasaklanmış, 14.02.1942 gün ve 2/17317 sayılı Bakanlar Kurulu kararı ile de; muvazaalı temliklerin önlenmesi bakımından Suriye ve Lübnan uyruklu özel ve tüzel kişilerin borçlarından dolayı, malları üzerinde haciz konularak satışlarının yapılması yasaklanmış, kamulaştırma bedelinin de Hazine elinde emaneten muhafaza edilmesi gerektiği kabul edilmiştir.
+18.11.1957 gün ve 4/9697 sayılı kararla da, Suriye uyruklulara ait olan taşınmazların rızai taksim ve ifrazına müsaade edilmemiş, ortaklığın giderilmesinin ancak mahkeme kararı ile olabileceği, satış suretiyle ortaklığın giderilmesine karar verildiği takdirde paranın Hazine yedinde emaneten muhafaza edilmesi kabul edilmiştir. 01.10.1966 gün ve 6/7104 sayılı Suriye Uyrukluların Mallarının Tespiti ve Bu Mallara El Konulması Hakkındaki Yönetmeliğin 1. Maddesinde; Suriye uyruklu tüm özel ve tüzel kişilerin Türkiye'de bulunan taşınır ve taşınmaz mallarına Hazinece el konulacağı, 9. maddesinde ise Hazinenin müdahil olarak davaya katılması gerektiği öngörülmüştür.
+Bu nedenle Hazinenin davaya dahil edilip, Kamulaştırma Kanununun 10. maddesi gereğince kamulaştırma bedelinin tesbiti ile tespit edilen bedelinin Hazine adına bloke edilerek, taşınmazın davacı idare adına tesciline karar verilmesi gerekirken, yazılı gerekçelerle davanın reddine karar verilmesi,
+Doğru görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine ve temyiz harcının istenildiğinde iadesine, 08.03.2011 gününde oybirliğiyle karar verildi.
