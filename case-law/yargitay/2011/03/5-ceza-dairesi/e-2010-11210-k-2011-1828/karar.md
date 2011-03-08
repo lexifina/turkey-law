@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/11210 E. , 2011/1828 K.
+
+"İçtihat Metni"Rüşvet verme suçundan hükümlü ... hakkında 5237 sayılı TCK.nun uygulanıp uygulanmayacağı ile ilgili olarak ... 6. Ağır Ceza Mahkemesinden bozma üzerine verilen 25.05.2009 gün ve 2009/120 Esas, 2009/148 Karar sayılı hükmün hükümlü müdafii tarafından temyiz edilmesi ve incelemenin duruşmalı yapılmasının talep edilmesi üzerine dava evrakı C.Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi;
+Yargıtay Ceza Genel Kurulunun 12.02.2008 günlü 2007/9-230 Esas, 2008/23 sayılı Kararı gereğince hükümlü müdafiin duruşmalı inceleme talebinin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 318. maddesi uyarınca REDDİYLE, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen 5237 sayılı Kanunun uygulanması talebinin reddine ve 765 sayılı TCK.na göre verilip kesinleşen hükmün lehe olması nedeniyle aynen infazına dair karar usul ve kanuna uygun olduğundan yerinde görülmeyen hükümlü müdafiin temyiz itirazlarının reddiyle ONANMASINA, 08.03.2011 tarihinde oybirliğiyle karar verildi.
