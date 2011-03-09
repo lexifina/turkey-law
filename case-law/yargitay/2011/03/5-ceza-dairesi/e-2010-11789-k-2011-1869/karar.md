@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11789 E. , 2011/1869 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ...'in yargılanması sırasında; Gebze 3. Sulh Ceza Mahkemesiyle, ... 7. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 3. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Sulh Ceza Mahkemesinin 13.10.2009 gün ve 2009/855 E. 2009/844 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 9.3.2011 tarihinde oybirliğiyle karar verildi.
