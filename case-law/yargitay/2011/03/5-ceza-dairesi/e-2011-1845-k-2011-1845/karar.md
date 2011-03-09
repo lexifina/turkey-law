@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/1845 E. , 2011/1845 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve 5607 sayılı Yasaya aykırılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Gebze Ağır Ceza Mahkemesiyle, Gebze 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze Ağır Ceza Mahkemesinin 27.08.2010 gün ve 2010/250 E. 2010/272 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09.03.2011 tarihinde oybirliğiyle karar verildi.
