@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11750 E. , 2011/1846 K.
+
+"İçtihat Metni"4208 sayılı Yasaya aykırılık suçundan sanıklar ... ve ...'nın yargılanmaları sırasında; İstanbul 10. Ağır Ceza Mahkemesiyle, ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 10. Ağır Ceza Mahkemesinin 10.6.2010 gün ve 2010/258 E. 2010/209 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 9.3.2011 tarihinde oybirliğiyle karar verildi.
