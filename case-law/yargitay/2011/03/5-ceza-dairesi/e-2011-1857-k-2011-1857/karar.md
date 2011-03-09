@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/1857 E. , 2011/1857 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurmak ve suç örgütüne üye olmak suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 5. Asliye Ceza Mahkemesiyle, Havsa Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Havsa Asliye Ceza Mahkemesinin 26.04.2010 gün ve 2010/43 E. 2010/15 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09.03.2011 tarihinde oybirliğiyle karar verildi.
