@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/1728 E. , 2011/1359 K.
+
+"İçtihat Metni"
+1-Dava konusu 712 ve 731 parsel sayılı taşınmazlara uygulanan T.Evvel 338 tarih 42, 43, 45 ve 46 sayılı, sicillerden gelen K. Evvel 935 tarih 5, 6 sayılı T. Evvel 1338 tarih 42, 45 sayılı, 24.7.1979 tarih 16, 17 sayılı, 1.10.1979 tarih 4 sayılı tapu kayıtlarının tesislerinden itibaren tüm tedavüllerinin Tapu Sicil Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından,
+2-Dava konusu 2 parsel sayılı taşınmaza komşu 228 parsel sayılı taşınmazın dayanağı Nisan 1929 tarih 160 ve 3.3.1960 tarih 1 sayılı tapu kayıtlarının Tapu Sicil Müdürlüğünden,
+3-Dava konusu 2 parsel sayılı taşınmaza komşu 4 parsel sayılı taşınmaza ait onaylı kadastro tutanak örneği ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu ise dava dosyasının ilgili mahkemesinden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 09.03.2011 gününde oybirliği ile karar verildi.
