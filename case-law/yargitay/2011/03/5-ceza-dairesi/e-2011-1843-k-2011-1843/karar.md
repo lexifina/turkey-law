@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/1843 E. , 2011/1843 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurmak, sahtecilik, kaçakcılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İzmir 1. Ağır Ceza Mahkemesiyle İzmir 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 1. Ağır Ceza Mahkemesinin 18.10.2010 gün ve 2010/337 E. 2010/268 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09.03.2011 tarihinde oybirliğiyle karar verildi.
