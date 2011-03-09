@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/1044 E. , 2011/1872 K.
+
+"İçtihat Metni"İftira suçundan sanık ...'nin yargılanması sırasında; Çorum 1. Asliye Ceza Mahkemesiyle, Mazıdağı Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorum 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mazıdağı Asliye Ceza Mahkemesinin 26.5.2010 gün ve 2010/97 E. 2010/104 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 9.3.2011 tarihinde oybirliğiyle karar verildi.
