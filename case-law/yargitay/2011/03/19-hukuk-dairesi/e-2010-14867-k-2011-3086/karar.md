@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/14867 E. , 2011/3086 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketin davalıdan 2 adet işyeri satın aldığını, ödeme bedelini ifa ettiğini, sözleşme gereği taşınmazların 01.11.2007 tarihinde çevre düzenlemeleri, temiz su, pis su şebekeleri ve yolları yapılmak suretiyle tamamen bitmiş bir şekilde teslim etmesi gerektiğini, inşaatların ve çevre düzenlemesinin tamamlanamaması sebebiyle müvekkilinin dava konusu işyerlerine taşınmadığını, müvekkili şirketin kira sözleşmesi gereğince başka bir işyerinde faaliyetini sürdürdüğünü, her ay 2.000.-TL kira bedeli ödediğini belirterek, 16.000.-TL kira kaybının ödeme tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, çevre düzenlemesinin tamamlandığını, sadece parke taşlarının döşenmediğini ve bu durumun da davacının dükkanları kullanımına engel bir durum oluşturmadığını belirterek, davanın reddini talep etmiştir.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, dava konusu 2 adet işyerinin davalı tarafından davacıya satıldığı, satış sözleşmesinin ekinde teslim koşullarını içeren teknik şartnamenin bulunduğu, şartnamede belirtilen imalatların büyük kısmının yapılmış olduğu, eksik bulunan imalatların taşınmazların kullanımını engelleyecek nitelik arz etmediği, davacının başka işyeri kiralamasında haklılık bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 09.03.2011 gününde oybirliğiyle karar verildi.
