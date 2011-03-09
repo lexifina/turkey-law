@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11760 E. , 2011/1879 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'in yargılanması sırasında; Zile Ağır Ceza Mahkemesiyle, Turhal Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Zile Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Turhal Asliye Ceza Mahkemesinin 21.5.2010 gün ve 2010/243 E. 2010/232 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 9.3.2011 tarihinde oybirliğiyle karar verildi.
