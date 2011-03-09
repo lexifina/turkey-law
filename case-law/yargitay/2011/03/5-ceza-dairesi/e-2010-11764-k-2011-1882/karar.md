@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11764 E. , 2011/1882 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapmak suçundan sanık ...'in yargılanması sırasında; Ankara 1. Çocuk Mahkemesiyle, Ankara 12. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 12. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 1. Çocuk Mahkemesinin 10.11.2010 gün ve 2010/665 E. 2010/801 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 9.3.2011 tarihinde oybirliğiyle karar verildi.
