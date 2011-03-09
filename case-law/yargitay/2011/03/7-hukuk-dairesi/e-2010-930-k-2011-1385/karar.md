@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/930 E. , 2011/1385 K.
+
+"İçtihat Metni"
+Dava konusu taşınmazın bulunduğu kadastro çalışma alanı içerisinde adına tescile karar verilen ... mirasçısı ... (...) ile davacı ...'ün miras bırakanı ... ... ve diğer mirasçıları adına kayıtsız ve belgesizden taşınmaz mal tespit ya da tescil edilip edilmediği Tapu Sicil Müdürlüğü, Kadastro Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden ayrı ayrı sorulup varsa tespit tutanaklarının onaylı örneklerinin Tapu Sicil ve Kadastro Müdürlüklerinden, davalı ise dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 09.03.2011 gününde oybirliği ile karar verildi.
