@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/7751 E. , 2011/1391 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 108 ada 3 parsel sayılı 1948,65 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... Tüzel Kişiliği adına tespit edilmiştir. Davacı Hazine dava konusu taşınmazın bir bölümünün devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 108 ada 3 parsel sayılı taşınmaz Eylül 1951 gün 26 sayılı tapu kaydı ile ... adına kayıtlı iken Kemaliye Asliye Hukuk Mahkemesinin 17.6.1991 gün 1991/9-9 E.K. sayılı ilamı ile 2942 Sayılı Yasanın 17.maddesi hükmüne göre kamulaştırma yolu ile Yuva Köyü Tüzel Kişiliği adına tesciline karar verilerek taşınmazın mülkiyetinin davalı ... Tüzel Kişiliğine geçtiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 09.03.2011 gününde oybirliği ile karar verildi.
