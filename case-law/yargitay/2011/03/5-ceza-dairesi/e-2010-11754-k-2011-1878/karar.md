@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11754 E. , 2011/1878 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'in yargılanması sırasında; Kocaeli 3. Asliye Ceza Mahkemesiyle, Kocaeli 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Kocaeli 1. Sulh Ceza Mahkemesinin görevsizlik kararını itirazen inceleyip kaldıran Kocaeli 3. Asliye Ceza Mahkemesinin kararı kesin nitelikte olup ortada çözümü gereken bir uyuşmazlık bulunmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 9.3.2011 tarihinde oybirliğiyle karar verildi.
