@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11770 E. , 2011/1854 K.
+
+"İçtihat Metni"Karşılıksız çek düzenleme suçundan sanık ...'ın yargılanması sırasında; Konya 7. Sulh Ceza Mahkemesiyle, İzmir 15. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 7. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 15. Sulh Ceza Mahkemesinin 18.02.2010 gün ve 2010/321 E. 2010/164 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 9.3.2011 tarihinde oybirliğiyle karar verildi.
