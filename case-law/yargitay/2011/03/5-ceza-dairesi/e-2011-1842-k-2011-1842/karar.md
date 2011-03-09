@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/1842 E. , 2011/1842 K.
+
+"İçtihat Metni"Kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Ödemiş Ağır Ceza Mahkemesiyle İzmir 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ödemiş Ağır Ceza Mahkemesinin 29.07.2010 gün ve 2008/361 E. 2010/215 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09.03.2011 tarihinde oybirliğiyle karar verildi.
