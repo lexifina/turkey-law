@@ -1,0 +1,19 @@
+(Kapatılan)14. Hukuk Dairesi 2011/1725 E. , 2011/2979 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 15.08.2008 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 22.07.2010 günlü hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, Türk Medeni Kanununun 724. maddesine dayalı tapu iptali ve tescil istemine ilişkindir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, dava reddedilmiştir.
+Hükmü, davacılar temyiz etmiştir.
+Türk Medeni Kanunun 684. ve 718 maddeleri gereğince yapı, üzerinde bulunduğu taşınmazın mütemmim cüzü (tamamlayıcı parçası) haline gelir ve o taşınmazın mülkiyetine tabi olur. Ancak, yasa koyucu somut olaydaki taşınmazların durumunu genel hükümlere bırakmamış, bu konumdaki taşınmazların maliki ile yapıyı yapan kişi arasındaki ilişkiyi Türk Medeni Kanununun 722, 723. ve 724. maddelerinde özel olarak düzenlemiştir. Uyuşmazlığın bu kapsamda değerlendirilmesi gerekecektir.
+Bir kimsenin kendi malzemesi ile başkasının tapulu taşınmazına sürekli, esaslı ve mütemmim cüzü (tamamlayıcı parçası) niteliğinde yapı yapması halinde diğer koşullar da mevcutsa malzeme sahibi yapının bulunduğu alan ile yapının kullanılması için zorunlu arazi parçasının tescilini mülkiyet hakkı sahibinden isteyebilir.
+Türk Medeni Kanununun 724. maddesinde yapı sahibine tanınan bu hak, kişisel hak niteliğinde olup, bina sahibi ve onun külli halefleri tarafından, inşaat yapılırken taşınmazın maliki kim ise ona ya da onun külli haleflerine karşı ileri sürülebilir. Hemen belirtmek gerekir ki, taşınmaza sonradan malik olan kişiye karşı da bu kişisel hak ancak yapı sahibini bu haktan mahrum bırakmak amacıyla arsa sahibi ile el ve işbirliği içinde olduğu iddiası ileri sürülebilir.
+Malzeme sahibinin Türk Medeni Kanununun 724. maddesine dayanarak tescil talebinde bulunabilmesi bazı koşulların varlığına bağlıdır;
+Öncelikli koşul, malzeme sahibinin iyiniyetli olmasıdır;
+Türk Medeni Kanununun 724.maddesi hükmünden açıkça anlaşıldığı üzere, taşınmaz mülkiyetinin yapı sahibine verilebilmesi için ilk koşul iyiniyettir. Öngörülen iyiniyetin Türk Medeni Kanununun 3.maddesinde hükme bağlanan sübjektif iyiniyet olduğunda da kuşku yoktur. Bu kural, malzeme sahibinin, elattığı taşınmazın başkasının mülkü olduğunu bilmemesini veya beklenen tüm dikkat ve özeni göstermesine karşılık bilebilecek durumda olmamasını ya da yapıyı yapmakta haklı bir sebebinin bulunmasını ifade eder.
+Malzeme sahibinin tescil istemi ile açtığı davada iyiniyetin varlığı iddia ve savunmaya bakılmaksızın mahkemece re’sen araştırılmalıdır. Ne var ki, 14.02.1951 tarihli ve 17/1 sayılı Yargıtay İçtihadı Birleştirme Kararında belirtildiği gibi olay ve karinelerden, durumun özelliklerine göre kendisinden beklenen dikkat ve özeni göstermemiş olduğu açık bulunan malzeme sahibinin temliken tescil talebinde bulunması mümkün değildir. Çünkü bu gibi durumlarda kötüniyet karşı tarafın ispatı gerekmeden belirlenmiş olur. Ayrıca iyiniyet inşaatın başladığı andan tamamlandığı ana kadar devam etmelidir. Yine hemen belirtilmelidir ki, çapa bağlı bir taşınmazda bina yapan kişi kural olarak iyiniyetli kabul edilemez. Kaldı ki somut uyuşmazlıkta, davacıların binanın yapıldığı tarihte 10-12 yaşlarında olduğu saptanmıştır. Dolayısıyla, iyiniyet koşulu gerçekleşmediğinden, davanın dinlenme olanağı bulunmamaktadır.
+Yapılan yargılamaya, toplanan delillere ve tüm dosya içeriğine göre davacıların bütün temyiz itirazları yerinde görülmediğinden, usul ve yasaya uygun hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 09.03.2011 tarihinde oybirliği ile karar verildi.
