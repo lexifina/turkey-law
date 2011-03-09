@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11773 E. , 2011/1858 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Zile Ağır Ceza Mahkemesiyle, Zile Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Zile Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Zile Ağır Ceza Mahkemesinin 26.07.2010 gün ve 2010/79 E. 2010/94 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 9.3.2011 tarihinde oybirliğiyle karar verildi.
