@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/1826 E. , 2011/1873 K.
+
+"İçtihat Metni"Uyuşturucu madde ticareti yapmak suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İzmir 8. Ağır Ceza Mahkemesiyle, Antalya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 1. Ağır Ceza Mahkemesinin 07.07.2010 gün ve 2010/298 E. 2010/275 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09.03.2011 tarihinde oybirliğiyle karar verildi.
