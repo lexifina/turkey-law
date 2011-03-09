@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11768 E. , 2011/1852 K.
+
+"İçtihat Metni"Tehdit suçundan sanık ...'ın yargılanması sırasında; Eskişehir 2. Ağır Ceza Mahkemesiyle, Eskişehir 6. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 6. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 2. Ağır Ceza Mahkemesinin 23.9.2010 gün ve 2010/204 E. 2010/212 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 9.3.2011 tarihinde oybirliğiyle karar verildi.
