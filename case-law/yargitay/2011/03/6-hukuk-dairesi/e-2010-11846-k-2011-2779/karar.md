@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2010/11846 E. , 2011/2779 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılar ...-... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davalıların hükmün esasına ilişkin temyiz itirazları yerinde değildir. Ancak Harçlar Kanunu uyarınca karar tarihi itibariyle taşınmazın satış bedeli üzerinden %09.9 harç alınması gerekirken %09 harç alınması doğru değilse de, bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasının harca ilişkin üçüncü bendindeki %09 rakamının çıkartılarak yerine %09.9 rakamının yazılması suretiyle hükmün düzeltilmesine HUMK.nun 438.maddesi uyarınca hükmün bu düzeltilmiş haliyle ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 17.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 9.3.2011 tarihinde oybirliğiyle karar verildi.
