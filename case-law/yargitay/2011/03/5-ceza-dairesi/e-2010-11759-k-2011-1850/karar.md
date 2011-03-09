@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11759 E. , 2011/1850 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı olarak girme ve orada kalma suçundan sanık ...'in yargılanması sırasında; Şarköy Sulh Ceza Mahkemesiyle, ... 6. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şarköy Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Sulh Ceza Mahkemesinin 19.4.2010 gün ve 2010/1631 E. 2010/624 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 9.3.2011 tarihinde oybirliğiyle karar verildi.
