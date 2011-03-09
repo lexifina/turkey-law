@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11788 E. , 2011/1868 K.
+
+"İçtihat Metni"Yakalama ve konut dokunulmazlığını bozmak suçlarından sanıklar ... ve ...'nın yargılanmaları sırasında; Ödemiş Ağır Ceza Mahkemesiyle, Ödemiş 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ödemiş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ödemiş 2. Asliye Ceza Mahkemesinin 27.4.2010 gün ve 2010/137 E. 2010/114 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 9.3.2011 tarihinde oybirliğiyle karar verildi.
