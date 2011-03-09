@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11779 E. , 2011/1887 K.
+
+"İçtihat Metni"2918 sayılı Yasaya aykırılık suçundan sanık ...'in yargılanması sırasında; İstanbul 3. Sulh Ceza Mahkemesiyle, Beyoğlu 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 3. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beyoğlu 3. Sulh Ceza Mahkemesinin 17.03.2010 gün ve 2010/486 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 9.3.2011 tarihinde oybirliğiyle karar verildi.
