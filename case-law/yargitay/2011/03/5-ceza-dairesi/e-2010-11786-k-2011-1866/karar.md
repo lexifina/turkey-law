@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11786 E. , 2011/1866 K.
+
+"İçtihat Metni"Bakaya kalmak suçundan sanık ...'nun yargılanması sırasında; ... 1. Sulh Ceza Mahkemesiyle, Kocaeli 3. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 3. Sulh Ceza Mahkemesinin 4.1.2010 gün ve 2009/1044 E. 2010/1 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 9.3.2011 tarihinde oybirliğiyle karar verildi.
