@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11778 E. , 2011/1886 K.
+
+"İçtihat Metni"Başkasına ait kredi kartının izinsiz kullanılması suretiyle yarar sağlamak, yaralama, yaralamaya teşebbüs, hukuki alacağın tahsili için tehdit suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Boyabat Ağır Ceza Mahkemesiyle, Boyabat Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Boyabat Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Boyabat Asliye Ceza Mahkemesinin 4.6.2010 gün ve 2009/417 E. 2010/151 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 9.3.2011 tarihinde oybirliğiyle karar verildi.
