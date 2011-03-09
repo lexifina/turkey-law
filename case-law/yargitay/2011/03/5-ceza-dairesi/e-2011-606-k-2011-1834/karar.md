@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/606 E. , 2011/1834 K.
+
+"İçtihat Metni"Nitelikli zimmet suçundan sanık ...’in yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Bartın Ağır Ceza Mahkemesinden bozma üzerine verilen 13/04/2010 gün ve 2009/265 Esas, 2010/50 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelendi;
+Sanık müdafiin süresinde olmayan ve Ceza Genel Kurulunun 12.02.2008 günlü 2007/9-230 Esas, 2008/23 sayılı kararı gereğince koşulları bulunmayan duruşmalı inceleme talebinin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 318. maddesi uyarınca reddiyle, incelemenin duruşmasız yapılmasına karar verildikten sonra gereği düşünüldü:
+Bozmaya uyularak gereği yerine getirilmek delilleri takdir ve gerekçeleri gösterilmek suretiyle kurulan hüküm usul ve kanuna uygun olduğundan yerinde görülmeyen sanık müdafii ve katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 09.03.2011 tarihinde oybirliğiyle karar verildi.
