@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/4125 E. , 2011/1446 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Hazine'nin temyizi 869 parsel sayılı taşınmazla ilgili oluşturulan hükme yöneliktir. Önceki hüküm Dairemizin 1969/1648-3186 sayılı ilamı ile bozulmuş, mahkemece yazılı şekilde hüküm kurulması eylemli olarak bozmaya uyma kabul edilmiş ise de, kural olarak bozma kararına uyulmakla orada belirtilen biçimde işlem yapılması yolunda lehine bozma yapılan taraf yararına kazanılmış hak aynı doğrultuda işlem yapılması yolunda yerel mahkeme için zorunluluk doğar. Öte yandan bozma dışında kalan yönler ise kesinleşir. Mahkemece bozma kararına uyulduğu halde gerekleri tam olarak yerine getirilmemiştir.
+O halde hükmüne uyulan 17.4.1969 tarih 1969/1648-3186 sayılı bozma kararı çerçevesinde araştırma, soruşturma ve uygulama yapılmalı, bundan sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna uygun bir karar verilmelidir. Mahkemece bozma kararına uyulduğu halde gerekleri tümü ile yerine getirilmeden yazılı şekilde hüküm kurulması isabetsiz davacı Hazine'nin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 10.03.2011 gününde oybirliği ile karar verildi.
