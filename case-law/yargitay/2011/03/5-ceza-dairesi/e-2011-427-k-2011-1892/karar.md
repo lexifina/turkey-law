@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/427 E. , 2011/1892 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılmak suçundan sanık ...'ın bozma üzerine yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, ... Ağır Ceza Mahkemesinden verilen 30/12/2009 gün ve 2009/226 Esas, 2009/246 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii ve mağdur vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından 16/12/2010 tarihli tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Suçtan zarar gören mağdurun daha önceden davaya katılmadığı, mağdur vekilinin bozmadan sonra 30/12/2009 günlü celsede sanığın cezalandırılmasına ilişkin talebi karşısında mahkemece CMK.nun 238/2. maddesine göre davaya katılmak isteyip istemediği sorularak istemi halinde bu hususta 238/3. maddesi uyarınca olumlu ya da olumsuz bir karar verilmesi gerektiğinin gözetilmemesi;
+Kanuna aykırı, sanık müdafii ve mağdur vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden esası incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 10/03/2011 tarihinde oybirliğiyle karar verildi.
