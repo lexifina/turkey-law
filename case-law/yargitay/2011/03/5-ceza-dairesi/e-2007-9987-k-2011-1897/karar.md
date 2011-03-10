@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2007/9987 E. , 2011/1897 K.
+
+"İçtihat Metni"Nitelikli zimmet suçundan sanıklar ..., ... ve ...’ın yapılan yargılanmaları sonunda; atılı suçtan mahkümiyetlerine dair, Elazığ Ağır Ceza Mahkemesinden verilen 13.03.2007 gün ve 1999/207 Esas, 2007/118 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanıklar müdafiileri ve katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Müfettiş ... tarafından düzenlenen 03.08.1999 tarihli soruşturma raporunun ekleri, bir kısım suça konu belge asılları ile sanık ...’nın ... Tarım Kredi Kooperatifindeki görev sürelerine ilişkin evrak dosya içinde bulunmadığından anılan noksanlıkların ikmali için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 10.03.2011 tarihinde oybirliğiyle karar verildi.
