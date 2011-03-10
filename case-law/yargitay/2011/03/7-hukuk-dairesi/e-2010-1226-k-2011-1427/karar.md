@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/1226 E. , 2011/1427 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 191 ada 9 ve 214 ada 68 parsel sayılı yüzölçümleri tutanaklarında yazılı taşınmazlar miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... miras yoluyla gelen hakka dayanarak dava konusu taşınmazların 1/2 payının kendisine ait olduğunu öne sürerek dava açmıştır. Mahkemece davanın kabulüne, 191 ada 9 ve 214 ada 68 parsel sayılı taşınmazların 1/2 payının davalı ..., 1/2 payının davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava dosyasına yansıyan bilgi ve belgelere göre, davalı ...’nın 19.3.2009 günlü oturumda kendisine yöneltilen davayı kayıtsız ve koşulsuz kabul ettiği belirlenmiştir. Kabul beyanı usulün 151. maddesi hükmü uyarınca davalı tarafça belgelendirilmiştir. Kabulden dönmeyi haklı gösterecek herhangi bir neden ileri sürülmemiştir.
+Mahkemece bu olgular göz önüne alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davalı ...’ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 15,10 TL harcın davalı taraftan alınmasına, 10.03.2011 gününde oybirliğiyle karar verildi.
