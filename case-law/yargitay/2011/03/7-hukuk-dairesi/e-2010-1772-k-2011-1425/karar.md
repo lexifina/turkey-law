@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/1772 E. , 2011/1425 K.
+
+"İçtihat Metni"
+Davacı tarafın tutunduğu Kanun-i Evvel 323 tarih ve 38 sayılı tapu kaydının ilk oluştuğu tarihten itibaren tüm tedavülleriyle birlikte Tapu Sicil Müdürlüğünden ve Tapu Kadastro Genel Müdürlüğünden, ayrıca başka taşınmazlara revizyon görüp görmediği araştırılarak, varsa revizyon gördüğü taşınmazların tespit tutanaklarının onaylı birer örneğinin Tapu Sicil Müdürlüğünden getirtilerek dosyasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 10.03.2011 gününde oybirliği ile karar verildi.
