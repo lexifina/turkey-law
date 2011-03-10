@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2011/580 E. , 2011/3176 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Dikili İcra Hukuk Mahkemesi
+TARİHİ : 18/10/2010
+NUMARASI : 2010/74-2010/69
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Şikayetçi alacaklı vekilinin, borçlu aleyhine ipoteğin paraya çevrilmesi yoluyla icra takibi başlattığı, ipotekli taşınmazın, birinci satış günü olan 28/09/2010 tarihinde 89.000,00 TL’ye alacaklıya alacağa mahsuben ihale edildiği, alacaklı vekilinin ihale bedelinin yatırılması için on günlük süre verildiğinden bahisle peşin ödeme kararının iptali istemi ile icra mahkemesine başvurduğu, mahkemece, istemin reddine karar verildiği anlaşılmaktadır.
+İhale alıcısı, takip alacaklısı olması ve kendisinden önce gelen başka alacaklı bulunmaması halinde, satış bedelinin alacağına mahsup edilmesini isteyebilir ve alacağı oranında satış bedelini ödemekten kaçınabilir. Satışa çıkarılan taşınmazın, alacaklı tarafından alacağına mahsuben alınmak istenmesi ve taşınmazın üzerinde alıcının yaptığı takip nedeniyle koydurduğu hacizden önce konulmuş başka haciz bulunması halinde, ileride sıra cetveli yapılması gerekeceğinden, alacaklının, alacağının ihale bedelini karşılayıp karşılamadığı saptanıp ve dolayısıyla alacaklı aleyhine fark doğduğu tespit edilmesi halinde bu farkı yatırması istenmelidir.
+Somut olayda, alacaklının, satışa konu taşınmaz üzerindeki ipotek hakkına dayalı ipoteğin paraya çevrilmesi yoluyla başlattığı takipte, 89.000,00 TL’ye taşınmazı aldığı ve ihale bedelinin alacağı karşılamadığı görülmektedir. Taşınmazın dosyada mevcut tapu kaydının incelenmesinde, takip alacaklısının, rehin alacağından önce gelen alacak bulunmadığı anlaşıldığına ve ihale bedeli de alacak miktarından az olduğuna göre, yukarıda açıklanan kural gereğince, alacaklı satış bedelini ödemekten kaçınabilir. Takip alacaklısının borcu nedeniyle, takip alacağına haciz konulması anılan kuralı değiştirmez. Bu durumda, icra müdürlüğünce, ihale bedelinin yatırılmasına ilişkin kararı usulsüz olup, mahkemece, şikayetin kabulüne karar verilmesi gerekirken, yazılı gerekçe ile reddine karar verilmesi isabetsizdir.
+SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA), 10.03.2011 gününde oybirliğiyle karar verildi.
