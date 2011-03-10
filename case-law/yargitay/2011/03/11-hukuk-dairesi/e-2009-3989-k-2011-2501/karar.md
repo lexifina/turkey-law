@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2009/3989 E. , 2011/2501 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 3.Fikrî ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 3.Fikri ve Sınai Haklar Hukuk Mahkemesi’nce verilen 26.11.2008 tarih ve 2008/86 - 2008/276 sayılı kararın Yargıtayca incelenmesi duruşmalı olarak davacı vekili tarafından istenmiş olmakla, duruşma için belirlenen 08.03.2011 gününde davacı avukatı .... ile davalı avukatı ....gelip, temyiz dilekçesinin süresinde verildiği anlaşıldıktan ve duruşmada hazır bulunan taraf avukatları dinlenildikten sonra, duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakılmıştı. Dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin “DALGA ŞEKLİ” markasını şekerlemeler de dahil 30.sınıf ürünler için 13.10.1989 tarihinde Türkiye’de tescil ettirdiğini, bahsi geçen markanın aynı zamanda davacının dünya çapında tanınmış KINDER serisi ürünlerine ilişkin ambalaj, ürün displayleri ve markaları üzerinde, bunların ayrılmaz ve esaslı bir parçasını oluşturmak suretiyle, yaygın bir şekilde kullanıldığını, davalı şirketin müvekkili adına tescilli “Dalga Şekli” markasını, üretimini yaptığı “Ülker Sütlü BonBon” isimli ürününe ilişkin ambalajlar üzerinde aynen kullanmak suretiyle müvekkilinin marka hakkına tecavüz ettiğini ileri sürerek, davalının haksız rekabette bulunduğunun tespit ve men’ine, fiili durumun ortadan kaldırılmasına, hükmün ilanına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nce davanın kabulüne dair verilen karar Dairemizce bozulmuş, kararı temyiz edilen mahkemece bozmaya uyulmuş, bozma ilamı doğrultusunda davanın bu kez reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, takdir olunan 825,00 TL duruşma vekalet ücretinin davacıdan alınarak davalıya verilmesine, aşağıda yazılı bakiye 02,80 TL temyiz ilam harcının temyiz edenden alınmasına, 10.03.2011 tarihinde oybirliğiyle karar verildi.
