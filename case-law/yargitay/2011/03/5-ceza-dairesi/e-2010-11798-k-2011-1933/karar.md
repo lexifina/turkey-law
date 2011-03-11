@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11798 E. , 2011/1933 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ...'in yargılanmaları sırasında; Ankara 4. Asliye Ceza Mahkemesiyle, Ankara 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 8. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 4. Asliye Ceza Mahkemesinin 30.06.2010 gün ve 2010/272 E. 2010/560 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11.03.2011 tarihinde oybirliğiyle karar verildi.
