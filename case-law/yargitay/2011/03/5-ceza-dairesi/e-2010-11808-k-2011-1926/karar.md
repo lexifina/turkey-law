@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11808 E. , 2011/1926 K.
+
+"İçtihat Metni"Bilişim sistemlerinin kullanılması suretiyle hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; ... Ağır Ceza Mahkemesi ile ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 03.12.2009 gün ve 2009/368 E. 2009/601 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11.03.2011 tarihinde oybirliğiyle karar verildi.
