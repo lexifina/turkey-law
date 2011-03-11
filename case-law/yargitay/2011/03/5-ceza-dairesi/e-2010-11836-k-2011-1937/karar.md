@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11836 E. , 2011/1937 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve suç eşyasının satın alınması suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Gebze 1. Asliye Ceza Mahkemesiyle, Gebze Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze Ağır Ceza Mahkemesinin 28.01.2009 gün ve 2009/31 E. 2009/20 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11.03.2011 tarihinde oybirliğiyle karar verildi.
