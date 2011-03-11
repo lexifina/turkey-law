@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11824 E. , 2011/1936 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ...'nun yargılanması sırasında; Sincan 2. Ağır Ceza Mahkemesiyle, Ankara 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sincan 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 3. Ağır Ceza Mahkemesinin 02.11.2010 gün ve 2010/401 E. 2010/252 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11.03.2011 tarihinde oybirliğiyle karar verildi.
