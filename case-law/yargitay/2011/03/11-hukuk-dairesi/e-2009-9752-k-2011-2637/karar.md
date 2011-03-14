@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2009/9752 E. , 2011/2637 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 3. Asliye Ticaret Mahkemesi’nce verilen 17/04/2008 tarih ve 2006/445-2008/211 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının şirketin ana sözleşmeye göre kurucu ortağı olduğunu, ana sözleşmenin 6.maddesinde, şirket sermayesinin dörtte birinin tescil tarihinden itibaren en geç 3 ay içinde peşin olarak nakden ödenmesinin taahhüt edildiğini, davalının 160.000 YTL tutarlı hissesinin olduğunu, bu miktarın 1/4’ü olan 40.000 YTL’nı ödemediğini, yapılan takibe haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini ve icra inkar tazminatının tahsilini talep ve dava etmiştir.
+Davalı vekili, şirkete TMSF tarafından el konulduğunu, müvekkilinin taahhüt borcunu ifa etmesinin fiilen imkansız olduğunu, alacağın likit olmaması nedeniyle icra inkar tazminatı talep edilemeyeceğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, şirket ana sözleşmesinde sermayenin ¼ kısmının tescil tarihinden itibaren en geç 3 ay içinde ödenmesinin kararlaştırıldığı, davalının taahhüdünü yerine getirmediği, davalının likit bir borcunun bulunduğunu bilmediği, tüm mal varlığına el konulduğundan takibe itiraz etme zorunluluğu bulunduğu gerekçesiyle, itirazın iptaline,takibin devamına, icra inkar tazminatı talebinin reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, şirket ana sözleşmesinde taahhüt edilen sermaye bedelinden kaynaklı itirazın iptali istemine ilişkin olup, mahkemece, davalının likit borcu olduğunu bilmediği, tüm mal varlığına el konulmuş olmakla takibe itiraz etme zorunluluğu bulunduğu gerekçesiyle, icra inkar tazminatı talebinin reddine karar verilmiş ise de ana sözleşmenin 6.maddesinde ortakların sermaye miktarları, taahhüt edilen tutar, bunların ödenmesi gereken süre açıkça belirtilmiştir. Ayrıca, davalı şirket ortağının ana sözleşmede taahhüt ettiği borcunu bilmemesi de mümkün değildir.
+Bu itibarla, likit alacak niteliğini kazanan alacak için, icra inkar tazminatı istenmesi mümkün olduğundan, mahkemece, davacı yararına icra inkar tazminatına karar verilmesi gerekirken, yazılı şekilde bu talebin reddine karar verilmesi doğru görülmemiş, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, 14.03.2011 tarihinde oybirliğiyle karar verildi.
