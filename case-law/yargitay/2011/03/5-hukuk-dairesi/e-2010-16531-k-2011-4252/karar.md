@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2010/16531 E. , 2011/4252 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 31.05.2010 gün ve 2010/4180 Esas - 2010/9479 Karar sayılı ilama karşı davacı vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsiline ilişkin davada, mahkemece davanın reddine dair verilen hüküm Dairemizce onanmış, bu karara karşı davacı vekilince karar düzeltme isteminde bulunulmuştur.
+Yapılan incelemede; dava konusu taşınmazın 1998 tarihli 81031 nolu kesinleşen parselasyon planında Çankaya Belediyesi Sosyal Kültürel tesis alanında kaldığı, ancak fiilen el atılmadığı anlaşılmış ise de; Yargıtay Hukuk Genel Kurulunun benzer konudaki 15.12.2010 gün ve 2010/5-662/651 sayılı kararı da gözetilerek, imar planında kültürel tesis alanı olarak ayrılmış bulunan yerlere el atılmamış olsa dahi 3194 sayılı İmar Kanununun 10. maddesinin amir hükmü uyarınca 1/1000 uygulama imar planının kesinleştiği tarihten itibaren 5 yıl içerisinde davalı belediyece ayrılma amacına uygun olarak kamulaştırma görevinin yerine getirilmemesi ve malikin mülkiyet hakkının süresi belirsiz şekilde kısıtlanması nedeniyle taşınmaz bedeli ödenmelidir.
+Bu nedenle davacı vekilinin karar düzeltme isteminin kabulüne Dairemizin 31.05.2010 gün ve 2010/4180-9479 sayılı onama kararının kaldırılmasına ve hükmün yukarıda açıklanan nedenlerle BOZULMASINA, peşin alınan temyiz ve karar düzeltme harcının istenildiğinde ödeyene iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 14.03.2011 gününde oybirliğiyle karar verildi.
