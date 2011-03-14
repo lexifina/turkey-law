@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8257 E. , 2011/1258 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 16. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanık ...’nın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığa isnat edilen suçun işlendiğinden 24.7.2009 tarihinde yapılan haciz işlemi sırasında haberdar olan müştekinin, İİK'nun 347. maddesinde düzenlenen üç aylık süre geçtikten sonra 14.1.2010 tarihinde şikayette bulunması nedeniyle şikayet hakkının düşürülmesi yerine, yazılı şekilde beraatine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....beraatine" kısmı çıkarılarak yerine "....İİK’nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle hükmün 5320 sayılı Kanun’un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’nun 322. maddesi gereğince düzeltilerek ONANMASINA, 14.03.2011 gününde oybirliği ile karar verildi.
