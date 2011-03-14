@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2009/1100 E. , 2011/1490 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2008/242727
+
+... ...'i kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BAKIRKÖY) Üçüncü Ağır Ceza Mahkemesinden verilen 28/04/2008 gün ve 232/159 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1. Katılanın, 6136 sayılı Yasaya aykırılık suçundan kurulan hükmü temyize yetkisi bulunmadığından, vekilinin bu suçtan kurulan hükme yönelik temyiz isteminin CMUK.nun 317.maddesi uyarınca reddine karar verilmiştir.
+2. Sanık ... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükümde, 5237 sayılı TCK.nun 53.maddesinde öngörülen güvenlik tedbirlerinin uygulanmasına karar verilmemiş ise de bu hususun infaz sırasında nazara alınması mümkün görülmüştür.
+3. Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri ve düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik incelemeye, meşru savunmanın varlığına, haksız tahrikin derecesine, katılan vekilinin haksız tahrik bulunmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle; CMK.nun 234.maddesi gereğince baro tarafından atanan vekil nedeniyle katılan yararına vekalet ücretine hükmolunamayacağı, ancak 5320 sayılı Yasa’nın 13/1. maddesi nedeniyle baro tarafından atanan vekile ödenecek ücretin sanığa yargılama gideri olarak yüklenmesi gerektiğinden, hüküm fıkrasının vekalet ücretine ilişkin bendinin
+hükümden çıkartılmasına, yargılama giderine ilişkin bendinin sonuna “CMK.nun 234.maddesi gereğince baro tarafından katılana atanan vekile ödenen ücretin sanıktan tahsiline” ibaresinin eklenmesine karar verilmek suretiyle CMUK’nun 322. maddesi gereğince DÜZELTİLEN, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 14/03/2011 gününde oybirliği ile karar verildi.
