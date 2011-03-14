@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4067 E. , 2011/1219 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 145 ada 6 parsel sayılı 2267.05 metrekare yüzölçümündeki taşınmaz, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... mirasçıları olan ... ve arkadaşları adına eşit paylarla tespit edilmiştir. Davacı ..., yasal süresi içinde taşınmazın öncesinde kayınpederi ...'a ait olup, vasiyetname ile kendisine bırakıldığı iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne ve çekişme konusu 145 ada 6 sayılı parselin davacı adına tesciline karar verilmiş; hüküm, davalı ... mirasçıları vekili tarafından temyiz edilmiştir.
+Dava, vasiyetnameye dayanılarak açılmış ise de, dosya içerisinde bulunan 08.03.1994 tarihli "vasiyetname" başlıklı senedin hukuken geçerli bir vasiyetname olmayıp, bağışlamaya ilişkin olduğu; taşınmazın, tarafların ortak miras bırakanı ... tarafından gelini davacı ...'a bağışlanarak, zilyetliğinin devredildiği, mahkemece yapılan araştırma, inceleme ve toplanıp değerlendirilen delillerle belirlenmiştir. Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı ... mirasçıları vekilinin temyiz itirazları yerinde görülmediğinden reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.03.2011 gününde oybirliği ile karar verildi.
