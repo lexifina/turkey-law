@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/2629 E. , 2011/1520 K.
+
+"İçtihat Metni"
+Davacı tarafın dayandığı 4.8.1931 tarih 1 sayılı sicilden gelen 25.7.1977 tarih 179 sayılı tapu kaydının ifraz haritasının bulunup bulunmadığı ve kadastro çalışmaları sırasında başka taşınmazlara revizyon görüp görmediğinin sorulup saptanması, ifraz haritası varsa haritasının, revizyon görmüş ise revizyon gördüğü taşınmazlara ait kadastro tespit tutanaklarının onaylı örneklerinin Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 14.03.2011 gününde oybirliği ile karar verildi.
