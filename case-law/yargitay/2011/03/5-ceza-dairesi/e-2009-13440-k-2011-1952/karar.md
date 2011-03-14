@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2009/13440 E. , 2011/1952 K.
+
+"İçtihat Metni"Sarkıntılık suçundan sanık ...'in bozma üzerine yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Seferihisar Sulh Ceza Mahkemesinden verilen 14.07.2008 gün ve 2008/118 Esas, 2008/188 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 2008/11-250 Esas ve 2009/13 Karar sayılı ilamında vurgulandığı üzere; manevi zararın hükmün açıklanmasının geri bırakılması kurumunun değerlendirilmesinde esas alınamayacağı, sarkıntılık suçundan dolayı açılan kamu davasına konu olayda maddi zararın da söz konusu olmadığı nazara alınmadan mahkemece yasal olmayan yetersiz gerekçeyle sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 14.03.2011 tarihinde oybirliğiyle karar verildi.
