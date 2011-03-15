@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/11942 E. , 2011/3956 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, davalılar ile kardeş olduklarını ve aralarında 19.11.2003 tarihinde miras taksim sözleşmesi yaptıklarını, sözleşme ile tarafların derdest davalardan feragat edecekleri ve birbirlerinden yargılama gideri ve vekalet ücreti istemiyeceğinin kararlaştırıldığını, bu sözleşmenin imzalanmasından sonra davalıların isteği ile ve sonradan iade edilmek üzere 6.000.00 TL.nı davalıların avukatına avukatlık ücreti olarak ödediğini, ayrıca davalı ...'ye tapudaki intikal işlemleri sırasında elden 1500 TL ödünç verdiğini, bu paraların iade edilmediğini ileri sürerek 7.500.00 TL.nın davalılardan tahsilini istemiştir.
+Davalılar davaya cevap vermemişler, duruşmada ise davanın reddini dilemişlerdir.
+Mahkemece, tarafların kardeş olmaları nedeniyle olayda tanık dinlenebileceği gerekçesiyle tanıklar dinlenmiş, davacının ödünç verdiğini ispat edemediği gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-Davacı eldeki davada, davalılarla yaptıkları yazılı sözleşme ile tarafların derdest davalar nedeniyle
+2010/11942-2011/3956
+birbirlerinden avukatlık ücreti istenmeyeceğinin kararlaştırılmasına rağmen davalıların avukatına 6.000 TL ödediğini belirterek bu miktarın tahsilini istemiştir. Mahkemece, tarafların kardeş olduklarından bahisle tanık dinlenerek davacının davasını ispat edemediği gerekçesiyle dava reddedilmiştir. HUMK.nun 290.maddesinde senede bağlı olan her çeşit iddiaya karşı defi olarak ileri sürülen ve senedin hüküm ve kuvvetini ortadan kaldıracak veya azaltacak nitelikte bulunan hukuki işlemlerin tanıkla ispat edilemeyeceği hükme bağlanmıştır. Taraflar arasında, 19.11.2003 tarihinde yazılı sözleşme yapılmış olup, davacı davada bu sözleşmeye dayandığı için, taraflar kardeş olsa dahi olayda tanık dinlenmesi olanaklı değildir. Bu itibarla mahkemenin tanık beyanlarıyla davanın ispat edilemediği gerekçesine dayalı olarak 6.000 Tl.na yönelik talebi reddetmesi az yukarıda açıklanan yasa hükmüne aykırıdır. Mahkemece taraflar arasında düzenlenen 19.11.2003 tarihli sözleşme ile dosyaya sunulan diğer bilgi ve belgeler tartışılıp değerlendirilmek suretiyle hasıl olacak sonuca uygun bir karar verilmesi gerekirken, yazılı gerekçeyle hüküm kurulması usul ve yasaya aykırıdır. Bozmayı gerektiri.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; davacının diğer temyiz itirazlarının reddine; (2) numaralı bent uyarınca temyiz olunan kararın davacı yararına BOZULMASINA, peşin alınan 17.15 TL. temyiz harcının istek halinde iadesine, 15.3.2011 gününde oybirliğiyle karar verildi.
