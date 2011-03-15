@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2009/12304 E. , 2011/3509 K.
+
+"İçtihat Metni"... adına Av.... ile ....adına Av.... . aralarındaki dava hakkında .... 1.İş Mahkemesinden verilen 02/02/2009 günlü ve 638/22 sayılı hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+02.04.2001 tarihli kontrol sonucu, 23.02.1999 tarihi itibariyle %71 olarak belirlenen malüliyet derecesinin, gerek sağlık ve maluliyet işlemleri Daire Başkanlığı, gerekse 10.11.2006 tarihl....kararıyla 23.02.1999 tarihi itibariyle maluliyet derecesinin %100 olarak belirlenmesi karşısında, bu durumun, ilk peşin değerli gelire etkisi Kurumdan sorulup, buna ilişkin olarak yeniden düzenlenecek peşin sermaye değerleri tablosunun eklenmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 15/3/2011 gününde oybirliğiyle karar verildi.
