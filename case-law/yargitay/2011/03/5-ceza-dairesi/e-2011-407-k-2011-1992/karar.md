@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/407 E. , 2011/1992 K.
+
+"İçtihat Metni" Zimmet suçundan sanık ...’in yapılan yargılanması sonunda; atılı suçtan beraetine dair, ... Ağır Ceza Mahkemesinden verilen 13.12.2005 gün ve 2004/68 Esas, 2005/139 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılanlar tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 01.06.2010 gün, 2006/12111 Esas ve 2010/4136 sayılı tevdi kararı uyarınca, hükmün mahkemece hazineye tebliğinden sonra hazine vekilinin 27.08.2010 tarihli dilekçesiyle hükmü temyiz ettiği ve bu hususta Yargıtay Cumhuriyet Başsavcılığınca görüş bildirilmediğinin anlaşılması karşısında açıklanan noksanlığın giderilip ek tebliğname düzenlenmek üzere, incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 15.03.2011 günü oybirliğiyle karar verildi.
