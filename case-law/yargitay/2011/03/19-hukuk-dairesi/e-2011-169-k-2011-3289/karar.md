@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2011/169 E. , 2011/3289 K.
+
+"İçtihat Metni"Davacı ..... İnş.Turz. Gıda Nak. Orman Ürünleri San.ve Tic.Ltd.Şti. Vek.Av.... ile davalılar 1- ..... Orman Ürünleri A.Ş. Vek.Av.... 2-.......İnş.Turz.Elekt. Gıda Tekstil Kır.Tic.Ltd.Şti. aralarındaki menfi tespit davası hakkında Sakarya 1.Asliye Hukuk Mahkemesinden verilen 22.7.2010 gün ve 149-303 sayılı hükmün davalılardan ...... Orman Ürün. A.Ş. vekilince duruşmalı, davacı vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmiştir. Belli günde davacı vek.Av.... ile davalılardan ....... Orman Ürünleri A.Ş. Vek.Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten ve temyiz dilekçelerinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Mahkemenin 6.5.2008 günlü kararının hüküm kısmının 1/b maddesinde "bakiye 3.037.50.-YTL. harcın davalı .... İnşaat Turizm Elektrik Gıda Tekstil Kır.Tic.Ltd.Şti.nden tahsiline" denilmiş ve anılan bakiye karar harcının tahsili için 8.9.2009 tarihli harç tahsil müzekkeresi yazılmıştır. Ancak dosya kapsamından bu tutarın yatırıldığına dair bir belgeye rastlanılamamıştır.
+Davacı vekilince karar harç yönünden de temyiz edilmiş olduğundan 3.037.50.-TL.tutarındaki harcın yatırılıp yatırılmadığının belirlenmesi, yatırılmış ise kim tarafından yatırıldığının tespiti ile ilgili belgenin eklenmesinden sonra yeniden gönderilmek üzere dosyanın yerel mahkemesine ÇEVRİLMESİNE, 15.3.2011 gününde oybirliğiyle karar verildi.
