@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/14766 E. , 2011/1423 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi evrakta sahtecilik
+HÜKÜM : TCK.nun 158/1-j, 62, 52, 53.mad.2 yıl 6 ay hc.güvenlik tedbiri uygulaması, 20.000 YTL.apc.
+TCK.nun 204/1, 62, 53.mad.1 yıl 8 ay hc., güvenlik tedbiri uygulaması
+
+02.04.2008 günlü iddianame ile sanıklar hakkında dolandırıcılık ve resmi belgede sahtecilik suçundan açılan davada sanığın eylemlerinin nitelikli dolandırıcılık suçu kapsamında kaldığından bahisle resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından yargılanmaları için Ümraniye 3. Asliye Ceza Mahkemesi tarafından 03.04.2008 tarihinde verilen görevsizlik kararı üzerine Üsküdar 2. Ağır Ceza Mahkemesi tarafından yapılan yargılama sonucu tarafların yüzüne karşı olmak üzere 29.07.2008 gün ve 2008/171-263 Esas-Karar sayılı hüküm ile sadece nitelikli dolandırıcılık suçundan mahkumiyetine karar verilip bu hükmün sanıklar tarafından temyiz edildiği,gerekçeli kararın da 07.11.2008 tarihinde sanıklara tebliğ edildiği,ancak resmi belgede sahtecilik suçundan hüküm kurulmadığı mahkemesince farkedilerek sözlü olduğu belirtilen tebligat sonucu hazır olan katılan vekilinin huzurunda, tutuklu sanıkların yokluğunda verildiği anlaşılan 30.07.2008 günlü ek kararın sanıklara tebliği için yazılan 17.09.2008 tarihli yazı üzerine tebligat yapıldığına dair bir belgeye rastlanılmadığından yapılmışsa tebligat evrakının dosyasına konulması, aksi halde usulünce tebligat yapılarak buna ilişkin belgelerin eklenip temyiz süresi beklenerek verildiği takdirde temyiz dilekçesi ile birlikte iadesi için dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 15.03.2011 gününde oybirliğiyle karar verildi.
