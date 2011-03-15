@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2010/12713 E. , 2011/3048 K.
+
+"İçtihat Metni"MAHKEMESİ :Mersin 1. İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmediğinden mahkemece 6.6.2011 tarih ve 173-358 sayılı kararla temyiz dilekçesi reddedilmiş, red kararı yasal süre içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, haciz ve tahliye istekli başlatılan icra takibine davalı tarafça itiraz edilmemesi ve takibe konu kira borcunun ödenmemesi sebebiyle, İİK.nun 269/a maddesi uyarınca kiralananın tahliyesi istemine ilişkindir. Mahkemece kiralananın tahliyesine ilişkin kesin olarak karar verilmiş, davalının kararı temyiz etmesi üzerine mahalli mahkemece 6.7.2010 günlü ek karar ile kararın temyize açık olmadığından bahisle temyiz talebinin reddine karar verilmiş, davalı tarafça iş bu kararda süresinde temyiz edilmiştir. Talep tahliyeye ilişkin olup, mahkemece de tahliye kararı verilmiş olduğundan kararın temyizi kabil kararlardan olması sebebiyle yerel mahkemenin 6.7.2010 gün 2010/173-358 sayılı Ek kararının bozularak kaldırılmasına oy birliği ile karar verilip, dosyadaki bütün kağıtlar okundu, gereği görüşülüp düşünüldü.
+Tarafların karşılıklı iddia ve savunmalarına dayandıkları belgelere temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun kararın ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 15.3.2011 tarihinde oybirliğiyle karar verildi.
