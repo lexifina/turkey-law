@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/15553 E. , 2011/3944 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davalı ... yönünden davanın kabulüne, diğer davalı ... Sigortalar Kurumu hakkındaki davanın reddine yönelik olarak verilen hükmün süresi içinde davalı ... avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+Davacı şirket, Sosyal Sigortalar Kurumu ... İhtisas Hastanesinin ihtiyacı nedeniyle Kamu İhale Kanununun 22/d maddesine göre 50 kutu Taotere adlı ilacın Hastaneye teslim edildiğini, daha sonra da aynı ilaçtan 27 kutu daha olmak üzere toplam 77 kutu ilacın teslim edilmiş olmasına rağmen, sadece 25 kutu ilaç bedelinin ödendiğini, geriye kalan 52 kutu ilaç bedelinin ise ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, şimdilik 6.000,00 TL’nin reeskont faizi ile birlikte davalılardan tahsilini istemiş, 15.10.2008 tarihli ıslah dilekçesi ile de, talep miktarını 54.774,00 TL’ye çıkarmıştır.
+Davalılar, davanın reddini dilemiştir.
+Mahkemece, Sosyal Sigortalar Kurumu aleyhine açılan davanın husumet nedeniyle reddine, ... aleyhine açılan davanın ise kabulüne, 6.000,00 TL alacağın dava tarihinden, 39.774,00 TL alacağın ise ıslah tarihi olan 15.10.2008 tarihinden itibaren değişen oranlarda reeskont faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı ... Bakanlığının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2010/15553-2011/3944
+2-Davalı ..., 492 sayılı Harçlar Yasasının 13/j maddesi gereğince harçtan muaftır. Dava, davalı aleyhine kabul edildiğine göre, başlangıçta davacıdan alınan peşin harcın talep halinde davacıya iadesine, karar ve ilam harcı alınmasına yer olmadığına karar verilmesi gerekirken, yazılı şekilde peşin harcın ve kara ve ilam harcının davalı ... Bakanlığından tahsiline karar verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK.nun 438/7. maddesi gereğidir.
+SONUÇ: Birinci bent gereğince davalının diğer temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz edilen kararın ‘Hüküm’ başlıklı bölümünün (2) ve (3) no’lu bentlerinin tamamen karardan çıkarılarak, yerine tek bir bent halinde, (Davacıdan alınan peşin harcın talep halinde davacıya iadesine, davalı harçtan muaf olduğundan karar ve ilam harcı alınmasına yer olmadığına) sözlerinin yazılmasına, hükmün düzeltilmiş bu şekli ile ONANMASINA, 15.3.2011 gününde oybirliğiyle karar verildi.
