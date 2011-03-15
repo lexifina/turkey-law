@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/2526 E. , 2011/1553 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 131 ada 100 parsel sayılı 8.688,15 m2 yüzölçümündeki taşınmaz tevzi kayıtlarına, miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı Hazine taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğunu öne sürerek taşınmazların Hazine adına tescili veya mera olarak sınırlandırılması istemiyle dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tesciline karar verilmiş; hüküm davacı Hazine tarafından temyiz edilmiştir.
+Davaya konu 131 ada 100 parsel sayılı taşınmazın, davalıya ait 1929 tarihli tapu kaydının kapsamında kaldığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 15.03.2011 gününde oybirliği ile karar verildi.
