@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11799 E. , 2011/2010 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanıklar ... ve ... haklarında yapılan yargılama sırasında; Ankara 5. Ağır Ceza Mahkemesi ile Ankara 12. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 12. Sulh Ceza Mahkemesinin 16.06.2010 gün ve 2009/843 Esas, 2010/970 Karar sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.03.2011 tarihinde oybirliğiyle karar verildi.
