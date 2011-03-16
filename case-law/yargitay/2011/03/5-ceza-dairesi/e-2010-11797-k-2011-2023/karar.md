@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11797 E. , 2011/2023 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanık ...'ün yargılanması sırasında; Adana 2. Ağır Ceza Mahkemesiyle, Adana 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 2. Ağır Ceza Mahkemesinin 24.05.2010 gün ve 2010/235 E. 2011/238 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.03.2011 tarihinde oybirliğiyle karar verildi.
