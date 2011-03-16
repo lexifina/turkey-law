@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11840 E. , 2011/2042 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve 4926 sayılı Yasaya aykırılık suçlarından sanık ...'ın yargılanması sırasında; İskenderun 1. Asliye Ceza Mahkemesiyle, İskenderun Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun Ağır Ceza Mahkemesinin 26.1.2010 gün ve 2010/93 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.3.2011 tarihinde oybirliğiyle karar verildi.
