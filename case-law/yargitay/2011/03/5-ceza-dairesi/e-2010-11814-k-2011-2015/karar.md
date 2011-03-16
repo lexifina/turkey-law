@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11814 E. , 2011/2015 K.
+
+"İçtihat Metni"Hırsızlık suçundan sanıklar ... ile ... haklarında yapılan yargılama sırasında; Mersin 6. Asliye Ceza Mahkemesi ile Tarsus 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus 2. Asliye Ceza Mahkemesinin 20.04.2010 gün ve 2010/270 E. 2010/327 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.03.2011 tarihinde oybirliğiyle karar verildi.
