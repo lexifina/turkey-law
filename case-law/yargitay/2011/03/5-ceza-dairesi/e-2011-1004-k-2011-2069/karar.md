@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/1004 E. , 2011/2069 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ...'ın yargılanmaları sırasında; Kırşehir Ağır Ceza Mahkemesiyle, Kırşehir 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Kırşehir 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırşehir Ağır Ceza Mahkemesinin 29.9.2010 gün ve 2010/146 E. 2010/81 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.3.2011 tarihinde oybirliğiyle karar verildi.
