@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/3886 E. , 2011/1608 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 106 ada 9 parsel sayılı 22842,70 m2 yüzölçümündeki taşınmaz davalı ... adına, aynı ada 12 parsel sayılı 12776,56 m2 yüzölçümündeki taşınmaz davalı ... adına kazandırıcı zamanaşımı zilyetliğine dayanılarak tespit edilmiştir. Davacı ... miras yoluyla gelen hakka dayanarak dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazların davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 106 ada 9 ve 12 parsel sayılı taşınmazların 11.01.2011 tarihli celsede davacı adına tescili konusunda tarafların sulh oldukları dosya içeriği ile belirlenmiştir. Taraflar arasında yapılan sulh anlaşması usulün 151. maddesi hükmü uyarınca davacı tarafça belgelendirilmiştir. Sulhten dönmeyi haklı gösterecek herhangi bir neden de ileri sürülmemiştir.
+Mahkemece bu olgular gözönüne alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davalı ...'nun yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile fazla alınan 239,00 TL harcın istek halinde hükmü temyiz eden davalıya iadesine, 16.03.2011 gününde oybirliği ile karar verildi.
