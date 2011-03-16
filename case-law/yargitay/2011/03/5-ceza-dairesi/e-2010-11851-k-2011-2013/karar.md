@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11851 E. , 2011/2013 K.
+
+"İçtihat Metni"Kasten yaralama ve hırsızlık suçlarından sanıklar ... ile ... haklarında yapılan yargılama sırasında, Diyarbakır 3. Ağır Ceza Mahkemesi ile Diyarbakır 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 3. Ağır Ceza Mahkemesinin 20.04.2010 gün ve 2010/173 E. 2010/212 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.03.2011 tarihinde oybirliğiyle karar verildi.
