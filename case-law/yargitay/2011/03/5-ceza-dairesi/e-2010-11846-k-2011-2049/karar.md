@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11846 E. , 2011/2049 K.
+
+"İçtihat Metni"Hukuki alacağını tahsil için tehdit suçundan sanıklar ... ve ...'nin yargılanmaları sırasında; Silivri Ağır Ceza Mahkemesiyle, Silivri 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Silivri 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri Ağır Ceza Mahkemesinin 3.8.2010 gün ve 2010/145 E. 2010/120 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.3.2011 tarihinde oybirliğiyle karar verildi.
