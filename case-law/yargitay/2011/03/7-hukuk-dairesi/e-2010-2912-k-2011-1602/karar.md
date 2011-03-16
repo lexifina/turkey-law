@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/2912 E. , 2011/1602 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyize konu 105 ada 5 parsel sayılı 1276,90 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu, davalı lehine kazanma koşullarının gerçekleşmediğini ileri sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 105 ada 5 parsel sayılı taşınmazın 3402 sayılı Kadastro Kanununun 16/A maddesi hükmünde öngörülen hizmet mallarından olduğu, halen köy konağı ve bahçesi olarak kullanıldığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 16.03.2011 gününde oybirliği ile karar verildi.
