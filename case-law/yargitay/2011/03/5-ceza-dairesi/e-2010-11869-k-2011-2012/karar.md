@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11869 E. , 2011/2012 K.
+
+"İçtihat Metni"Kasten yaralama, hırsızlık, hakaret ve görevi yaptırmamak için direnme suçlarından sanık ... hakkında yapılan yargılama sırasında, Elmalı Ağır Ceza Mahkemesi ile Elmalı Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Elmalı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elmalı Asliye Ceza Mahkemesinin 08.04.2010 gün ve 2009/457 E. 2010/219 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.03.2011 tarihinde oybirliğiyle karar verildi.
