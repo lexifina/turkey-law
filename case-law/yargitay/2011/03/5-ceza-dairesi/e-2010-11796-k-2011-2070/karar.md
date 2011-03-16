@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11796 E. , 2011/2070 K.
+
+"İçtihat Metni"İthali bazı şartlara ve belgelere tabi bulunan eşyayı aldatıcı işlem ve davranışlarla ithal etmek suçundan sanıklar ... ve arkadaşları hakkında verilen idari para cezasına itiraz üzerine ... 3. Sulh Ceza Mahkemesiyle, ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre ... 1. Ağır Ceza Mahkemesince itiraz üzerine verilen karar kesin olup, ortada çözümü gereken bir uyuşmazlık bulunmadığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.3.2011 tarihinde oybirliğiyle karar verildi.
