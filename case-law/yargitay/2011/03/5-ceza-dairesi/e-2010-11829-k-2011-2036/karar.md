@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11829 E. , 2011/2036 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ...'in yargılanması sırasında; Erciş Ağır Ceza Mahkemesi, ... Ağır Ceza Mahkemesi ve Van 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi ve Van 1. Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Erciş Ağır Ceza Mahkemesinin 10.6.2010 gün ve 2010/134 E. 2010/170 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.3.2011 tarihinde oybirliğiyle karar verildi.
