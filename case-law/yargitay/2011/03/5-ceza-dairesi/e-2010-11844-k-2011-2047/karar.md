@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11844 E. , 2011/2047 K.
+
+"İçtihat Metni"Memur olmayan kimsenin resmi belgede sahteciliği suçundan sanık ...'ın yargılanması sırasında; Erzurum 2. Asliye Ceza Mahkemesiyle, Erzurum 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzurum 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 2. Asliye Ceza Mahkemesinin 16.2.2010 gün ve 2009/587 E. 2010/87 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.3.2011 tarihinde oybirliğiyle karar verildi.
