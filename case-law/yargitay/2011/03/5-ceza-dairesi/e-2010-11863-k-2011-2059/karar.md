@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11863 E. , 2011/2059 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'in yargılanması sırasında; Osmaniye 1. Asliye Ceza Mahkemesiyle, Osmaniye 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Osmaniye 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Osmaniye 1. Asliye Ceza Mahkemesinin 8.7.2010 gün ve 2010/558 E. 2010/479 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.3.2011 tarihinde oybirliğiyle karar verildi.
