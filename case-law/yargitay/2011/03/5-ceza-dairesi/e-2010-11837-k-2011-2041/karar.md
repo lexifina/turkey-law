@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11837 E. , 2011/2041 K.
+
+"İçtihat Metni"Dikkatsizlik ve tedbirsizlikle yaralama ve ölüme neden olma suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; İskenderun Ağır Ceza Mahkemesiyle, İskenderun 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun 3. Asliye Ceza Mahkemesinin 26.1.2009 gün ve 2005/965 E. 2009/33 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.3.2011 tarihinde oybirliğiyle karar verildi.
