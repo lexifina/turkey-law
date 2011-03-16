@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11864 E. , 2011/2060 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ...'nın yargılanması sırasında; Bartın Ağır Ceza Mahkemesiyle, Bartın Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bartın Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bartın Ağır Ceza Mahkemesinin 17.02.2009 gün ve 2009/60 E. 2009/39 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.03.2011 tarihinde oybirliğiyle karar verildi.
