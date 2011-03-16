@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11813 E. , 2011/2030 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma ve eziyet suçlarından sanık ...'ın yargılanması sırasında; ... Ağır Ceza Mahkemesiyle, Serik 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Serik 1. Asliye Ceza Mahkemesinin 25.03.2010 gün ve 2006/329 E. 2010/151 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.03.2011 tarihinde oybirliğiyle karar verildi.
