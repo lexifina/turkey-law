@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2008/3957 E. , 2011/2583 K.
+
+"İçtihat Metni"
+
+Mütecaviz sarhoşluk suçundan sanık...'in, 765 sayılı Türk Ceza Kanunu'nun 572/1, 647 sayılı Cezaların İnfazı Hakkında Kanun'un 4.maddeleri uyarınca 345.960.000 Türk lirası hafif para cezası ile cezalandırılmasına dair, Gebze l.Asliye Ceza Mahkemesinin 18.05.2004 tarihli ve 2003/142 esas 2004/318 sayılı kararının infazı sırasında, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanunu'nun ve 5326 sayılı Kabahatler Kanunu'nun lehe hükümlerinin uygulanması talebinin reddine, eski hükmün aynen infazına ilişkin, aynı Mahkemenin 22.06.2005 tarihli ve 2005/301 müteferrik sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 14.02.2008 gün ve 9581 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 14.03.2008 gün ve KYB. 2008-42455 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+5237 sayılı Türk Ceza Kanunu'nda düzenlenmeyen saldırgan sarhoşluk suçunun Kabahatlar Kanunu'nda düzenlendiği ve idari bir yaptırım gerektirdiğinin anlaşılması karşısında, sanık hakkında, yeni kanunlarda daha lehe hükümlerin olduğu gözetilmeden yazılı şekilde eski hükmün aynen infazına karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+İddianamedeki anlatılan eylemlerin cezalarının ağırlık derecesine, hükmün konusuna ve Yargıtay kanunun 14.maddesine göre, kararı inceleme görevi Yargıtay Yüksek 2.Ceza Dairesine ait bulunduğundan dosyanın anılan daireye sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.03.2011 günü oybirliğiyle karar verildi.
