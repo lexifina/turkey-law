@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11877 E. , 2011/2067 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yargılanması sırasında; ... Ağır Ceza Mahkemesiyle, Didim (Yenihisar) Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Didim (Yenihisar) Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 23.3.2010 gün ve 2010/128 E. 2010/124 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.3.2011 tarihinde oybirliğiyle karar verildi.
