@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11792 E. , 2011/2020 K.
+
+"İçtihat Metni"4733 sayılı Yasaya aykırılık suçundan sanık ...'ın yargılanması sırasında; ... 1. Asliye Ceza Mahkemesi, ... 2. Asliye Ceza Mahkemesiyle, Diyadin Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi isteğiyle gönderilen dosya Yargıtay C.Başsavcılığının tebliğnamesiyle Daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ... 1. Asliye Ceza Mahkemesi, ... 2. Asliye Ceza Mahkemesi ile Diyadin Asliye Ceza Mahkemesi arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yeri CMK.nun 17. maddesi uyarınca müşterek görevli Ağır Ceza Mahkemesi olduğundan, dosyanın incelenmeksizin gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16.03.2011 tarihinde oybirliğiyle karar verildi.
