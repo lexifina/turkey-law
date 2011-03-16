@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/1838 E. , 2011/1563 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/84202
+
+...'ı kasten öldürmeye teşebbüsten sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 26.02.2007 gün ve 258/14 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1)Sanığın mağduru, sağ subkostal bölge midklavikular hat üzerinde batına nafiz, sol el 2. parmakta ve sağ alt bacak tibia üzerinde olacak şekilde tabanca ile yaraladığı, batına nafiz karaciğer yaralanmasına, sağ böbreğin hilusunda iki küçük damarda kanamaya neden olan yaralanması nedeniyle mağdurun hayati tehlike geçirdiği ve yaralanmasının basit tıbbi müdahale ile giderilemez nitelikte olduğunun belirlendiği anlaşılmakla, teşebbüs nedeniyle 5237 sayılı TCK.nun 9 yıldan 15 yıla kadar hapis cezası öngören 35. maddesi uyarınca yapılan uygulama sırasında, zarar ve tehlikenin ağırlığı nazara alınarak üst sınıra yaklaşılarak ceza verilmesi yerine 10 yıl hapis cezası verilerek eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2)Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin eksik inceleme ile karar verildiğine, sübuta, suç vasfına, delillerin takdirinde hata yapıldığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 16/03/2011 gününde oybirliği ile karar verildi.
