@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4875 E. , 2011/1329 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 469 parsel sayılı 3044,69 metrekare yüzölçümündeki taşınmaz, Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından davalılar Hazine ve .... Köyü Tüzel Kişiliği aleyhine Asliye Hukuk Mahkemesinde açılan tapu iptali ve tescil davası davaya konu olan parsel hakkında tutanak düzenlenmiş olması nedeniyle görevsizlik kararı verilerek Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davanın kabulüne, dava konusu taşınmazın davacı adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+3402 sayılı Kadastro Kanunu'nun 27. maddesi hükmü uyarınca kadastro hakimi genel mahkemelerden gelen dava dosyaları ile kadastro tutanağını birleştirip aynı kanunun 11. maddesi hükmünce askı ilanı yaptırmak zorundadır. İlan süresi bitmeden duruşmaya başlanamaz. Somut olayda dosyada, mahkemece anılan madde hükmüne uygun biçimde askı ilanı yaptırıldığına ilişkin bir belge bulunmadığından mahkemece duruşma açılıp, yargılamaya devam olunarak davanın esası hakkında hüküm kurulmuş olması isabetsiz olup davalı Hazine temsilcisinin temyiz itirazları bu nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, 17.03.2011 gününde oybirliğiyle karar verildi.
