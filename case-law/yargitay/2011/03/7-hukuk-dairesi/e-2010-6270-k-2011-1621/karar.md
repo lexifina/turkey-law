@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2010/6270 E. , 2011/1621 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ve birleşen davanın davacıları ..., ..., ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava ve birleşen dava mirasçılık belgesinin iptali ile yenisinin verilmesi istemine ilişkindir.
+Mahkemece, asıl davanın kabulüne, birleşen davanın ise reddine karar verilmiş ise de, varılan sonuç davanın niteliğine ve yasal düzenlemelere uygun düşmemiştir.
+Dosya içeriğinde toplanan delillerden miras bırakan ... ile davacı ve birleşen davanın davalısı ... arasında Denizli 1.Sulh Hukuk Mahkemesinin 1979/405-406 E.K. sayılı kararı ve Denizli 1.Noteri tarafından 20.06.1979 tarih 20060 yevmiye nolu düzenlenme suretiyle evlatlık sözleşmesi yapıldığı, bu sözleşmenin iptali için Denizli 1.Aile Mahkemesine birleşen davanın davacıları tarafından dava açıldığı, mahkemece evlatlık sözleşmesinin iptali isteminin reddine karar verildiği ancak temyiz edilmesi nedeniyle kesinleşmediği anlaşılmaktadır.
+Evlatlık sözleşmesinin iptali istemiyle açılan davada davanın kabulüne ve evlatlık sözleşmesinin iptaline karar verilmesi halinde davalının mirasçılık sıfatının kalmayacağı, anılan davada verilecek kararın görülen bu davanın sonucunu etkileyeceği kuşkusuzdur.
+Hal böyle olunca anılan dosyada açılan davanın bekletici sorun yapılması, sonucunun beklenmesi, daha sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde hüküm verilmesi isabetsiz, asıl davanın davalıları ve birleşen davanın davacıları ..., ..., ...'nin temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün BOZULMASINA, peşin ödenen 91.05 TL temyiz harcının istek halinde temyiz edenlere iadesine, 17.03.2011 gününde oybirliği ile karar verildi.
