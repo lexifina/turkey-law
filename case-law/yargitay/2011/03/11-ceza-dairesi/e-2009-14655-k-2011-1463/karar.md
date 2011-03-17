@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2009/14655 E. , 2011/1463 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahtecilik suçunun suç vasfında vaki değişiklik nedeniyle "özel belgede sahtecilik"
+HÜKÜM : CMK.nın 223/8.mad.ger.kamu davasının düşürülmesi
+
+Gerekçeli karar başlığında yanlış gösterilen suç tarihinin 7.12.1999 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “Resmi belgeyi bozmak suçunun vasfındaki değişiklik nedeniyle özel belgede sahtecilik” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu 765 sayılı TCK.nun 102/4.maddesinde öngörülen 5 yıllık asli dava zamanaşımının, suç tarihinden iddianamenin düzenlendiği 02.10.2006 tarihine kadar gerçekleştiği gerekçeleri gösterilerek mahkemece kabul ve taktir kılınmış ise de; kamu davasının anılan madde uyarınca ortadan kaldırılmasına karar verilmesi gerekirken, yazılı şekilde CMK.nun 223/8.madde ve fıkrası uyarınca düşürülmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 Sayılı Yasanın 8/2 maddesi gereğince uygulanması gereken 1412 Sayılı CMUY.nın 321.maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı yasanın 322.maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan “ Kamu davasının düşürülmesine (m.223/8) ibaresinin hüküm fıkrasından çıkarılıp, “765 Sayılı TCK.nun 102/4 maddesi uyarınca kamu davasının ortadan kaldırılmasına” denilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 17.03.2011gününde oybirliğiyle karar verildi.
