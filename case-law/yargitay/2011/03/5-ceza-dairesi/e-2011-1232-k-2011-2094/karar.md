@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/1232 E. , 2011/2094 K.
+
+"İçtihat Metni" Zimmet ve sahtecilik suçlarından sanık ...'nün yapılan yargılanması sonunda; görevi kötüye kullanma ve sahtecilik suçlarından mahkümiyetine ilişkin kurulan hükümlere karşı sanığın vaki temyiz talebinin reddine dair, İzmir 5. Ağır Ceza Mahkemesinden verilen 06.04.2010 gün ve 2008/153 Esas, 2009/313 sayılı Ek Kararın süresi içinde Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 11. Ceza Dairesinin görevsizlik kararı ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Gerekçesi gösterilmek suretiyle verilen temyiz isteminin reddine dair karar usul ve kanuna uygun olduğundan yerinde görülmeyen sanığın temyiz itirazlarının reddiyle kararın ONANMASINA, 17.03.2011 tarihinde oybirliğiyle karar verildi.
