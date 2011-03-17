@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2010/2003 E. , 2011/1626 K.
+
+"İçtihat Metni"
+1-Davaya konu 128 ada 70 parsel sayılı taşınmazın tespit tutanak aslı ile varsa dayanağı tapu kaydının Tapu Sicil Müdürlüğünden, vergi kaydının Devlet Arşivleri Genel Müdürlüğünden, dava konusu ise dava dosyasının mahkemesinden,
+2-Yunak Kadastro Mahkemesi’nin 2006/133-2008/83 E-K sayılı dava dosyanın mahkemesinden,
+3-Dava ve temyize konu taşınmazlara komşu 123 ada 1, 2, 3, 11, 13, 18 ve 25, 101 ada ve 76 parsel sayılı taşınmazların tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Devlet Arşivleri Genel Müdürlüğünden, dava konusu iseler dava dosyalarının mahkemesinden,
+4-Davacı tarafın tutunduğu 1937 tarih ve 129 sayılı vergi kaydının Devlet Arşivleri Genel Müdürlüğünden,
+5-Dava ve temyize konu 128 ada 70, 101 ada 39, 40, 41, 67, 72, 73, 78, 79, 80 ve 123 ada 17 parsel sayılı taşınmazların bulunduğu bölgede 4753 ve 5618 Sayılı Yasalar uyarınca yapılan mera tahsis haritası ve belgeleri ile birlikte, dava ve temyize konu taşınmazların hangi tevzii parselleri kapsamında kaldıkları belirlenerek Toprak Tevzii çalışmaları sonucu oluşan bu tevzii parsellerine ait belirtmelik tutanaklarının, tablendikatiflerinin ve haritalarının bulunduğu yerden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 17.03.2011 gününde oybirliği ile karar verildi.
