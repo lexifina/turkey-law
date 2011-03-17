@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/1458 E. , 2011/3318 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar Dairemizin 9.11.2010 gün ve 8246-12332 sayılı ilamı ile temyiz isteminin reddine karar verilmesi üzerine bu defa davacı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Hükmün, davacı vekiline mahkemede düzenlenen tebliğ-tebellüğ belgesi ile 15.6.2010 tarihinde tebliğ edildiği, davacı vekilinin 2.7.2010 tarihinde vermiş olduğu temyiz dilekçesinin yasal 8 günlük temyiz süresi geçtikten sonra verildiği gerekçesiyle temyiz isteminin reddine karar verilmiş idi ancak dosya arasındaki belgelerden tebliğ-tebellüğ belgesi ile hüküm tebliğinin davacı vekiline değil,davalı vekilinin stajyerine yapıldığı,davacı vekiline usulüne uygun hüküm tebliğ edilmediği,bu nedenle davacı vekilinin temyiz isteminin süresinde olduğu bu defaki incelemeden anlaşılmakla davacı kiralayanın karar düzeltme isteğinin kabulü ile dairemizin temyiz isteğinin reddine ilişkin kararının kaldırılmasına karar verildi. Dosya incelendi.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir usulsüzlük bulunmamasına göre davacının temyiz itirazları yerinde görülmemiştir.
+SONUÇ:Davacı kiralayanın karar düzeltme isteğinin kabulü ile Dairemizin 09.11.2010 gün ve 8246-12332 sayılı temyiz isteminin reddine ilişkin kararının kaldırılarak usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı harcın karar düzeltme isteyenden alınmasına 17.03.2011 tarihinde oybirliğiyle karar verildi.
