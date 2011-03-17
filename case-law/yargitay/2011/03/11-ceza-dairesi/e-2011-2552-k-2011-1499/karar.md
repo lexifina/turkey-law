@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/2552 E. , 2011/1499 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Sanığın gıyabında verilen hükmün tebliği için bir başka cezasının infaz edildiği Çankırı Kapalı Cezaevi İnfaz Kurumu Müdürlüğü’ne gönderildiği,sanığın adı geçen infaz kurumunda bulunmadığından tebliğin yapılamadığı,sanığın sorgusunda beyan ettiği adrese çıkartılan tebligatın bila tebliği üzerine sulh ceza mahkemesinde beyan ettiği adrese 7201 sayılı Tebligat Kanunu’nun 35.maddesi gereği tebligat yapılarak hükmün kesinleştirilip infaza verildiği,sanığın 03.03.2009 havale tarihli temyiz dilekçesini ise Sincan 2.nolu L Tipi Kapalı Ceza İnfaz Kurumu vasıtasıyla gönderdiği,dosya kapsamından temyiz isteminin reddine konu 27.03.2008 gün ve 2004/1202 esas,2008/197 karar sayılı mahkumiyet hükmünün sanığa tebliğ edilip edilmediği ve T.K.35.maddesi uyarınca tebliğatın yapıldığı 10.10.2008 tarihinde sanığın başka suçtan cezaevinde bulunup bulunmadığı anlaşılamadığından;öncelikle temyize konu anılan hükmün infazına başlandığında infaz merciince sanığa tebliğ edilip edilmediği ve sanığın hangi tarihler arasında cezaevinde bulunduğu araştırılıp varsa tebligat evrakının ve infaz durumuna ilişkin belgenin eklenmesinden ve bu belgelere göre ek tebliğname düzenlenmesinden sonra dosyanın iadesinin temini amacıyla Yargıtay C.Başsavcılığına TEVDİİNE, 17.03.2011 gününde oybirliğiyle karar verildi..
