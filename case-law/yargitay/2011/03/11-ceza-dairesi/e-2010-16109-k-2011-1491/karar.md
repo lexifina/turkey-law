@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/16109 E. , 2011/1491 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 1- Sanık ...: TCY.nın 503/1, 62, 522.mad.gereğince; 2 yıl 8 ay hapis ve 101.333.00 YTL.apc.
+2- Sanıklar ... ve Sebiye Aygören: TCY.nın 503/1, 62, 522, 81/1.mad.gereğince: 3 yıl hapis ve 113.999.00 YTL.apc.
+
+Yargıtay Ceza Genel Kurulu'nun 20.02.2007 gün, 46/39 ve 29.05.2007 gün, 114/113 sayılı kararlarında da açıklandığı üzere, 5271 sayılı CMK.nun 232.maddesinin 6.fıkrası uyarınca, hüküm fıkrasında kanun yollarına başvurma olanağı bulunup bulunmadığı, başvuru olanağı varsa süresi ve merciinin tereddüte yer vermeyecek şekilde açıkça gösterilmesinin gerektiği, aynı Kanunun 34.maddesinin 2.fıkrasında da, kararlarda başvurulabilecek kanun yolu, süresi mercii ve şekillerinin gösterilmesinin zorunlu olduğu, yerel mahkeme kararında ise, kanun yoluna başvuru süresinin ne zaman işlemeye başlayacağı hususunun kuşkuya yer bırakmayacak şekilde gösterilmediği cihetle, yokluğunda verilen hükmün, katılan ... vekiline, aynı yasanın 232/6 ve 34/2.maddeleri uyarınca başvurulabilecek kanun yolu, süresi, süre başlangıcı, mercii ve şekilleri gösterilmek suretiyle tebliğ olunduğuna dair dosyada belgeye rastlanılmadığından, anılan şekilde tebligat olunduğuna dair dosyada belgeye rastlanılmadığından, anılan şekilde tebligat yapılmışsa belgesinin dosyaya konulması, aksi halde anılan şekilde usulünce tebligatın yapılması ve buna dair belge ile verilmesi halinde adı geçen katılan vekilinin temyiz dilekçesinin eklenerek iadesi için dosyanın mahalline gönderilmek ve bu dilekçe ile ilgili olarak ek tebliğname düzenlenmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 17.03.2011 gününde oybirliğiyle karar verildi.
