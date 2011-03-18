@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/2696 E. , 2011/1648 K.
+
+"İçtihat Metni"
+Davalı ...'e ait 31.03.2010 havale tarihli temyize cevap dilekçesi temyiz dilekçesi mahiyetindedir. 492 sayılı Harçlar Kanunu gereğince ödenmesi gerekli harçlar ödenmedikçe müteakip usuli işlemler yapılamaz. Bu nedenle temyiz harcı yatırılmış ise buna ilişkin makbuzun dosya içerisine konulması, yatırılmamış ise harcın yatırılması için hükmü temyiz eden davalı tarafa meşruhatlı davetiye (muhtıra) çıkarılması, çıkartılacak davetiyede harç yatırılmadığı takdirde temyizden vazgeçmiş sayılacağının hatırlatılması, bu konuda kesin süre verilmesi, dosyanın bizzat hakim tarafından titizlikle incelenmesi, harçların kontrol edilmesi, gereksiz yazışma ve masraf kaybına neden olunmaması, daha sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 18.03.2011 gününde oybirliği ile karar verildi.
