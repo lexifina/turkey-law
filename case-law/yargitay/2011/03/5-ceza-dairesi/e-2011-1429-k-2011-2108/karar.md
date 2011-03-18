@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/1429 E. , 2011/2108 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanık ...'un yapılan yargılanması sonunda; atılı suçtan mahkümiyetine ve hükmün açıklanmasının geri bırakılmasına dair, ... 3. Asliye Ceza Mahkemesinden verilen 18.03.2009 gün ve 2008/466 Esas, 2009/82 sayılı Kararın süresi içinde Yargıtay’ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü
+Sanık hakkında atılı suçtan verilen mahkümiyet hükmünün açıklanmasının geri bırakılmasına dair karar, 5271 sayılı CMK.nun 231/12. maddesi karşısında itiraza tabi olup temyizi mümkün bulunmadığı ve sanığın itirazının merciince değerlendirilip bir karar verildiği anlaşılmakla; incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.03.2011 tarihinde oybirliğiyle karar verildi.
