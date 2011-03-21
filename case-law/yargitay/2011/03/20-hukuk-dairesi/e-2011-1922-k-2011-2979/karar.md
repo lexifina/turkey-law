@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2011/1922 E. , 2011/2979 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ile davalılardan ... ve ... Belediye Başkanlığı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+... Köyü 6823 ada 4 parsel sayılı 961,71 m2 yüzölçümündeki taşınmaz, 2002 yılında yapılan imar uygulaması ile davalılar adına tapuya tescil edilmiştir. Davacı ... Yönetimi, taşınmazın kesinleşen orman kadastro sınırları içinde kaldığını ve orman sayılan yerlerden olduğunu iddia ederek, tapusunun iptali ve orman niteliği ile Hazine adına tescili ve davalıların elatmasının önlenmesi istemiyle dava açmıştır. Mahkemece, davalı ...'nin dava tarihinden önce öldüğü ve ölü kişi aleyhine dava açılamayacağından dava koşulu bulunmaması nedeniyle bu davalı aleyhine açılan davanın reddine, davalılar ... Belediyesi, ... ve Hazine aleyhine açılan davanın kabulü ile 6823 ada 4 parselin (A1) ve (A2) ile gösterilen bölümlerinde bu davalılar adına kayıtlı olan pay tapu kaydının iptali ile orman niteliğinde Hazine adına tesciline ve davalıların elatmalarının önlenmesine karar verilmiş, hüküm davacı ... Yönetimi ile davalılardan ... ve ... Belediye Başkanlığı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu iptali tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 20.02.2002 - 20.08.2002 tarihleri arasında ilanı yapılarak kesinleşen orman kadastrosu bulunmaktadır.
+Dava konusu parsel paylı olarak davalılar adına kayıtlıdır. Paydaşlardan biri dava tarihinden önce ölmüştür. Mahkemece, taşınmazın krokide (A1) ve (A2) ile gösterilen kısımlarının niteliğinin orman olduğu kabul edilmiştir. Orman nitelikli taşınmazın bir kısım payının cinsinin orman, bir kısım payının da arsa olarak tapuda kayıtlı olması tapu tekniğine uygun değildir. Taşınmazın niteliği orman olmasa idi paydaşlardan biri hakkında dava koşulu bulunmadığından 04.05.1978 gün ve 4/5 Sayılı İçtihadı Birleştirme Kararı gereğince o paydaş hakkındaki davanın reddine karar verilmesi doğru olacaktı. Nevar ki; taşınmazın niteliği ve kamu düzeni buna engeldir. Mahkeme kararının bu haliyle infazı mümkün değildir (H.G.K.'nun 06.02.2008 gün 2008/20-56-100 sayılı kararı).
+O halde; davacı ... Yönetimine ölü olan tapu maliki ... mirasçılarına karşı dava açması için önel verilmeli, açtığı dava bu dava ile birleştirilerek taraf oluşturulduktan sonra istek hakkında bir karar verilmelidir.
+SONUÇ : Yukarıda açıklanan nedenlerle; davacı ... Yönetimi ve davalılar ... Belediye Başkanlığı ve ...'nın temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer yönlerin bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde yatıranlara iadesine 21/03/2011 günü oybirliği ile karar verildi.
