@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2007/17244 E. , 2011/2655 K.
+
+"İçtihat Metni"
+
+Ruhsatsız içki satmak suçundan sanık ...'ün, 4733 sayılı Tütün Kanunu'nun 8/2. maddesi gereğince 1.000.000 Yeni Türk lirası adli para cezası, sanık ...'ün ise anılan Kanun'un 86/2-3. maddesi gereğince 500.00 Yeni Türk lirası adli para cezası ile cezalandırılmalarına dair, Küçükçekmece 6.Asliye Ceza Mahkemesinin 17/04/2007 tarihli ve 2005/622 esas, 2007/346 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 06.11.2007 gün ve 56176 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 05.12.2007 gün ve KYB. 2007/250911 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Ruhsatsız içki satmak suçundan sanık ... ve ... haklarında adli para cezasına hükmolunmuşsa da; Anayasa Mahkemesinin 19/01/2006 tarihli ve 2005/98 esas, 2006/8 sayılı kararı ile 4733 sayılı Kanunun 8. maddesinin 2.fıkrası iptal edilmiş olup, ruhsatsız içki satışını müeyyide altına alan bir hüküm bulunmadığı gözetilmeden sanıkların yazılı şekilde adli para cezasına tayin edilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun Yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Küçükçekmece 6.Asliye Ceza Mahkemesinin 17.04.2007 gün ve 2005/622 Esas, 2007/346 Karar sayılı kararının CMK.nun 309/ 4-d maddesi uyarınca BOZULMASINA, sanıklar hakkında 4733 sayılı Yasanın 8/2-3 maddelerine muhalefet suçundan verilen adli para cezalarına ilişkin cezaların çektirilmemesine, 21.03.2011 günü oybirliğiyle karar verildi.
