@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4211 E. , 2011/1419 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan, dava sonucunda verilen hükmün Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 108 ada 19 parsel sayılı 445594.39 metrekare yüzölçümündeki taşınmaz, 4342 sayılı Mera Kanunu'nun 7.maddesince Mera Komisyonunca süresinde çalışma yapılmadığından mera komisyonu kararı ile çalışma alanına alınan meraların sınırlandırılması ve tespiti 3402 sayılı Kanun'un 10.maddesince kadastro komisyonuna intikal ettirilmiş; Kadastro Komisyonu tutanağı ile köy halkı tarafından kadimden beri hayvan otlakiyesi ve mera olarak kullanılması nedeniyle mera vasfıyla orta malı olarak sınırlandırılmıştır. Davacı ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın 176.000 metrekarelik bölümünün adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişme konusu 108 ada 19 sayılı parselin tespit gibi mera olarak sınırlandırılmasına karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 21.03.2011 gününde oybirliği ile karar verildi.
