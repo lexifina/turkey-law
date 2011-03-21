@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/10680 E. , 2011/1596 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle emniyeti suistimal
+HÜKÜM : 765 s.TCk.nın 510, 522, 59 maddeleri gereğince 2 yıl 2 ay 20 gün hapis cezası
+
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen “hizmet nedeniyle güveni kötüye kullanmak” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2006 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş, hükmolunan sonuç ceza miktarına göre sanık hakkında 5278 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK. nun 231/5. maddesinin uygulanmayacağı anlaşılmış ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin, suçun sabit olmadığına, eksik soruşturmayla hüküm kurulduğuna ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 21.03.2011 gününde oybirliğiyle karar verildi.
