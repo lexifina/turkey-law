@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2010/14334 E. , 2011/3364 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı elbirliği mülkiyetinin paylı mülkiyete çevrilmesi davasına dair karar davalı ... kayyımı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, miras bırakanın banka hesabında bulunan nakit para üzerindeki elbirliği mülkiyetinin paylı mülkiyete çevrilmesi istemine ilişkindir. Mahkemece davanın kabulüne, bankada bulunan nakit para üzerindeki elbirliği mülkiyetinin paylı mülkiyete çevrilmesine karar verilmiş, hüküm davalılardan ... kayyımı vekili tarafından temyiz edilmiştir.
+Davada taraf olarak gösterilen ...'ya dava dilekçesinin tebliğ edilmediği dosyaya sunulan ...'nun mirasçılarını gösteren 21.05.2009 günlü mirasçılık belgesinden davalı ...'nun 25.08.1993 doğumlu olduğu, dava tarihi itibariyle de 18 yaşını tamamlamadığı anlaşılmaktadır. Ayırt etme gücüne sahip küçükler ve kısıtlılar kural olarak dava ehliyetine sahip değildir. (HUMK.'nun 38 ve TMK.'nun 16. maddesi) Bu nedenle temyiz kudretine sahip küçükler ve kısıtlılar davada kanuni temsilcileri tarafından temsil edilir. Bu durumda, davalı ...'nun yasal temsilcisinin saptanarak husumetin yasal temsilcisine yöneltilmesi gerekirken, taraf teşkili sağlanmadan işin esasına girilerek yazılı şekilde karar verilmesi doğru olmadığından hükmün bozulması gerekmiştir. Hüküm bu nedenle bozulmalıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, bozma nedenine göre sair hususların incelenmesine şimdilik yer olmadığına ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 21.3.2011 tarihinde oybirliğiyle karar verildi.
