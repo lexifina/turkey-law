@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2010/19213 E. , 2011/4937 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacı idare ile davalılardan ... vekilleri yönünden verilen dilekçelerle istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm davacı idare vekili ile davalılardan ... vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor hüküm kurmaya elverişli değildir. Şöyle ki;
+Belediye Başkanlığı İmar Müdürlüğünden gelen cevabi yazıya göre; bilirkişi raporunda somut emsal kabul edilen taşınmaz ile dava konusu taşınmazın değerlendirme tarihindeki emlak vergisine esas olan m² değerleri nazara alındığında dava konusu taşınmaz emsal taşınmazdan daha değersiz olmasına rağmen bilirkişi kurulunca dava konusu taşınmazın emsal taşınmazdan daha değerli olduğu kabul edilmiş olup, dava konusu taşınmazın bulunduğu bölgede değerini sonradan önemli şekilde etkileyen olumlu bir gelişme olduğu iddia edilmediği halde, vergi değerlerine ters düşecek şekilde ve değerlendirme tarihi itibariyle dava konusu taşınmaz için belirlenen arsa metrekare rayiç değeri olan 225,92-TL'nin altında bedel tesbit eden ve bu nedenle yeterli, inandırıcı ve somut gerekçelere dayandırılmayan rapora göre hüküm kurulması doğru değildir.
+Bu itibarla taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü emsal kayıtları bildirmeleri için imkan tanınması lüzumu halinde resen emsal araştırması yoluna gidilmesi ve getirtilecek bu emsallere göre değer biçilmesi için yeniden oluşturulacak bilirkişi kuruluyla keşif yapılarak rapor alınması ve sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Davacı idare vekili ile davalı ... vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 21.03.2011 gününde oybirliğiyle karar verildi.
