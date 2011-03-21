@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/3604 E. , 2011/1720 K.
+
+"İçtihat Metni"
+1-Dava konusu 123 ada 1 parsel sayılı taşınmaza komşu 124 ada 1, 122 ada 3, 125 ada 1, 2, 122 ada 1, 2, 4 parsel sayılı taşınmazlara ait tutanak örnekleri ile dava konusu taşınmazın kuzeyinde bulunan 122 ada 3 parselin kuzeyindeki taşınmazın parsel numarasının belirlenerek bu taşınmaza ait tutanak örneği, varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden,
+2-Dava konusu taşınmaz ile komşularını gösterir geniş kapsamlı birleşik kadastro çap örneğinin Tapu Sicil Müdürlüğünden getirtilerek dosyasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 21.03.2011 gününde oybirliği ile karar verildi.
