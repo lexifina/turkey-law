@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2011/2735 E. , 2011/4862 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava konusu taşınmazın, mutlak koruma bandı içerisinde yer aldığı ... Barajı, ASKİ Yönetim Kurulunun 16.04.2010 tarihli kararı ile içme ve kullanma suyu sağlanan Baraj statüsünden çıkarılmış, 26.02.2011 tarihinde yürürlüğe giren 6111 sayılı Kanunun 125. maddesi uyarınca da Çevre ve Orman Bakanlığının teklifi üzerine 03.03.2011 tarihli Başkanlık oluru ile de ... Barajı hizmet hisseleri % 100 taşkın koruma yeri olarak yeniden belirlenmiştir. Bu durumda;
+1-Dava konusu taşınmazın, ... Barajı % 100 taşkın koruma alanında kalıp kalmadığı ve 3621 sayılı Kanun uyarınca kıyı kenar çizgisi içerisinde yer alıp almadığının, ... Barajı maksimum su kotu alanında bulunup bulunmadığının ilgili kurumlar olan DSİ, Çevre ve Orman Bakanlığı, ASKİ ve Bayındırlık Bakanlığından ayrı ayrı sorulmasından,
+2-Dava konusu taşınmazın mutlak koruma bandında yer aldığı ... Barajının içme ve kullanma suyu sağlayan baraj statüsünden çıkartılıp, % 100 taşkın koruma yeri olarak yeniden belirlenmesinden sonra, Mamak Belediyesi tarafından bu bölgede yapılan imar planı çalışmalarının, dava konusu taşınmazı da kapsayıp kapsamadığı, yapılacak olan imar planı çalışmalarının ... Barajı % 100 taşkın koruma alanında sıfır noktası dahiline kadar ulaşıp ulaşmayacağı ve ... Barajı % 100 taşkın koruma yeri olarak belirlenen alanlarda, belediyenin dava konusu taşınmaza inşaat ruhsatı verip vermeyeceği hususlarının ilgili Belediye İmar Müdürlüğünden sorulmasından,
+Sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.03.2011 gününde oybirliğiyle karar verildi.
