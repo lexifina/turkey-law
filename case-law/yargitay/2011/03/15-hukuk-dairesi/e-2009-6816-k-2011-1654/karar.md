@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2009/6816 E. , 2011/1654 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Asıl ve birleşen dava eser sözleşmesinden kaynaklanan alacak talebine ilişkin olup mahkemece davaların kısmen kabulüne dair verilen karar, davalı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Davacı asıl davasında, sözleşmede kararlaştırılan gecikme cezası gereği 50000 USA dolarının faiziyle birlikte tahsilini talep etmiş, mahkemece alınan bilirkişi raporuna göre 42.500 USA doları karşılığı 64.435,20 TL'nin tahsiline karar verilmiş ise de, davacının talebinin dolar üzerinden tahsil talebine ilişkin olması nedeniyle mahkemece verilen karar doğru olmamış, bozmayı gerektirmiştir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasına ihtiyaç göstermediğinden hükmün HUMK'nın 437/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca mahkeme kararının hüküm fıkrasının 1 nolu bendinin 2. satırında bulunan “karşılığı 64.435,20 TL'nin 15.06.2004 tarihinden itibaren işleyecek yasal faiziyle davalıdan tahsiline” kelimelerinin karardan çıkarılmasına, yerine “nin BK. 83. maddesi gereğince fiili ödeme tarihindeki TL karşılığının, dava tarihinden itibaren 3095 sayılı Yasa'nın 4/a maddesi gereğince devlet bankalarının USA doları cinsinden bir yıllık mevduata uyguladığı en yüksek faiziyle davalıdan tahsiline” cümlesinin yazılmasına, hükmün değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, 825,00 TL duruşma vekillik ücretinin davacıdan alınarak Yargıtay duruşmasında vekille temsil olunan davalıya verilmesine, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 21.03.2011 gününde oybirliğiyle karar verildi.
