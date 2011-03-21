@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8956 E. , 2011/1415 K.
+
+"İçtihat Metni"MAHKEMESİ :AĞIR CEZA MAHKEMESİ
+
+Taahhüdü ihlal suçundan sanık ... hakkında açılan davada yapılan itirazın reddine karar verilmiş, hüküm yasal süresi içerisinde sanık tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığı’nın temyiz isteminin reddi istemli tebliğnamesi ile dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Kastamonu 1.İcra Ceza Mahkemesinin 2009/1024 esas, 2009/1195 karar numaralı “sanığın üç aya kadar tazyik hapsi” ile cezalandırılması kararına karşı, sanık tarafından yasal süresinde verilen itiraz dilekçesi üzerine, Kastamonu Ağır Ceza Mahkemesince verilen 2010/56 değişik iş sayılı itirazın reddine ilişkin karar 2004 sayılı İcra ve İflas Yasası'nın 5358 sayılı Yasanın 21.maddesi ile değişik 353/1.maddesi uyarınca kesin mahiyette olduğundan, 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama şekli hakkında Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUY’nın 317. maddesi gereği sanığın temyiz talebinin istem gibi reddi ile Kastamonu Ağır Ceza Mahkemesince verilen 2010/141 değişik iş sayılı temyizin reddi kararının ONANMASINA, 21.03.2011 gününde oybirliğiyle karar verildi.
