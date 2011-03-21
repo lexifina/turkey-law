@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/2008 E. , 2011/1729 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 147 ada 48, 51 ve 210 ada 10 parsel sayılı sırasıyla 2085,85 m2, 10600,39 m2 ve 9741,63 m2 yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı Hazine vergi kaydına dayanarak ve dava konusu taşınmazların devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazların tespit gibi tapuya tescillerine karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava konusu 147 ada 48, 51 ve 210 ada 10 parsel sayılı taşınmazlar üzerinde tespit gününde lehine tescil hükmü verilen davalı taraf yararına 3402 sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen zilyetlikle taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 21.03.2011 gününde oybirliği ile karar verildi.
