@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2010/4206 E. , 2011/2919 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve ... aleyhine 16/11/2007 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 04/11/2009 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre gerçek kişi davalılara yönelik temyiz itirazları reddedilmelidir.
+2-Davalı Sağlık Bakanlığı'na yönelik temyiz itirazına gelince; dava, maddi ve manevi tazminat istemlerine ilişkindir. Yerel mahkemece istem reddedilmiş; karar, davacı tarafından temyiz olunmuştur.
+Davalı Sağlık Bakanlığı bir kamu tüzel kişiliği olup kural olarak işlem ve eylemleri kamusal nitelik taşır. Dava konusu olayda, davalı Bakanlığın yasa ile kendisine verilmiş bulunan görevi yerine getirmediği ileri sürülmüştür. Görevin hiç veya gereği gibi yerine getirilmemesi hizmet kusuru niteliğindedir. İdare’nin hizmet kusurundan doğan zararlardan dolayı İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince ilgili idareye karşı idari yargı yerinde tam yargı davası açılması gerekir. Görev konusu kamu düzenine ilişkin olup açıkça veya hiç ileri sürülmese de yargılamanın her aşamasında mahkemelerde kendiliğinden gözetilir.
+Yerel mahkemece açıklanan yönler gözetilerek, Davalılardan Sağlık Bakanlığı yönünden yargı yolu bakımından mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken, işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden, kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda (2) sayılı bentte gösterilen nedenle davalılardan Sağlık Bakanlığı yönünden BOZULMASINA; öteki davalılara yönelik temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 21/03/2011 gününde oybirliğiyle karar verildi.
