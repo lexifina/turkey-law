@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/5633 E. , 2011/2123 K.
+
+"İçtihat Metni"Basit zimmet suçundan hükümlü ... hakkında 5237 sayılı TCK.nun uygulanıp uygulanmayacağı ile ilgili olarak Kastamonu Ağır Ceza Mahkemesinden bozma üzerine verilen 12.03.2009 gün ve 2008/229 Esas, 2009/66 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili ve hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Bozmaya uyularak gereği yerine getirilmek ve gerekçesi gösterilmek suretiyle verilen 5237 sayılı Yasanın lehe kabul edilip buna göre hükümlünün cezasının yeniden belirlenmesine dair hüküm usul ve kanuna uygun olduğundan yerinde görülmeyen hükümlü müdafii ve katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 21.03.2011 tarihinde oybirliğiyle karar verildi.
