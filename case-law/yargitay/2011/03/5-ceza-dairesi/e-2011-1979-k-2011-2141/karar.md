@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/1979 E. , 2011/2141 K.
+
+"İçtihat Metni"Rüşvet vermek suçundan sanık ...’nın yapılan yargılanması sonunda; mahkümiyetine ve hükmün açıklanmasının geri bırakılmasına dair, ... 10. Ağır Ceza Mahkemesinden verilen 25.12.2008 gün ve 2008/9 Esas, 2008/306 sayılı Kararın süresi içinde Yargıtay’ca incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık hakkında rüşvet vermek suçundan verilen mahkümiyet hükmünün açıklanmasının geri bırakılmasına dair kararın CMK.nun 231/12. maddesi uyarınca itirazı kabil olup temyizi mümkün bulunmadığı, merciince de itirazın reddine karar verildiği anlaşıldığından incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.03.2011 tarihinde oybirliğiyle karar verildi.
