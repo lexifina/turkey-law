@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2010/15001 E. , 2011/2914 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Şişli 1. Sulh Hukuk Mahkemesi’nce verilen 02.06.2009 tarih ve 2008/488-2009/591 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili ile davalı arasındaki cari hesap ve faturaya dayalı 5.953,43 TL’nin tahsili için başlatılan icra takibine davalı itirazının haksız olduğunu ileri sürerek, itirazın iptaline ve % 40 inkâr tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı, davaya yanıt vermemiştir.
+Mahkemece, iddia, bilirkişi raporu ve dosya kapsamına göre, taraflar arasında taşıma ilişkisinin bulunduğu ancak takibe konu alacağın dayanağı faturaların davalı dışında üçüncü kişiler adına tanzim olunduğu, davalıya tebliğ edildikleri yönünde delil ibraz edilmediği ve taraflar arasında cari hesap mutabakatı bulunmadığından alacağın ispatlanmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, taşıma ücretinin tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
+HUMK'nun 163. maddesine göre, kanunun tayin ettiği müddetler kesin olduğu halde, hâkimin tayin ettiği süreler kural olarak kesin değildir. Hâkim kendi tayin etmiş olduğu bir süreyi, süre geçmeden azaltıp, çoğaltabileceği gibi, süre geçtikten sonra tarafa isteği üzerine ikinci bir süre de verebilir. Hakim tayin ettiği bir sürenin kesin olduğuna karar vermişse sürenin kesin olduğunun hiçbir tereddüde yer vermeyecek derecede ara kararında açık bir şekilde yazılması, yapılması gereken işlerin neler olduğunun belirtilmesi, tanınan sürenin yeterli ve elverişli olması, süreye uyulmamasının doğuracağı sonuçların açıklanması ve tarafların uyarılması gerekir.
+Somut olayda, mahkemece, davalı tarafa 10.07.2008 tarihli oturumda isticvap davetiyesi çıkartılarak tüm ticari defterlerini ibrazı için kesin süre verilmesine karar verilmiş olup, bu kesin sürenin yukarıda açıklanan ilkelere uygun olmadığı açık olduğu gibi isticvap davetiyesinin ne surette tanzim olunduğunun bu konuda dosyada tek delil olan APS alındı belgesinden tespiti de mümkün değildir.
+Bu durumda mahkemece, davacı tarafın ticari defterlere delil olarak dayanmasının davalı ticari defterlerini de içerdiği kabul edilerek, ticari defterlerini ibraz için davalı tarafa yukarıda anılan ilkelere uygun şekilde süre verilmesi ve hasıl olacak sonuca göre deliller tartışılarak bir karar verilmesi gerekirken yazılı şekilde eksik incelemeyle karar verilmesi yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 21.03.2011 tarihinde oybirliğiyle karar verildi.
