@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2011/851 E. , 2011/2651 K.
+
+"İçtihat Metni"
+Geçici ithalat ve dahilde işleme rejimi kapsamındaki eşyayı gümrüksüz olarak serbest dolaşıma sokmak eyleminden kabahatli ...'ın, 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/9, 4/2.maddeleri gereğince 2.687.980,00 yeni Türk lirası idari para cezası ile cezalandırılmasına dair Kaüçükçekmece Cumhuriyet Başsavcılığının 11.11.2008 tarihli ve 2008/1388 kabahat, 2008/1322 sayılı idari yaptırım kararına itirazın kabulü ile idari yaptırım kararının iptaline ilişkin Küçükçekmece 2.Sulh Ceza Mahkemesinin 22.01.2009 tarihli ve 2008/1750 müteferrik sayılı kararına karşı Küçükçekmece Cumhuriyet Başsavcılığının yaptığı itirazın kabulüne ve Küçükçekmece Cumhuriyet Başsavcılığının 11.11.2008 tarihli ve 2008/1388 kabahat, 2008/1322 sayılı idari yaptırım kararının tasdikine yönelik BAKIRKÖY 11.Ağır Ceza Mahkemesinin 08.04.2009 tarihli ve 2009/144 değişik iş sayılı ek kararı aleyhine Yüksek Adalet Bakanlığından verilen 20.01.2011 gün ve 5112 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 03.02.2011 gün ve KYB. 2011-63027 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, 23.05.2008 tarihli ve 2008-D1/02209 sayılı dahilde işleme izin belgesi kapsamında gümrük muafiyetli olarak ithal edilen malzemelerin tamamının ihraç edilen mamüller bünyesinde kullanıldığı anlaşıldığından Küçükçekmece Cumhuriyet Başsavcılığının anılan idari yaptırım kararının iptaline dair karara karşı yaptığı itirazın reddi yerine yazılı şekilde kabulüne karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+5607 sayılı Yasanın 3/17.maddesi uyarınca atılı eylemin ancak kastın işlenebileceği gözetilerek yapılan incelemede;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Bakırköy 11.Ağır Ceza Mahkemesinin 08.04.2009 gün ve 2009/144 değişik iş sayılı kararının CMK.nın 309/4-a maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yerine getirilmesine, 21.03.2011 günü oybirliğiyle karar verildi.
+
+Yazı İşl.Md.Y.
+G/K
