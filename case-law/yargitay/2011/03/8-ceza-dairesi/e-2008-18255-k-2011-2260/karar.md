@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2008/18255 E. , 2011/2260 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma ve ihaleye fesat karıştırma
+HÜKÜM : Sanıklar ... ve....n kişiyi hürriyetinden yoksun kılma suçundan beraat, ihaleye fesat karıştırma suçundan hükümlülüklerine; sanıklar Ünal ve Nevzat'ın üzerlerine atılı suçlardan beraatlerine,
+
+Gereği görüşülüp düşünüldü:
+I- Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle sanık ... hakkında kişiyi hürriyetinden yoksun kılma suçundan verilen beraat kararı usul ve yasaya uygun bulunduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi (ONANMASINA),
+II- Sanıklar ... ve ...'in üzerlerine atılı ihaleye fesat karıştırma suçu için yasa maddesinde öngörülen cezanın üst sınırına ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. madde ve fıkralarına göre, dava 5 yıllık asli zamanaşımına tabi olup zamanaşımını kesen son işlem olan sanıkların savunmasının alındığı 13.4.2005 tarihi ile inceleme tarihi arasında bu sürenin dolduğu anlaşılmakla, hükmün CMUK.nun 321. maddesi gereğince (BOZULMASINA), ancak bu hususta karar verilmesi yeniden yargılamayı gerektirmediğinden CMUK.nun 322 ve 765 sayılı TCK.nun 102/4, 104/2. madde ve fıkraları gereğince kamu davasının zamanaşımı nedeniyle CMK.nun 223. maddesi de gözetilerek (DÜŞÜRÜLMESİNE),
+III- Sanıklar ..., ... ve ... haklarında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükümlere yönelik yapılan incelemede;
+Oluşa ve tüm dosya içeriğine göre sanıkların, İhracatı Geliştirme Etüd Merkezince açılan taşıma ihalesi nedeniyle aralarında çıkan kavga neticesinde darp ettikleri müdahili, sanık ...'ın kullandığı araca zorla sürükleyerek bindirip bir müddet dolaştırdıktan sonra, ihalenin yapıldığı yere getirip bırakmaları şeklinde gerçekleşen eylemleri nedeniyle mahkumiyetlerine karar verilmesi gerekirken dosya içeriği ile uyuşmayan gerekçeyle beraatlerine karar verilmesi,
+IV- Sanıklar ... ve ... haklarında ihaleye fesat karıştırma suçundan kurulan hükme ilişkin olarak da;
+Hükümden sonra yürürlüğe giren 5728 sayılı Kanunun 562. maddesiyle değişik 5271 sayılı Ceza Muhakemesi Kanununun 231. maddesi ve bu maddenin 6. fıkrasına 25.7.2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7. maddesi ile eklenen cümle gözetilerek, koşullarının varlığı halinde hükmün açıklanmasının geri bırakılması yönünde mahkemesince değerlendirme yapılması zorunluluğu, Bozmayı gerektirmiş sanıklar İbrahim ve Mehmet Hidayet müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sanıklar ... ve ... haklarında ihaleye fesat karıştırma suçundan sair yönleri incelenmeksizin hükmün bu sebeplerden dolayı (BOZULMASINA), 22.3.2011 gününde oybirliğiyle karar verildi.
