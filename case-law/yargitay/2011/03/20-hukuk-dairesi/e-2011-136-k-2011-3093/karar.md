@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/136 E. , 2011/3093 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü 110 ada 5 parsel sayılı 23717 m2 yüzölçümlü taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliği ile davalılar adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kabulü ile dava konusu taşınmazın kadastro tespitinin iptaliyle orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davalılardan ... tarafından vekalet ücreti ve yargılama giderleri yönünden temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi gereğince orman sınırlandırması yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre ... biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak; 19.01.2011 tarihinde yürürlüğe giren 6099 Sayılı Yasanın 16. maddesi ile 3402 Sayılı Yasanın 36. maddesine eklenen (a) fıkrası ile Kadastro işlemi ile oluşan tespit ve kayıtların iptali için Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekâlet ücreti dahil, yargılama giderine hükmolunmaz.” ve 17. maddesi ile eklenen geçici 11. maddesine göre; bu Kanunun 36/A maddesi hükmü, henüz infaz edilmemiş yargı kararlarındaki vekâlet ücreti dâhil yargılama giderleri için de uygulanır.” hükmü gereğince davalılar aleyhine yargılama giderleri ve vekalet ücretine hükmedilmesi doğru değil ise de; bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hükmün 4-5 ve 7. bentlerinin kaldırılarak, yerine “6099 Sayılı Yasa ile 3402 sayılı yasanın 36.maddesine eklenen (a) fıkrası gereğince yargılama giderlerinin davacı üzerinde bırakılmasına, davacı lehine vekalet ücreti takdirine yer olmadığına” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 22/03/2011 günü oybirliğiyle karar verildi.
