@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2011/435 E. , 2011/3010 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı TEDAŞ aleyhine 25/05/2004 gününde verilen dilekçe ile taksirle yangına neden olma sonucu maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 21/09/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar, duruşmasız olarak incelenmesi de davalı TEDAŞ vekilleri taraflarından süresi içinde istenilmekle, daha önceden belirlenen 22/03/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ... ile karşı taraftan davalı kurum vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve temyiz eden davalı yararına takdir olunan 825.00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 18.40 TL'sinin davacılara, 10.235,00 TL'sinin de davalıya yükletilmesine ve peşin alınan harçların bundan mahsubuna 22/03/2011 gününde oybirliğiyle karar verildi.
