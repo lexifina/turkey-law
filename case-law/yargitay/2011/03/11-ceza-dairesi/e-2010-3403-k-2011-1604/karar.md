@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2010/3403 E. , 2011/1604 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanığın, 5237 S.Y.nın 158/1-e, 62/1, 52/2, 51/1.maddelerine göre 1 yıl 8 ay hapis ve 2000 YTL apc ile cezalandırılmasına ve verilen hapis cezasının ertelenmesine
+765 S.Y.nın 504/7, 522, 59/2, 647 s.y.nın 4 ve 6.maddelerine göre 1200 YTL apc ile cezalandırılmasına ve verilen cezanın ertelenmesine
+765 s.y.nın 355, 59/2, 72, 647 s.y.nın 4 ve 6.maddelerine göre 1697 YTL apc ile cezalandırılmasına ve verilen cezanın ertelenmesine
+
+1-Sanık ve müdafiinin “ilmuhaberde sahtecilik” ve 2002 yılı DGD ödemesine ilişkin olarak “nitelikli dolandırıcılık” suçlarından kurulan mahkûmiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen “ilmuhaberde sahtecilik” ve nitelikli dolandırıcılık” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi oldukları suç tarihlerinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımlarının, suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkında anılan suçlardan açılan Kamu davalarının gerçekleşen dava zamanaşımları nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA,
+2- Sanık ve müdafiinin 2003 yılı DGD ödemesine ilişkin olarak “nitelikli dolandırıcılık” suçundan kurulan mahkûmiyet hükmüne yönelik temyiz itirazlarına gelince:
+5237 sayılı TCK.nun 7/2. maddesi gözetilerek; hükümden sonra, 08.02.2008 gün ve 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK.nun 231. maddesinin 5 ve 14. fıkraları gereğince sanık hakkında “hükmün açıklanmasının geri bırakılmasının" değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince istem gibi BOZULMASINA, 22.03.2011gününde oybirliği ile karar verildi.
