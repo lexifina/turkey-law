@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2008/19306 E. , 2011/2253 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan duruşmaya, toplanıp karar yerinde gösterilen kanıtlara, mahkemenin yargılama sonuçlarına uygun olarak oluşan kanaat ve takdirine göre yerinde görülmeyen sair itirazların reddine, ancak:
+Sanık hakkında hükmolunan kısa süreli hürriyeti bağlayıcı cezanın adli para cezasına çevrildiği, bu halde suç tarihinde yürürlükte bulunan 765 sayılı TCK ve 647 sayılı Yasanın sanık lehine olduğu gözetilmeden, yazılı biçimde 5237 sayılı TCK.nun uygulanması suretiyle sanığa fazla ceza tayini,
+Bozmayı gerektirdiğinden hükmün CMUK.nun 321. maddesi gereğince (BOZULMASINA), ancak bu aykırılığın CMUK.nun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükümden "sanığın 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca 1 yıl hapis ve 440 TL adli para cezasıyla cezalandırılmasına, 5237 sayılı TCK.nun 31/2. maddesine göre cezanın 2/3'ü indirilerek 4 ay hapis ve 146 TL adli para cezası ile mahkumiyetine, TCK.nun 62. maddesine göre cezanın takdiren 1/6'sı indirilerek sanığın 3 ay 10 gün hapis ve 121 TL adli para cezası ile hükümlülüğüne, TCK.nun 50/3. ve 52/2. maddeleri uyarınca günlüğü takdiren 20 TL üzerinden 2.000 TL adli para cezasına çevrilmesine" ilişkin kısımların çıkarılarak, hükme mahkemenin takdiri dikkate alınıp "sanığın 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca 1 yıl hapis ve 440 TL adli para cezasıyla cezalandırılmasına, cezada 2253 sayılı Yasanın 12/2. maddesi uyarınca 1/2 oranında indirim yapılarak 6 ay hapis ve 220 TL adli para cezasıyla cezalandırılmasına, cezada 765 sayılı TCK.nun 59. maddesi uyarınca 1/6 oranında indirim yapılarak 5 ay hapis ve 183 TL adli para cezasıyla cezalandırılmasına, 647 sayılı Yasanın 4. maddesi gereğince günlüğü 11 TL'den para cezasına çevrilerek sanığın 1.650 TL adli para cezasıyla cezalandırılmasına, aynı nevi para cezalarının 765 sayılı TCK.nun 72. maddesi uyarınca içtima ettirilerek sanığın neticeten 1.833 TL adli para cezasıyla cezalandırılmasına" ibaresinin ilavesi suretiyle hükmün (DÜZELTİLEREK ONANMA-
+SINA), 22.3.2011 gününde oybirliğiyle karar verildi.
