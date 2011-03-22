@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/3819 E. , 2011/1629 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği ve hizmet nedeniyle güveni kötüye kullanmak suçlarının kül halinde zimmet suçu
+HÜKÜM : 5237 s. TCK'nın 247/1,43,248/2,62,53/1-2-5 maddeleri gereğince 2 yıl 7 ay 7 gün hapis cezası
+
+Sanığın; sorumlusu olduğu depodaki açığın kurum müfettişi tarafından tespitinden sonra, açığı kapatmak amacıyla belgeler üzerinde değişiklik yapmasının, zimmet suçundan sonra yeni bir suç işleme kastıyla hareket ettiğinin tespiti durumunda belgelerdeki değişikliğin aldatıcı nitelikte olması halinde sahtecilik suçunu oluşturacağı gözetilmeden yazılı şekilde eylemin kül halinde zimmet suçunu oluşturduğunun kabulü aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve dereceleri takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, suç tarihinde yürürlükte olan 765 sayılı TCK. ile 1.6.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nun somut olaya ilişkin ilgili hükümleri ayrı ayrı uygulanarak ayrı ayrı ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe kanun belirlenmiş incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin; mahkumiyetine yeterli delil olmadığına, eksik araştırma ve inceleme yapıldığına, suçun unsurlarının oluşmadığına, delil takdirinde hata yapıldığına ilişen, ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 22.03.2011 gününde oybirliği ile karar verildi.
