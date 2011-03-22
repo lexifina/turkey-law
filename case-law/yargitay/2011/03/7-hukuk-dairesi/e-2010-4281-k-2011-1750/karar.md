@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2010/4281 E. , 2011/1750 K.
+
+"İçtihat Metni" Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+1-Dava, haksız fiilden kaynaklanan tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre, davalı ...’ın aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları yerinde değildir.
+2-Davalı ...’ın hükmedilen tazminat miktarına ve kurulan hükme yönelik temyiz itirazlarına gelince, mahkemece davanın kabulüne karar verilmiş ise de, varılan sonuç ve oluşturulan hüküm davanın niteliğine, yasal düzenlemelere uygun düşmemiştir.
+3065 sayılı Katma Değer Vergisi Kanunu’na göre haksız fiilden kaynaklanan tazminat alacaklarına işletilecek faiz anılan verginin matrahına dâhil olmadığından, haksız fiilden kaynaklanan alacakların geç ödenmesi nedeniyle işlemiş faize KDV eklenerek alacak hesabı yapılamaz.
+Hal böyle olunca, mahkemece hüküm oluşturulurken bu olgular göz önüne alınarak, işlemiş faize KDV eklenmeksizin davacının tahsilini istemekte haklı olduğu alacak miktarının belirlenip, belirlenecek bu bedele hükmedilmesi gerekirken, yazılı şekilde hüküm verilmesi doğru görülmemiştir.
+SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ...’ın sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle kararın davalı ... yararına BOZULMASINA, peşin ödenen temyiz harcının istek halinde davalı ...’a iadesine, 22.03.2011 gününde oybirliği ile karar verildi.
