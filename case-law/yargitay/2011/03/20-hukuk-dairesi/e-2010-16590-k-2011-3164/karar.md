@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/16590 E. , 2011/3164 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki şerhin silinmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Orman Yönetimi ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 11.12.2007 gün 2007/16752-16225 sayılı bozma karında özetle “Çekişmeli ... Köyü 13 parselin yörede ilk kez yapılan orman kadastrosu sırasında orman tahdit sınırları içine alındığı, davacıya bu yeri satarak zilyetliğini devreden önceki malik ... ... ... tarafından Aralık 1948 tarih 14 sıra nolu tapu kaydına tutunularak açılan orman kadastrosuna itiraz davası sonunda Asliye Hukuk Mahkemesinin 1957/132-1969/527 sayılı kararı ile orman sınırları dışına çıkarılarak kararın kesinleştiği, 1975 yılında yapılan 2. madde uygulaması sırasında taşınmazın tapu sahibi adına orman sınırları dışına çıkarıldığı, Orman Yönetimince açılan kadastro tesbitine itiraz davasının Tapulama Mahkemesinin 1957/685-1971/9 sayılı kararı ile reddedilip kesinleştiği, kesin hükümler karşısında davacının davasının kabul edilerek 13 parselin beyanlar hanesindeki 2/B şerhinin silinmesine karar verilmesi” gereğine değinilmiştir. Mahkemece bozma kararına uyularak davanın kabulüne, dava konusu 13 parselin beyanlar hanesindeki 6831 Sayılı Yasanın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı yolundaki şerhin silinmesine karar verilmiş, hüküm davalılar Orman Yönetimi ve Hazine tarafından temyiz edilmiştir.
+Dava, beyanlar hanesindeki şerhin silinmesi istemine ilişkindir.
+Çekişmeli taşınmazların bulunduğu yörede 1947 yılında 3116 Sayılı Yasa hükümlerine göre yapılıp kesinleşen orman kadastrosu, daha sonra 1974 yılında 1744 Sayılı Yasa hükümlerine göre yapılıp kesinleşen aplikasyon ve 2. madde ile uygulaması ile 3302 Sayılı Yasa hükümlerine göre yapılıp 12.07.1977 tarihinde ilan edilerek kesinleşen aplikasyon ve 2/B madde uygulaması bulunmaktadır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 23/03/2011 gününde oybirliği ile karar verildi.
