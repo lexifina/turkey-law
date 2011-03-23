@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/36 E. , 2011/2184 K.
+
+"İçtihat Metni"Silahla tehdit suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Eleşkirt Asliye Ceza Mahkemesiyle, Ağrı Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ağrı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eleşkirt Asliye Ceza Mahkemesinin 2.7.2008 gün ve 2008/15 E. 2008/39 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.3.2011 tarihinde oybirliğiyle karar verildi.
