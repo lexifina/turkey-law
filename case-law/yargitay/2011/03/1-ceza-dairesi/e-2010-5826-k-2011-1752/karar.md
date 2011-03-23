@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/5826 E. , 2011/1752 K.
+
+"İçtihat Metni"TEBLİĞNAME : 6-B/2010/225443
+
+Yağma suçunu işleyememekten duyduğu infial ile Zafer Yüksel'i öldürmeye teşebbüsten ve yağmaya teşebbüsten sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (İSTANBUL) Yedinci Ağır Ceza Mahkemesinden verilen 18.11.2009 gün ve 239/498 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın yağma suçunu işleyememekten duyduğu infial ile insan öldürmeye teşebbüs ve yağma suçuna teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede kararın usul ve yasaya aykırı olduğuna, yağmaya teşebbüs suçunda sübuta, insan öldürmeye teşebbüs suçunda suç vasfına, tahrikin varlığına, mağdur beyanlarının çelişkili olduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarı ve tutuklulukta kalınan süre nazara alınarak sanık ve müdafiinin tahliye talebinin reddine 23.03.2011 gününde oybirliği ile karar verildi.
+23.03.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... 'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’ın yokluğunda 24.03.2011 gününde usulen ve açık olarak anlatıldı.
