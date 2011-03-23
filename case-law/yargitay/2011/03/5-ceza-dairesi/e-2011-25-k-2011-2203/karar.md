@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/25 E. , 2011/2203 K.
+
+"İçtihat Metni"Sahte banka veya kredi kartı kullanmak suretiyle yarar sağlama, sahtecilik suçlarından sanık ...'in yargılanması sırasında; ... 11. Ağır Ceza Mahkemesiyle, ... 26. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 11. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 26. Asliye Ceza Mahkemesinin 10.2.2010 gün ve 2010/73 E. 2010/65 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.3.2011 tarihinde oybirliğiyle karar verildi.
