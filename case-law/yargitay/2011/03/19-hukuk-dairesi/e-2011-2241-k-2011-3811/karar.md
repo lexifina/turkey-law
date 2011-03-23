@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2011/2241 E. , 2011/3811 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılardan ..... ve ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı banka vekili, müvekkili ile dava dışı ..... Elektrik Elektronik Ltd. Şti arasında yapılan Ticari Kredi Sözleşmesini davalıların müşterek borçlu ve müteselsil kefil olarak imzaladıklarını, kredi borcunun ödenmemesi üzerine alacağın tahsili için yapılan icra takibinin davalıların haksız itirazı nedeniyle durduğunu ileri sürerek itirazın iptaline, % 40 tazminata karar verilmesini talep ve dava etmişitir.
+Davalılar vekili, dava dışı şirtketin kredi borcunun büyük bir kısmını ödediğini, müvekkillerinden İsmail Anıl Yoğurtcuoğlu' nun kefil olarak sorumluluğunun kalmadığını, davacı bankanın alacağını fazla hesaplayarak icra takibi yaptığını beyan ederek davanın reddini savunmuştur.
+Mahkemece, benimsenen bilirkişi raporu doğrultusunda davalılardan ...' ün 10.000 TL bedelli kredi sözleşmesini ve 45.000 TL bedelli limit artırım sözleşmesini, davalı ... .....' ün ise yalnızca 45.000 TL limit artırım sözleşmesini müşterek borçlu ve müteselsil kefil olarak imzaladığı, takip tarihinde davacının alacağının 19.649.12 TL olduğu ve kefillerin kefalet limiti sınırları içinde kaldığı, davalı ...' in imzaladığı kredi sözleşmesinin ise ödeme sonucu tasfiye edildiği, İsmail' in limit artırım sözleşmesinde imzasının bulunmaması nedeniyle sorumlu tutulamaycağı gerekçesiyle davalılardan ... ve ... hakkındaki davanın kısmen kabulüne, icra takip dosyasında davalıların toplam 19.649.12 TL' ye itirazının iptaline, 15.732.69 TL asıl alacağa takip tarihinden % 100 temerrüt faizi uygulanarak takibin devamına, asıl alacağın %40' ı oranında tazminatın davalılardan tahsiline, diğer davalı ... hakkındaki davanın ise reddine karar verilmiş, hüküm davalılardan .... ve ..... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılardan .... ve .... vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına 23.3.2011 gününde oybirliğiyle karar verildi.
