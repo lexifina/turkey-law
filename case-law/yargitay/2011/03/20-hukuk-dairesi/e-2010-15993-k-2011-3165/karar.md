@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2010/15993 E. , 2011/3165 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 247 ada 24 parsel sayılı 288,84 m2 yüzölçümündeki taşınmaz, senetsiz ve belgesizden ... niteliği ile Hazine adına tespit edilmiştir.
+Davacı ...; kazandırıcı zamanaşımı zilyetliğine tutunarak çekişmeli taşınmazın adına tapuya tescili istemiyle dava açmıştır. Mahkeme, davacı yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu gerekçesi ile davanın kabulüne, dava konusu taşınmazın kadastro tespitinin iptal edilerek bahçe niteliği ile davacı adına tapuya tesciline karar verilmiş, hükmün davalı Hazine tarafından temyizi üzerine Dairece bozulmuştur.
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 03.02.2010 gün 2009/16880 - 2010/1095 sayılı bozma kararında özetle; “Mahkemece davacı yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu gerekçesi ile davanın kabulüne karar verilmiş ise de 12.01.2009 tarihinde yapılan keşifteki hakim gözleminde taşınmazın 30 m2'lik bölümünün düzlük olduğunun belirtildiği, mahkemece çekilip dosya arasına konulan fotoğraflar ve ziraat bilirkişi tarafından sunulan rapordaki baskı şeklindeki fotoğraflar incelendiğinde çekişmeli taşınmazın az bir kesiminin düzlük çok büyük bölümünün ise taşlık ... olarak gözüktüğü, bu durumda çekişmeli taşınmazın imar ihya edildiğinden ve davalı yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğundan söz edilemeyeceğinden davanın reddine karar verilmesi" gereğine değinilmiştir. Mahkemece bozma kararına uyularak davanın reddine, dava konusu taşınmazın tespit gibi Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
+Dava, kadastro tesbitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 3116 Sayılı Yasaya göre 13.09.1948 tarihinde ilan edilerek kesinleşen orman kadastrosu, daha sonra 3302 Sayılı Yasa hükümlerine yapılıp kesinleşmeyen aplikasyon ve 2/B madde uygulaması bulunmaktadır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 23/03/2011. gününde oybirliği ile karar verildi.
