@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/219 E. , 2011/2177 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Kadıköy 1. Ağır Ceza Mahkemesi ile Kadıköy 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kadıköy 2. Asliye Ceza Mahkemesinin 16.12.2009 gün ve 2008/711 E. 2009/1155 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.03.2011 tarihinde oybirliğiyle karar verildi.
