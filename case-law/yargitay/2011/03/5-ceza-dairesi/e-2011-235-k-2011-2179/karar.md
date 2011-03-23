@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/235 E. , 2011/2179 K.
+
+"İçtihat Metni"Bilişim sistemine müdahale ile haksız çıkar sağlama suçundan sanıklar ... ve ... haklarında yapılan yargılama sırasında; Antalya 7. Asliye Ceza Mahkemesi ile ... 35. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 35. Asliye Ceza Mahkemesinin 30.03.2010 gün ve 2009/1469 E. 2010/316 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.03.2011 tarihinde oybirliğiyle karar verildi.
