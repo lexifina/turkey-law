@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11903 E. , 2011/2214 K.
+
+"İçtihat Metni"Sahte banka veya kredi kartı kullanmak suretiyle yarar sağlama suçundan sanık ...'ın yargılanması sırasında; Şişli 11. Asliye Ceza Mahkemesiyle, Gebze 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şişli 11. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 4. Asliye Ceza Mahkemesinin 10.11.2009 gün ve 2009/1175 E. 2009/680 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.3.2011 tarihinde oybirliğiyle karar verildi.
