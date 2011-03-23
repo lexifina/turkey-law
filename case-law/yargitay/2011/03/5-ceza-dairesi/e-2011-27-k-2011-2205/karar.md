@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/27 E. , 2011/2205 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nın yargılanması sırasında; ... 31. Asliye Ceza Mahkemesiyle, ... 13. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 13. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 31. Asliye Ceza Mahkemesinin 11.6.2010 gün ve 2010/352 E. 2010/339 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.3.2011 tarihinde oybirliğiyle karar verildi.
