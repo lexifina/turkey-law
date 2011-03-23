@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2010/11885 E. , 2011/2211 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve sahtecilik suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Silivri Ağır Ceza Mahkemesiyle, Silivri 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Silivri 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri Ağır Ceza Mahkemesinin 26.11.2009 gün ve 2009/138 E. 2009/144 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.3.2011 tarihinde oybirliğiyle karar verildi.
