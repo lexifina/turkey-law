@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/3777 E. , 2011/1792 K.
+
+"İçtihat Metni"
+... Köyü 126 ada 4 parsel sayısıyla 08.11.1985 tarihinde tespit tutanağı düzenlenen ancak 06.05.1996 tarihli Genel Müdürlük talimatıyla iptal edilen taşınmazla ilgili daha sonra kadastro çalışmasının yapılıp yapılmadığı, yapılmış ve tespit tutanağı düzenlenmiş ise davalı olup olmadığı, tespit tutanağı düzenlenmiş ise kadastro tespit tutanak aslı ve eki belgelerinin getirtilip dosyaya konulması, davalı ise dava dosyalarının ilgili mahkemesinden getirtilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 23.03.2011 gününde oybirliği ile karar verildi.
