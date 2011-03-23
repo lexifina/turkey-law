@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/30 E. , 2011/2208 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...'nın yargılanması sırasında; Konya 2. Ağır Ceza Mahkemesiyle, Konya 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 8. Asliye Ceza Mahkemesinin 4.3.2010 gün ve 2010/83 E. 2010/222 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.3.2011 tarihinde oybirliğiyle karar verildi.
