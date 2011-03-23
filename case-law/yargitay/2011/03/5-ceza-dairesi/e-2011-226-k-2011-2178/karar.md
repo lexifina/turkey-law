@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/226 E. , 2011/2178 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Erzurum 3. Asliye Ceza Mahkemesi ile Erzurum 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Erzurum 3. Asliye Ceza Mahkemesinin 14.07.2010 gün ve 2010/440 E. 2010/874 K. sayılı görevsizlik kararına itirazen Erzurum 3. Ağır Ceza Mahkemesince incelenip kaldırılmış olmasına ve Erzurum'da birden fazla Ağır Ceza Mahkemesi bulunmasına göre ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.03.2011 tarihinde oybirliğiyle karar verildi.
