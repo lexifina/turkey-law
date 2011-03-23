@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/1951 E. , 2011/2165 K.
+
+"İçtihat Metni"Zimmet suçundan sanıklar ... ve ...'in yapılan yargılanmaları sonunda; atılı suçtan sanık ...'in mahkümiyetine ve sanık ...'in ise beraetine dair, Çarşamba Ağır Ceza Mahkemesinden verilen 12.07.2005 gün ve 2003/187 Esas, 2005/110 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi müşteki hazine vekili ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hazine vekilinin sanık ... hakkında zimmet suçundan kurulan beraet hükmünü de temyiz etmesine karşın, Yargıtay C.Başsavcılığının 15.05.2006 tarihli tebliğnamesinde bu hususta görüş bildirilmediği anlaşılmakla, sözü edilen noksanlığın ikmali ile iade edilmek üzere incelenmeyen dosyanın C.Başsavcılığına TEVDİİNE, 23.03.2011 tarihinde oybirliğiyle karar verildi.
