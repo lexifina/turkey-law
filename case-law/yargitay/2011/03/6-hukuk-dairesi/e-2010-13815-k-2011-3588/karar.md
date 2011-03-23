@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2010/13815 E. , 2011/3588 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+1-Muhatabın adreste bulunmaması halinde tebliğ memurunun ne şekilde davranması gerektiği, Tebligat Kanununun 20-21 ve Tüzüğün 28.maddesinde açıklanmış olup, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmaz iseler tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp imzalatması, imzadan çekinmeleri halinde de bu durumu yazıp imzalaması gerekir.
+Tüzüğün 28.maddesi, tebliğ memuruna ilgilinin neden adreste bulunmadığını “tahkik etme” görevini yüklemiştir. Buna göre tebliğ memuru tahkik etmekle kalmayıp, bunu tevsike yönelik yaptığı tahkikatın sonucunu tebliğ evrakına yazacak ve maddede açıkça belirtildiği üzere ilgilisine imzalatacaktır. Tebligat işleminin usulüne uygun olup olmadığı ancak bu şekilde denetlenebilir.
+Olayımızda, davalı ...’ya yapılan hüküm tebliğine ilişkin tebligat parçasında muhatabın ne sebeple adreste bulunmadıkları tevsik edilmediği gibi adres tahkikine ilişkin komşu imzasının da alınmadığı veya imzadan kaçındığına ilişkin açıklamanın yazılmadığı görülmüştür. Bu nedenle yapılan tebligat geçersiz olup mahkemece hükmün adı geçen davalıya yöntemine uygun tebliği ile temyiz süresinin beklenmesi
+2-Davalılardan ...’a yapılan hüküm tebliğinde muhatabın ölü olduğu bildirilmiştir. Bu nedenle adı geçenin mirasçılık belgesinin ilgilisinden temin edilerek dosya içine konulması ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE 23.3.2011 tarihinde oybirliğiyle karar verildi.
