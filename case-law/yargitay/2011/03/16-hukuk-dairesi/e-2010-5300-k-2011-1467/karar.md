@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/5300 E. , 2011/1467 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 104 ada 2 ve 5, 108 ada 2 ve 14 parsel sayılı 1743.93, 3372.05, 18897.81 ve 527.14 metrekare yüzölçümündeki taşınmazlar, tapu kaydı nedeniyle davalı Hazine adına tespit edilmişlerdir. Davacılar ..., ...., ... ..... ve ..., yasal süresi içinde, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davaların kabulüne, çekişmeli taşınmazların kadastro tespitlerinin iptali ile 104 ada 2 sayılı parselin davacı ..., 104 ada 5 sayılı parselin davacı ..., 108 ada 2 sayılı parselin davacı ..., 108 ada 14 sayılı parselin davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve Hazine tapusunun oluşturulduğu tarihe kadar adlarına tescile karar verilen davacılar yararına 3402 sayılı Kadastro Kanunu'nun 46/1 ve 14. maddelerinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği mahkemece yapılan keşif, uygulama, bilirkişi ve tanık sözleri ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.03.2011 gününde oybirliği ile karar verildi.
