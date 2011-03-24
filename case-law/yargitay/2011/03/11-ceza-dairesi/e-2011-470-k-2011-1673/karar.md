@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/470 E. , 2011/1673 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Dolandırıcılık-Sahtecilik
+HÜKÜM : 1-765 s.TCK.nın 342/1, 59.mad.ger.1 yıl 8 ay hc.
+2-765 s.TCK.nın 503/1, 59/2 mad.ger.10 ay hapis ve 1500 YTL.apc.
+
+Yargıtay Ceza Genel Kurulu’nun 20.02.2007 gün, 46/39 ve 29.05.2007 gün, 114/113 sayılı kararlarında da açıklandığı üzere, 5271 sayılı CMK.nun 232. maddesinin 6. fıkrası uyarınca, hüküm fıkrasında kanun yollarına başvurma olanağı bulunup bulunmadığı, başvuru olanağı varsa süresi ve merciinin tereddüte yer vermeyecek şekilde açıkça gösterilmesinin gerektiği, aynı Kanunun 34. maddesinin 2. fıkrasında da, kararlarda başvurulabilecek kanun yolu, süresi, mercii ve şekillerinin gösterilmesinin zorunlu olduğu, yerel mahkeme kararında ise, kanun yoluna başvuru süresinin ne zaman işlemeye başlayacağı hususunun kuşkuya yer bırakmayacak şekilde gösterilmediği cihetle, yokluğunda verilen hükmün, 5271 sayılı CMK.nun 260/1. maddesi gereğince temyiz kanun yoluna başvurma hakkına sahip katılan "Yılmazlar Orman Ürünleri Ltd. Şti." adına vekiline, aynı Yasanın 232/6 ve 34/2. maddeleri uyarınca, başvurulabilecek kanun yolu, süresi, süre başlangıcı, mercii ve şekilleri gösterilmek suretiyle tebliğ olunduğuna dair dosyada belgeye rastlanılmadığından, anılan şekilde tebligat yapılmışsa belgesinin dosyaya konulması, aksi halde anılan şekilde usulünce tebligatın yapılması ve buna dair belge ile verilmesi halinde adı geçen katılan şirket vekilinin temyiz dilekçesinin eklenerek iadesi için dosyanın mahalline gönderilmek ve bu dilekçe ile ilgili olarak ek tebliğname düzenlenmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 24.03.2011 gününde oybirliğiyle karar verildi.
