@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2007/18388 E. , 2011/2895 K.
+
+"İçtihat Metni"
+
+1163 sayılı Kooperatifler Kanunu'na aykırılık suçundan sanıklar ....., ..., ...'un, 1163 sayılı Kanun'un ek 2/2, 5237 sayılı Türk Ceza Kanun'un 62, 53/1-a, b, c, d, e, 51/3. maddeleri gereğince 25 gün hapis 375 Yeni Türk lirası adli para cezası ile cezalandırılmalarına dair, Şuhut Sulh Ceza Mahkemesinin 09/04/2007 tarihli ve 2006/104 esas, 2007/26 sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 13.11.2007 gün ve 57707 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 14.12.2007 gün ve KYB. 2007/256390 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+Dosya kapsamına göre, 5237 sayılı Kanun'un 53.maddesine göre belli haklardan yoksun bırakılmasına karar verilebilmesi için kişi hakkında hapis cezasına hükmedilmesi gerektiği anılan Kanun'un 53/4. maddesine göre kısa süreli hapis cezası ertelenmiş kişiler hakkında aynı Kanun'un birinci fıkrasının uygulanamayacağı gözetilmeden, kısa süreli hapis cezası ertelenen sanıklar hakkında anılan maddedeki haklardan yoksun bırakılmalarına karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Şuhut Sulh Ceza Mahkemesinin 09.04.2007 gün ve 2006/104-2007/26 sayılı kararının CMK.nın 309/4-c maddesi uyarınca BOZULMASINA, hükmün 3.fıkrası ile bu fıkranın a, b, c ve d bentlerinin hükümden çıkarılmasına, diğer bölümlerinin aynen bırakılmasına, 24.03.2011 günü oybirliğiyle karar verildi.
