@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/5540 E. , 2011/1477 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 149 ada 121 ve 150 ada 7 parsel sayılı 31689.19 ve 24365.66 metrekare yüzölçümündeki taşınmazlar, tapu kaydı ve harici satış nedenleriyle davalı ... adına, 150 ada 33 parsel sayılı 33521,74 metrekare yüzölçümündeki taşınmaz aynı nedenle davalı ... adına tespit ve tescil edilmiştir. Davacılar ... ve müşterekleri, yasal süresi içinde dava konusu taşınmazların miras bırakanları .... adına tapuda kayıtlı olup davalıların taşınmazlarda hakkı olmadığı iddiasına dayanarak kadastro sonucu oluşan tapu kayıtlarının iptali ile...... mirasçıları adına miras payları oranında tescili istemi ile dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların tapu kayıtlarının iptali ile taşınmazlar ayrı ayrı 20'şer pay kabul edilerek 5/20'şer payının davacı ..., 3/20'şer payının da davacılar .... ve .....,... ve ..... adlarına tesciline karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.03.2011 gününde oybirliği ile karar verildi.
