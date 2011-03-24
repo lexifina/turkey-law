@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2008/1266 E. , 2011/2861 K.
+
+"İçtihat Metni"
+
+506 sayılı Sosyal Sigortalar Kanununa aykırılıktan ...'ün, 3.186,00 Yeni Türk lirası idari para cezası ile cezalandırılmasına dair, Sosyal Sigortalar Kurumu Tekirdağ İl Sigorta Müdürlüğünün 02.02.2007 tarihli, 8773 sayılı yazısına karşı yapılan itirazın reddine dair TEKİRDAĞ Sulh Ceza Mahkemesinin 21.03.2007 tarihli ve 2007/434 değişik iş sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 07.12.2007 gün ve 62860 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 15.01.2008 gün ve KYB. 2007-289758 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+1)Sosyal Sigortalar Kurumu Tekirdağ İl Sigorta Müdürlüğünce muteriz tarafından iş yerine ait defter ve belgeleri süresinde ibraz etmediği gerekçesiyle 05.01.2007 tarihli ve 524 sayılı yazı ile verilen idari para cezasını müteakiben tekrar 02.02.2007 tarihli ve 8773 sayılı yazı ile aynı olaya ilişkin farklı miktarda idari para cezası tayin edildiği, bir suça aynı nitelikte iki ayrı ceza uygulanamayacağı,
+2)Tekirdağ Vergi Dairesi Başkanlığı'nın 19.02.2007 tarihli ve 2007/71 sayılı defter tutma zorunluluğu ile ilgili görüş yazısından anlaşılacağı üzere 500 dekardan küçük tarım işletmelerinin defter ve belge düzenleme zorunluluğunun bulunmadığı gözetilmeden itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+İdari para cezasının dayanağını teşkil eden yasa ve nitelendirmeye, Yargıtay Kanununun 14.maddesine göre konuyu inceleme Yargıtay Yüksek 11.Ceza Dairesinin görevine dahil olduğundan dosyanın anılan daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 24.03.2011 günü oybirliğiyle karar verildi.
