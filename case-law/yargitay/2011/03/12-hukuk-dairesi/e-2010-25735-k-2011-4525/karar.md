@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2010/25735 E. , 2011/4525 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Karşıyaka 2. İcra Hukuk Mahkemesi
+TARİHİ : 10/12/2009
+NUMARASI : 2009/584-2009/860
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 13/07/2010 tarih, 2010/6976-19136 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki taraf vekillerince istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+1) Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre iflas masası vekilinin karar düzeltme isteminin REDDİNE;
+2) Şikayetçi banka vekilinin karar düzeltme isteminin incelenmesinde;
+Borçlunun üçüncü kişi Fortis Bank A.Ş. İzmir Ege Ticari Şubesindeki mevduatına 27/07/2006 tarihinde haciz konmuştur. İİK'nun "paraya çevirme" başlığını taşıyan 106 ve devamı maddelerinde taşınır ve taşınmaz malların satış usulü düzenlenmiştir. Haciz, satılarak paraya çevrilmesi zorunlu mala değil bankadaki paraya konmuştur. Her ne kadar alacak ve para menkul hükümlerine göre haczedilir ise de, bu paranın satılarak paraya çevrilmesi söz konusu olamayacağından satış isteme açısından İİK.nun 106.ve 110.maddelerinin tatbiki düşünülemez. Ancak yasada para alacağı üzerine konulan haczin ne kadar süreyle mevcudiyetini koruyabileceği yönünde bir açıklık bulunmadığından İİK.nun 106.maddesinde menkul mallar için öngörülen 1 yıllık sürenin para alacakları yönünden hacizden itibaren paranın istenmesi için gerekli azami süre olarak kıyasen uygulanması gerekmektedir. Somut olayda alacaklı banka, 4.7.2007 tarihinde icra müdürlüğüne başvurarak, haczedilen paranın dosyaya gönderilmesi için talepte bulunmuş, icra müdürlüğünce de talep doğrultusunda üçüncü kişiye müzekkere yazılmıştır. Bu durumda alacaklı tarafından haciz tarihinden itibaren 1 yıllık süre içinde paranın istenmesi keyfiyetinin yerine getirildiği görülmektedir. O halde belirtilen nedenlerle mahkeme kararının onanması gerekirken bozulduğu anlaşılmakla alacaklı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ : Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 13.07.2010 tarih ve 2010/6976-19136 sayılı bozma ilamının kaldırılmasına mahkeme kararının İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA),15,60 TL onama harcı alındığından mahsubuna bakiye, 2,80 TL harcın temyiz edenden alınmasına, 24/03/2011 gününde oybirliğiyle karar verildi.
