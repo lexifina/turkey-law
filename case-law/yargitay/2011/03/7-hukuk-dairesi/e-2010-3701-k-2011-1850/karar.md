@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/3701 E. , 2011/1850 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 151 ada 47 parsel sayılı 121.80 m2 yüzölçümündeki taşınmaz miras hakkına ve kazandırıcı zamanaşımı zilyetliğine dayanılarak kadastro komisyonu tarafından eşit paylarla davacı ... ve davalı ... adına tespit edilmiştir. Davacı ... miras hakkına ve paylaşmaya dayanarak dava açmıştır. Mahkemece davanın kabulüne dava konusu taşınmazın davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, dava ve temyize konu 151 ada 47 parsel sayılı taşınmazın tarafların miras bırakanlarından kaldığı ve paylaşım sonucu davacı tarafa kaldığı belirlendiğine göre mahkemece davanın kabulüne karar verilmesinde bir isabetsizlik bulunmadığından davalı ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın hükmü temyiz eden davalıdan alınmasına, 24.03.2011 gününde oybirliğiyle karar verildi.
