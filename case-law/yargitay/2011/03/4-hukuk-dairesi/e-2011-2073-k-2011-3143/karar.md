@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2011/2073 E. , 2011/3143 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı ... vekili Avukat ... tarafından, davalı ... Yapı Malz. İnş. Taah. Gıda Tur. Teks. San. ve Tic. Ltd. Şti. aleyhine 16/09/2010 gününde verilen dilekçe ile menfi tespit ve istirdat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 23/11/2010 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davacı, davalının dava dışı şirketteki alacağını alabilmek amacıyla başlattığı icra takibi sırasında İcra ve İflas Yasası'nın 89. maddesi uyarınca gönderilen 1. ve 2. haciz ihbarnamelerine, takip borçlusunun alacağı bulunmadığı halde, yanlışlıkla, “...bulunmaktadır...” biçiminde yanıt verilmesi nedeniyle gönderilen 3. haciz ihbarnamesi üzerine, 02.08.2010 günü davacının bankadaki parasına el konularak icra dosyasına ödendiğini belirterek, İzmir 20. İcra Müdürlüğü’nün 2008/1007 sayılı icra takip dosyası nedeniyle davalıya borçlu olmadığının tespiti ile ödenen paraların geri alınmasını istemiştir.
+Yerel mahkemece 3. haciz ihbarnamesinin tebliğ tarihinden itibaren İcra ve İflas Yasası'nın 89. maddesindeki 15 günlük ve aynı Yasa'nın 72. maddesindeki 1 yıllık sürelerin geçtiği gerekçesiyle dava, hak düşürücü süre yönünden reddedilmiş; karar, davacı tarafından temyiz olunmuştur.
+İcra ve İflas Yasası'nın 89/5. maddesinin ikinci tümcesinde yer alan “Her halde üçüncü şahıs, borçlu ile kötü niyetli alacaklıya karşı dava açarak ödemek zorunda kaldığı paranın veya teslim ettiği malın iadesini isteyebilir.” biçimindeki düzenleme ile dava dilekçesindeki anlatım birlikte değerlendirildiğinde eldeki davanın, İcra ve İflas Yasası'nın 89/5. maddesi uyarınca açılmış, ödenen paranın geri alınması davası olduğu anlaşılmaktadır. Davacının icra dosyasına ödeme yaptığı tarihi 09.08.2010 olup eldeki dava 16.09.2010 günü, 1 yıllık süre içinde açılmıştır.
+Yerel mahkemece açıklanan yönler gözetilerek, işin esası incelenip varılacak sonuca göre bir karar verilmesi gerekirken, yanılgılı gerekçe ile davanın süre yönünden reddedilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 24/03/2011 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanması görüşünde olduğumdan sayın çoğunluğun bozma kararına katılmıyorum.24/03/2011
