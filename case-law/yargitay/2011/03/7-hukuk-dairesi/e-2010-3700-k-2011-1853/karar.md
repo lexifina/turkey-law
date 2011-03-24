@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/3700 E. , 2011/1853 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava ve temyize konu 137 ada 4 parsel sayılı 1029,17 m² yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... ... adına tespit edilmiştir. Davacı ... kendi adına tespit edilen aynı ada 5 parsel sayılı taşınmaz ile dava konusu taşınmaz arasında yol geçtiğini öne sürerek dava açmıştır. Mahkemece davanın kabulüne, dava konusu 137 ada 4 parsel sayılı taşınmazın tespitin iptali ile fen bilirkişisinin 13.08.2009 havale tarihli raporunda (A) harfi ile gösterilen 81,81 m² alanın tapuda yol olarak terkinine, kalan kısmın tespit gibi tapuya tesciline karar verilmiş; hüküm, davalı ... ... tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı ... ...'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın hükmü temyiz eden davalıdan alınmasına, 24.03.2011 gününde oybirliği ile karar verildi.
