@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/8632 E. , 2011/3865 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalı idareye 1100 ve 6907 abone numaraları ile elektrik abonesi olduğunu, 6907 nolu abonelikte kullanılan sayacın davalı idarenin gözetiminde sökülüp 1100 nolu aboneliğe takıldığını, bu işlemden önce tüketilen 1106 KW enerjinin bedeli 6907 nolu abone üzerine tahakkuk ettirilip, bu borcun ödendiğini, ancak abone değişikliği yapılırken ilk endeksinin kayıtlara 1106 KW olarak geçirilmesi gerekirken ilk endeksin (0) olarak kayda geçirilip müvekkilinden 1106 KW tüketim bedeli kadar mükerrer alacak talep edildiğini, davalıya yapılan başvurulardan sonuç alınamadığını ve müvekkilinin elektriğinin kesildiğini, bu nedenle dava açma zarureti doğduğunu belirterek davalıya borçlu olunmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Mahkemece, yapılan yargılama sonunda, davacının davaya ait bir abonelikten sökülen sayacın davacının diğer aboneliğine takılması aşamasında ilk abonelikte tahakkuk edilen endeksin sıfırlanmadığı, böylece ikinci abonelikte mükerrer tahakkuk ettirilen borca yönelik olduğu, davacı hakkında mükerrer tahakkuk yapıldığının davalı kurum yazısı ve bilirkişi raporu ile tespit edildiği gerekçesi ile davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 24.03.2011 gününde oybirliğiyle karar verildi.
