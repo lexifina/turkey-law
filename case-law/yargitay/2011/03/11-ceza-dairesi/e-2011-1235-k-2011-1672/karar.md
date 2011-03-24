@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/1235 E. , 2011/1672 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 sayılı TCK.nın 64.maddesi delaletiyle TCK.nın 339/1, 80 ve 59/2.mad.ce 2 sene 11 ay hc.
+
+Sanık ... ve müdafii ile sanık ... müdafiilerinin vaki duruşmalı inceleme istemlerinin hükmolunan cezaların sürelerine göre koşulları bulunmadığından 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 318. maddesi uyarınca reddine oybirliğiyle karar verilerek yapılan incelemede gereği görüşüldü:
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen “memurun resmi belgede sahteciliği” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/3 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 03.04.1995 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık ... ve müdafii ile sanıklar ..., ... ve ... müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmünlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında “memurun resmi belgede sahteciliği” suçundan açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/3 ve 104/2. maddeleri gereğince ORTADAN KALDIRILMASINA, 24.03.2011 gününde oybirliğiyle karar verildi.
