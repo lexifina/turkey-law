@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/2649 E. , 2011/1815 K.
+
+"İçtihat Metni"
+Davalı tarafın yargılama sırasında tutunduğu 9.8.1943 tarih, cilt 117 ve 106, 114, 109 ve 108 sayılı tapu kayıtlarının ilk oluştukları tarihten itibaren tüm tedavülleriyle ile birlikte Tapu Sicil Müdürlüğünden ve Tapu Kadastro Genel Müdürlüğünden getirtilmesi, ayrıca başka taşınmazlara revizyon görüp görmedikleri belirlenerek, revizyon görmüşseler revizyon gördükleri taşınmazların tespit tutanaklarının onaylı birer örneğinin Tapu Sicil Müdürlüğünden davalı ise dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 24.03.2011 gününde oybirliği ile karar verildi.
