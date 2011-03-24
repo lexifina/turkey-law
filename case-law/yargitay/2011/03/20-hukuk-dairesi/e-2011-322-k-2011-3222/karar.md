@@ -1,0 +1,14 @@
+(Kapatılan)20. Hukuk Dairesi 2011/322 E. , 2011/3222 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastrosuna itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı gerçek kişiler tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı gerçek kişiler, 11.07.2007 tarihli dilekçeleriyle sınırlarını bildirdikleri, ... Köyünden ayrılarak belde olan .... Köyü Yanıkev mevkiinde bulunan 156, 157,194, 2010, 2138, 2137, 2136 ve 2135 numaralı orman sınır noktaları ile çevrelenen 20 dönüm yüzölçmündeki taşınmazın kendilerine ait olduğu, 1985 yılı orman kadastrosu sınrıları dışında bırakıldığı ve orman sayılmayan yerlerden olduğu halde, 26 Numaralı Orman Kadastro Komisyonunca yapılarak 12.01.2007 tarihinde yapılan orman kadastrosunun aplikasyonu sırasında orman sınırları içine alınması işleminin iptalini istemiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı gerçek kişiler tarafından temyiz edilmiştir.
+Dava, 6 aylık sürede açılan aplikasyon ve orman kadastrosu işlemine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde ilk oran kadastro çalışması 1984 yılında yapılıp, 02.04.1985 tarihinde ilan edilmiş, bir yıl sonra 02.04.1986 tarihinde kesinleşmiştir. Yörede ilk orman kadastro çalışmalarının aplikasyonu, hükmen orman olarak tapulama dışı bırakılan taşınmazın orman olarak sınırlandırılması çalışmaları 2005 ve 2006 yılında yapılıp, 12.01.2007 ila 12.06.2007 tarihleri arasında ilan edilmiştir.
+Yörede genel kadastro 1983 yılında yapılıp kesinleşmiş, çekişmeli taşınmaz bu işlemde orman olduğu için tapulama dışı bırakılmıştır.
+İncelenen dosya kapsamına karaın dayandığı gerekçeye ve kesinleşmiş orman kadastrosunun uygulanmasına dayalı araştırma inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporuyla, çekişmeli taşınmazın öncesi ve eylemli durumu itibariyle yüksek eğimli makilik nitelikteki orman sayılan yerlerden olduğu, 1983 yılındaki arazi kadastorsundan 10 yıl önce davalılarca açıldığı, davalı tarafın mülkiyet belgesi bulunmadığı gibi, yörede 1984 yılında yapılıp 02.04.1985 tarihinde ilan edilen orman kadastrosunda orman olarak sınırlandırıldığı, bu işlemden sonra bir yıllık hak düşürücü sürenin geçtiği, 2008 yılında yapılıp 18.02.2008 tarihinde ilan edilen ve somut olayda davanın açılmasına neden olan orman kadastro işleminde çekişmeli taşınmazın durumunun değişmediği, yasa ve yönetmeliğe uygun olarak orman sınırları içinde
+aplike edildiği belirlenerek davanın reddine karar verilmesinde isabetsizlik bulunmadığına gore, davacı gerçek kişilerin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edenlere yükletilmesine 24/03/2011 günü oybirliği ile karar verildi.
