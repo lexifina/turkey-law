@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2010/13970 E. , 2011/3699 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Tebligat Kanununun 20-21 ve Tüzüğün 28.maddesi gereğince muhatap veya muhatap adına tebliğ yapılabilecek olanlardan herbiri gösterilen adreste bulunmaz iseler tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp imzalatması, imzadan çekinmeleri halinde de bu durumu yazıp imzalaması gerekir.
+Olayımızda, davalı ...’ye Tebligat Kanunu 21.maddesine göre tebligat yapılmış olmasına rağmen adreste bulunmama sebebi tevsik edilmediği gibi haber bırakılan komşunun isim ve imzası veya imzadan imtina ettiğine dair beyanı alınmamıştır. Bu durumda hüküm tebliğine ilişkin olarak yapılan tebligat geçersizdir. Adıgeçen davalıya hükmün yeniden usulüne uygun şekilde tebliğ edilmesi, ayrıca davalılardan ...’a hükmün tebliğine ilişkin tebligat parçasına dosyada rastlanmamış olup, tebliğ edilmiş ise tebligat parçasının dosyaya eklenmesi, tebliğ edilmemiş ise usulüne uygun şekilde tebliğ edilerek temyiz süresinin beklenilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 24.3.2011 tarihinde oybirliğiyle karar verildi.
