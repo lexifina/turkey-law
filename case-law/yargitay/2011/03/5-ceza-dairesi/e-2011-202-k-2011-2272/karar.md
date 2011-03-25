@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/202 E. , 2011/2272 K.
+
+"İçtihat Metni"Kasten yaralama, silahla tehdit ve hakaret suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Gaziantep 3. Ağır Ceza Mahkemesiyle, Gaziantep 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 6. Asliye Ceza Mahkemesinin 01.03.2010 gün ve 2009/819 E. 2010/151 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.03.2011 tarihinde oybirliğiyle karar verildi.
