@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/157 E. , 2011/2282 K.
+
+"İçtihat Metni"Kasten yaralama ve tehdit suçlarından sanık ...'ın yargılanması sırasında; ... 6. Sulh Ceza Mahkemesiyle, Tosya Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Tosya Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Sulh Ceza Mahkemesinin 24.02.2010 gün ve 2010/497 E. 2010/228 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.03.2011 tarihinde oybirliğiyle karar verildi.
