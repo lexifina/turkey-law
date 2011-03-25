@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/665 E. , 2011/2268 K.
+
+"İçtihat Metni"Nitelikli kasten yaralama ve 6136 sayılı Yasaya muhalefet suçlarından sanık ...'in yargılanması sırasında; Antalya 13. Asliye Ceza Mahkemesiyle, Antalya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 13. Asliye Ceza Mahkemesinin 22.4.2010 gün ve 2009/163 E. 2010/258 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.3.2011 tarihinde oybirliğiyle karar verildi.
