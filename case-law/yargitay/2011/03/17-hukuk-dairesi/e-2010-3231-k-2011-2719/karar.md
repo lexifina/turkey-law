@@ -1,0 +1,9 @@
+(Kapatılan)17. Hukuk Dairesi 2010/3231 E. , 2011/2719 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki sicil kaydının terkine ilişkin davada Adana 1. Asliye Ticaret ve 2. Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+-K A R A R-
+Dava, sicilin terki kaydının düzeltilmesi ve borçlu olmadığının tespiti istemine ilişkindir.
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş ve Görev Yetkileri Hakkındaki Kanunun 5/5 maddesinde, "İş durumunun gerekli kıldığı yerlerde hukuk mahkemelerinin birden fazla dairesi oluşturulabilir. Bu daireler numaralandırılır. Hukuk mahkemeleri arasında iş dağılımı yapılması ve iş dağılımına ilişkin esaslar Hâkimler ve Savcılar Yüksek Kurulunca belirlenir."hükmüne yer verilmiştir. Bu yasa gereğince, Hakimler ve Savcılar Yüksek Kurulu'nun 24.03.2005 tarih 188 karar sayılı kararları ile mahkemelerin görev alanına giren dava ve işler ayrıntılı olarak belirlenmiştir.
+Aynı yerdeki (il ve ilçelerdeki) birden fazla Asliye Ticaret Mahkemeleri arasındaki ilişki, görev ilişkisi değil, sadece bir iş dağılımı(bölümü)ilişkisi olup süresinde davalı tarafından iş bölümü itirazında bulunulmadığı gibi iki mahkemenin görevsizlik kararlarının gönderme kararı niteliğinde ve uyuşmazlığın sicilin terki kaydının düzeltilmesi ve borçlu olmadığının tespiti istemine yönelik olduğu, mutlak ticari dava olmadığı belirlendiğinden davanın tevzien verilen ilk mahkeme olan Adana 1.Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; HUMK.’nun 25. ve 26. maddeleri gereğince Adana 1.Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 25.03.2011 gününde oybirliğiyle karar verildi.
