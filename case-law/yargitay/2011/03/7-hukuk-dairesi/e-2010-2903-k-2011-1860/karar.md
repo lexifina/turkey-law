@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/2903 E. , 2011/1860 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacılar tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 125 ada 12 parsel sayılı 98.38 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak tutanağında ölü denilmek suretiyle ... adına tespit edilmiştir. Davacılar ... ve ... miras yoluyla gelen hakka ve satın almaya dayanarak taşınmaz üzerinde bulunan muhdesata yönelik dava açmıştır. Mahkemece davanın reddine, dava konusu 125 ada 12 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacılar ... ve ... tarafından temyiz edilmiştir.
+Dava konusu 125 ada 12 parsel sayılı taşınmaz üzerinde bulunan 2 katlı ahşap niteliğindeki evin kadastro tespitinden önce ... tarafından yaptırıldığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacılar ... ve ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6.85 TL harcın hükmü temyiz eden davacılardan alınmasına, 25.03.2011 gününde oybirliği ile karar verildi.
