@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/2623 E. , 2011/1864 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmiş ve isteğin kanuni süresinde olduğu anlaşılmış ise de hüküm tarihinde taşınmazın değeri kanunda mürafaa için öngörülen 14200 TL'yi geçmediği anlaşıldığından duruşma isteminin reddine, dosyanın evrak üzerinde incelenmesine karar verildi. Gereği görüşüldü;
+Davacı ...'a temyiz posta giderinin 7 günlük hak düşürücü süre içerisinde yatırması için HUMK'un 434/3. maddesi gereğince muhtıra 13.01.2010 tarihinde bizzat tebliğ edilmiş davacı ise verilen süre içerisinde posta giderlerini mahkeme veznesine yatırmamıştır. Hal böyle olunca mahkemece HUMK'un 434/son maddesi hükmü gereğince davacının hükmü temyiz etmemiş sayılmasına karar verilmesinde bir isabetsizlik bulunmadığından davacının yerinde görülmeyen temyiz itirazlarının reddi ile mahkemenin 29.01.2010 tarihli temyiz edilmemiş sayılmasına dair hükmünün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 15,10 TL harcın hükmü temyiz eden davacıdan alınmasına, 25.03.2011 gününde oybirliği ile karar verildi.
