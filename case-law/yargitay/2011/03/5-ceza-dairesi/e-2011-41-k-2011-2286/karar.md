@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/41 E. , 2011/2286 K.
+
+"İçtihat Metni"Nitelikli kasten yaralama suçundan sanık ...'in yargılanması sırasında; Zile Ağır Ceza Mahkemesiyle, Zile Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Zile Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Zile Ağır Ceza Mahkemesinin 26.07.2010 gün ve 2010/78 E. 2010/93 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.03.2011 tarihinde oybirliğiyle karar verildi.
