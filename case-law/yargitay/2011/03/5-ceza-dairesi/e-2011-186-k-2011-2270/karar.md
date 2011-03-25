@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/186 E. , 2011/2270 K.
+
+"İçtihat Metni"Kasten yaralama, mala zarar verme, tehdit ve hakaret suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Doğanhisar Asliye Ceza Mahkemesiyle, Akşehir Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Doğanhisar Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akşehir Ağır Ceza Mahkemesinin 29.03.2010 gün ve 2010/53 E. 2010/34 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.03.2011 tarihinde oybirliğiyle karar verildi.
