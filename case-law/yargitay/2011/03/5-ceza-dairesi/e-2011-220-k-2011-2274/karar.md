@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/220 E. , 2011/2274 K.
+
+"İçtihat Metni"Nitelikli kasten yaralama suçundan sanık ...'ın yargılanması sırasında; Iğdır 2. Asliye Ceza Mahkemesiyle, Iğdır Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Iğdır 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Iğdır Ağır Ceza Mahkemesinin 30.06.2010 gün ve 2010/126 E. 2010/136 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.03.2011 tarihinde oybirliğiyle karar verildi.
