@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/146 E. , 2011/2340 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu madde bulundurmak suçundan sanıklar ... ve ...'nun yargılanmaları sırasında; ... 15. Ağır Ceza Mahkemesiyle, ... 6. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Sulh Ceza Mahkemesinin 10.05.2010 gün ve 2010/2219 E. 2010/867 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.03.2011 tarihinde oybirliğiyle karar verildi.
