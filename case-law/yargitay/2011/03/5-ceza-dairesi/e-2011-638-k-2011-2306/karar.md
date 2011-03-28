@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/638 E. , 2011/2306 K.
+
+"İçtihat Metni" Görevi kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Bolvadin Ağır Ceza Mahkemesiyle, Bolvadin Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bolvadin Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bolvadin Asliye Ceza Mahkemesinin 12.11.2009 gün ve 2009/236 E. 2009/207 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.03.2011 tarihinde oybirliğiyle karar verildi.
