@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/634 E. , 2011/2364 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ...'ün yargılanması sırasında; Tokat Ağır Ceza Mahkemesiyle, Tokat 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Tokat Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat 1. Asliye Ceza Mahkemesinin 11.05.2010 gün ve 2009/309 E. 2010/232 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.03.2011 tarihinde oybirliğiyle karar verildi.
