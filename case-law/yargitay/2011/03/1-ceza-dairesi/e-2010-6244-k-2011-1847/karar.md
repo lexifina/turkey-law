@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/6244 E. , 2011/1847 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/205066
+
+...'ı kasten öldürmekten sanık ..., işbu suça yardımdan sanık ...'ın yapılan yargılanmaları sonunda: hükümlülüklerine, diğer sanık ...'ın beraatine ilişkin (BAKIRKÖY) Yedinci Ağır Ceza Mahkemesinden verilen 17/04/2009 gün ve 436/79 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı, sanıklar müdafii ile müdahil vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip,sanık ...'in insan öldürme, sanık ...'nın öldürmeye yardım suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik indirim sebebinin derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanık ...'un tasarlayarak öldürme suçu yönünden; elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınıp beraat kararı verilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin eksik incelemeye, sanığın cezai ehliyetinin bulunmadığına, sanık ... müdafiinin sübuta, delillerin takdirinde hataya düşüldüğüne, katılan vekilinin sanık ... yönünden suçun sübutuna, suç niteliğine, haksız tahrik bulunmadığına, Cumhuriyet Savcısının her üç sanığın suçu birlikte işlediklerine, haksız tahrik bulunmadığına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, kısmen re'sen de temyize tabi olan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına tutuklulukta geçen süreye göre sanık ...'nın tahliye isteminin reddine, 28/03/2011 gününde oy birliği ile karar verildi.
