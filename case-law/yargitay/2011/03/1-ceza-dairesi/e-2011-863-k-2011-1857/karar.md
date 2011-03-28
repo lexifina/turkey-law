@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/863 E. , 2011/1857 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/326046
+
+Adam öldürmek ve yağma suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1-h, 62, 149/1, 73 maddeleri gereğince hükümlülüğüne dair (ALAŞEHİR) Ağır Ceza Mahkemesinden verilen 29.06.2010 gün ve 154/167 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 765 Sayılı TCK.nun 450/9, 59, 31, 33, 497/1, 522, 31, 33 maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 Sayılı Türk Ceza Yasasının 7/2 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi gereğince yeniden duruşma açılarak bozma üzerine yapılan uyarlama sonucu kurulan hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, hükümlü müdafiinin ve katılan vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, uyarlama yargılaması zorunlu olarak yasa gereği yapıldığından yargılama giderinden hükümlünün sorumlu tutulamayacağının düşünülmemesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322 maddesi ile tanınan yetki kullanılarak, hüküm fıkrasındaki yargılama giderine ilişkin bölümün "kesinleşen hükümden önce yapılan 139 TL yargılama giderinin hükümlü ...'dan alınarak hazineye irad kaydına" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN ve re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 28.03.2011 gününde oybirliği ile karar verildi.
