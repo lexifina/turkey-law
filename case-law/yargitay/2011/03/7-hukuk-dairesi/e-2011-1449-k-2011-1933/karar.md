@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/1449 E. , 2011/1933 K.
+
+"İçtihat Metni"
+Dava gümrük müşavirliği sözleşmesine dayalı tazminat istemine ilişkindir. Taraflar tacirdir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı temyizin kapsamı dikkate alındığında 2797 sayılı Yargıtay Yasası ve ilgili Başkanlar Kurulu Kararlarına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay (11). Hukuk Dairesine ait olduğu düşünülmekte ise de Başkanlar Kurulu'nun 27.01.2011 gün ve 3 sayılı kararı ile Yargıtay Dairelerince görevsizlik kararı verildiğinde kararı inceleyen üçüncü dairece yapılan inceleme sonunda görevsizlik kararı vermesinden sonra dosyanın doğrudan Hukuk Başkanlar Kurulu'na gönderilmesi kararlaştırıldığından ve daha önce Yargıtay (4) ve (13) ile (11). Hukuk Dairelerince gönderme kararı verildiğinden, görev konusunda meydana gelen uyuşmazlığın çözümlenmesi için dosyanın YÜKSEK YARGITAY HUKUK DAİRELERİ BAŞKANLAR KURULU'na SUNULMASINA, 28.03.2011 gününde oybirliği ile karar verildi.
