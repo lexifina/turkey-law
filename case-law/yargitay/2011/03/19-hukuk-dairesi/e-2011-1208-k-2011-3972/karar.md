@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/1208 E. , 2011/3972 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin abonelik sözleşmesinden kaynaklanan alacağının tahsili için başlatılan icra takibinin davalının haksız itirazı sonucu durduğunu belirterek itirazın iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin ikametgahı Gebze Mahkemelerinin yetkili olduğunu, davanın tüketici mahkemesinde görülmesi gerektiğini, müvekkilinin davacıya borcu bulunmadığını, sözleşmenin ve bonoların müvekkilinin vakalet verdiği .... tarafından imzalandığını, müvekkkilince bono düzenleme yetkisi verilmediği için müvekkilinin sorumlu tutulamayacağını, adı geçen vekilin yetkisini aşarak hukuken geçerliliği olmayan muacceliyet protokolünü de imzaladığını bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere ve bilirkişi raporuna göre, tarafların tacir oldukları, davalı vekilinin sözleşme ve muacceliyet potokolünü imzalamaya yetkili olduğu, davacının takip tarihi itibariyle davalıdan alacaklı olduğu gerekçesiyle davanın kısmen kabulüne, davalının takibe itirazının kısmen iptaline, takibin 4.240 TL asıl alacak, 5.865,50 TL işlemiş faiz olmak üzere asıl alacağa takipten itibaren aylık % 10 sözleşme faizi uygulanmak suretiyle toplam 10.105.50 TL üzerinden devamına ve davalının % 40 oranında icra inkar tazminatıyla sorumluluğuna karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 28.3.2011 gününde oybirliğiyle karar verildi.
