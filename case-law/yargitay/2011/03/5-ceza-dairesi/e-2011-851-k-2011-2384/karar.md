@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/851 E. , 2011/2384 K.
+
+"İçtihat Metni"Zimmet, irtikap, sahtecilik ve görevi kötüye kullanma suçlarından sanık ...’ın yapılan yargılanması sonunda; irtikap ve sahtecilik suçlarından beraetine, atılı diğer suçlardan mahkümiyetine dair, ... 1. Ağır Ceza Mahkemesinden verilen 11.12.2007 gün ve 2004/323 Esas, 2007/296 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanık müdafii, Hazine vekili ve O Yer C.Savcısı tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Kararın 16.07.2010 havale tarihli dilekçe ile hazine vekilince de temyiz edildiği anlaşıldığından, bu hususta ek tebliğname düzenlenmesi için dosyanın incelenmeksizin Yargıtay C.Başsavcılığına TEVDİİNE, 28.03.2011 tarihinde oybirliğiyle karar verildi.
