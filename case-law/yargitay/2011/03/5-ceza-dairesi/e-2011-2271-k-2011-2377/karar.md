@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2271 E. , 2011/2377 K.
+
+"İçtihat Metni"Suç işlemek amacı ile örgüt kurmak, üye olmak ve dolandırıcılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Şanlıurfa 4. Asliye Ceza Mahkemesiyle, Şanlıurfa 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, Şanlıurfa 2. Ağır Ceza Mahkemesi savunma almış olmasına ve Şanlıurfa 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 2. Ağır Ceza Mahkemesinin 07.10.2009 gün ve 2009/180 E. 2009/231 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.03.2011 tarihinde oybirliğiyle karar verildi.
