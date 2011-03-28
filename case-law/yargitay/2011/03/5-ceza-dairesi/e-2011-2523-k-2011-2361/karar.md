@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2523 E. , 2011/2361 K.
+
+"İçtihat Metni"Suç işlemek amacıyla örgüt kurmak, suç örgütüne üye olmak, örgüte yardım etmek, resmi belgede sahtecilik, rüşvet ve göçmen kaçakçılığı suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İstanbul 6. Asliye Ceza Mahkemesiyle, İstanbul 4. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, İstanbul 6. Asliye Ceza Mahkemesinin görevsizlik kararına sanıklar ..., ... ve ... müdafiilerinin yaptığı itiraz konusunda İstanbul 5. Ağır Ceza Mahkemesince bir karar verilmesi gerektiği ve henüz ihtilaf çıkmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.03.2011 tarihinde oybirliğiyle karar verildi.
