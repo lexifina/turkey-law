@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2365 E. , 2011/2375 K.
+
+"İçtihat Metni"Devletin birliğini bozmaya yönelik eylemde bulunmak ve adam öldürmek suçlarından sanık ...'ın yargılanması sırasında; Diyarbakır 6. Ağır Ceza Mahkemesiyle, Bingöl Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bingöl Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 6. Ağır Ceza Mahkemesinin 12.08.2010 gün ve 2009/41 E. 2010/560 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.03.2011 tarihinde oybirliğiyle karar verildi.
