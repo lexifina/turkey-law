@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2011/5250 E. , 2011/4980 K.
+
+"İçtihat Metni"
+
+Davacı ... ile davalı ... Başk. aralarındaki kiracılığın tespiti davasına dair Lapseki Sulh Hukuk Mahkemesinden verilen 27.07.2010 günlü ve 2009/236 E.-2010/361 K. sayılı hükmün Onanması hakkında dairece verilen 13.12.2010 günlü ve 2010/17905 E.-2010/20402 K. sayılı ilama karşı davacı vekili tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dava, kiracılığın tespiti istemine ilişkin olup, hüküm Sulh Hukuk Mahkemesinden verilmiştir.
+H.U.M.K.nun 440.maddesi uyarınca Yargıtay’ın bu çeşit kararları hakkında karar düzeltilmesi yoluna gidilemez. Bu nedenle dilekçenin REDDİNE, peşin alınan temyiz harcının istek halinde düzeltme isteyene iadesine, 28.03.2011 gününde oybirliğiyle karar verildi.
