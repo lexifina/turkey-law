@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/145 E. , 2011/2313 K.
+
+"İçtihat Metni" Karşılıksız çek keşide etmek suçundan sanık ... hakkında yapılan yargılama sırasında; Beyoğlu 2. Asliye Ceza Mahkemesiyle, Çorlu 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C. Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Beyoğlu 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorlu 2. Asliye Ceza Mahkemesinin 22.05.2009 gün ve 2008/264 E. 2009/306 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C. Başsavcılığına TEVDİİNE, 28.03.2011 tarihinde oybirliğiyle karar verildi.
