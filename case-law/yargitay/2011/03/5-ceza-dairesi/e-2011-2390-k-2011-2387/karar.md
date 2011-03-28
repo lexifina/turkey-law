@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2390 E. , 2011/2387 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olmak suçundan sanıklar ... ve ...'in yargılanmaları sırasında; ... 2. Çocuk Ağır Ceza Mahkemesiyle, ... 3. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Çocuk Mahkemesinin 18.08.2010 gün ve 2010/912 E. 2010/796 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.03.2011 tarihinde oybirliğiyle karar verildi.
