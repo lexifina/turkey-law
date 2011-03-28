@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2383 E. , 2011/2386 K.
+
+"İçtihat Metni"Suç işlemek amacı ile örgüte üye olma ve bilişim sisteminin kullanılması sureti ile dolandırıcılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Gebze 5. Asliye Ceza Mahkemesiyle, Gebze Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze Ağır Ceza Mahkemesinin 06.12.2010 gün ve 2010/356 E. 2010/182 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.03.2011 tarihinde oybirliğiyle karar verildi.
