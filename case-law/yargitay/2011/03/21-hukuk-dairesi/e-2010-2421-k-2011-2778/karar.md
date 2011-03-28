@@ -1,0 +1,11 @@
+(Kapatılan)21. Hukuk Dairesi 2010/2421 E. , 2011/2778 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, 8.4.1985- 28.1.1991 ve 1.4.1991- 31.12.1996 tarihleri arasında 1479 sayılı Yasaya tabi sigortalılığının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+
+K A R A R
+
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine temyiz edenin sıfatına göre yerinde bulunmayan bütün itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 28.3.2011 gününde oybirliğiyle karar verildi.
