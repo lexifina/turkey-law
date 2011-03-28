@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8942 E. , 2011/1549 K.
+
+"İçtihat Metni"MAHKEMESİ : KÜTAHYA İCRA MAHKEMESİ
+
+Aacaklısını zarara uğratmak kastiyle mevcudunu eksiltmek suçundan sanık ...'ın İİK.nun 331/1, 5237 sayılı TCK.nun 50/a ve 52/4 maddeleri gereğince 3.600,00TL ve 100,00TL adli para cezası ile cezalandırılmasına karar verilmiş, hüküm yasal süresi içerisinde sanık tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Çinili Vergi Dairesi Müdürlüğünün 18/2/2009 tarih ve 2836 sayılı yazısından, sanık ...’ın şikayete konu Atatürk Bulvarı .... Apt. altı Kütahya adresindeki....Unlu Mamülleri isimli işyerini 14/5/2007 tarihinde terk ettiği ve aynı işyerinde 15/5/2007 tarihinden itibaren .....’ın işe başladığı bildirilmiş olup, müşteki vekilinin bu işlemin muvazaalı olarak yapıldığı iddiasıyla İİK’nun 347. maddesinde öngörülen her halde bir yıllık süre geçtikten sonra 10/7/2008 havale tarihli dilekçe ile şikayette bulunması nedeniyle şikayet hakkının düşürülmesi yerine yazılı şekilde mahkumiyetine karar verilmesi isabetsiz olup, temyiz itirazları bu itibarla yerinde görülmekle hükmün BOZULMASINA, 28.03.2011 gününde oybirliğiyle karar verildi.
