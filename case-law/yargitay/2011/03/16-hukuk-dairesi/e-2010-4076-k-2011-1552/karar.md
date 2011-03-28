@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4076 E. , 2011/1552 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyada bulunan örneğinin okunaksız olması nedeniyle, çekişmeli parsele ilişkin, 1963 tarihli 53 nolu Toprak Tevzi Komisyonunun 30-J paftası ve 17 parsel numaralı belirtmelik parseline ilişkin belirtmelik tutanağının okunaklı örneğinin ve belirtmelikte uygulanan kayıtların dairesinden getirtilerek dosyasına konulması,
+2- Belirtmelik tutanağının 17 sayılı parseline uygulanan kayıtlar tespit edilerek bu kayıtların kadastro tespiti sırasında her hangi bir parsele revizyon görüp görmediği, Tapu Sicil ve Kadastro Müdürlüklerinden ayrı ayrı sorularak revizyon görmüş ise revizyon gördüğü parsellerin kadastro tespit tutanaklarının onaylı suretlerinin getitilerek dosyasına konulması,
+3- Keşif sonucu dosyaya ibraz edilen 03.11.2009 tarihli fen bilirkişi raporunda Hazine'nin dayanağı 19.11.1963 tarih ve 723 sıra numaralı tapu kaydının kapsamında kalan ve etrafı kırmızı kalem ile çevrilerek gösterilen yerin içinde kalan parseller ile bu parselleri dıştan çevreleyen (komşu Kadıköy çalışma alınında kalan parseller de) tüm komşu parsellerin kadastro tespit tutanaklarının onaylı suretleri ile dayanağını oluşturan kayıtlar, kadastro tespitleri kesinleşmiş ise kadastro sonucu oluşan tapu kayıtları, hükmen kesinleşenler varsa mahkeme ilamlarının tastikli suretleri ile ayrıca davalı olanlar hakkında tutulacak dosya inceleme tutanağının dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 28.03.2011 gününde oybirliğiyle karar verildi.
