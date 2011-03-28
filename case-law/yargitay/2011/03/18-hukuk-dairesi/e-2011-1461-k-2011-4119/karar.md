@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/1461 E. , 2011/4119 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, arsa paylarının düzeltilmesi istenilmiştir. Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, davacı ve davalıya ait bağımsız bölümlerin arsa paylarının belirlenmesinde hata yapıldığını ileri sürerek B Blok 9 nolu bağımsız bölümün arsa payının 26/612, 10 nolu bağımsız bölümün arsa payının 15/612 olarak düzeltilmesini istemiştir. Mahkemece B Blok 9 nolu bağımsız bölümün arsa payının 26/612, 10 nolu bağımsız bölümün arsa payının 15/612 olduğunun tespitine, arsa payının düzeltilmesine yönelik davanın reddine karar verilmiştir.
+Kat Mülkiyeti Yasası'nın 3. maddesinin ikinci fıkrasında arsa paylarının bağımsız bölümlerin payları ile oranlı olarak tahsis edilmediği hallerde, her kat malikinin arsa paylarının yeniden düzenlenmesi için mahkemeye başvurabileceği hükmüne yer verilmiştir. Yerinde yapılan keşif sonucu düzenlenen bilirkişi kurulu raporunda sadece davacı ve davalıya ait bağımsız bölümlerin arsa paylarının düzenlenmesinde hata yapıldığı belirlenmiş olup mahkemece de bu bilirkişi raporuna itibar edildiğine göre davacıya ait B blok 9 nolu bağımsız bölümün 15/612 olan arsa payının 26/612 ve davalıya ait B blok 10 nolu bağımsız bölümün 26/612 olan arsa payının da 15/612 olarak düzeltilerek tapuya tesciline karar verilmesi gerekirken, yerinde olmayan gerekçelerle tapuda arsa payının düzeltilmesi isteminin reddine ve B Blok 9 nolu bağımsız bölümün arsa payının 26/612, 10 nolu bağımsız bölümün arsa payının 15/612 olarak tespitine karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 28.03.2011 gününde oybirliğiyle karar verildi.
