@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/3304 E. , 2011/1954 K.
+
+"İçtihat Metni"
+Davacı adına senetsizden tespit edildiği bildirilen 103 ada 41, 113 ada 21, 116 ada 20, 123 ada 35, 54, 131 ve 132 ada 3 parsel sayılı taşınmazların kadastro tespit tutanak örneklerinin ve varsa dayanağı tapu kayıtları ile kesinleşmiş iseler kadastro sonucu oluşan tapu kayıtlarının Tapu Sicil Müdürlüğünden ve kesinleşmiş ilam örneklerinin mahkemesinden, dayanak vergi kayıtlarının Özel İdare Müdürlüğünden, davalı iseler dava dosyalarının mahkemesinden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 28.03.2011 gününde oybirliği ile karar verildi.
