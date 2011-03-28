@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/126 E. , 2011/2314 K.
+
+"İçtihat Metni" Karşılıksız çek keşide etmek suçundan sanıklar ... ve arkadaşları haklarında yapılan yargılama sırasında; ... 3. Asliye Ceza Mahkemesiyle Çatalca Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçime ve ... 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çatalca Asliye Ceza Mahkemesinin 11.07.2008 gün ve 2008/413 E. 2008/477 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.03.2011 tarihinde oybirliğiyle karar verildi.
