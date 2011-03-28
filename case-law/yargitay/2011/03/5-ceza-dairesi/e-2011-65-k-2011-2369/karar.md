@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/65 E. , 2011/2369 K.
+
+"İçtihat Metni"Terör örgütünün propagandasını yapmak suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Diyarbakır 4. Ağır Ceza Mahkemesiyle, Diyarbakır 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 4. Ağır Ceza Mahkemesinin 04.04.2008 gün ve 2008/13 E. 2008/117 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.03.2011 tarihinde oybirliğiyle karar verildi.
