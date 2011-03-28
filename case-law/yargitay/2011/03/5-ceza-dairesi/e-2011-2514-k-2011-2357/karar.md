@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2514 E. , 2011/2357 K.
+
+"İçtihat Metni"Uyuşturucu ve uyarıcı madde ticareti yapmak suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; İzmir 10. Ağır Ceza Mahkemesiyle (CMK.nun 250. maddesi ile görevli) İzmir 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 10. Ağır Ceza Mahkemesinin 14.10.2010 gün ve 2009/15 E. 2010/285 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.03.2011 tarihinde oybirliğiyle karar verildi.
