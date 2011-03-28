@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2407 E. , 2011/2378 K.
+
+"İçtihat Metni"Cürüm işlemek üzere teşekkül oluşturmak suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Kocaeli 2. Ağır Ceza Mahkemesiyle, İstanbul 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 11. Ağır Ceza Mahkemesinin 22.09.2010 gün ve 2008/161 E. 2010/260 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28.03.2011 tarihinde oybirliğiyle karar verildi.
