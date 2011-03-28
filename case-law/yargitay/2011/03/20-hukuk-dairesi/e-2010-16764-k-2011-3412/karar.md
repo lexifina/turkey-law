@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/16764 E. , 2011/3412 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki 2/B uygulaması ile orman sınırları dışına çıkarılan taşınmazda bulunan kullanım durumuna itiraza davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+... İlçesi ... Köyü 147 ada 8 parsel sayılı taşınmaz, 3402 Sayılı Yasaya 5831 Sayılı Yasayla eklenen ek 4 maddesi gereğince yapılan kadastro çalışmalarında tarla niteliğiyle, beyanlar hanesinde ... çocukları ..., ..., ... ve ...'ün kullanımında olduğu belirtilerek hazine adına tespit edilmiştir. Davacılar, 26.03.2010 havale tarihli dilekçeleri ile, tespit tutanağının beyanlar hanesindeki zilyetlerin yanında kendi adlarının da kullanıcı olarak şerh verilmesini talep etmişlerdir. Mahkemece davanın kabulüne ve dava konusu taşınmazın beyanlar hanesindeki zilyetlik şerhinin iptali ile zilyetliğin muris ... mirasçıları ..., ..., ..., ..., ..., ... ve ... adlarına tespiti ile beyanlar hanesine işlenmesine karar verilmiş, hüküm Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B uygulaması ile orman sınırları dışına çıkarılan taşınmazda bulunan kullanım durumuna itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tespit tarihinden önce 3116 Sayılı Yasaya göre yapılıp kesinleşen orman kadastrosu ile 03.03.1993 tarihinde askı ilanı yapılarak 04.09.1993 tarihinde kesinleşen aplikasyon ve 2/B madde uygulama çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, çekişmeli taşınmaz yönünden sicil oluşturulacak şekilde karar verilmemesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasının 1. bendinin 5. satırında yer alan “beyanlar hanesine işlenmesine” cümlesinden sonra gelmek üzere “ve 147 ada 8 sayılı parselin 2/B niteliği ile Hazine adına tapuya kayıt ve tesciline” cümlesinin eklenmesi suretiyle düzeltilmesine ve H.Y.U.Y.nın 438/7. maddesi gereğince hükmün düzeltilmiş bu haliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 28/03/2011 gününde oybirliği ile karar verildi.
