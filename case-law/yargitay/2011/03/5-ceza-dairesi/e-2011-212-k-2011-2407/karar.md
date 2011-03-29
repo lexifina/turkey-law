@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/212 E. , 2011/2407 K.
+
+"İçtihat Metni"6136 sayılı Yasaya muhalefet suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Turgutlu 2. Asliye Ceza Mahkemesiyle ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığının tebliğnamesiyle Daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Turgutlu 2. Asliye Ceza Mahkemesinin 12.05.2010 gün ve 2009/505 E. 2010/453 K. sayılı görevsizlik kararına yapılan itirazı inceleyen ... 2. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, ...'da birden fazla Ağır Ceza Mahkemesi bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
