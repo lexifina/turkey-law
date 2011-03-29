@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/658 E. , 2011/2399 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'in yargılanması sırasında; Pendik 4. Asliye Ceza Mahkemesiyle, Bulancak Asliye Ceza Mahkemesi arasındaki olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Pendik 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bulancak Asliye Ceza Mahkemesinin 16.07.2009 gün ve 2009/264 E. 2009/284 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
