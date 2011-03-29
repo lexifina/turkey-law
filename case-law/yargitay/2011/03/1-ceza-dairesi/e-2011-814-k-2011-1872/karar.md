@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/814 E. , 2011/1872 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/247928
+
+...'u kasten öldürmekten, ...'u kasten yaralamaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KARTAL) Birinci Ağır Ceza Mahkemesinden verilen 01.04.2010 gün ve 350/94 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık hakkında duruşmalı, müdahilin temyizi üzerine incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürme ve kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede eksik incelemeye, 5237 sayılı TCK.nun 25, 27/2 ve 28 maddelerinin uygulanması gerektiğine vesaireye, katılan vekilinin haksız tahrik hükmünün uygulanmasının yersizliğine ve bu hükme dayalı indirim miktarına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 29.03.2011 gününde oybirliği ile karar verildi.
+29.03.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... 'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’in yokluğunda 31.03.2011 gününde usulen ve açık olarak anlatıldı.
