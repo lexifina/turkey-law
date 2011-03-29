@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/85 E. , 2011/2400 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanıklar ... ve ...'nın yargılanmaları sırasında; Sinop Ağır Ceza Mahkemesiyle, Gerze Sulh Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sinop Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gerze Sulh Ceza Mahkemesinin 02.04.2010 gün ve 2009/200 E. 2010/67 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
