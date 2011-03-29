@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2010/13814 E. , 2011/4203 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim giderinden kaynaklanan borcu ödemeyen davalılar hakkında yapılan icra takibine itirazın iptali istenilmiştir. Mahkemece konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalılar vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz edenlerden davalılar vekili Av.... ile davalı (asil) ... geldiler. Davacı adına gelen olmadı. Gelen vekil ile asilin sözlü açıklamaları dinlendikten sonra dosyadaki bütün kağıtlar okunarak, tetkik hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dava, 2547 sayılı Yasanın 33. maddesi uyarınca lisansüstü eğitim yapmak üzere Bristol Üniversitesi’ne gönderilen davalı ...’in taahhüt ve kefalet senetlerine uymaması nedeniyle yapılan icra takibine itirazın iptali istemine ilişkindir. Mahkemece yargılama sırasında yürürlüğe giren 5535 sayılı Yasa hükümleri uyarınca davanın konusuz kaldığı gerekçesiyle hüküm kurulmasına yer olmadığına karar verilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Davalı ..., süresi içerisinde eğitimini tamamlamayarak davanın açılmasına sebebiyet vermiştir. Bu nedenle, sadece davacı yararına vekalet ücretine hükmedilmesi gerekirken ayrıca; davalı taraf yararına da vekalet ücretine hükmedilmiş olması doğru değil ise de bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden gerekçeli kararının hüküm fıkrasının üç numaralı bendinin son paragrafının hükümden çıkartılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, aşağıda yazılı bakiye onama harcının temyiz edenlerden davalı tarafa yükletilmesine, 29.03.2011 gününde oybirliğiyle karar verildi.
