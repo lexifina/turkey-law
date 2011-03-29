@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/190 E. , 2011/2394 K.
+
+"İçtihat Metni"6831 sayılı Yasaya muhalefet suçundan sanık ...'nın yargılanması sırasında; Nazilli Ağır Ceza Mahkemesiyle, Karacasu Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Karacasu Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nazilli Ağır Ceza Mahkemesinin 13.07.2010 gün ve 2010/243 E. 2010/227 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
