@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/642 E. , 2011/2391 K.
+
+"İçtihat Metni"Görevi yaptırmamak için direnme suçundan sanık ...'ın yargılanması sırasında; İzmir 4. Ağır Ceza Mahkemesiyle, İzmir 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 6. Asliye Ceza Mahkemesinin 03.12.2009 gün ve 2008/887 E. 2009/1072 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
