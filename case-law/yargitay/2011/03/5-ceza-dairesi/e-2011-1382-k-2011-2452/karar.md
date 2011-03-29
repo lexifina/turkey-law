@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/1382 E. , 2011/2452 K.
+
+"İçtihat Metni"İhaleye fesat karıştırmak suçundan sanıklar ... ve ...’un yapılan yargılanmaları sonunda; sanık ...’nın atılı suçtan mahkümiyetine, sanık ...’un beraetine dair, Kahramanmaraş 2. Ağır Ceza Mahkemesinden verilen 25.09.2008 gün ve 2008/42 Esas, 2008/145 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii ve Hazine vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Suçtan zarar gören Kültür ve Turizm Bakanlığı adına Maliye Hazinesi vekili tarafından sanık ... hakkında verilen beraet hükmü de temyiz edildiği halde 11.02.2010 gün ve 2009/53023 sayılı tebliğnamede bu hususta görüş bulunmadığı anlaşıldığından açıklanan noksanlığın giderilip ek tebliğname düzenlenmek üzere, incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 günü oybirliğiyle karar verildi.
