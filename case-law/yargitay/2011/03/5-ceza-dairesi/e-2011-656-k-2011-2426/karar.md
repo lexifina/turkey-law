@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/656 E. , 2011/2426 K.
+
+"İçtihat Metni" Hukuki ilişkiye dayanan alacağını tahsil etmek amacıyla tehdit, yağma ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ...’ın yargılanması sırasında; İskenderun Ağır Ceza Mahkemesi ile Dörtyol 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Dörtyol 1. Asliye Ceza Mahkemesinin 26.03.2010 gün ve 2010/7 E. 2010/148 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
