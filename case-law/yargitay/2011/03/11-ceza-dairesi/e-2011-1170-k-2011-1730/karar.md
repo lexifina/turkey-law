@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/1170 E. , 2011/1730 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Emniyeti kötüye kullanma
+HÜKÜM : TCK.nun508/1, 522, 72, 2253 sayılı Yasanın 12/2, 38, 59/2, 647 sayılı Yasanın 4.mad.uyarınca 119 Lira adli para cezası ile cezalandırılması ve erteleme
+
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; suç tarihi itibariyle çocuk olan sanığa yüklenen "güveni kötüye kötüye kullanmak" suçunun yasada gerektirdiği cezasının türü ve üst sınırları itibariyle tabi olduğu 1.6.2005 tarihinde yürürlüğe giren ve zamanaşımı süreleri açısından sanık lehine olan 5237 sayılı TCK.nun 66/1-e, 66/2 ve 67/4. maddelerinde belirlenen dava zamanaşımının, suçun işlendiği 29.09.2003 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık ile sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 Sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 Sayılı TCK.nun 66/1-e, 66/2 ve 67/4. maddeleri uyarınca DÜŞÜRÜLMESİNE, 29.03.2011 gününde oybirliğiyle karar verildi.
