@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/119 E. , 2011/2441 K.
+
+"İçtihat Metni"2911 sayılı Yasaya muhalefet etme suçundan sanık ...’ın yargılanması sırasında; Diyarbakır 6. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) ile ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 6. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesiyle görevli) kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 11.06.2010 gün ve 2010/194 E. 2010/958 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
