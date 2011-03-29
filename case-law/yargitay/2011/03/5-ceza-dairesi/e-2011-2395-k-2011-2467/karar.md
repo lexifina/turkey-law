@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2395 E. , 2011/2467 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...’nin yargılanması sırasında; Şanlıurfa 1. Çocuk Mahkemesiyle, Şanlıurfa 2. Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Şanlıurfa 1. Çocuk Mahkemesi kararındaki gerekçeye ve delillerin değerlendirilmesi ve suç vasfını tayin görevinin üst dereceli mahkemeye ait bulunmasına göre, yerinde görülmeyen Şanlıurfa 2. Ağır Ceza Mahkemesinin 09.12.2010 gün ve 2010/326 E. 2010/363 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
