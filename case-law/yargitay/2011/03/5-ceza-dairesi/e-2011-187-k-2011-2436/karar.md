@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/187 E. , 2011/2436 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanık ...'un yargılanması sırasında; İskenderun 1. Asliye Ceza Mahkemesiyle, Osmaniye 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Osmaniye 1. Asliye Ceza Mahkemesinin 09.04.2010 gün ve 2010/188 E. 2010/223 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
