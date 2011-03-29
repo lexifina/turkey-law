@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/649 E. , 2011/2393 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'in yargılanması sırasında; Ankara 7. Asliye Ceza Mahkemesiyle, Eskişehir 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 5. Asliye Ceza Mahkemesinin 24.09.2010 gün ve 2010/533 E. 2010/488 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
