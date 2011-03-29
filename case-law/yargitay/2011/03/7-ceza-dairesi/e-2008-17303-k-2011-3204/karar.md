@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2008/17303 E. , 2011/3204 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Sanık ...'nın ölümü nedeniyle CMK'nun 223/8. maddesi gereğince davanın düşmesine, diğer sanıkların beraatlerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargılama aşamasında alınan 11.06.2007 tarihli bilirkişiler kurulu raporunda, bilirkişilere incelenmek üzere sunulan evrakın 1 adet mahkeme dosyası ve ekleri olan 3 adet klasör olduğundan bahsedildiği halde, temyiz incelemesine konu evrakın iddianame, ek takipsizlik kararı, yargılamaya ilişkin belgelerden oluşan 1 adet klasör ile iddianamede ismi bulunmayan...'nun Kilis Cumhuriyet Başsavcılığı'na hitaben yazdığı "ek savunma ve delillerin sunulması" konulu dilekçe, dilekçeye ekli belge örnekleri, Gaziantep Vergi Mahkemesi'nin 2002/1259 - 2003/399 K.sayılı karar örneği ve bir kısım belge örneklerinden oluşan 1 adet klasör olmak üzere toplam 2 adet klasörden ibaret olduğıı, soruşturma evrakı ile iddianame ve karara dayanak Gümrük Müsteşarlığı'nın 18.04.2002 tarih ve 8-824/9 sayılı soruşturma raporu ve idari soruşturma evrakın bulunmadığı, dosya içerisinde bulunan dizi pusulasında da 45 kalem evraktan bahsedildiği, bu evrakın duruşma zabıtları, temyiz başvuru dilekçesi, görüldü evrakı, gerekçeli karar, kapalı tebligatlar, tebliğ mazbataları ve temyiz formu olduğu anlaşıldığından, mahal mahkemesince yargılamaya konu eksik evrak eklendikten sonra iade edilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 29/03/2011 gününde oybirliğiyle karar verildi.
