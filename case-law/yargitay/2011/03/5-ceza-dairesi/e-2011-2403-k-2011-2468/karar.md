@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2403 E. , 2011/2468 K.
+
+"İçtihat Metni"Uyuşturucu madde ticareti yapmak suçundan sanık ... ve arkadaşlarının yargılanmaları sırasında; Van 1. Ağır Ceza Mahkemesiyle, Van 3. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 3. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) kararındaki gerekçeye göre, yerinde görülmeyen Van 1. Ağır Ceza Mahkemesinin 10.12.2010 gün ve 2010/340 E. 2010/335 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
