@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/37 E. , 2011/2405 K.
+
+"İçtihat Metni"6136 sayılı Yasaya muhalefet suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Of Asliye Ceza Mahkemesiyle Trabzon 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığının tebliğnamesiyle Daireye verilmekle inlenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Of Asliye Ceza Mahkemesinin 25.11.2008 gün ve 2007/138 E. 2008/267 K. sayılı görevsizlik kararına yapılan itirazı inceleyen Trabzon 1. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği Trabzon'da birden fazla Ağır Ceza Mahkemesi bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
