@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2011/380 E. , 2011/1588 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vs. vekili Avukat ... ve davacılardan ... ve ... ile aleyhine temyiz istenilen..... vs. vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Mahkemece tescil hükmü kurulan .... Köyü 106 ve 167 parsel sayılı taşınmazlara ait kadastro tutanağı asılları ile komisyon kararı asılları ve tüm eklerinin; bu taşınmazlar hakkında açılmış başka davalar olup olmadığı araştırılarak varsa ilgili dava dosyaları ve tüm eklerinin bulundukları yerlerden getirtilerek dosya içine konulması,
+2- Dosya içindeki bilgi ve belgelerden iş bu 1978/116 Esas sayılı dava dosyası ile birleştirilmesine karar verildiği anlaşılan mahkemenin 1978/115 Esas sayılı dava dosyası ve tüm eklerinin bulunduğu yerden getirtilerek dosya içine konulması,
+3- Çekişmeli .... Köyü 106 ve 167 parsel sayılı taşınmazlara komşu olan bütün taşınmazların kadastro tutanaklarının onaylı örneklerinin, varsa tesislerinden itibaren tüm tedavülleri ile kadastro tespitlerinin dayanaklarını oluşturan kayıtların, kadastro tespitleri kesinleşmişse kadastro tespitleri sonucunda oluşmuş tapu kayıtları ile varsa kesinleşmelerine esas olan yerel mahkeme ve ilgili Yargıtay Dairesi ilamlarının onaylı örneklerinin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.03.2011 gününde oybirliğiyle karar verildi.
