@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2011/2261 E. , 2011/2525 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık, genel güvenliği tehlikeye sokacak şekilde silahla ateş etme ve mala zarar verme
+HÜKÜM : 6136 sayılı Yasaya aykırılık, genel güvenliği tehlikeye sokacak şekilde ateş etme suçlarından hükümlülüğüne ve müsadereye, mala zarar verme suçundan beraatine
+
+Gereği görüşülüp düşünüldü:
+1- 765 sayılı TCK.nun 264/7. madde ve fıkrasındaki "... eylem başka bir suç oluştursa bile ..." şeklindeki düzenlemeye 5237 sayılı TCK.nun 170/1-c madde ve fıkrasında yer verilmemesi karşısında, olay günü sanığın meskun mahalde tabancayla ateş ederek müştekilerin evine zarar vermekten ibaret eyleminin 5237 sayılı TCK.nun 151/l. ve 170/l-c madde ve fıkralarında yazılı suçları oluşturacağı ve aynı Yasa'nın 44. maddesindeki düzenleme uyarınca en ağır cezayı gerektiren genel güvenliği tehlikeye sokma suçundan cezalandırılması ile yetinilmesi gerekirken, ayrıca mala zarar verme suçundan da hüküm kurulması,
+2- Sanığın nüfus kaydına uygun adli sicil kaydı da alınarak, hükümden sonra yürürlüğe giren 5728 sayılı Kanunun 562. maddesiyle değişik 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi ve bu maddenin 6. fıkrasına 25.7.2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7. maddesi ile eklenen cümle gözetilerek, koşullarının varlığı halinde 6136 sayılı Yasaya aykırılık ve genel güvenliği tehlikeye sokacak şekilde silahla ateş etme suçları yönünden hükmün açıklanmasının geri bırakılması yönünde mahkemesince değerlendirme yapılması zorunluluğu, Bozmayı gerektirmiş Cumhuriyet Savcısı ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 6136 sayılı Yasaya aykırılık ve genel güvenliği tehlikeye sokacak şekilde silahla ateş etme suçlarından kurulan hükümlerin sair yönleri incelenmeksizin, hükmün bu sebeplerden dolayı istem gibi (BOZULMASINA), 29.3.2011 gününde oybirliğiyle karar verildi.
