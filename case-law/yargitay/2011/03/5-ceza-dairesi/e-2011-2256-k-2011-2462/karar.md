@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2256 E. , 2011/2462 K.
+
+"İçtihat Metni"Uyuşturucu madde ticareti yapmak suçundan sanık ... ve arkadaşlarının yargılanmaları sırasında; Hakkari Ağır Ceza Mahkemesiyle, Van 4. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 4. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) kararındaki gerekçeye göre, yerinde görülmeyen Hakkari Ağır Ceza Mahkemesinin 01.06.2010 gün ve 2010/45 E. 2010/194 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
