@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/622 E. , 2011/2398 K.
+
+"İçtihat Metni"Taksirle ölüme neden olma suçundan sanık ...'ın yargılanması sırasında; Midyat Ağır Ceza Mahkemesiyle, Midyat Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Midyat Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Midyat Asliye Ceza Mahkemesinin 09.07.2009 gün ve 2009/284 E. 2009/291 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
