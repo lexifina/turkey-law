@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/191 E. , 2011/2458 K.
+
+"İçtihat Metni"Kasten yaralama ve 6136 sayılı Kanuna muhalefet suçlarından sanık ...’ın yargılanması sırasında; Niksar Sulh Ceza Mahkemesiyle, Tokat Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine Niksar Sulh Ceza Mahkemesi kararındaki gerekçeye ve delillerin değerlendirilmesi ve suç vasfını tayin görevinin üst dereceli mahkemeye ait bulunmasına göre, yerinde görülmeyen Tokat Ağır Ceza Mahkemesinin 06.07.2010 gün ve 2010/199 E. 2010/233 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
