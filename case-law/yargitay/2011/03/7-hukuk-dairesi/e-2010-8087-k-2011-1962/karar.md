@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2010/8087 E. , 2011/1962 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava taşınmaz üzerinde bulunan muhdesatın aidiyetinin tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine ve özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere göre, dava konusu bina(ev) niteliğindeki muhdesatın ikinci katının davacı tarafça meydana getirildiğinin belirlenmesinde bir isabetsizlik bulunmayıp az yukarıda adı geçen davalının sair temyiz itirazları yerinde değildir. Ne var ki, gerek eski Medeni Kanun ve gerekse sonradan yürürlüğe giren Türk Medeni Kanunu hükümlerine göre arz üzerindeki bütünleyici parça nitelikli muhtesatların mülkiyetinin arzın mülkiyetine tabi olduğu gözetildiğinde, sadece muhtesatın davacı tarafça meydana getirildiğinin tespitine karar verilmekle yetinilmesi, mülkiyetin tespiti isteminin ise reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması isabetsiz, davalı tarafın temyiz itirazları bu nedenlerle yerinde ise de, yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden, hüküm yerinin ikinci fıkrasından “….ve dolayısıyla dava konusu evin ikinci katının mülkiyetinin davacıya ait olduğunun, evin ikinci katı ile davalı diğer
+paydaşın veya başkaca bir kimsenin ilgilerinin bulunmadığının...” sözlerinin çıkarılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, hüküm düzeltilerek onandığından harç alınmasına yer olmadığına, peşin 91,05 TL harcın istek halinde temyiz eden davalıya iadesine, 29.03.2011 gününde oybirliği ile karar verildi.
