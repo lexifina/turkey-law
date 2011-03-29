@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2258 E. , 2011/2465 K.
+
+"İçtihat Metni"Yağma ve 6136 sayılı Kanuna muhalefet suçlarından sanık ... ve arkadaşlarının yargılanmaları sırasında; Muğla 2. Ağır Ceza Mahkemesiyle, İzmir 10. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 10. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesiyle görevli) 12.11.2010 gün ve 2010/227 E. 2010/340 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
