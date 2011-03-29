@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/2805 E. , 2011/1591 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 110 ada 6 parsel sayılı 2018.41 metrekare yüzölçümündeki taşınmaz, toprak tevzi komisyonunun 39-40 parsellerinin içinde kaldığı açıklanarak irsen intikal, satın alma, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle Hemi kızı ..., 110 ada 7 parsel sayılı 1001.69 m2 yüzölçümündeki taşınmaz, toprak tevzi komisyonunun 39 numaralı parselinin içinde kaldığı açıklanarak hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle İbrahim kızı ... adına tespit edilmiştir. Davacı Hazine vekili, yasal süresi içinde toprak tevzi komisyonu çalışmaları sonucunda oluşmuş tapu kaydına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli parsellerin tespit gibi davalılar adına tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve Hazine tapusunun oluşturulduğu tarihe kadar 3402 sayılı Kadastro Kanunu'nun 46/1 ve 14. maddelerinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği mahkemece yapılan keşif, uygulama, bilirkişi ve tanık sözleri ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 29.03.2011 gününde oybirliği ile karar verildi.
