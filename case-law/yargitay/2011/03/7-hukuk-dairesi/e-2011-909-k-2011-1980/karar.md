@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/909 E. , 2011/1980 K.
+
+"İçtihat Metni"
+Dava, davacı tarafından haczettirilen malın, davalı yedieminin yedieminlik görevini kötüye kullanması, diğer davalıların ise kötü niyetli davranışları sonucu başka bir takip nedeniyle satışının yapılmasından kaynaklanan tazminat istemine ilişkindir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı temyizin kapsamı dikkate alındığında 2797 sayılı Yargıtay Yargıtay Yasası ve ilgili Başkanlar Kurulu Kararlarına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay (13). Hukuk Dairesine ait olduğu düşünülmekte ise de Başkanlar Kurulu'nun 27.01.2011 gün ve 3 sayılı kararı ile Yargıtay Dairelerince görevsizlik kararı verildiğinde kararı inceleyen üçüncü dairece yapılan inceleme sonunda görevsizlik kararı vermesinden sonra dosyanın doğrudan Hukuk Başkanlar Kurulu'na gönderilmesi kararlaştırıldığından ve daha önce Yargıtay (11) ve (13). Hukuk Dairelerince gönderme kararı verildiğinden, görev konusunda meydana gelen uyuşmazlığın çözümlenmesi için dosyanın YÜKSEK YARGITAY HUKUK DAİRELERİ BAŞKANLAR KURULU'na SUNULMASINA, 29.03.2011 gününde oybirliği ile karar verildi.
