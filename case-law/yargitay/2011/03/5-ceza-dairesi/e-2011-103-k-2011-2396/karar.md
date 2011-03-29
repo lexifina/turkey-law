@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/103 E. , 2011/2396 K.
+
+"İçtihat Metni"Kasten yaralama suçundan sanık ...'ın yargılanması sırasında; Bursa 5. Ağır Ceza Mahkemesiyle, Bursa 10. Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 5. Ağır Ceza Mahkemesinin 29.07.2010 gün ve 2010/257 E. 2010/231 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
