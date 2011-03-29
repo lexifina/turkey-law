@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2009/14003 E. , 2011/1732 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka ve kredi kurumlarını dolandırmak
+HÜKÜM : Sanık ... hakkında, 5237 sayılı TCK.nın 158/1-e, 43, 168/2, 62, 51.mad. ger. erteli 1 yıl 8 ay hc.
+
+I-Sanıklar ..., ..., ..., ..., ..., ... ve ... haklarında "nitelikli dolandırıcılık" suçundan verilen "beraat" hükümlerine yönelen katılan kurum vekilinin temyiz itarazlarının incelenmesinde:
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen "nitelikli dolandırıcılık" suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 Sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, en son kesici işlem olan sanıkların sorgularının yapıldığı 16.03.2004 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4. maddesi uyarınca ORTADAN KALDIRILMASINA,
+II-Sanık ... hakkında "nitelikli dolandırıcılık" suçundan verilen "mahkumiyet" hükmüne yönelen katılan vekilinin temyiz itirazının incelenmesine gelince:
+Hükümden sonra, 08.02.2008 günlü Resmi Gazete’de yayımlanarak yürürlüğe giren 5728 sayılı Yasanın 562. maddesiyle değişik CMK. nun 231 ve TCK. nun 7/2. maddeleri uyarınca sanık hakkında “hükmün açıklanmasının geri bırakılmasına” karar verilip verilemeyeceğinin takdir ve değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 29.03.2011 gününde oybirliği ile karar verildi.
