@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2010/7842 E. , 2011/1965 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerinde bulunan muhdesatların aidiyetinin tespiti istemine ilişkindir.
+1-İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı tarafın aşağıdaki bendin dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının REDDİNE,
+2-Davacı tarafın vekalet ücretine yönelik temyiz itirazlarına gelince; dava konusu muhdesatların üzerinde bulunduğu taşınmazda davacı tarafın da 1/2 oranında paydaş olduğu gözetildiğinde davalı taraf lehine hükmedilecek vekalet ücretinin toplam muhdesat değerinin davalı taraf payına isabet eden bölümü üzerinden hesaplanması gerektiği kuşkusuzdur.
+Mahkemece bu olgu göz ardı edilerek davacı taraf aleyhine fazla miktarda vekalet ücretine hükmedilmesi isabetsiz, davacı tarafın temyiz itirazları bu nedenle yerinde ise de, yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden hüküm yerinin iki numaralı bendinden “…2.838,80…” rakamının çıkarılmasına, yerine, “…1.463,28…” rakamının yazılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, hüküm düzeltilerek onandığından harç alınmasına yer olmadığına, peşin ödenen 91,05 TL harcın istek halinde davacı tarafa iadesine, 29.03.2011 gününde oybirliği ile karar verildi.
