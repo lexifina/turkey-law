@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2010/1464 E. , 2011/3362 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... ... tarafından, davalı ... ve ... aleyhine 17/06/2008 gününde verilen dilekçe ile trafik kazası sonucu meydana gelen ölüm nedeniyle maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 05/11/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi taraflar vekillerince süresi içinde istenilmekle, daha önceden belirlenen 29/03/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacılardan asil ... ve vekili Avukat ... ile karşı taraftan davalılar adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve temyiz eden davacılar yararına takdir olunan 825.00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 3.830.00 TL'sinin de davalılara, 18.40 TL'sinin de davacılara yükletilmesine, peşin alınan harçların bundan mahsubuna 29/03/2011 gününde oybirliğiyle karar verildi.
