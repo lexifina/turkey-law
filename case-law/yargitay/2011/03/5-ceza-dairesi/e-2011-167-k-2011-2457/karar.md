@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/167 E. , 2011/2457 K.
+
+"İçtihat Metni"Yağmaya teşebbüs suçundan sanıklar ... ve ...’nin yargılanmaları sırasında; Kırklareli Ağır Ceza Mahkemesiyle, Lüleburgaz 1. Asliye Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Lüleburgaz 1. Asliye Ceza Mahkemesi kararındaki gerekçeye ve delillerin değerlendirilmesi ve suç vasfını tayin görevinin üst dereceli mahkemeye ait bulunmasına göre, yerinde görülmeyen Kırklareli Ağır Ceza Mahkemesinin 08.05.2008 gün ve 2008/85 E. 2008/78 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
