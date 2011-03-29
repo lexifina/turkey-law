@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/651 E. , 2011/2423 K.
+
+"İçtihat Metni"Karşılıksız çek kedişe etme suçundan sanıklar ... ve ...'in yargılanmaları sırasında; Gaziantep 1. Ağır Ceza Mahkemesiyle, Gaziantep 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 1. Ağır Ceza Mahkemesinin 28.06.2010 gün ve 2010/271 E. 2010/307 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
