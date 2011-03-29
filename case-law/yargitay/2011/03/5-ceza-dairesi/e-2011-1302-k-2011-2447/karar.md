@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/1302 E. , 2011/2447 K.
+
+"İçtihat Metni"İhaleye fesat karıştırmak suçundan sanık ...'nın yapılan yargılanması sonunda; atılı suçtan mahkümiyetine dair, Adıyaman 2. Ağır Ceza Mahkemesinden verilen 11.04.2008 gün ve 2007/53 Esas, 2008/40 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmün suçtan zarar gören ... Başkanlığı adına Maliye Hazinesi vekili tarafından da temyiz edilmesine rağmen 08.02.2010 gün ve 2009/44038 sayılı tebliğnamede bu hususta görüş bulunmadığı anlaşıldığından açıklanın noksanlığın giderilip ek tebliğname düzenlenmek üzere, incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 29.03.2011 tarihinde oybirliğiyle karar verildi.
