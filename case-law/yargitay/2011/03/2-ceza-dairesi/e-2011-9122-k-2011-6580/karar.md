@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2011/9122 E. , 2011/6580 K.
+
+"İçtihat Metni"
+
+Trafik güvenliğini tehlikeye sokmak ve taksirle yaralama suçlarından sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 179/2-3, 89/1, 62/1, 52/2 ve 53/6. maddeleri uyarınca 2.000 ve 1.800 Türk lirası adlî para cezaları ile ayrı ayrı cezalandırılmasına ve ehliyetinin 3 ay süreyle geri alınmasına dair ... 1. Sulh Ceza Mahkemesinin 15/09/2009 tarihli ve 2007/475 esas, 2009/803 sayılı karar aleyhine Yüksek Adalet Bakanlığınca verilen 20.01.2011 gün ve 2007/855-5036 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 07.03.2011 gün ve 2011/63006 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, sanığın suç tarihinde ve hâlen sürücü belgesi olmaması karşısında, 5237 sayılı Kanun'un 53/6. maddesi uyarınca sürücü belgesinin geri alınmasına karar verilemeyeceği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden 5271 Sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Taksirle yaralama suçundan mahkumiyet nedeniyle sürücü belgesinin geri alınmasına karar verildiği belirlenmekle yapılan incelemede;
+Sanığın sürücü belgesinin bulunmadığı belirlenmekle, kanun yararına bozma istemi yerinde görüldüğünden, (...) 1. Sulh Ceza Mahkemesinden verilip kesinleşen, 15.09.2009 gün ve 2007/475, 2009/803 sayılı kararın, 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesinin 4.fıkrasının (d) bendi uyarınca BOZULMASINA, hükümde yer alan “5237 sayılı TCK.’nın 53/6.maddesine göre trafik düzeninin gerektirdiği dikkat ve özene uymayan sanığın, 3 ay süreyle ehliyetinin geri alınmasına, ehliyeti geri alma kararının hükmün kesinleşmesi ile yürürlüğe girerek cezanın tümüyle infazından itibaren işlemeye başlamasına” ilişkin kısmın hüküm fıkrasından çıkarılmasına, hükmün diğer bölümlerinin aynen korunmasına, 30.03.2011 tarihinde oybirliğiyle karar verildi.
