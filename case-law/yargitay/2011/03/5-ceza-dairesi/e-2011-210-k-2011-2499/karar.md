@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/210 E. , 2011/2499 K.
+
+"İçtihat Metni"Sahte özel belgeyi bilerek kullanmak suçundan sanık ...'ın yargılanması sırasında; Erdemli 1. Asliye Ceza Mahkemesiyle, Mut Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erdemli 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Mut Asliye Ceza Mahkemesinin 22.06.2010 gün ve 2010/215 E. 2010/311 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
