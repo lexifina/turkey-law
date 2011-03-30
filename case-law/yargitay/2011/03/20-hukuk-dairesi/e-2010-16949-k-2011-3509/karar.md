@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2010/16949 E. , 2011/3509 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Beldesi, .... Mahallesi 404 ada 69 parsel sayılı 2598,58 m2 yüzölçümündeki taşınmaz, sahibi bilinmeyen yerlerden olduğu gerekçesiyle Fındıklık niteliğiyle davalı hazine adına tespit edilmiştir. Davacı gerçek kişi, kazandırıcı zamanaşımı zilyetliği nedeniyle taşınmaz edinme koşulların lehine oluştuğu iddiasıyla dava açmıştır. Mahkemece, davanın kabulüne ve dava konusu ... Beldesi, ... Mahallesi 404 ada 69 parselin tutanağının iptali ile davacı ... adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi hükmüne göre orman sınırlandırması yapılmış, taşınmaz orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak; mahkemece dava konusu taşınmazın kadastro tespitinin iptaline karar verilmesi gerekirken tutanağın iptaline karar verilmiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasının 1. bendi ikinci satırında yer alan “tutanağının” kelimesi çıkarılarak, bunun yerine “Kadastro tespitinin” kelimelerinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 30/03/2011 günü oybirliğiyle karar verildi.
