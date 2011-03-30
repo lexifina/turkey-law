@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/650 E. , 2011/2502 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nın yargılanması sırasında; Gaziantep 3. Ağır Ceza Mahkemesiyle, Gaziantep 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 3. Ağır Ceza Mahkemesinin 27.07.2010 gün ve 2010/384 E. 2010/301 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
