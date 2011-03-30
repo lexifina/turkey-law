@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2009/13377 E. , 2011/3455 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve ... aleyhine 01/01/2006 gününde verilen dilekçe ile tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kabulüne dair verilen 14/04/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı ... vekili, duruşmasız olarak incelenmesi de diğer davalılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 25/01/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davalı ... vekili Avukat ... ile karşı taraftan davacı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamalar dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Uyuşmazlığın bir bölümü davacı ile bir kısım davalılar arasındaki satış sözleşmesinden kaynaklanmaktadır. Davanın duruşması dairemizde yapılmış ise de, Yargıtay Kanunu'nun 6110 sayılı Yasa ile değişik 14. maddesi gereğince duruşma yapılması dosyanın başka daireye gönderilmesine engel değildir. Şu durumda dosyayı inceleme görevi Yargıtay 13. Hukuk Dairesine aittir.
+SONUÇ: Açıklanan nedenlerle, temyiz itirazlarının incelenmesi için dosyanın Yargıtay 13. Hukuk Dairesi Başkanlığına gönderilmesine 30/03/2011 gününde oybirliğiyle karar verildi.
