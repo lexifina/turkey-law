@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/224 E. , 2011/2507 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...'nın yargılanmaları sırasında; Çardak Asliye Ceza Mahkemesiyle, Gaziantep 18. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çardak Asliye Ceza Mahkemesinin 23.12.2009 gün ve 2009/123 E. 2009/109 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
