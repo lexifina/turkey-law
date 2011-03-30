@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/180 E. , 2011/2490 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'ın yargılanması sırasında; İzmir 9. Ağır Ceza Mahkemesiyle, İzmir 27. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 27. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 9. Ağır Ceza Mahkemesinin 11.06.2010 gün ve 2010/210 E. 2010/177 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
