@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2011/1466 E. , 2011/2032 K.
+
+"İçtihat Metni"
+
+Mahkemesi :Kadastro Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi ... mirasçılarından davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, hükmüne uyulan bozma kararı çerçevesinde işlem yapılmasına, hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulmasına ve taşınmaz üzerinde davalı tarafın ekonomik amacına uygun kullanmak koşulu ile iktisap sağlayan süreye ulaşan zilyetliğinin de bulunmadığına göre ... mirasçılarından davalı ...'un sair temyiz itirazları yerinde değildir.
+Ne var ki; mahkeme hükmünden sonra 19.01.2011 tarihinde yürürlüğe giren 6099 Sayılı Yasa ile değişik 3402 Sayılı Kadastro Kanunu’nun 36/A ve geçici 11. maddelerinde “Kadastro işlemi ile oluşan tespit ve kayıtların iptali için Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekalet ücreti dahil, yargılama giderine hükmolunmaz ve bu hüküm henüz infaz edilmemiş yargı kararlarına da uygulanır.” hükmü öngörülmüştür. Bu yasal değişiklik nedeniyle davalı aleyhine vekalet ücreti dahil yargılama giderine hükmolunmaması gerekirken, yazılı şekilde hüküm oluşturulması sonradan yürürlüğe giren ve geçmişe etkili sonuç doğuran yasal düzenlemelere aykırı ise de; yanılgının giderilmesi
+yargılamanın tekrarını gerektirmediğinden hükmün 2, 3 ve 4. bentlerinin hüküm yerinden çıkartılmasına, yerine 2. bent olarak "Davacı Hazine tarafından yapılan masrafların kendi üzerinde bırakılmasına," sözlerinin yazılmasına hükmün düzeltilen bu şekli ile ONANMASINA, hüküm düzeltilerek onandığından harç alınmasına yer olmadığına, peşin alınan 104 TL harcın istek halinde hükmü temyiz eden davalıya iadesine, 30.03.2011 gününde oybirliği ile karar verildi.
