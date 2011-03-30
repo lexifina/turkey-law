@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/170 E. , 2011/2482 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'nun yargılanması sırasında; Şişli 6. Asliye Ceza Mahkemesiyle, Büyükçekmece 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şişli 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Büyükçekmece 2. Asliye Ceza Mahkemesinin 23.02.2009 gün ve 2009/276 E. 2009/260 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
