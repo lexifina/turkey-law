@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/112 E. , 2011/2537 K.
+
+"İçtihat Metni"Hırsızlık suçundan hükümlü ... hakkında talebi üzerine tutuklulukta geçen sürenin cezadan mahsubuna ilişkin inceleme sırasında, Ereğli (Konya) 2. Asliye Ceza Mahkemesi ile Mersin 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, hükümlünün üzerine atılan suçun niteliğine, mahsup talep edilen cezaya ve Mersin 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ereğli (Konya) 2. Asliye Ceza Mahkemesinin 28.06.2010 gün ve 2008/283 E. 2009/10 Ek K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
