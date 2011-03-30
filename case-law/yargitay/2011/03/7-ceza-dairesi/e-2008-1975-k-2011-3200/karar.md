@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2008/1975 E. , 2011/3200 K.
+
+"İçtihat Metni"
+
+5326 sayılı Kabahatler Kanunu'na aykırı davranmaktan Türkiye Komünist Partisi... İl Başkanlığı hakkında... Valiliği Güvenlik Şube Müdürlüğünün 22.06.2007 tarihli yazısı ile uygulanan 1000,00 Yeni Türk lirası idari para cezasına yönelik itirazın kabulü ile idari yaptırım kararının kaldırılmasına ilişkin,... 5.Sulh Ceza Mahkemesinin 05.09.2007 tarihli ve 2007/206-211 sayılı kararına karşı yapılan itirazın kabulü ile idari para cezasının aynen uygulanmasına dair,... 4.Ağır Ceza Mahkemesinin 28.09.2007 tarihli ve 2007/964 müteferrik sayılı kararı aleyhine Yüksek Adalet Bakanlığından verilen 31.12.2007 gün ve 66339 sayılı kanun yararına bozma istemini içeren dava dosyası Cumhuriyet Başsavcılığının 04.02.2008 gün ve KYB. 2008-7424 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Mezkür ihbarnamede;
+5326 sayılı Kabahatler Kanunu'nun 28/10.maddesinde yer alan "İkibin Türk Lirası dahil idari para cezalarına karşı başvuru üzerine verilen kararlar kesindir." şeklindeki düzenleme karşısında,... 5.Sulh Ceza Mahkemesince başvuru üzerine verilen kararın kesin olduğu gözetilmeden, itiraz üzerine karar verilmesine yer olmadığına karar verilmesi yerine yazılı şekilde karar verilmesinde isabet görülmemiş ve 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozmaya atfen ihbar olunmuş bulunmakla Türk Milleti adına gereği görüşülüp düşünüldü;
+Cumhuriyet Başsavcılığının yazılı emre dayanan ihbarname içeriği bu nedenle yerinde görüldüğünden... 4.Ağır Ceza Mahkemesinin 28.09.2007 tarihli ve 2007/964 müteferrik sayılı kararının CMK'nun 309/4-b maddesi uyarınca BOZULMASINA, 30.03.2011 günü oybirliğiyle karar verildi.
