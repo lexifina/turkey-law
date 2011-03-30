@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/4208 E. , 2011/2017 K.
+
+"İçtihat Metni"
+Davalı Hazine'ye aleyhindeki hüküm, mahkeme kaleminde ... ismindeki kişiye tebliğ edilmiş ise de bu kişinin Hazine'yi temsile yetkili olup olmadığı dosya kapsamından anlaşılamamaktadır. İmranlı Mal Müdürlüğünden ...'in Hazine'yi temsile yetkili olup olmadığının sorulması, temsile yetkili ise gelen cevabın dosyaya konulması, temsile yetkili değil ise davalı Hazine'ye 7201 sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 30.03.2011 gününde oybirliği ile karar verildi.
