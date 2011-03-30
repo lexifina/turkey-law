@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2010/4013 E. , 2011/3409 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 19/01/2004 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/03/2009 günlü kararın Yargıtay’ca incelenmesi davalı ... İçecek Ür. A.Ş vekili Avukat ... Bıvrak tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince; dava, trafik kazası nedeniyle desteğin ölümünden dolayı uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece, istemin bir bölümü kabul edilmiş; karar, davalı ... İçecek Üretim AŞ tarafından temyiz olunmuştur.
+Dava konusu olay nedeniyle, ... tarafından davacılara 9.000,00 TL tazminat ödenmiştir. Yerel mahkemece benimsenen 11.09.2008 günlü bilirkişi raporunda sigorta şirketi tarafından davacılara yapılan bu ödeme, herhangi bir güncelleştirme yapılmadan, indirilmiştir.
+Sigorta şirketi tarafından verilen parayı tazminat hesabının yapıldığı günden önce alan davacılar, bu paranın tazminat hesabının yapıldığı güne kadar işleyen yasal faizi kadar kazanım sağlamış olacaklarından; zarar ve yararın denkleştirilmesi ilkesi gereğince, sigorta şirketi tarafından yapılan ödemenin, tazminat hesabının yapıldığı güne kadar geçen süreye ilişkin getirisinin yasal faiz ölçüsünde güncelleştirilip belirlenerek, hesaplanan tazminattan indirilmesi gerekir.
+Yerel mahkemece, olay nedeniyle sigorta şirketi tarafından davacılara ödemenin yapıldığı gün ile destekten yoksun kalma tazminatının hesaplanmasına ilişkin bilirkişi raporunun düzenlendiği 11.09.2008 günü arasında geçen sürede, sigorta şirketinden alınan paranın getirisinin yasal faiz ölçüsünde güncelleştirilip belirlenmesi ve sigorta şirketi tarafından yapılan ödeme ile birlikte, hesaplanan destekten yoksun kalma tazminatından indirilmemiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle davalı ... İçecek Üretim Anonim Şirketi yararına BOZULMASINA; öteki temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 30/03/2011 gününde oybirliğiyle karar verildi.
