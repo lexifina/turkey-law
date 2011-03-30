@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/641 E. , 2011/2551 K.
+
+"İçtihat Metni"Otamatik bir sistemi kullanarak hukuki yarar sağlamak suçundan sanıklar ..., ..., ..., ... ve ... haklarında yapılan yargılama sırasında, Beyoğlu 2. Asliye Ceza Mahkemesiyle, ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Beyoğlu 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 23.06.2009 gün ve 2009/27 E. 2009/328 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
