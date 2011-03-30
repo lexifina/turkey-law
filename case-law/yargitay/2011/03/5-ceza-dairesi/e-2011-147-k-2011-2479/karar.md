@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/147 E. , 2011/2479 K.
+
+"İçtihat Metni"Resmi belgeyi bozma, yok etme veya gizleme suçundan sanık ...'in yargılanması sırasında; Antalya 8. Asliye Ceza Mahkemesiyle, Finike Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Finike Asliye Ceza Mahkemesinin 11.02.2010 gün ve 2010/71 E. 2010/95 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
