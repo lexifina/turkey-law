@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/53 E. , 2011/2512 K.
+
+"İçtihat Metni"Sahtecilik ve dolandırıcılık suçlarından sanık ...'in yargılanması sırasında; İzmir 4. Ağır Ceza Mahkemesiyle, ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 4. Ağır Ceza Mahkemesinin 19.03.2010 gün ve 2010/89 E. 2010/123 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
