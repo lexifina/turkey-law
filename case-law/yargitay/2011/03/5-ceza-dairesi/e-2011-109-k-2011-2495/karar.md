@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/109 E. , 2011/2495 K.
+
+"İçtihat Metni"Dolandırıcılık ve sahtecilik suçlarından sanık ...'in yargılanması sırasında; ... 7. Ağır Ceza Mahkemesiyle, Beyoğlu 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beyoğlu 1. Ağır Ceza Mahkemesinin 05.05.2010 gün ve 2010/141 E. 2010/141 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
