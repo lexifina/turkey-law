@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/664 E. , 2011/2556 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... haklarında yapılan yargılama sırasında; Kula Asliye Ceza Mahkemesi ile Salihli Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Salihli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kula Asliye Ceza Mahkemesinin 22.04.2010 gün ve 2010/61 E. 2010/117 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
