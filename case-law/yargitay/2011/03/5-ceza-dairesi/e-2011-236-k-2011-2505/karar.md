@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/236 E. , 2011/2505 K.
+
+"İçtihat Metni"Evrakta sahtecilik suçundan sanıklar ... ve ...'nun yargılanmaları sırasında; Antalya 1. Ağır Ceza Mahkemesiyle, Kemer (Antalya) Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kemer (Antalya) Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 1. Ağır Ceza Mahkemesinin 09.07.2010 gün ve 2006/265 E. 2010/284 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
