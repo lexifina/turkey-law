@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2010/7683 E. , 2011/2865 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+
+Dosya içeriğine göre dava, taşıma ilişkisinden kaynaklanan maddi istemine ilişkin itirazın iptali davasıdır. Başkanlar Kurulu Kararı ve Yargıtay Yasasının 14. maddesine göre temyiz inceleme görevi Yüksek 11.Hukuk Dairesine aittir.
+Bu nedenlerle dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE 30.3.2011 tarihinde oybirliğiyle karar verildi.
