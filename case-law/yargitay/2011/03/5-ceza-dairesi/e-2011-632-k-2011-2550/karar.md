@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/632 E. , 2011/2550 K.
+
+"İçtihat Metni"Bilişim sistemi verilerini değiştirmek suçundan sanıklar ... ve ... haklarında yapılan yargılama sırasında, Sincan 2. Asliye Ceza Mahkemesiyle, Gümüşhane Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Sincan 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gümüşhane Asliye Ceza Mahkemesinin 14.04.2010 gün ve 2010/22 E. 2010/106 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
