@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/8708 E. , 2011/4146 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı konusuz kalan dava hakkında karar verilmesine yer olmadığına yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili şirketin müdürü davalı bankanın ... Şubesinden kendi imzasıyla davacı şirket adına kredi sözleşmesi yapıp kredi almadığı halde, imzası taklit edilerek davacı şirket adına sözleşme yapılıp kredi alındığını ileri sürerek müvekkilinin 06.10.2008 tarihli kredi sözleşmesinden dolayı davalıya 10.000.00.-TL borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, dava dışı .....’nın davacı adına 06.10.2008 tarihli kredi sözleşmesini imzaladığını, ancak anılan kişinin 29.06.2007 tarihli imza sirkülerine göre davacının şirket müdürü olarak gözüktüğünü, sözleşme imzalanmadan önce 18.07.2008 tarihinde davacı şirketteki hissesini devredip müdürlükten ayrıldığının Ticaret Sicil Gazetesinde yayınlanmasına karşın bu durumun davalı yetkilileri tarafından müvekkiline bildirilmediğini, ancak kredi borcunun kefili tarafından ortadan kaldırıldığını belirterek, davanın konusuz kalması nedeniyle reddine karar verilmesini istemiştir.
+Mahkemece, davacının açtığı davadan sonra davaya konu kredi sözleşmesinin son iki taksitinin yatırıldığı, davacının dava açmakta haklı olduğu, davanın konusuz kaldığı gerekçesiyle davanın esası hakkında karar verilmesine yer olmadığına karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 30.03.2011 gününde oybirliğiyle karar verildi.
