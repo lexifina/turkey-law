@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2011/9269 E. , 2011/6578 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Geceleyin konut dokunulmazlığını ihlal, kasten yaralama, hakaret, tehdit, saldırgan sarhoşluk
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü;
+Sanığın, 07.09.2010 günlü dilekçesi içeriğinden, mahkemece yapılan tebligatları ve cezalandırılmasına ilişkin kararı alamadığının anlaşılması karşısında, isteminin eski hale getirme ve temyiz istemi niteliğinde olduğu belirlenmekle yapılan incelemede;
+07.09.2010 tarihli dilekçesinde, 2002 yılında, olay tarihinden sonra “... ... mahallesi Tepe sok.No:6” adresindeki evini satarak ... ...'na taşındığını belirten sanığın, 05.03.2003 tarihli mahkumiyet hükmünün, Tebligat Kanununun 21.maddesine göre tebliğ edildiği, ... köyünde hiç oturmadığı anlaşılmakla, öğrenme tarihi itibariyle temyiz istemi süresinde kabul edilip, 05.03.2003 tarihli hüküm henüz kesinleşmediğinden, mahkemece, konut dokunulmazlığını ihlal, kasten yaralama, hakaret ve tehdit suçları yönünden 28.10.2005 ve 25.02.2008 tarihli, saldırgan sarhoşluk suçu yönünden 01.07.2005 tarihli uyarlama kararları hukuken geçersiz olmakla; 05.03.2003 tarihli mahkumiyet hükmüne yönelik temyiz itirazları nedeniyle yapılan incelemede;
+Sanığa atılı geceleyin konut dokunulmazlığını ihlal, kasten yaralama, hakaret ve tehdit suçlarının gerektirdiği cezaların miktar ve nev’i itibariyle tabi olduğu, 765 sayılı TCK.nun 102/4.maddesine göre hesaplanan beş yıllık asli zamanaşımının, saldırgan sarhoşluk suçu yönünden de aynı yasanın 102/5.maddesi uyarınca 2 yıllık zamanaşımının, hüküm ve inceleme tarihleri arasında gerçekleştiği anlaşılmakla, hükmün BOZULMASINA, 1412 sayılı CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davalarının 5271 Sayılı CMK.nın 223/8.maddesi uyarınca DÜŞÜRÜLMESİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
