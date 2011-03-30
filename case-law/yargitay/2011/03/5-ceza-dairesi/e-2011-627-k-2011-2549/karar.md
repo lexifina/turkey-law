@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/627 E. , 2011/2549 K.
+
+"İçtihat Metni"Hırsızlık, kasten yaralama ve başkasına ait kredi kartının izinsiz kullanılması suçlarından sanık ... hakkında yapılan yargılama sırasında, Eskişehir 1. Ağır Ceza Mahkemesiyle, Mihalgazi Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mihalgazi Asliye Ceza Mahkemesinin 22.04.2010 gün ve 2009/56 E. 2010/11 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
