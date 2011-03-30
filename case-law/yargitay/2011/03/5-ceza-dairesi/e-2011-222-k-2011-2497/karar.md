@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/222 E. , 2011/2497 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ...'in yargılanmaları sırasında; Kadıköy 1. Ağır Ceza Mahkemesiyle, Kadıköy 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadıköy 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre yerinde görülmeyen Kadıköy 1. Ağır Ceza Mahkemesinin 24.06.2010 gün ve 2010/108 E. 2010/177 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
