@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/223 E. , 2011/2496 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve dolandırıcılığa teşebbüs suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Tire Asliye Ceza Mahkemesiyle, Ödemiş Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Tire Asliye Ceza Mahkemesinin görevsizlik kararına karşı sanık ve sanık müdafiince 14.05.2010, 24.06.2010 günlü dilekçeler ile vaki temyiz istemlerinin itiraz mahiyetinde kabulü ile merciince bir karar verilmemiş olup, görevsizlik kararı kesinleşmediğinden ortada çözümü gereken uyuşmazlık bulunmamakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
