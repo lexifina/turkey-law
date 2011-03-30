@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/81 E. , 2011/2535 K.
+
+"İçtihat Metni"Hırsızlık ve gasp suçlarından hükümlü ... hakkında yapılan yargılama sırasında İzmir 1. Çocuk Ağır Ceza Mahkemesiyle, Çanakkale Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, hükümlünün üzerine atılan suçun niteliğine, koşullu salıverilme kararına ve İzmir 1. Çocuk Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Çanakkale Ağır Ceza Mahkemesinin 22.06.2010 gün ve 2010/1135 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
