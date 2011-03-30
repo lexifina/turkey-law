@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/218 E. , 2011/2545 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... haklarında yapılan yargılama sırasında, Bursa 4. Ağır Ceza Mahkemesiyle, Bursa 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 3. Asliye Ceza Mahkemesinin 17.05.2010 gün ve 2009/1304 E. 2010/823 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30.03.2011 tarihinde oybirliğiyle karar verildi.
