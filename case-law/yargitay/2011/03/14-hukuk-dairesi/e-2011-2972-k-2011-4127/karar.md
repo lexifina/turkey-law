@@ -1,0 +1,25 @@
+(Kapatılan)14. Hukuk Dairesi 2011/2972 E. , 2011/4127 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar tarafından, davalı aleyhine 15.03.2010 gününde verilen dilekçe ile geçit hakkı tesisi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 11.10.2010 günlü hükmün Yargıtayca incelenmesi davacılar tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+
+Dava, Türk Medeni Kanununun 747. maddesi gereğince geçit hakkı kurulması istemine ilişkindir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, 190 ve 191 parseller yararına 194 sayılı parsel üzerinden geçit irtifakı tesis edilmiştir.
+Hükmü, davacılar temyiz etmiştir.
+Ülkemizde arazi düzenlenmesinin sağlıklı bir yapıya kavuşmamış olması ve her taşınmazın yol ihtiyacına cevap verilmemesi geçit davalarının nedenidir. Geçit hakkı verilmesiyle genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazın genel yolla kesintisiz bağlantısı sağlanır. Uygulama ve doktrinde genellikle bunlardan ilkine “mutlak geçit ihtiyacı” veya “geçit yoksunluğu”, ikincisine de “nispi geçit ihtiyacı” ya da “geçit yetersizliği” denilmektedir.
+Geçit hakkı verilmesine ilişkin davalarda, bu hak taşınmaz leh ve aleyhine kurulacağından leh ve aleyhine geçit istenen taşınmaz maliklerinin tamamının davada yer alması zorunludur. Ancak, yararına geçit istenen taşınmaz paylı mülkiyete konu ise dava paydaşlardan biri veya birkaçı tarafından açılabilir.
+Türk Medeni Kanununun 747/2 maddesi gereğince geçit isteğinin, en uygun komşuya, bu şekilde ihtiyacın karşılanmaması halinde geçit tesisinden en az zarar görecek olana yöneltilmelidir. Zira geçit hakkı taşınmaz mülkiyetini sınırlayan bir irtifak hakkı olmakla birlikte, özünü komşuluk hukukundan alır. Bunun doğal sonucu olarak yol saptanırken komşuluk hukuku ilkeleri gözetilmelidir. Geçit gereksiniminin nedeni, taşınmazın niteliği ile bu gereksinimin nasıl ve hangi araçlarla karşılanacağı davacının sübjektif arzularına göre değil, objektif esaslara uygun olarak belirlenmeli, taşınmaz mülkiyetinin sınırlandırılması konusunda genel bir ilke olan fedakârlığın denkleştirilmesi prensibi dikkatten kaçırılmamalıdır. Denilebilir ki, bu tür davalarda davacının dava konusu üzerinde tam bir tasarruf yetkisi yoktur.
+Uygun güzergâh saptanırken önemle üzerinde durulması gereken diğer bir yön ise, aleyhine geçit kurulan taşınmaz veya taşınmazların kullanım şekli ve bütünlüğünün bozulmamasıdır. Şayet başka türlü geçit tesisi olanaklı değil ise bunun gerekçesi kararda açıkça gösterilmelidir.
+Yararına geçit kurulacak taşınmazın tapuda kayıtlı niteliği ve kullanım amacı nazara alınarak özellikle tarım alanlarında, nihayet bir tarım aracının geçeceği genişlikte (emsaline göre 2,5-3 m.) geçit hakkı tesisine karar vermek gerekir. Bu genişliği aşan bir yol verilecekse, gerekçesi kararda dayanakları ile birlikte gösterilmelidir.
+Saptanan geçit nedeniyle yükümlü taşınmaz malikine ödenmesi gereken bedel taşınmazın niteliği gözetilerek uzman bilirkişiler aracılığı ile objektif kıstaslar esas alınarak belirlenmelidir. Saptanacak bedel de hükümden önce depo ettirilmelidir. Hemen belirtmek gerekir ki, bedelin saptanmasından sonra hüküm tarihine kadar taşınmazın değerinde önemli derecede değişim yaratabilecek uzunca bir süre geçmiş veya bedel tespitinden sonra yörede taşınmazın değerini artıracak değişiklikler meydana gelmiş olabilir. Bu gibi durumlarda mülkiyet hakkı kısıtlanan taşınmaz malikinin mağduriyetine neden olmamak ve diğer tarafın hakkın kötüye kullanılması sonucunu doğuracak olası davranışlarını önlemek için hüküm tarihine yakın yeni bir değer tespiti yapılmalıdır.
+Kurulan geçit hakkının Türk Medeni Kanununun 748/3 maddesi uyarınca tapu siciline kaydı da gereklidir.
+Geçit hakkı kurulmasına ilişkin davalarda davanın niteliği gereği yargılama giderleri davacı üzerinde bırakılmalıdır.
+Somut olaya gelince;
+Dava, 190, 191 ve 194 sayılı parsellerin malikleri tarafından 470 sayılı parsel maliki hasım gösterilerek açılmıştır. Gerçekten de anılan parsellerin mutlak geçit ihtiyacı içerisinde olduğu düzenlenen krokide görülmektedir. Yine bu krokiye göre davacıların geçit ihtiyacı 470 sayılı parsel üzerinden aranmalıdır.
+Bu durumda mahkemece 194 sayılı parsel yararına, 190 ve 191 sayılı parseller üzerinden akdi geçit irtifakı kurmak üzere davacılara uygun bir süre verilmeli, 194 sayılı parsel için akdi geçit kurulduktan sonra davacıların geçit ihtiyacı 468 parsel hakkında da dava açılması sağlanarak ve açılacak dava eldeki dava dosyası ile birleştirilerek 468 ve 470 sayılı parseller üzerinden aranmalı, yukarıda belirtilen ilkelere uyularak inceleme ve araştırma yapılıp hükme bağlanmalıdır.
+Bütün bu yönler bir yana bırakılarak yazılı şekilde karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle temyiz olunan kararın BOZULMASINA, peşin yatırılan harcın iadesine, 30.03.2011 tarihinde oybirliği ile karar verildi.
