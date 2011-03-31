@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2010/21198 E. , 2011/5301 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde vasiyetnamenin açılması istenilmiştir. Mahkemece davanın kabulü cihetine gidilmiş, hüküm bir kısım mirasçılar tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Dava dosyasında bulunması gereken Sultanhisar Sulh Hukuk Mahkemesinin 2007/243 E-2008/131 K. sayılı dosyasına rastlanılamamıştır. Sözü geçen dosyanın dosyasına konulması ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 31.3.2011 gününde oybirliğiyle karar verildi.
