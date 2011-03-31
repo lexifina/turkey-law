@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/2981 E. , 2011/1779 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Sanıkların 765 sayılı TCK.nun 339/1, 80, 59/2. maddeleri gereğince 2 Yıl 11 Ay Hapis Cezası ile cezalandırılması
+
+Sanıkların sorgularının yapıldığı 07.05.2003 tarihli oturumda, iddia ve ekleri okunup, yasal haklarının hatırlatılmış olması ve sorgu sırasında sanık ... isminin Fatih olarak yazılmış olmasının, kimlik bilgileriyle nüfus kaydına göre ilgilinin sanık ... olduğu hususunda kuşku bulunmayıp, yazım hatasından kaynaklanması nedeniyle sonuca etkili olmadığından tebliğnamedeki aksi düşünceye iştirak olunmamıştır.
+Toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezaları artırıcı ve azaltıcı sebeblerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanıklar müdafiilerinin eksik incelemeye, yeterli delil bulunmadığına, suçun unsurları itibariyle oluşmadığına, sanıkların suçsuz olduğuna ve beraat etmeleri gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 31.03.2011 gününde oybirliğiyle karar verildi.
