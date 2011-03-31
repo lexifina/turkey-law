@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "15. Hukuk Dairesi",
+  "chamber_as_listed": "15. Hukuk Dairesi",
+  "esas_no": "2010/6055",
+  "karar_no": "2011/2006",
+  "decision_date": "2011-03-31",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=765441700",
+  "source_id": "765441700",
+  "source_sha256": "e40135d8f53cdc895f09dc0b16efefe6b1f31d1292233da4ffe1d11862b2061b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:765441700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
