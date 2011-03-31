@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/87 E. , 2011/2577 K.
+
+"İçtihat Metni"Şantaj, hakaret ve tehdit suçlarından sanık ...’ın yargılanması sırasında; Seydişehir Ağır Ceza Mahkemesiyle, Beyşehir Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Seydişehir Ağır Ceza Mahkemesinin itiraz üzerine verdiği 10/08/2010 gün ve 2010/955 değişik iş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Seydişehir Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Beyşehir Asliye Ceza Mahkemesinin 27.05.2010 gün ve 2009/396 E. 2010/129 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.03.2011 tarihinde oybirliğiyle karar verildi.
