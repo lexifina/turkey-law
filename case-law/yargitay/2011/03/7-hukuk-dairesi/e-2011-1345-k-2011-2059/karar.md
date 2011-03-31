@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/1345 E. , 2011/2059 K.
+
+"İçtihat Metni"
+Mahkemece, Dairemizin önceki günlü iade kararı tam olarak yerine getirilmemiştir.
+1-Davalı ... ... (...)’a aleyhindeki mahkeme hükmünün tebliğini içeren belge dosyada bulunmamaktadır. İlgiliye mahkeme hükmü tebliğ edilmiş ise tebliğ belgesinin getirtilerek dosyaya konulması, aksi halde adı geçene aleyhindeki mahkeme hükmünün 7201 sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenilmesi,
+2-Dairemizce, davalı ... ... ...’a yapılması istenilen mahkeme hükmü tebliğinin ...’a yapıldığı, karar başlığında davalı olarak ... yazıldığı, dosyada mevcut muris ...’ye ait veraset ilamında mirasçısı olarak ... ... ...’ın bulunduğu anlaşılmakla, mahkemece adı geçenlerin aynı kişi olup olmadıkları belirlenerek, ayrı kişiler ise ... ... ...’a aleyhindeki mahkeme hükmünün 7201 sayılı Tebligat Kanunu ve Tüzüğü uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 31.03.2011 gününde oybirliği ile karar verildi.
