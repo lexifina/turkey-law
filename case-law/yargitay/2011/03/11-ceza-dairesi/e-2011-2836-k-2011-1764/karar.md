@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/2836 E. , 2011/1764 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartının kötüye kullanılması
+HÜKÜM : 5237 sayılı TCK.nun 245/1, 53 maddeleri gereğince 3 yıl hapis ve 100.00 YTL adli para cezası, belirtilen sürelerde belirtilen haklardan yoksunluğa dair hüküm ve bu hükmün temyizi talebinin 20.11.2009 tarihli ek kararla reddi
+
+Yokluklarında verilen hükmün, 5271 sayılı CMK.nun 260/1. maddesi gereğince temyiz kanun yoluna başvurma hakkına sahip, sanık ...’a yüklenen “banka veya kredi kartlarının kötüye kullanılması” suçlarından doğrudan doğruya zarar gören, meşruhatlı davetiye ile duruşmaya çağrılmayan ve 5271 sayılı CMK.nun 234. maddesindeki hakları hatırlatılmayan, suçlara konu, haksız şekilde elde edilip kullanılan kredi kartlarındaki hesap sahiplerine, aynı Yasanın 232/6 ve 34/2. maddeleri uyarınca, başvurulabilecek kanun yolu, süresi, süre başlangıcı, mercii ve şekilleri gösterilmek suretiyle usulüne uygun olarak tebliğ olunduklarına dair dosyada belgelere rastlanılmadığı anlaşıldığından, anılan şekilde tebligatlar yapılmışsa belgelerinin dosyaya konulması, aksi halde anılan şekilde usulünce tebligatların yapılması ve buna dair belgeler ile verilmesi halinde, suçlara konu, haksız şekilde elde edilip kullanılan kredi kartlarındaki hesap sahiplerinin temyiz dilekçelerinin eklenerek iadesi için dosyanın mahalline gönderilmek ve bu dilekçeler ile ilgili olarak ek tebliğname düzenlenmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 31.03.2011 gününde oybirliğiyle karar verildi.
