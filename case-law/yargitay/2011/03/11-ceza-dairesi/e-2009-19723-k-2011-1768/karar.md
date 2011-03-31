@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/19723 E. , 2011/1768 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İlmuhaberde sahtecilik
+HÜKÜM : 765 S TCK.nun 355, 59/1,72, 647SK 4-6 mad göre 480.00 YTL apc ve erteleme
+
+10.04.2003 havale tarihli iddianame ile, memurun şahadetnamede sahteciliği suçundan açılan kamu davasında, Tekirdağ İli, Çorlu İlçesi, Misinli Beldesi, Kale Mahallesi muhtarı olan sanık ... hakkında, 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun gereğince soruşturma izni alınması gerektiğinden bahisle, Çorlu Asliye Ceza Mahkemesi tarafından verilen 27.01.2004 gün ve 335/40 sayılı, karar tarihinde yürürlükte bulunan 1412 sayılı Ceza Muhakemeleri Usulü Kanununun 253/4. maddesi uyarınca yargılamanın durdurulması kararından sonra, Çorlu Kaymakamlığı’nın 26.04.2004 gün ve 11 sayılı “soruşturma izni verilmesi” kararı üzerine, 12.11.2004 havale tarihli iddianame ile aynı suçtan mükerrer açılan kamu davasında, Çorlu 2. Asliye Ceza Mahkemesi’nce verilen 03.12.2004 gün ve 260/33 sayılı birleştirme kararı kabul edilerek yargılamaya devam edildiği anlaşılmış olmakla; nihai olarak karara bağlanmayan ilk dava dosyası üzerinden adı geçen sanığın hukuki durumunun takdir ve tayini gerektiği gözetilerek 5271 sayılı Ceza Muhakemesi Kanununun 223/7. maddesi uyarınca davanın reddine karar verilmesi gerekirken yazılı şekilde mahkûmiyetine hükmolunması,
+Yasaya aykırı, sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen adı geçen sanık hakkındaki hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 31.03.2011 gününde oybirliğiyle karar verildi.
