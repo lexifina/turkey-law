@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2010/13007 E. , 2011/4042 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde duruşmalı olarak temyiz edilmiş ancak davanın mahiyeti gereği duruşmaya tabi olmadığından duruşma isteğinin reddine karar verildikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+İncelenmesine gerek görülen Bakırköy 4.İcra Mahkemesinin 2010/1173 esas ve 2010/1313 karar sayılı kararının kesinleşme şerhi içeren örneğine dosya arasında rastlanılmamıştır. Ayrıca davalı borçlu tarafından ...İcra Müdürlüğünün 2010/10881 esas sayılı icra takip dosyasına sunduğu 27.10.2010 havale tarihli itiraz dilekçesinin fotokopisinin okunaklı olmadığı görülmüştür. Bakırköy 4.İcra Mahkemesinin 2010/1173 esas ve 2010/1313 karar sayılı kararının kesinleşme şerhi içeren tasdikli bir örneği ile ...İcra Müdürlüğünün 2010/10881 esas sayılı icra takip dosyasına davalı borçlunun sunduğu bildirilen 27.10.2010 havale tarihli itiraz dilekçesinin tasdikli ve okunaklı bir örneğinin temini ile evraka eklenmesi ve dosyanın ondan sonra gönderilmesi için dosyanın GERİ ÇEVİRİLMESİN, 31.3.2011 tarihinde oybirliğiyle karar verildi.
