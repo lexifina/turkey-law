@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/2793 E. , 2011/2049 K.
+
+"İçtihat Metni"
+1-Dava konusu 127 ada 28 parsel sayılı taşınmaza komşu 127 ada 24, 26 ve 27 parsel sayılı taşınmazların onaylı tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının mahkemesinden,
+2-Tapu Sicil Müdürlüğü’nün 17.2.2010 tarihli cevabi yazısında bildirilen davacının bayii olan ... oğlu ... adına kayıtlı taşınmazlara ait edinme sebebini ve kesinleşme tarihlerini gösterecek şekilde kadastro tespit tutanak örneklerinin ve varsa dayanak tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 31.03.2011 gününde oybirliği ile karar verildi.
