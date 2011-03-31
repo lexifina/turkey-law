@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/1354 E. , 2011/2042 K.
+
+"İçtihat Metni"
+Temyiz talebinde bulunan davalı Hazine'ye mahkemenin temyiz isteminin reddine dair 28.1.2011 tarih 2010/1291-2010/1695 E.K. sayılı kararın tebliğ edildiğini gösteren belgeler dosyada bulunmamaktadır. Tebliğ edilmiş ise tebliğ belgelerinin getirtilerek dosyaya konulması, aksi halde adı geçenlere mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun biçimde tebliği, temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 31.03.2011 gününde oybirliği ile karar verildi.
