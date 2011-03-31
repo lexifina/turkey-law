@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/162 E. , 2011/2574 K.
+
+"İçtihat Metni"Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ..., ..., ... ve ...'in yargılanmaları sırasında; Aybastı Asliye Ceza Mahkemesiyle, Reşadiye Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Aybastı Asliye Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Reşadiye Asliye Ceza Mahkemesinin 01.03.2010 gün ve 2010/20 E. 2010/8 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31.03.2011 tarihinde oybirliğiyle karar verildi.
