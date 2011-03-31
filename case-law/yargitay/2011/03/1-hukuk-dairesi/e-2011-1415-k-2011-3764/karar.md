@@ -1,0 +1,21 @@
+1. Hukuk Dairesi 2011/1415 E. , 2011/3764 K.
+
+"İçtihat Metni"
+MAHKEMESİ : AKÇAKOCA ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 23/07/2010
+NUMARASI : 2008/276-2010/365
+
+Taraflar arasında görülen davada;
+Davacılar, miras bırakanın 890 parsel sayılı taşınmazını 19.1.1996 tarihinde satış suretiyle davalının yakını olan dava dışı M.Ç.a temlik ettiğini, M.in de 3.9.2004 tarihinde ve aynı şekilde murisin birlikte yaşadığı davalıya taşınmazı devrettiğini, ancak yapılan işlemlerin mirasçılardan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek, tapu iptali ve tescil isteğinde bulunmuşlardır.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davacıların ididalarını ispatlayamadıkları gerekçesiyle, davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla; Tetkik Hakimi . raporu okundu, düşüncesi alındı. Dosya incelendi, duruşma isteği değerden ve pul yokluğundan reddedildi, gereği görüşülüp, düşünüldü.
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve mirasçılar adına tescil isteğine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; davacıların miras bırakanı Y.'un çekişmeli 890 parsel sayılı taşınmazını 12.9.1994 tarihinde vekil tayin ettiği oğlu Seyit aracılığıyla dava dışı M.Ç.a 19.1.1996 tarihinde satış suretiyle temlik ettiği, M.in de 03.9.2004 tarihinde aynı şekilde, murisin uzun yıllardır birlikte yaşadığı davalıya devrettiği, davada istek tapu iptali ve terekeye iade şeklinde tescil olup, miras bırakanın davalıdan olma çocukları ile kendisinden önce ölen oğlu Şuayyip'in çocuklarının davada yer almadıkları anlaşılmaktadır.
+Bilindiği üzere; elbirliği (İştirak) halinde mülkiyet, yasa veya yasada belirtilen sözleşmeler uyarınca aralarında ortaklık bağı bulunan kişilerin, bu ortaklık nedeniyle bir mala veya hakka birlikte malik olma durumudur.
+M.K.nun 701-703 maddelerinde düzenlenen bu tür mülkiyetin ( ortaklığın ) tüzel kişiliği olmadığı gibi eşya üzerinde ortaklardan herbirinin doğrudan doğruya bir hakkı da yoktur. Mülkiyet bir bütün olarak ortaklardan tümüne aittir. Başka bir anlatımla ortaklık tasfiye oluncaya kadar ortaklardan birinin ayrı mal veya hak sahipliği bulunmayıp, hak sahibi ortaklıktır. Değinilen mülkiyet türünde malikler mülkiyet payları ayrılmadığından paydaş değil, ortaktır. Bu kural, M.K.nun 701 maddesinde (... Kanun ve kanunda öngörülen sözleşmeler uyarınca oluşan topluluk dolayısıyla mallara birlikte malik olanların mülkiyeti, elbirliği mülkiyetidir.Elbirliği mülkiyetinde
+ortakların belirlenmiş payları olmayıp her birinin hakkı, ortaklığa giren malların tamamına yaygındır.) biçiminde açıklanmıştır. Elbirliği (İştirak) halinde mülkiyetin bu özelliği itibariyle ortaklar arasında zorunlu dava arkadaşlığı bulunmaktadır. Şayet yasa veya elbirliği (iştirak) halinde mülkiyeti oluşturan anlaşmada ortaklık adına hareket etme yetkisinin kime ait olacağı belirtilmemişse, ortaklığın tasfiyesini isteme hakkı dışındaki tüm işlemlerde ortakların (iştirakçilerin) oybirliği ile karar almaları ve birlikte hareket etmeleri zorunluluğu vardır.
+M.K.nun 702/2 maddesi bu yönde açık hüküm getirmiştir. Ancak, açıklanan kural yargısal uygulamada kısmen yumuşatılmış bir ortağın tek başına dava açabileceği, nevarki, davaya devam edebilmesi için öteki ortakların olurlarının alınması veya miras şirketine atanacak temsilci aracılığı ile davanın sürdürülmesi gerektiği kabul edilmiştir. (ll.l0.982 tarih l982/3-2 sayılı İçtihadı Birleştirme Kararı) Nitekim bu görüş bilimsel alanda da aynen benimsenmiştir.
+Somut olayda,elbirliği (iştirak) halinde mülkiyet söz konusu olup, dava dışı ortaklar bulunmaktadır. Hal böyle olunca, davaya katılmayan ortakların olurlarının alınması yada miras şirketine M.K.nun 640. mad. uyarınca atanacak temsilci aracılığı ile davanın sürdürülmesi gerekirken, davanın görülebilirlik koşulu gözardı edilerek yazılı olduğu üzere davanın esası hakkında hüküm kurulması doğru değildir.
+Davacının, temyiz itirazı yerindedir. Kabulüyle hükmün açıklanan nedenlerden ötürü HUMK.nun 428. maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, bozma nedenine göre diğer hususların incelenmesine şimdilik yer olmadığına, 31.3.2011 tarihinde oybirliğiyle karar verildi.
