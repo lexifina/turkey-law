@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2010/10444 E. , 2011/2950 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasındaki itirazın iptaline ilişkin davada Kadıköy 5. Asliye Hukuk ve Kadıköy 2. İş Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dava, davacının murisi olan annesinden dolayı davalı sandıktan aldığı yetim aylığının ödenmesinin kesilmesi üzerine yapmış olduğu icra takibine vaki itirazın iptali istemine ilişkindir.
+Kadıköy 5. Asliye Hukuk Mahkemesince, davacının 506 sayılı Kanunun 128-134. maddelerine dayanarak yetim aylığı istemekte olduğu, 5510 sayılı Kanunun uygulanmasından kaynaklanan davalarda da, 506 sayılı Kanunun 128 ve 134. maddelerinde olduğu gibi İş Mahkemesinin görevli bulunduğu bildirilerek görevsizlik kararı verilmiştir.
+Kadıköy 2. İş Mahkemesi ise, taraflar arasında 506 sayılı Kanun kapsamında bir sosyal güvenlik ilişkisi olmadığını ve İş Mahkemesinin görevini düzenleyen 5521 sayılı İş Mahkemeleri Kanununun 1. maddesi kapsamında bir uyuşmazlığın bulunmadığını bildirerek görevsizlik yönünde hüküm kurmuştur.
+Davalı Vakfın, 743 sayılı Türk Kanunu Medenisi 77/A maddesi uyarınca kurularak, yararlananlarına belirli şartlar altında ekonomik ve mali olanaklar sağlamayı amaçladığı, 506 sayılı Kanunun Geçici 20. maddesinde tanımlanan nitelikte emekli sandığı vakfı niteliğinde bulunmadığı, Sosyal Güvenlik Bakanlığı’nın 29.06.2000 gün ve 24094 sayılı Resmi Gazetede yayımlanan 4447 Sayılı İşsizlik Sigortası Kanununun Uygulanmasına ilişkin 2 Nolu Tebliği ekindeki “506 Sayılı Kanunun Geçici 20. Maddesine Tabi Özel Emekli Sandıkları” başlıklı listede de davalı vakfın adının geçmediği anlaşılmaktadır. Yargıtay Hukuk Genel Kurulu’nun 20.12.2006 gün 2006/18-820 esas, 810 karar sayılı kararlarında da belirtildiği gibi; davalı vakfın 506 Sayılı Sosyal Sigortalar Kanununa tabi bulunmadığı, Türk Kanunu Medenisi hükümlerine göre kurulduğu, taraflar arasında 506 sayılı Sosyal Sigortalar Kanunu kapsamında bir sosyal güvenlik ilişkisi bulunmadığı, ortada iş mahkemelerinin görev alanını düzenleyen 5521 sayılı İş Mahkemeleri Kanunu’nun 1. maddesi kapsamında bir uyuşmazlığın bulunmadığı, vakıf senedinin uygulanmasından doğan davalara bakma görevinin genel mahkemelere ait olduğu anlaşılmakla uyuşmazlığın Kadıköy 5. Asliye Hukuk Mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; HUMK.’nun 25. ve 26. maddeleri gereğince Kadıköy 5. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE, 01.04.2011 gününde oybirliğiyle karar verildi.
