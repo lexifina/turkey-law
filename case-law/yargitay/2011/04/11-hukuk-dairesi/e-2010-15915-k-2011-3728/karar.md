@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2010/15915 E. , 2011/3728 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Yozgat 2. Asliye Hukuk Mahkemesi’nce verilen 11/12/2007 gün ve 2006/603-2007/636 sayılı kararı bozan Daire’nin 28.09.2010 gün ve 2008/13270 - 2010/9333 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, yüksek faiz verileceği ve istenildiğinde paranın geri çekilebileceği garantisi vererek ve ikna ederek müvekkilinden 5.10.2000 tarihinde davalı şirketler adına 31.000 DM tahsil eden dava dışı İsmail Efe'nin “Yimpaş Gıda Sanayi ve Ticaret Anonim Şirketi Hisse Senedi Devir ve Kabul Sözleşmesi” ibareli makbuz verdiğini ve imza attığını, davalılara gönderilen ihtara rağmen paranın iade edilmediğini, davalı şirketin ise davacının ortağı olduğunu ve TTK 329 ve 405 maddelerini sebep göstererek parayı ödemediğini, davalıların para toplama faaliyetinin Bankalar Kanunu’na, SPK’na aykırı olup müvekkiline geçerli bir hisse devri yapılmadığını, davalıların nedensiz zenginleştiğini, ortak olmayan ve hisse senedi verilmeyen müvekkiline karşı TTK’nun 329. ve 405.maddelerine dayanılamayacağını, müvekkillerinin dolandırıldığını ileri sürerek, Yimpaş AŞ. unvanlı bir şirket olmadığının, imza atan kişinin yetkili olup olmadığını ve bu sözleşme ile hisse devri yapılamayacağının tespitini, mevzuata aykırı olan sözleşmenin hükümsüzlüğünü, tahsil edilenin faiziyle birlikte toplam TL karşılığı olan 39.870.00 TL'nın tahsilini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece davanın reddine karar verilmiş, davacı vekilince temyiz edilen karar Dairemizin 28.09.2010 tarihli kararında yazılı gerekçeyle davacı yararına bozulmuştur.
+Bu kez davalılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 02,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca takdiren 185.00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 01.04.2011 tarihinde oybirliğiyle karar verildi.
