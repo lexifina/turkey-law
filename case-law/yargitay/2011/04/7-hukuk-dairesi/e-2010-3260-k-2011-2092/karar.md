@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/3260 E. , 2011/2092 K.
+
+"İçtihat Metni"
+Mahkemece davacılar ve bayileri yönünden senetsizden kazandırıcı zamanaşımı zilyetliğiyle kazanılan taşınmaz olup olmadığının Tapu Sicil Müdürlüğü ve Kadastro Müdürlüğünden sorulması, var ise tutanak ve kayıt örneklerinin getirilmesi, senetsizden tescil davasının olup olmadığının Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden sorulması, açılan dava mevcutsa örneklerinin getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliğin yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.04.2011 gününde oybirliği ile karar verildi.
