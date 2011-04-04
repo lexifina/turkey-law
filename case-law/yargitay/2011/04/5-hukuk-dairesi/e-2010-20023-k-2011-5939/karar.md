@@ -1,0 +1,22 @@
+5. Hukuk Dairesi 2010/20023 E. , 2011/5939 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın Milli Eğitim Bakanlığı yönünden reddine diğer davalı ... İdare Müdürlüğü yönünden kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacılar vekili ile davalı ... İdare Müdürlüğü vekili yönünden verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece Milli Eğitim Bakanlığı hakkındaki davanın husumetten reddine, ... İl Özel İdare Müdürlüğü aleyhine açılan davanın kısmen kabulüne karar verilmiş, hüküm davacılar vekili ile davalı ... İdare Müdürlüğü vekilince temyiz edilmiştir.
+Mahkemece davalı ... Eğitim Bakanlığı hakkında husumetten red kararı verilmesinde bir isabetsizlik görülmemiştir.
+Diğer davalı ... hakkındaki davaya gelince;
+A-Mahkemece bilirkişi incelemeleri yaptırılmıştır. Alınan raporlar geçersizdir. Şöyle ki;
+Kamulaştırmasız el atmaya dayanan bedel davalarında da Kamulaştırma Kanununun değer biçmeye ilişkin hükümleri kıyasen uygulanır.
+Bu itibarla arsa niteliğindeki taşınmazın Kamulaştırma Kanununun kıymet takdir esaslarını belirten 11. maddesinin 1. fıkrasının arsalara ilişkin (g) bendi uyarınca değerlendirme gününden önceki özel amacı olmayan emsal satışlara göre değerinin belirlenmesi için ikisi inşaat mühendisi veya mimar, birisi mülk sahibinden ibaret üç kişilik bilirkişi kurulu oluşturulup mahallinde keşif yapılarak emsal satışların değerlendirme tarihindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tesbiti, bundan sonra emsal ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle değer biçilmesi gerekir. Bu nedenle;
+1-Mahkemece hükme esas alınmayan 08.03.2006 tarihli bilirkişi kurulu raporunda emsallerin satışının vergi ve harçtan kaçınmak için düşük gösterildiği açıklandıktan sonra, piyasa araştırılması gibi soyut ifadelerle değer biçildiğinden bu rapor geçersizdir.
+2-Hükme esas alınan 16.10.2008 tarihli bilirkişi raporunda, Çerkezköy Asliye Hukuk Mahkemesinin 1997/323 esas, 2000/8 sayılı mahkeme kararında belirlenen taşınmaz bedeli emsal alınarak inceleme yapılmış, ayrıca bu emsallerin dava tarihine göre değeri endekslendikten sonra çıkan miktarın reel fiyatları yansıtmadığı belirtilerek, yine soyut ifadelerle piyasa şartlarından bahsedilerek taşınmaz değeri tesbit edilmiştir. Bu raporda daha önce verilen kamulaştırma bedeline ilişkin kararın emsal olarak alınamayacağı, emsal karşılaştırması yapılmadan soyut ifadelerle değer belirlenmesi ve kamulaştırma konusunda uzman olmayan muhasebeci bilirkişi katılımıyla rapor hazırlanması nedeniyle geçersizdir.
+3-Mahkemece hükme esas alınan 14.09.2009 tarihli diğer bilirkişi raporu ise talimat üzerine Kadıköy 3. İş Mahkemesi tarafından tanzim ettirilmiştir. Alınan bu raporda da yine yukarıda belirtilen 16.10.2008 tarihli bilirkişi raporundaki gibi inceleme yapılarak, önceki bilirkişi raporlarına atıf yapılmak suretiyle aynı değer hesaplanmıştır. Bu rapor da yukarıda belirtilen nedenlerle geçersizdir.
+Bu durumda yukarıda açıklanan esaslar dairesinde taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi ve bu emsallere göre değer biçilmesi için yeniden oluşturulacak bilirkişi kuruluyla keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+B-Kabule göre de;
+1-Davacılar vekilince yapılan ıslah miktarına göre red edilen kısım üzerinden davalı ... lehine nisbi vekalet ücreti yerine, maktu vekalet ücretine hükmedilmesi,
+2-Yargılama giderlerinin kısmen kabul, kısmen red oranına göre tahsiline karar verilmesi gerekirken tamamının davalı ... İdaresinden alınmasına karar verilmesi,
+Doğru görülmemiştir.
+Davacılar vekili ile davalı ... İdare Müdürlüğü vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, temyiz edenlerden peşin alınan temyiz harçlarının istenildiğinde geri verilmesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 04.04.2011 gününde oybirliğiyle karar verildi.
