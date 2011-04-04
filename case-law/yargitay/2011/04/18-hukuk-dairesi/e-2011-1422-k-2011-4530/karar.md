@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/1422 E. , 2011/4530 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Dava dilekçesinde, terasta gereken onarımın yapılması ve masrafın davalılardan tahsili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm bir kısım davalı vekili ile davalı ... tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Davacı vekili dava dilekçesinde, apartmanın ortak yeri olan terastan sızan suların bağımsız bölümüne zarar verdiğini, davalıların terasın onarılmasına yanaşmadığını, teras akıntısından bağımsız bölümünde meydana gelen hasarın giderilmesi için gerekli paranın davalılardan tazmini, ortak dam terasın mevcut izolasyon eksikliğinin kalıcı bir şekilde çözülmesi, masrafının arsa payları oranında davalılardan tahsili istenilmiş, mahkemece teras izolasyonu için gerekli masraflarla davacı bağımsız bölümünde oluşan zararın arsa payları oranında davalılardan tahsiline karar verilmiştir.
+Dava, ortak yer terastan kaynaklanan hasarın giderilmesi ve terasın izolasyonunun yapılması istemine ilişkindir. Dosyadaki bilgi ve belgelere, özellikle tapu kaydına göre anataşınmazda davalılar dışında da bağımsız bölüm malikleri olduğu anlaşılmaktadır. Anataşınmazın ortak yerlerinin onarımı ve buralardan kaynaklanan zararların giderilmesinde bütün bağımsız bölüm malikleri sorumludur. Bu durumda, mahkemece usul ekonomisi de dikkate alınarak ana taşınmazdaki diğer bağımsız bölüm malikleri ..., ... ile ... davaya dahil edilerek taraf teşkili sağlandıktan sonra bir karar verilmelidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz eden davalılara iadesine, 04.04.2011 gününde oybirliğiyle karar verildi.
