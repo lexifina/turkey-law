@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/3605 E. , 2011/2139 K.
+
+"İçtihat Metni"
+Dava konusu 125 ada 1 parsel sayılı taşınmazı davacı ...’na bağışladığı anlaşılan eşi ...’nun verasete esas aile nüfus kayıt örneğinin İlçe Nüfus Müdürlüğünden getirtilerek mirasçıları tespit edildikten sonra davacı ..., ... ve mirasçıları adına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla başkaca taşınmaz mal tespit ya da tescil edilip edilmediği Kadastro Müdürlüğü, Tapu Sicil Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorulup gelecek cevabi yazıların dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 04.04.2011 gününde oybirliği ile karar verildi.
