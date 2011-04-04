@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2009/12214 E. , 2011/1795 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : 765 s.y.TCK.nın 504/3, 80, 522, 59 md.ge 2 yıl 1 ay 20 gün hapis ve 3.996 YTL adli para cezasına ilişkin
+
+Sanığın, suçtan elde ettiği haksız menfaatin 3.235, 31 TL olduğu anlaşılmakla, 2.810 TL olduğu kabulü ile eksik adli para cezası tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş, hükmolunan ceza miktarı itibari ile sanık hakkında 5728 sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulanma olanağı bulunmadığı anlaşılmış ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin suçun unsurlarının oluşmadığı, takdiri ve yasal indirim hükümleri gözetilmeden ceza tayin olunduğuna ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 04.04.2011 gününde oybirliğiyle karar verildi.
