@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/5525 E. , 2011/2043 K.
+
+"İçtihat Metni"Davacı ... Grosmarket ... Alışveriş Hizmetleri Ltd.Şti. ile davalı ... Mimarlık Müh.A.Ş. arasındaki davadan dolayı ... 7. Asliye Ticaret Mahkemesince verilen 27.09.2007 gün ve 2002/1791-2007/599 sayılı hükmü bozan Dairemizin 02.06.2010 gün ve 2009/2559-2010/3143 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ile bakiye 2,70 TL red harcının karar düzeltme isteyen davacıya, 215,00 TL para cezası ile bakiye 2,70 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 04.04.2011 gününde oybirliğiyle karar verildi.
