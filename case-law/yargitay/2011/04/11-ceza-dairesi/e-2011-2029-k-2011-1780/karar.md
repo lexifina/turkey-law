@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/2029 E. , 2011/1780 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK.nun 503, 522 ve 40.maddeleri gereğince 4 ay hapis ve 333.00 Lira ağır para cezası ile cezalandırılmasına
+
+UYAP üzerinden yapılan sorgulamada hükümlünün, 18.03.2004 tarihinden itibaren hükümlü olarak ceza infaz kurumlarında bulunması, ayrıca adli mercilerce daha önce kendisine usule uygun olarak herhangi bir tebligatın yapılmamış olması nedenleriyle, hükümlüye 7201 sayılı Tebligat Kanunu 35. maddesine göre yapılan uyarlama kararının tebliğinin geçersiz olduğu anlaşılmakla; öncelikle dosyada onaysız fotokopisi bulunan Adana 5 Asliye Ceza Mahkemesinin 26.02.2006 tarih, 1992/58 – 1994/1816 Esas sayılı uyarlama Karar örneğinin aslına uygun olup olmadığı, kararda isimleri geçen Hakim.... (23739) ve Katip ....(884) aynı adliyede görevde iseler onlarında imzalarının bulunduğu bir tutanakla tespit olunması, aynı adliyede görev yapmıyorlarsa nerede oldukları tespit edilerek ilgili kararın aslına uygun olup olmadığının sorulması, aslına uygun olduğunun tespit edilememesi halinde, dosyanın temyiz incelemesi için gönderilmeyerek ilgililer hakkında suç duyurusunda bulunulması, aslına uygunluğunun tespiti halinde kararın onaylı bir suretinin dosyaya konulup bir örneğinin de hükümlüye usulünce tebligat yapılarak belgesinin ve verilmesi halinde temyiz dilekçesinin eklenerek iadesi için dosyanın mahalline gönderilmek üzere Yargıtay C. Başsavcılığına TEVDİİNE, 04.04.2011 gününde oybirliği ile karar verildi.
