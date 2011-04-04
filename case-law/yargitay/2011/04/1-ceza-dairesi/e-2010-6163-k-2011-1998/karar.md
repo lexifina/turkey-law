@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/6163 E. , 2011/1998 K.
+
+"İçtihat Metni"...'i tasarlayarak öldürmekten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (UŞAK) Ağır Ceza Mahkemesinden verilen 07/04/2010 gün ve 38/78 sayılı hüküm re'sen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın tasarlayarak adam öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin sübuta, suç vasfına, haksız tahrik bulunduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de incelemeye tabi hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 04/04/2011 gününde oybirliği ile karar verildi.
