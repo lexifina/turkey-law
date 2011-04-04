@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/8799 E. , 2011/1673 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 5. İCRA MAHKEMESİ
+
+Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticarî işletmenin borçlarını kısmen veya tamamen ödememesi suçundan, İİK’nun 333/a maddesi gereğince sanıklar S.. T.. ve H.. S..’ın beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına ve şikayet dilekçesinde ileri sürülen hususların sübutu halinde sanıkların eylemlerinin İİK'nun 331.maddesinde müeyyideye bağlanan “alacaklılarını zarara uğratmak kastiyle mevcudunu eksiltmek suçuna uyabileceğine ve İİK'nun 351. maddesine göre şikayetçinin dilekçesinde gösterdiği delillerle bağlı olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK.’nun 366. maddesi uyarınca istem gibi ONANMASINA, 04.04.2011 gününde oybirliğiyle karar verildi.
