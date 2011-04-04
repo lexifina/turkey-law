@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2008/4360 E. , 2011/1995 K.
+
+"İçtihat Metni"...'ı kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 13/09/2007 gün ve 204/219 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-a) Sanığın dosyada bulunan adli sicil kaydına göre daha önce kasıtlı bir suçtan mahkum olduğu ve bu nedenle 5728 sayılı Yasayla değişik 5271 Sayılı CMK.nun 231/6-a maddesi uyarınca 6136 sayılı Kanuna muhalefet suçu yönünden hükmün açıklanmasının geri bırakılmasından istifade edemeyeceği anlaşılmıştır.
+b) CMK.nun 232/2-d maddesi gereğince, gerekçeli karar başlığında, sanığın gözaltında veya tutuklu kaldığı tarih ve süre ile halen tutuklu olup olmadığının yazılmaması, mahallinde tamamlanabilir eksiklik olarak kabul edilmiştir.
+2) Toplanan deliller karar yerinde incelenip, sanık ...’nın öldürmeye teşebbüs ve 6136 sayılı Kanuna muhalefet suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ve sanık müdafiinin suç niteliğine, alt sınırdan ceza tayin edilmesi, haksız tahrik ve takdiri indirim hükümlerinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 04/04/2011 gününde oybirliği ile karar verildi.
