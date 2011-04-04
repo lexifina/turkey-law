@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/3296 E. , 2011/2153 K.
+
+"İçtihat Metni"
+Davacı tarafın dayandığı 13.5.1966 tarih 18 sayılı sicilden gelen 1.7.1993 tarih 1 sayılı, davalı tarafın dayandığı 4.10.1969 tarih 15 sayılı sicilden gelen 9.10.1970 tarih 10 sayılı tapu kaydının kadastro çalışmaları sırasında revizyon görüp görmediğinin sorulup saptanması, revizyon görmüş ise revizyon gördüğü taşınmazlara ait kadastro tespit tutanaklarının onaylı örnekleri getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 04.04.2011 gününde oybirliği ile karar verildi.
