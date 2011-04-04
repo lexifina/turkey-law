@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2011/2804 E. , 2011/5799 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 25.02.2010 gün ve 2009/16150 Esas - 2010/2825 Karar sayılı ilama karşı davalı idare vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+-K A R A R-
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davada, davanın kabulüne dair verilen hüküm, davalı idare vekilinin temyizi üzerine Dairemizce onanmış, bu karara karşı davalı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Yapılan incelemede; dava konusu taşınmazın 07.10.2010 tarihli encümen kararıyla imar uygulamasına tabi tutulduğu ve 1790 ada 2 parsele şuyulandığı anlaşılmıştır. 1790 ada 2 parselin maliklerinden ...de ile 1790 ada 1 parsel maliki davacı ...'nin aynı şahıslar olup olmadığı, tapuda isim hatası var ise düzeltilmiş haliyle ilgili Tapu Sicil Müdürlüğünden istendikten ve 1790 ada 1 ve 2 nolu parsellerin çaplı krokileri, ilgili Kadastro Müdürlüğünden getirtilerek fen bilirkişisi marifetiyle taşınmaz başında keşif yapılarak sonucuna göre karar verilmek üzere hükmün bozulması gerekirken onandığı, bu kez yapılan incelemede anlaşılmakla, davalı idare vekilinin karar düzeltme isteminin kabulüne, Dairemizin 25.02.2010 gün ve 2009/16150-2010/2825 sayılı onama ilamının kaldırılmasına ve hükmün yukarıda açıklanan nedenlerle BOZULMASINA, davalı idareden peşin alınan temyiz ve karar düzeltme harçlarının istenildiğinde iadesine, 04.04.2011 gününde oybirliğiyle karar verildi.
