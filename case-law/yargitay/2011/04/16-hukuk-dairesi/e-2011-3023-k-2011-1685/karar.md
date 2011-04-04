@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/3023 E. , 2011/1685 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 5. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanıklar M.. A.. ve C.. G..’in İİK.nun 337/a maddesi gereğince ayrı ayrı üç ay hapis cezasıyla cezalandırılmalarına karar verilmiş, hüküm yasal süresi içerisinde sanık C.. G.. vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma ve düşme istemli tebliğnamesiyle dosya, Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+Balçova Vergi Dairesi Müdürlüğünün 21 Ağustos 2008 tarih ve 29282 sayılı yazısı ile 10/04/2005 tarihinde mükellefiyet kaydının re'sen kapatıldığı bildirilmiş olup, bu tarihten temyiz incelemesinin yapıldığı tarihe kadar temyiz eden borçlu sanık C.. G..'in lehine olan 765 sayılı TCK’nun 102/5 ve 104/2.maddelerinde öngörülen 2 yıllık asli ve 3 yıllık kesintili zamanaşımı süresinin dolduğu anlaşılmakla, sair yönleri incelenmeksizin sanıklardan C.. G.. hakkındaki hükmün İİK’nun 366.maddesi gereğince BOZULMASINA, 5320 sayılı Yasa'nın 8.maddesi ile yürürlükte 1412 sayılı CMUK’nun 322/1 ve 765 sayılı TCK’nun 102/5 ve 104/2.maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 04.04.2011 gününde oybirliğiyle karar verildi.
