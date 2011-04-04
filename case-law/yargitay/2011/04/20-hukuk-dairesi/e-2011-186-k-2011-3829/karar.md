@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/186 E. , 2011/3829 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+... Mahallesinde 110 ada 9 ve 193 ada 6 parsel sayılı taşınmazlar, 3402 Sayılı Yasaya 5831 Sayılı Yasayla eklenen ek 4 maddesi gereğince yapılan kadastro çalışmalarında tarla niteliğiyle, beyanlar hanesinde ...'un kullanımında olduğu belirtilerek hazine adına tespit edilmiştir. Davacı, dava konusu taşınmazın tamamının ... mirasçılarının kullanımında olduğundan beyanlar hanesindeki şerhin yanına mirasçılar ... ve ...'un kullanımında olduğunun şerh verilmesini talep etmiştir. Mahkemece davanın kabulüne ve dava konusu taşınmazın beyanlar hanesindeki zilyetliğin iptali ile tarafların murisi ... mirasçılarının müşterek kullanımında olduğunun yazılmasına karar verilmiş, hüküm Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B uygulaması ile orman sınırları dışına çıkarılan taşınmazda bulunan kullanım durumuna itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tespit tarihinden önce 3116 Sayılı Yasaya göre 1941 yılında yapılıp kesinleşen orman kadastrosu ile 3302 Sayılı Yasaya göre 1999 yılında yapılıp 11.09.2003 tarihinde askı ilanı yapılarak 12.03.2004 tarihinde kesinleşen aplikasyon ve 2/B madde uygulama çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, çekişmeli taşınmaz yönünden sicil oluşturulacak şekilde karar verilmemesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasının 1. bendinin 6. satırında yer alan “yazılmasına” kelimesinden sonra gelmek üzere “ve 110 ada 9 ve 193 ada 6 sayılı parsellerin Hazine adına tespit ve tescillerine” cümlesinin eklenmesi suretiyle düzeltilmesine ve H.Y.U.Y.nın 438/7. maddesi gereğince hükmün düzeltilmiş bu haliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 04.04.2011 günü oybirliğiyle karar verildi.
