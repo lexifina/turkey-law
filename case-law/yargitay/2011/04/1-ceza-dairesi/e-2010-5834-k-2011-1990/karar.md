@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/5834 E. , 2011/1990 K.
+
+"İçtihat Metni"...'i kasten öldürmekten, ...'u da kasten yaralamaktan sanık ...'nun yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BAKIRKÖY) Onikinci Ağır Ceza Mahkemesinden verilen 18/11/2009 gün ve 148/199 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten adam öldürme ve kasten silahla yaralama suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, takdire ilişen cezayı azaltıcı sebeplerin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde yasal savunmaya, TCK.nun 27/2 ve 28.maddelerinin uygulanması gerektiğine, suç vasfına, delillerin hatalı takdir edildiğine, haksız tahrike vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de incelemeye tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 04/04/2011 gününde oybirliği ile karar verildi.
+04/04/2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'ın yokluğunda 07/04/2011 gününde usulen ve açık olarak anlatıldı.
