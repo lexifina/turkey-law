@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/2399 E. , 2011/2162 K.
+
+"İçtihat Metni"
+1-Dava konusu 491 ada 16 parsel sayılı taşınmaza komşu 3728 ve 3729 parsel sayılı taşınmazlara uygulanan 1936 tarih 47 ve 58 sayılı vergi kayıtlarının İlçe Özel İdare Müdürlüğünden,
+2-Dava konusu 491 ada 16 parsel sayılı taşınmaza komşu ... Kasabası çalışma alanında bulunan 4969, 4970 ve 4971 sayılı taşınmazların kadastro tespit tutanak örneklerinin ve varsa dayanağı tapu kayıtları ile kesinleşmiş iseler kadastro sonucu oluşan tapu kayıtlarının Tapu Sicil Müdürlüğünden ve kesinleşmiş ilam örneklerinin mahkemesinden, dayanak vergi kayıtlarının Özel İdare Müdürlüğünden, davalı iseler dava dosyalarının mahkemesinden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 04.04.2011 gününde oybirliği ile karar verildi.
