@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2011/2796 E. , 2011/1683 K.
+
+"İçtihat Metni"MHKEMESİ : ... 2. ASLİYE HUKUK MAHKEMESİ (İCRA CEZA)
+
+Kendi fiili ile aczine sebebiyet vermek suçundan sanık Y.. A.. hakkındaki davanın 765 sayılı TCK'nun 102/5 ve 104/2. maddeleri gereğince zamanaşımı nedeniyle ortadan kaldırılmasına karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının onama-bozma ve düşme istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+1- İİK'nun 332/1 maddesi hakkında kurulan hükme yönelik inceleme sonunda;
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK.’nun 366. maddesi uyarınca istem gibi ONANMASINA,
+2-İİK'nun 333/a maddesine ilişkin olarak kurulan hükme yönelik inceleme sonunda;
+Müşteki vekili 12/12/2003 havale tarihli dilekçe ile sanığın İİK'nun 333/a maddesi gereğince cezalandırılmasını talep ettiği ve bu konuda hüküm kurulmadığı anlaşılmış ise de, sanığa isnat edilen suçun İİK’nun 333/a maddesinde düzenlendiği, yasada bu suç için öngörülen cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar borçlu sanığın lehine olan 765 sayılı TCK’nun 102/4 ve 104/2.maddelerinde öngörülen 5 yıllık asli ve kesintili zamanaşımı süresinin dolduğu anlaşılmakla, sair yönleri incelenmeksizin hükmün İİK’nun 366.maddesi gereğince BOZULMASINA, 5320 sayılı Yasa'nın 8. Maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 322/1 ve 765 sayılı TCK’nun 102/5 ve 104/2.maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 04.04.2011 gününde oybirliğiyle karar verildi.
