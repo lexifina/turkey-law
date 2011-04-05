@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/874 E. , 2011/2055 K.
+
+"İçtihat Metni"... 'ı müstakil faili belli olmayacak şekilde kasten öldürmeye teşebbüsten, suç işlemek için kurulan örgüte üye olmaktan ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (İSTANBUL) Ondördüncü Ağır Ceza Mahkemesinden verilen 23/05/2007 gün ve 136/245 sayılı hükme karşı temyiz isteminin reddine dair aynı mahkemeden verilen 02/02/2010 gün ve 106 D.İş sayılı ek kararın Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+23.05.2007 tarihli karar ile; sanık ... hakkında 6136 sayılı Yasaya aykırılık, insan öldürmeye teşebbüs ve suç işlemek amacıya kurulan örgüte üye olma suçlarından verilen mahkumiyet kararlarının sanığın duruşmada belirtilen adresine ve müdafiine tebliğ edildiği, sanığın yasal süreden sonra verdiği dilekçe ile temyiz isteminin kabul edilmesini talep etmesi üzerine verilen, İstanbul 14. Ağır Ceza Mahkemesi'nin 02.02.2010 tarih ve 2010/106 değişik iş sayılı kararı ile süresinden sonra yapılan temyiz isteminin reddine dair kararda bir isabetsizlik bulunmadığından sanık müdafiinin temyiz talebinin kabulü gerektiğine yönelen temyiz itirazlarının reddiyle, red kararının tebliğnamedeki düşünce gibi (ONANMASINA), 05/04/2011 tarihinde oybirliği ile karar verildi.
