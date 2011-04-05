@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/3890 E. , 2011/2210 K.
+
+"İçtihat Metni"
+Davacı ... ve arkadaşlarının dayandığı, hükme esas alınan Mart 1329 tarih, 6 sayılı tapu kaydının ilk tesis tarihinden itibaren tüm tedavülleri ile Tapu Sicil Müdürlüğü ve Tapu Kadastro Genel Müdürlüğünden ayrı ayrı getirtilerek dosya içerisine alınması, ayrıca hükme esas alınan tapu kaydının revizyon görüp görmediği sorularak revizyon gördüğünün anlaşılması halinde revizyon gördüğü taşınmaz ya da taşınmazlara ait kadastro tespit tutanaklarının onaylı örneklerinin Tapu Sicil Müdürlüğünden, davalı ise dava dosyaları mahkemesinden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.04.2011 tarihinde oybirliği ile karar verildi.
