@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2010/16031 E. , 2011/1864 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 1- Katılan-Sanık ...: 765 s. TCK'nın 503/1,522,523/1,59/2 ve 647 s.y.nın 4,6 maddeleri gereğince Erteli 1423 YTL adli para cezası
+2- Sanık ....: Dolandırıcılık suçundan Beraat
+
+I- Sanık ... müdafiinin 25.05.2004 havale tarihli dilekçesinin temyiz talebinde bulunanın sanık olarak belirtilmiş bulunması, sanık..... hakkında verilen beraat hükmüne yönelik açık bir temyiz davasından söz edilmemesi karşısında 07.06.2004 tarihli gerekçeli temyiz dilekçesiyle vaki temyiz istemi yasal süreden sonra vaki olmakla 5320 sayılı Yasanın 8/1.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 317.maddesi uyarınca süresinde yapılmayan temyiz isteminin reddine,
+II- Sanık ... hakkında 24.09.2001 tarihli iddianame ile açılan kamu davasında "dolandırıcılık" suçundan verilen "mahkumiyet" hükmüne yönelen sanık müdafiinin temyiz itirazlarının incelenmesine gelince:
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen "basit dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 05.08.2001 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 05.04.2011 gününde oybirliği ile karar verildi.
