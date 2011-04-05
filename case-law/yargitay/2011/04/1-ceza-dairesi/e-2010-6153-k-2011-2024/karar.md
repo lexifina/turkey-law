@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/6153 E. , 2011/2024 K.
+
+"İçtihat Metni"...'yü kasten öldürmeye ve yağmaya teşebbüsten sanık ...'ün yapılan yargılanması sonunda: öldürmeye teşebbüsten hükümlülüğüne, yağmaya teşebbüsten beraatine ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 09/03/2010 gün ve 95/60 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında kasten insan öldürmeye teşebbüs ve nitelikli yağma suçlarından kurulan hükümlerin incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde kasten insan öldürmeye teşebbüs suçunun niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanığın nitelikli yağmaya teşebbüs suçunun elde edilen delillerin mahkumiyetine yeterli olmamasından bahisle beraatine gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin öldürme kastının bulunmadığına, suç vasfına, ağır tahrikin varlığına, delillerin değerlendirilmesine vesaireye yönelen, katılan vekilinin yağma suçunun sübuta erdiğinden sanığa ceza verilmesi gerektiğine, eksik incelemeye vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 05/04/2011 gününde oybirliği ile karar verildi.
