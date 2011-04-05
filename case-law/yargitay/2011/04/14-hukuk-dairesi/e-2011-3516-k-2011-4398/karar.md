@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2011/3516 E. , 2011/4398 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 07.06.2006 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 23.12.2008 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle, tayin olunan 19.10.2010 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av.... ile karşı taraftan davalı ... vekili Av.... ve davalı ... vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Heyetçe incelenmesine gerek görülen, yüklenici ... ile arsa maliki ... arasında Elmadağ Noterliğinde 20.12.1994 tarihli arsa payı karşılığı inşaat yapım sözleşmesinin celp edilerek evraka eklendikten sonra dosyanın gönderilmesi istenmişti. Mahkemece anılan sözleşme değil davacının dayanak 29.05.1997 tarihli satış vaadi sözleşmesi evraka eklenerek dosya Dairemize iade edilmiştir. Gecikmeye sebebiyet verilmemesi için Dairemiz kararı dikkatlice okunarak yukarıda anılan sözleşmenin Elmadağ Noterliğinden getirtilmesi sağlanarak evraka eklendikten sonra gönderilmesi için dosyanın yeniden MAHALLİNE GERİ ÇEVRİLMESİNE, 05.04.2011 tarihinde oybirliği ile karar verildi.
