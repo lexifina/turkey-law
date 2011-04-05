@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/1850 E. , 2011/1852 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 5237 sayılı Kanunun 157/1, 52/2, 53/1.mad.uyarınca 1 yıl hp ve 100 YTL.apc., hak yoksunluğu
+
+Sağlanan haksız menfaat miktarı suç tarihi itibariyle pek fahiş kabul edilip lehe yasa değerlendirilmesinde bu hususun 765 sayılı TCK.nun 522.maddesi uyarınca tayin olunacak cezada artırım nedeni olarak kabul olunduğu halde, 5237 sayılı TCK.nun 3 ve 61.maddeleri nazara alınarak temel cezaların alt sınırdan ayrılarak hükmolunmaması ve dosya kapsamından sanığın değişik zamanlarda mağdurdan vize masrafları adı altında farklı miktarlarda para aldığı gözetilerek teselsül hükümlerinin uygulanmaması isabetsizlikleri karşı temyiz de bulunmaması sebebiyle bozma nedeni yapılmamıştır.
+Bozma üzerine yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine göre,01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 sayılı TCK nu ile olaya uygulanması gereken 5237 Sayılı yasa hükümlerinin denetime olanak verecek şekilde olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenip sonucuna göre hüküm kurulmuş,incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün istem gibi ONANMASINA, 5.4.2011 gününde oybirliği ile karar verildi .
