@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/1769 E. , 2011/4608 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı dava dilekçesinde, oğlunun nüfus kaydında "..." olan adının "..." olarak değiştirilmesini istemiş, mahkemece davanın kabulüne karar verilmiş, hüküm Cumhuriyet Savcıları tarafından temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+Hukuk Usulü Muhakemeleri Yasasının 388.maddesinde mahkeme kararının kapsayacağı hususlar açıkça belirtilmiş olup, buna göre; kararın verildiği yargılamanın son oturumuna katılan Cumhuriyet Savcısının ad ve soyadı ile sicil numarasının gerekçeli kararın başlık kısmında gösterilmemiş olması doğru değil ise de, bu eksikliğin giderilmesi yeniden yargılamayı gerektirmediğinden mahkemenin gerekçeli kararının başlık bölümüne hakimden sonra gelmek üzere "CUMHURİYET SAVCISI: ERKAN YÜKSEL 107601" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekli ile ONANMASINA, 05.04.2011 gününde oybirliğiyle karar verildi.
