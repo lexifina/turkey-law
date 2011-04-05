@@ -1,0 +1,17 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/16294 E. , 2011/5302 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ihtiyati haciz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+İhtiyati hacze itiraz eden, Muğla 2.Asliye Hukuk Mahkemesinin 1.4.2010 tarih, 2010/54 D.... Esas, 2010/53 D.... Karar sayılı dosyasında, alacaklının talebi üzerine aleyhine ihtiyati haciz kararı verildiğini, ihtiyati haciz koşullarının oluşmadığını ileri sürerek, ihtiyati haciz kararının kaldırılmasını istemiştir.
+Alacaklı, ihtiyati haciz kararı verilmesinin yasal şartlarının gerçekleştiğini savunarak, itirazın reddini dilemiştir.
+Mahkemece, ihtiyati hacze yapılan itirazın reddine karar verilmiş; hüküm, ihtiyati hacze itiraz eden tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı yasanın amaç başlıklı 1.maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2.maddesinde “Bu kanun, birinci maddede belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3.maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder.” şeklinde tanımlanmıştır. Yine 10. maddesinde, “Tüketici kredisi, tüketicilerin bir mal veya hizmet edinmek amacıyla kredi verenden nakit olarak aldıkları kredidir” hükmü getirilmiştir. Aynı yasanın 23. maddesinin 1. fıkrasında ise “bu kanunun uygulanmasıyla ilgili 2010/16294 2011/5302
+olarak çıkacak her türlü ihtilaflara tüketici mahkemelerinde bakılır” hükmüyle kanunun uygulanmasından doğacak ihtilaflara bakacak görevli mahkeme belirtilmiştir.
+Somut olayda taraflar arasındaki ilişkinin tüketici kredisi sözleşmesinden kaynaklandığı anlaşılmaktadır. İhtiyati hacizle ilgili İİK.’nun 258. maddesinde mahkemeden söz edilirken sadece yetkili mahkeme gösterilmiş, görevli mahkeme hakkında bir belirleme yapılmamıştır. Mahkemelerin görev ve yetkileri kanunla belirlendiğine ve bu konuda da kanunda açık hüküm bulunmadığına göre genel kurallar uygulanacaktır. O yerde görev bakımından özel mahkeme bulunuyorsa o mahkeme, ayrı bir özel mahkeme kurulmamışsa genel mahkeme özel mahkeme sıfatıyla ihtiyati hacze karar vermelidir. Taraflar arasındaki ilişkinin 4077 sayılı Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığı anlaşıldığına göre ihtiyati hacze de özel yetkili Tüketici Mahkemesi tarafından bakılması gerekir. Görev, kamu düzenine ilişkin olup yargılamanın her aşamasında resen gözetilir. Mahkemece, görev yönü düşünülmeden yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+2-Bozma nedenine göre bu aşamada sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenle hükmün BOZULMASINA, (2) numaralı bentte açıklanan nedenle ihtiyati hacze itiraz eden tarafın sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, 11.4.2011 gününde oybirliğiyle karar verildi.
