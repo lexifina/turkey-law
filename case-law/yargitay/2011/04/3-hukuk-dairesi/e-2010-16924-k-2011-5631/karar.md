@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2010/16924 E. , 2011/5631 K.
+
+"İçtihat Metni"
+Davacılar ... vs. ile davalılar ... aralarındaki vasiyetnamenin iptali davasına dair Tire Asliye Hukuk Hakimliğinden verilen 19.11.2009 günlü ve 2002/153 E.2009/219 K.sayılı hükmün Onanması hakkında dairece verilen 19.04.2010 günlü ve 2010/2309 E.6773 K. sayılı ilama karşı bir kısım davalılar vekilleri tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Düzeltilmesi istenilen Yargıtay ilamında benimsenen mahkeme kararındaki gerekçelere ve özellikle davaya konu edilen 23.10.2001 gün ve 06095 sayılı vasiyetnamenin birinci sayfasında vasiyetnameyi düzenlemeye başlayanın Tire Birinci Noteri ...yerine imzaya yetkili Başkatip ....., olduğunun yazılmasına rağmen vasiyetnamenin 4. ve 5.sayfalarında vasiyetnameyi düzenleyenin Tire Birinci Noteri ...'ün olduğunun açıklanmış olmasına, bu şekilde vasiyetnamenin tamamının aynı kişi tarafından düzenlenmediğinin anlaşılmış olmasına göre düzeltme dileğinde ileri sürülen sebepler HUMK.nun 440.nci maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE ve 185.00-TL.para cezası ile 2.70 TL bakiye karar düzeltme harcının mahallinde karar düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine 05.04.2011 gününde oybirliğiyle karar verildi.
