@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2010/4542 E. , 2011/2177 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir.
+Mahkemece kamu hizmetinin yerine getirilmesi sırasında meydana gelen hasar nedeniyle davalı ... yönünden davanın idari yargı yerinde görülmesi belirtilerek dava dilekçesinin görev yönünden reddine karar verilmiş ise de, varılan sonuç ve oluşturulan hüküm davanın niteliğine, tarafların sıfatına ve yasal düzenlemelere uygun düşmemiştir.
+Kamu hizmeti vermekle yükümlü olan davalı belediyenin, kamu hizmetini “doğrudan kendisinin verdiği” sırada, hizmet kusurundan dolayı açılan davaların İdari Yargılama Usulü Hakkındaki Kanunun 2.maddesi hükmü uyarınca tam yargı davası olarak idari yargı yerinde açılması gerekir. Ancak davalı belediyenin kamu hizmetini “bizzat kendisinin yapmadığı” özel hukuk ilişkisine girdiği diğer davalı yüklenici şirkete özel hukuk sözleşmesi ile yaptırdığı durumda ise, bu sözleşmenin yerine getirilmesi sırasında sözleşmenin tarafı olmayan üçüncü kişilere verilen zararların giderilmesi amacıyla açılan davaların adli yargıda görülmesi gerekir. Yargıtay Hukuk Genel Kurulu'nun 17.03.2010 tarih 2010/13-64 E,2010/145 K sayılı ilamı ile 28.04.2010 tarih 2010/7-216 E,2010/231 K sayılı ilamlarında da aynı husus vurgulanmaktadır.
+Somut olaya gelince, davalı ... Belediyesi’nin kamu hizmetini özel hukuk ilişkisine girdiği diğer davalı yüklenici şirkete özel hukuk sözleşmesi ile yaptırdığı görülmektedir.
+Hal böyle olunca, yukarıda açıklanan hukuki olgu dikkate alınarak, davalı ... yönünden de davanın esasına girilerek, esas yönünden karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru olmamış, davacının temyiz itirazının kabulüne karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA, peşin ödenen harcın istek halinde davacıya iadesine, 05.04.2011 gününde oybirliği ile karar verildi.
