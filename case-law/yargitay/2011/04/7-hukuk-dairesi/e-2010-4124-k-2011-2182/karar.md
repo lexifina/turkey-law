@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/4124 E. , 2011/2182 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraflarca istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve hüküm verilirken bozma kararı dışında kalarak kesinleşen yönlerin de göz önünde bulundurulduğunun anlaşılmasına göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ve davalının yerinde görülmeyen temyiz itirazlarının reddi ile daire bozma kararı gereğine uygun bulunan hükmün ONANMASINA, peşin ödenen 91,05 TL harcın mahsubu ile eksik ödenen 1,25 TL harcın davacı taraftan alınmasına, peşin ödenen 91,05 TL harcın mahsubu ile eksik ödenen 576,85 TL harcın davalı taraftan alınmasına, 05.04.2011 gününde oybirliği ile karar verildi.
