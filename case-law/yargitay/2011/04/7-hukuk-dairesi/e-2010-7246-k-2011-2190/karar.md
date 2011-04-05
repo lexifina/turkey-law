@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/7246 E. , 2011/2190 K.
+
+"İçtihat Metni"
+Asıl dava; mülkiyet tespiti, karşı dava el atmanın önlenmesi ve kal, birleşen dava ise TMK’nın 724.maddesinden kaynaklanan muhik bedel karşılığında tapu iptali ve tescil istemine ilişkindir. Mahkemece birleşen davanın reddine, asıl davanın kabulüne, karşı davanın ise kısmen kabulüne karar verilmiş, hüküm birleşen davanın davacısı tarafından tescil isteminin reddi ve karşı davada verilen el atmanın önlenmesi isteminin kabulüne, asıl davanın davalısı tarafından da asıl davada verilen mülkiyet tespiti isteminin kabulüne yönelik temyiz edilmiştir.
+Hal böyle olunca davanın niteliği, tarafların sıfatı, temyize konu hükmün kapsam ve gerekçesi dikkate alındığında 2797 sayılı Yargıtay Kanunu ve ilgili Başkanlar Kurulu kararlarına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay (14). Hukuk Dairesine ait olduğundan, dosyanın görev yönünden (14). Hukuk Dairesi Başkanlığı’na SUNULMASINA, 05.04.2011 gününde oybirliği ile karar verildi.
