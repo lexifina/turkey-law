@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/1011 E. , 2011/2022 K.
+
+"İçtihat Metni"Adam öldürmek ve gasp suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1-h,62 maddeleri gereğince 3 ay 10 gün geceli gündüzlü bir hücrede tecrit edilmek üzere müebbet hapis cezasıyla hükümlülüğüne dair (ZİLE) Ağır Ceza Mahkemesinden verilen 23/02/2010 gün ve 459/459 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında, 765 Sayılı Türk Ceza Kanunun 450/7, 59, 497/1, 59, 31, 33 ve 73 maddeleri uyarınca kurulup, Yargıtay 1. Ceza Dairesinin 18/12/2003 tarihli kararıyla onanmak suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 Sayılı Türk Ceza Kanunu'nun 7/2 maddesinin ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 9. maddesi gereğince yeniden ele alınıp, lehe olan yasanın belirlenmesi sonucu bozmadan sonra kurulan hükümlerde isabetsizlik görülmemiş olduğundan, hükümlü müdafiinin etkin pişmanlık hükümlerinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi hükümlerin tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 05/04/2011 gününde oybirliği ile karar verildi.
