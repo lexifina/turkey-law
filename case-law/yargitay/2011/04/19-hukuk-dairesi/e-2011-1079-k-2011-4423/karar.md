@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2011/1079 E. , 2011/4423 K.
+
+"İçtihat Metni"
+Davacı......Gıda Tic.A.Ş.vek.Av.... ile davalı ... Dağ.A.Ş.vek.Av.... ...arasında görülen dava hakkında ... 22.Asliye Hukuk Mahkemesinden verilen 17.12.2009 gün ve 41-416 sayılı hükmün onanmasına ilişkin Dairemizin 11.10.2010 gün ve 3220-11134 sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Mahkemece davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizin 11.10.2010 günlü kararı ile onanmış olup, davacı vekilin karar düzeltme istemi ile yeniden yapılan inceleme sonucu;
+Davacı vekili, 10.06.2003 tarihinde müvekkili şirketin davalı idareye doğalgaz abonesi olduğunu, abonelik bedeli adı altında 19.800.-USD.alındığını, ön ödemeli sayaç bağlandığını, EPDK (Enerji Piyasası Düzenleme Kurulu)’nun kararına göre alınan bedelin dayanağının bulunmadığını, iadesinin gerektiğini ileri sürmüş, davalı vekili ise davacı şirketin işyerine bağlantı yapıldığı dönemde EGO İdaresi Encümeni’nin 07.05.1986 tarih ve 96/212 sayılı kararın yürürlükte olduğunun, bu karara göre adına abonelik ücretinin mevzuata uygun olduğunu bildirerek davanın reddini istemiştir.
+Mahkemece, uyuşmazlık 03.11.2002 tarihli ve 24925 sayılı Resmi Gazete’de yayımlanan “Doğalgaz Piyasası Dağıtım ve Müşteri Hizmetleri Yönetmeliği”hükümleri ve EPDK’nun konu hakkındaki kararları gözetilerek sonuçlandırılmalıdır.
+O halde yapılacak iş gerekli görüldüğü takdirde konusunda uzman bilirkişi vasıtasıyla anılan yönetmelik ve karar dikkate alınarak inceleme yaptırılıp, varılacak uygun sonuca göre karar vermekten ibaret iken uygulama yeri olmayan EGO İdaresi Encümen Kararı’na göre hüküm tesis edilmesi doğru değildir. Hükmün belirtilen bu gerekçeyle bozulması gerekirken, ilamda yazılı gerekçeyle onandığı anlaşıldığından davacı vekilinin karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 11.10.2010 gün, 2010/3220 Esas, 2010/11134 Karar sayılı onama kararının kaldırılmasına, yerel mahkeme kararının BOZULMASINA, peşin harcın istek halinde iadesine, 05.04.2011 gününde oybirliğiyle karar verildi.
