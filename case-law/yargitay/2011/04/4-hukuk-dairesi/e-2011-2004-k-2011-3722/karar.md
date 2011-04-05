@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2011/2004 E. , 2011/3722 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Nakliye ve Ticaret AŞ ve ... aleyhine 15/02/2000 gününde verilen dilekçe ile trafik kazası nedeniyle tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece verilen kararın dairece bozulması üzerine bozmaya uyularak davanın kısmen kabulüne dair verilen 11/11/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılardan ... Nakliye ve Tic. AŞ vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 05/04/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davalı şirket vekili Avukat ... ile karşı taraftan davacı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davacı yararına takdir olunan 825.00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının temyiz eden davalı şirkete yükletilmesine 05/04/2011 gününde oybirliğiyle karar verildi.
