@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2011/744 E. , 2011/6179 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın ... yönünden reddine, ... yönünden kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı ... ve ... Genel Müdürlüğü vekilleri yönünden verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Mahkemece uyulan bozma kararı uyarınca inceleme ve işlem yapılarak hüküm kurulmuş, hüküm davalılar ... ve ... Genel Müdürlüğü vekillerince temyiz edilmiştir.
+Davaya konu teşkil eden arazi niteliğindeki taşınmaza gelir metoduna göre değer biçilmesinde ve irtifak hakkı karşılığının davalı ... Müdürlüğünden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalılar ... ve ... Genel Müdürlüğü vekillerinin temyiz itirazı yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, temyiz edenlerden peşin alınan temyize başvurma ve temyiz harçlarının Hazineye irad kaydedilmesine, 06.04.2011 gününde oybirliğiyle karar verildi.
