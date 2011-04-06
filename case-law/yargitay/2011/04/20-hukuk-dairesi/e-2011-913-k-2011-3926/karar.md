@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/913 E. , 2011/3926 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 191 ada 3 parsel sayılı 11602 m2 yüzölçümündeki taşınmaz tarla niteliğiyle ... ve ..., 320 ada 10 parsel sayılı 5727 m2 yüzölçümündeki taşınmaz belgesizden tarla niteliğiyle kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar murisi ... adına tesbit edilmiştir. Davacı Hazine, taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece davanın kısmen kabulüne ve dava konusu 191 ada 3 sayılı parselin (A) ile işaretli 5988 m2 bölümün davalılar adına, (B) ile işaretli 5614 m2 bölümün orman nitaeliğiyle Hazine adına, 320 ada 10 sayılı parselin ham toprak niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davacı Hazine tarafından 191 ada 3 sayılı parselin (A) bölümüne yönelik olarak temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 5304 Sayılı Yasa ile değişik 4. maddesi hükmüne göre yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazlardan 191 ada 3 sayılı parselin temyize konu (A) bölümünün orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davalılar yararına 3402 Sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 06/04/2011 gününde oybirliği ile karar verildi.
