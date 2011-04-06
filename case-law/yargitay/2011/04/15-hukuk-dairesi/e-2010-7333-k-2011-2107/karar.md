@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/7333 E. , 2011/2107 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... İnş. ve Maden Taah.San. ve Tic.Ltd.Şti. 2-... 3-... 4-... 5-... 6-... 7-... 8-... 9-... arasındaki davadan dolayı ... 13. Asliye Ticaret Mahkemesince verilen 06.04.2009 gün ve 2006/205-2009/207 sayılı hükmü bozan Dairemizin 28.09.2010 gün ve 2009/4382-2010/4863 sayılı ilamı aleyhinde davalı ... İnş. ve Maden Taah.San. ve Tic.Ltd.Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ile bakiye 2,70 TL red harcının karar düzeltme isteyen davalı ... İnş. ve Maden Taah.San. ve Tic.Ltd.Şti.'ye yükletilmesine, 06.04.2011 gününde oybirliğiyle karar verildi.
