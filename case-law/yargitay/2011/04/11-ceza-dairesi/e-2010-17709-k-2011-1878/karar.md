@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/17709 E. , 2011/1878 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle emniyeti suistimal
+HÜKÜM : Uyarlama talebinin reddine, 19.02.2002 gün ve 2001/1-14 Esas ve Karar sayılı mahkumiyet hükmünün aynen infazına dair
+
+Bozmaya uyularak toplanan deliller karar yerinde incelenip, yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 Sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde bir isabetsizlik görülmemiş olduğundan hükümlünün, bir sebebe dayanmayan temyiz itirazlarının reddiyle 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9/3. maddesi uyarınca yapılan karşılaştırmada hükmolunacak sonuç para cezasının ve ertelemede cezanın infaz edilmiş sayılması nedeniyle 5237 sayılı Yasanın açıkça sanık aleyhine olması nedeniyle sonucu itibariyle doğru olan hükmün istem gibi ONANMASINA, 06.04.2011 gününde oybirliğiyle karar verildi.
