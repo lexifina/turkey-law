@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/6966 E. , 2011/2108 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... İnş.Yat.Turz.San.Tic.Ltd.Şti. 3-... İnş.Taah.Gıda Turz.Nak.San.Tic.Ltd.Şti. arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 30.10.2008 gün ve 2005/613-2009/345 sayılı hükmü bozan Dairemizin 10.06.2010 gün ve 2009/2833-2010/3338 sayılı ilamı aleyhinde davalılar ... ile ... İnş. Yat. Turz. San. Tic. Ltd. Şti. vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında davalılar ... ile ... İnş. Yat. Turz. San. Tic. Ltd. Şti.'nin HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00'er TL para cezasının karar düzeltme isteyen davalılar ... ile ... İnş. Yat. Turz. San. Tic. Ltd. Şti.'ye yükletilmesine, fazla alınan temyiz peşin harcının istek halinde karar düzeltme isteyen davalılara geri verilmesine, 06.04.2011 gününde oybirliğiyle karar verildi.
