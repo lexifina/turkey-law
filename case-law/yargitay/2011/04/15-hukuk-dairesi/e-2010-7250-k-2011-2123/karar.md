@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/7250 E. , 2011/2123 K.
+
+"İçtihat Metni"Davacı ... İnş.San ve Tic.Ltd.Şti. ile davalılar 1-Yapı Kredi Sigorta A.Ş., Birleşen 2001/1772 E. sayılı davada davacı ... ile davalılar 1-... İnş.San ve Tic.Ltd.Şti. 2-Yapı Kredi Sigorta A.Ş. arasındaki davadan dolayı ... 5. Asliye Ticaret Mahkemesince verilen 23.11.2009 gün ve 2008/152-2009/750 sayılı hükmü onayan Dairemizin 22.09.2010 gün ve 2010/2082-2010/4675 sayılı ilamı aleyhinde birleşen davanın davacısı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ile bakiye 2,70 red harcının karar düzeltme isteyen birleşen davanın davacısı ...’ne yükletilmesine, 07.04.2011 gününde oybirliğiyle karar verildi.
