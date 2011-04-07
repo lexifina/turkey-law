@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/1430 E. , 2011/2107 K.
+
+"İçtihat Metni"...'i kasten öldürmeye teşebbüsten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (OSMANİYE) İkinci Ağır Ceza Mahkemesinden verilen 28/05/2010 gün ve 76/84 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1) Sanığın, mağdura av tüfeği ile iki el ateş ederek sol omuz ve sol uyluk bölgelerinden isabetle sol superfacial arter ve sol femoral komplet yaralanması ile sol humerus açık parçalı kırığına neden olup yaşamsal tehlike geçirecek şekilde yaraladığı olayda, meydana gelen zararın ağırlığı dikkate alınarak teşebbüs nedeniyle 9-15 yıl arasında hapis cezası öngören 35.maddesi uygulamasında alt ve üst sınırlar arasında makul bir ceza tayini yerine, yazılı şekilde 9 yıl cezaya hükmedilerek eksik ceza verilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma kararına uyularak verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, haksız tahrikin varlığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 07/04/2011 gününde oybirliği ile karar verildi.
