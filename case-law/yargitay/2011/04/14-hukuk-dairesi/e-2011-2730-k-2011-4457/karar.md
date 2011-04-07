@@ -1,0 +1,15 @@
+(Kapatılan)14. Hukuk Dairesi 2011/2730 E. , 2011/4457 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 25.10.2010 gününde verilen dilekçe ile tapu kaydında soyadı ve doğum tarihi düzeltilmesi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 16.12.2010 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, dava konusu 14, 81, 304, 569, 808, 873, 898, 1036, 1217 ve 1283 parsel numaralı taşınmazların tapu kayıtlarında soyisim ve doğum tarihi tashihi istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı idare vekili temyize getirmiştir.
+1-Yapılan yargılamaya toplanan delillere ve tüm dosya içeriğine göre davalı ... vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-“Mülkiyet hakkının tescili” başlıklı Tapu Sicil Tüzüğünün 25. maddesinde kütükte bulunması zorunlu bilgiler; malikin adı, soyadı, baba adı, edinme nedeni, tarih ve yevmiye numarasından ibarettir. Görülüyor ki; bunların arasında malikin doğum tarihi yer almamıştır.
+Dolayısıyla, tapu kütüğünde bulunması zorunlu olmayan nüfus bilgisinin ilavesi veya düzeltilmesi dava yoluyla istenemez. Şayet, tapunun tesciline dayanak yapılan işlemde düzeltilmesi gereken bir hata yapılmışsa, bu hatanın tüzüğün 87.maddesi uyarınca ilgilisinin başvurusu üzerine o maddedeki koşullar araştırılarak idarece düzeltilmesi gerekir. Böyle olunca esasen
+kütükteki bilgiler arasında yer almayan doğum tarihinin mahkemece düzeltilmesi doğru görülmemiş, kararın bu nedenle bozulması gerekmiş ise de; düşülen yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün, HUMK'nun 438/VII. maddesi gereğince düzeltilerek onanmasına karar verilmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte yazılı nedenlerle davalı idare vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte yazılı nedenlerle mahkemenin gerekçeli kararında, hüküm fıkrasının dördüncü satırında yazılı "1946 olarak görünen doğum tarihinin 1950 olarak", yedinci satırında yer alan "1946 olarak görünen doğum tarihinin 1950 olarak", onuncu satırında yer alan "1946 olarak görünen doğum tarihinin 1950 olarak", onüçücüncü satırında yer alan "1946 olarak görünen doğum tarihinin 1950 olarak", onaltıncı satırında yer alan "1933 olarak görünen doğum tarihinin 1950 olarak", ondokuzuncu satırında yer alan "1946 olarak görünen doğum tarihinin 1950 olarak", yirmiikinci satırında yer alan "1946 olarak görünen doğum tarihinin 1950 olarak", yirmibeşinci satırında yer alan "1947 olarak görünen doğum tarihinin 1950 olarak", yirmisekizinci satırında yer alan "1946 olarak görünen doğum tarihinin 1950 olarak", otuzbirinci satırında yer alan "1945 olarak görünen doğum tarihinin 1950 olarak" rakam ve sözcüklerinin hükümden çıkartılarak hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, 07.04.2011 gününde oybirliği ile karar verildi.
