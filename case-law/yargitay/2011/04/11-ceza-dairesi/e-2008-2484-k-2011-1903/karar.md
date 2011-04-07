@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/2484 E. , 2011/1903 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+2000 takvim yılına ilişkin belgelerin ibraz edilmemesi nedeniyle sanığın cezalandırılması için açılan kamu davasında, sanığın şirketi 2003 tarihinde devraldığını, kendisine şirkete ait belgeler teslim edilmediği için ibraz edemediğini,şirketin önceki adresinin değiştiğini yeni adresini de bildirdiğini savunması karşısında,gerçeğin kuşkuya yer vermeyecek biçimde belirlenmesi bakımından; söz konusu noter devir sözleşmesi ile şirketin mal varlığının devrine ilişkin belgeler getirtilip incelenerek ibraz edilmeyen belgelerin sanığa verilip verilmediğinin, teslim hususunda yasal yollara başvurulup başvurulmadığının belirlenmesi, gerektiğinde şirketin eski ortaklarının dinlenmesi ayrıca sanığın işyerinin tebligat tarihinde faal olup olmadığı da araştırılarak, işyerinin kapatılmış olması veya belgelerin sanığa teslim edildiği ve sanık tarafından kaybedilmesi nedeniyle ibraz edilmediğinin anlaşılması halinde işyerinde vergi incelemesi yapılması zorunluluğunun da bulunmadığı, 213 sayılı Kanunun 139/2. madde ve fıkrasındaki istisnai şartların varlığının kabulü gerekeceği gözetilerek sonucuna göre sanığın hukuki durumunun taktir ve tayini gerekirken eksik inceleme sonucu yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı,katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 nci maddesi uyarınca BOZULMASINA, 07.04.2011 gününde oybirliğiyle karar verildi.
