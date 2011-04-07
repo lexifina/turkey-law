@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2010/4278 E. , 2011/3773 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 28/07/2006 gününde verilen dilekçe ile telif ücreti alacağının ödetilmesinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 06/11/2009 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince; dava, telif ücreti alacağının ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davacı ve davalı tarafından temyiz olunmuştur.
+5441 sayılı Devlet Tiyatrosu Kuruluşu Hakkında Yasa'nın 14. maddesi gereğince davalı kurum harçtan bağışıktır.
+Yerel mahkemece açıklanan yasal düzenleme gözetilmeyerek, adı geçen davalının harç ile yükümlü tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/7. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle hüküm fıkrasının harç alınmasına ilişkin dördüncü paragrafının tümden silinerek yerine dördüncü paragraf olarak "Harçtan bağışık olan davalı kurumdan harç alınmasına yer olmadığına, davacıdan alınan 54,00 TL peşin harcın karar kesinleştiğinde ve isteği durumunda davacıya geri verilmesine," biçimindeki tümcenin yazılmasına; davacının tüm, davalının öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine, peşin alınan harcın bundan mahsubuna 07/04/2011 gününde oybirliğiyle karar verildi.
