@@ -1,0 +1,16 @@
+1. Hukuk Dairesi 2011/3189 E. , 2011/3996 K.
+
+"İçtihat Metni"
+MAHKEMESİ : KOCAELİ 1. ASLİYE HUKUK MAHKEMESİ
+TARİHİ : 23/09/2010
+NUMARASI : 2010/269-2010/295
+
+Taraflar arasında görülen davada;
+Davacı, davalı adına kayıtlı olan 3721 parsel sayılı taşınmazın bir bölümünün kıyı kenar çizgisi kapsamında kaldığını ileri sürerek, tapu kaydının iptaline karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Davanın kısmen kabulüne ilişkin olarak verilen karar, Dairece; "dava konusu taşınmazın kadastro tespitinin kesinleştiği 17.03.1973 tarihinden itibaren dava tarihine kadar 5841 Sayılı Yasa düzenlemesi ile 3402 Sayılı Yasanın 12/3 maddesine eklenen hüküm uyarınca 10 yıllık sürenin geçtiği açıktır. Diğer taraftan; hemen belirtilmelidir ki, her dava açıldığı tarihteki koşullara bağlıdır. Bir taraf dava açıldığı andaki mevzuata ve içtihat durumuna göre davasında haklı olduğu halde dava açıldıktan sonra yürürlüğe giren (geçmişe etkili) yeni bir yasa hükmü yada İnançları Birleştirme Kararı gereğince davayı kaybederse yargılama giderlerinden sorumlu tutulamaz. Anılan bu kural yargısal uygulamada kararlılık kazanmıştır. (Baki Kuru, Hukuk Usulü Muhakemeleri 5.cilt, sayfa 5338, dipnot 159; 10. H.D. 21/12/1976, 8770/8739 ve dipnot 160: 5.HD 12/09/1977, 5445/5655 dipnot 161: 10.HD 24/02/1976, 6296/1297) Bunun yanında, avukatlık ücreti de yargılama giderlerinden sayılır. (04.09.1957 tarih ve 4/16 sayılı İnançları Birleştirme Kararı). Hal böyle olunca; yukarıda değinilen yasal düzenlemeler ve ilkeler gözetilmek suretiyle gerek işin esası gerekse yargılama masrafları ve harç yönünden bir değerlendirme yapılması ve sonucuna göre karar verilebilmesi için hüküm bozulmalıdır" gerekçesiyle bozulması üzerine mahkemece, bozma ilamına uyularak davanın reddine karar verilmiştir.
+Karar, davacı ve davalı tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi. . raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+Dava, 3621 Sayılı Yasadan kaynaklanan tapu iptali ve sicil kaydının kütükten terkini isteğine ilişkindir.
+Mahkemece, hükmüne uyulan bozma ilamı doğrultusunda işlem yapılarak davanın reddine karar verilmiş olmasında bir isabetsizlik yoktur. Davacı hazinenin temyiz itirazları yerinde değildir. Reddine.
+Davalının temyiz itirazlarına gelince; temyiz aşamasında 19.1.2011 tarihinde yürürlüğü giren 6099 Sayılı Yasanın 16. maddesiyle, 3402 Sayılı Kadastro Kanununun 36. maddesine eklenen 36/A maddesinde aynen;"kadastro işlemi ile oluşan tespit ve kayıtların iptali için Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekalet ücreti dahil, yargılama giderine hükmolunmaz" hükmü derpiş edilmiştir. Aynı yasanın 17. maddesiyle de, davalı tarafın sorumlu tutulmaması süreci uzatılarak infaz edilmemiş karar için de geçerli olduğu hükmü öngörülmüştür.Hal böyle olunca; yukarıda değinilen yasal düzenlemeler ve ilkeler gözetilmek suretiyle yargılama masrafları yönünden bir değerlendirme yapılması ve sonucuna göre karar verilmesi gerekirken yazılı olduğu üzere hüküm tesisi isabetsizdir.
+Davalının temyiz itirazları yerindir. Kabulü ile hükmün açıklanan nedenlerden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, 07.04.2011 tarihinde oybirliğiyle karar verildi.
