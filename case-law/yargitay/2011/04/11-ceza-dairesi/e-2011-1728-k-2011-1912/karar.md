@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/1728 E. , 2011/1912 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK.nın 204/1, 204/3, 62, 53/1.mad.göre 3 yıl 9 ay hc., hak yoksunluğu
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklar ... ile ...'na yüklenen "resmi belgede sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 Sayılı TCK.nun 102/3 ve 104/2 maddelerinde öngörülen dava zamanaşımının, 1992 olan suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar ... ile ... müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen adı geçen sanıklar hakkında kurulan hükümlerin 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesindeki yetkiye dayanılarak sanıklar ... ile ... hakkında "resmi belgede sahtecilik" suçundan açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/3 ve 104/2. maddeleri gereğince istem gibi ORTADAN KALDIRILMASINA, 07.04.2011 gününde oybirliğiyle karar verildi.
