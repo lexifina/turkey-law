@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2010/6879 E. , 2011/2815 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanık ...'in yapılan yargılanması sonunda; eyleminin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğunun kabulü ile mahkümiyetine dair, ... 7. Ağır Ceza Mahkemesinden verilen 13/02/2008 gün ve 2006/425 Esas, 2008/54 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi C.Savcısı, katılan vekili, sanık ve müdafii tarafından istenilmiş olduğundan, dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden önce 08/02/2008 tarihinde yayımlanarak yürürlüğe giren ve TCK.nun 7/2. maddesi uyarınca sanık yararına olan 5728 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK.nun 231/5. maddesinde hapis cezası için öngörülen sınırın 2 yıla çıkarılması ve anılan maddenin 2. fıkrası ile de 231/14. maddesindeki soruşturulması ve kovuşturulması şikayete bağlı suç olma koşulunun kaldırılması karşısında, bu maddenin 6. fıkrasına 25/07/2010 tarihinde yürürlüğe giren 6008 sayılı Yasanın 7. maddesi ile eklenen cümle de nazara alınarak mahkemece hükmün açıklanmasının geri bırakılıp bırakılmayacağının karar yerinde tartışılmaması,
+Kanuna aykırı, C.Savcısı, katılan vekili, sanık ve müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 07/04/2011 tarihinde oybirliğiyle karar verildi.
