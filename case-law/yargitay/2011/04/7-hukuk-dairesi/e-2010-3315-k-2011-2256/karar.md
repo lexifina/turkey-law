@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/3315 E. , 2011/2256 K.
+
+"İçtihat Metni"
+1-Aleyhindeki mahkeme hükmü davalı ...’e Tebligat Kanununun 35. maddesine göre tebliğ edilmiş ise de tebligatın yapıldığı adresin adı geçene yargılama sırasında dava dilekçesinin usulüne uygun olarak tebliğ edildiği adres olmadığı anlaşıldığından yapılan tebligat geçersizdir. O halde adı geçen davalıya aleyhindeki mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Tüzüğüne uygun biçimde tebliği, temyiz süresinin beklenilmesi,
+2-Aleyhindeki mahkeme hükmü tebliğinin davalı ... adına yapılması gerekirken, tebligatın ... adına tebliğ edildiği anlaşılmakla yapılan tebligat geçersizdir. O halde adı geçen davalı ...’e aleyhindeki mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Tüzüğüne uygun biçimde tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 07.04.2011 gününde oybirliği ile karar verildi.
