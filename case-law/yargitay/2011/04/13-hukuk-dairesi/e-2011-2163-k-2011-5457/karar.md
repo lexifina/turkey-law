@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/2163 E. , 2011/5457 K.
+
+"İçtihat Metni"
+
+... ile ..., İhbar Olunan ... aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 2.2.2010 tarih ve 429-24 sayılı hükmün Dairenin 3.11.2010 tarih ve 2010/6456-14546 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+
+Davacı, davalı tarafın 9.300 TL asıl alacağın tahsili için başlattığı icra takibinden dolayı borçlu olmadığının tespitini istemiş, mahkemece davanın kısmen kabulü ile takibe konu edilen 9.300TL asıl borcun 5.150TL’lik kısmından davacının davalıya borçlu olmadığının tespitine,fazlaya ilişkin davanın reddine dair verilen karar dairemizin 3.11.2010 tarihli ilamı ile onanmış,davalı karar düzeltme isteminde bulunmuştur.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 440 III-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6.000.000.000 TL’ye çıkarılmıştır. Yine 1.6.2005 tarih ve 5236 sayılı yasanın 19. maddesiyle eklenen Ek madde 4 uyarınca karar düzeltme parasal sınırı ... Bakanlığınca tespit ve ilan olunan yeniden değerleme oranında arttırılıp her takvim yılı başından geçerli olacak şekilde uyarlanacağı hükme bağlanmıştır. Karar düzeltme sınırı 2010 yılı itibariyle 8.690 TL’dir. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Bu durumda 1.1.2010 tarihinden sonra verilen ve 8.690,00 TL’den az olan hükümlerin onanmasına ya da bozulmasına ilişkin Yargıtay 2011/2163-5457
+kararları hakkında karar düzeltme yoluna başvurulamaz. Davalı tarafından karar düzeltme istenen miktar,3.11.2010 karar tarihi itibariyle 8.690 TL yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 440/III-I maddesi gereğince davalının karar düzeltme hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin karar düzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle karar düzeltme dilekçesinin REDDİNE, 7.4.2011 gününde oybirliğiyle karar verildi.
