@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/1925 E. , 2011/2305 K.
+
+"İçtihat Metni"
+1-Önceki tarihli iade kararı tam olarak yerine getirilmeden dosya dairemize gönderilmiştir. Dava konusu 118 ada 109 parsel sayılı taşınmazın güney sınırında bulunan ... Köyü çalışma alanında kalan komşu 119 ada 1, 42 parsel sayılı taşınmazlara ait onaylı tutanak örneği ile varsa tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden,
+2-Davalı Hazine'nin (17.8.1984 tarih, 291 sayılı) tapu kaydının oluşması ile ilgili kayıt ve belgeler ile haritasının Tapu Sicil Müdürlüğün'den getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 08.04.2011 gününde oybirliği ile karar verildi.
