@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2010/15176 E. , 2011/4052 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Konya 3.Asliye Hukuk Mahkemesi’nce verilen 07.08.2008 gün ve 2007/351 - 2008/218 sayılı kararı bozan Daire’nin 21.09.2010 gün ve 2008/13544 - 2010/8967 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin piyasada çeşitleri bulunan balkon camlama sistemlerini geliştirerek, sistemin daha rahat hareket etmesini sağlayan ve yağmur, toz gibi dış etkenlerden koruyarak bir anlamda yalıtım sağlayan toz tutucu kıl fitiller tek ve çift yönlü cam fitiller ile çift kanat uygulamasıyla kanatları birbirine kitleyen bir sistem tasarladığını ve 22.08.2005 tarihinde TPE' ye başvurarak " Katlanır Raylı Balkon Camlama Sistemi" adıyla 2005/03333 numaralı faydalı model belgesi alarak adına tescil ettirdiğini, ancak davalının, yeni olmadığı iddiasıyla hükümsüzlük davası açtığı Katlanır Raylı Balkon Camlama Sistemi ile birebir aynı olan sistemle bu kez kendisinin, "Cam Cama Katlanır Balkon Kaplama Sistemi" adıyla 08.10.2006 tarihinde TPE 'ye başvurarak kendi adına faydalı model tescili talebinde bulunduğunu ve adına tescil belgesi aldığını, davalı adına tescil edilen faydalı modelin yeni olmadığını ileri sürerek, davalı adına tescilli olan 2006/04273 sayılı faydalı model belgesinin hükümsüzlüğüne, hükmün ilanına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece davanın reddine karar verilmiş, davacı vekilince temyiz edilen karar Dairemizin 21.09.2010 tarihli kararında yazılı gerekçeyle davacı yararına bozulmuştur.
+Bu kez davalı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 02,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca takdiren 185.00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 08.04.2011 tarihinde oybirliğiyle karar verildi.
