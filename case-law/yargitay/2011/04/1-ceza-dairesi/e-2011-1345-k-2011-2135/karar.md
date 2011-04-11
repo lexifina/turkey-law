@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/1345 E. , 2011/2135 K.
+
+"İçtihat Metni"...'yi kasten öldürmekten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne, diğer sanık ...'ın beraatine ilişkin (MUĞLA) İkinci Ağır Ceza Mahkemesinden verilen 29.04.2010 gün ve 334/126 sayılı hükmün Yargıtay’ca incelenmesi sanık ... müdafii ile müdahil vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in kasten insan öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdire ilişen sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ... hakkında kasten insan öldürme suçundan elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış ve beraatine karar verilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin bir sebebe yönelmeyen, katılan vekilinin sanık ... hakkında mahkumiyet kararı verilmesi gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, resen de incelemeye tabi olan sanık ...'in mahkumiyet hükmü ile sanık ... hakkında kurulan beraat hükmünün tebliğnamedeki düşünce gibi (ONANMASINA), 11.04.2011 gününde oybirliği ile karar verildi.
