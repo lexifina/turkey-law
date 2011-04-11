@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/5789 E. , 2011/2164 K.
+
+"İçtihat Metni"Davacı ... İl Özel İdaresi ile davalılar 1-... Beton Yapı End. San. Tic. Ltd. Şti., 2-...n Kızılırmak, 3-..., 4-..., 5-..., 6-..., 7-..., 8-..., 9-... arasındaki davadan dolayı ... 4. Asliye Hukuk Hakimliğince verilen 26.11.2008 gün ve 2005/344-2008/263 sayılı hükmü bozan Dairemizin 14.06.2010 gün ve 2009/1563-2010/3351 sayılı ilâmı aleyhinde davalılar ..., ..., ..., ..., ..., ..., ... ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ile bakiye 2,70 TL red harcının karar düzeltme isteyen davalılara yükletilmesine, 11.04.2011 gününde oybirliğiyle karar verildi.
