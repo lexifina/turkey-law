@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/1083 E. , 2011/2158 K.
+
+"İçtihat Metni"Davacılar 1-... Dış.Tic.Ltd.Şti. 2-... Un San. A.Ş. ile davalılar ... Gıda Tic.A.Ş. vs. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 02.11.2009 gün ve 2008/201-2009/403 sayılı hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Mahkeme kararı davacılar ... Un San. A.Ş. ile ... Dış.Tic.İth.İhr.Ltd.Şti. vekili sıfatıyla ... tarafından temyiz edilmiş ise de dosya içerisinde şirketlerin vekili olduğuna dair düzenlenmiş vekâletname örneği bulunmadığından ve 03.06.2009 tarihli vekâletnamede ...'nun kendi adına vekil tayin ettiği anlaşıldığından varsa, vekâletname örneklerinin eklenerek gönderilmesi, aksi takdirde kararın adı geçen şirketlere tebliği ile temyiz süresinin beklenmesi, temyiz edildiğinde gereken işlemlerin ikmâlinden sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.04.2011 gününde oybirliğiyle karar verildi.
