@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2009/6717 E. , 2011/2175 K.
+
+"İçtihat Metni"Davacı-k.davalı Ulaştırma Bakanlığı ... ile davalı-k.davacı ... arasındaki davadan dolayı ... 8. Asliye Ticaret Mahkemesince 06.05.2009 tarih ve 2006/515-2009/174 sayılı hüküm taraf vekillerince temyiz edilmiş, davalı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı-k.davalı vekili gelmedi. Davalı-k.davacı vekili Avukat ... geldi. Hazır bulunan davalı-k.davacı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+İncelenmesine gerek görüldüğünden, taraflar arasında imzalanan 20.02.2004 tarihli sözleşmeye ilişkin ihale evrakının (keşif özetinin), sözleşme eklerinin, ara ve kesin hakedişlerin, varsa hakedişlere ilişkin idare kayıtlarında yer alan itiraz dilekçelerinin ve yazışma dosyalarının birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.04.2011 gününde oybirliğiyle karar verildi.
