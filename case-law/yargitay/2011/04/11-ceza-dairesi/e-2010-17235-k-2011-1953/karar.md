@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/17235 E. , 2011/1953 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yetkisiz kimsenin vesikada sahteciliği
+HÜKÜM : 765 sayılı TCK.nın 356, 59/2, 647 sayılı Yasanın 4-6.mad.göre 675 YTL.apc.ertelenmesine, hükmün açıklanmasının geri bırakılmasına yer olmadığına
+
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen “sahte ikametgah ilmuhaberini kullanmak” suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 01.06.2006 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre hüküm kurulmuş, sanık hakkında 5278 sayılı Kanunun 562. maddesinin 1. fıkrası ile değişik CMK. nun 231/5. maddesinin uygulanmayacağının gerekçeleri dosya içeriğine uygun biçimde gösterilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanığın, kararın usul ve yasaya uygun olmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 11.04.2011 gününde oybirliğiyle karar verildi.
