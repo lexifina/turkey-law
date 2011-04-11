@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/1989 E. , 2011/2153 K.
+
+"İçtihat Metni"...'u kasten silahla yaralamaktan sanık ...'un yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (İSTANBUL) Altıncı Ağır Ceza Mahkemesinden verilen 21.05.2010 gün ve 420/174 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'un kasten silahla yaralama suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği takdir kılınmış ise de, müsnet suçun kanunda öngörülen cezasının üst sınırına göre 765 sayılı TCK.nun 102/4 maddesi uyarınca beş yıllık asli zamanaşımı süresine tabi bulunduğu, zamanaşımı süresini kesen en son hukuki işlemin 05.11.2004 tarihinde sanığın savunmasının alınması olduğu, bu tarihten sonra zamanaşımını kesen yada durduran hiçbir sebebin gerçekleşmediği, yeniden işlemeye başlayan 765 sayılı TCK.nun 102/4 maddesindeki beş yıllık asli dava zamanaşımı süresinin mahkemece hüküm verilmesinden önce 05.11.2009 tarihinde dolduğu anlaşılmakla, hükmün bu nedenle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322 maddesinin verdiği yetkiye dayanılarak 765 sayılı TCK.nun 102/4 ve 5271 sayılı CMK.nun 223/8 maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle tebliğnamedeki düşünce gibi DÜŞMESİNE, 11.04.2011 gününde oybirliği ile karar verildi.
