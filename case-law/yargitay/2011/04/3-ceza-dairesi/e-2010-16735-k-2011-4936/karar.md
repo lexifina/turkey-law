@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2010/16735 E. , 2011/4936 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Ayrıntıları Yargıtay CGK'nun 30.01.2007 ..., 2007/3-9 esas ve 2007/18 sayılı kararında belirtildiği üzere, 01.06.2005 tarihinde yürürlüğe giren 5271 sayılı CMK'nın 34/2, 231/2, 232/6 ve Anayasa'nın 40.maddesi hükümlerine göre kararda yasa yolu, süresi, mercii ve şeklinin açıkça gösterilmesi gerekmektedir. Mahkemece verilen kararda "tebliğ ve tefhimden itibaren 7 ... içinde" denilmek suretiyle kanun yoluna başvuru süresinin hangi tarihte başlayacağı hususunda tereddüt oluştuğu anlaşıldığından sanıklar müdafiinin 25.05.2009 tarihinde yapmış olduğu başvurunun süresinde yapılmış temyiz başvurusu kabul edilerek yapılan incelemede;
+Hükmün açıklanmasının geri bırakılması kurumuna ilişkin uygulama esasları ve koşullarının belirlendiği Yargıtay Ceza Genel Kurulu'nun 03.02.2009 tarih, 2008/11-250 Esas, 2009/13 sayılı kararında "suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tamamen giderilmesinde zarar yönünden, kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği" görüşünün benimsenmesi dikkate alınarak mahkeme tarafından mağdurda meydana gelen zarar, kanaat verici ve basit bir araştırma ile saptanıp, sanıktan tespit edilen bu zararı giderip gidermeyeceği sorulup, diğer koşullarında mevcudiyeti halinde hükmün açıklanmasının geri bırakılmasıyla ilgili olarak bir karar verilmesi gerekirken, belirtilen eksiklikler yerine getirilmeden ve denetime imkan verecek şekilde değerlendirme yapılmadan "katılanın zararını karşılamadıkları...." gerekçesiyle sabıkasız olan sanıklar hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş sanıklar müdafiinin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün sair yönleri incelenmeksizin isteme aykırı BOZULMASINA, 11.04.2011 gününde oybirliğiyle karar verildi.
