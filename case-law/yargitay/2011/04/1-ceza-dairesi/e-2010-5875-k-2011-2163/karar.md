@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/5875 E. , 2011/2163 K.
+
+"İçtihat Metni"...'i kasten öldürmekten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 18.02.2010 gün ve 308/64 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş bulunduğundan, sanık müdafiinin yetersiz gerekçeye, eksik soruşturmaya, meşru savunmaya vesaireye yönelen, katılanlar ... ve ... vekilinin suç niteliğine, tanık beyanlarına itibar edilmemesi ve haksız tahrik nedeniyle indirim yapılmaması gerektiğine vesaireye ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 11.04.2011 gününde oybirliği ile karar verildi.
