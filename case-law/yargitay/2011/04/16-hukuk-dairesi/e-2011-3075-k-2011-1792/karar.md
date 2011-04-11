@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2011/3075 E. , 2011/1792 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosyanın incelenmesi sonucunda, geri çevirme kararı gereklerinin tam olarak yerine getirilmediği görülmüştür:
+1- Çekişmeli taşınmaza komşu olup ... Köyü kadastro çalışma alanı içinde kalan ... ada ..., ..., ..., ..., ..., ... ve ... sayılı parsellerin kadastro tutanaklarının onaylı örnekleri ile varsa dayanakları olan belgelerin,
+2- Çekişmeli taşınmaza komşu ... ve ... sayılı parsellerin tespit dayanakları olan 27 tahrir numaralı vergi kaydının,
+3- Çekişmeli taşınmaza komşu olan ... sayılı parselin tespit dayanağı olan 15.04.1987 tarih 9 numaralı tapu kaydının tesisinden itibaren tüm tedavüllerinin, davacı taraf dayanağı olan 26.2.1972 tarih 109 nolu tapu kaydının geldisi olan Ağustos 337 tarih, Cilt 38, 53 sahife, 30 sıra numaralı tapu kaydının oluşumuna esas olan tüm belgeler ile tesisinden itibaren tüm tedavüllerinin mahalli Tapu Sicil Müdürlüğü ile Tapu ve Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından getirtilerek dosya içerisine konulması,
+4- Davacı taraf dayanağı olan 26.2.1972 tarih 109 nolu tapu kaydının ve bu kaydın geldisi olan Ağustos 337 tarih, Cilt 38, 53 sahife, 30 sıra numaralı tapu kaydının kadastro sırasında revizyon görüp görmediğinin mahalli Tapu Sicil Müdürlüğünden araştırılarak, revizyon görmüş ise revizyon gördüğü parsellere ait tespitlerin kesinleşip kesinleşmediğinin belirlenip, revizyon gördükleri parsellere ait onaylı tutanak örneklerinin ve mahkeme kararı ile kesinleşmiş olanlar var ise bunlara ilişkin onaylı karar örnekleri ile, Yargıtay denetiminden geçenlere ait ilgili Yargıtay kararlarının onaylı örneklerinin getirtilerek dosya içerisine konulması, geri çevirme kararı gerekleri yerine getirilirken titizlik gösterilmesi ve bu işlemler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 11.04.2011 gününde oybirliğiyle karar verildi.
