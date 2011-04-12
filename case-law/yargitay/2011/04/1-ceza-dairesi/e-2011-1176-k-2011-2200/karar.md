@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/1176 E. , 2011/2200 K.
+
+"İçtihat Metni"Adam öldürmeye teşebbüs suçundan sanık olarak (Nevşehir) Ağır Ceza Mahkemesince yapılan yargılanması sonunda, beraatine karar verilen ...'ın tutuklu kaldığı günler için 466 sayılı Yasa uyarınca vaki tazminat isteği üzerine (AKSARAY) Ağır Ceza Mahkemesince yapılan incelemede; dosyada miktarı yazılı maddi-manevi tazminat ile vekalet ücretinin davalı hazineden alınarak adı geçen davacıya ödenmesine dair ittihaz olunan 09.03.2010 gün ve 145/61 sayılı kararın Yargıtayca incelenmesi davalı hazine vekili ile davacı vekili taraflarından istenilmiş olduğundan dava dosyası Cumhuriyet Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Dairemizce de benimsenen Yüksek Yargıtay Ceza Genel Kurulu'nun 14.02.2006 gün ve 2006/9-29 esas, 2006/22 karar sayılı ilamı uyarınca, haksız tutuklama nedeniyle kabul edilen tazminat miktarı HUMK.nun 427/2 maddesinde belirtilen miktarın altında kalması nedeniyle hükmün kesin olup ve temyiz niteliği bulunmadığı anlaşılmakla, davalı vekilinin temyiz isteminin CMUK.nun 317 maddesi uyarınca reddine karar verilmiştir.
+2- Toplanıp karar yerinde gösterilen delillere, mahkemenin tahkikat neticelerine uygun olarak tecelli eden kanaatine, takdirine ve dosya içeriğine göre bozmadan sonra davacının tutuklu kaldığı günler için lehine yazılı miktarda maddi ve manevi tazminata hükmolunmasında yasaya aykırı bir husus bulunmadığından, davacı vekilinin eksik tazminata hükmolunmasına, eksik incelemeye yönelik itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 12.04.2011 gününde oybirliği ile karar verildi.
