@@ -1,0 +1,7 @@
+(Kapatılan)21. Hukuk Dairesi 2010/11331 E. , 2011/3402 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen 52.640.65-TL'nin davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davacı ile davalılardan ... İnş.Turz.San.ve Tic.Ltd.Şti., ... İnş.San.Tic.A.Ş. ve ... Kurtarma ve Vinç İşletmesi Tic.Ltd.Şti. vekillerince istenilmesi ve ... İnş.Turz.San.ve Tic.Ltd.Şti. vekilincede duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 12.04.2011 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ... İnş.Turz.San.ve Tic.Ltd.Şti. vekili Avukat ... ile karşı taraf vekili ... geldiler. Diğer davalılardan ... Kurtarma ve Vinç İşletmesi Tic.Ltd.Şti. ve ... adına kimse gelmedi. Davalılar ... ve ... adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü, ve aşağıdaki karar tesbit edildi.
+K A R A R
+Yokluğunda verilen kararın davalı ...'e yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 12.04.2011 gününde oybirliğiyle karar verildi.
