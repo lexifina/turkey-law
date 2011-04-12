@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2011/6823 E. , 2011/6274 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Uyuşmazlık, elatmanın önlenmesi istemine ilişkindir.
+Davanın bu niteliğine göre inceleme görevi Yargıtay 1. Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 1. Hukuk Dairesine gönderilmesine, 12.04.2011 gününde oybirliğiyle karar verildi.
