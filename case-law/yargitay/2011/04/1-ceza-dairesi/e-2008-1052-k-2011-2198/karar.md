@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2008/1052 E. , 2011/2198 K.
+
+"İçtihat Metni"Taksirle ... ...'ın ölümüne sebebiyetten sanık ...'ın yapılan yargılanması sonunda: hükümlülüğüne, diğer sanık ...'ın beraatine ilişkin (AKHİSAR) Ağır Ceza Mahkemesinden verilen 27/02/2007 gün ve 244/39 sayılı hükmün Yargıtay’ca incelenmesi sanık ... müdafii ile müdahil vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle:kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1-Hükmedilen ceza miktarına göre, sanık müdafiinin duruşmalı inceleme isteminin reddine karar verilmiş; müdahilin temyiz dilekçesinin içeriğine göre, temyiz incelemesi, sanık ...'in, "taksirle öldürme" suçu yönünden mahkumiyetine, sanık ...'ın da aynı suç yönünden beraatine ilişkin hükümlere yönelik olarak yapılmıştır.
+2-Toplanan deliller karar yerinde incelenip, sanık ...'in taksirle öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanık ... yönünden, elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmediğinden, sanık müdafiinin cezanın ertelenmesi gerektiğine; müdahilin sanık ...'e daha fazla ceza verilmesi, sanık ...'ın mahkum olması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 12/04/2011 gününde oybirliği ile karar verildi.
