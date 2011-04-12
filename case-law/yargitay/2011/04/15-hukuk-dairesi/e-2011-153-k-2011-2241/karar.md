@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/153 E. , 2011/2241 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... İnş.Taah.Tic.Ltd.Şti. arasındaki davadan dolayı ... 4. Asliye Hukuk Hakimliğince verilen 09.07.2009 gün ve 2007/275-2009/150 sayılı hükmü onayan Dairemizin 09.11.2010 gün ve 2009/5559-2010/6120 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezasının karar düzeltme isteyen davacıya yükletilmesine, 21.1.1982 Sayılı Kanunla değiştirilen 492 Sayılı Harçlar Kanununun 13. maddesine eklenen (J) bendi gereğince davacıdan harç alınmasına yer olmadığına, 12.04.2011 gününde oybirliğiyle karar verildi.
