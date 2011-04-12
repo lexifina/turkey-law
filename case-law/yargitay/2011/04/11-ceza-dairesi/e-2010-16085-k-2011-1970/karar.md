@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/16085 E. , 2011/1970 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 765 s TCK:nun 342/1 mad göre 2 yıl hpc
+
+Sanık ...’ın safahatlarda suça konu çeki alışveriş yaptığı...'den aldığını savunması ve soruşturma aşamasında polis tarafından düzenlenen 8.12.1999 tarihli tutanakta “...” adlı şahsın “Çağdaş Halk Et-Tanzim” ünvanlı işyerini işletirken tarihten bir ay kadar önce kapatarak kaçtığının belirtilmesi karşısında gerçeğin kuşkuya yer bırakmayacak şekilde açıklığa kavuşturulması yönünden olay tarihi ve öncesi Güngören Merkez Mah. ..... sayılı işyeri sahibinin belirlenmesi, dükkanın ne şekilde kim tarafından kiraya verildiğinin tespiti ile varsa kira sözleşmesinin ve...’in kimlik fotokopisinin ve sair şahsi bilgilerinin temini cihetine gidilmesi, sözkonusu tarih itibariyle Vergi Dairesinde kayıtlı mükellef olup olmadığının araştırılması, ilk ciranta olarak imzalanan çek arkasında yazılmış telefon numarasının kim adına kayıtlı olduğunun sorulması, Denizli 1. ve 2. Ağır Ceza Mahkemelerinin sırasıyla 1999/283 E ve 1999/249 E. sayılı dava dosyalarında verilmiş olması muhtemel kararları getirtilip incelenmesi ve toplanan deliller birlikte değerlendirilerek varılacak sonuca göre sanığın hukuki durumunun takdir ve tayini gerekirken “...” adlı şahsın varlığı ve onunla yapıldığı savunulan ticaret hususu gereği gibi araştırılıp şüphe giderilmeden eksik soruşturma ile yazılı şekilde hüküm tesisi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 Sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 12.04.2011 gününde oybirliği ile karar verildi.
