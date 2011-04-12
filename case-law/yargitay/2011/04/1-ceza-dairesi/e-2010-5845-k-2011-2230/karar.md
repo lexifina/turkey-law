@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/5845 E. , 2011/2230 K.
+
+"İçtihat Metni"...'yı kasten öldürmekten ve hırsızlıktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 25.01.2010 gün ve 465/21 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı, sanık müdafii ile müdahil vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık hakkında duruşmalı, C.Savcısı ve müdahilin temyizleri üzerine incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- Maktulün babası ... davaya katılan olarak kabul edildiği halde karar başlığında müşteki olarak gösterilmesi, mahallinde düzeltilmesi mümkün yazım hatası olarak değerlendirilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanığın insan öldürme ve hırsızlık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde öldürme suçunun vasfına, meşru savunmaya, haksız tahrik bulunduğuna, hırsızlık suçunun sübutuna, Cumhuriyet Savcısının haksız tahrik bulunduğuna yönelen, katılanın bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 12.04.2011 gününde oybirliği ile karar verildi.
+12.04.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... 'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ... ’nın yokluğunda 14.04.2011 gününde usulen ve açık olarak anlatıldı.
