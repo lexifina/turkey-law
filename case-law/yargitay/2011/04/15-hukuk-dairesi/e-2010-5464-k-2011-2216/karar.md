@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2010/5464 E. , 2011/2216 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün duruşmalı olarak temyizen tetkiki davacılar tarafından istenmiş olmakla duruşma için tayin edilen günde davacılar vekili avukat ..., davalı ... vekili avukat ..., davalı ... vekili Avukat ..., davalı asiller ..., ..., ..., ..., ..., ... ve ... geldi. Diğer davalılar ve vekilleri ile davalı şirket vekili gelmedi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları ile davalı asiller dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince inceleme yapılarak hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün olmamasına göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 825,00 TL duruşma vekâlet ücretinin davacılardan alınarak Yargıtay duruşmasında vekille temsil olunan davalılar ... ve ...'ye verilmesine, 21.1.1982 Sayılı Kanunla değiştirilen 492 Sayılı Harçlar Kanununun 13. maddesine eklenen (J) bendi gereğince davacılardan harç alınmasına yer olmadığına 12.04.2011 gününde oybirliğiyle karar verildi.
