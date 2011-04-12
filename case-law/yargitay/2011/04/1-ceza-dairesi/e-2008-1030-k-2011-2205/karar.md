@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2008/1030 E. , 2011/2205 K.
+
+"İçtihat Metni"Kardeşi ... 'yu öldürmekten ve izinsiz silah taşımaktan sanık ...'nun yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BAKIRKÖY) Dördüncü Ağır Ceza Mahkemesinden verilen 07.03.2007 gün ve 399/59 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında kasten kardeşini öldürmek ve 6136 sayılı Kanuna Muhalefet suçlarından kurulan hükümlerin incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın kasten kardeşini öldürmek suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde kasten kardeşini öldürmek suçunun niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin sanığın üzerine atılı suçları işlemediğine, sübuta, delillerin hatalı değerlendirilmesine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+A) Kasten kardeşini öldürmek suçundan kurulan hükmün tebliğnamedeki düşünce gibi (ONANMASINA),
+B) 6136 sayılı Kanuna Muhalefet suçundan kurulan hükümde;
+Hüküm tarihinden sonra yürürlüğe giren 5728 sayılı Kanunun 562. maddesi uyarınca değiştirilen 5271 sayılı CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bıkarılmasında; ceza miktarının üst sınırının 2 yıla çıkarılması, soruşturulması ve kovuşturulması şikayete bağlı olan suçlarla ilgili sınırlandırmanın da kaldırılması nedeniyle yerel mahkemece yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeksizin, öncelikle bu nedenle hükmün tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA), 12.04.2011 gününde oybirliği ile karar verildi.
