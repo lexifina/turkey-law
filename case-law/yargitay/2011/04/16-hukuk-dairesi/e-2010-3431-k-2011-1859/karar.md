@@ -1,0 +1,18 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3431 E. , 2011/1859 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVACILAR : ... VS.
+DAVALILAR : ... VS.
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında 105 ada ...,... ada 7 ve 9 parsel sayılı ...,..., 1562.27, 246.86, 146.82, 1771.07 ve 1948.95 metrekare yüzölçümündeki taşınmazlar, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine nedeniyle davalı ... ve arkadaşları adına tespit edilmiştir. Davacı ... ve arkadaşları vekili, yasal süresi içinde taşınmazların ortak muristen geldiği ve taksim edilmediği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli ...,...,... ada 7 ve 9 parsel sayılı taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Davaya konu taşınmazların öncesinin, tarafların ortak miras bırakanı ...'a ait olup, 1979 yılında ölümü ile mirasçılarına intikal ettiği hususunda taraflar arasında bir uyuşmazlık bulunmadığı gibi, bu husus mahkemenin de kabulündedir. Uyuşmazlık, ...'ın ölümünden sonra terekesinin usulüne uygun biçimde paylaşılıp paylaşılmadığı, paylaşılmış ise, davaya konu taşınmazların davalı tarafın miras payına isabet edip etmediği noktasında toplanmaktadır. Mahkemece, uzun süreli kullanımın paylaşmaya karine olduğu, mirasçılara eşit pay verilmesinin zorunlu olmadığı gibi taksimde tüm mirasçıların hazır bulunmasının da zorunlu olmadığı belirtilerek, kök miras bırakan ...'ın terekesinin paylaşıldığı ve taşınmazların davalı tarafın miras payına düştüğü kabul edilmek suretiyle hüküm kurulmuş ise de bu konuda yapılan araştırma ve değerlendirme hükme yeterli bulunmamaktadır. Geçerli bir paylaşmadan söz edebilmek için tüm mirasçıların ya da yasal temsilcilerinin paylaşmaya katılmaları zorunludur. Paylaşmaya dayanan taraf, tüm mirasçıların katılımı ile gerçekleştirilen paylaşmanın varlığını kanıtlamakla yükümlüdür. Somut olayda paylaşmaya dayanan davalı taraf olduğuna göre, davalılardan miras bırakanın terekesine dahil olan taşınmazların tümünü bildirmesi istenmeli, paylaşmaya tüm mirasçıların ya da yasal temsilcilerinin katılıp katılmadığı konusunda delilleri sorulmalı, bundan sonra mahallinde yaşlı, tarafsız ve yöreyi iyi bilen şahıslar huzuru ile yeniden keşif yapılmalıdır. Keşif sırasında dinlenilecek yerel bilirkişiler ve taraflarca bildirilen tanıklardan ayrı ayrı miras bırakan ...'ın terekesinin ölümünden sonra tüm mirasçılarının ya da yasal temsilcilerinin katılımı ile paylaşılıp paylaşılmadığı, paylaşılmış ise davaya konu taşınmazların hangi mirasçının payına isabet ettiği, diğer mirasçılara buna karşılık hangi
+./..
+2010/3431-2011/1859 S/2
+
+taşınmazların ya da menkul malların verildiği, bu malların akibetlerinin ne olduğu, çekişmeli taşınmazların kim tarafından ne şekilde kullanıldığı, maddi olaylara dayalı olarak açıklattırılmalı, miras bırakandan intikal eden tüm taşınmazların kadastro tutanak örnekleri getirtilip, edinme sebepleri incelenmek suretiyle, yerel bilirkişi ve tanıkların sözleri denetlenmeli, bundan sonra toplanacak deliller birlikte değerlendirilerek sonucuna göre bir karar verilmelidir. Mahkemece belirtilen hususlar göz ardı edilerek, farklı gerekçelerle yazılı şekilde hüküm kurulmuş olması isabetsiz olup, temyiz itirazları bu nedenlerle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, 12.04.2011 gününde oybirliğiyle karar verildi.
+
+...
