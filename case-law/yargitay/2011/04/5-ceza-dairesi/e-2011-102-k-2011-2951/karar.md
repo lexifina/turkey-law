@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/102 E. , 2011/2951 K.
+
+"İçtihat Metni"
+
+Kasten öldürmeye teşebbüs, 6136 sayılı Yasaya muhalefet ve genel güvenliği kasten tehlikeye düşürülmesi suçlarından sanık ...'nın yargılanması sırasında; Bursa 7. Asliye Ceza Mahkemesiyle, Bursa 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Bursa 7. Asliye Ceza Mahkemesi tarafından verilen 15.02.2010 gün ve 2010/168 E. 2010/286 K. sayılı görevsizlik kararına karşı sanık müdafii tarafından süresinde itiraz edildiği, CMK.nun 5/2. maddesine göre adli yargı içerisindeki mahkemeler bakımından verilen görevsizlik kararlarının itirazı kabil kararlardan olması ve itiraz konusunda merciince bir karar verilmemiş olması nedeniyle Bursa 7. Asliye Ceza Mahkemesinin görevsizlik kararının kesinleşmediği, bu nedenle ortada çözümü gereken görev uyuşmazlığı henüz oluşmadığından, vaki itiraz konusunda merciince karar verilmek üzere dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12.4.2011 tarihinde oybirliğiyle karar verildi.
