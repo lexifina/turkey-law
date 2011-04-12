@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/5890 E. , 2011/2204 K.
+
+"İçtihat Metni"Babası ...'u öldürmekten sanık ...'un yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 22.01.2010 gün ve 166/7 sayılı hüküm resen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın kasten babasını öldürmek suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, resen de temyize tabi hükmün tebliğnamedeki düşünceye uygun olarak (ONANMASINA), suçun niteliği, verilen ceza miktarı ve tutuklulukta geçirdiği süre dikkate alındığında tahliye talebinin reddine 12.04.2011 gününde oybirliği ile karar verildi.
