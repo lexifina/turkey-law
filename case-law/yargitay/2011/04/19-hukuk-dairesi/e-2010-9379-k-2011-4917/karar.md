@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/9379 E. , 2011/4917 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, fatura içeriğindeki malların müvekkilince davalıya satılarak teslim edilmiş ise de bedelinin ödenmediğini, aleyhine girişilen takibe itiraz sonrası takibin durduğunu belirterek, itirazın iptali, takibin devamı ve %40 oranında icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, takibe konu borcun 20.000 TL’lik kısmı için üç adet çekin müvekkilince davacıya teslim edildiği, bakiye 11.860 TL bakımından ise çek teslimi konusunda mutabakat sağlandığı halde, kötüniyetle takibe geçildiğini bildirerek, davanın reddi gerektiğini savunmuş ve %40 oranında tazminatın davacıdan tahsilini istemiştir.
+Mahkemece benimsenen bilirkişi raporu doğrultusunda davacı yanın takip tarihi itibariyle 11.860 TL alacaklı olduğunun saptandığı ve davalının bu miktara yönelik itirazında haksız olduğu gerekçesiyle davanın kısmen kabulüne, davalının itirazının kısmen iptaliyle takibin 11.860 TL asıl alacağa takip tarihinden itibaren 3095 sayılı Yasanın 4489 sayılı Yasa ile değişik 2/2 bendindeki faiz oranının yıllık %27 oranını geçmemek üzere uygulanmak suretiyle devamına, fazlaya dair istemin reddine, hükmolunan tutarın %40’ına isabet eden 4.744 TL icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 13.04.2011 gününde oybirliğiyle karar verildi.
