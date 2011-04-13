@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/15292 E. , 2011/2020 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 5237 sayılı TCK.nın 157/1, 52.mad.ger.1 yıl hapis ve 100 YTL.apc (2 kez)
+
+Sanığın gıyabında verilen hükmün 7201 sayılı T.K.nun 35.maddesi uyarınca tebliğ edilerek kesinleştirilip infaza verildiği,dosya arasında mevcut Sandıklı A 3 Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğü’nün 22.02.2010 gün ve 2010/716 sayılı cevabi yazısında sanığın bir başka mahkemece verilen 7 yıl 6 ay hapis cezasının infazı için kurumlarında hükümlü olarak bulunduğunun bildirildiği, sanığın da 22.02.2010 havale tarihli temyiz dilekçesinde 02.06.2009 tarihinden beri cezaevinde bulunduğunu, temyize konu karardan 18.02.2010 tarihinde haberdar olduğunu belirtmesi karşısında; temyizin süresinde yapılıp yapılmadığının saptanabilmesi bakımından: öncelikle sanığın hangi tarihte cezaevine alındığı,temyize konu Pendik 3.Asliye Ceza Mahkemesi’nin 2007/691 esas, 2009/462 sayılı hükmünün infazına başlandığında infaz merciince sanığa tebliğ edilip edilmediği, sanığa bir başka suçtan verilen hükümlülük süresi de nazara alınarak vasi atanıp atanmadığı araştırılıp,atanmış ise gıyabi karar ile Yargıtay Savcılığı’nın tebliğnamesinin sanığa ve vasisine tebliğ edilerek bu hususlara ilişkin belgelerin eklenmesinden ve bu belgelere göre ek tebliğname düzenlenmesinden sonra dosyanın iadesinin temini amacıyla Yargıtay C.Başsavcılığına TEVDİİNE, 13.04.2011 gününde oybirliğiyle karar verildi.
