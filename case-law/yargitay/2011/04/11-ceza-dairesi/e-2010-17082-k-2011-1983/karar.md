@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/17082 E. , 2011/1983 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, sahtecilik
+HÜKÜM : 765 sayılı Kanunun 503/1, 522/1, CMUK.nun 326/son mad.uyarınca 1 yıl hp ve 4.425.00 YTL.apc.
+
+Bozma üzerine yapılan yargılama sonucunda, 5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; suça konu senette lehtar kısmı sonradan doldurulmuş olup bu haliyle TTK.nun 688. maddesinde öngörülen kambiyo senedi niteliği taşımadığından, değişen suç vasfına göre 765 sayılı TCK.nın 79.maddesi delaletiyle 503/1.maddesinde yazılı "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 13.04.2011 gününde oybirliği ile karar verildi.
