@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/1984 E. , 2011/2237 K.
+
+"İçtihat Metni"Adam öldürmek ve izinsiz silah taşımak suçlarından ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1-j,62/1,53/1-2,63 maddeleri gereğince hükümlülüğüne, 6136 sayılı Yasaya muhalefet suçu bakımından lehe olmadığından hükümlü hakkında 5237 sayılı TCK hükümlerinin uygulanmasına yer olmadığına dair (KAYSERİ) İkinci Ağır Ceza Mahkemesinden verilen 23/06/2010 gün ve 205/25 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 765 Sayılı TCK.nun 450/10,59,6136 sayılı Yasanın 13/1,765 sayılı TCK.nun 59,72 maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu bozma üzerine kurulan hükümde kanuna aykırı cihet görülmediğinden, hükümlü müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 13/04/2011 gününde oybirliği ile karar verildi.
