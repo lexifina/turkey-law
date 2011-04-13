@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2010/4026 E. , 2011/2449 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 310 ada 15 parsel sayılı 955,39 m2 yüzölçümündeki taşınmaz satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... tapu kaydına dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Mahkemece 3402 Sayılı Kadastro Kanunu'nun 36. maddesi hükmü gerekçe gösterilerek yazılı şekilde karar verilmiş ise de, yerel mahkemenin vardığı sonuç dosya içeriğine ve yasal düzenlemelere uygun düşmemektedir.
+Somut olayda, kanıtlama yükümlülüğünün davacı taraf üzerinde olduğu, dosyada keşif yapılmasının zorunlu bulunduğu kuşkusuzdur. Ne var ki, mahkemece davacı tarafa keşif giderlerini yatırması için kesin önel verilmiş ise de, mahkeme heyetine verilecek ücretler kalem kalem ve ayrıntılı olarak gösterilmediği gibi, yerel bilirkişi adayları için davetiye gideri belirlenmemiş, kesin süre ile keşif günü arasında davetiyelerin tebliği için makul bir süre bırakılmamıştır. Bu olgular gözetildiğinde mahkemece oluşturulan ara kararın kesin önel sonuçlarının uygulanmasını gerektirecek nitelikte olmadığı anlaşılmaktadır.
+Mahkemece bu olgular göz ardı edilerek yazılı şekilde hüküm kurulması isabetsiz, davacı ...'nın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan 91,05 TL harcın istek halinde davacıya iadesine, 13.04.2011 gününde oybirliği ile karar verildi.
