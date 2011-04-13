@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/5857 E. , 2011/2261 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-SS ... Konut Yapı Kooperatifi 2-... 3-... 4-... 5-... 6-... arasındaki davadan dolayı ...1. Asliye Hukuk Hakimliğince verilen 29.09.2009 gün ve 2008/388-2009/497 sayılı hükmü bozan Dairemizin 23.07.2010 gün ve 2010/2597-2010/4290 sayılı ilamı aleyhinde davalılar SS ... Konut Yapı Kooperatifi, ..., ... ve ... vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında davalılar SS ... Konut Yapı Kooperatifi, ..., ... ve ...'nun HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ile bakiye 2,70 TL red harcının karar düzeltme isteyen davalılar 1-SS ... Konut Yapı Kooperatifi, ..., ... ve ...'ya yükletilmesine, 13.04.2011 gününde oybirliğiyle karar verildi.
