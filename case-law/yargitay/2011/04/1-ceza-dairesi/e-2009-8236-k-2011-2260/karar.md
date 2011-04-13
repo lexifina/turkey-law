@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/8236 E. , 2011/2260 K.
+
+"İçtihat Metni"...'ı kasten yaralamaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BAKIRKÖY) Altıncı Ağır Ceza Mahkemesinden verilen 09/04/2009 gün ve 40/95 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1) Katılan lehine verilen vekalet ücreti miktarının hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1250.TL olması gerektiği halde, kazanılmış hak oluştuğundan bahisle yazılı şekilde 900.TL maktu vekalet ücretine hükmedilmesi suretiyle eksik vekalet ücreti takdir edilmesi, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten yaralamak suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, tahrike ilişkin cezayı azaltıcı sebebin derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde eleştiri nedeni dışında isabetsizlik görülmediğinden, sanık müdafiinin lehe yasa maddelerinin uygulanmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 13/04/2011 gününde oybirliği ile karar verildi.
