@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/7650 E. , 2011/2271 K.
+
+"İçtihat Metni"Davacı-k.davalılar 1-... Bilişim Teknolojileri San. ve Tic.Ltd.Şti. 2-... ile davalı-k.davacı ....Şti. arasındaki davadan dolayı ... 4. Asliye Ticaret Mahkemesince verilen 10.02.2009 gün ve 2007/727-2009/52 sayılı hükmü onayan Dairemizin 27.09.2010 gün ve 2009/3557-2010/4747 sayılı ilamı aleyhinde davalı-k.davacı ....Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında ve özellikle eserin tamamlanıp teslime hazır hale getirildiğinin kanıtlanamamış olmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ile bakiye 2,70 TL red harcının karar düzeltme isteyen davalı-k.davacı ....Şti.ye yükletilmesine, 13.04.2011 gününde oybirliğiyle karar verildi.
