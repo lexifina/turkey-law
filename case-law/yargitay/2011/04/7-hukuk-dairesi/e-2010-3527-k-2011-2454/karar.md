@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/3527 E. , 2011/2454 K.
+
+"İçtihat Metni"
+Katılan davacı ...'in belgesizden zilyetlik yoluyla iktisap ettiği taşınmaz bulunup bulunmadığı yönünden mahkemece araştırma yapılıp cevabi yazıların dosyaya konulduğu yazılı ise de; Tapu Sicil Müdürlüğünden gelen yazı cevabının dosyada bulunmadığı gibi, Kadastro Müdürlüğünden cevap verildiği tarihte ilgili henüz davaya katılmamıştır.
+Mahkemece adına tescil kararı verilen katılan davacı ... hakkında Kadastro ve Tapu Sicil Müdürlüklerinden, babası ... hakkında Hukuk Mahkemeleri Yazı işleri Müdürlüğü ile Kadastro ve Tapu Sicil Müdürlüklerinden ayrı ayrı adlarına aynı çalışma alanı içerisinde davaya katılma tarihi itibariyle belgesizden zilyetlik yoluyla iktisap ettikleri taşınmaz bulunup bulunmadığı ayrı ayrı sorulup, cevabi yazıların dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.04.2011 gününde oybirliği ile karar verildi.
