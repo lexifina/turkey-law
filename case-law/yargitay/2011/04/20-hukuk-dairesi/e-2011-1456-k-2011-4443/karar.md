@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/1456 E. , 2011/4443 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi,... Köyü 176 ada ve 450 parsel sayılı taşınmazın yörede 1975 tarihinde yapılan ve 16/08/1990 tarihinde kesinleşen orman kadastro sınırları içinde kaldığını, davalı adına olan tapu kaydının iptali ve orman niteliği ile Hazine adına tescilini istemiştir. Mahkemece davanın kısmen kabulüne, dava konusu 176 ada 450 sayılı parsel içerisinde kalan ve fen bilirkişi rapor ve krokisinde (A) harfiyle işaretli kırmızıya boyalı 6938 m2'lik bölümün tapu kaydının iptaliyle orman niteliğiyle Hazine adına tapuya kayıt ve tesciline, aynı rapor ve krokide (B) harfiyle işaretli 717.50 m2'lik bölüme yönelik davanın reddine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosu sınırları içinde kalan tapu kaydının iptal ve tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 13 Numaralı Orman Kadastro Komisyonuna bağlı 2 nolu Ekip tarafından 1975 yılında yapılıp ekip çalışmaları 17.09.1976 tarihinde ilan edilmiş, bu çalışmalara itirazlar nedeniyle orman kadastrosunun kesinleşmediği yerlerde orman kadastrosu ve 3302 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2/B uygulaması 17 Numaralı Orman Kadastro Komisyonu tarafından 1987 ila 1989 yıllarında yapılmış, sonuçları 13.04.1989 tarihinde ilan edilmiştir.
+Hayriye Köyünde 1991 yılında yapılıp, 28.12.1992 ila 27.01.1993 tarihlerinde ilan edilerek kesinleşen kadastroda, çekişmeli 176 ada 450 parsel sayılı 7655.50 m2 yüzölçümündeki taşınmaz ... adına tesbiti itirazsız kesinleşerek tapuya kayıt edilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın temyize konu (B) bölümünün orman kadastro sınırları dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 14.04.2011 gününde oybirliği ile karar verildi.
