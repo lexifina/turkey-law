@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/3963 E. , 2011/2487 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 161 ada 1 parsel sayılı 6663,19 m² yüzölçümündeki taşınmaz tapu kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... ve paydaşları adına tespit edilmiştir. Davacı Hazine tapu kaydına dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 161 ada 1 parsel sayılı taşınmazın Hazine'nin temliki yolu ile oluşan ve davalı tarafın tutunduğu 9.3.1961 tarih ve 52 sayılı tapu kaydının kapsamında kaldığı, Hazine'nin kayda dayalı bir hakkının kalmadığı, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 14.04.2011 gününde oybirliği ile karar verildi.
