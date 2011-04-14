@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/8982 E. , 2011/5006 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı HUMK.nun 409/5.maddesi uyarınca davanın açılmamış sayılmasına yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Taraflar arasındaki uyuşmazlık, tuz satımı nedeni ile davacı şirket tarafından davalı aleyhine girişilen takibe karşı davalının itirazının iptaline ilişkindir.
+Mahkemece yapılan yargılama sonunda; davacının 24.03.2006 tarihli celseye katılmadığı ve kendini de vekille temsil ettirmediğinden dosyanın işlemden kaldırıldığı HUMK.nun 409.maddesi uyarınca (3) ay içinde davanın yenilenmediği gerekçesi ile HUMK.nun 409/5.maddesi uyarınca davanın açılmamış sayılmasına ve davalı yararına nispi vekalet ücretine hükmedilmiş, karar vekalet ücretine yönelik olarak davacı vekilince temyiz edilmiştir.
+Mahkemece davanın açılmamış sayılmasına karar verilmesi halinde takdir olunacak vekalet ücreti Avukatlık Asgari Ücret Tarifesinin 7.maddesi uyarınca belirlenir. Somut olayda karar tarihi olan 29.12.2009 itibari ile takdir edilecek ücret her halükarda tarifenin ikinci kısmının ikinci bölümündeki yazılı miktarı geçemez. Bu miktarda karar tarihinde yürürlüğe girmiş olan 2010 yılı ücret tarifesine göre 1.000.-TL’dir. Hal böyle olunca mahkemece davalı yararına yazılı şekilde fazla vekalet ücreti takdirinde isabet görülmemiş ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediği için HUMK.nun 438/7.maddesi uyarınca hükmün düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının (3).maddesinde yer alan “2.899.00.-TL nispi” cümlesinin karar metninden çıkarılarak yerine “1.000.00.-TL maktu” cümlesinin yazılarak hükmün düzeltilmiş bu şekli ile ONANMASINA, peşin harcın istek halinde iadesine, 14.04.2011 gününde oybirliğiyle karar verildi.
