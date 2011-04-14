@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/5009 E. , 2011/2297 K.
+
+"İçtihat Metni"..., ... ve ...'yu kasten öldürmeye teşebbüsten, ... ve ...'i olası kastla yaralamaktan sanık ..., ..., ... ve ...'ı kasten öldürmeye teşebbüsten, ...'i olası kastla yaralamaktan sanıklar ... ile ...'nun yapılan yargılanmaları sonunda: hükümlülüklerine, sanık ...'nun mağdurlar ..., ..., ..., ... ile ...'i yaralamaktan, korku ve panik yaratacak şekilde ateş etmekten 765 sayılı TCK.nun 102/4 maddesi gereğince zamanaşımı nedeniyle açılan kamu davasının ortadan kaldırılmasına, ...'i yaralamaktan açılan davanın şikayet yokluğu nedeniyle ortadan kaldırılmasına, sanık ...'in ...'yu yaralamaktan açılan davanın CMK.nun 223/8 maddesi gereğince düşürülmesine, sanıklar ... ile ...'nun ...'i yaralamaktan 765 sayılı TCK.nun 102/4 maddesi gereğince açılan kamu davasının zamanaşımı nedeniyle ortadan kaldırılmasına ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 30/10/2008 gün ve 27/517 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafi ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Sanıklar ... ve ...'nun yokluklarında verilen 30.10.2008 tarihli kararın kendilerine tebliği ile tebligatı gösteren belge ve verilirse temyiz dilekçesi ile bu durumda düzenlenecek ek tebliğnameyle birlikte Dairemize iadesi için dosyanın incelenmeksizin mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.04.2011 gününde oybirliği ile karar verildi.
