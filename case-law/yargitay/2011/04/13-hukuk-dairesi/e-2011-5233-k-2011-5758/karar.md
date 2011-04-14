@@ -1,0 +1,10 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/5233 E. , 2011/5758 K.
+
+"İçtihat Metni"
+... 1. Asliye Hukuk Mahkemesi
+511-598
+
+KARAR
+
+Dava sigorta hukukundan doğan itirazın iptali isteğine ilişkindir. Başkanlar Kurulunun 29.1.2007 günlü ve 1 sayılı kararı ile bu tür davalara ilişkin hüküm ve kararların temyizen incelenmesi görevi 1.2.2007 tarihinden itibaren Yargıtay 17.Hukuk Dairesine verilmiştir.
+SONUÇ:Dosyanın görevli Yargıtay Yüksek 17.Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 14.4.2011 gününde oybirliğiyle karar verildi.
