@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2681 E. , 2011/1866 K.
+
+"İçtihat Metni"MAHKEMESİ : ... KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... ada ... ve ... ada ... parsel sayılı 3169.82 ve 5752.12 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle ölü olduğu belirtilmek sureti ile F.. B.. adına tespit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazların devletin hüküm ve tasarrufunda bulunan yerlerden olduğu, kazandırıcı zamanaşımı zilyetliği ile iktisap koşullarının gerçekleşmediği iddiası ile dava açmıştır. N.. B.. ... ada ... sayılı parselin 1/2 payının kendisine ait olduğu iddiası ile davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacı Hazine'nin davasının reddine, katılan N.. B..'ın davasının kabulüne, dava konusu ... ada ... sayılı parselin miras payları oranında F.. B.. mirasçıları adına, ... ada ... sayılı parselin ise tamamı 88 pay kabul edilerek 47 payının katılan N.. B.. adına, kalan payların F.. B.. mirasçıları adına miras payları oranında tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.04.2011 gününde oybirliği ile karar verildi.
