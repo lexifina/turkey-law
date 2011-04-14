@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2009/6905 E. , 2011/2293 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve sayılı hükmün duruşmalı olarak temyizen tetkiki davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili gelmedi. Davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, iş bedelinin ödenmeyen kısmının tahsili istemi ile açılmış, mahkemece davanın reddine karar verilmiş, karar davacı yüklenici şirket vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Mahkemece davanın reddine karar verildiğine göre, maktu red harcı alınarak fazla peşin harcın iadesine karar verilmesi gerekirken, dava kabul edilmiş gibi davacı şirketten harç tahsiline karar verilmesi doğru olmamıştır. Kararın bu nedenle bozulması gerekirse de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, HUMK’nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacı şirketin sair temyiz itirazlarının reddine, 2. bent uyarınca kararın hüküm fıkrası 2 numaralı bendinin karardan tamamen çıkarılmasına, yerine “Alınması gereken 15,60 TL red harcının mahsubu ile fazla peşin harcın istek halinde davacı yüklenici şirkete geri verilmesine” cümlesinin yazılmasına, kararın değiştirilmiş bu şekli ile DÜZELTİLEREK ONANMASINA, davacı şirket Yargıtay duruşmasında vekille temsil olunmadığından yararına vekâlet ücreti takdirine yer olmadığına, fazla alınan temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 14.04.2011 gününde oybirliğiyle karar verildi.
