@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/2682 E. , 2011/1867 K.
+
+"İçtihat Metni"MAHKEMESİ : ... KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında kazandırıcı zamanaşımı zilyetliği nedeniyle ... ada ... ve ... ada ... parsel sayılı 574.17 ve 1871.59 metrekare yüzölçümündeki taşınmazlar, davalı A.. B.. adına, ... ada ... parsel sayılı 60.75 metrekare yüzölçümündeki taşınmaz davalı S.. B.. adına, ... ada ... parsel sayılı 251.41 metrekare yüzölçümündeki taşınmaz davalı M.. B.. adına, ... ada ... parsel sayılı 28317.17 metrekare yüzölçümündeki taşınmaz eşit paylarla davalılar A.. B.. ve S.. B.., ... ada ..., ..., ..., ..., ..., ... ve ... parsel sayılı sırası ile 18154.62, 3958.21, 2177.91, 8226.25. 10024.37, 262.02 ve 2258.45 metrekare yüzölçümündeki taşınmazlar ise eşit paylarla davalılar ... ve M.. B.. adlarına tespit edilmiştir. Davacı Hazine, yasal süresi içinde taşınmazların devletin hüküm ve tasarrufunda bulunan yerlerden olduğu, kazandırıcı zamanaşımı zilyetliği ile iktisap koşullarının gerçekleşmediği iddiası ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, dava konusu taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 14.04.2011 gününde oybirliği ile karar verildi.
