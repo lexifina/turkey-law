@@ -1,0 +1,12 @@
+3. Hukuk Dairesi 2011/4182 E. , 2011/6399 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... aralarındaki suya elatmanın önlenmesi davasına dair Osmancık Asliye Hukuk Hakimliğinden verilen 24.11.2009 günlü ve 2009/168 E.-2009/ 410 K.sayılı hükmün Açıklamalı Onanması hakkında dairece verilen 21.10.2010 günlü ve 2010/14303 E.-2010/17172 K. sayılı ilama karşı davalı tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davacı dava dilekçesi ile, ......, İli ......., İlçesi ....., Mahallesi ....., yolu mevkii 428 ada 33 parsel sayılı 6216 m² miktarlı tarla vasıflı taşınmazın tarafına ait olduğunu, bu taşınmazı 22.02.2007 tarihinde ...oğlu ...'tan satın aldığını, satın aldığı taşınmazın güney tarafındaki kayalık tepeden taşınmazına 25'lik tabir edilen boru ile su getirdiğini, davalının öncesinde bu bölgeden başka kaynaklardan kendi tarlasına ve kendinin yakın tarlasına su getirdiğini, taşınmazına gelen suyun kesilmiş olduğunu, suyun davalının taşınmazındaki havuza aktığını gördüğünü, davalının haksız eylemi neticesinde suya vaki haksız eyleminin önlenmesini ve eski hale getirilmesini talep etmiştir.
+Mahkemece davanın kabulüne karar verilmiştir.
+Dava, Osmancık Sulh Hukuk Mahkemesi tarafından verilen görevsizlik kararı üzerine Asliye Hukuk Mahkemesine gönderilmiştir. Tensip kararı ile taraflara 25.06.2009 tarihli celse için tebligat çıkarılmış ancak davalıya çıkarılan tebligatta duruşma gün ve saati yazılmamış (gerekçeli karar evrakı vardır) mazbatalı tebligat 01.06.2009 tarihinde tebliğ edilmiş ilk duruşmada tebligatın dönüşü beklenmiş, 23.07.2009 tarihli celsede tebligatın yapıldığı yapılmış ise de, tebligatın gün ve saatsiz olarak eksik yapıldığı ve davalının tüm duruşmalara katılmadığı, davanın davalının yokluğunda devam edip sonuçlandırıldığı anlaşılmıştır. Usulüne uygun taraf teşkili oluşturulmadan yürütülen dava sonucu verilen mahkeme kararının bozulması gerekirken, zuhulen onandığı anlaşılmıştır.
+Bu nedenle Duruşma günü ve saati usulüne uygun olarak tebliğ edilip taraf teşkili tam sağlandıktan sonra davaya devam edilmelidir.
+Yukarıda açıklanan nedenlerle davalının karar düzetme talebinin kabulü ile Dairemizin 21.10.2010 tarih ve 2010/14303 E.- 2010/17172 K. sayılı onama kararının kaldırılmasına ve Osmancık Asliye Hukuk Mahkemesinin 24.11.2009 tarih ve 2009/168 E.-2009/410 sayılı kararın BOZULMASINA, 14.04.2011 gününde oybirliğiyle karar verildi.
