@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/5788 E. , 2011/2306 K.
+
+"İçtihat Metni"Karısı ...'yu kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ..., işbu suça iştirakten sanık ...'nun bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 18/10/2010 gün ve 491/3 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Dosyanın incelenmesinde; Anayasa'nın 40/2, 1412 sayılı CMUK.nun halen yürürlükte olan 310.maddesi ile 5271 sayılı CMK.nun 231, 234 ve 34/2.maddeleri uyarınca ilgililere yasa yolu, mercii, süresi ve şeklinin tefhimi yanında, bu hususların kararda da yer alması gerektiği halde, hüküm fıkrasında yasa yoluna başvuru şekli gösterilmediğinden ve 19/01/2010 havale tarihli dilekçe ile adres değişikliğini bildiren katılan ...'e CMK.nun 291.maddesi uyarınca "hükmün tebliğinden itibaren bir hafta içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine yapılacak bir beyanla hükmü temyiz edebileceği"ni gösterir açıklamalı bildirimde bulunularak, tebligat evrakı ve verildiği takdirde temyiz dilekçesi ile ve bu durumda düzenlenecek ek tebliğname ile birlikte incelenmek üzere Dairemize iade edilmesi için dosyanın mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 14/04/2011 gününde oybirliği ile karar verildi.
