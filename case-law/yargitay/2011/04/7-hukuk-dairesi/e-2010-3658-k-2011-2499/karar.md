@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/3658 E. , 2011/2499 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraflarca istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 145 ada 1 parsel sayılı 6756.31 m2 yüzölçümünde okul ve bahçesi niteliğindeki taşınmaz tapu kaydına dayanılarak, davacı Hazine ile davalı Kocaeli ... adına tespit edilmiştir. Davacı Hazine tapu kaydına dayanarak dava açmıştır. Mahkemece davanın kısmen kabulü ile dava konusu taşınmazın 7912 pay kabul edilerek 979 payın Kocaeli ..., 6933 payının Hazine adına tapuya tesciline karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın kısmen kabulüne karar verilmesinde bir isabetsizlik bulunmadığından tarafların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın davalı ...'nden alınmasına, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 14.04.2011 gününde oybirliği ile karar verildi.
