@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2011/3929 E. , 2011/2309 K.
+
+"İçtihat Metni"Mahkemesi :Çocuk Mahkemesi
+
+Mala zarar verme ve konut dokunulmazlığını ihlal suçlarından sanık ...'un 5237 sayılı Türk Ceza Kanununun 151/1, 116/1, 31/3, 62, 50/1-a, 52/2. maddeleri uyarınca 400,00 ve 2.000,00 yeni Türk lirası adli para cezaları ile cezalandırılmasına dair, Ankara 2. Çocuk Mahkemesinin 24.06.2008 tarihli ve 2008/110 esas, 2008/439 sayılı kararı ile ilgili olarak;
+Kayden 10.10.1993 doğumlu olup, suçun işlendiği 24.01.2008 tarihinde 15 yaşını ikmal etmediği anlaşılan sanık hakkında tayin olunan cezadan, 5237 sayılı Türk Ceza Kanununun 31/2. maddesi uyarınca 1/2 yerine, aynı Kanunun 31/3. maddesi gereğince 1/3 oranında indirim yapılması suretiyle fazla ceza tayin olunmasında isabet görülmediğinden bahisle, 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığının 21.01.2011 gün ve 5361 sayılı kanun yararına bozma talebine atfen, Yargıtay Cumhuriyet Başsavcılığının 07.03.2011 gün ve 2011/63000 sayılı tebliğnamesi ile daireye ihbar ve dava evrakı tevdi kılınmakla;
+Dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Daireleri Başkanlar Kurulunun Dairemizce de benimsenen 30.12.2008 gün ve 20-20 sayılı kararındaki görüşe, Yargıtay 6. Ceza Dairesinin 06.10.2010 tarihli ilamına, Yargıtay Kanununun 14. maddesi hükümlerine göre, işin incelenmesi Yüksek Yargıtay 6. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.04.2011 tarihinde oybirliği ile karar verildi.
