@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/6072 E. , 2011/2322 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... İnş.Tic.San.A.Ş. 2-... Altyapı Müh.Müş.Ltd.Şti. arasındaki davadan dolayı ... 19. Asliye Hukuk Hakimliğince verilen 18.12.2008 gün ve 2006/378-2008/431 sayılı hükmü bozan Dairemizin 27.05.2010 gün ve 2009/2453-2010/3028 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ile bakiye 2,70 TL red harcının karar düzeltme isteyen davacıya, 215,00 TL para cezası ile bakiye 2,70 TL red harcının karar düzeltme isteyen davalılara yükletilmesine, 18.04.2011 gününde oybirliğiyle karar verildi.
