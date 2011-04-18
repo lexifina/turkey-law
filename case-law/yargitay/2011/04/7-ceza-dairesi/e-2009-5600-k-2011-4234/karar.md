@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2009/5600 E. , 2011/4234 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 2863 sayılı kanuna muhalefet
+HÜKÜM : Hükümlülüğüne
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Suçtan doğrudan zarar gören ve yargılamaya katılma hakkı bulunan kurum olan Kültür ve Turizm Bakanlığı duruşmadan haberdar edilmeden yargılama sonlandırıldığı gibi, adı geçen kuruma kararın tebliğ edilmediği de anlaşıldığından, ayrıca 5271 sayılı CMK'nun 34/2.maddesi uyarınca kararlarda, başvurulabilecek yasa yolu, süresi, mercii ve şekillerinin belirtilmesi gerekmekte olup, 12.04.2007 tarihli kararda 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 310.maddesi uyarınca başvurulabilecek yasa yolu, süresi, mercii ve şekillerinin tam olarak gösterilmediği gözetilerek, karara karşı başvurulabilecek yasa yolu, süresi, mercii ve şekillerini gösteren bildirimin yöntemine uygun açıklamalı tebligatla Kültür ve Turizm Bakanlığı'na tebliğinden ve temyiz edilmesi halinde temyiz dilekçesi de eklendikten sonra iadesi için,
+2-5271 sayılı CMK'nun 34/2.maddesi uyarınca kararlarda, başvurulabilecek yasa yolu, süresi, mercii ve şekillerinin belirtilmesi gerekmekte olup, sanık ...'un mahkumiyetine ilişkin yokluğunda verilen kararda 5320 sayılı Yasa'nın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 310.maddesi uyarınca başvurulabilecek yasa yolu, süresi, mercii ve şekillerinin tam olarak gösterilmediği gözetilerek, karara karşı başvurulabilecek yasa yolu, süresi, mercii ve şekillerini gösteren yeni bir bildirimin yöntemine uygun açıklamalı tebligatla adı geçen sanığa tebliğ edilerek, temyiz edildiği takdirde temyiz dilekçesi de eklendikten sonra iade edilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.04.2011 gününde oybirliğiyle karar verildi.
