@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/4745 E. , 2011/4610 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali tescil ve ipotek şerhin silinmesi davasından dolayı Yerel Mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 26.01.2011 gün ve ... sayılı ilamıyla onama kararı verilmiş, süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+K A R A R
+
+Davacı ... ve ... ve Orman Bakanlığı adına Hazine vekili karar düzeltme dilekçesinde; genel bütçeye dahil idarelerin Harçlar Yasasının 13/j maddesi gereğince harçtan muaf olduğu halde, Dairenin düzelterek onama kararında aleyhlerine karar ve ilam harcı yükletildiğini ileri sürerek Daire kararının düzeltilmesini istemiştir.
+Yapılan incelemede 492 sayılı Harçlar Yasasının 13/j maddesi gereğince genel bütçeye dahil ... ve Orman Bakanlığının aynı Yasanın 1 ve 3 sayılı tarifelerine göre bütün işlemlerinin harçtan muaf olduğu halde, Dairenin düzelterek onama kararında "... ve Orman Bakanlığı Harçlar Yasasının 13/j maddesi gereğince harçtan muaf olduğundan karar ve ilam harcının alınmasına yer olmadığına"denilmesi gerekirken hataen düzelterek onama kararının son parağrafında "karar tarihinde yürürlükte bulunan Harçlar Tarifesi uyarınca hesaplanan 594.00.- TL karar ve ilam harcının davacılardan ... ve Orman Bakanlığından alınarak Hazineye gelir yazılmasına" denildiği anlaşılmış olup, bu husus maddi hata niteliğinde olduğundan düzeltilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... ve Orman Bakanlığının karar düzeltme isteminin kabulüne, Dairenin 26.01.2011 gün ve ....
+sayılı ilamının karar bölümünün son parağrafında hüküm fıkrasına eklenen "karar tarihinde yürürlükte bulunan Harçlar Tarifesi uyarınca hesaplanan 594.00.- TL karar ve ilam harcının davacılardan ... ve Orman Bakanlığından alınarak Hazineye gelir yazılmasına" cümlesinin çıkarılmasına, yerine " Genel idare dahil ... ve Orman Bakanlığı 429 sayılı Harçlar Yasasının 13/j maddesi gereğince harçtan muaf olduğundan karar ve ilam harcının alınmasına yer olmadığına" cümlesi yazılması suretiyle DÜZELTİLMESİNE 18.04.2011 gününde oybirliği ile karar verildi.
