@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/2173 E. , 2011/2318 K.
+
+"İçtihat Metni"... ile ...'u kasten öldürmeye teşebbüsten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ÇORUM) Ağır Ceza Mahkemesinden verilen 29/04/2010 gün ve 132/160 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmediğinden, sanık müdafiinin bir sebebe dayanmayan, müdahiller ... ve ... vekilinin teşebbüs nedeniyle üst sınırdan ceza verilmesi gerektiğine, tahrik nedeniyle yapılan indirimin fazla olduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık hakkında kurulan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 18/04/2011 gününde oybirliği ile karar verildi.
