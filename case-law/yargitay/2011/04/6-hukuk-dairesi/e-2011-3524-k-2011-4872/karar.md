@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2011/3524 E. , 2011/4872 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı önalım davasına dair karar davalı ve davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği Görüşülüp düşünüldü.
+Dava, önalım hakkına konu edilen payın iptali ve tesciline ilişkindir. Mahkemece davanın kısmen kabulüne kısmen reddine karar verilmiş, hüküm davacı ve davalı vekili tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, bozma doğrultusunda karar verilmiş olmasına göre davacı vekilinin 584 parsel sayılı taşınmazın imar düzenlemesiyle oluşan 1613 ada 2 ve 3 no'lu parsellere ilişkin temyiz itirazları yerinde değildir.
+2-Davalı vekilinin önalım hakkına konu edilen payın bulunduğu 724 parsel hakkındaki istemin reddedilmesi üzerine vekalet ücretine ilişkin temyiz itirazlarına gelince:
+Önalım hakkına konu edilen 724 parselde davalı adına kayıtlı payın iptal ve tescili için açılan dava, tapuda gösterilen önalım bedelinin verilen kesin süre içinde davacı tarafından yatırmadığı gerekçesiyle reddedilmiştir. Bu parsele ilişkin mahkemece verilen hükmün davalı vekili tarafından vekalet ücretine yönelik temyiz edilmesi üzerine karar vekalet ücretine hasren bozulmuştur. Mahkemece bozma kararına uyulduğuna göre bozma kararı doğrultusunda işlem yapılarak vekalet ücreti hakkında karar vermek gerekirken bu parsel yönünden kararın kesinleştiğinden bahisle davalı yararına vekalet ücreti takdir edilmemesi doğru olmadığından hükmün bozulması gerekmiştir.
+SONUÇ: Hükmün yukarda 1 no'lu bentte yazılı nedenle hükmün 1613 ada 2 parsel ve 3 no'lu parsellere ilişkin kısmının ONANMASINA, 2 no'lu bentte yazılı nedenle 724 parsele yönelik kısmının vekalet ücretine hasren davalı yararına BOZULMASINA, onanan kısım için temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, bozulan kısım için istek halinde peşin alınan temyiz harcının temyiz eden davalıya iadesine, 18.04.2011 tarihinde oybirliğiyle karar verildi.
