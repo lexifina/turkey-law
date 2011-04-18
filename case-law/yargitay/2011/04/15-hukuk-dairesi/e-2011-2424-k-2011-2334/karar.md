@@ -1,0 +1,6 @@
+(Kapatılan)15. Hukuk Dairesi 2011/2424 E. , 2011/2334 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... 15. Asliye Hukuk Hakimliğince verilen 03.06.2010 gün ve 284-179 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Taraflar arasında eser sözleşmesi ilişkisi bulunmamaktadır. Eser sözleşmesi ilişkisi davalı ile dava dışı ... Apartmanı Yönetimi arasındadır. Davacı, davalının ... Apartmanı'nın boya ve badana işi için malzemeleri kendisinden satın aldığını, satım bedelinin bir kısmını ödemediğini iddia ederek, alacak istemiyle bu davayı açtığına ve taraflar arasındaki ilişki ticari satım akdine dayandığına göre, dosyanın temyiz incelemesini yapma görevi Yargıtay Yüksek 19. Hukuk Dairesi'ne aittir. Ancak, anılan Daire tarafından da gönderme kararı verilmiş olduğundan, temyiz incelemesini yapmakla görevli Dairenin belirlenmesi için dosyanın Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi gerekmiştir.
+SONUÇ: Açıklanan nedenlerle, temyiz incelemesini yapmakla görevli Daire'nin belirlenmesi için dosyanın Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 18.04.2011 gününde oybirliğiyle karar verildi.
