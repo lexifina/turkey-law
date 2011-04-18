@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/3359 E. , 2011/3145 K.
+
+"İçtihat Metni"
+
+Reşit mağdureyi zorla kaçırıp alıkoyma ve buna iştirak suçlarından sanıklar ..., ..., ..., ..., ..., ... ve ...’ın bozma üzerine yapılan yargılanmaları ve ayrıca zorla kaçırma suçundan hükümlü ... hakkında 5237 sayılı TCK.nun uygulanıp uygulanmayacağı ile ilgili yapılan değerlendirme sonunda; sanıklar ..., ..., ..., ..., ... ve ...’ın atılı suçtan mahkümiyetlerine, sanık ...’in beraetine, hükümlü ...’a 765 sayılı Kanuna göre verilen ceza lehine kabul edildiğinden uyarlama isteminin reddine dair, Nazilli Ağır Ceza Mahkemesinden verilen 24.01.2008 gün ve 2007/42 Esas, 2008/14 Karar sayılı hükmün Yargıtay’ca incelenmesi sanıklar ... ve ... müdafiileri, hükümlü ..., sanıklar ..., ..., ..., ... ile katılanlar vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükmün Dairemizin 12.07.2010 gün ve 2008/12451 Esas, 2010/6120 sayılı tevdi kararından sonra, 18.10.2010 tarihli dilekçeyle hükümlü ... tarafından da temyiz edilmesine rağmen tebliğnamede bu hususta görüş bildirilmediği anlaşıldığından, ek tebliğname düzenlenerek anılan noksanlığın ikmali için incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 18.04.2011 tarihinde oybirliğiyle karar verildi.
