@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2011/3974 E. , 2011/6632 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 4651 lira tazminatın faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece görevsizlik cihetine gidilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Dava, yol çalışması sırasında uğranılan zararın giderilmesi istemine ilişkindir. Mahkemece idari yargının görevli olduğu ve sulh mahkemesince idari yargıya görevsizlik kararı verilemeyeceği belirtilerek Asliye Hukuk Mahkemesinin görevli bulunduğuna karar verilmiştir. Köy muhtarlığının istemi üzerine davalı elemanları ve iş makinesiyle yapılan yol çalışmasında ağaçlara zarar verilmesi ve hafriyat yığılması nedeniyle tazminat istendiğine göre; davalının iş makinesi sahibi ve adam çalıştıran sıfatıyla haksız eylemden sorumlu olduğunun ileri sürüldüğü kabul edilmelidir. Böyle bir uyuşmazlığın ise adli yargı yerinde sonuçlandırılması gerekir. Müddeabihin miktarı gözetildiğinde sulh mahkemesi görevli bulunmaktadır. Sulh Hukuk Mahkemesinin görevli olduğu davalarda yargı yolu uyuşmazlığı çıkarmasına hukuki olanak bulunduğu, müddeabih itibariyle görevsiz bulunan Asliye Hukuk Mahkemesinin yargı yolu uyuşmazlığı çıkaramayacağı ve adli yargının görevli bulunduğu gözetilerek işin esasının incelenmesi gerekirken mahkemece görevsizlik kararı verilmesi bozma nedenidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 18.04.2011 tarihinde oybirliğiyle karar verildi.
