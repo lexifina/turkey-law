@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2010/22218 E. , 2011/6844 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Alınan rapor ve yapılan inceleme hüküm kurmaya elverişli değildir. Şöyle ki;
+1-Öncelikle dava konusu taşınmazın arsa mı, arazi mi olduğunun belirlenmesi gerekir. Bunun için de; taşınmazın değerlendirme tarihi olan 02.06.2008 gününde belediye imar planı içinde olup olmadığı, değilse belediye veya mücavir alan sınırları dahilinde bulunup bulunmadığı, belediye hizmetlerinden yaralanıp yararlanmadığı ve etrafının meskun olup olmadığı hususları Belediye Başkanlığından sorulup, alınacak yazı cevabına göre, taşınmazın vasfı belirlendikten sonra taşınmazın niteliğine göre oluşturulacak bilirkişi kurulu eşliğinde mahallinde keşif yapılarak, arsa ise Kamulaştırma Kanununun 11/1-g maddesi uyarınca yakın tarihte satışı yapılan emsallerle mukayese yapılarak, emsal ile dava konusu taşınmazın üstün ve eksik yönleri belirtilmek suretiyle dava konusu taşınmaz ile bilirkişi kurulunca emsal kabul edilecek taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından belirlenen 2009 yılı emlak vergisine esas olan m² değerleri de ilgili Belediye Başkanlığından istenip, dava konusu taşınmazın emsal taşınmazlara göre üstünlük oranı yönünden bilirkişi kurulu raporu da denetlenerek, tarım arazisi ise aynı Yasanın 11/1-g maddesi uyarınca taşınmazın olduğu gibi kullanılması halinde getireceği net gelirine göre bedel belirlenmek suretiyle hüküm kurulması gerekirken, eksik inceleme ile bedel takdiri,
+2-Elatma tarihinde mevcut olmayan yapının değerlendirmede dikkate alınamayacağı düşünülmeden yazılı şekilde fazla bedele hükmedilmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 18.04.2011 gününde oybirliğiyle karar verildi.
