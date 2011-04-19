@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/11674 E. , 2011/5186 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı konusu kalmayan davanın esası hakkında karar verilmesine yer olmadığına yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, ticari kredi sözleşmesinden kaynaklanan alacağın tahsili için girişilen icra takibine yönelik itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
+Davalı vekili, icra dosyasında gönderilen ödeme emrinin ... İcra hukuk Mahkemesinin 2009/176 Esas, 2009/157 Karar sayılı 03.07.2009 tarihli kararı ile İİK’nun 58/3.maddesine göre iptal edildiğini, alacaklı bankanın müvekkiline yeni bir ödeme emri tebliğ ettirmediğini, itirazın iptali davasının yasal ve hukuki şartlarının oluşmadığını belirterek davanın reddi ile %40 tazminatın davacıdan tahsilini istemiştir.
+Mahkemece yapılan yargılama, toplanan deliller neticesinde ödeme emrinin iptaline ilişkin icra mahkemesi kararının Yargıtay 12.Hukuk Dairesi tarafından 26.01.2010 tarihinde onandığı alacaklı banka vekilinin yeni bir ödeme emri gönderdiği, kredi sözleşmesinin kefili olan davalı ...’nın yeni ödeme emrini 21.12.2009 tarihinde tebellüğ ettiği, itirazın iptali davasının 19.10.2009 tarihinde açıldığı, bir başka ifade ile itirazın iptali davası açıldıktan sonra ödeme emrinin davalının şikayeti üzerine icra mahkemesince iptal edilmesi halinde itirazın iptali davasının konusunun kalmadığı gerekçeleri ile esas hakkında karar verilmesine yer olmadığına karar verilmiş, hüküm her iki taraf vekilince de davalı lehine hükmolunan vekalet ücretinin doğru olmadığı gerekçesi ile temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 19.04.2011 gününde oybirliğiyle karar verildi.
