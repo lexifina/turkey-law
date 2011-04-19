@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/1282 E. , 2011/4603 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Denizcilik İhtisas Mahkemesi
+
+Taraflar arasında görülen davada İstanbul Denizcilik İhtisas Mahkemesi’nce verilen 11.11.2008 gün ve 2006/327-2008/350 sayılı kararı onayan Daire’nin 01.11.2010 gün ve 2009/4486-2010/11050 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, dava dışı sigortalı Ram Dış Tic.A.Ş.'ne ait 108 kutu içindeki fırın emtiasının davalı şirket tarafından Kaptan Ergin adlı gemi ile İstanbul’dan Fransa’ya nakliyesinin gerçekleştirildiğini, varış noktasında yükün boşaltılmasının ardından bir kısım emtianın eksik olduğunun tespit edilmesi ile müvekkili şirket tarafından 8.789,62 Euronun sigortalıya ödendiğini ileri sürülerek, 14.032 TL nın rucuan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, müvekkili şirketin, nakliyeci olmadığını ve forwarder olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, toplanan kanıtlara göre, dosya içinde mevcut konişmento içeriği itibari ile davalının, nakliyecinin namına imzasının bulunduğu, deniz taşımasının CMA-CGM, kara taşımasının ise ADN firmalarınca gerçekleştirildiği, taraflar arasında alt - asıl taşıyan ilişkisinin bulunmadığı, bu şekilde davalının forwarder olup sorumluluğunun kendi faaliyet alanına ilişkin kusuru ile sınırlı olduğu, davaya konu olayda zararın kara taşımacılığı sırasında meydana geldiği gerekçesiyle davanın husumet yönünden reddine dair tesis ettiği karar, davacı vekilinin temyizi üzerine, Dairemizce onanmıştır.
+Davacı vekili, karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 38,20 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 185,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 19.04.2011 tarihinde oybirliğiyle karar verildi.
