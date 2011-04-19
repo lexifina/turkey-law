@@ -1,0 +1,11 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/1970 E. , 2011/5352 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar vekillerince temyiz edilmiştir.
+
+Y A R G I T A Y K A R A R I
+
+1-Dava açılırken davacı taraftan başlangıçta alınması gereken başvuru harcı ve peşin harcın alınmadığı belirlenmiştir. Bu nedenle davacı idareden alınması gereken başvurma harcı ve peşin harcın alınarak, alındığına ilişkin belgenin,
+2-İlçe Tarım Müdürlüğünden nar ve zeytin ürünlerinin 2009 yılına ait dekara ortalama verim, ortalama üretim gideri ve kg satış fiyatının bildirildiği resmi veriler getirtilip,
+Dosyaya konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 19.04.2011 gününde oybirliğiyle karar verildi.
