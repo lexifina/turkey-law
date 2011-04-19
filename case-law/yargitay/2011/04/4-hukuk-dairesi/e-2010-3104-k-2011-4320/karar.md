@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2010/3104 E. , 2011/4320 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vd vekili Avukat ... tarafından, davalı ... vd aleyhine 01/07/2008 gününde verilen dilekçe ile muvazaa nedeniyle miras payına düşen kamulaştırma bedelinin tahsilinin istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kabulüne dair verilen 05/11/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılar vekilleri tarafından süresi içinde istenilmekle, daha önceden belirlenen 19/04/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davalılardan ... vdl vekili Avukat ... ve ... vekili Avukat ... ile karşı taraftan davacılar vekili Avukat ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Uyuşmazlık muris muvazaasına ilişkin alacak istemine ilişkin olduğundan ve uyuşmazlığın temelini incelemeye 1. Hukuk Dairesi görevli olduğundan temyiz inceleme görevi Yargıtay Yasası’nın 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 1. Hukuk Dairesine aittir. Anılan dairecede görevsizlik kararı verildiğinden olumsuz görev uyuşmazlığının çözümü için dosyanın Yargıtay Hukuk Daireleri Başkanlar Kuruluna gönderilmesi gerekir.
+SONUÇ: Açıklanan nedenlerle, dosyanın Yargıtay Hukuk Daireleri Başkanlar Kuruluna gönderilmesine 19/04/2011 gününde oybirliğiyle karar verildi.
