@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2008/17613 E. , 2011/4354 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4208 Sayılı Kanuna Aykırılık
+HÜKÜM : Kamu davasının 765 sayılı TCK.nun 102/4, 104/2 maddeleri uyarınca ortadan kaldırılmasına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklar hakkında karapara aklama suçundan kamu davası açıldığı, eylemin subutu halinde suç tarihi itibariyle 4208 sayılı yasanın 7.maddesi, karar tarihi itibariyle 5237 sayılı TCK.nun 282. maddesi kapsamında kalacağı gözetilerek yapılan incelemede;
+Sanıklara atılı suçun, dava zamanaşımı süresinin, suç tarihi itibariyle 10 yıl olduğuna dair 4208 sayılı yasanın 8.maddesindeki düzenlemenin 18.10.2006 tarihinde 5549 sayılı kanunun 26.maddesi uyarınca yürürlükten kaldırıldığı ancak 18.10.2006 tarihinden önce, 1.6.2005 günü yürürlüğe giren 5252 sayılı yasanın 12/b.maddesi ile 765 sayılı TCK.nun yürürlükten kaldırılıp, yerine 1.6.2005 tarihinden itibaren 5237 sayılı TCK.nun yürürlüğe girdiği cihetle, olayda dava zamanaşımı süresinin anılan yasanın 66 ve 67.maddelerine göre belirleneceği, uygulanması gereken ve sanık lehine olan 5237 sayılı TCK.nun 66/1-e maddelerinde öngörülen 8 yıllık asli dava zamanaşımının karar tarihi itibari ile dolmadığı anlaşılmakla hükmün 5320 Sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 Sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak sanıkların sorgularının yapıldığı 18.04.2002, 01.07.2002, 21.10.2002 ve 22.10.2002 tarihleri itibariyle temyiz inceleme gününe kadar 5237 sayılı TCK.nun 66/1-e maddelerinde öngörülen 8 yıllık asli dava zamanaşımı gerçekleştiğinden davanın 5237 ayılı TCK. nun 66/1-e maddesi uyarınca DÜŞÜRÜLMESİNE, 19.04.2011 günü oybirliğiyle karar verildi.
