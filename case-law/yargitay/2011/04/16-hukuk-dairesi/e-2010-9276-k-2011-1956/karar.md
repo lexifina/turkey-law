@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/9276 E. , 2011/1956 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 2. İCRA MAHKEMESİ
+
+Ticareti terk hükümlerine muhalefet etmek suçundan sanıklar B.. A.. ve A.. A..'ün ayrı ayrı beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma ve düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Müşteki vekilinin 26.8.2008 tarihinde yapılan hacizden sonra 6.1.2009 tarihinde icra müdürlüğünde yaptığı işlem sırasında sanıkların ticareti terk ettiğini öğrenmesine rağmen, İİK'nun 347. maddesinde belirtilen üç aylık süre geçtikten sonra 29.9.2009 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde sanıkların beraatine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanıkların beraatine" ifadesi çıkarılarak yerine "....İİK’nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle 5320 sayılı Kanun’un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’nun 322. maddesi gereğince hükmün istem gibi düzeltilerek ONANMASINA, 19.04.2011 gününde oybirliği ile karar verildi.
