@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2009/41753 E. , 2011/8249 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Kumar oynanması için yer ve imkan sağlamak
+HÜKÜM : MAHKUMİYET
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın daha önce kasıtlı bir suçtan mahkum olduğu anlaşıldığından hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için aranan 5271 sayılı CMK.’nun 231/6.maddesinin a bendinde yazılı “ kasıtlı bir suçtan mahkum olmama ” koşulunun bulunmaması nedeniyle sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+Sanığın adli sicil kaydına göre mükerrir olduğunun gözetilmemesi, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Suç tutanağı içeriği ile tutanak tanıklarının ifadeleri, Adli ve Önleme Aramaları Yönetmeliğindeki düzenlemeler karşısında mahkemenin kabul ve uygulamasında hukuka aykırılık görülmediğinden tebliğnamedeki bozma düşüncesine katılınmamıştır.
+Yapılan duruşmaya toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün isteme aykırı olarak ONANMASINA, 19.04.2011 gününde oybirliğiyle karar verildi.
