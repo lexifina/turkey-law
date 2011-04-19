@@ -1,0 +1,7 @@
+(Kapatılan)14. Hukuk Dairesi 2011/446 E. , 2011/5215 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili tarafından, davalı ... aleyhine 19.11.2003 gününde verilen dilekçe ile gayrimenkul satış vaadi sözleşmesine dayalı tapu iptali tescil; birleşen davada davacılar ... vd. tarafından davalı ... aleyhine 19.11.2003 günlü dilekçe ile gayrimenkul satış vaadi sözleşmesine dayalı tapu iptali ve tescil istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 06.10.2010 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi asıl ve birleşen dava davacıları vekili tarafından istenilmekle, tayin olunan 19.04.2011 günü için yapılan tebligat üzerine temyiz eden davacılar vekili Av. ... ile karşı taraf davalılar vekili Av.... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Yerel mahkemece uyulan Dairemiz bozma ilamı doğrultusunda hüküm kurulmuş olmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 825,00 TL Yargıtay duruşma vekalet ücretinin asıl ve birleşen dava davacılarından alınarak davalılara verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, 19.04.2011 tarihinde oybirliği ile karar verildi
