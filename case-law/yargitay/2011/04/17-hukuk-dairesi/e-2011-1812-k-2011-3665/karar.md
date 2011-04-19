@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2011/1812 E. , 2011/3665 K.
+
+"İçtihat Metni" Davacı 3.kişi ... ile davacı alacaklı ..., borçlu ... aralarındaki dava hakkında Antalya 5.İcra Hukuk Mahkemesinden verilen 19.11.2009 gün ve 2009/666-2009/1329 sayılı hükmün Dairenin 25.10.2010 gün ve 2010/3526-8729 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı alacaklı ve davacı 3.kişi tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HYUY’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 185,00'er TL para cezasının davalı alacaklı ve davacı 3.kişiden ayrı ayrı alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümleri yazılı 2,70 TL kalan red harcının karar düzeltme isteyen davalı alacaklı ve davacı 3.kişiden alınmasına 19.4.2011 tarihinde oybirliğiyle karar verildi.
