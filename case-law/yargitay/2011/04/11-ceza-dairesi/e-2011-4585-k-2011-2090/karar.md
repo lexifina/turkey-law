@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/4585 E. , 2011/2090 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : ...: 765 sayılı TCK'nun 503/1, 65/3, 522, 81/1, 36, 647/4, 5 maddeleri gereğince 3 Kez 1.204.00 YTL adli para cezası ile cezalandırılmasına;sanığa verilen aynı neviden adli para cezalarının TCK'nun 72. maddesi gereğince toplanarak sonuç ve toplam olarak 3.612.00 YTL adli para cezası ile cezalandırılmasına, taksitlendirilmesine, gecikme zammı uygulanmasına, müsaderesine ilişkin.
+
+5237 Sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Kanunun 9. madde hükümleri karşısında; sanıklara yüklenen “dolandırıcılık” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. maddesinde öngörülen asli dava zamanaşımının, en son kesici işlem olan 4.4.2006 günlü mahkumiyet tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde verilen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının gerçekleşen zamanaşımları nedeniyle 765 sayılı TCK.nun 102/4. maddesi uyarınca ORTADAN KALDIRILMASINA, 19.04.2011 gününde oybirliği ile karar verildi.
