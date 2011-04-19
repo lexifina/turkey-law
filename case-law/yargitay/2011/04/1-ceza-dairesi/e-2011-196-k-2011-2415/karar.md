@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/196 E. , 2011/2415 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten, ... ile ...'ı hayati tehlike yaratacak şekilde yaralamaktan, ...'yı kasten yaralamaktan sanık ..., ... ile ...'ı kasten yaralamaktan sanık ..., ... ile ...'ı yaralamaktan sanık ...'un yapılan yargılanmaları sonunda: Hükümlülüklerine, ... ve ...'a yönelik eylemi nedeniyle sanık ...'ın beraatine ilişkin (İSKENDERUN) Ağır Ceza Mahkemesinden verilen 06/11/2009 gün ve 130/496 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı, sanık ... müdafii, katılan sanıklar ... ile ... vekili taraflarından istenilmiş, sanık ... müdafii duruşma da talep etmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanık ... hakkında duruşmalı, diğer sanıklar ile müdahilin temyizleri üzerine incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Katılanlar vekilinin, yasal süre içinde verdiği 09/11/2009 tarihli temyiz delikçesinin kapsamı değerlendirildiğinde; sanık ... hakkındaki beraat hükümlerinin de temyiz edildiği dosya kapsamından anlaşılmakla, tebliğnamede hakkında görüş bulunmayan bu sanıkla ilgili olarak ek tebliğname düzenlenmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 19/04/2011 gününde oybirliği ile karar verildi.
+
+19/04/2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'un huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat .... 'un yokluğunda 21/04/2011 gününde usulen ve açık olarak anlatıldı.
