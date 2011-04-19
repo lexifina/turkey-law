@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/9015 E. , 2011/1923 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 2. İCRA MAHKEMESİ
+
+Alacaklısını zarara uğratmak kasdiyle mevcudunu eksiltmek suçundan sanık M.. Y..'ın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, yapılan yargılama ve uygulamada isabetsizlik bulunmadığına, ... 7.İcra Müdürlüğünün 30.3.2009 tarih ve 2009/654 takip sayılı dosyasındaki borcun nedeninin 29.12.2008 tanzim ve 20.1.2009 vade tarihli senet olmasına ve ... Emniyet Müdürlüğünün 17.3.2009 tarihli yazılarına göre de sanığa ait yedi ayrı aracın 29.05.2007–5.12.2008 tarihleri arasında üçüncü kişilere satıldığının bildirilmesi karşısında, suça konu araçların borcun doğumundan önce satılması nedeniyle atılı suçun oluşmadığının anlaşılmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün İİK.’nun 366. maddesi uyarınca isteme aykırı olarak ONANMASINA, 19.04.2011 gününde oybirliğiyle karar verildi.
