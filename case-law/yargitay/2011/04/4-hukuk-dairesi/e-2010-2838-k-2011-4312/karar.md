@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2010/2838 E. , 2011/4312 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve Ondokuz Mayıs Üniversitesi Rektörlüğü aleyhine 14/05/2009 gününde verilen dilekçe ile haksız eylem nedeniyle tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın reddine dair verilen 22/12/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 19/04/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacı asil ... ve vekili Avukat ... ile karşı taraf davalılardan ... vekili Avukat ... geldiler, diğer davalı Ondokuz Mayıs Üniversitesi Rektörlüğü adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalılardan ... yararına takdir olunan 825.00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine 19/04/2011 gününde oybirliğiyle karar verildi.
