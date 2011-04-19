@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/1115 E. , 2011/2382 K.
+
+"İçtihat Metni"...'i kasten öldürmekten sanıklar ... ile ..., izinsiz silah taşımaktan adıgeçen sanık ...'in bozma üzerine yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 18/03/2010 gün ve 34/53 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten insan öldürmek, sanık ... hakkında kasten insan öldürmek ve 6136 sayılı Kanuna muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmadan sonra kurulan hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiilerinin ağır tahrikin varlığına, 5237 sayılı TCK.nun 50. ve 51. maddelerinin uygulanmamasına vesaireye yönelen, sanık ... müdafiinin sübuta, ağır tahrikin varlığına vesaireye yönelen, katılanlar vekilinin tasarlamanın varlığına, suç vasfına, ağır tahrik ve takdiri indirim hükümlerinin uygulanmasına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi hükümlerin tebliğnamedeki düşünceye uygun olarak (ONANMASINA), 19/04/2011 gününde oybirliği ile karar verildi.
