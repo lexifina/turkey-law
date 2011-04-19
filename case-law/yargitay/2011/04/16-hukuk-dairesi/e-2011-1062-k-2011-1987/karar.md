@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/1062 E. , 2011/1987 K.
+
+"İçtihat Metni"MAHKEMESİ : ALANYA KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden H.. Y.. vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelen tarafın sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... ada ... parsel sayılı 3232.15 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle ...oğlu H.. Y.. adına; ... ada ... parsel sayılı 3938.75 m2 yüzölçümündeki taşınmaz, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu M.. Y.. adına tespit edilmiştir. Davacı ... oğlu H.. Y.., yasal süresi içinde kendisine ait olan ... ada ... parsel sayılı taşınmaza dahil olması gereken 750 m2 yerin ... ada ... parsel sayılı taşınmaz içinde ve 566 m2 yerin ... ada ... parsel sayılı taşınmaz içinde tespit edildiği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli ... ada ... ve ... parsel sayılı taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 19.04.2011 gününde oybirliği ile karar verildi.
