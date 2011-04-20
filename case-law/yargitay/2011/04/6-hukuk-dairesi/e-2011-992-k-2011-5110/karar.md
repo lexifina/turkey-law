@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/992 E. , 2011/5110 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Tebligat Kanununun 10.maddesine göre tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır.
+Tebligat Kanununun 35/1.fıkrası ile kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılan kimseye, adresini değiştirdiği takdirde yeni adresini hemen tebliğ yaptıran kaza merciine bildirme yükümlülüğü getirilmiş, adresini değiştiren kimse yenisini bildirmediği ve yeni adres tebliğ memurunca da tespit edilemediği takdirde tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılarak tebliğ işleminin yapılacağı öngörülmüştür (T.K.35/2). Olayımızda davalılar ..........ve ...’e gönderilen duruşma gün ve saatini bildirir dava dilekçeleri “Kumkapı Sahil Yoku Balıkçılar Sok. No:76 Aksaray” adresinde usulüne uygun şekilde tebliğ edilmiştir. Hüküm ise adı geçen davalıların bilinen eski adreslerini değiştirdikleri tespit edilemeden farklı bir adres esas alınarak Tebligat Kanununun 35.maddesine göre tebliğ edilmiştir. Bu nedenle hükmün tebliğine ilişkin tebligat geçersizdir. Davalılar Sıtkı Aslan ve ...’e hükmün bilinen son adresleri itibariyle yöntemine uygun şekilde tebliğ edilerek temyiz süresinin beklenilmesi ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.4.2011 tarihinde oybirliğiyle karar verildi.
