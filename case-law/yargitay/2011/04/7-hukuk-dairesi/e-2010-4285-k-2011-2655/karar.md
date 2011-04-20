@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/4285 E. , 2011/2655 K.
+
+"İçtihat Metni"
+1-Davacı ... adına aynı çalışma alanı içerisinde kayıtsız ve belgesizden kazandırıcı zamanaşımı zilyetliği yoluyla başkaca taşınmaz mal tespit ya da tescil edilip edilmediği Kadastro Müdürlüğü, Tapu Sicil Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorulup saptanmalı, tespit edilen taşınmazlar varsa sözü edilen taşınmazların onaylı tespit tutanak örnekleri ile varsa dayanak tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden,
+2-Davalı Hazine'nin tutunduğu 20.05.1992 tarih 4 sayılı tapu kaydının oluşturulmasına esas alınan kayıt ve belgeler ile varsa dayanağı haritasının Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.04.2011 gününde oybirliği ile karar verildi.
