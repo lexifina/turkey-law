@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/2258 E. , 2011/2426 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten sanıklar ... ile ...'ın bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (KONYA) Birinci Ağır Ceza Mahkemesinden verilen 22.04.2010 gün ve 109/168 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'ın maktul Veli'ye yönelik kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar ... ve ... müdafiilerinin usule, eksik incelemeye, yasal savunma şartlarının oluştuğuna, sanıklar hakkında 5237 sayılı TCK.nun 27 maddesinin uygulanması gerektiğine, tahrikin derecesine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanıklar ... ve ... hakkında verilen cezaların miktarına ve tutuklulukta geçen sürelere göre sanıklar ... ve ...'nın tahliye istemlerinin reddine 20.04.2011 gününde oybirliği ile karar verildi.
