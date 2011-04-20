@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/585 E. , 2011/4726 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... Köyü 106 ada 48 ve 56, Seyitaliler Köyü 106 ada 153 ve 157 parsel sayılı taşınmazlar, Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Asliye Hukuk Mahkemesinde davacı tarafından açılmış olan mülkiyetin tespiti davası, yargılama sırasında kadastro tespiti başlaması ve çekişmeli taşınmazlara tutanak düzenlenmesi nedeniyle, görevsizlik kararı verilerek Kadastro Mahkemesine devredilmiştir. Mahkemece dava konusu taşınmazların ... Genel Müdürlüğü adına tesciline, kamulaştırma öncesinde mülkiyetin davacıya ait olduğunun tespitine karar verilmiş, hüküm davalılar Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu yapılmamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacı yararına 3402 sayılı Yasanın 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 20.04.2011 gününde oybirliği ile karar verildi.
