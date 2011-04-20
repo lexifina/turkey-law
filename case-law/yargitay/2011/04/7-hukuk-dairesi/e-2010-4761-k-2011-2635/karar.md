@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/4761 E. , 2011/2635 K.
+
+"İçtihat Metni"
+Hükme esasa alınan Fen Bilirkişisi ... tarafından düzenlenen bila tarihli rapor içeriğinde, dava konusu taşınmazın Marmaris Kadastro Mahkemesinin 1996/11-2001/16 E.K. Sayılı dava dosyasında esas alınan haritada yerinin işaretlendiği belirtilmiş ise de; anılan haritaya rastlanmamıştır. Uzman bilirkişi ... tarafından düzenlenen rapor ve haritanın tüm ekleriyle birlikte dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.04.2011 gününde oybirliği ile karar verildi.
