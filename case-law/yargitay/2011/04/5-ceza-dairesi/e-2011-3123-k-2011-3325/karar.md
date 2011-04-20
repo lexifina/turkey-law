@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/3123 E. , 2011/3325 K.
+
+"İçtihat Metni"
+
+Kasten öldürmeye teşebbüs, suç üstlenme, suç işlemek amacıyla örgüt kurmak ve 6136 sayılı Kanuna muhalefet suçlarından sanıklar ..., ..., ..., ... ve ...’un yargılanmaları sırasında; Samsun 1. Ağır Ceza Mahkemesiyle, Ankara 12. Ağır Ceza Mahkemesi (CMK.nun 250. maddesi ile görevli) arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamelerde olayların anlatılış şekline ve Ankara 12. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesi ile görevli) birleştirmeye muvafakat vermeme gerekçesine göre davaların birlikte yürütülmesinde yarar görülmediğinden Samsun 1. Ağır Ceza Mahkemesinin 2009/335 Esas sayılı dava dosyası ile, Ankara 12. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesi ile görevli) 2010/93 Esas sayılı dava dosyalarının BİRLEŞTİRİLMELERİNE YER OLMADIĞINA, Samsun 1. Ağır Ceza Mahkemesinin 19.10.2010 gün ve 2009/335 E. 2010/211 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların kendi esasları üzerinden ayrı yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20.04.2011 gününde oybirliğiyle karar verildi.
