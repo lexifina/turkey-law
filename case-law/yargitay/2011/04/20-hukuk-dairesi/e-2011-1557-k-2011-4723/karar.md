@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/1557 E. , 2011/4723 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+KATILAN DAVACI: ORMAN YÖNETİMİ
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında....Köyü 159 ada 100 ve 105 parsel sayılı sırasıyla 2145,85 m2 ve 761,43 m2 yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliğiyle davalı adına tesbit edilmiştir. Davacı Hazine, taşınmazın kayıp ve yitik kişilerden Hazineye kalan devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla Andırın Kadastro mahkemesine dava açmış ancak askı ilan süresi içinde dava açılmadığı gerekçesiyle .... kadastro mahkemesince verilen görevsizlik kararı üzerine davacı yanın başvurusu ile dosya Sulh Hukuk Mahkemesine gönderilmiş, Orman Yönetimi ise orman savı ile davaya katılmıştır. Mahkemece, davacı Hazinenin davasının reddine, katılan davacı ... Yönetiminin davasının kabulüne ve dava konusu .... köyü, 159 ada 100 ve 105 parsel sayılı taşınmazların davalı Duran oğlu ... adına olan tapu kayıtlarının iptali ile orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, devletin hüküm ve tasarrufu altında olan yer ve orman iddiasına dayalı tapu iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 3402 Sayılı Yasanın 4. maddesi hükmüne göre yapılarak, 27/08/2008 ila 25/09/2008 tarihleri arasında sonuçları ilan edilerek kesinleşmiş ve çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazların orman sayılan yerlerden olduğu anlaşıldığına ve Hazinenin dayandığı tapu kaydının keşfen yapılan uygulamada mahalline uymadığı belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 20/04/2011 gününde oybirliği ile karar verildi.
