@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/6620 E. , 2011/2461 K.
+
+"İçtihat Metni"Adam öldürmeye teşebbüs ve izinsiz silah taşımak suçlarından sanık ... hakkında verilen ve temyiz edilmeksizin kesinleşen hükme karşı 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 81, 35, 29, 62, 6136 sayılı Kanunun 13/1, 59. Maddeleri gereğince hükümlülüğüne dair (KOCAELİ) Birinci Ağır Ceza Mahkemesinden verilen 24.03.2010 gün ve 66/92 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+1- 5335 Sayılı Kanunun 22. maddesiyle 5083 Sayılı Türkiye Cumhuriyeti Devletinin Para Birimi Hakkında Kanunun 2. maddesine eklenen ve 01.05.2005 tarihinde yürürlüğe giren yasa uyarınca, sanık hakkında 6136 Sayılı Yasaya aykırılık suçundan, uyarlama yapılmasında isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+2- Hükümlü hakkında 765 Sayılı TCK.nun 448, 62, 51/1, 59 ve 6136 sayılı Yasanın 13/1, 765 sayılı Yasanın 59. Maddeleri uyarınca kurulup, temyiz edilmeksizin kesinleşen hükümlerden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu kurulan hükümlerde isabetsizlik görülmemiş olduğundan, hükümlü müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 20.04.2011 gününde oybirliği ile karar verildi.
