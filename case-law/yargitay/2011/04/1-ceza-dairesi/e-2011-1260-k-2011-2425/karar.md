@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/1260 E. , 2011/2425 K.
+
+"İçtihat Metni"Yaralama ve izinsiz silah taşımak suçlarından sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak uyarlama talebinin reddine dair (SİİRT) Ağır Ceza Mahkemesinden verilen 22.04.2010 gün ve 63/86 sayılı karara karşı aynı mahkemeden verilen temyiz talebinin reddine ilişkin 15.06.2010 gün ve 63/86 sayılı ek kararın Yargıtay’ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Sanık tarafından Siirt Noterliğinin 24.05.2001 tarih ve 4589 yevmiye no.lu vekaletnamesi ile vekil tayin edilen sanık müdafii Avukat ... ’in 22.04.2010 tarihinde yüzüne karşı verilen kararı, CMUK.nun 310.maddesi uyarınca yasal süre olan "bir haftalık" süre dolduktan sonra 14.06.2010 tarihinde temyiz ettiği, mahkemece 15.06.2010 tarih ve 2010/63-86 sayılı ek karar ile "yasal süresinden sonra yapılan temyiz talebinin reddine" karar verildiği anlaşılmakla, temyiz talebinin reddine ilişkin ek kararda bir isabetsizlik görülmediğinden, sanık müdafiinin red kararına yönelik temyiz itirazlarının reddiyle, usul ve yasaya uygun olan mahkemece verilen 15.06.2010 tarihli temyiz talebinin reddine ilişkin kararın tebliğnamedeki düşünce gibi ONANMASINA, hükümlü müdafiinin infazın durdurulması talebinin reddine 20.04.2011 gününde oybirliği ile karar verildi.
