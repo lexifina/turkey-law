@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/164 E. , 2011/2424 K.
+
+"İçtihat Metni"Davacılar 1-..., 2-... ile davalı ... Kardeşler İnş. Eml. Nak. Taş. Gıda Turz. Tic. Ltd. Şti. arasındaki davadan dolayı ... (...) Asliye Hukuk Hakimliğince verilen 14.07.2009 gün ve 2008/408-2009/480 sayılı hükmün duruşmalı olarak temyizen tetkiki davacılar vekili tarafından istenmiş olmakla duruşma için tayin edilen günde taraf vekilleri yapılan tebligata rağmen gelmediklerinden incelemenin evrak üzerinde yapılmasına karar verildikten sonra dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+- K A R A R -
+İncelenmesine gerek görüldüğünden, ... (...) ilçesi ... mevkii, ... ada, ... parsel nolu taşınmaza ilişkin ilk tesisinden itibaren tüm intikallerini gösterir şekilde tapu kayıtlarının ve kat irtifakının kurulmasına ilişkin belge örneğiyle, kat irtifakının kurulmasından sonra oluşan tüm bağımsız bölümlerin maliklerini ve intikallerini de gösterir şekilde tapu kayıtlarının ilgili Tapu Sicil Müdürlüğü'nden getirtilerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.04.2011 gününde oybirliğiyle karar verildi.
