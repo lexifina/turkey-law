@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2007/14568 E. , 2011/3374 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanık ... ...’ın yapılan yargılanması sonunda; mahkümiyetine dair, Yozgat Ağır Ceza Mahkemesinden verilen 03/05/2006 gün ve 2000/116 Esas, 2006/118 Karar sayılı hükmün sanık müdafii tarafından süresi içinde temyiz edilmesi üzerine; dava evrakı Yargıtay C.Başsavcılığının 06/12/2007 günlü tebliğnamesiyle Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... ile birlikte yargılanan sanık A...'a CMK.nun 150/3. maddesi uyarınca mahkemenin istemi üzerine baro tarafından müdafi görevlendirildiği, sanık Ali Suat hakkında kurulan mahkümiyet hükmünün sanığın yokluğunda verilip müdafiye tebliğ edildiği gibi müdafice temyiz olunmadığı, ancak Yargıtay Ceza Genel Kurulu'nun 18/03/2008 gün ve 2008/9-7 Esas, 2008/56 Karar sayılı ilamında da vurgulandığı üzere; kendisine atanan zorunlu müdafiiden sanığın haberdar edilmesi gerektiği halde bu hususun yerine getirilmediği anlaşıldığından, sanık Ali Suat'ın yokluğunda verilen hükmün kendisine tebliği ile tebellüğ belgesi ve verdiği taktirde temyiz dilekçesinin eklenmesinden, yine temyizi halinde ek tebliğname de düzenlendikten sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 21/04/2011 tarihinde oybirliğiyle karar verildi.
