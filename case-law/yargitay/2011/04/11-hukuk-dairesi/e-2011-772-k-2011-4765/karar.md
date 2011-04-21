@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2011/772 E. , 2011/4765 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı İstanbul 1. Fikri ve Sınai Haklar Hukuk Mahkemesi’nce verilen 09.03.2010 gün ve 2009/167-2010/41 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dosyanın heyetçe incelenmesinde, mahkemece davanın husumet yönünden reddine, taklit markaları taşıyan ürünlerin yayın ve satışının önlenmesine dair kararın taraf vekilince temyizi üzerine Dairemizin 09.04.2009 gün 14937/4283 sayılı ilamı ile karar davacı yararına bozulmuştur. Mahkemece önceki kararda direnilmiştir. Kararın davacı tarafça temyizi üzerine YHGK’nun 15.12.2010 gün 2010/11-588 E ve 2010/658 K sayılı karar ile direnme kararının yeni hüküm olduğu gerekçesiyle dosyanın Dairemize gönderilmesine karar verilmiş ve HGK kararına karşı karar düzeltme yolu açık olduğundan dosya mahalli mahkemesine gönderilmiş ise de, mahkemece dosya 12.01.2011 tarihli yazı ile Dairemize gönderilmiştir. HGK’nun mahkemenin direnme kararının yeni hüküm olduğuna dair kararına karşı da karar düzeltme yolu açık olduğundan (HUMK 442/A-I) mahkemece HGK’nun 15.12.2010 gün 2010/11 -588/658 sayılı kararın taraflara tebliğ edilerek, tarafların karar düzeltme hakkını kullanmaları için gerekli sürenin beklenilerek karar düzeltme hakkı kullanıldığı takdirde dosyanın HGK Başkanlığına gönderilmesi, aksi takdirde dosyanın Dairemize gönderilmesi için dosyanın mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle anılan eksikliğin yerine getirilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.04.2011 tarihinde oybirliğiyle karar verildi.
