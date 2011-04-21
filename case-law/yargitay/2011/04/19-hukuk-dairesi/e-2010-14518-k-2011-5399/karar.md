@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2010/14518 E. , 2011/5399 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmasız, davacı vekilince de duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalı vek.Av....ün gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+Davacı vekili, davalı bankanın kredi alacağını vadesinden önce yüksek kurdan tahsil ederek müvekkilini zarara uğrattığını, ayrıca erken kredi kapama tazminatı adı altında para tahsil ettiğini, bu miktarların tahsili amacıyla yapılan takibin vaki itiraz üzerine durduğunu belirterek itirazın iptaline, takibin devamına, davalının % 40 oranında tazminata mahkum edilmesine karar verilmesini talep etmiştir.
+Davalı vekili, taraflar arasında yapılan temlik sözleşmesi ile temlik edilen davalı üzerinde bankanın mahsup hakkı olduğunu, teminat amaçlı bir temlik yapılmadığını, spot kredi olarak verilmesi ve borcun erken ödenmesi dolayısıyla erken ödeme maliyeti tahsil edildiğini belirterek davanın reddini savunmuştur.
+Mahkemece, birbirini teyid eden iki bilirkişi kurulu raporuna göre, davanın kısmen kabulüne, alacağın yargılamayı gerektirmesi nedeniyle icra inkar tazminatı isteminin reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekilleri Yargıtay duruşmasında hazır bulunan taraflar yararına takdir edilen 825.00.-TL.duruşma vekalet ücretinin birbirlerinden alınarak birdiğerine ödenmesine, aşağıda yazılı onama harcının temyiz edenlerden davalıdan alınmasına, davacının fazla ödediği peşin harcın istek halinde iadesine, 21.4.2011 gününde oybirliğiyle karar verildi.
