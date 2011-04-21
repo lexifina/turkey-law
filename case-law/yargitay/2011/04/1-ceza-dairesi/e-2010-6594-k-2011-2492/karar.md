@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/6594 E. , 2011/2492 K.
+
+"İçtihat Metni"...'ü kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: hükümlülüğüne ilişkin (GEBZE) Ağır Ceza Mahkemesinden verilen 11/02/2011 gün ve 283/36 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı sanık müdafii ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık hakkında duruşmalı, C.Savcısı ile müdahilin temyizleri üzerine incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın kasten öldürme ve 6136 sayılı Kanuna aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliklerini tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, katılan ... vekilinin bir nedene dayanmayan, C.Savcısının haksız tahrik hükümlerinin uygulanmaması gerektiğine, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede meşru savunmaya, meşru savunmada sınırın aşıldığına, suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanığın tutuklulukta geçirdiği süre. hükmolunan ceza miktarları dikkate alındığında müdafiinin tahliye talebinin reddine, 21/04/2011 gününde oybirliği ile karar verildi.
+21/04/2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'un huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii avukat ...'nin yokluğunda 28/04/2011 gününde usulen ve açık olarak anlatıldı.
