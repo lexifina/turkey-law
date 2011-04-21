@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/7548 E. , 2011/2469 K.
+
+"İçtihat Metni"Taksirle ...'ı öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne, diğer sanık ...'ın beraatine ilişkin (...) Ağır Ceza Mahkemesinden verilen 26/02/2009 gün ve 125/28 sayılı hükmün Yargıtay’ca incelenmesi sanık ... müdafii ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in, taksirle öldürme ve 6136 sayılı Kanuna aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliklerini tayin, tüm suçlar bakımından takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, sanık ...'in taksirle öldürme suçunda, hakkında elde edilen delillerin hükümlülüğüne yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek, mahkemece kabul ve takdir kılınmış olup, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, katılanlar vekilinin eksik soruşturmaya, her iki sanığın kasten öldürme suçundan cezalandırılması gerektiğine yönelen, sanık ... müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 21/04/2011 gününde oybirliği ile karar verildi.
