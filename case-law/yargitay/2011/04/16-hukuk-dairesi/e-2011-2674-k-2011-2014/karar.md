@@ -1,0 +1,21 @@
+(Kapatılan)16. Hukuk Dairesi 2011/2674 E. , 2011/2014 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVACILAR : ..., ..., ...
+DAVALILAR : ... VE ARKADAŞLARI
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında genel kadastro ile oluşan tapunun, tapu kaydına dayanarak açılan iptali davası sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında 103 ada 6 parsel sayılı 49.250 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle eşit paylarla davalılar..., ... ve ... adlarına, 161 ada 2 parsel sayılı 136.600 metrekare yüzölçümündeki taşınmaz ise tapu kaydı, harici satın alma, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle dava dışı... ..., ... ve ... ... adlarına tespit ve tescil edilmiştir. Davacılar ..., ... ve ..., tapu kaydı ve harici satın alma iddiasına dayanarak çekişmeli 103 ada 6 sayılı parselin tamamının, 161 ada 2 sayılı parselin ise 1/3 payının adlarına tescili istemi ile dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılardan ... vekili ve davacı ... mirasçısı ... ile ... mirasçısı ... tarafından temyiz edilmiştir.
+I- Davacı ... mirasçısı... mirasçısı ...’a kararın tebliğ edildiği tarih olan 24.02.2011 tarihi ile temyiz tarihi olan 15.03.2011 arasında Hukuk Usulü Muhakemeleri Kanunu'nun 432/1. maddesinde öngörülen temyiz süresinin geçtiği belirlenmiş olup, Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu'nun 1.6.l990 tarih l989/3 Esas ve l990/4 sayılı Kararı ve Hukuk Usulü Muhakemeleri Kanunu'nun 432/4. maddesi gereğince temyiz inceleme isteminin süre yönünden REDDİNE .
+II- Davacı ... vekilinin temyiz itirazlarına gelince; davacı taraf, 161 ada 2 sayılı parselin tespitine dayanarak yapılan Aralık 1974 tarih 1 nolu tapu kaydı maliki olan... ...’e ait 1/3 payı, haricen 27.12.1976 tarihinde satın aldıkları ve o tarihten bu yana kullanımlarında olduğu iddiası ile 161 ada 2 sayılı parselin 1/3'ünün adlarına tescilini, ayrıca haricen satın aldıkları bu taşınmazın bir bölümünün komşu 103 ada 6 sayılı parsel içinde kaldığını belirterek 103 ada 6 sayılı parselin de adlarına tescilini talep etmişlerdir.
+A) Davaya konu 161 ada 2 sayılı parsel dava dışı... ve ... ile ... ... adına kayıtlı olup, ... ...’e ait pay dava edildiği halde ... ve arkadaşlarına husumet yöneltilerek dava açılmıştır. Buna göre davanın husumet nedeniyle reddi gerekirken esasa girilmek suretiyle yazılı şekilde karar verilmiş olması isabetsiz, temyiz itirazları bu nedenlerle yerinde bulunduğundan kabulüyle 161 ada 2 sayılı parsele ilişkin hükmün BOZULMASINA,
+./...
+
+2011/2674-2014 SH.2
+
+B) Davaya konu 103 ada 6 sayılı parsel hakkında oluşturulan hükme yönelik temyiz itirazlarına gelince; taraflar arasındaki uyuşmazlık, taşınmazın, dava edilen bölümünün 161 ada 2 sayılı parsele uygulanan tapu kaydının kapsamında kalıp kalmadığı ve davacı taraf lehine 3402 sayılı Yasa’nın 13/B–b maddesinde öngörülen koşulların gerçekleşip gerçekleşmediği noktasındadır. Mahkemece bu yönde bir araştırma ve inceleme yapılmamıştır. Doğru sonuca varılabilmesi için öncelikle 161 ada 2 sayılı taşınmaza revizyon gören tapu kaydı 3402 sayılı Kanun'un 20. maddesi uyarınca her iki taşınmaza uygulanmalı, 103 ada 6 sayılı parselin, bir kısmının iddia edildiği şekilde tapu kaydının kapsamında kaldığı belirlendiği takdirde, tüm deliller değerlendirilerek yöreyi iyi bilen, davada yararı bulunmayan şahıslar arasından seçilecek yerel bilirkişi kurulu ve aynı yöntemle belirlenecek taraf tanıkları hazır olduğu halde keşif icra edilmelidir. Beyanlar arasında çelişki olması halinde çelişki usulünce giderilmelidir. Davacı taraf 103 ada 6 sayılı parselin, 161 ada 2 sayılı parsel maliki... ...’ten geldiğini ve lehine 3402 sayılı Yasa’nın 13/B-b koşullarının gerçekleştiğini kanıtladığı takdirde bu bölüme ilişkin davanın kabulüne karar verilmesinin gerektiği düşünülmeli, bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmelidir. Mahkemece eksik inceleme ile yazılı olduğu şekilde hüküm kurulması isabetsiz, temyiz itirazları bu nedenlerle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, 21.04.2011 gününde oybirliğiyle karar verildi.
+
+...
