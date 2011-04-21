@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/6608 E. , 2011/2436 K.
+
+"İçtihat Metni"Davacı-k.davalı ... ile davalı-k.davacı ... asli müdahilleri 1-... 2-..., 3-..., 4-... 5-..., 6-... arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 13.05.2008 gün ve 1999/603-2008/242 sayılı hükmü bozan Dairemizin 14.06.2010 gün ve 2010/1785-3372 sayılı ilamı aleyhinde davalı-k.davacı ile asli müdahilleri vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında davalı-k.davacı ve asli müdahillerin HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00'er TL para cezası ile bakiye 2,70'er TL red harçlarının karar düzeltme isteyen davalı-k.davacı ile asli müdahillere yükletilmesine, 21.04.2011 gününde oybirliğiyle karar verildi.
