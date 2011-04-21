@@ -1,0 +1,18 @@
+(Kapatılan)21. Hukuk Dairesi 2010/3340 E. , 2011/3789 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde 1.6.2006-4.11.2006 tarihleri arasında geçen çalışmalarının tesbitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı kanuni gerektirici nedenlere, temyiz edenin sıfatına göre davalı Kurumun aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, davacının davalıya ait işyerinde 01.06.2006-04.11.2006 tarihleri arasında geçen ve Kuruma kayıt ve tescil edilmeyen çalışmalarının tesbiti istemine ilişkindir.
+Mahkemece, istemin kabulü ile davacının davalı işveren yanında 01.06.2006 tarihi ile 04.11.2006 tarihleri arasında aralıksız olarak çalıştığının tespitine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden, Kurumun 26.01.2009 tarihli yazısına göre Kurum müfettişinin 19.06.2007 tarihli raporu gereğince davacının 16.06.2006-30.09.2006 tarihleri arasındaki çalışmalarını dava devam ederken kabul ettiği ve davacının sigortalılık süresine eklediği anlaşılmaktadır.Hal böyle olunca, davacının bu döneme ilişkin istemi dava devam ederken Kurum tarafından kabul edildiğinden bu döneme ilişkin konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmemesi, ayrıca bordro tanıklarının davalı işyerine girdikleri tarih gözönünde tutulduğunda davacının bu tarihlerden önceki çalışmaları hakkında bilgi sahibi olmaları mümkün olmadığından davacının 16.06.2006 tarihinde işe girdiğinin kabulü ile 01.10.2006-04.11.2006 tarihleri arasındaki dönem yönünden tesbit kararı verilmesi gerekirken 01.06.2006 tarihinde işe girdiği kabul edilerek 04.11.2006 tarihine kadar çalıştığının tesbitine karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlıkların giderilmesi yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı, temyiz edenin sıfatı da gözetilerek H.U.M.K.’nun 438/7. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının tümüyle silinerek, yerine “1-Davacının 16.06.2006-30.09.2006 tarihleri arasındaki döneme ilişkin istemi hakkındaki dava konusuz kaldığından karar verilmesine yer olmadığına,
+Davanın kısmen kabulü ile,davacının 01.10.2006-04.11.2006 tarihleri arasında davalı işverene ait işyerinde hizmet akdine dayalı olarak asgari ücretle çalıştığının tesbitine,fazla istemin reddine,
+2-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 1.000,00 TL maktu avukatlık ücretinin davalı işverenden alınarak davacıya verilmesine, aynı Tarife gereğince hesaplanan 1.000,00 TL maktu avukatlık ücretinin davacıdan alınarak davalı Kuruma verilmesine,
+3-Davacı tarafından yapılan 242,60TL yargılama giderinin davalı işverenden alınarak davacıya verilmesine,
+4-Alınması gereken 17,15 TL karar ve ilam harcından peşin alınan 13,10 TL harcın düşümüyle kalan 4,05 TL harcın davalı işverenden alınarak Hazineye gelir kaydına, davacı tarafından peşin olarak yatırılan 13,10 TL nisbi harç ile 13,10 TL başvuru harcı olmak üzere toplam 26,20 TL harç giderinin davalı işverenden alınarak davacıya verilmesine” rakam ve sözcüklerinin yazılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA,21.04.2010 gününde oybirliğiyle karar verildi.
