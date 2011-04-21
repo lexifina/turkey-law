@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/7005 E. , 2011/2447 K.
+
+"İçtihat Metni"Davacılar 1-... Harita Proje İnş.Ltd.Şti. 2-Marmara Proje İnş.San. ve Ltd.Şti. ile davalı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 16.05.2008 gün ve 2006/334-2008/263 sayılı hükmü onayan Dairemizin 16.06.2010 gün ve 2010/1905-2010/3429 sayılı ilamı aleyhinde davacı ... Harita Proje İnş.Ltd.Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ile bakiye 2,70 TL red harcının karar düzeltme isteyen davacı ... Harita Proje İnş.Ltd.Şti.'ne yükletilmesine, 21.04.2011 gününde oybirliğiyle karar verildi.
