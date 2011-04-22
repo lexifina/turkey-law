@@ -1,0 +1,17 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/8949 E. , 2011/6465 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün taraflar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... ile davalılar vekili avukat ... ...'ın gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı vekili, 17 ağustos 1999 depreminde müvekkiline ait... mevkii 2775 nolu parselde kayıtlı F giriş zemin kat 54 nolu garimenkulun yıkıldığını ve kullanılamaz hale geldiğini, aynı binada oturanların ... Asliye Hukuk Mahkemesinden aldıkları raporda müteahhidin gayrimenkulü kendisine düşen yasal zorunlulukları yerine getirmeden yasa ve yönetmeliklere aykırı olarak inşa ettiğini, bu sebeple müvekkillerine ait binanın depremin etkisi ile yıkıldığını, yıkılan gayrimenkulün müteahhidinin ... ve ortakları olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile yıkılan taşınmaz nedeniyle 15.000.00 YTL maddi tazminatın 17.8.1999 tarihinden itibaren reeskont faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulü ile, B.K 43 maddesine göre %35 oranında indirim yapılarak 1.251.25 TL TL maddi tazminatın ( güçlendirme bedeli ) 17.8.1999 tarihinden itibaren yasal faizi ile tahsiline, fazla istemin reddine karar verilmiş; Hüküm, taraflarca temyiz edilmiştir.
+
+2010/8949-2011/6465
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalıların tüm, davacının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekir.
+2–Davacı, davalı yükleniciler tarafından ayıplı olarak inşa edilen konutun 17.8.1999 depreminde yıkılmış olması nedeniyle kullanılamaz hale gelen konut bedelinin tahsili isteğinde bulunmuş, yapılan bilirkişi incelemesi sonucu taşınmazın hasarlı olduğu belirlenerek güçlendirme bedeli hesaplaması yapılmış ve mahkemece bilirkişi raporuna göre belirlenen güçlendirme bedelinden B.K. nun 43.maddesi gereğince %35 oranında hakkaniyet indirimi uygulanmak suretiyle hüküm kurulmuş ise de olayda hakkaniyet indirimi uygulanmak suretiyle hüküm kurulması mümkün değildir. Zira müteahhit satıcı davalılar davacıya karşı BK 217. maddesi delaletiyle aynı kanunun 194 maddesi gereğince “ satıcının ayıba karşı tekeffülü “ hükümlerine göre sorumlu olup, binanın tekniğine uygun olmayan şekilde eksik ve kusurlu yapılmasından dolayı depremde oluşan davacı zararlarının tamamından müştereken ve müteselsilen sorumlu olduklarının kabulü gerekir. Mahkemece aksine düşüncelerle hakkaniyet indiriminde bulunmak suretiyle yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Birinci bentte açıklanan nedenlerle davalıların tüm, davacının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz edilen hükmün davacı yararına BOZULMASINA, 825,00 TL duruşma avukatlık parasının davalılardan alınarak davacıya ödenmesine, 48.96 TL kalan harcın davalılardan alınmasına, 22.4.2011 gününde oybirliğiyle karar verildi.
