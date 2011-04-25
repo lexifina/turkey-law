@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/2488 E. , 2011/2775 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 19.04.2011 günü belirlenen saatte temyiz eden ... ve ... vekili Av.... geldi. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Dava Yargılamanın iadesi istemine ilişkindir. Yargılamanın iadesini düzenleyen Hukuk Usulü Muhakemeleri Kanunun 445.maddesinde yargılamanın iadesi nedenleri sınırlı olarak belirtilmiştir. Yargılamanın iadesini isteyenler tarafından ileri sürülen yönler kanunda öngörülen nedenlerden hiç birine uymamaktadır. Bu nedenlerle ve hükümde açıklanan diğer gerekçelere göre ileri sürülen temyiz itirazları yerinde olmadığından reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, harç peşin alındığından yeniden alınmasına yer olmadığına, 25.04.2011 gününde oybirliği ile karar verildi.
