@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/2256 E. , 2011/2533 K.
+
+"İçtihat Metni"...'nu kasten öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 01/07/2010 gün ve 181/168 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, öldürmeye teşebbüs suçu yönünden cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi, 6136 sayılı Yasaya aykırılık suçu yönünden cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin tahrik nedeniyle cezadan daha fazla indirim yapılması gerektiğine vesaireye yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 25/04/2011 gününde oy birliği ile karar verildi.
