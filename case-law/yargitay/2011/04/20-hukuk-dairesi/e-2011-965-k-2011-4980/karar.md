@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/965 E. , 2011/4980 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+... Mahallesinde 121 ada 14 parsel sayılı taşınmaz, 3402 sayılı Yasaya 5831 yayılı Yasayla eklenen ek 4 maddesi gereğince yapılan kadastro çalışmalarında tarla niteliğiyle, beyanlar hanesinde davalıların kullanımında olduğu belirtilerek hazine adına tespit edilmişlerdir. Davacı, dava konusu taşınmazın fiili kullanımlarına göre 2 parsel yapılarak aralarındaki anlaşmaya uygun olarak zilyetliğin tespiti ve adlarının beyanlar hanesine şerh verilmesini talep etmiştir. Mahkemece davanın reddine ve dava konusu taşınmazın tespit gibi tesciline karar verilmiş, hüküm Hazine vekili tarafından vekalet ücretine yönelik temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B uygulaması ile orman sınırları dışına çıkarılan taşınmazda bulunan kullanım durumuna itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 3116 sayılı Yasaya göre 1941 yılında yapılıp kesinleşen orman kadastrosu ile 3302 sayılı Yasaya göre 1999 yılında yapılıp 11.09.2003 tarihinde askı ilanı yapılarak 12.03.2004 tarihinde kesinleşen aplikasyon ve 2/B madde uygulama çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre yazılı biçimde hüküm kurulmasında isabetsizlik bulunmamaktadır. Ancak, davacının davası reddedildiği halde, yasal hasım olan davalı hazinenin kendisini vekil ile temsil ettirmiş olduğundan vekilinin sarf ettiği emek ve mesai dikkate alınarak 3402 sayılı Yasanın 31. maddesi gereğince vekalet ücreti takdir edilmesi gerekirken vekalet ücretine hükmedilmemesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasının 3. bendinin tamamen kaldırılarak yerine üçüncü bent olarak "3- Davalı Hazine vekilinin sarf ettiği emek ve mesaisine karşılık 3402 Sayılı Yasanın 31. maddesi uyarınca 150.-TL vekalet ücretinin davacıd U.Y.nın 438/7. maddesi gereğince hükmün düzeltilmiş bu haliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 25.04.2011 günü oybirliğiyle karar verildi.
