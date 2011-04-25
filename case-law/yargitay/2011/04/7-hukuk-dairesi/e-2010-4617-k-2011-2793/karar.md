@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/4617 E. , 2011/2793 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 124 ada 3 parsel sayılı 11000 m2 yüzölçümündeki taşınmaz tapu kaydına dayanılarak davacı ... adına tespit edilmiştir. Davacı ... tapu kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanarak Hazine ve ... aleyhine dava açmıştır. Mahkemece davanın feragat nedeniyle reddine, dava konusu taşınmazın tespit gibi davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, davacı vekilinin vekaletnamesinde yazılı feragat yetkisine dayanarak 25.05.2010 günlü duruşma oturumunda davadan vazgeçmiş bulunmasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 25.04.2011 gününde oybirliği ile karar verildi.
