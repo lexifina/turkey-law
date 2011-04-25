@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/5661 E. , 2011/4956 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve müdahil Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... Köyü 141 ada 3 parsel sayılı 2818,61 m2 yüzölçümündeki taşınmaz, belgesizden kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar adına tespit edilmiştir. Davacı ... Yönetimi, taşınmazın orman sayılan yerlerden olduğu iddiası ile dava açmıştır. Mahkemece davanın kısmen kabulü ile 141 ada 3 parsel sayılı taşınmazın (B) ile gösterilen 133,01 m2'lik kısmının orman vasfı ile Hazine adına tapuya tesciline, fazlaya ilişkin talebin reddine karar verilmiş; hüküm davacı ... Yönetimi ve müdahil Hazine tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 5304 sayılı Yasa ile değişik 3402 sayılı Yasanın 4. maddesi hükmüne göre yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; dava konusu 141 ada 3 parsel sayılı taşınmazın tamamı davalı olup tespit tutanağı itirazlı gözüktüğü halde taşınmazın sadece (B) ile gösterilen 133,01 m2'lik kısmına yönelik hüküm kurulmuş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple, hüküm fıkrasına “(A) ile gösterilen ve fenni bilirkişi tarafından yüzölçümü 2685,60 m2 olarak tespit edilen kısmın tespit gibi davalılar adına tapuya kayıt ve tesciline” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 25/04/2011 gününde oybirliği ile karar verildi.
