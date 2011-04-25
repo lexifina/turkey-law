@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/4839 E. , 2011/4611 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... vdl aleyhine 22/04/2004 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 22/12/2009 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalılardan ... ile ... Gazetecilik AŞ'nin temyiz itirazları reddedilmelidir.
+2-Diğer davalı ...'ın temyiz itirazına gelince; dava basın yolu ile kişilik haklarına saldırıdan dolayı uğranılan manevi zararın ödetilmesi istemine ilişkindir. Yerel mahkemece istemin bir bölümü kabul edilmiş; karar, davalılar tarafından temyiz olunmuştur.
+Yayın gününde yürürlükte bulunan 5187 sayılı Basın Yasası'nın 13/1. maddesi gereğince basılmış eserler yolu ile gerçekleştirilen eylem nedeniyle uğranılan maddi ve manevi zararlardan dolayı süreli yayınlarda eser sahibi ile yayın sahibi ve varsa temsilcisi ortaklaşa ve dayanışmalı olarak (müştereken ve müteselsilen) sorumlu olup hukuki sorumlular arasında yazı işleri müdürü bulunmamaktadır.
+5187 sayılı Basın Yasası'nın 2/c maddesi gereğince süreli yayın niteliğindeki dava konusu haberin yayımlandığı gazetenin yazı işleri müdürü olan davalılardan ...'a yukarıda belirtilen yasal düzenleme gereğince husumet yöneltilmeyeceği gözetilerek hakkında istemin pasif husumet yokluğu nedeniyle reddedilmemiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) sayılı bentte gösterilen nedenle davalılardan ... yararına BOZULMASINA; diğer davalıların temyiz itirazlarının ilk bentteki nedenlerle reddine ve temyiz eden davalılardan ...'tan peşin alınan harcın istek halinde geri verilmesine 25/04/2011 gününde oybirliğiyle karar verildi.
