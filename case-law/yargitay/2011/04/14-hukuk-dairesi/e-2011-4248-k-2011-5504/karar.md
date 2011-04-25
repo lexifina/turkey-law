@@ -1,0 +1,23 @@
+(Kapatılan)14. Hukuk Dairesi 2011/4248 E. , 2011/5504 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı tarafından, davalılar aleyhine 28.07.2009 gününde verilen dilekçe ile geçit hakkı tesisi istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 19.07.2010 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, Türk Medeni Kanununun 747. maddesine dayalı geçit irtifakı kurulması istemine ilişkindir.
+Davalılar ve dahili davalı ..., davanın reddini savunmuştur.
+Mahkemece, sadece tek parsel üzerinden geçtiği, üzerinde engel bulunmadığı ve mesafenin kısa olduğu gerekçesi ile 4522 parsel sayılı taşınmaz üzerinden geçit tesis edilmiştir.
+Hükmü, 4522 sayılı parselin maliki ... temyiz etmiştir.
+Geçit hakkı verilmesine ilişkin davalarda, bu hak taşınmaz leh ve aleyhine kurulacağından leh ve aleyhine geçit istenen taşınmaz maliklerinin tamamının davada yer alması zorunludur. Ancak, yararına geçit istenen taşınmaz paylı mülkiyete konu ise dava paydaşlardan biri veya birkaçı tarafından açılabilir.
+Türk Medeni Kanununun 747/2 maddesi gereğince geçit isteği, önceki mülkiyet ve yol durumuna göre en uygun komşuya, bu şekilde ihtiyacın karşılanmaması halinde geçit tesisinden en az zarar görecek olana yöneltilmelidir. Zira geçit hakkı taşınmaz mülkiyetini sınırlayan bir irtifak hakkı olmakla birlikte, özünü komşuluk hukukundan alır. Bunun doğal sonucu olarak yol saptanırken komşuluk hukuku ilkeleri gözetilmelidir. Geçit
+gereksiniminin nedeni, taşınmazın niteliği ile bu gereksinimin nasıl ve hangi araçlarla karşılanacağı davacının sübjektif arzularına göre değil, objektif esaslara uygun olarak belirlenmeli, taşınmaz mülkiyetinin sınırlandırılması konusunda genel bir ilke olan fedakârlığın denkleştirilmesi prensibi dikkatten kaçırılmamalıdır.
+Uygun güzergâh saptanırken önemle üzerinde durulması gereken diğer bir yön ise, aleyhine geçit kurulan taşınmaz veya taşınmazların kullanım şekli ve bütünlüğünün bozulmamasıdır. Şayet başka türlü geçit tesisi olanaklı değil ise bunun gerekçesi kararda açıkça gösterilmelidir.
+Yararına geçit kurulacak taşınmazın tapuda kayıtlı niteliği ve kullanım amacı nazara alınarak özellikle tarım alanlarında, nihayet bir tarım aracının geçeceği genişlikte (emsaline göre 2,5-3 m.) geçit hakkı tesisine karar vermek gerekir. Bu genişliği aşan bir yol verilecekse, gerekçesi kararda dayanakları ile birlikte gösterilmelidir.
+Saptanan geçit nedeniyle yükümlü taşınmaz malikine ödenmesi gereken bedel taşınmazın niteliği gözetilerek uzman bilirkişiler aracılığı ile objektif kıstaslar esas alınarak belirlenmelidir. Saptanacak bedel de hükümden önce depo ettirilmelidir. Hemen belirtmek gerekir ki, bedelin saptanmasından sonra hüküm tarihine kadar taşınmazın değerinde önemli derecede değişim yaratabilecek uzunca bir süre geçmiş veya bedel tespitinden sonra yörede taşınmazın değerini artıracak değişiklikler meydana gelmiş olabilir. Bu gibi durumlarda mülkiyet hakkı kısıtlanan taşınmaz malikinin mağduriyetine neden olmamak ve diğer tarafın hakkın kötüye kullanılması sonucunu doğuracak olası davranışlarını önlemek için hüküm tarihine yakın yeni bir değer tespiti yapılmalıdır.
+Kurulan geçit hakkının Türk Medeni Kanununun 748/3 maddesi uyarınca tapu siciline kaydı da gereklidir.
+Geçit hakkı kurulmasına ilişkin davalarda davanın niteliği gereği yargılama giderleri davacı üzerinde bırakılmalıdır.
+Somut olayda; davacının paydaş olduğu taşınmazın geçit ihtiyacı içinde olduğu açıktır. Ancak aleyhine geçit kurulan 4522 sayılı parselin maliki, usulüne uygun olarak davada yer almamış, davaya dahil edilmiştir. Belirtmek gerekir ki, usul hukukunda istisnalar dışında davaya dahil edilmek suretiyle davanın taraflarını genişletmeye olanak yoktur. Davaya dahil edilerek aleyhe hüküm kurulamaz.
+Bu durumda mahkemece öncelikle 4522 sayılı parselin maliki hakkında dava açmak üzere davacıya mehil verilmeli, açılırsa eldeki dava ile
+birleştirilerek, savunmaya ilişkin delilleri toplamalı, bütün tarafların davet edilmesinden sonra mahallinde keşif yapılmalı, davalıya keşfe karşı diyeceklerini bildirme olanağı sağlanarak yukarıdaki ilkeler de gözetilerek istem hakkında hüküm kurulmalıdır.
+Değinilen hususlar gözardı edilerek yazılı şekilde hüküm kurulması doğru olmamış, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle dahili davalı ...'ın temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların incelenmesine şimdilik yer olmadığına, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, 25.04.2011 tarihinde oybirliği ile karar verildi.
