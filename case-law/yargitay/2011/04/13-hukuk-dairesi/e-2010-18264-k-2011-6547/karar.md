@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/18264 E. , 2011/6547 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+Davacı, davalının yapılan sözleşme kapsamında ödemesi gereken borcu ödemediğini, bu nedenle icra takibi yaptığı yaptığını ancak haksız olarak itiraz edildiğini belirterek, icra dosyasına yapılan itirazın şimdilik 100.000.YTL’lik kısmı için itirazın iptali ile bu miktar üzerinden takibin devamı ile icra-inkar tazminatına hükmedilmesini istemiştir.
+Davalı; davanın reddini dilemiştir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiş, Dairemizce verilen 1.03.2010 tarihli Bozma ilamına uyulmasına karar verilmiş ise de; Bozma ilamı sonrası davacı tarafından davadan feragat edilmesi üzerine, mahkemece, Davanın feragat nedeni ile reddine, Davalı lehine 1000 TL vekalet ücretinin davacıdan tahsiline karar verilmiş, davalı tarafından temyiz edilmiştir.
+Davanın “Feragat nedeni ile reddine” karar verildiği anlaşılmış olmakla birlikte, karar tarihinde geçerli bulunan AAÜT 6.maddesinde yer alan “Anlaşmazlık, davanın konusuz kalması, feragat, kabul ve sulh nedenleriyle; delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce giderilirse, Tarife hükümleriyle belirlenen ücretlerin yarısına, karar gereğinin yerine getirilmesinden sonra giderilirse tamamına hükmolunur“ hükmü gereğince, mahkemece dava değeri üzerinden davacı lehine nispi vekalet ücretine hükmedilmesi gerekmekteyken maktu 2010/18264 2011/6547
+vekalet ücretine hükmedilmesi usul ve yasaya aykırı olup, bozmayı gerektirir. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK 438/7 maddesi hükmü gereğidir.
+SONUÇ:Yukarıda açıklanan nedenle; hüküm fıkrasının 2 no'lu bendinde yer alan, “Davalı kendisini vekil ile temsil ettirdiğinden yürürlükte bulunan AAÜT uyarınca maktu 1000 TL vekalet ücretinin davacıdan alınmasına davalıya verilmesine” cümlesinin hükümden çıkartılarak, bunun yerine aynen “Davalı kendini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 6.maddesi gereğince hesaplanan 9700 TL ücreti vekaletin davacıdan alınarak davalıya verilmesine” cümlesinin yazılmasına, hükmün düzeltilmiş bu şekli ile ONANMASINA, peşin alınan harcın istek halinde iadesine, 25.4.2011 gününde oybirliğiyle karar verildi.
