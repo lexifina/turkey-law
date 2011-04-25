@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/2008 E. , 2011/2514 K.
+
+"İçtihat Metni"Davacılar 1-..., 2-... ile davalı DSİ Genel Müdürlüğü arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 27.01.2009 gün ve 2007/21-2009/5 sayılı hükmü onayan Dairemizin 23.06.2010 gün ve 2009/2962-2010/3583 sayılı ilâmı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle HUMK'nın 434/II. maddesi uyarınca temyiz isteminin “harca tâbi değilse” dilekçenin temyiz defterine kaydedildiği tarihte yapılmış sayılacağına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 22.12.2005 gün ve 5436 sayılı Kanunla değişik 5018 sayılı Kanun uyarınca davalı idare genel bütçeye dahil kuruluşlardan olduğundan harç alınmasına yer olmadığına, 25.04.2011 gününde oybirliğiyle karar verildi.
