@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/7414 E. , 2011/2512 K.
+
+"İçtihat Metni"Davacı-k.davalı ... Müh.Mim.İnş.Ltd.Şti. ile davalı-k.davacılar 1-... Turz.A.Ş. 2-Zer Taah.İnş.A.Ş. arasındaki davadan dolayı ... 8. Asliye Ticaret Mahkemesince verilen 27.11.2008 gün ve 2001/1977-2008/715 sayılı hükmü bozan Dairemizin 12.07.2010 gün ve 2009/3268-2010/3988 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezası ile bakiye 2,70 TL red harcının karar düzeltme isteyen davacı-k.davalıya, 215,00 TL para cezası ile bakiye 2,70 TL red harcının karar düzeltme isteyen davalı-k.davacılara yükletilmesine, 25.04.2011 gününde oybirliğiyle karar verildi.
