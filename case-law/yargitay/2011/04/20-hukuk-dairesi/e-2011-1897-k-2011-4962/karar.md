@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/1897 E. , 2011/4962 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında.... Köyü 104 ada 11 ve 104 ada 19 parsel sayılı sırasıyla 1030 m2 ve 949.55 m2 yüzölçümündeki taşınmazlar, vergi kaydı ile kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar adlarına tesbit edilmiştir. Davacı ... Yönetimi, taşınmazların kesinleşmiş orman tahdit sınırları içinde kalan, orman sayılan yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, davanın kısmen kabulüne ve dava konusu 19 parselin tamamı ile 11 parselin (B) ile gösterilen 403.04 m2 bölümünün orman niteliği ile Hazine adına, (A) ile gösterilen 627.53 m2 bölümünün tespit gibi tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tesbit tarihinden önce 3116 Sayılı Yasaya göre 14.10.1940 tarihinde yapılıp kesinleşen orman kadastrosu, 1744 sayılı Yasaya göre 29.11.1978 tarihinde yapılıp dava tarihinde kesinleşen 2. madde uygulaması ile 3402 sayılı Yasaya göre yapılıp kesinleşmeyen 2/B madde uygulamaları vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli 104 ada 11 sayılı parselin temyize konu (A) bölümünün orman kadastrosu dışında kalan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 25/04/2011 gününde oybirliği ile karar verildi.
