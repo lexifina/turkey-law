@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/4556 E. , 2011/2773 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 19.04.2011 günü belirlenen saatte temyiz eden ... vekili Av. ... geldi. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+İşin esasına etkili olduğundan 1.1.1941 tarihinde ölen ortak miras bırakan muris İsmail Kandil ile tüm mirasçıları adlarına tespit edilmiş kadastro tutanak örnekleri ile varsa dava dosyalarının, kesinleşmiş ise karar örneklerinden tasdikli birer suretinin merciinden istenerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.04.2011 gününde oybirliği ile karar verildi.
