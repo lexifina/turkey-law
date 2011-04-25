@@ -1,0 +1,6 @@
+(Kapatılan)15. Hukuk Dairesi 2011/2666 E. , 2011/2464 K.
+
+"İçtihat Metni"Davacılar ... vs. ile davalılar ... vs. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 20.04.2010 gün ve 131-157 sayılı hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, yüklenici şirket ile arsa sahipleri arasında yapılan arsa payı karşılığı inşaat sözleşmesi gereğince, dava dışı yükleniciye arsa sahiplerince temlik olunan pay kaydına göre yükleniciden satın alınan pay kayıtlarının, arsa payı karşılığı inşaat sözleşmesinin, geriye etkili sonuç doğurur şekilde feshi sonucu iptâli sebebiyle, arsa sahipleri davalıların haksız zenginleştikleri ileri sürülerek açılmış ve mahkemece de uyuşmazlık “haksız iktisap” olarak nitelendirilmiştir. Bu hukuksal nedenle, yerel mahkemece verilen kararın temyiz incelemesi görevi Yargıtay Yüksek 3. Hukuk Dairesi'ne ait olmasına karşın; anılan Daire'ce de görevsizlik kararı verildiğinden, gereğinin takdiri için dava dosyasının Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'na gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan sebeplerle dava dosyanın Yargıtay Yüksek Hukuk Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE, 25.04.2011 gününde oybirliğiyle karar verildi.
