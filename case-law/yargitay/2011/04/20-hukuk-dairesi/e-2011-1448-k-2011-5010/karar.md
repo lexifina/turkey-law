@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/1448 E. , 2011/5010 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+... Köyü'nde 3402 sayılı Yasaya 5831 Sayılı Yasayla eklenen ek 4 maddesi gereğince yapılan kadastro çalışmalarında 130 ada 1 parsel sayılı taşınmazlar, tarla niteliğiyle, beyanlar hanesinde ... oğulları ... ve ...'nun kullanımında olduğu belirtilerek hazine adına tespit edilmiştir. Davacılar, dava konusu taşınmazın beyanlar hanesindeki ... oğlu ...'nun baba adının ... olarak düzeltilerek ... oğlu ... olarak tesciline, yine ... oğlu ...'nun baba adının ... olarak düzeltilerek ... oğlu ... olarak tesciline karar verilmiş, hüküm Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B uygulaması ile orman sınırları dışına çıkarılan taşınmazda bulunan kullanıcıların baba adlarının düzeltilmesine ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tespit tarihinden önce 3116 sayılı Yasaya göre yapılıp kesinleşen orman kadastrosu ile 3302 sayılı Yasaya göre 1995 yılında yapılıp 02.04.1997 tarihinde askı ilanı yapılarak 03.10.1997 tarihinde kesinleşen aplikasyon ve 2/B madde uygulama çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve 5831 sayılı Yasayla eklenen ek 4 maddesi gereğince yapılan kadastro sonucu oluşan tutanağa konulan kullanım şerhine yönelik hazine tarafından açılan bir dava da kullanım durumunun bulunup bulunmadığının tartışılabileceğine göre yazılı biçimde hüküm kurulmasında isabetsizlik bulunmamaktadır. Ancak, çekişmeli taşınmaz yönünden sicil oluşturulacak şekilde karar verilmemesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasının 1. bendinin 5. satırında yer alan “... oğlu ... olarak tesciline” cümlesinden sonra gelmek üzere “ve 130 ada 1 sayılı parselin Hazine adına tespit ve tesciline” cümlesinin eklenmesi suretiyle düzeltilmesine ve H.Y.U.Y.nın 438/7. maddesi gereğince hükmün düzeltilmiş bu haliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 25/04/2011 günü oybirliği ile karar verildi.
