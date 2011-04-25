@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/349 E. , 2011/2169 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 765 sayılı TCK.nun 504/3, 522, 59/2.md.1 yıl 11 ay ağır hapis ve 6.600.000.000 TL ağır para cezası
+
+Fikir ve eylem birliği içerisinde hareket eden sanıkların manyetik şeridi kopyalanmış yabancı bankalara ait sahte oluşturulmuş kredi kartlarıyla birden fazla işyerinden kısa tarihlerde alışveriş yapmaktan ibaret eylemlerinde; kredi kartlarını çıkartan yabancı bankaların zarar görmesi nedeniyle mağdur olan yabancı banka sayısınca suçun oluşacağı;somut olayda [KART] no.lu visa kredi kartı ve 5135 ..... 6809 no.lu American Express kredi kartları ile ... ve ...'ın işyerlerinden alış veriş yapıldığı ancak ....'nun işyerinden yapılan alışverişe ilişkin 145 YTL.lik yetersiz bakiye gösteren slip dışında bu alışverişin yapıldığına ilişkin slip olmaması nedeniyle hangi kredi kartının kullanıldığının anlaşılamadığı, Bankalar Arası Kart Merkezinin 04.11.2003 Tarihli ekspertiz raporunda suçta kullanıldığı sabit olan sahte oluşturulmuş 5133 1.... ve 5135 ... no.lu kredi kartlarının her ikisinin de EUROPAY FRANCE S.A(FRANSA) bankasına ait olduğunun belirtilmesi karşısında ; ...'na ait işyerinde kullanılan kredi kartının hangisi olduğu da tespit edilerek, sanıkların aynı yabancı bankaya yönelik eylemlerinden dolayı teselsül eden tek suçtan hüküm kurulması gerektiği gözetilmeden her bir işyerine karşı işlenen eylem bağımsız suç kabul edilerek yazılı şekilde hükümler kurulması suretiyle fazla ceza tayini,
+Yasaya aykırı, sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1.maddesi gereğince BOZULMASINA, 25.04.2011 gününde oybirliğiyle karar verildi.
