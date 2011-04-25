@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2010/8853 E. , 2011/3889 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalı muris borçlu... aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçlunun dava konusu taşınmazlarını davalı ...’ye satışına ilişkin tasarrufun iptalini talep ve dava etmiştir.
+Davalı ... ve davalı ... vekili davanın reddini savunmuştur.
+Mahkemece, taşınmazın satış bedeli ile gerçek değeri arasında fahiş fark bulunduğu ve davalı ...’nün, borçlu...’in alacaklılarına zarar verme ya da alacaklısından mal kaçırma kastını bilebilecek kişilerden olduğu gerekçesi ile davanın kabulüne karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+1- Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, yapılan satışlarda edimler arasında aşırı fark bulunmasına, İİK'nın 278/2 maddesinde edimler arasındaki aşırı farkın bağışlama hükmünde sayılıp yapılan tasarrufların iptale tabi olduğunun öngörülmesine, 3. kişi tarafından taşınmazın tasarruf tarihindeki bilirkişilerce belirlenen gerçek değerinin ödendiğinin yasal ve inandırıcı delillerle kanıtlanamamasına, edimler arasında fahiş fark bulunduğu hallerde 3. kişinin iyi niyet iddiasının dinlenemeyeceğine, davalı ...’nün borçlu...’in oğlu ile olan yakınlığı ve sürekli bir borç alışverişi nedeniyle borçlu...’in alacaklılarından mal kaçırmak ya da alacaklılarını ızrar kastı ile hareket ettiğini bilebilecek kişilerden olması nedeniyle de tasarrufun iptali gerekeceğine (İİK. 280/I) ve kararda yazılı diğer gerekçelere göre davalı ... vekilinin sair temyiz itirazlarının REDDİNE,
+2- Davanın kabulüne karar verildiği halde infazda tereddüt yaratacak şekilde icra dosya numarası belirtilmeden yalnızca tasarrufların iptaline dair hüküm kurulması isabetli değildir. Ne var ki bu husus yargılamanın tekrarını gerektirir nitelikte görülmediğinden, kararın HUMK’nun 438/7. maddesi uyarınca düzeltilerek onanması gerekir.
+SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 1 nolu bendinde yer alan ” davacıya” kelimesinden sonra gelmek üzere “İİK’nın 283/I fıkrası gereğince Ortaca İcra Müdürlüğü’nün 2005/311 sayılı icra dosyasındaki alacak ve ferileri ile sınırlı olacak şekilde” ibaresinin yazılmasına ve hükmün düzeltilmiş bu hali ile ONANMASINA ve aşağıda dökümü yazılı 3.323,37 TL kalan harcın temyiz eden davalı ...'dan alınmasına 25.4.2011 gününde oybirliğiyle karar verildi.
