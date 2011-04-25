@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/1912 E. , 2011/4967 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında, ... mahallesi 1510 ada 2 parsel sayılı 654,42 m2 yüzölçümündeki taşınmaz, bahçe niteliği ile Hazine adına tesbit edilmiştir. Davacı, taşınmazın beyanlar hanesinin yanlış yazıldığı, kendi adına yazılması gerektiği iddiasıyla dava açmıştır. Mahkemece davanın kabulü ile ... İlçesi, ... mahallesi 1510 ada 2 parsel sayılı 654,42 m2'lik taşınmazın kadastro tespit tutanağının beyanlar hanesinde "iş bu taşınmaz bahçe olarak 45 yıldan beri ... evlatları İbrahim ve ... kullanımındadır" ibaresinin kaldırılarak; bunun yerine beyanlar hanesine "iş bu taşınmaz bahçe olarak 45 yıldan beri ... oğlu ... kullanımındadır" şeklinde düzeltilmesine karar verilmiş, hüküm Hazine vekili tarafından temyiz edilmiştir.
+Dava, 3402 sayılı Yasanın 5831 sayılı Yasa ile değişik ek 4. maddesine göre yapılan kullanım kadastrosunda beyanlar hanesinin düzeltilmesine ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, davanın kabulü ile yazılı şekilde hüküm kurulmasında bir isabetsizlik görülmemiştir. Ancak; dava, yapılan kullanım kadastrosu nedeniyle kadastro tespit tutanağının beyanlar hanesindeki kullanım şerhinin düzeltilmesine ilişkin ise de, açılan dava nedeniyle tutanak itirazlı hale geldiğinden mahkemece sicil oluşturulması gerekirken, açık sicil oluşturulmaması doğru değil ise de, bu yanılgının giderilmesi hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün 1 numaralı bendinde ikinci satırındaki ...taşınmazın... kelimesinden sonra gelecek şekilde "...6831 sayılı Yasanın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkartılmıştır." belirtmesi de yazılmak suretiyle tutanakta bilirtilen nitelik ve yüzölçümü ile Hazine adına tapuya kayıt ve tesciline ve..." cümlesi yazılmak suretiyle düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesi uyarınca düzeltilmiş bu şekliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 25/04/2011 gününde oybirliği ile karar verildi.
