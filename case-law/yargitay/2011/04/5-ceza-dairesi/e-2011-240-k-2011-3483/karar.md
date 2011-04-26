@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/240 E. , 2011/3483 K.
+
+"İçtihat Metni"
+
+Zimmet suçundan sanık ...’ın yapılan yargılanması sonunda; eyleminin görevi kötüye kullanma suçunu oluşturduğunun kabulü ile mahkümiyetine dair, ... 3. Ağır Ceza Mahkemesinden verilen 18.02.2009 gün ve 2004/344 Esas, 2009/32 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Oluşa uygun olarak sanığın işlediği kabul olunan görevi kötüye kullanma suçunun tabi olduğu yasa maddesinde öngörülen cezanın tür ve tutarına nazaran 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık asli ve ilave zamanaşımına tabi olduğu, suç tarihi olan 17.01.2003’den inceleme gününe kadar bu sürenin gerçekleştiği anlaşıldığından, 5237 sayılı TCK.nun 7/2 ile 5320 sayılı Yasanın 8/1. maddeleri gözetilmek suretiyle hükmün CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında açılan kamu davasının aynı Yasanın 322. ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca zamanaşımı sebebiyle DÜŞMESİNE, 26.04.2011 tarihinde oybirliği ile karar verildi.
