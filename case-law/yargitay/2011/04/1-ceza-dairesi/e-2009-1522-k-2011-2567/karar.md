@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/1522 E. , 2011/2567 K.
+
+"İçtihat Metni"...'ı bıçakla yaralamaktan sanık ..., ..., ... ve ...'i kasten yaralamaktan sanık ..., ...'i kasten yaralamaktan sanık ...'ın bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (KONYA) Üçüncü Ağır Ceza Mahkemesinden verilen 07/05/2008 gün ve 109/140 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in mağdur ...'ı bıçakla yaralama, sanık ...'ın mağdurlar ..., ... ve ...'i yaralama, sanık ...'ın mağdur ...'yı yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı tahrike ve takdire ilişen sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin meşru müdafaa şartlarının varlığına, suç vasfına vesaireye, sanıklar ... ve ... müdafiilerinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 26/04/2011 gününde oybirliği ile karar verildi.
