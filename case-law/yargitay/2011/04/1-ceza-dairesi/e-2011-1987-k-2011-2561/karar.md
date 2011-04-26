@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/1987 E. , 2011/2561 K.
+
+"İçtihat Metni"Adam öldürmek ve izinsiz silah taşımak suçlarından sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1,62,6136 sayılı Kanunun 13/1,59 maddeleri gereğince hükümlülüğüne dair (KOCAELİ) Birinci Ağır Ceza Mahkemesinden verilen 28/04/2010 gün ve 427/156 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 765 Sayılı Türk Ceza Kanununun 450/4-8,59,31,33 ve 6136 sayılı Kanunun 13/1 maddesi ve 765 sayılı Türk Ceza Kanununun 59,74/1,75/son maddeleri uyarınca kurulup, Yargıtay 1. Ceza Dairesinin 07/10/2003 tarihli kararıyla onanmak suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 Sayılı Türk Ceza Kanunu'nun 7/2 maddesinin ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 9. maddesi gereğince yeniden ele alınıp, lehe olan yasanın belirlenmesi sonucu bozmadan sonra kurulan hükümlerde bir isabetsizlik görülmemiş olduğundan, hükümlü ve müdafiinin fazla ceza tayinine, lehe hükümlerin uygulanmamasına, hükmün açıklanmasının geriye bırakılmasına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle kısmen re’sen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 26/04/2011 gününde oybirliği ile karar verildi.
