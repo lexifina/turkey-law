@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/6801 E. , 2011/2591 K.
+
+"İçtihat Metni"... ile ...'nu kasten öldürmekten, ...'nu kasten yaralamaktan ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (GAZİANTEP) İkinci Ağır Ceza Mahkemesinden verilen 18.12.2009 gün ve 213/479 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanığın maktuller ... ve ...’yi “kasten öldürme”, mağdur ...’u “kasten yaralama” ve “6136 sayılı Kanuna Muhalefet” suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı haksız tahrik ve takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmediğinden, sanık müdafiinin haksız tahrik hükmünün uygulanmasında ceza indiriminin daha fazla yapılması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, kısmen resen de temyize tabi hükümlerin, tebliğnamedeki düşünce gibi ONANMASINA, 26.04.2011 gününde oybirliği ile karar verildi.
