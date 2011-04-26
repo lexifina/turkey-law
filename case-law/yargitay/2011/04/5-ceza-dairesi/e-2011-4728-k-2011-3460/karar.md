@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/4728 E. , 2011/3460 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığından alınan Ceza İşleri Genel Müdürlüğü ifadeli 18.04.2011 gün ve B.03.0.CİG.0.00.00.07-104-0352-2011/622/17653 sayılı yazılarına ilişkin olarak gönderilen yazı içeriğine göre tasarlayarak adam öldürme, mala zarar verme, 6136 sayılı Kanuna muhalefet etme suçlarından sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... haklarında Mardin 1. Ağır Ceza Mahkemesinin 2011/48 Esas sayısında kayıtlı kamu davasının CMUK.nun 19/2. maddesi uyarınca kamu güvenliğinin sağlanması yönünden başka bir yer Ağır Ceza Mahkemesine nakli istemi ile evrak Yargıtay C.Başsavcılığının 20.04.2011 gün ve ND/2011-175139 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki isteği yerinde görüldüğünden kamu güvenliği nedeniyle CMUK.nun 19/2. maddesi uyarınca Mardin 1. Ağır Ceza Mahkemesinin 2011/48 Esasında kayıtlı kamu davasının Yozgat Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 26.04.2011 tarihinde oybirliğiyle karar verildi.
