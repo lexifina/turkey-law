@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/3000 E. , 2011/4745 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... AŞ aleyhine 15/02/2006 gününde verilen dilekçe ile baz istasyonunun kaldırılmasının istenmesi üzerine yapılan yargılama sonunda; Mahkemece verilen kararın dairece bozulması üzerine bozmaya uyularak davanın kabulüne dair verilen 11/06/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 26/04/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davalı vekili Avukat ... geldi, karşı taraftan davacı adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna 26/04/2011 gününde oybirliğiyle karar verildi..
