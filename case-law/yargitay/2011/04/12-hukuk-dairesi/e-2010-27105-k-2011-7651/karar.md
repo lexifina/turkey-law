@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2010/27105 E. , 2011/7651 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Gaziantep 1. İcra Hukuk Mahkemesi
+TARİHİ : 22/07/2010
+NUMARASI : 2010/176-2010/625
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü : Cezaevinde bulunan borçluya, kendisine temsilci tayin etmesi için süre verilmeden tebliğ edilen ödeme veya icra emrinin iptali gerekir. Ancak, borçlu ödeme emri tebliği üzerine bir vekil tayin ederek bu vekil vasıtasıyla yasal sürede ödeme emrine itirazda bulunmuş ise, artık İİK’nun 54.maddesine aykırılık nedeniyle ödeme veya icra emri iptal edilmez. İtirazın esası incelenerek sonucuna göre bir karar verilir (T.Uyar, İİK Şerhi C.3.s.3741). Somut olayda, borçlunun atadığı vekil Av. ....... tarafından Gaziantep 1.İcra Mahkemesi’nin 2010/30 esas sayılı dosyasında itirazda bulunulduğu, ayrıca borçlunun, şikayet dilekçesine ekli vekaletname uyarınca da, kendisine vasi olarak atanan eşini daha önceden vekil olarak tayin ettiği, onun da bir avukata vekaletname verdiği görülmektedir. Daha sonra tutuklu bulunan borçlu ......’a Gaziantep 4.Sulh Hukuk Mahkemesi’nin 2009/46 esas sayılı dosyasında, eşi ....... vasi olarak atanmış, ancak bu karar henüz kesinleşmemiş ise de yukarıda açıklandığı üzere kendisi bir vekil tayin ettiğinden artık İİK.’nun 54.maddesinin uygulanmasına gerek bulunmamaktadır. O halde şikayetin reddi gerekirken yazılı gerekçeyle vasiye yapılan tebligatların iptaline karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 26.04.2011 gününde oybirliğiyle karar verildi.
