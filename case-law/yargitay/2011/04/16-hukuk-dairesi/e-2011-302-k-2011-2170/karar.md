@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/302 E. , 2011/2170 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 2. İCRA MAHKEMESİ
+
+Gerçeğe aykırı beyanda bulunmak suçundan sanıklar H.. K.. ve S.. A..'ın ayrı ayrı beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma-düzeltilerek onama istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Müşteki vekilinin 18.05.2009 tarihinde icra müdürlüğünde işlem yaptığı sırada sanıkların gerçeğe aykırı beyanda bulunduğunu öğrenmesine rağmen, İİK'nun 347. maddesinde belirtilen üç aylık süre geçtikten sonra 03.09.2009 tarihinde şikayette bulunması nedeniyle müştekinin şikayet hakkının düşürülmesine karar verilmesi gerekirken, yazılı şekilde sanıkların ayrı ayrı beraatlerine karar verilmesi yasaya aykırı olup, hükmün bu nedenle BOZULMASINA, ancak bu durum yeniden yargılamayı gerektirmediğinden hüküm fıkrasından "....sanıkların ayrı ayrı beraatlerine" ifadesi çıkarılarak yerine "....İİK’nun 347.maddesi gereğince müştekinin şikayet hakkının düşürülmesine" ifadesi yazılmak suretiyle 5320 sayılı Kanun’un 8. maddesi ile yürürlükte olan 1412 sayılı CMUK’nun 322. maddesi gereğince hükmün istem gibi düzeltilerek ONANMASINA, 26.04.2011 gününde oybirliği ile karar verildi.
