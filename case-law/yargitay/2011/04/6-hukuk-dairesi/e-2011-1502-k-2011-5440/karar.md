@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2011/1502 E. , 2011/5440 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Muhatabın adreste bulunmaması halinde tebliğ memurunun ne şekilde davranması gerektiği, tebliğ tarihindeki şekliyle Tebligat Kanununun 20-21 ve Tüzüğün 28.maddesi gereğince muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmaz iseler tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp imzalatması, imzadan çekinmeleri halinde de bu durumu yazıp imzalaması gerekir.
+Tüzüğün 28. maddesi, tebliğ memuruna ilgilinin neden adreste bulunmadığını, "tahkik etme" görevini yüklemiştir. Buna göre tebliğ memuru tahkik etmekle kalmayıp, bunu tevsike yönelik yaptığı tahkikatın sonucunu tebliğ evrakına yazacak ve maddede açıkca belirtildiği üzere ilgilisine imzalatacaktır. Tebligat işleminin usulüne uygun olup olmadığı ancak bu şekilde denetlenebilir.
+Tebligat Kanunun 21. maddesinin işlem tarihinde yürürlükte bulunan şekline göre tebliğ işleminin geçerli olabilmesi için muhatabın veya onun yerine tebligat yapabilecek olanların o adreste oturduklarının tesbit edilmesi gerekir. Olayımızda, davalı ...'ya yapılan hüküm tebliğine ilişkin tebligat parçasında muhatabın tanınmadığı bildirilmiş olup, bu haliyle tebliğ işlemi usulüne uygun değildir. Mahkemece hükmün adı geçen davalıya yöntemine uygun tebliği ile temyiz süresinin beklenmesi ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.4.2011 tarihinde oybirliğiyle karar verildi.
