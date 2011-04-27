@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/808 E. , 2011/2248 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : 5237 sayılı TCK.nun 155/2,62,52,51 mad göre 10 ay hpc ve 1.660 apc, tecil
+
+Sağlanan haksız menfaatin “pek fahiş” olması halinde cezanın artırılması gerektiğine ilişkin 765 sayılı Yasanın 522. maddesine benzer bir düzenlemenin 5237 sayılı Yasada yapılmayıp bu hususun anılan Yasanın 61/1-e maddesi uyarınca, temel cezanın tayininde nazara alınması gerektiği gözetilmeden, 5237 sayılı TCK’nun lehe olduğunun kabulü sonucunda temel cezanın alt sınırdan tayini sanığa karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozma üzerine yapılan yargılama sonucunda toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, hükmün açıklanmasının geri bırakılmama nedenleri gösterilmiş, 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkan verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe yasa belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre hükümde eleştiri dışında biri isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.04.2011 gününde oybirliği ile karar verildi.
