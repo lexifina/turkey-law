@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2011/1753 E. , 2011/2251 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanmak
+HÜKÜM : 5237 sayılı TCK 257/1, 62 md 10 Ay Hapis ve 51 md Ertelenmesine 51/3-7 md dair
+
+İstanbul Trafik Tescil Şube Müdürlüğünde 34 UDZ 01 plaka sayı ile kayıtlı bulunan suça konu aracın başka tescil birimlerine gitmesi üzerine boşa çıkan bu plakasına ait tescil dosyasına, sahte olduğu anlaşılan Adapazarı Orman İdaresince Osman İşlek adına düzenlenmiş gözüken 19.05.1993 gün, 062628 seri nolu fatura ile buna uygun "Araç Trafik Tescil Müracaat ve İşlem Formu" konularak bilahare sahte belgelerle Cizre Trafik Tescil Bürosu tarafından 73 DV 132 sayılı plakaya tescil ettirilmesi eyleminden dolayı sanık ile tescili gerçekleştiren şahıs hakkında açılmış dava olup olmadığı (Cizre, İstanbul gibi) araştırılarak, dava açıldığının tespiti halinde, UYAP ve Dairemiz kayıtlarına göre sanık hakkında benzer konuda açıldığı anlaşılan diğer dava dosyaları ile de birleştirilmeleri, mümkün değil ise; dava dosyaları getirtilip incelenerek özetlerinin duruşma tutanağına aktırılması ve bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesinden sonra, toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 27.04.2011 gününde oybirliğiyle karar verildi.
