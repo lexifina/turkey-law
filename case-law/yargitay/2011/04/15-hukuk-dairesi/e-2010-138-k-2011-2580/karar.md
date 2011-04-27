@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2010/138 E. , 2011/2580 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vs. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 19.06.2009 gün ve 2005/32-2009/316 sayılı hükmün duruşmalı olarak temyizen tetkiki davacı ile bir kısım davalılar vekillerince istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı ... vekili Avukat ... geldi. Diğer davalılar ve vekilleri gelmediler. Hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Davalı ... vekili kararı temyiz ederken aynı zamanda bu kişinin davalı ...'ın mirasçısı olduğunu ve bu sıfatla da kararın temyiz edildiğini açıkladığından, davalı ...'ın vefat edip etmediğinin araştırılması, vefat etmiş ise veraset belgesinin temin edilmesi, kararı temyiz eden ... dışında başka mirasçısı varsa onlara da kararın tebliğ edilmesi, temyiz süresi beklendikten sonra Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.04.2011 gününde oybirliğiyle karar verildi.
