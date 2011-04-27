@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2010/19329 E. , 2011/6084 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve hakimler kurulunun takdirine göre, sanıklar ... ve ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, dışında, usul ve kanuna uygun bulunan hükmün istem gibi ONANMASINA, 27.04.2011 tarihinde oybirliği ile karar verildi.
