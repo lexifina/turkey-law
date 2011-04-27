@@ -1,0 +1,14 @@
+6. Hukuk Dairesi 2011/991 E. , 2011/5443 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazın paydaşlığının giderilmesi istemine ilişkindir. Mahkemece taşınmazın satılarak paydaşlığın giderilmesine karar verilmiş hüküm davalı vekili tarafından temyiz edilmiştir.
+Tebligat Kanununun 10.maddesine göre tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır.
+Tebligat Kanununun 35/1.fıkrası ile kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılan kimseye, adresini değiştirdiği takdirde yeni adresini hemen tebliğ yaptıran kaza merciine bildirme yükümlülüğü getirilmiş, bundan sonraki tebliğlerin bildirilen yeni adrese yapılacağı öngörülmüştür.
+Daha önce tebligat yapılmamış olsa bile, taraflar arasında yapılan imzası resmi merciiler önünde ikrar olunmuş sözleşmelerde belirtilen adres ile kamu kurum ve kuruluşları ve kamu kurumu niteliğindeki meslek kuruluşlarına, ticaret sicillerine ve esnaf ve sanatkarlar sicillerine verilen en son adreslerdeki değişiklikler hakkında da bu madde hükümleri uygulanır.(T.K.35/son)
+Tebligat Kanununun 35/son fıkrasında muhatabın daha önce tebliğ yapılan adresinin değiştirilmesi değil, değiştirildiği için tebliğ yapılamayıp, tebliğ evrakının iade edilmesine yol açan adres sebebiyle Tebligat Kanununun 35/2-3.fıkralarının uygulanması öngörülmüştür. Bu durumda; dava dilekçesinde gösterilen adres, 35/son maddede belirtilen kurum ve kuruluşlardan birine verilen adres ile aynı olduğu takdirde ve bu adrese çıkarılan tebligatın tebliğ edilemeden dönmesi halinde tebligat, Tebligat Kanununun 35/son fıkrası uyarınca Tebligat Kanununun 35/2-3 maddeleri hükümlerine göre yapılır.
+Somut olayda; davalı ...’in nüfus müdürlüğünden temin edilen “19 Mayıs Mah. ... Sok. No:1/2 Kadıköy/İstanbul” adresine Tebligat Kanununun 35/son
+maddesi uyarınca tebliğ işlemi yapılmıştır. Davalının nüfus memurluğuna bildirdiği söz konusu adres, Tebligat yasasının 35/son maddesinde yazılı niteliği haiz bir adres olduğu konusunda kuşku bulunmamaktadır. Ne var ki, bildirilen bu adrese normal yolla tebligat çıkarılıp iade edilmeden doğrudan Tebligat Yasasının 35/son maddesindeki usule göre tebligat yapılamaz. Bu şekilde yapılan tebligat ile taraf teşkilinin sağlandığından söz edilemez. Mahkemece yöntemine uygun bir şekilde dava dilekçesinin davalıya tebliğ edilerek işin esası hakkında bir karar verilmesi gerekirken noksan taraf teşkili ile yazılı şekilde hüküm tesisi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ : Yukarıda açıklanan nedenle temyiz itirazlarının kabulü ile HUMK.nun 428. maddesi uyarınca hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 27.04.2011 tarihinde oybirliğiyle karar verildi.
