@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/2138 E. , 2011/2837 K.
+
+"İçtihat Metni"
+Dairemizin 15.12.2010 tarih, 2010/334-7244 E.K. sayılı iade kararı tam olarak yerine getirilmemiştir.
+1-Dava konusu 134 ada 211 parsel sayılı taşınmazın yenileme kadastrosu sonucu oluşan tutanak aslı ile varsa dayanak belgelerinin ilgili Kadastro Müdürlüğünden, tutanaklar devredilmiş ise Tapu Sicil Müdürlüğünden, davalı ise dosyalarının mahkemesinden getirtilerek dosyaya konulması,
+2-Dava konusu 134 ada 114 ve aynı ada 206 parsel sayılı taşınmazların davalı olduğu ve tutanak asıllarının bulunduğu bildirilen sırası ile Kadastro Mahkemesinin 2006/88 E. ve 2006/93 E. sayılı dava dosyalarının mahkemesinden, dava dosyaları kesinleşmiş ise Tapu Sicil Müdürlüğünden getirtilerek dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, aksi takdirde ilgili hakim hakkında Hakim ve Savcılar Yüksek Kuruluna, ilgili kalem personeli hakkında o yer C.Başsavcılığına suç duyurusunda bulunulacağının gözönünde tutulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 27.04.2011 gününde oybirliği ile karar verildi.
