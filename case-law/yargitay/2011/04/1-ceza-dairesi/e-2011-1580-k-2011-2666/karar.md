@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/1580 E. , 2011/2666 K.
+
+"İçtihat Metni"İzinsiz silah taşımak suçundan sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak uyarlama isteminin reddine dair (KARAMAN) Ağır Ceza Mahkemesinden verilen 06/07/2010 gün ve 96/135 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında, 6136 sayılı Kanunun 13/1 ve 765 Sayılı TCK.nun 59. maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu kurulan hükmün temyizi üzerine bozmaya uyularak verilen hükümde, düzeltme nedeni dışında isabetsizlik görülmediğinden, hükümlü müdafiinin CMK.nun 231/5 maddesinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazının reddiyle, CMUK.nun 322 maddesinin verdiği yetkiye dayanılarak, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 5. maddesinin 1. fıkrası uyarınca hüküm fıkrasındaki "ağır para cezasının", "adli para cezasına" dönüştürülmesine, karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 27/04/2011 gününde oybirliği ile karar verildi.
