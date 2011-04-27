@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2008/12852 E. , 2011/3507 K.
+
+"İçtihat Metni"
+
+İkna suretiyle irtikap suçundan sanık ...’nın yapılan yargılanması sonunda; eyleminin görevi kötüye kullanma suçunu oluşturduğunun kabulü ile mahkümiyetine dair, İstanbul 1. Ağır Ceza Mahkemesinden verilen 29.05.2006 gün ve 2005/427 Esas, 2006/112 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesinin iade kararı ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın işlediği iddia edilen suçun 765 sayılı TCK.nun 240/2. maddesinde öngörülen cezanın üst sınırı itibariyle aynı Kanunun 102/4 ve 104/2. maddelerinde belirlenen yedi yıl altı aylık asli ve ilave zamanaşımına tabi olduğu, suç ve inceleme tarihleri arasında bu sürenin gerçekleştiği anlaşıldığından, hükmün 5237 sayılı TCK.nun 7/2. maddesi ile 5320 sayılı Kanunun 8/1. maddesi gözetilmek suretiyle CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8. maddeleri uyarınca davanın zamanaşımı nedeniyle DÜŞMESİNE, 27.04.2011 tarihinde oybirliğiyle karar verildi.
