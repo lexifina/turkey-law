@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/681 E. , 2011/2247 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi usul kanunana muhalefet
+HÜKÜM : 213 S.Y.nın 359/b-1 ve 765 Sayılı TCK.nun 59, 647 SK.nun 6.mad göre 15 ay hpc ve erteleme
+
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre hükümlü müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+Ceza Genel Kurulunun 07.02.2006 gün ve 11/12 sayılı kararında açıklandığı üzere önceki kesinleşmiş hükümden sonra yürürlüğe giren 5237 sayılı Yasa ile hükümlü lehine bir düzenleme olup olmadığının yeniden değerlendirilmesi için yapılan uyarlama yargılamasındaki giderlerin yargılamaya neden olmayan hükümlüye yüklenemeyeceğinin ve infazda tereddüte neden olunmaması için infaz edilme olanağı kalmayan önceki kararda yazılı yargılama giderinin tahsiline karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK nun 322/1. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından “1100 YTL maktu ücreti vekaletin hükümlüden alınarak katılan idareye verilmesine, 300,30 YTL yargılama giderinin hükümlüden tahsiline,” ilişkin kısımlar çıkartılarak yerlerine “uyarlama yargılamasında yapılan yargılama giderinin hazine üzerinde bırakılmasına ve 21.03.2002 tarihli kararla alınmasına karar verilen 480,00 TL. maktu vekalet ücretinin hükümlüden tahsili ile katılan idareye verilmesine” ve “241.45 TL. yargılama giderinin sanıktan tahsiline” ibarelerinin yazılması suretiyle eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 27.04.2011 gününde oybirliği ile karar verildi.
