@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2011/1530 E. , 2011/5575 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Küçükçekmece 1.İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlunun yasal süresinde itiraz etmesi üzerine davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece isteminin kabulüne karar verilmiş,karar davalı tarafından temyiz edilmiştir.
+Tebligat Yasası’nın 21 ve Tebligat Tüzüğü’nün 28.maddesi gereğince, muhatap veya muhatap adına tebliğ yapılabilecek olanlardan her biri gösterilen adreste bulunmaz iseler tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti azası, zabıta amir ve memurlarından tahkik ederek beyanlarını tutanağa yazıp imzalatması, imzadan çekinmeleri halinde de bu durumu yazıp imzalaması gerekir.
+Olayımızda ise; davalıya gönderilen dava dilekçesi ekli duruşma gününü gösterir davetiye Tebligat Yasasının 21.maddesine göre tebliğ edilmiş ise de, davalı muhatabın adı “...” olmasına rağmen tebligata “...” olarak yazıldığı anlaşılmıştır. Bu durumda dava dilekçesi ve duruşma gününe ilişkin davalıya yapılan tebligat geçersizdir. Mahkemece davalıya dava dilekçesi ve duruşma gününü bildirir usulüne uygun tebligat yapıldıktan sonra,işin esası hakkında bir karar verilmesi gerekirken,taraf teşkili sağlanmadan yazılı şekilde hüküm tesisi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ;Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile kararın BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 28.04.2011 tarihinde oybirliğiyle karar verildi.
