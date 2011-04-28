@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/1778 E. , 2011/2249 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden ... dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 909 parsel sayılı 122.080.70 metrekare yüzölçümündeki taşınmaz, kadimden beri mera olduğu belirtilerek mera niteliğiyle sınırlandırılmış ve beyanlar hanesinde kullanım hakkının Eğrisu ve ... Köylerine ait olduğu belirtilmiştir. Davacı ... temsilcisi, yasal süresi içinde taşınmaz içerisinde köye ait tarlalarının bulunduğu iddiası ile ve tapu kaydına dayanarak kadastro tespitinin kısmen iptali ve Köy Tüzel Kişiliği adına tescili istemiyle dava açmıştır. ... Tüzel Kişiliği vekili, taşınmazın kadimden beri Eğrisu ve ... halkının ortak kullanımında olan mera olduğu ve bu konuda Asliye Hukuk Mahkemesince verilen karar bulunduğunu belirterek taşınmazın her iki köyün merası olarak tahdit ve tesciline karar verilmesi istemi ile davaya katılmıştır. Mahkemece yapılan yargılama sonunda davacı ... Kişiliğinin davasının reddine, katılan ... Tüzel Kişiliğinin davasının kabulüne, dava konusu taşınmazın Çukuröz ve ... Köyünün müşterek merası olarak tahdit ve tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 28.04.2011 gününde oybirliği ile karar verildi.
