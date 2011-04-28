@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/570 E. , 2011/2867 K.
+
+"İçtihat Metni"
+7.Hukuk Dairesinin 21.4.2010 tarih ve 2010/3328- 2010/2368 E.K. sayılı ilamının, davalılar ..., ..., ..., ..., ... ve ... vekili Av.... 'e tebliğine dair tebliğ belgesi dosyada bulunmamaktadır. İlgiliye Yargıtay ilamı tebliğ edilmiş ise tebliğ belgesinin getirtilerek dosyaya konulması, aksi halde Yargıtay İlamının adı geçenlerin vekili Av. ...’e 7201 sayılı Tebligat Kanunu ve Tüzüğü uyarınca yöntemine uygun şekilde tebliği, karar düzeltme süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 28.04.2011 tarihinde oybirliği ile karar verildi.
