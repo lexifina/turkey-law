@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/557 E. , 2011/2692 K.
+
+"İçtihat Metni"Adam öldürmek suçundan sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak önceki hükmün aynen muhafazasına ve infazına dair (...) Birinci Ağır Ceza Mahkemesinden verilen 22/06/2010 gün ve 283/222 sayılı hüküm re'sen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Hükümlü ... hakkında 765 sayılı TCK.nun 448,59,81,31,33. maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak lehe yasanan belirlenmesi sırasında, uyarlama isteminin reddine karar verilmesinde isabetsizlik görülmediğinden, hükümlü müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, re'sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 28/04/2011 gününde oybirliği ile karar verildi.
