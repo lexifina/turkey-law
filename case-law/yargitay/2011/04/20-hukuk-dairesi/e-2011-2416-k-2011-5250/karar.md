@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/2416 E. , 2011/5250 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ve katılan ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 10/02/009 gün ve 2009/828-1813 sayılı bozma kararında özetle: "H.Y.U.Y.nın 73. maddesi uyarınca mahkeme davalıyı kanuni şekillere uygun olarak duruşmaya davet edip, savunma hakkını kullanma olanağı vermedikçe, hükmünü veremez. Mahkeme hakimi tarafından dava dilekçesi ve duruşma gününün taraflara Tebligat Kanunu hükümlerine göre resen tebliğ ettirilmesi ve tüm tarafların katılımlarının sağlanmak suretiyle taraf oluşturulduktan sonra yargılamanın sürdürülmesi zorunludur. Bu nedenle, davalının tebligata elverişli adresinin saptanarak, saptanan adresine tebligat kanunu hükümlerine uygun olarak ,dava dilekçesi ve duruşma günü tebliğ ettirilip, bu davada da yer alma olanağı verilmeden, savunma ve delillerini bildirmesine olanak tanınmadan, davalının savunma hakkı kısıtlanacak biçimde işin esasına girilerek, yazılı biçimde hüküm kurulması usul ve yasaya aykırı olduğu" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın kısmen kabulüne ve dava konusu 107 ada 30 parselin bilirkişi rapor ve krokisinde (B) harfiyle işaretli 8472.70 m2'lik kısmının kadastro tespitinin iptaliyle orman niteliğiyle Hazine adına tapuya kayıt ve tesciline, (A) harfiyle işaretli 6721.22 m2'lik kısmının tespit gibi tesciline karar verilmiş hüküm davacı ... Yönetimi, katılan ... tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 29/05/1979 tarihinde ilan edilip kesinleşen orman kadastrosu vardır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 28.04.2011gününde oybirliği ile karar verildi.
