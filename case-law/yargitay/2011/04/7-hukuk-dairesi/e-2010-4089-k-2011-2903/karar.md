@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/4089 E. , 2011/2903 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Mahkemece Dairemiz bozma kararına uyularak yapılan yargılama sonunda, dava ve temyize konu 30 parsel sayılı taşınmazın tarafların ortak mirasbırakanı İshak'tan kaldığı ve İshak mirasçıları arasında yöntemine uygun bir paylaşmanın yapılmadığı gerekçesi ile davanın kabulüne karar verilmiş ise de taşınmazın öncesi bilinmeyen bir zamandan beri davalı tarafın zilyetliğinde bulunduğu, bu uzun süreli kullanımın paylaşmaya karine olduğu, davacı tarafça da bu karinenin aksinin ispatlanamadığı mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir.
+Açıklanan bu olgular gözetilerek mahkemece davanın reddine, taşınmazların tespit gibi tapuya tesciline karar verilmesi gerekirken, delillerin değerlendirilmesinde yanılgıya düşülerek yazılı şekilde hüküm kurulması isabetsiz, davalı ...'in temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan 82,80 TL harcın istek halinde temyiz eden davalı ...'e iadesine, 28.04.2011 gününde oybirliği ile karar verildi.
