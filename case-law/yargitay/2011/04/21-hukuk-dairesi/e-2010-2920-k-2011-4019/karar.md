@@ -1,0 +1,6 @@
+(Kapatılan)21. Hukuk Dairesi 2010/2920 E. , 2011/4019 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+Mahkemece davacının 16.8.1983-5.5.1984, 22.3.1985-30.11.1988, 1.4.1989- 6.10.2008 tarihleri arasında toplam 23 yılı 11 ay 27 gün süreyle 1479 sayılı Yasaya tabi Esnaf ... sigortalılığının geçerli olduğunun ve 1.11.2008 tarihinden itibaren yaşlılık aylığına hak kazandığının tespitine karar verildiği ancak SGK’nun 9.12.2009 tarihli yazısında davacının 22.3.1985-23.7.1990 tarihleri arasındaki oda kaydı komisyon kararı ile iptal edildiği ,iptal edilen sigortalılık sürelerine ilişkin primlerin ödenmediği diğer sigortalılık sürelerine ilişkin tüm borçlarını 3.10.2008 tarihinde ödediğinin bildirilmesine rağmen 6.10.2008 tarihli prim ekstresinde davacının 23 yıl 11 ay 27 günlük sigortalılık sürelerine ilişkin prim borcunu ödediği ve 103.57 TL fazla prim ödemesinin bulunduğunun gözüktüğü Kurum yazısı ile prim ekstresindeki bilgilerin birbiriyle çeliştiği görülmekle davacının mahkemece kabul edilen sigortalılık süreleri yönünden pirim borcunun bulunup bulunmadığı ve Kurum yazısı ile prim ekstresi arasındaki çelişkinin nedenlerinin Kurumdan sorularak alınacak yazı cevabı eklendikten sonra gönderilmesi için dosyanın mahalline geri çevrilmesine 28.4.2011 gününde oy birliği ile karar verildi.
