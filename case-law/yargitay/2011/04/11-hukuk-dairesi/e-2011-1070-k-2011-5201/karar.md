@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/1070 E. , 2011/5201 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 3.Fikri ve Sınai Haklar Hukuk Mahkemesi’nce verilen 01.04.2008 gün ve 2006/415 - 2008/84 sayılı kararı bozan Daire’nin 19.10.2010 gün ve 2009/148 - 2009/10527 sayılı kararı aleyhinde davalı TPE Başkanlığı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili bankanın muhtelif mal ve hizmet sınıflarında tescil ettirmiş olduğu 10 ayrı markası ile ayırt edilemeyecek kadar benzer nitelikteki "BONUS KÖY PEYNİRLERİ" ibaresinin marka olarak 29. sınıfta tescili için davalılardan şirketin, diğer davalı TPE nezdinde yaptığı başvuruya davacının Markalar Dairesine itiraz ettiğini, reddi üzerine itirazı inceleyen YİDK'nun da itirazı reddettiğini, oysa 556 sayılı KHK'nin 7/1-b ve 8/1-b hükümleri uyarınca benzerlik ve iltibas bulunduğunu, 8/4 ncü maddesi uyarınca farklı sınıflarda da tescilin mümkün olmadığını, zira davacının "BONUS" ibaresinin tanınmış olduğunu, esas unsur olan bu ibarenin tescili halinde davacının markasının şöhretinden haksız kazanç sağlanacağını ileri sürerek YİDK'nun 2005-M-4594 sayılı kararının iptalini, başvuru tescil edilmiş ise hükümsüzlüğünü talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemişlerdir.
+Mahkemece davanın reddine karar verilmiş, davacı vekilince temyiz edilen karar Dairemizin 19.10.2010 tarihli kararında yazılan gerekçeyle davacı yararına bozulmuştur.
+Davalı TPE Başkanlığı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı TPE Başkanlığı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı TPE Başkanlığı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 02,70 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca takdiren 185.00 TL para cezasının karar düzeltilmesini isteyenden alınarak hazineye gelir kaydedilmesine, 29.04.2011 tarihinde oybirliğiyle karar verildi.
