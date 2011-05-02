@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2009/11948 E. , 2011/5267 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Rize 1. Asliye Hukuk Mahkemesi’nce verilen 23/07/2009 tarih ve 2007/463-2009/327 sayılı kararın Yargıtayca incelenmesi davacı ve davalı ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin 'AGUN' ibaresini marka ve unvan olarak adına tescil ettirdiğini,ayakkabıcılık alanında tanınmış olduklarını, davalı ...'nın ise 'agun.com.tr.' alan adının kullanım hakkını diğer davalıdan aldığını, davalının müvekkil markasından istifade etmek istediğini ileri sürerek, marka hakkına tecavüz ve haksız rekabetin önlenmesini, www.agun.com.tr alan adının iptalini, 10.000 TL maddi tazminatın tahsilini talep ve dava etmiştir.
+Davalı ... vekili, müvekkilinin 'AGUN' ibaresini unvan olarak olarak kullandığını, aynı zamanda marka başvuruları olduğunu, aynı ibareyi alan adı olarak adlarına kaydettirdiklerini, davacı markasının tanınmış olmadığını savunarak, davanın reddini istemiştir.
+Davalı ODTÜ vekili, müvekkiline husumet yöneltilemeyeceğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davacı ile davalı ...'nın farklı alanlarda faaliyette bulundukları, davacının markasının tanınmış olmadığı, davalının 'AGUN' ibaresini alan adı olarak kullanmasının kötü niyete dayanmadığı, diğer davalıya husumet yöneltilemeyeceği gerekçesiyle, davacı ODTÜ yönünden husumetten, diğer davalı yönünden davanın esastan, maddi tazminat talebinin ise feragatten reddine karar verilmiştir.
+Kararı, davacı ve davalı ... vekili temyiz etmiştir.
+1-Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı vekilinin tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Davalı ... vekilinin temyiz istemine gelince; davacı vekili dilekçesinde haksız rekabetin tespitini ve maddi tazminatın tahsilini talep etmiş olup, mahkemece tazminat isteminin feragat nedeniyle reddine karar verildiğine göre, davada kendisini vekille temsil ettiren davalı yararına vekalet ücreti takdir edilmesi gerekirken, aksi yönde hüküm tesisi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının tüm temyiz itirazlarının reddine; (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile kararın davalı yararına BOZULMASINA, aşağıda yazılı bakiye 02,80 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, ödediği temyiz peşin harcın isteği halinde temyiz eden davalı ...'a iadesine, 02.05.2011 tarihinde oybirliğiyle karar verildi.
