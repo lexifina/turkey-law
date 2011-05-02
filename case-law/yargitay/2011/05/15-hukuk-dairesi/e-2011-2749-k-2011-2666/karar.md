@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/2749 E. , 2011/2666 K.
+
+"İçtihat Metni"Davacı ... -... Proje Taş. Müh. Mim. İnş. Taah. Tic. Turz. San. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... 7. Asliye Hukuk Hakimliğince verilen 11.06.2009 gün ve 2008/180-2009/189 sayılı hükmü bozan Dairemizin 28.12.2010 gün ve 2009/6988-2010/7311 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 9.794,00 TL.nin tahsili talep edilmiş, 3.631,00 TL.ye hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2010 tarihinden itibaren miktar ve değeri 8.690,00 TL.den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davalıya geri verilmesine, 02.05.2011 gününde oybirliğiyle karar verildi.
