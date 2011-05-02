@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2009/14120 E. , 2011/3606 K.
+
+"İçtihat Metni"Basit zimmet suçundan sanık ...'in yapılan yargılanması sonunda; beraetine dair, ... 2. Ağır Ceza Mahkemesinden verilen 27.05.2008 gün ve 2006/335 Esas, 2008/128 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığın leh ve aleyhindeki toplanan tüm kanıtları inceleyip, irdeleyen ve iddianın reddine ilişkin sebepleri karar yerinde ayrı ayrı gösteren, savunmayı tercih nedenlerini açıklayan, aleyhteki kanıtları hükümlülük için yeterli görmeyen mahkemenin beliren takdir ve kanaati karşısında katılan vekilinin temyiz itirazları yerinde görülmediğinden reddiyle usul ve yasaya uygun hükmün ONANMASINA, 02.05.2011 tarihinde oybirliğiyle karar verildi.
