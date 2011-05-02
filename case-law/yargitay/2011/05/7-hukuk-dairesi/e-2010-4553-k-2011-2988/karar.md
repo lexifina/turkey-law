@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/4553 E. , 2011/2988 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 233 ada 103 parsel sayılı 678,18 m² yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak bahçeli ev ve ahır niteliği ile davalı ... adına taspit edilmiştir. Davacı ... satın almaya dayanarak dava açmıştır. Mahkemece davanın reddine, 233 ada 103 parsel sayılı taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 233 ada 103 parsel sayılı taşınmaz üzerinde tespit tarihinde davacı ... yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleşmediği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın davacıdan alınmasına, 02.05.2011 gününde oybirliği ile karar verildi.
