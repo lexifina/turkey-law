@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/7432 E. , 2011/2321 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 5237 sayılı Yasanın 158/1-f, 43, 62, 52, 53/1.mad.ger. 2 yıl 1 ay hapis, 2080 YTL.apc, güvenlik tedbiri
+
+Sanığın başkalarına ait kredi kartı bilgilerini ele geçirip, bu bilgileri kullanarak internet üzerinden alışveriş yapmak suretiyle haksız yarar sağladığının iddia ve kabul olunmasına göre, eylemin suç tarihinden sonra 01.06.2005 tarihinde yürürlüğe giren 5237 Sayılı TCK.nun 245/1 maddesindeki “Banka veya Kredi Kartının Kötüye Kullanılması” suçunu oluşturacağı gözetilerek, 5252 sayılı Yasanın 9/3.maddesi uyarınca lehe yasanın bu madde ile 765 sayılı TCK.nun 504/3.maddesinin esas alınarak karşılaştırma yapılması gerektiği gözetilmeden, 5237 sayılı TCK.nun 158/1-f, 43 ve 62.maddeleriyle karşılaştırma yapılıp sonuç ceza itibariyle lehe olduğu kabul edilip yazılı şekilde uygulama yapılması sanık aleyhine temyiz olmadığından ve hükmolunan cezanın açıkça sanık lehine olduğunun anlaşılması karşısında tebliğnamedeki bozma düşüncesine iştirak olunmamıştır.
+Toplanan deliller karar yerinde incelenip sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde eleştirilen hususlar dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin suçun sabit olmadığına ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 02.05.2011 gününde oybirliğiyle karar verildi.
