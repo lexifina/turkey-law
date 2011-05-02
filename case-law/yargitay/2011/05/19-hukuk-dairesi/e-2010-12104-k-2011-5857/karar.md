@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/12104 E. , 2011/5857 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacılar vek.Av.... ile davalı vek.Av..... 'ın gelmiş olmalarıylya duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Davacılar vekili, davacılardan ...’e ait taşınmaz üzerinde davalı lehine 10 yıl süreli intifa hakkı tesis edildiğini, ayrıca da taşınmaz üzerindeki LPG Tüp deposuna getirilecek tüplerin nakliye işini de diğer davacı şirketin üstlendiğini, davalının depoların kullanımı içinde kira ödemeyi taahhüt ettiğini, ancak davalının kira sözleşmesini fesih ettiği halde intifayı terkin etmeyerek taşınmazdan yararlanmalarını engellediğini 30.400 USD + KDV tutarındaki alacağın tahsili için yapılan icra takibine itiraz edildiğini iddia ederek itirazın iptalini talep ve dava etmiştir.
+Davalı vekili, savunmasında depo işletme sözleşmesinin fesih edildiğini ve aynı konuda anılan davanın red edilerek kesinleştiğini, intifa bedelinin ise peşin ödendiğini beyan ederek davanın reddini istemiştir.
+Mahkemece, intifa bedelinin peşin ödenmiş olması nedeniyle ayrıca intifa için kira bedeli veya menfi zarar talep edilemeyeceği gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davalı yararına takdir edilen 825.00.-TL. duruşma vekalet ücretinin davacılardan alınarak davalıya ödenmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, 02.05 .2011 gününde oybirliğiyle karar verildi.
