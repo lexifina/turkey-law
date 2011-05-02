@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2011/5027 E. , 2011/3208 K.
+
+"İçtihat Metni"
+İhbarname No : KYB - 2011/91318
+
+Suçu ve suçluyu övmek suçundan sanıklar ..., ..., ..., ... ve ...'in, 5237 sayılı Türk Ceza Kanunu'nun 215/1, 50/l-a, 52/1-2. maddeleri uyarınca 1.800,00 Yeni Türk lirası adli para cezası ile cezalandırılmasına dair, (...) 1. Asliye Ceza Mahkemesinin 28.5.2008 tarihli ve 2007/461 esas, 2008/372 sayılı kararını kapsayan dosyası ile ilgili olarak;
+
+Dosya kapsamına göre, sanıkların Demokratik Toplum Partisi ... İl Başkanlığı tarafından 16.5.2006 tarihinde ... Amfi Tiyatroda "Barış ve Kardeşlik Şöleni" adı altında düzenlenen toplantıda yapılan konuşmalar sırasında "biji serok ... (yaşasın başkan ...)" şeklinde slogan atmak şeklinde kabul edilen eylemlerinin, 3713 sayılı Terörle Mücadele Kanunu'nun 7/2. maddesinde düzenlenen terör örgütünün propagandasını yapma suçunu oluşturduğu ve anılan Kanun'un 9. maddesi gereğince davaya 5271 sayılı Ceza Muhakemesi Kanunu'nun 250/1. maddesinde belirtilen özel görevli ağır ceza mahkemelerinde bakılacağı, bu sebeple görevsizlik kararı verilmesi gerektiği gözetilmeden, suç vasfında yanılgıya düşülüp, yargılamaya devamla yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 3.2.2011 gün ve 7530 sayılı kanun yararına bozma istemine atfen Yargıtay C.Başsavcılığının 30.3.2011 gün ve KYB/2011-91318 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 30.6.2009 gün, 2011/11-94 esas, 2011/182 sayılı kararında belirtildiği üzere, "üst dereceli mahkemenin görev alanında bulunan bir suçta, alt dereceli görevsiz mahkemenin kendisini görevli sayarak hüküm vermesi, mahkumiyet hükmünün hem davanın esasını çözmeyen yönüne, hem de savunma hakkıyla ilgili bir usule aykırılığa ilişkin olup CMK'nun 309/4-b maddesi kapsamında bulunduğu" dikkate alınarak, sevkteki eylem tanımı ve tüm dosya kapsamına göre sanıkların, PKK terör örgütünün lideri ...'ı kastederek "biji serok ..." şeklinde slogan atmaları şeklinde gerçekleşen eylemlerinin silahlı terör örgütünün propagandasını yapma suçunu oluşturabileceği ve bu durumda haklarında 3713 sayılı Kanunun 7/2. maddesinin uygulanma olasılığı gözetilerek görevsizlik kararı verilip, dosyanın görevli üst dereceli mahkeme olan CMK.nun 250/1. maddesinde belirtilen suçlara bakmakla görevli özel yetkili ağır ceza mahkemesine gönderilmesi gerekirken, yargılamaya devamla yazılı biçimde hüküm kurulması,
+
+Yasaya aykırı ve Adalet Bakanlığının Kanun Yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbamame içeriği bu itibarla yerinde görüldüğünden ... 1. Asliye Ceza Mahkemesi'nin 28.5.2008 gün ve 2007/461 esas, 2008/372 sayılı kararının CMK.nun 309. maddesi uyarınca (BOZULMASINA), müteakip işlemlerin mahkemesince yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 2.5.2011 gününde oybirliğiyle karar verildi.
