@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2011/2882 E. , 2011/7592 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 1300 lira tazminatın ve karşı davadan 354 lira tesbit giderinin faiz ve masraflarla birlikte karşı taraftan tahsili istenilmiştir. Mahkemece asıl davanın husumetten reddi, karşı davanın açılmamış sayılması cihetine gidilmiş, hüküm taraflarca temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davalının karşı davaya ilişkin temyiz istemi yönünden uyuşmazlığa konu alacak miktarı 1.400 TL’yi geçmemektedir. HUMK.’nun 21.07.2004 tarihinde yürürlüğe giren 5219 Sayılı Yasa ile değişik 427.maddesi uyarınca bu gibi kararlara karşı temyiz yoluna başvurulamayacağından, 1.6.1990 gün ve 1989/3 E-1990/4 K. sayılı Yargıtay İçtihadı Birleştirme kararı uyarınca temyiz dilekçesinin reddi gerekmiştir.
+Davacının temyizine gelince; asıl dava, davalı şirketin kanalizasyon çalışması sırasında komşu taşınmazdaki yapıda hasar oluşması nedeniyle tazminat istemine ilişkindir.Mahkemece, davacının tapuda malik olmaması nedeniyle aktif husumet yönünden davanın reddine karar verilmiştir. Delil tespiti dosyasında yapıda hasar bulunduğunun belirlendiği ve dava dilekçesinde davacının yapı sahibi olduğunu belirterek tazminat istediği anlaşılmaktadır. Yapının inşa edeni veya zilyedinin üçüncü kişi tarafından yapıya verilen zararı isteme hakkı bulunduğundan mutlaka tapu sahibi tarafından dava açılması gerektiği kabul edilemez. Davacının inşa eden veya zilyet sıfatı bulunup bulunmadığı araştırılarak varılacak sonuç çevresinde bir karar verilmesi gerekirken mahkemece eksik incelemeyle karar verilmesi bozma nedenidir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan asıl davaya ilişkin mahkeme kararının BOZULMASINA, karşı davaya ilişkin temyiz dilekçesinin REDDİNE ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 02.05.2011 tarihinde oybirliğiyle karar verildi.
