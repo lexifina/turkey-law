@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/2290 E. , 2011/2963 K.
+
+"İçtihat Metni"
+Uyuşmazlık Özelleştirme Yasası kapsamında düzenlenen sözleşme gereğince menkullerin teslimi istemine ilişkindir. Taraflar arasında pay devir sözleşmesi mevcuttur.
+Hal böyle olunca davanın niteliği, tarafların sıfatı temyizin kapsamı dikkate alındığında 2797 sayılı Yargıtay Yasası ve ilgili Başkanlar Kurulu Kararlarına göre yerel mahkemece verilen hükmün temyiz incelemesini yapma görevi Yargıtay (11). Hukuk Dairesine ait olduğu düşünülmekte ise de Başkanlar Kurulu'nun 27.01.2011 gün ve 3 sayılı kararı ile Yargıtay Dairelerince görevsizlik kararı verildiğinde kararı inceleyen ikinci dairece yapılan inceleme sonunda görevsizlik kararı vermesinden sonra dosyanın doğrudan Hukuk Başkanlar Kurulu'na gönderilmesi kararlaştırıldığından ve daha önce Yargıtay (11). Hukuk Dairesince gönderme kararı verildiğinden, görev konusunda meydana gelen uyuşmazlığın çözümlenmesi için dosyanın YÜKSEK YARGITAY HUKUK DAİRELERİ BAŞKANLAR KURULU'na SUNULMASINA, 02.05.2011 gününde oybirliği ile karar verildi.
