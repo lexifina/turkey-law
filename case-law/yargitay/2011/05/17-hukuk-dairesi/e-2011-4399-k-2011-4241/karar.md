@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2011/4399 E. , 2011/4241 K.
+
+"İçtihat Metni"Davacı(3.Kişi) ... ile davalı (alacaklı) H...Tic. Ltd. Şti... aralarındaki dava hakkında Eskişehir 3.İcra Hukuk Mahkemesinden verilen 8.12.2009 gün ve 2009/338-2009/985 sayılı hükmün Dairenin 21.12.2010 gün ve 2010/7234-11335 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacı 3.kişi tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere ve davacı 3.kişinin araç satışından 3 gün önce borçluya gelen ödeme emrini iade eden şahıs olup,adına aracı alan şahsın borçluların yakın akrabası bulunmasına göre davacı 3.kişinin borçluların alacaklılarını ızrar kastını bilmediğinin kabulünün mümkün bulunmadığından, HUMK’nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 185,00 TL para cezasının davacı 3.kişiden alınarak Hazineye gelir kaydettirilmesine ve peşin harcın karar düzeltme harcına mahsubuna 3.5.2011 tarihinde oybirliğiyle karar verildi.
