@@ -1,0 +1,13 @@
+(Kapatılan)20. Hukuk Dairesi 2011/5652 E. , 2011/5448 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi ile davalı Muzaffer Tanyel ve katılan Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında, ... Köyü 191 ada 7 parsel sayılı 1863.23 m2 yüzölçümündeki taşınmaz, tarla niteliğinde belgesizden kazandırıcı zamanaşımı zilyetliğine dayalı olarak davalı adına tespit edilmiştir. Orman Yönetimi, taşınmazın orman sayılan yerlerden olduğunu ileri sürerek dava açmış; Hazine, Orman Yönetimi yanında davaya katılmıştır. Mahkemece davanın kısmen kabulüne ve dava konusu parselin bilirkişi krokisinde (B) harfi ile işaretli 604.50 m2'lik bölümünün tespit tutanağının iptaline ve orman niteliğinde Hazine adına tapuya tesciline, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davacı ... Yönetimi ile katılan Hazine ve davalı Muzaffer Tanyel tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 5304 sayılı Yasa ile değişik 3402 sayılı Yasanın 4. maddesi hükmüne göre orman kadastrosu yapılmış, çekişmeli yer orman sınırları dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişi raporuna göre, mahkemece davanın kısmen kabulü yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; mahkeme kararında tespitin iptali değil, tespit tutanağının iptaline karar verilmiş olması ve reddedilen bölüm hakkında sicil oluşturulmaması doğru değilse de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasında yer alan “davanın kısmen kabulüne, 191 ada 7 parsel sayılı taşınmazın bilirkişi krokisinde (B) harfi ile gösterilen 604.50 m2'lik bölümünün tespit tutanağının iptali ile orman vasfında Hazine adına tesciline, fazlaya ilişkin talebin reddine” cümlesi kaldırılarak; bunun yerine, “davanın kısmen kabulüne, 191 ada 7 parsel sayılı taşınmazın bilirkişi krokisinde (B) harfi ile gösterilen 604.50 m2'lik
+bölümüne ait tespitin iptali ile orman niteliğinde Hazine adına tesciline, parselin kalan bölümünün tespit gibi tapuya tesciline” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimi ve gerçek kişiye ayrı ayrı yükletilmesine, Hazineden harç alınmasına yer olmadığına 03/05/2011 günü oybirliğiyle karar verildi.
