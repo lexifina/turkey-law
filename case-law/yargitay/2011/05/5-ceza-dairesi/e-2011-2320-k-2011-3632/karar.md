@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2320 E. , 2011/3632 K.
+
+"İçtihat Metni" Yaralama, 6136 sayılı Yasaya muhalefet ve hakaret suçlarından sanıklar ..., ... ve ...’ın yargılanmaları sırasında; ... 1.Asliye Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz zımni görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 21.06.2010 gün ve 2010/141 E. 2010/395 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.05.2011 tarihinde oybirliğiyle karar verildi.
