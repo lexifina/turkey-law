@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/2340 E. , 2011/3634 K.
+
+"İçtihat Metni"
+Tehdit ve yağma suçlarından sanıklar ... ve ...’in yapılan yargılanmaları sırasında; ... 6. Asliye Ceza Mahkemesi ile ... 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve 5271 sayılı CMK.nun 5560 sayılı Kanunla değişik 6. maddesinde düzenlenen “duruşmada suçun hukuki niteliğinin değiştiğinden bahisle görevsizlik kararı verilerek dosya alt dereceli mahkemeye gönderilemez” ilkesine göre, yerinde görülmeyen ... 4. Ağır Ceza Mahkemesinin 13.04.2010 gün ve 2010/30 E. 2010/147 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03.05.2011 tarihinde oybirliğiyle karar verildi.
