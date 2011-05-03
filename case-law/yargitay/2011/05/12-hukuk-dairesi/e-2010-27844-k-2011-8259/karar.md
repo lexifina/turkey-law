@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2010/27844 E. , 2011/8259 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kırıkkale İcra Hukuk Mahkemesi
+TARİHİ : 23/09/2010
+NUMARASI : 2010/414-2010/678
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Alacaklı tarafından “K.... Üniversitesi Döner Sermaye İşletmesi Müdürlüğü” aleyhine genel haciz yoluyla yapılan takipte örnek 7 numaralı ödeme emri adı geçen müdürlüğe 17.5.2010 tarihinde tebliğ edilmiş, K....Üniversitesi Rektörlüğü'nce 28.5.2010 tarihinde asıl alacağın bir kısmına, ayrıca faiz oran ve miktarına itiraz edilmiş, ancak icra müdürlüğünce 04.06.2010 tarihinde itirazın süre yönünden reddine karar verilmiştir.
+Şikayetçi K.... Üniversitesi Rektörlüğü vekili, 10.06.2010 tarihinde icra mahkemesine verdiği başvuru dilekçesinde, takibin Üniversite Rektörlüğü yerine temsilcide hata yapılarak ayrı bir tüzel kişiliği ve taraf ehliyeti bulunmayan K.... Üniversitesi Döner Sermaye İşletmesi Müdürlüğü'ne tebliğ edildiğini, bu tebligatın usulsüz olduğunu, bu nedenle tebliğ tarihinin öğrenme tarihi olan 24.05.2010 tarihi olarak düzeltilmesine ve icra müdürlüğünün 04.06.2010 tarihli red işleminin iptali ile itirazlarının süresinde yapıldığının kabulüne karar verilmesini talep etmiştir.
+Hukuk davalarında olduğu gibi icra takibinde de tarafların, taraf ehliyetine sahip olmaları gerekir. Yalnız gerçek ve tüzel kişilerin taraf ehliyeti vardır. Borçlu olarak gösterilen K.... Üniversitesi Döner Sermaye İşletmesi Müdürlüğü, K.... Üniversitesi’ne bağlı bir birim olup, ayrı bir tüzel kişiliği olmadığından takipte taraf ehliyeti bulunmamaktadır. HUMK'nun 76. maddesine göre hukuki tavsif hakime ait olup, şikayetçi vekilinin icra mahkemesine başvurusu Döner Sermaye İşletme Müdürlüğüne ödeme emri çıkarılamayacağına yönelik şikayet niteliğinde kabul edilip, tüzel kişiliği olmayan müdürlük hakkında takip yapılması usulsüz olduğundan ve bu durumun kamu düzeni ile ilgili olması nedeniyle mahkemece re'sen gözetilerek takibin iptaline karar verilmemesi temyiz edenin sıfatına göre bozma nedeni sayılmamış, kararın onanması gerekmiştir.
+SONUÇ :Alacaklının temyiz itirazlarının reddi ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.438. maddeleri uyarınca (ONANMASINA), 17.15.TL onama harcının mahsubuna bakiye 1,25 TL harcın temyiz edenden alınmasına, 03/05/2011 gününde oybirliğiyle karar verildi.
