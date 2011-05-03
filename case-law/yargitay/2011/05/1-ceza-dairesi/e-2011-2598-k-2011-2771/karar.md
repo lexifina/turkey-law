@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2011/2598 E. , 2011/2771 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/2745
+
+...'ı kasten öldürmeye teşebbüsten sanıklar ..., ... ile ..., izinsiz silah taşımaktan adıgeçen sanık ...'in bozma üzerine yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 29/07/2010 gün ve 124/190 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1.6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında verilen "hükmün açıklanmasının geri bırakılması"na dair karar, 5271 sayılı CMK.nun 231/12 maddesi uyarınca itiraz yoluna tabi olup, temyizi olanaklı olmadığından bu hususta mahallince değerlendirme yapılması mümkün görülmüştür.
+2.1995 yılında sanıklar ...,...'ın abileri olan ...'i öldüren mağdur ...'ın cezasını çekmesi ve ...'in öldürülmesi nedeniyle aileler arasında barışın sağlanmış olması ile aradan geçen zaman dikkate alındığında, öldüreni öldürmeye teşebbüs nedeniyle 1/4 ila 3/4 oranları arasında cezadan indirim öngören TCK.nun 29 maddesinin uygulanması sırasında indirim oranının alt sınıra yakın belirlenmesi yerine, yazılı şekilde 1/2 oranında indirim yapılarak eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+3.Toplanan deliller karar yerinde incelenip, sanık ...'ın insan öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık, sanıklar necip ve ...'in insan öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve eleştiri nedeni dışında tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanıklar müdafiilerinin sübuta, suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA),03/05/2011 gününde oybirliği ile karar verildi.
