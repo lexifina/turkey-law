@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13588 E. , 2011/6051 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesinden kaynaklanan alacağın tahsili için girişilen icra takibine yönelik itirazın iptali ile icra inkar tazminatı istemine ilişkindir.
+Davalılar vekili, davanın reddi ile % 40 kötüniyet tazminatının davacıdan tahisilini istemiştir.
+Mahkemece yapılan yargılma, toplanan deliller neticesinde davacı banka alacağının hesap kat tarihi itibariyle 141.029.00 TL asıl alacak 13.476.10 TL işlemiş faiz olmak üzere toplam 155.178.91 TL olduğu davacı itirazın iptali davası açarken ipotek bedeli olan 35.000.00 TL' yi düşerek 116.696.71 TL yönünden itirazın iptaline ve takibin devamını talep ettiği asıl alacak bedeli olan 141.029.00 TL'den ipotek bedeli olan 35.000.00 TL çıkarıldıktan sonra kalan 106.029.00 TL üzerinden takibin devamına karar verilmesi gerektiği gerekçeleri ile itirazın kısmen iptaline 106.029.00 TL asıl alacağın takip tarihinden itibaren % 80 temerrüt faizi, faizin %5 gider vergisi ve icra takip giderleri ile birlikte tahsiline imkan verecek tarzda itirazın iptali ile takibin devamına fazlaya ilişkin talebin reddine hükmolunan asıl alcağın % 40' ına karşılık gelen 42.411.60 TL inkar tazminatının davalıdan alınarak davacıya verilmesine, davalıların % 40 tazminat talebinin koşulları oluşmadığından reddine karar verilmiş, hüküm davalılar vekilince timyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 3.5.2011 gününde oybirliğiyle karar verildi.
