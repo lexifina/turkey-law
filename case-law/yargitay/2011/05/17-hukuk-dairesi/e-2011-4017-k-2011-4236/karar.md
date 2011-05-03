@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2011/4017 E. , 2011/4236 K.
+
+"İçtihat Metni"Davacı (3.Kişi) ... ile davalı (alacaklı) ... (borçlu) ... aralarındaki dava hakkında İstanbul 9.İcra Hukuk Mahkemesinden verilen 25.3.2010 gün ve 2007/1342-2010/373 sayılı hükmün Dairenin 20.01.2011 gün ve 2010/4765-2011/170 sayılı kararı ile reddine karar verilmiş olup, süresi içinde davacı 3.kişi tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere ve istihkak davalarında dava değerini, takip konusu alacak miktarı ile hacizli malın değerinden hangisi az ise onun oluşturduğu,hacizli malın değerinde ise haciz sırasında yapılan kıymet takdirinin esas alınıp, bu takdire itirazı ancak takibin tarafları süresi içerisinde yapabilmesine göre HUMK’nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 185,00 TL para cezasının davacı 3.kişiden alınarak Hazineye gelir kaydettirilmesine ve peşin harcın karar düzeltme harcına mahsubuna 3.5.2011 tarihinde oybirliğiyle karar verildi.
