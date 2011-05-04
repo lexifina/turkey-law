@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/54 E. , 2011/2730 K.
+
+"İçtihat Metni"Davacı ... Tic. San. Koll. Şti. ile davalı T.C. Kültür ve Turizm Bakanlığı arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 07.04.2009 gün ve 2006/408-2009/118 sayılı hükmü onayan Dairemizin 14.10.2010 gün ve 2009/4339-2010/5315 sayılı ilâmı aleyhinde davalı idare vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezasının karar düzeltme isteyen davalı idareye yükletilmesine, 21.1.1982 Sayılı Kanunla değiştirilen 492 Sayılı Harçlar Kanununun 13. maddesine eklenen (J) bendi gereğince davalı idareden harç alınmasına yer olmadığına, 04.05.2011 gününde oybirliğiyle karar verildi.
