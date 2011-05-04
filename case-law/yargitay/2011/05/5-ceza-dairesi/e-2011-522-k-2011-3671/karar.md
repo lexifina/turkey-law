@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/522 E. , 2011/3671 K.
+
+"İçtihat Metni"
+Zimmet ve görevi kötüye kullanma suçlarından sanıklar ..., ... ve ...'nın yapılan yargılanmaları sonunda; zimmet suçundan beraetlerine, eylemlerinin görevi ihmal suçu kabul edilerek mahkümiyetlerine dair, ... 1. Ağır Ceza Mahkemesinden verilen 03.12.2008 gün ve 2004/364 Esas, 2008/610 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanıklar müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle zimmet suçu nedeni ile verilen beraet hükümleri ile delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafii ve katılan vekilinin temyiz itirazlarının reddiyle görevi ihmal suçundan kurulan usul ve kanuna uygun olan mahkümiyet hükümlerinin ONANMASINA, 04.05.2011 tarihinde oybirliğiyle karar verildi.
