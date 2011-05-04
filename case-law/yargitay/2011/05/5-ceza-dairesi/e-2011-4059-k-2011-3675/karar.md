@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4059 E. , 2011/3675 K.
+
+"İçtihat Metni"
+Zimmet ve görevi kötüye kullanma suçlarından sanık ...'ın yapılan yargılanması sonunda; zimmet suçundan mahkümiyetine, görevi kötüye kullanma suçundan açılan kamu davasının zamanaşımı nedeni ile düşürülmesine dair, ... 4. Ağır Ceza Mahkemesinden verilen 30.10.2008 gün ve 2003/35 Esas, 2008/351 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Yokluğunda verilen hükmün sanık ...'e tebliğinin gerektiği ancak dosyada tebligat yapıldığına dair bilgi ve belgeye rastlanmadığı anlaşıldığından varsa eklenmesi, aksi halde anılan tebligat noksanlığının giderilmesi ve ayrıca Yargıtay C.Başsavcılığınca düzenlenen ekli tebliğnamenin sanık ... müdafiine tebliği ile tebellüğ belgeleriyle verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden sonra iade edilmek üzere incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04.05.2011 tarihinde oybirliğiyle karar verildi.
