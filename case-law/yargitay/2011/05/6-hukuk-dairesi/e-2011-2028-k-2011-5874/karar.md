@@ -1,0 +1,14 @@
+6. Hukuk Dairesi 2011/2028 E. , 2011/5874 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+KARAR TARİHİ :11.11.2010
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tahliye davasına dair karar davalılar ve davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, kira alacağı nedeniyle başlatılan icra takibine vaki itirazın iptali ve temerrüt nedeniyle tahliye istemine ilişkindir. Mahkemece, itirazın 2.400 TL alacak yönünden iptaline ve kiralananın tahliyesine karar verilmiş, hüküm davacı ve davalılarca ayrı ayrı temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre davacı ve davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Davacı kiralayan Kayseri 8.İcra Müdürlüğünün 2010/12918 Esas sayılı dosyası ile başlattığı 17.06.2010 tarihli icra takibi ile, 02.06.2010 tarihinde peşin ödenmesi gereken yıllık 4.000 Euro karşılığı 7.680TL alacağın tahsilini istemiştir. Süresinde borca itiraz üzerine açılan işbu itirazın iptali ve tahliye davasında davacı vekili, taraflar arasındaki sözlü anlaşmaya göre kira parasının yıllık peşin ve 4.000 Euro olduğunu, davalıların 02.06.2009 tarihinde başlayan dönem için herhangi bir kira ödemesi bulunmadığını ileri sürmüştür. Davalı kira ilişkisine karşı çıkmamış ancak kira parasının 4.000 Euro değil yıllık 2.400 TL olduğu savunmuştur. Kural olarak kira ilişkisinin varlığını ve kira miktarını ispat yükü kiralayana, belirlenen kira parasını zamanında ve tam olarak ödediğini ispat yükü de kiracıya aittir. Olayımızda yıllık kira parasının 4.000Euro olduğu davacı vekili tarafından yasal delillerle kanıtlanamamıştır. Ne var ki davacı vekili delil dilekçesinde “her türlü deliller” demek suretiyle yemin deliline de dayandığından iddiasını kanıtlaması için davacıya yemin teklif etme hakkı hatırlatılarak sonucuna göre karar verilmesi gerekirken bu hususun gözardı edilmesi hatalı olmuştur.
+
+İİK.nun 269/b-4 maddesi hükmüne göre temerrüt ihtarı yerine geçen ihtarlı ödeme emri davalı borçlulara 30.06.2010 tarihinde tebliğ edilmiştir. Ödeme emrinde 30 günlük ödeme süresi öngörülmüş olup davanın da bu süre sonunda açılması gerekirken 30 günlük süre beklenmeden 08.07.2010 tarihinde açılmıştır. Bu nedenle tahliye isteminin reddine karar verilmesi gerekirken, kabulüne karar verilmesi usul ve yasaya aykırıdır. Öte yandan reddedilen alacak üzerinden davada kendisini vekille temsil ettirmiş olan davalı ... lehine vekalet ücretine hükmedilmemiş olması da doğru değildir
+Hüküm bu nedenlerle bozulmalıdır.
+SONUÇ: Yukarıda 2 nolu bentte açıklanan nedenlerle davacı ve davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine, 04.05.2011 tarihinde oybirliğiyle karar verildi.
