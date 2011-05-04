@@ -1,0 +1,13 @@
+6. Hukuk Dairesi 2011/1762 E. , 2011/5868 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+KARAR TARİHİ :25.3.2010
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı tazminat davasına dair karar davalılar tarafından süresi içinde duruşmalı olarak temyiz edilmiş ancak duruşma tebligat pulu bulunmadığından duruşma isteğinin reddine karar verildikten sonra dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava hor kullanma tazminatı istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalı vekillerince ayrı ayrı temyiz edilmiştir.
+Davacı vekili, müvekkiline ait 48 ... plakalı aracın davalılardan ...’in murisi ...’e 05.07.2009 tarihli araç kiralama sözleşmesi ile kiraya verildiğini, kiraya verilen aracın, kaza tespit tutanağına göre davalı ... ... nun sevk ve iadesinde iken 08.07.2009 tarihinde kaza yaptığını, kaza neticesinde sürücü ...’ın yaralandığını, kiracı ...’ın ise öldüğünü belirterek aracın hurda değeri hariç 22.430 TL nin davalılardan tahsilini istemiştir. Davalı ... vekili, aracın müvekkili tarafından değil ölen ... tarafından kullanıldığını, bu konuda Datça Asliye Ceza Mahkemesinin 2009/169 esas sayılı dosyası ile kamu davası açıldığını, bu davanın sonucunun beklenilmesi gerektiğini, davalı ... vekili ise, kazaya konu aracın değerinin abartılı şekilde yüksek, hurda değerinin ise aynı şekilde düşük gösterildiğini savunmuştur.
+Mahkemece davalılardan ... ve ...’ın mirasbırakanı ...’in “Rent a Car” sözleşmesi uyarınca kiracı, davalı ... ...’nun ise aracın kullananı olduğu kazanın davalı ...’ın kusurlu davranışları sonucu gerçekleştiği değerlendirilerek davanın kabulüne karar verilmiştir. Ne var ki davalı ..., aracın kazada ölen ... tarafından kullanıldığını savunmuş olup buna ilişkin davalı ... hakkında Datça Asliye Ceza Mahkemesinde 2009/169 esas sayılı kamu davası bulunmaktadır. Borçlar Kanunu'nun 53 ncü madde hükmü gereğince, ceza mahkemesinin maddi vakıaların tesbitine dair kararı hukuk hakimini bağlar. Bu davalarda davaya konu aracın davalı ... tarafından sevk ve idare edilip edilmediği şeklinde yapılacak tesbit hukuk hakimini de bağlayacağından, mahkemece ceza davasının sonucunun bekletici mesele yapılıp sonucuna göre karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru görülmemiştir.
+
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer davalılar vekilinin temyiz itirazlarının incelenmesine şimdilik yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 4.5.2011 tarihinde oybirliğiyle karar verildi.
