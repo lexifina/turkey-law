@@ -1,0 +1,13 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13067 E. , 2011/6125 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin hamil olarak yer aldığı beş adet çekin karşılıksız çıkması üzerine çek güvence bedellerinin davalı bankaça ödenmediğini, bu konudaki alacağın tahsili için aleyhine girişilen takibe davalının itirazı sonucu takibin durduğunu belirterek, itirazın iptali, takibin devamı ve %40 oranında icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı ile müvekkili arasında ticari ilişki bulunmadığı çeklere ilişkin hakkın zamanaşımına uğradığını bildirerek davanın reddi gerektiğini savunmuştur.
+Mahkemece, davalı bankanın takibe konu çeklere dair güvence bedellerini ödemekle yükümlü olduğu gerekçesiyle davanın kısmen kabulüne, davalının 2.010.00.-TL asıl alacağa yönelik itirazının iptaline, takibin bu tutar üzerinden devamına, takip tarihinden önce davalı taraf temerrüde düşürülmediğinden davacının 3.58.-TL tutarlı temerrüd faiz isteminin reddine, hükmolunan tutarın %40’ı oranında icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+1-Davacı vekili, katılma yoluyla temyiz dilekçesinde hükme ilişkin itirazlarını da ileri sürmüş ise de, sözkonusu dilekçe temyiz defterine kaydedilmemiş olduğu gibi harcının da yatırılmadığı anlaşıldığından, davacı vekilinin temyiz isteminin bu nedenle reddine karar vermek gerekmiştir.
+2-Davalı vekilinin temyizi yönünden ise;
+Dava tarihinde yürürlükte bulunan 3167 Sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkındaki Kanunun 6/son maddesi “Takas Odaları aracılığı ile ibraz edilmiş çekler için 10.maddede belirtilen sorumluluk miktarı dahil kısmi ödeme yapılamaz” hükmünü içermektedir. Davaya konu çeklerin takasa ibraz edildiği dosya içerisindeki çek örneklerinden anlaşılmaktadır. Takasa ibraz edilen çekler yönünden davalı bankanın kısmi ödeme yapma yükümlülüğü bulunmamaktadır. Bu durumda mahkemece anılan yasa hükmü dikkate alınmadan yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin katılma yoluyla temyiz isteminin reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, davalının peşin harcının istek halinde iadesine, 04.05.2011 gününde oybirliğiyle karar verildi.
