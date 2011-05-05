@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2011/2741 E. , 2011/5216 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve ... aleyhine 09/09/2009 gününde verilen dilekçe ile yapılmakta olan baz istasyonunun kaldırılmasının istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın reddine dair verilen 16/02/2010 günlü kararın Yargıtay’da incelenmesi davacı vekili, incelemenin duruşmalı olarak yapılması da temyize cevap dilekçesiyle ihbar olunan ... İletişim Hizmetleri AŞ vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 12/04/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacı vekili Avukat ... ile karşı taraftan davalı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve ... İletişim Hizmetleri AŞ yararına takdir olunan 825.00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının temyiz eden davacıya yükletilmesine 05/05/2011 gününde oybirliğiyle karar verildi.
