@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/3663 E. , 2011/2382 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosyanın incelenmesi sonucu önceki tarihli geri çevirme kararı ile Sürügüden Köyü 103 ada 1 ila 468, 486, 487, 584, 585 ve 587 sayılı parsellerin onaylı tutanak örnekleri ile davalı iseler dosyalarının, kararları kesinleşmiş ise onaylı ilam örneklerinin, kadastro sonucu oluşan tapu kayıtlarının gönderilmesi istenildiği halde sadece 103 ada 1, 468, 486, 487, 584, 585 ve 587 sayılı parsellerin onaylı tutanak örnekleri ile kadastro sonucu oluşan tapu kayıtlarının gönderildiği, bir başka ifade ile geri çevirme kararı gereklerinin eksiksiz olarak yerine getirilmediği görülmüştür. Bu nedenle, 103 ada 1 sayılı parselden başlayarak 103 ada 468 sayılı parsele kadar olan tüm parsellerin onaylı tutanak örnekleri ile davalı iseler dosyalarının, kararları kesinleşmiş ise onaylı ilam örneklerinin, kadastro sonucu oluşan tapu kayıtlarının bulundukları yerden getirtilerek dosyasına konulması, geri çevirme kararı yerine getirilirken titizlikle inceleme yapılarak, yeniden yazışma yapılmasına ve yargılama giderine yol açılmaması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 05.05.2011 gününde oybirliğiyle karar verildi.
