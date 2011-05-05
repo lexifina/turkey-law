@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/2201 E. , 2011/3693 K.
+
+"İçtihat Metni"
+Dolandırıcılık suçundan sanık ...'ın yargılanması sırasında; Ankara 3. Ağır Ceza Mahkemesiyle, Ankara 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Ankara 6. Ağır Ceza Mahkemesinin 2010/406 Esas sayılı dava dosyası ile, Ankara 3. Ağır Ceza Mahkemesinin 2010/304 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Ankara 3. Ağır Ceza Mahkemesinin 2010/304 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05.05.2011 tarihinde oybirliğiyle karar verildi.
