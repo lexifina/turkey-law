@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/3704 E. , 2011/3097 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... ve paydaşları tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyize konu 136 ada 2, 3, 4, 5, 6 ve 7 parsel sayılı yüzölçümleri tutanaklarında yazılı taşınmazlar miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanılarak ayrı ayrı davalılar ... ve arkadaşları adına tespit edilmiştir. Davacı ... ve paydaşları miras yoluyla gelen hakka dayanarak dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazların payları oranında davacılar ve davalılar adına ayrı ayrı tapuya tesciline karar verilmiş; hüküm, davalı ... ve paydaşları tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı ... ve paydaşlarının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın temyiz eden davalı taraftan ayrı ayrı alınmasına, 05.05.2011 gününde oybirliği ile karar verildi.
