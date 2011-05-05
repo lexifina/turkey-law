@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4605 E. , 2011/3688 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ... ...’ün bozma üzerine yapılan yargılanması sonunda; eyleminin hırsızlık suçunu oluşturduğunun kabulü ile mahkümiyetine dair, Fethiye Ağır Ceza Mahkemesinden verilen 17.02.2006 gün ve 2005/302 Esas, 2006/36 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 7. Ceza Dairesinin görevsizlik kararı ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 19.03.2008 gün ve 2008/64 Esas, 2008/2240 Karar sayılı görevsizlik kararı üzerine Yüksek 7. Ceza Dairesince karşı görevsizlik kararı verildiği, dosyanın oluşan olumsuz görev uyuşmazlığını çözmekle görevli Ceza Daireleri Başkanlar Kurulu yerine dairemize gönderildiği anlaşılmakla anılan uyuşmazlığın giderilmesi için dosyanın Ceza Daireleri Başkanlar Kuruluna gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 05.05.2011 tarihinde oybirliğiyle karar verildi.
