@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2010/3314 E. , 2011/3100 K.
+
+"İçtihat Metni"Mahkemesi :Kadastro Mahkemesi
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyize konu 132 ada 1 ve 135 ada 11 parsel sayılı sırasıyla 14587,39 m² ve 448,09 m² yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... tapu kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Mahkemece, 3402 Sayılı Kadastro Kanunu'nun 36. maddesi hükmü gerekçe gösterilerek yazılı biçimde hüküm kurulmuş ise de, yerel mahkemenin vardığı sonuç dosya içeriğine uygun düşmemektedir. Somut olayda kanıtlama yükümlülüğünün davacı taraf üzerinde olduğu, dosyada keşif yapılmasının zorunlu bulunduğu kuşkusuzdur. Ne var ki, davacı tarafa keşif giderlerini yatırması için verilen kesin önel, gerekli koşulları içermemektedir. Verilen ara kararında mahkeme heyetine verilecek ücretler kalem kalem ve ayrıntılı olarak gösterilmemiş, kesin süre içerisinde keşif giderleri mahkeme veznesine depo edilmediği takdirde sonuçları yöntemine uygun şekilde davacı tarafa bildirilmemiştir. Ayrıca ziraat bilirkişi için 100,00 TL ücret takdir edilmiştir. Davacının iddiası ve davanın niteliği dikkate alındığında ziraat bilirkişiden rapor alınmasına gerek yoktur. Bu olgular gözetildiğinde mahkemece oluşturulan ara kararının kesin önel sonuçlarının uygulanmasını gerektirecek nitelikte olmadığı anlaşılmaktadır.
+Mahkemece bu olgular gözardı edilerek yazılı şekilde hüküm kurulması isabetsiz, davacı ...'ün temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin alınan 91,05 TL harcın istek halinde davacıya iadesine, 05.05.2011 gününde oybirliği ile karar verildi.
