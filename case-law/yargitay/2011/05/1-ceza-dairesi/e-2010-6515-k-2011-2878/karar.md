@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2010/6515 E. , 2011/2878 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2010/235435
+
+...'yı kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KAYSERİ) Birinci Ağır Ceza Mahkemesinden verilen 15/02/2010 gün ve 363/50 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanık hakkında duruşmalı, müdahillerin temyizi üzerine incelendi incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1-) Müdahiller vekilinin havale tarihi itibariyle yasal süresinden sonra temyiz talebinin CMUK’nun 317.maddesi uyarınca reddine karar verilmiştir.
+2-) Toplanan deliller karar yerinde incelenip, sanık ...’in adam öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı tahrike ilişen sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin tahrik indiriminin daha fazla olması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Maktule ait olup suç teşkil etmeyen ve suçta kullanılmayan plastik saplı bıçağın, maktulün mirasçılarına iadesi yerine müsaderesine karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden; hüküm fıkrasının müsadere ile ilgili kısmında yer alan,”1 adet plastik saplı bıçağın “ ibaresinden sonra gelmek üzere “ maktülün mirasçılarına iadesine “ibaresinin eklenmesine karar verilmek suretiyle CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak DÜZELTİLEN, kısmen re'sen de temyize tâbi bulunan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 09/05/2011 gününde oybirliği ile karar verildi.
