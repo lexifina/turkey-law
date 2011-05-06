@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/4713 E. , 2011/3128 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılar ... ve arkadaşları tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 140 ada 263 parsel sayılı 2832.98 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak paylı olarak davalı ... ve paydaşları adlarına tespit edilmiştir. Davacı ... taşınmazın mera olduğunu öne sürerek dava açmıştır. Yargılama sırasında Hazine taşınmazın adına tescili istemiyle davaya katılmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın mera vasfıyla sınırlandırılarak özel siciline yazılmasına karar verilmiş; hüküm, davalılar ... ve arkadaşları tarafından temyiz edilmiştir.
+Dava konusu taşınmazın kamu malı niteliğinde mera olduğu mahkemece yapılan keşif, uygulama, dinlenen yerel bilirkişi, tanık sözleri, toplanıp değerlendirilen diğer delillerle saptanmıştır. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalıların yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın davalı taraftan alınmasına, 06.05.2011 gününde oybirliği ile karar verildi.
