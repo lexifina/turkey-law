@@ -1,0 +1,8 @@
+7. Hukuk Dairesi 2010/4720 E. , 2011/3121 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılar ... ve ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 111 ada 1, 2 112 ada 1 ve 2 parsel sayılı sırasıyla 3523.25 m2, 31781.30 m2, 5571.36 m2 ve 8280.22 m2 yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliğine dayanılarak eşit paylarla davalılar ... ve ... adlarına tespit edilmiştir. Davacı ... Tüzel Kişliği taşınmazların mera olduğunu öne sürerek dava açmıştır. Yargılama sırasında Hazine aynı nedene dayanarak davaya katılmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazların mera vasfıyla sınırlandırılarak özel siciline yazılmasına karar verilmiş; hüküm, davalılar ... ve ... tarafından temyiz edilmiştir.
+Dava konusu taşınmazların kamu malı niteliğinde mera olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Kural olarak bu nitelikteki taşınmazlar üzerinde sürdürülen zilyetlik süresi ne olursa olsun hukukça değer taşımaz.
+Öte yandan davalıların tutunduğu 1954 tarih 221 tahrir sayılı vergi kaydının dava konusu taşınmazları kapsadığı belirtilmiş ise de vergi kaydının mülkiyet belgesi olmadığı, zilyetlikle birleşmeyen vergi kaydına değer verilmeyeceği ve davalıların da dava konusu taşınmazlar üzerinde zilyetliklerinin bulunmadığı gözetildiğinde mahkemece yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davalılar ... ve ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6.85 TL harcın hükmü temyiz eden davalılardan alınmasına, 06.05.2011 gününde oybirliği ile karar verildi.
