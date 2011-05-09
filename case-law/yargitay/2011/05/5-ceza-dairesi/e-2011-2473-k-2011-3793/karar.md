@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/2473 E. , 2011/3793 K.
+
+"İçtihat Metni"
+Tehdit suçundan sanık ...'in yargılanması sırasında; ... 2. Asliye Ceza Mahkemesiyle, ... Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, 5747 sayılı Büyükşehir Belediyesi Sınırları İçerisinde İlçe Kurulması ve Bazı Kanunlarda Değişiklik Yapılması Hakkındaki Kanunun geçici 3/3. maddesinde teşkilatlanma tamamlanıncaya kadar yeni kurulan ilçelerde merkezi idarelere ait her türlü ... ve işlemler ile idari ve adli davalar ve bunlara ilişkin bütün ... ve işlemlerin mevcut bağlılık durumuna göre yürütüleceğinin öngörülmesine, ... ilçesinin teşkilatlanma tarihinin 01.01.2009 olmasına ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 24.07.2008 gün ve 2007/477 E. 2008/550 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09.05.2011 tarihinde oybirliğiyle karar verildi.
