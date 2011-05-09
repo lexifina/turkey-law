@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2986 E. , 2011/3756 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ...'un yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle, ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Asliye Ceza Mahkemesinin 27.10.2008 gün ve 2008/642 E. 2008/672 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09.05.2011 tarihinde oybirliğiyle karar verildi.
