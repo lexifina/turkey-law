@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/2288 E. , 2011/5775 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+... parsel sayılı taşınmaz, 3402 sayılı Yasaya 5831 sayılı Yasayla eklenen ek 4 maddesi gereğince yapılan kadastro çalışmalarında tarla niteliğiyle, beyanlar hanesinde ...'ın kullanımında bulunduğu belirtilerek Hazine adına tespit edilmiştir. Davacı, dava konusu taşınmazın davalı ... ve kendisinin kullanımında olduğundan 1/2 müşterek hisse ile davalı gerçek kişi ve kendi adına tescilini talep etmiştir. Mahkemece mülkiyete ilişkin davanın reddine, zilyetlikle ilgili davanın ise kabul nedeniyle kabulüne ve dava konusu taşınmazın beyanlar hanesinde zilyet olarak adına tespit yapılan davalı ... adına ilaveten davacı ...'ın da adının zilyet olarak yazılmasına karar verilmiş, hüküm Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B uygulaması ile orman sınırları dışına çıkarılan taşınmazda bulunan kullanım durumuna itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde tespit tarihinden önce 3302 sayılı Yasaya göre 1991 yılında yapılıp 21.02.1991 tarihinde askı ilanı yapılarak 22.08.1991 tarihinde kesinleşen orman kadastrosu ve 2/B madde uygulama çalışmaları bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve 5831 sayılı Yasayla eklenen ek 4 maddesi gereğince yapılan kadastro sonucu oluşan tutanağa konulan kullanım şerhine yönelik hazine tarafından açılan bir dava da, kullanım durumunun bulunup bulunmadığının tartışılabileceğine göre yazılı biçimde hüküm kurulmasında isabetsizlik bulunmamaktadır. Ancak, çekişmeli taşınmaz yönünden sicil oluşturulacak şekilde karar verilmemesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasının 2. bendinin 4. satırında yer alan “zilyet olarak yazılmasına” cümlesinden sonra gelmek üzere “ve ... sayılı parselin Hazine adına tespit ve tesciline” cümlesinin eklenmesi suretiyle düzeltilmesine ve H.Y.U.Y.nın 438/7. maddesi gereğince hükmün düzeltilmiş bu haliyle ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 09/05/2011 gününde oybirliği ile karar verildi.
