@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/5998 E. , 2011/5785 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+... İlçesi ... Köyü 138 ada 8 parsel sayılı taşınmaz, 3402 sayılı Yasaya 5831 sayılı Yasayla eklenen ek 4 maddesi gereğince yapılan kadastro çalışmalarında bahçe niteliğiyle, beyanlar hanesinde ... ... oğlu ... ... ... ve arkadaşlarının kullanımında olduğu belirtilerek hazine adına tespit edilmiştir. Davacı, tespit tutanağının beyanlar hanesinde yazılan “...” soyadının “...” olarak düzeltilmesini talep etmiştir. Mahkemece davanın kabulüne ve dava konusu taşınmazın kadastro tutanağının beyanlar hanesi başlıklı yazıda “H1 harfi ile gösterilen 3 katlı kargir bina ... ... oğlu ... ... ...” ibaresinin yerine “H1 harfi ile gösterilen 3 katlı kargir bina ... ... oğlu ...” şeklinde düzeltilmesine karar verilmiş, hüküm davalı idare vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 2/B uygulaması ile orman sınırları dışına çıkarılan taşınmazda bulunan kullanım durumunun düzeltilmesine ilişkindir.
+Kural olarak kadastro davaları lehine tespit ya da kadastro komisyonlarınca adlarına tescile karar verilen gerçek veya tüzel kişilere karşı açılır. Dava, tutanağın beyanlar hanesinde adına zilyetlik şerhi verilen kişi tarafından, beyanlar hanesindeki adının düzeltilmesi talebi ile açılan kullanım kadastro tespitine itiraz davası niteliğindedir. Davanın saptanan bu niteliğine göre husumetin tespit maliki olan hazineye yöneltilmesi zorunludur. Ancak; davacı, dava dilekçesinde kadastro müdürlüğünü taraf göstererek dava açmıştır. Davacının asıl dava etmek istediğinin kadastro müdürlüğü değil Hazine olduğu belirgin olup yargılama sırasında kadastro müdürlüğü, Hazine vekili tarafından temsil edilmiş bulunmaktadır ve ortada belirgin bir biçimde temsilde yanılma hali bulunduğundan bu durumun mahkemece resen gözetilmesi ve davanın usulünce gerçek hasma yönlendirilmesi için davacı yana olanak sağlanması gerekirken aksi düşünce ile yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır (HGK.2010/7-70-86 sayılı kararı).
+SONUÇ : Yukarıda açıklanan nedenlerle; davalı Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 09/05/2011 gününde oybirliği ile karar verildi.
