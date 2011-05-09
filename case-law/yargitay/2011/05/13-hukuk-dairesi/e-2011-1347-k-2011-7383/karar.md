@@ -1,0 +1,15 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/1347 E. , 2011/7383 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki abonelik sözleşmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davaya konu binanın inşaatının müteahhit tarafından yarım bırakılması nedeniyle kendilerinin tamamlayarak yerleştiklerini, davalı kuruma elektrik aboneliği için başvurduğunu,geçici 11. maddedeki şartların mevcut olmasına rağmen abonelik tesis edilmediğini belirterek geçici abonelik tesisine karar verilmesini talep etmiştir.
+Davalı,davaya konu yerin fenni gereklere uygun tamamlandığına ilişkin yapı denetim firmasınca verilmiş uygunluk belgesinin olmadığını,bu belgelerin tamamlanması halinde aboneliğin tesis edileceğini belirterek davanın reddini dilemiştir.
+Mahkemece, imar kanununun geçici 11. maddesine göre fenni gereklerin yerine getirilmesi şartının gerçekleşmediği gerekçesiyle davanın reddine karar verilmiş hüküm, davacı tarafından temyiz edilmiştir.
+Dava konusu binanın iskan izninin alınmadığı dosya içeriği ile sabittir. 3194 sayılı İmar Kanunu’nun 30 ve 31. maddeleri hükmüne göre, yapı kullanma izin belgesi bulunmayan yerlerde abonelik tesisi mümkün değildir. Ne var ki; davadan önce yürürlüğe girmiş bulunan 26.7.2008 tarihli Resmi Gazetede yayınlanıp yürürlüğe giren 5784 sayılı Elektrik Piyasası kanunu ve Bazı Kanunlar da değişiklik yapılmasına Dair Kanunun 25.maddesinde 3194 Sayılı İmar Kanunu’na eklenen Ek Geçici 11. madde, “Bu maddenin yürürlüğe girdiği tarihe kadar yapı (inşaat) ruhsatı alınmış ve buna göre yapılmış olup, kanalizasyon kullanma izni verilmeyen ve alınmayan yapılara yol, su, elektrik, telefon vb.gibi altyapı hizmetlerinden birinin veya birkaçının götürüldüğünün belgelenmesi halinde ilgili yönetmelikler doğrultusunda fenni gereklerin yerine getirilmiş olması ve bu maddenin yayımı 2011/13647-7383
+Tarihinden itibaren başvurulması üzerine, kullanma izni alınıncaya kadar geçici abonelik yapılabilir, bu halde elektrik ve su bağlanması abone için kazanılmış hak teşkil etmez. Ancak yapı ruhsatı alınmış ve buna göre yapılmış olma şartı 12.10.2004 tarihinden önce yapılmış olan yapılarla ilgili olarak uygulanamaz “ hükmü getirilmiştir.
+3194 sayılı İmar Kanunu’na eklenen geçici 11.maddesi uyarınca Dosyada yapı ruhsatı ile binanın statik açıdan sağlam olarak yapıldığına dair 26.11.2010 tarihli statik raporun mevcut olduğu,ayrıca dairemize intikal eden aynı binadaki diğer kat maliklerine ilişkin dosyalarda bulunan doğalgaz hizmetinden yararlanıldığı yönündeki faturaların bulunduğu anlaşılmaktadır. Öyle olunca, mahkemece İmar yasasının geçici 11. maddesindeki yasal şartların bulunduğu gözetilerek davanın kabulüne karar verilmesi gerekir iken eksik incelemeye dayalı olarak yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, kararın bozulmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA, 9.5.2011 gününde oybirliğiyle karar verildi.
