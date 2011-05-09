@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/653 E. , 2011/2444 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık ve sahtecilik
+HÜKÜM : 1) Sahtecilik suçundan; 765 sayılı TCK.nun 350/1-3, 59 maddeleri uyarınca 10 ay hapis cezasıyla cezalandırılmasına, CMK.nun 231.maddesinin uygulanmasına yer olmadığına
+2) Dolandırıcılık suçundan; 5237 sayılı TCK.nun 158/1-f, 43, 62, 52/2, 53/1.maddeleri uyarınca 2 yıl 1 ay hapis ve 4.050 lira adli para cezasıyla cezalandırılmasına, hak kullanımından yoksun bırakılmasına dair
+
+Gerekçeli karar başlığında belirtilen suç tarihi, "kimlikte sahtecilik" suçuna ilişkin olup "dolandırıcılık" suçu bakımından ise suç tarihi olarak kredi kartının en son kullanıldığı 09.08.2002 tarihinin mahallinde eklenmesi mümkün görülmüştür.
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen "dolandırıcılık" ve "kimlikte sahtecilik" suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi oldukları, suç tarihlerinin yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımlarının, suçların işlendiği 02.07.2002 ve 09.08.2002 tarihlerinden temyiz inceleme tarihine kadar gerçekleştikleri anlaşılmış ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan. Sanık hakkındaki kamu davalarının gerçekleşen zamanaşımları nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 09.05.2011 gününde oybirliği ile karar verildi.
