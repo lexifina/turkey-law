@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "6. Hukuk Dairesi",
+  "chamber_as_listed": "6. Hukuk Dairesi",
+  "esas_no": "2011/1919",
+  "karar_no": "2011/6032",
+  "decision_date": "2011-05-09",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1057057700",
+  "source_id": "1057057700",
+  "source_sha256": "ec02d06c3bb57400e0475ee44c9eaf0e6f883f62dc379f2e518a9730c7ddb6bc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1057057700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
