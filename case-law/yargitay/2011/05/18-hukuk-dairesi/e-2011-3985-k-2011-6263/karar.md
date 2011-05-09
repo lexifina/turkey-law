@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/3985 E. , 2011/6263 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... vd. aralarındaki kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili davasına dair Kahramanmaraş 2. Asliye Hukuk Mahkemesinden verilen 01.10.2009 günlü ve 2008/60-2009/389 sayılı hükmün bozulması hakkında Dairece verilen 12.10.2010 günlü ve 2010/9884-12974 sayılı ilama karşı davalılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davalılar vekilinin karar düzeltme istemine ilişkin dilekçesi ile tüm dosyanın yeniden incelenmesi sonucunda, 28.188,97 m²'lik dava konusu taşınmazın 14.897,83 m²'si kamulaştırıldığı halde mahkemece miktar belirtilmeden 3968 parsel sayılı taşınmazın tapu kaydının iptali ile Hazine adına tesciline karar verildiği anlaşıldığından davalılar vekilinin karar düzeltme isteminin bu yönden kabulüne, Dairemizin 12.10.2010 gün ve 2010/9884-12974 sayılı bozma kararındaki ilk paragrafın (1) nolu bent olarak yazılıp paragraf sonundaki "doğru görülmemiştir" ibaresinin metinden çıkartılmasına; (2) nolu ilave bozma maddesi olarak "2-Dava konusu 28.188,97 m²'lik taşınmazın 14.897,83 m²'sinin tapu kaydının iptali ile Hazine adına tesciline karar verilmesi gerekirken taşınmazın tamamının tapu kaydının iptali ile Hazine adına tesciline karar verilmiş olması doğru görülmemiştir." sözcükleri yazılmak suretiyle Yargıtay ilamının düzeltilmesine, bozma ilamındaki diğer hususların aynen muhafazasına, karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 09.05.2011 gününde oybirliğiyle karar verildi.
