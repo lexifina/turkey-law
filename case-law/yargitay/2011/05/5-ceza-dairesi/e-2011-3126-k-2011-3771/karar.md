@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/3126 E. , 2011/3771 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ...'in yargılanması sırasında; ... 5. Ağır Ceza Mahkemesiyle, ... 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ortak delillerin onaylı örneklerinin temininin mümkün bulunmasına ve müştekilerin, bir kısım sanıkların ve suç tarihlerinin farklılığına nazaran davaların birlikte yürütülmesinde fiili ve hukuki yarar bulunmadığından mevcut davaların BİRLEŞTİRİLMESİNE YER OLMADIĞINA, ... 5. Ağır Ceza Mahkemesinin 24.09.2010 gün ve 2010/59 E. 2010/240 K. sayılı birleştirme kararının KALDIRILMASINA, her mahkemenin kendi dosyası üzerinden davaların yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09.05.2011 tarihinde oybirliğiyle karar verildi.
