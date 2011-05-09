@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2010/28431 E. , 2011/8879 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Afyonkarahisar 2. İcra Hukuk Mahkemesi
+TARİHİ : 19/08/2010
+NUMARASI : 2010/238-2010/385
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine geçildiği, borçlu Y.... P... Ki.ya San. Tic. Ltd. Şti.ne tebliğ edilmiş bir ödeme emri bulunmamasına rağmen, adı geçen borçlunun 21.04.2010 tarihinde icra mahkemesine başvurarak zamanaşımı itirazında bulunduğu anlaşılmıştır. Şikayet tarihi itibariyle borçlu Y... Pe. Kim.ya San. Tic. Ltd. Şti. hakkında icra takibi kesinleşmemiş olup, olayda takibin kesinleşmesinden sonraki dönemde gerçekleşen zamanaşımına ilişkin İİK. nun 71.maddesinin uygulanma yeri yoktur. Öte yandan, Dairemizin içtihatlarında da benimsendiği üzere ödeme emri borçlulara tebliğ olunmasa dahi, alacaklının takibini sürdürme iradesinin varlığı halinde (davaya karşı alacaklının cevap vermesi gibi) borçlunun takibe haricen muttali olması durumunda "takibin şekline göre İİK'nun 169 ve müteakip maddelerine göre" mahkeme nezdinde itirazlarını ileri sürebilir. Bu durumda borçlu şirketin icra mahkemesine başvurusu İİK. nun 169/a maddesi kapsamında takibin kesinleşmesinden önceki döneme ilişkin zamanaşımı itirazı olarak vasıflandırılmalı ve mahkemece İİK'nun 71. maddesi değil 169/a maddesi koşullarında inceleme yapılmalıdır.
+Somut olayda, takip borçlularından Y... P.. Kimya San. Tic. Ltd. Şti’ne icra dosyasında bu aşamaya kadar ödeme emri tebliğ edilmediğinden takip kesinleşmemiştir. Anılan bu borçlu yönünden takip tarihi olan 18.11.2008 tarihinden 21.04.2010 şikayet tarihine kadar hiç bir işlem yapılmadığı görülmüştür. Bu durumda, adı geçen borçlu yönünden, çekler hakkında uygulanması gerekli TTK.nun 726.maddesinde öngörülen 6 aylık zamanaşımı gerçekleştiğinden, mahkemece, 169/a-4 ve 5.maddeleri uyarınca itirazının kabulü ile takibin durmasına karar vermek gerekirken zamanaşımı itirazını ileri sürme hakkı doğmadığından bahisle reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 09/05/2011 gününde oybirliğiyle karar verildi.
