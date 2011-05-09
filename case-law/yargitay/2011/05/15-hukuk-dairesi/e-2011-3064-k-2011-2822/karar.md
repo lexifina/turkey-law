@@ -1,0 +1,5 @@
+(Kapatılan)15. Hukuk Dairesi 2011/3064 E. , 2011/2822 K.
+
+"İçtihat Metni"Davacı-k.davalı ... ile davalı-k.davacı ... arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 04.05.2010 gün ve 2009/515-2010/214 sayılı hükmü onayan Dairemizin 04.03.2011 gün ve 2010/6788-2011/1326 sayılı ilamı aleyhinde davalı-k.davacı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 9.450,00 TL’nin tahsili talep edilmiş, 3.583,00 TL’ye hükmedilmiştir. 14.7.2004 gün ve 5219 Sayılı Yasanın 2 A-e maddesiyle değiştirilen HUMK.nun 440. maddesi uyarınca 01.01.2008 tarihinden itibaren miktar ve değeri 7.600,00 TL’den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davalı-k.davacı ...’ne geri verilmesine, 09.05.2010 gününde oybirliğiyle karar verildi.
