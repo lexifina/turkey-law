@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2011/1697 E. , 2011/6173 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+KARAR TARİHİ :9.11.2010
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalı Hazine ve davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına, mahkemece 10.5.2010 tarihli bilirkişiler raporuna göre muhdesata ilişkin kurulan oran doğrultusunda satış bedelinin paylaştırılmasına karar verildiğinin anlaşılmasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir.
+Ancak 492 Sayılı Harçlar Yasası’nın mükerrer 138. maddesinin sonuna eklenen fıkra gereğince 31.12.2009 günlü resmi gazetede yayınlanan Harçlar Yasası’nın Genel Tebliğinin 1 sayılı tarifesinin karar ve ilam harcı bölümünde belirtildiği gibi taşınmazın satış bedeli üzerinden (binde)%09,9 harç alınması gerekeceği göz önünde tutulmaksızın yazılı şekilde %0,09 harç alınmasına karar verilmesi doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasından harçla ilgili kısmının kaldırılarak yerine “satış bedeli üzerinden %09.9 oranında alınacak harcın davalı Hazine hissesine düşen kısım çıkarıldıktan sonra geri kalan harcın payı oranında davacıdan alınmasına” ibaresinin eklenmek sureti ile hükmün HUMK.nun 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 17.15.-TL’nın mahsubu ile bakiyesinin temyiz eden davalı Hazine hariç tutularak davacıdan alınmasına, 10.5.2011 tarihinde oybirliğiyle karar verildi.
