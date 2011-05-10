@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2008/13864 E. , 2011/5814 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 1918 sayılı kanuna muhalefet
+HÜKÜM : Sanıklar hakkında açılan kamu davasının TCK.nun 102/4 ve 104/2.maddeleri gereğince zamanaşımı nedeniyle düşürülmesine, müsadereye, iadeye ve araç üzerine konulan şerhin kaldırılmasına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklara yükletilen fiil suç tarihinden sonra 31.03.2007 günü yürürlüğe giren 5607 sayılı yasanın 3/10.maddesindeki “Genel düzenleyici idari işlemlerle ithali yasaklanan eşyayı ithal eden kişiye, eşyanın gümrüklenmiş değerinin dört katı idari para cezası verilir. Eşyanın değersiz, artık veya atık madde olması durumunda, idari para cezası; dökme halinde gelen eşya için ton başına yirmibin Türk Lirası, ambalajlı gelmesi halinde kap başına dörtyüz Türk Lirası olarak hesaplanır." şeklindeki düzenlemeye göre kabahate dönüştüğü ve idari para cezası uygulanması gerektiği cihetle, hükmün BOZULMASINA, uygulanabilecek idari para cezasının nispi nitelikte olduğu gözetilerek 5326 sayılı Kabahatler Kanununun 20/3.maddesinde yazılı soruşturma zamanaşımının dolmuş olması karşısında anılan maddenin 1.fıkrası gereğince ilgili kişilere İDARİ PARA CEZASI VERİLMESİNE YER OLMADIGINA, dava konusu eşyanın ithalinin Tarım Bakanlığı tarafından yasaklanmasına rağmen ithal edilmesi karşısında, 5607 sayılı yasanın 14.maddesi ve Kabahatler kanununun 3 ve 18.maddeleri uyarınca MÜLKİYETİNİN KAMUYA GEÇİRİLMESİNE, 10.05.2011 günü oybirliğiyle karar verildi.
