@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/364 E. , 2011/2595 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 855 ada 1 parsel sayılı 92733.37 metrekare yüzölçümündeki taşınmaz, tapu kaydı, hibe, haricen satın alma, birleştirme ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... ... adına; 855 ada 4 ve 5 parsel sayılı 20979.44 ve 22042.29 metrekare yüzölçümündeki taşınmazlar ise toprak tevzi komisyonu çalışmaları sonucunda oluşmuş tapu kayıtları nedeniyle Hazine adına tespit edilmiştir. Davacı Hazine temsilcisi, yasal süresi içinde toprak tevzi komisyonu çalışmaları sonucunda oluşmuş tapu kaydına dayanarak 855 ada 1 parsel sayılı taşınmazın Hazine adına tescili istemiyle; davacı ... ise, tapu kayıtları ve kazandırıcı zamanaşımı zilyetliğine dayanarak 855 ada 4 ve 5 parsel sayılı taşınmazların adına tescili istemiyle ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda Hazinenin davasının reddine, ...'in davalarının kabulüne, çekişmeli 855 ada 1, 4 ve 5 parsel sayılı taşınmazların ...adlarına müştereken tapuya tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 10.05.2011 gününde oybirliği ile karar verildi.
