@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2011/1353 E. , 2011/3243 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava taşınmaz üzerinde bulunan muhdesatların aidiyetinin tespiti istemine ilişkindir.
+1-Dava dışı D.S.İ Genel Müdürlüğü tarafından yapılan baraj gölü çevresinde kaldığı belirlenen taşınmaz üzerindeki bağ niteliğindeki muhtesatların davacı ... tarafından meydana getirildiği, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı tarafın buna ilişen ve yerinde görülmeyen sair temyiz itirazlarının REDDİNE,
+2-Davalı tarafın oluşturulan hükme yönelik temyiz itirazlarına gelince; gerek yürürlükten kaldırılan 743 sayılı eski Medeni Kanun ve gerekse halen yürürlükte bulunan 4721 sayılı Türk Medeni Kanunu hükümlerine göre arz üzerindeki bütünleyici parça nitelikli muhtesatların mülkiyetinin arzın mülkiyetine tabi olduğu, muhtesatların üzerinde bulunduğu taşınmazın arzından ayrı bir mülkiyetinin olamayacağı göz önünde tutulduğunda sadece davaya konu muhtesatların davacı tarafça meydana getirildiğinin tespitine karar verilmekle yetinilmesi, mülkiyet olgusunu doğuracak şekilde hüküm kurulmaması zorunlu olduğu gibi, davanın niteliği gözetildiğinde de infaza elverişli hüküm oluşturulması gerektiği kuşkusuzdur.
+Az yukarıda açıklanan hukuki olguların ışığı altında somut olaya gelince;
+a)Muhdesatların taşınmazın zemininden bağımsız mülkiyetininin olamayacağı düşünülmeksizin mülkiyet olgusu doğuracak biçimde yazılı şekilde hüküm kurulması,
+b)Kabulüne karar verilen bağ niteliğindeki muhdesatların, adedi, cinsi ve yaşı gibi ayırıcı özelliklerine hüküm yerinde yer verilmeksizin bilirkişi raporuna atıfta bulunmakla yetinilerek infazda kuşku yaratacak şekilde hüküm oluşturulması isabetsiz, davalı Hazine'nin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün (2) numaralı bentte açıklanan nedenlerle BOZULMASINA, 10.05.2011 gününde oybirliği ile karar verildi.
