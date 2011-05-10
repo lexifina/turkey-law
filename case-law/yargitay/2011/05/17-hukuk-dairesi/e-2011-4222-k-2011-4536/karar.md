@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2011/4222 E. , 2011/4536 K.
+
+"İçtihat Metni"Davacı(alacaklı) ... ile davalı (3.Kişi) ... İcra Hukuk Mahkemesinden verilen 31.3.2010 gün ve 2009/51-2010/38 sayılı hükmün Dairenin 15.2.2011 gün ve 2010/8074-2011/1216 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı 3.kişi tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve sunulan kira sözleşmesinin takip tarihinden ve ödeme emrinin tebliğinden sonra yapılmış bulunması, sözleşme konusunun büro ve depo olarak belirtilmiş olması, karine aksini ispata elverişli nitelikte de olmadığının anlaşılmış bulunmasına göre HUMK’nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 185,00 TL para cezasının davalı 3.kişiden alınarak Hazineye gelir kaydettirilmesine ve peşin harcın karar düzeltme harcına mahsubuna 10.5.2011 tarihinde oybirliğiyle karar verildi.
