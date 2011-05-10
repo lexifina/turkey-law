@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/5487 E. , 2011/5904 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasından dolayı Yerel Mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 09.12.2010 gün ve 2010/13415-15529 sayılı ilamıyla onanmasına karar verilmiş, süresi içinde davacı vakıf tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+
+K A R A R
+
+Karar düzeltme dilekçesinde değinilen hususlar temyiz aşamasında da ileri sürülmüştür.
+Dairemiz kararı bu konulara cevap teşkil edecek nitelikte olduğu gibi, yerel mahkeme kararı usul ve yasaya uygun olduğundan, davacı tarafın düzeltme isteminin reddi gerekmiştir.
+Ancak; 19.01.2011 tarihinde yürürlüğe giren 6099 Sayılı Yasanın 16. maddesi ile getirilen 3402 Sayılı Yasanın 36/A maddesinde “Kadastro işlemi ile oluşan tespit ve kayıtların iptali için Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekâlet ücreti dahil, yargılama giderine hükmolunmaz.” ve 17. maddesi ile eklenen geçici 11. maddesine göre; “bu Kanunun 36/A maddesi hükmü, henüz infaz edilmemiş yargı kararlarındaki vekâlet ücreti dâhil yargılama giderleri için de uygulanır.” hükmü gereğince davalılar aleyhine yargılama giderleri ve vekalet ücretine hükmedilmesi doğru değil ise de; bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, Daire onama kararının kaldırılmasına ve yerel mahkeme kararının düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle ve H.Y.U.Y.nın 440. maddesinde yazılı hallerden hiçbirine uymayan esasa ilişkin karar düzeltme isteğinin REDDİNE, aynı yasanın 442. maddesi uyarınca takdiren 185.00.- TL. para cezası ile Harçlar Yasası uyarınca 38.20.- TL. red harcının düzeltme isteyenlerden alınmasına, Dairenin 09.12.2010 gün ve 2010/13415-15529 sayılı onama kararının KALDIRILMASINA, yerel mahkemenin 24.06.2009 gün ve 2008/31-29 sayılı kararının vekalet ücreti ve yargılama giderlerine yönelik 2, 3, 4 ve 5 inci bentlerinin tamamen hükümden çıkartılarak bunun yerine “6099 Sayılı Yasa ile getirilen 3402 sayılı yasanın 36/A maddesi gereğince yargılama giderlerinin davacı üzerinde bırakılmasına, davacı lehine vekalet ücreti takdirine yer olmadığına” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA 10/05/2011 günü oybirliğiyle karar verildi.
