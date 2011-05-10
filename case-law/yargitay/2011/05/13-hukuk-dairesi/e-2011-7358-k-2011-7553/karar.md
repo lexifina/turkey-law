@@ -1,0 +1,4 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/7358 E. , 2011/7553 K.
+
+"İçtihat Metni"Dava ticari satım sözleşmesinden kaynaklanmakta olup kararın temyiz inceleme görevi Yargıtay 19.Hukuk Dairesine aittir.
+SONUÇ: Dosyanın görevli Yargıtay Yüksek 19.Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 10.5.2011 gününde oybirliğiyle karar verildi.
