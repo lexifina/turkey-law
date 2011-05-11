@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/4764 E. , 2011/3266 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... Yurtbay mirasçılarından ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Hükmü temyiz eden davacı ...'a temyiz posta giderinin 7 günlük hak düşürücü süre içerisinde yatırması için HUMK'un 434/3. maddesi gereğince muhtıra 13.01.2010 tarihinde bizzat tebliğ edilmiş, davacının verilen süre içerisinde posta giderlerini mahkeme veznesine yatırmadığı dosya içeriğiyle anlaşılmıştır. Hal böyle olunca mahkemece HUMK'un 434/son maddesi hükmü gereğince davacının hükmü temyiz etmemiş sayılmasına karar verilmesinde bir isabetsizlik bulunmadığından, davacının yerinde görülmeyen temyiz itirazlarının reddi ile mahkemenin 29.01.2010 tarihli temyiz edilmemiş sayılmasına dair hükmünün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 15,10 TL harcın hükmü temyiz eden davacı taraftan alınmasına, 11.05.2011 gününde oybirliği ile karar verildi.
