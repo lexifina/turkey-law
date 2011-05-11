@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/5374 E. , 2011/3273 K.
+
+"İçtihat Metni"
+Dava konusu 144 ada 24, 25, 55, 57, 58 ve 59 parsel sayılı taşınmazlara komşu 144 ada 22, 23, 26, 27, 54, 53, 60, 173, 179, 145 ada 1, 2 ve 3 parsel sayılı taşınmazların tutanak örnekleri ile varsa dayanağı tapu kayıtları ve haritalarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ilgili merciinden ya da Devlet Arşivleri Genel Müdürlüğünden, dava konusu iseler dava dosyalarının mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 11.05.2011 gününde oybirliği ile karar verildi.
