@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2011/2887 E. , 2011/8439 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaza el atmanın önlenmesi ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaza el atmanın önlenmesi ve ecrimisil istemine ilişkindir.
+Mahkemece el atmanın önlenmesine ilişkin davanın kabulüne, ecrimisile ilişkin davanın reddine karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Mahkemece bilirkişi incelemesi yaptırılmıştır.Dava konusu taşınmazlara arıtma tesisi yapılmak suretiyle kamulaştırmasız el atıldığı mahallinde yapılan keşif sonucu alınan bilirkişi raporu ve dosya kapsamından anlaşıldığından el atmanın önlenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, peşin alınan temyize başvurma harcının Hazineye irad kaydedilmesine ve aşağıda yazılı kalan onama harcının alınmasına, 11.05.2011 gününde oybirliğiyle karar verildi.
