@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2010/3645 E. , 2011/4517 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı,Kurum tarafından tedavi giderinin eksik ödenmesi nedeniyle fatura edilen tedavi giderinin tamamının tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+Dava,davacı sigortalının eşinin özel diş ünitesinde gördüğü tedavi nedeniyle yapılan 2.650.00 TL tedavi giderinin davalı Kurumdan tahsili istemine ilişkindir.
+Mahkemece istemin kabulüne karar verilmiş ise de,eksik araştırmaya dayalı olarak varılan sonuç doğru değildir.
+5510 sayılı Yasa’nın 63.maddesi uyarınca Genel Sağlık sigortalısının ve bakmakla yükümlü olduğu kişilerin sağlıklı kalmalarını,;hastalanmaları halinde sağlıklarını kazanmalarını için sunulacak sağlık hizmetleri belirlemiş,73.maddesi ile de acil haller dışında sözleşmesiz sağlık hizmeti sunucularından kişilerce satın alınan sağlık hizmet bedellerinin Kurumca ödenmeyeceği, sözleşmesiz sağlık hizmeti sunucularından acil hallerde alınan sağlık hizmeti bedelinin ise 72.madde gereği sözleşmeler ile sağlık hizmeti sunucuları için belirlenen bedellerin esas alınarak yararlananlara ödeneceği bildirilmiştir.5510 sayılı Yasa uyarınca çıkarılan Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinin 82.maddesinde Özel Sağlık Kurum ve Kuruluşları ile Kurumla sözleşmesi olmayan Resmi Sağlık Kurum ve Kuruluşlarında diş tedavisinin usullerini düzenleyen hükmün 8.bendinde Serbest Diş Hekimleri ,Kurumla sözleşmesiz Resmi Sağlık Kurum ve Kuruluşları veya Özel Sağlık Kurum ve Kuruluşlarındaki teşhis,tedavi veya proteze ilişkin bedellerin ödenmesinde 2008 yılı Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliği (SUT)eki Ek-7listesinde yer alan fiatların esas alınacağı bildirilmiştir.
+Dosyadaki kayıt ve belgelerden davacı sigortalının eşinin diş rahatsızlığı nedeniyle ... Devlet Hastanesine başvurduğu, adı geçen sağlık kuruluşunun 6.1.2009 tarihli raporu ile gerekli tedavinin hastanede 90 gün içinde yapılamaması nedeniyle serbest diş hekimine sevkinin uygun bulunduğu, sevk gereği serbest diş hekimi ... tarafından davacının eşi ... tedavisinin yapılarak 15.1.2009 tarihli serbest meslek makbuzu ile 3350.00 Tl nin davacı tarafından ödendiği, davalı Kurum tarafından bu miktarın 500.00 TL' sinin davacıya ödendiği anlaşılmaktadır.
+Mahkemece faturalarda yazılı paket hasta programı kapsamı araştırılmadan ve yapılan tedavinin Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliğinde belirtilen miktarlara uygunluğu tespit edilmeden sonuca gidilmesi isabetsiz olmuştur.
+Yapılacak iş; bilirkişi vasıtasıyla davacının eşine yapılan tedavinin Sosyal Güvenlik Kurumu Sağlık Uygulama Tebliği gereğince davacının hak edebileceği tedavi giderini hesaplatarak çıkacak sonuca göre bir karar vermektir.
+Mahkemece eksik inceleme ve araştırma sonucunda yukarıda açıklanan doğrultuda inceleme yapılmadan ibraz edilen serbest meslek makbuzu esas alınarak sonuca gidilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ; Hükmün yukarıda açıklanan nedenlerle BOZULMASINA,11.5.2011 gününde oybirliğiyle karar verildi.
