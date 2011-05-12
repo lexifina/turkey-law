@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/3059 E. , 2011/3892 K.
+
+"İçtihat Metni"Karşılıksız çek vermek suçundan sanık ...'ın yargılanması sırasında; ... 19. Asliye Ceza Mahkemesiyle, ... 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 19. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Asliye Ceza Mahkemesinin 16.06.2009 gün ve 2009/465 E. 2009/457 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12.05.2011 tarihinde oybirliğiyle karar verildi.
