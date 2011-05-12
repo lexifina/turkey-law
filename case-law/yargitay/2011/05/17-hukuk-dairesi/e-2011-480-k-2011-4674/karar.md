@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2011/480 E. , 2011/4674 K.
+
+"İçtihat Metni"Davacı ... Madencilik İnş. Teks. Ve Tur. San. Tic. Ltd. Şti. ile davalılar ..., ..., ..., ... ve ... aralarındaki dava hakkında Bursa 4.Asliye Hukuk Mahkemesinden verilen 08.06.2009 gün ve 2007/377-2009/244 sayılı hüküm Dairenin 15.12.2009 gün ve 2009/8514 – 2009/8467 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalılar ... ve ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve taraflar arasında görülen ve hükmü kesinleşen kısmi davanın, bu dava yönünden de kesin hüküm oluşturmasına göre HUMK’nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 185,00 TL para cezasının davalılar ... ve ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 2,70 TL kalan red harcının karar düzeltme isteyen davalılar ... ve ...'dan alınmasına 12.5.2011 tarihinde oybirliğiyle karar verildi.
