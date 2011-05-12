@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2011/4503 E. , 2011/8331 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Dava dilekçesinde 16.634,00 lira alacak için itirazın iptali, inkar tazminatının masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına, masrafların tahsiline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davacı Banka, dava dışı asıl borçlu ... ...ile Banka arasında imzalanan konut kredisi sözleşmesini davalının da kefil olarak imzaladığını, borcun ödenmemesi üzerine asıl borçlu ve kefil hakkında başlatılan takibe ise itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına masrafların tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+4822 sayılı yasa ile değişik 4077 sayılı yasanın amaç başlıklı 1.maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2.maddesinde “Bu kanun, birinci maddede belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3.maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder.” şeklinde tanımlanmıştır. Yine 10. maddesinde, “Tüketici kredisi, tüketicilerin bir mal veya hizmet edinmek amacıyla kredi verenden nakit olarak aldıkları kredidir” hükmü getirilmiştir.
+Aynı yasanın 23. maddesinin 1. fıkrasında ise “bu kanunun uygulanmasıyla ilgili olarak çıkacak her türlü ihtilaflara tüketici mahkemelerinde bakılır” hükmüyle kanunun uygulanmasından doğacak ihtilaflara bakacak görevli mahkeme belirtilmiştir.
+Somut olayda taraflar arasındaki ilişkinin davalının kefil olarak imzaladığı konut kredisi sözleşmesinden kaynaklandığı, dolayısıyla davanın da 4077 sayılı Tüketicinin korunması hakkındaki kanun kapsamında kaldığı anlaşıldığına göre davaya bakmaya tüketici mahkemesi görevlidir.
+Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir ve bu konuda kazanılmış hak da söz konusu olmaz.
+O halde mahkemece, davaya tüketici mahkemesinde bakılması için dava dilekçesinin reddi gerekirken işin esasının incelenmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 12.05.2011 tarihinde oybirliğiyle karar verildi.
