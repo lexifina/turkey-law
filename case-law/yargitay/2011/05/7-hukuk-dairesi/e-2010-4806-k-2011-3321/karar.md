@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/4806 E. , 2011/3321 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava ve temyize konu 163 ada 4 ve 161 ada 37 parsel sayılı taşınmazlar miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... miras yolu ile gelen hakka dayanarak dava açmıştır. Mahkemece davanın redine, dava konusu taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dava ve temyize konu 163 ada 4 ve 161 ada 37 parsel sayılı taşınmazlar üzerinde tespit tarihinde zilyet davalı ... yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davacı ...'in temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6.94 TL harcın hükmü temyiz eden davacıdan alınmasına, 12.05.2011 gününde oybirliği ile karar verildi.
