@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/5503 E. , 2011/3883 K.
+
+"İçtihat Metni"
+Adalet Bakanlığından alınan Ceza İşleri Genel Müdürlüğü ifadeli 02.05.2011 gün ve B.03.0.CİG.0.00.00.07-104-0374-2011/814/21724 sayılı yazı içeriğine göre iştirak halinde kasten adam öldürme, kasten yaralama ve silahla tehdit suçlarından sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... haklarında ... Ağır Ceza Mahkemesinin 2011/61 Esas sayısında kayıtlı kamu davasının CMK.nun 19/2. maddesi uyarınca kamu güvenliğinin sağlanması yönünden başka bir yer Ağır Ceza Mahkemesine nakli istemi ile evrak Yargıtay C.Başsavcılığının 05.05.2011 gün ve ND/2011/192375 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü:
+Dava dosyası içerisindeki bilgi, belge ve davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki isteği yerinde görüldüğünden kamu güvenliği nedeniyle CMK.nun 19/2. maddesi uyarınca ... Ağır Ceza Mahkemesinin 2011/61 esasında kayıtlı kamu davasının ... Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 12.05.2011 tarihinde oybirliğiyle karar verildi.
