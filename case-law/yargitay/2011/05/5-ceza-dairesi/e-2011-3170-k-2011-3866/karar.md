@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/3170 E. , 2011/3866 K.
+
+"İçtihat Metni"
+Hakaret ve iftira suçlarından sanık ...'ün yargılanması sırasında; ... 24. Asliye Ceza Mahkemesiyle, ... 29. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Dairemizin 04/11/2010 gün ve 2010/-6928-8095 sayılı kararında da vurgulandığı üzere, ... 24. Asliye Ceza Mahkemesinin 13/04/2010 gün ve 2010/39-371 sayılı kararına süresinde itiraz edildiği anlaşılmakla, CMK'nun 18/3 ve 268/3-c maddelerine göre ... Ağır Ceza Mahkemesince itirazın değerlendirilerek reddine karar verildiği ve yetkisizlik kararı kesinleştiği taktirde, gönderilmesi yerine, henüz yetki ihtilafı oluşmadan ve tevdii kararına rağmen Ağır Ceza Mahkemesince itiraza ilişkin bir karar da verilmeden dairemize gönderildiği anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesinin temini için Yargıtay C.Başsavcılığına TEVDİİNE, 12/05/2011 tarihinde oybirliğiyle karar verildi.
