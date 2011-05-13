@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/3176 E. , 2011/3958 K.
+
+"İçtihat Metni"
+Suçu ve suçluyu övme suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 13. Ağır Ceza Mahkemesiyle, ... 1. Sulh Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, yüklenen suçun sübutu halinde eylem 3713 sayılı Yasanın 7/2. maddesinde düzenlenen suçu oluşturup oluşturmayacağına ilişkin delillerin takdiri için özel yetkili Ağır Ceza Mahkemesine ait bulunmasına ve ... 1. Sulh Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 13. Ağır Ceza Mahkemesinin 27.09.2010 gün ve 2010/185 E. 2010/200 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13.05.2011 tarihinde oybirliğiyle karar verildi.
