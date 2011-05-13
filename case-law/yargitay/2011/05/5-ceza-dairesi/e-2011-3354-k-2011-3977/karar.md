@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/3354 E. , 2011/3977 K.
+
+"İçtihat Metni"2911 sayılı Yasaya muhalefet ve kamu görevlisine görevinden dolayı hakaret suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 1. Asliye Ceza Mahkemesiyle, ... 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 26.03.2009 gün ve 2007/335 E. 2009/216 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13.05.2011 tarihinde oybirliğiyle karar verildi.
