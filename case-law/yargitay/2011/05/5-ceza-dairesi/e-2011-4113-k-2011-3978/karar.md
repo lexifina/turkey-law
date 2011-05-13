@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/4113 E. , 2011/3978 K.
+
+"İçtihat Metni"Terör örgütünün propagandasını yapmak, 2911 sayılı Yasaya muhalefet ve örgüt adına suç işlemek suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... Asliye Ceza Mahkemesiyle, ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 03.11.2010 gün ve 2010/683 E. 2010/830 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13.05.2011 tarihinde oybirliğiyle karar verildi.
