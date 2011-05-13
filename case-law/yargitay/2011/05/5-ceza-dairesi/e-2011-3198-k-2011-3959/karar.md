@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/3198 E. , 2011/3959 K.
+
+"İçtihat Metni"
+Örgüt adına suç işlemek, tehlikeli maddeleri izinsiz bulundurma, görevi yaptırmamak için direnme, mala zarar verme, propaganda ve 2911 sayılı Yasaya muhalefet suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... Çocuk Ağır Ceza Mahkemesiyle, ... 2. Çocuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, itiraz üzerine verilen 02.10.2010 gün ve 2010/137 Değişik ... sayılı zımni görevsizlik kararı niteliğindeki ... Çocuk Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Çocuk Mahkemesinin 24.09.2010 gün ve 2010/519 E. 2010/523 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13.05.2011 tarihinde oybirliğiyle karar verildi.
