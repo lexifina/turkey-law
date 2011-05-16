@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2010/12743 E. , 2011/4863 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ..., .. San. A.Ş) arasındaki dava hakkında İskenderun Asliye 1. Hukuk Mahkemesinden verilen 19/03/2009 gün ve 2005/2275 E. ve 2009/60 K. sayılı hükmün Dairenin 08/12/2009 gün ve 2009/7840 Esas ve 2009/8468 Karar sayılı ilamı ile bozulmasına karar verilmiş olup, süresi içinde davacı vekili ve davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere, bozma ilamının 3.bendine maddi hata ile Haşim adı yazılmasına göre, HYUY’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 185,00 TL para cezasının davacı ve davalı ...'dan ayrı ayrı alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 2,70 TL'er kalan red harcının karar düzeltme isteyen davacı ve davalı ...'dan ayrı ayrı alınmasına 16.5.2011 tarihinde oybirliğiyle karar verildi.
