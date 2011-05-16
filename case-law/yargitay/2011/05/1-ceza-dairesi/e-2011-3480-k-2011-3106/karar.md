@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/3480 E. , 2011/3106 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/2011/68128
+
+Çocuk yaştaki ...'yı öldürmeye yardımdan sanıklar ... ile ...'in yapılan yargılanmaları sonunda: Hükümlülüklerine, diğer sanık ...'ın beraatine ilişkin (KOCAELİ) İkinci Ağır Ceza Mahkemesinden verilen 17/09/2010 gün ve 195/283 sayılı hükmün Yargıtay’ca incelenmesi sanıklar ... ve ... müdafii ile müdahil vekili taraflarından istenilmiş, sanıklar müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1) Sanıklar ... ve ... hakkında hükmolunan ceza miktarlarına göre, sanıklar müdafiilerinin duruşmalı inceleme istemlerinin CMUK.nun 318.maddesi uyarınca reddine karar verilmiştir.
+2) Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'ın çocuk öldürmeye yardım suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçeler ile reddedilmiş, sanık ... hakkında elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin eksik incelemeye, sübuta, sanık ... müdafiinin sübuta, haksız tahrikin derecesine, katılanlar vekilinin sanıkların asli fail olarak cezalandırılmaları gerektiğine, haksız tahrik bulunmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına ve tutuklulukta geçen süreye göre sanık ... müdafiinin tahliye isteminin reddine, 16/05/2011 gününde oybirliği ile karar verildi.
