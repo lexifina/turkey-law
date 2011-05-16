@@ -1,0 +1,17 @@
+21. Hukuk Dairesi 2011/5232 E. , 2011/4644 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme, bozmaya uyarak ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalılardan ... vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+K A R A R
+Dava, iş kazası sonucu ölen sigortalının hak sahiplerinin maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece davanın kısmen kabulü ile yargılama sırasında ölen davalılardan ...'ın mirasçılarının mirası kayıtsız şartsız ret etmiş olması nedeni mirasçıları ..., ..., ve Hadiye yönünden davanın reddine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden; davalılardan ...'ın 24.03.2008 tarihinde yargılama sırasında ölümü üzerine mirasçıları olan ... , ... ve ...'ın ... Sulh Hukuk Mahkemesi'nin 30.04.2008 tarih 2008/318 E 2008/249 K sayılı kararı ile ...'ın mirasını kayıtsız şartsız ret ettiklerine karar verildiği bu kararın 02.06.2008 tarihinde kesinleştiği anlaşılmaktadır
+Davanın yasal dayanağını oluşturan TMK.m.612 ve devamı maddelerine göre en yakın yasal mirasçıların tamamı tarafından reddolunan miras, Sulh Mahkemesince iflas hükümlerine göre tasfiye edilir. Mirasçılar, mirası reddederken kendilerinden sonra gelen mirasçılardan mirası kabul edip etmeyeceklerinin sorulmasını tasfiyeden önce isteyebilirler. Bu taktirde ret, Sulh Hakimi tarafından sonra gelen mirasçılara bildirilir, bunlar bir ay içinde mirası kabul etmezlerse reddetmiş sayılırlar. Bunun üzerine miras, yine iflas hükümlerine göre tasfiye edilir ve tasfiye sonunda arta kalan değerler, önce gelen mirasçılara verilir. En yakın yasal mirasçıların reddi, kendilerinden sonra gelen mirasçılar yararına olmadıkça ve bunlar Yasanın 614. maddesinde gösterilen usul çerçevesinde mirası açıkça kabul etmedikçe miras, sonra gelen mirasçılara geçmez. Bunlar, mirasbırakanın borçlarından sorumlu da tutulamaz.
+Somut olayda Miras, mirasbırakanın eş ve çocukları olan yasal mirasçıları tarafından, reddedilmiş, tereke iflas hükümlerine göre tasfiyeye tabi duruma gelmiştir.Bu nedenle tasfiye işlemi tamamlanmadan ...'ın mirasçılarının mirası kayıtsız şartsız ret ettikleri gerekçesi ile davalı ...'a yönelik davanın reddine karar verilmesi isabetsiz olmuştur.
+Yapılacak iş; davalı ...'ın en yakın bütün mirasçılarının mirası reddettikleri ibraz olunan mahkeme kararı ile sabit bulunduğuna göre mahallin sulh hakimine durum bildirilerek mirasın iflas kurallarına göre tasfiyesi sağlanmalı, anılan mahkemece mirası reddedilenKenan Yaşar için atanacak ve yetkilendirilecek bir temsilci huzuru ile davaya devam edilerek sonucuna göre karar vermektir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmadan taraf teşkili sağlanmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, daval ...'in bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davalı ...'in öteki itirazlarının incelenmesine şimdilik yer olmadığına, temyiz harcının istek halinde temyiz edene iadesine, 16.05.2011 gününde oybirliğiyle karar verildi.
