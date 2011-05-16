@@ -1,0 +1,13 @@
+6. Hukuk Dairesi 2011/1656 E. , 2011/6408 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Bayındır Sulh Hukuk Mahkemesi
+KARAR TARİHİ :21.6.2010
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılar tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, sekiz adet taşınmazın ortaklığının giderilmesi istemine ilişkindir. Mahkemece satış suretiyle ortaklığın giderilmesine karar verilmiş, hüküm davalılar ... ... ve arkadaşları tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HUMK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Tebligat Kanununun 20-21 ve Tüzüğün 28.maddesi gereğince muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmaz iseler tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar heyeti, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp imzalatması, imzadan çekinmeleri halinde de bu durumu yazıp imzalaması gerekir.
+Olayımıza gelince;davalılardan ... ..., ... ... ile ... ... adına çıkarılan dava dilekçesi ekli duruşma gününü bildirir davetiye Tebligat Kanununun 21.maddesine göre tebliğ edilmiş ise de, tebliğ evrakında haber verilen komşu isim ve imzasının bulunmadığı görülmüştür. Bu sebeple adı geçen davalılara yapılan tebligat geçersizdir. Mahkemece, davalılar ..., ... ve ... ... ile ... ...'a dava dilekçesi ve duruşma gününü bildirir davetiyenin usulüne uygun olarak tebliğ olunması, taraf teşkilinin sağlanması ve ondan sonra işin esası hakkında bir karar verilmesi gerekirken, yazılı şekilde taraf teşkili sağlanmadan karar verilmesi doğru değildir.
+SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi uyarınca hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 16.5.2011 tarihinde oybirliğiyle karar verildi.
