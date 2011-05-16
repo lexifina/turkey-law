@@ -1,0 +1,9 @@
+(Kapatılan)17. Hukuk Dairesi 2010/11942 E. , 2011/4837 K.
+
+"İçtihat Metni"
+Taraflar arasındaki istihkak davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı (3.kişi) vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı (3.kişi) vekili, davalı alacaklı tarafından borçlu aleyhine Samsun 7.İcra Müdürlüğünün 2010/851 Esas sayılı dosyasından yapılan takipte, haczedilen 1994 Model Hidromak Marka İş Makinesinin müvekkiline ait olduğunu, mahcuzun önce 2886 Sayılı Yasa uyarınca ihale yoluyla borçluya satıldığını, ancak bedelinin ödenmemesi üzerine satış işleminin iptal edildiğini ileri sürerek, haczin kaldırılmasına karar verilmesini talep etmiştir.
+Davalı (alacaklı) vekili, ihale ile mülkiyetin alıcıya (borçluya) geçtiğini, bedelin ödenmemiş olması halinde yasal yolların açık olduğunu, kamu gücü kullanılarak ve tek taraflı olarak satışın iptal edilemeyeceğini, davanın reddi gerektiğini savunmuştur.
+Mahkemece; 2008 yılında yapılan ihale sonunda dava konusu iş makinesinin borçluya teslim edildiği, belediye encümen kararı ile mülkiyetin borçluya geçtiği, teslimden yaklaşık iki yıl sonra borçludaki iş makinesinin fiili haczi sonrasında 3.kişi tarafından istihkak iddiasında bulunulduğu gerekçesiyle, davanın reddine karar verilmiş, hüküm davacı (3.kişi) vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı 3. kişi vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1,25 TL kalan onama harcının temyiz eden davacı 3. kişiden alınmasına 16.5.2011 gününde oybirliğiyle karar verildi.
