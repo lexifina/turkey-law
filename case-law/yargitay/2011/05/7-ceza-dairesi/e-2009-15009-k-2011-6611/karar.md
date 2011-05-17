@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2009/15009 E. , 2011/6611 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Müsadere Davası
+HÜKÜM : Temyiz talebinin reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Temyiz talebinin reddine dair yerel mahkemenin 20.03.2007 gün ve 2007/32 Müt. sayılı kararı usul ve yasaya uygun bulunduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle redde dair kararın istem gibi ONANMASINA, 17.05.2011 günü oybirliğiyle karar verildi.
