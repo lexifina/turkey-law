@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2008/4486 E. , 2011/3154 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/08/60013
+MAHKEMESİ :(KARTAL) Birinci Ağır Ceza Mahkemesi
+TARİHİ VE NO :18.01.2007 gün ve 314/19
+SUÇ :Adam öldürme
+
+Yağma suçunu gizlemek ve delillerini ortadan kaldırmak maksadıyla Z.öldürmekten, yağmadan, adam kaldırmaktan sanıklar A.. D.. ile H.. K..'nın yapılan yargılanmaları sonunda: Beraatlerine ilişkin (KARTAL) Birinci Ağır Ceza Mahkemesinden verilen 18.01.2007 gün ve 314/19 sayılı hükmün Yargıtay’ca incelenmesi müdahil vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile
+TÜRK MİLLETİ ADINA
+
+1- Katılanın, sahte nüfus cüzdanı kullanma ve memura yalan beyanda bulunma suçlarından kurulan hükümleri temyize yetkisi bulunmadığından, sanık Hasan hakkında bu suçlardan kurulan hükümlere yönelik katılan Osman ve şikayetçi Ömer vekilinin temyiz isteminin CMUK.nun 317 maddesi uyarınca reddine karar verilmiş ve belirtilen hükümler inceleme dışı bırakılmıştır.
+2-a) Sanıklar Hasan ve Ali'nin yağma için adam kaldırma, yağma suçunu gizleme ve delillerini ortadan kaldırmak maksadıyla öldürme suçlarından beraatlerine ilişkin hükümlerle sınırlı olarak yapılan incelemede;
+Kartal Cumhuriyet Başsavcılığının 09.06.2004 tarih ve 2004/4519 esas sayılı iddianamesiyle sanıklar H.. K.. ve A.. D.. hakkında yağma için adam kaldırma ve yağma suçunu gizlemek, delillerini ortadan kaldırmak maksadıyla öldürme suçlarından açılan incelemeye konu Kartal 1. Ağır Ceza Mahkemesinin 2004/314 esas, 2007/19 karar sayılı dosyası ile, aynı olayla ilgili olarak Kartal Cumhuriyet Başsavcılığının 20.09.2004 tarih ve 2004/7177 esas sayılı iddianamesiyle sanıklar G.K. S.D. ve A. D. hakkında yağma için adam kaldırma ve yağma suçunu gizlemek, delillerini ortadan kaldırmak maksadıyla öldürme suçlarından açılan ve Kartal 2. Ağır Ceza Mahkemesinin 17.05.2006 tarih ve 556/293 sayılı kararıyla aralarındaki fiili ve hukuki irtibat nedeniyle birleştirilmesi karar verilen sanıklar A.P.ve arkadaşlarının yasadışı PKK/Kongra-Gel Terör Örgütü adına adam öldürme vesaire suçlarından yargılandıkları İstanbul 14. Ağır Ceza
+Mahkemesi'nin 2005/136 esas sayılı dava dosyası arasında CMK.nun 8 ve devamı maddeleri uyarınca fiili ve hukuki irtibat bulunduğu anlaşılmakla, incelemeye konu dosya ile İstanbul 14. Ağır Ceza Mahkemesi'nin 2005/136 esas sayılı dava dosyasının CMK.nun 16 maddesindeki düzenleme dikkate alınarak birleştirilmesi olanağının araştırılması, birleştirme olanağı bulunmadığı takdirde İstanbul 14. Ağır Ceza Mahkemesi'nin 2005/136 esas sayılı davaya ilişkin yargılama sonucunun bekletici mesele yapılarak bu davaya ilişkin kararın kesinleşmesi halinde dosyasının getirtilip incelenmesi ve esaslı belgelerin onaylı örneklerinin dosya arasına konulmasından sonra kanıtların birlikte değerlendirilmesi gerektiğinin düşünülmemesi,
+b) 13.07.2004 tarihli celsede sanıklardan şikayetçi olduğunu belirterek davaya katılmak isteyen Ömer'in bu istemi hakkında olumlu veya olumsuz bir karar verilmeyerek CMK.nun 238/3 maddesine aykırı davranılması,
+Bozmayı gerektirmiş, katılan Osman ve şikayetçi Ömer vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden, hükümlerin tebliğnamedeki düşünceye aykırı olarak (BOZULMASINA), 17.05.2011 gününde oybirliği ile karar verildi.
