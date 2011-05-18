@@ -1,0 +1,11 @@
+(Kapatılan)17. Hukuk Dairesi 2011/3635 E. , 2011/5019 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki istihkak davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı 3.Kişi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı 3.kişi vekili,Bursa 13. İcra Müdürlüğünün 2009/1914 Esas Kestel İcra Müdürlüğünün 2009/471 Talimat sayılı dosyasından 27.04.2009 tarihinde haczedilen mahcuzun müvekkiline ait olduğunu belirterek istihkak iddiasının kabulü ile haczin kaldırılmasını dava ve talep etmiştir.
+Davalı alacaklı vekili, davacı ile borçlu şirket ve dava dışı şirketler arasındaki makine satışının ve kira sözleşmesinin alacaklılardan mal kaçırma amacıyla ve muvazaalı yapıldığını, belirterek davanın reddini savunmuştur.
+Mahkemece iddia, savunma, toplanan delillere göre;borcun doğumundan sonra davacı 3.kişinin alacağına karşılık borçludan aldığı makinayı yine borçlu şirket ortaklarının kurduğu dava dışı şirkete ve dava konusu hacizden bir hafta önce kiralamasının alacaklı zararına işlem yapmak amacıyla muvazaalı yapıldığı gerekçesiyle ispatlanamayan davanın reddine karar verilmiş, hüküm davacı 3.kişi vekili tarafından temyiz edilmiştir.
+Dava İİK 96 ve devamı maddeleri gereğince açılmış 3.kişinin istihkak davasına ilişkindir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına, davacı ile borçlu arasındaki alacağa mahsuben yapılan Makine satışının İİK 279/3., ticari emtianın mühim bir kısmının devri niteliğindeki satış işleminin 280/3.maddeler gereğince iptale tabi bulunmasına, devir işleminin İİK.nun 280/son ve 44.maddeler gereğince yapıldığının iddia ve ispatlanamamasına, BK.nun 179. madde gereğince davacı 3.kişinin devraldığı işletmenin borçlarından sorumlu bulunmasına, davacı ile dava dışı şirket arasındaki kira sözleşmesinin muvazalı olmasına göre, davacı 3.kişi vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1,25 TL kalan onama harcının temyiz eden davacı 3.kişiden alınmasına 18.5.2011 gününde oybirliğiyle karar verildi.
