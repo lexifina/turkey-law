@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2010/95 E. , 2011/3212 K.
+
+"İçtihat Metni"TEBLİĞNAME : 1-B/09/276845
+
+...'u kasten yaralamaktan ve izinsiz silah taşımaktan sanık ..., izinsiz silah taşımaktan sanık ...'ün bozma üzerine yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (KARTAL) Birinci Ağır Ceza Mahkemesinden verilen 09/09/2009 gün ve 166/300 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1-Kasten yaralama suçunda gösterilen gerekçeye göre; sanık ... hakkında 6136 sayılı Yasaya aykırılık suçundan verilen cezanın seçenek yaptırımlara çevrilme şartları bulunmadığı halde hapis cezasının paraya çevrilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, cezayı azaltıcı tahrike ve takdire ilişkin indirim sebeplerinin derecesi ve niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde eleştiri ve düzeltme sebepleri dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin yasal savunmaya vesaireye, sanık ... müdafiinin verilen cezanın ertelenmesi gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+6136 sayılı Yasaya aykırılık suçundan kurulan hükümlerde; hükmolunan hapis cezasının bir günlüğü 11 TL.den paraya çevrilerek 3.300 TL yerine 4.015 TL. olarak belirlenmesi, yasaya aykırı ise de; aykırılık nedeni yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak; 10 ay hapis cezası beher günü 11 TL.den paraya çevrilerek 3.300 TL adli para cezasıyla cezalandırılmasına; içtimaen 3.666 TL. adli para cezasıyla cezalandırılmasına, karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 18/05/2011 gününde oybirliği ile karar verildi.
