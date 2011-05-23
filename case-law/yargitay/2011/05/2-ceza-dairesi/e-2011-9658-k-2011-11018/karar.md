@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2011/9658 E. , 2011/11018 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Kasten yaralama, tehdit, hakaret, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+7201 sayılı Tebligat Kanununun tebligat tarihinde yürürlükte bulunan 35. maddesindeki “Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır. Adresini değiştiren kimse yenisini bildirmediği ve yeni adres tebliğ memurunca da tespit edilemediği takdirde tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır. Daha önce tebligat yapılmamış olsa bile, taraflar arasında yapılan, imzası resmi merciler önünde ikrar olunmuş sözleşmelerde belirtilen adresler ile kamu kurum ve kuruluşları ve kamu kurumu niteliğindeki meslek kuruluşlarına, ticaret sicillerine ve esnaf ve sanatkarlar sicillerine verilen en son adreslerdeki değişiklikler hakkında da bu madde hükümleri uygulanır.” hükmü nazara alınarak, bu kanun maddesine göre yokluğunda kurulan hüküm Katılan ...’a 30.06.2010 tarihinde tebliğ edilmiş ise de; evrakın bir nüshası binanın kapısına asılmadığından yapılan tebligatın usulsüz olduğu anlaşılmakla; gerekçeli hükmün katılan ...’a usulüne uygun olarak tebliği ile, tebligat ilmühaberi ile birlikte verilmesi halinde temyiz dilekçesi de eklenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 23.05.2011 gününde oybirliğiyle karar verildi.
