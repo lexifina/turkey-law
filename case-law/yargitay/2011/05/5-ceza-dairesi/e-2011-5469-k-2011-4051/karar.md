@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/5469 E. , 2011/4051 K.
+
+"İçtihat Metni"Kasten yaralama, tehdit ve 6136 sayılı Kanuna aykırılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 12. Asliye Ceza Mahkemesiyle, ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... 12. Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen ... 2. Ağır Ceza Mahkemesinin itirazı yerinde bularak, kaldırılmasına karar verdiği, ...'de birden fazla Ağır Ceza Mahkemesi bulunduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.05.2011 tarihinde oybirliğiyle karar verildi.
