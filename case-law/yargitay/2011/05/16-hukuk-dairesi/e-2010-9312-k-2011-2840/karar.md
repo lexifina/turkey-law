@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2010/9312 E. , 2011/2840 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 1. İCRA MAHKEMESİ
+
+Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticarî işletmenin borçlarını kısmen veya tamamen ödememesi ve sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimseler veya tasfiye memurlarının şirketin iflasını istememek suçlarından sanık ... hakkında İ.İ.K.nun 347. Maddesi gereğince şikayet hakkının düşürülmesine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Temyize esas konularda inceleme yapılabilmesi için, Ankara C.Başsavcılığının 2006/148830 soruşturma ve 2007/44643 karar nolu dosyasında, müştekinin soruşturmaya kayıt tarihini içeren şikayet dilekçesi ile kovuşturmaya yer olmadığına dair kararın müştekiye tebliğine ilişkin tebligat parçasının tebliğ tarihini de gösterecek şekilde onaylı örneğinin dosya içerisinde bulunması gerekmektedir. Anılan eksiklik giderildikten sonra temyiz incelemesi yapılabilmesi için Dairemize gönderilmek üzere dosyanın Yargıtay C.Başsavcılığına tevdiine, 23.05.2011 gününde oybirliği ile karar verildi.
