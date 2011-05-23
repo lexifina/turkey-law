@@ -1,0 +1,13 @@
+(Kapatılan)15. Hukuk Dairesi 2010/775 E. , 2011/3044 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eksik ve kusurlu işlerin giderilme bedellerinin tahsili ve gecikme tazminatı istemleriyle açılmış, mahkemece ıslah da dikkate alınarak davanın kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava dilekçesinde 8 bağımsız bölüm numuralı ... dairenin 01.07.2008 tarihinde teslim alındığı ve kullanılmaya başlandığı açıklanmış, bu bağımsız bölüm yönünden 01.07.2008 tarihine kadar gecikme tazminatı isteminde bulunulmuştur. Bilirkişi tarafından da 8 numaralı bağımsız bölüm yönünden 01.07.2008 tarihine kadar gecikme tazminatı hesaplanmıştır. BK'nın 359. maddesi uyarınca teslimden sonra iş sahibinin işlerin mutat cerayanına göre imkân bulur bulmaz eseri muayene etme ve ayıpları yükleniciye bildirme yükümlülüğü bulunmaktadır. Davacı 8 numaralı bağımsız bölümü 01.07.2008 tarihinde teslim aldığı ve kullanmaya başladığı halde, açık ayıpları davalı yükleniciye bildirmemiş, ihbar yükümlülüğünü yerine getirmemiştir. Bu durumda davacının 8 numaralı bağımsız bölüm yönünden açık ayıpların giderilme bedelini isteme hakkı ortadan kalkmıştır. Davacı 8 numaralı bağımsız bölümü bulunduğu halde kabul etmiş sayılacağından, 8 numaralı bağımsız bölüm yönünden açık ayıpların giderilme bedelinin tahsilini isteyemez.
+Mahkemece bu durum gözden kaçırılarak 8 bağımsız bölüm numaralı ... daire yönünden de açık ayıpların giderilme bedelinin tahsiline karar verilmesi doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bent uyarınca kararın davalı yüklenici yararına BOZULMASINA, 825,00 TL vekâlet ücretinin davacıdan alınarak Yargıtay duruşmasında vekille temsil olunan davalı yükleniciye verilmesine, fazla alınan temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 23.05.2011 gününde oybirliğiyle karar verildi.
