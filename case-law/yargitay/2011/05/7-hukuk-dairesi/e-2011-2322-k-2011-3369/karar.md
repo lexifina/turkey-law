@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/2322 E. , 2011/3369 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı Hazine'nin temyizi, yargılama gideri ve vekalet ücretine yöneliktir.
+Mahkeme hükmünden sonra 19.1.2011 tarihinde yürürlüğe giren 6099 Sayılı Yasa ile değişik 3402 Sayılı Kadastro Kanunu’nun 36/A ve geçici 11. maddelerinde “Kadastro işlemi ile oluşan tespit ve kayıtların iptali için Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekalet ücreti dahil, yargılama giderine hükmolunmaz ve bu hüküm henüz infaz edilmemiş yargı kararlarına da uygulanır.” hükmü öngörülmüştür. Bu yasal değişiklik nedeniyle davacı lehine masraf ve vekalet ücretine hükmedilemeyeceğinden mahkemece bu olgular gözönüne alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 23.05.2011 gününde oybirliği ile karar verildi.
