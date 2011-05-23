@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/6650 E. , 2011/2810 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 263 ada 23 parsel sayılı 71,80 metrekare yüzölçümündeki taşınmaz, Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan ve davanın kabulü ile sonuçlanan tescil davasına ilişkin dava dosyası, davaya konu olan parsel hakkında tutanak düzenlenmiş olduğu gerekçesiyle Kadastro Mahkemesine gönderilmiştir. Kadastro Mahkemesinde çekişmeli parsel tutanağı ile, ayrı bir esasa kaydedilen dava dosyası birleştirilerek yapılan yargılama sonunda, davanın kabulüne ve çekişmeli parselin davacı adına tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Tespitten önce açılan ve yine tespitten önce karara bağlanan tescil davasına ilişkin hüküm, Hazine tarafından temyiz edilmiş ve mahkemenin temyiz defterine kaydedilmiş olduğundan kesinleşmemiştir. Mahkemece, bu husus bekletici mesele yapılmak suretiyle tescil davasına ilişkin dosyası, temyiz incelemesi yapılmak üzere Yargıtay'a gönderilerek temyiz incelemesinin sonucunun beklenilmeli, bundan sonra hasıl olacak sonuç uyarınca hüküm kurulması gerekirken yazılı şekilde karar verilmesi isabetsiz olup, temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 23.05.2011 gününde oybirliğiyle karar verildi.
