@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2408 E. , 2011/4025 K.
+
+"İçtihat Metni"Tehdit ve konut dokunulmazlığını bozma suçlarından sanık ...'ın yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle, ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Ağır Ceza Mahkemesinin 22.02.2008 gün ve 2008/27 E. 2008/16 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.05.2011 tarihinde oybirliğiyle karar verildi.
