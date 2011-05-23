@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2011/990 E. , 2011/3068 K.
+
+"İçtihat Metni"Davacılar ... vs. ile davalı Yeni ... Konut Yapı Kooperatifi arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 04.06.2009 gün ve 2007/164-2009/148 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+06.12.2010 tarih ve 2009/5671 Esas-2010/6672 Karar sayılı geri çevirme ilâmı ile, gönderilmesi talep edilen kat karşılığı inşaat sözleşmelerine konu ... Mekez ilçe ... mahallesi ... mevkii ... ada ..., ..., ... parseller ile ... ada ..., ..., ... parsellerin tapu kayıtları ve yine ilgili pasellere ilişkin Belediye inşaat işlem dosyaları gönderilmiş ise de, anılan taşınmazların temyize konu davanın tarafları ile ilgisi olmadığı görülmüştür.
+Dosyada mevcut tapu kayıtlarından sözleşme konusu olarak bildirilmeyen ... ada ... parsel ve ... ada ... parselde davanın taraflarının hisselerinin bulunduğu anlaşılmaktadır.
+Davacılar vekili adına muhtıra düzenlenmek suretiyle, taraflar arasında yapılan kat karşılığı inşaat sözleşmelerine konu olan taşınmazların ada-parsel numaralarının kesin olarak saptanıp ilgili taşınmazların tapu kayıtlarının tesis ve tedavülleriyle celbi ve yine sözkonusu taşınmazlara yapılan inşaatların, belediyesinden işlem dosyalarının celbi sağlanarak, birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 23.05.2011 gününde oybirliğiyle karar verildi.
