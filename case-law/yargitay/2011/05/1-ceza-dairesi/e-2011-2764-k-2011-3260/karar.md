@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2011/2764 E. , 2011/3260 K.
+
+"İçtihat Metni"
+TEBLİĞNAME : 1-B/2011/33938
+
+Adam öldürmek suçundan sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1-a,62,53 maddeleri gereğince hükümlülüğüne dair (AFYONKARAHİSAR) Birinci Ağır Ceza Mahkemesinden verilen 11/11/2010 gün ve 211/274 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+1- Hükümlü ... müdafiinin yasal süresinden sonra yaptığı temyiz isteminin CMUK.nun 317. maddesi uyarınca reddine karar verilmiştir.
+2- Hükümlü ... hakkında 765 Sayılı TCK.nun 450/4, 59, 31, 33, 36.maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu kurulan hükümde düzeltme nedenleri dışında kanuna aykırı cihet görülmediğinden, katılan ... vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, uyarlama yargılaması sonucu kurulan hükümle, önceki hüküm tümüyle ortadan kalkacağından, yargılama gideri ve müsadereye ilişkin hususlarda yeniden karar verilmesi gerektiği gözetilmeyerek CMK.nun 230. maddesine aykırı davranılması yasaya aykırı ise de, bu husus yeniden yargılanmayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasının ilgili kısmına “5237 sayılı TCK.nun 54. maddesi uyarınca suçta kullanılan emanete kayıtlı suç eşyalarının müsaderesine”, “37,169 lira yargılama giderinin sanıktan tahsiline" ibarelerinin eklenmesine karar verilmek suretiyle DÜZELTİLEN re'sen de temyize tabi hükmün tebliğnamedeki düşünce gibi ONANMASINA, 23/05/2011 gününde oybirliği ile karar verildi.
