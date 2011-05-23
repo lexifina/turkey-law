@@ -1,0 +1,7 @@
+(Kapatılan)16. Hukuk Dairesi 2011/49 E. , 2011/2843 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA 3. İCRA MAHKEMESİ
+
+Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların alacaklıları zarara uğratmak kastiyle ticarî işletmenin borçlarını kısmen veya tamamen ödememesi suçundan sanık ...'in beraatine karar verilmiş, hüküm yasal süresi içerisinde müşteki vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma ve düzeltilerek onama istemli tebliğnamesi ile dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Suçun işlendiği 24.06.2003 tarihi itibariyle görevli mahkemenin asliye ceza mahkemesi olması, C.Savcılığınca düzenlenen iddianamede de sanığın kimliğinin gösterilmiş olması karşısında Yargıtay C.Başsavcılığının tebliğnamedeki bu yönlü bozma düşüncesine iştirak edilmemiştir. Ancak;
+Sanığa 17.06.2003 tarihinde tebliğ edilen ödeme emrinde borcu ödemesi için tanınan sürenin (7 gün) son günü (24.06.2003) suç tarihi olup, isnat edilen suç için öngörülen cezanın türü ve üst sınırına göre; suç tarihinden temyiz incelemesinin yapıldığı tarihe kadar borçlu sanığın lehine olan 765 sayılı TCK’nun 102/4 ve 104/2.maddelerinde öngörülen 5 yıllık asli ve 7.5 yıllık kesintili zamanaşımı süresinin dolduğu anlaşılmakla, sair yönleri incelenmeksizin hükmün İİK’nun 366.maddesi gereğince BOZULMASINA, 1412 sayılı CMUK’nun 322/1 ve 765 sayılı TCK’nun 102/5 ve 104/2.maddeleri uyarınca davanın zamanaşımı nedeniyle ORTADAN KALDIRILMASINA, 23.05.2011 gününde oybirliğiyle karar verildi.
