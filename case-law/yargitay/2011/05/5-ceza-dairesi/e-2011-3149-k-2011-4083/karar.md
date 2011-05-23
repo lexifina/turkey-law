@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/3149 E. , 2011/4083 K.
+
+"İçtihat Metni"Tehdit suçundan sanıklar ... ve ...'un yargılanmaları sırasında; ... 2. Ağır Ceza Mahkemesiyle, ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 2. Asliye Ceza Mahkemesinin 09.10.2008 gün ve 2008/383 E. 2008/480 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.05.2011 tarihinde oybirliğiyle karar verildi.
