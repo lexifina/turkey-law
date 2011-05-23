@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2010/11795 E. , 2011/6787 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalının mülkiyeti müvekkiline ait olan arsanın satılması ve inşaat yapmak için anlaştıklarını, ancak arsanın satılmadığını, bu ticari ilişkiden dolayı davalı tarafından müvekkiline ödenen paraların teminatı olarak verilen çeklerin davalı tarafından takibe konulduğunu, oysa davalıdan alınan paraların davalının banka hesabına ödendiğini bildirerek takibe konu çekler nedeniyle müvekkilinin davalıya borçlu olmadığının tespitine, %40 tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili davacının iddialarını yazılı delille ispatlaması gerektiğini, banka dekontları üzerindeki tek yanlı beyanın yeterli olmadığını bildirerek davanın reddi ile %40 tazminatın davalıdan tahsiline karar verilmesini istemiştir.
+Mahkemece, toplanan deliller ve bilirkişi raporuna göre,davalının davacı tarafından yapılan ödemelerin elden verilen borca karşılık yapıldığı yönündeki iddiasını ispat için delil sunmadığından davacı tarafından yapılan tüm ödemelerin takibe konu çeklere mahsuben yapıldığı, davacı tarafından verilen 11.000 TL tutarlı çekin de davalı tarafından tahsil edildiği gerekçeleriyle davanın kısmen kabulü ile davacının takip dosyasına 86.405,60 TL borçlu olmadığının tespitine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı tarafından dava konusu çeklerin ödendiğine delil olarak banka dekontu sunulmuş ise de, sunulan dekontlar 2001/2004 yıllarına ait olup çeklerin keşide tarihleri 01.04.2008 ve 25.03.2008’dir. Bu durumda keşide tarihinden önceki ödemelerin çeklere ilişkin bir ödeme olarak kabul edilip yazılı şekilde davanın kabulüne karar verilmesi bozmayı gerektirmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 23.05.2011 gününde oybirliğiyle karar verildi.
