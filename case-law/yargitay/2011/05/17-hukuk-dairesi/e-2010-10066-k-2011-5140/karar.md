@@ -1,0 +1,14 @@
+(Kapatılan)17. Hukuk Dairesi 2010/10066 E. , 2011/5140 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı borçlu ... Turizm Hotelcilik Tekstil İnşaat Otomotiv Kuyumculuk Mobilya Elektronik Gıda ve Tüketim Malları Sanayi Ticaret Ltd. Şti. aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçlunun, dava konusu taşınmazını davalı ...’ya satışına ilişkin tasarrufun iptalini talep ve dava etmiştir.
+Davalılar usulüne uygun davetiye tebliğine rağmen duruşmalara gelmemiş ve davaya cevap vermemiştir.
+Mahkemece, taşınmazın satış bedeli ile gerçek değeri arasında fahiş fark bulunduğu, satıcı şirket ile alıcı Kübra arasındaki organik bağ nedeniyle davalı ...’nın, davalı Şirket’in alacaklılarından mal kaçırmak ya da alacaklılarını ızrar kastı ile hareket ettiğini bilebilecek kişilerden olduğu gerekçesi ile davanın kabulüne karar verilmiş hüküm davalılar vekili tarafından temyiz edilmiştir.
+1-Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davalı ...’nın, davalı borçlu Şirket’in eski ortaklarından ve mevcut ortaklardan birinin
+kızı diğerinin de kardeşi olmasından dolayı borçlu Şirket’in alacaklılarından mal kaçırmak ya da alacaklılarını ızrar kastı ile hareket ettiğini bilebilecek kişilerden olması nedeniyle tasarrufun iptali gerekmesine (İİK. 280/I) ve kararda yazılı diğer gerekçelere göre davalılar vekilinin temyiz itirazlarının reddine,
+2-Tasarrufun iptali davalarında tarifeye göre hesaplanacak karar ve ilam harcının takip konusu alacak miktarı ile tasarruf konusu taşınmazın tasarruf tarihindeki değerlerinden hangisi az ise o değer üzerinden belirlenmesi gerekir.
+Dava konusu olayda taşınmazın tasarruf tarihindeki değeri alacak miktarından daha fazladır. Bu durumda karar ve ilam harcının aciz belgesine bağlanan alacak miktarı üzerinden hesaplanması gerekirken yazılı şekilde takip başlangıç miktarı esas alınarak hesaplanması doğru görülmemiştir. Ne var ki bu husus yargılamanın tekrarını gerektirir nitelikte görülmediğinden, kararın HUMK’nun 438/7. maddesi uyarınca düzeltilerek onanması gerekir.
+SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle hüküm fıkrasının 4 nolu bendinde yer alan ”1.655,03” ibaresinin çıkarılarak yerine “3.308,36” ibaresinin yine aynı bentte yazılı ”1.241,23” ibaresinin çıkarılarak yerine “2.894,56” ibaresinin yazılmasına ve hükmün düzeltilmiş bu hali ile ONANMASINA ve aşağıda dökümü yazılı 2.894,61.-TL kalan onama harcının temyiz eden davalılardan alınmasına 23.5.2011 gününde oybirliğiyle karar verildi.
