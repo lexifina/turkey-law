@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2011/3928 E. , 2011/5104 K.
+
+"İçtihat Metni" Davacı 3.kişi ... ile davalı (alacaklı) ... Factoring A.Ş. ve davalı (borçlu) ... İzolasyon Ltd.Şti. arasındaki dava hakkında Denizli 2.İcra Hukuk Mahkemesinden verilen 15.9.2009 gün ve 2008/79-2009/827 sayılı hüküm Dairenin 14.12.2010 gün ve 2010/9354-11041 sayılı kararı ile düzeltilerek onanmasına karar verilmişti. Bu defa, davacı (3.kişi) vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+Daire onama kararı 22.1.2011 tarihinde karar düzeltme isteyen davacı 3.kişi vekiline tebliğ edildiği halde, yasal 10 günlük süre geçirildikten sonra, 02.2.2011 tarihinde karar düzeltme istenildiğinden, istemin İİK.nun 366/3.maddesi hükmü gereğince reddine karar verilmesi gerektiğinden, davacı 3.kişi vekilinin karar düzeltme dilekçesinin süre yönünden REDDİNE, tashihi karar peşin harcının istek halinde temyiz eden davacı 3.kişiye geri verilmesine 23.5.2011 tarihinde oybirliğiyle karar verildi.
