@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/72 E. , 2011/2846 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 6. İCRA MAHKEMESİ
+
+Sermaye şirketlerinde idare ve temsil ile görevlendirilmiş kimseler veya tasfiye memurlarının şirketin iflasını istememek suçundan, sanıklar ... ve ...'nun ayrı ayrı beraatlerine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma istemli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanıklara isnat edilen suçun oluşup oluşmadığının anlaşılabilmesi için öncelikle, İİK’nun 179. ve TTK’nun 324.maddelerinde öngörülen koşullarda şirketin aktif ve pasif durumunun belirlenerek sonucuna göre şirketin iflasının istenmesinin gerekip gerekmediği saptanmalıdır. Mahkemece borçlu şirkete ait ticari defter ve bilançolar getirtilip bu konuda bilirkişi marifetiyle inceleme yaptırılmadan, şikayet tarihinden sonra 1.1.2009 tarihinde şirketin tasfiye haline girdiğinden bahisle eksik araştırma ve yanlış gerekçeyle sanıkların ayrı ayrı beraatlerine karar verilmesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 23.05.2011 gününde oybirliğiyle karar verildi.
