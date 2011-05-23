@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/3181 E. , 2011/4106 K.
+
+"İçtihat Metni" Sahte banka veya kredi kartı kullanmak suretiyle yarar sağlama suçundan sanık ... ve ............’ün yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesiyle, ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 02.06.2010 gün ve 2010/199 E. 2010/175 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23.05.2011 tarihinde oybirliğiyle karar verildi.
