@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2011/4196 E. , 2011/5106 K.
+
+"İçtihat Metni"Davacı 3.kişi ... Tekstil Dış Tic.Ltd.Şti arasındaki dava hakkında Küçükçekmece 2.İcra Hukuk Mahkemesinden verilen 23.7.2008 gün ve 2007/509-2008/714 sayılı hüküm Dairemizin 18.1.2011 gün ve 2010/12710-2011/147 sayılı kararı ile davalı alacaklı vekilinin temyiz isteminin süre yönünden reddine, davacı 3.kişi vekilinin temyiz istemi yönünden ise hükmün onanmasına karar verilmişti.Süresi içinde davacı 3.kişi vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü;
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HYUY’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 185.00.-YTL para cezasının davacı 3. kişiden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 38,20.-TL red harcının karar düzeltme isteyen davacı 3. kişiden alınmasına 23.5.2011 tarihinde oybirliğiyle karar verildi.
