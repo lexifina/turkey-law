@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/3296 E. , 2011/4157 K.
+
+"İçtihat Metni"
+5846 sayılı Yasaya muhalefet suçundan sanık ...’in yargılanması sırasında; ... 1. ... ve Sınai Haklar Ceza Mahkemesiyle, ... 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 1. ... ve Sınaî Haklar Ceza Mahkemesinin 2010/107 sayılı dava dosyası ile, ... 6. Asliye Ceza Mahkemesinin 2009/457 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 6. Asliye Ceza Mahkemesinin 2009/457 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.05.2011 tarihinde oybirliğiyle karar verildi.
