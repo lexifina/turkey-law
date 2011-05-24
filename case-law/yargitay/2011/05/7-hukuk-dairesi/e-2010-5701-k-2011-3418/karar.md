@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/5701 E. , 2011/3418 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 269 ada 3 parsel sayılı 65,57 m2 yüzölçümündeki taşınmaz ham toprak niteliği ile davalı Hazine adına tespit edilmiştir. Davacı ..., miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi davalı Hazine adına tapuya tesciline karar verilmiş; hüküm davacı ... tarafından temyiz edilmiştir.
+Dava konusu 269 ada 3 parsel sayılı taşınmaz üzerinde davacı ...’ın ekonomik amaca uygun zilyetliğinin bulunmadığı, davacı yararına tespit gününde taşınmaz üzerinde 3402 sayılı kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının da oluşmadığı, mahkemece yapılan keşif uygulama toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...’ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın davacıdan alınmasına, 24.05.2011 gününde oybirliği ile karar verildi.
