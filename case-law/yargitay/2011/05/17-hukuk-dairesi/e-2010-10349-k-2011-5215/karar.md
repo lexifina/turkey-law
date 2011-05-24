@@ -1,0 +1,10 @@
+(Kapatılan)17. Hukuk Dairesi 2010/10349 E. , 2011/5215 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkiline ait aracın kaza sonucu hasarlandığını, davalı kasko sigorta şirketinin aracın istiap haddi aşıldığını gerekçe göstererek hasar bedelini ödemediğini belirterek, 18.000 TL nin temerrüt tarihinden avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı ... vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kabulü ile, 18.000 TL nin 30.1.2009 tarihinden itibaren işleyecek avans faizi ile davalıdan tahsiline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 801,20 TL kalan harcın temyiz eden davalıdan alınmasına 24.5.2011 gününde oybirliğiyle karar verildi.
