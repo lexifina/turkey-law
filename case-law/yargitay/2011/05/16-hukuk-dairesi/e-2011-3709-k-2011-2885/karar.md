@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/3709 E. , 2011/2885 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 7.12.2010 gün ve saatte temyiz eden ... geldi. Aleyhine temyiz istenilen .... geldi. Gelenin yüzüne karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 106 ada 30 parsel sayılı 296 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle eşit paylı olarak davalılar ... ve müşterekleri adına tespit edilmiştir. Davacılar...ve müşterekleri vekili, yasal süresi içinde irsen intikal, tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davacıların dayanağını oluşturan tapu kaydının çekişmeli taşınmazı kapsadığı kanıtlanamadığına ve davalı taraf yararına edinme koşullarının gerçekleştiği mahallinde yapılan keşif ve uygulama ile belirlendiğine göre davacılar vekili tarafından hükme yöneltilen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 825.00 TL. vekalet ücretinin temyiz eden davacılardan alınarak, kendisini duruşmada vekil ile temsil ettiren davalılara verilmesine, 24.05.2011 gününde oybirliğiyle karar verildi.
