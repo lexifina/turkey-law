@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/3338 E. , 2011/4164 K.
+
+"İçtihat Metni"Hakaret suçundan sanıklar ..., ... ve Halil Müftüoğlu’nun yargılanmaları sırasında; ... 2. Sulh Ceza Mahkemesiyle, ... 16. Asliye Ceza Mahkemesi arasında oluşan birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan ... 16. Asliye Ceza Mahkemesi ile ... 2. Sulh Ceza Mahkemesi arasında meydana gelen birleştirme uyuşmazlığının çözüm yeri CMK.nun 16/3. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan, dosyanın incelenmeksizin gereği yapılmak üzere mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.05.2011 tarihinde oybirliğiyle karar verildi.
