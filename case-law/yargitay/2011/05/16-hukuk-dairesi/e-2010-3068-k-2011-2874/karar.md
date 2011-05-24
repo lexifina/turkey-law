@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/3068 E. , 2011/2874 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında temyize konu olan 102 ada 33, 123 ada 2, 131 ada 2 ve 132 ada 71 parsel sayılı, 14238,96, 112154.16, 3208.997,51 ve 490903.42 metrekare yüzölçümündeki taşınmazlar, devletin hüküm ve tasarrufu altındaki ham toprak niteliğindeki yerlerden olmaları nedeniyle Hazine adına tespit edilmiştir. Davacı ... ..., yasal süresi içinde irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak 102 ada 33 ve 123 ada 2 parsel sayılı taşınmazların kardeşleri ile birlikte müştereken adına tescili istemiyle; davacı ... ise yasal süresi içinde aynı nedenlere dayanarak, adına tespit edilen 131 ada 6 ve 7 parsel sayılı taşınmazların yüzölçümünün eksik olduğunu, eksikliğin 102 ada 33, 123 ada 2, 131 ada 2 ve 132 ada 71 parsel sayılı taşınmazlardan tamamlanması gerektiği iddiası ile dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davaların reddine ve çekişmeli taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 24.05.2011 gününde oybirliği ile karar verildi.
