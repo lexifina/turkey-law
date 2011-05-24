@@ -1,0 +1,7 @@
+(Kapatılan) 13. Hukuk Dairesi 2010/18841 E. , 2011/7993 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalı avukatınca duruşmalı davacı avukatınca duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vekili avukat ... ile davacı ... ve vekili avukat ...'nun gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle, her davanın açıldığı tarihteki koşullara göre incelenip sonuçlandırılmasının zorunlu olmasına, davacı tarafından 8.4.2009 tarihli ıslah dilekçesi ile talep edilen alacağın, ayrı bir dava konusu yapılmasının mümkün olmasına göre, yerinde bulunmayan her iki tarafın temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 825,00 TL duruşma avukatlık parasının karşılıklı alınarak birbirlerine ödenmesine, aşağıda dökümü yazılan 2.80 TL kalan harcın davacıdan alınmasına, 757.00 TL kalan harcın davalıdan alınmasına, 24.5.2011 gününde oybirliğiyle karar verildi.
