@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4470 E. , 2011/4165 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya muhalefet suçundan sanık ...'ın yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle, ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 2. Ağır Ceza Mahkemesinin 2009/133 Esas sayılı dava dosyası ile, ... 2. Asliye Ceza Mahkemesinin 2010/799 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 2. Ağır Ceza Mahkemesinin 2009/133 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.05.2011 tarihinde oybirliğiyle karar verildi.
