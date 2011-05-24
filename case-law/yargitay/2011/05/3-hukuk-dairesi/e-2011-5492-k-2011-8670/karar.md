@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2011/5492 E. , 2011/8670 K.
+
+"İçtihat Metni"Davacı ... vd. ile davalı ... aralarındaki suya müdahalenin önlenmesi davasına dair Tokat 1.Asliye Hukuk Hakimliğinden verilen 20.5.2010 günlü ve 2008/228 E-2010/109 K.sayılı hükmün Onanması hakkında dairece verilen 16.12.2010 günlü ve 2010/16582 E-20822 K.sayılı ilama karşı davacılar vekili tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davada, davacıların kadimden beri içme ve sulama olarak yararlandıkları suyun üst tarafına davalı tarafından kazı yapılmak ve suyu boru ile götürmek suretiyle suya yapılan müdahalenin önlenmesi talep edilmiştir.
+Mahkemece; davalının içme suyu ihtiyacı için suyun bir kısmını götürdüğünden bahisle davanın reddine karar verilmiş, davacıların temyizi üzerine, Dairemizin 16.12.2010 tarih, 2010/16582-20822 sayı ile onama kararı verilmiş, bu karara karşı davacılar vekili tarafından karar düzeltme talebinde bulunulmuştur.
+Mahallinde yapılan keşif sonucu alınan bilirkişi raporunda, davacıların yararlandığı çeşmenin yaklaşık 10-20 metre daha yüksek kotta davalı tarafından yapılan kazı nedeniyle aşağı kottaki suyun azalmasına neden olduğu açıklanmıştır.
+Bu durumda davacıların önceden beri yararlandıkları suyun davalının müdahalesi sonucu azaldığına göre, mahkemece, öncelikle davalının içme suyu ihtiyacı olup olmadığı, varsa miktarı (debisi) tesbit edildikten sonra artan suyun davacıların kadim kullanma hakkına zarar gelmeyecek şekilde su kullanma rejimi kurulması gerekirken, davalının (miktarı belli olmayacak şekilde) suyun bir kısmını götürdüğünden bahisle davanın reddine karar verilmesi doğru görülmemiştir. Yeniden keşif yapılarak alınacak uzman bilirkişi raporu sonucuna göre ve davacıların önceden beri yararlanma biçimini bozmadan gerekirse su rejimi kurularak karar verilmelidir.
+Davacılar vekilinin karar düzeltme talebinin kabulü ile Dairemizin, 16.12.2010 tarih, 2010/16582-20822 sayılı onama ilamı kaldırılarak, Tokat 1.Asliye Hukuk Mahkemesinin 20.05.2010 tarih, 2008/228 E, 2010/109 K. sayılı kararının BOZULMASINA, peşin alınan temyiz harcının istek halinde karar düzeltme isteyene iadesine, 24.5.2011 gününde oybirliğiyle karar verildi.
