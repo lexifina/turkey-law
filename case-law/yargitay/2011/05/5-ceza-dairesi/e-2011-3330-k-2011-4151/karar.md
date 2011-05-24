@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/3330 E. , 2011/4151 K.
+
+"İçtihat Metni"5490 sayılı Yasaya ayrılık suçundan sanık ...'nun yargılanması sırasında; ... 3. Ağır Ceza Mahkemesiyle, ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 23.06.2010 gün ve 2010/601 E. 2010/754 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24.05.2011 tarihinde oybirliğiyle karar verildi.
