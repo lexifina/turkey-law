@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2011/9773 E. , 2011/6964 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Resmi görevlilere görevlerinden dolayı hakaret, mukavemet, sarhoşluk
+HÜKÜM : Hükümlülük
+
+Yargıtay Cumhuriyet Başsavcılığının 18.04.2011 tarih ve 20110/109353 sayılı yazısıyla "Resmi görevlilere görevlerinden dolayı hakaret, mukavemet ve sarhoşluk suçlarından sanıklar ..., ..., ... hakkında Dairemizce verilen 08.11.2010 tarih ve 2008/20441 E. 2010/18540 K. sayılı kararının yapılan incelemesi sonunda, ilamın karar başlığı altındaki bölümünde yerel mahkemenin Turhal Asliye Ceza Mahkemesi yerine Turgutlu 1.Asliye Ceza Mahkemesi olarak yazıldığı bu hususun maddi yazım hatası olduğu belirtilerek 5271 sayılı Yasanın 315/2 uyarınca Dairemizin 08.11.2010 tarih ve 2008/20441 E. 2010/18540 K.sayılı ilamındaki yazıma ilişkin maddi hatanın düzeltilmesi talep olunmuştur.
+5320 sayılı CYY. Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1.maddesine 5560 sayılı Yasa ile eklenen son cümlede "Yargıtay ceza daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesi için Yargıtay Cumhuriyet Başsavcısı, ilgili ceza dairesi veya Ceza Genel Kuruluna başvurabilir" hükmü yer almaktadır.
+İncelenen somut olayda, Yargıtay Cumhuriyet Başsavcılığının 13.11.2008 tarih ve 2008/235530 sayılı tebliğnamesiyle Dairemize gönderilen Turhal Asliye Ceza Mahkemesi yerel mahkeme adının, "karar başlığında Dairemizce verilen karar Uyap'a kaydedilerek yazılması sırasında tebliğnamedeki kayıtlı bilgiler otomatik olarak kullanıldığından" yanılgı sonucu Turgutlu 1. Asliye Ceza Mahkemesi olarak yazıldığı anlaşılmıştır.
+Yargıtay Cumhuriyet Başsavcılığının düzenlediği tebliğname yukarıda belirtilen nedenlerle yerinde görüldüğünden, 5320 sayılı Yasanın 8/1.maddesi uyarınca, Dairemizin 08.11.2010 tarih ve 2008/20441 E. 2010/18540 K. sayılı karar başlığında yer alan mahkeme adına ilişkin yazım yanılgısının, Turgutlu 1. Asliye Ceza Mahkemesi yerine "Turhal Asliye Ceza Mahkemesi" olarak DÜZELTİLMESİNE, 24.05.2011 tarihinde oybirliğiyle karar verildi.
