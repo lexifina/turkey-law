@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4689 E. , 2011/4140 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma ve yaralama suçlarından katılan sanıklar ... ve ....'in yapılan yargılanmaları sonunda; katılan sanık ...'nun kişiyi hürriyetinden yoksun kılma suçundan beraetine, katılan sanıkların yaralama suçundan mahkümiyetlerine dair, ... 5. Asliye Ceza Mahkemesinden verilen 13.02.2009 gün ve 2007/505 Esas, 2009/109 Karar sayılı hükümlerin süresi içinde Yargıtay'ca incelenmesi katılan sanık .... müdafiileri tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 21.12.2010 gün ve 2010/4404 Esas, 2010/9880 sayılı kararı doğrultusunda ek tebliğname düzenlenerek görevli daireye gönderilmesi gerekirken sehven Dairemize gönderildiği anlaşıldığından, anılan noksanlığın tamamlanmasından sonra ilgili Dairesine iade edilmek üzere esası incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 24.05.2011 tarihinde oybirliğiyle karar verildi.
