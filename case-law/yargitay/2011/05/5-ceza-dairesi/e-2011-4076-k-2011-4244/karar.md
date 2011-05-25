@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4076 E. , 2011/4244 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar ..., ...'un yargılanmaları sırasında; ... 4. Ağır Ceza Mahkemesiyle, ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... 3. Ağır Ceza Mahkemesinin birleştirmeye muvafakat verilmeme gerekçesine göre davaların birlikte yürütülmesinde yarar görülmediğinden ... 4. Ağır Ceza Mahkemesinin 2009/134 Esas sayılı dava dosyası ile, ... 3. Ağır Ceza Mahkemesinin 2008/56 Esas sayılı dava dosyalarının BİRLEŞTİRİLMELERİNE YER OLMADIĞINA, ... 4. Ağır Ceza Mahkemesinin 27.05.2010 gün ve 2009/134 Esas, 2010/249 Karar sayılı birleştirme kararının KALDIRILMASINA, davaların ayrı ayrı kendi esasları üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.05.2011 tarihinde oybirliğiyle karar verildi.
