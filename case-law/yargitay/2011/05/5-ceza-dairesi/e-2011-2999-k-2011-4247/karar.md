@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/2999 E. , 2011/4247 K.
+
+"İçtihat Metni"
+Sahte evrak düzenlemek suçundan sanık ...'ın yargılanması sırasında; ... 10. Asliye Ceza Mahkemesiyle, ... 2. Ağır Ceza Mahkemesi arasında olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 10. Asliye Ceza Mahkemesinin 2010/140 Esas sayılı dava dosyası ile, ... 2. Ağır Ceza Mahkemesinin 2009/443 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.05.2011 tarihinde oybirliğiyle karar verildi.
