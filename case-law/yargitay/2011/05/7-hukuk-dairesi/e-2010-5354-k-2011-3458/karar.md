@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/5354 E. , 2011/3458 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyize konu 157 ada 4 parsel sayılı 366,66 m2 yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olduğundan söz edilerek ham toprak niteliğiyle davalı Hazine adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Dava ve temyize konu 157 ada 4 parsel sayılı taşınmaz üzerinde tespit tarihinde zilyet davacı ... yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre, mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı Hazine'nin temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 25.05.2011 gününde oybirliği ile karar verildi.
