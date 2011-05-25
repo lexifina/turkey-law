@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/2997 E. , 2011/4302 K.
+
+"İçtihat Metni"Yetkisiz kimsenin vesikada sahteciliği ve özel belgede sahtecilik suçlarından sanık ...'ın yargılanması sırasında; ... 1. Ağır Ceza Mahkemesiyle, ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 06.10.2010 gün ve 2010/467 E. 2010/417 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.05.2011 tarihinde oybirliğiyle karar verildi.
