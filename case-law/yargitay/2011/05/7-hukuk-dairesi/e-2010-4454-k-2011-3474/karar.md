@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/4454 E. , 2011/3474 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 105 ada 31 parsel sayılı 56.319 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit ve tescil edilmiştir. Davacı Hazine tapu kaydına dayanarak dava açmıştır. Mahkemece davanın açılmamış sayılmasına karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+HUMK'un 409. maddesinin 3.fıkrasına göre dosyası işlemden kaldırılmış olan dava, işlemden kaldırıldığı tarihten başlayarak üç ay içinde taraflardan birinin dilekçe ile başvurması halinde yenilenebilir. Aynı maddenin 5.fıkrasında da, işlemden kaldırıldığı tarihten başlayarak üç ay içinde yenilenmeyen davaların açılmamış sayılacağı belirtilmiştir. Somut olayda, taraflarca takip edilmemesi nedeniyle 29.12.2009 günlü oturumda dosyanın işlemden kaldırılmasına karar verildiği, davanın bu tarihten itibaren üç aylık süre içinde davacı Hazine tarafından yenilenmediği dosya kapsamıyla belirlenmiştir.
+Bu nedenle davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan ilam harcı alınmasına yer olmadığına, 25.05.2011 gününde oybirliği ile karar verildi.
