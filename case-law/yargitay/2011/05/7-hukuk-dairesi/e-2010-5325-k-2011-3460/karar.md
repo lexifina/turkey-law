@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/5325 E. , 2011/3460 K.
+
+"İçtihat Metni"
+1-Dava konusu 126 ada 205 parsel sayılı taşınmaz ile bu taşınmaza komşu aynı ada 213 parsel sayılı taşınmazların tespit tutanaklarının onaylı örneklerinin, varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının ilgili merciinden ya da Devlet Arşivleri Genel Müdürlüğünden, dava konusu ise dava dosyalarının ilgili mahkemesinden,
+2-Davacıların tutunduğu 04.02.2001 tarih 2 sayılı tapu kaydının ilk oluştuğu tarihten itibaren tüm tedavülleri ile birlikte onaylı örneklerinin, tapu kaydının başka taşınmazlara revizyon görüp görmediği, revizyon görmüşse revizyon gördüğü taşınmazların tespit tutanaklarının onaylı birer örneğinin Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 25.05.2011 gününde oybirliği ile karar verildi.
