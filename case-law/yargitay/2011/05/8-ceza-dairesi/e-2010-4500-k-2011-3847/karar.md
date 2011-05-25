@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2010/4500 E. , 2011/3847 K.
+
+"İçtihat Metni"
+
+Genel güvenliği tehlikeye düşürecek şekilde ateş etme suçundan sanık ... hakkında Kabahatler Kanununun 36/1. maddesi uyarınca 54 TL idari para cezası ile cezalandırılmasına ve emanetteki tabanca, şarjör, kuru-sıkı mermisi ve boş kovanların sanığa iadesine karar verildiği C.Savcılığının emanette bulunan ve dosyada delil olarak saklanmasına karar verilen eşyalara ilişkin olarak mahkemesince karar verilmesini talep edilmesi üzerine yapılan yargılama sonunda; emanete kayıtlı eşyaların müsaderesine dair (BARTIN) Asliye Ceza Mahkemesinden verilen 11.06.2007 gün ve 2006/199 esas, 2006/321 ek karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile 25.03.2010 günü daireye gönderilmekle incelendi:
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında kuru-sıkı tabanca ile genel güvenliği tehlikeye düşürecek şekilde ateş ettiğinden bahisle, 2006/199 esas, 2006/321 sayılı karar ile 18.09.2006 tarihinde mahkumiyet kararı verildiği, kararın temyiz edilmemekle kesinleştiği, kuru-sıkı tabanca ile ateş etmenin Kabahatler Kanununda yer alan gürültü suçunu oluşturduğundan bahisle yazılı emir yoluna başvurulduğu ve Yargıtay 8. Ceza Dairesinin 22.10.2007 tarihli, 2007/9457 esas, 2007/7086 sayılı kararı ile genel güvenliği tehlikeye düşürecek şekilde ateş etme suçundan verilen mahkumiyet kararının bozulduğu ve Kabahatler Kanununun 36/1. maddesi gereğince 54 TL idari para cezası ile emanetteki tabanca, şarjör, kuru-sıkı mermi ve boş kovanların sanığa iadesine karar verildiği, Bartın Cumhuriyet Başsavcılığının emanette bulunan ve dosyada delil olarak saklanmasına karar verilen eşyalara ilişkin olarak mahkemesinden karar talep etmesi üzerine mahkemece 11.06.2007 tarihli ek kararla anılan boş kovanların müsaderesine karar verildiği anlaşılmakla; 8. Ceza Dairesinin anılan tarih ve sayılı kararının mahkemece verilen 11.06.2007 tarihli karar ile buna yönelik sanık temyizini de kapsamakla dosyanın incelenmeksizin Yargıtay C.Başsavcılığına (TEVDİİNE), 25.05.2011 gününde oybirliğiyle karar verildi.
