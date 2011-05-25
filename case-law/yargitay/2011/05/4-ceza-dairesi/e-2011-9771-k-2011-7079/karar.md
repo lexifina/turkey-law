@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2011/9771 E. , 2011/7079 K.
+
+"İçtihat Metni"
+
+Yargıtay Cumhuriyet Başsavcılığının 18.04.2011 gün ve 113839 sayılı karar düzeltmesini isteyen Tebliğnamede “ Başsavcılığımızın 18.05.2010 tarih ve 2010/113839 sayılı ihbarnamesiyle sunulan Adalet Bakanlığının 04.05.2010 gün ve 2010-5159/28550 sayılı kanun yararına bozma istemi üzerine verilen Yüksek Dairenizin 30.03.2011 tarih ve 2010/15028 esas - 2011/4207 sayılı kararının incelenmesinde;
+Kanun yararına bozma istemi yerinde görülüp, Sincan 1. Ağır Ceza Mahkemesi kararının 5271 sayılı CMK.nın 309. maddesi uyarınca bozulmasına karar verilirken, mahkeme karar tarihinin 27.10.2009 yerine 14.10.2009, numarasının da 2009/240 esas - 2009/190 yerine 2009/269-241 olarak yazılmış olduğu belirlenmiştir.
+5320 sayılı Yasanın 8.maddesinin 1.fıkrasının (06.12.2006 tarihli ve 5560 sayılı Yasanın 29.maddesi ile eklenen) ikinci cümlesi uyarınca, Yüksek Dairenizin 30.03.2011 tarih ve 2010/15028 esas - 2011/4207 sayılı ilamındaki maddi hatanın düzeltilmesi arz ve talep olunur.” denilmektedir.
+Gereği görüşüldü;
+5320 sayılı C.Y.Y. Yürürlük ve Uygulama Şekli Hakkında Kanunun 8/1 maddesine 5560 sayılı Yasa ile eklenen son cümlesinde "Yargıtay ceza daireleri ile Ceza Genel Kurulu kararlarındaki yazıma ilişkin maddi hataların düzeltilmesi için Yargıtay Cumhuriyet Başsavcısı, ilgili ceza dairesi veya Ceza Genel Kuruluna başvurabilir." hükmü yer almaktadır.
+İncelenen somut olayda, Yargıtay Cumhuriyet Başsavcılığının 18.05.2010 tarih ve 113839 sayılı tebliğnamesiyle Dairemize gönderilen Adalet Bakanlığının yasa yararına bozma isteği yerinde görülerek Sincan 1. Ağır Ceza Mahkemesinin kararının bozulmasına ve hükümlü hakkındaki kamu davasının düşürülmesine karar verildiği ancak anılan mahkemenin karar tarihi ile esas ve karar numaralarının yanılgı sonucu yanlış yazıldığı anlaşılmaktadır.
+Yargıtay Cumhuriyet Başsavcılığının düzenlediği tebliğnamedeki düşünce yukarıda belirtilen nedenlerle yerinde görüldüğünden, 5320 sayılı Yasanın 8/1 maddesi uyarınca, Dairemizin, 30.03.2011 tarih ve 2010/15028-2011/4207 sayılı kararında yer alan yazım yanılgılarından Sincan 1. Ağır Ceza Mahkemesinin karar tarihinin 27.10.2009, esas ve karar numarasının ise 2009/240-190 olarak DÜZELTİLMESİNE, 25.05.2011 tarihinde oybirliğiyle karar verildi.
