@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/3174 E. , 2011/4341 K.
+
+"İçtihat Metni"Uyuşturucu ve uyarıcı madde ticareti yapma suçundan sanıklar ... ve arkadaşlarının yargılanması sırasında; ... 9. Ağır Ceza Mahkemesi (CMK 250. madde ile görevli) ile ... 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 9. Ağır (CMK 250. maddesi ile görevli) Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 9. Ağır Ceza Mahkemesinin 24.06.2010 gün ve 2010/195 E. 2010/205 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25.05.2011 tarihinde oybirliğiyle karar verildi.
