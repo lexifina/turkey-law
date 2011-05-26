@@ -1,0 +1,8 @@
+1. Hukuk Dairesi 2011/6578 E. , 2011/6245 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+-KARAR-
+
+Mahkeme kararındaki nitelendirmeye göre dava, 6831 Sayılı Yasaya dayalı tapu iptali tescil isteğine ilişkindir. Davanın açıklanan bu nitelendirmesine göre, 2797 Sayılı Yargıtay Yasasının 14.maddesi uyarınca temyiz incelemesi Yüksek 20.Hukuk Dairesine ait bulunduğundan dosyanın ilgisi yönünden anılan Daire Başkanlığına gönderilmesine, 26.5.2011 tarihinde oybirliğiyle karar verildi.
