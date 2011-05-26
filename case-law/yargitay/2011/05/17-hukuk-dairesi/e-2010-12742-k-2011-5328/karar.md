@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2010/12742 E. , 2011/5328 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... Dış Ticaret Ltd. Şti., ..., ... ve ... aralarındaki dava hakkında İstanbul 6.Asliye Hukuk Mahkemesinden verilen 30.12.2008 gün ve 2008/170 - 2008/354 sayılı hüküm dairemizin 28.06.2010 gün ve 2010/4294 – 2010/6003 sayılı kararı ile onanmasına karar verilmiş, süresi içinde davalılar ... Dış Ticaret Ltd. Şti. vekili ile ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HYUY’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 185.00'er.-TL para cezalarının karar düzeltme isteyen davalılardan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 2.70.-TL kalan red harcının karar düzeltme isteyen davalılardan alınmasına 26.5.2011 tarihinde oybirliğiyle karar verildi.
