@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2010/6393 E. , 2011/2920 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 108 ada 329 parsel sayılı 5821,89 metrekare yüzölçümündeki taşınmaz, irsen intikal, paylaşma, kazandırıcı zamanaşımı zilyetliği ve satın alma nedeniyle davalı ... adına tespit edilmiştir. Davacı ... ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın 5.000 m2 yüzölçümündeki bölümün adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, dava konusu taşınmazın kadastro tespitinin iptaline, fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen bölümün davacı adına, (B) ve (C) harfi ile gösterilen bölümlerin tespit gibi davalı adına tesciline karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Mahkemece, yukarıda yazılı olduğu şekilde davanın kısmen kabulüne dair hüküm kurulmuş ise de hükmün dosya özetinde ve gerekçesinde dava konusu olmayan başka bir taşınmazdan bahsedilmekte olup davaya konu olan taşınmaz hakkında hangi nedenle kısmen kabul kararı verildiği anlaşılamamakta bir başka ifade ile hükmün gerekçesi bulunmamaktadır. Anayasa'nın 141/3. maddesine göre mahkeme kararları gerekçeli yazılmak zorunda olup, davanın konusunu oluşturan 108 ada 329 sayılı parsel hakkında oluşturulan hüküm bu nedenle isabetsiz bulunduğundan temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair yönlerin şimdilik incelenmesine yer olmadığına, 26.05.2011 gününde oybirliğiyle karar verildi.
