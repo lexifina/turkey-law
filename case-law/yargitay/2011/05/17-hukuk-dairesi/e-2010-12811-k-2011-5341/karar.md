@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2010/12811 E. , 2011/5341 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+-K A R A R-
+Mahkemenin 05.10.2010 gün, 747–916 sayılı ek kararına karşı 11.10.2010’da davacı üçüncü kişi tarafından yapılan temyiz yasa yolu başvurusuna ilişkin temyiz defterine kayıt yapılmakla birlikte temyiz harcının yatırıldığını gösteren makbuza dosya arasında rastlanmamıştır. Ne var ki nispi harca tabi davalarda, hükmü temyiz edenin ilam harcının 1/4’ünü peşin olarak yatırması gerekir (10.05.1965 gün,1/1 sayılı İBK). Bu durumda yapılacak iş, davacı üçüncü kişi vekiline ek karara karşı yaptığı temyiz başvurusu ile ilgili temyiz harcını yatırmışsa bununla ilgili belge ve bilgilerin eklenmesi, aksi halde peşin temyiz harcını yatırması konusunda kendisine HUMK’nun 434. maddesi uyarınca süre verilmesi, süresinde harcın yatırılması halinde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 26.5.2011 tarihinde oybirliğiyle karar verildi.
