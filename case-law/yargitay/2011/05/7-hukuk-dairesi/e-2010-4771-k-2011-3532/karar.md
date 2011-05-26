@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/4771 E. , 2011/3532 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... mirasçısı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava ve temyize konu 152 ada 28 parsel sayılı taşınmaz miras yolu ile gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... miras yolu ile gelen hakka dayanarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm davacı ... mirasçısı ... tarafından temyiz edilmiştir.
+Dava ve temyize konu 152 ada 28 parsel sayılı taşınmazın tarafların ortak mirasbırakanı İsmail Tarak'tan kaldığını, bir başka deyişle davacı tarafın taşınmaz üzerinde terekeden gelen bir hakkının bulunduğunu ispatlayamadığı mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen gerekçelere göre mahkemece yazılı şekilde karar verilmesinde bir isabetsizlik bulunmadığından davacı ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan ilam harcının mahsubu ile geriye kalan 6.94 TL harcın temyiz edenden alınmasına 26.05.2011 günü oybirliği ile karar verildi.
