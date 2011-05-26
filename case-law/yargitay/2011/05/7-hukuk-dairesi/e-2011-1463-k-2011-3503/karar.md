@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/1463 E. , 2011/3503 K.
+
+"İçtihat Metni"
+Yargıtay ilamı davalı ...’a Tebligat Kanununun 35. maddesine göre tebliğ edilmiş ise de tebligatın yapıldığı adresin adı geçene mahkeme hükmünün tebliğ edildiği, adres olmadığı anlaşıldığından yapılan tebligat geçersizdir. O halde davalı ...’a Yargıtay ilamının Törekent Mah. 294.Sokak No:3 ..../ANKARA adresine 7201 Sayılı Tebligat Kanunu ve Tüzüğüne uygun biçimde tebliği, karar düzeltme süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 26.05.2011 gününde oybirliği ile karar verildi.
