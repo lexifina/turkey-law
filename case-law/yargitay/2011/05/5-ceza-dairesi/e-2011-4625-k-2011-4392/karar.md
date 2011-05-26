@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4625 E. , 2011/4392 K.
+
+"İçtihat Metni"
+Cinsel amaçla kişiyi hürriyetinden yoksun kılma suçundan sanıklar ..., ... ve ...'nın yapılan yargılanmaları sonunda; atılı suçtan mahkümiyetlerine ve hükmün açıklanmasının geri bırakılmasına dair, ... Asliye Ceza Mahkemesinden verilen 05.06.2009 gün ve 2009/14 Esas, 2009/77 sayılı Kararın süresi içinde Yargıtay'ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanıklar hakkında verilen mahkümiyet hükmünün açıklanmasının geri bırakılmasına dair kararın CMK.nun 231/12. maddesi uyarınca itirazı kabil olup temyizi mümkün bulunmadığı cihetle CMK.nun 264. maddesi hükmü de gözetilerek, sanıklar müdafii tarafından verilen temyiz dilekçesinin itiraz mahiyetinde kabulü ile merciince değerlendirilmesi için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 26.05.2011 tarihinde oybirliğiyle karar verildi.
