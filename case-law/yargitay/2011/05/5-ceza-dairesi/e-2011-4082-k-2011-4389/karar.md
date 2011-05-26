@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/4082 E. , 2011/4389 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ...’ın yargılanması sırasında; ... Ağır Ceza Mahkemesi ile ... Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen ... Asliye Ceza Mahkemesinin 01.11.2010 gün ve 2010/256 E. 2010/159 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.05.2011 tarihinde oybirliğiyle karar verildi.
