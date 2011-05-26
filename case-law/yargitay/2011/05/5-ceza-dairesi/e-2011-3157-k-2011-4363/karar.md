@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/3157 E. , 2011/4363 K.
+
+"İçtihat Metni"
+Yağma suçundan sanıklar ... ve . ...’in yargılanmaları sırasında; ... 1. Ağır Ceza Mahkemesi ile ... 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamelerde olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 1. Ağır Ceza Mahkemesinin 2010/93 Esas sayılı dava dosyası ile ... 2. Ağır Ceza Mahkemesinin 2009/166 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 1. Ağır Ceza Mahkemesinin 2010/93 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26.05.2011 tarihinde oybirliğiyle karar verildi.
