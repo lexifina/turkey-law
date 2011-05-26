@@ -1,0 +1,8 @@
+Hukuk Daireleri Başkanlar Kurulu 2011/78 E. , 2011/257 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Kale (Denizli) Sulh Hukuk Mahkemesinden verilen, tarafları, tarih ve numarası yukarıda yazılı hükmün incelenmesi sırasında Yargıtay 14.Hukuk Dairesinin 20.12.2010 gün, 13318-14315 sayılı, 8.Hukuk Dairesinin 28.12.2010 gün 6978-6399 sayılı kararlarıyla meydana gelen görev uyuşmazlığının giderilmesi istenilmekle, 2797 sayılı Yasa uyarınca toplanan Başkanlar Kurulu’nca dairelerin görevsizlik kararlarıyla dava dosyası incelenerek gereği görüşüldü:
+Dava, Sulh Hukuk Mahkemesince verilen zilyetlik şerhi terkini istemine ilişkindir.
+Uyuşmazlığın bu niteliği itibariyle, hükmün temyiz inceleme görevi 14.Hukuk Dairesine aittir.
+SONUÇ: 14. Hukuk Dairesinin görevsizlik kararının KALDIRILMASINA, dosyanın bu Daireye gönderilmesine, 26.5.2011 gününde oyçokluğu karar verildi.
