@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2011/4662 E. , 2011/4396 K.
+
+"İçtihat Metni"Hayasızca harekette bulunma suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan beraetine dair, ... Sulh Ceza Mahkemesinden verilen 07.04.2009 gün ve 2008/351 Esas, 2009/217 Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi Üst C.Savcısı tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 08.06.2010 gün ve 2010/7-116 Esas, 2010/136 sayılı Kararında da açıklandığı üzere, Üst C.Savcısının 07.04.2009 tarihli hükme karşı CMUK.nun 310. maddesinde öngörülen bir aylık yasal süreden sonra 15.05.2009 günlü dilekçeyle yaptığı temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi gözetilerek CMUK.nun 317. maddesi uyarınca REDDİNE, 26.05.2011 tarihinde oybirliğiyle karar verildi.
