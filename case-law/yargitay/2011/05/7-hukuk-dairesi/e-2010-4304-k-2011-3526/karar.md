@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/4304 E. , 2011/3526 K.
+
+"İçtihat Metni"
+1-Ölü davacı... mirasçılarına yapılan tebligatlar Tebligat Kanununa uygun bulunmamaktadır. Davacı... mirasçıları olan ......,...,...,...;...,....,...,...,evladı ölü... mirasçıları....eşi ........ evlatları .......,...,...,...,...,...,...,...,. ve....'lara 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak mahkeme hükmünün tebliği, temyiz süresinin beklenilmesi,
+2-Dava konusu 89 ve 90 parsel sayılı taşınmazların komşu parselleri olan 188, 91 ve 122 parsel sayılı taşınmazlara ait onaylı tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 26.05.2011 gününde oybirliği ile karar verildi.
