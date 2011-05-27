@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/2324 E. , 2011/2971 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Üzerinde havale tarihi bulunmayan Hazine'ye ait temyiz dilekçesinin hangi tarihte temyiz defterine kaydedildiği araştırılarak, durumun düzenlenecek tutanakla belgelendirilmesi,
+2- Çekişmeli 135 ada 14 parsel sayılı taşınmaza komşu olan 135 ada 73 sayılı mera parselinin kesinleşme durumunu da belirtir şekilde kadastro tutanağının onaylı örneği ile tespiti kesinleşmiş ise kadastro sonucu oluşan özel sicil kaydının, hükmen kesinleşmiş ise mahkeme ilamının onaylı örneğinin, davalı ise dava dosyasının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 27.05.2011 gününde oybirliğiyle karar verildi.
