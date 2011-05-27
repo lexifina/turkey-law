@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/4262 E. , 2011/2570 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, banka veya kredi kartlarının kötüye kullanılması,
+HÜKÜM : Sanığın, 5237 S.Y. nın 204/1, 43, 62/1 ve 53. maddelerine göre 4 yıl 2 ay hapis cezası ile cezalandırılmasına
+5464 S.Y. nın 37/2, 5237 S.Y.nın 62/1, 51/1. maddelerine göre 10 ay hapis cezası ile cezalandırılmasına ve verilen hapis cezasının ERTELENMESİNE5237 S.Y. nın 245/2, 62/1, 52/2 ve 53. maddelerine göre 2 yıl 6 ay hapis ve 2000 YTL APC ile cezalandırılmasına
+
+Bozma üzerine yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın bir sebebe dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak
+Sanık hakkında katılan ... Asya Katılım Bankası A.Ş.ne yönelik “banka ve kredi kartının kötüye kullanılması” suçundan hükmolunan hapis cezası takdiren asgari hadden tayin olunduğu halde hapis cezası yanında hükmolunan adli para cezasına esas alınan tam gün sayısının aynı gerekçelerle alt sınırdan uzaklaşılarak 120 gün olarak tayini suretiyle çelişkiye düşülmesi,
+Yasaya aykırı ise de yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK nun 322 maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 3. bendindeki 5237 sayılı TCK.nun 245/2 maddesi gereğince hapis cezası yanında tayin olunan temel adli para cezasına esas alınan tam gün sayısının 5 güne, 62. maddesi uyarınca 4 güne, 5237 sayılı TCK.nun 52. maddesi uyarınca günlüğü 20 TL’den hesaplanarak belirlenen sonuç adli para cezasının da 80 TL’ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK, “resmi belgede sahtecilik” ve “banka kartları ve kredi kartları kanunu’na” muhalefet suçlarından kurulan mahkumiyet hükümlerinin ise DOĞRUDAN ONANMASINA, 27.05.2011 gününde oybirliği ile karar verildi.
