@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2011/2021 E. , 2011/9155 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+Dava konusu edilen Ankara İli Keçiören İlçesi Yayla Mahallesinde bulunan 5098 ada 19 parsel sayılı taşınmaz, 2209 m² yüzölçümlü iken, 190 m²'lik kısmının yola terk edilmesine ilişkin işlemin dayanağı olan belgelerin ilgili Tapu Sicil Müdürlüğünden getirtilmesinden sonra,
+Birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 30.05.2011 gününde oybirliğiyle karar verildi.
