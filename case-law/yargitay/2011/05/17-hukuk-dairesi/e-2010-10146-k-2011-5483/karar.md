@@ -1,0 +1,12 @@
+(Kapatılan)17. Hukuk Dairesi 2010/10146 E. , 2011/5483 K.
+
+"İçtihat Metni"MAHKEMESİ : Malatya Asliye 1. Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı borçlular ... ve ... aleyhine icra takibi yaptıklarını, borcu karşılayacak malı bulunamadığını ileri sürerek borçluların, dava konusu taşınmazdaki hisselerini davalı kardeşleri ...’a satışına ilişkin tasarrufun iptalini talep ve dava etmiştir.
+Davalılar davanın reddini savunmuştur.
+Mahkemece, taşınmazın satış bedeli ile gerçek değeri arasında fahiş fark bulunduğu ve tasarrufun kardeşler arasında yapıldığı gerekçesi ile davanın kabulüne karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına, davanın dayanağı takipte alınmış bir aciz vesikasının ibraz edilmiş olmasına ve davalı ...’ın, kardeşi olan borçlu ...’ın alacaklılarından mal kaçırmak ya da alacaklılarını ızrar kastı ile hareket ettiğini bilebilecek kişilerden olması nedeniyle de tasarrufun iptali gerekeceğine (İİK. 280/II) ve kararda yazılı diğer gerekçelere göre davalı ...’ın sair temyiz itirazları yerinde değildir. Ancak tasarrufun iptali davalarının dinlenebilmesi için borcun, iptali istenen tasarruftan önce doğması dava önkoşulu olup mahkemece res'en araştırılmalıdır. Dava koşulu gerçekleşmediği takdirde işin esası hakkında hüküm kurulamaz. Somut olayda davacının alaca-
+ğının dayanağını teşkil eden bononun tanzim tarihi 20/08/2008 tarihi olup iptali istenen tasarruf 10/10/2007 tarihinde yapılmıştır. Davacı tarafından borcun doğum tarihinin daha eski bir tarihte gerçekleştiği yolunda delilleri sorulmalı, varsa toplanmalı, delillerin değerlendirilmesi sonucunda borcun doğum tarihi tasarruf tarihinden önce olduğu saptanırsa şimdiki gibi karar verilmeli, borcun doğumu tasarruftan sonra ise davanın dava şartı nedeniyle reddine karar verilmesi gerektiği düşünülmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ...’ın temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı ...'a geri verilmesine 30.05.2011 tarihinde oybirliği ile karar verildi.
