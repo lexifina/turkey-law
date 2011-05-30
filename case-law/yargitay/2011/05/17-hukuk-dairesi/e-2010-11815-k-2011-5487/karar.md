@@ -1,0 +1,5 @@
+(Kapatılan)17. Hukuk Dairesi 2010/11815 E. , 2011/5487 K.
+
+"İçtihat Metni"...c. Ltd. Şti. arasındaki dava hakkında Ankara Asliye 4. Ticaret Mahkemesinden verilen 17/06/2009 gün ve 2008/541 E. ve 2009/375 K. sayılı hükmün Dairenin 06/07/2010 gün ve 2010/5567 Esas ve 2010/6422 Karar sayılı ilamı ile onanmasına karar verilmiş olup, süresi içinde davalılar ... ... Pet. İnş. Tar. Turz. ve Tic. Ltd. Şti. vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HYUY’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 185,00.-TL para cezasının davalılar ... ekili ile davalı ... Pet. İnş. Tar. Turz. ve Tic. Ltd. Şti.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 2,70.-YTL kalan red harcının karar düzeltme isteyen davalılar ... v...z. ve Tic. Ltd. Şti.'den alınmasına 30.5.2011 tarihinde oybirliğiyle karar verildi.
