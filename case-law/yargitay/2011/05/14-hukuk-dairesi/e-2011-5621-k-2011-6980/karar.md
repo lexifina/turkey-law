@@ -1,0 +1,23 @@
+(Kapatılan)14. Hukuk Dairesi 2011/5621 E. , 2011/6980 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 10.03.2009 gününde verilen dilekçe ile tapu iptali ve tescil istenmesi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 02.02.2011 günlü hükmün Yargıtayca incelenmesi davalılar tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı hazine, 212 ada 25, 154, 213 ada 16 parsel nolu taşınmazların mera olduğunu belirterek taşınmazların tapu kayıtlarının iptali ile mera olarak özel siciline kaydına karar verilmesini istemiştir.
+Davalılar, davanın reddini talep etmişlerdir.
+Mahkemece, davalı ... yönünden davanın husumetten reddine, diğer davalılar yönünden ise davanın kabulü ile taşınmazların tapu kaydının iptali ile Hazine adına tapuya tesciline karar verilmiştir.
+Hükmü davalılar ... ve ... temyiz etmişlerdir.
+Mera, bir veya birden fazla köy veya kasaba halkına bağımsız veya birlikte tahsis edilmiş ya da kadimden beri hayvan otlatmak amacıyla kullanılan, hak sahiplerinin üzerinde intifa hakkı olan arazi parçasıdır. Devletin hüküm ve tasarrufu altında olan mera, yaylak ve kışlaklar özel mülkiyete geçirilemez, amacı dışında kullanılamaz, zamanaşımı uygulanamaz, sınırları daraltılamaz (4342 sayılı Mera Kanunu m.3,4).
+31.05.1965 tarihli ve 4/2 sayılı Yargıtay İçtihadı Birleştirme Kararı ile “...tek başına bir köye ait bulunan mera, yaylak ve kışlakların tümünün veya bir parçasının bir başka köy sınırı içine alınmış olması halinde, sınır değişikliğinin ikinci köye bir yararlanma hakkı sağlamayacağı ve ilk köyün eskiden olduğu gibi bu yerlerden tek başına yararlanacağı” öngörülmüş olup, bu karar 4342 sayılı Mera Kanununun 29. maddesi ile de yasa hükmü haline gelmiştir. Böylece, bir köy ya da belediye sınırları içinde kalan mera, yaylak ve kışlaklar üzerinde bir başka köy veya belediyenin de intifa hakkı olabileceği kabul edilmiş, idari sınırların aidiyetin belirlenmesinde önemi olmadığı vurgulanmıştır. İdari sınırlar sadece yetkili mahkemenin saptanmasında önem arz eder.
+Bir yerin mera olduğu iddiasıyla köy veya belediye tüzel kişiliği ya da Hazine tapu iptali ve sınırlandırma istemiyle dava açabilir.
+Mera, yaylak ve kışlak davalarında, tahsise ya da kadim kullanma hakkına dayanılabilir. Tahsise dayanıldığında, dayanak belgelerin, ayrıca karşı tarafın savunmasında ileri sürdükleri kayıtların tüm geldileri ile birlikte merciinden getirtilmesi, kadimlik iddiası varsa bu hususun araştırılması, gerektiğinde köyün kuruluş tarihinin İçişleri Bakanlığından sorulması ve köyün kadim ya da muhdes olup olmadığının saptanması gerekir.
+Keşifte dinlenecek yerel bilirkişi ve tanıkların çekişmeli mera veya yayla ile herhangi bir yararlanma ilişkisi bulunmayan, yansız anlatımda bulunabilecek, yöreyi iyi bilen ve çevre köy ya da kasabalarda yaşayan yaşlı kişilerden seçilmesi gerekir.
+Mahkemece yapılacak keşifte; tahsise dayanılıyorsa tahsis kayıtlarının yerel bilirkişi ve tanıklar aracılığı ile uygulanması, dava konusu yeri kapsayıp kapsamadığının belirlenmesi, taşınmazın mera olmadığı iddiasının bulunması halinde varsa çevre taşınmazlara ait kayıtlar da uygulanarak dava konusu yeri ne şekilde okuduğunun çevre taşınmazlarla toprak yapısı kıyaslanarak uzman bilirkişiler aracılığı ile uyuşmazlığa konu yerin ve niteliğinin saptanması gerekir.
+Kadimlik iddiasında ise, yerel bilirkişi ve tanıklara taşınmazın kim tarafından ve ne şekilde kullanıldığı ve sınırları sorularak sonuca gidilmelidir. Yapılan araştırma sonucunda dava konusu taşınmazın mera olduğunun saptanması halinde taşınmazın tapu kaydının iptali ile mera özel siciline kaydına karar verilmesi gerekir.
+Yukarıda açıklanan ilkeler ışığında somut olaya bakıldığında,
+Dava, mera iddiası ile açılmış olmasına rağmen mahkemece mera iddiasına ilişkin dosyaya yansıyan herhangi bir bilgi ve belgenin olmadığı gerekçesi ile mera araştırması yapılmadan karar verilmiştir.
+Dava mera iddiasıyla açıldığından yukarıda belirtilen ilkeler ışığında mera araştırması yapılarak oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması doğru olmamış bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, peşin yatırılan temyiz harcının istek halinde yatıranlara iadesine, 30.05.2011 gününde oybirliği ile karar verildi.
