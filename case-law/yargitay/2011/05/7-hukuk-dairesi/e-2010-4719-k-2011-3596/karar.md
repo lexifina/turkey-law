@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/4719 E. , 2011/3596 K.
+
+"İçtihat Metni"
+1-Davacı ... ve ...’ın tutunduğu Teşrini Sani 1307 Yoklama tarih ve 185 sayılı tapu kaydının gittisi Kasım 1947 tarih ve 3 sayılı tapu kaydının tüm tedavülleri, varsa haritasının Tapu Sicil Müdürlüğünden,
+2-Davacı ...’in adına tapuya tescilini talep ettiği uzman bilirkişi...tarafından düzenlenen 4.5.2010 havale tarihli rapor ve eki haritada komşu Karagöl Köyü sınırları içerisinde kalan (A) harfi ile işaretli bölüme ait tutanak aslı varsa dayanağı tapu kayıtları, Tapu Sicil Müdürlüğünden, vergi kayıtları Özel İdare Müdürlüğünden, davalı ise dava dosyasının ilgili Mahkemesinden,
+3-Dava konusu 111 ada 82 parsel sayılı taşınmaza komşu 110 ada 1 parsel sayılı taşınmaza ait tutanak örneği, varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden, dava konusu ise dava dosyasının ilgili mahkemesinden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 30.05.2011 gününde oybirliği ile karar verildi.
