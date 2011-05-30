@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/467 E. , 2011/3587 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 24.05.2011 günü belirlenen saatte temyiz eden ..... vekili Av.... .... ve aleyhine temyiz istenilen ... ve arkadaşları vekili Av.... geldiler, gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Aynı terekeye dahil 153 ada 12 parsel sayılı taşınmaza ait Kadastro Mahkemesinin 2006/75 E. sayılı dava dosyasının getirtilerek bu dosya arasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 30.05.2011 gününde oybirliği ile karar verildi.
