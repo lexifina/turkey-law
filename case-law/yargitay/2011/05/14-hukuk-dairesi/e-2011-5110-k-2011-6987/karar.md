@@ -1,0 +1,15 @@
+(Kapatılan)14. Hukuk Dairesi 2011/5110 E. , 2011/6987 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Davacı vekili tarafından, davalı aleyhine 24.06.2003 gününde verilen dilekçe ile tapu iptali ve tescil olmadığı takdirde alacak istenmesi üzerine yapılan duruşma sonunda; tapu iptali ve tescil davasının reddine dair verilen 20.09.2007 günlü hükmün Yargıtayca incelenmesi davacı vekili ve davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Dava, Türk Medeni Kanununun 729. maddesine dayalı tapu iptali ve tescil olmadığı takdirde muhtesat bedelinin tahsili istemine ilişkindir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, tapu iptali ve tescil isteminin reddine, 8.661,00 TL muhtesat bedelinin davalıdan tahsiline karar verilmiştir.
+Hükmü, davacı ve davalı temyiz etmişlerdir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre davacının temyiz itirazlarının reddi gerekmiştir.
+2-Türk Medeni Kanununun 718/2 maddesine göre, arazi üzerindeki mülkiyetin kapsamına, yasal sınırlamalar saklı kalmak üzere yapılar, bitkiler ve kaynaklar da girer. Türk Medeni Kanununun 729. maddesi bu kuralın istisnalarından birisini düzenlemiş, zemin ile üzerindeki bitkiler arasındaki bağlantıyı kesmiş ve aşağıdaki koşulların oluşması halinde ise bitki sahibine üzerinde bulunduğu taşınmaza malik olabilme olanağı tanınmıştır.
+Somut uyuşmazlıkta davacı, 832 parsel numaralı taşınmazın kendisine ait olduğunu, taşınmazı dava konusu ağaç ve kuyu ile birlikte satın aldığını ancak yapılan ölçüm sonucu dava konusu ağaç ve kuyunun davalıya ait 833 parsel içerisinde kaldığının tespit edildiğini belirterek 833 parsel numaralı taşınmazda ağaç ve Kuyunun bulunduğu kısmın tapu kaydının iptali ile adına tesciline olmadığı takdirde bedelinin davalıdan tahsiline karar verilmesini istemiştir.
+Türk Medeni Kanununun 729. maddesinde yapı sahibine tanınan bu hak, kişisel hak niteliğinde olup, ağaç ve kuyunun sahibi ve onun külli halefleri tarafından, ağaç dikilirken kuyu yapılırken taşınmazın maliki kim ise ona ya da onun külli haleflerine karşı ileri sürülebilir. Dava konusu 833 parsel sayılı taşınmazın tapu kaydı incelendiğinde taşınmazın 04.04.2002 tarihinde davalı tarafından satın alındığı anlaşılmaktadır. Davalı dava konusu ağaçların dikildiği ve kuyunun açıldığı tarihten çok sonra taşınmazı temlik ettiğinden muhtesat bedelinin davalıdan istenilmesi mümkün değildir.
+Yapılan bu saptamalara göre bedel istemi yönünden de davanın reddi gerekirken, istemin yazılı bazı gerekçelerle hüküm altına alınması doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte yazılı nedenlerle davacının temyiz isteminin reddine (2) numaralı bentte yazılı nedenlerle davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde davalı tarafa iadesine, 30.05.2011 tarihinde oybirliğiyle karar verildi.
