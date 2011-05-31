@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13675 E. , 2011/7236 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit-manevi tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı firma ile müvekkili arasında ticari ilişkinin mevcut olduğunu, çeklerin davalı tarafa banka kredilerinde kullanılması için teminat olarak verilmek üzere hazırlandığını, ancak 28.09.2007’de müvekkilinin çek defterlerinin bulunduğu çantanın çalındığını, müvekkilince davalılara çek tesliminin yapılmadığını, davalı firmanın çekleri nereden ve nasıl temin ettiklerini bilmediklerini, bu çeklerden dolayı müvekkilinin itibar kaybına uğradığını ileri sürerek müvekkilinin borçlu olmadığının tespiti ile %40 kötüniyet tazminatının davalıdan tahsiline, olası bir ödeme durumunda davanın istirdat davasına dönüştürülmesine, çek yapraklarının istirdadına, müvekkilinin uğradığı itibar kaybı nedeniyle 7.000.-YTL manevi tazminat isteminin kabulüne karar verilmesini talep ve dava etmiştir.
+Davalı taraf duruşmalara katılmadığı gibi cevap dilekçesi de vermemiştir.
+Mahkemece yapılan yargılama, toplanan deliller, benimsenen bilirkişi raporuna göre, dava konusu çeklerin teminat amaçlı olarak düzenlediklerine ilişkin defterlerde bir kaydın bulunmadığı, çeklerin keşide tarihlerinin çalınma olayından sonra olduğu ve defterlerdeki kayıtların gerçek durumu yansıtmadığı gerekçeleri ile sabit olmayan davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 31.05.2011 gününde oybirliğiyle karar verildi.
