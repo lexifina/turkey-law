@@ -1,0 +1,10 @@
+(Kapatılan)16. Hukuk Dairesi 2011/2457 E. , 2011/3128 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVALILAR : ... VE DİĞERLERİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen davalı ... geldi. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+1- Kadastro tespiti ve davalıların dayanağını oluşturan 22.05.1985 tarih 21 numaralı tapu kaydının geldi kayıtları olan Temmuz 1337 tarih 24 ve Haziran 1315 tarih 18 numaralı tapu kaytıları ile davacı vekilinin dava dilekçesine ekli olan Şubat 1935 tarih 2, Temmuz 1926 tarih 82 ve 84 numaralı tapu kayıtlarının tesislerinden itibaren tüm tedavülleriyle Tapu ve Kadastro Genel Müdürlüğü Tapu Arşiv Dairesi Başkanlığı ile mahalli Tapu Sicil Müdürlüğünden getirtilerek dosya içine konulması; bu kayıtların kadastro çalışmaları sırasında herhangi bir taşınmaza uygulanıp uygulanmadıkları Tapu Sicil ve Kadastro Müdürlüklerinden ayrı ayrı sorulup saptanarak, varsa uygulandıkları taşınmazlara ait onaylı kadastro tutanağı örnekleri ile kadastro tespitleri sonucunda oluşan tapu kayıtlarının,
+2- Tapu Sicil Müdürlüğünden 22.05.1985 tarih 21 numaralı tapu kaydının tesciline esas olan tüm belgelerin onaylı örneklerinin,
+3- Gerekçeli karar ve temyiz dilekçesinin davalı... ile davalı ... mirasçısı ...'a, temyiz dilekçesinin davalı ... mirasçıları ... ve ...'a tebliğ edildiğine ilişkin dosya içinde herhangi bir bilgi ve belge bulunmadığından; ilgililere tebligat yapılmışsa belgelerinin dosya içine konulması veya kayıtlara dayanılarak durumun belgelendirilmesi, aksi halde yöntemine uygun şekilde ilgilisine göre temyiz dilekçesi ve mahkeme kararı tebliğ edilerek tebliğ belgelerinin dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 31.05.2011 gününde oybirliğiyle karar verildi.
