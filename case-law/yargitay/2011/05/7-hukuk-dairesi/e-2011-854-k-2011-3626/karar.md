@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/854 E. , 2011/3626 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 24.05.2011 günü belirlenen saatte temyiz eden.... Deri Mamulleri ve Tekstil San ve Tic.Ltd.Şti. vekili Av.... ..... geldi. Gelenin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafın sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere ve UYAP ortamında yapılan araştırma sonucunda, davacı tarafça açılan menfi tespit davasının reddi kararının Yargıtay 19.Hukuk Dairesince 21.03.2011 tarihinde onandığının anlaşılmasına göre, davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen 91,05 TL harcın mahsubu ile eksik ödenen 1,25 TL harcın davacı taraftan alınmasına, 31.05.2011 gününde oybirliği ile karar verildi.
