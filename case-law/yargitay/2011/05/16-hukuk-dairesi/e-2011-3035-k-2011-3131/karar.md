@@ -1,0 +1,8 @@
+(Kapatılan)16. Hukuk Dairesi 2011/3035 E. , 2011/3131 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden davacı vekili Avukat ... ile aleyhine temyiz istenilen davalı vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 106 ada 2 ve 118 ada 2 parsel sayılı 1388.60 ve 696.09 metrekare yüzölçümündeki taşınmazlar ölü olduğu tutanakların beyanlar hanesinde belirtilerek; irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... oğlu ... ... adına tespit edilmiştir. Davacı ... vekili, yasal süresi içinde çekişmeli taşınmazların Hacı ... oğlu ... ve ... mirasçıları adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli 106 ada 2 ve 118 ada 2 parsel sayılı taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 825.00 TL vekalet ücretinin temyiz eden davacıdan alınarak duruşmada kendisini vekil ile temsil ettiren davalı tarafa verilmesine, 31.05.2011 gününde oybirliği ile karar verildi.
