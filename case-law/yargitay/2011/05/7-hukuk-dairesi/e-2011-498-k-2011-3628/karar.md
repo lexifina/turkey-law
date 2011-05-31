@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/498 E. , 2011/3628 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 24.05.2011 günü belirlenen saatte temyiz edenler ..... İletişim Hizmetleri A.Ş.vekili Av.... ve aleyhine temyiz istenilen... İnş.San.ve Paz.Ltd.Şti. vekili Av.....geldiler. Gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Küçükçekmece 1.Sulh Ceza Mahkemesinin 11.12.2007 tarih 2007/250-2007/1200 E.K. sayılı dava dosyasının mahkemesinden getirtilerek dosyaya konulmasına, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 31.05.2011 gününde oybirliği ile karar verildi.
