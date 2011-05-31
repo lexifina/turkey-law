@@ -1,0 +1,11 @@
+(Kapatılan)17. Hukuk Dairesi 2010/7831 E. , 2011/5574 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada davacıların yaralandığını açıklayıp, fazlaya dair haklarını saklı tutarak davacılar için 1.000'er TL maddi, 10.000'er TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte, sigorta şirketinin sorumluluğu maddi tazminatlar ve poliçe limiti ile sınırlı olmak kaydıyla davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir. Davacılar vekili ıslah ile davacı ... için maddi tazminat talebi miktarı toplamını bilirkişi raporu doğrultusunda 2.164,72 TL'ye yükseltmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın kısmen kabulü ile, davalı ... şirketinin sorumluluğu maddi tazminatla ve poliçe limiti ile sınırlı tutulmak kaydıyla, davacı ... için 2.164,72 TL maddi, 3.000 TL manevi, davacı ... için 667,21 TL maddi, 3.000 TL manevi tazminatın davalı ... şirketinden 14.11.2005 olan dava tarihinden itibaren, diğer davalılardan 12.10.2005 olan kaza tarihinden itibaren yasal faizi ile birlikte müştereken ve müteselsilen alınarak davacılara verilmesine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata
+ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına ve manevi tazminatın takdirinde B.K.nun 47.maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davalı ...’in yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 525,00 TL peşin harcın onama harcına mahsubuna 31.5.2011 gününde oybirliğiyle karar verildi.
