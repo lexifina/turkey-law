@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13920 E. , 2011/7255 K.
+
+"İçtihat Metni"Davacı ... Şube Müdürlüğü vek.Av.... ile davalı 1-... vek.Av.... 2-... 3-... vek.Av.... arasında görülen itirazın iptali davası hakkında Ayancık Asliye Hukuk Mahkemesinden verilen 07.12.2009 gün ve 91/294 sayılı hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde taraflardan kimse gelmemiş olduğundan incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+
+Yerel mahkeme hükmünün davalı ... vekili Av....'a tebliğine dair belgeye dosyada rastlanılmamış; yetki belgesi ya da vekaletnamesi olmadığı halde bu davalıya tebliğ edilmesi gereken karar bir başka avukata gönderilmiştir. Av....'ın adresi için yerel mahkemenin karar başlığı dikkate alındığından Dairemizin duruşma davetiyesi de aynı adresi çıkartılmış ve tebliğ edilememiştir. Bu durumda mahkemece adı geçene ait tebligata yarar adresin belirlenerek hükmün tebliğ edilmesi ve temyiz süresi beklendikten sonra gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 01.06.2011 gününde oybirliğiyle karar verildi.
