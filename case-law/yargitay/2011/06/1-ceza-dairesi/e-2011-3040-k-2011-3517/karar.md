@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/3040 E. , 2011/3517 K.
+
+"İçtihat Metni"
+
+Yağma suçunu işlemek ve gizlemek maksadıyla ...'ü öldürmekten, yağmadan ve izinsiz silah taşımaktan sanıklar ..., ... ile ...'in bozma üzerine yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Altıncı Ağır Ceza Mahkemesinden verilen 26/10/2010 gün ve 341/390 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıklar... ve ...’ın yağma suçunu işlemek için insan öldürme, yağma ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin eksik inceleme ile karar verildiğine, çelişkilerin giderilmediğine, lehe hükümlerin uygulanması gerektiğine vesaireye ilişen, sanık ... müdafiinin eksik inceleme ile karar verildiğine, sübuta, delillerin takdirinde hata yapıldığına vesaireye yönelen, sanık ... müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarı ve tutuklulukta kalınan süre nazara alınarak sanık ...’nin tahliye talebinin REDDİNE, 01/06/2011 gününde oybirliği ile karar verildi.
