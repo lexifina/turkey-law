@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/1611 E. , 2011/3501 K.
+
+"İçtihat Metni"
+...'i kasten öldürmekten, ...'yı kasten öldürmeye teşebbüsten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (TOKAT) Ağır Ceza Mahkemesinden verilen 20.07.2010 gün ve 166/253 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık hakkında duruşmalı, müdahillerin temyizi üzerine incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ilişen cezayı azaltıcı sebebin derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede usule, yasal savunma şartlarının oluştuğuna ve sanık hakkında takdiri indirim maddesinin uygulanması gerektiğine yönelen, müdahiller vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 01.06.2011 gününde oybirliği ile karar verildi.
+01.06.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ......'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’ın yokluğunda 02.06.2011 gününde usulen ve açık olarak anlatıldı.
