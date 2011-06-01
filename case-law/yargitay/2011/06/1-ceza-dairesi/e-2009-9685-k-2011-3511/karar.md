@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/9685 E. , 2011/3511 K.
+
+"İçtihat Metni"
+Yağma suçunu işlemek ve gizlemek maksadıyla ...'yı öldürmeye teşebbüsten ve yağmadan sanıklar ... ile ...'ın yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Dördüncü Ağır Ceza Mahkemesinden verilen 28/04/2009 gün ve 130/126 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-Baro tarafından atanan vekile ödenecek ücretin, 5320 sayılı Yasanın 13/1 maddesi gereğince sanık ...'dan yargılama gideri olarak tahsiline karar verilmesi gerektiğinin düşünülmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'ın mağdur ...'yı yağma amacıyla öldürmeye teşebbüs ve yağma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin bir sebebe dayanmayan, sanık ... müdafiinin sübuta, suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 01/06/2011 gününde oybirliği ile karar verildi.
