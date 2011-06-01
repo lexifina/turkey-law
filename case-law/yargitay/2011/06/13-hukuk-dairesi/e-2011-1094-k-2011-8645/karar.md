@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2011/1094 E. , 2011/8645 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, işyeri elektrik abonesi olduğunu, 12.01.2009 tarihinde elektrik kesintisinden sonra elektrik enerjisinin yüksek voltajda gelmesi nedeniyle işyerinde bulunan bilgisayar ve yazıcının arızalandığını ve tamiri için 1.450.00.TL masraf yaptığını, meydana gelen zarardan davalının sorumlu olduğunu belirterek 1.450.00.TL' nın davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, toplam 1.439.00.TL' nın davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-4822 sayılı yasa ile değişik 4077 sayılı TKHK.nun Amaç başlıklı 1.maddesinde yasanın amacı açıklandıktan sonra, kapsam başlıklı 2.maddesinde "Bu kanun birinci maddesinde belirtilen amaçlarda mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar" hükmüne yer verilmiştir. Yasanın 3.maddesinde mal, alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım ses görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek ya da tüzel kişiyi ifade eder, şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı Yasa kapsamında kaldığının kabul edilmesi için yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Dava konusu olayda davacı, elektrik abonesi olduğu işyerinde bulunan bilgisayar ve yazıcının yüksek voltaj nedeniyle zarar gördüğünü iddia etmesinden dolayı taraflar arasında 4077 sayılı yasa kapsamında kalan bir ilişkinin mevcut olmadığı anlaşılmaktadır. Öyle olunca, davanın Tüketici Mahkemesinde bakılıp görülmesi mümkün değildir. Bu duruma göre uyuşmazlığın çözümü genel mahkemelerin görevi içerisindedir. Tüketici mahkemesinden talepte bulunamaz. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Görevle ilgili hususlarda, kazanılmış hak söz konusu olmaz. O halde Mahkemece, ara kararıyla "genel mahkeme sıfatıyla bakılması" yönünde karar verilmesi gerekirken, tüketici mahkemesi sıfatıyla bakılarak yazılı şekilde davanın esası hakkında karar verilmesi usul ve yasaya aykırıdır.
+2-Bozma nedenine göre, davalının diğer temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda açıklanan 1. bent gereğince hükmün davalı yararına BOZULMASINA, ikinci bentte açıklanan nedenle davalının diğer temyiz itirazlarının incelenmesine yer olmadığına, 1.6.2011 gününde oybirliğiyle karar verildi.
