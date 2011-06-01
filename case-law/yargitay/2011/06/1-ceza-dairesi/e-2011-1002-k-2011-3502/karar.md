@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/1002 E. , 2011/3502 K.
+
+"İçtihat Metni"
+İşlemiş olduğu başka bir suçu gizlemek maksadıyla ...'u öldürmeye teşebbüsten sanık ..., suçluyu kayırmaktan sanık ...'in bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 14/07/2010 gün ve 256/274 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş, sanık ... müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; sanık ... hakkında duruşmalı, sanık ...'nın temyizi üzerine incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıklar ... ... ve .....'nın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan sanık ... müdafiinin, temyiz dilekçesinde ve duruşmalı incelemede, usule, eksik incelemeye, suç vasfına vesaireye yönelen, sanık ... müdafiinin sübuta vesaireye ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, sanık ... hakkında verilen ceza miktarına ve tutuklulukta geçen süreye göre sanık müdafiinin tahliye isteminin reddine, 01/06/2011 gününde oybirliği ile karar verildi.
+01/06/2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii avukat ... ...'ın yokluğunda 02/06/2011 gününde usulen ve açık olarak anlatıldı.
