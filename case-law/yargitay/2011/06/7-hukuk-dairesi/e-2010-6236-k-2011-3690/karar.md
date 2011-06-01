@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/6236 E. , 2011/3690 K.
+
+"İçtihat Metni"
+Davalılar ... ve ... dışındaki diğer taraflara hükmün tebliğine dair tebliğ belgeleri dosyada bulunmamaktadır. Davalılar ... ve ... dışındaki diğer taraflara mahkeme hükmü tebliğ edilmiş ise tebliğ belgeleri getirtilerek dosyaya konulması, tebliğ edilmemiş ise durumun bir tutanakla belirlenmesi, ondan sonra adı geçenlere mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.06.2011 gününde oybirliği ile karar verildi.
