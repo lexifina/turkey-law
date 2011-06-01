@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/5896 E. , 2011/3683 K.
+
+"İçtihat Metni"
+Davalı ...'un yurtdışında yaşadığı, kolluk tarafından Fransa ülkesindeki adresi dosyaya bildirildiği halde aleyhindeki hükmün yurtdışında olduğu belirtilerek aralarında menfaat çatışması bulunan davacı ...'a yapılmıştır. Yapılan tebligat geçersiz olduğuna göre, adı geçene aleyhindeki mahkeme kararının 7201 Sayılı Tebligat Kanunu ve Nizamnamesi uyarınca yöntemine uygun şekilde tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.06.2011 gününde oybirliği ile karar Vrildi.
