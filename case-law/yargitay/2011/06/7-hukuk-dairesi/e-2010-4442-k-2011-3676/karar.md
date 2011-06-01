@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/4442 E. , 2011/3676 K.
+
+"İçtihat Metni"
+1-Davacıların miras bırakanı ... oğlu ... ... ya da namı diğer ... oğlu ... ... ... adına ... ilçe merkezi içerisinde tespit edilen taşınmazların kadastro tespit tutanak örnekleri ile tapu kayıtlarının Tapu Sicil Müdürlüğünden,
+2-Davacıların miras bırakanı ... oğlu ... ...'nun mirasçıları olan ... ..., ... ..., ... ..., ... ... ..., ... ..., ... ..., ... ... (1935 doğumlu), ... (1930 doğumlu), ... (1949 doğumlu), ... ..., ... ..., ... ..., ... ... (1955 doğumlu), ... adına baba isimleri ... ve ... ... olmak üzere iki ayrı baba ismi üzerinden araştırma yapılarak ... ilçe merkezi içerisinde adlarına tespit edilen taşınmazların kadastro tespit tutanak örnekleri ile tapu kayıtlarının Tapu Sicil Müdürlüğünden,
+3-... ilçesi, ... mahallesi çalışma alanında tespiti yapılan 107 ada 12 ve 17 parsel sayılı taşınmazlara ait kadastro tespit tutanak örneklerinin varsa dayanak kayıtları ile tapu kayıtlarının Tapu Sicil Müdürlüğünden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmemeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 01.6.2011 gününde oybirliği ile karar verildi.
