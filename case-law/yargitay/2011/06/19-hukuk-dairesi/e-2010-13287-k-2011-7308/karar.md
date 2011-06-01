@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13287 E. , 2011/7308 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılardan ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının keşidecisi olduğu bonoya dayalı olarak girişilen ilamsız icra takibinin itiraz üzerine durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı, davacı ile aralarında hukuki ilişki bulunmadığını, dava dışı ...’ya hatır senedi olarak 12.000 DM miktarlı, imzalı ve açık bono verdiğini belirterek davanın reddine karar verilmesini istemiştir.
+Mahkemece, toplanan delillere göre, yargılama sırasında vefat eden davalının yasal mirasçılarının davaya dahil edildiği, mirasçılardan ... ve ...’in davalı murisin mirasını reddettikleri, dava konusu senedin hatır senedi olarak verildiğinin usulünce yazılı delillerle kanıtlanamadığı gerekçeleriyle dahili davalılar ... ve ... aleyhine açılan davanın husumet nedeni ile reddine, davalı ... hakkındaki davanın kısmen kabulüne, itirazın 6.705,85 Euro alacak üzerinden iptali ile asıl alacağa takip tarihinden itibaren devlet bankalarının bir yıl vadeli Euroya uyguladıkları en yüksek mevduat faizi üzerinden faizi ile ödeme tarihindeki kur karşılığı TL’sı olarak takibin devamına, fazlaya ilişkin istemin reddine, koşulları oluşmadığından davalı mirasçıları aleyhine icra inkar tazminatına hükmedilmesine yer olmadığına karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılardan ...'in yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 01.06.2011 gününde oybirliğiyle karar verildi.
