@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/4136 E. , 2011/3521 K.
+
+"İçtihat Metni"
+Adam öldürmek ve adam öldürmeye teşebbüs suçlarından sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 81/1, 62/1, 81/1, 62/1, 81/1, 35/2, 62/1 maddeleri gereğince hükümlülüğüne, izinsiz silah taşımaktan uyarlama talebinin reddine dair (GİRESUN) Ağır Ceza Mahkemesinden verilen 22/07/2010 gün ve 200/203 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1-Hükümlü hakkında Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 17/04/2007 gün ve 2007/1-32-97 sayılı kararı uyarınca, 765 sayılı TCK.nun 68-77 maddelerindeki ilkelere göre cezaların toplanmasına karar verilmemiş ise de, içtimanın infaz aşamasında merciiden karar alınmak suretiyle yerine getirilebileceğinden, bu husus bozma nedeni yapılmamıştır.
+2-Hükümlü ... hakkında aynı kasıt altında iki kişiyi öldürme ve bir kişiyi öldürmeye teşebbüs suçundan 765 Sayılı TCK.nun 450/5,59,31 ve 33 maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca, yeniden duruşma açılarak yapılan uyarlama sonucu kurulan hükümde eleştiri nedeni dışında kanuna aykırı cihet görülmediğinden, hükümlü müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 01/06/2011 gününde oybirliği ile karar verildi.
