@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/6967 E. , 2011/6691 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Yörede 2005 yılında yapılan genel arazi kadastrosu sırasında ... Köyü 133 ada 1 parsel sayılı 9800 m2 yüzölçümündeki taşınmaz Aralık 1961 tarih, 77 numaralı tapu kaydı uygulanmak suretiyle tarla niteliğinde davalı adına tespit edilmiştir. Hazine, taşınmaza uygulanan tapu kaydının değişir sınırlı olduğu, bu nedenle miktarı ile geçerli sayılması gerektiği; evveliyatı orman olan, ormandan ve meradan kazanılan yerlerin zilyetlik ve zamanaşımı yolu ile edinilemeyeceğini ileri sürerek, tapu kaydı miktar fazlasının Hazine adına tescilini istemiştir. Mahkemece davanın reddi ile taşınmazın tespit gibi davalı mirasçıları adına tesciline karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
+Çekişmeli taşınmazın bulunduğu yörede ilk kez 1979 yılında 1744 Sayılı Yasa hükümlerine göre yapılan ve sonuçları 15/11/1979 tarihinde ilan edilerek kesinleşen orman kadastrosu bulunmaktadır. Daha sonra, ... Köyü mülki sınırları içinde bulunan ormanların 3402 sayılı Kadastro Kanunu uygulamalarına esas olmak üzere 6831 sayılı Yasaya göre orman sınırlarının tespiti ile 1979 yılında yapılan sınırlamanın aplikasyonu ve 3302 sayılı Yasa ile değişik 2/B madde uygulaması yapılmış, bu çalışma temyize konu davanın varlığı nedeniyle kesinleşmemiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın orman kadastrosu dışında kalan yerlerden olduğu, aynı zamanda memleket haritalarında da açık alanda kaldığı, davalı yararına zilyetlik koşullarının oluştuğu belirlendiğine göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 02.06.2011 gününde oybirliği ile karar verildi.
