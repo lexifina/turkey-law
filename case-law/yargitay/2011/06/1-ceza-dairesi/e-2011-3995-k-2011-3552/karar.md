@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/3995 E. , 2011/3552 K.
+
+"İçtihat Metni"
+Yağma suçunu kolaylaştırmak maksadıyla ...'yı öldürmekten ve yağmadan sanıklar ... ve ...'nın yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 01/06/2009 gün ve 12/184 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1-Yağma suçundan kurulan hükümde, lehe kanunun belirlenmesi için suç tarihinden sonra yürürlüğe giren 5237 sayılı TCK hükümleriyle 765 sayılı TCK hükümleri arasında karşılaştırma yapıldığı sırada, 5237 sayılı Kanunun 149/1-c-d maddesinde düzenlenen nitelikli hallerin gözönünde bulundurulduğu ve böylece alt sınırdan uzaklaşıldığı, buna göre de sanıkların lehine olan 765 sayılı TCK hükümlerinin uygulandığı anlaşılmakla, tebliğnamede yer alan ve karşılaştırmanın gerekçeleriyle yapılmadığına yönelen bozma düşüncesi benimsenmemiştir.
+2-Toplanan deliller karar yerinde incelenip, sanıkların yağma suçunu işlemek için maktul ...'i öldürme ve yağma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, tüm suçlar bakımından takdire ilişen cezayı azaltıcı sebeplerin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... ve sanıklar müdafiilerinin bir nedene yönelmeyen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünceye kısmen aykırı olarak (ONANMASINA), 02/06/2011 gününde oybirliği ile karar verildi.
