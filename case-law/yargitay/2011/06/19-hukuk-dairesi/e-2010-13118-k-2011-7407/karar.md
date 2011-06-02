@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13118 E. , 2011/7407 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki ipoteğin fekki davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili, müvekkili şirket ile davalı arasındaki bayilik sözleşmesi uyarınca davacı ...’ye ait taşınmaz üzerine teminat amaçlı olarak davalı lehine ipotek tesis edildiğini, bayilik ilişkisi sona ermesine ve davalıya herhangi bir borç bulunmamasına rağmen davalının taşınmaz üzerindeki ipoteği kaldırmadığını iddia ederek ipoteğin fekkine karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevabında, müvekkili şirketin merkezinin bulunduğu İstanbul Kadıköy Mahkemelerinin yetkili olduğunu, yine kaldırılması istenen ipotek senedinde İstanbul Mahkemelerinin yetkili kılındığını savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma ve toplanan delillere göre dava konusu taşınmazın davacı ... tarafından bayilik sözleşmesine istinaden davalı lehine teminat olarak ipotek edildiği, davacı şirket ile davalı arasındaki bayilik sözleşmesinin 13.04.2001 tarihinde feshedildiği, davacı şirketin davalıya borçlu olmadığının Şişli 2.Asliye Hukuk Mahkemesinin 31.12.2002 tarih, 2000/1474 esas ve 2002/2046 karar sayılı ilamı ile tespit edildiği, davalının da davacı şirketten alacağı olduğuna dair herhangi bir iddiasının da olmadığı, bayilik sözleşmesinin sona ermesine ve davacı şirketin davalıya borçlu olmamasına rağmen bayilik sözleşmesine teminat olarak tesis edilen ipoteğin kaldırılmadığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 02.06.2011 gününde oybirliğiyle karar verildi.
