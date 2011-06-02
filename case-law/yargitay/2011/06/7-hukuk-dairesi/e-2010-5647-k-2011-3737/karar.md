@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/5647 E. , 2011/3737 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında 126 ada 6 parsel sayılı 11522.76 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı Hazine tapu kaydına dayanarak dava açmıştır. Mahkemece davanın kısmen kabul, kısmen reddi ile fen bilirkişisi haritasında (B) harfiyle gösterilen 6011.37 m2'lik kısmın son parsel numarası verilerek davacı Hazine adına tesciline, (A) harfiyle gösterilen 5511,38 m2 bölümün tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından (A) harfi ile gösterilen taşınmaz bölümüne yönelik olarak temyiz edilmiştir.
+Mahkemece davacı Hazine'nin dayandığı tapu kaydının dava konusu taşınmazın bir bölümüne uyduğu gerekçe gösterilerek davanın kısmen kabul, kısmen reddine karar verilmiş ise de varılan sonuç dosya içeriğine ve toplanıp değerlendirilen delillere uygun düşmemiştir.
+Dava ve temyize konu 126 ada 6 parsel sayılı taşınmazın tamamının Hazine'nin dayandığı 08.06.1945 tarih 33 sayılı tapu kaydının miktarı ile kapsamında kaldığından mahkemece Hazine'nin davasının tümü ile kabulü yerine kısmen kabulüne karar verilmesi isabetsiz, davacı Hazine'nin temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 02.06.2011 gününde oybirliği ile karar verildi.
