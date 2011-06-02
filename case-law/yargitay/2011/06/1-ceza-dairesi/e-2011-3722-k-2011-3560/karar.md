@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/3722 E. , 2011/3560 K.
+
+"İçtihat Metni"
+...'i kasten öldürmeye teşebbüsten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (NİĞDE) Ağır Ceza Mahkemesinden verilen 08/10/2010 gün ve 212/221 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma kararına uyularak verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, meşru savunmaya, haksız tahrikin derecesine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sanık hakkında 765 sayılı TCK. hükümlerinin uygulanması karşısında aynı kanunun 36.maddesi yerine karma uygulama yapılarak 5237 sayılı TCK.nun 54.maddesinin tatbikine karar verilmesi yasaya aykırı ise de, bu husus yeniden yargılama yapmayı gerektirmediğinden, CMUK.nun 322.maddesinin verdiği yetkiye dayanarak hüküm fıkrasındaki "5237 sayılı TCK.nun 54.maddesi" ibaresinin, "765 sayılı TCK.nun 36.maddesi" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 02/06/2011 gününde oybirliği ile karar verildi.
