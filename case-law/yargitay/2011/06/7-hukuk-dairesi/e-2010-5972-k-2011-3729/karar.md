@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/5972 E. , 2011/3729 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Davacı taraf kendi adına tespit edilen 278 ada 1 ve 280 ada 14 parsel sayılı taşınmazlar arasında bulunan kadastro sırasında tutanağı düzenlenmeyen, bu nedenle yol niteliği ile kadastro dışı bırakılan taşınmaz bölümünü dava etmiştir.
+Kural olarak, tutanağı düzenlenmeyen taşınmazlar hakkında açılan davaların kadastro mahkemesinde görülmesi olanaksız genel mahkemede çözümlenmesi zorunludur. Bu olgu kamu düzenine ilişkin olup istek olmasa da yargılamanın her aşamasında mahkemece resen gözetilmesi gerekir. Gerçekten davacı taraf, tespit gününde taşınmaz başında hazır bulunmak suretiyle uyuşmazlık çıkarıp tutanak düzenlettirmemiştir. Mahkemece bu olgular dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6.85 TL harcın hükmü temyiz eden davacıdan alınmasına, 02.06.2011 gününde oybirliği ile karar verildi.
