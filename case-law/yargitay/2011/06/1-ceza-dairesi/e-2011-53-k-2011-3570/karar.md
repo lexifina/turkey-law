@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/53 E. , 2011/3570 K.
+
+"İçtihat Metni"
+...'u kasten öldürmekten, ... ile ...'yı kasten yaralamaktan sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KONYA) Birinci Ağır Ceza Mahkemesinden verilen 20.04.2010 gün ve 338/163 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın maktul ...'i kasten öldürme, mağdurlar ... ve Ramazan'ı kasten yaralama suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliklerini tayin, tüm suçlar bakımından takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde eksik soruşturmaya, meşru savunmaya, haksız tahrik hükümlerinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanığa hükmolunan ceza miktarları ve sanığın tutuklulukta geçirdiği süre dikkate alındığında müdafiinin tahliye talebinin reddine 02.06.2011 gününde oybirliği ile karar verildi.
+02.06.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı .......'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’nın yokluğunda 09.06.2011 gününde usulen ve açık olarak anlatıldı.
