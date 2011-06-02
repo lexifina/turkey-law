@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2011/3428 E. , 2011/3554 K.
+
+"İçtihat Metni"
+
+Adam öldürmek, öldürmeye teşebbüs ve izinsiz silah taşımak suçlarından sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak 6136 sayılı Kanunun 13/1 maddesi gereğince hükümlülüğüne, adam öldürmek ve öldürmeye teşebbüsten uyaralamaya yer olmadığına dair (GAZİANTEP) İkinci Ağır Ceza Mahkemesinden verilen 29/12/2009 gün ve 359/521 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 Sayılı TCK.nun 448, 463,59/2, 81, 31, 33, 448, 62, 463, 59/2, 81/1, 31, 33, 6136, 13/1, 81/1 maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak lehe yasanın belirlenmesi sırasında kasten öldürme ve kasten öldürmeye teşebbüs suçlarında uyarlama isteminin reddine karar verilmesinde ve 6136 sayılı Kanuna aykırılık suçunda uyarlama sonucu yeniden kurulan hükümde düzeltme nedeni dışında isabetsizlik görülmediğinden, hükümlü ve müdafiinin 6136 sayılı Kanuna aykırılık suçunda hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+6136 sayılı Kanuna aykırılık suçunda hüküm kurulurken, adli para cezasının 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 5/2 maddesi uyarınca "450,00 TL" olarak belirlenmesi yerine "1,52 TL" olarak belirlenmesi yasaya aykırı ise de; bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, "1,52 TL" ibaresinin hükümden çıkarılarak, "450,00 TL" ibaresinin hükmün ilgili bölümüne eklenmek
+suretiyle DÜZETİLEN, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 02/06/2011 gününde oybirliği ile karar verildi.
