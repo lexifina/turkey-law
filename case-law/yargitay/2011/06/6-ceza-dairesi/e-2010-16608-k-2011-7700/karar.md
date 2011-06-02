@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2010/16608 E. , 2011/7700 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+1-Sanık ... ... hakkında hükümden sonra 08.02.2008 tarihinde yürürlüğe giren, 5728 sayılı Yasanın 562. maddesi ile değişik 5271 sayılı CMK’nun 231/5-14. maddeleri uyarınca değerlendirme yapılması zorunluluğu,
+
+2-Hükümlü ... bakımından; Adana 8. Ceza Mahkemesinin 14.06.2004 gün, 2004/528-2004/673 sayılı hükümlülük kararının, sanık ... ... tarafından temyizi üzerine, Yargıtay 10.Ceza Dairesinin 25.10.2005 günlü ilamında “ 5237 sayılı Türk Ceza Kanununun 7. maddesi uyarınca lehe olan yasanın belirlenip sanığın hukuki durumunun takdir ve değerlendirilmesinde zorunluluk bulunması nedeniyle bozulmasına ve bozmanın niteliğine göre aynı yasanın 325.maddesi gereğince sanık ...'a da sirayetine ” denilerek bozulmasına karar verildiği , dosyanın Asliye Ceza Mahkemesine gönderilmesinden sonra, yeniden yargılama yapılıp, bozma ilamından hükmü temyiz etmeyen sanık ...'da yararlandırılarak 23.11.2006 günlü kararın verildiği anlaşılmışsa da; 5252 Sayılı Yasanın 9. maddesinde Yasa koyucu sonradan yürürlüğe giren yasa hükümleri uyarınca yapılacak uyarlama yargılaması ve sonuçlarını özel olarak düzenlemiş bulunduğundan, somut olayda 5320 sayılı Yasanın 8/1. maddesi yollamasıyla halen yürürlükte bulunan 1412 sayılı CMUK’nun 325. maddesi hükmünün lehe yasa değerlendirmesi gerekçesiyle yapılan bozmalarda uygulama koşul ve olanağının bulunmadığı; sanık ... hakkında verilen 14.06.2004 gün, 2004/528-2004/673 sayılı hükümlülük kararının adı geçen sanık yönünden temyiz edilmeksizin kesinleştiği gerçeğinin, yasa koyucunun iradesine aykırı yöntemle çözülemeyeceği, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 18.09.2007 gün ve 2007/125-2007/186 sayılı kararında da açıklandığı üzere, bozma ilamı sonrasındaki yargılamanın, temyiz olunmaksızın kesinleşmesi nedeniyle lehe Yasanın belirlenmesine ilişkin olduğu kabul edilen hükümlü ... hakkındaki uyarlama yargılaması ile genel hükümlere göre hakkındaki yargılama süren sanık ... ... hakkındaki davanın, farklı hükümlere bağlı olması ve birlikte görülemeyeceği gözetilip, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca hükümlü ... hakkındaki davanın ayrılmasına karar verildikten sonra, uyarlama yapılması zorunluluğunun gözetilmemesi,
+
+Bozmayı gerektirmiş,sanık ... ... savunmanı ile hükümlü ... ve savunmanının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenlerle istem gibi BOZULMASINA, 02.06.2011 gününde oybirliğiyle karar verildi.
