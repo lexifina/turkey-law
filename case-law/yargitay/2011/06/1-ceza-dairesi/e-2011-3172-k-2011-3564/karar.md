@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/3172 E. , 2011/3564 K.
+
+"İçtihat Metni"
+...'yi kasten öldürmekten sanık ...'ın yapılan yargılanması sonunda: hükümlülüğüne, diğer sanıklar ... ile ...'nin üzerlerine atılı suçtan beraatlerine ilişkin (ELBİSTAN) Ağır Ceza Mahkemesinden verilen 05/10/2010 gün ve 58/146 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1)Oluş, kabul ve dosya kapsamı itibariyle, mahkemenin delilleri takdirinde ve gerekçesinde isabetsizlik bulunmadığından, tebliğnamedeki sanıklar ... ve...hakkında yaralama suçlarının sübuta erdiği yönündeki bozma düşüncesine iştirak edilmemiştir.
+2)Toplanan deliller karar yerinde incelenip, sanık ...'un öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanıklar ... ve...hakkında elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin suçun niteliğine, 5237 sayılı TCK.nun 25 ve 27 maddelerinin uygulanması gerektiğine, tahrik oranına, beraatlerde sübuta, sair nedenlere ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 02/06/2011 gününde oybirliği ile karar verildi.
