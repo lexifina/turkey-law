@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/2584 E. , 2011/6713 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ve davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+2008 yılında yapılan kadastro sırasında ... köyü 179 ada 6 parsel sayılı 1.624,94 m2 yüzölçümündeki taşınmaz senetsiz ve belgesizden kazandırıcı zamanaşımı zilyetliği nedeniyle tarla niteliği ile ... adına tespit edilmiştir.
+Davacı Hazine, 179 ada 6 sayılı taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır. Mahkemece, dava konusu taşınmazın komşuları ile birlikte bir bütün olarak dört tarafının orman ile çevrili olduğu, 6831 sayılı Yasanın 17/2 maddesi uyarınca orman içi açıklık niteliğinde bulunduğu gerekçesi ile davanın kabulüne, dava konusu taşınmazın kadastro tespitinin iptal edilerek orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ve davalı tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraz niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 21.05.1993 tarihinde ilan edilerek kesinleşen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve çekişmeli taşınmazın komşuları ile birlikte 6831 sayılı Yasanın 17/2. maddesi hükmüne göre orman içi açıklığı niteliğinde olduğu, 15.07.2007 günlü Resmi Gazetede yayınlanan Orman Kadastrosunun Uygulanması Hakkındaki Yönetmeliğin 26/a maddesi gereğince orman olarak sınırlandırılmasının zorunlu bulunduğu, H.G.K.'nun 10.12.1997 gün 1997/20-830-1034, 17.12.1997 gün 1997/20-808-1039, 22.10.2003 gün 2003/20-665-614 ve 11.10.2004 gün 2004/7-531-581 sayılı kararlarında da açıklandığı gibi bu tür yerler kesinleşen orman kadastro sınırları dışında bulunsa bile devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle zilyetlikle kazanılamayacağından özel mülk olarak tesbit ve tescil edilemeyeceği, (H.G.K. 30.02.2001 gün 2001/1-464-470 ve 19.02.2003 gün 2003/20-102-90 ve 03.12.2008 gün 2008/7-717-722 ....K.) gözetilerek hüküm kurulduğuna göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 02/06/2011 gününde oybirliği ile karar verildi.
