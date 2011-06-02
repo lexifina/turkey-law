@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2011/95 E. , 2011/3563 K.
+
+"İçtihat Metni"
+... ile ...'i kasten öldürmeye teşebbüsten, tehditten ve hakaretten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne, tehditten beraatine, hakaretten 5237 sayılı TCK.nun 129/3 maddesi uyarınca ceza verilmesine yer olmadığına ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 13.05.2008 gün ve 4/137 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle:kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1-a)Sanık ... müdafiinin duruşmalı inceleme isteminin, hükmolunan cezaların miktarı itibariyle CMUK.nun 318. maddesi uyarınca,
+B)Sanık ... hakkında, mağdur katılan ...'e yönelik tehdit suçundan verilen beraat kararını temyizde hukuki yararı bulunmadığından, müdafiinin gerekçeye yönelik olmayan temyiz isteminin, CMUK.nun 317. maddesi uyarınca,
+Reddine karar verilmiştir.
+2-Sanık ... hakkında mağdurlar ... ve ...'i öldürmeye teşebbüs suçundan kurulan mahkumiyet hükümlerinde; getirtilen sabıka kaydına göre mükerrir olan sanık hakkında, TCK 58. madde hükmünün uygulanmaması, aleyhe temyiz bulunmadığından bozma nedeni sayılmamıştır.
+3-Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdurlar ... ve...'e yönelik öldürmeye teşebbüs ve hakaret suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ...'ın mağdurlar ... ve...'e yönelik hakaret suçlarından gerekçeleri gösterilerek ceza verilmesine yer olmadığına karar verilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık ...'ın mağdurlar ... ve...'e yönelik öldürmeye teşebbüs suçlarından kurulan mahkumiyet hükümleri ile mağdurlar ... ve....'e yönelik hakaret suçlarından kurulan ceza verilmesine yer olmadığına dair hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 02/06/2011 gününde oybirliği ile karar verildi.
