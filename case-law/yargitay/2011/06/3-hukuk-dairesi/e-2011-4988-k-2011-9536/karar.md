@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2011/4988 E. , 2011/9536 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava dilekçesinde itirazın iptali faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü.
+Davacı, davalı ile aralarında sözleşme bulunmamasına rağmen inşaatın fenni mesulü olan dava dışı ...'ın talebi üzerine taşınmazın maliki olan davalının dairelerinde bir kısım imalatlar yaptığını, fenni mesul aleyhine açtığı davanın husumet nedeniyle reddedilerek kesinleştiğini, yaptığı bu imalatlar sebebiyle bina sahibinin mal varlığında artış olduğunu ileri sürerek, alacağın tahsili için başlattığı icra takibine itirazın iptaline karar verilmesini istemiştir.
+Davalı, davacı ile aralarında yazılı veya sözlü anlaşma bulunmadığını, işin taşeronlar marifetiyle yaptırıldığını bildirerek, yersiz olan davanın reddini dilemiştir.
+Mahkemece taraflara arasındaki akdi ilişki kanıtlanamadığından davanın reddine karar verilmiş; hüküm davacı tarafından temyiz edilmiştir.
+Dava konusu taşınmaz davalıya aittir. Toplam 9 dairelidir. Davacı tüm dairelerin kapı, pencere vs. doğramalarının ikmali, nakli ve montajı işini yaptığını iddia etmektedir.
+Binanın fenni mesulü (taşeronu) dava dışı ve davalının yeğeni ... işlerin yapılması konusundaki görüşmeleri ... yapmış, bedeli ödenmeyince ... hakkında (12.887 Euro) icra takibi yapılmış, itirazın üzerine açılan itirazın iptali davası açılmış, o davada tapu maliki ...'a dava ihbar edilmiştir. ... aleyhine açılan itirazın iptali davası, taraflar arasında yazılı bir eser sözleşmesi bulunmaması ve malik de olmadığından reddine karar verilmiş; taraflarca temyiz edilmeyerek 27.7.2010 tarihinde kesinleşmiştir. Dava dışı ...'ın yaptığı işlemlere davalı ... tarafından onay verilip kapı, pencere ve doğramaların davalının dairelerine davacı tarafından yapılıp takıldığı, kesinleşen dosyadan anlaşılmaktadır. Vekaletsiz iş görme hükümlerine göre davacı, davalının dairelerinde yaptığı bu işlerin bedelini isteyebilir. Gerek dava dışı ... hakındaki davada, gerekse eldeki davada bedellerin ödendiği de ileri sürülüp delil ibraz edilmemiştir. Davalı yararına sebepsiz zenginleşme oluşmuştur.
+Mahkemece bilirkişi incelemesi yaptırılarak davacı alacağının saptanması ve ortaya çıkacak sonuca uygun bir karar verilmesi gerekirken, delillerin değerlendirilmesinde yanılgıya düşülerek yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 02.06.2011 tarihinde oybirliğiyle karar verildi.
