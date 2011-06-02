@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2010/3724 E. , 2011/7733 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın beraatine dair,
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen sair itirazların reddine; Ancak;
+Aynı eylem nedeniyle sanık hakkında hem beraat hem de idari para cezası ile mahkûmiyetine karar verilmesi,
+Bozmayı gerektirmiş katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün sair yönleri incelenmeksizin bu sebepden dolayı istem gibi BOZULMASINA, 02/.../2011 gününde oybirliğiyle karar verildi.
