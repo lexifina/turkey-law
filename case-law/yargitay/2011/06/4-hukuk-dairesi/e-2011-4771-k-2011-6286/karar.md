@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2011/4771 E. , 2011/6286 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 25/01/2011 gün ve 2009/13431-2011/613 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davalı vekili tarafından kararın
+düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Temyiz ilamında bildirilen gerektirici nedenler karşısında Hukuk Usulü Muhakemeleri Kanununun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan aşağıdaki bendin kapsamı dışında kalan karar düzeltme itirazları reddedilmelidir.
+2-Diğer karar düzeltme istemine gelince; dava, davalının vakıf senedi gereği ödemekle yükümlü olduğu sağlık giderleri ile sosyal yardımların ödetilmesi istemine ilişkindir. Yerel mahkemece istem kabul edilmiştir. Davalının temyizi üzerine karar Dairemizce onanmıştır. Davalının karar düzeltme istemi üzerine dosya yeniden incelenmiştir.
+Dava konusu alacağın ödenmesi amacıyla gönderilen 08.01.2002 günlü ihtarname davalı yana 14.01.2002 günü tebliğ edilmiş ve ödeme yapılması için bir hafta süre verilmiştir. Davalı bu sürenin son günü olan 21.02.2002 gününde temerrüde düşmüş olacağından faizinin de bu tarihten itibaren yürütülmesi gerekir.
+Yerel mahkemece açıklanan yön gözetilmeyerek, 01.01.2002 gününden itibaren faiz yürütülmüş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirken onanmış olduğu anlaşıldığından davalının karar düzeltme istemi kabul edilmeli, Dairemizin onama kararı kaldırılmalı, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, Hukuk Usulü Muhakemeleri Yasası'nın 438/7. maddesi gereğince karar düzeltilerek onanmalıdır.
+SONUÇ: Hukuk Usulü Muhakemeleri Yasası'nın 440-442. maddeleri gereğince yukarıda (2) sayılı bentte gösterilen nedenlerle davalının karar düzeltme isteminin kabulü ile Dairemizin 25.01.2011 gün ve 2009/13431-2011/613 sayılı onama kararının kaldırılmasına; hüküm fıkrasının 1 nolu bendinde yer alan "…1.1.2002…" biçimindeki sayı dizisi silinerek yerine "…21.01.2002…" sayı dizisinin yazılmasına; davalının öteki karar düzeltme istemlerinin ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA 02/06/2011 gününde oybirliğiyle karar verildi.
