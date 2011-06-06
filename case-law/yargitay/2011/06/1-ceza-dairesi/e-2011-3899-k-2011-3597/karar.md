@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/3899 E. , 2011/3597 K.
+
+"İçtihat Metni"
+...'u kasten öldürmekten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin ( FETHİYE) Ağır Ceza Mahkemesinden verilen 10/03/2010 gün ve 39/42 sayılı hüküm re'sen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'in kasten öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tabi hükmün tebliğnamedeki düşünce gibi (ONANMASINA), sanığa verilen cezanın miktarı ve tutuklulukta geçirdiği süre dikkate alınarak sanık ve sanık müdafiinin tahliye talebinin reddine, 06/06/2011 gününde oybirliği ile karar verildi.
