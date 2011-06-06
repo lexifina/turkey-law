@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/7750 E. , 2011/3600 K.
+
+"İçtihat Metni"
+...'yı kasten öldürmekten sanık ..., işbu suça yardımdan sanık ... 'in yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Birinci Çocuk Ağır Ceza Mahkemesinden verilen 21/05/2009 gün ve 11/63 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1) Sanık ...’un suç tarihinde 17 sene 5 ay 24 günlük olduğu gözetilerek, yaş küçüklüğü nedeniyle 12 yıldan 15 yıla kadar hapis cezası öngören TCK.nun 31/3. maddesi uygulanırken, cezanın üst sınıra daha da yaklaşılarak belirlenmesi yerine 13 yıl olarak belirlenmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanık ...’un kasten öldürme, sanık ...’un kasten öldürmeye yardım suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların niteliklerini tayin, yaş küçüklüğüne ilişkin cezayı azaltıcı sebebin niteliği ile tahrike ve takdire ilişen cezayı azaltıcı sebeplerin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... ve sanık müdafinin sübuta, sanık ... ve sanık müdafiinin sübuta, suç niteliğine, delillerin hatalı takdir edildiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin kısmen tebliğnamedeki düşünce gibi (ONANMASINA), sanıklara verilen cezanın miktarı ve tutuklulukta geçirdikleri süre dikkate alınarak sanıklar ... ve ...’un tahliye taleplerinin reddine, 06/06/2011 gününde oybirliği ile karar verildi.
