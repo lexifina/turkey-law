@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/5942 E. , 2011/4440 K.
+
+"İçtihat Metni"
+Adam öldürmek, hırsızlık ve 6136 sayılı Kanuna muhalefet suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... Ağır Ceza Mahkemesiyle, Adana 8. Ağır Ceza Mahkemesi arasındaki olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... Ağır Ceza Mahkemesine ve Adana 8. Ağır Ceza Mahkemesine açılan davaların suç tarihleri, mağdurları ve olaylarının farklı olmasına, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına ve her iki dosyanın yargılama aşamasına göre birleştirilmelerinde fiili ve hukuki yarar bulunmamasına göre BİRLEŞTİRİLMESİNE YER OLMADIĞINA, ... Ağır Ceza Mahkemesinin 27.08.2010 gün ve 2008/318 E. 2010/206 K. sayılı birleştirme kararının KALDIRILMASINA, davaların her mahkemenin kendi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06.06.2011 tarihinde oybirliğiyle karar verildi.
