@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/4741 E. , 2011/3821 K.
+
+"İçtihat Metni"
+1-Davacı tarafın dayandığı 6.12.1954 tarih 1, 2, 4, 6, 8, 9, 10, 11, 12, 14 sıra nolu ve bunların gittileri olan 12.3.1974 tarih 22, 23, 25, 27, 29, 30, 31, 32, 33, 37 sıra nolu tapu kayıtlarının ilk tesisinden itibaren tüm tedavülleri ve varsa haritaları ile birlikte Tapu Sicil Müdürlüğünden getirtilerek dosya arasına konulması,
+2-Yukarıda belirtilen tapu kayıtlarının hangi taşınmazlara revizyon gördüğünü Tapu Sicil Müdürlüğü ve Kadastro Müdürlüğünden ayrı ayrı sorularak, revizyon görmüş ise revizyon gördükleri taşınmazların tutanak suretlerinin, davalı iseler dava dosyalarının getirtilerek dosya arasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.06.2011 gününde oybirliği ile karar verildi.
