@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/188 E. , 2011/3595 K.
+
+"İçtihat Metni"...'u kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (TOKAT) Ağır Ceza Mahkemesinden verilen 27/04/2010 gün ve 294/119 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'ın insan öldürme ve 6136 sayılı Kanuna aykırılık suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrik ve takdire ilişen cezayı azaltıcı sebeplerin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde yasal savunmaya, haksız tahrike, TCK.nun 62 ve CMK.nun 231.maddelerinin uygulanması gerektiğine vesariye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de incelemeye tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 06/06/2011 gününde oybirliği ile karar verildi.
+06/06/2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'ın yokluğunda 09/06/2011 gününde usulen ve açık olarak anlatıldı.
