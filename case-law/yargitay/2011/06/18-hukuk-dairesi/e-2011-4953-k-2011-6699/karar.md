@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/4953 E. , 2011/6699 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+1-Temyiz dilekçesi davalılardan ... ve ...'e Tebligat Yasasının 21.maddesi gereğince tebliğ edilmiş ise de yapılan tebliğ Tebligat Yasasının 21.maddesi ve Tüzüğün 28.maddesi hükümlerine uygun değildir. Adı geçen davalılara 7201 Sayılı Tebligat Yasası ile bu Yasa’nın 19.01.2011 günü yürürlüğe giren 6099 sayılı Yasa ile değişik hükümleri ve Tüzük hükümleri gözetilerek temyiz dilekçesinin tebliği ile cevap süresinin beklenmesinden,
+2-Dava dilekçesi davalılardan ...'a Tebligat Yasasının 21. maddesi gereğince tebliğ edilmişse de yapılan tebliğ Tebligat Yasası'nın 21. maddesi ve Tüzüğün 28. maddesi hükümlerine uygun değildir. Gerekçeli karar ve temyiz dilekçesi de aynı adrese Tebligat Yasasının 35.maddesine göre tebliğ edilmiştir. Tebligat Yasasının 35. maddesine göre tebligat yapılabilmesi, muhataba daha önce aynı adreste yasaya uygun bir tebligat yapılmış olması koşuluna bağlı olup bu koşul gerçekleşmemiş olduğundan gerekçeli karar ve temyiz dilekçesinin tebliğ işlemi de geçerli değildir. Bu nedenle adı geçen davalının tebligata yarar açık adresi ilgili kurumlardan ve zabıta vasıtasıyla sıkı bir şekilde araştırılıp 7201 sayılı Tebligat Yasası ile bu Yasada değişiklik yapan 6099 sayılı Yasa ve ilgili Tüzük hükümlerine uygun bir şekilde gerekçeli karar ve temyiz dilekçesinin tebliğinin yapılması sağlanıp temyiz ve cevap süresinin beklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere iadesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 06.06.2011 gününde oybirliğiyle karar verildi.
