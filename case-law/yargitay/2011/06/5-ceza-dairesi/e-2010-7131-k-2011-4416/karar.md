@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2010/7131 E. , 2011/4416 K.
+
+"İçtihat Metni"
+Nitelikli dolandırıcılık ve ikna suretiyle irtikap suçlarından sanıklar ... ve ...'nın yapılan yargılanmaları sonunda; eylemleri bütün halinde nitelikli dolandırıcılık niteliğinde görülerek mahkümiyetlerine dair, Ankara 6. Ağır Ceza Mahkemesinden verilen 17.06.2008 gün ve 2007/117 Esas, 2008/215 Karar sayılı hükümlerin süresi içinde Yargıtay'ca incelenmesi sanıklar müdafiileri ve katılan ... vekili ve katılan ... ... tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, nitelikli dolandırıcılık için 5237 sayılı TCK.nun 158. maddesinde öngörülen cezaların üst sınırının, ikna suretiyle irtikap için aynı Kanunun 250/2. maddesinde belirlenen cezadan daha fazla olmasına ve Yargıtay Kanunu'nun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 11. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 06.06.2011 tarihinde oybirliğiyle karar verildi.
