@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/3989 E. , 2011/6628 K.
+
+"İçtihat Metni"Davacı ... Apartmanı Yön. adına ... ile davalılar ... vd. aralarındaki eski hale getirme davasına dair ... 1. Sulh Hukuk Mahkemesinden verilen 24.05.2010 günlü ve 2009/1841-2010/1106 sayılı hükmün bozulması hakkında Dairece verilen 24.01.2011 günlü ve 2010/14162-2011/495 sayılı ilama karşı, davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairemizin bozma kararından sonra 25.02.2011 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 6111 sayılı Yasanın 194. maddesiyle Kat Mülkiyeti Yasası'nın 24. maddesine eklenen fıkra hükümlerinin somut olayda değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmesi gerekeceğinden davalı vekilinin karar düzeltme itirazlarının kabulü ile Dairenin 24.01.2011 gün ve 2010/14162 Esas-2011/495 Karar sayılı bozma kararındaki gerekçeler yerine salt bu gerekçe ile şimdilik diğer yönler incelenmeksizin hükmün BOZULMASINA, peşin alınan karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 06.06.2011 gününde oybirliğiyle karar verildi.
