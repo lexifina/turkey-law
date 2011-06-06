@@ -1,0 +1,17 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/4959 E. , 2011/6682 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.
+Ancak;
+1-2942 sayılı Yasanın 4650 sayılı Yasayla değişik 15. maddesinin son fıkrası uyarınca bilirkişilerce yapılan değer tespitinde, idarece belgelerin mahkemeye verildiği gün (dava tarihi) esas tutulur. Buna göre tarım arazisi olan dava konusu taşınmazın değerlendirme tarihindeki (2008 yılı) mevki ve şartlarına (kuru ya da sulu arazi niteliğine) göre ve olduğu gibi kullanılması halinde getireceği net gelirinin tespitinde, münavebeye alınacak ürünlerin 2008 yılına ait dekar başına ortalama verimi ve üretim giderleri ile kg. başına toptan satış fiyatlarının esas alınması gerekir. Yargıtay uygulamalarında özel ve dikkate alınması gereken haklı bir neden bulunmadıkça, tarım arazilerinin olduğu gibi kullanılması halinde getireceği net gelir üzerinden bilimsel yöntemle yapılacak değerlendirmede münavebeye alınacak ürünler için dekar başına elde edilecek ortalama verim, üretim gideri ve toptan satış fiyatına ilişkin olarak ciddi istatistiki bilgilere dayalı olduğu bilinen o yerdeki Tarım Müdürlüğü verilerinin esas alınması aranmaktadır. Kural böyle iken acele kamulaştırma dosyasında bilirkişilerce münavebeye alınan ürünlerin İl ve İlçe Tarım Müdürlüğü, Toprak Mahsulleri Ofisi, ... Müdürlüğü ve serbest piyasa verilerinin 2005 yılına ilişkin dekar başına ortalama verimi ve üretim giderleri ile kg. başına ortalama satış fiyatları 2006 yılına endekslenerek tespit edilen bedelin hükme esas alınması doğru görülmemiştir.
+Mahkemece bu durumda İlçe Tarım Müdürlüğünden 2008 yılına ilişkin dekar başına ortalama verimi ve üretim giderleri ile kg. başına toptan satış fiyatlarını gösterir biçimde veri cetvelleri getirtilerek bilirkişi kurulundan ek rapor alınmalı, kazanılmış hak da gözetilerek oluşacak sonuca göre karar verilmelidir.
+2- Kamulaştırma Yasası'nın 4650 sayılı Yasa ile değişik 29. maddesi hükmü gereğince yargılama harçları da dahil olmak üzere tüm yargılama giderlerinden davacı sorumlu olduğu halde eksik kalan 3,15 TL harcın davalılardan tahsiline karar verilmesi,
+3-Davanın niteliği gereği davalılar yararına da maktu tarife üzerinden avukatlık ücreti verilmesi gerektiğinin dikkate alınmaması,
+4-Dava konusu taşınmazın tapu kaydında yer alan ipotek şerhinin tespit edilen kamulaştırma bedeline yansıtılmaması,
+5- Dava konusu taşınmazın maliki ...'in mirasçılık belgesine göre davalılardan başka ... adında bir mirasçısı daha olduğu halde bu mirasçının payını da kapsayacak şekilde davacı lehine daimi irtifak hakkının tesciline karar verilmesi,
+Doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 06.06.2011 gününde oybirliğiyle karar verildi.
