@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/4077 E. , 2011/6627 K.
+
+"İçtihat Metni"Davacı ... Mayıs Sitesi Yöneticisi ile davalı ... vd. aralarındaki mesken nitelikli bağımsız bölümün avukatlık bürosu olarak kullanılmasına son verilmesi davasına dair ... 1. Sulh Hukuk Mahkemesinden verilen 20.09.2010 günlü ve 2008/2166-2010/1509 sayılı hükmün onanması hakkında Dairece verilen 24.02.2011 günlü ve 2010/14475-2011/2401 sayılı ilama karşı, davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairemizin onama kararından sonra 25.02.2011 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 6111 Sayılı Yasanın 194. maddesiyle Kat Mülkiyeti Yasasının 24. maddesine eklenen fıkra hükümlerinin somut olayda değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmesi gerekeceğinden davalı vekilinin karar düzeltme itirazlarının kabulü ile Dairenin 24.02.2011 gün ve 2010/14475 Esas-2011/2401 karar sayılı onama kararının kaldırılmasına, salt bu gerekçe ile şimdilik diğer yönler incelenmeksizin hükmün BOZULMASINA, temyiz onama harcı ile karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 06.06.2011 gününde oybirliğiyle karar verildi.
