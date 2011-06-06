@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/167 E. , 2011/3612 K.
+
+"İçtihat Metni"
+...'ü kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 31.03.2010 gün ve 391/105 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’in kasten insan öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede yetersiz gerekçeye, eksik incelemeye, meşru savunmaya, TCK.nun 27/2. maddesinin uygulanması gerektiğine, suç niteliğine, haksız tahrik nedeniyle indirim yapılması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 06.06.2011 gününde oybirliği ile karar verildi.
+06.06.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... 'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’un yokluğunda 09.06.2011 gününde usulen ve açık olarak anlatıldı.
