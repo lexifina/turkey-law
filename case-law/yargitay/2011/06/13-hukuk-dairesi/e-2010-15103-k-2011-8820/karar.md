@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2010/15103 E. , 2011/8820 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, Davalının kaçak kuyu suyu kullanımı nedeniyle aleyhine ... 13.İcra Müdürlüğü'nün 2009/5716 sayılı dosyasında takip başlattığını, su aboneliğini alabilmek için dosya alacağını ödediğini, ancak kaçak su kullanmasının söz konusu olmadığını ileri sürerek, fazlaya ilişkin haklarını saklı tutarak, haksız ödenen 17.000 TL'nin ödeme tarihinden itibaren yasal faiziyle birlikte davalıdan tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın Kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Her ne kadar Mahkemece davanın kabulüne karar verilmiş ise de; karar tarihinden sonra 25.02.2011 tarihinde yayınlanarak yürürlüğe giren 6111 sayılı Bazı Alacakların Yeniden Yapılandırılması ile Sosyal Sigortalar ve Genel ... Sigortası Kanunu ve Diğer Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkındaki Kanunun 1. maddesinin g. fıkrası ile 2560 sayılı Kanun kapsamında kalan idarelerin, vadesi 31.12.2010 tarihinden (bu tarih dahil) önce olduğu halde, bu kanunun yayınlandığı tarih itibariyle ödenmemiş bulunan su ve atık su bedeli alacakları ile bu alacaklara bağlı faiz, gecikme faizi, gecikme zammı gibi fer’i alacakları hakkında bu kanun hükümlerinin uygulanacağı açıkça belirtilerek, aynı kanunun 18.maddesi hükmü gereğince borçluların bu kanunun yayımlandığı tarihi izleyen ikinci ayın sonuna kadar ilgili idareye başvuruda bulunmaları ve belirtilen şartları yerine getirmeleri yönünde hak tanınmış ve böylece borcun yeniden yapılandırılması yönünde bir düzenleme getirilmiştir.
+Somut olayda da, davacı tarafından, hakkında kaçak su kullanımından dolayı kesilen ceza nedeni ile borçlu olmadığının tespiti talep edildiğinden, bu yöndeki talebin 6111 sayılı kanun kapsamında kaldığı açık olmakla, davacının 6111 sayılı kanun hükümlerinden faydalandırılması konusunda müracaat etmesi ve borcu ödediği takdirde davadan vazgeçilmesinin mümkün olduğu veya davanın konusuz kalacağı anlaşılmaktadır. Bu durumda davacıdan 6111 sayılı kanun gereğince davalıdan borcun yapılandırılması konusunda bir talebi olup olmadığının sorulup, talebi olduğu takdirde bu konuda tarafların delilleri de toplanarak sonucuna uygun karar verilmesi gerekirken mahkemece yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün BOZULMASINA, ikinci bentte gösterilen nedenle davalının diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan 1009,80 TL. temyiz harcının istek halinde iadesine, 06.06.2011 gününde oybirliğiyle karar verildi.
