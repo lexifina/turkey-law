@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/4456 E. , 2011/6629 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki eğitim ve öğretim giderinden kaynaklanan 65.898 TL. alacağın tahsili davasına dair ... 1. Asliye Hukuk Mahkemesinden verilen 04.05.2010 günlü ve 2009/106-2010/155 sayılı hükmün onanması hakkında Dairece verilen 25.01.2011 günlü ve 2010/11007-2011/623 sayılı ilama karşı, davalı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairemizin onama kararından sonra 22.03.2011 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 6191 sayılı Sözleşmeli Erbaş ve Er Kanunu'nun 10. maddesiyle 926 sayılı Türk Silahlı Kuvvetleri Personel Kanunu'na eklenen Geçici 32. madde hükmünün somut olayda değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmesi gerektiğinden davalı vekilinin karar düzeltme itirazlarının bu nedenle kabulü ile Dairenin 25.01.2011 gün ve 2010/11007 Esas-2011/623 Karar sayılı onama kararının kaldırılmasına, salt bu gerekçe ile şimdilik diğer yönler incelenmeksizin hükmün BOZULMASINA, peşin alınan karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 06.06.2011 gününde oybirliğiyle karar verildi.
