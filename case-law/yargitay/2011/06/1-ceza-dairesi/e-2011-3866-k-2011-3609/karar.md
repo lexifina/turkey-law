@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/3866 E. , 2011/3609 K.
+
+"İçtihat Metni"
+Adam öldürmek suçundan sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak uyarlama talebinin reddine dair (AKŞEHİR) Ağır Ceza Mahkemesinden verilen 24.09.2010 gün ve 175/186 sayılı kararın Yargıtay’ca incelenmesi müdahil vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 Sayılı TCK.nun 450/5, 51/2, 59, 31, 33 maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı Türk Ceza Yasası'nun 7/2 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama isteminin reddine karar verilmesinde isabetsizlik görülmediğinden, katılanın hükümlüye 5237 sayılı TCK hükümleri gereğince daha fazla ceza verilmesi gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 06.06.2011 gününde oybirliği ile karar verildi.
