@@ -1,0 +1,16 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/1410 E. , 2011/8780 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki abonelik tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+Davacı, bağımsız bölüm maliki olduğunu, geçici su aboneliğinden yararlanmak için davalı kuruma başvurduğunu, iskan ruhsatı olmadığından talebinin kabul edilmediğini, mağduriyeti dikkate alınarak su aboneliği tesisine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, iskan ruhsatı bulunmadığından davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dava konusu binanın iskan izninin alınmadığı dosya içeriği ile sabittir. 3194 sayılı İmar Kanunu’nun 30 ve 31. maddeleri hükmüne göre, yapı kullanma izin belgesi bulunmayan yerlerde abonelik tesisi mümkün değildir. Ne var ki; davadan önce yürürlüğe girmiş bulunan 26.7.2008 tarihli Resmi Gazetede yayınlanıp yürürlüğe giren 5784 sayılı Elektrik Piyasası kanunu ve Bazı Kanunlar da değişiklik yapılmasına Dair Kanunun 25.maddesinde 3194 Sayılı İmar Kanunu’na eklenen Ek Geçici 11. madde, “Bu maddenin yürürlüğe girdiği tarihe kadar yapı (inşaat) ruhsatı alınmış ve buna göre yapılmış olup, kanalizasyon kullanma izni verilmeyen ve alınmayan yapılara yol, su, elektrik, telefon vb.gibi altyapı hizmetlerinden birinin veya birkaçının götürüldüğünün belgelenmesi halinde ilgili yönetmelikler doğrultusunda fenni gereklerin yerine getirilmiş olması ve bu maddenin yayımı tarihinden itibaren başvurulması üzerine, kullanma izni alınıncaya kadar geçici abonelik yapılabilir, bu halde elektrik ve su bağlanması abone için kazanılmış hak teşkil etmez. Ancak yapı ruhsatı alınmış ve buna göre yapılmış olma şartı 12.10.2004 tarihinden önce yapılmış olan yapılarla ilgili olarak uygulanamaz" hükmü getirilmiştir.
+Ayrıca Aski Tarifeler Yönetmeliği 30/d maddesinin yollamasıyla uygulanması gereken 6.maddesi (h) bendi gereğince; yapı ruhsatı bulunup da elektrik, doğalgaz ve telefon gibi kamu hizmetlerinin en az birinden yararlandığını ispatlamak koşuluyla, yapı kullanma izni için ilgili kuruma başvurulduğu halde izin verilmeme nedenlerinin sigorta prim veya vergi borçlarından kaynaklanması, binanın bazı kısımlarının yapı ruhsatına aykırı olması, binanın oturulan bölümleriyle ilgili olmayıp çevre düzenlemesi gibi eksikliklerden kaynaklanması halinde geçici abonelik yapılacağı kabul edilmiştir.
+Dayanılan maddi vakıalara bildirmek taraflara, hukuki nitelendirmeyi yapmak hâkime ait bir görevdir. (HUMK.' nun 76.) Davacı, eldeki davada aboneliğin tesis edilmesini istemiş olup, yapı kullanma izin belgesi (iskan) olmadığından abonelik tesisi mümkün değilse de, "çoğun için de azı da vardır" kuralı uyarınca 3194 sayılı İmar Kanunu’na eklenen Geçici Ek 11. maddesi uyarınca ve Aski Tarifeler Yönetmeliğinin 30/d ve 6.maddenin (h) bendi gereğince araştırma yapılması ve sonucuna uygun karar verilmesi gerekirken aksi düşüncelerle yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, 6.6.2011 gününde oybirliğiyle karar verildi.
