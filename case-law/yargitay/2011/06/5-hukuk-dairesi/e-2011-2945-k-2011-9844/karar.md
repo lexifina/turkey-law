@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2011/2945 E. , 2011/9844 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili, eksi hale getirme ile ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili, eksi hale getirme ile ecrimisil istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Dosyanın incelenmesinde, dava konusu taşınmaz, yapılan seddenin oldukça uzağında bulunmasına rağmen, jeoloji mühendisi bilirkişinin raporunda belirtildiği şekilde davalı idare tarafından yapılan seddenin dava konusu taşınmazın bulunduğu yerde .... yatağının genişlemesine ve değişmesine yol açıp açmadığının, bu durumun devamlılık arz edip etmediğinin, yeniden oluşturulacak fen ve jeoloji mühendisi bilirkişilerinin katılımı ile mahallinde yapılacak keşifte bu yöreye ait topografik haritanın da uygulanması suretiyle kesin olarak tespit edilerek sonucuna göre karar verilmesi gerektiği düşünülmeden yazılı şekilde eksik inceleme ile davanın kabulüne karar verilmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, 06.06.2011 gününde oybirliğiyle karar verildi.
