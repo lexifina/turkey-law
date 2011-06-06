@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/5863 E. , 2011/3808 K.
+
+"İçtihat Metni"
+1-Dava konusu 2369 parsel sayılı taşınmaz ile komşu ... Köyü kadastro çalışma alanında bulunan taşınmazları bir arada gösterir şekilde birleşik kroki ile ... Köyü çalışma alanında bulunan komşu parsellerin ada ve parsel numaraları belirlenerek kadastro tespit tutanak örneklerinin,
+2-Davacı tarafın dayandığı 17.12.1970 tarih 84 sayılı sicilden gelen 23.2.1972 tarih 701 sayılı tapu kaydının kadastro çalışmaları sırasında revizyon görüp görmediğinin Tapu Sicil ve Kadastro Müdürlüklerinden sorulup saptanması, revizyon görmüş ise revizyon gördüğü taşınmazlara ait kadastro tespit tutanaklarının onaylı örnekleri getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.06.2011 gününde oybirliği ile karar verildi.
