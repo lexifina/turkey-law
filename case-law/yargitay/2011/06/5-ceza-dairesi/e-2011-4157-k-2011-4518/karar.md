@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4157 E. , 2011/4518 K.
+
+"İçtihat Metni"
+Nitelikli yağmaya teşebbüs ve hakaret suçlarından sanıklar ..., ... ... ve ... ...’ın yargılanmaları sırasında; ... Çocuk Ağır Ceza Mahkemesi ile ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... Çocuk Ağır Ceza Mahkemesinin 2009/173 Esas sayılı dava dosyası ile, ... 3. Ağır Ceza Mahkemesinin 2008/432 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... 3. Ağır Ceza Mahkemesinin 2008/432 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07.06.2011 gününde oybirliğiyle karar verildi.
