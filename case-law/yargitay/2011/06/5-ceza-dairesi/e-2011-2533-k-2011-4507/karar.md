@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/2533 E. , 2011/4507 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...’in bozma üzerine yapılan yargılanması sonunda; eyleminin görevi kötüye kullanma suçunu oluşturduğunun kabulü ile mahkümiyetine dair, Ankara 6. Ağır Ceza Mahkemesinden verilen 14.07.2009 gün ve 2009/255 Esas, 2009/279 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra 19.12.2010 tarihinde yürürlüğe giren 6086 sayılı Yasanın 1. maddesi ile TCK.nun 257/1-2. madde-fıkralarında yer alan "kazanç" sözcüğünün "menfaat" olarak değiştirilmesi, bu fıkralarda öngörülen cezaların alt ve üst sınırlarının indirilmesi ve 3. fıkra için ayrı bir ceza ihdas edilmesi karşısında TCK.nun 7/2. madde-fıkrasındaki "suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü gözetilerek sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1.maddesi de gözetilerek CMUK.nun 321.maddesi uyarınca BOZULMASINA, 07.06.2011 tarihinde oybirliğiyle karar verildi.
