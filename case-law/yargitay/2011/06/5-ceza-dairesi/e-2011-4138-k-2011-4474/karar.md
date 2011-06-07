@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4138 E. , 2011/4474 K.
+
+"İçtihat Metni"
+Görevi kötüye kullanma suçundan sanık ...'ın yargılanması sırasında; ... 1. Asliye Ceza Mahkemesiyle, ... Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... Ağır Ceza Mahkemesinin 2010/176 Esas sayılı dava dosyası ile, ... 1. Asliye Ceza Mahkemesinin 2010/533 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın ... Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07.06.2011 tarihinde oybirliğiyle karar verildi.
