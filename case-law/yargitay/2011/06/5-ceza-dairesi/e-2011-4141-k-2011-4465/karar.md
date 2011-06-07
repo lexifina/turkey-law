@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4141 E. , 2011/4465 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik, nitelikli dolandırıcılık ve iftira suçlarından sanıklar ... ... ve ... ...'in yargılanmaları sırasında; Adana 6. Ağır Ceza Mahkemesiyle (CMK.nun 250. maddesiyle görevli), ... Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Adana 6. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesiyle görevli) 2009/190 Esas sayılı dava dosyası ile, ... Ağır Ceza Mahkemesinin 2010/283 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Adana 6. Ağır Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07.06.2011 tarihinde oybirliğiyle karar verildi.
