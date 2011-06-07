@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/5605 E. , 2011/4447 K.
+
+"İçtihat Metni"
+Zimmet, özel belgede sahtecilik, görevi ihmal, 1163 sayılı Yasaya muhalefet suçlarından sanıklar ..., ..., ..., ..., ... ..., ..., ... ve ...'ın yargılanmaları sırasında; Antalya 2. Ağır Ceza Mahkemesiyle, Antalya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanıklar ve suçlar yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden Antalya 2. Ağır Ceza Mahkemesinin 2008/402 Esas sayılı dava dosyası ile, Antalya 3. Ağır Ceza Mahkemesinin 2010/574 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Antalya 3. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07.06.2011 tarihinde oybirliğiyle karar verildi.
