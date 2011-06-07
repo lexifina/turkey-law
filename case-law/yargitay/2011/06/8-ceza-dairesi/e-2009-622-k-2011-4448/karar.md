@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2009/622 E. , 2011/4448 K.
+
+"İçtihat Metni"Hükümlü ... hakkında 5237 sayılı TCK.nun lehe hükümlerinden yararlanması konusundaki vaki talep üzerine yapılan yargılaması sonunda; hüküm- lülüğüne dair (ÜSKÜDAR) 2. Asliye Ceza Mahkemesinden verilen 25.03.2008 gün ve 2007/542 esas, 2008/149 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğ- name ile 21.01.2009 günü daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+
+Hükümlü hakkında 26.09.2005 tarihinde verilen uyarlama kararının hükümlü tarafından temyizi üzerine, Dairece 03.07.2007 tarihinde "hükmolunan adli para cezasının indirilmesi ve 5275 sayılı Yasa ile 647 sayılı Yasanın yürürlükten kaldırılması nedeniyle 6183 sayılı Yasanın 51. maddesindeki gecikme zammı uygulanmasına ilişkin kısmın hükümden çıkarılmasına karar verildiği ve uyarlama kararı kesinleştiği halde mahkemece, Yargıtay 8. Ceza Dairesinin ilamına yanlış anlam verilerek yeniden kurulan hüküm yok hükmünde olduğundan, dosyanın incelenmeksizin mahalline iadesi için Yar- gıtay Cumhuriyet Başsavcılığına (TEVDİİNE), 07.06.2011 gününde oybirliğiyle karar verildi.
