@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4175 E. , 2011/4473 K.
+
+"İçtihat Metni"
+Görevi kötüye kullanma suçundan sanıklar ..., ... ve ...'ın yargılanmaları sırasında; Ordu Ağır Ceza Mahkemesiyle, Ordu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Ordu 1. Asliye Ceza Mahkemesi görevsizlik kararını itirazen inceleyip kaldıran Ordu Ağır Ceza Mahkemesinin kararının Ordu'da tek Ağır Ceza Mahkemesi bulunduğundan zımni görevsizlik niteliğinde olmasına ve delillerin takdir ve tartışması ile suç niteliğinin belirleme görevinin üst dereceli mahkemeye ait bulunmasına Ordu 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ordu Ağır Ceza Mahkemesinin 19.10.2010 gün ve 2010/896 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07.06.2011 tarihinde oybirliğiyle karar verildi.
