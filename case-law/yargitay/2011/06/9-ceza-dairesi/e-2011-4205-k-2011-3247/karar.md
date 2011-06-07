@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2011/4205 E. , 2011/3247 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütü yöneticisi olma
+Hüküm : TCK'nın 314/1, 3713 sayılı Kanunun 5, 53/1-2-3, 58/9. maddeleri gereğince mahkumiyet
+
+Duruşmalı olarak yapılan inceleme sonunda gereği düşünüldü:
+5237 sayılı TCK'nın 314. maddesinde tanımlanan suç, Devletin güvenliğine, toprak bütünlüğüne, anayasal düzene ve bu düzenin işleyişine karşı suçları işlemek amacıyla kurulan silahlı örgütlerin kurucularını, yöneticilerini ve üyelerini cezalandırmaya yönelik hazırlık hareketlerini suç sayan ve yaptırıma bağlayan özel bir suç tipi olup; amaç suç işlendiğinde fail geçitli suçlardaki özellik nedeniyle amaç suç ile amaç suça yönelik olarak gerçekleştirilmiş bulunan araç suçlardan ilgili hükümlere göre cezalandırılacak, ancak örgütün kurucusu, yöneticisi ve üyesi olmaktan ceza verilmeyecektir.
+Bu ilkeler ışığında somut olay değerlendirildiğinde; sanık hakkında Devletin egemenliği altında bulunan topraklardan bir kısmını Devlet idaresinden ayırmaya yönelik olarak vahamet arz eden olaylara fiilen katıldığı iddiasıyla 13.11.2006 tarihli iddianame ile 765 sayılı TCK'nın 125. maddesi gereğince cezalandırılması için dava açılması karşısında ve 5237 sayılı TCK'nın 302. maddesinin 2. fıkrasındaki "bu suçun işlenmesi sırasında başka suçların işlenmesi halinde ayrıca bu suçlardan dolayı ilgili hükümlere göre cezaya hükmolunur" şeklindeki atfın aynı Kanunun 314/1. maddesinde tanımlanan terör örgütü yöneticisi olma suçunu kapsamadığı gözetilmeden; sanık hakkında üç ayrı iddianameyle silahlı terör örgütü yöneticisi olma ve Devletin birliğini ve ülke bütünlüğünü bozma suçlarından açılan davaların birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerektiği gözetilmeden, Devletin birliğini ve ülke bütünlüğünü bozma suçundan açılan davanın tefrikine karar verilmek suretiyle yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık ve müdafiinin temyiz dilekçesi ile duruşmalı inceleme sırasında sanık müdafiinin ileri sürdüğü temyiz itirazları bu itibarla yerinde görüldüğünden re'sen de temyize tabi olan hükmün diğer yönleri incelenmeksizin öncelikle bu sebepten dolayı BOZULMASINA, 07.06.2011 tarihinde oybirliğiyle karar verildi.
+TEFHİM ŞERHİ:
+07.06.2011 tarihinde verilen işbu karar Yargıtay Cumhuriyet Savcısı.....'nin huzurunda, duruşmada sanık ...'ın savunmasını yapmış bulunan Av. ....'in yokluğunda, 15.06.2011 günü usulen ve açık olarak tefhim olundu.
