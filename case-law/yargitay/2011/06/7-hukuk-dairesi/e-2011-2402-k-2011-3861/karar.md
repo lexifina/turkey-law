@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/2402 E. , 2011/3861 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava taşınmaz üzerinde bulunan muhdesatın aidiyetinin tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın kabulüne karar verilmesinde bir isabetsizlik bulunmayıp az yukarıda adı geçen davalının sair temyiz itirazları yerinde değildir. Ne var ki, gerek eski Medeni Kanun ve gerekse sonradan yürürlüğe giren Türk Medeni Kanunu hükümlerine göre arz üzerindeki bütünleyici parça nitelikli muhtesatların mülkiyetinin arzın mülkiyetine tabi olduğu gözetildiğinde, mülkiyet olgusu doğuracak şekilde hüküm kurulması isabetsiz, davalı tarafın temyiz itirazları bu nedenlerle yerinde ise de, yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden, hüküm yerinin ikinci fıkrasından “….mülkiyetinin…” sözünün çıkarılmasına, hükmün düzeltilen bu şekli ile ONANMASINA, hüküm düzeltilerek onandığından harç alınmasına yer olmadığına, peşin ödenen 494,95 TL harcın istek halinde temyiz eden davalıya iadesine, 07.06.2011 gününde oybirliği ile karar verildi
