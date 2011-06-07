@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2011/5376 E. , 2011/6565 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Maden Nak. Oto. San. İth. İhr. Tic. Ltd. Şti. aleyhine 27/02/2006 gününde verilen dilekçe ile men'i müdahili ve maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 16/09/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili, duruşmasız olarak da davalı vekili taraflarından süresi içinde istenilmekle, daha önceden belirlenen 07/06/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacı Hazine vekili Avukat ......., ile karşı taraftan davalı şirket vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve temyiz eden davalı yararına takdir olunan 825,00 TL duruşma avukatlık ücretinin davacıya, aşağıda yazılı onama harcının da davalı şirkete yükletilmesine 07/06/2011 gününde oybirliğiyle karar verildi.
