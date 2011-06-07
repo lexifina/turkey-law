@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/1607 E. , 2011/2637 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 213 sayılı Yasanın 359/b-1,5237 sayılı TCK.nun 62.mad göre 15 ay hpc, hükmün açıklanmasının geri bırakılmasına yer olmadığına dair,
+
+24.12.2007 tarihli iddianame ile sanık hakkında 2002 ve 2003 takvim yıllarında zincirleme şekilde sahte fatura kullanmak suçlarından kamu davası açıldığı halde her takvim yılında işlendiği iddia olunan suçların ayrı ayrı atılı suçları oluşturacağı gözetilmeden, yüklenen suçları tek suç kabul edilip tek mahkumiyet kararı verilmesi ve birden ziyade faturanın kullanılması nedeniyle sanık hakkında zincirleme suç hükmünün uygulanmaması isabetsizlikleri aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin eksik soruşturma ve inceleme yapıldığına, delil takdir ve tayininde hata olduğuna suçun unsurlarının oluşmadığına, lehe hükümlerin uygulanmama gerekçesinin yerinde olmadığına ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine; ancak
+5237 sayılı TCK. uygulanarak tayin olunan hapis cezası süresince aynı yasanın 53. maddesi uyarınca hak yoksunluğuna da karar verilmesi gerektiği, hükümde yer almasa bile infaz sırasında uygulanacağı cihetle; 5237 sayılı yasa ile yapılan uygulamanın sonucu itibariyle aleyhe olduğu gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı ise de, yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 2. paragrafında yer alan “.. 5237 Sayılı Yasanın 62..” ibaresi yerine “765 sayılı TCK.nun 59,,” ibaresi 4. paragrafında yer alan “.. TCK’nın 50…” ibaresi yerine ise “..647 sayılı Yasanın 4.” ibaresi yazılmak suretiyle eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükmün tebliğnamedeki düşünceye uygun olarak DÜZELTİLEREK ONANMASINA, 07.06.2011 gününde oybirliği ile karar verildi.
