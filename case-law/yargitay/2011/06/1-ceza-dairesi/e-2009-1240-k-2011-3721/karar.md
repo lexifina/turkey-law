@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2009/1240 E. , 2011/3721 K.
+
+"İçtihat Metni"
+Kastın aşılması suretiyle ...'ın ölümüne sebebiyet vermekten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne, hakaretten CMK.nun 223/4 maddesi uyarınca ceza verilmesine yer olmadığına ilişkin (MANAVGAT) Ağır Ceza Mahkemesinden verilen 11.06.2008 gün ve 11/80 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, hakaret suçundan karşılıklı olması nedeniyle ceza verilmesine yer olmadığına karar verilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin yasal savunmaya, tahrikin derecesine vesaireye, katılanlar vekilinin suç vasfına, tahrik olmadığına, takdire vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 08.06.2011 gününde oybirliği ile karar verildi.
