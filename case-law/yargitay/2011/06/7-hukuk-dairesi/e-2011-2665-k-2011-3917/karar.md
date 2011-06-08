@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/2665 E. , 2011/3917 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün ONANMASINA ilişkin olarak daireden verilen 23.9.2010 gün ve 2009/7504-2010/5072 E.K. sayılı ilamın tashihi karar yoluyla incelenmesi davalı Hazine tarafından istenilmekle, dosya incelendi, gereği görüşüldü:
+Karar düzeltme nedeni olarak ileri sürülen yönler daire kararında gerekçesi gösterilmek suretiyle karşılanmıştır. Düzeltilmesi istenilen karar, dosya içeriğine, usul ve kanuna uygundur. Bu nedenlerle, yerinde olmayan Hukuk Usulü Muhakemeleri Kanununun 440.maddesi hükmüne uymayan davalı Hazine'nin sair karar düzeltme isteğinin REDDİNE,
+Ne var ki, kadastro hakimi infazı mümkün, doğru sicil oluşturmak zorundadır. Hüküm yerinde adlarına tescil kararı verilen davacıların payları belirlenmeden ve hüküm yerinde gösterilmeden, dava konusu 233 ada 83 parsel sayılı taşınmazın ... ve paydaşları adına iştirak halinde mülkiyet şeklinde tapuya tesciline karar verilmesi isabetsiz olup davalı Hazine'nin karar düzeltme isteminin kabulü ile Dairemizce verilen 23.9.2010 gün ve 2009/7504-2010/5072 E.K. sayılı ONAMA ilamının ORTADAN KALDIRILMASINA, yukarıda açıklanan gerekçelerle davalı Hazine'nin temyiz itirazlarının kabulü ile mahkeme hükmünün BOZULMASINA, 08.06.2011 gününde oybirliği ile karar verildi.
