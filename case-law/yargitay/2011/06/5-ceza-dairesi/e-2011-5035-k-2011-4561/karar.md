@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/5035 E. , 2011/4561 K.
+
+"İçtihat Metni"
+Zimmet suçlarından sanıklar ... ve ...'ın yapılan yargılanmaları sonunda; sanıkların atılı suçtan mahkümiyetlerine ve sanık ...'ın ayrıca birleştirilen kamu davasına konu zimmet suçundan dolayı beraetine dair, Seydişehir Ağır Ceza Mahkemesinden verilen 17.11.2005 gün ve 2000/218 Esas, 2005/176 Karar sayılı hükümlerin süresi içinde Yargıtay'ca incelenmesi sanıklar müdafiileri ve müşteki hazine vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+26.03.2001 gün ve 2001/146 Esas sayılı iddianame ile açılıp birleştirilen kamu davasına konu zimmet suçundan dolayı sanık ... hakkında kurulan beraet hükmünün müşteki hazine vekili tarafından 07.01.2011 tarihli dilekçe ile temyiz edilmesine karşın, Yargıtay C.Başsavcılığının 29.11.2006 tarihli tebliğnamesinde bu hususta görüş bildirilmediği anlaşılmakla, sözü edilen noksanlığın ikmali ile iade edilmek üzere incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 08.06.2011 tarihinde oybirliğiyle karar verildi.
