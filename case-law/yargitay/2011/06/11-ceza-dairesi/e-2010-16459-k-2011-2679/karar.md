@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/16459 E. , 2011/2679 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bilişim suçu
+HÜKÜM : 765 Sayılı TCK.nun 525/b-2 mad.ce 2 yıl H.C. ve 343 YTL A.P.C.
+
+Şikayetçiye ait internet bankacılığı şifre bilgilerini ele geçirip, bu şifreleri kullanarak onun hesabından kendi hesabına farklı tarihlerde para aktarıp çektiğinin belirlenmesi karşısında; sanık hakkında teselsül (zincirleme) suç hükümleri ile sanığın mevcut adli sicil kaydından tekerrüre esas sabıkası olduğu gözetilmeyerek tekerrür hükümlerinin uygulanmaması ve temel para cezasının 440,00 TL yerine 343,00 TL olarak eksik tayini isabetsizlikleri, sanık aleyhine temyiz bulunmadığından; uygulanan 765 sayılı TCK nun 525/b-2 maddesinin 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Yasanın 142/2-e maddesine göre açıkça sanık lehine olduğunun anlaşılması karşısında 5252 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 9/3. maddesi uyarınca bozma yapılmamıştır.
+Daha önce kasıtlı bir suçtan mahkumiyeti bulunması nedeniyle 5728 Sayılı Yasa ile değişik CMK.nun 231. maddesinin uygulanması olanağı bulunmayan sanık hakkında toplanan deliller karar yerinde incelenip, suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı arttırıcı ve azaltıcı sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, lehe yasa belirlenerek sonucuna göre hüküm kurulmuş ve incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin; cezada indirim yapılması ve ertelenmesi gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 08.06.2011 gününde oybirliğiyle karar verildi.
