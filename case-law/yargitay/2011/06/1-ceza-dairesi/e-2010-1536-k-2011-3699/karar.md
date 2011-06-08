@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/1536 E. , 2011/3699 K.
+
+"İçtihat Metni"
+...'ı kasten öldürmeye teşebbüsten sanık ...'un yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ÜSKÜDAR) Birinci Ağır Ceza Mahkemesinden verilen 19.08.2009 gün ve 5/251 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Temyiz kapsamına göre, sanığın katılan ...'yi kasten öldürmeye teşebbüs suçundan kurulan hükme hasren yapılan incelemede;
+1- Sanığın, katılanı bıçakla, batın ve bacak bölgelerinden toplam beş isabetle, karaciğer, pankreas ve aort yaralanması nedeniyle yaşamsal tehlike geçirecek nitelikte yaraladığı olayda, katılandaki zararın ağırlığı dikkate alındığında, teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK.nun 35 maddesinin uygulanması sırasında alt ve üst sınırlar arasında makul bir ceza tayin edilmesi gerekirken, yazılı şekilde 10 yıl hapis cezası verilmesi suretiyle eksik ceza tayini, aleyhe temyiz olmadığında bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, takdir ve tahrike ilişkin cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmediğinden, sanık müdafiinin suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 08.06.2011 gününde oybirliği ile karar verildi.
