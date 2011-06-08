@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/6214 E. , 2011/3885 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 115 ada 87 parsel sayılı 693,24 m2 yüzölçümündeki taşınmaz satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak eşit paylarla ... oğlu 1985 doğumlu ... ve ...adlarına tespit edilmiştir. Davacı ... oğlu 1970 doğumlu ... tutanağın malik hanesi bölümünde baba adının hatalı olarak "..." olarak yazıldığını öne sürerek ve baba adının "..." olarak düzeltilmesi istemiyle dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın eşit paylarla ... oğlu 1970 doğumlu ... ile ... oğlu ...adlarına tapuya tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 08.06.2011 tarihinde oybirliğiyle karar verildi.
