@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/12339 E. , 2011/7665 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalıdan muhtelif araç parçaları satın alıp aracına taktırdığını, ancak parçaların müvekkilinin aracının motoruna zarar verdiğini, müvekkilinin 6.250.00.-YTL parça ve işçilik masrafı vererek aracını tamir ettirdiğini ileri sürerek bu bedelin 29.09.2004 tarihinden itibaren reeskont faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının süresinde ayıp ihbarında bulunmadığını, davacıya satılan parçaların ayıplı olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece 12.07.2009 tarihli bilirkişi raporu doğrultusunda davacının aracında meydana gelen ilk arızadan sonra onarım için davalıdan parça aldığı, davacının aracının motorunun kapak, conta ve subap kılavuzlarının ısıl zorlanmaya maruz kalmadıkları, buna rağmen subabın uzaması ile çarpma ve kırılma meydana geldiği, ikinci arızanın ise subapların ısıl zorlanması sonucunda meydana gelen genleşmeden kaynaklanabileceği sonucuna varıldığı, ikinci onarım masrafı olun 1.010.TL'den davalının sorumlu olduğu, subap dışındaki parçaların davacı tarafından kullanılmasına rağmen herhangi bir sorun çıkarılmadığı gerekçesiyle davanın kısmen kabulüne, 1.010.00.-TL’nin 24.09.2004 tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 08.06.2011 gününde oybirliğiyle karar verildi.
