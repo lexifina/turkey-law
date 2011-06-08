@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/203 E. , 2011/3702 K.
+
+"İçtihat Metni"
+...'u kasten öldürmekten, çocuk yaştaki ...'u kasten öldürmeye teşebbüsten, silahla tehditten ve izinsiz silah taşımaktan sanık ...'nin yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 31.03.2010 gün ve 298/96 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'in kasten insan öldürmek, kasten insan öldürmeye teşebbüs, tehdit ve 6136 sayılı Kanuna Muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdir ve tahrike ilişkin cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmediğinden, katılanlar ..., .... ve..... vekilinin suç vasfına, tahrike vesaireye, sanık müdafiinin suç vasfına, eksik incelemeye, tahrikte indirim oranına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 08.06.2011 gününde oybirliği ile karar verildi.
