@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/256 E. , 2011/3686 K.
+
+"İçtihat Metni"
+...'ı kasten öldürmekten ve hırsızlıktan sanıklar ... ile ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (AFYONKARAHİSAR) Birinci Ağır Ceza Mahkemesinden verilen 21.01.2010 gün ve 68/8 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii ile müdahil vekili taraflarından istenilmiş, sanık ... duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık ... hakkında duruşmalı, diğer sanık ... ile müdahilin temyizleri üzerine incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin temyiz dilekçesinde ve duruşmada sübuta, eksik incelemeye vesaireye, sanık ... müdafiinin bir nedene dayanmayan, katılan vekilinin suç vasfına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), hükmolunan ceza miktarı ve tutuklulukta geçen süreye göre tahliye taleplerinin reddine, 08.06.2011 gününde oybirliği ile karar verildi.
+08.06.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ... Eriş'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukatlar ... ve ... ’ın yokluklarında 09.06.2011 gününde usulen ve açık olarak anlatıldı.
