@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/8469 E. , 2011/3695 K.
+
+"İçtihat Metni"
+...'u kasten öldürmeye teşebbüsten sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (MUĞLA) Birinci Ağır Ceza Mahkemesinden verilen 03/03/2009 gün ve 339/43 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1) Sanığın katılanı bıçakla, batın, göğüs, sırt ve el bölgelerinden toplam dokuz isabetle, batındaki iki yarının kolon ve barsak perforasyonuna neden olması nedeniyle ayrı ayrı yaşamsal tehlike geçirecek nitelikte yaraladığı olayda, katılandaki zararın ağırlığı dikkate alındığında, teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK.nun 35.maddesinin uygulanması sırasında üst sınırdan bir ceza tayin edilmesi gerekirken, yazılı şekilde 12 yıl hapis cezası verilmesi suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmediğinden, sanık ve müdafiinin suç vasfına, teşebbüs uygulamasında cezanın teşdiden tayininin yersizliğine, tahrike vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 08/06/2011 gününde oybirliği ile karar verildi.
