@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/3283 E. , 2011/7006 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... Köyü 129 ada 262 parsel sayılı 582,72 m² yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle arsa niteliğiyle davalı gerçek kişi adına tesbit edilmiştir. Davacı Hazine, taşınmazın kayıp ve yitik kişilerden Hazineye kalan devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla ... Kadastro mahkemesine dava açmış ancak askı ilan süresi içinde dava açılmadığı gerekçesiyle ... kadastro mahkemesince verilen görevsizlik kararı üzerine davacı yanın başvurusu ile dosya Sulh Hukuk Mahkemesine gönderilmiş, Orman Yönetimi ise orman savı ile davaya katılmıştır. Mahkemece, davacı Hazinenin davasının reddine, katılan davacı ... yönetiminin davasının kabulüne ve dava konusu ... ili, ... ilçesi, ... köyü, 129 ada 262 parsel sayılı taşınmazın tapu kaydının iptali ile orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davacı hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, devletin hüküm ve tasarrufu altında olan yer ve orman iddiasına dayalı tapu iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 3402 sayılı Yasanın 4. maddesi hükmüne göre yapılarak 27/08/2008 ila 25/09/2008 tarihleri arasında sonuçları ilan edilerek kesinleşmiş ve çekişmeli parsel orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın ibreli ağaç rumuzlu bölmede, orman sayılan yerlerden olduğu anlaşıldığına ve Hazinenin dayandığı tapu kaydının kaya, kaya, Cebel ve Kayalık sınırlı olup her yere uyabilecek nitelikte kayıt olduğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince harç alınmasına yer olmadığına 08/06/2011 gününde oybirliği ile karar verildi.
