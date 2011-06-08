@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2008/15590 E. , 2011/4548 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+SUÇ : 6136 sayılı Yasaya aykırılık, genel güvenliği tehlikeye sokacak şekilde silahla ateş etme, kasten yaralama, görevli memura direnme ve suç eşyasını gizleme
+HÜKÜM : Sanık ...'ın genel güvenliği tehlikeye sokacak şekilde silahla ateş etme, 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından; sanık ...'in suç eşyasını gizleme suçundan; sanık ...'nın 6136 sayılı Yasaya aykırılık, kasten yaralama ve görevli memura direnme suçlarından hükümlülüklerine ve müsadereye; sanıklar ... ve ...'e verilen cezaların ertelenmesine
+Gereği görüşülüp düşünüldü:
+
+5237 sayılı Türk Ceza Kanununun 7, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanıklara yüklenen suçların yasa maddesinde öngörülen cezaların türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafiilerinin temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA), ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve CMK.nun 223. maddeleri
+gözetilerek (DÜŞÜRÜLMESİNE), Sakarya adli emanetinin 2003/940 sırasında kayıtlı, sanık ...'ya ait zati demirbaş silah olan ...marka N 8518 seri numaralı tabanca ile eklerinin gereğinin takdir ve ifası için yönetime teslimine, aynı sırada kayıtlı ruhsatsız 133628 seri numaralı tabancanın 765 sayılı TCK.nun 36/2. madde ve fıkrası uyarınca müsaderesine, yine aynı sırada kayıtlı polis tanıtma kartı ve polis sireninin ise sahibi ...'ya iadesine, 08.06.2011 gününde oybirliğiyle karar verildi.
