@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/2983 E. , 2011/2674 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCY 204/1, 62.md.leri uyarınca 1 yıl 8 ay hapis cezası
+
+Hükmün Yargıtay 6.Ceza Dairesinin 07.10.2004 gün 1168-10780 sayılı düzelterek onama kararı ile kesinleşmesinden sonra 29.05.2006 günlü ilk uyarlama kararının hükümlüye usulüne uygun olarak tebliğine rağmen temyiz edilmeyerek kesinleşmesi ve aynı konuda iki kez uyarlama kararı verilemeyeceğinden, hükümlünün 23.11.2009 tarihli dilekçesi ile 5271 sayılı CMK.nun 231.maddesi gereğince mahsusen "hükmün açıklanmasının geri bırakılması" talebine ilişkin verilen 30.06.2010 günlü 2.uyarlama kararının da yok hükmünde olması nedeniyle temyiz olanağı bulunmadığından, hükümlünün 5271 sayılı CMK.nun 231.maddesi gereğince "hükmün açıklanmasının geri bırakılması" talebinin reddine ilişkin hüküm ise temyiz yasa yoluna tabi olmayıp, itiraza tabi olduğundan, hükümlü müdafii ve katılan vekilinin vaki temyiz istemlerinin 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 317.maddesi uyarınca ayrı ayrı REDDİNE, 5271 sayılı CMK.nun 264.maddesi gereğince sanık müdafiinin temyiz dilekçesinin, itiraz dilekçesi olarak kabulüyle merciince incelenmek üzere dosyanın mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08.06.2011 gününde oybirliğiyle karar verildi.
