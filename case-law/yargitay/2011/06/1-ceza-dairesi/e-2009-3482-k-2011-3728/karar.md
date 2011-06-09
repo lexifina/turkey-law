@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/3482 E. , 2011/3728 K.
+
+"İçtihat Metni"
+...'yı kasten öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 17/11/2008 gün ve 61/312 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1) Sanığın, mağduru av tüfeği ile yakın mesafeden sağ gözde ekimoz ve hiperemi, retinada yırtık, sağda retroorbitale neden olur, sağ temporal bölgede, sağ dış kulakta ve burunda, frontal bölgede alında ve saçlı deri içinde, sağ ve sol meme üzerinde saçma isabetine bağlı yaralar oluşturur şekilde yaraladığı olayda, meydana gelen zararın ağırlığı dikkate alınarak teşebbüs nedeniyle 9-15 yıl arasında hapis cezası öngören 5237 sayılı TCK. nun 35. maddesi uygulamasında alt ve üst sınırlar arasında makul bir ceza tayini yerine, yazılı şekilde 10 yıl cezaya hükmedilerek eksik ceza verilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin sübuta, haksız tahrikin varlığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 09/06/2011 gününde oybirliği ile karar verildi.
