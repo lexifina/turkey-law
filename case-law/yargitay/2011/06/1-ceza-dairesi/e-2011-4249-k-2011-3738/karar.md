@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/4249 E. , 2011/3738 K.
+
+"İçtihat Metni"
+Adam öldürmeye teşebbüs suçundan sanık Hacı ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1-j, 35, 31/3, 62 maddeleri gereğince hükümlülüğüne dair (ADIYAMAN) Birinci Ağır Ceza Mahkemesinden verilen 11.01.2011 gün ve 87/5 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 sayılı TCK’nun 450/10, 61, 55/3, 59/2, 31, 33. Maddeleri gereğince kurulup, Yargıtay 1.Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK’nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu kurulan hükümde düzeltme nedeni dışında isabetsizlik görülmediğinden, hükümlü müdafiinin suç vasfına, tahrike vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Hükümlünün suç tarihinde 15-18 yaş aralığında olup, 18 yaşını doldurmadığı görüldüğünden, hakkında 5237 sayılı TCK’nun 53/4. Maddesi uyarınca kasten işlemiş olduğu suçtan dolayı hapis cezasının mahkumiyetinin kanuni sonucu olarak belli hakları kullanmaktan yoksun bırakılma hükümlerinin uygulanamayacağının gözetilmemesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden CMUK’nun 322. Maddesinin verdiği yetkiye dayanılarak;
+Hüküm fıkrasında yer alan TCK’nun 53. Maddesinin uygulanmasına ilişkin ibarenin hüküm fıkrasından çıkartılmak suretiyle; DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 09.06.2011 gününde oybirliği ile karar verildi.
