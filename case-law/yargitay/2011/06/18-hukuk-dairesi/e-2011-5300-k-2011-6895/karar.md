@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/5300 E. , 2011/6895 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, irtifak kamulaştırma bedelinin tespiti ve taşınmaz malın irtifak hakkının idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Geri çevirme sonrası Belediye Başkanlığından gelen 07.02.2011 gün ve 93 sayılı yazıda, dava konusu taşınmazın imar planı ve mücevir alan içinde kaldığı, yol, su, elektrik ve çöp toplama gibi hizmetlerden kısmen faydalandığı, etrafında seyrek yapılaşma bulunduğu, kanalizasyon tamamlanmadığından foseptik çukurların kullanıldığı, yerleşim alanına 1800-2100 metre mesafede bulunduğu belirtilmiş; ancak dava tarihi itibarıyla imar planı içinde olup olmadığı, imar planında ise içinde bulunduğu imar planının türü ve ölçeği hangi belediye hizmetlerinden ne ölçüde yararlandığı açıklanmamıştır.
+Dava konusu taşınmazın dava tarihi itibarıyla imar planı içinde olup olmadığı, imar planı içinde ise tarihi, ölçeği ve türü (nazım-uygulama), belediye ve diğer altyapı hizmetlerinden, (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi) yararlanma durumu, etrafının meskun olup olmadığı, nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, beldenin gelişme istikametinde bulunup bulunmadığı Belediye Başkanlığından sorularak alınacak cevap yazılarının dosyaya konulmasından ve tüm bu hususların yerine getirildiğinin mahkeme hakimince denetlenmesinden sonra dosyanın temyiz incelmesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09.06.2011 gününde oybirliğiyle karar verildi.
