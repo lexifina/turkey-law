@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/5473 E. , 2011/3923 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava ve temyize konu 133 ada 74 parsel sayılı taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... miras yolu ile gelen hakka dayanarak dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın tespitinin iptali ile mirasbırakan ... ... mirasçıları adına payları oranında tapuya tesciline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dava konusu 133 ada 74 parsel sayılı taşınmazın davacının babası ... ...'dan kaldığı, ... terekesinin yöntemine uygun paylaşılmadığı, mahkemece yapılan keşif, uygulama, toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın kabulüne karar verilmesinde bir isabetsizlik bulunmadığından davalı ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6.85 TL temyiz harcının davalıdan alınmasına, 09.06.2011 gününde oybirliği ile karar verildi.
