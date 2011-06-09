@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2010/13518 E. , 2011/7694 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılardan Şeker Faktoring Hizmt . A.Ş vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili ile davalılardan ... Makine Sanayi A.Ş arasında bayilik ilişkisi bulunduğunu müvekkilinin davalıya, davalının vereceği traktörler için avans çekleri verdiğini anılan davalının traktörleri vermediği gibi çeki de davalı faktoring şirketine ciro ettiğini bu çeklerden 28.5.2008 tarihli 50.000.00 TL'lik çekin faktoring şirketine temlik edildiğini müvekkilinin ...ye karşı ileri sürebileceği defileri temlik alan faktoring şirketine karşı da ileri sürebileceğini belirterek çekle borçlu olmadığının tespitini ve tazminata hükmedilmesini talep ve dava etmiştir.
+Davalı ...davaya cevap vermemiştir.
+Davalı ... Faktoring hizmetleri A.Ş vekili müvekkili ile davalı ...arasında Genel faktoring sözleşmesi imzalandığını çekin davalı ...tarafından borcun tasfiyesi amacı ile müvekkiline tevdi edildiğini iyiniyetli hamil olduklarını belirterek davanın reddini istemiştir.
+Mahkemece yapılan yargılama ve alınan bilirkişi raporuna göre faktoring şirketlerinin kambiyo senedine dayalı olsa bile bir mal veya hizmet satışından doğmuş veya doğacak fatura veya benzeri belgelerle tevsik edilmeyen alacakları satın alıp tahsilini üstlenemeyecekleri davacı keşidecinin lehtara karşı ileri sürebileceği şahsi defileri davalı faktoring şirketine karşı da ileri sürebileceği davacının diğer davalıya borcu olmadığı anlaşıldığından takibin iptaline, davacının çekten dolayı borçlu olmadığının tespitine karar verilmiş hüküm davalı ... Faktoring Şirketi vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ... Faktoring A.Ş vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 9.6.2011 gününde oybirliğiyle karar verildi.
