@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/2563 E. , 2011/4592 K.
+
+"İçtihat Metni"
+Görevi kötüye kullanma suçundan hükümlü ... hakkında 5237 sayılı TCK.nun uygulanıp uygulanmayacağı ile ilgili olarak, Ankara 2. Ağır Ceza Mahkemesinden verilen 06.10.2009 gün ve 2003/296 Esas, 2005/42 Ek Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra 19.12.2010 tarihinde yürürlüğe giren 6086 sayılı Yasanın 1. maddesi ile TCY.nın 257/1-2 madde-fıkralarında yer alan "kazanç" sözcüğünün "menfaat" olarak değiştirilmesi ve bu fıkralarda öngörülen cezaların alt ve üst sınırlarının da indirilmesi karşısında TCY.nın 7/2. maddesindeki "suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü gözetilerek, sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş ve hükümlü müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, esası incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi hükmü de nazara alınarak CMUK.nun 321. maddesi uyarınca BOZULMASINA, 09.06.2011 tarihinde oybirliğiyle karar verildi.
