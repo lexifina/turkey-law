@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/4613 E. , 2011/3744 K.
+
+"İçtihat Metni"
+...'i kasten öldürmekten, ...'i kasten yaralamaktan ve konut dokunulmazlığını ihlal suçlarından sanık ...'in bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (BAKIRKÖY) Üçüncü Ağır Ceza Mahkemesinden verilen 27.05.2010 gün ve 118/180 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+"Kasten öldürme", "kasten yaralama" ve "konut dokunulmazlığını ihlal" suçlarından sanık ...'in hükümlülüğüne ilişkin Bakırköy 3. Ağır Ceza Mahkemesince verilen 27.05.2010 gün ve 118/180 sayılı hükmün temyizen incelenmesi sonucu verilen Dairemizin 22.03.2011 gün ve 2010/762-1712 sayılı ilamında, "konut dokunulmazlığını ihlal" suçu yerine, maddi hata sonucu önceden kesinleşmiş olan "genel güvenliğini kasten tehlikeye sokulması" suçunun yazıldığı anlaşılmakla, 5320 sayılı Kanunun 8. Maddesinin verdiği yetkiye dayanılarak, "genel güvenliğin kasten tehlikeye sokulması" ibaresinin çıkartılarak, yerine "konut dokunulmazlığını ihlal" ibaresinin yazılmasına, karardaki maddi hatanın bu şekilde DÜZELTİLMESİNE, sair yönlerin aynen korunmasına 09.06.2011 gününde oybirliği ile karar verildi.
