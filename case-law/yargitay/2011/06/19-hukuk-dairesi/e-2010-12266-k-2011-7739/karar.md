@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/12266 E. , 2011/7739 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin tıbbi malzeme ticareti yaptığını ve davalı firmadan toplam tutarı 32.180,00 TL tutarında mal satın aldığını, müvekkilinin davalıya 25.000 TL nakit ödeyip, 2.612,00 TL tutarındaki malıda iade ettiğini ve bakiye 4.568.00 TL borcu kaldığını, bu borcunun da mal karşılığı ödemek üzere davalı ile görüşmeler devam ederken davalının yüksek bedel üzerinden takibe geçtiğini belirterek müvekkilinin davalıya olan borcunun 4.568,00 TL olduğunu, bu miktar üzerinde kalan tutar nedeni ile borçlu olmadığının tespiti ile %40 tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının ödeme yapıldığına ilişkin olarak sunduğu belgelerle müvekkilinin bir ilgisinin olmadığını, Karpat Medikal’le ilgili olduğunu, bu belgeleri kabul etmediklerini öne sürerek davanın reddi gerektiğini savunmuştur.
+Mahkemece yapılan yargılama sonunda, taraflar arasındaki ticari ilişki nedeni ile davacının davalıdan fatura karşılığı mal aldığını, davacının mal bedelini nakit ve mal iadesi şeklinde ödediğini iddia ettiği, davacının iddiasını ispat için davalıya yemin teklif ettiği, davalı asilin 29.06.2010 tarihli duruşmada usulüne yemin ettiği gerekçesi ile davanın reddi ile davalı yararına %40 tazminata karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 09.06.2011 gününde oybirliğiyle karar verildi.
