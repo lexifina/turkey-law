@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2010/16615 E. , 2011/2696 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık ve resmi nikah olmaksızın evlenmenin dini merasimini yaptırmak
+HÜKÜM : 1- Sanık ... Kapçak: 765 sayılı TCk.nun 503/1, 59/2, 72, 647 sayılı Yasanın 4 maddeleri gereğince 2.362 YTL adli para cezası ile cezalandırılmasına ilişkin
+2- Sanık ...: 765 sayılı TCK.nun 503/1, 59/2, 72, 647 sayılı Yasanın 4 ve 5 maddeleri gereğince 2.362 YTL adli para cezası ile cezalandırılmasına ilişkin
+
+5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca sanık ...’ya yüklenen “dolandırıcılık”, sanık ... Kapçak’a yüklenen “dolandırıcılık” ve “resmi nikâh olmaksızın evlenmenin dini merasimini yaptırmak” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi oldukları, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımlarının suçların işlendiği 14.11.2002 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkında anılan suçlardan açılan kamu davalarının gerçekleşen dava zamanaşımları nedeniyle 765 sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 09.06.2011 gününde oybirliğiyle karar verildi.
