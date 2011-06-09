@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4687 E. , 2011/4593 K.
+
+"İçtihat Metni"
+Çocukların kaçırılması ve alıkonulması suçlarından sanıklar ..., ... ve ...’un yapılan yargılanmaları sonunda; atılı suçlardan beraetlerine dair, Çubuk Sulh Ceza Mahkemesinden verilen 31.10.2007 gün ve 2007/231 Esas, 2007/358 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi katılanlar vekili tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+İddianame içeriğine, sevke, temyizin kapsamına, dosyanın tebligat eksikliğinin ikmali için Yüksek 2. Ceza Dairesi tarafından tevdi kararı verilmesi üzerine noksanlığın giderilerek sehven Dairemize gönderildiğinin anlaşılmasına ve Yargıtay Kanununun 14. maddesine göre temyiz incelemesi yapma görevi Yüksek 2. Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 09.06.2011 tarihinde oybirliğiyle karar verildi.
