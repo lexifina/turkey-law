@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/3411 E. , 2011/6985 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili dava dilekçesinde, müvekkilinin 31.12.1958 olan doğum tarihinin ay ve gün saklı kalmak kaydıyla 1952 olarak değiştirilmesini istemiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, 09.06.2011 gününde oybirliğiyle karar verildi.
