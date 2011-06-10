@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4222 E. , 2011/4617 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve dolandırıcılık suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 14. Ağır Ceza Mahkemesiyle, Büyükçekmece 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, dolandırıcılık suçunun kamu kurumu olan İcra Müdürlüğünün araç olarak kullanılması suretiyle işlenip işlenmediği hususunun tartışılmasının üst dereceli mahkemeye ait bulunmasına ve Büyükçekmece 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 14. Ağır Ceza Mahkemesinin 05.10.2010 gün ve 2010/360 E. 2010/212 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.06.2011 tarihinde oybirliğiyle karar verildi.
