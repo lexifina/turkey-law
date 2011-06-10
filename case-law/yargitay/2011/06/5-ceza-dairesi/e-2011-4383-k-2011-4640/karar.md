@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4383 E. , 2011/4640 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında, İzmir 2. Ağır Ceza Mahkemesiyle, ... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 1.Asliye Ceza Mahkemesinin görevsizlik kararına yapılan itirazı inceleyen İzmir 2. Ağır Ceza Mahkemesinin itirazı yerinde bularak kararın kaldırılmasına karar verdiği, İzmir’de birden fazla Ağır Ceza Mahkemesi bulunduğu, bu kararın kanun yararına bozma yoluyla usulen kaldırılmadığı müddetçe bağlayıcı ve CMK.nun 271/4. maddesi uyarınca kesin olduğu, bu itibarla ortada çözümü gereken görev uyuşmazlığının doğmadığı anlaşıldığından incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.06.2011 tarihinde oybirliğiyle karar verildi.
