@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/6704 E. , 2011/4606 K.
+
+"İçtihat Metni"
+Uyuşturucu veya uyarıcı madde imal ve ticareti suçundan sanık ...'nin yargılanması sırasında; ... 2. Ağır Ceza Mahkemesiyle, İstanbul 13. Ağır Ceza Mahkemesi (CMK.nun 250. maddesiyle görevli) arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden ... 2. Ağır Ceza Mahkemesinin 2009/84 Esas sayılı dava dosyası ile İstanbul 13. Ağır Ceza Mahkemesinin (CMK.nun 250. maddesiyle görevli) 2008/262 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın İstanbul 13. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10.06.2011 tarihinde oybirliğiyle karar verildi.
