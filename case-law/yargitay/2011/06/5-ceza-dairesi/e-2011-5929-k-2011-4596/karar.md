@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/5929 E. , 2011/4596 K.
+
+"İçtihat Metni"
+... İnşaat Hafriyat San. ve Tic. Ltd. Şirketi vekilinin idari para cezasına yaptığı itiraz üzerine Çorlu 1. Sulh Ceza Mahkemesiyle ... 2. Sulh Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... 2. Sulh Ceza Mahkemesi tarafından 05.05.2010 günlü ve 2010/362 Değişik İş sayılı yetkisizlik kararı ile dosyanın Çorlu Sulh Ceza Mahkemesine gönderildiği, Çorlu 1. Sulh Ceza Mahkemesince ise 28.09.2010 günlü ve 2010/631 Değişik İş sayılı yetkisizlik kararıyla Çatalca Sulh Ceza Mahkemesinin yetkili olduğuna karar verilerek dosyanın yetki uyuşmazlığının çözümü için dairemize gönderildiği, bu durumda iki mahkeme arasında oluşmuş ve çözümü gereken bir yetki uyuşmazlığının bulunmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesinin temini için Yargıtay C.Başsavcılığına TEVDİİNE, 10.06.2011 tarihinde oybirliğiyle karar verildi.
