@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/7152 E. , 2011/4646 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma suçundan sanıklar ... ve ...’nın yapılan yargılanmaları sonunda; atılı suçtan mahkümiyetlerine ve hükümlerin açıklanmasının geri bırakılmasına dair, Kahramanmaraş 1. Asliye Ceza Mahkemesinden verilen 19.03.2009 gün ve 2007/666 Esas, 2009/212 sayılı Kararın Yargıtay’ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Müsadereye ilişkin kararın asıl karara bağlı güvenlik tedbiri mahiyetinde olduğu ve bu karar yönünden de hükmün açıklanmasının geri bırakılmasına karar verildiği kabul edilerek yapılan incelemede;
+Sanıklar hakkında verilen mahkümiyet hükümlerinin açıklanmasının geri bırakılmasına dair kararların CMK.nun 231/12. maddesi uyarınca itirazı kabil olup temyizi mümkün bulunmadığı cihetle CMK.nun 264. maddesi hükmü de gözetilerek, sanıklar müdafiileri tarafından verilen temyiz dilekçelerinin itiraz mahiyetinde kabulü ile merciince değerlendirilmesi için incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.06.2011 tarihinde oybirliğiyle karar verildi.
