@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/5397 E. , 2011/4011 K.
+
+"İçtihat Metni"
+Dava konusu taşınmazın bulunduğu kadastro çalışma alanı içerisinde davacı ... adına kayıtsız ve belgesizden taşınmaz mal tespit ya da tescil edilip edilmediği Tapu Sicil Müdürlüğü, Kadastro Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden ayrı ayrı sorulup varsa tespit tutanaklarının onaylı örneklerinin Tapu Sicil ve Kadastro Müdürlüğünden, tescil dosyasının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.06.2011 gününde oybirliği ile karar verildi.
