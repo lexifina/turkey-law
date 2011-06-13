@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2010/2639 E. , 2011/3783 K.
+
+"İçtihat Metni"
+...'yı kasten öldürmekten, ...'ı kasten yaralamaktan sanık ..., ...'ı kasten yaralamaktan sanık ...'ın yapılan yargılanmaları sonunda: hükümlülüklerine, ...'yı kasten yaralamaktan sanıklar ... ile ... hakkında 5237 sayılı TCK.nun 73/4 maddesi gereğince kamu davasının düşürülmesine ilişkin (KAYSERİ) İkinci Ağır Ceza Mahkemesinden verilen 27/08/2009 gün ve 122/250 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1-Sanıklar... ve...'nin, mağdur ...'yı yaralama suçları yönünden;
+Sanıklara verilen doğrudan para cezasına ilişkin mahkumiyet kararları, CMUK.nun 305/1 maddesi gereğince kesin nitelikte olup, temyizi mümkün olmadığından, sanıklar müdafiilerinin suçun vasfına yönelik olmayan temyiz taleplerinin CMUK.nun 317 maddesi uyarınca reddine karar verilmiştir.
+2-Toplanan deliller karar yerinde incelenip, sanık ...'nin kasten insan öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ilişen cezayı azaltıcı sebebinin derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, sanıklar... ve... hakkında açılan davaların şikayet bulunmaması nedeniyle düşürülmesine karar verilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin bir sebebe dayanmayan, katılanlar ... ve ...vekillerinin eksik incelemeye, haksız tahrike, sanıklar... ve...'in öldürme suçundan cezalandırılmaları gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), hükmolunan ceza miktarı ve tutuklulukta geçen süre gözönüne alınarak sanık ...'nin tahliye talebinin reddine, 13/06/2011 gününde oybirliği ile karar verildi.
