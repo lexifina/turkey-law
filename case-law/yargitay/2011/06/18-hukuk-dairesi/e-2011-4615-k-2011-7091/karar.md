@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/4615 E. , 2011/7091 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... vd. aralarındaki eğitim ve öğretim giderinin tahsili davasına dair ... 24.Asliye Hukuk Mahkemesinden verilen 04.05.2010 günlü ve 2009/136-2010/118 sayılı hükmün onanması hakkında Dairece verilen 15.02.2011 günlü ve 2011/13-2011/1875 sayılı ilama karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairemizin onama kararından sonra 30.06.2010 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 6000 sayılı Askeri Mahkemeler Kuruluşu ve Yargılama Usulü Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un 12. ve 13. maddeleriyle 5401 sayılı Yasaya eklenen hükümlerinin somut olayda değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmesi gerekeceğinden davacı vekilinin karar düzeltme isteminin kabulüne, Dairemizin, 15.02.2011 günlü ve 2011/13-2011/1875 sayılı onama kararının kaldırılmasına, yerel mahkeme kararının yukarıda açıklanan nedenler doğrultusunda BOZULMASINA, 13.06.2011 gününde oybirliğiyle karar verildi.
