@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2011/5467 E. , 2011/7098 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada Ankara 2. Asliye Ticaret Mahkemesi’nce verilen 22.09.2010 tarih ve 2008/77 - 2010/497 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi .... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, dava dışı ...’un müvekkili ile yaptığı ticari işte ödemeyi çek ile yapacağını belirtmesi üzerine davalı bankadan bu şahsın muteber kişi olduğunun öğrenildiğini, bunun üzerine ... tarafından davalı bankanın 15.500 TL çekinin müvekkiline verildiğini, ancak çekin karşılığının çıkmadığını ve ... adına hareket eden şahısların davalıdan çek karnesi almış olduğunun tespit edildiğini, davalı bankanın gerekli araştırmaları yapmaksızın çek karnesi vermekle sorumlu olduğunu ileri sürerek, 15.500 TL’nin çekin ibraz tarihinden itibaren avans faizi ile tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin hesap müşterisinin talebi üzerine yasal mevzuat ve bankacılık uygulamalarının ön gördüğü şekilde, tüm belgelerin usulüne uygun ibrazı ve gerekli araştırmaların yapılması suretiyle çek karnesi verildiğini, sorumluluklarının bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, toplanan delillere ve benimsenen bilirkişi raporuna dayanılarak, davalı tarafından gerçek kimliğini kullanmayan ... adına ticari hesap açıldığı, 21 gün sonra çek karnesi verildiği, ticari faaliyetleri izlenmeden yeni kurulmuş firmaya çek hesabı açarak gerekli özeni göstermeyen davalının %70 oranında kusurlu olduğu, davacı firmanın ise ilk defa ticari ilişkide bulunduğu firma hakkında başkaca teminat almadan, ekonomik ve ticari durumunu öğrenmeden çeki kabul etmekle %30 oranında kusurlu bulunduğu gerekçesiyle, 10.850 TL’nin çekin ibraz tarihinden itibaren işleyecek avans faizi ile tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 483.35 TL temyiz ilam harcının temyiz edenden alınmasına, 13.06.2011 tarihinde oybirliğiyle karar verildi.
