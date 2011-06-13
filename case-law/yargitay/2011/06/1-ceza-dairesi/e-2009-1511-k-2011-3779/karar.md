@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2009/1511 E. , 2011/3779 K.
+
+"İçtihat Metni"
+...'i öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'un yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 24/07/2008 gün ve 142/304 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1) Sanık müdafiinin, sanık hakkında yağma suçundan verilen beraat kararına ilişkin gerekçeye yönelik olmayan temyizinde hukuki bir yararı bulunmadığından bu suçtan kurulan beraat kararına ilişkin temyiz isteminin, CMUK.nun 317.maddesi uyarınca reddine karar verilmiştir.
+2) Adli sicil kaydına ve dosyaya getirtilen onaylı ilam örneğine göre; sanık ...'nin ... 5. Asliye Ceza Mahkemesi’nin 05.10.2004 tarih 04/910-1310 sayılı sayılı ilamı ile 6136 sayılı Yasaya aykırılık suçundan aldığı 10 ay hapis cezasının suç tarihinden önce 31.03.2007 tarihinde yerine getirildiğinin anlaşılması karşısında sanık hakkında TCK.nun 58. madde hükmünün uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+3) Toplanan deliller karar yerinde incelenip, sanığın kasten öldürmeye teşebbüs ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin suç vasfına, yasal savunmaya yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 13/06/2011 gününde oybirliği ile karar verildi.
