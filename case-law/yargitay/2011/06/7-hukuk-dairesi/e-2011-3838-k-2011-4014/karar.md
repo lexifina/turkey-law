@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/3838 E. , 2011/4014 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 114 ada 39 parsel sayılı 11696,59 m² yüzölçümündeki taşınmaz miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı Hazine, dava konusu taşınmazın kamu malı niteliğinde mera olduğunu öne sürerek dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın mera olarak sınırlandırılmasına karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dava konusu taşınmazın kamu malı niteliğinde mera olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Dava konusu taşınmazın sınırında bulunan ve mera olarak sınırlandırılan komşu taşınmazlar arasında ayırıcı unsur olarak doğal ya da yapay bir sınır bulunmadığından davaya konu taşınmazın meraya elatılarak kazanıldığının kabulü gerekir.
+Mahkemece bu olgular dikkate alınarak yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığından davalı ...'in yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın temyiz eden davalıdan alınmasına, 13.06.2011 gününde oybirliği ile karar verildi.
