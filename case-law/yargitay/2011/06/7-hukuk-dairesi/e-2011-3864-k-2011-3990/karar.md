@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/3864 E. , 2011/3990 K.
+
+"İçtihat Metni"
+Kaçak elektrik kulanma bedelinden dolayı yapılan takibe itirazın iptali davasında davalı ... Tekstil San. Ve Tic.Ltd.Şti adına abone kaydı bulunup bulunmadığı varsa tasdikli bir suretinin ilgili yerden istenmesi, 22.06.2004 tarihli 163843 nolu zabıt varakasında adı geçen ... Tekstil San. ve Tic.Ltd.Şti.'ne ait 30.06.2004 tarih 2004/59203- nolu kayıt dökümünde aboneli, 5.11.2004 tarih 2004/91578-nolu kaçak kayıt dökümünde abonesiz olduğu belirtildiğinden varsa abone sözleşmelerinin istenerek çelişkinin giderilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 13.06.2011 gününde oybirliği ile karar verildi.
