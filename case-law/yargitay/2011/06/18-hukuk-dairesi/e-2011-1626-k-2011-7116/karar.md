@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/1626 E. , 2011/7116 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, eğitim ve öğretim giderinden kaynaklanan 8.204,67 TL. asıl alacak ile 43.398 TL. faiz alacağının faiz ve masraflarla birlikte davalı taraftan tahsili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Dava dilekçesi davalılardan ...’ün “... Köyü İlköğretim .../...” adresine, davalılardan ...’in ise “...İlköğretim .../...” adresine tebliğe çıkmış, iade edilmesi üzerine davalılardan ...’ün “... İlköğretim .../...”, davalılardan ...’in ise “... Mahallesi ... Sitesi 2.Kısım A 1 Blok Kat 1 ...” adresinde usulüne uygun olarak tebliğ edilmiş; karar ve temyiz dilekçesi ise muhatapların daha önce tebligat yapılamayan adreslerine tebliğe çıkmış ve iade edilmesi üzerine Tebligat Yasası’nın 35.maddesi uyarınca tebliğ edilmiştir.
+Tebligat Yasası’nın 35.maddesi uyarınca yapılan tebligatların geçerli olabilmesi muhatabın daha önce aynı adresinde usulüne uygun bir tebligat yapılması koşuluna bağlıdır. Adı geçen davalıların ilk adreslerine usulüne uygun bir tebligat yapılmadığından gerekçeli kararın ve davacı tarafın temyiz dilekçesinin usulüne uygun tebliğ edildiğinden de söz edilemez.
+Bu sebeple davalılardan ...’ün “... İlköğretim .../...”, davalılardan ...’in ise “... Mahallesi ... Sitesi 2.Kısım A 1 Blok Kat 1 ...” adresine gerekçeli kararın ve davacı tarafın temyiz dilekçesinin tebliğe çıkartılarak, tebliğ edilememesi halinde yine bu adreslere Tebligat Yasası’nın 35.maddesi uyarınca tebligatın yapılıp temyiz ve cevap sürelerinin de beklenmesinden sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 13.06.2011 gününde oybirliğiyle karar verildi.
