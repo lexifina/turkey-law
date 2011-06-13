@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2011/5720 E. , 2011/8211 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine, cezasının teciline dair,
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen sair itirazların reddine; Ancak
+1- 5237 Sayılı ... Ceza Kanununda nispi para cezalarının öngörülmeyip ... adli para cezasının öngörüldüğü, bu itibarla nispi para cezalarının tayininde emvalin miktarı ile 6831 sayılı Orman Kanunun 91/1-2. maddelerindeki para cezasının çarpımı sonucunda bulunan sonuç cezanın 1 YTL’nin altında kalıp 5335 sayılı Kanun ile ... Cumhuriyeti Devletinin Para Birimi Hakkındaki 5083 sayılı Kanunun 2. maddesinde yapılan değişiklik uyarınca 1 YTL’nin altında kalan para cezaları hesaba alınmayacağından para cezası tayininin usul ve yasaya aykırı bulunduğunun gözetilmemesi,
+2- 5320 Sayılı Yasanın 5347 Sayılı Yasa ile değişik geçici 1.maddesi gereğince yasanın yürürlüğe girdiği 01.....2005 tarihinden önce ceza mahkemelerinde açılmış bulunan davalardaki şahsi hak taleplerinin, görevsizlik kararı verilmeyerek bu mahkemelerce sonuçlandırılması gerektiği gözetilmeksizin yazılı şekilde
+Bozmayı gerektirmiş müdahil idarenin temyiz itirazları bu itibarla yerinde görüldüğünden bozma üzerine verilen hükmün bu sebepten dolayı BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden sanık hakkında 6831 Sayılı Yasanın 91/1 maddesi ile tayin olunan 440 TL Adli Para Cezası ile 91/3 maddesi ile tayin olunan 880 TL Adli Para Cezasının ve 765 Sayılı TCK nun 59.maddesi uyarınca tayin olunan 733TL Adli Para Cezası ile TCK nun72.maddesi uygulamasına ilişkin (5)no.lu bendin ve tazminata ilişkin (9)no.lu bendin hüküm fıkrasından çıkarılmaları, “26 TL ağaçlandırma giderinin ,500 TL nispi vekalet ücretinin sanıktan tahsili ile müdahil idareye verilmesine,hüküm tarihi itibariyle 17,15 nispi harcın sanıktan tahsiline”dair bendin de hüküm fıkrasına ilave edilmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 13.....2011günü oybirliğiyle karar verildi.
