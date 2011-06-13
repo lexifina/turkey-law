@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/3291 E. , 2011/3989 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, dernek üyesi davalının ödemediği aidat borçlarının tahsili için yapılan icra takibine karşı itirazın iptali istemine ilişkindir.
+Davacı tarafın temyizi, mahkemece reddine karar verilen 1335 TL'lik alacağa ilişkin mahkemenin temyiz isteminin kesinlik sınırı nedeniyle temyiz talebinin reddine yöneliktir. HUMK'un 427.maddesinde açıklanan yargı denetimine ilişkin kesinlik sınırı 4146 sayılı Yasa ile yapılan değişiklik sonucu 1430 TL'ye yükseltilmiştir. Temyize konu karar 23.09.2010 tarihinde ve anılan kanun yürürlük gününden sonra verildiğinden incelenmesi istenen hüküm 1430 TL olarak belirlenen kesinlik sınırı içinde kalmaktadır. Niteliği itibari ile kesin olan kararların temyiz edilmeleri halinde temyiz istemi hakkında yerel mahkemece red kararı verildiğinden verilen bu red kararında da bir isabetsizlik bulunmadığından mahkemece verilen temyiz isteminin reddi talebinin ONANMASINA, peşin alınan harcın mahusubu ile fazla alan 31,35 TL harcın istek halinde ilgilisine iadesine, 13.06.2011 gününde oybirliği ile karar verildi.
