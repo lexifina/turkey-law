@@ -1,0 +1,8 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/6640 E. , 2011/9204 K.
+
+"İçtihat Metni"
+
+... vekili avukat ... ...ile 1-... vekili avukat ... ..., 2-Toki vekili avukat ... aralarındaki dava hakkında ... 7. Tüketici Mahkemesinden verilen 6.7.2010 gün ve 352-345 sayılı hükmün Dairemizin 10.2.2011 tarih ve 12547-1831 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+K A R A R
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. Maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, 13.6.2011 gününde oybirliğiyle karar verildi.
