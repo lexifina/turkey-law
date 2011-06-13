@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/3291 E. , 2011/3797 K.
+
+"İçtihat Metni"
+
+Adam öldürmek ve izinsiz silah taşımak suçlarından sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak öldürmekten TCK.nun 81/1, 29/1, 62/1.maddeleri gereğince hükümlülüğüne, 6136 sayılı Yasaya muhalefetten uyarlama talebinin reddine dair (AFYONKARAHİSAR) Birinci Ağır Ceza Mahkemesinden verilen 09/11/2010 gün ve 207/267 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 sayılı TCK.nun 448, 51/1, 59, 31, 33, 6136 sayılı Yasa'nın 13/1 ve 765 sayılı TCK.nun 59. maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 sayılı Türk Ceza Yasası’nın 7/2 ve 5252 sayılı Türk Ceza Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddesi gereğince yeniden duruşma açılarak yapılan uyarlama sonucunda 6136 sayılı Yasaya aykırılık suçundan istemin reddine karar verilmesinde, kasten insan öldürme suçu yönünden ise kurulan hükümde, isabetsizlik görülmediğinden, hükümlü müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 13/06/2011 gününde oybirliği ile karar verildi.
