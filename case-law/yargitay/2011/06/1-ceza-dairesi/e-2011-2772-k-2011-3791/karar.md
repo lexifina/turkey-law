@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/2772 E. , 2011/3791 K.
+
+"İçtihat Metni"
+
+Adam öldürmek suçundan sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1-d, 29, 62 maddeleri gereğince hükümlülüğüne dair (ÇARŞAMBA) Ağır Ceza Mahkemesinden verilen 19.04.2010 gün ve 106/143 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 Sayılı TCK.nun 449/1, 51/1, 59/2, 31, 33. maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu bozmaya uyalarak kurulan hükümde düzeltme nedeni dışında kanuna aykırı cihet görülmediğinden, hükümlü müdafiinin sair temyiz itirazlarının reddiyle, uyarlama yargılaması sonucu kurulan hükümle, önceki hüküm tümüyle ortadan kalkacağından, yargılama gideri hususunda yeniden karar verilmesi gerektiği gözetilmeyerek 5271 sayılı CMK.nun 230. maddesine aykırı davranılması yasaya aykırı ise de, bu husus yeniden yargılanmayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasının ilgili kısmına “41,99 lira yargılama giderinin sanıktan tahsiline" ibaresinin eklenmesine karar verilmek suretiyle DÜZELTİLEN, resen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi ONANMASINA, 13.06.2011 gününde oybirliği ile karar verildi.
