@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/1330 E. , 2011/3764 K.
+
+"İçtihat Metni"
+Mala zarar verme ve izinsiz silah taşımaktan sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KOZAN) Ağır Ceza Mahkemesinden verilen 15.09.2009 gün ve 158/163 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’ın mala zarar verme ve 6136 sayılı Kanuna Muhalefet suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde nitelendirilmesinde bir isabetsizlik bulunmamış ise de; mala zarar verme ve izinsiz silah taşıma suçlarının öngörülen cezasının üst sınırına göre 765 Sayılı TCK.nun 102/4 ve 104/2. maddelerine göre belirlenen ve suçların işlendiği 02.09.2003 tarihinde işlemeye başlayan 7 yıl 6 aylık dava zamanaşımı süresinin temyiz incelemesinden önce 02.03.2011 tarihinde dolduğu anlaşıldığından, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmekle sanık hakkında kurulan hükümlerin BOZULMASINA, ancak bozma nedeni yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye istinaden, 765 sayılı TCK.nun 102/4, 104/2 ve CMK nun 223/8. maddeleri uyarınca sanık hakkında mala zarar verme ve izinsiz silah taşıma suçlarından açılan kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE, 13.06.2011 gününde oybirliğiyle karar verildi.
