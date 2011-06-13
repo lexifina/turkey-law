@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4344 E. , 2011/4688 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma, yaralama ve hakaret suçlarından sanıklar ... ve arkadaşlarının yargılanmaları sırasında; Zile Ağır Ceza Mahkemesiyle, Zile Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine Zile Ağır Ceza Mahkemesi kararındaki gerekçeye göre ve Zile Ağır Ceza Mahkemesinin itiraz üzerine verdiği 2010/626 D.İş sayılı kararın zımni görevsizlik niteliğinde olması sebebiyle yapılan incelemede yerinde görülmeyen Zile Asliye Ceza Mahkemesinin 22.07.2010 gün ve 2010/15 E. 2010/304 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13.06.2011 tarihinde oybirliğiyle karar verildi.
