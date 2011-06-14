@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2008/11744 E. , 2011/8010 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 1918 Sayılı Kanuna Muhalefet
+HÜKÜM : Zamanaşımı nedeniyle kamu davasının düşürülmesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+... Tekstil İnş. Gıda Tem. Hiz. Nak. Taah. San ve Tic. Ltd. Şti.'nin ortakları olan sanıklar ......ve ... ile bu şirketin beyanname ve kıymet bildirim formlarını imzalayan sanık ... hakkında anılan firmanın Tayland'dan ithal ettiği ve ... Gümrük Müdürlüğe tescilli 4165/20.05.1998, 5067/ 17.06.1998, 6265/23.07.1998 sayı ve tarihli gümrük giriş beyannamelerine ekli ithal faturalarında eşyaların Tayland Gümrüğüne çıkışta beyan edilen kıymeti ile Türkiye'ye girişte beyan edilen kıymeti arasında fark olduğu böylelikle sanıkların teşekkül halinde gerçeğe aykırı fatura kullanıp vergileri eksik ödedikleri iddıasıyla dava açılmış olup, mahkemece 1998 yılına ait emsal teşkil edecek ithalat beyannamelerinin araştırılıp, emsal ithalatları yapan kuruluşlardan yeterli derecede ve konuya ışık tutacak nitelikte fiyat listeleri ve bu konuda yapılan ithalatlarla ilgili fatura ve sair belgeler istenerek ayrıca bu kuruluşlardan seçilecek uzman bilirkişilere yeniden inceleme yaptırılmak suretiyle davaya konu eşyanın emsal ithalatlara kıyasla gerçek değerinin tespit ettirilmesi ile sanıkların olaydaki fonksiyonlarına göre hukuki durumlarının tayin ve takdiri gerekirken 1997 yılına ait emsal ithalat beyannamelerinin ilgili gümrük idarelerinin araştırılmak suretiyle ve yetersiz bilirkişi raporuna dayanılarak eksik soruşturma ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün BOZULMASINA, 14.06.2011 gününde oybirliğiyle karar verildi.
