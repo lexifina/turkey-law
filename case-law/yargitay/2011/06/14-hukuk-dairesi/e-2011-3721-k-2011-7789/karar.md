@@ -1,0 +1,8 @@
+(Kapatılan)14. Hukuk Dairesi 2011/3721 E. , 2011/7789 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 27.03.2002 gününde verilen dilekçe ile gayri menkul satış vaadi sözleşmesine dayalı tapu iptali ve tescil ile hacizlerin terkini birleşen 2002/534 E. Sayılı davada ise davacı ... A.Ş tarafından 18.11.2002 tarihli dilekçe ile davalı ... vd. aleyhine gayrimenkul satış vaadi sözleşmesinin muvazaalı olduğunun tespiti ve iptali ile şerhin terkini istenmesi üzerine yapılan muhakeme sonunda; asıl davanın reddine, davacı ... Bankası'nın birleşen davasının kabulüne dair verilen 18.05.2010 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi asıl dava davacısı ... ve duruşmasız temyizi davalı ... Daireleri vekili tarafından istenilmekle, tayin olunan 14.06.2011 günü için yapılan tebligat üzerine temyiz eden davacı vekili Av. ... ile karşı taraf birleşen dava davacısı vekili Av. ..., davalı ... vekili Av. ..., davalı ... Bankası vekili ..., davalı ... Varlık Yönetimi A.Ş vekili Av. ... ile davalı ... daireleri vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_K A R A R_
+Heyetçe incelenmesine gerek görülen;
+Temyize konu dava dosyası ile birleştirilen Korkuteli Asliye Hukuk Mahkemesinin 2009/408 Esas sayılı dosyanın evrak arasına konularak yeniden Daireye gönderilmek üzere dosyanın MAHALLİNE GERİ ÇEVRİLMESİNE, 14.06.2011 gününde oybirliği ile karar verildi.
