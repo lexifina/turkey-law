@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4226 E. , 2011/4724 K.
+
+"İçtihat Metni"
+6136 sayılı Kanuna muhalefet, genel güvenliği kasten tehlikeye sokmak, silahla tehdit ve kasten yaralamaya teşebbüs suçlarından sanık ... ve arkadaşlarının yargılanmaları sırasında; Tekman Asliye Ceza Mahkemesiyle, Hınıs Ağır Ceza Mahkemesi arasındaki olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Tekman Asliye Ceza Mahkemesi kararındaki gerekçeye ve delillerin değerlendirilmesi ve suç vasfını tayin görevinin üst dereceli mahkemeye ait bulunmasına göre, yerinde görülmeyen Hınıs Ağır Ceza Mahkemesinin 13.10.2010 gün ve 2010/61 E. 2010/87 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14.06.2011 tarihinde oybirliğiyle karar verildi.
