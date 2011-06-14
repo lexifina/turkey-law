@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/5757 E. , 2011/4030 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı MESKİ Genel Müdürlüğü tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliği ile dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere ve icra takibinin Ülkü Ocakları Mersin İl Başkanlığı ile Ülkü Ocakları Genel Başkanlığı aleyhlerine yapılması karşısında, bu takibe karşı takip borçlusu olmayan Mersin Ülkü Ocakları Eğitim ve Kültür Vakfı tarafından itiraz edilmesinin, takip borçluları açısından takibin durması sonucunu doğurmayacak olması nedeniyle davanın bu nedenle reddi gerekirken, yazılı gerekçeyle reddedilmiş olması sonucu itibariyle doğru olmakla, davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile bu değişik gerekçeyle hükmün ONANMASINA, peşin ödenen 91,05 TL harcın mahsubu ile eksik ödenen 6,85 TL harcın davacı taraftan alınmasına, 14.06.2011 gününde oybirliği ile karar verildi.
