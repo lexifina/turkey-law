@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2011/2129 E. , 2011/4721 K.
+
+"İçtihat Metni"
+Zimmet suçundan sanık ...’nın bozma üzerine yapılan yargılanması sonunda; eyleminin görevi kötüye kullanma suçunu oluşturduğunun kabulü ile bu suçtan mahkümiyetine dair, Bolu Ağır Ceza Mahkemesinden verilen 23.03.2010 gün ve 2010/28 Esas, 2010/48 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra 19.12.2010 tarihinde yürürlüğe giren 6086 sayılı Yasanın 1.maddesi ile TCY.nın 257/1-2. madde-fıkralarında yer alan “kazanç” sözcüğünün “menfaat” olarak değiştirilmesi ve bu fıkralarda öngörülen cezaların alt ve üst sınırlarının da indirilmesi karşısında TCY.nın 7/2. madde-fıkrasındaki “suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur” hükmü gözetilerek, sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 14.06.2011 tarihinde oybirliğiyle karar verildi.
