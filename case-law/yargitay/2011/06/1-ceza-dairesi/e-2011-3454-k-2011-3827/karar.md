@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/3454 E. , 2011/3827 K.
+
+"İçtihat Metni"
+...'ı kasten öldürmekten sanık ...'in bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne, diğer sanık ...'in beraatine ilişkin (KARTAL) İkinci Ağır Ceza Mahkemesinden verilen 20/05/2010 gün ve 103/189 sayılı hükmün Yargıtay’ca incelenmesi müdahiller vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'in adam öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrike ve takdire ilişen sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ... hakkında elde edilen delillerin mahkumiyete yeter nitelik ve derecede bulunmadığı mahkemece kabul kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, müdahiller vekilinin sanık ... yönünden sübuta, sanık ... için tahrikin bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 14/06/2011 gününde oybirliği ile karar verildi.
