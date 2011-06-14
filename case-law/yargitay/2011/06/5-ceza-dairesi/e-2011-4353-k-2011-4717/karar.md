@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4353 E. , 2011/4717 K.
+
+"İçtihat Metni"
+Karşılıksız çek keşide etmek suçundan sanıklar ... ve ...’in yargılanmaları sırasında; Samsun 5. Sulh Ceza Mahkemesi, Samsun 2. Ağır Ceza Mahkemesi ve ... Ağır Ceza Mahkemesi arasındaki olumsuz görev/yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine, Samsun 5. Sulh Ceza Mahkemesi ve Samsun 2. Ağır Ceza Mahkemesi kararlarındaki gerekçeye ve delillerin değerlendirilmesi ve suç vasfını tayin görevinin üst dereceli mahkemeye ait bulunmasına göre, yerinde görülmeyen ... Ağır Ceza Mahkemesinin 07.10.2010 gün ve 2010/284 E. 2010/262 K. sayılı GÖREVSİZLİK/YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14.06.2011 tarihinde oybirliğiyle karar verildi.
