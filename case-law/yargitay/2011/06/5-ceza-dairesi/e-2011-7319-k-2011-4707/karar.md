@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/7319 E. , 2011/4707 K.
+
+"İçtihat Metni"
+Adalet Bakanlığından alınan Ceza İşleri Genel Müdürlüğü ifadeli 09.06.2011 gün ve B.03.0.CİG.0.00.00.07-104-0476-2011/977/25197 sayılı yazı içeriğine göre kasten öldürme, kasten öldürmeye teşebbüs ve 6136 sayılı Kanuna muhalefet etmek suçlarından sanıklar ..., ... ve ... haklarında Çankırı Ağır Ceza Mahkemesinin 2011/19 Esas sayısında kayıtlı kamu davasının CMK.nun 19/2. maddesi uyarınca kamu güvenliğinin sağlanması yönünden başka bir yer Ağır Ceza Mahkemesine nakli istemi ile evrak Yargıtay C.Başsavcılığının 10.06.2011 gün ve ND/2011-225001 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü.
+Davanın başka bir yere naklinin uygun olacağı yolundaki görüş ve Adalet Bakanlığının bu husustaki isteği yerinde görüldüğünden kamu güvenliği nedeniyle CMK.nun 19/2. maddesi uyarınca Çankırı Ağır Ceza Mahkemesinin 2011/19 esasında kayıtlı kamu davasının ... Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 14.06.2011 tarihinde oybirliğiyle karar verildi.
