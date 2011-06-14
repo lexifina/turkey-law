@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2010/7358 E. , 2011/6901 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 25/03/2009 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 25/11/2009 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazına gelince; dava, haksız eylem nedeniyle zarara uğranılan dava dışı görevliye 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Yasa gereğince ödenen nakdi tazminatın, haksız eylem sorumlusu olan davalıdan alınması istemine ilişkindir. Yerel mahkemece istem kısmen kabul edilmiş; karar, davacı tarafından temyiz olunmuştur.
+Davacının rücu hakkı, yasadan kaynaklanmakta olup zarar da ödeme tarihinde gerçekleştiğinden, rücu yolu ile ödetilmesine karar verilen tazminata ödeme gününden itibaren faiz yürütülmesi gerekir.
+Yerel mahkemece açıklanan yön gözetilmeyerek, dava tarihinden itibaren faiz yürütülmüş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Yasası'nın 438/7. maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte gösterilen nedenlerle hüküm fıkrasının 1 nolu bendinde yer alan “...kısmen...” sözcüğünün silinerek hüküm fıkrasından çıkartılmasına; aynı bentte yer alan “...daha önce de temerrüt olgusu da gerçekleşmediğinden dava tarihi olan 24.03.2009...” biçimindeki sayı ve sözcük dizisi silinerek yerine “...ödeme tarihi olan 13.02.2009 gününden...” sayı ve sözcük dizisinin yazılmasına; 2 nolu bendinin tümden silinerek hüküm fıkrasından çıkartılmasına; öteki temyiz itirazlarının ilk bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA 14/06/2011 gününde oybirliğiyle karar verildi.
