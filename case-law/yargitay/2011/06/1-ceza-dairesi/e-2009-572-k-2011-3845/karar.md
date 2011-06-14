@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/572 E. , 2011/3845 K.
+
+"İçtihat Metni"
+...'i kasten öldürmekten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (SÖKE) Ağır Ceza Mahkemesinden verilen 11/03/2008 gün ve 203/68 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ve müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin tahrik indiriminin yetersizliğine vesaireye, katılan vekilinin tasarlamanın varlığına, tahrik ve takdiri indirim hükümlerinin uygulanmaması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddine,
+CMUK.nun 322.maddesindeki yetkiye dayanılarak;
+Katılan ...'ye Baro tarafından vekil tayin edilmesi karşısında, Baro'dan atanan vekile ödenecek ücretin sanığa yargılama gideri olarak yükletilmesi gerektiğinin gözetilmemesi yasaya aykırı ise de, ancak bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasının mahsus bölümüne "katılana Baro'dan atanan vekile ödenen vekalet ücretinin sanıktan yargılama gideri olarak tahsiline" ibaresinin eklenmesine karar verilmesi suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 14/06/2011 gününde oybirliği ile karar verildi.
