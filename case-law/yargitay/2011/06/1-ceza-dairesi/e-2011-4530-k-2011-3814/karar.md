@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/4530 E. , 2011/3814 K.
+
+"İçtihat Metni"
+Küçük yaştaki ...'ı öldürmekten sanıklar ..., ... ile ...'in bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (KOCAELİ) İkinci Ağır Ceza Mahkemesinden verilen 08/10/2010 gün ve 154/328 sayılı hüküm re'sen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanıklar müdafii taraflarından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafiilerinin sanık ... yönünden meşru savunma veya meşru savunmada sınırın aşılmasına ilişkin hükümlerin uygulanması gerektiğine, tahrikin derecesine, sanıklar ... ve İsmail yönünden sübuta, 5237 sayılı TCK.nun 37.maddesinin uygulanması koşullarının bulunmadığına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 14/06/2011 gününde oybirliği ile karar verildi.
