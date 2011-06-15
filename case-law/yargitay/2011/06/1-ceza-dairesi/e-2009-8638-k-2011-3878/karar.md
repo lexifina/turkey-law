@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/8638 E. , 2011/3878 K.
+
+"İçtihat Metni"
+...'ı kasten öldürmeye teşebbüsten sanık ... , izinsiz silah taşımaktan ve tehditten sanık ...'nin yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (KARTAL) İkinci Ağır Ceza Mahkemesinden verilen 03/02/2009 gün ve 171/62 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanıklar müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin suçların unsurlarının oluşmadığına vesaireye, sanık ... müdafiinin bir nedene dayanmayan, Cumhuriyet Savcısının tahrik olmadığına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sanık ... hakkında tekerrüre esas alınan ilamda denetim süresinin bir yıl olarak belirlendiği ve suç tarihi itibariyle de denetim süresinin dolduğu anlaşılmakla, TCK.nun 58.maddesinin uygulanamayacağının düşünülmemesi yasaya aykırıysa da bu husus yeniden yargılamayı gerektirmediğinden CMUK.nun 322.maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından 58.maddenin uygulanmasına ilişkin kısmın çıkartılmasına, karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 15/06/2011 gününde oybirliği ile karar verildi.
