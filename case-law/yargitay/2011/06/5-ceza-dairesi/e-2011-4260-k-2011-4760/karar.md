@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/4260 E. , 2011/4760 K.
+
+"İçtihat Metni"
+Kişiyi hürriyetinden yoksun kılma, silahla yaralama ve 6136 sayılı Kanuna muhalefet suçlarından sanıklar ... ve ...'ün yargılanmaları sırasında; Uşak Ağır Ceza Mahkemesiyle, Uşak 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, Uşak Ağır Ceza Mahkemesi kararındaki gerekçeye göre ve Uşak Ağır Ceza Mahkemesinin itiraz üzerine verdiği 2010/930 Değişik İş sayılı kararın zımni görevsizlik niteliğinde olması sebebiyle yapılan incelemede yerinde görülmeyen Uşak 3. Asliye Ceza Mahkemesinin 27.05.2010 gün ve 2009/891 E. 2010/290 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15.06.2011 tarihinde oybirliğiyle karar verildi.
