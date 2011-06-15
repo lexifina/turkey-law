@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2010/988 E. , 2011/6935 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ............, tarafından, davalı ... ve diğerleri aleyhine 15/05/2002 gününde verilen dilekçe ile kişilik haklarına saldırıdan doğan maddi ve manevi tazminat asıl dava ile haksız şikayet nedeni ile manevi tazminat karşı davalar ile istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılar ... ile ... yönünden açılan davanın kısmen kabulüne, davalılar ..., ... ve ... yönünden davanın reddine, diğer davalılar yönünden feragat nedeni ile davanın reddine, karşı davaların reddine dair verilen 03/07/2008 günlü kararın Yargıtay’ca incelenmesi davacı ve davalılar ..., ... ve ... vekilleri taraflarından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 18.40 TL.sinin davacıya, 315.40 TL.sinin de temyiz eden davalılara sorumlulukları oranında yükletilmesine, peşin alınan harcların bundan mahsubuna 15/06/2011 gününde oybirliğiyle karar verildi.
