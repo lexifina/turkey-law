@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/3780 E. , 2011/7510 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine ve davalı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... köyü 101 ada 1 parsel sayılı 6711376,98 m² yüzölçümündeki taşınmaz, orman niteliğiyle Hazine adına tespit edilmiştir. Davacı Hazine, 101 ada 1 sayılı orman parseli içinde Hazineye ait bir parça tapulu taşınmaz kaldığı iddiasıyla, orman parseli içinde kalan Hazineye ait tapulu yerin vasfının değiştirilmesi talebiyle dava açmıştır. Mahkemece davanın reddine ve taşınmazın tespit gibi tesciline ve davacı ... Yönetimi lehine 3402 Sayılı Kadastro Kanununun 31/3 maddesi gereğince 50,00.-TL vekâlet ücreti ödenmesine karar verilmiş, hüküm davacı Hazine tarafından esasa yönelik olarak, davalı ... Yönetimi tarafından ise vekâlet ücretine yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 5304 sayılı Yasa ile değişik 3402 sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli taşınmaz orman alanı içinde bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve yerel bilirkişilerin, taşınmaza uyduğu iddia edilen dayanak tapunun maliki konumundaki Serkiz beyi tanımadıkları, bilgilerinin duyuma dayalı olduğu, tapu kaydındaki kibdane ve tarik sınırlarını gösteremedikleri, taşınmazın dört tarafının eylemli orman ile çevrili olduğu ve bu durum karşısında tapunun sınırları itibari ile bu yere uyduğu kabul edilemeyeceğine ve Orman Yönetimi lehine 3402 sayılı Yasanın 31’inci maddesi dikkate alınarak vekalet ücreti takdir edildiğine göre, davacı Hazinenin esasa yönelik olarak ve davalı ... Yönetiminin vekalet ücretine yönelik yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 15/06/2011 gününde oybirliği ile karar verildi.
