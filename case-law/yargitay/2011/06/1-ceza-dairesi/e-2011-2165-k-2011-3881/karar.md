@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/2165 E. , 2011/3881 K.
+
+"İçtihat Metni"
+Adam öldürmeye teşebbüs ve yağma suçlarından sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1-h,35/1-2,62/1 (3 kez) ve 149/1,62/1,765 sayılı TCK.nun 71,77/1-2 maddeleri gereğince hükümlülüğüne dair (...) İkinci Ağır Ceza Mahkemesinden verilen 02/06/2010 gün ve 104/124 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+... 2. Ağır Ceza Mahkemesinin hükümlü ... hakkında dosya üzerinden verdiği uyarlamaya ilişkin 31/07/2005 tarihli ek karar ceza süreleri yönünden resen temyize tabi olup, henüz kesinleşmeden ... 2. Ağır Ceza Mahkemesince yeniden duruşma açılarak yapılan yargılama sonucu 02/06/2010 tarihli uyarlama kararı verildiği, bu kararın hükümlü ve müdafii tarafından temyiz edilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığı tarafından ... 2. Ağır Ceza Mahkemesince verilen uyarlamaya ilişkin 02/06/2010 tarihli kararla ilgili olarak tebliğname düzenlendiği, 31/07/2005 tarihli uyarlama kararı ile ilgili tebliğname düzenlenmediği görülmekle; dosya üzerinde verilen ve ceza süreleri yönünden resen temyize tabi olan 31/07/2005 tarihli uyarlama kararı ile ilgili ek tebliğname düzenlenmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15/06/2011 gününde oybirliği ile karar verildi.
