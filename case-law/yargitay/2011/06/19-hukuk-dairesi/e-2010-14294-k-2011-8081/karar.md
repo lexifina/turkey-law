@@ -1,0 +1,8 @@
+(Kapatılan)19. Hukuk Dairesi 2010/14294 E. , 2011/8081 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+- K A R A R -
+
+Uyuşmazlığın tahliye talebini de içermesine göre, kararın temyiz incelemesi Dairemizin görevi dışındadır.
+SONUÇ : Yukarıda açıklanan nedenlerle dosyanın temyiz incelemesini yapmakla görevli Yüksek 6.Hukuk Dairesi Başkanlığına gönderilmesine, 15.06.2011 gününde oybirliğiyle karar verildi.
