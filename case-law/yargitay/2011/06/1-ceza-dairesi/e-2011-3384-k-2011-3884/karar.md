@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/3384 E. , 2011/3884 K.
+
+"İçtihat Metni"
+Adam öldürmek ve adam öldürmeye teşebbüs suçlarından sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1-a,35/2,29,31/2,62,82/1-e,21/2,31/2,62,86/1-3-e,87/1-son,31/2,62 (3 kez), 63,71 maddeleri gereğince hükümlülüğüne dair (TARSUS) Ağır Ceza Mahkemesinden verilen 07/10/2010 gün ve 150/143 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Hükümlü hakkında 765 Sayılı TCK maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak yapılan uyarlama sonucu kurulan hükümlerde isabetsizlik görülmemiş olduğundan, hükümlü müdafiinin kararın usul ve yasaya aykırı olduğuna yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+Olası kastla yaralama suçundan kurulan hükümlerde; "maddedeki hapis cezasının 5 yıldan az olamayacağından, 5 yıl hapis cezasıyla cezalandırılmasına" ibarelerinin sehven yazıldığı anlaşılmakla; CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, kısa kararın 4,5 ve 6 bendlerinde yer alan "maddedeki hapis cezasının 5 yıldan az olamayacağından 5 yıl hapis cezasıyla cezalandırılmasına" ibarelerinin çıkartılmasına, karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 15/06/2011 gününde oybirliği ile karar verildi.
