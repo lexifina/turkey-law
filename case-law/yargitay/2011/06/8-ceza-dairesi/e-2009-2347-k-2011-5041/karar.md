@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2009/2347 E. , 2011/5041 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+SUÇ : 6136 sayılı Yasaya aykırılık, kasten yaralama, hırsızlık ve hakaret
+HÜKÜM : Sanık ...'in 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından hükümlülük; sanık ...'in kasten yaralama suçundan hükümlülük, hırsızlık suçundan beraat ve hakaret suçundan açılan kamu davasının 765 sayılı Yasanın TCK.nun 485/2. maddesi uyarınca düşürülmesine
+Gereği görüşülüp düşünüldü:
+l Sanıklara kasten yaralama suçundan doğrudan tayin olunan para cezasının miktarına göre hükmün 5219 sayılı Yasa ile değişik CMUK.nun 305. maddesi uyarınca kesin nitelikte olup temyizi olanaklı bulunmadığından sanık müdafiinin temyiz isteğinin CUMK.nun 317. maddesi uyarınca istem gibi oybirliğiyle (REDDİNE),
+2 5237 sayılı Türk Ceza Kanunu'nun 7, 5252 sayılı Türk Ceza Kanunu nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri karşısında; sanıklara yüklenen hakaret suçunun yasa maddesinde öngörülen cezalarının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. maddesinde belirlenen 5 yıllık asli dava zamanaşımının, kesici son işlem olan sanıkların sorgusunun yapıldığı 06.01.2005 tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve C.Savcısının temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygu lanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca (BOZULMASINA), ancak; yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hak
+kında hakaret suçundan açılan kamu davasının gerçekleşen asli dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4. ve CMK.nun 223. maddeleri gözetilerek oybirliğiyle (DÜŞÜRÜLMESİNE),
+3 Hırsızlık suçundan sanık ...'nın beraatine yönelik Cumhuriyet Savcısının temyizi ile sanık ...'nin 6136 sayılı Yasaya aykırılık suçundan mahkumiyetine yönelik müdafiisinin temyizinin incelenmesine gelince:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahke menin tahkikat neticelerine uygun olarak tecelli eden kanaat ve takdirine, tetkik olunan dosya içeriğine göre Cumhuriyet Savcısı ile sanık ... müdafıinin yerinde gö rülmeyen temyiz itirazlarının reddiyle hükmün istem gibi (ONANMASINA), 15.06.2011 gününde oybirliğiyle karar verildi.
