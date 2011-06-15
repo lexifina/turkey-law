@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2011/3631 E. , 2011/5036 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ...'ın yapılan yargılaması sonunda; hükümlülüğüne dair (ÇANKIRI) Ağır Ceza Mahkemesinden verilen 13.03.2008 gün ve 2007/108 esas, 2008/22 sayılı kararın temyiz incelemesi sonunda; Dairemizce verilen 17.03.2010 gün ve 2008/12449 esas 2010/4148 sayılı kararda maddi hata yapıldığından bahisle iş bu hatanın düzeltilmesine yönelik Yargıtay C.Başsavcılığının 08.02.2011 gün ve MHD.2010/330004 sayılı talebi üzerine dosya yeniden incelendi:
+Gereği görüşülüp düşünüldü:
+Talep yerinde görülmekle, Dairemizin 17.03.2010 gün ve 2008/12499 - 2010/4148 sayılı kararındaki suça konu sahte paraların müsaderesine ilişkin hüküm fıkrasına "ve karar kesinleştiğinde Merkez Bankasına gönderilmesine" şeklindeki düzelt- me ile düzeltilerek onama bölümünden de "düzeltilerek" ibaresinin çıkarılması suretiyle, 5560 sayılı Yasa ile değişik 5320 sayılı Yasanın 8. madde ve fıkrasının sair cümlesi uya- rınca (MADDİ HATANIN DÜZELTİLMESİNE), dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 15.06.2011 gününde oybirliğiyle karar verildi.
