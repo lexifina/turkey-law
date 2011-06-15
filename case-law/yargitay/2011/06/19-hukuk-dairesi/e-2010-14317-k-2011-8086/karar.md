@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/14317 E. , 2011/8086 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı tarafından müvekkili aleyhine 650 TL bedelli 5 adet bonodan dolayı icra takibine girişildiğini, müvekkilinin takip konusu bono bedellerinin bir kısmını bankadan havale yöntemiyle bir kısmını ise ATM yoluyla davalıya ödediğini ileri sürerek müvekkilinin takip nedeniyle davalıya borçlu olmadığının tespitine ve kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının müvekkilinden sürekli borç para aldığını, davacının ödemediği borcunun az bir kısmına senet alınabildiğini, davacı yanca ödenen paranın elden alınan borca karşılık olduğunu, söz konusu ödemelerin dava konusu senetlere ait olmadığını belirterek davanın reddine karar verilmesini istemiştir.
+Mahkemece, toplanan delilere göre, davalı tarafından yapılan ödemelerin takibe konu senetler karşılığı olmadığına elden alınan borç para karşılığı olduğuna ilişkin savunmasını yazılı delillerle kanıtlayamadığı, kaldı ki yapılan ödemelerin takip konusu senetlerin miktarını karşılar nitelikte olduğu, davalının ödemelerin başka bir hukuki ilişkiden kaynaklandığına dair davacı yemin teklifinde bulunmadığı gerekçesiyle davanın kabulüne takip nedeni ile davacının davalıya borçlu olmadığının tespitine, şartları taşımayan tazminat isteminin reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 15.06.2011 gününde oybirliğiyle karar verildi.
