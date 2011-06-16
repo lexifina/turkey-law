@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/5057 E. , 2011/7206 K.
+
+"İçtihat Metni"Davacı ... ... ile davalı ... Müdürlüğü aralarındaki davada ... 3. Asliye Hukuk Mahkemesince verilen ve Yargıtay’ca incelenmeksizin kesinleşmiş bulunan 22.03.2010 günlü ve 2010/26-70 sayılı kararın yürürlükteki hukuka aykırı olduğu savıyla Yargıtay Cumhuriyet Başsavcılığının 05.04.2011 gün ve Hukuk-2011/125988 sayılı yazılarıyla kanun yararına temyiz edilerek bozulması istenilmiş olmakla, dosyadaki tüm kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+HUMK.nun 427. maddesinin altıncı fıkrasına göre; kesin olarak verilen hükümlerle niteliği bakımından yürürlükteki hukuka aykırı bir sonucu ifade eden ve Yargıtay'ca incelenmeksizin kesinleşmiş bulunan hükümler için kabul edilmiş bir kanun yoluna, kanun yararına temyiz yolu denilmektedir. Bu yola başvurulması halinde hükmün bozulması, sonuca etkili bulunmamaktadır.
+Somut olaya gelince; Davacı vekilinin dava dilekçesi ile davacının "..." olan soyadının "..." ve "..." olan baba adının da "..." olarak düzeltilmesi istenilmiş, mahkemece toplanan kanıtlar doğrultusunda davanın kabulüne karar verilmiştir.
+Mahkeme bu kararı ile her ne kadar eksik inceleme ile hüküm kurmuş ise de kanun yararına bozma yoluna başvurulabilecek nitelikte yürürlükteki yasalara açıkça aykırılık teşkil eden bir karar vermemiştir. Yasalara mutlak şekilde muhalefet edilmedikçe yazılı emir üzerine bozma kararı verilemez.
+Açıklanan nedenlerle Cumhuriyet Başsavcılığının tebliğnamesinin REDDİNE, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına iadesine, 16.06.2011 gününde oybirliğiyle karar verildi.
