@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/844 E. , 2011/3919 K.
+
+"İçtihat Metni"
+...'i kasten öldürmekten, ...'i kasten öldürmeye teşebbüsten sanık ...'un yapılan yargılanması sonunda: hükümlülüğüne ilişkin (ÜNYE) Ağır Ceza Mahkemesinden verilen 13/04/2010 gün ve 240/92 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanığın duruşmaya müdafii göndermemesi nedeniyle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezayı azaltıcı bir sebebin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde tahrikin varlığına, takdiri indirim yapılması gerektiğine, öldürmeye teşebbüs suçu yönünden teştiden ceza verilmemesi gerektiğine, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen res’en de temyize tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 16/06/2011 gününde oybirliği ile karar verildi.
