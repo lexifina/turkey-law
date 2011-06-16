@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/5010 E. , 2011/3910 K.
+
+"İçtihat Metni"
+...'yı kasten öldürmekten sanık ...'un yapılan yargılanması sonunda: Hükümlülüğüne, diğer sanıklar ..., ... ile ...'nün beraatlerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 20.10.2008 gün ve 14/382 sayılı hükmün Yargıtay’ca incelenmesi sanık ... müdafii ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’ın maktule yönelik öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanıklar ..., ... ve ...’un öldürmeye iştirak suçları yönünden elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin meşru savunmaya, suç vasfına vesaireye, katılanlar vekilinin eksik incelemeye, sanık ... yönünden tahrik ve takdiri indirim yapılmaması gerektiğine, sanıklar ..., ... ve ... hakkında beraat kararı verilmemesi gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, beraat ve mahkumiyet hükümlerinin tebliğnamedeki düşünce gibi (ONANMASINA), 16.06.2011 gününde oybirliği ile karar verildi.
