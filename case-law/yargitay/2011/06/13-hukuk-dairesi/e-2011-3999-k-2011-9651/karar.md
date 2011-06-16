@@ -1,0 +1,11 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/3999 E. , 2011/9651 K.
+
+"İçtihat Metni"
+... vekili avukat ... ile 1-... vekili avukat ... 2-Toki vekili avukat ... aralarındaki dava hakkında ... 7. Tüketici Mahkemesinden verilen 23.2.2010 tarih ve 371-76 sayılı hükmün Dairenin 25.10.2010 tarih ve 5863-13859 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalılar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+Davacı göçmen konutları projesi için 1999 yılında 12.400 TL peşinat ödediği daha sonra borçlanma sözleşmesi imzalandığı ,davalının ödediği bu peşinatın inşaatın maliyet hesabından düşüleceği bildirildiği halde düşülmediğini bildirerek,denkleştirilmiş bedeli 15.846,72 TL nin faizi ile müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar davanın reddini dilemişlerdir.
+Mahkemece davanın kabulüne karar verilmiş,davalıların temyizi üzerine yapılan temyiz incelemesi sonucu,dairenin 25.10.2010 tarihli ve 2010/5863-13859 esas ve karar numaralı ilamı ile onanmasına karar verilmiş,bu kez davalılar tarafından karar düzeltme yoluna başvurulmuştur.
+Davacı borçlanma sözleşmesi öncesi ödediği peşinatın inşaat maliyetinden düşülmemesi nedeniyle denkleştirilmiş değerinin tahsili için eldeki davayı açmıştır.Davalılar mahsup yapılması konusunda genelge olduğunu ve yapıldığını,ancak belgelerin ... Bankasından istenmesi gerektiğini savunmuşlardır.Maliyet hesabına ilişkin hesaplamalara ilişkin belgeler davalılar tarafından dosyaya sunulmuştur.Mahkemece davalıların bu savunması üzerinde durulup taraf delilleri toplanarak sonucuna göre karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir.Nevarki ödenen bedelin denkleştirilerek tahsiline ilişkin mahkeme kararının zuhulen onandığı bu kez yapılan karar düzeltme incelemesinde anlaşılarak,dairenin onama kararı kaldırılarak,açıklanan nedenle kararın bozulmasına karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle ,Dairemizin 25.10.2010 tarihli ve 2010/5863-13859 esas ve karar numaralı onama ilamının kaldırılarak,açıklanan gerekçe ile kararın davalılar yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 16.6.2011 gününde oybirliğiyle karar verildi.
