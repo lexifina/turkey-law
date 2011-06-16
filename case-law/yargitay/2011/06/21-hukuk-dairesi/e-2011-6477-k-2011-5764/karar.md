@@ -1,0 +1,7 @@
+(Kapatılan)21. Hukuk Dairesi 2011/6477 E. , 2011/5764 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+
+Dairemizin 03.03.2011 tarihli geri çevirme kararı ile, davacı, ihtilaflı dönem olan 31.12.1995-31.05.1999 tarihleri arasındaki döneme ilişkin 1479 sayılı Yasa'ya tabi sigorta primlerini geçmişe yönelik olarak ödemişse, ödeme tarihleri SGK'dan sorulup buna ilişkin bilgi ve belgeler eklendikten sonra gönderilmesi için dosyanın mahalline geri çevrilmesine karar verilmesine rağmen, mahkemece, davacının 23.07.1999 tarihinden itibaren yatırdığı geçmişe dönük toptan prim ödemelerinin 31.12.1995-31.05.1999 tarihleri arasındaki dönemin prim borçlarını karşılayıp karşılamadığını net bir şekilde SGK'na açıklattırmadan sadece prim ödeme tarihlerini içeren liste eklendikten sonra dosyanın yeniden gönderildiği anlaşılmıştır. Mahkemenin davayı mümkün olduğunca çabuk ve düzenli bir biçimde sonuçlandırmakla yükümlü kılındığı Anayasa’nın 141/IV ve HUMK’nun 77. maddesindeki usul ekonomisi ilkesi doğrultusunda gereken titizlik gösterilmek suretiyle, davacının 23.07.1999 tarihinden itibaren yatırdığı geçmişe dönük toptan prim ödemelerinin 31.12.1995-31.05.1999 tarihleri arasındaki dönemin prim borçlarını karşılayıp karşılamadığını net bir şekilde SGK'ndan sorarak verilecek cevap eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu eksiklik giderilip dosya geldikten sonra incelenmesine 16.06.2011 gününde oybirliğiyle karar verildi.
