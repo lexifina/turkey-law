@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/6778 E. , 2011/3904 K.
+
+"İçtihat Metni"
+...'i kasten öldürmeye teşebbüsten sanık ...'in yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (İSTANBUL) Birinci Ağır Ceza Mahkemesinden verilen 21.01.2009 gün ve 333/8 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1- Sanığın, mağdura bıçakla birden fazla vurması sonucu, ince ve kalın barsak, mesane, sol iliak ven ile sol femur lateral, sağ femur distal lateral, sağ tibia lateral, sağ gluteal lezyonları meydana getirecek ve yaşamını tehlikeye sokacak şekilde yaralanmasına sebebiyet verdiği olayda, meydana gelen zararın ağırlığı dikkate alındığında, teşebbüs hükümlerini düzenleyen ve 9 ila 15 yıl arasında ceza öngören 5237 sayılı TCK’nun 35. maddesinin uygulanması sırasında cezanın üst sınıra yakın tayini yerine, 12 yıl olarak belirlenerek eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliğini tayin, takdire ve tahrike ilişen cezayı azaltıcı sebebin niteliği ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin meşru savunmaya, tahrikin derecesine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 16.06.2011 gününde oybirliği ile karar verildi.
