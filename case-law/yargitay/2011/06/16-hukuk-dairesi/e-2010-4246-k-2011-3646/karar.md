@@ -1,0 +1,9 @@
+(Kapatılan)16. Hukuk Dairesi 2010/4246 E. , 2011/3646 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında kadastro tespitinden doğan dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında 101 ada 29, 103 ada 42, 119 ada 14, 52; 124 ada 7, 125 ada 32, 131 ada 14, 149 ada 23 ve 150 ada 7 parsel sayılı 12335.23, 6375.20, 6026.42, 201.57, 4131.98, 8976.22, 6624.65, 353.61 ve 1215.07 metrekare yüzölçümündeki taşınmazlar, Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tespit edilmişlerdir. Davacılar tarafından davalılar aleyhine Asliye Hukuk Mahkemesinde açılan hisseye vaki müdahalenin men'i ve tescil davası davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde çekişmeli parsellerin tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda davanın kısmen kabulü ile çekişme konusu 101 ada 29, 103 ada 42, 125 ada 32, 124 ada 7, 131 ada 14, 119 ada 52, 149 ada 23, 150 ada 7 sayılı parseller ile 119 ada 14 sayılı parselin teknik bilirkişi rapor ve krokisinde (14/A) olarak gösterilen 3676.32 metrekarelik bölümünün ... Erbaş mirasçıları adına payları oranında tesciline, 119 ada 14 sayılı parselin krokisinde (14/B) olarak gösterilen 12350.10 metrekarelik bölümünün ise mezarlık vasfı ile Karatepe Köyü Tüzel Kişiliği adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 17.06.2011 gününde oybirliği ile karar verildi.
