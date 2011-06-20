@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/5506 E. , 2011/3945 K.
+
+"İçtihat Metni"
+...'u kasten öldürmekten, ...'u da kasten öldürmeye teşebbüsten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ISPARTA) Ağır Ceza Mahkemesinden verilen 09/04/2008 gün ve 40/80 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafi tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1- Adli sicil kayıtlarına göre, sanığın Adıyaman 1. Asliye Ceza Mahkemesinden verilen 14.11.2005 gün ve 2005/597-801 sayılı mahkumiyet hükmünün 22.11.2005 tarihinde kesinleştiği ve bu nedenle tekerrüre esas olduğu halde tekerrür hükümlerinin uygulanmaması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanığın insan öldürme ve insan öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrik ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin haksız tahrikte indirim miktarına vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de incelemeye tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), sanığa verilen cezanın miktarı ve tutuklu kaldığı süre dikkate alınarak tahliye isteminin reddine 20.06.2011 gününde oybirliği ile karar verildi.
