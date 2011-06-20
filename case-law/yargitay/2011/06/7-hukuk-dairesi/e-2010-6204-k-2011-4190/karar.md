@@ -1,0 +1,9 @@
+7. Hukuk Dairesi 2010/6204 E. , 2011/4190 K.
+
+"İçtihat Metni"Mahkemesi :Kadastro Mahkemesi
+
+YARGITAY İLAMI
+
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 171 ada 9 parsel sayılı taşınmaz genel mahkemede dava konusu olduğundan söz edilerek malikhanesi açık bırakılmak suretiyle tespit edilmiştir. Kadastro tespitinden önce davacı ... tarafından davalı Hazine ve Pınarbaşı Belediyesi Tüzel Kişiliği aleyhine Asliye Hukuk Mahkemesinde açılan tescil davası görevsizlik kararı ile Kadastro Mahkemesine aktarılmıştır. Yargılama sırasında ... ve ... ... (...) miras haklarına dayanarak davaya katılmışlardır. Kadastro tespitinden sonra davacı ... tarafından davalı Hazine ve Pınarbaşı Belediyesi Tüzel Kişiliği aleyhine Asliye Hukuk Mahkemesinde tescil davası açmıştır. Mahkemece dava dosyaları birleştirerek dava konusu taşınmazın 6/9 payının davacı ..., 3/9 payının ise mirasçı ... ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere, zilyet miras bırakan ... oğlu ... mirasçıları ... ve ... ... yararına 3402 Sayılı Kadastro Kanununun 14. maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 20.06.2011 gününde oybirliği ile karar verildi.
