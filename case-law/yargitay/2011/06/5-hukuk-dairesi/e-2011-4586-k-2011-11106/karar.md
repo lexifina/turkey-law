@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2011/4586 E. , 2011/11106 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazlar bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmazlar bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+Mahallinde yapılan keşif sonucu, taşınmazların dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca taşınmazların bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dava kısmen reddedildiği halde kendisini vekille temsil ettiren davalı idare lehine vekalet ücretine hükmedilmemesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasına ayrı bir bent olarak (Davalı idare kendisini vekil ile temsil ettirdiğinden yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre takdir olunan 1.000,00-TL vekalet ücretinin davacıdan alınarak, davalıya verilmesine) cümlesinin eklenmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, 20.06.2011 gününde oybirliğiyle karar verildi.
