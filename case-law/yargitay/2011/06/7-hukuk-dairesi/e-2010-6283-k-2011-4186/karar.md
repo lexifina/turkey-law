@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/6283 E. , 2011/4186 K.
+
+"İçtihat Metni"
+1-Davacı ... ... ve ... ... vekili olarak 24.9.2009 tarihli oturuma katılan Av. ...’e ait vekaletnamenin davacı ... ..., ... ... veya Av. ...’den,
+2-Davalı ... ve arkadaşlarının tutunduğu 15.3.1968 tarih 10, 11, 12, 13 ve 14 sayılı tapu kayıtlarının tesisinden itibaren tüm tedavülleri ile varsa haritalarının Tapu Sicil Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından,
+3-Dava konusu taşınmazlara komşu 112 ada 57, 59, 109 ada 6, 184 ada 58, 62, 63, 65, 68, 69, 73, 77, 79, 215 ada 3, 6, 236 ada 9, 12, 13, 14, 15, 239 ada 10, 11, 14, 18, 19, 21, 24, 25, 27, 247 ada 8, 12, 13, 16, 249 ada 1, 3, 4, 5, 251 ada 1, 3, 4, 252 ada 3, 5, 42, 43, 253 ada 24, 26, 27, 31, 32, 255 ada 21, 24, 25, 27, 28, 30, 31 ve 34 parsel sayılı taşınmazlara ait kadastro tutanak örnekleri ile varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.06.2011 gününde oybirliği ile karar verildi.
