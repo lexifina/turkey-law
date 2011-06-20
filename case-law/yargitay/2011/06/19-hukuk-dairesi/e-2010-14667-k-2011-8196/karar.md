@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/14667 E. , 2011/8196 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki birleşen sözleşmenin feshi-alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Davacı vekili, davalı şirkete ait taşınmazın bazı bölümlerini işyeri olarak kullanmak üzere bedeli verilerek satın alındığını, konfeksiyon atölyesi olarak taşınmazın kullanıldığı sırada belediyenin 08.06.2006 tarihli yazısı ile kullanılan alanın sığınak olduğu ve boşaltılmasının istendiğini, davalının müvekkilini kandırarak sığınağı, bağımsız bölüm olarak sattığını iddia ederek akdin feshi ile ödenen 200.000.-TL'nin tahsilini, birleşen davası ile taşınmaza yapılan masrafa karşılık 174.720.-TL tahsilini talep ve dava etmiştir.
+Davalı vekili savunmasında, davacının müvekkilinin maliki olduğu, taşınmazı inşaat halinde iken görüp beğenerek tapuda 2 nolu daire, giriş kat daire, Bodrum kat daire olarak satın aldığını, projeyi ve taşınmazın ruhsat durumunu bildiğini beyan ederek davanın reddini istemiştir.
+Mahkemece, davacının satım konusu taşınmazın resmi belgeleri ruhsatı ve projesini bilebilecek durumda olduğu ve satışı yapılan bölümlerin tapuda devir edildiği gerekçesiyle asıl ve birleşen davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 20.06.2011 gününde oybirliğiyle karar verildi.
