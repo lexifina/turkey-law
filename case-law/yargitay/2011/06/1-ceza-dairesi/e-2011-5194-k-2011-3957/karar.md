@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/5194 E. , 2011/3957 K.
+
+"İçtihat Metni"
+...'ı tasarlayarak öldürmekten sanıklar ..., ... ile ...'ın yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 17.03.2009 gün ve 135/47 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş, sanık ... müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1- Sanık ... müdafiinin yasal süreden sonra olan duruşmalı inceleme isteminin CMUK.nun 318 maddesi gereğince reddine karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanıklar.....,, ....., ve.....,'nın tasarlayarak insan öldürme suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta yönelen, sanık ... müdafiinin sübuta, suç niteliğine vesaireye ilişen, sanık ... müdafiinin eksik soruşturmaya, sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), hükmolunan ceza miktarı ve tutuklulukta geçen süreler gözönüne alınarak sanıklar Şefik ve Nejla ile sanık ... müdafiinin tahliye taleplerinin reddine 20.06.2011 gününde oybirliği ile karar verildi.
