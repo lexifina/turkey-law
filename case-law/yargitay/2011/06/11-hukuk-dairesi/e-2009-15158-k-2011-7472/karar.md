@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2009/15158 E. , 2011/7472 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 2.Tüketici Mahkemesi’nce verilen 14.10.2009 tarih ve 2008/671 - 2009/424 sayılı kararın Yargıtayca incelenmesi davacı tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olup dava konusu meblağ 14.200,00 TL’nın altında bulunduğundan HUMK’nun 3156 sayılı Kanun ile değişik 438. maddesi gereğince duruşma isteğinin reddiyle tetkikatın evrak üzerinde yapılmasına karar verilerek dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı, davalı bankada bulunan hesabından 2.200 EURO paranın TL'na çevrildiğini ve iki ayrı işlemle toplam 3.999 TL'nın internet vasıtasıyla başka hesaba havale edildiğini, davalı bankanın internet vasıtasıyla yapılan işlemlerde müşterilerin haklarını koruyucu tedbir almaması nedeniyle zarara uğradığını ileri sürerek, 2.200 EURO'nun yasal faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir..
+Davalı vekili, taraflar arasındaki sözleşmede güvenlik hususunda davacının uyarıldığını, söz konusu havale işleminden dolayı sorumlu olmadıklarını, davacının kusurlu hareketi bulunduğunu savunarak, davanın reddini istemiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davacıya ait banka hesabından iki ayrı işlemle başka hesaba havale yapıldığı, davalı bankanın kusuru olmadığı gerekçesiyle, davanın reddine karar verilmiştir
+Kararı,davacı temyiz etmiştir.
+1-Dava, davalı banka nezdinde açılmış olan hesapta bulunan paranın davacının bilgisi ve izni dışında internet yolu ile yapılan işlemler sonucu çekilmesi suretiyle uğranılan zararın tazmini istemine ilişkin olup, davalı banka aleyhine açılan dava niteliği itibariyle TTK'nun 4.maddesine göre mutlak ticari davalardandır. Davanın mahiyetine göre tüketici mahkemesinde görülmesi de mümkün değildir. Görev hususu re’sen ve davanın her aşamasında incelenmesi gereken hususlardan olduğundan, mahkemece dava dilekçesinin görev yönünden reddi gerekirken, esası hakkında hüküm tesis etmesi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+2-Bozma neden ve şekline göre de davacı vekilinin sair temyiz itirazlarının bu Aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle kararın BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının incelenmesine gerek olmadığına, 20.06.2011 tarihinde oybirliğiyle karar verildi.
