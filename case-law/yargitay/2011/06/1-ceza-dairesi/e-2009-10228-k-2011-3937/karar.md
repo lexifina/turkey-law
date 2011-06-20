@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/10228 E. , 2011/3937 K.
+
+"İçtihat Metni"
+...'ı kasten öldürmekten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne, diğer sanıklar ..., ..., ... ile ...'un beraatlerine ilişkin (BAKIRKÖY) Beşinci Ağır Ceza Mahkemesinden verilen 27/07/2009 gün ve 174/260 sayılı hükmün Yargıtay’ca incelenmesi müdahiller vekilleri tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'ın kasten öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, sanıklar ..., ..., ... ve ...'ın öldürmeye yardım suçları ile ilgili olarak elde edilen delillerin mahkumiyetlerine yeter nitelik ve derecede bulunmadığından beraatlerine karar verilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmediğinden, müdahil ... ve vekilinin sanıklar ..., ..., ... ve ...'ın suçlarında sübut bulunduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanıklar hakkında kurulan mahkumiyet ve beraat hükümlerinin tebliğnamedeki düşünce gibi (ONANMASINA), 20/06/2011 gününde oybirliği ile karar verildi.
