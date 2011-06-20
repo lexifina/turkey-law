@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/6333 E. , 2011/4199 K.
+
+"İçtihat Metni"
+Davalılar ... ... ve arkadaşlarının vekili sıfatıyla hükmü temyiz eden Av....'ın yetki belgesine dayanak vekaletname dosyada bulunmamaktadır. Vekaletnamenin ilgilisinden istenerek dosyaya konulması, vekaletname ibraz edilmemesi halinde ise davalıların hükmü temyize onay verip vermediklerinin sorulup saptanması, muvafakat vermeleri halinde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 20.06.2011 gününde oybirliği ile karar verildi.
