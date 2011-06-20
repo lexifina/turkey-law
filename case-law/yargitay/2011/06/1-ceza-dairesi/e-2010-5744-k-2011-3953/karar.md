@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2010/5744 E. , 2011/3953 K.
+
+"İçtihat Metni"
+
+Kastın aşılması suretiyle ...'un ölümüne sebebiyet vermekten sanık ...'un yapılan yargılanması sonunda: hükümlülüğüne ilişkin (SALİHLİ) Ağır Ceza Mahkemesinden verilen 23/03/2010 gün ve 86/92 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1)Dosya içeriğine ve gösterilen gerekçeye göre; maktulün ailevi nedenle tartıştığı eşi sanığın üzerine kaynar su dökmeye çalışması, soba demiriyle kafasına vurarak yaralaması sonrasında sanığın eline geçirdiği bıçakla hedef gözetmeksizin rastgele bir kez vurması neticesinde maktulün yaralanıp yere düştüğü, bunun üzerine sanığın hemen yardım isteyerek maktulün hastaneye kaldırılmasını sağladığı ancak, yapılan tedaviye rağmen maktulün kalp yaralanması sonucu öldüğü olayda; sanığın olay sırasında ve sonrasındaki davranışları dikkate alındığında öldürme kastıyla hareket etmeyip yaralama kastıyla hareket ettiği ve bu nedenle sanığın eyleminin kasten yaralama sonucu ölüm olarak nitelendirilmesinde isabetsizlik görülmediğinden, tebliğnamedeki bozma düşüncesi benimsenmemiştir.
+2)Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliğini tayin, tahrik ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, Cumhuriyet Savcısının suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün (ONANMASINA), 20/06/2011 gününde oybirliği ile karar verildi.
