@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/482 E. , 2011/3979 K.
+
+"İçtihat Metni"
+Kardeşi .....'ü öldürmeye teşebbüsten sanık ... 'ün bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KONYA) Birinci Ağır Ceza Mahkemesinden verilen 06.05.2010 gün ve 88/195 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin meşru savunma hükümleri ile cezanın ertelenmesine ve hükmün açıklanmasının geri bırakılmasına ilişkin hükümlerin uygulanması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, ceza miktarı yönünden kazanılmış hakka ilişkin uygulamaya ilişkin kısımda yer alan "CMUK.nun 326/son" ibaresinden sonra gelen "ve CMK.nun 307/son maddeleri" ibaresinin hüküm fıkrasından çıkartılarak yerine "maddesi" ibaresinin konulmasına karar verilmek suretiyle CMUK.nun 322 maddesinin tanıdığı yetkiye dayanılarak DÜZELTİLEN ve diğer yönleri usul ve yasaya uygun olan hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 21.06.2011 gününde oybirliği ile karar verildi.
