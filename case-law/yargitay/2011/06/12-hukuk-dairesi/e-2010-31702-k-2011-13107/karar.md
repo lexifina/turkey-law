@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2010/31702 E. , 2011/13107 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Kayseri 2. İcra Hukuk Mahkemesi
+TARİHİ : 18/11/2009
+NUMARASI : 2009/596-2009/1062
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 03.06.2010 tarih, 1645/13877 sayılı daire ilamının müddeti içinde tashihen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Sair karar düzeltme istemleri yerinde değil ise de;
+İİK.nun 170/4.maddesinde; icra mahkemesince imzaya itirazın kabulüne karar verilmesi halinde, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde, alacaklının takip konusu alacağın %20’sinden aşağı olmamak üzere tazminatla sorumlu tutulacağı ve alacağın %10'u oranında para cezasına mahkum edileceği hüküm altına alınmıştır.
+Somut olayda, icra takibinin dayanağı çek, hamiline düzenlenmiş olup, çekin ilk cirantası olan alacaklı .. Tic. ve San. A.Ş. tarafından, keşideci borçlu hakkında takip yapıldığı görülmektedir. Bu durumda hamiline düzenlenmiş çekin ilk cirantası ile imzaya itirazı kabul edilen çek keşidecisi arasında doğrudan bir ilişki bulunduğu somut olarak belirlenemediğinden, ilk ciranta olan alacaklının, imzanın keşideci borçluya ait olup olmadığını bilebilecek durumda olduğunun kabulü mümkün değildir. Borçlu tarafından, alacaklının senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu da ispatlanamadığına göre, mahkemece alacaklının icra inkar tazminatı ve para cezası ile sorumlu tutulması isabetsiz olup hükmün bu nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, Dairemizce, kararın düzeltilerek onanması gerekirken, doğrudan onandığı anlaşılmakla, alacaklının karar düzeltme isteminin kabulü gerekmiştir.
+SONUÇ :Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 03.06.2010 karar tarihli, 2010/1645-13877 sayılı onama ilamının kaldırılmasına, Kayseri 2.İcra Mahkemesi'nin 18.11.2009 tarih ve 2009/596-1062 sayılı kararının hüküm bölümünün inkar tazminatı ve para cezasına ilişkin 2. ve 3. maddelerinin tamamının silinerek karar metninden çıkarılmasına, kararın düzeltilmiş bu şekli ile İİK.366. ve HUMK.438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, 21/06/2011 gününde oybirliğiyle karar verildi.
