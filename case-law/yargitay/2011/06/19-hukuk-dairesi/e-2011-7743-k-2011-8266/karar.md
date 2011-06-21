@@ -1,0 +1,12 @@
+(Kapatılan)19. Hukuk Dairesi 2011/7743 E. , 2011/8266 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı konusuz kalan dava Hakkında karar verilmesine yer olmadığına yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili,davalı takip alacaklısı şirketin müvekkiline karşı takip borçlusu dava dışı ... Isı Sistemleri şirketiyle yapmış oldukları Bayilik Sözleşmesinden doğduğu iddia edilen alacak için çıkartılan üçüncü haciz ihbar namesine karşı süresi içinde iş bu davayı açtıklarını ileri sürerek dava dışı takip borçlusuna karşı borçlu olmadığının tesbitini talep ve dava etmiştir.
+Davalı vekili davanın süresinde açılmadığını,davacı yönünden husumet itirazında bulunduklarını, müvekkili şirketle takip borçlusu şirket arasında mecburi dava arkadaşlığı olduğu için takip borçlusuna karşıda dava açılması gerektiğini, Düzce Mahkemesinin yetkili olduğunu ve davanın açılmasına birinci ve ikinci haciz ihbar namelerine süresinde itiraz etmeyerek üçüncü haciz ihbar namesinin çıkartılmasına davacının sebep olduğunu, aleyhine yargılama gideri ve vekalet ücretine hükmedilemeyeceğini belirterek davanın reddini istemiştir.
+Mahkemece,icra dosyasında takip alacaklısı davalı ile dava dışı takip borçlusu şirket ibralaştığı için dava konusuz kaldığından karar verilmesine yer olmadığına,karar verilmiş,hüküm davalı vekilince temyiz edilmiştir.
+1- Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan öteki temyiz itirazlarının reddi gerekmiştir.
+2-Davalı yanca İİK 89/3 maddesine dayalı haciz ihbar namesi çıkartılmasına ve davacının iş bu davayı açmasına,İİK 89/1 ve İİK 89/2 maddesindeki haciz ihbarnamelerine süresi içinde itiraz etmeyen davacının sebep olduğu gözetilerek davacı lehine vekalet ücretine hükmedilmemesi,yargılama giderinin davacı üzerinde bırakılması ve yargılamada kendini vekille temsil ettiren davalı yararına avukatlık ücretine hükmedilmesi gerekirken,aksine düşüncelerle yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin öteki temyiz itirazlarının reddine, (2) nolu bentte belirtilen sebeplerle hükmün davalı yararına BOZULMASINA, peşin harcın istek halinde iadesine, 21.06.2011 gününde oybirliğiyle karar verildi.
