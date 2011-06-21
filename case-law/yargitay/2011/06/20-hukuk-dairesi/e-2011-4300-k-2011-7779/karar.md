@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/4300 E. , 2011/7779 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı Hazine ... köyü 158 ada 79 parsel sayılı taşınmazın 6831 sayılı Yasanın 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğunu ileri sürerek tapu kaydının iptal edilerek Hazine adına tescili istemiyle dava açmıştır. Mahkemece davanın REDDİNE karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, 6831 sayılı Yasanın 2/B maddesi gereğince orman rejimi dışına çıkartılan taşınmazın tapu kaydının iptal ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tespit tarihinden önce 02/03/1988 tarihinde ilan edilerek kesinleşen orman kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve dava konusu taşınmazın önceki maliki ...’ün dava konusu taşınmaz hakkında Asliye Hukuk Mahkemesinde orman kadastrosuna itiraz davası açtığı, yargılama sırasında yörede genel arazi kadastro çalışması yapılarak dava konusu 158 ada 79 parsel sayılı taşınmazın tutanağının devam eden dava nedeniyle malik hanesinin açık olarak tespit edilmesi üzerine dosyanın görevsizlikle kadastro mahkemesine devredildiği, Kadastro Mahkemesinin 1996/6 -1997/93 sayılı kararı ile taşınmazın davacı ... adına tesciline karar verildiği ve Yargıtay 20. Hukuk Dairesinin 30.09.1998 tarih,1998/9008 -1998/8403 sayılı kararı ile onanarak 20.11.1998 tarihinde kesinleştiği, davada Orman Yönetimi ve Hazinenin taraf olduğu anlaşılmış olup,anılan kararın,davalı gerçek kişi yararına, H.Y.U.Y.’nın 237. maddesinde yazılı kesin hüküm koşullarını taşıdığına ve mahkemece kesin hüküm gözönünde bulundurularak, davanın reddine karar verilmesinde bir isabetsizlik bulunmadığına göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Yasasının değişik 13/j maddesi gereğince Harç alınmasına yer olmadığına 21.06.2011 gününde oybirliği ile karar verildi.
