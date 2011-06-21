@@ -1,0 +1,11 @@
+7. Hukuk Dairesi 2011/2141 E. , 2011/4228 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalılardan ... Gıda Pazarlama San.ve Tic. AŞ tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava taşınmaz üzerinde bulunan muhdesatın aidiyetinin tespiti istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş ise de, varılan sonuç yasal düzenlemelere uygun düşmemiştir.
+Toplanan delillerden davacı tarafın paydaşı olduğu 2354 ada 4 parsel sayılı taşınmaz hakkında diğer paydaşın borcundan dolayı ipoteğin paraya çevrilmesi yolu ile icra takibi başlatıldığı, davacının taşınmaz üzerinde bulunan muhdesatın mülkiyetinin kendisine ait olduğunun tespiti istemiyle görülen davayı açtığı anlaşılmaktadır.
+Aidiyet tespiti davaları kendine özgü davalardan olup dava sonucunda istihsal edilecek ilamın icra ve infaz kabiliyeti bulunmamaktadır. Bunun doğal sonucu olarak bu davaların uygulama alanı sınırlıdır. Taşınmaz üzerinde bulunan muhdesat yönünden derdest ortaklığın giderilmesi davası ya da kamulaştırma işlemi bulunmadığı takdirde bu dava görülemez. Kural olarak, öğretide ve yerleşik Yargıtay uygulamasında eda davası açılmasının mümkün olduğu hallerde, tespit davası açılmasında hukuki yararın bulunmadığı kabul edilmiştir.
+Bu hukuksal olguların ışığı altında duraksamasız belirtmek gerekirse hukuki yarar dava koşuludur.
+Somut olaya gelince; dava konusu taşınmaz hakkında yapılan bir kamulaştırma işlemi veya açılmış bir ortaklığın giderilmesi davası bulunmadığı, tespit davası açılabilmesine imkan tanıyan HUMK'un 567 ve Kamulaştırma Kanununun 19.maddesi hükmünün somut olayda uygulanmasına imkan olmadığı gözetildiğinde, davacının tespit davası açmakta hukuki yararının olmadığı kuşkusuzdur.
+Hal böyle olunca; mahkemece hukuki yarar bulunmadığı gerekçesiyle davanın reddine karar verilmesi gerekirken, işin esası incelenerek yazılı şekilde hüküm kurulması isabetsiz, yukarıda davalılardan ... Gıda Pazarlama San.ve Tic. AŞ'nin temyiz itirazları bu nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre de davalı tarafın sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin ödenen 1.564,50 TL harcın istek halinde ilgilisine iadesine, 21.06.2011 gününde oybirliği ile karar verildi.
