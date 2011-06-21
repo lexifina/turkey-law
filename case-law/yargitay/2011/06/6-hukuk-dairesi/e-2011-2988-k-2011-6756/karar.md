@@ -1,0 +1,12 @@
+6. Hukuk Dairesi 2011/2988 E. , 2011/6756 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı itirazın iptali ve tahliye davasına dair karar davacılar ve davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, 22.178 TL kira alacağının tahsiline yönelik icra takibine yapılan itirazın iptali, kiralananın tahliyesi ve icra inkar tazminatına ilişkindir. Mahkemece davanın kısmen kabulü ile 9.451.97 TL üzerinden itirazın iptaline, kiralananın tahliyesine ve davalının % 40 icra inkar tazminatına mahkum edilmesine karar verilmesi üzerine hüküm davacılar vekili ve davalı vekili tarafından ayrı ayrı temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına , takdirde de bir usulsüzlük bulunmamasına göre temyiz eden davacılar vekilinin tüm ve davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Davalı vekilinin vekalet ücretine ilişkin temyiz itirazlarına gelince ;
+Avukatlık Asgari Ücret Tarifesi’nin 12. maddesi gereğince konusu para veya para ile değerlendirilebilen davalarda vekalet ücretine nispi olarak hükmolunur ve bu şekilde hükmolunan vekalet ücreti anılan tarifenin ikinci kısmının ikinci bölümünde belirtilen maktu vekalet ücretinden az olamaz. Mahkemece 22.178 TL üzerinden yapılan icra takibine itiraz edilmesi üzerine açılan itirazın iptali davasında itirazın 9.451.97 TL üzerinden iptaline, 12.726.03 TL’lik kısmına yönelik istemin reddine karar verildiğine göre, bu miktar üzerinden kendisini davada vekille temsil ettiren davalı yararına karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi doğrultusunda nisbi vekalet ücretine karar verilmesi gerekirken, yazılı şekilde 550 TL olarak eksik vekalet ücreti takdir edilmesi doğru görülmediğinden hükmün vekalet ücretine hasren bozulması gerekmiştir.
+
+SONUÇ: Yukarda ( 1 ) No’lu bentte yazılı nedenlerle tahliyeye ilişkin hüküm kısmının ONANMASINA, davalı vekilinin temyiz itirazlarının kabulü ile hükmün yukarıda ( 2 ) No’lu bentte yazılı nedenlerle vekalet ücretine hasren BOZULMASINA, onanan kısım için aşağıda yazılı temyiz giderinin temyiz eden davacıya iadesine, aşağıda yazılı temyiz giderinin temyiz eden davalıdan alınmasına, 21.6.2011 tarihinde oybirliğiyle karar verildi.
