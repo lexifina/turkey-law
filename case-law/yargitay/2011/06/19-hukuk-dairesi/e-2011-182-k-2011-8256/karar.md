@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2011/182 E. , 2011/8256 K.
+
+"İçtihat Metni"Davacı ... vek.Av.... ile davalı 1-... Temlik alan: ... San.ve Tic.AŞ.vek.Av.... 2-... 3-....Gıda Ltd.Şti.arasında görülen menfi tespit davası hakkında İstanbul 7.Asliye Ticaret Mahkemesinden verilen 13.07.2010 gün ve 99/353 sayılı hükmün davalı ... vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalılardan ... vek.Av.... ile davacı vek.Av....'un gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+
+Tebligat Kanunu 35.maddesi gereğince her ne kadar davalı ... ile davalı ...'a Türkiye Ticaret Sicilindeki belirlenen adresine tebligatlar yapılmış ise de; anılan yasa maddesinde Ticaret Siciline kayıtlı tacir için bu maddenin uygulanabileceği gözetilerek yerel mahkeme hükmünün anılan davalılara usulüne uygun tebliğ edilerek, temyiz edilme süresinin beklenmesi ve bundan sonra incelenmesi için Dairemize gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.06.2011 gününde oybirliğiyle karar verildi.
