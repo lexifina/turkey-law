@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2010/31617 E. , 2011/12765 K.
+
+"İçtihat Metni"
+MAHKEMESİ : İstanbul 8. İcra Hukuk Mahkemesi
+TARİHİ : 06/10/2010
+NUMARASI : 2010/1227-2010/1924
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+Adi ortaklığı düzenleyen BK'nun 525. maddesinde; "Akit ile veya karar ile münhasıran şerike veya müteaddit şeriklere yahut üçüncü bir şahsa kat'i surette tevdi edilmiş olmadıkça şirket muamelelerinin idaresi bütün şeriklere aittir." hükmü yer almaktadır. Söz konusu düzenlemeye göre adi ortaklıkta, ortaklardan birisi ortaklık yani bütün ortaklar adına üçüncü kişilerle işlem yapacak olursa, ortaklar doğrudan temsil hükümlerine göre sorumlu olurlar. Bunun için işlem yapan ortağın sıfatını, yani diğer ortakları temsil ettiğini üçüncü kişiye tanıtması gerekir. Şöyle ki, işlem yapan ortak üçüncü kişiye, diğer ortakları temsil ettiğini bildirmeli ve temsil yetkisinin kendisine adi ortaklık sözleşmesi veya ortaklık kararı ile ya da herhangi bir temsil belgesi ile zımmen verildiğini göstermelidir (Poroy- Tekinalp-Çamoğlu-Ortaklıklar ve Kooperatif Hukuku, 8. baskı, s:76)
+Hukukumuzda, adi ortaklığa ilişkin hükümler, Borçlar Kanunu'nda bulunmaktadır. Anılan Yasa'nın 533. maddesinde, şirket namına ortaklardan biri tarafından yapılan işlem, temsil hükümleri uyarınca diğerlerini alacaklı ve borçlu kılacak niteliktedir. Maddenin son cümlesinde ise, idare vazifesi verilen şerikin, bütün ortakları üçüncü kişilere karşı temsil etme hakkını haiz olduğu hususu düzenlenmiştir. BK'nun 534/3. maddesinde de, yetkili mümessil tarafından şirket nam ve hesabına borçlanılan borçtan, şeriklerin müteselsilen sorumlu olacakları öngörülmüştür.
+Takip dayanağı 20.03.2010 keşide tarihli çekin "....Pazarlama R. A..-M. A.." adına tek imza ile keşide edildiği görülmektedir.
+Taraflar arasında düzenlenen .... Noterliği'nin 15.09.2005 tarih ve 09302 numaralı adi ortaklık sözleşmesinin "idare ve temsil" başlıklı 6. maddesinde; "ortaklığın idare ve temsili, ortaklardan M. A.. ve R. A.'a münferiden verilmiştir. Ortaklar, adi ortaklığı tek başına imzalarıyla borç ve ilzam altına sokabilirler. Diğer ortaklar haklı sebepler dolayısıyla temsil yetkisini geri alabilir veya kayıtlayabilirler." hükmü yer almaktadır.
+Bu durumda ortaklığı idare yetkisi bulunan temsilcinin yapacağı işlem, ortakları üçüncü şahıslara karşı eşit olarak sorumlu kılar. Adi ortaklığı temsilen idareci şerikin (ortak-temsilcinin) imzaladığı takibe konu çekten dolayı diğer ortaklar da müştereken ve müteselsilen sorumludur.
+Mahkemece, iş ortaklığı adına atılan keşideci imzasının ortaklık sözleşmesiyle yetkili kılınan muteriz R. A. veya M. A.'a ait olup olmadığı yöntemince incelenerek oluşacak sonuca göre bir karar verilmesi gerekirken, eksik incelemeyle yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 21/06/2011 gününde oybirliğiyle karar verildi.
