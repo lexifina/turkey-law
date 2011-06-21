@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2011/8912 E. , 2011/8792 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ...’ın, 5237 sayılı ... Ceza Kanunu'nun 86/1,86/3-e,87/1-c-son cümle,29,31/3,62/1. maddeleri uyarınca 8 ... 10 ... hapis cezası ile cezalandırılmasına ve bu cezasının ertelenmesine ilişkin ... Asliye Ceza Mahkemesinin 12.03.2008 tarihli ve 2007/115 esas, 2008/ 14 sayılı kararına karşı, ... Cumhuriyet Başsavcılığının 11.04.2011 tarih ve 2010/274 ilamat sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası, Yargıtay Cumhuriyet Başsavcılığının 08.....2011 tarih ve 2011/ 184449 sayılı tebliğnamesiyle Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Daha önce hapis cezasına mahkum edilmemiş ve fiili işlediği sırada 18 yaşını doldurmamış olan sanık hakkında tayin olunan kısa süreli hapis cezasının 5237 sayılı ... Ceza Kanunu' nun 50/3. maddesi uyarınca anılan maddenin 1. fıkrasındaki seçenek yaptırımlardan birine çevrilmesinin zorunlu olduğu gözetilmeden,yazılı şekilde hüküm kurulmasında, isabet görülmediğinden bahisle 5271 sayılı CMK' nun 309. maddesi uyarınca anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü;
+Adalet Bakanlığının kanun yararına bozma yazısına dayanan tebliğnamede ... sürülen düşünceler yerinde görüldüğünden ... Asliye Ceza Mahkemesinin 12.3.2008 tarih ve 2007/115-2008/14 sayılı kararının, 5271 sayılı CMK' nun 309. maddesi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine,dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 22.....2011 gününde oybirliğiyle karar verildi.
