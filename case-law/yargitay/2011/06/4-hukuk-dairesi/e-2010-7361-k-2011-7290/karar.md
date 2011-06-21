@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2010/7361 E. , 2011/7290 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 21/12/2006 gününde verilen dilekçe ile ölümlü trafik kazasına dayalı maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/11/2009 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince:
+Dava, ölümlü trafik kazasına dayalı maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Borçlar Kanununun 45/1. maddesinde, bir kimsenin ölmesi durumunda zararın özellikle defin giderlerini içerdiği belirtilmiştir. Borçlar Kanununun 42. maddesi gereğince de, zararın varlığını ve tutarını kanıtlamak zorunda olan davacının, zararın gerçek tutarını kanıtlamakta zorlandığı veya kanıtlanmasının davacıdan beklenemeyeceği durumlarda hakimin, işlerin olağan gidişini gözeterek zarar tutarını kendiliğinden belirlemesi gerekir. Burada hakime verilen bir yetkinin ötesinde, bir görevin de bulunduğu gözden kaçırılmamalıdır.
+Davalının kusurlu eylemi nedeniyle yaşamını yitiren desteğin cenazesi kaldırıldığına göre, bunun için yapılacak cenaze ve defin giderinin, işlerin olağan gidişi gözetilerek belirlenmesi; bu bağlamda, belediye veya müftülükten sorularak belirlenecek uygun düzeyde bir cenaze giderinin davalılardan alınmasına karar verilmelidir. Mahkemece, davacılar tarafından ibraz edilen ve resmi hiç bir geçerliliği bulunmayan mevlitlerde aşçılık giderine ilişkin yüksek meblağda ve kesin bir miktar da içermeyen belgeye dayanılarak, oluşa göre yüksek miktarda cenaze ve defin giderine hükmedilmesi nedeniyle kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte gösterilen nedenlerle BOZULMASINA; diğer temyiz itirazlarının ilk bentteki nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 21/06/2011 gününde oybirliğiyle karar verildi.
