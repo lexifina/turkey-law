@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/3317 E. , 2011/4004 K.
+
+"İçtihat Metni"
+...'ı kasten öldürmeye teşebbüsten sanık ..., izinsiz silah taşımaktan adı geçen sanık ... ile sanık ...'ın bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Onbirinci Ağır Ceza Mahkemesinden verilen 27/05/2010 gün ve 53/137 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'un 6136 sayılı Kanuna muhalefet, sanık ...'in kasten insan öldürmeye teşebbüs ve 6136 sayılı Kanuna muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdir ve tahrike ilişkin cezalarını azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmediğinden, sanık ... müdafiinin bir nedene dayanmayan; sanık ... müdafiinin sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 22/06/2011gününde oybirliği ile karar verildi.
