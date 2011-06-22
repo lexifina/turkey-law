@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/5506 E. , 2011/4255 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 164 ada 363 parsel sayılı 4204.07 m2 yüzölçümündeki taşınmaz tarla niteliği ile davalı ... adına tespit edilmiştir. Davacı Hazine dava konusu taşınmazın mera olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın ... mirasçıları adına payları oranında tapuya tesciline karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dava konusu 164 ada 363 parsel sayılı taşınmazın kamu malı niteliğinde mera olmadığı, taşınmaz üzerinde tespit gününde davalılar yararına 3402 sayılı Kadastro Kanununun 14.maddesi hükmünde öngörülen kazandırıcı zamanaşımı zilyetliği ile taşınmaz edinme koşullarının gerçekleştiği, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından, davacı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 22.06.2011 gününde oybirliği ile karar verildi.
