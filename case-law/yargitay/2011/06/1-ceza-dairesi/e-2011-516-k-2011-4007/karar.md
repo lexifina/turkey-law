@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/516 E. , 2011/4007 K.
+
+"İçtihat Metni"
+...'i kasten öldürmekten sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne, sanıklar ..., ..., ... ile ...'ın üzerlerine atılı suçtan beraatlerine ilişkin (SİLİFKE) Ağır Ceza Mahkemesinden verilen 26.10.2009 gün ve 119/336 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı, sanık ... müdafii ile müdahiller vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1- Sanık ...'in kasten insan öldürmek suçundan kurulan hükümde; tahrik nedeniyle cezanın 12 yıl olarak tayin edilmesine ilişkin mahkemenin takdirinde bir isabetsizlik görülmediğinden, aksi düşünceyle bozma isteyen tebliğnamedeki görüş benimsenmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'in kasten insan öldürmek suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, takdir ve tahrike ilişkin cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanıklar ..., ..., ...ve ... ... hakkında elde edilen delillerin hükümlülüklerine yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmediğinden, Cumhuriyet Savcısının suç vasfına, sanıklar ...ve ... ... yönünden sübuta; katılanlar vekilinin bir nedene dayanmayan; sanık ... müdafiinin sübuta, eksik incelemeye vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 22.06.2011 gününde oybirliği ile karar verildi.
