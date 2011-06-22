@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2011/3089 E. , 2011/6933 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Gerekçeli kararın davalılara tebliği sırasında tamamı davalı ... teslim edilmiştir. Tebligat Kanunun 20. maddesi "13, 14, 16, 17 ve 18. maddelerde yazılı şahıslar, kendisine tebliğ yapılacak kimsenin muvakkaten başka yere gittiğini belirtirlerse; keyfiyet ve beyanda bulunanın adı ve soyadı tebliğ mazbatasına yazılarak altı beyan yapan tarafından imzalanır ve tebliğ memuru tebliğ evrakını bu kişilere verir" hükmünü içermektedir. Tebligat parçasında neden tüm tebligatların diğer davalıların annesi olan davalı ...'ye yapıldığı açıklanmamıştır. Bu nedenle tebligat gerçesiz kabul edilmiştir. Gerekçeli kararın usulünce davalılar ..., ..., ..., ... tebliğ edilmesi ve tebliğ belgesinin evraka eklenmesi, ayrıca davacı dilekçesinde İİK.'nun 121. maddesi gereğince ortaklığın giderilmesi davası açtığını ve icra mahkemesinden yetki aldığını dilekçesinde belirtmiş, ancak dosyaya yetki kararı eklenmemiştir. Incelenmesine gerek duyulan icra mahkemesinin kararının davacıdan temin edilerek, evraka eklenip gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 22.6.2011 tarihinde oybirliğiyle karar verildi.
