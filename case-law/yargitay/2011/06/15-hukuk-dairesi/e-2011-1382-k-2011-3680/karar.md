@@ -1,0 +1,10 @@
+(Kapatılan)15. Hukuk Dairesi 2011/1382 E. , 2011/3680 K.
+
+"İçtihat Metni"
+Davacı ... Üretimi A.Ş. ile davalı... İnş.Tur.Müş.San.Tic.Ltd.Şti. arasında çıkan anlaşmazlığın çözülmesi için seçilen ... , ... ve ... 'den oluşan Hakem Kurulu tarafından verilen 27.10.2008 tarih ve 2009/63 D. iş sayılı kararın temyizen tetkiki taraf vekillerince istenmiş ve dosya Kırıklareli Asliye Hukuk Hakimliğince 09.11.2009 tarihli yazı ile gönderilmiş, eksiklik nedeniyle mahalline iade edilen dosya ikmal edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Hakemlerce yapılan yargılama sonucunda verilen karar taraf vekillerince temyiz edilmiştir. Yanlar arasında imzalanan sözleşmede oluşacak ihtilâfların taraflarca seçilecek birer hakem ve hakemlerin seçeceği bir hakemden oluşacak üç kişilik hakem kurulunca çözümlenmesi kararlaştırılmıştır. HUMK'nın 529. maddesi uyarınca hakemlerin ilk içtimalarından itibaren altı ay zarfında karar verme zorunluluğu bulunmaktadır. Aksi halde yapılan muameleler batıl olup münazaanın selahiyetli mahkemece halli gerekir.
+Dosyadaki bilgilerden hakemlerin ilk toplantılarını 27.02.2008 tarihinde yaptıkları, kararın ise Yasada öngörülen altı aylık süre geçtikten sonra verildiği anlaşılmaktadır. Aynı madde uyarınca altı aylık sürenin tarafların muvafakatları ile veya mahkemenin kararı ile uzatılması halinde temdit edilen süre içinde verilen karar da geçerli sayılır. Ancak dosya iki defa mahalline çevrilmesine rağmen tahkim süresinin uzatıldığına dair bir talepte bulunduğu bildirilmediği gibi sürenin uzatıldığına dair bir belge de sunulmamıştır. Bu durumda hakemlerce süresinde verilmeyen karar batıl olup, nizanın mahkemede halli gerektiğinden temyiz itirazlarının bu nedenle kabulüyle kararın bozulması gerekmiştir.
+SONUÇ:Yukarıda açıklanan sebeplerle tarafların temyiz itirazlarının kabulüyle hakem kararının BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının incelenmesine yer olmadığına, fazla alınan temyiz peşin harçlarının istek halinde temyiz eden taraflara geri verilmesine, 22.06.2011 gününde oybirliğiyle karar verildi.
