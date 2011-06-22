@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2010/2173 E. , 2011/4926 K.
+
+"İçtihat Metni"
+İrtikap suçundan sanık ...’nun yapılan yargılanması sonunda; eyleminin görevi kötüye kullanma olarak kabulüyle mahkümiyetine dair, ... 1. Ağır Ceza Mahkemesinden bozma üzerine verilen 28.11.2008 gün ve 2008/185 Esas, 2008/223 Karar sayılı hükmün süresi içinde Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra 19.12.2010 tarihinde yürürlüğe giren 6086 sayılı Yasanın 1. maddesi ile TCK.nun 257/1-2. madde-fıkralarında yer alan “kazanç” sözcüğünün “menfaat” olarak değiştirilmesi, bu fıkralarda öngörülen cezaların alt ve üst sınırlarının indirilmesi ve 3. fıkra için yeni bir ceza ihdas edilmesi karşısında TCK.nun 7/2. madde-fıkrasındaki “suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur” hükmü gözetilerek, sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22.06.2011 tarihinde oybirliğiyle karar verildi.
