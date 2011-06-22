@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2011/3062 E. , 2011/11322 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın arttırılması davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekili yönünden verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+Dava, imar uygulaması sırasında bedele dönüştürülen davacı payına takdir edilen karşılığın artırılması istemine ilişkindir.
+Mahkemece bilirkişi incelemeleri yaptırılmıştır. Alınan raporlar yasa hükümlerine uygundur. Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak üstün ve eksik yönleri ile oranları belirtilmek suretiyle değer biçilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde görülmediğinden hükmün açıklanan nedenle ONANMASINA, aşağıda yazılı kalan onama harcının alınmasına ve temyize başvurma harcının Hazineye irad kaydedilmesine, 22.06.2011 gününde oybirliğiyle karar verildi.
