@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/6316 E. , 2011/4234 K.
+
+"İçtihat Metni"
+Davacılar ..., ... ve ... ..., ... ... ve ... ... ile katılan davacılar ... ve ... ... ...'nın belgesizden zilyetlik yoluyla iktisap ettiği taşınmaz tespit ya da tescil edilip edilmediği Tapu Sicil Müdürlüğü, Kadastro Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorulup varsa tespit tutanaklarının onaylı örneklerinin Tapu Sicil ve Kadastro Müdürlüğünden, tescil dosyasının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 22.06.2011 gününde oybirliği ile karar verildi.
