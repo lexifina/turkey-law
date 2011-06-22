@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2008/15759 E. , 2011/8867 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevde yetkiyi kötüye kullanma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Çankaya Belediyesinde belediye başkanı, başkan yardımcısı, encümen üyeleri, fen ve imar işleri ile gecekondu ve sosyal konutlar müdürlüklerinde görevli olarak çalışan sanıkların on altı katlı olan bir binanın ruhsatına göre 148 cm. daha yüksek yapılması nedeniyle oluşan aykırılık sonrasında Ankara 3. idare Mahkemesinin 14.12.1999 tarihli kararı ile yapının imar planlarında belirtilen yükseklikten 1.48 metre fazla yükseklikte inşa edilmesi nedeni ile inşaat ruhsatının iptaline karar verildiği, kararın Danıştay 6. Dairesinin 19.11.2001 tarihli kararı ile onandığı, Belediye Encümeni tarafından da 17.2.2000 tarihli kararla söz konusu yapının 1.48 metrelik kısmının yıkımına karar verildiği, Belediye Encümenince imar planının değiştirilmesiyle mevzuata uygun hale getirilmesi üzerine, Ankara 9. İdare Mahkemesinin Danıştay 6. Dairesinin 21.2.2005 gün ve 2003/4912-2005/10296 sayılı ilamıyla onanarak kesinleşen 31.3.2003 tarihli kararı ile imar planı değişikliğine ilişkin düzenlemenin iptal edilmiş olmasına karşın gereğini yapmayarak, ruhsata ve imara aykırı binayı yıkmamaktan ibaret eylemde, sanıkların sorumlulukları ve katılımları bulunup bulunmadığı araştırılıp belirlenerek, sorumlu olduklarının saptanması durumunda; imara aykırı olarak yüksek yapılan binanın yıkımını gerçekleştirmemek suretiyle yapı malikinin haksız kazanç sağlamasına, katılanın ise mağduriyetine neden olup olmadıkları yöntemince tartışılıp değerlendirilmeden "binanın kat sayısının ruhsata uygun olmadığından dolayı haksız kazanç sağlanmadığı, kamunun zararı ya da kişi mağduriyeti de bulunmadığı" biçimindeki soyut ve yetersiz gerekçe ile eksik inceleme sonucu beraat hükmü kurulması,
+Yasaya aykırı ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden tebliğnamedeki onama düşüncesinin reddiyle HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 22.06.2011 tarihinde oybirliğiyle karar verildi.
