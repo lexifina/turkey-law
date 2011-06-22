@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/7303 E. , 2011/4935 K.
+
+"İçtihat Metni"
+Kasten öldürme, tehdit, yağma, kişiyi hürriyetinden yoksun kılma ve 6136 sayılı Kanuna muhalefet suçlarından sanıklar ... ... ve arkadaşlarının yargılanmaları sırasında; Mersin 1. Ağır Ceza Mahkemesiyle, Adana 8. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine ve Adana 8. Ağır Ceza (CMK.nun 250. maddesi ile görevli) Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 1. Ağır Ceza Mahkemesinin 03.03.2011 gün ve 2011/23 E. 2011/66 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22.06.2011 tarihinde oybirliğiyle karar verildi.
