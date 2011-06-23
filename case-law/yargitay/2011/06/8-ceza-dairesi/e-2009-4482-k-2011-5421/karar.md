@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2009/4482 E. , 2011/5421 K.
+
+"İçtihat Metni" Hükümlü ... hakkında 5237 sayılı TCK.nun lehe hükümle- rinden yararlanması konusundaki vaki talep ile bozma üzerine yapılan yargılaması sonunda; hükümlülük ve müsadereye dair (VAKFIKEBİR) Asliye Ceza Mahkemesinden verilen 01.02.2007 gün ve 2006/161 esas, 2007/11 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı C.Başsav- cılığından tebliğname ile 24.03.2009 günü daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen kanıtlara, mahkeme- nin yargılama sonuçlarına uygun olarak oluşan kanaat ve takdirine göre yerinde görülme- yen sair itirazların reddine, ancak:
+
+Sanık hakkında 765 sayılı TCK.nu 5237 sayılı TCK.nun uygulanması ile bulunan sonuç cezalar aynı olmasına rağmen, 5237 sayılı TCK.nun 53. maddesinde "kasten işlenmiş bir suçtan dolayı verilen hapis cezasına mahkumiyetin kanuni sonucu olarak belli hakları kullanmaktan yoksun bırakılmanın" düzenlenmiş olması karşısında 765 sayılı TCK.nun sanık lehine olduğu gözetilmeden, takdiri indirim, müsaderenin ve mahsupun lehe olan 765 sayılı TCK.nun sanık lehine olduğu gözetilmeden, takdiri indi- rim, müsaderenin ve mahsupun lehe olan 765 sayılı TCK.nun 59., 36. ve 40. maddeleri yerine, 5237 sayılı TCK.nun 62., 54. ve 63. maddelerine göre yapılması,
+
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün takdiri indirime ilişkin bölümünden "5237 sayılı TCK.nun 62. maddesi" müsadereye ilişkin olarak "5237 sayılı TCK.nun 54/1. maddesi" mahsuba ilişkin kısmından ise 5237 sayılı TCK.nun 63. ibaresinin çıkarılıp yerlerine sırasıyla "765 sayılı TCK.nun 59, 36 ve 40." maddelerinin eklenmesi 5237 sayılı TCK.nun 53. maddesinin uygulanmasına ilişkin bölümün hükümden çıkarılmasına ve yine hapis cezasının paraya çevrilmesine ve ertelemeye yer olmadığına ilişkin 5237 sayılı TCK.nun 50 ve 51. maddelerinin de hüküm-
+den çıkarılarak 647 sayılı Kanunun 4 ve 6. maddeleri ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün (DÜZELTİLEREK ONANMASINA) 23.06.2011 gününde oybirliğiyle karar verildi.
