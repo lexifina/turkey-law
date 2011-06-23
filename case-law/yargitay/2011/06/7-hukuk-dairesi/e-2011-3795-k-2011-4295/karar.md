@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2011/3795 E. , 2011/4295 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyiz konusu 191 ada 3, 194 ada 3 ve 241 ada 7 parsel sayılı sırasıyla 17224.99 m2, 15210.28 m2 ve 93012.38 m2 yüzölçümündeki taşınmazlar ham toprak niteliği ile davalı Hazine adına tespit edilmiş, 241 ada 7 parsel sayılı taşınmazda dahili davalı ... lehine irtifak ... tesis edilmiştir. Davacı ... satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece davanın reddine, dava ve temyiz konusu taşınmazların tespit gibi tapuya tesciline, 241 ada 7 parsel sayılı taşımazda ... lehine irtifak ... bulunduğunun belirtilmesine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava ve temyiz konusu 191 ada 3, 194 ada 3 ve 241 ada 7 parsel sayılı taşınmazların devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu gibi taşınmazlar üzerinde davacı ...'ın zilyetliğinin bulunmadığı, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6.85 TL harcın hükmü temyiz eden davacıdan alınmasına, 23.06.2011 gününde oybirliği ile karar verildi.
