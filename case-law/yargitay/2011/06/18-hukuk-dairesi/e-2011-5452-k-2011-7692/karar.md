@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/5452 E. , 2011/7692 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+... Cumhuriyet Başsavcılığı'nın 20.10.2010 gün 2010/69 sayılı davanamesi ile ...'in mükerrer olarak ... adı ile yapılan nüfus kaydının iptali istenilmiştir. Mahkemece ...'in kaydının iptaline, ... kaydının ... soyadı ile ... ve ... olarak onların kaydına aktarılmasına karar verilmiş, hüküm davalı ... vasisi ... vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+... Cumhuriyet Başsavcılığı tarafından aynı yer Asliye Hukuk Mahkemesine açılan davanın davanamesinde; 29.09.1998 doğumlu ...'ın ... T.C. kimlik numarası ile 30.09.1998 tarihinde ... ve ... çocuğu olarak nüfusa kaydının yapıldığı, adı geçen ...'ın mükerreren 22.10.1998 tescil tarihinde 12.09.1998 doğumlu olarak ... T.C. kimlik numarası ile ... ve ... kızı olarak tescil edildiği ileri sürülerek ... kaydının saklı tutularak ... kaydının iptali istenilmiş, mahkemece, ...'in kaydının iptaline, ... kaydının, ... soyadı ile, ... ve ... olarak onların kaydına aktarılmasına karar verilmiştir.
+Nüfus kayıtlarındaki düzeltme davaları kamu düzeni ile yakından ilgili olup mahkemeler hiç bir kuşku ve duraksamaya neden olmaksızın doğru sicil oluşturmak zorundadır. Somut olayda salt taraf beyanları, tanık anlatımları ile yetinilmeyip, mahkemece, ...'ın kaydının iptal edilmesi durumunda sonuçtan etkilenecek olan tüm mirasçılarının ve ...'in annesi ile babasının davaya katılımı sağlanarak iddia ile ilgili olarak ...'nın (...) ... ve ... çocuğu olup olmadığı konusunda DNA testi yaptırılıp, alınacak rapor da gözetilerek karar verilmesi gerektiğinin düşünülmemesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 23.06.2011 gününde oybirliğiyle karar verildi.
