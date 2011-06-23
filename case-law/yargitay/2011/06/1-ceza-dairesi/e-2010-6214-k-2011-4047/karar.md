@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2010/6214 E. , 2011/4047 K.
+
+"İçtihat Metni"
+
+...'ı kasten öldürmeye teşebbüsten sanıklar ... ile ...'in yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 26/02/2008 gün ve 212/43 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş, sanık ... müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1) Sanık ... hakkında hükmolunan ceza miktarına göre, müdafiinin duruşmalı inceleme isteminin CMUK.nun 318.maddesi uyarınca reddine karar verilmiştir.
+2) Oluşa, dosya içeriğindeki delillere ve Adli Tıp Kurumu ... Şube Müdürlüğü’nün 18/09/2007 tarihli rapor içeriğine göre, sanık ...’in bıçakla mağdur ...’yı göğsünden ve dalak lojundan birer, sol uyluktan ise iki isabetle vurarak, göğüs içi kanama meydana getirerek, yaşamsal tehlike geçirmesine neden olup, öldürmeye teşebbüs ettiği, sanık ...’in bu suça yardımda bulunduğu anlaşılmakla, meydana gelen zararın ağırlığına göre, sanıklar hakkında teşebbüs uygulamasında 5237 sayılı TCK.nun 35.maddesi gereğince alt ve üst sınırlar arasında makul bir ceza yerine yazılı şekilde 10 yıl hapis cezası verilmesi suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bu hususta bozma yapılmamıştır.
+3) Toplanan deliller karar yerinde incelenip, sanık ...’in öldürmeye teşebbüs, sanık ...’in öldürmeye teşebbüse yardım suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin suçun niteliğine, yasal savunmaya, tahrikin varlığına yönelen, sanık ...
+müdafiinin sübuta ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, sanık ...’in tutuklu kaldığı süre ve verilen ceza miktarı dikkate alınarak tahliye talebinin reddine, 23/06/2011 gününde oybirliği ile karar verildi.
