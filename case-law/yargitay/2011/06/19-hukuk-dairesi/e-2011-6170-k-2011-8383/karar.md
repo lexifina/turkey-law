@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2011/6170 E. , 2011/8383 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki haciz şerhinin kaldırılması davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davalı ... Hazinesine izafeten İstanbul Muhakemet Müdürlüğü vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, kiracısı tarafından açılan ve finansal kiralama sözleşmesine konu taşınmaz kaydına kiralayanın borcu nedeniyle 6183 sayılı kanun uyarınca tesis edilen haczin kaldırılması istemine ilişkindir.
+Davalı Vergi Dairesi Müdürülüğü, idari yargının görevli olup, davanın süresinde de açılmadığı gibi esasen de reddini istimiştir.
+Davalı ...Ş vekili, finansal kiralama sözleşmesinden dolayı müvekkilnin davacıdan hak ve alacağı kalmadığını, sözleşmeye göre süre sonunda davacı-kiracının taşınmazı satın alma hakkı bulunduğunu, hacizlerin kaldırılması talebine itirazları olmadığını belirtmiştir.
+Malkemece yapılan yargılama sonunda, tapu kaydında yapılacak düzetme adli yargının görevine girdiğinden görev itirazının reddine, davacı ile davalı şirket arasında dava konusu taşınmazın davacı – kiracıya devri taahhütlü finansal kiralama sözleşmesi akdedilip, tapu kaydına bu yönde şerh verildiği bilahare davalı -kiralayanın borcundan dolayı diğer davalı tarafından tapu kaydında şerh olduğu halde haciz kaydı işlendiği 3226 sayılı kanun'un 20. maddesinde kiralayan aleyhine icra yoluyla takip yapılması halinde finansal kiralamaya konu malların sözleşme süresince haczedilemeyeceğinin hüküm altına alındığı, bu suretle vergi dairesinin haczinin hukuki dayanağı bulunmadığı gerekçesiyle davanın kabulüne, dava konusu taşınmaz kaydındaki davalı Hisar Veraset ve Harçlar Vergi Dairesinin 20.8.2007 tarih, 14168 yevmiye nolu haciz şerhinin kaldırılmasına karar verilmiş, hüküm ... vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılardan Maliye Hazinesine izafeten İstanbul Muhakemet Müdürlüğü vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, 23.6.2011 gününde oybirliğiyle karar verildi.
