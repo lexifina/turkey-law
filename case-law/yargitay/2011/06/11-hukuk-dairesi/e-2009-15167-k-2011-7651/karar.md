@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2009/15167 E. , 2011/7651 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Çaycuma 2.Asliye Hukuk Mahkemesi’nce verilen 07.04.2009 tarih ve 2007/369 - 2009/182 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline ait işletmede aldığı ihaleler nedeniyle alt işveren sıfatıyla çalıştırdığı işçilerin kıdem ve ihbar tazminatları ile yıllık izin paralarını ödemeyen davalının işçilerince müvekkili aleyhine açılan davalar sonunda müvekkilince ödeme yapıldığını ileri sürerek, 61.556,00 TL'nın temerrüt faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı, davaya yanıt vermemiştir.
+Mahkemece, iddia, benimsenen bilirkişi raporu ve dosya kapsamına göre, işçilerin davacıyı ibra ettikleri meblağ kadar davalıların sorumluluğunun bulunduğu gerekçesiyle davanın kısmen kabulü ile 27.200,81 TL'nın ödeme tarihi olan 20.11.2006 tarihinden itibaren temerrüt faiziyle tahsiline karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dışı bir kısım işçilerin açtıkları davalar sonucu davacı asıl işverenin ihbar ve kıdem tazminatı ile yıllık ücretli izin alacağını ödediği hususunda bir çekişme bulunmamaktadır. Davalıların 01.02.1998 - 10.03.1999 tarihleri arasında davacıya ait işyerinde temizlik işini alarak alt işveren olarak dava dışı işçileri çalıştırmış olduğu, daha sonra bu işçilerin işlerine son verilmiş bulunduğu dosya kapsamıyla sabittir.
+Bu durumda davalının çalıştırdığı işçilere davacı tarafından ödenen ihbar, kıdem ve yıllık ücretli izin tazminatından davalıların kendi çalıştırdığı süreye isabet eden kısım ile bu kısma isabet eden yargılama giderlerinden davacı ile aralarında akdettikleri sözleşme uyarınca sorumlu olduğu nazara alınarak davalıların sorumlu olduğu ihbar, kıdem ve yıllık ücretli izin tazminatı tutarının hüküm altına alınması gerekirken, dava dışı işçilerin bu alacaklarını hak edeceği tarihten davacı asıl işverenin ödeme yaptığı tarihe kadar geçen süre içinde işleyen faizi hesap edilerek çıkan sonucun tahsiline karar verilmesi doğru olmamıştır.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazının kabulü ile kararın davacı yararına BOZULMASINA, ödediği temyiz peşin harcın isteği halinde temyiz edene iadesine, 23.06.2011 tarihinde oybirliğiyle karar verildi.
