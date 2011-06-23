@@ -1,0 +1,12 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/6033 E. , 2011/7661 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz istemlerinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece yaptırılan bilirkişi incelemeleri sonucu düzenlenen ve hükme esas alınan rapor hüküm kurmaya yeterli değildir.
+Şöyle ki;
+... Belediye Başkanlığı'nın dosyaya getirtilen 08.12.2009, 11.02.2010 ve 05.04.2010 günlü yazılarından dava konusu parselin imar planı dışında olduğu, belediye mücavir alanı içinde kaldığı, alt ... hizmetlerinden yol, su, elektrik, çöp toplama hizmetlerinden yararlandığı, dava konusu taşınmaza yaklaşık 750-800 mt. mesafede yerleşim alanının bulunduğu, yerleşim yerine yakın bir mesafede olmasından dolayı meskun mahal niteliğinde olduğu, ...-... kasabasının ulaşımını sağlayan yol üzerinde olup ulaşım sorunu olmadığı, iskan amacına uygun yapılaşmanın yapılabileceği anlaşılmaktadır.
+Bakanlar Kurulu'nun Yargıtay'ca da kısmen benimsenen 28.02.1983 gün ve 1983/6122 sayılı kararı uyarınca, imar planında yer almayan bir taşınmazın arsa sayılabilmesi için belediye veya mücavir alan sınırları içinde olmakla beraber, belediye hizmetlerinden (belediyece meskun olduğu için veya meskun hale getirileceği için sunulan yol, su, elektrik, ulaşım, çöp toplama, kanalizasyon, aydınlatma vd.) yararlanan ve meskun yerler arasında bulunması gerekir. Dosyada bulunan Belediye Başkanlığının yukarıda sözü edilen yazıları içeriğinden dava konusu taşınmazın belediye sınırları içerisinde olduğu, çevresinin meskun halde bulunduğu ve belediye hizmetlerinden yararlandığının belirlenmiş olması ve Bakanlar Kurulu Kararnamesi gözetildiğinde taşınmazın arsa olduğunun kabulü ile bu niteliğine göre kamulaştırma bedelinin saptanması gerekirken bilirkişi kurulunun tarım arazisi niteliğini esas alan raporuna itibarla hüküm kurulmuş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harçlarının istek halinde temyiz edenlere iadesine, 23.06.2011 gününde oybirliğiyle karar verildi.
