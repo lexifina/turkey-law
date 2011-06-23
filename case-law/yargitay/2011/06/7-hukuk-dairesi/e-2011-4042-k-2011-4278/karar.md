@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/4042 E. , 2011/4278 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... Tüzel Kişiliği tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 1069 ada 14 parsel sayılı 13710,70 m² yüzölçümündeki taşınmaz tapu kaydına dayanılarak davalı ... adına tespit edilmiştir. Davacı ... Tüzel Kişiliği dava konusu taşınmazın mera olduğunu öne sürerek dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi davalı ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... Tüzel Kişiliği tarafından temyiz edilmiştir.
+Dava ve temyize konu 1069 ada 14 parsel sayılı taşınmazın geleneksel biçimde kullanılagelen kamu malı niteliğinde mera olmadığı, davalı ...'nin tutunduğu 2.1.1964 tarih ve 473 sayılı tapu kaydı kapsamında kaldığı, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ... Tüzel Kişiliğinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın davacı taraftan alınmasına, 23.06.2011 gününde oybirliği ile karar verildi.
