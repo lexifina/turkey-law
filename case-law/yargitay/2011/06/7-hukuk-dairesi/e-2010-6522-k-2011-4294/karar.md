@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/6522 E. , 2011/4294 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava ve temyize konu 119 ada 25 parsel sayılı taşınmaz kadastro sırasında gerçek kişi adına tespit edilmiş, Hazine tarafından süresinde açılan dava sonucunda taşınmazın “YAYLAK” niteliği ile 3402 Sayılı Kadastro Kanununun 16/B maddesi hükmü uyarınca sınırlandırılmasına karar verilerek sicil oluşturulmuştur. Davacı ... İdaresi taşınmazın “... oğlu, ... bey oğlu Piri Mehmetpaşa Vakfiyesi” sınırları içerisinde kaldığını öne sürerek dava açmıştır. Mahkemece davacının davasının reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescil istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, hüküm yerinde gösterilen gerekçelere ve her ne kadar taşınmaz geniş kapsamlı vakfiye sınırları içerisinde ise de, vasfının vakıf olmayıp, yaylak olarak belirlenmiş olmasına göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ... Müdürlüğünün yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın ilgilisinden alınmasına, 23.06.2011 gününde oybirliği ile karar verildi.
