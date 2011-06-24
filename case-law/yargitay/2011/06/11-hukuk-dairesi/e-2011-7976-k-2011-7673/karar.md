@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/7976 E. , 2011/7673 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 15.10.2008 gün ve 2007/245-2008/112 sayılı kararı onayan Daire’nin 10.03.2011 gün ve 2009/3946-2011/2529 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin 2005/48546 kod numarası ile "FORUM GAZİANTEP" ibaresini tescil için davalı TPE'ye başvuruda bulunduğunu, Markalar Dairesi Başkanlığınca başvurunun 556 sayılı KHK'nin 7/1-b maddesi uyarınca tamamen reddedildiğini, itirazları değerlendiren YİDK'nun itirazları kısmen kabul edip, başvuruyu sadece Gayrimenkul işleri; Emlak Komisyonculuğu hizmetleri, apartman yöneticiliği hizmetleri için kabul ettiğini, diğer sınıflar için reddettiğini, oysa redde dayanak yapılan markaların ayırt edilemeyecek kadar benzer olmadığını, müvekkiline ait başvurunun yalnızca "FORUM" sözcüğünden ibaret olmadığını, "GAZİANTEP" sözcüğünün ayırt edicilik kazandırdığını, aynı zamanda davalı TPE'ye yaptıkları "FORUM" ibareli başka marka başvurularının tescil edildiğini, bu markalara hiç bir itiraz yapılmadığını, davalının kararlarında bir yeknesaklık bulunmadığını ileri sürerek, TPE YİDK'nun 06.08.2007 tarih ve 2007-M-1241 sayılı kararının iptalini talep ve dava etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece davanın reddine karar verilmiş, davacı vekilince temyiz edilen karar Dairemizin 10.03.2011 tarihli kararı ile onamıştır.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 38,20 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 185,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 24.06.2011 tarihinde oybirliğiyle karar verildi.
