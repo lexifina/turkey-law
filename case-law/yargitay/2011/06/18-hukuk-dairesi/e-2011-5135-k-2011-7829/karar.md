@@ -1,0 +1,10 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/5135 E. , 2011/7829 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve irtifak hakkının idare adına tescili istenilmiştir. Mahkemece davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Dosya içindeki bilgi ve belgelerden, dava konusu taşınmazın davalılar adına kayıtlı olduğu ve kamulaştırmayı yapan idarece Kamulaştırma Yasası'nın 4650 Sayılı Yasayla değişik 8. maddesi hükmüne uygun biçimde taşınmaz mal sahibine uzlaşma konusunda yönteme uygun çağrı yapılmadan bu davanın açıldığı, davanın yargılaması sırasında davalılardan ..., ... ve ... ...’ın dava dilekçesinin tebliği üzerine 17.03.2010 günlü oturuma katılarak “davaya diyeceklerinin olmadığını, mahkemenin takdirine bıraktıklarını” belirttikleri, diğer davalıların ise dava dilekçesi tebliğine karşın duruşmalara katılmadıkları anlaşılmıştır.
+Adı geçen davalıların duruşmadaki beyanlarına, diğer davalıların da davadan haberdar olduktan sonraki ilk oturuma gelerek uzlaşma konusunda herhangi bir beyanda bulunmadıklarına göre Yasanın 8. maddesinde öngörülen biçimde uzlaşma konusunda tebligat yapılmış olsa bile anlaşmaya yanaşmayacakları anlaşıldığından kendilerine 8. madde gereğince tebligat yapılmasının sonucu değiştirmeyeceği ve dava ekonomisi de gözönünde bulundurularak ve davaya devam olunarak deliller toplandıktan sonra oluşacak sonuca göre karar verilmesi gerektiği gözetilmeden mahkemece yerinde olmayan gerekçeyle davanın reddine karar verilmiş olması doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, temyiz peşin harcının istek halinde temyiz edene iadesine, 27.06.2011 gününde oybirliğiyle karar verildi.
