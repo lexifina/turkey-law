@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/3631 E. , 2011/4072 K.
+
+"İçtihat Metni"
+...'i kasten öldürmeye teşebbüsten sanık ..., ...'i kasten yaralamaktan sanık ...'in bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (GAZİANTEP) Üçüncü Ağır Ceza Mahkemesinden verilen 07.10.2010 gün ve 186/367 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanıklar müdafii taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1- Oluşa, dosya içeriğine ve gösterilen gerekçeye göre; mağdur-sanık ... lehine haksız tahrik nedeniyle uygulanan indirim oranının takdirinde bir isabetsizlik görülmediğinden, bu hususta bozma öneren tebliğnamedeki düşünce benimsenmemiştir.
+2- Toplanan deliller karar yerinde incelenip, mağdur-sanık ...’ın kasten yaralama, mağdur-sanık ...’un kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç nitelikleri tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, mağdur-sanık ... müdafiinin bir sebebe dayanmayan, mağdur-sanık ... müdafiinin eksik soruşturmaya, sanık lehine hükümlerin uygulanmadığına, Cumhuriyet Savcısının mağdur-sanık ...’ın kasten öldürmeye teşebbüs suçundan cezalandırılması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 27.06.2011 gününde oybirliği ile karar verildi.
