@@ -1,0 +1,8 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/6443 E. , 2011/7732 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Dairenin 25.04.2011 tarihli geri çevirme kararının gereği tam olarak yerine getirilmemiştir.
+Dava konusu ... (Sanayi) Mahallesi 933 ada 8 parsel sayılı taşınmazın dava tarihi itibarıyla İmar Yasası gereğince düzenleme görmüş imar parseli olup olmadığı, imar parseli ise düzenleme ortaklık payı olarak uygulanan indirim oranı Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden sorularak alınacak cevap yazılarının dosya içerisine konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 27.06.2011 gününde oybirliğiyle karar verildi.
