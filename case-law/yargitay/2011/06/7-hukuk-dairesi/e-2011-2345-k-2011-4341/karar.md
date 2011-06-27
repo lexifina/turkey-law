@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2011/2345 E. , 2011/4341 K.
+
+"İçtihat Metni"
+1985 yılında öldüğü bildirilen davalı ... ... ...'in varsa ilgililerden veraset ilamı yoksa verasete esas olacak nüfus kayıt örneğinin getirtilerek mahkeme hükmünün ... ... ... mirasçılarına usulüne uygun şekilde tebliği, ... ... ... ile tüm mirasçılarının adlarına tespit ya da tescil edilmiş belgesizden tespit edilen taşınmazların kadastro tutanak örneklerinin evrakına eklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 27.06.2011 gününde oybirliği ile karar verildi.
