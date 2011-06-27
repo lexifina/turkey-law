@@ -1,0 +1,7 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/6477 E. , 2011/7790 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın üzerinde irtifak hakkının idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Davalı ...'a dava dilekçesinin ...'nın öldüğü belirtilerek mirasçılarına ilanen tebliğ edildiği, mahkemenin gerekçeli kararının ise ... Köyü/... adresinde eşi ... ...'a tebliğ edildiği görülmüştür. Davalı ...'nın 1315 doğumlu olduğu ayrıca yapılan zabıta araştırması sonucu bu şahsın öldüğünün bildirildiği, doğum tarihi itibariyle de yaşama ihtimalinin çok az bulunduğu anlaşılmakla mahkemece, kararın tebliğ edildiği şahıs ile davalının aynı şahıs olup olmadığı, kıymet takdir komisyonunda uzlaşma tutanağına imzaları alınan kişilerin malik ...'nın mirasçıları bulunup bulunmadıkları ve kadastro tespit tutanağındaki bilgilerden de yararlanılarak davalı ...'nın kolluk vasıtasıyla araştırılarak sağ olup olmadığı, ölü ise mirasçılık belgesinin temini ve tespit edilecek mirasçılarına mahkemenin gerekçeli kararı ve temyiz dilekçesinin tebliğinden sonra temyiz ve cevap süreleri de beklendikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 27.06.2011 gününde oybirliğiyle karar verildi.
