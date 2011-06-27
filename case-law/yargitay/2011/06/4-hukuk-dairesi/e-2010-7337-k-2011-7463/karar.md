@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2010/7337 E. , 2011/7463 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 14/03/2008 gününde verilen dilekçe ile trafik kazası sonucu ölüm nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/04/2010 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle sigorta şirketi tarafından yargılama sırasında davacılara ödenen tazminat miktarının, dava dilekçesinde istenen miktar ile bilirkişi raporunda belirlenen zarar miktarından fazla olmasına, böylece dava dilekçesinde istenen zarar miktarın fazlası ile karşılanmış olmasına göre davacıların maddi tazminata yönelik yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın onanması gerekir.
+2-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacıların manevi tazminata yönelik temyiz itirazları ile davalının tüm temyiz itirazları reddedilmelidir.
+SONUÇ: Davacıların maddi tazminata yönelik temyiz itirazlarının yukarıda(1) sayılı bentte açıklanan nedenlerle reddine, davacıların manevi tazminata yönelik temyiz itirazları ile davalının tüm temyiz itirazlarının (2) sayılı bentte açıklanan nedenlerle reddi ile kararın taraflar yönünden ONANMASINA ve aşağıda yazılı onama harcının 18,40 TL'sinin davacıya, 1.634,00 TL'sinin de davalıya yükletilmesine ve peşin alınan harçların bundan mahsubuna 27/06/2011 gününde oybirliğiyle karar verildi.
