@@ -1,0 +1,6 @@
+(Kapatılan)16. Hukuk Dairesi 2011/1761 E. , 2011/3870 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 3. İCRA MAHKEMESİ
+
+Yedieminlik görevini suistimal suçundan sanık ...’nın beraatine karar verilmiş, hüküm yasal süresi içerisinde şikayetçi vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığının bozma talepli tebliğnamesiyle dosya Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak GEREĞİ GÖRÜŞÜLDÜ:
+Sanığın üzerine atılı suç 2004 sayılı İcra ve İflas Kanunu’nun 336/a maddesinde düzenlenerek yaptırım altına alınmışken, 1.6.2005 tarihinde mükerrer Resmi Gazete'de yayımlanarak yürürlüğe giren 5358 sayılı Yasa’nın 23. maddesiyle mülga edilmekle birlikte, yedieminlik görevini suistimal suçu aynı tarihte yürürlüğe giren 5237 sayılı TCK’nun 289. maddesinde düzenlendiği, isnat edilen suçun anılan Yasa'nın yürürlüğe girmesinden sonra işlendiği de dikkate alındığında, mahkemece durma kararı verilerek iddianame düzenlenmesi için dosyanın C.Başsavcılığına gönderilmesi gerekirken, davaya devamla sanığın beraatine karar verilmesi, yasaya aykırı olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem gibi BOZULMASINA, 27.06.2011 gününde oybirliğiyle karar verildi.
