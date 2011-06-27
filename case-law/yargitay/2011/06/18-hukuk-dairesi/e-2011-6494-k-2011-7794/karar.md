@@ -1,0 +1,9 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/6494 E. , 2011/7794 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dava dilekçesinde, Kamulaştırma Yasasının 4650 Sayılı Yasayla değişik hükümleri uyarınca, kamulaştırma bedelinin tespiti ve taşınmaz malın idare adına tescili istenilmiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Y A R G I T A Y K A R A R I
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Mahkemece dava konusu taşınmazın arsa niteliğinde olduğu kabul edildiğine göre Kamulaştırma Yasası'nın kıymet takdirinin esaslarını gösteren 11.maddesinin birinci fıkrasının özellikle arsalara ilişkin (g) bendi uyarınca kamulaştırma gününden önce özel amacı olmayan emsal satışlarına göre satış değerinin tespiti ve bedelin tespitinde etkisi olan diğer unsurlar dikkate alınarak ikinci fıkra gereğince her unsurun gerekçeleri ve değere katkı oranları ayrı ayrı belirlenip dayanakları gösterilmek suretiyle değerlendirilerek kamulaştırma bedelinin saptanması gerekmektedir. ... kamulaştırma yapılan taşınmazla aynı konumda olması, taşınmaza yakın mesafede bulunması, benzer yüzölçümlü veya kamulaştırmaya yakın günlerde satılmış olması zorunlu değildir. Aynı özellik ve nitelikleri taşıyan başka yerlerde bulunan ve kamulaştırma gününden önce satışı yapılan taşınmazlar da emsal alınabilir. Tüm bu hususlar dikkate alınarak hükme dayanak yapılan bilirkişi raporunda 2 ayrı emsal incelenerek bu taşınmazların belirlenen değerlerinin ortalamasının alınması ve mahkemece bu rapora göre karar verilmesi doğru görülmemiştir.
+Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, 27.06.2011 gününde oybirliğiyle karar verildi.
