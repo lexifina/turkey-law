@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/4295 E. , 2011/4073 K.
+
+"İçtihat Metni"
+Adam öldürmek suçundan sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılmaksızın TCK.nun 82/1-h, 62. Maddeleri gereğince hükümlülüğüne dair (SEYDİŞEHİR) Ağır Ceza Mahkemesinden verilen 04.11.2010 gün ve 162/181 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 Sayılı TCK.nun 450/9, 59/1, 31 ve 33. maddeleri gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 Sayılı Türk Ceza Kanunu’nun 7/2 ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddesi gereğince, yeniden duruşma açılmaksızın yapılan uyarlama sonucu bozma üzerine kurulan hükümde isabetsizlik görülmediğinden, hükümlü müdafiinin kararın usul ve yasaya aykırı olduğuna, beraat kararı verilmesi gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tabi hükmün tebliğnamedeki düşünce gibi (ONANMASINA), hükümde yer alan ceza miktarına ve cezaevinde geçirilen süreye göre hükümlü müdafinin infazın durdurulması talebinin reddine, 27.06.2011 gününde oybirliği ile karar verildi.
