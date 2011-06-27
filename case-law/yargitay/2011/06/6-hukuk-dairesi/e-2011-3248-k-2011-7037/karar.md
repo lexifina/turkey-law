@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/3248 E. , 2011/7037 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına, paydaş sayısı,pay oranı, yüzölçümleri ve imar mevzuatı dikkate alındığında taşınmazların aynen taksimlerinin mümkün olmadığının anlaşılmasına göre yerinde görülmeyen temyiz itirazlarının reddine;
+Ancak, Ortaklığın giderilmesi davasında satış bedelinin tapu kaydı ve veraset ilamına göre hisseleri oranında paydaşlara dağıtılmasına karar verilmesi ile yetinmek gerekirken hükmün birinci ve ikinci fıkrasında “Borçlu davalı ... hissesinin borca yeter kısmının yetkili kılınmış alacaklıya, arta kalırsa borçlu davalı ...'e verilmek suretiyle” taşınmazın ortaklığının giderilmesine karar verilmesi doğru değil ise de; bu yüzden hükmün bozularak yeniden yargılama yapılmasında yarar görülmediğinden hüküm birinci ve ikinci fıkrasındaki “borçlu davalı ... hissesinin borca yeter kısmının yetkili kılınmış alacaklıya, arta kalırsa borçlu davalı ...'e verilmek sureti ile” ibaresinin çıkartılarak HUMK.nun 438.maddesi gereğince hükmün bu düzeltilmiş şekliyle ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09,9 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 27.6.2011 tarihinde oybirliğiyle karar verildi.
