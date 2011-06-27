@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/3988 E. , 2011/8095 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki orman sınırlandırılmasına itiraz ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında, ... İlçesi, ..., ... Mahallesi mevkii 167 ada 1 ve 2 parsel sayılı taşınmazlar, fındık bahçesi niteliğiyle, tutanakların edinme sebebinde ... ve ... ...'nun kazandırıcı zamanaşımı zilyetliğinde olduğu belirtilmiş ise de; Kadastro Mahkemesinin 2008/15 esasında, davacı ... Yönetimi tarafından taşınmazların orman sayılan yerlerden olduğu savıyla dava açılmıştır. Kadastro Mahkemesinde davacı ... Yönetimi, ... Köyünde 5304 sayılı Yasa ile değişik 3402 sayılı Yasanın 4/3. maddesi hükmüne göre yapılan orman kadastrosunda davalılara ait taşınmazların orman sınırları dışında bırakılmasına ilişkin işlemin iptalini ve orman niteliğiyle Hazine adına tapuya tescilini istemiştir. Orman kadastrosuna itiraz davası ile malik hanesi boş olarak bırakılan kadastro tespit tutanağı aslı birleştirildikten sonra Mahkemece, davanın REDDİNE ve dava konusu 167 ada 1 sayılı taşınmazın Habib ..., 167 ada 2 sayılı taşınmazın ..., ... ve ... ... adına tapuya tesciline karar verilmiş; hüküm Orman Yönetimi tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, orman sınırlandırılmasına itiraz ve tescile ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 5304 sayılı Yasa ile değişik 3402 sayılı Yasanın 4. maddesi gereğince yapılmış, taşınmaz orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli ... fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 27/06/2011 gününde oybirliği ile karar verildi.
