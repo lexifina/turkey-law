@@ -1,0 +1,6 @@
+(Kapatılan) 18. Hukuk Dairesi 2011/5228 E. , 2011/7868 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... vd. aralarındaki eğitim ve öğretim giderinden kaynaklanan alacağın tahsili davasına dair ... 2. Asliye Hukuk Mahkemesinden verilen 12.11.2010 günlü ve 2010/355-398 sayılı hükmün onanması hakkında Dairece verilen 08.03.2011 günlü ve 2011/2003-3154 sayılı ilama karşı, davalılar vekili tarafından karar düzeltme isteminde bulunulmuştur.
+Bu isteğin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+25.02.2011 günlü Resmi Gazete'de yayımlanarak yürürlüğe girmiş bulunan 6111 sayılı Bazı Alacakların Yeniden Yapılandırılması ve Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ve Diğer Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılması Hakkında Kanun'un Geçici 4. maddesi hükümlerinin somut olayda değerlendirilip oluşacak sonuç doğrultusunda bir karar verilmesi gerekeceğinden davalılar vekilinin karar düzeltme itirazlarının kabulü ile Dairenin 08.03.2011 gün ve 2011/2003-3154 karar sayılı onama kararının kaldırılmasına, salt bu gerekçe ile şimdilik diğer yönler incelenmeksizin hükmün BOZULMASINA, temyiz onama harcı ile karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 28.06.2011 gününde oybirliğiyle karar verildi.
