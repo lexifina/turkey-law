@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2011/1551 E. , 2011/2826 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Sahtecilik
+HÜKÜM : Sanık ..., sanık ..., sanık ..., Sanık ..., Sanık ...: 5237 s.y.nın 204/1.maddesi gereğince mahkumiyet
+
+Sahteliği iddia olunan suça konu "yeşil kart" olarak nitelendirilen belgelerin suç tarihinde yürürlükte bulunan 765 sayılı TCK.nun 355.maddesinde tanımlanan belgeler niteliğinde olduğu cihetle; 5237 sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Kanunun 9.madde hükümleri karşısında; sanıklara yüklenen ve değişen suç vasfına göre "şehadetnamede sahtecilik" suçunun kanunda gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 Sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, "2001-2002 yılları" olan suç tarihlerinden temyiz inceleme gününe kadar gerçekleştiği anlaşılmış ve sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde verilen yetkiye dayanılarak sanıklar hakkındaki kamu davalarının vaki zamanaşımları nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2. maddeleri uyarınca ORTADAN KALDIRILMASINA, 28.06.2011 gününde oybirliği ile karar verildi.
