@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2010/31696 E. , 2011/9014 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Karar verilmesine yer olmadığına
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Urla Sulh Ceza Mahkemesinin 26.02.2004 günlü, 2003/63 esas ve 2004/ 63 karar sayılı hükümlülük kararının, ... tarafından temyiz edilmeksizin adı geçen yönünden kesinleştiğinin anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulunun 18.09.2007 günlü, 2007/125-186 sayılı ve benzer kararlarında açıklandığı üzere adı geçen hükümlü hakkında temyiz edilmeksizin kesinleşen ilk hükmün ancak, suç tarihinden sonra yürürlüğe giren yasalar yönünden talep üzerine ya da mahkemece kendiliğinden uyarlama yargılaması yapılmasının mümkün olduğu, kurulan ilk hükmün hükümlü yönünden kesinleşmesinden sonra, aynı dosyada diğer sanıklar ... ve ... hakkında kurulan beraat hükmünün O Yer Cumhuriyet Savcısı tarafından temyiz edilip, Yargıtay 7. Ceza Dairesinin 20.07.2007 günlü ilamıyla mahkum edilmeleri gerektiği gerekçesiyle bozulması ve Urla Sulh Ceza Mahkemesince hakkındaki mahkumiyet hükmü kesinleşenlerin ayrık tutulması yerine yanılgılı uygulama ile tüm sanıklar yönünden görevsizlik kararı verilmesi üzerine, Urla Asliye Ceza Mahkemesinin, sanıklar ... ve ... ile birlikte yargılama faaliyetini sürdürüp sonucunda ise, hükümlü ... hakkında “Urla Sulh Ceza Mahkemesince verilen mahkumiyet kararlarının temyiz edilmeden kesinleştiği anlaşıldığından bu konuda karar verilmesine yer olmadığına” hükmettiği anlaşılan dosyada, anılan kararın bir uyarlama kararı niteliğinde olmadığı, bu açıdan da temyizi olanaklı bir karar mevcut olmadığından sanığın itirazının, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 317. maddesi uyarınca REDDİNE, 28.06.2011 tarihinde oybirliğiyle karar verildi.
