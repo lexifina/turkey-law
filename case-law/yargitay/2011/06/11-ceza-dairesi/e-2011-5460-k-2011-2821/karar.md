@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/5460 E. , 2011/2821 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yetkisiz kimsenin vesikada sahteciliği
+HÜKÜM : 765 s.y.TCK 356, 59/2; 647 sy.yasa 4,6 maddeleri gereğince erteli 825 TL adli para cezası
+
+Yapılan duruşmaya toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın suçun unsurlarının oluşmadığına ilişen ve yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+Sanığın kişilik özelliği, iyi hali, duruşmadaki tutum ve davranışı gözönünde bulundurularak yeniden suç işlemeyeceği yönünde olumlu kanaatle cezasından takdiri indirim yapılıp, hapis cezasının adli para cezasına çevrilmesi ve ertelenmesine hükmedilmesi karşısında; CMK.nın 231/10.maddesi uyarınca denetim süresi sonunda yen bir suç işlenmediği ve yükümlülüklere uygun davranıldığı takdirde hükmün ortadan kaldırılıp davranın düşmesine karar verileceği ve bu nedenle sanık lehine olduğu gözetilmeden, CMK.nın 231/7.maddesi uyarınca hükmün açıklanmasının geri bırakılması halinde hapis cezasının adli para cezasına çevrilemeyeceği ve ertelenemeyeceğine ilişkin emredici kural nedeniyle sanık hakkında bir cezaya hükmedilerek ertelenmesinin daha uygun olacağından bahisle, yerinde olmayan gerekçeyle ve takdirde yanılgıyla CMK.nın 231/5-6 maddelerinde sayılan tüm koşullar bulunduğu halde hüküm fıkrasında olumlu ya da olumsuz bir karar verilmeden gerekçe kısmında yazılı şekilde "hükmün açıklanmasının geri bırakılmasına" yer olmadığına hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 28.06.2011 gününde oybirliği ile karar verildi.
