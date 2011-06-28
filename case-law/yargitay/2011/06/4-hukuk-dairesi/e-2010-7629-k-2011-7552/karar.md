@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2010/7629 E. , 2011/7552 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... ve ... aleyhine 20/09/2007 gününde verilen dilekçe ile ölümlü trafik kazasına dayalı maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ilişkin verilen 18/03/2010 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Diğer temyiz itirazlarına gelince:
+Dava, ölümlü ve yaralamalı trafik kazasına maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Mahkemece hükme dayanak yapılan 15.06.2009 tarihli hesap bilirkişi raporunda destekten yoksun kalma tazminatı rapor tarihindeki verilere göre hesaplanmış ve sigorta şirketi tarafından 23.08.2006 tarihinde davacılara yapılan ödeme, herhangi bir güncelleştirme yapılmadan ve ödeme miktarı 28.800,00-TL olmasına rağmen hata yapılarak 28.000,00-TL düşülerek hüküm altına alınan miktarlar bulunmuştur. Oysa, davacılar sigortaca ödenen miktarı hesap tarihinden yaklaşık 3 yıl önce almış olmakla, bu miktarın hesap bilirkişi rapor tarihine kadar işleyecek yasal faiz miktarı tutarında haksız yere zenginleşmiş olacaktır. Bu durumda sigorta ödemesinin yapıldığı tarihten rapor tarihine kadar işlemiş yasal faizi de hesaplattırılıp sigorta ödemesinin işlemiş yasal faizi ile birlikte güncellenerek hesaplanan destek tazminatından düşülmesi gerekir. Anılan yön gözetilmeden verilen karar usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) numaralı bentte açıklanan nedenlerle BOZULMASINA; diğer temyiz itirazlarının (1) numaralı bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 28/06/2011 gününde oybirliğiyle karar verildi.
