@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/2390 E. , 2011/4101 K.
+
+"İçtihat Metni"
+...'yu kasten öldürmekten sanık ..., izinsiz silah taşımaktan sanıklar ..., ... ile adıgeçen sanık ...'nın bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 30.09.2010 gün ve 203/212 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş, sanık ... müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık ... hakkında duruşmalı, diğer sanıkların temyizleri üzerine incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'nın adam öldürme ve 6136 sayılı Yasaya aykırılık, sanıklar ... ve ...'in 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçlarının niteliği tayin, takdiri cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, duruşmalı incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... ve İsa müdafiilerinin sübuta yönelen, sanık ... müdafiinin sübuta vesaireye ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 28.06.2011 gününde oybirliği ile karar verildi.
+28.06.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı .....,'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’in yokluğunda 30.06.2011 gününde usulen ve açık olarak anlatıldı.
