@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/7874 E. , 2011/8179 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar Arasındaki tapu iptali ve tescil davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Kadastro sırasında ... köyü 132 ada 3 parsel sayılı 776.675 m2 yüzölçümündeki taşınmaz, orman niteliği ile Hazine adına tesbit ve tescil edilmiştir. Davacı, bu taşınmaza bitişik olan 132 ada 85 sayılı parselin, Mart 1966 tarih 63 sayılı tapu kaydı ile adına tespit edildiğini, ancak aynı tapu kaydı kapsamında kalan yaklaşık 35 dönümlük yerin orman parseli içinde bırakıldığını belirterek tapu kaydının iptali ile adına tescili iddiasıyla dava açmıştır. Mahkemece, çekişmeli taşınmazın eski tarihli memleket haritası ve hava fotoğraflarında orman olduğu, davacının tutunduğu tapu kaydının bir sınırının koru okuduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, tapu iptali ve tescile ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde orman kadastrosu 5304 sayılı Yasa ile değişik 3402 sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman olarak sınırlandırılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi kurulu tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılan yerlerden olduğu, dayanak Mart 1963 tarih 63 sayılı tapu kaydının geldisi olan Temmuz 1289 tarihli tapu kaydının 1 dönüm olan miktarının, hasımsız açılan mesaha tashihi davasında 50.100 m2’ye çıkartılmasının davanın tarafı olmayan Hazine ve Orman Yönetimini bağlamayacağı, zaten keşfen sınırları belirlenen tapu kaydının kapsamında kalan 17896 m2 yüzölçümlü 85 sayılı parselin davacı adına tespit gördüğü, öncesinde orman olan çekişmeli taşınmazın zilyetlikle kazanılamayacağı belirlenerek yazılı şekilde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 28/06/2011 gününde oybirliği ile karar verildi.
