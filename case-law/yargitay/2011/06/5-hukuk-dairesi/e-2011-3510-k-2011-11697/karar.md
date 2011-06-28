@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2011/3510 E. , 2011/11697 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtay’ca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş, davalılar vekilince de temyiz dilekçesinde duruşma isteminde bulunulmuş olmakla, duruşma için belirlenen 28.06.2011 günü usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden taraf vekillerinin yokluklarında, incelemenin evrak üzerinden yapılmasına karar verilerek, temyiz isteminin de süresinde olduğu görülüp, dosyadaki belgeler okunup iş anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak zeminine, resmi birim fiyatları esas alınıp yıpranma payı da düşülerek binalara değer biçilmesinde bir isabetsizlik görülmemiştir.
+Dosyada bulunan delil ve belgelere göre davalılar vekilinin tüm, davacı idare vekilinin ise aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları yerinde değildir. Ancak;
+Dava konusu taşınmazın geometrik durumu, yüzölçümü, henüz parsellenmemiş arsa niteliğinde olması ve enerji nakil hattının güzergahı dikkate alınarak değer düşüklüğü oranının taşınmazın tüm değerinin %1'ini geçemeyeceği gözetilmeden daha yüksek oranda kabulü ile irtifak hakkı karşılığının fazla tesbiti,
+Doğru görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, davacı idareden peşin alınan temyiz harcının istenildiğinde iadesine, davalılardan peşin alınan temyiz ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davacı idare yararına yürürlükte bulunan Avukatlık Üsgari Ücret Tarifesi uyarınca takdir olunan 825,00-TL vekalet ücretinin karşı tarafa yükletilmesine, 28.06.2011 gününde oybirliğiyle karar verildi.
