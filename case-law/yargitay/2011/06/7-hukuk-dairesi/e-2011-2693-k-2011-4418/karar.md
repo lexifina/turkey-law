@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/2693 E. , 2011/4418 K.
+
+"İçtihat Metni"
+1-Davalı Hazine’ye aleyhindeki mahkeme hükmünün tebliğ edildiğine dair tebligat belgesi dosyada bulunmamaktadır. Tebliğ edilmiş ise tebliğ evrakının dosyaya eklenmesi, aksi takdirde aleyhindeki mahkeme hükmünün 7201 sayılı Tebligat Yasası ve Tüzüğüne uygun şekilde adı geçene tebliği, temyiz süresinin beklenmesi,
+2-Dava konusu muhdesatların üzerinde bulunduğu 164 parsel sayılı taşınmazın tapu kayıt maliki ... oğlu ... ... sağ ise nüfus kaydının ilgili Nüfus Müdürlüğünden getirtilmesi, ölmüş ise adı geçene ait mirasçılık belgesinin taraflardan temini ile dosya içerisine konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 28.06.2011 gününde oybirliği ile karar verildi.
