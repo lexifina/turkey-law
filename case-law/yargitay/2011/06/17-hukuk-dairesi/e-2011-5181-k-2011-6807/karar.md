@@ -1,0 +1,8 @@
+(Kapatılan)17. Hukuk Dairesi 2011/5181 E. , 2011/6807 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+Dosya içeriğine göre dava, trafik kazasından kaynaklanan manevi tazminat istemine ilişkin olup, sigorta şirketleri davanın tarafı bulunmadığından Asliye Hukuk Mahkemesinden verilen kararın temyiz incelemesini yapmak görevi Başkanlar Kurulu Kararı ve Yargıtay Yasasının 14.maddesine göre Yüksek 4. Dairesine aittir.
+Bu nedenlerle dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE 28.6.2011 tarihinde oybirliğiyle karar verildi.
