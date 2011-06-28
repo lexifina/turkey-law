@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2009/18402 E. , 2011/9398 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanık ...'in beraatine, diğer sanıkların mahkumiyetine dair.
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+A- Sanık ... hakkında tehdit suçundan kurulan hükme yönelen temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılan ... vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+B- Sanıklar hakkında hakaret suçundan kurulan CEZA VERİLMEKTEN VAZGEÇİLMESİNE hükümlerine yönelen temyiz itirazlarının incelenmesinde;
+5237 sayılı TCK.nun 129/3. maddesi uyarınca sanıklara ceza vermekten vazgeçilmesi halinde, mahkumiyet hükmü kurulmadan doğrudan 5271 sayılı CMK.nun 223/4.maddesi gereğince ceza verilmesine yer olmadığına karar verilmesi gerekirken sanıklar hakkında ceza tayin edildikten sonra ceza verilmesinden vazgeçilmesine karar verilmesi,
+Bozmayı gerektirmiş, katılan sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK. 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; Sanıklar hakkında hakaret suçundan 5237 sayılı TCK.nun 125/1 maddesi uyarınca hapis cezası tayin edilmesine ilişkin bölüm hükümden çıkartılarak 5271 sayılı CMK.nun 223/4.maddesi uyarınca sanığa hakaret suçundan ceza verilmesine yer olmadığına, karar verilmek suretiyle, DÜZELTİLEREK ONANMASINA,
+C-)
+1- Sanık ... hakkında nitelikli yaralama suçundan kurulan hükme yönelen temyiz itirazlarının incelenmesinde;
+Hükümden sonra 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanunun 562.maddesinin 1.fıkrası uyarınca, CMK.nın 231/5, 14. madde ve fıkralarında öngörülen, hükmün açıklanmasının geri bırakılmasında ceza sınırının 2 yıla çıkartılması ile soruşturma ve ko vuşturması şikayete bağlı suç olma şartının kaldırılması kuralları gereğince bu hususların mahalli mahkemece birlikte değerlendirilmesi lüzumu,
+2- Sanıklar ... ve ... hakkında basit yaralama suçundan kurulan hükümlere yönelen temyiz itirazlarının incelenmesinde;
+a-) Sanıklara atılı basit yaralama suçunun şikayete tabi olup uzlaşma kapsamında olduğunun anlaşılması karşısında, 5271 sayılı Kanunun 253.ve 254. maddeleri gereğince uzlaştırma işlemi yapılması, uzlaştırma girişiminin başarısızlıkla sonuçlanması halinde yargılamaya devamla hüküm kurulması gerektiğinin gözetilmemesi,
+b- Hükmün açıklanmasının geri bırakılması kurumuna ilişkin uygulama esasları ve koşullarının belirlendiği Yargıtay Ceza Genel Kurulu'nun 03.02.2009 tarih, 2008/11-250 Esas, 2009/13 sayılı kararında "suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tamamen giderilmesinde zarar yönünden, kanaat verici basit bir araştırma ile belirlenecek maddi zararların esas alınması, manevi zararların bu kapsama dahil edilmemesi gerektiği" görüşünün benimsenmesi dikkate alınarak mahkeme tarafından mağdurda meydana gelen zarar, kanaat verici ve basit bir araştırma ile saptanıp, sanıktan tespit edilen bu zararı giderip gidermeyeceği sorulup, diğer koşullarında mevcudiyeti halinde hükmün açıklanmasının geri bırakılmasıyla ilgili olarak bir karar verilmesi gerekirken, belirtilen eksiklikler yerine getirilmeden ve denetime imkan verecek şekilde değerlendirme yapılmadan "müştekinin uğradığı zararı karşılamadığı" gerekçesiyle sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair hususlar incelenmeksizin hükmün bu sebepten dolayı BOZULMASINA, 28.....2011 gününde oybirliğiyle karar verildi.
