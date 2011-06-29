@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/4186 E. , 2011/8307 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali, tescil ve el atmanın önlenmesi davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi, ... 1. Asliye Hukuk Mahkemesinin 29.12.1995 gün 1995/454-894 sayılı dosyasında ... köyü 1131 sayılı taşınmazın bir bölümünün tapu kaydının iptal edilerek orman niteliği ile Hazine adına tescile karar verildiği, ancak dosya yangında zayi olduğundan tapuda işlem yapılamadığı, bu sebeple çekişmeli taşınmazın kesinleşen orman tahdit haritası içinde kalan kesimlerinin tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline ve davalının el atmasının önlenmesine karar verilmesi istemiyle dava açmıştır. 1131 parsel sayılı 3.900m2 yüzölçümündeki taşınmaz ... adına tapuda kayıtlıdır. Mahkemecedavanın kabulüne, dava konusu taşınmazın bilirkişi kurulu tarafından düzenlenen krokili raporda (A) ve (C) ile işaretlenen sırasıyla 655,42 m2 ve 103,06 m2 yüzölçümlü bölümlerinin tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tescillerine, davalının el atmasının önlenmesine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, tapu iptali, tescil ve el atmanın önlenmesi niteliğindedir.
+Çekişmeli taşınmazın bulunduğu yörede 3116 sayılı Yasa hükümlerine göre yapılıp 19.12.1943 tarihinde ilan edilerek kesinleşen orman kadastrosu, daha sonra 3302 sayılı Yasa hükümlerine göre yapılıp 21.05.1993 tarihinde ilan edilerek kesinleşen aplikasyon ve 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman kadastro haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın kısmen orman kadastrosu dışında kalan yerlerden olduğu anlaşıldığına ve ... biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 29.06.2011 gününde oybirliği ile karar verildi.
