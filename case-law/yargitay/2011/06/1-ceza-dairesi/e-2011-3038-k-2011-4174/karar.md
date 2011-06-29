@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/3038 E. , 2011/4174 K.
+
+"İçtihat Metni"
+
+......,'ı tasarlayarak ve kangütme saikiyle öldürmekten ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 20.05.2010 gün ve 365/129 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık hakkında duruşmalı, müdahilin temyizi üzerine incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’in tasarlayarak kangütme saikiyle öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede mahkeme heyetinde görevli hakimlerin davadan çekinmeleri gerektiğine, sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itrazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, hükmolunan ceza miktarı ve tutuklulukta geçen süre gözönüne alınarak sanık müdafinin tahliye talebinin reddine, 28.06.2011 gününde oybirliği ile karar verildi.
+28.06.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ......,in yokluğunda 30.06.2011 gününde usulen ve açık olarak anlatıldı.
