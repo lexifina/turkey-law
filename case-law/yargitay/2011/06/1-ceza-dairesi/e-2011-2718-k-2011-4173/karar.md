@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/2718 E. , 2011/4173 K.
+
+"İçtihat Metni"
+...'i olası kastla öldürmekten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Dördüncü Ağır Ceza Mahkemesinden verilen 27/05/2010 gün ve 112/204 sayılı hüküm resen temyize tabi olmakla beraber duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’ün olası kastla insan öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmalı incelemede yetersiz gerekçeye, sübuta, olası kastın derecesine, TCK.nun 29 ve 62. maddelerinin uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itrazlarının reddiyle, resen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi ONANMASINA, hükmolunan ceza miktarı ve tutuklulukta geçen süre gözönüne alınarak sanık ve müdafiinin tahliye talebinin reddine, 28/06/2011 gününde oybirliği ile karar verildi.
+28/06/2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafiileri avukatlar ... ile ...'ün yokluklarında 30/06/2011 gününde usulen ve açık olarak anlatıldı.
