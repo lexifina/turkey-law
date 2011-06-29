@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2011/5938 E. , 2011/2831 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 213 sayılı Yasanın 359/b-1, 765 sayılı TCK.nun 80, 62, (59/2) maddeleri uyarınca 17 ay 15 gün hapis cezasıyla cezalandırılmasına, hükmün açıklanmasının geri bırakılmasına yer olmadığına dair
+
+Karar başlığına yanlış yazılan suç tarihinin 01.05.2004 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+1-Ticari faaliyeti olduğu sabit olan sanığın suça konu faturaları akaryakıt karşılığı aldığını ve faturaların sahte olduğunu bilmediğini beyan etmesi karşısında, kullandığı ve sahte olduğu iddia olunan suça konu faturaları düzenleyen Songül Yıldırım hakkında 22.02.2008 gün, VDENR-2008-1000/17 sayılı, Pet. İnş. Nak. Tur. Gıda San. Tic. Ltd. Şti. hakkında 10.12.2004 gün, 2004-140/ VTR-24 sayılı ve .. Pet. Nak. İnş. Oto. Ltd. Şti. hakkında 31.03.2006 gün, 2006-1349/6 sayılı Vergi Tekniği Raporlarına istinaden düzenlenen Vergi İnceleme Raporlarının da onaylı örnekleri celp edilip incelenerek, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi yönünden sahteliği ortaya koyan delillerin nelerden ibaret olduğunun tespiti, haklarında dava açılıp açılmadığı araştırılıp açıldığının belirlenmesi halinde dava dosyaları getirtilip incelenerek özetlerinin duruşma tutanağına geçirilmesi ve bu davayı ilgilendiren delillerinin onaylı örneklerinin dosyaya intikalinin sağlanmasından sonra toplanan deliller bir bütün olarak değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik soruşturma ile karar verilmesi,
+2-Kabule göre; sanık müdafiinin 25.02.2009 tarihli oturumda ibraz ettiği savunma dilekçesindeki verilecek cezanın ertelenmesi istemi hususunda olumlu ya da olumsuz bir karar verilmemesi,
+Yasaya aykırı, sanık müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK. nun 321. maddesi uyarınca BOZULMASINA, 29.06.2011 gününde oybirliği ile karar verildi.
