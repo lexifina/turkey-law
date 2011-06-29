@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2011/2422 E. , 2011/4159 K.
+
+"İçtihat Metni"
+...'ı töre saikiyle ve tasarlayarak öldürmekten sanık ..., işbu suça yardımdan sanıklar ..., ... ile ...'ın bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (KONYA) Birinci Ağır Ceza Mahkemesinden verilen 13.05.2010 gün ve 8/206 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanıklar müdafii tarafından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanık ... hakkında duruşmalı, diğer sanıkların temyizleri hakkında da kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1- Sanıklar ... ve ... müdafiinin yasal süreden sonra yaptığı duruşmalı temyiz inceleme isteğinin CMUK 318. maddesi gereğince reddine karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin temyiz dilekçesinde ve duruşmada eksik incelemeye, suç vasfına vesaireye, sanıklar ... müdafiinin suç kastının bulunmadığına, sübuta vesaireye, sanık ... müdafiinin eksik incelemeye, sübuta vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 29.06.2011 gününde oybirliği ile karar verildi.
+29.06.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’ın yokluğunda 30.06.2011 gününde usulen ve açık olarak anlatıldı.
