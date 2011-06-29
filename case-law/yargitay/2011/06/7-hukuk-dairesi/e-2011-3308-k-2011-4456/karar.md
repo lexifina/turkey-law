@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/3308 E. , 2011/4456 K.
+
+"İçtihat Metni"
+1-Dava konusu 41 parsel sayılı taşınmaza komşu 42, 450, 446 parsel sayılı taşınmazların onaylı tutanak örneklerinin varsa dayanağı tapu kaydının Tapu Sicil Müdürlüğünden, vergi kaydının ilgili merciinden ya da Devlet Arşivleri Genel Müdürlüğünden, dava konusu iseler dava dosyalarının ilgili mahkemesinden,
+2-Dava konusu 41 parsel sayılı taşınmaza komşu 443 parsel sayılı taşınmaza revizyon gören Nisan 1320 tarih 32, Ekim 1949 tarih 19 ve Mayıs 1970 tarih 1 sayılı tapu kayıtlarının Tapu Sicil Müdürlüğünden,
+3-Katılan davacı ... ... ... adına kayıtsız ve belgesizden taşınmaz mal tespit ya da tescil edilip edilmediği Tapu Sicil Müdürlüğü, Kadastro Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüklerinden ayrı ayrı sorularak, varsa tespit tutanaklarının onaylı örneklerinin Tapu Sicil ve Kadastro Müdürlüğünden, tescil dosyasının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 29.06.2011 gününde oybirliği ile karar verildi.
