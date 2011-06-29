@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/4270 E. , 2011/8248 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Kadastro sırasında ... köyü 101 ada 473 parsel sayılı 3025 m2 yüzölçümündeki taşınmaz, 2/B madde uygulaması nedeniyle ve ... kullanımında olduğu belirtilerek Hazine adına tesbit edilmiştir. Davacı, kendisinin de taşınmazı kullandığı iddiasıyla dava açmıştır. Mahkemece, davanın reddine ve dava konusu parselin üzerindeki şerhlerle birlikte tespit gibi tesciline karar verilmiş, hüküm davacı ve Hazine tarafından temyiz edilmiştir.
+Dava, 3402 sayılı Yasanın ek 4. maddesi gereğince yapılan kullanım kadastrosuna itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 08.04.2005 tarihinde ilan edilip kesinleşen orman kadastrosu ve 2/B uygulaması bulunmaktadır. Arazi kadastrosu 29.03.2010 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve 27.01.2009 günlü Resmi Gazetede yayınlanarak yürürlüğe giren 5831 Sayılı Yasa ile 3402 Sayılı Kadastro Yasasına eklenen 4. maddesinde yer alan " 6831 sayılı Orman Kanununun 20/6/1973 tarihli ve 1744 sayılı Kanunla değişik 2'nci maddesi ile 23/9/1983 tarihli ve 2896 sayılı, 5/6/1986 tarihli ve 3302 sayılı Kanunlarla değişik 2'nci maddesinin (B) bendine göre orman kadastro komisyonlarınca Hazine adına orman sınırları dışına çıkarılan yerler, fiili kullanım durumları dikkate alınmak ve varsa üzerindeki muhdesatın kime veya kimlere ait olduğu ve kim veya kimler tarafından ne zamandan beri kullanıldığı kadastro tutanağının beyanlar hanesinde gösterilmek suretiyle, bu Kanunun 11'inci maddesinde belirtilen askı ilanı hariç diğer ilanlar yapılmaksızın öncelikle kadastrosu yapılarak Hazine adına tescil edilir. Bu maddeye göre yapılacak kadastro çalışmaları ikinci kadastro sayılmaz." hükmü gereğince fiili kullanım durumuna göre, çekişmeli taşınmazda davalının zilyedliği bulunduğu belirlenerek yazılı şekilde hüküm kurulmasında isabetsizlik bulunmadığına göre, hükme yöneltilen tüm temyiz itirazlarının reddi ile usul ve yasaya uygun hükmün ONANMASINA, aşağıda yazılı onama harcının gerçek kişiye yükletilmesine, Hazineden harç alınmasına yer olmadığına 29/06/2011 gününde oybirliği ile karar verildi.
