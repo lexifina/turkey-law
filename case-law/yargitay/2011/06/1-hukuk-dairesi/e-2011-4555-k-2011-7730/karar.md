@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2011/4555 E. , 2011/7730 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı Hazine, miras bırakan ...'in 8 parsel sayılı taşınmazının muvazaalı olarak davalıya temlik edildiğini, temlik tarihinde miras bırakanın ehliyetsiz olduğunu ileri sürerek tapu iptal ve tescil isteğinde bulunmuştur.
+Davalı, davanın reddini savunmuştur.
+Davanın reddine ilişkin olarak verilen karar, Dairece " davanın ehleyetsizlik ve muris muvazaası hukuksal nedenlerine dayalı tapu iptal ve tescil isteğine ilişkin olduğu, açıklanan ilkeler çerçevesinde miras bırakanın akit tarihinde ehliyetli olup olmadığı yönünde gerekli araştırma ve incelemenin yapılması, soruşturmanın eksiksiz tamamlanması, temlik tarihinde de ehliyetli olduğunun anlaşılması durumunda muvazaa iddiasının değerlendirilmesi sonucuna göre bir karar verilmesi gerektiği" gerekçesiyle bozulmuş, mahkemece, bozma ilamına uyularak yapılan yargılama sonucunda, miras bırakanın temlik tarihinde ehliyetli olduğunun Adli Tıp Kurumu raporuyla belirlendiği gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'ün raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle mahkemece, hükmüne uyulan bozma ilamı uyarınca gerekli araştırma ve inceleme yapılmak suretiyle, temlik tarihinde miras bırakan ...'in,2659 Sayılı Adli Tıp Kurumu Kanununun 7.ve 16. maddeleri uyarınca 4. İhtisas Dairesinden elde edilen raporla hukuki ehliyete haiz olduğu belirlendiğinden; öte yandan her ne kadar ( eski 743 Sayılı MK'nun 448. maddesi) 4721 Sayılı ... Medeni Kanununun 501. maddesi hükmü uyarınca, mirasçı bırakmadan ölen kişinin mirası, son mirasçı sıfatıyla Hazineye intikal ederse de, Hazinenin muris muvazaası hukuksal nedenine dayalı olarak açmış olduğu davada,1.4.1974 tarih ,1/2 Sayılı İçtihadı Birleştirme Kararının uygulama yeri bulunmadığından davanın reddine karar verilmiş olması doğru olduğuna göre; davacının temyiz itirazı yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13. maddesinin j. Bendi gereğince Hazineden harç alınmasına yer olmadığına,29.06.2011 tarihinde oybirliğiyle karar verildi.
