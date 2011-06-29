@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/4185 E. , 2011/8327 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ..., ... Beldesi ... mevkiinde bulunan dava dilekçesinde sınırlarını belirttiği taşınmazın orman sayılmayan yerlerden olduğu, orman kadastronun iptal edilerek orman sınırları dışına çıkarılması veya 2/B madde uygulaması yapılması istemiyle Sulh Hukuk Mahkemesinde dava açmıştır. Mahkemece taşınmaz başında yapılan keşif sonucu davacının 803 sayılı orman parselinin bir kesimi ile 814 sayılı 2/B parselinin bir bölümünü dava ettiği, dava edilen yerlerin değeri itibariyle davaya Asliye Hukuk Mahkemesinde bakılması gerektiği belirlenerek davanın görev yönünden reddine karar verilmiştir.Asliye Hukuk Mahkemesinde yapılan yargılama sırasında davacı 14.07.2010 havale tarihli dilekçe ile davasından vazgeçmiştir. Mahkemece davanın feragat yönünden reddine karar verilmiş, hüküm davacı tarafından vekalet ücreti ve yargılama giderleri yönünden temyiz edilmiştir.
+Mahkemece davanın reddine karar verilmesinde isabetsizlik bulunmamaktadır. Ancak Sulh Hukuk Mahkemesinde belirlenen değer üzerinden eksik harç tamamlattırılmadığından dava dilekçesinde belirtilen değer üzerinden vekalet ücreti takdir edilmesi gerekirken Sulh Hukuk Mahkemesinde belirlenen değer üzerinden vekalet ücreti takdir edilmesi doğru değil ise de bu durum hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanmasına karar vermek gerekmiştir. Bu sebeple hükmün 3. Bendinde yer alan "5.847.-TL" rakamları çıkarılarak bunun yerine "1.000.-TL" yazılması suretiyle hükmün düzeltilmesine ve hükmün H.U.M.Y.’nın 438/7. maddesine bu düzeltilmiş şekli ile ONANMASINA, aşağıda ... onama harcının temyiz edene yükletilmesine 29.06.2011 günü oybirliğiyle karar verildi.
