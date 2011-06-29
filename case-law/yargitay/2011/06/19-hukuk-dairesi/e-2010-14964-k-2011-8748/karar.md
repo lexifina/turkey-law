@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2010/14964 E. , 2011/8748 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı karar verilmesine yer olmadığına yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dava, itirazın iptali istemine ilişkindir.
+Davanın kabulüne ilişkin ilk karar davalının temyizi üzerine, Dairemizin 2008/2791 esas, 2008/11670 karar sayılı ve 28.11.2008 tarihli ilamıyla, akdi ilişki kanıtlanmadıkça tek başına fatura düzenlenmesinin ve buna yasal sürede itiraz edilmemesinin akdi ilişkinin kabulüne olanak vermediği, bu durumda mahkemece dosyaya sunulan irsaliyeler üzerinde durularak imzalanmış olan irsaliyelerin kim tarafından imzalandığı ve davalıyı bağlayıcılığı hususları değerlendirilip irsaliyelerin hangi faturayla ilişkili olduğu hususları da saptanmak suretiyle tarafların ticari defter ve kayıtları da incelenerek tüm deliller toplanıp birlikte değerlendirildikten sonra uygun sonuç dairesinde bir karar verilmesi gerekirken eksik incelemeyle yazılı şekilde hüküm kurulmasının doğru olmadığı gerekçesiyle bozulmuştur.
+Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, taraf vekillerinin, 26.05.2010 tarihli duruşmada, taraflarca imzalanmış 18.07.2008 tarihli protokol gereğince karşılıklı ibranın yapıldığını, yargılama gideri ve vekalet ücreti taleplerinin bulunmadığını beyan ettikleri gerekçesiyle dava konusu borç alacak ilişkisi 18.07.2008 tarihli protokol gereğince ibra edildiğinden karar verilmesine yer olmadığına karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle HUMK'nun 459.maddesi uyarınca yapılan maddi hataya ilişkin tavzih işleminde bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, fazla yatırılan peşin harcın istek halinde iadesine, 29.06 .2011 gününde oybirliğiyle karar verildi.
