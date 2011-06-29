@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/2725 E. , 2011/4153 K.
+
+"İçtihat Metni"
+Çocuk yaştaki ...'nu işlemek istediği suçu işleyememekten duyduğu infial ile öldürmekten, ..., ... ile ...'nu kasten öldürmeye teşebbüsten, ...'nu da olası kastla yaralamaktan ve izinsiz silah taşımaktan sanık ...'nun bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KASTAMONU) Ağır Ceza Mahkemesinden verilen 07/07/2010 gün ve 86/137 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş ve hüküm kısmen re'sen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmada sübuta, tahrik olduğuna, yasal savunmaya, yasal savunma sınırının aşıldığına, eksik incelemeye vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 29/06/2011 gününde oybirliği ile karar verildi.
+29/06/2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'in yokluğunda 30/06/2011 gününde usulen ve açık olarak anlatıldı.
