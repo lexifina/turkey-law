@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2011/7741 E. , 2011/5037 K.
+
+"İçtihat Metni"
+Uyuşturucu madde ticareti suçundan sanıklar ... ve ...'ın yargılanmaları sırasında; İzmir 7. Ağır Ceza Mahkemesiyle, İzmir 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçların niteliğine, iddianamede olayın anlatılış biçimine, her iki mahkemenin davaların suç tarihleri, yeri ve sanıkları ile olaylarının farklı olmasına, varsa ortak delillerin onaylı örneklerinin temininin de mümkün bulunmasına ve her iki dosyanın yargılama aşamasına göre birleştirilmelerinde fiili ve hukuki yarar bulunmamasına göre mevcut davaların BİRLEŞTİRİLMESİNE YER OLMADIĞINA, İzmir 7. Ağır Ceza Mahkemesinin 09.12.2010 gün ve 2010/154 Esas 2010/364 Karar sayılı birleştirme kararının KALDIRILMASINA, davaların her iki mahkemenin kendi dosyaları üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29.06.2011 tarihinde oybirliğiyle karar verildi.
