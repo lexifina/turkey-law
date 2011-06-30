@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/6906 E. , 2011/4497 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Yerel mahkemece oluşturulan karar tarihine göre HUMK.nun 3156 sayılı Kanunla değişik 432/1. maddesi hükmünce temyiz yoluna başvurma süresi 15 gündür. Hükmü temyiz eden davalı ...'ya hükmün tebliğ edildiği 16.6.2010 günü ile temyiz dilekçesinin mahkemeye verildiği 8.7.2010 günü arasında yasada öngörülen 15 günlük süre geçmiştir. Bu itibarla davalının süre yönünden temyiz isteminin HUMK.nun 432/4. bendine göre reddine karar verilmesinde bir isabetsizlik bulunmamaktadır. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre davalı ...'nın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6.85 TL harcın hükmü temyiz eden davalıdan alınmasına, 30.06.2011 gününde oybirliği ile karar verildi.
