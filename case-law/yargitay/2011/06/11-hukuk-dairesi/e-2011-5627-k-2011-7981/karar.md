@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/5627 E. , 2011/7981 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Manisa 1.Asliye Hukuk Mahkemesi’nce verilen 25.03.2009 gün ve 2007/456 - 2009/77 sayılı kararı onayan Daire’nin 24.01.2010 gün ve 2009/7562 - 2011/555 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalı şirketin ortağı olduğunu, müvekkilinin yokluğunda yapılan 27.08.1998 tarihli ortaklar genel kurulunda sermayenin artırılmasına karar verildiğini, bu toplantıya ilişkin olarak müvekkiline usulüne uygun bir çağrının yapılmadığını, anasözleşmenin 13. maddesinde sermaye artırımına ortakların oybirliği ile karar vereceklerinin düzenlendiğini, bu durumda müvekkilinin çağrılmadığı genel kurulda alınan sermaye artırımı kararının hükümsüz olduğunu ileri sürerek, sözkonusu ortaklar genel kurul kararının hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili, sermaye artırımının usul ve yasaya uygun bir şekilde yapıldığını, davanın yasal sürede açılmadığını savunarak, reddini istemiştir.
+Mahkemece, anasözleşmenin 13. maddesinde esas sermayenin artırılmasına ilişkin kararların oy birliği ile alınacağının kararlaştırılmasına rağmen davacının çağrılmadığı genel kurulda sermaye artırımına karar verildiği, bu nedenle alınan kararın yok hükmünde olduğu gerekçesiyle davaya konu 27.08.1998 tarihli ortaklar genel kurul kararının hükümsüzlüğünün tespitine dair verilen karar davalı vekili tarafından temyizi üzerine Dairemizin 24.01.2010 tarihli kararı ile onanmıştır.
+Davalı vekili, karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınmadığı anlaşılan 38,20 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 185,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 30.06.2011 tarihinde oybirliğiyle karar verildi.
