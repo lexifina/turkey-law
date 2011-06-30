@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2010/7465 E. , 2011/2852 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, gerçeğe aykırı belge düzenlemek
+HÜKÜM : Beraat
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanık ...’e yüklenen “şehadetname niteliğindeki belgede sahtecilik” suçunun işlendiği tarihte yürürlükte bulunan ve lehe olan 765 sayılı TCK. nun 102/4. maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan 09.07.2004 sorgu tarihinden,sanık ...’ya yüklenen “dolandırıcılık” suçunun anılan yasanın 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının ise 24.11.2003 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK.nun 321 maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak gerçekleşen zamanaşımı nedeniyle sanık ... hakkındaki kamu davasının 765 sayılı TCK.nun 102/4,sanık ... hakkındaki kamu davasının anılan yasanın 102/4 ve 104/2. maddeleri gereğince ORTADAN KALDIRILMASINA, 30.06.2011 gününde oybirliğiyle karar verildi.
