@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2011/2511 E. , 2011/7212 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, paydaşlığın giderilmesi istemine ilişkindir.Mahkemece paydaşlığın satış suretiyle giderilmesine karar verilmiş, hüküm davalılardan ... vekili tarafından temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallar ile haklarda paydaş ya da ortaklar arasında mevcut toplu mülkiyet ilişkisini sona erdirip bireysel mülkiyete geçmesini geçişi sağlayan iki tarafları, taraflar için benzer sonuçlar doğuran davalardır. Bu tür davalarda davalı da davacı gibi aynı haklara sahiptir.
+Dosya kapsamına, toplanan delillere,hükmün dayandığı gerekçelere göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak davalılardan ... kendisini vekille temsil ettirdiğine göre, bu davalı lehine de vekalet ücreti takdir edilmesi gerekirken yalnızca davacı lehine vekalet ücretine hükmedilmesi doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden hüküm fıkrasından 4 nolu bendin çıkarılarak yerine “davacı ve davalılardan ... kendilerini vekille temsil ettirdiklerinden, davacı ve davalı ... vekilleri için 750’şer TL vekalet ücretinin payları oranında taraflardan alınmasına” ibaresinin eklenmek sureti ile hükmün HUMK.nun 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA, taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 17.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 30.06.2011 tarihinde oybirliğiyle karar verildi.
