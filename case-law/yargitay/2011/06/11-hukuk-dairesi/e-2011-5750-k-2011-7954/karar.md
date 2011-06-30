@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2011/5750 E. , 2011/7954 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Dikili Sulh Hukuk Mahkemesi’nce verilen 24.12.2008 gün ve 2008/216-2008/500 sayılı kararı reddeden Daire’nin 17.01.2011 gün ve 2009/7098-2011/121 sayılı kararı aleyhinde davalı tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 Sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2011 tarihinden sonra karar düzeltme sınırı (9.350) TL.’na yükseltilmiştir. Somut olayda ise davacı vekilince (381,26) YTL. üzerinden itirazın iptali istenmiş ve mahkemece davanın kabulüne karar verilmiş olup, davalının temyizi üzerine Dairemizce 17.01.2011 tarihinde hükmün onanmasına karar verilmiştir. Bu kez davalı tarafından karar düzeltme isteminde bulunulmuşsa da, karar düzeltme istemine konu edilen miktar, (9.350) TL.’ndan azdır.
+Yine, Hukuk Usulü Muhakemeleri Kanunu’nun 4146 sayılı Yasa ile değişik 440/III-2. maddesi uyarınca HUMK.’nun 8. maddesinde belirtilen davalara ait hükümlerin onanması veya bozulmasına ilişkin kararlara karşı karar düzeltme isteminde bulunulamaz. Davalının karar düzeltme istemi ise Dikili Sulh Hukuk Mahkemesi’nin 24.12.2008 tarihli kararının onanmasına ilişkin Dairemizin 17.01.2011 tarihli kararına karşı olduğundan, anılan Yasa hükmü gereğince de davalının karar düzeltme istemli dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcın isteği halinde karar düzeltme isteyene iadesine, 30.06.2011 tarihinde oybirliğiyle karar verildi.
