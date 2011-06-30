@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/2556 E. , 2011/4472 K.
+
+"İçtihat Metni"
+1-Davalı ... vekili olarak karar düzeltme isteyen Av....'in vekaletnamesi dosyada bulunmamaktadır. Av....'in vekaletname varsa aslının ya da onaylı örneğinin harçlandırılmış şekilde getirtilerek dosyaya konulması,
+2-Davalılar ..., ... ve ... ...'e aleyhlerindeki mahkeme hükmü tebliğ edilmiş ise de yapılan tebligatlar usule uygun değildir. Davalıların dosya içinde birden fazla adreslerinin bulunduğu görülmekle önce hangi adrese tebligatın gönderilmesi gerektiği belirlenmeli ondan sonra adı geçenlerin bu adreslerine mahkeme hükmünün 7201 Sayılı Tebligat Kanunu ve Tüzüğüne uygun olarak tebliği, temyiz süresinin beklenilmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 30.06.2011 gününde oybirliği ile karar verildi.
