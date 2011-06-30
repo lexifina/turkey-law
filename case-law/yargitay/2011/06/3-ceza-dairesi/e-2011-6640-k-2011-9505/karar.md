@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2011/6640 E. , 2011/9505 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Sanığın beraatine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen sair itirazların reddine; Ancak;
+Davanın dayanağını oluşturan suç tutanağı eki raporda dava konusu yerin eğiminin % 30. kuzeyinin devlet ormanı olduğunun yazılı bulunmasına, mahallinde yapılan keşif sonucu düzenlenen bilirkişi raporunda da yerin kuzeyinde palamut ve pırnal meşelerinden oluşan orman bulunduğunun, sahadan 5 kental palamut, 5 kental pırnal meşesi kesildiğinin, 1964 tarihli memleket haritasında meyvalık rumuzlu yeşil boyalı sahada, 1996 tarihli amenejman haritasında ... alanları içinde kaldığının belirtilmesine karışlık yerin diğer teknik özellikleri itibariyle bir inceleme yapılmamış bulunmasına, her ne kadar dava konusu yerin sanık adına tesbit gören 135 ada 2 nolu parselde kaldığı tesbit edilmişse de kadastronun ilan ve kesinleşme tarihlerinin suç tarihinden sonra olmasına, tesbitin sanık adına zilyetliğe dayalı olarak yapıldığının anlaşılmasına, suç tarihinden sonra ilan edilen ve kesinleşen kadastro tesbitinin suçun mevcudiyetini etkilemeyeceğinin de gözetilerek mahallinde konusunda uzman harita ve orman mühendislerinden oluşacak bilirkişi heyeti vasıtasıyla zabıt mümziilerinin de yer gösterimiyle yeniden keşif yapılarak en eski tarihli memleket ve amenejman haritaları ile celbedilecek hava fotoğraflarının birlikte tatbik edilip dava konusu yerin ... yapısı, eğimi, ... muhafaza karakteri taşıyıp taşımadığı, kuzey sınırının orman olmasına göre zaman içinde ormandan kazanılıp kazanılmadığı, mevcut durumu itibariyle üzerinde orman bitki örtüsü bulunmasa da salt toprağının orman olarak kabulü gerekeceği de dikkate alınarak suça konu yerin evveliyatı itibariyle orman olup olmadığının şüpheye yer vermeyecek şekilde tesbitinden sonra sanığın hukuki durumunun tayini gerektiğinin gözetilmeden eksik inceleme ile yazılı şekilde hüküm tesisi,
+
+Bozmayı gerektirmiş, müdahil idarenin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 30.....2011 gününde oybirliğiyle karar verildi.
