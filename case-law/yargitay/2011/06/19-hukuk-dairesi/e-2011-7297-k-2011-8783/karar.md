@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/7297 E. , 2011/8783 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalılardan ... Orm.Ürn.A.Ş. vekilince duruşmalı, davacı vekilince de duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek.Av.... ile davalılardan ... Orm.Ürn.A.Ş.vek.Av....’ın gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+1-Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalı ... Ürn.vekilinin tüm, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
+2-Dava kabul edildiğine göre, davacı tarafından yatırıldığı anlaşılan 3.037.50.-TL.bakiye karar ve ilam harcının da davalılardan müteselsilen tahsili ile davacıya ödenmesine biçiminde hüküm oluşturulması gerekirken, bu yönün gözetilmemesi isabetsiz ise de, belirtilen yanlışlık yeniden yargılama yapılmasını gerektirmediğinden HUMK.nun 438/7.maddesi uyarınca hükmün düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalılardan ... Orm.Ürün.A.Ş.vekilinin tüm, davacı vekilinin öteki temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hüküm fıkrasının (4.)paragrafının (2.)satırında yer alan “davacı tarafından yapılan” sözcük dizisinden sonra gelen “1.215.70.-TL.”rakamının hükümden çıkarılarak yerine “4.253.20.-TL.”rakamının yazılması suretiyle hümün düzeltilerek ONANMASINA, vekili Yargıtay duruşmasında hazır bulunan davacı yararına takdir edilen 825.00.TL duruşma vekalet ücretinin davalılardan ... Orm.Ürün.A.Ş.den alınarak davacıya ödenmesine, peşin harcın istek halinde iadesine, 30.06.2011 gününde oybirliğiyle karar verildi.
