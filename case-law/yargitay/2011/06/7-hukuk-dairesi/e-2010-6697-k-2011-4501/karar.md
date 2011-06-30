@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/6697 E. , 2011/4501 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava ve temyiz konusu 531 ada 73 parsel sayılı 241.53 m2 yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliğine dayanılarak davalı ... adına tespit edilmiştir. Davacı ... satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın bir bölümüne yönelik olarak dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava ve temyiz konusu 153 ada 73 parsel sayılı taşınmazı davacı ... 18.5.1973 tarihli senetle ...ten satın aldığını öne sürerek dava açmış ise de satış tarihi olan 18.5.1973 tarihinden tespit tarihi olan 18.6.2006 tarihine kadar taşınmaz üzerinde zilyetliğinin bulunmadığı mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir.
+Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6.85 TL harcın hükmü temyiz eden davacıdan alınmasına, 30.06.2011 gününde oybirliği ile karar verildi.
