@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/2634 E. , 2011/4196 K.
+
+"İçtihat Metni"...'ı kasten yaralamaktan ve yağmaya teşebbüsten sanık ...'ın yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 29/09/2009 gün ve 237/400 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Sanık ...'in mağdur-katılan ...'ı kasten nitelikli yaralama ve mağdur-katılan ...'e yönelik yağma suçlarında sanık müdafiinin talebiyle yapılan temyiz incelenmesinde;
+Toplanan deliller karar yerinde incelenip, sanığın katılan ...'ı kasten nitelikli yaralama ve mağdur ...'e yönelik yağma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliklerini tayin, tüm suçlar bakımından takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre yağma suçundan bozma ilamına uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin yağma suçundan sübuta, yaralama suçundan vasfa vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 30/06/2011 gününde oybirliği ile karar verildi.
