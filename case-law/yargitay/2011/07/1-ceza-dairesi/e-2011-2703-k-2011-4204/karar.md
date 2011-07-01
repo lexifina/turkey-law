@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2011/2703 E. , 2011/4204 K.
+
+"İçtihat Metni"
+
+...'ı kasten öldürmekten sanıklar ... ile ..., izinsiz silah taşımaktan adıgeçen sanık ...'ın bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 03.06.2010 gün ve 87/152 sayılı hükmün Yargıtay’ca incelenmesi C.Savcısı ile sanıklar müdafii taraflarından istenilmiş, sanıklar müdafii duruşmada talep etmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: sanıklar hakkında duruşmalı, C.Savcısının temyizi üzerine incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve .....,'in kasten insan öldürmek suçlarıyla, sanık ...'nin 6136 sayılı Kanuna Muhalefet suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümlerde bozma nedenleri dışında isabetsizlik görülmediğinden, sanık ... ve... müdafiilerinin temyiz dilekçesi ve duruşmalı incelemedeki sair temyiz itirazlarının reddiyle,
+1- Sanık ...'nin 6136 sayılı Kanuna Muhalefet suçundan kurulan hükmün tebliğnamedeki düşünce gibi (ONANMASINA),
+2- Sanıkların kasten insan öldürmek suçlarından kurulan hükümler yönünden;
+Oluşa ve dosya içeriğine göre, kardeş olan sanıklar ile ablalarının eşi olan maktulün, olay günü akşam saat 23.00 sıralarına kadar birlikte yemek yedikleri ve alkol aldıkları, kim tarafından başlatıldığı belli olmayan tartışmada, aksi ispatlanamayan savunmaya göre maktulün sövmesi üzerine sanık ...'nin tabancayla ateş etmek suretiyle maktulü öldürdüğü olayda;
+A) Öldürme eylemini gerçekleştiren sanık ...'nin yanında kardeşi .....,'in bulunduğu ve olay sırasında suçta kullandığı silahı gizlemesi için
+kardeşi Mehmet'e vererek silahın ortadan kaldırılmasını sağladığı dikkate alındığında, sanık ...'in diğer sanıkla birlikte suç işleme kararıyla eylem üzerinde hakimiyet kurduğu kesin olarak belirlenemediğinden, sanık lehine yorumla eylemenin suça yardım etme düzeyinde kaldığının kabulü ile TCK.nun 39 maddesinin uygulanması yerine yazılı şekilde fail olarak kabul edilerek fazla ceza tayini,
+b) Maktulün eşi olan tanık ...'nın anlatımına göre maktulün eşine aile içi şiddet uyguladığı ve bunun sanıklarca duyulduğu, olay anında da taraflar arasında çıkan tartışmanın kesin olarak kim tarafından başlatıldığının belirlenemediği, kısmen aksi sabit olmayan savunmaya göre, maktulün sanıklara yönelik hakaret oluşturan haksız eyleminin bulunması karşısında, her iki sanık hakkında tahrik nedeniyle cezalarından alt sınıra yakın düzeyde indirim yapılması gerektiğinin gözetilmemesi,
+Yasaya aykırı olduğundan, Cumhuriyet Savcısı ve sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görüldüğünden, resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (BOZULMASINA), 01.07.2011 gününde oybirliği ile karar verildi.
+01.07.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar ... ve ... müdafii Avukatlar ... ile ...’ın yokluklarında 07.07.2011 gününde usulen ve açık olarak anlatıldı.
