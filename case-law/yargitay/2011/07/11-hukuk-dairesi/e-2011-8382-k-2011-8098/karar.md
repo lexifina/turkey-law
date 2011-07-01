@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2011/8382 E. , 2011/8098 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Yozgat 2. Asliye Hukuk Mahkemesi’nce verilen 27/01/2009 gün ve 2008/847-2009/91 sayılı kararı bozan Daire’nin 12.04.2011 gün ve 2009/4661 - 2011/4233 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, davalıların her istendiği an geri ödeneceği ve yatırılan paralar karşılığı yüksek faiz verileceği garantisiyle davalı şirketlere ait hisse senedi devir ve kabul sözleşmesi ibareli belge ile müvekkillerinden para aldıklarını, istenmesine rağmen paranın ödenmediğini, davalıların eylemlerinin hukuki dayanağının bulunmadığını, TTK, Bankalar Kanunu ve SPK mevzuatını ihlal ettiklerini, durumun soruşturmalarla sabit olduğunu, davalı şirketle ortaklık ilişkisinin bulunmadığını ileri sürerek, geçerli bir ortaklık ilişkisinin bulunmadığının tespitine, kurulan yatırım ilişkisinin hükümsüzlüğüne, 28.316.73 YTL’nin tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili davanın reddini istemiştir.
+Mahkemece davacıların, davalı şirketlere ortak olduğu, TTK.'nun 405/2 nci maddesi uyarınca ortakların sermaye olarak verdiklerini geri isteyemeyeceği, davalı yöneticinin şahsi sorumluluğunu gerektirir bir durumun bulunmadığı, sözleşme kurulurken bu davalının davacıların iradesini fesada uğratan eylemlerinden söz edilmediği gerekçesiyle davalı şirketler hakkındaki davanın esastan, diğer davalı bakımından ise husumet yönünden reddine karar verilmiş, davacılar vekilince temyiz edilen karar Dairemizin 12.04.2011 tarihli kararında yazılı gerekçeyle davacılar yararına bozulmuştur.
+Bu kez davalılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 38,20 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 185,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 01.07.2011 tarihinde oybirliğiyle karar verildi.
