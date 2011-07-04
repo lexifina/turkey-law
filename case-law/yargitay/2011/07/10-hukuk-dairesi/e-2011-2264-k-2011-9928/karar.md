@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/2264 E. , 2011/9928 K.
+
+"İçtihat Metni"... adına Av. ... ile .... adına Av. ... Kalınomuz arasındaki dava hakkında .... 2. İş Mahkemesi'nden verilen 31.12.2010 günlü ve 323/551 sayılı hükmün, davalı ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Usulü Muhakemeleri Kanununun 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları içerir biçimde yapılmadığı gibi, tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davacı tarafa, bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile değişik 7201 sayılı Tebligat Kanunu hükümleri de gözetilerek yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahalline geri çevrilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının mahalline GERİ ÇEVRİLMESİNE, davalı ... vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 04/07/2011 gününde oybirliğiyle karar verildi.
