@@ -1,0 +1,12 @@
+(Kapatılan)15. Hukuk Dairesi 2011/431 E. , 2011/4365 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve sayılı bozmaya uyularak verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Asıl ve birleşen dava iş bedelinden bakiye alacağın tahsiline karar verilmesi istemiyle açılmış, mahkemenin kısmen kabule dair kararı davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın şümulü dışında kalarak kesinleşmiş olan cihetlere ait temyiz itirazlarının incelenmesinin artık mümkün bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları reddedilmelidir.
+2-Hükmüne uyulan Dairemiz bozma ilâmında, davacının bakiye alacağının 21.914,93 TL olduğu kabul edilerek bu miktarın 14.000,00 TL'sinin asıl davada, kalanın da birleşen davada hüküm altına alınması gereğine değinilmiştir. Mahkemece maddi hata sonucu birleşen davada 21.914,93 TL üzerinden davanın kabulüne karar verilmiş olup esasen bu hususa davacının da bir itirazı bulunmamaktadır. Mahkemece de kısa karardan sonra maddi hata fark edilmiş, çelişki yaratmamak için kısa karara uygun hüküm kurulmuş olmakla birlikte kabulü gereken 21.914,93 TL’ye göre vekâlet ücreti ve yargılama gideri hesaplanmış olduğundan, maddi hatanın giderilmesi yeniden yargılamayı gerektirmediğinden HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2. bent gereğince kabulüyle hüküm fıkrasının 5. bendinde yer alan “21.914,93” rakamının çıkarılarak yerine “7.914,93” rakamının yazılmasına, hükmün değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, 825,00 TL duruşma vekâlet ücretinin davacıdan alınarak Yargıtay duruşmasında vekille temsil olunan davalıya verilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 04.07.2011 gününde oybirliğiyle karar verildi.
