@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2011/6031 E. , 2011/11985 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevde yetkiyi kötüye kullanma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Suç tarihleri itibarıyla Kocaeli Büyükşehir Belediye Başkanı ve İSU yönetim kurulu başkanı olan sanığın Devlet Memurları Yasasına aykırı olarak işçi niteliğindeki personeli eğitim durumu ve statülerine uygun olmayan şube müdürü, müdür ve daire başkanı gibi görevlerde çalışmalarını sağlayarak anılan kişilere fazladan ödeme yapılmasına ve dolayısıyla kamu kurumunun zarara uğramasına neden olduğundan söz edilerek dava açılması ve katılan İSU Genel müdürlüğü vekilince dosyaya ibraz edilen Kocaeli 4. Asliye Ceza mahkemesinin gerekçeli karar örneğinden her iki dosyadaki eylemlerin benzer nitelikte olduğu ve suç tarihlerinin de uyuştuğu gözetilerek, Kocaeli 4. Asliye Ceza Mahkemesi'nin 2007/630 esas sayılı dava dosyasının kesin hükme bağlanıp bağlanmadığı araştırılarak, birleştirilmesi, birleştirmeye olanak bulunmadığı takdirde, söz konusu dosyanın incelenerek özetinin duruşma tutanağına geçirilmesi ve bu davayı ilgilendiren delillerin, onaylı örneklerinin dava dosyasına konarak tüm kanıtların birlikte değerlendirilmesi suretiyle öncelikle davanın mükerrir bulunup bulunmadığının saptanması ile sonucuna göre karar verilmesi, davanın mükerrir olmayıp süre gelen eylemlerin bulunması halinde ise iddianame tarihlerine göre hukuki kesinti oluşup oluşmadığı saptandıktan sonra, sonucuna göre hukuksal durumunun belirlenmesi gerekirken, eksik soruşturma ve yetersiz gerekçeyle hüküm kurulması,
+Yasaya aykırı ve katılanlar İSU Genel Müdürlüğü ve Kocaeli Büyükşehir Belediye Başkanlığı vekillerinin temyiz nedenleri yerinde görüldüğünden tebliğnameye aykırı olarak HÜKÜMLERİN başkaca yönleri incelenmeksizin BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 04.07.2011 tarihinde oybirliğiyle karar verildi.
