@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2011/3258 E. , 2011/4235 K.
+
+"İçtihat Metni"
+...'yi tasarlayarak öldürmeye teşebbüsten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ISPARTA) Ağır Ceza Mahkemesinden verilen 14/10/2010 gün ve 181/259 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1) Mağdur ...'ın 15/07/2010 tarihli oturumda şikayetinden vazgeçmiş olması ve katılan sıfatının son bulması karşısında gerekçeli karar başlığında katılan olarak gösterilmesi, mahallinde düzeltilmesi mümkün yazım hatası olarak değerlendirilmiştir.
+2) Sanığın adli sicil kaydına ve dosyaya getirtilen onaylı ilam örneğine göre, Konya 2.Asliye Ceza Mahkemesi'nin 10/06/1999 tarih ve 1997/434 sayılı ilamı ile 3167 sayılı Yasanın 16/1.maddesi gereğince aldığı 1 yıl hapis cezasının 04/04/2003 tarihinde yerine getirildiğinin anlaşılması karşısında, sanık hakkında TCK.nun 58.madde hükmünün uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+3) Toplanan deliller karar yerinde incelenip, sanığın tasarlayarak insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçeler ile reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin duruşmalı incelemede ve temyiz dilekçesinde sübuta, yasak delil ile hüküm kurulduğuna, suç vasfına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 04/07/2011 gününde oybirliği ile karar verildi.
+04/07/2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı 'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii avukat ...'nun yokluğunda 07/07/2011 gününde usulen ve açık olarak anlatıldı.
