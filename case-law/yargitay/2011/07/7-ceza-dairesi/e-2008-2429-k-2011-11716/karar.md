@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2008/2429 E. , 2011/11716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Beraatlerine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-... Elektronik Sanayi Dış Ticaret Limitet Şirketi adına, 15.2.2001 ila 27.06.2002 tarihleri arasında tescil edilen 6 adet Gümrük Giriş Beyannamesi ile ithal edilen eşyaların, çift fatura kullanılarak, Türkiye'deki Gümrük Müdürlüğüne düşük bedelli faturaları ibraz edilip, eşyaların cif kıymetini noksan göstererek, eksik vergi ve resim ödemek suretiyle ithal ettikleri iddiasıyla sanıklar hakkında dava açıldığı cihetle suçun sübutu halinde devamlılık arz eden eylemlerinin teşekkül halinde kaçakçılık suçunu oluşturacağı da gözetilerek, emsal ithalatları yapan kuruluşlardan yeterli derecede ve konuya ışık tutacak nitelikte fiyat listeleri ve bu konuda yapılan ithallerle ilgili orijinal fatura örnekleri ve sair ithal belgelerine ait örnekler istenilerek ve bu kuruluşlardan seçilecek uzman bilirkişilere yeniden inceleme yaptırılmak suretiyle suç konusu eşyanın emsal ithalatlara kıyasla gerçek değerinin tespit ettirilmesi ve ithal eşyasının gümrük kıymetinin eşyanın satış bedeli olan yani ithal karşılığı gerçekte ödenen veya ödenecek fiyat olduğu hususu da gözetilerek, ithalatı gerçekleştiren sanıkların, suç konusu eşya ile ilgili olarak, satıcı firmaya mal bedeli olarak yaptıkları ödeme tutarı da araştırılıp, sonucuna göre delillerin takdiriyle sanıkların hukuki durumlarının tayini gerekirken, eksik araştırmaya dayalı olarak yazılı şekilde hüküm tesisi,
+2-Aynı eylem nedeniyle sanıklar hakkında sahtecilik suçundan kamu davası açılıp açılmadığı tespit edilip, açılmış ise neticesinin araştırılarak sonucuna göre, görev hususu da düşünülerek, sanıkların hukuki durumlarının tayin ve takdiri gerektiği gözetilmeden, yazılı şekilde karar verilmesi,
+Yasaya aykırı, müdahil idare vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün isteme uygun olarak BOZULMASINA, 04.07.2011 günü oybirliğiyle karar verildi.
