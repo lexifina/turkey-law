@@ -1,0 +1,11 @@
+6. Hukuk Dairesi 2011/2862 E. , 2011/7361 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+KARAR TARİHİ :24.12.2010
+ÜÇÜNCÜ ŞAHIS :
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı ve davacı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, itirazın kaldırılması, takibin devamı % 40 icra tazminatı ve temerrüt nedeni ile kiralananın tahliyesi istemine ilişkindir. Mahkemece davanın kabulüne, itirazın asıl alacağa ilişkin bölümünün kaldırılmasına takibin devamına, faize itirazın kaldırılması isteminin reddine ve temerrüt nedeni ile kiralananın tahliyesine karar verilmiş, karar davalı vekili ve davacı vekili tarafından temyiz edilmiştir.
+1-)Tarafların karşılıklı iddia ve savunmalarına dayandıkları belgelere temyiz olunan kararda yazılı gerekçelere göre davalı vekilinin temyiz itirazları yerinde değildir.
+2-)Davacı vekilinin temyiz itirazlarına gelince;Borçlar Kanunu’nun 101/2 maddesi hükmü gereği borcun ifa olunacağı gün sözleşme ile belli edilmiş ise ihtar şartı aranmadan bu günün bitmesi ile borçlu mütemerrit olur. Davalı, davacıya ait işyerinde kiracı olup taraflar arasında imzalanan 11.05.2001 başlangıç tarihli kira sözleşmesinin “Kira ödeme şekli ve zamanı” başlıklı 5.bölümünde, kiracının her ay aylık hesapların kapanmasından itibaren 7 gün içinde, KDV hariç, bir aylık satış bedelinin %15’i oranındaki kısmı kira bedeli olarak ödeyeceği öngörülmüştür. Mahkemece, sözleşme hükümleri çerçevesinde davacının işlemiş faiz yönünden sorumluluğu belirlenerek sonucuna göre karar verilmesi gerekirken faiz başlangıç tarihinin takip talebine yazılmadığı gerekesi ile işlemiş faiz isteminin reddine karar verilmesi doğru görülmemiştir. Öte yandan davacı vekilinin icra inkar tazminatı talebi hakkında olumlu veya olumsuz bir karar verilmemiş olması da doğru değildir. Karar bu nedenlerle bozulmalıdır.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenle kararın tahliyeye ilişkin kısmının ONANMASINA, 2 nolu bentte yazılı nedenlerle kararın alacağa yönelik bölümünün BOZULMASINA ve onanan kısım için aşağıda yazılı temyiz giderinin temyiz eden davalıdan alınmasına, istek halinde aşağıda yazılı temyiz giderinin temyiz eden davacıya iadesine 4.7.2011 tarihinde oybirliğiyle karar verildi.
