@@ -1,0 +1,8 @@
+9. Ceza Dairesi 2011/4660 E. , 2011/8610 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Devletin birliğini ve ülke bütünlüğünü bozma, kasten adam öldürme, kasten adam öldürmeye teşebbüs, patlayıcı madde bulundurma
+Hüküm : TCK'nın 302/1, 58/9, 53/1-2-3, 63, 302/1-2. maddeleri delaleti ile 82/1-g, 37, 58/9, 53/1-2-3, 302/1-2. maddeleri delaleti ile 82/1-g, 35, 53/1-2-3, 58/9, 174/1-2, 52/2-4, 53/1-2-3, 58/9, 63. maddeleri gereğince mahkumiyet
+
+Usulüne uygun tebligata rağmen sanık müdafiinin duruşmaya gelmediği ve geçerli bir mazeret de bildirmediği anlaşıldığından, duruşmasız olarak yapılan inceleme sonunda gereği düşünüldü:
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın üyesi bulunduğu silahlı terör örgütünün, Devletin birliğini bozma ve ülke topraklarından bir kısmını Devlet idaresinden ayırma amacına yönelik olarak vahamet arz eden olayları gerçekleştirdiği, sanığın sübutu kabul olunan eyleminin amaç suçun işlenmesi doğrultusundaki örgütsel bağlılık ile ülke genelindeki organik bütünlüğüne göre, amacı gerçekleştirme tehlikesi yaratabilecek nitelikte olduğu belirlenip, kovuşturma sonuçlarına uygun şekilde suçun vasfı tayin edilmiş, patlayıcı madde bulundurma, kasten adam öldürme, kasten adam öldürmeye teşebbüs suçlarının sübutu kabul edilmiş, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosya kapsamına göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re'sen de temyize tabi olan hükmün ONANMASINA, 04.07.2011 tarihinde oybirliği ile karar verildi.
