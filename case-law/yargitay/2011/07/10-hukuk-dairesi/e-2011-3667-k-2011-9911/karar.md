@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/3667 E. , 2011/9911 K.
+
+"İçtihat Metni"... ile....aralarındaki dava hakkında .... 11.İş Mahkemesi’nden verilen 21.12.2010 günlü ve 343/987 sayılı hükmün, temyizen incelenmesi davalı Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmün tefhiminin, Hukuk Usulü Muhakemeleri Kanununun 489. maddesinin yollamada bulunduğu, aynı Kanunun 388. maddesindeki unsurları içerir biçimde yapılmadığı gibi, tebliğ de edilmediği anlaşıldığından, gerekçeli kararın davacı ...’ya, bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun ile değişik 7201 sayılı Tebligat Kanunu hükümleri de gözetilerek yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosya mahalline geri çevrilmelidir.
+SONUÇ: Yukarıda açıklanan nedenlerle dava dosyasının mahalline GERİ ÇEVRİLMESİNE, davalının temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 04/07/2011 gününde oybirliğiyle karar verildi.
