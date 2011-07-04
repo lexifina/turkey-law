@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/7073 E. , 2011/4553 K.
+
+"İçtihat Metni"
+1-Dava konusu 142 ada 26, 27 ve 31 parsel sayılı taşınmazlara komşu 142 ada 24, 25, 28, 29 ve 30 parsel sayılı taşınmazlara ait tutanak örnekleri, varsa dayanakları tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden,
+2-Davacı Hazine'nin tutunduğu bila tarih ve 301 ile davalı tarafın tutunduğu 24.7.1969 tarih ve 55 sayılı tapu kayıtlarının revizyon görüp görmediklerinin Tapu Sicil Müdürlüğü ve Kadastro Müdürlüğünden sorulması, revizyon görmüş iseler revizyon gördükleri taşınmazlara ait tutanak örneklerinin Tapu Sicil Müdürlüğünden, davalı iseler dava dosyalarının ilgili mahkemesinden getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 04.07.2011 gününde oybirliği ile karar verildi.
