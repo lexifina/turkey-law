@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/6946 E. , 2011/4564 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ..., tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 116 ada 1 parsel sayılı 282.833,43 m2 yüzölçümündeki taşınmaz mera niteliği ile sınırlandırılmıştır. Davacı ..., miras yolu ile gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava konusu taşınmazın bir bölümünün adına tapuya tescili istemiyle dava açmıştır. Mahkemece davanın reddine, dava konusu taşınmazın mera olarak sınırlandırılmasına karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dava konusu 116 ada 1 parsel sayılı taşınmazın kamu malı niteliğinde mera olduğu mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davacı ...’ın yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın davacı ...’dan alınmasına, 04.07.2011 gününde oybirliği ile karar verildi.
