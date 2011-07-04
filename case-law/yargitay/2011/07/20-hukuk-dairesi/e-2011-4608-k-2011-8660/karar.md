@@ -1,0 +1,10 @@
+(Kapatılan)20. Hukuk Dairesi 2011/4608 E. , 2011/8660 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında ... Köyü 115 ada 52 parsel sayılı 25708,74 m² yüzölçümündeki taşınmaz, belgesizden hali arazi niteliği ile Hazine adına tesbit edilmiştir. Davacı, kazandırıcı zamanaşımı zilyetliği iddiasıyla dava açmıştır. Mahkemece, feragat nedeniyle davanın REDDİNE karar verilmiş, hüküm davacı gerçek kişi tarafından temyiz edilmiştir.
+Dava kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce orman kadastrosu yapılıp yapılmadığı anlaşılamamıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve davacı tarafça, imzası ile onaylayarak davadan feragat edildiğine göre yazılı biçimde hüküm kurulmasında isabetsizlik bulunmamaktadır. Ancak, kendisini vekil ile temsil ettiren davalı Hazine yararına vekilinin sarf ettiği emek ve mesai dikkate alınarak 3402 sayılı Yasanın 31. maddesi gereğince vekalet ücreti takdir edilmesi gerekirken hangi gerekçeye dayandığı açıklanmadan 1000.- TL vekalet ücretine hükmedilmemesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle, hüküm fıkrasının 5. bendinin tamamen kaldırılarak yerine beşinci bend olarak "5-Davalı Hazine vekilinin sarf ettiği emek ve mesaisine karşılık 3402 Sayılı Yasanın 31. maddesi uyarınca (150.- TL) vekalet ücretinin davacıdan alınarak davalı Hazineye verilmesine,” cümlesinin yazılması suretiyle düzeltilmesine ve H.Y.U.Y.nın 438/7. maddesi gereğince hükmün düzeltilmiş bu haliyle ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 04/07/2011 gününde oybirliği ile karar verildi.
