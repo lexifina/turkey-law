@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2011/3787 E. , 2011/10044 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (iş) Mahkemesi
+Davacı, Kurumca sigortalılığının sona erdirildiği tarihten dava tarihine kadar 506 sayılı Yasa kapsamındaki sigortalılık süreleri haricinde, tarım Bağ-Kur sigortalısı olduğunun tespitine karar verilmesini istemiştir.
+Mahkemece, ilamında belirtilen gerekçeler ile davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum vekilinin sair temyiz itirazlarının reddi gerekir.
+2-Davanın yasal dayanağı, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun geçici 7. maddesi delaletiyle mülga 2926 sayılı Kanunun 2, 6, 9 ve 10. maddeleridir.
+Mahkemece, ihtilaf konusu dönemde, davacının, 506 sayılı Yasa kapsamındaki sigortalılık süreleri haricinde, tarım Bağ-Kur sigortalılığının tespitine karar verilmesi yerinde ise de, Hukuk Usulü Muhakemeleri Yasasının 389. maddesindeki “Verilen karar ile iki tarafa tahmil ve bahşedilen vazife ve haklar şüphe ve tereddüdü mucip olmıyacak surette gayet sarih ve açık yazılmalıdır.” yönündeki amir hükmüne aykırı olarak, infazda tereddüt oluşturacak şekilde, hükümde 506 sayılı Yasaya tabi çalışmaların geçtiği tarihler belirtilmeksizin “1990 yılında 41 gün, 1991 yılında 25 gün, 1992 yılında 11 günlük … süreler ayrık tutulmak suretiyle … tarım Bağ-Kur sigortalısı olduğunun tespitine” karar verilmesi isabetsizdir.
+Ne var ki; bu aykırılığın düzeltilmesi yeniden yargılamayı gerektirmediğinden hüküm bozulmamalı, Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının 2. bendinin silinerek, yerine “Davacının 04.02.1990 - 01.05.1999 tarihleri arasında, 05.02.1990-30.04.1990 ve 01.10.1991 - 03.03.1992 tarihleri arasındaki 506 sayılı Yasaya tabi 77 günlük çalışmaları haricinde, 2926 sayılı Yasa kapsamında tarım Bağ-Kur sigortalısı olduğunun tespitine,” cümlesinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 04.07.2011 gününde oybirliğiyle karar verildi.
