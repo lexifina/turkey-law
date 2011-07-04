@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/7278 E. , 2011/9982 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-.....dına Av. ... 2-... arasındaki dava hakkında .... Asliye Hukuk (İş) Mahkemesi'nden verilen 14.06.2010 günlü ve 299/163 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı işveren ...'e, gıyabi hükmün 23.03.2011 tarihinde 35.maddeye göre tebliğ edildiği anlaşılmakla, öncelikle bazı maddeleri dışında 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 3.maddesiyle değişik 7201 sayılı Kanunun 10/2 maddesine göre, yapılacak araştırma sonucu tespit edilirse adres kayıt sistemindeki bulunan son yerleşim yeri adresinde gıyabi hükmün yöntemince tebliğ edilerek, yasal temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 426/E ve F maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 04.07.2011 gününde oybirliğiyle karar verildi.
