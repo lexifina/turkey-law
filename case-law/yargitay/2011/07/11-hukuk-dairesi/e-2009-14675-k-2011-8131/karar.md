@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2009/14675 E. , 2011/8131 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Bakırköy 8.Asliye Hukuk Mahkemesi’nce verilen 26.05.2009 tarih ve 2008/1285 - 2009/523 sayılı kararın Yargıtayca incelenmesi taraf vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin SSK’dan emekli olduğunu ve emeklilik maaşını da davalı Banka aracılığıyla aldığını, davalı Banka'dan kullanılan kredi nedeniyle davalının haksız olarak müvekkilinin maaşlarına bloke koyarak maaşından kredi borcuna mahsup yaptığını, müvekkilinin SSK maaşına yasa gereği el konulamayacağını ileri sürerek, 4.400,66 TL’nın davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davacını kullandığı kredi nedeniyle borcunu ödemediğini, davacının emekli maaşından virman yetkisi veren taahhütnamesi uyarınca hesabındaki paradan borca mahsup yapılmasının yasal olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, taraflar arasında borç doğumundan önce imzalanan sözleşme ile maaş üzerinde mahsup yetkisi veren hükmün geçersiz olduğu ancak davalı bankanın 1/4 oranında davacı maaşına bloke koyma hakkının bulunduğu gerekçesiyle davanın kısmen kabulüne, 3.300,00 TL’nın davalıdan tahsiline karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+1-HUMK’nun 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. madde hükmüne göre miktar veya değeri 1.400,00 TL’nı geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar, 26.05.2009 hüküm tarihi itibariyle kesindir.
+Somut olayda davanın 3.300,00 TL olarak kısmen kabulüne ilişkin olarak verilen karar yukarıda anılan madde hükmüne göre davacı taraf açısından ret edilen kısım itibariyle temyiz sınırının altında kaldığından davacı vekilinin temyiz isteminin bu nedenle reddine karar vermek gerekmiştir.
+2-Davalı vekilinin temyiz istemi yönünden yapılan incelemede ise; dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz isteminin HUMK’nun 432/4.maddesi uyarınca REDDİNE, (2) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan hükmün ONANMASINA, istek halinde aşağıda yazılı 26,60 TL harcın temyiz eden davacıya iadesine, alınmadığı anlaşılan 67,20 TL temyiz başvuru harcının ve 196,00 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 04.07.2011 tarihinde oybirliğiyle karar verildi.
