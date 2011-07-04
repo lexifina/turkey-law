@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/2475 E. , 2011/9931 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ..... 9. İş Mahkemesinden verilen 09/12/2010 günlü ve 755/876 sayılı hükmün, temyizen incelenmesi davalı Avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dvacının iki çocuğunun doğumu nedeniyle borçlanma talebinde, her iki çocuk için borçlanma talebinin kurumca kabul edilip edilmediğine, edildi ise, belgeleri ile davacının ödemelerine ilişkin belgelerin, davacının kurum şahsi dosyası ile birlikte davalı Kurumdan celbi ile eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı Kurumun temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 04/07/2011 gününde oybirliğiyle karar verildi.
