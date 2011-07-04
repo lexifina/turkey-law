@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/4815 E. , 2011/10926 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabuhlüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı kooperatif, davalı şirketin abonesi olduğunu, 26.874.50 TL.lik faturaya itiraz ettiklerini ileri sürerek talep edilen faizle birlikte 44.835.41 TL. Borçlu olmadığının tespitine karar verilmesini istemiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-25.2.2011 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren Bazı Alacakların Yeniden Yapılandirilması ile Sosyal Sigortalar ve Genel ... Sigortası Kununu ile Diğer Bazı Kanun ve Kanun Hükmünde kararnamelerde Değişiklik Yapılması Hakkındaki 6111 sayılı kanunun 1.maddesinin 9.fıkrası ile, 2560 sayılı kanun kapsamında kalan idarelerin, vadesi 31.12.2010 tarihinden (bu tarih dahil) önce olduğu halde, bu kanunun yayımlandığı tarih itibariyle ödenmemiş bulunan su ve atıksu bedeli alacakları ile bu alacaklara bağlı faiz, gecikme faizi, gecikme zammı gibi fer'i alacakları hakkında bu kanun hükümlerinin uygulanacağı hükme bağlanmış, aynı kanunun 18.maddesi ile de borçluların bu kanunun yayınlandığı tarihi izleyen ikinci ayın sonuna kadar ilgili idareye başvuruda bulunmaları ve belirtilen şartları yerine getirmeleri halinde borcun yeniden yapılandırılacağı belirtilmiştir.
+Davacı dava konusu fatura kadar borçlu olmadığının tespiti talepli bu davayı açmış olup, 6111 sayılı yasadan yararlanma hak ve imkanına sahip olduğu sabittir. Hal böyle
+olunca, davacının hükümden sonra yürürlüğü giren 6111 sayılı yasadan yararlanmak için ilgili mercie müracaatının olup olmadığı, müracaatı var ise idarece bu hususta verilmiş bir karar olup olmadığının tesbiti zorunludur. Mahkemece, davacı-karşı davalının 6111 sayılı yasadan yararlanmak için davalı idareye müracaat edip etmediğinin belirlenmesi ve hasıl olacak sonuca uyğun bir karar verilmesi gerekir. Mahkemenin, karar tarihinden sonra yürürlüğe giren 6111 sayılı yasanın dava konusu olayda uygulanıp uyğulanmayacağı yönünde araştırma ve değerlendirme yaparak hasıl olacak sonuca uygun bir karar vermesi için kararın bozulması gerekmiştir.
+2-Yukarıda açıklanan bozma nedenine göre davalı tarafın diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Birinci bentte açıklanan nedenlerle temyiz edilen kararın BOZULMASINA, ikinci bentte açıklanan nedenlerle davalı tarafın diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan 661.00 TL. temyiz harcının istek halinde iadesine, 4.7.2011 gününde oybirliğiyle karar verildi.
