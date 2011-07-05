@@ -1,0 +1,10 @@
+7. Hukuk Dairesi 2011/1585 E. , 2011/4605 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, mirasçılık belgesi verilmesi istemine ilişkindir.
+Mahkemece davanın reddine karar verilmiş ise de, yapılan araştırma ve soruşturma, toplanan deliller hüküm vermeye yeterli olmadığı gibi varılan sonuç da davanın niteliğine ve yasal düzenlemelere uygun düşmemiştir.
+4721 Sayılı Türk Medeni Kanununun 30.maddesine göre nüfus kütüklerinde kayıt bulunmaması halinde doğum, ölüm gibi olayların tanık dahil her türlü delille kanıtlanması mümkündür. Bu olgu gözetildiğinde miras bırakanın nüfusa kayıtlı olmaması veya miras bırakan ile mirasçılar arasında nüfus kayıtları ile bağ kurulamaması durumunda başlı başına irs ilişkisinin kurulmadığı kabul edilemez. Davanın reddine karar verilebilmesi için ispat yükü üzerinde olan davacının gösterdiği tüm delillerin eksiksiz toplanması varsa tanıklarının dinlenmesi nüfus kayıtlarının getirtilmesi gerektiğinde uzman bilirkişi raporu alınarak sonuca gidilmesi gerekir.
+Somut olaya gelince; davacı, ...,..., kızı ....,'den mirasçılık belgesinin verilmesini istemiş ve delil listesinde tanık göstermiş, bilirkişi incelemesi istemiştir. Ancak tanıkları dinlenmeden ve delilleri toplanmadan hüküm verilmiştir. Eksik araştırma ve soruşturma ile hüküm verilemez.
+O halde mahkemece davacı tarafa ispat yükünün kendisinde olduğu da hatırlatılarak miras bırakan ile irs ilişkisini ve ölüm gününde kimlerin mirasçı olduklarını kanıtlamaya yarayacak tüm delillerini dosyaya sunması için süre ve gerekirse kesin süre verilmeli, göstereceği tüm deliller eksiksiz toplanmalı, toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmelidir.
+Mahkemece eksik araştırma ve soruşturma ile ve yersiz gerekçelerle davanın reddine karar verilmesi isabetsiz, davacının temyiz itirazları bu nedenle yerinde görüldüğünden kararın BOZULMASINA, peşin alınan 91.05 TL harcın istek halinde ilgilisine iadesine, 05.07.2011 gününde oybirliği ile karar verildi.
