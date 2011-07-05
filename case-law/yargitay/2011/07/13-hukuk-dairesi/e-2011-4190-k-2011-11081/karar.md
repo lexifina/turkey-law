@@ -1,0 +1,13 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/4190 E. , 2011/11081 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sözleşmenin iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı dava dilekçesinin görev yönünden reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, eczacı olduğunu, davalının reçetelere ekli 13 adet ilaç kupürünün sahte olduğunu belirterek 11.04.2008 tarihli yazıyla sözleşmenin feshedildiğini bildirdiğini, sahte olduğu iddia edilen kupürlere ait ilaçları yasal dağıtım kanallarından aldığını, sahtelik olduğunu bilmesinin mümkün olmadığını,gerekli araştırmaların yapılmadığını , fesih işleminin hukuka aykırı olduğunu ileri sürerek, fesih işleminin haksız ve hukuka aykırı olduğunun tespiti ile kaldırılmasını ve muarazanın önlenmesini istemiştir.
+Davalı, yetki itirazında bulunmuş esas hakkında davanın reddini savunmuştur.
+Mahkemece, davalı’nın yetki itirazı yerinde gorülerek mahkemenin yetkisizliğine yetkili mahkemenin ... Asliye Hukuk Mahkemesi olduguna karar verilmiş; hüküm, davacı tarafından temyiz edilmistir.
+HUMK.nun 9. maddesi gereğince bir davada genel yetkili mahkeme, davalının ikametgahının bulunduğu yer mahkemesidir. Aynı kanunun 10. maddesinde sözleşmeden doğan davalar için, sözleşmenin ifa edildiği veya davalı ya da vekilinin dava tarihinde orada bulunması kaydıyla, sözleşmenin yapıldığı yer mahkemesinin de yetkili olduğu belirtilmiştir ki bu da özel yetkiye ilişkin bir düzenlemedir. Öte yandan yine aynı kanunun 22. maddesinde tarafların yetki sözleşmesi yapmak suretiyle yetkili olmayan bir mahkemenin yetkisini kabul edebilecekleri de belirtilmiştir. Tarafların sözleşmede yetkili mahkemeyi kararlaştırmış olmaları, HUMK.nun 9. maddesi uyarınca genel yetkili olan ve 10. maddedeki 2011/4190-10081
+kural gereğince özel yetkili bulunan mahkemelerin yetkilerini kaldırmaz. Dolayısıyla dava, davacının seçimine göre, hem genel ve hem de özel yetkili mahkemede, ya da yetki sözleşmesi ile yetkili kılınan mahkemede açılabilir. (HGK. 5.11.2003, 2003/13-640-627 sayılı kararı)
+Dava konusu olayda sözleşmenin yapıldığı ve ifa edildiği yer mahkemesi olan ... Asliye Hukuk Mahkemesi de, az yukarda açıklanan HUMK’nun 10. maddesinde değinilen özel yetki gereğince davaya bakmakla yetkili olup, yetki itirazının bu nedenle de reddedilmesi ve. işin esasının incelenmesi gerekirken, yazılı şekilde yetkisizlik kararı verilmiş olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ : Yukarıda açıklanan nedenlerle temyiz edilen hükmün, temyiz eden davacı yararına BOZULMASINA, peşin alınan harcın istek halinde davacıya iadesine, 6.7.2011 gününde oybirliğiyle karar verildi.
