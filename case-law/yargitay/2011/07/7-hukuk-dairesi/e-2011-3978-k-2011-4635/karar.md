@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2011/3978 E. , 2011/4635 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, davacı ... Müdürlüğünce açılmış olup; taşınmazın kamulaştırma alanı içerisinde kaldığı halde davalı ... adına tespit edildiği öne sürülerek yapılan tespitin iptali ile taşınmazın yola terkini istenilmiştir. Dava konusu taşınmazın aynı mahkemenin 2005/83 Esas sayılı dosyasında davalı olduğu dosya içeriğinden anlaşılmaktadır. Davaların aynı taşınmazla ilgili olduğu dikkate alındığında biri hakkında verilecek hükmün diğerini etkileyebilecek nitelikte olması nedeni ile dava dosyalarının birleştirilmesine ilişkin mahkeme hükmünde bir isabetsizlik bulunmadığı gibi temyiz edilen hükmün aynı mahkemede görülen dosyaların birleştirilmesine ilişkin olduğu dikkate alındığında birleştirme kararının temyizi kabil olmadığıda kuşkusuzdur. Bu nedenle davacı ... Müdürlüğünün yerinde görülmeyen temyiz inceleme isteğinin REDDİNE, 05.07.2011 tarihinde oybirliği ile karar verildi.
