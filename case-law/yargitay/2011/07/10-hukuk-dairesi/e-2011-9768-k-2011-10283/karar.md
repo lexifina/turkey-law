@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2011/9768 E. , 2011/10283 K.
+
+"İçtihat Metni"... adına... ile ... adına ...arasındaki dava hakkında .... 1 İş Mahkemesinden verilen 08.04.2011 günlü ve 899/291 sayılı hükmün davalı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının,.......ait...... sicilli özel bina inşaatı işyerinde, 01.02.1985 tarihinde işe başladığına dair işe giriş bildirgesinin, Kuruma intikal tarihi ve sayısı ile bu bildirge ile davacıya verilen 15027950 sicil numarasının, hangi yıla ait serilerden olduğunun, davalı Kurumdan sorularak alınacak cevabi yazının celbi ile eklendikten sonra dosyasının mahalline GERİ ÇEVRİLMESİNE,davalı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 05/7/2011 gününde oybirliğiyle karar verildi.
