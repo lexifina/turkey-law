@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2010/7315 E. , 2011/7855 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat... tarafından, davalı ... ve ... aleyhine 30/01/2007 gününde verilen dilekçe ile rücu yolu ile tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece istemin kabulüne ilişkin 11/12/2007 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılardan ... tarafından istenilmekle, daha önceden belirlenen 05/07/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davalı ... adına gelen olmadı, karşı taraftan davacı hazine vekili Avukat... geldi. Açık duruşmaya başlandı. Hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosya arasında davalılardan ...'e gerekçeli kararın tebliğ edildiğine ilişkin tebligat belgesi ile dava konusu trafik kazasına karışan aracın olay gününde kim adına kayıtlı olduğuna ilişkin trafik tescil kayıt örneğinin dosya arasında bulunmadığı anlaşılmıştır.
+Davalılardan ...'e gerekçeli karar tebliğ edilmişse buna ilişkin tebligat belgesinin; tebliğ edilmemişse, adı geçene gerekçeli kararın tebliği ile temyiz süresinin beklenilmesinden ve dava konusu aracın olay gününde kimin adına trafik sicilinde kayıtlı olduğuna ilişkin tescil belgesi öreğinin eklenmesinden sonra yeniden gönderilmek üzere dosyanın yerel mahkemeye geri çevrilmesine 05/07/2011 gününde oybirliğiyle karar verildi.
