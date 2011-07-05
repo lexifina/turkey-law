@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/5169 E. , 2011/4273 K.
+
+"İçtihat Metni"
+Adam öldürmek suçundan sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 81/1, 29, 62.maddeleri gereğince hükümlülüğüne dair (AFYONKARAHİSAR) Birinci Ağır Ceza Mahkemesinden verilen 26/10/2010 gün ve 183/232 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Hükümlü ... hakkında 765 sayılı TCK gereğince kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümden sonra yürürlüğe giren 5237 sayılı TCK.nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddesi uyarınca yeniden duruşma açılarak kasten öldürme suçundan yapılan yargılama sonucucunda kurulan hükümde isabetlik görülmediğinden hükümlü müdafiinin bir nedene dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddine;
+Ancak;
+Uyarlamaya ilişkin kurulan hükümle önceki hüküm tümüyle ortadan kalkacağından yargılama gideri ve müsadereye ilişkin hususlarda yeniden karar verilmesi gerektiğinin gözetilmemesi, yasaya aykırı olup, bu husus yeniden yargılamayı gerektirmediğinden CMUK.nun 322.maddesindeki yetkiye dayanılarak hükmü fıkrasının ilgili bölümüne " TCK.nun 54.maddesi uyarınca emanetin 1998/178 sırasında kayıtlı suç aletinin zoralımına, maktule ait eşyaların mirasçılarına iadesine" ve "62.-TL yargılama giderinin sanıktan tahsiline" ibareleri eklenmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 04/07/2011 gününde oybirliği ile karar verildi.
