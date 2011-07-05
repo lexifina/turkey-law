@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/5032 E. , 2011/4263 K.
+
+"İçtihat Metni"
+...'u kasten öldürmekten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: 5237 sayılı TCK.nun 25/1 maddesi uyarınca ceza tertibine yer olmadığına ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 17.09.2010 gün ve 272/156 sayılı hükmün Yargıtay’ca incelenmesi müdahil vekili tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, oluşa ve soruşturma sonuçlarına uygun şekilde sanığın meşru savunma koşulları altında eylemini gerçekleştirdiği mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre bozmaya uyularak verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, katılan vekilinin meşru savunma hükümlerinin uygulanmasının yersizliğine, kasten öldürme suçundan sanığın cezalandırılması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle; hüküm fıkrasının ilgili kısmında yer alan "5237 sayılı TCK.nun 25/1 maddesi uyarınca ceza tertibine yer olmadığına" ibaresinin "5237 sayılı TCK.nun 25/1 ve 5271 sayılı CMK.nun 223/2-d maddeleri uyarınca sanığın beraatine" olarak değiştirilmesine karar verilmek suretiyle CMUK 322 maddesinin tanıdığı yetkiye dayanılarak DÜZELTİLEN ve diğer yönleri usul ve yasaya uygun olan hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 05.07.2011 gününde oybirliği ile karar verildi.
