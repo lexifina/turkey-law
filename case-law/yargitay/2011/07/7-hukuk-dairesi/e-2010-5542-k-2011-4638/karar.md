@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/5542 E. , 2011/4638 K.
+
+"İçtihat Metni"
+Davalı ...’in tutunduğu ve tescil ilamı ile oluştuğu dosya içeriğinden anlaşılan 25.10.1977 tarih, 16 sayılı tapu kaydının geldisi olan 18.05.1973 tarih, 12 sayılı tapu kaydının dayanağı Silvan Asliye Hukuk Mahkemesinin 11.04.1973 tarih, 1972/218 E. 1973/120 K. sayılı tescil ilamı ve varsa haritasının, ayrıca 25.10.1977 tarih, 16 sayılı tapu kaydının revizyon gördüğü parsellerden birisi olarak bildirilen 274 ada 2 parsel sayılı taşınmazın kadastro tutanak örneğinin ve varsa tapu kaydının, davalı ise dava dosyasının getirtilerek dosya içerisine konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 05.07.2011 tarihinde oybirliği ile karar verildi.
