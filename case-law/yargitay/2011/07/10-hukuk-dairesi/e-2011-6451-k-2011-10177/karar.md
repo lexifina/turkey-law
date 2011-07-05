@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2011/6451 E. , 2011/10177 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-....adına Av. ... 2-... . Şubesi arasındaki dava hakkında .... 5. İş Mahkemesinden verilen 23/12/2010 günlü ve 699/1140 sayılı hükmün, davalılardan ...... Başkanlığı Avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Hükmün tefhimi yetersiz olup; gerekçeli kararın, davacı vekiline yöntemince tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten;
+2- Davalılardan Kurum’a yazı yazılarak, davacıya yaşlılık aylığı bağlanıp-bağlanmadığı, yaşlılık aylığı bağlanmış ise, 2147 ve 3201 sayılı Yasalara göre borçlanılan sürelerin, hangi tarihlerdeki aylıkların hesaplanmasında gözetildiği sorulup, cevabi yazılar dosya içine konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 05.07.2011 gününde oybirliğiyle karar verildi.
