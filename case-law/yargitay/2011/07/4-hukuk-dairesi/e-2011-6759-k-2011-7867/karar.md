@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/6759 E. , 2011/7867 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Lojistik Ulus. Taş. Pet. Ürün. Turz. Gıda San. ve Tİc. Ltd. Şti. vekili Avukat ... tarafından, davalı ... .. ve diğerleri aleyhine 29/11/2010 gününde verilen dilekçe ile yargılamanın yenilenmesiistenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın reddine dair verilen 09/02/2011 günlü kararın Yargıtayda duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 09/02/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacı şirket müdürü .... Değer ve vekili Avukat ... geldi, karşı taraftan davalılar adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklaması dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 05/07/2011 gününde oybirliğiyle karar verildi.
