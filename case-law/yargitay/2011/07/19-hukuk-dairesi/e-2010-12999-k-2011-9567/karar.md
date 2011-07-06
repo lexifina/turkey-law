@@ -1,0 +1,11 @@
+(Kapatılan)19. Hukuk Dairesi 2010/12999 E. , 2011/9567 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki birleşen alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı her iki davanın da kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekilerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında akdedilen satım sözleşmesi kapsamında müvekkilinin edimlerini ifa ederek, mal teslimini gerçekleştirdiği halde, davalının bakiye borcunu ödemediğini, aleyhine girişilen takibe davalının itirazı sonucu takibin durduğunu belirterek, itirazın iptali, takibin devamı ve %40 oranında icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuş ve ... Sulh Hukuk Mahkemesinde açtığı karşı dava ile davacı yanın malları geç teslim etmesi sonucu müvekkilinin 4543 TL zarara uğradığını bildirerek, şimdilik 1.000 TL’nin 15.10.2003 tarihinden itibaren işleyecek reeskont faiziyle birlikte davacıdan tahsilini talep etmiştir.
+Anılan mahkeme iki dava arasında fiili ve hukuki bağlantı bulunduğu gerekçesiyle birleştirme kararı verilmiştir.
+Mahkemece benimsenen bilirkişi raporu doğrultusunda taraflarca kanıtlanan her iki davanın ayrı ayrı kısmen kabulüne, asıl dava yönünden davalının (birleşen davanın davacısı) 2.002,25 TL’ye yönelik itirazının iptaliyle takibin bu tutar üzerinden devamına, hükmolunan tutarın içinde yer alan 1237,05 TL cari hesap bakiyesinin %40’ına tekabül eden 494.182 TL icra inkar tazminatının davalıdan tahsiline, birleşen dava bakımından ise 814.50 TL’nin dava tarihinden işleyecek yasal faiziyle birlikte davacı (birleşen davanın davalısı) dan tahsiline karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden davalıdan alınmasına, 06.07.2011 gününde oybirliğiyle karar verildi.
