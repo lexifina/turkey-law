@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/5183 E. , 2011/4301 K.
+
+"İçtihat Metni"
+...'ı kasten öldürmekten, ...'ı kasten öldürmeye teşebbüsten sanık ...'nun bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (KAYSERİ) Birinci Ağır Ceza Mahkemesinden verilen 26/01/2011 gün ve 365/30 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ve müdahiller vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, tahrike ve takdire cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, tahrikin derecesine, yasal savunmaya, yasal savunma sınırının aşıldığına, takdire, tekerrür şartlarının oluşmadığına vesaireye, katılanlar vekilinin tekerrürün iki kez uygulanması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), hükmolunan ceza miktarı ve tutuklulukta geçen süreye göre tahliye talebinin reddine, 06/07/2011 gününde oybirliği ile karar verildi.
