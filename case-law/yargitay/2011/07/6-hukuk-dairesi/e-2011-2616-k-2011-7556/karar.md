@@ -1,0 +1,9 @@
+6. Hukuk Dairesi 2011/2616 E. , 2011/7556 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar bir kısım davalılar tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, beş adet taşınmazın paydaşlığının giderilmesi istemine ilişkindir. Mahkeme, satış suretiyle paydaşlığın giderilmesine karar vermiş, hüküm, bir kısım davalılar tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına göre temyiz eden davalıların dava konusu 227, 232 ve 572 No’lu parsellere ilişkin temyiz itirazları yerinde değildir.
+2-Davalıların dava konusu 226 ve 519 No’lu parsele ilişkin temyiz itirazlarına gelince; Dava konusu 226 ve 519 parsel sayılı taşınmazların tapu kaydının beyanlar hanesinde Karayolları Genel Müdürlüğü lehine 2942 sayılı Kanunun 7.maddesi uyarınca kamulaştırma şerhi bulunduğu anlaşılmaktadır. Bu durumda mahkemece kamulaştırma işlemlerinin kesinleşip kesinleşmediğinin araştırılması, kesinleştiği takdirde kamulaştırılan kısmın ifraz edilerek kalan kısmının ortaklığının giderilmesine karar verilmesi gerekirken eksik inceleme ile yazılı şekilde satış kararı verilmesi doğru görülmediğinden hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda, (1) No’lu bentte açıklanan nedenlerle dava konusu 227, 232 ve 572 No’lu parsellere ilişkin hüküm kısmının ONANMASINA, yukarıda, (2) No’lu bentte açıklanan nedenlerle dava konusu 226 ve 519 No’lu parsele ilişkin hüküm kısmının BOZULMASINA, onanan kısım için taşınmaz malın satış bedelinden paylarına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenlerden alınmasına, 6.7.2011 tarihinde oybirliğiyle karar verildi.
