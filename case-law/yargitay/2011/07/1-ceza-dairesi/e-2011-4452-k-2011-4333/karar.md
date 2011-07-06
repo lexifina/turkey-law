@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/4452 E. , 2011/4333 K.
+
+"İçtihat Metni"Çocuk yaştaki ...'ı kasten öldürmeye teşebbüsten sanık ...'nın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Üçüncü Ağır Ceza Mahkemesinden verilen 09.11.2010 gün ve 352/432 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- Somut karşılaştırma yapılırken gerekçede gösterilen çelişkiler sonuca etkili görülmediğinden, tebliğnamedeki bozma düşüncesi benimsenmemiştir.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'in kasten çocuk sayılan mağduru öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, cezayı azaltıcı bir nedenin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde eleştiri nedeni dışında isabetsizlik görülmediğinden, sanık müdafiinin suç vasfına, tahrike vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, resen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA) 06.07.2011 gününde oybirliği ile karar verildi.
