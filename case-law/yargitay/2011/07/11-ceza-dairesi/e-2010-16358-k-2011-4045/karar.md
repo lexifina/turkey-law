@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2010/16358 E. , 2011/4045 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 1-2001 yılı için: Beraat
+2-1999 ve 2000 yılları için: Kamu davasının 765 sayılı TCK.nun 102/4 ve 104/2 mad göre zamanaşımı nedeniyle ortadan kaldırma
+
+1-Sanıklar hakkında 1999-2000 takvim yılları için kurulan hükümlerin temyizinde;
+5237 Sayılı Türk Ceza Kanununun 7. ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve sanıklar lehine olan 765 Sayılı TCK nun 102/4. ve 104/2 maddelerinde öngörülen dava zamanaşımı, suçların işlendiği tarihten hüküm tarihine kadar gerçekleştiğinden kamu davalarının vaki zamanaşımı nedeniyle ortadan kaldırıldığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle anılan hükümlerin istem gibi ONANMASINA,
+2-Sanıklar hakkında 2001 yılında sahte fatura düzenlemek suçundan kurulan hükmün temyizinde;
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen sahte fatura düzenlemek suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 Sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkünolduğundan, sanıklar hakkındaki kamu davasının, gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2 maddeleri uyarınca ORTADAN KALDIRILMASINA, 06.07.2011 gününde oybirliğiyle karar verildi.
