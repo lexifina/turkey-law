@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/4390 E. , 2011/4672 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 224 ada 7 parsel sayılı 459,39 m2 yüzölçümündeki taşınmaz davalı olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Tespit gününden önce davacılar...ve arkadaşları tarafından davalı ... aleyhine Asliye Hukuk Mahkemesinde açılan tapu iptali ve elatmanın önlenmesi davası görevsizlik kararı ile Kadastro Mahkemesine aktarılmıştır...., ve ... satış vaadi sözleşmesine dayanarak davaya katılmışlardır. Mahkemece davanın reddine, dava konusu taşınmazın davalı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından vekalet ücretine yönelik olarak temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı ...'ın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın hükmü temyiz eden davalıdan alınmasına, 06.07.2011 gününde oybirliği ile karar verildi.
