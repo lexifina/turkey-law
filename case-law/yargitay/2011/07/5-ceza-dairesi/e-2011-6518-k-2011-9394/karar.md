@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2011/6518 E. , 2011/9394 K.
+
+"İçtihat Metni"
+
+Görevi kötüye kullanma suçundan hükümlü ...'ın yapılan uyarlama yargılanması sonunda; hakkında 5237 sayılı TCK. hükümlerinin uygulanmasına yer olmadığına ve 765 sayılı TCK.na göre kurulup kesinleşen hükmün aynen infazına dair, ... 1. Ağır Ceza Mahkemesinden verilen 21.01.2009 gün ve 2002/147 Esas, 2003/45 Ek Karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesinin iade kararı ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Hükümden sonra 19.12.2010 tarihinde yürürlüğe giren 6086 sayılı Yasanın 1. maddesi ile TCY.nın 257/1-2. madde-fıkralarında yer alan "kazanç" sözcüğünün "menfaat" olarak değiştirilmesi ve bu fıkralarda öngörülen cezaların alt ve üst sınırlarının da indirilmesi karşısında TCY.nın 7/2. madde-fıkrasındaki "suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü gözetilerek hükümlünün hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, hükümlünün temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarnca BOZULMASINA, 06.07.2011 tarihinde oybirliğiyle karar verildi.
