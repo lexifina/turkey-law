@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2010/6602 E. , 2011/7900 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 12/09/2005 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 11/03/2010 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince; dava, trafik kazası nedeniyle uğranılan maddi ve manevi zararın ödetilmesi istemine ilişkindir. Yerel Mahkemece, istemin kısmen kabulüne karar verilmiş; karar, davalı tarafından temyiz olunmuştur.
+Davacı ... ... ve ...’a, davaya konu trafik kazası nedeniyle ... Sigorta ... Şirketi tarafından 17293 TL ve 10815 TL olmak üzere toplam 28109 TL ödeme yapıldığı, mahkemece hükme esas alınan 9/10/2009 tarihli bilirkişi raporunda yapılan bu ödemenin güncellenmeden tazminat miktarından mahsup edildiği anlaşılmaktadır.Tazminatın denkleştirilmesi prensibi uyarınca sigorta ödemesinin yapıldığı tarih ile zarar hesabının yapıldığı tarih arasında işleyen yasal faiz hesaplanarak sigorta ödemesi güncellenmeli ve güncellenmiş bu hali tazminat miktarından mahsup edilmelidir.
+Yerel mahkemece eksik ve hüküm kurmaya yeterli bulunmayan bilirkişi raporunun hükme esas alınarak karar verilmiş olması doğru değildir. Bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) no’lu bentte açıklanan nedenle davalı yararına BOZULMASINA, davalının diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 06/07/2011 gününde oybirliğiyle karar verildi.
