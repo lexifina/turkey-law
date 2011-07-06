@@ -1,0 +1,14 @@
+(Kapatılan) 13. Hukuk Dairesi 2011/4346 E. , 2011/11152 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı vekili, davalının müvekkili idarenin abonesi olup, su borcunu faturada belirtilen son ödeme gününde ödememesi nedeniyle hakkında icra takibi başlattıklarını, davalının gecikme zammı ve KDV alacağına itiraz ettiğini ileri sürerek, itirazın iptali ile kesinleşen asıl alacağa icra takip tarihinden tahsil tarihine kadar geçecek her ay için gecikme cezası ve bu cezaya KDV ilavesini ve % 40 icra inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, bilirkişi raporu esas alınmak suretiyle davanın kabulüne, takibin asıl alacakla ilgili gecikme zammı ve KDV'si ile ilgili kalemlerine itirazın iptaline, takibin devamına, alacak yargılamayı gerektirdiğinden davacının icra inkar tazminatı talebinin reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Karar tarihinden sonra 25.02.2011 tarihinde yayınlanarak yürürlüğe giren bazı ALACAKLARIN YENİDEN YAPILANDIRILMASI İLE SOSYAL SİGORTALAR VE GENEL ... SİGORTASI KANUNU VE DİĞER BATI KANUN VE KANUN HÜKMÜNDE KARARNAMELERDE DEĞİŞİKLİK YAPILMASI HAKKINDAKİ 6111 Sayılı Kanunun 1. maddesi g) fıkrası ile 2560 S. Kanun kapsamında kalan idarelerin vadesi 31.12.2010 tarihinden (bu tarih dahil) önce olduğu halde, bu kanunun yayınlandığı tarih itibariyle ödenmemiş bulunan su ve
+atık su bedeli alacakları ile bu alacaklara bağlı faiz gecikme faizi, gecikme zammı gibi fer’i alacakları hakkında bu kanun hükümlerinin uygulanacağı açıkça belirtilerek, aynı kanunun 18. maddesi hükmü gereğince borçluların bu kanun yayımlandığı tarihi izleyen ikinci ayın sonuna kadar ilgili idareye başvuruda bulunmaları ve belirtilen şartları yerine getirmeleri yönünde hak tanınmış ve böylece borcun yeniden yapılandırılması yönünde bir düzenleme getirilmiştir.
+Somut olayda davalıya tahakkuk ettirilen su faturaları yönünden yapılan icra takibine itirazın iptalinin istendiği ve bu tür taleplerin 6111 S. Kanun kapsamında kaldığı açık olmakla, davalının 6111 S. Kanun hükümlerinden faydalanması konusunda müracaat edip, borç ödendiği takdirde davadan vazgeçilmesi veya davanın konusuz kalması sözkonusu olacaktır.
+Bu durumda davalıdan 6111 S. Kanun gereğince borcun yapılandırılması konusunda talebinin olup olmadığının sorulup, talebi olduğu takdirde bu konuda tarafların delilleri toplanıp sonucuna uygun karar verilmesi gerektiğinden, yazılı şekilde davanın kabulüne karar verilmesi bozmayı gerektirir.
+SONUÇ:Yukarıda açıklanan nedenlerle; temyiz olunan kararın davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, 30.06.2011 gününde oybirliğiyle karar verildi.
