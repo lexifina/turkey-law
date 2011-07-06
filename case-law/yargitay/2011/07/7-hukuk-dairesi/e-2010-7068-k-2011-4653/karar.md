@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/7068 E. , 2011/4653 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Kadastro sırasında dava konusu 298 ada 2 parsel sayılı 6839.87 m2 yüzölçümündeki taşınmaz hali arazi niteliğiyle davalı Hazine adına tespit edilmiştir. Davacı ... Tişiliği, taşınmazın köylerinin orta malı olduğunu öne sürerek dava açmıştır. Mahkemece davanın kabulüne, dava konusu taşınmazın orta malı olarak sınırlandırılamasına, özel siciline kaydına karar verilmiş; hüküm, davalı Hazine tarafından temyiz edilmiştir.
+Davaya konu 298 ada 2 parsel sayılı taşınmazın davacı ... halkınca kadimden beri kullanılagelen genel harman yeri olduğu, mahkemece yapılan keşif, uygulama ve toplanıp değerlendirilen delillerle belirlenmiştir. Bu nedenler ve hükümde gösterilen diğer gerekçelere göre mahkemece oluşturulan hükümde bir isabetsizlik bulunmadığından davalı Hazine'nin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 06.07.2011 gününde oybirliği ile karar verildi.
