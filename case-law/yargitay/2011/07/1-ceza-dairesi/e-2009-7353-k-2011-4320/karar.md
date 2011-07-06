@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2009/7353 E. , 2011/4320 K.
+
+"İçtihat Metni"
+...'nu kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: hükümlülüğüne, yağma suçundan beraatine ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 24/02/2009 gün ve 143/92 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahiller vekili taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1-6136 sayılı Yasaya aykırılık suçuna katılma mümkün bulunmadığından, katılanlar vekilinin bu suçtan kurulan hükme yönelik temyiz isteminin CMUK.nun 317 maddesi uyarınca reddine,
+2-Toplanan deliller karar yerinde incelenip, sanık ...'un öldürme ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık hakkında yağma suçu yönünden elde edilen delillerin hükümlülüğüne yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık müdafiinin yasal savunmaya, tahrikin varlığına, sair nedenlere ilişen, katılanlar vekilinin yağma suçunda sübuta, öldürme suçunda vasfa, sair nedenlere yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen re’sen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA), 06/07/2011 gününde oybirliği ile karar verildi.
