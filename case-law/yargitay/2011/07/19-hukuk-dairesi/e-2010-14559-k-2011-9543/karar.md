@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/14559 E. , 2011/9543 K.
+
+"İçtihat Metni"Davacı ...vek.Av.... ile davalı ... aralarındaki itirazın iptali davası hakkında ... Sulh Hukuk Mahkemesinden verilen 29.06.2010 gün ve 2326-1426 sayılı hükmün davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dosya içerisine bu dava ile ilgisi bulunmayan davalı ... Veteriner Hizm.Ltd.Şti.vekiline yapılan bir tebligat parçasının konduğu, davalıya hükmün tebliğ edilip edilmediğine dair bilgi ve belgeye rastlanmadığı, ancak davalıya temyiz dilekçesi tebliğ edildiğine dair bir tebligat belgesinin dosyaya konulmuş olmasına rağmen davalının verdiği temyiz dilekçesi dışında başka bir temyiz dilekçesine de dosyada rastlanılamadığı görülmüştür. Mahkemece belirtilen bu hususlar hakkında araştırma ve inceleme yapılarak varsa tebligat belgelerinin ve tebliğ edilen temyiz dilekçesinin dosyaya konulması, yoksa durumun tutanakla belgelendirilmesinden sonra yeniden gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 06.07.2011 gününde oybirliğiyle karar verildi.
