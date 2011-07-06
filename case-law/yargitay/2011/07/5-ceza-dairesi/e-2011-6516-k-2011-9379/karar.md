@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2011/6516 E. , 2011/9379 K.
+
+"İçtihat Metni"
+Zimmet ve görevi kötüye kullanma suçlarından sanıklar ... ve ...’in yapılan yargılanmaları sonunda; sanık ...'nin zimmet suçundan beraetine, sanık ...’nun eylemlerinin görevi kötüye kullanma suçunu oluşturduğunun kabulü ile mahkümiyetine dair, ... 1. Ağır Ceza Mahkemesinden verilen 04.06.2009 gün ve 2007/24 Esas, 2007/137 Karar sayılı hükümlerin süresi içinde Yargıtay’ca incelenmesi sanık ... müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı C.Başsavcılığından tebliğname ve Yüksek 4. Ceza Dairesinin görevsizlik kararı ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Delilleri takdir ve gerekçesi gösterilmek suretiyle sanık ... hakkında zimmet suçundan verilen beraet hükmü usul ve kanuna uygun olduğundan yerinde görülmeyen katılan vekilinin temyiz itirazlarının reddiyle hükmün tebliğname gibi ONANMASINA,
+Sanık ... hakkında görevi kötüye kullanma suçundan kurulan mahkümiyet hükmünün temyiz incelemesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Hükümden sonra 19.12.2010 tarihinde yürürlüğe giren 6086 sayılı Yasanın 1. maddesi ile TCY.nın 257/1-2. madde-fıkralarında yer alan “kazanç” sözcüğünün “menfaat” olarak değiştirilmesi ve bu fıkralarda öngörülen cezaların alt ve üst sınırlarının da indirilmesi karşısında TCY.nın 7/2. madde-fıkrasındaki “suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur” hükmü gözetilerek, sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, katılan vekili ve sanık müdafiin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK.nun 321. maddesi uyarınca BOZULMASINA, 06.07.2011 tarihinde oybirliği ile karar verildi.
