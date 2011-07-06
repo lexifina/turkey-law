@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/4842 E. , 2011/8777 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi Orman Yönetimi ve Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı ... Yönetimi, 25.12.2008 tarihli dilekçe ile açtığı davada; 5304 sayılı Yasa ile değişik 3402 sayılı Yasa hükümlerine göre yapılan çalışmalarda, Yeniköy köyü 101 ada 1 sayılı parselin orman niteliği ile sınırlandırılıp, 27.11.2008 tarihinde 30 günlük kısmi ilana çıkartıldığını, bu orman parseline bitişik olan 147 ada 1, 2 ve 3 parsel sayılı taşınmazların da orman sayılan yerlerden olduğu halde, orman alanı dışında bırakıldığını ileri sürerek bu alanın orman sınırları içine alınarak orman niteliği ile Hazine adına tapuya tescili istemiyle Hazineyi hasım göstererek dava açmıştır. Yargılama sırasında taşınmaz zilyetleri davaya dahil edilmişlerdir. Mahkemece davanın kısmen kabulüne, 147 ada 1 parselin (A1)=365 m2, 2 parselin (A1)=179 m2, 3 parselin (A)=397 m2, (B2)=3112 m2, (B3)=1220 m2, (A1)=1048 m2 bölümlerinin orman niteliği ile Hazine adına, kalan kısımların davalılar adına tapuya tesciline karar verilmiş, hüküm Orman Yönetimi ve Hazine tarafından reddedilen bölümlere yönelik olarak temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde 5304 sayılı Yasa ile değişik 3402 sayılı Yasanın 4. maddesi hükmüne göre orman sınırlandırması yapılmış, çekişmeli parseller orman alanı dışında bırakılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve uzman bilirkişiler tarafından eski tarihli resmi belgelerle tesbite esas alınan Ocak 1945 tarihli değişir sınırlı toprak tevzi tapularının miktarları gözönünde bulundurularak davanın kısmen kabulüne karar verilmesinde isabetsizlik bulunmadığına göre, Orman Yönetimi ve Hazinenin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının Orman Yönetimine yükletilmesine, Hazineden harç alınmasına yer olmadığına 06/07/2011 gününde oybirliği ile karar verildi.
