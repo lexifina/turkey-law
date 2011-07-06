@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/7070 E. , 2011/4652 K.
+
+"İçtihat Metni"
+1-Dava konusu 47 parsel sayılı taşınmazı çevreleyen komşu 242 parsel sayılı taşınmazın da komşularını gösterecek şekilde geniş kapsamlı haritanın Kadastro Müdürlüğünden istenmesi,
+2-Yukarıda sözü edilen harita geldikten sonra 242 parsel sayılı taşınmaz ile 242 parsele komşu taşınmazların parsel numaraları tespit edilerek söz konusu taşınmazlara ait tutanak örnekleri ve tapu kayıtlarının, eğer tapu kayıtları mahkeme kararı ile oluşmuş ise söz konusu mahkeme kararlarının onaylı bir örneğinin Tapu Sicil Müdürlüğünden istenilmesi,
+3-Adına tescil kararı verilen davalılar ile tespit malikleri ... ile tespit maliklerinin miras bırakanı....,adına aynı çalışma alanı içerisinde belgesizden tespit edilen taşınmaz olup olmadığının Yazı İşleri Müdürlüğünden, Kadastro Müdürlüğünden ve Tapu Sicil Müdürlüğünden sorularak alınacak cevapların dosya arasına konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmemeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 06.07.2011 gününde oybirliği ile karar verildi.
