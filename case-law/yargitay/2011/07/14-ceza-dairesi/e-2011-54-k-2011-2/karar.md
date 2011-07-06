@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/54 E. , 2011/2 K.
+
+"İçtihat Metni"
+Sarkıntılık suçundan sanık ...'ın yapılan yargılanması sonunda; atılı suçtan mahkûmiyetine dair Boyabat Sulh Ceza Mahkemesinden verilen 19.12.2005 gün ve 2005/251 Esas 2005/297 Karar sayılı hükmün süresi içinde Yargıtayca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanığa yüklenen sarkıntılık suçunun kanunda öngörülen cezasının Üst sınır itibariyle 765 sayılı TCK.nun 102/4 maddesine göre 5 yıllık asli zamanaşımına tabi olduğu, mahkûmiyet hükmünün kurulduğu 19.12.2005 tarihi ile inceleme günü arasında bu sürenin gerçekleştiği anlaşıldığından, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilmek suretiyle CMUK.nun 321.maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Yasanın 322/1 ve 5271 sayılı CMK.nun 223/8 maddeleri uyarınca sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 06.07.2011 tarihinde oybirliğiyle karar verildi.
