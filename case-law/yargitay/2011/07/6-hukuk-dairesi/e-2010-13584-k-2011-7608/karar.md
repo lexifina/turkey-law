@@ -1,0 +1,7 @@
+6. Hukuk Dairesi 2010/13584 E. , 2011/7608 K.
+
+"İçtihat Metni"MAHKEMESİ :İstanbul 1. İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar davalı tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklı tarafından alacağın tahsili amacıyla tahliye istekli olarak başlatılan icra takibine davalının itiraz etmesi üzerine davacı icra mahkemesinden itirazın kaldırılması isteminde bulunmuştur. Mahkemece itirazın kaldırılmasına karar verilmesi üzerine karar, Dairemizce itiraz kaldırılan miktar üzerinden davacı yararına icra inkar tazminatı verilmesi için bozulmuş mahkemece, bozmaya uyularak 8048.56 TL asıl alacağın %40 oranında icra inkar tazminatı ile davalının sorumlu tutulmasına 3219.42 TL icra inkar tazminatının davacıya verilmesine karar verilmesi üzerine karar, davalı borçlu tarafından tazminat yönünden temyiz edilmiştir.
+İ.İ.K.nun 4949 Sayılı Kanunla değiştirilen 363.maddesinin 1.fıkrasının son cümlesi ve İ.İ.K.na 4949 Sayılı Kanunla eklenen Ek madde 1 uyarınca yeniden değerleme oranı nazara alınarak uyuşmazlık konusu değerin karar tarihi itibariyle (4.110-TL’yi) geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur. Bu nedenle temyiz dilekçesinin REDDİNE, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 7.7.2011 tarihinde oybirliğiyle karar verildi.
