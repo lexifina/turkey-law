@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2011/14857 E. , 2011/14807 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Keşan İcra Hukuk Mahkemesi
+TARİHİ : 09/03/2010
+NUMARASI : 2009/297-2010/72
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+İİK.nun 170a/2.maddesi gereğince; "İcra mahkemesi, müddetinde yapılan şikayet veya itiraz dolayısıyla, usulü dairesinde kendisine intikal eden işlerde takibin müstenidi olan kambiyo senedinin bu vasfı haiz olmadığı veya alacaklının kambiyo hukuku mucibince takip hakkına sahip bulunmadığı hususlarını re'sen nazara alarak bu fasla göre yapılan takibi iptal edebilir." Borçlunun İİK.nun 168.maddesinde yazılı yasal 5 günlük sürede borca yada imzaya itiraz etmesi veya zamanaşımı itirazında bulunması durumunda, takip konusu belgenin kambiyo senedi vasfını haiz olmadığının veya alacaklının kambiyo senetlerine özgü yol ile takip hakkının bulunmadığının tespit edilmesi halinde, diğer itiraz nedenleri incelenmeksizin İİK.nun 170/a maddesi uyarınca re'sen takibin iptaline karar verilmesi gerekir.
+TTK.nun 688/6.maddesinde bonoda tanzim yerinin yazılı olması gerektiği, aynı kanunun 689/son maddesinde ise tanzim edildiği yer gösterilmeyen bir bononun tanzim edenin adı ve soyadı yanında yazılı olan yerde tanzim edilmiş sayılacağı hüküm altına alınmıştır. Tanzim yeri olarak idari birim adı (kent, ilçe, bucak, köy gibi) yazılması yeterli olup, ayrıca adres gösterilmesi zorunlu değildir.
+Somut olayda, takip dayanağı bonoda tanzim yeri gösterilmediği gibi, tanzim edenin adı ve soyadı yanında yazılı olan "B,,C,,No:," şeklindeki ibare idari birim de değildir. Bu durumda TTK.nun 688/6 ve 689/son maddelerine uygun biçimde idari birim olarak tanzim yeri belirlenmeyen bu belge kambiyo senedi vasfında bulunmamaktadır. Hukuk Genel Kurulu'nun 02.10.1996 gün ve 1996/12-5 sayılı kararı ile de benimsendiği üzere, İİK.nun 170/a-2.maddesi gereğince bu husus icra mahkemesince re'sen nazara alınarak takibin iptaline karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+Öte yandan Yargıtay Hukuk Genel Kurulu'nun 26.04.2006 gün ve 2006/12-259 E. 2006/231 K.sayılı kararında da açıklandığı üzere, eldeki davanın niteliği itibariyle "imzanın borçluya ait olduğunu" kanıtlama külfetinin alacaklıya ait olduğu gözardı edilip, ispat yükünü ters çevirecek bir uygulamaya gidilmesi de doğru görülmemiştir(Hukuk Genel Kurulunun 06.02.2008 gün ve 2008/12-77 E. - 2008/90 K.sayılı kararı).
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA), 07/07/2011 gününde oybirliğiyle karar verildi.
