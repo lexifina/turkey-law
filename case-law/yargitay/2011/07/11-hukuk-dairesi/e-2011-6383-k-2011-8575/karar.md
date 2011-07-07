@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2011/6383 E. , 2011/8575 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen davada Eskişehir 1. Asliye Hukuk Mahkemesi’nce verilen 09.04.2009 gün ve 2008/363-2009/116 sayılı kararı onayan Daire’nin 24.01.2011 gün ve 2009/7310-2011/512 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 Sayılı Kanun ile değişik 440/III-1. maddesi uyarınca 01.01.2011 tarihinden sonra karar düzeltme sınırı (9.350) TL.’na yükseltilmiştir. 24.01.2011 tarihinde temyiz incelemesi yapılan davada, davalılar Baranlar Ltd. Şti.’nden (1.536.79) TL, Gemta Ltd. Şti.’nden (2.441.42) TL., Set Ltd. Şti.’nden (1.122.73) TL. ve Tedaş A.Ş.’nden (5.134.55) TL’nın tahsiline karar verilmesi istenmiş, mahkemece davalı ... Ltd. Şti.’nden (910.75) TL, Gemta Ltd. Şti.’nden (2.063.86) TL ve davalı ... Ltd. Şti.’nden (382.97) TL’nın tahsiline karar verilmişken, davalı Tedaş A.Ş. hakkındaki dava ise reddedilmiştir. Dairemizce davacı vekilinin temyizi üzerine davalı Tedaş A.Ş. hakkındaki hükmün onanmasına karar verilmişken, diğer davalılar yönünden davacı vekilinin temyiz istemi miktar yönünden reddedilmiştir.
+Bu kez davacı vekilince karar düzeltme isteminde bulunulmuşsa da, karar düzeltme istemine konu edilen miktar, (9.350) TL.’ndan az olduğundan, davacı vekilinin karar düzeltme dilekçesinin miktar yönünden reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcın isteği halinde karar düzeltme isteyen davacıya iadesine, 07.07.2011 tarihinde oybirliğiyle karar verildi.
