@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/5606 E. , 2011/8113 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 15/03/2007 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 28/04/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili tarafından süresi içinde istenilmekle daha önceden belirlenen 18/01/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ... geldi, karşı taraftan davalılar adına gelen olmadı. Açık duruşmaya başlandı.Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 07/07/2011 gününde oybirliğiyle karar verildi.
