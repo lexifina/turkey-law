@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2011/6130 E. , 2011/8064 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kişilik haklarına saldırı nedeniyle manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 17/01/2011 gün ve 2010/14319-2011/156 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde davalı tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’nun 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında, özellikle dairemizin 17/11/2011 günlü bozma kararının 2.paragrafında "davalı tarafından hazırlanmış olan bir dilekçe" ibaresinin sehven yazılmış olup gerçekte "davalının müvekkili tarafından hazırlanmış bir yazılı belge" şeklinde olması gerekmekte ise de bu durum sonuca etkili olmamasına göre" Hukuk Usulü Muhakemeleri Kanununun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteğinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 185,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine 07/07/2011 gününde oybirliğiyle karar verildi.
