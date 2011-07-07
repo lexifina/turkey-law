@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2010/5480 E. , 2011/8089 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 07/04/2008 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 25/12/2009 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalılar vekili, duruşmasız olarak incelenmesi de davacılar taraflarından süresi içinde istenilmekle, daha önceden belirlenen 14/06/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davalılar vekili Avukat ... Yalçın ile karşı taraftan davacılar vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Uyuşmazlığın ve temyizin bir bölümü irtifak bedelinin ödetilmesine ilişkin bulunmasına göre, temyiz inceleme görevi Yargıtay Yasası’nın 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay 5. Hukuk Dairesine aittir.
+SONUÇ: Açıklanan nedenlerle, temyiz itirazlarının incelenmesi için dosyanın Yargıtay 5. Hukuk Dairesi Başkanlığına gönderilmesine 07/07/2011 gününde oybirliğiyle karar verildi.
