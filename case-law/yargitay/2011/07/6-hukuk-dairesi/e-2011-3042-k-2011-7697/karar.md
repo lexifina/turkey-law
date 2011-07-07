@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2011/3042 E. , 2011/7697 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılar tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, hükmün dayandığı gerekçelere ve taşınmazın değerinin satış aşamasında yeniden tespit edilebileceğinin anlaşılmasına göre hükmün esasına yönelik temyiz itirazları yerinde değildir. Ancak gayrimenkullerin satışında satış bedeli üzerinden %09,9 harç alınması gerekirken %09 harç alınması doğru değilse de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden duruşma yapılmasında fayda görülmediğinden, hüküm fıkrasındaki dava konusu taşınmazın satış bedeli üzerinden "%09 nispi harç alınmasına" ibaresinin çıkartılarak yerine "%09,9 nispi harç alınmasına" ibaresi eklenmek sureti ile hükmün HUMK.'nun 438. maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 17.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 7.7.2011 tarihinde oybirliğiyle karar verildi.
