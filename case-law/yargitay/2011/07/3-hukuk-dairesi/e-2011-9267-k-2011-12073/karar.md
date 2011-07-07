@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2011/9267 E. , 2011/12073 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ...-... aralarındaki vasiyetnamenin iptali davasına dair Dikili Asliye Hukuk Hakimliğinden verilen 30.3.2010 günlü ve 2007/104 E-2010/88 K.sayılı hükmün Onanması hakkında dairece verilen 03.02.2011 günlü ve 2010/16469 E-2011/1567 K. sayılı ilama karşı davacı vekili tarafından kararın düzeltilmesi istenilmiştir.
+
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Düzeltilmesi istenilen Yargıtay ilamında benimsenen mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK.nun 440.nci maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE ve 185.00-TL.para cezasının düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine 07.07.2011 gününde oybirliğiyle karar verildi.
