@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2011/7946 E. , 2011/8097 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+
+Davacı ... vekili Avukat ....tarafından, davalı ... ve ... aleyhine 7/9/2007 gününde verilen dilekçe ile maddi ve manevi tazminat, karşı davacılarında 28/9/2007 gününde verilen dilekçe ile manevi tazminat istenmesi istenmesi üzerine mahkemece yapılan yargılama sonunda; dava ve karşı davanın kısmen kabulüne dair verilen 9/4/2010 günlü kararın Yargıtay’ca incelenmesi davacı-karşı davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Davacı-karşı davalı ...’in karşı davaya yönelik temyiz itirazlarının incelenmesinde; Hukuk Usulü Muhakemeleri Yasası’na 5236 sayılı yasa ile eklenen ek 4. madde gereğince HUMK’nun 427. maddesi uyarınca temyize konu bölümünün 1.430,00 TL’yi geçmemesi durumunda karar kesindir. Somut olayda temyize konu olan tutar, bu düzeye ulaşmadığından davacı-karşı davalı ...’in temyiz inceleme isteğinin reddi gerekir.
+2-Davacı-karşı davalı ...’in asıl davaya yönelik temyiz itirazlarına gelince; dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre yerinde görülmeyen bütün temyiz itirazları reddedilmelidir.
+SONUÇ: Yukarıda (1) sayılı bentte gösterilen nedenlerle davacı-karşı davalının karşı davaya yönelik temyiz inceleme isteminin reddine; (2) sayılı bentte gösterilen nedenlerle asıl davaya yönelik temyiz itirazlarının reddiyle kararın ONANMASINA 7/7/2011 gününde oybirliğiyle karar verildi.
