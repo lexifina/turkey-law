@@ -1,0 +1,13 @@
+(Kapatılan)15. Hukuk Dairesi 2010/1764 E. , 2011/4461 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği (Ticaret Mahkemesi Sıfatıyla)
+
+Yukarıda tarih ve numarası yazılı hüküm taraf vekillerince temyiz edilmiş, davalı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili gelmedi. Davalı vekili Avukat ... ... geldi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, iş bedelinin ödenmeyen kısmının tahsili için başlatılan icra takibinin davalı şirket vekilinin itirazı üzerine durması nedeniyle itirazın iptâli, icra takibinin devamı, icra inkâr tazminatının tahsili istemleriyle açılmış, mahkemece davanın kısmen kabulüne karar verilmiş, karar taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle davacı taşeron şirket tarafından icra takip tarihi itibariyle muaccel olmayan sözleşme dışı yapılan işler bedeli yönünden ayrıca dava açabileceğine göre, davacı şirketin tüm, davalı şirketin aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddi gerekmiştir.
+2-Davacı taşeron şirket vekili davalı yüklenici şirkete gönderdiği 17.08.2007 günlü ihtarında 7 gün içinde ödeme isteminde bulunmuştur. Bu ihtarnamenin davalı şirkete 03.09.2007 tarihinde tebliğ edildiği anlaşılmaktadır. Ödeme için tanınan 7 günlük süre de eklendiğinde davalı şirket 11.09.2007 tarihinde temerrüde düşmüştür. Davanın dayanağı olan icra takibi 27.08.2007 tarihinde başlatıldığına göre, davacı şirketin işlemiş faiz isteminin reddine karar verilmesi gerekirken, kabulü doğru olmamıştır.
+Kararın bu nedenle bozulması gerekirse de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, HUMK'nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı taşeron şirketin tüm, davalı yüklenici şirketin sair temyiz itirazlarının reddine, 2.bent uyarınca kararın hüküm fıkrası 1-a bendinin ikinci satırında yer alan “işlemiş faiz yönünden taleple bağlı kalınarak 1.054,39 TL” rakam ve kelimelerinin karardan çıkarılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, 825,00 TL vekâlet ücretinin davacı şirketten alınarak, Yargıtay duruşmasında vekille temsil olunan davalı şirkete verilmesine, aşağıda yazılı bakiye 1,25 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 07.07.2011 gününde oybirliğiyle karar verildi.
