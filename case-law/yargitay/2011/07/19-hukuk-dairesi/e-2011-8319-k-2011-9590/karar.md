@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2011/8319 E. , 2011/9590 K.
+
+"İçtihat Metni"Davacı-birleşen dosya davalısı ... Döküm ve Madeni Aksam A.Ş vek. Av. ... ile davalı-birleşen dosya davacısı ... ... Gaz Dağıtım San. Tic. A.Ş vek. Av. ... arasında görülen dava hakkında ... Asliye Ticaret Mahkemesinden verilen 25/02/2010 gün ve 46-95 sayılı hükmün onanmasına ilişkin Dairemizin 9/2/2011 gün ve 8022-1468 sayılı ilamına karşı davacı karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+1- Dairemizin 09.02.2011 gün, 2010/8022 Esas, 2011/1468 karar sayılı ilamın (4.) parağrafının (5.) satırında yer alan “206.666,13 TL” olan yazımın sonuca etkisi bulunmayan maddi hata niteliğinde olmasına göre, bu rakamın çıkartılarak yerine “296.666,13 TL” yazılmasına, maddi hatanın bu şekilde giderilmesine,
+2- Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440. maddesinde sayılan hallerden hiçbirisine uymayan davacı-bileşen dosya davalısı ... Döküm ve Madeni Aksam San. A.Ş vekilinin karar düzeltme isteminin REDDİNE, takdiren 185.00.-TL.para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine, 07.07.2011 gününde oybirliğiyle karar verildi.
