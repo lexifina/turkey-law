@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2011/7773 E. , 2011/8585 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada İstanbul 14. Asliye Ticaret Mahkemesi’nce verilen 06.10.2008 gün ve 2006/34-2008/522 sayılı kararı onayan Daire’nin 17.02.2011 gün ve 2009/3012 -2011/1810 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin Antalya’da ocakbaşı restoran ve butik otel tarzında üne ve saygınlığa sahip Atam Park Oteli işlettiği, otelin tüm kısımlarında ödemelerde değişik bankaların pos makinelerinin üye işyeri olarak kullanıldığını, son zamanlarda otel ve restoranlarında ödemelerini kredi kartı ile yapan müşterilerinin bir kısmının kredi kartının iptal edildiğini, kredi kartlarının iptal gerekçelerinin müvekkile ait otelde kredi kartlarının kopyalanması olduğunun müşterilere söylenmiş olduğunu, müvekkili hakkında yapılan ve suç teşkil eden asılsız söylenti sebebiyle müşterilerinin başka lokantaları tercih etmeye başladığını ve davacının maddi zarar uğradığını, müşteriler nezdinde aşırı itibar kaybına uğradığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla (5.000)YTL maddi ve (350.000)YTL manevi tazminatın faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri davanın reddini istemişlerdir.
+Mahkemece davanın reddine karar verilmiş, davacı vekilince temyiz edilen karar Dairemizin 17.02.2011 tarihli kararı ile onanmıştır.
+Davacı vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK’nun 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK’nun 442. maddesi gereğince REDDİNE, alınması gereken 38,20 TL karar düzeltme harcı peşin ödenmiş olduğundan yeniden alınmasına yer olmadığına, 3506 sayılı Yasa ile değiştirilen HUMK'nun 442/3. maddesi hükmü uyarınca, takdiren 185,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine’ye gelir kaydedilmesine, 08.07.2011 tarihinde oybirliğiyle karar verildi.
