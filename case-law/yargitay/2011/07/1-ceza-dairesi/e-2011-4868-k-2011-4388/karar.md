@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/4868 E. , 2011/4388 K.
+
+"İçtihat Metni"
+Eşi ...'ı öldürmeye teşebbüsten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (GİRESUN) Ağır Ceza Mahkemesinden verilen 23/09/2010 gün ve 82/244 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1-Sanığın eşi mağdureye tabanca ile iki el ateş ederek sol el ikinci parmaktan ve kafa bölgesine isabetle kafatası kırığına, beyin kanamasına ve yaşamsal tehlike geçirmesine neden olacak şekilde yaraladığı olayda; teşebbüs nedeniyle 13-20 yıl arasında hapis cezası öngören TCK.nun 35. maddesi uygulamasında meydana gelen zarar ve tehlikenin ağırlığına göre üst sınıra yakın bir ceza yerine yazılı şekilde 15 yıl hapis cezasına hükmedilmesi suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+2-Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin ağır tahrik nedeniyle cezadan en üst sınırdan indirim yapılması gerektiğine, suç niteliğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 11/07/2011 gününde oybirliği ile karar verildi.
