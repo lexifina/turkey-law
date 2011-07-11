@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2011/5442 E. , 2011/7804 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar, davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, bir adet taşınmazdaki ortaklığın giderilmesi istemine ilişkindir. Mahkemece, Dairemizin bozma ilamı üzerine, davanın kabulüne ortaklığın satılarak giderilmesine karar verilmiş, hüküm davalılar tarafından ayrı ayrı temyiz edilmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları paylı veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan iki taraflı taraflar için benzer sonuçlar doğuran davalardır.
+Paydaşlığın(ortaklığın) giderilmesi davasını paydaşlardan (ortaklardan) biri veya bir kaçı diğer paydaşlara (ortaklara) karşı açar. HUMK.nun 569.maddesi hükmü uyarınca davada bütün paydaşların (ortakların) yer alması zorunludur. Paydaşlardan veya ortaklardan birisinin ölmesi halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Olayımıza gelince; davalı olarak gösterilen tapu maliki ... mirasçılarından ... mirası reddettiğine göre, TMK.nun 611. maddesinin, yazılı "yasal mirasçılardan birisi mirası reddederse onun payı, miras açıldığı zaman kendisi sağ değilmiş gibi hak sahiplerine geçer" hükmü dikkate alınarak, mirası reddeden kişinin tekmil nüfus ail kayıt tablosu getirtilerek, gerektiğinde ilgilisinden veraset ilamı ibrazı istenerek mirasçılarının davada taraf olarak gösterilmesi, buna göre taraf teşkili sağlandıktan sonra işin esasının incelenerek sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi hatalı olduğundan hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 11.7.2011 tarihinde oybirliğiyle karar verildi.
