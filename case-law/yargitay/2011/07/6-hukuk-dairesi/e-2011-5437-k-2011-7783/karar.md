@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2011/5437 E. , 2011/7783 K.
+
+"İçtihat Metni"MAHKEMESİ :Bakırköy 5.İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+İncelenmesine gerek duyulan ve dosya içerisinde bulunmayan Bakırköy 6.İcra Müdürlüğü 2009/21975 esas sayılı icra takip dosyasında davalı borçluya tebliğ edilen örnek 13 ödeme emrinin aslı ya da onaylı örneğinin ilgili merciinden getirtilerek dosya içerisine konulması istemi ile gönderilen geri çevirme yazısı gereği mahkemece bir işlem yapılmadan ve örnek 13 ödeme emrinin aslı veya onaylı örneği yerine, örnek 13 ödeme emrinin tebliğ belgesinin dosya içerisine konularak dosya yeniden incelenmek için gönderilmiştir. Bu kez daha dikkatli davranılarak söz konusu Bakırköy 6.İcra Müdürlüğünün 2009/21975 esas sayılı icra takip dosyasında davalı borçluya tebliğ edilen örnek 13 ödeme emrinin aslı veya onaylı örneğinin (örnek 13 ödeme emri tebliğ belgesi değil) bulunduğu yerden getirtilerek dosya içerisine konulmasına, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 11.07.2011 tarihinde oybirliği ile karar verildi.
