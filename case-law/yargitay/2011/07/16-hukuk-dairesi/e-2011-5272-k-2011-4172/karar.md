@@ -1,0 +1,11 @@
+(Kapatılan)16. Hukuk Dairesi 2011/5272 E. , 2011/4172 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TENKİS
+KANUN YOLU : KARAR DÜZELTME
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu.
+GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, mahkeme kararında belirtilip, Yargıtay ilamında benimsenen gerektirici sebeplere göre Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun'un 442.maddesi uyarınca 185.00 TL. para cezasının karar düzeltme isteğinde bulunandan alınmasına 11.07.2011 gününde oybirliği ile karar verildi.
