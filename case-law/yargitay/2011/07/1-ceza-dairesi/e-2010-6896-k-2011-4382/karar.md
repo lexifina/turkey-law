@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2010/6896 E. , 2011/4382 K.
+
+"İçtihat Metni"...'ü kasten öldürmekten sanık ...'ün yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Dördüncü Ağır Ceza Mahkemesinden verilen 29/04/2008 gün ve 245/119 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1-Yargılama gideri miktarının kısa kararda gösterilmemesi, gerekçeli kararda açıklandığından mahallinde düzeltilebilir nitelikte görülmüştür.
+2-Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, re'sen de temyize tabi olan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına ve tutuklulukta geçen süreye göre sanığın tahliye isteminin reddine, 11/07/2011 gününde oybirliği ile karar verildi.
