@@ -1,0 +1,4 @@
+7. Hukuk Dairesi 2010/5814 E. , 2011/4791 K.
+
+"İçtihat Metni"
+Davalı tarafın dayandığı 08.09.1987 tarih 1 sayılı, 06.06.1959 tarih 7 sayılı ve K.Evvel 1305 tarih ve 3084 sayılı tapu kayıtlarının tüm tedavülleriyle ve varsa haritası ile birlikte getirtilmesi, anılan tapu kayıtlarının kadastro çalışmaları sırasında revizyon görüp görmediğinin sorulup saptanması, revizyon görmüş ise revizyon gördüğü taşınmazlara ait kadastro tespit tutanaklarının onaylı örnekleri getirtilerek dosyaya konulması, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 11.07.2011 gününde oybirliği ile karar verildi.
