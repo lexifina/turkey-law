@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/2960 E. , 2011/4361 K.
+
+"İçtihat Metni"
+...'i kasten öldürmekten sanık ...'nin yapılan yargılanması sonunda: Hükümlülüğüne, sanık ...'nin üzerine atılı suçtan beraatine ilişkin (...) Birinci Çocuk Ağır Ceza Mahkemesinden verilen 11.10.2010 gün ve 279/177 sayılı hükmün Yargıtay’ca incelenmesi sanık ... müdafii ile müdahil vekili taraflarından istenilmiş, sanık müdafii duruşma da talep etmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: kararda açıklanan nedenle duruşmasız olarak incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Ceza miktarına göre sanık müdafiinin duruşmalı inceleme isteminin reddine karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanık ...’nin kasten öldürme suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip kısmen reddedilmiş, sanık ...’nin öldürme suçu ile ilgili olarak elde edilen delillerin mahkumiyete yeter nitelik ve derecede bulunmaması nedeniyle beraatine karar verilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmediğinden, sanık ... müdafiinin eksik incelemeye, suç niteliğine, lehe hükümlerin uygulanmadığına, delillerin takdirinde hata edildiğine vesaireye yönelen, müdahil vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, sanık ... hakkında kurulan mahkumiyet hükmü ile sanık ... hakkında kurulan beraat hükmünün tebliğnamedeki düşünce gibi ONANMASINA, ceza miktarına ve tutukluluk süresine göre sanık müdafiinin tahliye isteminin reddine, 11.07.2011 gününde oybirliğiyle karar verildi.
