@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2010/14691 E. , 2011/9774 K.
+
+"İçtihat Metni"Davacı ... Bankası A.Ş.vek.Av.... ile davalılar 1-... 2-... İnş.Taah.Tic.San.ve Ltd.Şti.vek.Av.... aralarındaki itirazın iptali davası hakkında ... Asliye Ticaret Mahkemesinden verilen 31.05.2010 gün ve 383-288 sayılı hükmün taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Harçlar Kanunu’nun 123/3. maddesinde öngörülen harç istisnası yurt dışı kredi kuruluşları ve uluslararası kurumlarca kullandırılan kredilerin temini ile geri ödemelerine ilişkin işlemlerle ilgili olmak üzere uygulanmaktadır. Somut olay bakımından dava konusu kredi işlemleri harçtan istisna tutulmadığı gibi davalılar da harçtan muaf değildir. Bir başka ifade ile eldeki dava nisbi harca tabidir. Bu durumda mahkemece hüküm altına alınan tutar üzerinden hesaplama yapılarak davalı yanca eksik yatırılan temyiz nisbi harcının HUMK.nun 434/3.maddesi uyarınca ikmali dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11.07.2011 gününde oybirliğiyle karar verildi.
