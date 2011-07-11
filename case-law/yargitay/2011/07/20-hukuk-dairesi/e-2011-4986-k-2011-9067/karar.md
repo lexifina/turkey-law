@@ -1,0 +1,11 @@
+(Kapatılan)20. Hukuk Dairesi 2011/4986 E. , 2011/9067 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 04.12.2009 gün 2009/15083-17989 sayılı bozma kararında özetle: “...Çekişmeli taşınmazın bulunduğu yörede orman kadastrosunun yapılıp yapılmadığı Orman Yönetiminden sorulup tespit edilmemiştir. Hükme dayanak yapılan orman bilirkişi tarafından düzenlenen raporda orman kadastrosunun yapılıp yapılmadığı yönünde açıklamada bulunulmadan eski tarihli memleket haritası, hava fotoğrafları ve amenajman planı uygulanmıştır. Çekişmeli taşınmazın sınırında kadastro görmeyen alan bulunmakta olup bu alanın hangi sebeple kadastro görmediği hakkında dosyada bilgi, belge ve açıklama bulunmamaktadır. Bunlardan ayrı çekişmeli taşınmazı ve komşularını gösterir geniş kadastro paftası dosyada bulunmadığından orman bilirkişi tarafından düzenlenen aplikeli memleket haritası da denetlenmemektedir ve orman bilirkişi raporunda çekişmeli taşınmazın memleket haritasında açık alanda kaldığını bildirdiği halde rapora ekli memleket haritasında çekişmeli taşınmazın yeri kısmen yeşil orman alanı içinde kısmen açık alanda gösterilmiştir ve bilirkişi raporu kendi içinde çelişkili olduğu” gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın REDDİNE ve dava konusu 104 ada 3 sayılı parselin tespit gibi çay ve fındık bahçesi niteliği ile ölü davalı ... adına tapuya tesciline karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde orman kadastrosu 5304 sayılı Yasayla değişik 3402 sayılı Yasanın 4. maddesi hükmüne göre yapılmış, çekişmeli parsel orman alanı dışında bırakılmıştır.
+Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 11.07.2011 gününde oybirliği ile karar verildi.
