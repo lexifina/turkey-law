@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/5686 E. , 2011/4402 K.
+
+"İçtihat Metni"
+...'ı kasten öldürmeye teşebbüsten sanık ...'nın bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) İkinci Ağır Ceza Mahkemesinden verilen 17/12/2010 gün ve 96/380 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın kasten insan öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin sübuta, suç vasfına, zamanaşımı süresinin dolduğuna vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, 5237 sayılı TCK lehe kabul edilerek hüküm kurulduğuna göre suç eşyasının aynı yasanın 54. maddesi yerine 765 sayılı TCK.nun 36. maddesi uyarınca müsaderesine karar verildiği anlaşıldığından, hüküm fıkrasının ilgili kısmında yer alan "765 sayılı TCK.nun 36. maddesi" ibaresinin "5237 sayılı TCK.nun 54. maddesi" olarak değiştirilmesine karar verilmek suretiyle CMUK 322. maddesinin tanıdığı yetkiye dayanılarak DÜZELTİLEN ve diğer yönleri usul ve yasaya uygun olan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 12/07/2011 gününde oybirliği ile karar verildi.
