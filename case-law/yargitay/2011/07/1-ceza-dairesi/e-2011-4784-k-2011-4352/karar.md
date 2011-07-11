@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/4784 E. , 2011/4352 K.
+
+"İçtihat Metni"
+Çocuk yaştaki ...'yı birlikte kasten öldürmeye teşebbüsten sanıklar ... ile ...'nin yapılan yargılanmaları sonunda: hükümlülüklerine ilişkin (ALANYA) İkinci Ağır Ceza Mahkemesinden verilen 22/09/2010 gün ve 97/142 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanıklar... ve ...'ın çocuğa yönelik öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmemiş olduğundan, sanık ... müdafiilerinin sübuta, eksik soruşturmaya, delillerin hatalı takdir edildiğine, lehe hükümlerin uygulanmadığına vesaireye yönelen, sanık ...'ın bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 11/07/2011 gününde oybirliği ile karar verildi.
