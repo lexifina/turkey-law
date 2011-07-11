@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/6053 E. , 2011/4797 K.
+
+"İçtihat Metni"
+1-Davacı tarafın dayandığı davacılar murisi ...ve davalılar ...., ve ... arasında düzenlenen 5.4.1974 tarihli senet aslının taraflardan istenerek ve Yerköy Asliye Hukuk Mahkemesinin 1985/38 E. 1991/349 E.1992/153 K. sayılı dosyalarının da mahkemesinden getirtilerek dosyaya konulması,
+2-Katılan davacılardan ... mirasçılarından ...., ve ... ile ...'a daha önce yapılmış geçerli bir tebligat bulunmadığı halde aleyhlerindeki mahkeme hükmünün Tebligat Kanununun 35.maddesi hükmüne göre yapıldığı anlaşıldığından tebligatlar geçersizdir. Hükmün adı geçenlere 7201 Sayılı Tebligat Kanunu ve Nizamnamesine uygun olarak tebliği, temyiz süresinin beklenmesi, dosyanın bizzat mahkeme hakimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin tümü ile yerine getirilmesi, ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 11.07.2011 gününde oybirliği ile karar verildi.
