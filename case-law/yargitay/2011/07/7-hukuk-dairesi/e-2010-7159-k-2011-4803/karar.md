@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/7159 E. , 2011/4803 K.
+
+"İçtihat Metni"
+1-Davacı ... ve arkadaşlarının tutunduğu...., tarafından tercüme edilen Mayıs 1288 tarih 187, 188, 190, 191, 192, 193, 194, 195, 196, 197, 198, 200 ve 201 sayılı tapu kayıtlarının onaylı örnekleri eklenmek suretiyle bu tapu kayıtlarının tesislerinden itibaren tüm tedavülleri ve varsa haritalarının Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından,
+2-Dava konusu 319 ve 320 parsel sayılı taşınmazlara komşu 45 ve 46 ile batıdaki yoldan sonraki 50 parsel sayılı taşınmazlara ait onaylı kadastro tutanak örnekleri ile varsa dayanağı tapu kayıtlarının Tapu Sicil Müdürlüğünden, vergi kayıtlarının Özel İdare Müdürlüğünden getirtilerek dosyaya konulması, eksikliklerin bizzat mahkeme hakimi tarafından titizlikle incelenerek gereksiz yazışma ve yargılama giderlerine meydan verilmeksizin tümü ile yerine getirilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yerel mahkemesine İADESİNE, 11.07.2011 gününde oybirliği ile karar verildi.
