@@ -1,0 +1,5 @@
+(Kapatılan)14. Ceza Dairesi 2011/288 E. , 2011/28 K.
+
+"İçtihat Metni"
+Birden fazla kişiyle birlikte cebir ve tehdit kullanarak çocuğu hürriyetinden yoksun kılma suçundan sanıklar ... ve ... ...’in yapılan yargılamaları sonunda; birden fazla kişiyle birlikte çocuğu hürriyetinden yoksun kılma suçundan mahkûmiyetlerine dair, Üsküdar 3. Asliye Ceza Mahkemesinden verilen 27.03.2008 gün ve 2007/243 Esas, 2008/173 Karar sayılı hükümlerin Yargıtayca incelenmesi sanık ... ve sanık ... müdafii tarafından istenilmiş olduğundan dava evrakı Yargıtay Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelenerek gereği düşünüldü:
+Sanık ... hakkında kurulan mahkûmiyet hükmünün anılan sanık müdafii tarafından 10.12.2010 havale tarihli dilekçe ile temyiz edildiği, ancak tebliğnamede bu temyiz talebi hakkında görüş bildirilmediği anlaşıldığından, adı geçen sanık hakkında ek tebliğname düzenlendikten sonra Dairemize iade edilmek üzere dosyanın Yargıtay C. Başsavcılığına TEVDİİNE, 11.07.2011 tarihinde oybirliğiyle karar verildi.
