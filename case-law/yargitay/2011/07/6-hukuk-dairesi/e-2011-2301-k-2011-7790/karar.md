@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/2301 E. , 2011/7790 K.
+
+"İçtihat Metni"MAHKEMESİ :Ümraniye 2.İcra Mahkemesi
+
+İcra mahkemesince verilmiş bulunan yukarıda tarih ve numarası yazılı karar, davalılar ve davacı tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, itirazın kaldırılması, takibin devamı ve % 40 icra inkar tazminatı istemine ilişkindir. Mahkemece davalar birleştirildikten sonra, açılan davaların, birleşen dosya 2009/1033 Esas sayılı dosya yönünden kısmen kabulüne, itirazın 0.78.-TL işlemiş faiz alacağı yönünden kaldırılmasına, birleşen 2008/1258 Esas sayılı dosya yönünden kısmen kabulüne, itirazın 0.16.-TL işlemiş faiz alacağı, 632.50.-TL kira alacağı ve 1.87.-TL işlemiş faiz alacağı yönünden kaldırılmasına, takiplerin devamına ve %40 icra inkar tazminatının tahsiline, 2008/901 Esas sayılı dava dosyası yönünden itirazın kaldırılması isteminin reddine karar verilmiş, karar davacı vekili ve davalılar vekili tarafından ayrı ayrı temyiz edilmiştir.
+1-)İİK.nun 4949 Sayılı Kanunla değişik 1.fıkrasının son cümlesi ve İİK.nun 4949 Sayılı Kanunla Eklenen Ek madde 1 uyarınca yeniden değerleme oranı nazara alınarak uyuşmazlık konusu değerin karar tarihi itibariyle 4.110.-TL'yi geçmediği anlaşıldığından, davalılar vekilinin temyiz dilekçesinin reddine,
+2-Davacı vekilinin temyizine gelince; tarafların karşılıklı iddia ve savunmalarına dayandıkları belgelere temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun kararın ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 11.7.2011 tarihinde oybirliğiyle karar verildi.
