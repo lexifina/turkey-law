@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/4747 E. , 2011/4393 K.
+
+"İçtihat Metni"
+Adam öldürmek suçundan sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak ...'ı öldürmeden TCK.nun 81/1,29/1,62/1 maddeleri gereğince hükümlülüğüne, ...'i öldürmekten uyarlama yapılmasına yer olmadığına dair (GİRESUN) Ağır Ceza Mahkemesinden verilen 26/07/2010 gün ve 172/205 sayılı karar resen temyize tabi olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Duruşmaya çağrılmayan ve yokluklarında verilen karar kendilerine tebliğ edilmeyen maktul ...’ın babası olan katılan ... ve mağdur katılan ...’ın, 5271 sayılı CMK.nun 260 maddesi uyarınca hükmü temyize yetkileri bulunduğundan, katılanlara CMK.nun 291. maddesi uyarınca “hükmün tebliğinden itibaren yedi gün içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine yapılacak bir beyanla hükmü temyiz edebileceği”ni gösterir açıklamalı tebligatla birlikte 26.07.2010 tarihli gerekçeli kararın tebliği ile tebligatı gösteren belge ve verilirse temyiz dilekçesi ile bu durumda düzenlenecek ek tebliğnameyle birlikte Dairemize iadesi için dosyanın incelenmeksizin mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/07/2011 gününde oybirliği ile karar verildi.
