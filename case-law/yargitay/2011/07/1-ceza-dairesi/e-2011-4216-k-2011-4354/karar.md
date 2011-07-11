@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2011/4216 E. , 2011/4354 K.
+
+"İçtihat Metni"
+
+Adam öldürmek ve yağma suçlarından sanık ... hakkında verilen hüküm Dairemizce onanarak kesinleşmiş olup 01.06.2005 tarihinde 5237 sayılı Yasanın yürürlüğe girmesi nedeniyle yeniden duruşma açılarak TCK.nun 82/1-h, 62, 149/1-a-d, 62 maddeleri gereğince hükümlülüğüne dair (BAKIRKÖY) İkinci Ağır Ceza Mahkemesinden verilen 14/07/2010 gün ve 326/151 sayılı kararın Yargıtay’ca incelenmesi hükümlü müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+1)Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 17/04/2007 gün ve 2007/1-32-97 sayılı kararı uyarınca, Haziran 2005 tarihinden önce işlenen suçlarda 765 sayılı TCK.nun 68-77 maddelerindeki ilkelere göre hürriyeti bağlayıcı cezaların toplanmasına karar verilmesi gerektiği gözetilmemiş ise de, bu hususta infaz aşamasında karar verilmesi mümkün görüldüğünden, bozma nedeni yapılmamıştır.
+2)Hükümlü ... hakkında 765 Sayılı Türk Ceza Kanununun 450/9, 59, 31, 33, 497/1, 522, 59, 31, 33, 73. maddeleri uyarınca kurulup, Yargıtay 1. Ceza Dairesince ONANMAK suretiyle kesinleşen hükümlerden sonra yürürlüğe giren 5237 Sayılı Türk Ceza Kanunu'nun 7/2 maddesinin ve 5252 sayılı Türk Ceza Kanunun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 9. maddesi gereğince yeniden ele alınıp, lehe olan yasanın belirlenmesi sonucu duruşma açılmak suretiyle kurulan hükümlerde eleştiri ve düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, hükümlü müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak;
+Uyarlama kararı ile kesinleşmiş hüküm tüm sonuçlarıyla ortadan kalktığından, yeniden verilen hükümde yargılama giderlerine, iadeye ve vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden; hüküm fıkrasının mahsus bölümüne kesinleşen
+hükümdeki "Küçükçekmece Adli Emanetinin 1990/105 sırasında kayıtlı 2,60 TL.nin katılanlara iadesine, katılanlar kendilerini vekille temsil ettirdiklerinden, 0,15 TL maktu vekalet ücretinin hükümlüden alınarak katılanlara verilmesine, 0,95 TL yargılama giderinin hükümlüden alınmasına" ibarelerinin eklenmesine karar verilmek suretiyle DÜZELTİLEN, kısmen resen de temyize tabi hükümlerin kısmen tebliğnamedeki düşünce gibi (ONANMASINA), 11/07/2011 gününde oybirliği ile karar verildi.
