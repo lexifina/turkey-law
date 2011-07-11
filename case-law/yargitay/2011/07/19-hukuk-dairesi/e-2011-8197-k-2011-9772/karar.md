@@ -1,0 +1,5 @@
+(Kapatılan)19. Hukuk Dairesi 2011/8197 E. , 2011/9772 K.
+
+"İçtihat Metni"Davacı ... Turz. İnş. Nak. Gıda Tic. San. Ltd. Şti. vek. Av. ... ile davalı 1- ... Teknik Bakım Servisi Hiz. Taah. San. ve Tic. Ltd. Şti. vek. Av. ... 2- ... Comyany Of Turkey Ltd. Şti. Vek. Av. ... arasında görülen dava hakkında ...Asliye Hukuk Mahkemesinden (Ticaret Mahkemesi sıfatıyla) verilen 24/06/2009 gün ve 125-255 sayılı hükmün bozulmasına ilişkin Dairemizin 07/02/2011 gün ve 5234-1317 sayılı ilamına karşı davalılar vekilleri tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalılar vekillerinin karar düzeltme isteminin REDDİNE, takdiren 185,00.-'er TL. para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine, fazla yatırılan peşin harcın istek halinde iadesine, 11.07.2011 gününde oybirliğiyle karar verildi.
