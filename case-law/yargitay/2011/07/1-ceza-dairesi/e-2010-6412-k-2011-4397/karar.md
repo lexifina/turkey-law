@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2010/6412 E. , 2011/4397 K.
+
+"İçtihat Metni"...'ı kasten öldürmekten ve izinsiz silah taşımaktan sanık ...'in yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 28/09/2007 gün ve 57/228 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ile müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1.Sanık müdafiinin temyiz dilekçesinde, sadece sanık hakkında insan öldürmeye teşebbüs suçundan kurulan hükmü temyiz ettiğinin anlaşılması karşısında, sanık hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hüküm inceleme dışı bırakılmıştır.
+2.Temyiz kapsamına göre, sanık hakkında kasten insan öldürme suçundan kurulan hüküm yönünden yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçeler ile kısmen kabul kısmen reddedilmiş, incelenen dosyaya göre verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin haksız tahrikin derecesine, katılan vekilinin suç vasfına, haksız tahrik bulunmadığına, takdiri indirim maddesinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, re’sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 11/07/2011 gününde oybirliği ile karar verildi.
