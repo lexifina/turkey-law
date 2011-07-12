@@ -1,0 +1,6 @@
+6. Hukuk Dairesi 2011/3660 E. , 2011/7845 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davalılardan ... tarafından süresi içinde temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına ve takdirde de bir isabetsizlik bulunmamasına taraflar arasında ittifak, tapuda şerh ya da mülkiyetin aidiyetine ilişkin bir yargı kararı olmadığı halde dava konusu edilen 1401 No’lu parsel üzerinde yer alan bütünleyiciler parçalar konusunda oran kurulmak suretiyle satış parasının dağılmasına karar verilmesinin temyiz edenin sıfatı itibariyle bozma sebebi yapılmadığına, taşınmazlara satış aşamasında yeniden değer takdir edilebileceğine göre yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA ve taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 18.40.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 12.7.2011 tarihinde oybirliğiyle karar verildi.
