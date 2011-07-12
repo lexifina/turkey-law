@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2011/676 E. , 2011/8001 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : a- Defter ve belge ibraz etmeme suçundan: 213 S.Y. 359/a-2, TCK 62/1, CMK 23/5 maddeleri gereğince; 5 ay hapis cezası ve hükmün açıklanmasının geri bırakılmasına
+b- Sahte belge düzenleme suçundan: 212 S.Y. 359/b-1, TCK 59/2.maddeleri gereğince; 15 ay hapis cezası
+
+Katılan vekilinin yasal defter ve belgeleri gizleme suçundan kurulan hükmün açıklanmasının geri bırakılmasına ilişkin karara yönelik itirazının, tiraz mercii tarafından sonuçlandırıldığı ve katılan vekilinin 16.01.2009 günlü dilekçesindeki temyiz itirazlarının ise sahte fatura düzenlemek suçundan kurulan diğer hükme yönelik olduğu anlaşılmakla, dosya incelenerek gereği görüşülüp düşünüldü.
+5237 sayılı Türk Ceza Kanununun 7. ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış katılan vekili ile sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 Sayılı Kanunun 8/1 maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının, gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2 ve CMK.nun 223. maddeleri gözetilerek (DÜŞÜRÜLMESİNE), 12.07.2011 gününde oybirliğiyle karar verildi.
