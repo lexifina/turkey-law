@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/18 E. , 2011/9919 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin ...’da faaliyet gösteren bir seyahat acentası olduğunu, müvekkilinin davalıya acentelik hizmeti verdiğini, davalıya ...’dan müşteri temin edip bu müşterilerin rezervasyonları ile diğer kayıtlarının davacı tarafından yapıldığını, müvekkilinin bu hizmet karşılığında komisyon alacağı doğduğunu, yetkili icra daireleri ve mahkemelerinin alacaklının ikametgahı olan ... olduğunu ileri sürerek itirazın iptali ile takibin devamına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin muhasebe kayıtlarına göre müvekkilinin davacıya borçlu değil 956,79 TL alacaklı olduğunu belirterek davanın reddi ile %40 tazminatın davacıdan tahsilini istemiştir.
+Mahkemece, yapılan yargılama toplanan deliller benimsenen bilirkişi raporu ve talep nazara alınarak davanın kabulüne, icra takibinin 3.398,94 TL üzerinden sürmesine, alacağın takip tarihinden itibaren faiz uygulanmasına, alacak tutarı üzerinden %40 icra inkar ödencesinin davalıdan alınıp davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle akdi ilişki inkar edilmediğinden somut olayda BK 73/1 ve HUMK 40. maddesi gözetildiğinde ... İcra Daireleri ve Mahkemelerinin yetkili olduğunun kabulü ile işin esasına girilerek yazılı şekilde hüküm kurulmasında isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 12.07.2011 gününde oybirliğiyle karar verildi.
