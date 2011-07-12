@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/1399 E. , 2011/9953 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vek.Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı şirketten finansal kiralama yolu ile 7 adet iş makinası satın aldıklarını, kiralama bedelinin ödenmiş olmasına rağmen davalının mülkiyet devri işlemini tamamlamadığını, ayrıca satım konusu makinalardan 1 adedinin ise teslim edilmediğini, makinanın kullanılmamasından dolayı kâr kaybına uğradıklarını iddia ederek, sözleşmeden dolayı borçlu olmadıklarının tespitini, 50.000.-TL.kâr kaybının tahsilini talep ve dava etmiştir.
+Davalı vekili savunmasında, davacının sözleşme ile üzerine düşen edimini ve borçlarının tamamını ödemediğini, teslimi gerçekleşmeyen makinanın hacizden kurtarılması için dava açtıklarını ve bu dava için yapılan masrafların davacı yanca ödenmesi gerektiğini beyan ederek davanın reddini istemiştir.
+Mahkemece, davacının tazminat istemini atiye terk ettiği, bilirkişi incelemesi sonucu Finansal Kiralama Sözleşmesi’nden doğan kiralama bedeli borcu bulunmadığının anlaşıldığı gerekçesiyle tazminat konusunda karar verilmesine yer olmadığına, sözleşmeden doğan bir borç bulunmadığının tespitine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 12.07.2011 gününde oybirliğiyle karar verildi.
