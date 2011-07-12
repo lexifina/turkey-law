@@ -1,0 +1,6 @@
+(Kapatılan)19. Hukuk Dairesi 2011/27 E. , 2011/9923 K.
+
+"İçtihat Metni"Davacı ... Hava Ekip.San.Tic.Ltd.Şti.vek.Av.... ile davalı ... Turz.İnş.San.Tic.A.Ş.vek.Av.... aralarındaki itirazın iptali davası hakkında ...Asliye Ticaret Mahkemesinden verilen 13.09.2010 gün ve 372-446 sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Hükmü temyiz eden davalı vekilince önce maktu temyiz harcı ile temyiz yoluna başvuru harcı yatırılmış, ancak mahkemece nisbi harç yatırılması gerektiğinden bahisle 166.-TL.eksik harcı ve 60.-TL.temyiz posta giderinin 7 gün içinde dosyaya depo edilmesi konusunda HUMK.nun 434/3. maddesi uyarınca davalı vekiline ihtaratlı ve meşruhatlı davetiye tebliğ edilmiş, ancak tebliğ tarihi 30.11.2010 olduğu halde eksik temyiz harcının 21.12.2010 tarihinde mahkeme veznesine girdiği ve böylece HUMK.nun 434/3. maddesi uyarınca 7 günlük yasal sürede yatırılmadığı için hükmün temyiz edilmemiş sayılmasına (temyiz isteminin reddi) karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin hükmü temyiz etmemiş sayılması nedeniyle temyiz isteminin REDDİNE, peşin harcın istek halinde iadesine, 12.07.2011 gününde oybirliğiyle karar verildi.
