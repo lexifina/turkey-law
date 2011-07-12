@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2011/7075 E. , 2011/8248 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ve diğerleri vekili Avukat ... ve Avukat ...tarafından, davalılar ... İletişim Hiz. A.Ş ile ... aleyhine 30/09/2009 gününde verilen dilekçe ile çekişmenin giderilmesi ve baz istasyonunun kaldırılmasının istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın reddine dair verilen 29/06/2010 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 12/07/2011 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili gelmedi, karşı taraf davalılardan ... İletişimi Hizmetleri AŞ vekili Avukat .... geldi. Diğer davalı ... adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Uyuşmazlık davacılar ile davalılardan ... yönünden komşuluk hukukuna ilişkin bulunduğundan temyiz inceleme görevi Yargıtay 1.Hukuk Dairesi'ne aittir. Ne var ki anılan dairece de görevsizlik kararı verildiğinden dosyanın Yargıtay Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi gerekir.
+SONUÇ: Açıklanan nedenlerle, dosyanın Yargıtay Hukuk Daireleri Başkanlar Kurulu'na gönderilmesine 12/07/2011 gününde oybirliğiyle karar verildi.
