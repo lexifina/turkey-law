@@ -1,0 +1,5 @@
+7. Hukuk Dairesi 2010/6618 E. , 2011/4830 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi taraflarca istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, mahkemece toplanıp değerlendirilen delillere, kararda gösterilen gerekçelere, Dairemizin bozma kararı çerçevesinde işlem yapıldığının ve karar verilirken bozma dışında kalarak kesinleşen yönlerin de göz önünde bulundurulduğunun anlaşılmasına ve karar başlığında dava tarihi olarak 29.09.1997 tarihinin gösterilmesi gerekirken sehven 24.09.2009 tarihinin gösterilmesinin mahallinde düzeltilebilecek maddi hata olmasına göre, davacı ve davalının yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen 91,05 TL harcın mahsubu ile eksik ödenen 1,25 TL harcın davacıdan, peşin ödenen 148,90 TL harcın mahsubu ile eksik ödenen 222,00 TL harcın davalı taraftan alınmasına, 12.07.2011 gününde oybirliği ile karar verildi.
