@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/7389 E. , 2011/4852 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava, haksız fiilden kaynaklanan maddi tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, bu yolla saptanan dava niteliğine, özellikle iddia ve savunmanın kıymetlendirilmesi yönünden bilgilerine başvurulan ve hükme dayanak yapılan uzman bilirkişi raporunun niteliği, içeriği ve dosya kapsamında toplanıp değerlendirilen delillere, delillerin takdir, tahlil ve tartışımına ilişkin hükümde gösterilen gerekçelere, ASKİ Tarifeler Yönetmeliği’nin dava konusu tutanağın düzenlendiği tarihten sonra değiştirildiğinden değişen yeni hükümlerin yönetmeliğin yayımı tarihinden sonra çıkacak uyuşmazlıklara uygulanmasına, somut uyuşmazlığın ise tutanak tarihindeki tarifeler yönetmeliği hükümlerince çözümlenmesinde bir isabetsizlik bulunmamasına göre, davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin ödenen harcın mahsubu ile eksik ödenen 2,80 TL harcın davacı taraftan alınmasına, 12.07.2011 gününde oybirliği ile karar verildi.
