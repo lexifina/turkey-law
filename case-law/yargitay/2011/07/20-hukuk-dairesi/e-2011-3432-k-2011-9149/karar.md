@@ -1,0 +1,12 @@
+(Kapatılan)20. Hukuk Dairesi 2011/3432 E. , 2011/9149 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki kadastro tespitine itiraz davasının yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Kadastro sırasında, ... köyü ... mevki 109 ada 22 parsel sayılı 472,16 m2 yüzölçümündeki taşınmaz, çalılık niteliğiyle Hazine adına tesbit edilmiştir. Davacı ... ... ..., öncesinde ... ... ... zilyetliğindeyken 2003 yılında zilyetliğin devri sözleşmesiyle devraldığı, ancak 18 aylık askerliği döneminde başı boş kaldığı, taşınmazın kazandırıcı zamanaşımı zilyetliği nedeniyle adına tescili iddiasıyla dava açmıştır. Mahkemece davanın REDDİNE, çekişmeli Söğüt köyü 109 ada 22 sayılı parselin tebit gibi tesciline karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde tesbit tarihinden önce 1966 yılında seri bazında yapılıp 11.10.1968 tarihinde ilan edilen ve 11.01.1969 tarihinde kesinleşen orman tahditi, 1981 yılında yapılıp 13.05.1982 tarihinde ilan edilerek itirazsız yerlerde 13.05.1983, itirazlı yerlerde orman kadastro komisyonunca yapılan inceleme ve verilen kararların 30.07.1982 tarihinde ilandan sonra 30.07.1983 tarihinde kesinleşen, sınırlandırması yapılan ormanların aplikasyonu ve 6831 sayılı Yasanın, 1744 sayılı Yasa ile değişik 2. madde uygulaması, 1991 yılında yapılan aplikasyon ve 6831 sayılı Yasanın 3302 sayılı Yasa ile değişik 2/B madde uygulaması bulunmaktadır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve eski tarihli memleket haritası, amenajmna planı ve hava fotoğraflarının uygulanmasına dayalı araştırma inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporlarıyla çekişmeli parselin kesinleşmiş orman kadastrosu sınırları dışında bırakılsada, hiç tarımda kullanılmayan kayalık ve taşlık niteliğinde oldu, içinden malzeme alınarak yarma yapıldığı, kazandırıcı zamanaşımı zilyetliği yoluyla edinilecek yerlerden olmadığı belirlenerek davanın reddine karar verlimesinde isabetsizlik bulunmadığına göre, davacı gerçek kişinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 12/07/2011 günü oybirliği ile karar verildi.
+
+...
