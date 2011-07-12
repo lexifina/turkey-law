@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2011/3222 E. , 2011/4416 K.
+
+"İçtihat Metni"...'i hayati tehlike geçirecek şekilde yaralamaktan ve izinsiz silah taşımaktan sanık ...'ın yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (ÜSKÜDAR) İkinci Ağır Ceza Mahkemesinden verilen 13.08.2010 gün ve 328/205 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde 6136 sayılı Yasaya aykırılık suçunun niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bozma nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+A) 6136 sayılı Yasaya aykırılık suçundan kurulan hükmün tebliğnamedeki düşünce gibi (ONANMASINA),
+B) Kasten yaralama suçundan kurulan hükmün incelenmesinde;
+Oluşa ve dosya içeriğine göre; sanığın tabancayla etkili mesafeden hedef alarak ateş etmesi üzerine, karın sağ alt kadrandan isabet alan mağdurun transver kolon ve çıkan kolonda tam kat kesi ve tam kat ince barsak yaralanması nedeniyle yaşamsal tehlike geçirdiği olayda;
+Hedef alınan bölge, kullanılan aletin elverişliliği, yaranın yeri ve niteliği hususları birlikte değerlendirildiğinde, sanığın eyleme bağlı ortaya çıkan kastının öldürmeye yönelik olduğu anlaşıldığı halde, kasten insan öldürmeye teşebbüs suçundan cezalandırılması yerine suç niteliğinin tayininde yanılgıya düşülerek kasten yaralama suçundan yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları üzerine incelenen hükmün tebliğnamedeki düşünceye aykırı olarak BOZULMASINA, CMUK.nun 326/son maddesi uyarınca ceza miktarı itibariyle sanığın kazanılmış hakkının korunmasına, 12.07.2011 gününde oybirliği ile karar verildi.
