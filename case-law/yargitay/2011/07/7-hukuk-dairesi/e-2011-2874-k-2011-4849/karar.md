@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2011/2874 E. , 2011/4849 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmekle, duruşma için tebliğ edilen 05.07.2011 günü belirlenen saatte temyiz eden ...Köyü Tüzel Kişiliği vekili Av.... ve aleyhine temyiz istenilen DSİ Genel Müdürlüğü vekili Av.... geldiler. Gelenlerin huzuru ile duruşmaya başlandı. Duruşmada hazır bulunan tarafların sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. Dosya incelendi, gereği görüşüldü:
+Dava, taşınmaz üzerindeki muhdesatların aidiyetinin tespiti istemine ilişkindir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı tarafın yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, Yargıtay duruşmasında kendisini vekille temsil ettiren davalı DSİ Genel Müdürlüğü yararına takdir ve tespit olunan 825,00 TL vekalet ücretinin davacı taraftan alınarak davalı tarafa verilmesine, harç peşin alındığından yeniden alınmasına yer olmadığına, 12.07.2011 gününde oybirliği ile karar verildi.
