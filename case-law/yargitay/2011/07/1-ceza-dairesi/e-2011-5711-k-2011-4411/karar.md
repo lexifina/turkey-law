@@ -1,0 +1,5 @@
+1. Ceza Dairesi 2011/5711 E. , 2011/4411 K.
+
+"İçtihat Metni"Silahla tehdit suçundan sanık ...'in bozma üzerine yapılan yargılanması sonunda: hükümlülüğüne ilişkin (...) Altıncı Ağır Ceza Mahkemesinden verilen 10/02/2011 gün ve 21/27 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'in silahla tehdit suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdiri cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma kararına uyularak verilen hükümde isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 12/07/2011 gününde oybirliği ile karar verildi.
