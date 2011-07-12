@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2011/919 E. , 2011/4409 K.
+
+"İçtihat Metni"
+Yağma suçunu kolaylaştırmak maksadıyla ...'ın öldürülmesine ve yağmaya yardımdan sanıklar ... ile ...'ın bozma üzerine yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (...) Yedinci Ağır Ceza Mahkemesinden verilen 27.05.2009 gün ve 200/128 sayılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi sanıklar müdafiileri taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: duruşmalı olarak incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- Sanıklar hakkında konut dokunulmazlığını bozma suçundan kamu davası açılmış ve hüküm kurulmamış ise de zamanaşımı bitimine kadar karar verilmesi mümkün görülmüştür.
+2- Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...'ın nitelikli adam öldürme ve yağmaya yardım suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdiri cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, duruşmalı incelenen dosyaya göre bozmaya uyularak verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin gerekçeye, sübuta yönelen, sanık ... müdafiinin sübuta ve sair nedenlere ilişen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de temyize tabi bulunan hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 12.07.2011 gününde oybirliği ile karar verildi.
+12.07.2011 gününde verilen işbu karar Yargıtay Cumhuriyet Savcısı ......,'nun huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...’in yokluğunda 14.07.2011 gününde usulen ve açık olarak anlatıldı.
