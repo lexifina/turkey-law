@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2011/6498 E. , 2011/8296 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Sigorta AŞ vd.leri aleyhine 25/10/1999 gününde verilen dilekçe ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 29/12/2010 günlü kararın Yargıtay’ca incelenmesi davalı ... Eğitim Öğretim vekili ile davalı ... Turizm Seyahat Tic. Ltd. Şti vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, trafik kazasından doğan maddi ve manevi zararın ödetilmesi istemine ilişkindir.
+Yerel mahkemece, istemin kısmen kabulüne karar verilmiş, karar, davalı ... Eğitim ve Öğretim İşletme ve Sanayi Anonim Şirketi ile ... Turizm Seyahat Ticaret Limited Şirketi tarafından temyiz olunmuştur.
+Davacı, temyiz aşamasında verdiği 18/05/2011 havale tarihli dilekçeyle davalı ... (sürücü) hakkındaki davasından feragat ettiğini bildirmiştir. HUMK'nun 93. ve 95/1 maddeleri gereğince feragat davanın her aşamasında nazara alınabilir ve kesin hükmün sonuçlarını doğurur. Feragat karşı tarafın kabulüne bağlı omayan tek taraflı irade beyanı ile davayı sonuçlandıran işlemdir. Şu halde feragat nedeniyle anılan davalı hakkında dava reddedilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre, temyiz eden davalılar ... Eğitim ve Öğretim İşletme ve Sanayi Anonim Şirketi ile ... Turizm Seyahat ve Ticaret Ltd. Şti.nin temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 13/07/2011 gününde oybirliğiyle karar verildi.
