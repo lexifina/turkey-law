@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2008/5839 E. , 2011/8038 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : Sanıkların TCK 204/1 maddesi uyarınca 3 yıl hapis cezasına ilişkin
+
+Şikayetçinin 20.06.2002 tarihli duruşmadaki “çeki tanzim tarihinden yaklaşık 3 ay kadar önce ...’tan sattığım mal karşılığı vadeli olarak aldım” şeklindeki beyanı ile sanıklardan ...’in çekin vadeli olarak düzenlendiğine dair savunması karşısında karar başlığına yanlış yazılan suç tarihinin 20.06.1999 olarak mahallinde düzeltilme mümkün görülmüştür.
+Bu tarihten itibaren; 5237 Sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunu 9. maddeleri hükümleri karşısında; sanıklara yüklenen “resmi belgede sahtecilik” suçunun 1.6.2005 tarihinde yürürlüğe giren ve sanıklar lehine olan 5237 Sayılı TCK.nun 204/1.maddesinde öngörülen cezasının miktarı ve üst sınırı itibariyle tabi olduğu, aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 20.06.1999 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 Sayılı TCK.nun 66/1-e, 67/4. maddeleri uyarınca DÜŞÜRÜLMESİNE, 13.07.2011 gününde oybirliği ile karar verildi.
