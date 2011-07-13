@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2010/15059 E. , 2011/8039 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : 1-2002 yılı için: Beraat
+2-2003 yılı için: 213 sy.nın 359/b-1,765 s. TCK.nun 80,59 ve 647 SY.nın 6 mad göre 17 ay 15 gün hpc
+
+Karar başlığına yanlış yazılan suç tarihlerinin 2002 takvim yılı için 26.01.2003, 2003 takvim yılı için de sahte faturanın yalnızca Kasım 2003 tarihli KDV beyannamesine konu edilmesi nedeniyle 26.12.2003 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+5237 Sayılı Türk Ceza Kanununun 7 ve 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanığa yüklenen 2002 ve 2003 takvim yıllarında “sahte fatura kullanmak” suçlarının yasada gerektirdiği cezalarının türü ve üst sınırları itibariyle tabi oldukları, suç tarihlerinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nın 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçların işlendiği 26.01.2003 ve 26.12.2003 tarihlerinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin sanık hakkında 2002 takvim yılında “sahte fatura kullanmak” suçundan verilen beraat, sanık müdafiinin 2003 takvim yılında “sahte fatura kullanmak” suçundan kurulan mahkumiyet hükümlerine yönelen temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4, 104/2 ve CMUK. nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 13.07.2011 gününde oybirliği ile karar verildi.
