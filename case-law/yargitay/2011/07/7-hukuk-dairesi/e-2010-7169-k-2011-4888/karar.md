@@ -1,0 +1,7 @@
+7. Hukuk Dairesi 2010/7169 E. , 2011/4888 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca incelenmesi davacı ... tarafından istenilmekle, temyiz isteğinin süresinde olduğu anlaşıldı. Dosya incelendi, gereği görüşüldü:
+Dava ve temyize konu 114 ada 11 parsel sayılı taşınmaz tutanağında belirtilen hukuksal olgulara dayanılarak 3402 sayılı Kadastro Kanununun 5. maddesi hükmü uyarınca malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Hal böyle olunca somut olayda aynı Yasanın 30. maddesi hükmünün uygulanacağı kuşkusuzdur.
+Dava konusu 114 ada 11 parsel sayılı taşınmazın malik hanesi açık olarak tespit edilip, kadastro tespit tutanağı askıya çıkarılmadan kadastro mahkemesine gönderildiğine göre somut olayda 3402 sayılı Kadastro Kanununun 11. maddesi hükmünde öngörülen otuz günlük askı ilanlarının yöntemine uygun şekilde yapılması zorunludur. Kural olarak askı ilanları yapılmadıkça kadastro hakiminin duruşma oturumunu açmasına yasal olanak bulunmamaktadır. Bu olgu kamu düzenine ilişkin olup, istek olmasa bile yargılamanın her aşamasında mahkemece resen gözetilmesi gereklidir.
+Mahkemece 3402 sayılı Kadastro Kanununun 11. maddesi hükmüne göre ilan yapılmadan yazılı şekilde hüküm kurulması isabetsiz, davacı ...'un temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair yönlerin şimdilik incelenmesine yer olmadığına, peşin ödenen 67,20 TL temyiz harcının istek halinde davacıya iadesine, 13.07.2011 gününde oybirliği ile karar verildi.
