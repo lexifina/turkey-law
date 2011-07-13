@@ -1,0 +1,14 @@
+(Kapatılan)15. Hukuk Dairesi 2011/2422 E. , 2011/4640 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Hakimliği
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün temyizen tetkiki davacı mirasçıları vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, arsa payı karşılığı inşaat yapım sözleşmesinin, sözleşmenin yüklenicinin temerrüdü nedeniyle feshi, gecikme tazminatı, eksik ve kusurlu iş bedeli ile sözleşmede kararlaştırılan davacı arsa sahibinin inşaat süresince oturacağı dairenin kira parasının ödetilmesi istemlerine ilişkindir. Mahkemece bozmaya uyularak yapılan yargılamada sözleşmenin feshi istemi ... terkedilmiş, mahkemece davanın gecikme tazminatı yönünden kısmen kabulüne, eksik ve kusurlu işler bedeliyle inşaat süresince oturulacak dairenin kira bedeli isteminin reddine dair verilen karar davacı ... mirasçıları vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara, mahkemece uyulan bozma ilamı gereğince inceleme yapılıp hüküm verilmiş olmasına delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle davacı arsa sahibine isabet eden daire ve dükkanlar henüz teslim edilmemiş olup, teslim edildiğinde bunlarla ilgili eksik ve kusurlu işler bedeli yönünden dava açılabileceğine göre davacı mirasçıları vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Arsa sahipleri ile davalı yüklenici ... arasında Çorlu 1. Noterliği'nde düzenlenen 19 Mart 1998 gün ve 60198 yevmiye nolu Düzenleme Şeklinde Taşınmaz Mal Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesi'nin 4. sayfası 1. paragraf, son cümlesinde yüklenicinin arsa sahiplerinden ...'a inşaat bitimine kadar her ay oturduğu evin kira
+bedelini ödeyeceği kararlaştırılmıştır. Dava dilekçesinde bununla ilgili talepte bulunulduğu gibi arsa sahibi ... vekili yargılama süresinde bu kalemle ilgili talebinin 5.625,00 TL olduğunu açıklamıştır. Mahkemece bu istekle ilgili herhangi bir inceleme yapılmaksızın talep reddedilmiştir.
+Az yukarıda tarih ve yevmiye numarası belirtilen biçimine uygun düzenlenen sözleşme ile ödenmesi kabul edildiği ve dava tarihine kadar davacı arsa sahibine ait bağımsız bölümler teslim edilmediğinden, mahkemece hükme esas raporu veren bilirkişiden alınacak ek raporla sözleşme tarihinden dava tarihine kadar arsa sahibi ...'ın oturduğu evin kira bedeli hesaplattırılarak talep de gözönünde tutulmak suretiyle davalı yükleniciden tahsiline karar verilmesi yerine, eksik inceleme sonucu bu istemin de reddi doğru olmamış, kararın bozulması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı mirasçılarının diğer temyiz itirazlarının reddine, 2. bent uyarınca hükmün ... mirasçıları yararına BOZULMASINA, ödedikleri temyiz peşin harcının istek halinde temyiz eden davacı mirasçılarına geri verilmesine, 13.07.2011 gününde oybirliğiyle karar verildi.
