@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "6. Ceza Dairesi",
+  "chamber_as_listed": "6. Ceza Dairesi",
+  "esas_no": "2009/24763",
+  "karar_no": "2011/24335",
+  "decision_date": "2011-07-13",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=1069574400",
+  "source_id": "1069574400",
+  "source_sha256": "6e1b7d476c490e3b180cb74a7abdc0b6977b2fd3e3d7db14f085260558516467",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:1069574400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
