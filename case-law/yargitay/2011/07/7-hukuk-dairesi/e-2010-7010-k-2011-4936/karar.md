@@ -1,0 +1,6 @@
+7. Hukuk Dairesi 2010/7010 E. , 2011/4936 K.
+
+"İçtihat Metni"
+Taraflar arasında görülen dava sonucunda verilen hükmün, Yargıtayca duruşmalı olarak incelenmesi istenilmiş ve isteğin kanuni süresinde olduğu anlaşılmış ise de hüküm tarihinde taşınmazın değeri kanunda mürafaa için öngörülen 14510 TL'yi geçmediği anlaşıldığından duruşma isteminin reddine, dosyanın evrak üzerinde incelenmesine karar verildi. Gereği görüşüldü;
+Kadastro sırasında 398 ada 6 ve 21 parsel sayılı sırasıyla 984,67 m2 ve 886,07 m2 yüzölçümündeki taşınmazlar tapu kaydına ve tapu dışı paylaşmaya dayanılarak payları oranında davalı ... ve davacı ... adına tespit ve tescil edilmiştir. Davacı ... paylaşmaya dayanarak dava açmıştır. Mahkemece davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+İddia ve savunmaya, duruşma tutanaklarına yansıyan bilgi ve belgelere, toplanıp değerlendirilen delillere ve hüküm yerinde gösterilen gerekçelere göre mahkemece davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı ...'yun yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, peşin alınan harcın mahsubu ile geriye kalan 6,85 TL harcın temyiz eden davacıdan alınmasına, 14.07.2011 gününde oybirliği ile karar verildi.
