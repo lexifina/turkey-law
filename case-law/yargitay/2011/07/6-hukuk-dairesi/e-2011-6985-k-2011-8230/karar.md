@@ -1,0 +1,8 @@
+6. Hukuk Dairesi 2011/6985 E. , 2011/8230 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+KARAR TARİHİ :18.3.2010
+ÜÇÜNCÜ ŞAHIS :
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı önalım davasına dair karar Dairemizin 18.1.2011 gün ve 9443-162 sayılı ilamı ile bozulmasına karar verilmesi üzerine bu defa davacı tarafından yasal süresinde karar düzeltme isteminde bulunulmuş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Mahkemenin kararında ve Yargıtay ilamında yazılı sebeplere göre HUMK.nun 440.maddesinde yazılı hallerden hiçbirine uymayan karar düzeltme isteminin REDDİNE ve aynı yasanın 442.maddesi gereğince takdiren 185.-TL para cezasının karar düzeltme isteyenden alınmasına, karar düzeltme harcı peşin alındığından başkaca harç alınmasına yer olmadığına 14.7.2011 tarihinde oybirliğiyle karar verildi.
