@@ -1,0 +1,10 @@
+(Kapatılan)19. Hukuk Dairesi 2011/1112 E. , 2011/10083 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne, kısmen reddine yönelik olarak verilen hükmün davalı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı vek.Av.... gelmiş, diğer taraftan kimse gelmemiş olduğundan onun yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili, müvekkillerinin murisi aleyhine girişilen icra takibinde murisin borcun kefili olduğu borçla ilgili sağlığında asıl borçlu ve alacaklı-davalı vekili ile 20.08.2003 tarihinde varılan anlaşma ile borcun 6.000.00.-TL.üzerinden taksit tarihleri belirlenerek ödeneceğinin taahhüt edildiğini, taahhüt edilen tutarın ödendiğini, ancak takibe devam olunduğunu belirterek icra takibinden dolayı borçlu olunmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, derdestlik itirazında bulunduğu gibi esasen de davanın reddini istemiştir.
+Mahkemece iddia, savunma, icra takibi dosyasının alacak ile borçlularının 20.08.2003 tarihinde borcun 6.000.00.-TL.olduğu hususunda mutabakatları, benimsenen hesap bilirkişi raporuna göre yapılan ödemelerin borçtan fazla olduğu, haciz tehdidi altında taahhütte bulunulmasının asıl borcun ödenmesi nedeniyle davacıyı bağlamayacağı gerekçeleriyle davacıların davaya konu icra takibinden dolayı borçlu olmadıklarının tespitine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, 14.07.2011 gününde oybirliğiyle karar verildi.
