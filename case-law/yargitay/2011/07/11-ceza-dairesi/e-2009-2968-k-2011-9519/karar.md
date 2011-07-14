@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/2968 E. , 2011/9519 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : 2004 yılında sahte faturalar kullanmak suçundan 213 sayılı yasanın 359/b-1, 765 sayılı TCK 80, 59. maddelerine göre 17 ay 15 gün hapis cezası, hükmün açıklanmasının geri bırakılmasına yer olmadığına..2005 yılındra sahte fatura kullanmak suçundan beraatine.
+
+Toplanan deliller karar yerinde incelenip, sanığın 2004 yılında sahte fatura kullanmak suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, 2005 yılında sahte fatura kullanmak suçundan verilmiş mütalaa bulunmamakta ise de, anılan yılda kullanılan fatura bulunmadığı ve bu yıl için vergi suçu raporu düzenlenmediği anlaşılmakla, CMK’nun 223. maddesinde yer alan “derhal beraat kararı verilebilecek hallerde durma, düşme veya ceza verilmesine yer olmadığı kararı verilemez” hükmü de dikkate alındığında verilen beraat hükmünün de sonucu itibariyle isabetli bulunduğu kabul edilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin savunma hakkının kısıtlandığına, kovuşturmanın eksik yapıldığına, suçun unsurları itibariyle oluşmadığına ilişen , katılan vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 14.07.2011 gününde oybirliği ile karar verildi.
