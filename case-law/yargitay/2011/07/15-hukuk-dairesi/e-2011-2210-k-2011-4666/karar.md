@@ -1,0 +1,7 @@
+(Kapatılan)15. Hukuk Dairesi 2011/2210 E. , 2011/4666 K.
+
+"İçtihat Metni"Davacı ve dahili davalılar ... mirasçıları 1-... 2-... 3-... 4-... 5-... 6-... 7-... ile davalı-k.davacı ... ve davalı ve dahili davalılar 1-... 2-... 3-... 4-... 5-... 6-... ... mirasçıları 7-... 8-... 9-... 10-... 11-... 12-... 13-... 14-... Birleşen 2003/668 E. sayılı davada davacı ve dahili davacılar davacı ... mirasçıları 1-... 2-... 3-... ... 4-... 5-...6-... 7-... ile davalı ve dahili davalılar ... mirasçıları 1-... 2-... ... 3-... 4-... 5-... 6-... 7-... 8-... 9-..., Dinçer Kalaycı mirasçıları 10-... 11-... 12-... 13-... 14-... 15-... 16-... arasındaki davadan dolayı Ankara 19. Asliye Hukuk Hakimliğince verilen 06.04.2010 gün ve 2009/229-2010/98 sayılı hükmü onayan Dairemizin 16.12.2010 gün ve 2010/4501-6985 sayılı ilamı aleyhinde davalı-k.davacı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 215,00 TL para cezasının karar düzeltme isteyen davalı-k.davacı ...'na yükletilmesine, 14.07.2011 gününde oybirliğiyle karar verildi.
