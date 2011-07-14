@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2011/8506 E. , 2011/8100 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar, davalılar tarafından süresi içinde temyiz edilmiş olmakla, dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Dava, onbeş adet taşınmazda paydaşlığın giderilmesi istemine ilişkindir. Mahkemece, paydaşlığın satış suretiyle giderilmesine karar verilmiş, hüküm bir kısım davalılar tarafından temyiz edilmiştir.
+1-Dosya kapsamına, toplanan delillere, mevcut deliller mahkemece takdir edilerek karar verilmiş olmasına, takdirde de bir isabetsizlik bulunmamasına ve taşınmazların yüzölçümü, niteliği,pay ve paydaş sayısı dikkate alındığında aynen taksimlerinin mümkün olmadığının anlaşılmasına göre davalıların 55- 483- 683- 881- 1159- 1301- 1541- 1669- 1841- 2257- 2786- 2928- 2914 nolu parsellere yönelik temyiz itirazları yerinde değildir.
+2-Davalıların 315 ve 336 parsellere yönelik temyiz itirazlarına gelince:
+Davaya konu 315 ve 336 parsel nolu taşınmazlara ait geri çevirme kararı üzerine getirtilen son tapu kayıtlarında, bu taşınmazların müstakil olarak dava dışı Hazine ve Huriye Soysal adlarına kayıtlı oldukları, dosyanın taraflarının ya da miras bırakanlarının paylarının bulunmadığı anlaşılmıştır. Mahkemece davacı ve davalılara ait olmayan dava dışı kişiler adına kayıtlı taşınmazların satışına karar verilmesi doğru olmadığından bu parsellere ilişkin hükmün bozulması gerekmiştir.
+SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle 55- 483- 683- 881- 1159- 1301- 1541- 1669- 1841- 2257- 2786- 2928- 2914 nolu parsellere ilişkin hükmün ONANMASINA, 2 nolu bentde açıklanan nedenlerle 315 ve 336 nolu parsellere ilişkin hükmün BOZULMASINA ve onanan kısım için taşınmaz malın satış bedelinden payına düşecek paranın %09.9 oranında hesaplanacak onama harcından peşin alınan 17.15.-TL’nın mahsubu ile bakiyesinin temyiz edenden alınmasına, 14.7.2011 tarihinde oybirliğiyle karar verildi.
