@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2009/9674 E. , 2011/9516 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memur olmayan kimsenin resmi belgede sahteciliği
+HÜKÜM : 765 sayılı TCK.nun 342/1, 59/2 maddeleri ile 647 sayılı K.nun 6. maddesi gereğince 1 yıl 8 ay hapis cezası ve erteleme
+
+Sanığın, hasta sevk kağıdına doktor tarafından yazılan beş gün istirahatinin uygun olduğuna ilişkin bölümde tahrifat yaparak “onbeş gün istirahati uygundur” haline getirmekten ibaret eylemi 765 sayılı TCK.nun 355. maddesi yollamasıyla 356. maddesinde düzenlenen suçu oluşturduğundan, değişen suç vasfı nedeniyle sanığa yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK.nun 102/4 ve 104/2 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 27.07.1999 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün 5320 Sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta karar verilmesi mümkün bulunduğundan anılan Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve 104/2., 5271 sayılı CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 14.07.2011 gününde oybirliği ile karar verildi..
