@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2011/8376 E. , 2011/13382 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırılan taşınmazın, tapulama tesbiti sırasında başka şahıs adına tesbit edildiği ve bu tesbitin kesinleşmesi suretiyle tapuya tescili sağlandığından davalı adına oluşan tapu kaydının iptali ile yol olarak terkini davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 14.02.2011 gün ve 2010/19523 Esas - 2011/2257 Karar sayılı ilama karşı davacı idare vekili yönünden verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla dosyadaki belgeler okunup gereği görüşülüp düşünüldü:
+- K A R A R –
+Kamulaştırma Kanununun 36. maddesi uyarınca açılan tapu iptali ve tescil davasında davanın kabulüne dair verilen hükmün Dairemizce bozulması üzerine, mahkemece bozma kararına uyularak davanın reddine karar verilmiş ve bu karar Dairemizce onanmış olup, bu karara karşı davacı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dairemizin bozma kararına dayanak yaptığı 5841 sayılı Yasanın 2. maddesi ile 3402 sayılı Kadastro Kanununa eklenen 12. maddenin 3. fıkrasına eklenen cümlenin Anayasa Mahkemesinin 12.05.2011 tarih ve 2009/31 esas, 2011/27 sayılı kararı ile iptaline ve iptal kararının Resmi Gazetede ilanına kadar yasanın yürütmesinin durdurulmasına karar verildiğinden, 3402 sayılı Kadastro Kanununun 12/3. maddesinin yukarıda açıklanan Anayasa Mahkemesi kararı uyarınca uygulama olanağı bulunmadığından, davacı idare vekilinin karar düzeltme isteminin kabulüne, Dairemizin 14.02.2011 gün ve 2010/19523-2011/2257 sayılı onama kararının kaldırılmasına, yerel mahkeme hükmünün yukarıda açıklanan gerekçe ile H.U....nun 428. maddesi gereğince BOZULMASINA, 14.07.2011 gününde oybirliğiyle karar verildi.
