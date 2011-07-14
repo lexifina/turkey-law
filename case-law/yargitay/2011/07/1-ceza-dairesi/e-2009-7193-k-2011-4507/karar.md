@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2009/7193 E. , 2011/4507 K.
+
+"İçtihat Metni"
+...'i tasarlayarak ve kangütme saikiyle öldürmekten sanık ..., maktule ...'i tasarlayarak ve kangütme saikiyle öldürmeye teşebbüsten ve izinsiz silah taşımaktan sanık ...'nin yapılan yargılanmaları sonunda: Hükümlülüklerine ilişkin (ADIYAMAN) İkinci Ağır Ceza Mahkemesinden verilen 18.02.2009 gün ve 100/9 sayılı hükmün Yargıtay’ca incelenmesi sanıklar müdafiileri taraflarından istenilmiş ve hüküm kısmen resen de temyize tabi bulunmuş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...'un tasarlayarak kangütme saikiyle öldürme suçu ile sanık ...'in tasarlayarak kangütme saikiyle öldürmeye teşebbüs ve 6136 sayılı Kanuna aykırılık suçlarının sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suçların nitelikleri tayin, cezayı azaltıcı tahrik ve takdire ilişen indirim nedenlerinin bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin sübuta, suç vasıflarına, haksız tahrike, takdiri indirim yapılması gerektiğine vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, kısmen resen de incelemeye tabi hükümlerin tebliğnamedeki düşünce gibi (ONANMASINA) 14.07.2011 gününde oybirliği ile karar verildi.
