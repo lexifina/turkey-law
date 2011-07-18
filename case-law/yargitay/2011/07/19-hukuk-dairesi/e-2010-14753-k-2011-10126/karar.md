@@ -1,0 +1,7 @@
+(Kapatılan)19. Hukuk Dairesi 2010/14753 E. , 2011/10126 K.
+
+"İçtihat Metni"Davacı ... Çevre Koruma Alt Yapı Tesislerini Yapma ve İşletme Birliği vek. Av. ... ile davalı ... aralarındaki itirazın iptali davası hakkında ... Asliye Hukuk Mahkemesinden verilen 01/06/2010 gün ve 187-270 sayılı hükmün davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Hükmün ve davacı vekilinin temyiz dilekçesinin davalıya 7201 Sayılı Tebligat Kanunu’nun 21. maddesine göre tebliğ edildiği hususunda tebligat parçalarına şerh verilmiş ise de anılan tebligatın 7201 Sayılı Yasanın 21 ve Tebligat Tüzüğü’nün 28. maddelerine uygun şekilde gerçekleştirilmediği görülmüştür.
+Zira anılan yasa ve tüzük hükümlerine göre muhatap veya muhatap adına tebliğ yapılabilecek olanlardan hiçbiri gösterilen adreste bulunmaz ise, tebliğ memurunun adreste bulunmama sebebini bilmesi muhtemel komşu, yönetici, kapıcı, muhtar, ihtiyar kurulu veya meclisi üyeleri, zabıta amir ve memurlarından tahkik ederek beyanlarını tebliğ tutanağına yazıp altına imzalatması, imzadan çekinmeleri halinde de bu durumu yazarak imzalaması gerekir.
+Somut olayda muhatabın bulunmama sebebi komşudan sorulmadığı gibi tebligat parçalarına komşunun imzasının da alınmadığı görülmüştür. Bu durumda mahkemece hükmün ve davacı vekilinin temyiz dilekçesinin davalıya belirtilen yasa ve tüzük hükümlerine uygun biçimde tebliğ edilerek, temyiz süresi beklendikten sonra yeniden gönderilmek üzere dosyasın mahkemesine GERİ ÇEVRİLMESİNE, 18.07.2011 gününde oybirliğiyle karar verildi.
