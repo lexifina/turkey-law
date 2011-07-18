@@ -1,0 +1,10 @@
+6. Hukuk Dairesi 2011/3820 E. , 2011/8253 K.
+
+"İçtihat Metni"MAHKEMESİ :Sandıklı İcra Mahkemesi
+
+Mahalli mahkemesinden verilmiş bulunan yukarıda tarih ve numarası yazılı paydaşlığın giderilmesi davasına dair karar davacı tarafından temyiz edilmiş olmakla dosyadaki bütün kağıtlar okunup gereği görüşülüp düşünüldü.
+Davacı alacaklının davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istemli olarak başlatmış olduğu icra takibi nedeniyle düzenlenen ödeme emrine davalı borçlunun yasal süresinde itiraz etmemesi üzerine davacı alacaklı İcra Mahkemesine başvurarak kiralananın tahliyesi isteminde bulunmuştur. Mahkemece istemin reddine karar verilmesi üzerine karar davacı vekili tarafından temyiz edilmiştir.
+Davalı tüzel kişi adına çıkarılan ödeme emri borçlu şirketin yetkili mümessillerinin hangi nedenle tebligatı alamayacak durumda oldukları belirtilmeksizin işçisi imzasına tebliğ edilmiştir. Bu nedenle yapılan tebligat usulüne uygun değildir.
+Tebligat Yasasının 12 ve 13, Tebligat Tüzüğünün 17 ve 18.maddeleri tüzel kişilere yapılacak tebligat hususunu düzenlemiş olup, anılan madde hükümlerine göre tebligatın tüzel kişinin selahiyetli mümessillerine yapılması, tebligat yapılacak kimselerin herhangi bir sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacak bir halde oldukları takdirde tebliğin tüzel kişinin o yerdeki memur ve müstahdemlerinden birine yapılması gerekir.
+Öte yandan dava ile ... ... İnş. Gıda Turizm San. Ltd.Şti nin tahliyesi istendiği halde, dava dilekçesi ... adına tebliğe çıkarılmış ve daimi çalışanına tebliğ olunmuştur. Davalı tüzel kişiye usulüne uygun duruşma gününü bildirir davetiye tebliğ edilerek taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi isabetsiz olup, bozmayı gerektirmiştir.
+SONUÇ: yukarıda açıklanan nedenle davacının temyiz itirazlarının kabulü ile kararın yukarıda yazılı nedenle BOZULMASINA, istek halinde peşin alınan temyiz harcının temyiz edene iadesine, 18.07.2011 tarihinde oybirliğiyle karar verildi.
