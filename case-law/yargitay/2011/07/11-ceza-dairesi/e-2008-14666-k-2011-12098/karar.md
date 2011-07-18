@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/14666 E. , 2011/12098 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Avukatlar ve yöneticiler tarafından dolandırıcılık
+HÜKÜM : 765 S.K 504/3,80,522,59,647 S.K 5. mad. uyarınca 2 yıl 2 ay 20 gün hp ve 26.231.00 YTL apc,24 taksitte tahsili,vekalet ücreti.
+
+5237 sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri karşısında; sanıklara yüklenen “nitelikli dolandırıcılık” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 Sayılı TCK.nun 102/4. maddesinde öngörülen 5 yıllık asli dava zamanaşımının, kesici son işlem olan sanıklar hakkında mahkumiyet hükmü tesis edilen 05.04.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıklar müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve CMK.nun 223/8 maddeleri uyarınca DÜŞÜRÜLMESİNE,18.07.2011 gününde oybirliği ile karar verildi.
