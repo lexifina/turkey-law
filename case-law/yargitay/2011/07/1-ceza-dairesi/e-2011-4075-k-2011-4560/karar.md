@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2011/4075 E. , 2011/4560 K.
+
+"İçtihat Metni"
+Kardeşi ...'ı öldürmekten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (...) Birinci Ağır Ceza Mahkemesinden verilen 07.10.2010 gün ve 221/280 sayılı hüküm resen temyize tabi olmakla beraber Yargıtay’ca incelenmesi sanık müdafii tarafından da istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle: incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+1- Karar başlığında suç tarihinin 27.02.2007 yerine 01.01.2007 olarak yazılması, yazım hatası olarak değerlendirilmiş ve mahallinde düzeltilmesi mümkün görülmüştür.
+2- Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı tahrik ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde eleştiri nedeni dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin tahrikin ağır olduğuna, bozma nedeniyle kazanılmış hak oluştuğuna ve sanığa tahrik nedeniyle 18 yıldan fazla ceza verilemeyeceğine vesaireye yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), ceza miktarına tutuklulukta ğeçen süreye göre sanığın tahliye isteminin reddine 18.07.2011 gününde oy birliği ile karar verildi.
