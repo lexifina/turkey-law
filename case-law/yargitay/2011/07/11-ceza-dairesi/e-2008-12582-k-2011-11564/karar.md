@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2008/12582 E. , 2011/11564 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte pasaport tanzim etmek
+HÜKÜM : Lehe olduğu değerlendirilerek,765 sayılı TCK'nın 79.maddesi yollamasıyla,350/1-son,59/2,95/2.mad.uyarınca 10 ay hapis cezasıyla cezalandırılmasına,Mut Sulh Ceza Mahkemesinin 2003/288 sayılı erteli cezasının aynen infazına.
+
+5237 Sayılı Türk Ceza Kanununun 7. ve 5349 sayılı Kanunla değişik 5252 Sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca sanığa yüklenen "pasaportta sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 Sayılı TCK.nun 102/4 maddesinde öngörülen asli dava zamanaşımının, kesici son usuli işlem olan sanığın mahkumiyetine karar verildiği 27.03.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 Sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 Sayılı CMUK.nun 321. maddesi gereğince uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki anılan suçtan açılan kamu davasının gerçekleşen asli dava zamanaşımı nedeniyle 765 Sayılı TCK.nun 102/4 ve CMK.nun 223.maddeleri gözetilerek DÜŞÜRÜLMESİNE, 18.07.2011 gününde oybirliğiyle karar verildi.
