@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "4. Ceza Dairesi",
+  "chamber_as_listed": "4. Ceza Dairesi",
+  "esas_no": "2011/7224",
+  "karar_no": "2011/15213",
+  "decision_date": "2011-07-18",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=993210500",
+  "source_id": "993210500",
+  "source_sha256": "0e911b86b680175006dfc5d12ea6ee0bdf57e2f9898ff00b78f6587464d845e9",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:993210500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
