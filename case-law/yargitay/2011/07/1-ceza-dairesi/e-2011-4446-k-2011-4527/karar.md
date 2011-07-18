@@ -1,0 +1,6 @@
+1. Ceza Dairesi 2011/4446 E. , 2011/4527 K.
+
+"İçtihat Metni"
+...'in kasten yaralanmasına iştirakten sanık ...'ın bozma üzerine yapılan yargılanması sonunda: Hükümlülüğüne ilişkin (KARAMAN) Ağır Ceza Mahkemesinden verilen 14/12/2010 gün ve 224/221 sayılı hükmün Yargıtay’ca incelenmesi sanık müdafii ve müdahil vekili taraflarından istenilmiş olduğundan dava dosyası C.Başsavcılığından tebliğname ile Dairemize gönderilmekle; incelendi ve aşağıdaki karar tesbit edildi.
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ......,'ın kasten silahla yaralamaya yardım suçunun sübutu kabul, oluşa ve kovuşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı bir sebep bulunmadığı takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde isabetsizlik görülmediğinden, sanık müdafiinin sübuta, takdiri indirim hükmünün uygulanması, hükmün açıklanmasının geri bırakılmasına karar verilmesi gerektiğine vesaireye yönelen, müdahil vekilinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi (ONANMASINA), 18/07/2011 gününde oybirliği ile karar verildi.
